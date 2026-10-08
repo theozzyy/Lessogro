@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Lessogro</title>
+
+    <!-- PWA: ana ekrana ekle → adres çubuğu olmadan tam ekran uygulama -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+    <meta name="application-name" content="Lessogro">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Lessogro">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cloze.css">
+</head>
+<body>
+
+    <div id="setup-page" class="setup-overlay">
+        <div class="setup-box">
+            <div class="setup-logo">Lessogro</div>
+            <h2 id="auth-title">Kayıt Ol</h2>
+            <p id="auth-desc">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
+            
+            <div class="input-wrapper">
+                <span class="at-symbol">@</span>
+                <input type="text" id="setup-username" placeholder="kullanici_adi" autocomplete="off">
+            </div>
+            
+            <div class="input-wrapper">
+                <span class="at-symbol" data-ico="lock" data-size="16"></span>
+                <input type="password" id="setup-password" placeholder="Şifreniz" autocomplete="current-password">
+            </div>
+            
+            <button onclick="handleAuth()" class="setup-btn" id="auth-btn">Kayıt Ol</button>
+            <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
+        </div>
+    </div>
+
+    <!-- Toast Bildirimi (Paylaşım vb. için) -->
+    <div id="toast" class="toast"></div>
+
+    <div class="app-container">
+        
+        <div id="top-controls" class="top-controls">
+            <div class="top-header-row">
+                <div class="brand-group">
+                    <div class="logo">Lessogro</div>
+                    <!-- AŞAMA 2: Günlük Seri Rozeti -->
+                    <div class="streak-badge" id="streak-badge" onclick="showStreakInfo()">
+                        <span class="streak-ico" data-ico="flame" data-size="16"></span><span id="streak-count">1</span>
+                    </div>
+                </div>
+                <button id="mute-btn" onclick="toggleMute()" aria-label="Sesi Aç/Kapat">
+                    <svg id="icon-muted" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                    <svg id="icon-unmuted" style="display:none;" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                </button>
+            </div>
+
+            <!-- Ders Filtre Çipleri -->
+            <div class="category-filter-bar" id="category-filter-bar">
+                <button class="filter-chip active" data-course="all" onclick="setCategory('all', this)">Tümü</button>
+                <button class="filter-chip" data-course="Tarih" onclick="setCategory('Tarih', this)">Tarih</button>
+                <button class="filter-chip" data-course="Coğrafya" onclick="setCategory('Coğrafya', this)">Coğrafya</button>
+                <button class="filter-chip" data-course="Astronomi" onclick="setCategory('Astronomi', this)">Astronomi</button>
+                <button class="filter-chip" data-course="Biyoloji" onclick="setCategory('Biyoloji', this)">Biyoloji</button>
+                <button class="filter-chip" data-course="Edebiyat" onclick="setCategory('Edebiyat', this)">Edebiyat</button>
+                <button class="filter-chip" data-course="Psikoloji" onclick="setCategory('Psikoloji', this)">Psikoloji</button>
+                <button class="filter-chip" data-course="Felsefe" onclick="setCategory('Felsefe', this)">Felsefe</button>
+                <button class="filter-chip" data-course="Sanat" onclick="setCategory('Sanat', this)">Sanat</button>
+                <button class="filter-chip" data-course="Fizik" onclick="setCategory('Fizik', this)">Fizik</button>
+                <button class="filter-chip" data-course="Kimya" onclick="setCategory('Kimya', this)">Kimya</button>
+                <button class="filter-chip" data-course="Matematik" onclick="setCategory('Matematik', this)">Matematik</button>
+                <button class="filter-chip" data-course="Müzik" onclick="setCategory('Müzik', this)">Müzik</button>
+                <button class="filter-chip" data-course="Tıp" onclick="setCategory('Tıp', this)">Tıp</button>
+                <button class="filter-chip" data-course="Vatandaşlık" onclick="setCategory('Vatandaşlık', this)">Vatandaşlık</button>
+                <button class="filter-chip" data-course="Müzecilik" onclick="setCategory('Müzecilik', this)">Müzecilik</button>
+                <button class="filter-chip" data-course="Mimari" onclick="setCategory('Mimari', this)">Mimari</button>
+                <button class="filter-chip" data-course="Teknoloji" onclick="setCategory('Teknoloji', this)">Teknoloji</button>
+            </div>
+        </div>
+
+        <!-- Ana sayfa yenileme göstergesi -->
+        <div id="refresh-indicator" class="refresh-indicator" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" stroke="white" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.2-8.56"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
+        </div>
+
+        <div id="reels-page" class="page active">
+            <div class="reels-container" id="reels-container"></div>
+        </div>
+
+        <div id="add-page" class="page">
+            <div class="page-title">İçerik Stüdyosu</div>
+            <div class="locked-state">
+                <div class="lock-icon-wrapper">
+                    <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                </div>
+                <h3>Onaylı İçerik Üreticisi Değilsiniz</h3>
+                <p>Platformdaki eğitim ve içerik kalitesini korumak adına, şu an sadece onaylı hesaplar gönderi paylaşabilir.</p>
+                <button class="apply-btn" onclick="alert('İçerik üreticisi başvuru sistemi çok yakında aktif edilecektir. Anlayışınız için teşekkürler!')">Üretici Başvurusu Yap</button>
+            </div>
+
+            <form id="add-note-form" class="add-form" style="display: none;">
+                <div class="input-group">
+                    <label>Dersin Adı</label>
+                    <input type="text" id="add-course" placeholder="Örn: Coğrafya" required autocomplete="off">
+                </div>
+                <div class="input-group">
+                    <label>Not İçeriği</label>
+                    <textarea id="add-text" placeholder="Bilinmesi gereken önemli detay..." required></textarea>
+                </div>
+                <div class="input-group">
+                    <label>Arka Plan Görseli</label>
+                    <button type="button" class="upload-btn" onclick="document.getElementById('upload-bg').click()">Galeriden Seç</button>
+                    <input type="file" id="upload-bg" accept="image/*" style="display: none;">
+                    <div id="bg-preview" class="file-preview"></div>
+                </div>
+                <div class="input-group">
+                    <label>Müzik (İsteğe Bağlı)</label>
+                    <button type="button" class="upload-btn" onclick="document.getElementById('upload-audio').click()">Ses Dosyası Yükle</button>
+                    <input type="file" id="upload-audio" accept="audio/*" style="display: none;">
+                    <div id="audio-preview" class="file-preview"></div>
+                </div>
+                <button type="submit" class="submit-btn">Paylaş</button>
+            </form>
+        </div>
+
+        <div id="profile-page" class="page">
+            <div class="profile-header">
+                <button class="settings-btn" onclick="openSettings()">
+                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+
+                <div class="profile-pic-wrapper" onclick="document.getElementById('pp-upload').click()">
+                    <img id="profile-image" src="" alt="PP" style="display: none;">
+                    <div id="profile-placeholder" class="profile-pic">
+                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="#666" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <div class="edit-badge">
+                        <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                    </div>
+                </div>
+                <input type="file" id="pp-upload" accept="image/*" style="display: none;">
+                
+                <h2 id="display-username">@kullanici</h2>
+                <div class="profile-stats">
+                    <div class="stat"><strong id="stat-posts">0</strong><span>Gönderi</span></div>
+                    <div class="stat"><strong id="stat-likes">0</strong><span>Beğeni</span></div>
+                    <div class="stat"><strong id="stat-saves">0</strong><span>Kaydedilen</span></div>
+                    <!-- AŞAMA 2: Profil Seri Göstergesi -->
+                    <div class="stat"><strong id="stat-streak"><span data-ico="flame" data-size="20"></span><span>1</span></strong><span>Seri</span></div>
+                </div>
+            </div>
+            
+            <div class="profile-tabs">
+                <div class="tab-btn active" onclick="switchProfileTab('my-posts-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg></div>
+                <div class="tab-btn" onclick="switchProfileTab('liked-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+                <div class="tab-btn" onclick="switchProfileTab('saved-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg></div>
+            </div>
+
+            <div id="my-posts-tab" class="profile-content active"></div>
+            <div id="liked-tab" class="profile-content"></div>
+            <div id="saved-tab" class="profile-content"></div>
+        </div>
+
+        <div id="single-note-modal" class="full-screen-modal">
+            <div class="modal-header-controls">
+                <button class="back-btn" onclick="closeSingleNote()"><svg viewBox="0 0 24 24" width="24" height="24" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></button>
+                <div id="modal-delete-container"></div>
+            </div>
+            <div id="single-note-container" class="reel-item" style="padding-bottom:0;"></div>
+        </div>
+
+        <div id="comments-modal" class="comments-modal">
+            <div class="comments-header">
+                <h3>Yorumlar</h3>
+                <button onclick="closeComments()" aria-label="Kapat"><span data-ico="close" data-size="22"></span></button>
+            </div>
+            <div id="comments-list" class="comments-list"></div>
+            <div class="comment-input-area">
+                <input type="text" id="comment-input" placeholder="Bir yorum ekle..." autocomplete="off">
+                <button onclick="postComment()">Paylaş</button>
+            </div>
+        </div>
+
+        <div id="settings-modal" class="settings-modal">
+            <div class="settings-header">
+                <h3>Ayarlar</h3>
+                <button onclick="closeSettings()" aria-label="Kapat"><span data-ico="close" data-size="22"></span></button>
+            </div>
+            <div class="settings-content">
+                <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
+                    Ana Ekrana Ekle (Uygulamayı Yükle)
+                </button>
+                <button class="settings-option text-danger" onclick="logout()">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                    Hesaptan Çıkış Yap
+                </button>
+            </div>
+        </div>
+
+        <div id="install-banner" class="install-banner" role="region" aria-label="Uygulamayı yükle">
+            <img src="icon-192.png" alt="" width="40" height="40">
+            <span id="install-banner-text">Ana ekrana ekle, tam ekran kullan</span>
+            <button id="install-banner-btn" onclick="installApp()">Yükle</button>
+            <button class="install-x" aria-label="Kapat" onclick="dismissInstallBanner()"><span data-ico="close" data-size="16"></span></button>
+        </div>
+
+        <nav class="bottom-nav">
+            <button class="nav-btn active" id="nav-reels" aria-label="Ana sayfa (yenile)" onclick="onHomeTap()"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></button>
+            <button class="nav-btn" id="nav-add" aria-label="İçerik ekle" onclick="switchTab('add')"><div class="add-icon-wrapper"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div></button>
+            <button class="nav-btn" id="nav-profile" aria-label="Profil" onclick="switchTab('profile')"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></button>
+        </nav>
+
+    </div>
+
+    <script src="icons.js"></script>
+    <script src="facts.js"></script>
+    <script src="app.js"></script>
+    <script src="cloze.js"></script>
+</body>
+</html>

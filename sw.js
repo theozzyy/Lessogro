@@ -1,0 +1,44 @@
+/* Lessogro — Service Worker (v9)
+   Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
+   Müzik/görsel isteklerine DOKUNMAZ. */
+
+const CACHE = 'lessogro-v9';
+const SHELL = ['./', 'index.html', 'style.css', 'facts.js', 'app.js', 'cloze.js', 'cloze.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+
+self.addEventListener('install', event => {
+    self.skipWaiting();
+    event.waitUntil(
+        caches.open(CACHE).then(cache =>
+            Promise.allSettled(SHELL.map(f => cache.add(new Request(f, { cache: 'reload' }))))
+        ).catch(() => { })
+    );
+});
+
+self.addEventListener('activate', event => {
+    event.waitUntil(
+        caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+            .then(() => self.clients.claim())
+            .catch(() => { })
+    );
+});
+
+self.addEventListener('fetch', event => {
+    const req = event.request;
+    if (req.method !== 'GET') return;
+
+    let url;
+    try { url = new URL(req.url); } catch (e) { return; }
+
+    if (url.origin !== self.location.origin) return;
+    if (/\.(mp3|ogg|m4a|wav|mp4|webm|png|jpe?g|webp|gif|svg)$/i.test(url.pathname) && url.pathname.indexOf('icon-') === -1) return;
+
+    event.respondWith(
+        fetch(req).then(res => {
+            if (res && res.status === 200 && res.type === 'basic') {
+                const copy = res.clone();
+                caches.open(CACHE).then(c => c.put(req, copy)).catch(() => { });
+            }
+            return res;
+        }).catch(() => caches.match(req).then(r => r || (req.mode === 'navigate' ? caches.match('index.html') : undefined)))
+    );
+});

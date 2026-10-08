@@ -1,0 +1,178 @@
+/* Lessogro — cloze.css (Boşluk Doldurma modu). style.css'e dokunmaz. */
+#cloze-page{overflow:hidden;position:relative}
+.cz-wrap{position:relative;height:100%;display:flex;flex-direction:column;background:#111}
+.cz-top{display:flex;align-items:center;gap:12px;padding:14px 16px 6px}
+.cz-bar{flex:1;height:14px;background:#2b2b2b;border-radius:8px;overflow:hidden}
+.cz-fill{height:100%;width:0;background:#ff9600;border-radius:8px;transition:width .4s,background .3s}
+.cz-fill.full{background:#58cc02}
+.cz-snd{background:none;border:0;font-size:20px;color:#fff;cursor:pointer}
+.cz-stage{flex:1;overflow-y:auto;padding:0 20px 24px;display:flex;flex-direction:column;align-items:center}
+.cz-course{font-size:12px;font-weight:700;color:#ff9600;text-transform:uppercase;letter-spacing:1px;margin:4px 0}
+.cz-mascot{width:110px;height:110px;flex:none}
+.cz-sentence{font-size:19px;line-height:2.5;text-align:center;margin:6px 0 10px;color:#f2f2f2}
+.cz-word{display:inline-block;white-space:nowrap;cursor:text;margin:0 2px}
+.cz-box{display:inline-flex;align-items:center;justify-content:center;width:30px;height:40px;margin:0 2px;border-radius:8px;background:#1f1f1f;border-bottom:3px solid #4a4a4a;font-weight:800;font-size:20px;color:#fff;transition:.15s}
+.cz-box.cur{border-bottom-color:#ff9600;background:#2a2118}
+.cz-box.hint{color:#9a9a9a}
+.cz-box.ok{border-bottom-color:#58cc02;background:#16330a}
+.cz-box.bad{border-bottom-color:#ff4b4b;background:#3a1414}
+.cz-hid{position:absolute;opacity:0;width:1px;height:1px;left:-999px}
+.cz-bank{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:6px 0 14px}
+.cz-key{min-width:44px;height:48px;border:0;border-radius:12px;background:#262626;border-bottom:3px solid #000;color:#fff;font-size:18px;font-weight:700;cursor:pointer}
+.cz-key:active{transform:translateY(2px)}
+.cz-actions{display:flex;gap:10px;width:100%;max-width:360px}
+.cz-del{width:56px;border:0;border-radius:14px;background:#262626;color:#fff;font-size:20px;cursor:pointer}
+.cz-check,.cz-drawer button,.cz-again{border:0;border-radius:14px;padding:14px;font-size:16px;font-weight:800;color:#fff;background:#58cc02;box-shadow:0 4px 0 #46a302;cursor:pointer}
+.cz-check{flex:1}
+.cz-check:disabled{background:#37464f;box-shadow:0 4px 0 #2a363d;color:#7b8c95;cursor:default}
+.cz-end{text-align:center;padding-top:10px}
+.cz-end h2{font-size:24px;margin:8px 0}
+.cz-end p{color:#aaa;margin-bottom:18px}
+.cz-drawer{position:absolute;left:0;right:0;bottom:0;z-index:5;padding:18px 20px 22px;border-radius:18px 18px 0 0;transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.9,.3,1.1)}
+.cz-drawer.show{transform:none}
+.cz-drawer.ok{background:#d7ffb8;color:#3c8c00}
+.cz-drawer.bad{background:#ffdfe0;color:#c62828}
+.cz-drawer h3{font-size:20px;margin-bottom:6px}
+.cz-drawer p{font-size:14px;line-height:1.4;color:#333}
+.cz-drawer mark{background:none;font-weight:800;color:inherit}
+.cz-drawer button{width:100%;margin-top:14px}
+.cz-drawer.bad button{background:#ff4b4b;box-shadow:0 4px 0 #ea2b2b}
+/* Maskot */
+.cz-mascot .m-body{transform-origin:60px 106px;animation:czBreathe 3s ease-in-out infinite}
+.cz-mascot .m-eye{transform-box:fill-box;transform-origin:center;animation:czBlink 4.5s infinite}
+.cz-mascot .mo-h,.cz-mascot .mo-s{display:none}
+.cz-mascot.happy .mo-i,.cz-mascot.sad .mo-i{display:none}
+.cz-mascot.happy .mo-h,.cz-mascot.sad .mo-s{display:inline}
+.cz-mascot.happy{animation:czJump .8s}
+.cz-mascot.sad{animation:czShake .6s}
+@keyframes czBreathe{50%{transform:scale(1.04,.96)}}
+@keyframes czBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes czJump{0%,100%{transform:translateY(0)}30%{transform:translateY(-26px) scale(1.05)}50%{transform:scale(1.08,.92)}70%{transform:translateY(-12px)}}
+@keyframes czShake{0%,100%{transform:none}20%{transform:translateX(-10px) rotate(-6deg)}40%{transform:translateX(10px) rotate(6deg)}60%{transform:translateX(-7px)}80%{transform:translateX(7px)}}
+@media (prefers-reduced-motion:reduce){.cz-mascot,.cz-mascot *,.cz-drawer{animation:none!important;transition:none!important}}
+
+/* ===== v2: 4 şıklı mod, kapat butonu, düzeltmeler ===== */
+#cz-play{width:100%;display:flex;flex-direction:column;align-items:center}
+[hidden]{display:none!important}
+.cz-close{background:none;border:0;color:#9a9a9a;font-size:20px;line-height:1;padding:4px;cursor:pointer}
+.cz-snd{display:flex;padding:4px}
+.cz-prompt{font-size:13px;color:#9a9a9a;margin-top:2px}
+#cz-cloze,#cz-mc{width:100%;display:flex;flex-direction:column;align-items:center}
+.cz-word.sm .cz-box{width:23px;height:34px;font-size:16px;margin:0 1px}
+.cz-key,.cz-opt,.cz-check{touch-action:manipulation;font-family:inherit}
+.cz-blank{display:inline-block;min-width:76px;padding:0 8px;margin:0 3px;border-bottom:3px solid #ff9600;color:#ff9600;font-weight:800;text-align:center;line-height:1.4;transition:.2s}
+.cz-blank.ok{color:#58cc02;border-color:#58cc02}
+.cz-blank.bad{color:#ff4b4b;border-color:#ff4b4b}
+#cz-mc{gap:10px;max-width:360px;margin:6px auto 14px}
+.cz-opt{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:2px solid #333;border-bottom-width:4px;border-radius:14px;background:#1c1c1c;color:#fff;font-size:16px;font-weight:600;text-align:left;cursor:pointer;transition:background .15s,border-color .15s,opacity .15s}
+.cz-opt:active:not(:disabled){transform:translateY(2px)}
+.cz-ltr{flex:none;width:28px;height:28px;border-radius:8px;border:2px solid #444;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#aaa}
+.cz-opt.ok{border-color:#58cc02;background:#16330a}
+.cz-opt.ok .cz-ltr{background:#58cc02;border-color:#58cc02;color:#fff}
+.cz-opt.bad{border-color:#ff4b4b;background:#3a1414}
+.cz-opt.bad .cz-ltr{background:#ff4b4b;border-color:#ff4b4b;color:#fff}
+.cz-opt:disabled{cursor:default}
+.cz-opt:disabled:not(.ok):not(.bad){opacity:.45}
+.cz-opt.glow{animation:czGlow .9s}
+.cz-opt.shake{animation:czOptShake .45s}
+@keyframes czGlow{0%{box-shadow:0 0 0 0 rgba(88,204,2,.8)}100%{box-shadow:0 0 0 16px rgba(88,204,2,0)}}
+@keyframes czOptShake{0%,100%{transform:none}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.cz-stars{font-size:40px;letter-spacing:6px;color:#333;margin:4px 0 8px}
+.cz-stars .on{color:#ffc800;text-shadow:0 0 14px rgba(255,200,0,.5)}
+.cz-ghost{display:block;margin:12px auto 0;background:none;border:0;color:#9a9a9a;font-weight:700;font-size:15px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.cz-opt{animation:none!important}}
+
+/* ===== v3: puan sistemi, sıralama sekmesi, simgeler ===== */
+.ico{display:inline-block;vertical-align:-0.18em;flex:none}
+.ico-inline{vertical-align:-0.15em;margin-right:2px}
+.cz-wrap{min-height:0}
+.cz-view{flex:1;display:flex;flex-direction:column;min-height:0;position:relative}
+.cz-tabs{display:flex;gap:6px;margin:12px 16px 2px;padding:4px;background:#1a1a1a;border-radius:14px;flex:none}
+.cz-tabbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:9px 6px;border:0;border-radius:11px;background:none;color:#9a9a9a;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer;transition:.18s}
+.cz-tabbtn.on{background:#2a2a2a;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.06) inset}
+.cz-tabbtn:focus-visible,.cz-iconbtn:focus-visible,.cz-again:focus-visible,.cz-ghost2:focus-visible{outline:2px solid #ff9600;outline-offset:2px}
+.cz-del,.cz-close,.cz-snd{display:inline-flex;align-items:center;justify-content:center}
+.cz-del .ico{vertical-align:0}
+.cz-drawer h3{display:flex;align-items:center;gap:8px}
+.cz-drawer h3 .ico{vertical-align:0}
+
+/* Tur sonu */
+.cz-end{display:flex;flex-direction:column;align-items:center}
+.cz-endh{display:flex;align-items:center;gap:8px;font-size:24px;margin:6px 0 10px}
+.cz-endh .ico{color:#ffc800}
+.cz-ring{position:relative;width:150px;height:150px;margin:4px auto 6px}
+.cz-ring svg{transform:rotate(-90deg)}
+.rg-bg{fill:none;stroke:#2b2b2b;stroke-width:12}
+.rg-fg{fill:none;stroke:url(#none);stroke:#58cc02;stroke-width:12;stroke-linecap:round;transition:stroke-dashoffset .95s cubic-bezier(.2,.8,.2,1)}
+.rg-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.rg-num b{font-size:44px;font-weight:900;color:#fff}
+.rg-num span{font-size:13px;color:#9a9a9a;margin-top:4px;font-weight:700}
+.cz-stars{display:flex;justify-content:center;gap:6px;font-size:inherit;letter-spacing:0;margin:2px 0 6px}
+.cz-stars span{color:#333}
+.cz-stars span.on{color:#ffc800;text-shadow:none;filter:drop-shadow(0 0 8px rgba(255,200,0,.45))}
+.cz-stars span.on svg{fill:#ffc800}
+.cz-sum{text-align:center;color:#aaa;line-height:1.5;margin:4px 0 10px}
+.cz-sum b{color:#fff}
+.cz-rankline{display:flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:9px 16px;margin:0 0 16px;border-radius:12px;background:#1b1b1b;color:#ddd;font-size:14px;font-weight:600;text-align:center}
+.cz-rankline b{color:#ffc800;font-size:16px}
+.cz-rankline .mut{color:#8a8a8a;font-weight:500}
+.cz-rankline .ico{color:#ff9600}
+.cz-ghost2{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:260px;margin:14px auto 0;padding:12px;border:2px solid #333;border-radius:14px;background:none;color:#fff;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.cz-ghost2:active{transform:translateY(2px)}
+.cz-again{width:100%;max-width:260px}
+
+/* Yükleniyor noktaları */
+.cz-dots{display:inline-flex;gap:4px;align-items:center}
+.cz-dots i{width:6px;height:6px;border-radius:50%;background:#ff9600;animation:czDot 1s infinite ease-in-out}
+.cz-dots i:nth-child(2){animation-delay:.15s}.cz-dots i:nth-child(3){animation-delay:.3s}
+.cz-dots.big i{width:9px;height:9px}
+@keyframes czDot{0%,80%,100%{opacity:.25;transform:scale(.8)}40%{opacity:1;transform:scale(1.15)}}
+
+/* Puan tablosu */
+.cz-board{flex:1;overflow-y:auto;padding:6px 16px 24px;-webkit-overflow-scrolling:touch}
+.cz-bh{display:flex;align-items:center;justify-content:space-between;margin:10px 0 2px}
+.cz-bh h2{display:flex;align-items:center;gap:9px;font-size:21px}
+.cz-bh h2 .ico{color:#ffc800}
+.cz-iconbtn{width:38px;height:38px;border:0;border-radius:12px;background:#1f1f1f;color:#ddd;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.cz-iconbtn.spin .ico{animation:czSpin .8s linear infinite}
+@keyframes czSpin{to{transform:rotate(360deg)}}
+.cz-bsub{display:flex;align-items:center;gap:6px;color:#8d8d8d;font-size:12.5px;margin:2px 0 14px}
+.cz-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.cz-row{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:14px;background:#1a1a1a;border:1.5px solid transparent}
+.cz-row.me{border-color:#ff9600;background:#241b10}
+.cz-row.top.gold{background:linear-gradient(90deg,rgba(255,200,0,.14),#1a1a1a 70%)}
+.cz-row.top.silver{background:linear-gradient(90deg,rgba(190,200,215,.12),#1a1a1a 70%)}
+.cz-row.top.bronze{background:linear-gradient(90deg,rgba(205,127,50,.14),#1a1a1a 70%)}
+.cz-rk,.cz-medal{flex:none;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#8d8d8d}
+.cz-medal .ico{vertical-align:0}
+.cz-medal.gold{color:#ffc800}.cz-medal.silver{color:#c5ccd6}.cz-medal.bronze{color:#cd7f32}
+.cz-av{flex:none;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#3a3a3a,#252525);display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:16px}
+.cz-row.me .cz-av{background:linear-gradient(135deg,#ff9600,#ff5500)}
+.cz-nm{flex:1;min-width:0;display:flex;flex-direction:column}
+.cz-nm b{font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cz-nm small,.cz-sc small{font-size:11.5px;color:#8a8a8a}
+.cz-sc{flex:none;text-align:right;display:flex;flex-direction:column;line-height:1.1}
+.cz-sc b{font-size:20px;font-weight:900;color:#fff}
+.cz-row.me .cz-sc b{color:#ffb347}
+.cz-gap{text-align:center;color:#555;letter-spacing:4px;margin:8px 0;font-size:12px}
+.cz-empty{display:flex;flex-direction:column;align-items:center;gap:12px;padding:44px 20px;color:#8d8d8d;text-align:center;line-height:1.5}
+.cz-empty .ico{color:#555}
+.cz-hint{display:flex;align-items:center;justify-content:center;gap:7px;color:#8d8d8d;font-size:13px;margin:16px 0 0;text-align:center}
+@media (prefers-reduced-motion:reduce){.rg-fg{transition:none}.cz-dots i,.cz-iconbtn.spin .ico{animation:none}}
+
+/* Tur sonu: küçük ekranlarda her şey alt çubuğun üstünde görünsün */
+.cz-stage{min-height:0}
+.cz-end{width:100%;padding-bottom:20px}
+.cz-end .cz-ring{width:124px;height:124px;margin:0 auto 2px}
+.cz-end .cz-ring svg{width:124px;height:124px}
+.cz-end .rg-num b{font-size:36px}
+.cz-end .cz-mascot{display:none}
+.cz-endh{font-size:21px;margin:2px 0 6px}
+.cz-stars{margin:0 0 2px}
+.cz-stars svg{width:26px;height:26px}
+.cz-sum{margin:2px 0 8px;font-size:14px}
+.cz-rankline{margin:0 0 12px;min-height:34px;padding:7px 14px;font-size:13.5px}
+.cz-end .cz-again{padding:12px}
+.cz-ghost2{margin-top:10px;padding:10px}
+.cz-ghost{margin-top:6px}
+@media (max-height:700px){.cz-end .cz-ring,.cz-end .cz-ring svg{width:104px;height:104px}.rg-num b{font-size:30px}}
