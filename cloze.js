@@ -1,11 +1,11 @@
 /* Lessogro — cloze.js v3 (Boşluk Doldurma + 4 Şıklı Test + Puan Sistemi + Skor Tablosu). app.js'ten SONRA yüklenir; app.js'e dokunmaz.
    Soru verisi: facts.js içindeki her bilginin `blank` (anahtar terim) ve `wrong` (3 yanlış şık) alanları. */
 (() => {
-const TOTAL = 8, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
+const TOTAL = 6, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
 const PRAISE = ['Harika gidiyorsun!', 'Tam isabet!', 'Süpersin!', 'Muhteşem!'];
 const API = 'https://superagent-7c434f7f.base44.app/functions/';
 const PENDING_KEY = 'Lessogro_ScorePending_v1';
-const POINTS_FULL = 100;                       // 8 soru = 100 puan
+const POINTS_FULL = 100;                       // tur = 100 puan
 const g = id => document.getElementById(id);
 const lc = s => s.toLocaleLowerCase('tr'), uc = s => s.toLocaleUpperCase('tr');
 const isCh = c => /^[\p{L}\p{N}]$/u.test(c);
@@ -28,7 +28,7 @@ const MASCOT = `<svg id="cz-mascot" class="cz-mascot" viewBox="0 0 120 120" role
 <path class="mo-h" d="M47 68q13 18 26 0z" fill="#7a1f2b"/><path class="mo-s" d="M50 77q10-10 20 0" stroke="#1b1b1b" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>`;
 
 const MARKUP = `<div class="cz-wrap">
-<div class="cz-tabs" role="tablist"><button id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-selected="true"><span data-ico="pencil" data-size="16"></span>Test</button><button id="cz-tab-board" class="cz-tabbtn" role="tab" aria-selected="false"><span data-ico="trophy" data-size="16"></span>Sıralama</button></div>
+<div class="cz-tabs" role="tablist"><button id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-selected="true"><span data-ico="pencil" data-size="16"></span>Test</button><button id="cz-tab-board" class="cz-tabbtn" role="tab" aria-selected="false"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
 <div id="cz-quizview" class="cz-view">
 <div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><button id="cz-snd" class="cz-snd" aria-label="Sesi aç/kapat"></button></div>
 <div class="cz-stage">${MASCOT}
@@ -91,8 +91,10 @@ function start() {
     if (list.length < 4) list = all;
     const pick = shuffle(list.filter(x => !seen.has(x.i))).concat(shuffle(list.filter(x => seen.has(x.i)))).slice(0, TOTAL);
     const flip = Math.random() < .5;                                          // %50 boşluk doldurma / %50 4 şıklı, dönüşümlü
+    const gen = (window.League ? League.generated(Math.round(TOTAL * .25)) : []).map((f, k) => ({ f, i: -1 - k }));   // %25 sonsuz üretilen soru
+    pick.splice(pick.length - gen.length, gen.length, ...gen);
     const qs = pick.map((x, k) => makeQ(x, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
-    S = { queue: qs, total: qs.length, done: 0, first: 0, retryOk: 0, combo: 0, ended: false, ids: pick.map(x => x.i) };
+    S = { queue: qs, total: qs.length, done: 0, first: 0, retryOk: 0, combo: 0, ended: false, ids: pick.map(x => x.i).filter(i => i >= 0) };
     g('cz-end').hidden = true; g('cz-play').hidden = false; g('cz-mascot').style.display = '';
     next();
 }
@@ -200,7 +202,7 @@ function onNext() {
     next();
 }
 // ---------- Puan sistemi ----------
-// 8 soru = 100 puan. İlk denemede doğru = tam puan (12,5), tekrar sorusunda doğru = yaklaşık yarısı, yanlış = 0.
+// Tur = 100 puan (şu an 6 soru ≈ 16,7 puan/soru). İlk denemede doğru = tam puan, tekrar sorusunda doğru = yaklaşık yarısı, yanlış = 0.
 // Sunucudaki formülle birebir aynıdır; kesin değeri sunucu döndürür.
 function calcPoints(first, retry, total) {
     const per = POINTS_FULL / total;
@@ -273,6 +275,7 @@ function finish() {
     P.best = Math.max(P.best || 0, S.first); P.bestPts = Math.max(P.bestPts || 0, pts); P.played = (P.played || 0) + 1;
     P.seen = seen.size >= (typeof baseFacts !== 'undefined' ? baseFacts.length : 0) ? S.ids : [...seen];   // havuz bitince başa dön
     saveProg(P);
+    if (window.League) League.addLocal(pts);
     const stars = pts >= 85 ? 3 : pts >= 55 ? 2 : 1;
     e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon, 24)} ${label}</h2>
 ${ring(pts)}
@@ -280,7 +283,7 @@ ${ring(pts)}
 <p class="cz-sum">${S.first}/${S.total} soruyu ilk denemede bildin.<br>En iyi turun: <b>${P.bestPts} puan</b></p>
 <div id="cz-rank" class="cz-rankline"><span class="cz-dots"><i></i><i></i><i></i></span> Sıralaman hesaplanıyor</div>
 <button class="cz-again" id="cz-again">Yeniden Oyna</button>
-<button class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Puan Tablosunu Gör</button>
+<button class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Ligi Gör</button>
 <button class="cz-ghost" id="cz-home">Ana Sayfa</button>`;
     Ico.fill(e);
     animateRing(e, pts);
@@ -295,7 +298,7 @@ ${ring(pts)}
         if (!line.isConnected) return;
         if (!r) return;
         if (r.offline) line.innerHTML = `${Ico.html('wifioff', 16)} Bağlantı yok. Puanın kaydedildi, internet gelince gönderilecek`;
-        else line.innerHTML = `${Ico.html('medal', 16)} Sıralaman: <b>#${r.rank}</b> <span class="mut">/ ${r.players} oyuncu</span>`;
+        else line.innerHTML = `${Ico.html('medal', 16)} Bu hafta lig sıran: <b>#${r.rank}</b> <span class="mut">${r.weekPoints != null ? '· ' + r.weekPoints + ' puan' : ''}</span>`;
         boardCache = null;
     });
 }
@@ -329,6 +332,7 @@ function renderBoard(data, err) {
     const b = g('cz-bref'); if (b) b.onclick = () => loadBoard(true);
 }
 async function loadBoard(force) {
+    if (window.League) { if (!boardBusy) { boardBusy = true; await League.render(g('cz-board'), me(), api); boardBusy = false; } return; }
     if (boardBusy) return;
     if (boardCache && !force && Date.now() - boardCache.t < 20000) { renderBoard(boardCache.d); return; }
     boardBusy = true;

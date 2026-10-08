@@ -1,9 +1,9 @@
-/* Lessogro — Service Worker (v9)
+/* Lessogro — Service Worker (v11)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v9';
-const SHELL = ['./', 'index.html', 'style.css', 'facts.js', 'app.js', 'cloze.js', 'cloze.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const CACHE = 'lessogro-v11';
+const SHELL = ['./', 'index.html', 'style.css', 'facts.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', event => {
     self.skipWaiting();
