@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
     <title>Lessogro</title>
 
     <!-- PWA: ana ekrana ekle → adres çubuğu olmadan tam ekran uygulama -->
@@ -20,6 +20,10 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="cloze.css">
     <link rel="stylesheet" href="league.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="preconnect" href="https://upload.wikimedia.org">
+    <link rel="preconnect" href="https://images.unsplash.com">
 </head>
 <body>
 
@@ -29,14 +33,18 @@
             <h2 id="auth-title">Kayıt Ol</h2>
             <p id="auth-desc">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
             
-            <div class="input-wrapper">
+            <div class="input-wrapper" id="auth-username-field">
                 <span class="at-symbol">@</span>
                 <input type="text" id="setup-username" placeholder="kullanici_adi" autocomplete="off">
+            </div>
+            <div class="input-wrapper">
+                <span class="at-symbol">✉</span>
+                <input type="email" id="setup-email" placeholder="E-posta adresin" autocomplete="email" aria-label="E-posta adresin">
             </div>
             
             <div class="input-wrapper">
                 <span class="at-symbol" data-ico="lock" data-size="16"></span>
-                <input type="password" id="setup-password" placeholder="Şifreniz" autocomplete="current-password">
+                <input type="password" id="setup-password" placeholder="Şifreniz (en az 8 karakter)" autocomplete="new-password">
             </div>
             
             <button onclick="handleAuth()" class="setup-btn" id="auth-btn">Kayıt Ol</button>
@@ -222,8 +230,21 @@
 
     </div>
 
+    <script src="viewport.js"></script>
     <script src="icons.js"></script>
+    <script src="config.js"></script>
+    <script id="supabase-sdk" async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
     <script src="facts.js"></script>
+    <script src="extra-facts-science.js"></script>
+    <script src="extra-facts-social.js"></script>
+    <script src="extra-facts-humanities.js"></script>
+    <script src="content-engine.js"></script>
+    <script src="visual-scenes.js"></script>
+    <script src="visuals.js"></script>
+    <script src="media-catalog.js"></script>
+    <script src="media-engine.js"></script>
+    <script src="photos.js"></script>
     <script src="app.js"></script>
     <script src="league.js"></script>
     <script src="cloze.js"></script>

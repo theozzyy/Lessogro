@@ -1,5 +1,5 @@
-/* Lessogro — app.js  (v3: ses + görsel + veri + seri + stüdyo düzeltmeleri)
-   NOT: index.html'e dokunulmadı. HTML'deki tüm onclick isimleri korunmuştur. */
+/* Lessogro — app.js (geniş havuz, kalıcı konu geçmişi ve kaynak görselleri).
+   HTML'deki mevcut onclick isimleri korunmuştur. */
 
 // ---------- Yardımcılar ----------
 const $ = id => document.getElementById(id);
@@ -42,31 +42,9 @@ function askConfirm(title, msg, onYes) {
     wrap.addEventListener('click', e => { if (e.target === wrap) close(); });
 }
 
-async function hashPassword(user, pass) {
-    if (!(window.crypto && crypto.subtle)) return pass;
-    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('lessogro:' + user + ':' + pass));
-    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
-}
-
 // ---------- GÖRSEL MOTORU ----------
-// Yedek havuz (hepsi test edilip çalıştığı doğrulanmış adresler)
-const U = id => `https://images.unsplash.com/${id}?w=1080&h=1920&fit=crop&q=80`;
-const GEN_IMAGES = {
-    "Tarih":       [U('photo-1552832230-c0197dd311b5'), U('photo-1503177119275-0aa32b3a9368'), U('photo-1548013146-72479768bada')],
-    "Coğrafya":    [U('photo-1524661135-423995f22d0b'), U('photo-1454372182658-c712e4c5a1db'), U('photo-1509316975850-ff9c5deb0cd9')],
-    "Astronomi":   [U('photo-1462331940025-496dfbfc7564'), U('photo-1419242902214-272b3f66ee7a'), U('photo-1444703686981-a3abbc4d4fe3')],
-    "Biyoloji":    [U('photo-1530026405186-ed1f139313f8'), U('photo-1518531933037-91b2f5f229cc')],
-    "Sanat":       [U('photo-1579783902614-a3fb3927b6a5'), U('photo-1513364776144-60967b0f800f')],
-    "Edebiyat":    [U('photo-1481627834876-b7833e8f5570'), U('photo-1461360370896-922624d12aa1')],
-    "Psikoloji":   [U('photo-1507413245164-6160d8298b31'), U('photo-1559757175-5700dde675bc')],
-    "Genel":       [U('photo-1516979187457-637abb4f9353'), U('photo-1456513080510-7bf3a84b82f8')]
-};
-// HTML'de filtresi olan ama havuzu olmayan dersler için yedek eşleme
-const POOL_ALIAS = {
-    "Uzay": "Astronomi", "Matematik": "Genel", "Fizik": "Astronomi", "Kimya": "Biyoloji",
-    "Felsefe": "Edebiyat", "Müzik": "Sanat", "Tıp": "Biyoloji", "Vatandaşlık": "Tarih",
-    "Müzecilik": "Sanat", "Teknoloji": "Genel", "Mimari": "Tarih"
-};
+// Konuya özel Wikimedia/Unsplash kaynakları; kullanıcı fotoğrafları da korunur.
+const POOL_ALIAS = { "Uzay": "Astronomi" };
 const GRADIENTS = {
     "Tarih":      "linear-gradient(135deg, #2a1b14 0%, #0a0503 100%)",
     "Coğrafya":   "linear-gradient(135deg, #10252b 0%, #030a0d 100%)",
@@ -88,66 +66,11 @@ const GRADIENTS = {
     "Mimari":     "linear-gradient(135deg, #1b1b1b 0%, #060606 100%)",
     "Genel":      "linear-gradient(135deg, #161616 0%, #080808 100%)"
 };
-// Dersteki bilgilerin kendi görselleri havuza otomatik eklenir → görsel hep konuyla ilgili
-function buildCoursePools() {
-    const pools = {};
-    Object.keys(GRADIENTS).forEach(c => pools[c] = (GEN_IMAGES[c] || GEN_IMAGES["Genel"]).slice());
-    (typeof baseFacts !== 'undefined' ? baseFacts : []).forEach(f => {
-        if (!f || !f.img || !f.course) return;
-        if (!pools[f.course]) pools[f.course] = [];
-        if (!pools[f.course].includes(f.img)) pools[f.course].push(f.img);
-    });
-    return pools;
-}
-const COURSE_POOLS = buildCoursePools();
-const poolFor = course => COURSE_POOLS[course] || COURSE_POOLS[POOL_ALIAS[course]] || COURSE_POOLS["Genel"];
 const gradientFor = course => GRADIENTS[course] || GRADIENTS[POOL_ALIAS[course]] || GRADIENTS["Genel"];
-const creditFor = url => /^data:/.test(url || '') ? 'Görsel: Paylaşan kullanıcı'
-    : /wikimedia|wikipedia/.test(url || '') ? 'Görsel: Wikimedia Commons' : 'Görsel: Unsplash';
-
-// Görseli olmayan kartlarda metindeki konuya uygun bir kapak seç. Belirli eşleşme
-// bulunmazsa aynı dersten, kart kimliğine göre sabit bir görsel kullanılır.
-const visualText = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toLowerCase();
-const VISUAL_RULES = [
-    [/kaime|kagit para|banknot|para birimi/, U('photo-1554224155-6726b3ff858f')],
-    [/malazgirt|alparslan|bizans|1071|canakkale|1915|kurtulus savasi/, U('photo-1503177119275-0aa32b3a9368')],
-    [/istanbul|ayasofya|1453|topkapi|osmanli|osman bey|selimiye|edirne/, U('photo-1524231757912-21f4fe3a7200')],
-    [/lozan|antlasma|baris antlas|imzalan/, U('photo-1461360370896-922624d12aa1')],
-    [/agri|erciyes|dag|and dag|uludag|himalaya|zirve/, U('photo-1464822759023-fed622ff2c3b')],
-    [/kizilirmak|nehir|akarsu|irmak|gol|van golu|lut golu/, U('photo-1439405326854-014607f694d7')],
-    [/pasifik|okyanus|mariana|deniz|su yuzeyi/, U('photo-1518837695005-2083093ee35b')],
-    [/ekvator|yarimkure|harita|kita|dunya atlas/, U('photo-1524661135-423995f22d0b')],
-    [/cumhuriyet|cumhurbaskani|tbmm|danistay|milletvekili|anayasa|secim|resmi dil|mahkeme/, U('photo-1529107386315-e1a2ed48a620')],
-    [/muze|museum|icom|envanter|eserleri koruma|onleyici koruma/, U('photo-1579783902614-a3fb3927b6a5')],
-    [/roman|gazel|edebiyat|kitap|yazili belge|yunus emre|orhun|silistre|calikusu|karabibik|eylul/, U('photo-1481627834876-b7833e8f5570')],
-    [/piaget|stroop|duyusal|motor|cocuk|bellek|zeigarnik|dunning|psikoloji|renk uyu/, U('photo-1559757175-5700dde675bc')],
-    [/rh negatif|kan grubu|trombosit|pankreas|insulin|femur|kemik|kalp|kas/, U('photo-1579154204601-01588f351e67')],
-    [/thales|sokrates|filozof|felsefe|ebelik yontemi/, U('photo-1566127992631-137a642a90f4')],
-    [/amper|elektrik|akim|kelvin|sicaklik|kirilma|isik|ses dalgasi|boslukta/, U('photo-1532094349884-543bc11b234d')],
-    [/hidrojen|ph degeri|altin|gumus|paslan|oksijen|sublim|kimyasal|periyodik tablo/, U('photo-1532094349884-543bc11b234d')],
-    [/sifir|asal sayi|pi sayisi|ucgen|aci|daire|capina|kuvveti|matematik|fibonacci/, U('photo-1509228468518-180dd4864904')],
-    [/keman|viyola|cello|kontrabas|forte|piano|baglama|muzik|beethoven/, U('photo-1511379938547-c1f69419868d')],
-    [/barok|mimar sinan|mimari|gotik|kule|cami|kemer/, U('photo-1524231757912-21f4fe3a7200')],
-    [/islemci|bilgisayar|internet|paketler|https|sifrelen|makine ogren|bayt|teknoloji/, U('photo-1518770660439-4636190af475')]
-];
-function visualFor(note) {
-    const text = visualText([note.text, note.question, note.explanation, note.course].filter(Boolean).join(' '));
-    const match = VISUAL_RULES.find(([pattern]) => pattern.test(text));
-    if (match) return match[1];
-    const pool = poolFor(note.course);
-    const seed = String(note.id || note.text || note.question || note.course).split('').reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
-    return pool[seed % pool.length] || GEN_IMAGES['Genel'][0];
-}
-
-// Bilgiye görsel ata: 1) kendi görseli  2) ders havuzu  3) genel havuz
-function attachImageFallback(imgEl, note, primary) {
-    const steps = [];
-    if (note.img || primary) steps.push(...poolFor(note.course).filter(u => u !== note.img && u !== primary).slice(0, 3));
-    else steps.push(...poolFor(note.course));
-    let i = 0;
-    imgEl.addEventListener('error', () => {
-        if (i < steps.length) { imgEl.src = steps[i++]; }
-        else { imgEl.style.display = 'none'; }   // gradyan zemin kalır, siyah ekran olmaz
+function attachImageFallback(imgEl, note) {
+    StudyPhotos.mount(imgEl,note,{
+        lazy:imgEl.loading!=='eager',quiz:!!note.isQuiz,
+        credit:imgEl.closest('.reel-item').querySelector('.photo-credit')
     });
 }
 
@@ -269,6 +192,7 @@ const saveUser = (k, v) => currentUser ? store(userKey(k), v) : true;
 let likedNoteIds = [];
 let savedNoteIds = [];
 let isLoginMode = false;
+let cloudNeedsUsername = false;
 let currentCommentNoteId = null;
 let currentCategory = 'all';
 let renderedNotes = {};
@@ -279,20 +203,22 @@ let activeUid = null;
 
 // ---------- Veritabanı: sürümleme + kalıcı kimlikler ----------
 function buildDatabase() {
-    const source = (typeof baseFacts !== 'undefined' && Array.isArray(baseFacts)) ? baseFacts : [];
+    const source = StudyBank.facts;
     const compliments = [
         "Sınavda kesin çıkar, kaydettim.", "Gerçekten harika bir bilgi.", "Bunu bilmiyordum, aydınlandım!",
         "Daha fazla içerik gelsin lütfen.", "Kpss için çok iyi not.", "Efsane bir detaymış.",
         "Hemen favorilere ekledim.", "Bugün de yeni bir şey öğrendik."
     ];
     return source.map((base, i) => ({
-        id: 10000 + i,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
+        id: base.id,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
+        contentKey: base.key, topic: base.topic, visual: base.visual, source: base.source || null,
+        bg: base.bg, videoUrl: base.videoUrl || null,
         course: base.course,
         text: base.text,
         author: base.author,
         img: base.img || null,
         gradient: gradientFor(base.course),
-        audioSeed: 10000 + i,
+        audioSeed: base.id,
         fakeLikes: ((10000 + i) * 2654435761) % 9500 + 50,   // sabit (her açılışta değişmez)
         comments: (i % 5 === 3) ? [{ user: 'user_' + ((i * 7919) % 9999), text: compliments[i % compliments.length] }] : []
     }));
@@ -360,8 +286,7 @@ function markCardViewed(noteId) {
 }
 
 // ---------- Filtreleme / akış ----------
-// Her ders için karıştırılmış kart sırası (eski sürümde sıralama kopya dizide yapıldığı için hiç karışmıyordu)
-let categoryOrders = {};
+// Konu geçmişi StudyBank tarafından hesap bazında, yenilemeler arasında tutulur.
 
 function getFilteredPool() {
     if (currentCategory === 'all') return notesDatabase;
@@ -370,16 +295,7 @@ function getFilteredPool() {
 }
 
 function nextOrderedNote(pool) {
-    let st = categoryOrders[currentCategory];
-    if (!st || st.size !== pool.length || st.ptr >= st.ids.length) {
-        const ids = shuffle(pool.map(n => n.id));
-        // tur biterken aynı kart arka arkaya gelmesin
-        if (st && st.last != null && ids.length > 1 && ids[0] === st.last) ids.push(ids.shift());
-        st = categoryOrders[currentCategory] = { ids, ptr: 0, size: pool.length, last: st ? st.last : null };
-    }
-    const id = st.ids[st.ptr++];
-    st.last = id;
-    return pool.find(n => n.id === id) || pool[0];
+    return StudyBank.take('feed', pool, 1, currentUser)[0];
 }
 
 function getNextNote() {
@@ -396,259 +312,27 @@ function getNextNote() {
 }
 
 // ---------- Quiz ----------
-// [ders, soru, doğru_mu, açıklama]
-// Her bilgi kartı için en az bir soru + genel kültür soruları. Doğru/Yanlış dengeli.
-const QUIZ_RAW = [
- // TARİH
- ["Tarih","Osmanlı'da ilk kağıt para (Kaime) Sultan Abdülmecid döneminde mi basıldı?",true,"Doğru! Kaime, Sultan Abdülmecid döneminde (1840) basıldı."],
- ["Tarih","Osmanlı'da ilk kağıt para Sultan II. Mahmud döneminde basılmıştır.",false,"Yanlış! Kaime, Sultan Abdülmecid döneminde basıldı."],
- ["Tarih","Bilinen ilk yazılı antlaşma Mısırlılar ile Hititler arasındaki Kadeş Antlaşması'dır.",true,"Doğru! Kadeş Antlaşması (yaklaşık MÖ 1259) bilinen ilk yazılı barış antlaşmasıdır."],
- ["Tarih","Kadeş Antlaşması Romalılar ile Kartacalılar arasında imzalanmıştır.",false,"Yanlış! Kadeş Antlaşması Mısırlılar ile Hititler arasında imzalandı."],
- ["Tarih","Mısır piramitleri inşa edilirken tekerlek henüz yaygın olarak kullanılmıyordu.",true,"Doğru! Piramitler dönemi Mısır'ında tekerlek henüz yaygın değildi; bloklar kızaklarla taşındı."],
- ["Tarih","Mustafa Kemal'e 'Gazi' unvanı Sakarya Meydan Muharebesi sonrasında verilmiştir.",true,"Doğru! Sakarya Zaferi'nin ardından hem Gazi unvanı hem Mareşal rütbesi verildi."],
- ["Tarih","Mustafa Kemal'e 'Gazi' unvanı Çanakkale Savaşı sonrasında verilmiştir.",false,"Yanlış! Unvan, Sakarya Meydan Muharebesi'nden sonra TBMM tarafından verildi."],
- ["Tarih","Magna Carta 1215'te İngiltere'de imzalanmıştır.",true,"Doğru! Magna Carta, kralın yetkilerini sınırlayan ilk belgelerdendir."],
- ["Tarih","Magna Carta 1515 yılında Fransa'da imzalanmıştır.",false,"Yanlış! Magna Carta 1215'te İngiltere'de imzalandı."],
- ["Tarih","Konstantinopolis, I. Konstantin tarafından 330'da Roma'nın yeni başkenti ilan edilmiştir.",true,"Doğru! İstanbul, 330 yılında Roma İmparatorluğu'nun yeni başkenti oldu."],
- ["Tarih","İstanbul'u Roma'nın başkenti yapan imparator Jül Sezar'dır.",false,"Yanlış! Bunu I. Konstantin yaptı (330)."],
- ["Tarih","Göbeklitepe, Mısır Piramitleri'nden ve Stonehenge'den binlerce yıl daha eskidir.",true,"Doğru! Göbeklitepe yaklaşık 11.500 yıllıktır."],
- ["Tarih","Göbeklitepe Şanlıurfa'dadır.",true,"Doğru! Göbeklitepe, Şanlıurfa'nın Örencik köyü yakınındadır."],
- ["Tarih","Sümerler çivi yazısını yaklaşık MÖ 3200'lerde geliştirmiştir.",true,"Doğru! Yazının bulunuşu tarih devirlerinin başlangıcı sayılır."],
- ["Tarih","Tarih öncesi ile tarih çağını ayıran olay, ateşin bulunuşudur.",false,"Yanlış! Ayırıcı olay yazının bulunuşudur."],
- ["Tarih","İstanbul'un fethi 1453'te gerçekleşmiştir.",true,"Doğru! II. Mehmed 29 Mayıs 1453'te İstanbul'u fethetti."],
- ["Tarih","Türkiye Cumhuriyeti 29 Ekim 1923'te ilan edilmiştir.",true,"Doğru! Cumhuriyet 29 Ekim 1923'te ilan edildi."],
- ["Tarih","Malazgirt Savaşı 1071'de yapılmıştır.",true,"Doğru! Alparslan, 1071'de Bizans'ı yenerek Anadolu'nun kapılarını açtı."],
- ["Tarih","Kurtuluş Savaşı'nda TBMM 23 Nisan 1920'de açılmıştır.",true,"Doğru! TBMM, 23 Nisan 1920'de Ankara'da açıldı."],
- ["Tarih","Fransız İhtilali 1789'da başlamıştır.",true,"Doğru! 1789'da başlayan ihtilal, milliyetçilik ve özgürlük fikirlerini yaydı."],
- // COĞRAFYA
- ["Coğrafya","Türkiye'de gerçek alan ile izdüşüm alan farkı en fazla Doğu Anadolu Bölgesi'ndedir.",true,"Doğru! Engebe en fazla olduğu için fark en büyüktür."],
- ["Coğrafya","Gerçek alan ile izdüşüm alan farkı en fazla Ege Bölgesi'ndedir.",false,"Yanlış! Fark en fazla Doğu Anadolu'dadır."],
- ["Coğrafya","Mariana Çukuru, yaklaşık 11 km derinlikle dünyanın en derin noktasıdır.",true,"Doğru! Mariana Çukuru Pasifik'tedir ve yaklaşık 11.000 m derindir."],
- ["Coğrafya","Mariana Çukuru Atlas Okyanusu'ndadır.",false,"Yanlış! Mariana Çukuru Pasifik Okyanusu'ndadır."],
- ["Coğrafya","Lut Gölü'nün tuzluluğu o kadar yüksektir ki insanlar neredeyse batmadan yüzer.",true,"Doğru! Yüksek tuz oranı yoğunluğu artırır ve yüzdürür."],
- ["Coğrafya","Amazon, dünyanın en büyük tropikal yağmur ormanıdır.",true,"Doğru! Amazon, bilinen türlerin yaklaşık onda birine ev sahipliği yapar."],
- ["Coğrafya","Atacama Çölü Şili'dedir ve dünyanın en kurak yerlerinden biridir.",true,"Doğru! Atacama'nın bazı yerlerinde yıllarca yağmur kaydedilmemiştir."],
- ["Coğrafya","Atacama Çölü Afrika kıtasındadır.",false,"Yanlış! Atacama, Güney Amerika'da Şili'dedir."],
- ["Coğrafya","Nil Nehri yaklaşık 6.650 km uzunluğuyla dünyanın en uzun nehirlerindendir.",true,"Doğru! Nil havzası 11 ülkeye yayılır."],
- ["Coğrafya","Türkiye'nin en yüksek dağı Ağrı Dağı'dır.",true,"Doğru! Ağrı Dağı yaklaşık 5137 m ile Türkiye'nin en yüksek zirvesidir."],
- ["Coğrafya","Türkiye'nin en büyük gölü Van Gölü'dür.",true,"Doğru! Van Gölü hem en büyük hem de sodalı bir göldür."],
- ["Coğrafya","Dünyanın en büyük okyanusu Hint Okyanusu'dur.",false,"Yanlış! En büyük okyanus Pasifik'tir."],
- ["Coğrafya","Türkiye üç tarafı denizlerle çevrili bir yarımadadır.",true,"Doğru! Kuzeyde Karadeniz, batıda Ege, güneyde Akdeniz vardır."],
- // VATANDAŞLIK
- ["Vatandaşlık","1982 Anayasası'na göre TBMM seçimleri 5 yılda bir yapılır.",true,"Doğru! Milletvekili genel seçimleri 5 yılda bir yenilenir."],
- ["Vatandaşlık","TBMM seçimleri 4 yılda bir yapılır.",false,"Yanlış! TBMM seçimleri 5 yılda bir yapılır."],
- ["Vatandaşlık","Türkiye'de seçme hakkı 18 yaşını dolduran her vatandaşa tanınmıştır.",true,"Doğru! Seçme hakkı için yaş sınırı 18'dir."],
- ["Vatandaşlık","Türkiye'de milletvekili seçilebilme yaşı 18'dir.",true,"Doğru! 2017 değişikliğiyle milletvekili seçilme yaşı 18'e indirildi."],
- ["Vatandaşlık","1982 Anayasası'na göre Türkiye Devleti'nin dili Türkçe'dir.",true,"Doğru! Anayasa'nın 3. maddesine göre devletin dili Türkçedir."],
- // MÜZECİLİK
- ["Müzecilik","Ashmolean Müzesi, dünyanın ilk modern müzesi sayılır ve Oxford Üniversitesi'ne bağlıdır.",true,"Doğru! Ashmolean, 1683'te Oxford'da açıldı."],
- ["Müzecilik","Ashmolean Müzesi Paris'tedir.",false,"Yanlış! Ashmolean, Oxford'dadır."],
- ["Müzecilik","Louvre'daki her esere 30 saniye baksanız tümünü gezmek 100 günden fazla sürer.",true,"Doğru! Louvre'un koleksiyonu o kadar büyüktür."],
- ["Müzecilik","Müze-i Hümayun, İstanbul Arkeoloji Müzeleri'nin temelini atmıştır.",true,"Doğru! Osman Hamdi Bey döneminde gelişti."],
- ["Müzecilik","Müze-i Hümayun'un kurucusu Mimar Sinan'dır.",false,"Yanlış! Müzeciliğin öncüsü Osman Hamdi Bey'dir."],
- // EDEBİYAT
- ["Edebiyat","Türk edebiyatında ilk yerli roman Şemsettin Sami'nin 'Taaşşuk-ı Talat ve Fitnat' eseridir.",true,"Doğru! Eser 1872'de yayımlandı."],
- ["Edebiyat","'Taaşşuk-ı Talat ve Fitnat' Namık Kemal tarafından yazılmıştır.",false,"Yanlış! Yazarı Şemsettin Sami'dir."],
- ["Edebiyat","Dünya edebiyatının ilk modern romanı olarak Cervantes'in 'Don Kişot'u kabul edilir.",true,"Doğru! Don Kişot 1605'te yayımlandı."],
- ["Edebiyat","Mehmet Rauf'un 'Eylül' eseri Türk edebiyatının ilk psikolojik romanı sayılır.",true,"Doğru! Eylül, Servet-i Fünun döneminin önemli eseridir."],
- ["Edebiyat","'Küçük Prens' Antoine de Saint-Exupéry'ye aittir.",true,"Doğru! Dünyada en çok dile çevrilen kitaplardandır."],
- ["Edebiyat","Shakespeare'in İngilizceye yüzlerce yeni kelime ve deyim kazandırdığı kabul edilir.",true,"Doğru! Bugün hâlâ kullandığımız birçok deyim ona aittir."],
- ["Edebiyat","Türk edebiyatında ilk köy romanı Nabizade Nazım'ın 'Karabibik' eseridir.",true,"Doğru! Karabibik köy hayatını konu alan ilk romandır."],
- ["Edebiyat","'Karabibik' Halit Ziya Uşaklıgil'in eseridir.",false,"Yanlış! Karabibik, Nabizade Nazım'ındır."],
- ["Edebiyat","'Çalıkuşu' Reşat Nuri Güntekin'in eseridir.",true,"Doğru! Çalıkuşu 1922'de yayımlandı."],
- ["Edebiyat","'İnce Memed' Yaşar Kemal'in romanıdır.",true,"Doğru! İnce Memed, Çukurova'daki eşkıyalık temasını işler."],
- // PSİKOLOJİ
- ["Psikoloji","Pavlov'un köpek deneyi 'Klasik Koşullanma' kavramının en bilinen örneğidir.",true,"Doğru! Zil sesi ile yemek eşleştirildi ve köpek zil sesine tepki verdi."],
- ["Psikoloji","Pavlov'un deneyi 'Edimsel Koşullanma' örneğidir.",false,"Yanlış! Edimsel koşullanma Skinner ile anılır; Pavlov klasik koşullanmayı buldu."],
- ["Psikoloji","Mandela Etkisi, kalabalıkların geçmişteki bir olayı aynı biçimde yanlış hatırlamasıdır.",true,"Doğru! Ortak yanlış hatırlama olgusudur."],
- ["Psikoloji","Zeigarnik Etkisi: Yarım kalan işler, bitenlerden daha kolay hatırlanır.",true,"Doğru! Tamamlanmamış görevler zihni meşgul eder."],
- ["Psikoloji","Zeigarnik Etkisi'ne göre bitmiş işler yarım kalanlardan daha iyi hatırlanır.",false,"Yanlış! Tersi doğrudur: yarım kalanlar daha iyi hatırlanır."],
- ["Psikoloji","Dunning-Kruger Etkisi: Az bilgisi olanlar kendi yeteneklerini abartma eğilimindedir.",true,"Doğru! Bilgi arttıkça özgüven daha gerçekçi hale gelir."],
- ["Psikoloji","Bilişsel çelişki, inançlarla eylemler uyuşmadığında hissedilen zihinsel rahatsızlıktır.",true,"Doğru! Leon Festinger tarafından ortaya atılmıştır."],
- ["Psikoloji","Aralıklı tekrar, bilgiyi tek seferde ezberlemekten daha kalıcıdır.",true,"Doğru! Günlere yayılmış tekrar kalıcılığı belirgin artırır."],
- ["Psikoloji","Akşam yoğun mavi ışık melatonin salgısını artırır ve uykuyu hızlandırır.",false,"Yanlış! Mavi ışık melatonini baskılar ve uykuya dalmayı geciktirir."],
- ["Psikoloji","Sigmund Freud psikanalizin kurucusudur.",true,"Doğru! Bilinçdışı kavramını öne çıkardı."],
- // ASTRONOMİ
- ["Astronomi","Işığın bile kaçamadığı devasa kütleli cisimlere Kara Delik denir.",true,"Doğru! Kara deliklerin çekimi ışığı bile hapseder."],
- ["Astronomi","Venüs ve Uranüs diğer gezegenlerin tersi yönünde döner.",true,"Doğru! Venüs ve Uranüs geri (retrograd) dönüşlüdür."],
- ["Astronomi","Venüs, diğer gezegenlerle aynı yönde döner.",false,"Yanlış! Venüs tersi yönde döner."],
- ["Astronomi","Güneş'in çekirdeğindeki bir foton yüzeye çıkana kadar 100.000 yıl sürebilir.",true,"Doğru! Foton sürekli saçılarak çok yavaş ilerler."],
- ["Astronomi","Ay her yıl Dünya'dan yaklaşık 3,8 cm uzaklaşmaktadır.",true,"Doğru! Gelgit etkileşimi yüzünden Ay yavaşça uzaklaşır."],
- ["Astronomi","Ay her yıl Dünya'ya yaklaşık 3,8 cm yaklaşmaktadır.",false,"Yanlış! Ay uzaklaşıyor, yaklaşmıyor."],
- ["Astronomi","Jüpiter'deki Büyük Kırmızı Leke Dünya'dan büyük bir fırtınadır.",true,"Doğru! Yüzyıllardır devam eden devasa bir fırtınadır."],
- ["Astronomi","Güneş Sistemi'nin en büyük volkanı Mars'taki Olympus Mons'tur.",true,"Doğru! Yüksekliği yaklaşık 22 km'dir."],
- ["Astronomi","Güneş Sistemi'nin en büyük volkanı Dünya'daki Etna Yanardağı'dır.",false,"Yanlış! En büyüğü Mars'taki Olympus Mons'tur."],
- ["Astronomi","Güneş bir yıldızdır.",true,"Doğru! Güneş, bir G tipi anakol yıldızıdır."],
- ["Astronomi","Güneş Sistemi'nin en büyük gezegeni Satürn'dür.",false,"Yanlış! En büyük gezegen Jüpiter'dir."],
- // BİYOLOJİ
- ["Biyoloji","İnsan DNA'sının %99,9'u tüm insanlarda aynıdır.",true,"Doğru! Bizi farklı kılan sadece %0,1'lik kısımdır."],
- ["Biyoloji","Ahtapotların 3 kalbi vardır ve kanları mavidir.",true,"Doğru! Kanda oksijeni taşıyan bakır içerikli hemosiyanin vardır."],
- ["Biyoloji","Ahtapotların 2 kalbi ve sarı renkli kanları vardır.",false,"Yanlış! 3 kalpleri ve mavi kanları vardır."],
- ["Biyoloji","Yetişkin insan iskeleti 206 kemikten oluşur.",true,"Doğru! Bebekler yaklaşık 300 kemikle doğar ve bunlar zamanla birleşir."],
- ["Biyoloji","Yetişkin insan iskeleti 300 kemikten oluşur.",false,"Yanlış! Yetişkinde 206 kemik vardır."],
- ["Biyoloji","İnsan beyni çalışırken yaklaşık 20 watt enerji üretir.",true,"Doğru! Küçük bir ampulü yakacak kadar."],
- ["Biyoloji","Bukalemunlar gözlerini birbirinden bağımsız hareket ettirebilir.",true,"Doğru! Her göz farklı yöne bakabilir."],
- ["Biyoloji","İnsan vücudundaki en büyük organ karaciğerdir.",false,"Yanlış! En büyük organ deridir."],
- ["Biyoloji","Deri, yetişkinde yaklaşık 1,5-2 m² yer kaplayan en büyük organdır.",true,"Doğru! Deri en büyük organımızdır."],
- ["Biyoloji","Arı kolonisinde erkek arılar döllenmemiş yumurtalardan gelişir.",true,"Doğru! Bu sisteme haplodiploidi denir."],
- ["Biyoloji","Hücrenin enerji santrali mitokondridir.",true,"Doğru! ATP üretimi mitokondride gerçekleşir."],
- ["Biyoloji","Fotosentez sırasında bitkiler oksijen alıp karbondioksit verir.",false,"Yanlış! Bitkiler CO₂ alıp oksijen verir."],
- // SANAT
- ["Sanat","Mona Lisa'da kaşlar ve kirpikler belirgin değildir.",true,"Doğru! Bunun nedeni hakkında farklı görüşler vardır."],
- ["Sanat","Mona Lisa'nın belirgin, kalın kaşları vardır.",false,"Yanlış! Tabloda kaşlar belirgin değildir."],
- ["Sanat","Van Gogh hayattayken çok az eser satabilmiştir.",true,"Doğru! Asıl ününe ölümünden sonra kavuştu."],
- ["Sanat","Michelangelo'nun Davut heykeli, daha önce iki heykeltıraşın reddettiği bir mermerden yapılmıştır.",true,"Doğru! Blok önce 'kullanılamaz' sayılmıştı."],
- ["Sanat","Edvard Munch'un 'Çığlık' tablosundaki kızıl gökyüzü Krakatoa patlamasına bağlanır.",true,"Doğru! Patlamanın atmosfer etkisi olduğu düşünülür."],
- ["Sanat","'Çığlık' tablosu Claude Monet'nin eseridir.",false,"Yanlış! Çığlık, Edvard Munch'a aittir."],
- ["Sanat","'Yıldızlı Gece' Van Gogh'un eseridir.",true,"Doğru! 1889'da Saint-Rémy'de yapıldı."],
- ["Sanat","Leonardo da Vinci Mona Lisa'nın ressamıdır.",true,"Doğru! Tablo Louvre Müzesi'ndedir."],
- // FELSEFE
- ["Felsefe","Sokrates hayatı boyunca hiçbir şey yazmamıştır; düşüncelerini Platon aktarmıştır.",true,"Doğru! Sokrates'i çoğunlukla öğrencisi Platon'dan tanırız."],
- ["Felsefe","Sokrates 'Devlet' adlı eseri bizzat yazmıştır.",false,"Yanlış! Sokrates hiçbir şey yazmadı; Devlet'i Platon yazdı."],
- ["Felsefe","'Düşünüyorum, öyleyse varım' sözü Descartes'a aittir.",true,"Doğru! Modern Batı felsefesinin temel taşlarındandır."],
- ["Felsefe","'Düşünüyorum, öyleyse varım' sözü Aristoteles'e aittir.",false,"Yanlış! Söz Descartes'a aittir."],
- ["Felsefe","Platon'un Mağara Alegorisi, insanların gerçeğin yalnızca gölgelerini gördüğünü anlatır.",true,"Doğru! Alegori Devlet (Politeia) adlı eserde geçer."],
- ["Felsefe","Aristoteles, Büyük İskender'in hocasıdır.",true,"Doğru! Aristoteles, İskender'e yıllarca ders verdi."],
- // FİZİK
- ["Fizik","Işık boşlukta saniyede yaklaşık 300.000 km yol alır.",true,"Doğru! Işık hızı yaklaşık 299.792 km/s'dir."],
- ["Fizik","Işık hızı saniyede yaklaşık 30.000 km'dir.",false,"Yanlış! Işık hızı saniyede yaklaşık 300.000 km'dir."],
- ["Fizik","Kuantum dolanıklık yoluyla bilgi ışıktan hızlı iletilebilir.",false,"Yanlış! Ölçümler ilişkili olsa da bilgi ışıktan hızlı iletilemez."],
- ["Fizik","Ses dalgaları suda havadakinden yaklaşık 4,5 kat daha hızlı yayılır.",true,"Doğru! Ses, yoğun ortamlarda daha hızlı ilerler."],
- ["Fizik","Ses boşlukta da yayılabilir.",false,"Yanlış! Ses yayılmak için maddesel ortama ihtiyaç duyar."],
- ["Fizik","Yer çekimi ivmesi Dünya yüzeyinde yaklaşık 9,8 m/s²'dir.",true,"Doğru! Serbest düşen cisimler her saniye yaklaşık 9,8 m/s hız kazanır."],
- // KİMYA
- ["Kimya","Buz, suyun sıvı halinden daha az yoğundur; bu yüzden suyun üstünde yüzer.",true,"Doğru! Su donarken hacmi artar."],
- ["Kimya","Buz sudan daha yoğun olduğu için dibe batar.",false,"Yanlış! Buz daha az yoğundur ve yüzer."],
- ["Kimya","Elmas ve grafit ikisi de karbondan oluşur.",true,"Doğru! Fark yalnızca atom dizilişindedir."],
- ["Kimya","Elmas ve grafit farklı elementlerden oluşur.",false,"Yanlış! İkisi de karbondur."],
- ["Kimya","Periyodik tabloyu 1869'da Mendeleyev düzenlemiş ve henüz bulunmamış elementlere boşluk bırakmıştır.",true,"Doğru! Sonradan bulunan elementler öngördüğü yerlere oturdu."],
- ["Kimya","Suyun kimyasal formülü H₂O'dur.",true,"Doğru! İki hidrojen, bir oksijen atomu."],
- // MATEMATİK
- ["Matematik","Sıfır, MS 5. yüzyılda Hintli matematikçiler tarafından bağımsız bir sayı olarak kullanılmıştır.",true,"Doğru! Hint matematiği sıfırı sayı olarak tanımlayan ilk gelenektir."],
- ["Matematik","Pi sayısı irrasyoneldir; ondalık kısmı sonsuza kadar tekrar etmeden devam eder.",true,"Doğru! π = 3,14159..."],
- ["Matematik","Pi sayısı tam olarak 22/7'ye eşittir.",false,"Yanlış! 22/7 sadece bir yaklaşıktır; π irrasyoneldir."],
- ["Matematik","Asal sayıların en küçüğü 2'dir.",true,"Doğru! 2 hem en küçük hem de tek çift asal sayıdır."],
- ["Matematik","Bir üçgenin iç açıları toplamı 180 derecedir.",true,"Doğru! Öklid geometrisinde böyledir."],
- // TIP
- ["Tıp","Masseter (çene kası), ağırlığına oranla vücudun en güçlü kaslarından biridir.",true,"Doğru! Uyguladığı basınca göre çok güçlüdür."],
- ["Tıp","Plasebo etkisi, etken madde içermeyen bir ilaçla iyileşme belirtileri görülmesidir.",true,"Doğru! İnancın bedene etkisidir."],
- ["Tıp","Plasebo, güçlü bir antibiyotiktir.",false,"Yanlış! Plasebo etken madde içermez."],
- ["Tıp","Yetişkin bir kalp günde ortalama 100.000 kez atar.",true,"Doğru! Ömür boyu yaklaşık 2,5 milyar kasılma yapar."],
- ["Tıp","Kalp günde sadece yaklaşık 1.000 kez atar.",false,"Yanlış! Günde yaklaşık 100.000 kez atar."],
- ["Tıp","Kan grupları ABO sistemiyle sınıflandırılır.",true,"Doğru! A, B, AB ve 0 grupları vardır."],
- // MÜZİK
- ["Müzik","Beethoven 9. Senfoni'yi bestelediğinde tamamen sağırdı.",true,"Doğru! 9. Senfoni 1824'te ilk kez seslendirildi."],
- ["Müzik","Beethoven, 9. Senfoni'yi sağırlığı başlamadan çok önce besteledi.",false,"Yanlış! Besteleme sırasında neredeyse tamamen sağırdı."],
- ["Müzik","Modern bir piyanoda 220'den fazla çelik tel bulunur.",true,"Doğru! Sesler, keçeli çekiçlerin tellere vurmasıyla oluşur."],
- ["Müzik","Piyano bir yaylı çalgıdır; sesi yay ile üretilir.",false,"Yanlış! Piyanoda ses çekiçlerin tellere vurmasıyla çıkar."],
- ["Müzik","Mozart 'Türk Marşı'nı (Rondo alla Turca) bestelemiştir.",true,"Doğru! Piyano Sonatı No. 11'in son bölümüdür."],
- // TEKNOLOJİ
- ["Teknoloji","İnternetin ilk test mesajı 1969'da 'LO' olarak gönderilmiştir.",true,"Doğru! 'LOGIN' yazılacaktı ama sistem çöktü."],
- ["Teknoloji","İlk bilgisayar programcısı olarak Ada Lovelace kabul edilir.",true,"Doğru! Babbage'in Analitik Makinesi için algoritma yazdı."],
- ["Teknoloji","İlk bilgisayar programcısı Bill Gates'tir.",false,"Yanlış! İlk programcı olarak Ada Lovelace kabul edilir."],
- ["Teknoloji","'Wi-Fi' kelimesi 'Wireless Fidelity'nin kısaltmasıdır.",false,"Yanlış! Wi-Fi bir pazarlama adıdır; resmi bir açılımı yoktur."],
- // MİMARİ
- ["Mimari","Eiffel Kulesi yazın metalin genleşmesiyle 15 cm'ye kadar uzayabilir.",true,"Doğru! Sıcaklıkla demir genleşir."],
- ["Mimari","Gotik mimaride sivri kemer, uçan payanda ve kaburga tonoz kullanılır.",true,"Doğru! Bu sayede duvarlar incelir, pencereler büyür."],
- ["Mimari","Gotik mimaride yuvarlak kemer ve kalın duvarlar en belirgin özelliktir.",false,"Yanlış! Bu Romanesk üsluptur; Gotikte sivri kemer vardır."],
- ["Mimari","Ayasofya'nın mimarları Anthemios ve Isidoros'tur.",true,"Doğru! Ayasofya, 537'de tamamlandı."],
- ["Mimari","Selimiye Camii Mimar Sinan'ın ustalık eseridir.",true,"Doğru! Edirne'dedir ve Sinan'ın 'ustalık eseri' sayılır."],
- // --- Denge için ek "Yanlış" ifadeler ve ek genel kültür ---
- ["Tarih","Piramitler inşa edilirken Mısırlılar zaten tekerlekli arabalarla blok taşıyordu.",false,"Yanlış! Piramit döneminde tekerlek yaygın değildi; bloklar kızaklarla çekildi."],
- ["Tarih","Göbeklitepe, Mısır Piramitleri'nden daha gençtir.",false,"Yanlış! Göbeklitepe binlerce yıl daha eskidir."],
- ["Tarih","İstanbul'un fethi 1071'de gerçekleşmiştir.",false,"Yanlış! İstanbul 1453'te fethedildi; 1071 Malazgirt'tir."],
- ["Tarih","Türkiye Cumhuriyeti 1920'de ilan edilmiştir.",false,"Yanlış! Cumhuriyet 29 Ekim 1923'te ilan edildi."],
- ["Tarih","Sümerler çivi yazısını MS 1500'lerde geliştirmiştir.",false,"Yanlış! Çivi yazısı yaklaşık MÖ 3200'lere uzanır."],
- ["Tarih","Fransız İhtilali 1923'te başlamıştır.",false,"Yanlış! Fransız İhtilali 1789'da başladı."],
- ["Coğrafya","Nil Nehri Avrupa'da akar.",false,"Yanlış! Nil, Afrika'dadır."],
- ["Coğrafya","Türkiye'nin en yüksek dağı Erciyes'tir.",false,"Yanlış! En yüksek dağ Ağrı Dağı'dır."],
- ["Coğrafya","Amazon Ormanları Asya'dadır.",false,"Yanlış! Amazon, Güney Amerika'dadır."],
- ["Coğrafya","Lut Gölü'nde insanlar yüzemez, hemen batar.",false,"Yanlış! Tuzluluk yüzünden batmak neredeyse imkânsızdır."],
- ["Vatandaşlık","Türkiye'de seçme yaşı 21'dir.",false,"Yanlış! Seçme yaşı 18'dir."],
- ["Vatandaşlık","Türkiye'nin resmi dili anayasaya göre İngilizce'dir.",false,"Yanlış! Devletin dili Türkçe'dir."],
- ["Edebiyat","'Küçük Prens' Victor Hugo'ya aittir.",false,"Yanlış! Yazarı Antoine de Saint-Exupéry'dir."],
- ["Edebiyat","'Don Kişot' Dostoyevski'nin eseridir.",false,"Yanlış! Don Kişot, Cervantes'in eseridir."],
- ["Edebiyat","'Eylül' romanı Ömer Seyfettin'in eseridir.",false,"Yanlış! Eylül, Mehmet Rauf'a aittir."],
- ["Psikoloji","Dunning-Kruger Etkisi, uzmanların kendilerini hep küçümsemesidir.",false,"Yanlış! Etki, az bilgisi olanların kendini abartmasını anlatır."],
- ["Psikoloji","Bilgiyi tek gecede ezberlemek, günlere yaymaktan daha kalıcıdır.",false,"Yanlış! Aralıklı tekrar çok daha kalıcıdır."],
- ["Astronomi","Güneş bir gezegendir.",false,"Yanlış! Güneş bir yıldızdır."],
- ["Astronomi","Güneş'in çekirdeğindeki bir foton yüzeye yalnızca birkaç saniyede çıkar.",false,"Yanlış! Sürekli saçıldığı için yüzeye ulaşması yaklaşık 100.000 yıl sürebilir."],
- ["Biyoloji","İnsan DNA'sının yalnızca %50'si tüm insanlarda aynıdır.",false,"Yanlış! %99,9'u aynıdır."],
- ["Biyoloji","Bukalemunların gözleri yalnızca birlikte hareket eder.",false,"Yanlış! Gözlerini bağımsız hareket ettirebilirler."],
- ["Biyoloji","Mitokondri hücrenin yönetim merkezi olan çekirdektir.",false,"Yanlış! Mitokondri enerji santralidir; yönetim merkezi çekirdektir."],
- ["Sanat","Van Gogh yaşarken dünyanın en çok kazanan sanatçısıydı.",false,"Yanlış! Hayattayken çok az eser sattı."],
- ["Sanat","Davut heykelini yapan sanatçı Leonardo da Vinci'dir.",false,"Yanlış! Davut heykeli Michelangelo'nundur."],
- ["Felsefe","Platon'un Mağara Alegorisi bir yemek tarifini anlatır.",false,"Yanlış! Gerçeğin yalnızca gölgelerini görmemizi anlatır."],
- ["Fizik","Ses, ışıktan daha hızlı yayılır.",false,"Yanlış! Işık, sesten çok daha hızlıdır."],
- ["Fizik","Su içinde ses, havadakinden daha yavaş yayılır.",false,"Yanlış! Suda yaklaşık 4,5 kat daha hızlıdır."],
- ["Kimya","Periyodik tabloyu Newton düzenlemiştir.",false,"Yanlış! 1869'da Mendeleyev düzenledi."],
- ["Matematik","Sıfır rakamı Antik Roma'da bağımsız bir sayı olarak kullanılıyordu.",false,"Yanlış! Bağımsız sayı olarak sıfır Hintli matematikçilerle öne çıktı."],
- ["Matematik","Bir üçgenin iç açıları toplamı 360 derecedir.",false,"Yanlış! Üçgenin iç açıları toplamı 180°'dir."],
- ["Tıp","Yetişkin bir kalp ömrü boyunca yaklaşık 2,5 milyon kez atar.",false,"Yanlış! Yaklaşık 2,5 milyar kez kasılır."],
- ["Müzik","Modern bir piyanoda sadece 20 tel bulunur.",false,"Yanlış! 220'den fazla çelik tel vardır."],
- ["Teknoloji","İnternetin ilk test mesajı 'MERHABA' idi.",false,"Yanlış! İlk mesaj 'LO' oldu; sistem 'LOGIN' yazarken çöktü."],
- ["Mimari","Eiffel Kulesi yazın ısınınca kısalır.",false,"Yanlış! Metal genleşir; kule 15 cm'ye kadar uzar."],
- ["Mimari","Selimiye Camii İstanbul'dadır.",false,"Yanlış! Selimiye Camii Edirne'dedir."]
-];
-const quizPool = QUIZ_RAW.map(([course, question, correct, explanation]) => ({ course, question, correct, explanation }));
-
+// Bilgi havuzundaki her konu, hızlı testte aynı kimliği taşır.
+const quizPool = StudyBank.facts.filter(StudyBank.valid);
 let quizQueue = [];
-const newQuizStats = () => ({ correct: 0, wrong: 0, answered: [] });
+const newQuizStats = () => ({ correct:0, wrong:0, answered:[] });
 let quizStats = newQuizStats();
-let lastQuizAns = null, lastQuizCourse = null;
-
-// Tekrarsız, dengeli soru seçimi:
-//  - Tüm sorular bir tur bitmeden tekrar etmez (kullanıcı verisi: answered)
-//  - Art arda aynı cevap (Doğru/Yanlış) ve aynı ders gelmemeye çalışır
-// Doğru/Yanlış'ı dönüşümlü dizer (az olan tür bitince kalan sona yayılır) ve aynı dersin art arda gelmesini azaltır.
-// Dönen dizi sondan okunur (pop/splice).
-function interleaveQuiz(idxs) {
-    const T = shuffle(idxs.filter(i => quizPool[i].correct)), F = shuffle(idxs.filter(i => !quizPool[i].correct));
-    const out = [];
-    const big = T.length >= F.length ? T : F, small = T.length >= F.length ? F : T;
-    const ratio = small.length ? big.length / small.length : Infinity;
-    let acc = 0;
-    while (big.length || small.length) {
-        // her 'ratio' büyük-tür soru için 1 küçük-tür soru araya girer
-        if (small.length && (acc >= ratio || !big.length)) { out.push(small.pop()); acc -= ratio; }
-        else if (big.length) { out.push(big.pop()); acc += 1; }
-    }
-    // komşu aynı dersleri ayır
-    for (let i = 1; i < out.length; i++) {
-        if (quizPool[out[i]].course === quizPool[out[i - 1]].course) {
-            for (let j = i + 1; j < out.length; j++) {
-                if (quizPool[out[j]].course !== quizPool[out[i - 1]].course && quizPool[out[j]].correct === quizPool[out[i]].correct) { [out[i], out[j]] = [out[j], out[i]]; break; }
-            }
-        }
-    }
-    return out.reverse();          // sondan okunacağı için ters çevir
-}
-
+let lastQuizAns = null, lastQuizCourse = null, quizTruthRun = 0;
 function nextQuizNote() {
-    const all = quizPool.map((_, i) => i);
-    const eligible = currentCategory === 'all' ? all
-        : all.filter(i => quizPool[i].course.toLowerCase() === currentCategory.toLowerCase());
-    if (!eligible.length) return null;
-    quizQueue = quizQueue.filter(i => eligible.includes(i));
-    if (!quizQueue.length) {
-        let unasked = eligible.filter(i => !quizStats.answered.includes(i));
-        if (!unasked.length) {                  // tüm tur bitti → yeni tur
-            quizStats.answered = quizStats.answered.filter(i => !eligible.includes(i));
-            unasked = eligible;
-        }
-        quizQueue = interleaveQuiz(unasked);
-    }
-    const pickAt = quizQueue.length - 1;
-    const qi = quizQueue.splice(pickAt, 1)[0];
-    const q = quizPool[qi];
-    lastQuizAns = q.correct; lastQuizCourse = q.course;
-    // Soruyu hemen "soruldu" say: cevaplanmasa bile kaydırılıp geçilen soru bu turda tekrar gelmesin
-    if (!quizStats.answered.includes(qi)) quizStats.answered.push(qi);
-    saveUser(QUIZ_KEY, quizStats);
+    const eligible = quizPool.filter(f => currentCategory === 'all' || f.course.toLocaleLowerCase('tr') === currentCategory.toLocaleLowerCase('tr'));
+    const f = StudyBank.take('feed', eligible, 1, currentUser)[0];
+    if (!f) return null;
+    let correct = Math.random() < .5;
+    if (quizTruthRun >= 3 && correct === lastQuizAns) correct = !correct;
+    const at = StudyBank.locate(f.text, f.blank);
+    const wrong = f.wrong[Math.floor(Math.random() * 3)];
+    const question = correct ? f.text : f.text.slice(0,at) + wrong + f.text.slice(at + f.blank.length);
+    quizTruthRun = correct === lastQuizAns ? quizTruthRun + 1 : 1;
+    lastQuizAns = correct; lastQuizCourse = f.course;
     return {
-        id: 99000 + (++uidCounter), isQuiz: true, quizIndex: qi,
-        course: q.course, question: q.question, correct: q.correct, explanation: q.explanation,
-        gradient: gradientFor(q.course), img: null
+        id:99000 + (++uidCounter), isQuiz:true, contentKey:f.key, visual:f.visual,
+        course:f.course, question, correct, explanation:f.text,
+        gradient:gradientFor(f.course), img:null
     };
 }
 
@@ -1047,9 +731,7 @@ const svgComment = `<svg viewBox="0 0 24 24" width="28" height="28" fill="none" 
 const svgShare = `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>`;
 
 function preloadNextImage(el) {
-    const next = el.nextElementSibling;
-    const img = next && next.querySelector('.bg-media');
-    if (img && img.dataset.src && !img.src) img.src = img.dataset.src;
+    StudyPhotos.warm(el.nextElementSibling);
 }
 
 function createReelElement(note, targetContainer = reelsContainer, isModal = false) {
@@ -1081,9 +763,8 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
 
     // --- QUIZ KARTI ---
     if (note.isQuiz) {
-        const img = note.img || visualFor(note);
         reel.innerHTML = `
-            <img src="${esc(img)}" class="bg-media" alt="" loading="lazy" decoding="async">
+            <img class="bg-media" alt="" loading="lazy" decoding="async" hidden>
             <div class="reel-overlay"></div>
             <div class="quiz-card">
                 <span class="quiz-badge">${Ico.html('bolt', 13, 'ico-inline')} Hızlı Test · ${esc(note.course)}</span>
@@ -1093,8 +774,9 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
                     <button class="quiz-opt-btn" onclick="answerQuiz(this, '${uid}', false)">${Ico.html('xc', 20)} Yanlış</button>
                 </div>
                 <div class="quiz-feedback" id="feedback_${uid}" style="display:none;"></div>
+                <div class="photo-credit quiz-photo-credit"></div>
             </div>`;
-        attachImageFallback(reel.querySelector('.bg-media'), note, img);
+        attachImageFallback(reel.querySelector('.bg-media'), note);
         targetContainer.appendChild(reel);
         if (!isModal) reelObserver.observe(reel);
         return;
@@ -1108,13 +790,12 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
     const saveFn = isModal ? 'toggleModalSave' : 'toggleSave';
     const track = currentTrack(note);
     const isFirst = targetContainer === reelsContainer && targetContainer.children.length < 2;
-    const img = note.img || visualFor(note);
 
     // Dokunma: tek dokunuş = duraklat/devam et, çift dokunuş = beğen (Instagram gibi)
     let lastTap = 0, tapTimer = null, downX = 0, downY = 0;
     reel.addEventListener('pointerdown', e => { downX = e.clientX; downY = e.clientY; });
     reel.addEventListener('pointerup', e => {
-        if (e.target.closest('.actions, button, a')) return;
+        if (e.target.closest('.actions, button, a, .media-attribution')) return;
         if (Math.hypot(e.clientX - downX, e.clientY - downY) > 12) return;   // sürükleme dokunuş sayılmaz
         const now = Date.now();
         if (now - lastTap < 300) {
@@ -1129,13 +810,13 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
     });
 
     reel.innerHTML = `
-        <img src="${esc(img)}" class="bg-media" alt="" ${isFirst ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+        <img class="bg-media" alt="" ${isFirst || isModal ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" hidden>
         <div class="reel-overlay"></div>
         <div class="content-area">
             <div class="course-tag">${esc(note.course)}</div>
             <div class="note-content">${esc(note.text)}</div>
             <div class="music-info">${track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
-            <div class="img-credit">${esc(creditFor(img))}</div>
+            <div class="img-credit"><span class="photo-credit"></span>${note.source ? ` · <a href="${esc(note.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}</div>
         </div>
         <svg class="big-heart-animation" viewBox="0 0 24 24" width="100" height="100"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
         <div class="play-indicator" aria-hidden="true">
@@ -1162,7 +843,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
         </div>`;
 
     const imgEl = reel.querySelector('.bg-media');
-    if (imgEl) attachImageFallback(imgEl, note, img);
+    if (imgEl) attachImageFallback(imgEl, note);
 
     targetContainer.appendChild(reel);
     if (!isModal) reelObserver.observe(reel);
@@ -1219,6 +900,7 @@ function answerQuiz(btn, uid, userChoice) {
 
     const card = btn.closest('.quiz-card');
     const reel = btn.closest('.reel-item');
+    StudyPhotos.reveal(reel.querySelector('.bg-media'));
     const buttons = card.querySelectorAll('.quiz-opt-btn');
     const feedback = card.querySelector('#feedback_' + uid);
     buttons.forEach(b => { b.style.pointerEvents = 'none'; b.disabled = true; });
@@ -1291,7 +973,6 @@ function addNextReel() {
 }
 
 function loadInitialReels(reshuffle = false) {
-    if (reshuffle) delete categoryOrders[currentCategory];
     Array.from(reelsContainer.children).forEach(el => reelObserver.unobserve(el));
     Object.keys(renderedNotes).forEach(k => { if (k.startsWith('id_')) delete renderedNotes[k]; });
     reelsContainer.innerHTML = '';
@@ -1299,7 +980,7 @@ function loadInitialReels(reshuffle = false) {
     reelsContainer.scrollTop = 0;
     reelsContainer.style.scrollBehavior = '';
     cardCounter = 0;
-    quizQueue = []; lastQuizAns = null; lastQuizCourse = null;
+    quizQueue = []; lastQuizAns = null; lastQuizCourse = null; quizTruthRun = 0;
     activeUid = null;
     for (let i = 0; i < 3; i++) createReelElement(getNextNote());
     if (reelsContainer.firstElementChild) activeUid = reelsContainer.firstElementChild.dataset.id;
@@ -1331,6 +1012,7 @@ document.addEventListener('keydown', e => {
 function switchTab(tabName) {
     const targetPage = $(tabName + '-page');
     $('top-controls').style.display = (tabName === 'reels') ? 'flex' : 'none';
+    $('install-banner').classList.toggle('off-page',tabName !== 'reels');
     document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
     $('nav-' + tabName).classList.add('active');
 
@@ -1437,40 +1119,53 @@ function toggleAuthMode() {
     $('auth-desc').textContent = isLoginMode ? "Kaldığın yerden devam et." : "Öğrenme serüvenine katılmak için hesap oluştur.";
     $('auth-btn').textContent = isLoginMode ? "Giriş Yap" : "Kayıt Ol";
     document.querySelector('.auth-switch').innerHTML = isLoginMode ? "Hesabın yok mu? <b>Kayıt Ol</b>" : "Zaten hesabın var mı? <b>Giriş Yap</b>";
+    $('auth-username-field').hidden = isLoginMode && !cloudNeedsUsername;
+    $('setup-password').autocomplete = isLoginMode ? 'current-password' : 'new-password';
 }
 
 async function handleAuth() {
     const userVal = $('setup-username').value.trim().toLowerCase();
+    const emailVal = $('setup-email').value.trim();
     const passVal = $('setup-password').value;
-    if (!/^[a-z0-9_]{3,20}$/.test(userVal)) { showToast("Kullanıcı adı 3-20 karakter; sadece a-z, 0-9 ve _ olabilir."); return; }
-    if (passVal.length < 4) { showToast("Şifre en az 4 karakter olmalıdır."); return; }
-
-    const hash = await hashPassword(userVal, passVal);
-    const existing = registeredUsers.find(u => u.username === userVal);
-    if (isLoginMode) {
-        if (existing && existing.password === hash) loginSuccess(userVal);
-        else showToast("Hatalı kullanıcı adı veya şifre!");
-    } else if (existing) {
-        showToast("Bu kullanıcı adı zaten alınmış. Lütfen giriş yapın.");
-    } else {
-        registeredUsers.push({ username: userVal, password: hash });
-        store(USERS_KEY, registeredUsers);
-        loginSuccess(userVal);
+    if ($('auth-btn').disabled) return;
+    if ((!isLoginMode || cloudNeedsUsername) && !/^[a-z0-9_]{3,20}$/.test(userVal)) { showToast("Kullanıcı adı 3-20 karakter; sadece a-z, 0-9 ve _ olabilir."); return; }
+    if (!$('setup-email').checkValidity() || !emailVal) { showToast('Geçerli bir e-posta adresi yaz.'); return; }
+    if (passVal.length < (isLoginMode ? 1 : 8)) { showToast('Şifre en az 8 karakter olmalıdır.'); return; }
+    const button = $('auth-btn'); button.disabled = true; button.textContent = 'Bağlanıyor…';
+    try {
+        const result = isLoginMode ? await SupabaseLeague.signIn(emailVal,passVal,cloudNeedsUsername?userVal:null) : await SupabaseLeague.signUp(userVal,emailVal,passVal);
+        if (result.confirmationRequired) {
+            $('setup-password').value = '';
+            if (!isLoginMode) toggleAuthMode();
+            $('auth-desc').textContent = 'E-postandaki doğrulama bağlantısını aç, ardından giriş yap.';
+            showToast('Doğrulama bağlantısı için e-postanı kontrol et.');
+        } else loginSuccess(result.profile.username);
+    } catch (e) {
+        if (/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(String(e.message))) {
+            cloudNeedsUsername=true;
+            if(!isLoginMode)toggleAuthMode();
+            $('auth-username-field').hidden=false;
+            $('auth-desc').textContent='Bu e-posta hesabı için kullanılmayan bir kullanıcı adı seçip yeniden giriş yap.';
+        }
+        showToast(SupabaseLeague.message(e));
     }
+    finally { button.disabled = false; button.textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol'; }
 }
 
 function loginSuccess(username) {
+    cloudNeedsUsername=false;
     currentUser = username;
     localStorage.setItem(SESSION_KEY, currentUser);
     $('setup-page').style.display = 'none';
     $('display-username').textContent = '@' + currentUser;
-    $('setup-password').value = ''; $('setup-username').value = '';
+    $('setup-password').value = ''; $('setup-username').value = ''; $('setup-email').value = '';
     loadUserState();                 // bu hesabın kendi beğeni/kayıt/seri/test verisi
     loadProfilePic();
     updateProfileUI();
     syncFeedButtons();
     applyStudioAccess();
     showToast('Hoş geldin @' + username);
+    window.dispatchEvent(new Event('lessogro:account-ready'));
     setTimeout(maybeShowInstallBanner, 4000);
 }
 
@@ -1478,6 +1173,8 @@ function logout() {
     askConfirm('Çıkış yap', 'Hesabınızdan çıkış yapmak istediğinize emin misiniz?', () => {
         localStorage.removeItem(SESSION_KEY);
         currentUser = null;
+        SupabaseLeague.signOut().catch(() => {});
+        window.dispatchEvent(new Event('lessogro:account-ready'));
         loadUserState();             // önceki hesabın verisi bellekte kalmasın
         pauseAudio();
         closeSettings();
@@ -1567,13 +1264,18 @@ $('comment-input').addEventListener('keydown', e => { if (e.key === 'Enter') pos
 const likeIcon = `<svg viewBox="0 0 24 24" width="12" height="12" fill="white" stroke="white"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`;
 const emptyIcon = `<svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="1.5" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>`;
 const gridItem = (type, note, showLikes) =>
-    `<div class="grid-note" style="--bg:url('${esc(note.img || poolFor(note.course)[0] || '')}')" onclick="openSingleNote('${type}', ${note.id})">` +
+    `<div class="grid-note" data-note-id="${note.id}" onclick="if(!event.target.closest('a,button,.media-attribution')) openSingleNote('${type}', ${note.id})"><img class="grid-photo" alt="" loading="lazy" decoding="async" hidden><div class="grid-photo-credit photo-credit"></div>` +
     (showLikes ? `<div class="like-count">${likeIcon} ${(note.fakeLikes || 0) + (likedNoteIds.includes(note.id) ? 1 : 0)}</div>` : '') + `</div>`;
 
 function fillGrid(containerId, type, notes, emptyMsg, showLikes) {
     $(containerId).innerHTML = notes.length
         ? notes.map(n => gridItem(type, n, showLikes)).join('')
         : `<div class="empty-state">${emptyIcon}<p>${emptyMsg}</p></div>`;
+    const byId=new Map(notes.map(n=>[String(n.id),n]));
+    $(containerId).querySelectorAll('.grid-note').forEach(item=>{
+        const note=byId.get(item.dataset.noteId);
+        StudyPhotos.mount(item.querySelector('.grid-photo'),note,{credit:item.querySelector('.photo-credit')});
+    });
 }
 
 function updateQuizStatUI() {
@@ -1888,7 +1590,8 @@ function setupPWA() {
 }
 
 // ---------- Başlat ----------
-window.addEventListener('load', () => {
+// Dış CDN beklenirken de içerik/PWA açılabilsin.
+document.addEventListener('DOMContentLoaded', () => {
     migrateLegacyData();
     loadUserState();
     checkUserSetup();
@@ -1897,6 +1600,26 @@ window.addEventListener('load', () => {
     refreshStreakUI();
     loadInitialReels();
     setupPWA();
+    syncCloudAccount();
+});
+
+let cloudAccountVersion = 0;
+async function syncCloudAccount() {
+    const version = ++cloudAccountVersion;
+    try {
+        const account = await SupabaseLeague.restore();
+        if (version !== cloudAccountVersion) return;
+        if (account && account.username !== currentUser) loginSuccess(account.username);
+        else if (account) window.dispatchEvent(new Event('lessogro:account-ready'));
+        else if (!account && currentUser) {
+            currentUser = null; localStorage.removeItem(SESSION_KEY);
+            loadUserState(); checkUserSetup(); updateProfileUI(); syncFeedButtons();
+            window.dispatchEvent(new Event('lessogro:account-ready'));
+        }
+    } catch { /* Çevrimdışında son hesabın cihazdaki dersleri erişilebilir kalır. */ }
+}
+window.addEventListener('lessogro:cloud-auth', e => {
+    if (['INITIAL_SESSION','SIGNED_IN','SIGNED_OUT','USER_UPDATED'].includes(e.detail.event)) syncCloudAccount();
 });
 
 

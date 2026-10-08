@@ -1,16 +1,28 @@
-/* Lessogro — cloze.js v3 (Boşluk Doldurma + 4 Şıklı Test + Puan Sistemi + Skor Tablosu). app.js'ten SONRA yüklenir; app.js'e dokunmaz.
-   Soru verisi: facts.js içindeki her bilginin `blank` (anahtar terim) ve `wrong` (3 yanlış şık) alanları. */
+/* Lessogro — Boşluk Doldurma + 4 Şıklı Test + Puan Sistemi + Lig.
+   StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 6, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
 const PRAISE = ['Harika gidiyorsun!', 'Tam isabet!', 'Süpersin!', 'Muhteşem!'];
-const API = 'https://superagent-7c434f7f.base44.app/functions/';
 const PENDING_KEY = 'Lessogro_ScorePending_v1';
 const POINTS_FULL = 100;                       // tur = 100 puan
 const g = id => document.getElementById(id);
 const lc = s => s.toLocaleLowerCase('tr'), uc = s => s.toLocaleUpperCase('tr');
 const isCh = c => /^[\p{L}\p{N}]$/u.test(c);
-const prog = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
-const saveProg = p => { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { } };
+const prog = () => {
+    try {
+        const u = me() || '_guest', scoped = KEY + '::' + u;
+        const saved = localStorage.getItem(scoped);
+        if (saved) return JSON.parse(saved) || {};
+        if (u !== '_guest' && !localStorage.getItem(KEY + '::migrated')) {
+            const old = JSON.parse(localStorage.getItem(KEY)) || {};
+            localStorage.setItem(scoped, JSON.stringify(old));
+            localStorage.setItem(KEY + '::migrated', u);
+            return old;
+        }
+    } catch (e) { }
+    return {};
+};
+const saveProg = p => { try { localStorage.setItem(KEY + '::' + (me() || '_guest'), JSON.stringify(p)); } catch (e) { } };
 let S = null;
 
 const SVG = (p) => `<svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
@@ -28,18 +40,18 @@ const MASCOT = `<svg id="cz-mascot" class="cz-mascot" viewBox="0 0 120 120" role
 <path class="mo-h" d="M47 68q13 18 26 0z" fill="#7a1f2b"/><path class="mo-s" d="M50 77q10-10 20 0" stroke="#1b1b1b" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>`;
 
 const MARKUP = `<div class="cz-wrap">
-<div class="cz-tabs" role="tablist"><button id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-selected="true"><span data-ico="pencil" data-size="16"></span>Test</button><button id="cz-tab-board" class="cz-tabbtn" role="tab" aria-selected="false"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
-<div id="cz-quizview" class="cz-view">
+<div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
+<div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
 <div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><button id="cz-snd" class="cz-snd" aria-label="Sesi aç/kapat"></button></div>
 <div class="cz-stage">${MASCOT}
-<div id="cz-play"><div id="cz-course" class="cz-course"></div><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
+<div id="cz-play"><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
 <div id="cz-cloze"><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
 <div id="cz-bank" class="cz-bank"></div>
 <div class="cz-actions"><button id="cz-del" class="cz-del" aria-label="Sil"><span data-ico="backsp" data-size="22"></span></button><button id="cz-check" class="cz-check" disabled>Kontrol Et</button></div></div>
 <div id="cz-mc" role="group" aria-label="Seçenekler"></div></div>
 <div id="cz-end" class="cz-end" hidden></div></div>
 <div id="cz-drawer" class="cz-drawer" aria-live="polite"></div></div>
-<div id="cz-boardview" class="cz-view" hidden><div id="cz-board" class="cz-board"></div></div></div>`;
+<div id="cz-boardview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-board" hidden><div id="cz-board" class="cz-board"></div></div></div>`;
 
 // ---------- Ses: Web Audio (harici dosya yok). Sessiz modda hiçbiri çalmaz ----------
 let ac = null;
@@ -80,21 +92,17 @@ function locate(text, word) {
 }
 function makeQ(x, kind) {
     const f = x.f, i = locate(f.text, f.blank), word = f.text.slice(i, i + f.blank.length);
+    if (!/^[\p{L}\p{N}]{1,12}$/u.test(word)) kind = 'mc';
     return { f, id: x.i, kind, i, word, retried: false, opts: kind === 'mc' ? shuffle([word, ...f.wrong.slice(0, 3)]) : null };
 }
 function start() {
-    const P = prog(), seen = new Set(P.seen || []);
-    const all = (typeof baseFacts !== 'undefined' ? baseFacts : []).map((f, i) => ({ f, i }))
-        .filter(x => x.f.blank && Array.isArray(x.f.wrong) && x.f.wrong.length >= 3 && locate(x.f.text, x.f.blank) >= 0);
     const cat = (typeof currentCategory === 'string' && currentCategory !== 'all') ? currentCategory : null;
-    let list = all.filter(x => !cat || x.f.course === cat);
-    if (list.length < 4) list = all;
-    const pick = shuffle(list.filter(x => !seen.has(x.i))).concat(shuffle(list.filter(x => seen.has(x.i)))).slice(0, TOTAL);
-    const flip = Math.random() < .5;                                          // %50 boşluk doldurma / %50 4 şıklı, dönüşümlü
-    const gen = (window.League ? League.generated(Math.round(TOTAL * .25)) : []).map((f, k) => ({ f, i: -1 - k }));   // %25 sonsuz üretilen soru
-    pick.splice(pick.length - gen.length, gen.length, ...gen);
-    const qs = pick.map((x, k) => makeQ(x, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
-    S = { queue: qs, total: qs.length, done: 0, first: 0, retryOk: 0, combo: 0, ended: false, ids: pick.map(x => x.i).filter(i => i >= 0) };
+    const list = StudyBank.facts.filter(f => StudyBank.valid(f) && (!cat || f.course === cat));
+    const pick = StudyBank.take('test', list, TOTAL, me());
+    const flip = Math.random() < .5;
+    const qs = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
+    S = { user:me(), category:cat, queue:qs, total:qs.length, done:0, first:0, retryOk:0, combo:0, ended:false, ids:pick.map(f=>f.key) };
+    g('cz-poolmeta').textContent = (cat || 'Tüm dersler') + ' · ' + list.length + ' farklı konu';
     g('cz-end').hidden = true; g('cz-play').hidden = false; g('cz-mascot').style.display = '';
     next();
 }
@@ -108,12 +116,14 @@ function next() {
     const q = S.q = S.queue.shift(), n = q.word.length, cloze = q.kind === 'cloze';
     S.locked = false;
     g('cz-course').textContent = q.f.course;
+    StudyPhotos.mount(g('cz-art'),q.f,{lazy:false,quiz:true,credit:g('cz-artcredit')});
+    g('cz-artcap').textContent = 'Konu görseli';
     g('cz-prompt').textContent = cloze ? 'Boşluğu doldur' : 'Doğru seçeneği işaretle';
     g('cz-cloze').hidden = !cloze; g('cz-mc').hidden = cloze;
     const el = g('cz-sentence'); el.textContent = '';
     const w = document.createElement('span');
     if (cloze) {
-        w.className = 'cz-word' + (n > 9 ? ' sm' : '');
+        w.className = 'cz-word' + (n > 7 ? ' sm' : '');
         w.onclick = () => g('cz-input').focus({ preventScroll: true });
         S.start = (n >= 8 && !/\d/.test(q.word)) ? 1 : 0;                      // uzun kelimede ilk harf ipucu
         S.chars = Array(n).fill(''); if (S.start) S.chars[0] = lc(q.word[0]);
@@ -183,13 +193,16 @@ function mood(c) {
 }
 function result(ok) {
     const q = S.q; S.ok = ok;
+    StudyPhotos.reveal(g('cz-art'));
+    g('cz-art').alt = q.f.topic + ' ile ilgili görsel';
+    g('cz-artcap').textContent = q.f.topic;
     if (ok) { if (!q.retried) S.first++; else S.retryOk++; S.combo++; } else S.combo = 0;
     mood(ok ? 'happy' : 'sad'); sfx(ok ? 'ok' : 'bad');
     const t = q.f.text, d = g('cz-drawer');
     const sent = `${esc(t.slice(0, q.i))}<mark>${esc(q.word)}</mark>${esc(t.slice(q.i + q.word.length))}`;
     const head = ok ? (S.combo >= 3 ? `${Ico.html('flame', 20)} ${S.combo} üst üste doğru!` : `${Ico.html('checkc', 20)} ${PRAISE[S.done % PRAISE.length]}`) : `${Ico.html('xc', 20)} Doğru cevap: ${esc(uc(q.word))}`;
     d.className = 'cz-drawer ' + (ok ? 'ok' : 'bad');
-    d.innerHTML = `<h3>${head}</h3><p>${sent}</p><button id="cz-next">${ok ? 'Devam Et' : 'Anladım'}</button>`;
+    d.innerHTML = `<h3>${head}</h3><p>${sent}</p>${q.f.source ? `<a class="cz-source" href="${esc(q.f.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}<button id="cz-next">${ok ? 'Devam Et' : 'Anladım'}</button>`;
     g('cz-next').onclick = onNext;
     requestAnimationFrame(() => d.classList.add('show'));
 }
@@ -211,39 +224,66 @@ function calcPoints(first, retry, total) {
 const gradeOf = p => p >= 95 ? ['Kusursuz', 'crown'] : p >= 80 ? ['Harika', 'trophy'] : p >= 60 ? ['Çok iyi', 'medal'] : p >= 35 ? ['İyi gidiyor', 'target'] : ['Devam et', 'refresh'];
 const me = () => (typeof currentUser === 'string' && currentUser) ? currentUser : null;
 
-const pendingList = () => { try { return JSON.parse(localStorage.getItem(PENDING_KEY)) || []; } catch (e) { return []; } };
-const setPending = a => { try { localStorage.setItem(PENDING_KEY, JSON.stringify(a.slice(-20))); } catch (e) { } };
-async function api(fn, body) {
-    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 9000);
+const pendingList=()=>{
     try {
-        const r = await fetch(API + fn, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctl.signal });
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok) { const e = new Error(j.error || ('HTTP ' + r.status)); e.status = r.status; throw e; }
-        return j;
-    } finally { clearTimeout(to); }
+        const list=JSON.parse(localStorage.getItem(PENDING_KEY));if(!Array.isArray(list))return [];
+        let changed=false;
+        for(const e of list)if(!e.clientId){e.clientId=crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2);changed=true;}
+        if(changed)localStorage.setItem(PENDING_KEY,JSON.stringify(list));
+        return list;
+    } catch {return [];}
+};
+const setPending = a => { try { localStorage.setItem(PENDING_KEY, JSON.stringify(a)); return true; } catch (e) { return false; } };
+async function api(fn,body) {
+    if(fn==='submitScore')return SupabaseLeague.submitRound(body);
+    if(fn==='getLeague')return SupabaseLeague.getView(body.username,'league');
+    if(fn==='getLeaderboard')return SupabaseLeague.getView(body.username,'global');
+    throw new Error('Bilinmeyen bulut işlemi');
 }
-// Bekleyen (gönderilemeyen) turları sırayla yollar. Sunucu reddederse (4xx) turu atar, ağ hatasında bekletir.
-async function flushPending() {
-    let list = pendingList();
-    while (list.length) {
-        try { await api('submitScore', list[0]); list.shift(); setPending(list); }
-        catch (e) {
-            if (e.status && e.status < 500 && e.status !== 429) { list.shift(); setPending(list); }
-            else if (e.status === 429) { await new Promise(r => setTimeout(r, 6500)); }
-            else break;
+// Tek gönderim kuyruğu; yeni turlar eklenirken önceki kayıtlar silinmez.
+let flushJob = null, flushAgain = false;
+const delivered = new Map();
+function flushPending() {
+    if (flushJob) { flushAgain = true; return flushJob; }
+    flushJob = (async () => {
+        const u = me(); if (!u) return;
+        for (let sent = 0; sent < 20; sent++) {
+            if(u!==me())break;
+            const identity=SupabaseLeague.identity();
+            const entry=pendingList().find(p=>p.username===u && (!p.ownerId || p.ownerId===identity?.ownerId));
+            if (!entry) break;
+            const signature = JSON.stringify(entry);
+            try {
+                const result = await api('submitScore', entry);
+                const list = pendingList(), at = list.findIndex(p => JSON.stringify(p) === signature);
+                let removed=true;
+                if (at >= 0) { list.splice(at,1); removed=setPending(list); }
+                if (entry.clientId) {
+                    if (delivered.size > 100) delivered.delete(delivered.keys().next().value);
+                    delivered.set(entry.clientId,result);
+                }
+                if(!removed){flushAgain=false;break;}
+                if(sent===19 && list.some(p=>p.username===u))flushAgain=true;
+            } catch (e) { break; } // Auth, oran sınırı ve ağ hataları kayıtları yok etmez.
         }
-    }
+    })().finally(() => {
+        flushJob=null;
+        if(flushAgain){flushAgain=false;setTimeout(()=>flushPending(),300);}
+    });
+    return flushJob;
 }
 async function submitRound(first, retry, total) {
     const u = me(); if (!u) return null;
-    const payload = { username: u, first, retry, total };
-    try {
-        await flushPending();
-        return await api('submitScore', payload);
-    } catch (e) {
-        if (!e.status || e.status >= 500 || e.status === 429) { const l = pendingList(); l.push(payload); setPending(l); }
-        return { offline: true };
+    const clientId = crypto.randomUUID?.() || Date.now() + '-' + Math.random().toString(36).slice(2);
+    const payload = {username:u, first, retry, total, clientId, ownerId:SupabaseLeague.identity()?.ownerId || null};
+    const list = pendingList(); list.push(payload);
+    if (!setPending(list)) {
+        // Depolama kapalıyken de çevrimiçi tur doğrudan gönderilebilir.
+        try{return await api('submitScore',payload);}catch{return {offline:true,storageFull:true};}
     }
+    await flushPending();
+    const result = delivered.get(clientId); delivered.delete(clientId);
+    return result || {offline:true};
 }
 
 function ring(p) {
@@ -271,11 +311,10 @@ function finish() {
         return;
     }
     const pts = calcPoints(S.first, S.retryOk, S.total), [label, icon] = gradeOf(pts);
-    const P = prog(), seen = new Set([...(P.seen || []), ...S.ids]);
+    const P = prog();
     P.best = Math.max(P.best || 0, S.first); P.bestPts = Math.max(P.bestPts || 0, pts); P.played = (P.played || 0) + 1;
-    P.seen = seen.size >= (typeof baseFacts !== 'undefined' ? baseFacts.length : 0) ? S.ids : [...seen];   // havuz bitince başa dön
     saveProg(P);
-    if (window.League) League.addLocal(pts);
+
     const stars = pts >= 85 ? 3 : pts >= 55 ? 2 : 1;
     e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon, 24)} ${label}</h2>
 ${ring(pts)}
@@ -292,66 +331,69 @@ ${ring(pts)}
     g('cz-home').onclick = () => switchTab('reels');
     mood('happy'); sfx('win');
 
-    const line = g('cz-rank');
+    const line = g('cz-rank'), roundUser=me();
     if (!me()) { line.innerHTML = `${Ico.html('lock', 16)} Sıralamaya girmek için giriş yapmalısın`; return; }
     submitRound(S.first, S.retryOk, S.total).then(r => {
-        if (!line.isConnected) return;
+        if (!line.isConnected || roundUser!==me()) return;
         if (!r) return;
-        if (r.offline) line.innerHTML = `${Ico.html('wifioff', 16)} Bağlantı yok. Puanın kaydedildi, internet gelince gönderilecek`;
-        else line.innerHTML = `${Ico.html('medal', 16)} Bu hafta lig sıran: <b>#${r.rank}</b> <span class="mut">${r.weekPoints != null ? '· ' + r.weekPoints + ' puan' : ''}</span>`;
-        boardCache = null;
+        if (r.storageFull) line.innerHTML = `${Ico.html('info', 16)} Depolama dolu; turun sunucuya gönderilmek üzere kaydedilemedi.`;
+        else if (r.offline) line.innerHTML = `${Ico.html('wifioff', 16)} Turun cihazda kaydedildi; sunucuya gönderilmeyi bekliyor.`;
+        else line.innerHTML = `${Ico.html('medal', 16)} Lig sıran: <b>#${r.rank}</b> <span class="mut">${r.totalPoints != null ? '· ' + r.totalPoints + ' toplam puan' : ''}</span>`;
     });
 }
 
-// ---------- Puan tablosu ----------
-let boardCache = null, boardBusy = false;
-const initial = n => esc((n || '?').slice(0, 1).toUpperCase());
-function rowHtml(r, mine) {
-    const medal = r.rank === 1 ? 'gold' : r.rank === 2 ? 'silver' : r.rank === 3 ? 'bronze' : '';
-    const badge = medal ? `<span class="cz-medal ${medal}">${Ico.html(r.rank === 1 ? 'crown' : 'medal', 18)}</span>` : `<span class="cz-rk">${r.rank}</span>`;
-    return `<li class="cz-row${mine ? ' me' : ''}${medal ? ' top ' + medal : ''}">${badge}<span class="cz-av">${initial(r.username)}</span><span class="cz-nm"><b>@${esc(r.username)}</b><small>${r.rounds} tur · toplam ${r.total}</small></span><span class="cz-sc"><b>${r.best}</b><small>puan</small></span></li>`;
+// ---------- Supabase lig ve genel sıralama ----------
+let boardBusy=false,boardAgain=false,boardScope='league',liveStop=null,liveState='CLOSED',refreshTimer=0,pollTimer=0;
+const boardVisible=()=>g('cloze-page')?.classList.contains('active') && !g('cz-boardview').hidden && !document.hidden;
+function scheduleBoard() {
+    if(!boardVisible())return;
+    clearTimeout(refreshTimer);refreshTimer=setTimeout(()=>loadBoard(true),300);
 }
-function renderBoard(data, err) {
-    const box = g('cz-board'); if (!box) return;
-    const u = me();
-    let h = `<div class="cz-bh"><h2>${Ico.html('trophy', 22)} Puan Tablosu</h2><button id="cz-bref" class="cz-iconbtn" aria-label="Yenile">${Ico.html('refresh', 20)}</button></div>`;
-    if (err && !data) {
-        h += `<div class="cz-empty">${Ico.html('wifioff', 34)}<p>Tablo yüklenemedi.<br>İnternet bağlantını kontrol edip yenile.</p></div>`;
-    } else if (data) {
-        const top = data.top || [];
-        h += `<p class="cz-bsub">${Ico.html('users', 15)} ${data.players} oyuncu · puan = en iyi tur (100 üzerinden)</p>`;
-        if (!top.length) h += `<div class="cz-empty">${Ico.html('target', 34)}<p>Henüz kimse oynamadı.<br>İlk puanı sen al!</p></div>`;
-        else {
-            h += `<ol class="cz-list">${top.map(r => rowHtml(r, u && r.username === u)).join('')}</ol>`;
-            if (data.mine && data.mine.rank > top.length) h += `<div class="cz-gap">• • •</div><ol class="cz-list">${rowHtml(data.mine, true)}</ol>`;
-        }
-        if (u && !data.mine) h += `<p class="cz-hint">${Ico.html('info', 15)} Sıralamaya girmek için bir tur tamamla.</p>`;
-        if (!u) h += `<p class="cz-hint">${Ico.html('lock', 15)} Sıralamaya girmek için giriş yapmalısın.</p>`;
-    } else h += `<div class="cz-empty"><span class="cz-dots big"><i></i><i></i><i></i></span><p>Yükleniyor</p></div>`;
-    box.innerHTML = h;
-    const b = g('cz-bref'); if (b) b.onclick = () => loadBoard(true);
+function stopLiveBoard() {
+    liveStop?.();liveStop=null;clearTimeout(refreshTimer);clearInterval(pollTimer);
+    refreshTimer=0;pollTimer=0;
+}
+function startLiveBoard() {
+    if(liveStop || !boardVisible())return;
+    liveStop=SupabaseLeague.subscribeLeaderboard(scheduleBoard,state=>{
+        liveState=state;League.status(g('cz-board'),state);
+    });
+    // WebSocket geçici olarak engellendiğinde yalnız açık tablo için kontrollü yedek sorgu.
+    pollTimer=setInterval(()=>{if(liveState!=='SUBSCRIBED')scheduleBoard();},20000);
 }
 async function loadBoard(force) {
-    if (window.League) { if (!boardBusy) { boardBusy = true; await League.render(g('cz-board'), me(), api); boardBusy = false; } return; }
-    if (boardBusy) return;
-    if (boardCache && !force && Date.now() - boardCache.t < 20000) { renderBoard(boardCache.d); return; }
-    boardBusy = true;
-    if (!boardCache) renderBoard(null);
-    else { const b = g('cz-bref'); if (b) b.classList.add('spin'); }
+    if(!boardVisible())return;
+    startLiveBoard();
+    if(boardBusy){boardAgain=true;return;}
+    boardBusy=true;
+    const u=me(),scope=boardScope;
     try {
         await flushPending();
-        const d = await api('getLeaderboard', { username: me() || '' });
-        boardCache = { d, t: Date.now() }; renderBoard(d);
-    } catch (e) { renderBoard(boardCache ? boardCache.d : null, e); }
-    boardBusy = false;
+        if(!boardVisible() || u!==me() || scope!==boardScope)return;
+        await League.render(g('cz-board'),u,api,{scope,liveState,
+            onRefresh:()=>loadBoard(true),
+            onScopeChange:next=>{if(next===boardScope)return;boardScope=next;League.invalidate(g('cz-board'));loadBoard(true);}
+        });
+    } catch { /* Ağ/Realtime kopması quiz arayüzünü kilitlemez. */ }
+    finally {boardBusy=false;if(boardAgain){boardAgain=false;scheduleBoard();}}
 }
 function showTab(which) {
-    const board = which === 'board';
-    g('cz-quizview').hidden = board; g('cz-boardview').hidden = !board;
-    g('cz-tab-quiz').classList.toggle('on', !board); g('cz-tab-board').classList.toggle('on', board);
-    g('cz-tab-quiz').setAttribute('aria-selected', String(!board)); g('cz-tab-board').setAttribute('aria-selected', String(board));
-    if (board) { g('cz-input').blur(); loadBoard(false); }
+    const board=which==='board';
+    g('cz-quizview').hidden=board;g('cz-boardview').hidden=!board;
+    g('cz-tab-quiz').classList.toggle('on',!board);g('cz-tab-board').classList.toggle('on',board);
+    g('cz-tab-quiz').setAttribute('aria-selected',String(!board));g('cz-tab-board').setAttribute('aria-selected',String(board));
+    g('cz-tab-quiz').tabIndex=board?-1:0;g('cz-tab-board').tabIndex=board?0:-1;
+    if(board){g('cz-input').blur();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));}
 }
+window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
+window.addEventListener('lessogro:account-ready',()=>{
+    stopLiveBoard();League.invalidate(g('cz-board'));
+    if(S && S.user!==me() && g('cloze-page')?.classList.contains('active')){start();showTab('quiz');}
+    flushPending();if(boardVisible())loadBoard(true);
+});
+document.addEventListener('visibilitychange',()=>{
+    if(document.hidden)stopLiveBoard();else if(boardVisible())loadBoard(true);
+});
 
 // ---------- Kurulum ----------
 const syncSnd = () => { g('cz-snd').innerHTML = (typeof isMuted !== 'undefined' && isMuted) ? ICON_OFF : ICON_ON; };
@@ -372,6 +414,13 @@ function init() {
     Ico.fill(page);
     g('cz-tab-quiz').onclick = () => showTab('quiz');
     g('cz-tab-board').onclick = () => showTab('board');
+    page.querySelector('.cz-tabs').addEventListener('keydown', e => {
+        if (!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)) return;
+        e.preventDefault();
+        const board = e.key === 'End' || (e.key !== 'Home' && e.target.id === 'cz-tab-quiz');
+        showTab(board ? 'board' : 'quiz');
+        g(board ? 'cz-tab-board' : 'cz-tab-quiz').focus();
+    });
     g('cz-del').onclick = del;
     g('cz-check').onclick = check;
     g('cz-snd').onclick = () => { toggleMute(); pauseAudio(); syncSnd(); };    // bu sekmede müzik çalmaz, sadece efektler
@@ -388,6 +437,8 @@ function init() {
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
     document.addEventListener('keydown', e => {                                // fiziksel klavye
         if (!active() || e.target === inp || e.ctrlKey || e.metaKey || e.altKey) return;
+        // Odaktaki düğmenin Enter/Space davranışını test kısayolları engellemesin.
+        if (e.target.closest('button,a,input,textarea,select,[contenteditable]')) return;
         const open = g('cz-drawer').classList.contains('show');
         if (e.key === 'Enter') { e.preventDefault(); if (open) onNext(); else if (S.ended) start(); else check(); return; }
         if (open || S.ended) return;
@@ -401,7 +452,13 @@ function init() {
     const orig = window.switchTab;                                              // app.js'i değiştirmeden sekmeye bağlan
     window.switchTab = function (t) {
         orig(t);
-        if (t === 'cloze') { syncSnd(); if (!S) start(); flushPending(); if (!g('cz-boardview').hidden) loadBoard(true); } else inp.blur();
+        if (t === 'cloze') {
+            syncSnd();
+            const cat = currentCategory === 'all' ? null : currentCategory;
+            if (!S || S.user !== me() || S.category !== cat) { start(); showTab('quiz'); }
+            flushPending();
+            if (!g('cz-boardview').hidden) loadBoard(true);
+        } else {inp.blur();stopLiveBoard();League.invalidate(g('cz-board'));}
     };
 }
 init();

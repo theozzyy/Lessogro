@@ -1,0 +1,25 @@
+{
+  "legacy-10011": {
+    "bg": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariana%20trench.png?width=1280",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "file": "Mariana trench.png",
+      "author": "astrobob",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mariana_trench.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "humanities-yarim-ses": {
+    "bg": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=1280&q=82",
+    "context": "Piyano klavyesinde komşu tuşlar ve ses aralıkları",
+    "attribution": {
+      "provider": "Unsplash",
+      "author": "Geert Pieters",
+      "license": "Unsplash License",
+      "source": "https://unsplash.com/photos/a-close-up-of-a-piano-with-a-person-in-the-background-8QrPJ3Kfie4",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  }
+}

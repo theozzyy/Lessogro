@@ -1,0 +1,823 @@
+# İçerik havuzu
+
+745 bilgi kartı; 745 konudan boşluk doldurma/dört şıklı test ve hızlı doğru/yanlış soruları hazırlanır. Yeni eklenen özgün içerik: 580 kart.
+
+| Ders | Bilgi kartı | Test konusu |
+|---|---:|---:|
+| Tarih | 55 | 55 |
+| Coğrafya | 52 | 52 |
+| Vatandaşlık | 47 | 47 |
+| Müzecilik | 38 | 38 |
+| Edebiyat | 42 | 42 |
+| Psikoloji | 43 | 43 |
+| Astronomi | 46 | 46 |
+| Biyoloji | 48 | 48 |
+| Sanat | 39 | 39 |
+| Felsefe | 38 | 38 |
+| Fizik | 44 | 44 |
+| Kimya | 44 | 44 |
+| Matematik | 43 | 43 |
+| Tıp | 44 | 44 |
+| Müzik | 37 | 37 |
+| Mimari | 37 | 37 |
+| Teknoloji | 48 | 48 |
+
+## Havuz nasıl ilerler?
+
+Ana sayfa ve test, hesabın gördüğü konuları cihazda saklar. Filtrelenen havuz bitene kadar aynı modda aynı konu yeniden seçilmez. Modlar arasında da henüz karşılaşılmamış konulara öncelik verilir. Ders havuzu tüketilince yeni bir karışık tur başlar. Testte yanlış yapılan soru öğrenme amacıyla aynı turda bir kez daha gelebilir. Tarayıcı verileri silinirse geçmiş sıfırlanır. Bu geçmiş cihazlar arasında eşitlenmez.
+
+## Tarih
+
+- Kaime
+- Kadeş
+- kızaklar
+- Sakarya
+- Göbeklitepe
+- 1215
+- 330
+- çivi
+- 1071
+- 1453
+- 1789
+- Lozan
+- Osman
+- Samsun
+- 1915
+- Olayları sıraya koymak
+- Kazıyla gelen bilgi
+- Olayın kendi döneminden
+- Tanıkların anlatıları
+- Osmanlı'nın vergi kayıtları
+- Eski el yazılarını okumak
+- Belgeyi sorgulamak
+- Toprağın zaman katmanları
+- Üretici yaşama geçiş
+- Osmanlı'nın resmî tarihçisi
+- Hitit başkenti
+- Bir metin üç yazı
+- Akdeniz'de alfabe
+- Antik kent devleti
+- İmparatorluğu bağlayan yollar
+- Antik kente su taşımak
+- Roma'da senato
+- Antik Olimpiyatların yeri
+- Antik bilgi merkezi
+- Ticaretle taşınan fikirler
+- Yolcuların konaklama yeri
+- Tarihî eğitim kurumu
+- Gelir ve askerî hizmet
+- Süreklilik kazanan hayır
+- Esnafın meslek örgütü
+- Tarihî fiyat düzenlemesi
+- Tanzimat'ın başlangıcı
+- Osmanlı'nın anayasası
+- Ankara'da meclisin açılışı
+- Millî iradenin vurgusu
+- Cemiyetlerin birleşmesi
+- Ateşkes ve barış görüşmeleri
+- Öğretimde birlik
+- Yeni Türk alfabesi
+- Makineleşen üretim
+- Toprak ve bağlılık ilişkileri
+- Dinî düzenin değişimi
+- Matbaanın yaygın etkisi
+- Devletler arasında görüşme
+- Tarihler neden çevrilir?
+
+## Coğrafya
+
+- Doğu
+- Mariana
+- tuzludur
+- Amazon
+- Atacama
+- 11
+- Ağrı
+- Kızılırmak
+- Pasifik
+- Ekvator
+- And
+- Van
+- Haritada eş yükselti
+- Harita simgelerinin anahtarı
+- Kutupları birleştiren çizgiler
+- Doğuda saat ileridir
+- Kuzey veya güneye uzaklık
+- Küreyi düzleme aktarmak
+- Hareketli yerkabuğu
+- Depremin yüzeydeki noktası
+- Kayaçların parçalanması
+- Toprağın taşınması
+- Akarsu ağzında birikme
+- Akarsuyun kıvrımları
+- Havzaları ayıran sınır
+- Yeraltında su depolayan katman
+- Çözünmeyle oluşan şekiller
+- Karstik çukur
+- Mağara tavanından sarkan yapı
+- Buzulun açtığı vadi
+- Buzulun bıraktığı malzeme
+- Rüzgârın kum tepeleri
+- Dağ yamacında yağış
+- Dağın kuru tarafı
+- Mevsimle değişen rüzgâr
+- Gündüz kıyıdaki esinti
+- Yamaçtan inen sıcak hava
+- Hava olaylarının katmanı
+- Hava ile iklim farkı
+- Havanın doygunluğa yakınlığı
+- Yoğunlaşmanın başladığı sıcaklık
+- Denizde taşınan ısı
+- Kıtanın deniz altındaki uzantısı
+- Tuzluluk neden değişir?
+- Tropik kıyının ağaçları
+- Ağaçsız soğuk bölge
+- Otlar ve seyrek ağaçlar
+- Yaz kuraklığı
+- Alan başına nüfus
+- Göçün itici ve çekici nedenleri
+- Kentlerde yoğunlaşma
+- Denize ulaşmayan sular
+
+## Vatandaşlık
+
+- 5
+- 18
+- 1923
+- iki
+- 600
+- Danıştay
+- 18
+- Egemenliğin kaynağı
+- Yasama yetkisi
+- Yargının temel niteliği
+- Anayasanın bağlayıcılığı
+- Kanun önünde eşitlik
+- Hak arama güvencesi
+- Masumiyet karinesi
+- Suçta kanunilik
+- Ceza sorumluluğu
+- Önceden belirlenmiş mahkeme
+- Halkın yönetime etkisi
+- Seçilen temsilciler
+- Karara doğrudan katılım
+- Bir konu için halkoylaması
+- Oy tercihinin gizliliği
+- Oyların eşit ağırlığı
+- Farklı görüşlere alan
+- Çoğunluğun sınırı
+- Katılım seçimden ibaret değildir
+- Ortak amaçla örgütlenmek
+- Hakların evrenselliği
+- İnsan onuru
+- Haklar birbirini destekler
+- Ayrımcılığın anlamı
+- Hakla birlikte sorumluluk
+- Farklılığa saygı
+- Düşünceyi ifade etmek
+- Birlikte görüş açıklamak
+- Devlet görevlerinin ayrılması
+- Devlet de hukukla bağlıdır
+- Kararların gerekçesi
+- Kamusal bilgiye açıklık
+- Toplumun ortak yararı
+- Yakındaki ortak hizmetler
+- Gelir ve gider planı
+- Verginin işlevi
+- Yazılı başvuru
+- Anlaşmazlıkta ortak çözüm
+- Hizmete erişimde engeller
+- Karar öncesi ortak tartışma
+
+## Müzecilik
+
+- Ashmolean
+- 1989
+- Hümayun
+- 1924
+- ICOM
+- Louvre
+- önleyici
+- envanter
+- Provenans
+- Küratör
+- Müzeoloji
+- Müzeografi
+- Koleksiyon deposu
+- Geçici sergi
+- Eser ödüncü
+- Durum raporu
+- Dijitalleştirme
+- Arkeolojik bağlam
+- In situ
+- Replika
+- Diorama
+- Dokunsal kopya
+- Sesli betimleme
+- Üstveri
+- Eser etiketi
+- UV filtresi
+- Birikimli ışık etkisi
+- Zararlı izleme
+- Koruyucu destek
+- Ekomüze
+- Açık hava müzesi
+- Doğa tarihi müzesi
+- Etnografya
+- Etkileşimli sergi
+- Numizmatik
+- Epigrafi
+- Paleontoloji
+- Somut olmayan miras
+
+## Edebiyat
+
+- Şemsettin
+- Cervantes
+- Eylül
+- Prens
+- Shakespeare
+- Karabibik
+- gazeldir
+- ilahilerle
+- Göktürkler
+- Silistre
+- Hugo
+- Feride
+- Epik şiir
+- Lirik şiir
+- Pastoral şiir
+- Didaktik şiir
+- Satirik şiir
+- Sone
+- Haiku
+- Akrostiş
+- Aliterasyon
+- Asonans
+- Alegori
+- İroni
+- Teşbih
+- Teşhis
+- Mübalağa
+- Bilinç akışı
+- İç monolog
+- Hâkim anlatıcı
+- Kahraman anlatıcı
+- Çerçeve hikâye
+- Geriye dönüş
+- Önceden sezdirme
+- Fabl
+- Anı
+- Biyografi
+- Gezi yazısı
+- Günlük
+- Deneme
+- Tragedya
+- Serbest nazım
+
+## Psikoloji
+
+- Klasik
+- Mandela
+- Zeigarnik
+- Dunning
+- Bilişsel
+- Aralıklı
+- melatonin
+- psikanalizin
+- fizyolojik
+- Piaget
+- Skinner
+- Stroop
+- Milgram
+- Çalışma belleği
+- Episodik bellek
+- Anlamsal bellek
+- İşlemsel bellek
+- Geri getirme alıştırması
+- Gruplama
+- İleriye ket vurma
+- Seçici dikkat
+- Bölünmüş dikkat
+- Değişim körlüğü
+- Habituasyon
+- Olumlu pekiştirme
+- Olumsuz pekiştirme
+- Sönme
+- Gözlemsel öğrenme
+- Öz yeterlik
+- İçsel güdülenme
+- Üstbiliş
+- Bilişsel yük
+- Doğrulama yanlılığı
+- Erişilebilirlik kestirmesi
+- Çapa etkisi
+- Korelasyon
+- Rastgele atama
+- Kontrol grubu
+- Güvenirlik
+- Geçerlik
+- İşlemsel tanım
+- Bilgilendirilmiş onam
+- Bağımsız değişken
+
+## Astronomi
+
+- Delik
+- Uranüs
+- fotonun
+- santimetre
+- Jüpiter
+- Olympus
+- Venüs
+- sarmal
+- 8
+- demir
+- buz
+- Astronomik birim
+- Işık yılı
+- Yıldız paralaksı
+- Ay'ın evreleri
+- Güneş tutulması
+- Ay tutulması
+- Kütleçekim kilidi
+- Gelgitin kaynağı
+- Kuyruklu yıldız kuyruğu
+- Ana asteroit kuşağı
+- Kuiper Kuşağı
+- Oort Bulutu
+- Ceres
+- Ganymede
+- Titan'ın atmosferi
+- Europa'nın buz örtüsü
+- Io'nun volkanları
+- Ekliptik
+- Kepler'in elips yasası
+- Kepler'in alan yasası
+- Kozmolojik kırmızıya kayma
+- Yıldız tayfı
+- Yıldız rengi ve sıcaklık
+- Güneş'in enerji kaynağı
+- Beyaz cüce
+- Nötron yıldızı
+- Pulsar
+- Süpernova
+- Bulutsu
+- Çift yıldız sistemi
+- Ötegezegen geçişi
+- Radyo teleskobu
+- Uyarlamalı optik
+- Kozmik mikrodalga arka plan
+- Yörüngede serbest düşüş
+
+## Biyoloji
+
+- DNA
+- bakır
+- 206
+- watt
+- bağımsız
+- deridir
+- haplodiploidi
+- karbondioksit
+- mitokondridir
+- 1953
+- evrensel
+- Darwin
+- bezelye
+- Ribozomun görevi
+- Lizozom
+- Golgi aygıtı
+- Granüllü endoplazmik retikulum
+- Bitki hücre duvarı
+- Hücre zarı
+- Prokaryot hücre
+- Osmoz
+- Aktif taşıma
+- Mitoz
+- Mayoz
+- Krossing over
+- Alel
+- Kodon
+- Transkripsiyon
+- Enzim ve aktivasyon enerjisi
+- Protein denatürasyonu
+- Homeostazi
+- Mutualizm
+- Ayrıştırıcılar
+- Besin ağında üreticiler
+- Ekosistemde enerji akışı
+- Biyoçeşitlilik
+- Virüs ve konak hücre
+- Bakterilerde ikiye bölünme
+- Mantar hücre duvarı
+- Liken
+- Ksilem
+- Floem
+- Stoma
+- Işığa yönelme
+- Tozlaşma
+- Kurbağada başkalaşım
+- Eklem bacaklılar
+- Sölenterlerde yakıcı hücre
+
+## Sanat
+
+- kaşlar
+- ölümünden
+- Davut
+- Munch
+- Milano
+- Kübizm
+- Empresyonizm
+- İtalya
+- Sürrealizm
+- Fresk
+- Mozaik
+- Vitray
+- Suluboya
+- Tempera
+- Lazur katmanı
+- Impasto
+- Kolaj
+- Asamblaj
+- Rölyef
+- Negatif alan
+- Çizgisel perspektif
+- Atmosferik perspektif
+- Işık ve gölge
+- Sfumato
+- Pointilizm
+- Tamamlayıcı renkler
+- Renk doygunluğu
+- Natürmort
+- Peyzaj
+- Otoportre
+- Kuru kazıma
+- Asitli oyma
+- Ahşap baskı
+- Litografi
+- Serigrafi
+- Kaligrafi
+- Ebru
+- Enstalasyon
+- Kontrapposto
+
+## Felsefe
+
+- Platon
+- Descartes
+- Mağara
+- İskender
+- eleştiricilik
+- Thales
+- ebelik
+- Nietzsche
+- Epistemoloji
+- Ontoloji
+- Etik
+- Estetik
+- Mantık
+- Tümdengelim
+- Tümevarım
+- Geçerli argüman
+- Sağlam argüman
+- Kişiye saldırı
+- Saman adam
+- Yanlış ikilem
+- Kısır döngü
+- Kanıt yükü
+- Ockham usturası
+- Empirizm
+- Rasyonalizm
+- Şüphecilik
+- Pragmatizm
+- Faydacılık
+- Ödev etiği
+- Erdem etiği
+- Kategorik buyruk
+- Determinizm
+- Özgür irade
+- Dualizm
+- Monizm
+- Fenomenoloji
+- Varoluşçuluk
+- Düşünce deneyi
+
+## Fizik
+
+- ışık
+- Dolanıklık
+- suda
+- eylemsizlik
+- amperdir
+- boşlukta
+- Einstein
+- kelvindir
+- kırılma
+- Newton'un ikinci yasası
+- Vektörel büyüklük
+- Mekanik iş
+- Kinetik enerji
+- Yerçekimi potansiyel enerjisi
+- Hooke yasası
+- Enerjinin korunumu
+- Momentumun korunumu
+- Açısal momentum
+- Tork
+- Basınç
+- Pascal ilkesi
+- Arşimet ilkesi
+- Bernoulli ilkesi
+- Isı iletimi
+- Isı taşınımı
+- Isıl ışınım
+- Öz ısı
+- Hâl değişimi enerjisi
+- Doppler etkisi
+- Dalga hızı ilişkisi
+- Dalga girişimi
+- Kırınım
+- Polarizasyon
+- Yansıma yasası
+- İnce kenarlı mercek
+- Ohm yasası
+- Seri devrede akım
+- Paralel devrede gerilim
+- Yüke etki eden manyetik kuvvet
+- Elektromanyetik indüksiyon
+- Kondansatör
+- Transformatör
+- Fotoelektrik etki
+- Yarı ömür
+
+## Kimya
+
+- yoğun
+- karbondan
+- Mendeleyev
+- hidrojendir
+- 7
+- sodyum
+- Au
+- oksijen
+- süblimleşme
+- Atom numarası
+- Kütle numarası
+- İzotop
+- İyon
+- Nötr atom
+- Atomik orbital
+- Periyodik tabloda periyot
+- Periyodik tabloda grup
+- İyonik bağ
+- Kovalent bağ
+- Metalik bağ
+- Hidrojen bağı
+- Mol
+- Molar kütle
+- Kimyasal tepkimede kütle
+- Tepkime denkleştirme
+- Ekzotermik tepkime
+- Endotermik tepkime
+- Dinamik kimyasal denge
+- Le Chatelier ilkesi
+- Yükseltgenme ve indirgenme
+- Elektroliz
+- Galvanik hücre
+- Elektrolit
+- Doygun çözelti
+- Damıtma
+- Kromatografi
+- Süzme
+- Alaşım
+- Polimer
+- Hidrokarbon
+- Alkollerde hidroksil grubu
+- İzomer
+- Tampon çözelti
+- İdeal gaz denklemi
+
+## Matematik
+
+- Hintli
+- irrasyoneldir
+- Pisagor
+- çapına
+- 2
+- 180
+- Fibonacci
+- sıfırıncı
+- Rasyonel sayı
+- Modüler aritmetik
+- Mutlak değer
+- Çarpmaya göre ters
+- Kesir toplama
+- Yüzde
+- Doğru orantı
+- Ters orantı
+- Aynı tabanlı kuvvetler
+- Logaritma
+- Kümelerin kesişimi
+- Fonksiyon
+- Bire bir fonksiyon
+- Diskriminant
+- Doğrunun eğimi
+- Koordinat düzleminde uzaklık
+- Üçgenin alanı
+- Benzer şekillerde alan
+- Dairenin alanı
+- Radyan ve yay uzunluğu
+- Tümleyen olay
+- Bağımsız olaylar
+- Aritmetik ortalama
+- Medyan
+- Mod
+- Varyans
+- Permütasyon
+- Kombinasyon
+- Faktöriyel
+- Asal çarpanlara ayırma
+- Sanal birim
+- Türev
+- Belirli integral
+- Limit
+- Graf ve düğüm derecesi
+
+## Tıp
+
+- Masseter
+- Plasebo
+- milyar
+- femurdur
+- trombosit
+- kulakçık
+- Fleming
+- pankreasta
+- Jenner
+- Alveollerde gaz alışverişi
+- Diyafram
+- Hemoglobin
+- Olgun alyuvar
+- Akyuvarlar
+- Kalbin doğal ritim merkezi
+- Kalp kapakları
+- Atardamarın tanımı
+- Küçük dolaşım
+- Kılcal damar
+- Nefron
+- Glomerül süzmesi
+- Safranın görevi
+- Safra kesesi
+- İnce bağırsak villusları
+- Peristaltizm
+- Pepsin
+- Tiroid ve iyot
+- ADH ve su dengesi
+- Hipotalamus
+- Beyincik
+- Refleks yayı
+- Miyelin
+- Kimyasal sinaps
+- Retina
+- Çubuk ve koni hücreleri
+- Koklea
+- Vestibüler sistem
+- Kırmızı kemik iliği
+- Eklem kıkırdağı
+- Tendon
+- Ligament
+- Lenf sisteminin sıvı dönüşü
+- Dalak
+- Kasılmada kayan filamentler
+
+## Müzik
+
+- işitme
+- çelik
+- Mozart
+- Vivaldi
+- yaylı
+- forte
+- Bağlama
+- Tempo
+- Ritim
+- Ölçü
+- Melodi
+- Armoni
+- Tını
+- Oktav
+- Yarım ses
+- Majör dizi
+- Pentatonik dizi
+- Kromatik dizi
+- Monofoni
+- Polifoni
+- Homofoni
+- Kanon
+- Füg
+- Senkop
+- Staccato
+- Legato
+- Crescendo
+- Diminuendo
+- Fermata
+- Sus işareti
+- Nota anahtarı
+- Transpozisyon
+- Tremolo
+- Klavsen
+- Klarnetin kamışı
+- Makam
+- Usul
+
+## Mimari
+
+- genleştiği
+- sivri
+- Selimiye
+- 537
+- Pisa
+- savunma
+- süslü
+- Kat planı
+- Cephe çizimi
+- Mimari kesit
+- Çizim ölçeği
+- Konsol
+- Taşıyıcı duvar
+- Giydirme cephe
+- Kubbe
+- Beşik tonoz
+- Çapraz tonoz
+- Pandantif
+- Oculus
+- Atrium
+- Avlu
+- Eyvan
+- Revak
+- Pilaster
+- Sütun başlığı
+- Kilit taşı
+- Lento
+- Rampa
+- Çapraz havalandırma
+- Güneş kırıcı
+- Yeşil çatı
+- Pasif güneş tasarımı
+- Yeniden işlevlendirme
+- Bauhaus
+- Brütalizm
+- Modüler tasarım
+- Yerel mimari
+
+## Teknoloji
+
+- Lovelace
+- 1969
+- 1989
+- işlemci
+- paketler
+- şifrelenerek
+- öğrenmesi
+- bayt
+- Çözümün adımları
+- Adımları çizmek
+- Programda adlandırılan değer
+- Tekrarlanan işlemler
+- Koşula göre karar
+- Sıfır ve bir
+- İki koşul da doğruysa
+- Çalışırken kullanılan bellek
+- Kalıcı temel bellek
+- Hareketli parçasız depolama
+- Donanım ile programlar arasında
+- Kodu başka biçime çevirmek
+- Yazılım hatasını bulmak
+- Yazılımlar arası arayüz
+- Alan adını adrese çevirmek
+- Ağdaki adres
+- Ağlar arasında yönlendirme
+- Yakındaki aygıtların ağı
+- Veri ne kadar sürede gider?
+- Bağlantının taşıma kapasitesi
+- Kablosuz ağın taşıyıcısı
+- Işıkla veri taşımak
+- Ortak bağlantı arabirimi
+- Kısa mesafede bağlantı
+- İki boyutlu kod
+- Raster görüntünün parçaları
+- Matematikle çizilen görüntü
+- Ekranın temel ışık renkleri
+- Veriyi aynen geri getirmek
+- Boyut için ayrıntı azaltmak
+- Verinin ayrı kopyası
+- Sahte mesajla bilgi istemek
+- Birden fazla doğrulama türü
+- Verinin özet değeri
+- Anahtarla korunan veri
+- Kaynak koda erişim
+- Değişiklik geçmişini tutmak
+- Kaydı benzersiz tanımlamak
+- Uydu sinyalleriyle konum
+- Katmanlarla nesne üretmek

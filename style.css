@@ -100,6 +100,7 @@ body { background-color: var(--bg-color); color: white; display: flex; justify-c
 /* YENİ: lisans etiketi ve görsel kaynağı */
 .music-info .lic { font-size: 10px; font-weight: 700; letter-spacing: 0.3px; text-transform: uppercase; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.18); border-radius: 6px; padding: 1px 6px; }
 .img-credit { font-size: 10px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+.img-credit a { color:#c4d4e4; text-underline-offset:2px; }
 
 .actions { position: absolute; right: 15px; bottom: 30px; display: flex; flex-direction: column; gap: 18px; z-index: 10; align-items: center; }
 .action-group { display: flex; flex-direction: column; align-items: center; gap: 5px; }
@@ -298,6 +299,10 @@ body { background-color: var(--bg-color); color: white; display: flex; justify-c
 .reel-item.active-reel .bg-media { animation: kenBurns 22s ease-in-out infinite alternate; will-change: transform; }
 .reel-item.paused .bg-media { animation-play-state: paused; }
 @keyframes kenBurns { from { transform: scale(1) translate3d(0,0,0); } to { transform: scale(1.12) translate3d(-1.5%, -1.5%, 0); } }
+.reel-item .bg-media.topic-visual { object-fit: contain; object-position: center top; }
+.reel-item.active-reel .bg-media.topic-visual { animation: none; will-change: auto; }
+.quiz-reel .bg-media.topic-visual { object-fit: cover; opacity: .65; }
+@media(max-height:680px) { .note-content { font-size:18px; } }
 
 /* ===== YENİ: ana sayfa yenileme animasyonu ===== */
 .refresh-indicator {
