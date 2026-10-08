@@ -105,10 +105,44 @@ const gradientFor = course => GRADIENTS[course] || GRADIENTS[POOL_ALIAS[course]]
 const creditFor = url => /^data:/.test(url || '') ? 'Görsel: Paylaşan kullanıcı'
     : /wikimedia|wikipedia/.test(url || '') ? 'Görsel: Wikimedia Commons' : 'Görsel: Unsplash';
 
+// Görseli olmayan kartlarda metindeki konuya uygun bir kapak seç. Belirli eşleşme
+// bulunmazsa aynı dersten, kart kimliğine göre sabit bir görsel kullanılır.
+const visualText = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toLowerCase();
+const VISUAL_RULES = [
+    [/kaime|kagit para|banknot|para birimi/, U('photo-1554224155-6726b3ff858f')],
+    [/malazgirt|alparslan|bizans|1071|canakkale|1915|kurtulus savasi/, U('photo-1503177119275-0aa32b3a9368')],
+    [/istanbul|ayasofya|1453|topkapi|osmanli|osman bey|selimiye|edirne/, U('photo-1524231757912-21f4fe3a7200')],
+    [/lozan|antlasma|baris antlas|imzalan/, U('photo-1461360370896-922624d12aa1')],
+    [/agri|erciyes|dag|and dag|uludag|himalaya|zirve/, U('photo-1464822759023-fed622ff2c3b')],
+    [/kizilirmak|nehir|akarsu|irmak|gol|van golu|lut golu/, U('photo-1439405326854-014607f694d7')],
+    [/pasifik|okyanus|mariana|deniz|su yuzeyi/, U('photo-1518837695005-2083093ee35b')],
+    [/ekvator|yarimkure|harita|kita|dunya atlas/, U('photo-1524661135-423995f22d0b')],
+    [/cumhuriyet|cumhurbaskani|tbmm|danistay|milletvekili|anayasa|secim|resmi dil|mahkeme/, U('photo-1529107386315-e1a2ed48a620')],
+    [/muze|museum|icom|envanter|eserleri koruma|onleyici koruma/, U('photo-1579783902614-a3fb3927b6a5')],
+    [/roman|gazel|edebiyat|kitap|yazili belge|yunus emre|orhun|silistre|calikusu|karabibik|eylul/, U('photo-1481627834876-b7833e8f5570')],
+    [/piaget|stroop|duyusal|motor|cocuk|bellek|zeigarnik|dunning|psikoloji|renk uyu/, U('photo-1559757175-5700dde675bc')],
+    [/rh negatif|kan grubu|trombosit|pankreas|insulin|femur|kemik|kalp|kas/, U('photo-1579154204601-01588f351e67')],
+    [/thales|sokrates|filozof|felsefe|ebelik yontemi/, U('photo-1566127992631-137a642a90f4')],
+    [/amper|elektrik|akim|kelvin|sicaklik|kirilma|isik|ses dalgasi|boslukta/, U('photo-1532094349884-543bc11b234d')],
+    [/hidrojen|ph degeri|altin|gumus|paslan|oksijen|sublim|kimyasal|periyodik tablo/, U('photo-1532094349884-543bc11b234d')],
+    [/sifir|asal sayi|pi sayisi|ucgen|aci|daire|capina|kuvveti|matematik|fibonacci/, U('photo-1509228468518-180dd4864904')],
+    [/keman|viyola|cello|kontrabas|forte|piano|baglama|muzik|beethoven/, U('photo-1511379938547-c1f69419868d')],
+    [/barok|mimar sinan|mimari|gotik|kule|cami|kemer/, U('photo-1524231757912-21f4fe3a7200')],
+    [/islemci|bilgisayar|internet|paketler|https|sifrelen|makine ogren|bayt|teknoloji/, U('photo-1518770660439-4636190af475')]
+];
+function visualFor(note) {
+    const text = visualText([note.text, note.question, note.explanation, note.course].filter(Boolean).join(' '));
+    const match = VISUAL_RULES.find(([pattern]) => pattern.test(text));
+    if (match) return match[1];
+    const pool = poolFor(note.course);
+    const seed = String(note.id || note.text || note.question || note.course).split('').reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
+    return pool[seed % pool.length] || GEN_IMAGES['Genel'][0];
+}
+
 // Bilgiye görsel ata: 1) kendi görseli  2) ders havuzu  3) genel havuz
-function attachImageFallback(imgEl, note) {
+function attachImageFallback(imgEl, note, primary) {
     const steps = [];
-    if (note.img) steps.push(...poolFor(note.course).filter(u => u !== note.img).slice(0, 2));
+    if (note.img || primary) steps.push(...poolFor(note.course).filter(u => u !== note.img && u !== primary).slice(0, 3));
     else steps.push(...poolFor(note.course));
     let i = 0;
     imgEl.addEventListener('error', () => {
@@ -1047,7 +1081,9 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
 
     // --- QUIZ KARTI ---
     if (note.isQuiz) {
+        const img = note.img || visualFor(note);
         reel.innerHTML = `
+            <img src="${esc(img)}" class="bg-media" alt="" loading="lazy" decoding="async">
             <div class="reel-overlay"></div>
             <div class="quiz-card">
                 <span class="quiz-badge">${Ico.html('bolt', 13, 'ico-inline')} Hızlı Test · ${esc(note.course)}</span>
@@ -1058,6 +1094,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
                 </div>
                 <div class="quiz-feedback" id="feedback_${uid}" style="display:none;"></div>
             </div>`;
+        attachImageFallback(reel.querySelector('.bg-media'), note, img);
         targetContainer.appendChild(reel);
         if (!isModal) reelObserver.observe(reel);
         return;
@@ -1071,7 +1108,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
     const saveFn = isModal ? 'toggleModalSave' : 'toggleSave';
     const track = currentTrack(note);
     const isFirst = targetContainer === reelsContainer && targetContainer.children.length < 2;
-    const img = note.img || poolFor(note.course)[0];
+    const img = note.img || visualFor(note);
 
     // Dokunma: tek dokunuş = duraklat/devam et, çift dokunuş = beğen (Instagram gibi)
     let lastTap = 0, tapTimer = null, downX = 0, downY = 0;
@@ -1098,7 +1135,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             <div class="course-tag">${esc(note.course)}</div>
             <div class="note-content">${esc(note.text)}</div>
             <div class="music-info">${track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
-            <div class="img-credit">${esc(creditFor(note.img))}</div>
+            <div class="img-credit">${esc(creditFor(img))}</div>
         </div>
         <svg class="big-heart-animation" viewBox="0 0 24 24" width="100" height="100"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
         <div class="play-indicator" aria-hidden="true">
@@ -1125,7 +1162,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
         </div>`;
 
     const imgEl = reel.querySelector('.bg-media');
-    if (imgEl) attachImageFallback(imgEl, note);
+    if (imgEl) attachImageFallback(imgEl, note, img);
 
     targetContainer.appendChild(reel);
     if (!isModal) reelObserver.observe(reel);

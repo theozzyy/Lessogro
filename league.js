@@ -1,5 +1,5 @@
 /* Lessogro — league.js: haftalık Lig sistemi (arayüz + yerel yedek + soru üreteci). cloze.js'ten ÖNCE yüklenir.
-   Sunucu sözleşmesi: backend-league.js dosyasına bak. Lig üyelerinin SAYISI hiçbir yerde gösterilmez. */
+   Sunucu sözleşmesi: backend-league.js dosyasına bak. Lig tablosu aynı ligdeki tüm güncel üyeleri gösterir. */
 (() => {
 const TIERS = [
     { n: 'Tahta', i: 'pencil', c: '#9aa3ad', d: 'Bilgiyle keşfe başlayan zihin' },
@@ -56,10 +56,15 @@ async function render(box, user, api) {
     }
     if (cur === TOP) h += `<div class="lg-last up">${Ico.html('crown', 18)} Aydınlanmış rozeti sende. Tahtını bir sonraki sezona da taşı!</div>`;
     else h += `<p class="cz-bsub">${Ico.html('users', 15)} ${promoN === 1 ? 'Aydınlanmış\'a yalnızca <b>lider</b> geçer' : `İlk ${promoN} bir üst lige yükselir`} · puan = bu haftaki toplam</p>`;
-    if (d && d.rows) {
-        const rows = d.rows, mineIn = d.me && rows.some(r => r.username === user);
+    if (d && Array.isArray(d.rows)) {
+        // API sıralama alanı hatalı/eski olsa da puanları yüksekten düşüğe göster.
+        const pointsOf = r => Number.isFinite(Number(r && r.points)) ? Number(r.points) : 0;
+        const rows = d.rows.slice().sort((a, b) => pointsOf(b) - pointsOf(a) || (Number(a.rank) || 0) - (Number(b.rank) || 0))
+            .map((r, k) => ({ ...r, rank: k + 1 }));
+        const mineIn = rows.some(r => r.username === user);
+        h += `<p class="cz-bsub">${Ico.html('users', 15)} ${rows.length} kişi · puan = bu haftaki toplam</p>`;
         h += `<ol class="cz-list">${rows.map((r, k) => (k === promoN && promoN && rows.length > promoN ? '<li class="lg-line" aria-hidden="true"><span>yükselme çizgisi</span></li>' : '') + row(r, r.username === user, cur)).join('')}</ol>`;
-        if (d.me && !mineIn) h += `<div class="cz-gap">• • •</div><ol class="cz-list">${row(d.me, true, cur)}</ol>`;
+        if (d.me && !mineIn) h += `<div class="cz-gap">• • •</div><ol class="cz-list">${row({ ...d.me, rank: rows.length + 1 }, true, cur)}</ol>`;
         if (!rows.length) h += `<div class="cz-empty">${Ico.html('target', 34)}<p>Bu hafta henüz puan yok.<br>İlk puanı sen al!</p></div>`;
         if (!user) h += `<p class="cz-hint">${Ico.html('lock', 15)} Lige girmek için giriş yapmalısın.</p>`;
     } else {
