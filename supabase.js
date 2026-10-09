@@ -1,8 +1,38 @@
-/* Lessogro: Supabase v2 istemcisi, Auth, bulut puanları ve tek Realtime kanalı. */
+/* Lessogro v29: ortak Supabase v2 istemcisi, Auth/recovery ve bulut ligi. */
 (() => {
     'use strict';
     const cfg=window.LessogroConfig || {}, FIELDS='id,user_id,username,score,league,week,updated_at';
     const TIMEOUT=10000, AUTH_CACHE='Lessogro_CloudUser_v1', AUTH_STORAGE='Lessogro_SupabaseAuth_v1';
+    const RECOVERY_STORAGE='Lessogro_PasswordRecovery_v1';
+    // SDK URL'yi tüketmeden önce akış türünü al; yalnız iki boolean saklanır.
+    const {recoveryArrival,recoveryLinkError}=(()=>{
+        const hash=new URLSearchParams(window.location.hash.slice(1)), query=new URLSearchParams(window.location.search);
+        return {recoveryArrival:hash.get('type')==='recovery' || query.get('type')==='recovery',
+            recoveryLinkError:!!(hash.get('error') || hash.get('error_code') || query.get('error') || query.get('error_code'))};
+    })();
+    let recoveryMarker=null;
+    try {recoveryMarker=JSON.parse(sessionStorage.getItem(RECOVERY_STORAGE));}catch{}
+    // Yeni bağlantı eski oturumun recovery işaretini kullanamaz.
+    if(recoveryArrival || recoveryLinkError)recoveryMarker=null;
+    let recoveryPending=recoveryArrival || recoveryLinkError || !!recoveryMarker?.userId;
+    let recoveryReady=false, recoveryUserId=recoveryMarker?.userId || null;
+    function passwordRecoveryState() {
+        return {pending:recoveryPending,ready:recoveryReady,userId:recoveryUserId,
+            fromUrl:recoveryArrival,linkError:recoveryLinkError};
+    }
+    function finishPasswordRecovery() {
+        recoveryPending=false;recoveryReady=false;recoveryUserId=null;recoveryMarker=null;
+        try {sessionStorage.removeItem(RECOVERY_STORAGE);}catch{}
+    }
+    function invalidatePasswordRecovery() {
+        finishPasswordRecovery();recoveryPending=true;
+    }
+    function rememberRecovery(userId) {
+        recoveryPending=true;recoveryReady=true;recoveryUserId=userId;
+        recoveryMarker={userId};
+        // Aynı sekmedeki yenilemede modal geri gelir; burada kimlik dışında veri yok.
+        try {sessionStorage.setItem(RECOVERY_STORAGE,JSON.stringify(recoveryMarker));}catch{}
+    }
     let client=null, sdkJob=null, profile=null, channel=null, retryTimer=0, realtimeState='CLOSED';
     const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1';
     let weekCache=null, upsertJob=null;
@@ -70,10 +100,15 @@
             auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:AUTH_STORAGE,storage:StudyStorage},
             realtime:{params:{eventsPerSecond:5}}});
         client.auth.onAuthStateChange((event,session)=>{
-            if(profile && session?.user.id!==profile.ownerId)profile=null;
+            const userId=session?.user?.id || null;
+            if(event==='PASSWORD_RECOVERY' && userId)rememberRecovery(userId);
+            else if(event==='INITIAL_SESSION' && recoveryMarker?.userId===userId && userId && !recoveryArrival && !recoveryLinkError)rememberRecovery(userId);
+            else if(event==='SIGNED_OUT' || (recoveryUserId && userId!==recoveryUserId))finishPasswordRecovery();
+            if(profile && userId!==profile.ownerId)profile=null;
             if(event==='SIGNED_OUT') {profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}}
             // Callback içinde Auth/API çağrısı yapma; SDK kilidinden çıkınca uygulamaya bildir.
-            setTimeout(()=>window.dispatchEvent(new CustomEvent('lessogro:cloud-auth',{detail:{event,userId:session?.user.id || null}})),0);
+            const recovering=recoveryPending;
+            setTimeout(()=>window.dispatchEvent(new CustomEvent('lessogro:cloud-auth',{detail:{event,userId,recovering}})),0);
         });
         return client;
     }
@@ -121,6 +156,8 @@
     }
     async function restore() {
         const c=await getClient(), {data,error:e}=await c.auth.getSession();if(e)throw e;
+        // Recovery tamamlanmadan lig profili oluşturma / normal giriş ekranına geçme.
+        if(recoveryPending)return null;
         if(!data.session){profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}return read(GUEST);}
         return myProfile(true);
     }
@@ -262,5 +299,5 @@
     const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId}:read(GUEST) || cachedIdentity();
     window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,currentWeek,enterGuest,flushScores,
         subscribeLeaderboard,signUp,signIn,restore,signOut,message,
-        identity};
+        identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery};
 })();

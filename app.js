@@ -651,6 +651,7 @@ const audioIsPlaying = () => Synth.playing() || !player.paused;
 function pauseAudio() { player.pause(); Synth.stop(); }
 function mainFlowAudioAllowed() {
     return !!$('reels-page')?.classList.contains('active') && !$('single-note-modal')?.classList.contains('active')
+        && !window.LessogroPasswordReset?.isOpen() && !window.SupabaseLeague?.passwordRecoveryState?.()?.pending
         && (!$('setup-page') || $('setup-page').style.display === 'none');
 }
 function startAudio(track) {
@@ -1182,7 +1183,7 @@ function loadUserState() {
 
 // ---------- Giriş / Kayıt ----------
 function checkUserSetup() {
-    if (!currentUser) $('setup-page').style.display = 'flex';
+    if (!currentUser || window.SupabaseLeague?.passwordRecoveryState?.()?.pending) $('setup-page').style.display = 'flex';
     else { $('setup-page').style.display = 'none'; $('display-username').textContent = '@' + currentUser; }
     syncVisibleAudio();
 }
@@ -1195,6 +1196,7 @@ function toggleAuthMode() {
     document.querySelector('.auth-switch').innerHTML = isLoginMode ? "Hesabın yok mu? <b>Kayıt Ol</b>" : "Zaten hesabın var mı? <b>Giriş Yap</b>";
     $('auth-username-field').hidden = isLoginMode && !cloudNeedsUsername;
     $('setup-password').autocomplete = isLoginMode ? 'current-password' : 'new-password';
+    if ($('auth-forgot')) $('auth-forgot').hidden = !isLoginMode;
 }
 
 async function handleAuth() {
@@ -1226,7 +1228,7 @@ async function handleAuth() {
     finally { button.disabled = false; button.textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol'; }
 }
 
-function loginSuccess(username) {
+function loginSuccess(username, { notify = true } = {}) {
     cloudNeedsUsername=false;
     currentUser = username;
     StudyStorage.setItem(SESSION_KEY, currentUser);
@@ -1238,7 +1240,7 @@ function loginSuccess(username) {
     updateProfileUI();
     syncFeedButtons();
     applyStudioAccess();
-    showToast('Hoş geldin @' + username);
+    if (notify) showToast('Hoş geldin @' + username);
     window.dispatchEvent(new Event('lessogro:account-ready'));
     syncVisibleAudio();
     setTimeout(maybeShowInstallBanner, 4000);
@@ -1685,23 +1687,31 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 let cloudAccountVersion = 0;
-async function syncCloudAccount() {
+async function syncCloudAccount({ notify = true } = {}) {
     const version = ++cloudAccountVersion;
+    if (SupabaseLeague.passwordRecoveryState?.()?.pending) return;
     try {
         const account = await SupabaseLeague.restore();
-        if (version !== cloudAccountVersion) return;
-        if (account && account.username !== currentUser) loginSuccess(account.username);
-        else if (account) window.dispatchEvent(new Event('lessogro:account-ready'));
+        if (version !== cloudAccountVersion || SupabaseLeague.passwordRecoveryState?.()?.pending) return;
+        if (account && account.username !== currentUser) loginSuccess(account.username, { notify });
+        else if (account) { checkUserSetup(); window.dispatchEvent(new Event('lessogro:account-ready')); }
         else if (!account && currentUser) {
             currentUser = null; StudyStorage.removeItem(SESSION_KEY);
             loadUserState(); checkUserSetup(); updateProfileUI(); syncFeedButtons();
             window.dispatchEvent(new Event('lessogro:account-ready'));
         }
         SupabaseLeague.flushScores();
-    } catch { /* Çevrimdışında son hesabın cihazdaki dersleri erişilebilir kalır. */ }
+    } catch { checkUserSetup(); /* Çevrimdışında son hesabın cihazdaki dersleri erişilebilir kalır. */ }
 }
 window.addEventListener('lessogro:cloud-auth', e => {
+    if (e.detail.event === 'PASSWORD_RECOVERY') { ++cloudAccountVersion; stopFlowAudio(); checkUserSetup(); return; }
+    if (e.detail.recovering || SupabaseLeague.passwordRecoveryState?.()?.pending) return;
     if (['INITIAL_SESSION','SIGNED_IN','SIGNED_OUT','USER_UPDATED'].includes(e.detail.event)) syncCloudAccount();
+});
+window.addEventListener('lessogro:auth-dialog', syncVisibleAudio);
+window.addEventListener('lessogro:recovery-finished', () => {
+    syncCloudAccount({ notify: false });
+    syncVisibleAudio();
 });
 
 

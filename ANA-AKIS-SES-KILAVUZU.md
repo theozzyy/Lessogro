@@ -1,3 +1,5 @@
+> **Önceki sürümün referans belgesi.** V28 kurulumu ve güncel Sikke kayıtları için `GUNLUK-SIKKE-KILAVUZU.md` dosyasını okuyun.
+
 # Lessogro v27 — Yalnız ana akışta bağımsız kart müziği
 
 ## Kurulum ve tam kodlar

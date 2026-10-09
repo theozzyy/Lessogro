@@ -1,77 +1,112 @@
-# Lessogro v27 — Yalnız ana akışta bağımsız kart müziği
+# Lessogro v28 — Sınırlı test ödülü ve günlük giriş bonusu
 
-## Kurulum ve tam kodlar
+## Kurulum ve eksiksiz kodlar
 
-Tam ZIP içindeki `dersreels` klasörünün dosyalarını mevcut projenizin köküne birlikte yükleyin. `index.html` kökte kalır.
+V28, son teslim edilen V27 projesinin üzerine hazırlandı. Tam ZIP içindeki `dersreels` dosyalarını proje köküne birlikte yükleyebilirsiniz. `index.html` kökte kalır.
 
-V26 üzerine yalnız bu güncellemeyi uygulamak için aşağıdaki dört dosyayı **tamamen değiştirin**:
+V27 üzerine yalnız bu güncellemeyi uygulamak için:
 
-1. `app.js`: ana akış izni, görünür kart seçimi ve doğrudan kart değişimi köprüsü.
-2. `cloze.js`: mevcut ortak ses motorunda tek kart katmanı, anında durdurma ve Test müziğinin kaldırılması.
-3. `audio-dna.js`: içerik + ziyaret varyasyonundan geniş akustik parametreler.
-4. `sw.js`: PWA önbellek sürümü `lessogro-v27`.
+1. **`cloze.js` dosyasını tamamen değiştirin.** Ödül kuralları, cüzdan işlemi, bildirim ve `finish()` bağlantısı birlikte hazırdır.
+2. **`sw.js` dosyasını değiştirin.** Kabuk önbellek adı `lessogro-v28` oldu.
+3. Sayfayı yeniden yükleyin veya PWA'yı kapatıp açın. Açık eski sekmeleri de yeni sürüme geçirin.
 
-Eksiksiz kod blokları `KOPYALA-YAPISTIR.md` içinde bulunur. Eski dosyaların altına ikinci bir motor eklemeyin. HTML/CSS değişikliği, npm paketi, yeni Supabase SQL veya harici ses dosyası gerekmez.
+Tam kod blokları `KOPYALA-YAPISTIR.md` içindedir. Dosyanın altına ikinci bir Sikke motoru eklemeyin. HTML/CSS, npm paketi, yeni görsel veya Supabase SQL işlemi gerekmez.
 
-Yükleme sonrası sayfayı yeniden yükleyin veya PWA'yı kapatıp açın. Kullanıcı verilerini silmek gerekmez.
+## 1. Test ödülü ve günlük tavan
 
-## 1. Ana akış izni
+`finish()` içindeki mevcut **0–100 test puanı** kullanılır. Bu puan ilk doğru cevap ve tekrar sorusundaki doğru cevabın mevcut ağırlıklarıyla hesaplanır; puan formülü değiştirilmedi.
 
-Arka plan müziği ancak şu koşullar birlikte sağlanırsa çalışır:
-
-- `reels-page` aktif.
-- Profildeki tek kart penceresi (`single-note-modal`) açık değil.
-- Giriş/kayıt ekranı kapalı.
-- Görünür ve geçerli bir kart seçilmiş.
-- Müzik tercihi açık; kart kullanıcı tarafından duraklatılmamış.
-- Sayfa görünür ve tarayıcı ses için kullanıcı etkileşimi almış.
-
-`app.js` ana akıştan ayrılmanın **aynı çağrısında** `setFlowActive(false)` çağırır. Ortak motor da gerçek DOM durumunu kontrol eder; Test, Lig, profil veya giriş ekranındaki bir dokunuş arka plan müziğini başlatamaz. Profil kartı açılırken de izin kapanır.
-
-Test soruları artık `setFact(q.f)` ile arka plan müziği seçmez. Test'teki arka plan müzik düğmesi gösterilmez. Ana akış üst menüsündeki müzik düğmesi ve tercihi devam eder. Mevcut kısa quiz/İpucu/Sikke geri bildirim efektleri bağımsız efekt kanalında kalır; bu kural arka plan müziğine uygulanır.
-
-## 2. Kart değişimi: doğrudan kes ve yeniden başlat
-
-Yeni görünür kart seçildiğinde önceki kartın zamanlayıcısı, osilatörleri, gain/filtre bağlantıları ve yankı düğümleri hemen temizlenir. Yeni kart tek ve bağımsız bir katmanla başlar.
-
-- Crossfade, iki kartın üst üste çalması, eski akoru yeni karta taşıma ve eski kartın transport konumunu geri yükleme kaldırıldı.
-- Kart değişiminde eski yankı kuyruğu da kesilir; yeni kartın yankısı temiz bir Convolver üzerinden oluşur.
-- Ortak oda tamponu ses bağlamı başına bir kez üretilir; kart değişiminde ağ isteği veya yeniden ses dosyası üretimi yapılmaz.
-- Piyano/yaylı notalarının kendi yumuşak zarfları kalır. Bu, eski parçayla yeni parçanın karışması değildir; yeni enstrümanın nota başlangıcıdır.
-- Aynı kart için tekrarlanan IntersectionObserver/scroll bildirimleri parçayı sıfırlamaz. Yeniden başlatma yalnız seçili kart değiştiğinde istenir.
-
-## 3. Geniş müzikal çeşitlilik
-
-İçeriğin kalıcı anahtarı, tam açıklaması, ders ve konu hâlâ temel ses kimliğini oluşturur. Bunun üzerine her yeni kart ziyareti için yeni bir oturum varyasyonu eklenir. Aynı karta geri dönüldüğünde de yeni bir doku üretilebilir; varyasyonlar kalıcı depolamaya yazılmaz.
-
-Yeni parametreler sadece kök notayı değiştirmekle kalmaz; farklı oktav bölgelerini, modları, akor yürüyüşlerini, akor dizilişlerini, arpej yönünü, nota yoğunluğunu, vurgu dağılımını, piyano/yaylı dağılımını ve filtre rengini birlikte değiştirir. Sesler akustik benzeri harmonik tınılarla üretilir; sert kare/testere müzik dalgaları kullanılmaz.
-
-| Alan | V27 havuzu |
+| Test puanı | Normal ödül |
 | --- | --- |
-| Mod / akor şablonu | 11 mod ve 22 akor yürüyüşü; sıra, başlangıç derecesi ve ara akor varyasyonları. |
-| Akor dizilişi / melodi | 16 voicing ve 14 melodik kontur; yön, faz ve cümle varyasyonları. |
-| Akustik üslup | 8 piyano, yaylı veya karışık doku; farklı ritim ve vurgu dağılımı. |
-| Tempo / yoğunluk | Yaklaşık 44–88 BPM; sekiz adımda 2–6 melodi notası. |
-| Oktav bölgeleri | Melodi 6 bölge içinde MIDI 45–84; akor 36–79; bas 28–59. |
-| Akor değişim aralığı | Üsluba göre 8, 16 veya 24 adım. |
+| 80–100 | +2 Sikke |
+| 50–79 | +1 Sikke |
+| 0–49 | 0 Sikke |
 
-Ziyaret seed'i mümkünse `crypto.getRandomValues` ile alınır; desteklenmezse hafif yerel rastgelelik kullanılır. İçerik ve ziyaret seed'i birlikte deterministik descriptor üretir. Müzikal alan sonlu olduğundan bütün kartların sonsuza kadar matematiksel olarak benzersiz olacağı garanti edilmez; kartlar arasındaki çeşitlilik genişletilmiştir.
+Testlerden günlük toplam kazanç **10 Sikke'yi geçmez**. Son ödül kalan hakla sınırlanır: günlük kazanç 9 iken 90 puanlık test +1 verir ve toplamı 10 yapar. Limit dolduğunda sonuç ekranında **“Günlük test ödülü limitine ulaştın”** görünür. Yeni bir soru bulunmayan veya tamamlanmamış tur ödül almaz.
 
-Motor bir önceki parçayla kök, mod, oktav bölgesi, doku, tempo, akor süresi ve melodi/akor desenlerini karşılaştırır. En fazla sekiz aday içinden farklılığı daha yüksek olanı seçer; özellikle oktav bölgesi ve akustik üslubun birlikte değişmesini tercih eder. Descriptor önbelleği 64 kayıtla, çalan müzik tek katman ve 24 nota kaynağıyla sınırlıdır.
+- Her tur kendi `clientId` makbuzuyla kaydedilir.
+- Aynı turun ödül Promise'i yeniden oluşturulmaz; `finish()` ikinci kez çağrılırsa mevcut `S.ended` koruması da devrededir.
+- Son 64 ödüllü turun makbuzu saklanır. Günlük en fazla 10 ödüllü tur bulunduğu için o günün makbuzları listeden düşmez.
+- Kullanıcı “Yeniden Oyna” veya “Ligi Gör” seçse de tamamlanan turun ödülü arka planda işlenebilir. Yeni hesabın bakiyesine başka hesabın ödülü aktarılmaz.
+- Bulut lig skor gönderimi ayrı devam eder; Sikke ödülü lig puanı değildir.
 
-## 4. Dosya sorumlulukları
+Günlük 10 sınırı yalnız **test ödüllerine** uygulanır. Giriş bonusu bu sayaca eklenmez; mevcut reklam simülasyonunun ödülü de bu test sayacına dahil değildir.
 
-| Dosya | Sorumluluk |
+## 2. Günlük giriş bonusu
+
+Her hesap/ziyaretçi için günde bir kez sabit **+3 Sikke** verilir. Seri uzadıkça miktar artmaz.
+
+Kontrol, giriş/kayıt ekranı kapalı ve uygulama görünürken yapılır: ilk açılış, hesap hazır olayı, uygulamaya geri dönüş ve açık uygulamada yerel gece yarısı. Aynı gün ikinci açılış ödül vermez.
+
+Başarılı kayıt sonrası ekranın üstünde **2 saniye** şu bildirim görünür:
+
+> Günlük Giriş Ödülü: +3 Sikke 🪙
+
+Bildirim kendi küçük DOM elemanını kullanır; mevcut karşılama veya lig bildirimini değiştirmez. Ek CSS dosyası gerektirmez.
+
+## 3. Yerel tarih ve hesap anahtarları
+
+Tarih `getFullYear()`, `getMonth()` ve `getDate()` ile yerel **`YYYY-MM-DD`** biçiminde üretilir; UTC `toISOString()` kullanılmaz. Günlük test sayacı yerel gün ilerleyince sıfırlanır. Açık uygulamadaki gece yarısı zamanlayıcısı yerel `setHours(24, 0, 0, 100)` ile kurulur; uygulama arka plandayken zamanlayıcı kaldırılır ve dönüşte gün tekrar kontrol edilir.
+
+Günlük kayıt tam olarak şu anahtardadır:
+
+```text
+Lessogro_Streak_v1:: + economyOwner()
+```
+
+Örnek kayıt, başlangıç 50 + giriş 3 + başarılı test 2 sonrasında:
+
+```json
+{
+  "economyVersion": 1,
+  "walletBalance": 55,
+  "rewardDay": "2026-10-09",
+  "dailyTestCoinsEarned": 2,
+  "lastLoginDate": "2026-10-09",
+  "rewardedTestRounds": ["tamamlanan-turun-clientId-degeri"]
+}
+```
+
+Eski **`Lessogro_Sikke_v1::[owner]`** anahtarındaki sayısal bakiye okunarak taşınır; başlangıç bakiyesi yeniden dağıtılmaz. Bu sayısal anahtar uyum için güncel tutulur. Yeni birleşik kayıt, bakiye ve ödül makbuzunun asıl kaydıdır. V1 seri kaydında başka alanlar varsa korunur; uygulamanın mevcut `Lessogro_Streak_v3` içerik izleme serisine dokunulmaz.
+
+## 4. Kilit ve kayıt güvenliği
+
+Tüm bakiye değişimleri **`changeWallet(owner, operation)`** üzerinden geçer. Test/giriş işlemleri aşağıdaki plan biçimini kullanır:
+
+```javascript
+changeWallet(owner, (_balance, record) => ({
+    delta: N,
+    requirePersistent: true,
+    record: { /* günlük sayaç veya giriş makbuzu */ }
+}));
+```
+
+Ödül kararı kilit alındıktan sonra güncel bakiye ve günlük kayıttan hesaplanır. Aynı kullanıcıya ait ipucu, reklam, test ve giriş işlemleri aynı **exclusive Web Lock** adını kullanır. Web Locks aynı origin'deki sekmeleri aynı isimli kilitte sıraya koyar ve HTTPS üzerinde sunulur. [MDN — Web Locks API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Locks_API).
+
+Bakiye, günlük test sayacı ve giriş/tur makbuzları **tek JSON kaydına birlikte yazılır**. Böylece sayfa kapanması ayrı bir “bakiye arttı ama günlük makbuz yazılmadı” aralığı oluşturmaz. Eski sayısal bakiye anahtarı yalnız uyum aynasıdır.
+
+- Pozitif bakiye artışı kilit olmadan verilmez. Web Locks desteklenmiyorsa ödül atlanır; test çözme ve lig ekranı çalışmaya devam eder.
+- Günlük ödül kaydı kalıcı yazılamazsa önceki kayıt geri alınır; geçici bellekten günlük ödül dağıtılmaz. Sonuç ekranı kaydın uygulanamadığını belirtir.
+- Bozuk sayaçlar 10 ile sınırlanır. Saat geri alınıp kayıt günü gelecekte kalırsa günlük ödül yeniden dağıtılmaz.
+- Bakiye güvenli ve negatif olmayan tam sayı olmalıdır; taşma işlemi reddedilir.
+- Hesap değişimi, kilit bekleyen eski hesaba ait işlemi yeni hesaba taşımaz.
+
+**Kapsam:** Bu güvence aynı tarayıcı/origin içindeki yerel hesap kaydı ve sekmeler içindir. Farklı cihazlar günlük hakkı paylaşmaz. Tarayıcı verisini bilerek silmeye/değiştirmeye veya cihaz saatini ileri almaya karşı sunucu doğrulaması sağlamaz; cihazlar arasında kesin bir sınır için sunucuda ödül makbuzu gerekir. Bu teslim, istenen `StudyStorage` mimarisini kullanır.
+
+## Değişiklik yerleri
+
+| Bölüm | Eklenen bağlantı |
 | --- | --- |
-| `app.js` | `mainFlowAudioAllowed`, `stopFlowAudio`, görünür kartın orijinal fact eşleşmesi, `setFact(fact, {restart})` ve akış izni. |
-| `cloze.js` | Gerçekte çalan ortak `FocusAudio` motoru; `setFlowActive`, tek katman ve yankı temizliği, kullanıcı etkileşimi/visibility yönetimi. |
-| `audio-dna.js` | Saf parametre üreticisi; `describe(fact, variationSeed)` ve sınırlı descriptor önbelleği. |
-| `sw.js` | Yeni dosyaların PWA sürümüne alınması. |
+| Sikke sabitleri | `DAILY_COINS`, günlük iş/zamanlayıcı durumu. |
+| Cüzdan | `dailyKey`, yerel tarih, birleşik kayıt okuma ve atomik `changeWallet`. |
+| Günlük ödüller | `claimDailyLogin`, `awardTestCoins`, üst bildirim ve sonuç metni. |
+| `start()` | Turun `economyOwner` bilgisi başlangıçta sabitlenir. |
+| `finish()` | Ödül sonucu satırı ve tamamlanan tur için `awardTestCoins`. |
+| Hesap/görünürlük olayları | Tek giriş bonusu kontrolü, gece yarısı takibi, güncel cüzdan. |
+| `storage` olayı | Diğer sekmenin birleşik kayıt değişimi cüzdana yansır. |
 
-Ana akış motoru bu projede ortak `cloze.js` motoruna bağlı olduğundan yalnız `app.js` dosyasını değiştirmek yeterli değildir. Dört dosya birlikte hazırlanmıştır.
+Başlangıç **50 Sikke**, ipucu maliyeti **10 Sikke**, mevcut tek kullanımlık ipucu ve reklam simülasyonu mekanikleri devam eder. V27'nin yalnız ana akış müziği, içerik havuzu, görselleri, quiz ve bulut lig motoru aynı dosyalardan taşındı.
 
 ## İnceleme kapsamı
 
-Bu teslimde statik kaynak incelemesi yapıldı. Tarayıcı/telefon çalıştırması, ses dinleme ve otomatik test çalıştırılmadı. Ses seviyesi ve akustik doku gerçek cihazda dinlenerek değerlendirilmedi.
-
-Önceki ses kılavuzları tarihsel referanstır. V27 için güncel davranış ve kurulum bu belgededir.
+Statik kaynak incelemesi yapıldı. Tarayıcı, telefon, çoklu sekme veya otomatik test çalıştırılmadı.

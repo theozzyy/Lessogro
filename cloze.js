@@ -1,4 +1,4 @@
-/* Lessogro v26 — Test + Lig + Sikke + sıcak akustik ses DNA'sı ve zengin efektler.
+/* Lessogro v28 — Test + Lig + sınırlı günlük Sikke ödülleri + ana akış sesleri.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 6, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -25,8 +25,11 @@ const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + (me() || '_guest
 let S = null;
 
 const SIKKE = Object.freeze({ prefix:'Lessogro_Sikke_v1::', initial:50, hint:10, reward:10, adMs:2500 });
+const DAILY_COINS = Object.freeze({ prefix:'Lessogro_Streak_v1::', testCap:10, login:3, receipts:64 });
 let walletOwner = '', walletBalance = 0, walletQueue = Promise.resolve(), hintBusy = false;
 const walletInitialising = new Set();
+const loginRewardJobs = new Map();
+let dailyBoundaryTimer = 0, loginNoticeTimer = 0;
 let adJob = null, economyTimer = 0;
 // COIN_SVG_INLINE: Özgün Lidya aslan/boğa sikkesi; ağ isteği gerektirmez.
 const COIN_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112 96\" fill=\"none\" role=\"img\" aria-labelledby=\"lydia-coin-title lydia-coin-desc\">\n  <title id=\"lydia-coin-title\">Lidya altın sikkesi</title>\n  <desc id=\"lydia-coin-desc\">Antik bir altın sikkenin üzerinde karşılıklı aslan ve boğa başlarını temsil eden özgün stilize kabartma.</desc>\n  <defs>\n    <linearGradient id=\"coin-gold\" x1=\"20\" y1=\"9\" x2=\"88\" y2=\"91\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#fff0ad\"/><stop offset=\".23\" stop-color=\"#dfb855\"/><stop offset=\".5\" stop-color=\"#f3d582\"/><stop offset=\".78\" stop-color=\"#b7842e\"/><stop offset=\"1\" stop-color=\"#74501c\"/>\n    </linearGradient>\n    <linearGradient id=\"coin-field\" x1=\"35\" y1=\"14\" x2=\"75\" y2=\"80\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#f7dea1\"/><stop offset=\".45\" stop-color=\"#d0a64e\"/><stop offset=\"1\" stop-color=\"#be8c35\"/>\n    </linearGradient>\n    <linearGradient id=\"coin-relief\" x1=\"37\" y1=\"24\" x2=\"74\" y2=\"68\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#fff0b6\"/><stop offset=\".55\" stop-color=\"#e7bf6a\"/><stop offset=\"1\" stop-color=\"#bd8837\"/>\n    </linearGradient>\n  </defs>\n  <path d=\"M55 3C77 1 96 10 104 30c9 21 5 40-10 52C82 93 62 95 42 92 20 90 7 78 4 60 1 43 7 26 19 15 29 6 42 4 55 3Z\" fill=\"#503816\" opacity=\".25\" transform=\"translate(0 2)\"/>\n  <path d=\"M55 3C77 1 96 10 104 30c9 21 5 40-10 52C82 93 62 95 42 92 20 90 7 78 4 60 1 43 7 26 19 15 29 6 42 4 55 3Z\" fill=\"url(#coin-gold)\" stroke=\"#9a7129\" stroke-width=\"1.5\"/>\n  <path d=\"M54 9C75 7 92 15 99 33c7 17 4 34-9 45C77 88 59 89 43 86 24 84 13 75 10 58 7 42 15 27 25 18 33 12 43 10 54 9Z\" fill=\"url(#coin-field)\" stroke=\"#fff0b0\" stroke-opacity=\".65\" stroke-width=\"2\"/>\n  <path d=\"M20 29C30 13 49 10 68 11M15 64c5 15 17 22 34 23\" stroke=\"#fff5c8\" stroke-opacity=\".52\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n  <g fill=\"none\" stroke=\"#8d6021\" stroke-opacity=\".34\" stroke-linecap=\"round\">\n    <path d=\"m22 17 2 3m10-8 1 3m49 1-1 3m15 10-3 1m5 33-3-1m-15 21-2-3m-36 10 1-3m-30-16 3-1m-7-23 3 1\"/>\n    <path d=\"m21 75 6 1m61-8 4 2m-9-44 4-1m-61 5 4-3\" stroke-opacity=\".22\"/>\n  </g>\n  <!-- Aslan: sağa bakan baş, kıvrımlı yele, kabartma kaş ve ağız. -->\n  <path d=\"M30 30c-6 1-11 7-13 14-3 10 1 22 10 26l13-2 8-7-2-8 9-7-2-6-9-3-4-8-10 1Z\" fill=\"#916224\" opacity=\".6\" transform=\"translate(1.4 1.7)\"/>\n  <path d=\"M30 30c-6 1-11 7-13 14-3 10 1 22 10 26l13-2 8-7-2-8 9-7-2-6-9-3-4-8-10 1Z\" fill=\"url(#coin-relief)\" stroke=\"#a4762d\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>\n  <g stroke=\"#916323\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M32 34c-6 2-9 6-10 11m7-8-4 10m2-1-5 8m7-2-5 9m8-5-4 10m8-7-2 7\"/>\n    <path d=\"m36 37 7 1 5 4-8 2-3 8 4 8 7-1M43 47l7-1m-10 9 6-2M32 30l1-7 7 6\" fill=\"none\"/>\n  </g>\n  <path d=\"m36 35 7 1m-3 4 3 1m-15 7-5 9m8-4-3 9\" stroke=\"#fff1b9\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>\n  <circle cx=\"43\" cy=\"41\" r=\"1.6\" fill=\"#71501f\"/>\n  <path d=\"m52 41 2 4-4 2m-7 12 5-1\" stroke=\"#72501c\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>\n  <!-- Boğa: sola bakan baş, kıvrık boynuzlar, kulak ve boyun çizgileri. -->\n  <path d=\"m70 35 9-5 10 7 4 24-9 8-14-5-1-10-12-5 1-8 10-3 2-3Z\" fill=\"#916224\" opacity=\".6\" transform=\"translate(1.4 1.7)\"/>\n  <path d=\"m70 35 9-5 10 7 4 24-9 8-14-5-1-10-12-5 1-8 10-3 2-3Z\" fill=\"url(#coin-relief)\" stroke=\"#a4762d\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>\n  <path d=\"M71 36c-5-1-8-5-6-11 3 5 6 6 10 5m3 2c-1-6 2-10 7-11-2 6-2 10 1 15m-5 2 9-1-5 8\" fill=\"url(#coin-relief)\" stroke=\"#956927\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/>\n  <path d=\"m69 41-7 2-2 5 9 2 5 9m4-12 3 16m3-18 3 17m-14-3 2 9\" stroke=\"#946625\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"m74 38-6 3m11 7 2 12m5-12 1 9\" stroke=\"#fff0b6\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"69\" cy=\"44\" r=\"1.6\" fill=\"#71501f\"/>\n  <path d=\"m59 44-1 4 6 2m-1-7h2\" stroke=\"#72501c\" stroke-width=\"1.7\" stroke-linecap=\"round\"/>\n  <path d=\"M28 75c15 3 39 3 57-1\" stroke=\"#9d702b\" stroke-width=\"4.8\" stroke-linecap=\"round\"/>\n  <path d=\"M29 73c17 2 38 2 55-1\" stroke=\"#f7dda0\" stroke-width=\"2.8\" stroke-linecap=\"round\"/>\n</svg>";
@@ -72,12 +75,49 @@ function economyOwner() {
     try { return me() || 'guest'; } catch { return 'guest'; }
 }
 const walletKey = owner => SIKKE.prefix + owner;
-function storedBalance(owner) {
+const dailyKey = owner => DAILY_COINS.prefix + owner;
+function localRewardDay(date = new Date()) {
+    return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0')
+        + '-' + String(date.getDate()).padStart(2, '0'); // UTC/toISOString kullanılmaz.
+}
+const validRewardDay = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
+function legacyBalance(owner) {
     const raw = StudyStorage.getItem(walletKey(owner));
     const value = raw !== null && /^\d+$/.test(raw) ? Number(raw) : NaN;
     return Number.isSafeInteger(value) && value >= 0 ? value : null;
 }
+function rawDailyRecord(owner) {
+    const raw = StudyStorage.getItem(dailyKey(owner));
+    if (raw === null) return {};
+    try {
+        const record = JSON.parse(raw);
+        if (record && typeof record === 'object' && !Array.isArray(record)) return record;
+    } catch { }
+    // Bozuk günlük kayıt yeniden ücretsiz ödül üretmesin; cüzdanın eski bakiyesi korunur.
+    return { rewardDay:localRewardDay(), dailyTestCoinsEarned:DAILY_COINS.testCap,
+        lastLoginDate:localRewardDay() };
+}
+function storedBalance(owner) {
+    const value = rawDailyRecord(owner).walletBalance;
+    return Number.isSafeInteger(value) && value >= 0 ? value : legacyBalance(owner);
+}
 const readBalance = owner => storedBalance(owner) ?? SIKKE.initial; // 0 bakiye yeniden 50 olmaz.
+function readDailyRecord(owner) {
+    const record = rawDailyRecord(owner), today = localRewardDay();
+    const savedDay = validRewardDay(record.rewardDay) ? record.rewardDay : today;
+    const earned = record.dailyTestCoinsEarned === undefined ? 0 : record.dailyTestCoinsEarned;
+    const safeEarned = Number.isInteger(earned) && earned >= 0 && earned <= DAILY_COINS.testCap
+        ? earned : DAILY_COINS.testCap;
+    const lastLoginDate = record.lastLoginDate === undefined || record.lastLoginDate === '' ? ''
+        : validRewardDay(record.lastLoginDate) ? record.lastLoginDate : today;
+    return { ...record, economyVersion:1, walletBalance:readBalance(owner),
+        rewardDay:savedDay < today ? today : savedDay,
+        dailyTestCoinsEarned:savedDay < today ? 0 : safeEarned,
+        lastLoginDate,
+        rewardedTestRounds:Array.isArray(record.rewardedTestRounds)
+            ? record.rewardedTestRounds.filter(id => typeof id === 'string' && id.length > 0 && id.length <= 160)
+                .slice(-DAILY_COINS.receipts) : [] };
+}
 function economyNotice(text = '', ms = 0) {
     clearTimeout(economyTimer);
     const line = g('cz-economy-status'); if (!line) return;
@@ -95,26 +135,149 @@ function refreshWallet() {
     if (g('cz-watch-ad')) g('cz-watch-ad').disabled = !!adJob;
     updateHint();
 }
-// Web Locks, aynı origin'deki sekmelerin read/modify/write işlemlerini sıraya koyar.
-// Desteklenmeyen tarayıcılarda bu sekmenin kuyruğu ve her işlemde taze okuma kullanılır.
+// Aynı owner için bütün cüzdan işlemleri aynı Web Lock'u kullanır.
+// Bakiye ve günlük makbuz tek StudyStorage kaydına birlikte yazılır; ayrı iki yazımın
+// arasında kapanan sayfa çift ödül oluşturamaz. Eski Sikke anahtarı sayısal aynadır.
 function changeWallet(owner, operation) {
-    const commit = () => {
+    const commit = locked => {
         if (owner !== economyOwner()) return { ok:false, reason:'changed' };
-        const balance = readBalance(owner), plan = operation(balance);
+        const record = readDailyRecord(owner), balance = record.walletBalance, plan = operation(balance, record);
         if (!plan) return { ok:false, reason:'cancelled' };
+        if (!Number.isSafeInteger(plan.delta)) return { ok:false, reason:'balance' };
+        // Kilit olmadan pozitif bakiye artışı verilmez; uygulamanın diğer ekranları çalışır.
+        if (plan.delta > 0 && !locked) return { ok:false, reason:'lock' };
         const value = balance + plan.delta;
         if (!Number.isSafeInteger(value) || value < 0) return { ok:false, reason:'balance' };
-        const persistent = StudyStorage.setItem(walletKey(owner), String(value));
+        const key = dailyKey(owner), previous = StudyStorage.getItem(key);
+        const next = { ...record, ...plan.record, walletBalance:value };
+        if (!Number.isInteger(next.dailyTestCoinsEarned) || next.dailyTestCoinsEarned < 0
+            || next.dailyTestCoinsEarned > DAILY_COINS.testCap || !validRewardDay(next.rewardDay)
+            || (next.lastLoginDate !== '' && !validRewardDay(next.lastLoginDate)))
+            return { ok:false, reason:'record' };
+        const persistent = StudyStorage.setItem(key, JSON.stringify(next));
+        if (plan.requirePersistent && !persistent) {
+            // StudyStorage belleğe düşmüş olsa da kalıcı makbuz yoksa günlük ödül verilmez.
+            if (previous === null) StudyStorage.removeItem(key); else StudyStorage.setItem(key, previous);
+            refreshWallet();
+            return { ok:false, reason:'storage' };
+        }
+        StudyStorage.setItem(walletKey(owner), String(value)); // Eski sayısal bakiye ile uyumluluk.
         plan.apply?.(); // Ücret ve soruya ait ipucu aynı senkron işlemde tamamlanır.
         refreshWallet();
-        return { ok:true, balance:value, persistent };
+        return { ok:true, balance:value, persistent, delta:plan.delta, result:plan.result || null };
     };
     const run = () => navigator.locks?.request
-        ? navigator.locks.request('lessogro-sikke:' + walletKey(owner), { mode:'exclusive' }, commit)
-        : commit();
+        ? navigator.locks.request('lessogro-sikke:' + walletKey(owner), { mode:'exclusive' }, lock => commit(!!lock))
+        : commit(false);
     const task = walletQueue.then(run).catch(() => ({ ok:false, reason:'storage' }));
     walletQueue = task.then(() => {});
     return task;
+}
+
+// ---------- Sınırlı günlük ödüller: cüzdanla aynı kilit ve aynı atomik kayıt ----------
+function dailySessionReady() {
+    const setup = g('setup-page');
+    return !document.hidden && (!setup || setup.style.display === 'none');
+}
+function hideLoginRewardNotice() {
+    clearTimeout(loginNoticeTimer);
+    const notice = g('cz-login-reward-notice'); if (notice) notice.hidden = true;
+}
+function showLoginRewardNotice() {
+    let notice = g('cz-login-reward-notice');
+    if (!notice) {
+        notice = document.createElement('div'); notice.id = 'cz-login-reward-notice';
+        notice.setAttribute('role', 'status'); notice.setAttribute('aria-live', 'polite');
+        notice.setAttribute('aria-atomic', 'true');
+        notice.style.cssText = 'position:fixed;top:max(14px,env(safe-area-inset-top));left:50%;'
+            + 'transform:translateX(-50%);z-index:10001;max-width:calc(100vw - 32px);'
+            + 'box-sizing:border-box;padding:11px 16px;border-radius:16px;'
+            + 'background:rgba(32,27,17,.97);border:1px solid rgba(223,185,103,.4);'
+            + 'color:#ffe7ad;font:600 13px/1.45 system-ui,sans-serif;text-align:center;'
+            + 'box-shadow:0 8px 28px rgba(0,0,0,.25);pointer-events:none';
+        document.body.append(notice);
+    }
+    clearTimeout(loginNoticeTimer);
+    notice.textContent = 'Günlük Giriş Ödülü: +3 Sikke 🪙'; notice.hidden = false;
+    loginNoticeTimer = setTimeout(hideLoginRewardNotice, 2000);
+}
+function claimDailyLogin() {
+    if (!dailySessionReady()) return Promise.resolve({ ok:false, reason:'inactive' });
+    const owner = economyOwner();
+    if (loginRewardJobs.has(owner)) return loginRewardJobs.get(owner);
+    const job = changeWallet(owner, (_balance, record) => {
+        if (!dailySessionReady()) return null;
+        const today = localRewardDay();
+        if (record.rewardDay > today || record.lastLoginDate >= today)
+            return { delta:0, result:{ kind:'login', coins:0, reason:'claimed' } };
+        return { delta:DAILY_COINS.login, requirePersistent:true,
+            record:{ lastLoginDate:today }, result:{ kind:'login', coins:DAILY_COINS.login } };
+    }).then(outcome => {
+        if (outcome.ok && outcome.result?.coins > 0 && owner === economyOwner() && dailySessionReady()) {
+            showLoginRewardNotice(); sfx('coin');
+        }
+        return outcome;
+    }).finally(() => { if (loginRewardJobs.get(owner) === job) loginRewardJobs.delete(owner); });
+    loginRewardJobs.set(owner, job);
+    return job;
+}
+function scheduleDailyBoundary() {
+    clearTimeout(dailyBoundaryTimer);
+    if (document.hidden) return;
+    const midnight = new Date(); midnight.setHours(24, 0, 0, 100);
+    dailyBoundaryTimer = setTimeout(() => {
+        claimDailyLogin(); scheduleDailyBoundary();
+    }, Math.max(100, midnight.getTime() - Date.now()));
+}
+function checkDailyAccess() {
+    scheduleDailyBoundary();
+    // Giriş/çıkış olayının DOM ve hesap güncellemeleri tamamlansın.
+    Promise.resolve().then(() => claimDailyLogin());
+}
+function awardTestCoins(round, points) {
+    if (round.coinRewardJob) return round.coinRewardJob;
+    const owner = round.economyOwner;
+    const requested = points >= 80 ? 2 : points >= 50 ? 1 : 0;
+    round.coinRewardJob = changeWallet(owner, (_balance, record) => {
+        if (!round.ended || !round.total || round.done < round.total) return null;
+        const today = localRewardDay();
+        if (record.rewardDay > today)
+            return { delta:0, result:{ kind:'test', coins:0, reason:'date', dailyEarned:record.dailyTestCoinsEarned } };
+        if (record.rewardedTestRounds.includes(round.clientId))
+            return { delta:0, result:{ kind:'test', coins:0, reason:'claimed', dailyEarned:record.dailyTestCoinsEarned } };
+        const remaining = DAILY_COINS.testCap - record.dailyTestCoinsEarned;
+        if (remaining <= 0)
+            return { delta:0, result:{ kind:'test', coins:0, reason:'cap', dailyEarned:DAILY_COINS.testCap, capped:true } };
+        const coins = Math.min(requested, remaining);
+        if (!coins) return { delta:0, result:{ kind:'test', coins:0, reason:'score', dailyEarned:record.dailyTestCoinsEarned } };
+        const dailyEarned = record.dailyTestCoinsEarned + coins;
+        return { delta:coins, requirePersistent:true,
+            record:{ dailyTestCoinsEarned:dailyEarned,
+                rewardedTestRounds:[...record.rewardedTestRounds, round.clientId].slice(-DAILY_COINS.receipts) },
+            result:{ kind:'test', coins, dailyEarned, capped:dailyEarned === DAILY_COINS.testCap } };
+    });
+    return round.coinRewardJob;
+}
+function renderCoinReward(round, outcome, line) {
+    if (S !== round || !line?.isConnected || round.economyOwner !== economyOwner()) return;
+    if (!outcome.ok) {
+        line.textContent = outcome.reason === 'changed' ? '' : 'Sikke ödülü şu anda kaydedilemedi; bakiyen değişmedi.';
+        return;
+    }
+    const reward = outcome.result;
+    if (reward?.coins > 0) {
+        line.textContent = '+' + reward.coins + ' Sikke kazandın! · Günlük test ödülü: '
+            + reward.dailyEarned + '/' + DAILY_COINS.testCap;
+        sfx('coin');
+    } else if (reward?.reason === 'score') line.textContent = 'Bu testten Sikke kazanılmadı. Ödül için en az %50 puan gerekir.';
+    else if (reward?.reason === 'claimed') line.textContent = 'Bu testin Sikke ödülü daha önce işlendi.';
+    else if (reward?.reason === 'date') line.textContent = 'Test ödülünün gün kaydı değişti; yeni bir test çözebilirsin.';
+    else line.textContent = '';
+    if (reward?.capped) {
+        const limitText = 'Günlük test ödülü limitine ulaştın';
+        line.textContent += (line.textContent ? ' · ' : '') + limitText;
+        if (g('cloze-page')?.classList.contains('active')) economyNotice(limitText, 6000);
+    }
 }
 function availableHint(q = S?.q) {
     if (!q || q.hintUsed) return [];
@@ -242,7 +405,8 @@ function adKeyboard(event) {
     }
 }
 window.addEventListener('storage', event => {
-    if (event.key === null || event.key === walletKey(economyOwner())) refreshWallet();
+    const owner = economyOwner();
+    if (event.key === null || event.key === walletKey(owner) || event.key === dailyKey(owner)) refreshWallet();
 });
 
 // ---------- v27: yalnız ana akışta, bağımsız kart parçaları ve ayrı efekt kanalı ----------
@@ -779,7 +943,7 @@ function start() {
     const pick = StudyBank.take('test', list, TOTAL, me());
     const flip = Math.random() < .5;
     const qs = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
-    S = { clientId:crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2), user:me(), category:cat, queue:qs, total:qs.length, done:0, first:0, retryOk:0, combo:0, ended:false, ids:pick.map(f=>f.key) };
+    S = { clientId:crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2), user:me(), economyOwner:economyOwner(), category:cat, queue:qs, total:qs.length, done:0, first:0, retryOk:0, combo:0, ended:false, ids:pick.map(f=>f.key) };
     g('cz-poolmeta').textContent = (cat || 'Tüm dersler') + ' · ' + list.length + ' farklı konu';
     g('cz-end').hidden = true; g('cz-play').hidden = false; g('cz-mascot').style.display = '';
     next();
@@ -961,6 +1125,7 @@ function finish() {
 ${ring(pts)}
 <div class="cz-stars" aria-label="${stars} yıldız">${[1, 2, 3].map(n => `<span class="${n <= stars ? 'on' : ''}">${Ico.html('star', 30)}</span>`).join('')}</div>
 <p class="cz-sum">${S.first}/${S.total} soruyu ilk denemede bildin.<br>En iyi turun: <b>${P.bestPts} puan</b></p>
+<p id="cz-coin-reward" class="cz-rankline" role="status" aria-live="polite">Test ödülü hesaplanıyor…</p>
 <div id="cz-rank" class="cz-rankline"><span class="cz-dots"><i></i><i></i><i></i></span> Sıralaman hesaplanıyor</div>
 <button class="cz-again" id="cz-again">Yeniden Oyna</button>
 <button class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Ligi Gör</button>
@@ -971,6 +1136,10 @@ ${ring(pts)}
     g('cz-showboard').onclick = () => showTab('board');
     g('cz-home').onclick = () => switchTab('reels');
     mood('happy'); sfx('win');
+
+    const completedRound = S, coinLine = g('cz-coin-reward');
+    awardTestCoins(completedRound, pts).then(outcome => renderCoinReward(completedRound, outcome, coinLine))
+        .catch(() => renderCoinReward(completedRound, { ok:false, reason:'storage' }, coinLine));
 
     const line=g('cz-rank'),roundId=S.clientId;
     backendLeague.saveScore(pts,{
@@ -1037,18 +1206,21 @@ function showTab(which) {
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{
     if(adJob && adJob.owner!==economyOwner())closeAd(false);
-    if(walletOwner!==economyOwner())economyNotice();
+    if(walletOwner!==economyOwner()){economyNotice();hideLoginRewardNotice();}
     refreshWallet();
+    checkDailyAccess();
     SupabaseLeague.flushScores();
     stopLiveBoard();League.invalidate(g('cz-board'));
     if(S && S.user!==me() && g('cloze-page')?.classList.contains('active')){start();showTab('quiz');}
     flushPending();if(boardVisible())loadBoard(true);
 });
 document.addEventListener('visibilitychange',()=>{
-    if(document.hidden){closeAd(false);stopLiveBoard();}
-    else {refreshWallet();if(boardVisible())loadBoard(true);}
+    if(document.hidden){closeAd(false);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
+    else {refreshWallet();checkDailyAccess();if(boardVisible())loadBoard(true);}
 });
-window.addEventListener('pagehide',()=>closeAd(false));
+window.addEventListener('pagehide',()=>{closeAd(false);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
+window.addEventListener('pageshow',()=>checkDailyAccess());
+document.addEventListener('DOMContentLoaded', checkDailyAccess, { once:true });
 
 // ---------- Kurulum ----------
 const syncSnd = () => FocusAudio.sync();
@@ -1150,6 +1322,7 @@ function init() {
     };
 }
 init();
+checkDailyAccess();
 window.syncVisibleAudio?.(); // app.js'in ilk görünür kartı ortak motor hazır olduktan sonra seçilir.
 flushPending();
 })();
