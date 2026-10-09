@@ -1,4 +1,4 @@
-/* Lessogro v35 — Kompakt ders yolu + karma ücretsiz alıştırma + mevcut ekonomi.
+/* Lessogro v36 — Tek satır Mürekkep alanı; v35 test ve ekonomi kuralları korunur.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -57,7 +57,8 @@ function inkPanel(id, compact = false) {
     const drops = `<span class="cz-ink-drops" aria-hidden="true">${Array.from({length:5},() => '<span class="cz-ink-drop">' + INK_DROP + '</span>').join('')}</span>`;
     const count = '<strong class="cz-ink-count">—</strong>';
     const level = compact ? count + drops : '<div class="cz-ink-level">' + count + drops + '</div>';
-    return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span>${level}<p class="cz-ink-timer"></p></div>${compact ? '' : '<div class="cz-ink-tools"><button type="button" id="cz-ink-buy-path" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-practice-path" class="cz-practice-btn">Ücretsiz Alıştırma</button></div>'}</section>`;
+    const tools = compact ? '' : `<div class="cz-ink-tools"><button type="button" id="cz-ink-buy-path" class="cz-ink-buy"><span class="cz-ink-buy-title">+1 Mürekkep</span><span class="cz-ink-buy-price"><span aria-hidden="true">${coinIcon('ink-buy')}</span><span>· 30 Sikke</span></span></button><button type="button" id="cz-practice-path" class="cz-practice-btn"><span>Ücretsiz</span> <span>Alıştırma</span></button></div>`;
+    return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span>${level}<p class="cz-ink-timer"></p></div>${tools}</section>`;
 }
 const MARKUP = `<div class="cz-wrap">
 <div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
