@@ -1,468 +1,16 @@
-# Kopyala–yapıştır: Lessogro v29 — Şifre Sıfırlama
+# Kopyala–yapıştır: Lessogro v30 — Auth hata düzeltmesi
 
-V28 üzerine iki yeni dosya eklenir: `password-reset.js`, `password-reset.css`.
-`app.js`, `supabase.js`, `sw.js` dosyaları aşağıdaki tam içerikle değiştirilir.
-`index.html` için ekleme noktaları aşağıdadır; hazır güncellenmiş tam dosya ZIP içinde de bulunur.
+V29 üzerindeki aşağıdaki beş dosyanın tamamını değiştirin. Eski kodun sonuna ikinci kopya eklemeyin.
+Önceki sürümlerdeki diğer dosyalar hazır ZIP içinde bulunur; yeni bir projeye kurarken ZIP'in tamamını kullanın.
 
-Kurulum ve Supabase URL ayarları: **SIFRE-SIFIRLAMA-KILAVUZU.md**.
-Eski JavaScript dosyalarının altına ikinci kopya eklemeyin.
+Gmail SMTP kimlik bilgileri Supabase panelinden ayrıca düzeltilmelidir.
+Ayarlar ve log bulguları: **AUTH-SMTP-KILAVUZU.md**.
+Bu kod SMTP kullanıcı adı veya Uygulama Şifresini içermez; publishable Supabase yapılandırması config.js dosyasında kalır.
 
-## 1. index.html — head içine ekle
-
-```html
-<link rel="stylesheet" href="password-reset.css">
-```
-
-## 2. index.html — auth-btn giriş/kayıt butonunun altına ekle
-
-```html
-<button type="button" id="auth-forgot" class="pw-forgot text-sm text-amber-500 hover:text-amber-400" aria-haspopup="dialog" aria-controls="forgot-password-modal" hidden>Şifremi Unuttum?</button>
-```
-
-`app.js` içindeki güncellenmiş `toggleAuthMode()` bu bağlantıyı yalnız Giriş Yap görünümünde açar.
-
-## 3. index.html — body içinde setup-page dışında, app-container önüne ekle
-
-Native dialog kullanılır; aynı ID'leri ikinci kez eklemeyin.
-
-```html
-    <!-- v29: Tailwind sınıfları + mevcut projeye özel password-reset.css. -->
-    <dialog id="forgot-password-modal" class="pw-dialog rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-100 shadow-2xl" aria-labelledby="forgot-password-title" aria-describedby="forgot-password-desc">
-        <form id="forgot-password-form" class="pw-panel p-6 sm:p-8">
-            <div class="pw-heading flex items-start justify-between gap-4">
-                <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500">LESSOGRO</span>
-                    <h2 id="forgot-password-title" class="pw-title mt-2 text-xl font-semibold">Şifremi Unuttum</h2>
-                </div>
-                <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request" aria-label="Şifre sıfırlama penceresini kapat">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-                </button>
-            </div>
-            <p id="forgot-password-desc" class="pw-description mt-3 text-sm leading-relaxed text-zinc-400">Hesabına bağlı e-posta adresini yaz. Yeni şifreni belirlemek için sana bir bağlantı gönderelim.</p>
-            <label for="forgot-password-email" class="pw-label mt-6 block text-sm font-medium">E-posta adresi</label>
-            <input id="forgot-password-email" name="email" type="email" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="ornek@eposta.com" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required aria-describedby="forgot-password-status">
-            <p id="forgot-password-status" class="pw-status mt-4 text-sm" role="status" aria-live="polite" aria-atomic="true"></p>
-            <button id="forgot-password-submit" type="submit" class="pw-primary mt-5 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-zinc-950 hover:bg-amber-600 disabled:cursor-wait disabled:opacity-60">Bağlantıyı Gönder</button>
-            <button type="button" class="pw-secondary mt-3 w-full rounded-xl px-4 py-3 text-sm text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request">Girişe Dön</button>
-        </form>
-    </dialog>
-
-    <dialog id="new-password-modal" class="pw-dialog rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-100 shadow-2xl" aria-labelledby="new-password-title" aria-describedby="new-password-desc">
-        <form id="new-password-form" class="pw-panel p-6 sm:p-8">
-            <div class="pw-heading flex items-start justify-between gap-4">
-                <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500">HESAP GÜVENLİĞİ</span>
-                    <h2 id="new-password-title" class="pw-title mt-2 text-xl font-semibold">Yeni Şifre Belirle</h2>
-                </div>
-                <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="recovery" aria-label="Yeni şifre penceresini kapat">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-                </button>
-            </div>
-            <p id="new-password-desc" class="pw-description mt-3 text-sm leading-relaxed text-zinc-400">Hesabın için yeni bir şifre seç. En az 6 karakter kullanmalısın.</p>
-            <label for="new-password-input" class="pw-label mt-6 block text-sm font-medium">Yeni şifre</label>
-            <input id="new-password-input" name="password" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="En az 6 karakter" autocomplete="new-password" minlength="6" required aria-describedby="new-password-status">
-            <label for="new-password-confirm" class="pw-label mt-4 block text-sm font-medium">Yeni şifre (tekrar)</label>
-            <input id="new-password-confirm" name="passwordConfirm" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="Yeni şifreni tekrar yaz" autocomplete="new-password" minlength="6" required aria-describedby="new-password-status">
-            <p id="new-password-status" class="pw-status mt-4 text-sm" role="status" aria-live="polite" aria-atomic="true"></p>
-            <button id="new-password-submit" type="submit" class="pw-primary mt-5 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-zinc-950 hover:bg-amber-600 disabled:cursor-wait disabled:opacity-60">Şifreyi Güncelle</button>
-            <button type="button" class="pw-secondary mt-3 w-full rounded-xl px-4 py-3 text-sm text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="recovery">Şimdi değil</button>
-        </form>
-    </dialog>
-    <div id="password-reset-toast" class="pw-toast rounded-2xl border border-amber-500/30 bg-zinc-900 text-zinc-100" role="status" aria-live="polite" aria-atomic="true" hidden></div>
-```
-
-## 4. index.html — mevcut cloze.js etiketinden sonra ekle
-
-```html
-<script type="module" src="password-reset.js"></script>
-```
-
-Yeni modül mevcut `supabase.js` ile aynı istemciyi kullanır. Diğer scriptlerin sırası korunur.
-
-## 5. password-reset.js — yeni dosyanın tamamı
+## supabase.js
 
 ```javascript
-/* Lessogro v29 — ES module; mevcut SupabaseLeague.getClient() istemcisini kullanır.
-   Auth dinleyicisi supabase.js içinde erken kaydedilir. Burada ikinci istemci yok. */
-const byId = id => document.getElementById(id);
-const authService = () => {
-    if (!window.SupabaseLeague?.getClient) {
-        throw Object.assign(new Error('Auth servisi hazır değil.'), { code: 'SDK_UNAVAILABLE' });
-    }
-    return window.SupabaseLeague;
-};
-const recoveryState = () => window.SupabaseLeague?.passwordRecoveryState?.() || { pending: false, ready: false };
-const failure = (code, message) => Object.assign(new Error(message), { code });
-let initialized = false, requestBusy = false, updateBusy = false;
-let recoveryOwner = null, recoveryRevision = 0, toastTimer = 0;
-
-/** Sıfırlama e-postası: parola veya oturum bilgisi bu modülde saklanmaz. */
-export async function requestPasswordReset(email) {
-    const address = String(email || '').trim();
-    if (!/^[^\s@]+@[^\s@]+$/.test(address)) {
-        throw failure('INVALID_EMAIL', 'Geçerli bir e-posta adresi yaz.');
-    }
-    const supabase = await authService().getClient();
-    const { data, error } = await supabase.auth.resetPasswordForEmail(address, {
-        redirectTo: window.location.origin
-    });
-    if (error) throw error;
-    return data;
-}
-
-/** Yalnız doğrulanmış recovery oturumundaki kullanıcının şifresini değiştir. */
-export async function updateRecoveredPassword(newPassword) {
-    if (typeof newPassword !== 'string' || newPassword.length < 6) {
-        throw failure('SHORT_PASSWORD', 'Şifren en az 6 karakter olmalı.');
-    }
-    const supabase = await authService().getClient();
-    const { data: sessionData, error: sessionError } = await supabase.auth.getSession();
-    if (sessionError) throw sessionError;
-    const state = recoveryState(), user = sessionData.session?.user;
-    if (!state.pending || !state.ready || !user || state.userId !== user.id) {
-        throw failure('RECOVERY_REQUIRED', 'Bağlantının süresi dolmuş olabilir. Yeni bir bağlantı iste.');
-    }
-    const { data, error } = await supabase.auth.updateUser({ password: newPassword });
-    if (error) throw error;
-    if (!data.user || data.user.id !== user.id) {
-        throw failure('RECOVERY_REQUIRED', 'Oturum değişti. Yeni bir sıfırlama bağlantısı iste.');
-    }
-    return data;
-}
-
-function expired(error) {
-    return ['RECOVERY_REQUIRED', 'session_not_found', 'refresh_token_not_found', 'refresh_token_already_used',
-        'otp_expired', 'bad_jwt', 'user_not_found', 'AuthSessionMissingError'].includes(error?.code || error?.name) ||
-        /session missing|session.*expired|token.*expired|invalid.*jwt/i.test(String(error?.message || ''));
-}
-
-function errorMessage(error) {
-    const code = String(error?.code || ''), message = String(error?.message || '');
-    if (['INVALID_EMAIL', 'SHORT_PASSWORD'].includes(code)) return error.message;
-    if (expired(error)) return 'Bağlantı geçersiz veya süresi dolmuş. Yeni bir şifre sıfırlama bağlantısı iste.';
-    if (code === 'same_password') return 'Yeni şifren önceki şifrenden farklı olmalı.';
-    if (code === 'weak_password' || /password.*(least|weak|characters|strength)/i.test(message)) {
-        const minimum = message.match(/(?:at least|minimum)\s+(\d+)\s+characters/i)?.[1];
-        return minimum ? `Supabase en az ${minimum} karakter istiyor. Daha uzun bir şifre seç.`
-            : 'Daha güçlü bir şifre seç. Supabase projesindeki şifre kurallarını karşılamalı.';
-    }
-    if (/rate_limit|over_email_send_rate_limit|over_request_rate_limit/.test(code) || error?.status === 429 || /rate limit|too many/i.test(message)) {
-        return 'Çok fazla deneme yapıldı. Biraz bekleyip yeniden dene.';
-    }
-    if (code === 'email_address_invalid') return 'Geçerli bir e-posta adresi yaz.';
-    if (['SDK_UNAVAILABLE', 'CONFIG_REQUIRED', 'UNSAFE_KEY'].includes(code)) {
-        return window.SupabaseLeague?.message(error) || 'Bulut bağlantısı hazırlanamadı. Biraz sonra yeniden dene.';
-    }
-    if (navigator.onLine === false || /fetch|network|timeout|abort/i.test(message) || error?.name === 'AbortError') {
-        return 'Bağlantı kurulamadı. İnternetini kontrol edip yeniden dene.';
-    }
-    return 'İşlem tamamlanamadı. Biraz sonra yeniden dene.';
-}
-
-function status(id, message = '', tone = '') {
-    const element = byId(id);
-    element.dataset.tone = tone;
-    element.textContent = message;
-}
-
-function busy(formId, buttonId, value, normalLabel, busyLabel) {
-    const form = byId(formId), button = byId(buttonId);
-    form.setAttribute('aria-busy', String(value));
-    form.querySelectorAll('input, button').forEach(element => { element.disabled = value; });
-    button.setAttribute('aria-busy', String(value));
-    button.textContent = value ? busyLabel : normalLabel;
-}
-
-function announce(message) {
-    const toast = byId('password-reset-toast');
-    clearTimeout(toastTimer);
-    toast.textContent = message;
-    toast.hidden = false;
-    toastTimer = setTimeout(() => { toast.hidden = true; toast.textContent = ''; }, 3600);
-}
-
-function dialogChanged() {
-    window.dispatchEvent(new Event('lessogro:auth-dialog'));
-}
-
-export function isOpen() {
-    return !!(byId('forgot-password-modal')?.open || byId('new-password-modal')?.open);
-}
-
-function cleanRecoveryUrl() {
-    const url = new URL(window.location.href);
-    // Hash'i temizlemek location.hash = '' ile aynı sonucu verir; yeni geçmiş girdisi oluşturmaz.
-    url.hash = '';
-    if (url.searchParams.get('type') === 'recovery' || url.searchParams.has('error') || url.searchParams.has('error_code')) {
-        ['type', 'code', 'error', 'error_code', 'error_description'].forEach(key => url.searchParams.delete(key));
-    }
-    try { window.history.replaceState(window.history.state, '', url.pathname + url.search); }
-    catch { window.location.hash = ''; }
-}
-
-function finishRecovery() {
-    authService().finishPasswordRecovery();
-    cleanRecoveryUrl();
-    window.dispatchEvent(new Event('lessogro:recovery-finished'));
-}
-
-function closeRequest() {
-    if (requestBusy) return;
-    byId('forgot-password-modal').close();
-    byId('forgot-password-form').reset();
-    status('forgot-password-status');
-    const state = recoveryState();
-    if (state.pending && !state.ready) finishRecovery();
-    dialogChanged();
-}
-
-function closeRecovery() {
-    if (updateBusy) return;
-    ++recoveryRevision;
-    recoveryOwner = null;
-    byId('new-password-modal').close();
-    byId('new-password-form').reset();
-    status('new-password-status');
-    finishRecovery();
-    dialogChanged();
-}
-
-export function openForgotPassword(email = '') {
-    if (!initialized) initPasswordReset();
-    const modal = byId('forgot-password-modal');
-    if (!modal || requestBusy) return;
-    status('forgot-password-status');
-    const input = byId('forgot-password-email');
-    input.value = String(email || byId('setup-email')?.value || '').trim();
-    if (!modal.open) modal.showModal();
-    input.focus();
-    dialogChanged();
-}
-
-function openRecovery() {
-    const state = recoveryState(), modal = byId('new-password-modal');
-    if (!state.ready || !state.userId || !modal) return;
-    if (modal.open && recoveryOwner === state.userId) return;
-    ++recoveryRevision;
-    recoveryOwner = state.userId;
-    byId('forgot-password-modal').close();
-    byId('new-password-form').reset();
-    byId('new-password-confirm').setCustomValidity('');
-    status('new-password-status');
-    if (!modal.open) modal.showModal();
-    byId('new-password-input').focus();
-    dialogChanged();
-}
-
-async function submitRequest(event) {
-    event.preventDefault();
-    if (requestBusy || !event.currentTarget.reportValidity()) return;
-    requestBusy = true;
-    status('forgot-password-status');
-    busy('forgot-password-form', 'forgot-password-submit', true, 'Bağlantıyı Gönder', 'Gönderiliyor...');
-    try {
-        await requestPasswordReset(byId('forgot-password-email').value);
-        status('forgot-password-status', 'Bu adresle bir hesap varsa, şifre sıfırlama bağlantısını gönderdik. Gelen kutunu ve spam klasörünü kontrol et.', 'success');
-    } catch (error) {
-        status('forgot-password-status', errorMessage(error), 'error');
-    } finally {
-        requestBusy = false;
-        busy('forgot-password-form', 'forgot-password-submit', false, 'Bağlantıyı Gönder', 'Gönderiliyor...');
-    }
-}
-
-async function submitNewPassword(event) {
-    event.preventDefault();
-    if (updateBusy) return;
-    const input = byId('new-password-input'), confirm = byId('new-password-confirm');
-    confirm.setCustomValidity(input.value === confirm.value ? '' : 'Şifreler eşleşmiyor.');
-    if (!event.currentTarget.reportValidity()) return;
-    const attempt = recoveryRevision;
-    updateBusy = true;
-    status('new-password-status');
-    busy('new-password-form', 'new-password-submit', true, 'Şifreyi Güncelle', 'Güncelleniyor...');
-    try {
-        await updateRecoveredPassword(input.value);
-        if (attempt !== recoveryRevision) return;
-        ++recoveryRevision;
-        recoveryOwner = null;
-        byId('new-password-modal').close();
-        byId('new-password-form').reset();
-        finishRecovery();
-        announce('Şifren güncellendi. Lessogro kullanmaya devam edebilirsin.');
-        dialogChanged();
-    } catch (error) {
-        if (attempt !== recoveryRevision) return;
-        if (expired(error)) {
-            ++recoveryRevision;
-            recoveryOwner = null;
-            authService().invalidatePasswordRecovery();
-            byId('new-password-modal').close();
-            byId('new-password-form').reset();
-            // Geçersiz bağlantı şifre değiştirme izni vermez; kullanıcı yeni bağlantı isteyebilir.
-            openForgotPassword();
-            status('forgot-password-status', errorMessage(error), 'error');
-        } else {
-            status('new-password-status', errorMessage(error), 'error');
-        }
-    } finally {
-        updateBusy = false;
-        busy('new-password-form', 'new-password-submit', false, 'Şifreyi Güncelle', 'Güncelleniyor...');
-    }
-}
-
-function handleAuthChange(event) {
-    const state = recoveryState();
-    if (event.detail.event === 'PASSWORD_RECOVERY' || (state.pending && state.ready)) {
-        openRecovery();
-    } else if (byId('new-password-modal').open && (!state.ready || event.detail.userId !== recoveryOwner)) {
-        ++recoveryRevision;
-        recoveryOwner = null;
-        byId('new-password-modal').close();
-        byId('new-password-form').reset();
-        openForgotPassword();
-        status('forgot-password-status', 'Oturum değişti veya kapandı. Yeni bir şifre sıfırlama bağlantısı iste.', 'error');
-    }
-}
-
-async function restoreRecoveryDialog() {
-    if (!recoveryState().pending) return;
-    try {
-        const supabase = await authService().getClient();
-        const { error } = await supabase.auth.getSession();
-        if (error) throw error;
-        // SDK'nin ilk recovery bildirimini kilit dışında tamamlamasına izin ver.
-        await new Promise(resolve => setTimeout(resolve, 0));
-        const state = recoveryState();
-        if (state.ready) openRecovery();
-        else if (state.pending) {
-            openForgotPassword();
-            status('forgot-password-status', 'Bağlantı geçersiz veya süresi dolmuş. Yeni bir şifre sıfırlama bağlantısı iste.', 'error');
-        }
-    } catch (error) {
-        if (!recoveryState().pending) return;
-        openForgotPassword();
-        status('forgot-password-status', errorMessage(error), 'error');
-    }
-}
-
-export function initPasswordReset() {
-    if (initialized) return;
-    if (!byId('forgot-password-modal') || !byId('new-password-modal')) return;
-    initialized = true;
-    byId('auth-forgot')?.addEventListener('click', () => openForgotPassword());
-    byId('forgot-password-form').addEventListener('submit', submitRequest);
-    byId('new-password-form').addEventListener('submit', submitNewPassword);
-    ['new-password-input', 'new-password-confirm'].forEach(id => {
-        byId(id).addEventListener('input', () => byId('new-password-confirm').setCustomValidity(''));
-    });
-    document.querySelectorAll('[data-pw-close]').forEach(button => {
-        button.addEventListener('click', () => button.dataset.pwClose === 'request' ? closeRequest() : closeRecovery());
-    });
-    [['forgot-password-modal', closeRequest], ['new-password-modal', closeRecovery]].forEach(([id, close]) => {
-        const modal = byId(id);
-        modal.addEventListener('cancel', event => { event.preventDefault(); close(); });
-        modal.addEventListener('close', dialogChanged);
-        modal.addEventListener('click', event => {
-            if (event.target !== modal) return;
-            const rect = modal.getBoundingClientRect();
-            if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) close();
-        });
-    });
-    window.addEventListener('lessogro:cloud-auth', handleAuthChange);
-    restoreRecoveryDialog();
-}
-
-// app.js yalnız modal durumunu okur; dışarıdan ikinci bir Auth dinleyicisi kurmaz.
-window.LessogroPasswordReset = Object.freeze({ openForgotPassword, isOpen });
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initPasswordReset, { once: true });
-else initPasswordReset();
-```
-
-## 6. password-reset.css — yeni dosyanın tamamı
-
-```css
-/* Lessogro v29 — Zinc/Amber modallar. Tailwind olmadan da aynı görünüm.
-   Tüm kurallar pw- kapsamındadır; mevcut ekranların stillerini değiştirmez. */
-.pw-forgot {
-    display: block; margin: 14px auto 4px; padding: 10px 12px; min-height: 44px;
-    background: none; border: 0; border-radius: 12px; color: #f59e0b;
-    font-size: 14px; font-weight: 600; cursor: pointer;
-}
-.pw-forgot[hidden], .pw-toast[hidden] { display: none; }
-.pw-forgot:hover { color: #fbbf24; background: #f59e0b0d; }
-.pw-dialog {
-    inset: 0; width: min(440px, calc(100% - 32px)); margin: auto;
-    padding: 0; border: 1px solid #3f3f46; border-radius: 16px;
-    background: #18181b; color: #f4f4f5; box-shadow: 0 24px 80px #0009;
-    max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px);
-    max-height: calc(100dvh - 32px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
-    overflow: auto; overscroll-behavior: contain; color-scheme: dark;
-}
-.pw-dialog:not([open]) { display: none; }
-.pw-dialog [hidden] { display: none; }
-.pw-dialog[open] { animation: pw-enter 160ms ease-out; }
-.pw-dialog::backdrop { background: #09090be0; backdrop-filter: blur(5px); }
-.pw-panel { padding: 28px; }
-.pw-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
-.pw-eyebrow { color: #f59e0b; font-size: 11px; letter-spacing: .12em; font-weight: 700; }
-.pw-title { margin-top: 8px; font-size: 22px; font-weight: 700; line-height: 1.3; }
-.pw-description { margin-top: 12px; color: #a1a1aa; font-size: 14px; line-height: 1.65; }
-.pw-close {
-    display: grid; place-items: center; flex: 0 0 44px; min-width: 44px; height: 44px;
-    border: 0; border-radius: 12px; background: transparent; color: #a1a1aa; cursor: pointer;
-}
-.pw-close:hover, .pw-secondary:hover { background: #27272a; color: #fff; }
-.pw-label { display: block; margin-top: 20px; font-size: 14px; font-weight: 600; }
-.pw-input {
-    display: block; width: 100%; margin-top: 8px; padding: 14px 16px; min-height: 48px;
-    border: 1px solid #3f3f46; border-radius: 12px; outline: none; background: #09090b;
-    color: #fafafa; font-size: 16px; line-height: 1.4; transition: border-color 150ms, box-shadow 150ms;
-}
-.pw-input::placeholder { color: #71717a; }
-.pw-input:focus { border-color: #f59e0b; box-shadow: 0 0 0 3px #f59e0b26; }
-.pw-input[aria-invalid="true"] { border-color: #fb7185; }
-.pw-status { margin-top: 16px; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; color: #a1a1aa; }
-.pw-status:empty { display: none; }
-.pw-status[data-tone="error"] { color: #fda4af; }
-.pw-status[data-tone="success"] { color: #6ee7b7; }
-.pw-primary, .pw-secondary {
-    display: flex; align-items: center; justify-content: center; gap: 8px;
-    width: 100%; min-height: 48px; padding: 14px 16px; border: 0; border-radius: 12px;
-    font-size: 14px; line-height: 1.4; cursor: pointer; transition: background 150ms, opacity 150ms;
-}
-.pw-primary { margin-top: 20px; background: #f59e0b; color: #09090b; font-weight: 700; }
-.pw-primary:hover { background: #d97706; }
-.pw-secondary { margin-top: 8px; background: transparent; color: #a1a1aa; }
-.pw-dialog button:disabled, .pw-dialog input:disabled { opacity: .6; cursor: wait; }
-.pw-primary[aria-busy="true"]::before {
-    content: ''; width: 14px; height: 14px; border: 2px solid #09090b55;
-    border-top-color: #09090b; border-radius: 50%; animation: pw-spin 800ms linear infinite;
-}
-.pw-forgot:focus-visible, .pw-dialog button:focus-visible { outline: 2px solid #fbbf24; outline-offset: 3px; }
-.pw-toast {
-    position: fixed; top: calc(20px + env(safe-area-inset-top, 0px)); left: 50%;
-    transform: translateX(-50%); z-index: 10020; width: max-content; max-width: calc(100% - 32px);
-    padding: 14px 18px; border: 1px solid #f59e0b55; border-radius: 16px; background: #18181bf5;
-    color: #f4f4f5; font-size: 14px; text-align: center; box-shadow: 0 10px 32px #0006;
-    pointer-events: none; animation: pw-enter 160ms ease-out;
-}
-@keyframes pw-spin { to { transform: rotate(360deg); } }
-@keyframes pw-enter { from { opacity: 0; } to { opacity: 1; } }
-@media (max-width: 380px), (max-height: 540px) {
-    .pw-panel { padding: 20px; }
-    .pw-title { font-size: 20px; }
-}
-@media (prefers-reduced-motion: reduce) {
-    .pw-dialog[open], .pw-toast, .pw-primary[aria-busy="true"]::before { animation: none; }
-    .pw-input, .pw-primary, .pw-secondary { transition: none; }
-}
-```
-
-## 7. supabase.js — dosyanın tamamını değiştir
-
-```javascript
-/* Lessogro v29: ortak Supabase v2 istemcisi, Auth/recovery ve bulut ligi. */
+/* Lessogro v30: ortak Supabase v2 istemcisi, Auth hataları/recovery ve bulut ligi. */
 (() => {
     'use strict';
     const cfg=window.LessogroConfig || {}, FIELDS='id,user_id,username,score,league,week,updated_at';
@@ -498,6 +46,7 @@ else initPasswordReset();
         try {sessionStorage.setItem(RECOVERY_STORAGE,JSON.stringify(recoveryMarker));}catch{}
     }
     let client=null, sdkJob=null, profile=null, channel=null, retryTimer=0, realtimeState='CLOSED';
+    let anonymousJob=null, anonymousDisabled=false;
     const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1';
     let weekCache=null, upsertJob=null;
     const upsertResults=new Map();
@@ -625,18 +174,32 @@ else initPasswordReset();
         if(!data.session){profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}return read(GUEST);}
         return myProfile(true);
     }
+    async function ensureAnonymousSession(username) {
+        const c=await getClient(), session=await c.auth.getSession();if(session.error)throw session.error;
+        if(session.data.session?.user)return session.data.session.user;
+        if(anonymousDisabled)throw error('anonymous_provider_disabled','Anonymous sign-ins are disabled');
+        if(!anonymousJob) {
+            anonymousJob=(async()=>{
+                const result=await c.auth.signInAnonymously({options:{data:{username:nameOf(username)}}});
+                if(result.error)throw result.error;
+                if(!result.data.user)throw error('INVALID_AUTH_RESPONSE','Misafir oturumu oluşturulamadı.');
+                return result.data.user;
+            })().catch(e=>{
+                if(e.code==='anonymous_provider_disabled' || /anonymous.*disabled/i.test(String(e.message)))anonymousDisabled=true;
+                throw e;
+            }).finally(()=>{anonymousJob=null;});
+        }
+        return anonymousJob;
+    }
     async function enterGuest() {
         let guest=read(GUEST);
         if(!guest){guest={username:'misafir_'+(crypto.randomUUID?.() || Math.random().toString(36).slice(2)).replace(/-/g,'').slice(0,10),localGuest:true,ownerId:null};write(GUEST,guest);}
         if(!navigator.onLine)return guest;
         try {
-            const c=await getClient(),session=await c.auth.getSession();
-            if(!session.data.session) {
-                const result=await c.auth.signInAnonymously({options:{data:{username:guest.username}}});if(result.error)throw result.error;
-            }
+            await ensureAnonymousSession(guest.username);
             const result=await myProfile(true);
             try{StudyStorage.removeItem(GUEST);}catch{}return result;
-        } catch {return guest;} // Anonim Auth kapalı veya ağ yok: dersler cihazda açılır.
+        } catch(e) {return {...guest,reason:e.code==='anonymous_provider_disabled'?'anonymous_provider_disabled':null};} // Dersler cihazda açılır.
     }
     async function signOut() {
         try {
@@ -748,6 +311,39 @@ else initPasswordReset();
         flushScores();
         if(listeners.size && !channel)connectRealtime();
     });
+    // Auth HTTP yanıtını ağ hatası gibi gösterme. Ham sunucu mesajını/kişisel veriyi UI'ye yazma.
+    function authMessage(e) {
+        const code=String(e?.code || ''), text=String(e?.message || ''), status=Number(e?.status) || 0;
+        const safeCode=/^[a-zA-Z0-9_]{1,64}$/.test(code)?code:'';
+        const reference=[safeCode,status>=400 && status<=599?'HTTP '+status:''].filter(Boolean).join(' · ');
+        const result=value=>value+(reference?' ['+reference+']':'');
+        if(code==='invalid_credentials' || code==='invalid_login_credentials' || /Invalid login credentials/i.test(text))return result('E-posta veya şifre hatalı.');
+        if(code==='email_not_confirmed' || /Email not confirmed/i.test(text))return result('E-postandaki doğrulama bağlantısını açıp yeniden giriş yap.');
+        if(code==='email_address_not_authorized')return result('Bu adrese doğrulama e-postası gönderilemiyor. E-posta hizmetinin yapılandırılması gerekiyor.');
+        if(/Error sending (confirmation|recovery|magic link|email)|smtp|gomail|mailer.*(error|fail)/i.test(text))return result('E-posta gönderilemedi. E-posta hizmeti işlemi tamamlayamadı; biraz sonra yeniden dene.');
+        if(code==='over_email_send_rate_limit')return result('E-posta gönderim sınırına ulaşıldı. Biraz bekleyip yeniden dene.');
+        if(code==='over_request_rate_limit' || status===429 || /rate limit|too many/i.test(text))return result('Çok fazla deneme yapıldı. Biraz bekleyip yeniden dene.');
+        if(code==='email_address_invalid' || /Unable to validate email address|invalid email/i.test(text))return result('Geçerli bir e-posta adresi yaz.');
+        if(code==='user_already_exists' || /User already registered/i.test(text))return result('Bu hesap zaten kayıtlı. Giriş Yap veya Şifremi Unuttum seçeneğini kullan.');
+        if(code==='signup_disabled')return result('Yeni hesap kaydı şu anda kapalı.');
+        if(code==='email_provider_disabled')return result('E-postayla giriş şu anda kullanılamıyor.');
+        if(code==='anonymous_provider_disabled')return result('Bulut misafir girişi şu anda kapalı. Bulut ligi için hesabına giriş yap.');
+        if(code==='same_password')return result('Yeni şifren önceki şifrenden farklı olmalı.');
+        if(code==='weak_password' || /password.*(least|weak|characters|strength)/i.test(text)) {
+            const minimum=text.match(/(?:at least|minimum)\s+(\d+)\s+characters/i)?.[1];
+            return result(minimum?'Şifren en az '+minimum+' karakter olmalı.':'Daha güçlü bir şifre seç; hesabın şifre kurallarını karşılamalı.');
+        }
+        if(code==='captcha_failed')return result('Güvenlik doğrulaması tamamlanamadı. Biraz sonra yeniden dene.');
+        if(/Database error (saving new user|querying schema|updating user)/i.test(text))return result('Hesap işlemi sunucuda tamamlanamadı. Destek için bu hata kodunu paylaş.');
+        if(status>=500 || code==='unexpected_failure' || code==='server_error')return result('Hesap servisi işlemi tamamlayamadı. Destek için bu hata kodunu paylaş.');
+        if(status===401 && /api.?key|apikey/i.test(text))return result('Bulut kimlik ayarı doğrulanamadı. Destek için bu hata kodunu paylaş.');
+        if(code==='validation_failed' || status===422)return result('Hesap bilgileri kabul edilmedi. E-posta ve şifreni kontrol et.');
+        if(status>=400)return result('Hesap işlemi tamamlanamadı. Destek için bu hata kodunu paylaş.');
+        if(['AUTH_REQUIRED','CONFIG_REQUIRED','UNSAFE_KEY','INVALID_USERNAME','SDK_UNAVAILABLE'].includes(code))return result(message(e));
+        if(/USERNAME_TAKEN|USERNAME_LOCKED|duplicate key|PROFILE_REQUIRED/i.test(text))return message(e);
+        if(/fetch|network|timeout|abort/i.test(text) || ['AbortError','TimeoutError','AuthRetryableFetchError'].includes(e?.name))return 'İsteğin yanıtı alınamadı. İnternetini ve e-posta kutunu kontrol edip biraz sonra yeniden dene.';
+        return result('Hesap işlemi tamamlanamadı. Biraz sonra yeniden dene.');
+    }
     function message(e) {
         const text=String(e?.message || '');
         if(/USERNAME_TAKEN|duplicate key|USERNAME_LOCKED/.test(text))return 'Bu kullanıcı adı başka bir hesaba ait. Farklı bir ad seç veya kendi hesabına giriş yap.';
@@ -762,12 +358,167 @@ else initPasswordReset();
     }
     const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId}:read(GUEST) || cachedIdentity();
     window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,currentWeek,enterGuest,flushScores,
-        subscribeLeaderboard,signUp,signIn,restore,signOut,message,
-        identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery};
+        subscribeLeaderboard,signUp,signIn,restore,signOut,message,authMessage,
+        identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery,ensureAnonymousSession};
 })();
 ```
 
-## 8. app.js — dosyanın tamamını değiştir
+## backend-league.js
+
+```javascript
+/* Skor köprüsü: tek kuyruk, aynı tur için tek makbuz ve atomik bulut UPSERT.
+ * lessogro_save_score RPC'si supabase-online.sql ile kurulur. */
+(() => {
+    'use strict';
+    const QUEUE='Lessogro_ScorePending_v1',ALIAS='Lessogro_ScoreAlias_v1';
+    const results=new Map();
+    let flushJob=null,again=false;
+    const read=(key,fallback)=>{try{return JSON.parse(StudyStorage.getItem(key)) ?? fallback;}catch{return fallback;}};
+    const write=(key,value)=>StudyStorage.setItem(key,JSON.stringify(value));
+    const canonical=value=>String(value || '').trim().toLocaleLowerCase('tr').replace(/ı/g,'i')
+        .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    const validName=value=>/^[a-z0-9_]{3,20}$/.test(canonical(value));
+    const newId=()=>crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2);
+    function newAlias() {
+        const word=new Uint32Array(1);crypto.getRandomValues(word);
+        const name='Kullanıcı_'+(1000+word[0]%9000);
+        StudyStorage.setItem(ALIAS,name);return canonical(name);
+    }
+    function getUsername() {
+        const device=typeof currentUser==='string'?currentUser:null;
+        for(const value of [device,StudyStorage.getItem('lessogroSession'),SupabaseLeague.identity()?.username])
+            if(validName(value))return canonical(value);
+        const alias=StudyStorage.getItem(ALIAS);
+        return validName(alias)?canonical(alias):newAlias();
+    }
+    function weekHint() {
+        const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+        const p=Object.fromEntries(parts.map(part=>[part.type,part.value]));
+        const d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
+        d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10);
+    }
+    function pending() {
+        const raw=read(QUEUE,[]),list=Array.isArray(raw)?raw:[];
+        let changed=false;
+        for(const item of list)if(item && !item.clientId){item.clientId=newId();changed=true;}
+        if(changed)write(QUEUE,list);
+        return list;
+    }
+    function pointsFor(entry) {
+        if(Number.isInteger(entry.total) && entry.total>0)
+            return Math.min(100,Math.round(100/entry.total*(Number(entry.first)+Number(entry.retry)*0.48)));
+        return Number(entry.points);
+    }
+    function classify(error) {
+        const text=String(error?.message || ''),code=String(error?.code || '');
+        if(['PGRST202','PGRST204','42703','42883','42P01'].includes(code) || /schema cache|does not exist/.test(text))return 'SETUP_REQUIRED';
+        if(/anonymous.*disabled/i.test(text) || code==='anonymous_provider_disabled')return 'ANONYMOUS_DISABLED';
+        if(/USERNAME_TAKEN|USERNAME_LOCKED|AUTH_REQUIRED|PROFILE_REQUIRED/.test(text))return 'ACCOUNT_REQUIRED';
+        if(/EXPIRED_SCORE/.test(text))return 'EXPIRED_SCORE';
+        return code || 'CONNECTION_UNAVAILABLE';
+    }
+    async function sessionFor(c,entry) {
+        const session=await c.auth.getSession();if(session.error)throw session.error;
+        if(session.data.session)return session.data.session.user;
+        // Önceki gerçek hesaba ait kayıt başka bir anonim oturuma taşınmaz.
+        if(entry.ownerId)throw new Error('AUTH_REQUIRED');
+        return SupabaseLeague.ensureAnonymousSession(canonical(entry.username));
+    }
+    async function send(entry) {
+        const c=await SupabaseLeague.getClient(),user=await sessionFor(c,entry);
+        if(entry.ownerId && entry.ownerId!==user.id)throw new Error('AUTH_REQUIRED');
+        entry.ownerId=user.id;write(QUEUE,pending().map(item=>item.clientId===entry.clientId?entry:item));
+        let response;
+        for(let attempt=0;attempt<5;attempt++) {
+            response=await c.rpc('lessogro_save_score',{
+                p_username:canonical(entry.username),p_points:pointsFor(entry),p_client_id:String(entry.clientId),
+                p_week:entry.week || null,p_first:entry.total?entry.first:null,
+                p_retry:entry.total?entry.retry:null,p_total:entry.total || null
+            });
+            if(!response.error)break;
+            // Dört haneli rastgele rumuz başka hesapta varsa o hesabın satırına dokunma.
+            if(!entry.generated || !/USERNAME_TAKEN/.test(response.error.message || '') || attempt===4)throw response.error;
+            entry.username=newAlias();
+            const update=await c.auth.updateUser({data:{username:entry.username}});if(update.error)throw update.error;
+            write(QUEUE,pending().map(item=>item.clientId===entry.clientId?entry:item));
+        }
+        const data=response.data;
+        if(!data || !Number.isFinite(Number(data.score)) || Number(data.rank)<1)throw new Error('INVALID_SCORE_RESPONSE');
+        write('Lessogro_CloudUser_v1',{username:data.username,ownerId:user.id,league:data.league,week:data.week});
+        return {...data,username:data.username,clientId:entry.clientId,saved:true,pending:false};
+    }
+    function changed(result) {
+        // Yazımdan önce başlamış okuma tamamlandıktan sonra yeni snapshot alınır.
+        const refresh=window.StudyLeaderboard?.refresh?.();
+        window.dispatchEvent(new CustomEvent('lessogro:score-saved',{detail:result}));
+        Promise.resolve(refresh).then(()=>window.dispatchEvent(new Event('lessogro:leaderboard-refreshed'))).catch(()=>{});
+    }
+    function flush() {
+        if(flushJob){again=true;return flushJob;}
+        flushJob=(async()=>{
+            if(!navigator.onLine)return;
+            const username=getUsername();
+            const attempted=new Set();
+            for(let count=0;count<20;count++) {
+                if(username!==getUsername())break;
+                const identity=SupabaseLeague.identity();
+                const entry=pending().find(item=>item && item.errorCode!=='EXPIRED_SCORE' && !attempted.has(item.clientId) && canonical(item.username)===username &&
+                    (!item.ownerId || !identity?.ownerId || item.ownerId===identity.ownerId));
+                if(!entry)break;
+                try {
+                    const result=await send(entry);
+                    if(results.size>100)results.delete(results.keys().next().value);
+                    results.set(entry.clientId,result);
+                    write(QUEUE,pending().filter(item=>item.clientId!==entry.clientId));
+                    changed(result);
+                    if(count===19)again=true;
+                } catch(error) {
+                    const code=classify(error);
+                    results.set(entry.clientId,{saved:false,pending:true,offline:true,code});
+                    if(code==='EXPIRED_SCORE'){
+                        entry.errorCode=code;write(QUEUE,pending().map(item=>item.clientId===entry.clientId?entry:item));
+                        attempted.add(entry.clientId);continue;
+                    }
+                    again=false;break; // Aynı kayda tekrar puan ekleyen kör yeniden deneme yok.
+                }
+            }
+        })().finally(()=>{
+            flushJob=null;
+            if(again){again=false;setTimeout(flush,300);}
+        });return flushJob;
+    }
+    async function saveScore(points,options={}) {
+        const value=Number(points),username=canonical(options.username || getUsername());
+        if(!Number.isInteger(value) || value<0 || value>100 || !validName(username))
+            return {saved:false,pending:false,code:'INVALID_SCORE'};
+        const clientId=options.clientId || newId(),list=pending();
+        if(!list.some(item=>item?.clientId===clientId))list.push({
+            username,points:value,clientId,week:weekHint(),
+            ownerId:SupabaseLeague.identity()?.ownerId || null,
+            generated:username===canonical(StudyStorage.getItem(ALIAS)),
+            ...(options.round?{first:options.round.first,retry:options.round.retry,total:options.round.total}:{})
+        });
+        const stored=write(QUEUE,list);
+        await flush();
+        const result=results.get(clientId);results.delete(clientId);
+        return result?{...result,stored,storageFull:!stored}:
+            {saved:false,pending:true,offline:true,stored,storageFull:!stored,clientId};
+    }
+    const api=Object.freeze({getUsername,saveScore,flush,
+        submitRound:entry=>saveScore(pointsFor(entry),{username:entry.username,clientId:entry.clientId,
+            round:{first:entry.first,retry:entry.retry,total:entry.total}}),
+        submitScore:(username,score,league)=>SupabaseLeague.submitScore(username,score,league),
+        getLeague:league=>SupabaseLeague.getLeague(league),getLeaderboard:()=>SupabaseLeague.getLeaderboard(),
+        getView:(username,scope)=>SupabaseLeague.getView(username || getUsername(),scope),
+        subscribe:(onChange,onStatus)=>SupabaseLeague.subscribeLeaderboard(onChange,onStatus)
+    });
+    window.backendLeague=api;window.LeagueBackend=api;
+    window.addEventListener('online',flush);
+    window.addEventListener('lessogro:account-ready',flush);
+})();
+```
+
+## app.js
 
 ```javascript
 /* Lessogro v27 — app.js (yalnız ana akışta bağımsız kart sesleri).
@@ -1980,6 +1731,8 @@ async function handleAuth() {
     if (!$('setup-email').checkValidity() || !emailVal) { showToast('Geçerli bir e-posta adresi yaz.'); return; }
     if (passVal.length < (isLoginMode ? 1 : 8)) { showToast('Şifre en az 8 karakter olmalıdır.'); return; }
     const button = $('auth-btn'); button.disabled = true; button.textContent = 'Bağlanıyor…';
+    $('auth-desc').textContent = isLoginMode ? 'Kaldığın yerden devam et.' : 'Öğrenme serüvenine katılmak için hesap oluştur.';
+    $('auth-desc').setAttribute('aria-live', 'polite');
     try {
         const result = isLoginMode ? await SupabaseLeague.signIn(emailVal,passVal,cloudNeedsUsername?userVal:null) : await SupabaseLeague.signUp(userVal,emailVal,passVal);
         if (result.confirmationRequired) {
@@ -1995,7 +1748,9 @@ async function handleAuth() {
             $('auth-username-field').hidden=false;
             $('auth-desc').textContent='Bu e-posta hesabı için kullanılmayan bir kullanıcı adı seçip yeniden giriş yap.';
         }
-        showToast(SupabaseLeague.message(e));
+        const feedback = SupabaseLeague.authMessage(e);
+        if (!/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(String(e.message))) $('auth-desc').textContent = feedback;
+        showToast(feedback);
     }
     finally { button.disabled = false; button.textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol'; }
 }
@@ -2493,19 +2248,323 @@ window.addEventListener('lessogro:recovery-finished', () => {
 // Lig kurulumu/ağ hatası ders akışının girişini engellemez.
 async function continueAsGuest() {
     const b=$('auth-guest');b.disabled=true;
-    try {const p=await SupabaseLeague.enterGuest();loginSuccess(p.username);}finally{b.disabled=false;}
+    try {
+        const p=await SupabaseLeague.enterGuest();loginSuccess(p.username);
+        if(p.localGuest && p.reason==='anonymous_provider_disabled')showToast('Misafir ilerlemen bu cihazda saklanır. Bulut ligi için hesabına giriş yap.');
+    } finally {b.disabled=false;}
 }
 window.addEventListener('lessogro:guest-ready',e=>{if(currentUser===e.detail.username)window.dispatchEvent(new Event('lessogro:account-ready'));});
 ```
 
-## 9. sw.js — dosyanın tamamını değiştir
+## password-reset.js
 
 ```javascript
-/* Lessogro — Service Worker (v29)
+/* Lessogro v30 — ES module; ortak Auth hata mesajları ve Supabase istemcisi.
+   Auth dinleyicisi supabase.js içinde erken kaydedilir. Burada ikinci istemci yok. */
+const byId = id => document.getElementById(id);
+const authService = () => {
+    if (!window.SupabaseLeague?.getClient) {
+        throw Object.assign(new Error('Auth servisi hazır değil.'), { code: 'SDK_UNAVAILABLE' });
+    }
+    return window.SupabaseLeague;
+};
+const recoveryState = () => window.SupabaseLeague?.passwordRecoveryState?.() || { pending: false, ready: false };
+const failure = (code, message) => Object.assign(new Error(message), { code });
+let initialized = false, requestBusy = false, updateBusy = false;
+let recoveryOwner = null, recoveryRevision = 0, toastTimer = 0;
+
+/** Sıfırlama e-postası: parola veya oturum bilgisi bu modülde saklanmaz. */
+export async function requestPasswordReset(email) {
+    const address = String(email || '').trim();
+    if (!/^[^\s@]+@[^\s@]+$/.test(address)) {
+        throw failure('INVALID_EMAIL', 'Geçerli bir e-posta adresi yaz.');
+    }
+    const supabase = await authService().getClient();
+    const { data, error } = await supabase.auth.resetPasswordForEmail(address, {
+        redirectTo: window.location.origin
+    });
+    if (error) throw error;
+    return data;
+}
+
+/** Yalnız doğrulanmış recovery oturumundaki kullanıcının şifresini değiştir. */
+export async function updateRecoveredPassword(newPassword) {
+    if (typeof newPassword !== 'string' || newPassword.length < 6) {
+        throw failure('SHORT_PASSWORD', 'Şifren en az 6 karakter olmalı.');
+    }
+    const supabase = await authService().getClient();
+    const { data: sessionData, error: sessionError } = await supabase.auth.getSession();
+    if (sessionError) throw sessionError;
+    const state = recoveryState(), user = sessionData.session?.user;
+    if (!state.pending || !state.ready || !user || state.userId !== user.id) {
+        throw failure('RECOVERY_REQUIRED', 'Bağlantının süresi dolmuş olabilir. Yeni bir bağlantı iste.');
+    }
+    const { data, error } = await supabase.auth.updateUser({ password: newPassword });
+    if (error) throw error;
+    if (!data.user || data.user.id !== user.id) {
+        throw failure('RECOVERY_REQUIRED', 'Oturum değişti. Yeni bir sıfırlama bağlantısı iste.');
+    }
+    return data;
+}
+
+function expired(error) {
+    return ['RECOVERY_REQUIRED', 'session_not_found', 'refresh_token_not_found', 'refresh_token_already_used',
+        'otp_expired', 'bad_jwt', 'user_not_found', 'AuthSessionMissingError'].includes(error?.code || error?.name) ||
+        /session missing|session.*expired|token.*expired|invalid.*jwt/i.test(String(error?.message || ''));
+}
+
+function errorMessage(error) {
+    const code = String(error?.code || ''), message = String(error?.message || '');
+    if (['INVALID_EMAIL', 'SHORT_PASSWORD'].includes(code)) return error.message;
+    if (expired(error)) return 'Bağlantı geçersiz veya süresi dolmuş. Yeni bir şifre sıfırlama bağlantısı iste.';
+    if (Number(error?.status) >= 400 && window.SupabaseLeague?.authMessage) return window.SupabaseLeague.authMessage(error);
+    if (code === 'same_password') return 'Yeni şifren önceki şifrenden farklı olmalı.';
+    if (code === 'weak_password' || /password.*(least|weak|characters|strength)/i.test(message)) {
+        const minimum = message.match(/(?:at least|minimum)\s+(\d+)\s+characters/i)?.[1];
+        return minimum ? `Supabase en az ${minimum} karakter istiyor. Daha uzun bir şifre seç.`
+            : 'Daha güçlü bir şifre seç. Supabase projesindeki şifre kurallarını karşılamalı.';
+    }
+    if (/rate_limit|over_email_send_rate_limit|over_request_rate_limit/.test(code) || error?.status === 429 || /rate limit|too many/i.test(message)) {
+        return 'Çok fazla deneme yapıldı. Biraz bekleyip yeniden dene.';
+    }
+    if (code === 'email_address_invalid') return 'Geçerli bir e-posta adresi yaz.';
+    if (['SDK_UNAVAILABLE', 'CONFIG_REQUIRED', 'UNSAFE_KEY'].includes(code)) {
+        return window.SupabaseLeague?.message(error) || 'Bulut bağlantısı hazırlanamadı. Biraz sonra yeniden dene.';
+    }
+    if (navigator.onLine === false || /fetch|network|timeout|abort/i.test(message) || error?.name === 'AbortError') {
+        return 'Bağlantı kurulamadı. İnternetini kontrol edip yeniden dene.';
+    }
+    return window.SupabaseLeague?.authMessage?.(error) || 'İşlem tamamlanamadı. Biraz sonra yeniden dene.';
+}
+
+function status(id, message = '', tone = '') {
+    const element = byId(id);
+    element.dataset.tone = tone;
+    element.textContent = message;
+}
+
+function busy(formId, buttonId, value, normalLabel, busyLabel) {
+    const form = byId(formId), button = byId(buttonId);
+    form.setAttribute('aria-busy', String(value));
+    form.querySelectorAll('input, button').forEach(element => { element.disabled = value; });
+    button.setAttribute('aria-busy', String(value));
+    button.textContent = value ? busyLabel : normalLabel;
+}
+
+function announce(message) {
+    const toast = byId('password-reset-toast');
+    clearTimeout(toastTimer);
+    toast.textContent = message;
+    toast.hidden = false;
+    toastTimer = setTimeout(() => { toast.hidden = true; toast.textContent = ''; }, 3600);
+}
+
+function dialogChanged() {
+    window.dispatchEvent(new Event('lessogro:auth-dialog'));
+}
+
+export function isOpen() {
+    return !!(byId('forgot-password-modal')?.open || byId('new-password-modal')?.open);
+}
+
+function cleanRecoveryUrl() {
+    const url = new URL(window.location.href);
+    // Hash'i temizlemek location.hash = '' ile aynı sonucu verir; yeni geçmiş girdisi oluşturmaz.
+    url.hash = '';
+    if (url.searchParams.get('type') === 'recovery' || url.searchParams.has('error') || url.searchParams.has('error_code')) {
+        ['type', 'code', 'error', 'error_code', 'error_description'].forEach(key => url.searchParams.delete(key));
+    }
+    try { window.history.replaceState(window.history.state, '', url.pathname + url.search); }
+    catch { window.location.hash = ''; }
+}
+
+function finishRecovery() {
+    authService().finishPasswordRecovery();
+    cleanRecoveryUrl();
+    window.dispatchEvent(new Event('lessogro:recovery-finished'));
+}
+
+function closeRequest() {
+    if (requestBusy) return;
+    byId('forgot-password-modal').close();
+    byId('forgot-password-form').reset();
+    status('forgot-password-status');
+    const state = recoveryState();
+    if (state.pending && !state.ready) finishRecovery();
+    dialogChanged();
+}
+
+function closeRecovery() {
+    if (updateBusy) return;
+    ++recoveryRevision;
+    recoveryOwner = null;
+    byId('new-password-modal').close();
+    byId('new-password-form').reset();
+    status('new-password-status');
+    finishRecovery();
+    dialogChanged();
+}
+
+export function openForgotPassword(email = '') {
+    if (!initialized) initPasswordReset();
+    const modal = byId('forgot-password-modal');
+    if (!modal || requestBusy) return;
+    status('forgot-password-status');
+    const input = byId('forgot-password-email');
+    input.value = String(email || byId('setup-email')?.value || '').trim();
+    if (!modal.open) modal.showModal();
+    input.focus();
+    dialogChanged();
+}
+
+function openRecovery() {
+    const state = recoveryState(), modal = byId('new-password-modal');
+    if (!state.ready || !state.userId || !modal) return;
+    if (modal.open && recoveryOwner === state.userId) return;
+    ++recoveryRevision;
+    recoveryOwner = state.userId;
+    byId('forgot-password-modal').close();
+    byId('new-password-form').reset();
+    byId('new-password-confirm').setCustomValidity('');
+    status('new-password-status');
+    if (!modal.open) modal.showModal();
+    byId('new-password-input').focus();
+    dialogChanged();
+}
+
+async function submitRequest(event) {
+    event.preventDefault();
+    if (requestBusy || !event.currentTarget.reportValidity()) return;
+    requestBusy = true;
+    status('forgot-password-status');
+    busy('forgot-password-form', 'forgot-password-submit', true, 'Bağlantıyı Gönder', 'Gönderiliyor...');
+    try {
+        await requestPasswordReset(byId('forgot-password-email').value);
+        status('forgot-password-status', 'Bu adresle bir hesap varsa, şifre sıfırlama bağlantısını gönderdik. Gelen kutunu ve spam klasörünü kontrol et.', 'success');
+    } catch (error) {
+        status('forgot-password-status', errorMessage(error), 'error');
+    } finally {
+        requestBusy = false;
+        busy('forgot-password-form', 'forgot-password-submit', false, 'Bağlantıyı Gönder', 'Gönderiliyor...');
+    }
+}
+
+async function submitNewPassword(event) {
+    event.preventDefault();
+    if (updateBusy) return;
+    const input = byId('new-password-input'), confirm = byId('new-password-confirm');
+    confirm.setCustomValidity(input.value === confirm.value ? '' : 'Şifreler eşleşmiyor.');
+    if (!event.currentTarget.reportValidity()) return;
+    const attempt = recoveryRevision;
+    updateBusy = true;
+    status('new-password-status');
+    busy('new-password-form', 'new-password-submit', true, 'Şifreyi Güncelle', 'Güncelleniyor...');
+    try {
+        await updateRecoveredPassword(input.value);
+        if (attempt !== recoveryRevision) return;
+        ++recoveryRevision;
+        recoveryOwner = null;
+        byId('new-password-modal').close();
+        byId('new-password-form').reset();
+        finishRecovery();
+        announce('Şifren güncellendi. Lessogro kullanmaya devam edebilirsin.');
+        dialogChanged();
+    } catch (error) {
+        if (attempt !== recoveryRevision) return;
+        if (expired(error)) {
+            ++recoveryRevision;
+            recoveryOwner = null;
+            authService().invalidatePasswordRecovery();
+            byId('new-password-modal').close();
+            byId('new-password-form').reset();
+            // Geçersiz bağlantı şifre değiştirme izni vermez; kullanıcı yeni bağlantı isteyebilir.
+            openForgotPassword();
+            status('forgot-password-status', errorMessage(error), 'error');
+        } else {
+            status('new-password-status', errorMessage(error), 'error');
+        }
+    } finally {
+        updateBusy = false;
+        busy('new-password-form', 'new-password-submit', false, 'Şifreyi Güncelle', 'Güncelleniyor...');
+    }
+}
+
+function handleAuthChange(event) {
+    const state = recoveryState();
+    if (event.detail.event === 'PASSWORD_RECOVERY' || (state.pending && state.ready)) {
+        openRecovery();
+    } else if (byId('new-password-modal').open && (!state.ready || event.detail.userId !== recoveryOwner)) {
+        ++recoveryRevision;
+        recoveryOwner = null;
+        byId('new-password-modal').close();
+        byId('new-password-form').reset();
+        openForgotPassword();
+        status('forgot-password-status', 'Oturum değişti veya kapandı. Yeni bir şifre sıfırlama bağlantısı iste.', 'error');
+    }
+}
+
+async function restoreRecoveryDialog() {
+    if (!recoveryState().pending) return;
+    try {
+        const supabase = await authService().getClient();
+        const { error } = await supabase.auth.getSession();
+        if (error) throw error;
+        // SDK'nin ilk recovery bildirimini kilit dışında tamamlamasına izin ver.
+        await new Promise(resolve => setTimeout(resolve, 0));
+        const state = recoveryState();
+        if (state.ready) openRecovery();
+        else if (state.pending) {
+            openForgotPassword();
+            status('forgot-password-status', 'Bağlantı geçersiz veya süresi dolmuş. Yeni bir şifre sıfırlama bağlantısı iste.', 'error');
+        }
+    } catch (error) {
+        if (!recoveryState().pending) return;
+        openForgotPassword();
+        status('forgot-password-status', errorMessage(error), 'error');
+    }
+}
+
+export function initPasswordReset() {
+    if (initialized) return;
+    if (!byId('forgot-password-modal') || !byId('new-password-modal')) return;
+    initialized = true;
+    byId('auth-forgot')?.addEventListener('click', () => openForgotPassword());
+    byId('forgot-password-form').addEventListener('submit', submitRequest);
+    byId('new-password-form').addEventListener('submit', submitNewPassword);
+    ['new-password-input', 'new-password-confirm'].forEach(id => {
+        byId(id).addEventListener('input', () => byId('new-password-confirm').setCustomValidity(''));
+    });
+    document.querySelectorAll('[data-pw-close]').forEach(button => {
+        button.addEventListener('click', () => button.dataset.pwClose === 'request' ? closeRequest() : closeRecovery());
+    });
+    [['forgot-password-modal', closeRequest], ['new-password-modal', closeRecovery]].forEach(([id, close]) => {
+        const modal = byId(id);
+        modal.addEventListener('cancel', event => { event.preventDefault(); close(); });
+        modal.addEventListener('close', dialogChanged);
+        modal.addEventListener('click', event => {
+            if (event.target !== modal) return;
+            const rect = modal.getBoundingClientRect();
+            if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) close();
+        });
+    });
+    window.addEventListener('lessogro:cloud-auth', handleAuthChange);
+    restoreRecoveryDialog();
+}
+
+// app.js yalnız modal durumunu okur; dışarıdan ikinci bir Auth dinleyicisi kurmaz.
+window.LessogroPasswordReset = Object.freeze({ openForgotPassword, isOpen });
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initPasswordReset, { once: true });
+else initPasswordReset();
+```
+
+## sw.js
+
+```javascript
+/* Lessogro — Service Worker (v30)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v29';
+const CACHE = 'lessogro-v30';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 
@@ -2547,3 +2606,4 @@ self.addEventListener('fetch', event => {
     );
 });
 ```
+

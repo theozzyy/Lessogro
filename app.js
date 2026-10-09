@@ -1208,6 +1208,8 @@ async function handleAuth() {
     if (!$('setup-email').checkValidity() || !emailVal) { showToast('Geçerli bir e-posta adresi yaz.'); return; }
     if (passVal.length < (isLoginMode ? 1 : 8)) { showToast('Şifre en az 8 karakter olmalıdır.'); return; }
     const button = $('auth-btn'); button.disabled = true; button.textContent = 'Bağlanıyor…';
+    $('auth-desc').textContent = isLoginMode ? 'Kaldığın yerden devam et.' : 'Öğrenme serüvenine katılmak için hesap oluştur.';
+    $('auth-desc').setAttribute('aria-live', 'polite');
     try {
         const result = isLoginMode ? await SupabaseLeague.signIn(emailVal,passVal,cloudNeedsUsername?userVal:null) : await SupabaseLeague.signUp(userVal,emailVal,passVal);
         if (result.confirmationRequired) {
@@ -1223,7 +1225,9 @@ async function handleAuth() {
             $('auth-username-field').hidden=false;
             $('auth-desc').textContent='Bu e-posta hesabı için kullanılmayan bir kullanıcı adı seçip yeniden giriş yap.';
         }
-        showToast(SupabaseLeague.message(e));
+        const feedback = SupabaseLeague.authMessage(e);
+        if (!/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(String(e.message))) $('auth-desc').textContent = feedback;
+        showToast(feedback);
     }
     finally { button.disabled = false; button.textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol'; }
 }
@@ -1721,6 +1725,9 @@ window.addEventListener('lessogro:recovery-finished', () => {
 // Lig kurulumu/ağ hatası ders akışının girişini engellemez.
 async function continueAsGuest() {
     const b=$('auth-guest');b.disabled=true;
-    try {const p=await SupabaseLeague.enterGuest();loginSuccess(p.username);}finally{b.disabled=false;}
+    try {
+        const p=await SupabaseLeague.enterGuest();loginSuccess(p.username);
+        if(p.localGuest && p.reason==='anonymous_provider_disabled')showToast('Misafir ilerlemen bu cihazda saklanır. Bulut ligi için hesabına giriş yap.');
+    } finally {b.disabled=false;}
 }
 window.addEventListener('lessogro:guest-ready',e=>{if(currentUser===e.detail.username)window.dispatchEvent(new Event('lessogro:account-ready'));});

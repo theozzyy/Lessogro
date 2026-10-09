@@ -1,4 +1,4 @@
-/* Lessogro v29 — ES module; mevcut SupabaseLeague.getClient() istemcisini kullanır.
+/* Lessogro v30 — ES module; ortak Auth hata mesajları ve Supabase istemcisi.
    Auth dinleyicisi supabase.js içinde erken kaydedilir. Burada ikinci istemci yok. */
 const byId = id => document.getElementById(id);
 const authService = () => {
@@ -56,6 +56,7 @@ function errorMessage(error) {
     const code = String(error?.code || ''), message = String(error?.message || '');
     if (['INVALID_EMAIL', 'SHORT_PASSWORD'].includes(code)) return error.message;
     if (expired(error)) return 'Bağlantı geçersiz veya süresi dolmuş. Yeni bir şifre sıfırlama bağlantısı iste.';
+    if (Number(error?.status) >= 400 && window.SupabaseLeague?.authMessage) return window.SupabaseLeague.authMessage(error);
     if (code === 'same_password') return 'Yeni şifren önceki şifrenden farklı olmalı.';
     if (code === 'weak_password' || /password.*(least|weak|characters|strength)/i.test(message)) {
         const minimum = message.match(/(?:at least|minimum)\s+(\d+)\s+characters/i)?.[1];
@@ -72,7 +73,7 @@ function errorMessage(error) {
     if (navigator.onLine === false || /fetch|network|timeout|abort/i.test(message) || error?.name === 'AbortError') {
         return 'Bağlantı kurulamadı. İnternetini kontrol edip yeniden dene.';
     }
-    return 'İşlem tamamlanamadı. Biraz sonra yeniden dene.';
+    return window.SupabaseLeague?.authMessage?.(error) || 'İşlem tamamlanamadı. Biraz sonra yeniden dene.';
 }
 
 function status(id, message = '', tone = '') {

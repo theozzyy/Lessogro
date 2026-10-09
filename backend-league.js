@@ -4,7 +4,7 @@
     'use strict';
     const QUEUE='Lessogro_ScorePending_v1',ALIAS='Lessogro_ScoreAlias_v1';
     const results=new Map();
-    let flushJob=null,authJob=null,again=false;
+    let flushJob=null,again=false;
     const read=(key,fallback)=>{try{return JSON.parse(StudyStorage.getItem(key)) ?? fallback;}catch{return fallback;}};
     const write=(key,value)=>StudyStorage.setItem(key,JSON.stringify(value));
     const canonical=value=>String(value || '').trim().toLocaleLowerCase('tr').replace(/ı/g,'i')
@@ -50,14 +50,11 @@
         return code || 'CONNECTION_UNAVAILABLE';
     }
     async function sessionFor(c,entry) {
-        if(authJob)await authJob;
         const session=await c.auth.getSession();if(session.error)throw session.error;
         if(session.data.session)return session.data.session.user;
         // Önceki gerçek hesaba ait kayıt başka bir anonim oturuma taşınmaz.
         if(entry.ownerId)throw new Error('AUTH_REQUIRED');
-        authJob=c.auth.signInAnonymously({options:{data:{username:canonical(entry.username)}}});
-        try{const result=await authJob;if(result.error)throw result.error;return result.data.user;}
-        finally{authJob=null;}
+        return SupabaseLeague.ensureAnonymousSession(canonical(entry.username));
     }
     async function send(entry) {
         const c=await SupabaseLeague.getClient(),user=await sessionFor(c,entry);

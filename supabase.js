@@ -1,4 +1,4 @@
-/* Lessogro v29: ortak Supabase v2 istemcisi, Auth/recovery ve bulut ligi. */
+/* Lessogro v30: ortak Supabase v2 istemcisi, Auth hataları/recovery ve bulut ligi. */
 (() => {
     'use strict';
     const cfg=window.LessogroConfig || {}, FIELDS='id,user_id,username,score,league,week,updated_at';
@@ -34,6 +34,7 @@
         try {sessionStorage.setItem(RECOVERY_STORAGE,JSON.stringify(recoveryMarker));}catch{}
     }
     let client=null, sdkJob=null, profile=null, channel=null, retryTimer=0, realtimeState='CLOSED';
+    let anonymousJob=null, anonymousDisabled=false;
     const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1';
     let weekCache=null, upsertJob=null;
     const upsertResults=new Map();
@@ -161,18 +162,32 @@
         if(!data.session){profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}return read(GUEST);}
         return myProfile(true);
     }
+    async function ensureAnonymousSession(username) {
+        const c=await getClient(), session=await c.auth.getSession();if(session.error)throw session.error;
+        if(session.data.session?.user)return session.data.session.user;
+        if(anonymousDisabled)throw error('anonymous_provider_disabled','Anonymous sign-ins are disabled');
+        if(!anonymousJob) {
+            anonymousJob=(async()=>{
+                const result=await c.auth.signInAnonymously({options:{data:{username:nameOf(username)}}});
+                if(result.error)throw result.error;
+                if(!result.data.user)throw error('INVALID_AUTH_RESPONSE','Misafir oturumu oluşturulamadı.');
+                return result.data.user;
+            })().catch(e=>{
+                if(e.code==='anonymous_provider_disabled' || /anonymous.*disabled/i.test(String(e.message)))anonymousDisabled=true;
+                throw e;
+            }).finally(()=>{anonymousJob=null;});
+        }
+        return anonymousJob;
+    }
     async function enterGuest() {
         let guest=read(GUEST);
         if(!guest){guest={username:'misafir_'+(crypto.randomUUID?.() || Math.random().toString(36).slice(2)).replace(/-/g,'').slice(0,10),localGuest:true,ownerId:null};write(GUEST,guest);}
         if(!navigator.onLine)return guest;
         try {
-            const c=await getClient(),session=await c.auth.getSession();
-            if(!session.data.session) {
-                const result=await c.auth.signInAnonymously({options:{data:{username:guest.username}}});if(result.error)throw result.error;
-            }
+            await ensureAnonymousSession(guest.username);
             const result=await myProfile(true);
             try{StudyStorage.removeItem(GUEST);}catch{}return result;
-        } catch {return guest;} // Anonim Auth kapalı veya ağ yok: dersler cihazda açılır.
+        } catch(e) {return {...guest,reason:e.code==='anonymous_provider_disabled'?'anonymous_provider_disabled':null};} // Dersler cihazda açılır.
     }
     async function signOut() {
         try {
@@ -284,6 +299,39 @@
         flushScores();
         if(listeners.size && !channel)connectRealtime();
     });
+    // Auth HTTP yanıtını ağ hatası gibi gösterme. Ham sunucu mesajını/kişisel veriyi UI'ye yazma.
+    function authMessage(e) {
+        const code=String(e?.code || ''), text=String(e?.message || ''), status=Number(e?.status) || 0;
+        const safeCode=/^[a-zA-Z0-9_]{1,64}$/.test(code)?code:'';
+        const reference=[safeCode,status>=400 && status<=599?'HTTP '+status:''].filter(Boolean).join(' · ');
+        const result=value=>value+(reference?' ['+reference+']':'');
+        if(code==='invalid_credentials' || code==='invalid_login_credentials' || /Invalid login credentials/i.test(text))return result('E-posta veya şifre hatalı.');
+        if(code==='email_not_confirmed' || /Email not confirmed/i.test(text))return result('E-postandaki doğrulama bağlantısını açıp yeniden giriş yap.');
+        if(code==='email_address_not_authorized')return result('Bu adrese doğrulama e-postası gönderilemiyor. E-posta hizmetinin yapılandırılması gerekiyor.');
+        if(/Error sending (confirmation|recovery|magic link|email)|smtp|gomail|mailer.*(error|fail)/i.test(text))return result('E-posta gönderilemedi. E-posta hizmeti işlemi tamamlayamadı; biraz sonra yeniden dene.');
+        if(code==='over_email_send_rate_limit')return result('E-posta gönderim sınırına ulaşıldı. Biraz bekleyip yeniden dene.');
+        if(code==='over_request_rate_limit' || status===429 || /rate limit|too many/i.test(text))return result('Çok fazla deneme yapıldı. Biraz bekleyip yeniden dene.');
+        if(code==='email_address_invalid' || /Unable to validate email address|invalid email/i.test(text))return result('Geçerli bir e-posta adresi yaz.');
+        if(code==='user_already_exists' || /User already registered/i.test(text))return result('Bu hesap zaten kayıtlı. Giriş Yap veya Şifremi Unuttum seçeneğini kullan.');
+        if(code==='signup_disabled')return result('Yeni hesap kaydı şu anda kapalı.');
+        if(code==='email_provider_disabled')return result('E-postayla giriş şu anda kullanılamıyor.');
+        if(code==='anonymous_provider_disabled')return result('Bulut misafir girişi şu anda kapalı. Bulut ligi için hesabına giriş yap.');
+        if(code==='same_password')return result('Yeni şifren önceki şifrenden farklı olmalı.');
+        if(code==='weak_password' || /password.*(least|weak|characters|strength)/i.test(text)) {
+            const minimum=text.match(/(?:at least|minimum)\s+(\d+)\s+characters/i)?.[1];
+            return result(minimum?'Şifren en az '+minimum+' karakter olmalı.':'Daha güçlü bir şifre seç; hesabın şifre kurallarını karşılamalı.');
+        }
+        if(code==='captcha_failed')return result('Güvenlik doğrulaması tamamlanamadı. Biraz sonra yeniden dene.');
+        if(/Database error (saving new user|querying schema|updating user)/i.test(text))return result('Hesap işlemi sunucuda tamamlanamadı. Destek için bu hata kodunu paylaş.');
+        if(status>=500 || code==='unexpected_failure' || code==='server_error')return result('Hesap servisi işlemi tamamlayamadı. Destek için bu hata kodunu paylaş.');
+        if(status===401 && /api.?key|apikey/i.test(text))return result('Bulut kimlik ayarı doğrulanamadı. Destek için bu hata kodunu paylaş.');
+        if(code==='validation_failed' || status===422)return result('Hesap bilgileri kabul edilmedi. E-posta ve şifreni kontrol et.');
+        if(status>=400)return result('Hesap işlemi tamamlanamadı. Destek için bu hata kodunu paylaş.');
+        if(['AUTH_REQUIRED','CONFIG_REQUIRED','UNSAFE_KEY','INVALID_USERNAME','SDK_UNAVAILABLE'].includes(code))return result(message(e));
+        if(/USERNAME_TAKEN|USERNAME_LOCKED|duplicate key|PROFILE_REQUIRED/i.test(text))return message(e);
+        if(/fetch|network|timeout|abort/i.test(text) || ['AbortError','TimeoutError','AuthRetryableFetchError'].includes(e?.name))return 'İsteğin yanıtı alınamadı. İnternetini ve e-posta kutunu kontrol edip biraz sonra yeniden dene.';
+        return result('Hesap işlemi tamamlanamadı. Biraz sonra yeniden dene.');
+    }
     function message(e) {
         const text=String(e?.message || '');
         if(/USERNAME_TAKEN|duplicate key|USERNAME_LOCKED/.test(text))return 'Bu kullanıcı adı başka bir hesaba ait. Farklı bir ad seç veya kendi hesabına giriş yap.';
@@ -298,6 +346,6 @@
     }
     const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId}:read(GUEST) || cachedIdentity();
     window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,currentWeek,enterGuest,flushScores,
-        subscribeLeaderboard,signUp,signIn,restore,signOut,message,
-        identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery};
+        subscribeLeaderboard,signUp,signIn,restore,signOut,message,authMessage,
+        identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery,ensureAnonymousSession};
 })();

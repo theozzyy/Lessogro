@@ -1,27 +1,27 @@
-# Lessogro v29 — Supabase Şifre Sıfırlama
+# Lessogro v30 — Auth hata düzeltmesi
 
-Son v28 sürümünün üzerine **Şifremi Unuttum / Yeni Şifre** akışı eklendi. E-posta isteği, recovery bağlantısından otomatik modal açılması, parola doğrulaması ve başarı/hata durumları hazırdır.
+v29 üzerine giriş/kayıt ve şifre sıfırlama hata mesajları düzeltildi. Misafir ekranı ile skor köprüsü ortak anonim oturum oluşturur; Supabase'te misafir girişi kapalıysa aynı sayfada tekrarlı giriş isteği göndermez.
+
+Paylaşılan Auth kayıtlarında e-posta gönderiminin nedeni **Gmail SMTP `535 5.7.8 Username and Password not accepted`** olarak kesinleşti. SMTP hesabının kullanıcı adı ve Uygulama Şifresi Supabase panelinde düzeltilmelidir. Kod güncellemesi tek başına bu sunucu ayarını değiştirmez.
 
 ## Kurulum
 
-ZIP içindeki `dersreels` dosyalarını projenin köküne yükleyin. `index.html` kökte olmalı. V28'i güncellemek için:
+ZIP içindeki `dersreels` klasörünün içeriğini projenin köküne yükleyin; `index.html` kökte olmalı. V29'u güncellemek için `supabase.js`, `backend-league.js`, `app.js`, `password-reset.js` ve `sw.js` dosyalarını birlikte değiştirin.
 
-1. Yeni `password-reset.js` ve `password-reset.css` dosyalarını ekleyin.
-2. `index.html`, `supabase.js`, `app.js` ve `sw.js` dosyalarını birlikte değiştirin.
-3. Supabase → Authentication → URL Configuration'da Site URL'yi `https://lessogro.vercel.app/` olarak tutun; Redirect URLs listesinde `https://lessogro.vercel.app` ve `https://lessogro.vercel.app/` yer alsın. [Supabase dönüş adresleri](https://supabase.com/docs/guides/auth/redirect-urls).
-4. Yayın sonrası PWA'yı yeniden açın; eski açık sekmeleri yenileyin. Önbellek sürümü `lessogro-v29` oldu.
+1. **[AUTH-SMTP-KILAVUZU.md](AUTH-SMTP-KILAVUZU.md)** içindeki Gmail ve Supabase SMTP ayarlarını uygulayın.
+2. Misafirlerin bulut ligine katılması isteniyorsa Supabase'te Anonymous Sign-Ins özelliğini açın ve sayfayı yenileyin. Kapalıyken yerel misafir ilerlemesi devam eder.
+3. Yayın sonrası PWA'yı yeniden açın; eski açık sekmeleri yenileyin. Önbellek sürümü `lessogro-v30` oldu.
 
-Tam HTML ve dosya kodları: **[KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md)**.
-Entegrasyon, modal davranışları ve Supabase ayarları: **[SIFRE-SIFIRLAMA-KILAVUZU.md](SIFRE-SIFIRLAMA-KILAVUZU.md)**.
+Değişen beş dosyanın tam kodları: **[KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md)**.
+Mevcut publishable yapılandırması ve ortak Supabase istemcisi kullanılır. Bu güncelleme için SQL gerekmez. Uygulamayı HTTP/HTTPS üzerinden sunun.
 
-Mevcut Supabase publishable yapılandırması ve ortak istemci kullanılır. Bu güncelleme için SQL gerekmez. Kodları HTTP/HTTPS üzerinde sunun; yeni ES module dosyasını `file://` ile açmayın.
+## Özellik kılavuzları
 
-## Önceki özelliklerin kılavuzları
-
+- Şifre sıfırlama: [SIFRE-SIFIRLAMA-KILAVUZU.md](SIFRE-SIFIRLAMA-KILAVUZU.md)
 - Günlük Sikke / test ödülleri: [GUNLUK-SIKKE-KILAVUZU.md](GUNLUK-SIKKE-KILAVUZU.md)
 - İpucu ve reklam simülasyonu: [SIKKE-IPUCU-KILAVUZU.md](SIKKE-IPUCU-KILAVUZU.md)
 - Ana akış sesleri: [ANA-AKIS-SES-KILAVUZU.md](ANA-AKIS-SES-KILAVUZU.md)
 - Skor köprüsü: [SKOR-KOPRUSU-KILAVUZU.md](SKOR-KOPRUSU-KILAVUZU.md)
 - Görsel / lig: [RENDER-VE-LIG-KILAVUZU.md](RENDER-VE-LIG-KILAVUZU.md)
 
-Bu teslimde kaynak kod incelendi; canlı e-posta gönderimi veya şifre değiştirme testi yapılmadı.
+Auth kayıtları ve kaynak kod incelendi. Canlı e-posta gönderimi, şifre değiştirme veya otomatik test çalıştırılmadı; SMTP panelindeki bilgiler tarafımızdan değiştirilmedi.
