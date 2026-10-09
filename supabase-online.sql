@@ -199,5 +199,52 @@ do $$ begin
     alter publication supabase_realtime add table public.leaderboard;
   end if;
 end $$;
+-- v22: kazanılan puan sunucuda atomik UPSERT ile eklenir.
+-- İki cihaz aynı anda yazsa da toplam kaybolmaz; client_id yeniden gönderimi tekilleştirir.
+create or replace function public.lessogro_save_score(
+  p_username text,p_points integer,p_client_id text,p_week date default null,
+  p_first integer default null,p_retry integer default null,p_total integer default null
+)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid(); name text:=lower(trim(p_username));
+  w date:=public.lessogro_current_week(); pts integer:=p_points; position bigint;
+  r public.leaderboard%rowtype; receipt public.leaderboard_rounds%rowtype;
+  duplicate boolean:=false;
+begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501'; end if;
+  if name is null or name !~ '^[a-z0-9_]{3,20}$' or p_client_id is null
+    or length(p_client_id) not between 6 and 128 then raise exception 'INVALID_SCORE'; end if;
+  if pts is null or pts not between 0 and 100 then raise exception 'INVALID_SCORE'; end if;
+  if p_total is not null then
+    if p_first is null or p_retry is null or p_total not between 1 and 50
+      or p_first<0 or p_retry<0 or p_first+p_retry>p_total then raise exception 'INVALID_ROUND'; end if;
+    -- Quiz puanı mevcut 100 / tam doğru / tekrar ağırlığı formülüyle hesaplanır.
+    pts:=least(100,round((100.0/p_total)*(p_first+p_retry*0.48))::integer);
+  elsif p_first is not null or p_retry is not null then raise exception 'INVALID_ROUND'; end if;
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  select * into receipt from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id;
+  if found then
+    w:=receipt.week;pts:=receipt.points;duplicate:=true;
+  else
+    if p_week is not null and p_week<>w then raise exception 'EXPIRED_SCORE'; end if;
+    perform public.lessogro_claim_profile(name);
+    select * into r from public.leaderboard where user_id=uid and week=w;
+    insert into public.leaderboard_rounds(owner_id,client_id,points,week) values(uid,p_client_id,pts,w);
+    insert into public.leaderboard as lb(id,user_id,username,score,league,week,updated_at)
+      values(r.id,uid,name,pts,coalesce(r.league,'Tahta'),w,now())
+      on conflict(id) do update set
+        score=least(2147483647,coalesce(lb.score,0)::bigint+pts),updated_at=now()
+        where lb.user_id=uid and lb.week=w;
+  end if;
+  select * into r from public.leaderboard where user_id=uid and week=w;
+  if not found or r.username<>name then raise exception 'PROFILE_REQUIRED'; end if;
+  select count(*)+1 into position from (select distinct on (username) * from public.leaderboard
+    where week=w order by username,score desc nulls last,updated_at desc,id asc) lb
+    where lb.league=r.league and (coalesce(lb.score,0)>r.score or (coalesce(lb.score,0)=r.score and lb.username<r.username));
+  return jsonb_build_object('username',r.username,'rank',position,'points',pts,'score',r.score,
+    'totalPoints',r.score,'league',r.league,'week',w,'duplicate',duplicate);
+end $$;
+revoke all on function public.lessogro_save_score(text,integer,text,date,integer,integer,integer) from public,anon;
+grant execute on function public.lessogro_save_score(text,integer,text,date,integer,integer,integer) to authenticated;
 notify pgrst,'reload schema';
 commit;

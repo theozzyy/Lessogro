@@ -3,7 +3,6 @@
 (() => {
 const TOTAL = 6, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
 const PRAISE = ['Harika gidiyorsun!', 'Tam isabet!', 'Süpersin!', 'Muhteşem!'];
-const PENDING_KEY = 'Lessogro_ScorePending_v1';
 const POINTS_FULL = 100;                       // tur = 100 puan
 const g = id => document.getElementById(id);
 const lc = s => s.toLocaleLowerCase('tr'), uc = s => s.toLocaleUpperCase('tr');
@@ -11,18 +10,18 @@ const isCh = c => /^[\p{L}\p{N}]$/u.test(c);
 const prog = () => {
     try {
         const u = me() || '_guest', scoped = KEY + '::' + u;
-        const saved = localStorage.getItem(scoped);
+        const saved = StudyStorage.getItem(scoped);
         if (saved) return JSON.parse(saved) || {};
-        if (u !== '_guest' && !localStorage.getItem(KEY + '::migrated')) {
-            const old = JSON.parse(localStorage.getItem(KEY)) || {};
-            localStorage.setItem(scoped, JSON.stringify(old));
-            localStorage.setItem(KEY + '::migrated', u);
+        if (u !== '_guest' && !StudyStorage.getItem(KEY + '::migrated')) {
+            const old = JSON.parse(StudyStorage.getItem(KEY)) || {};
+            StudyStorage.setItem(scoped, JSON.stringify(old));
+            StudyStorage.setItem(KEY + '::migrated', u);
             return old;
         }
     } catch (e) { }
     return {};
 };
-const saveProg = p => { try { localStorage.setItem(KEY + '::' + (me() || '_guest'), JSON.stringify(p)); } catch (e) { } };
+const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + (me() || '_guest'), JSON.stringify(p)); } catch (e) { } };
 let S = null;
 
 const SVG = (p) => `<svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
@@ -101,7 +100,7 @@ function start() {
     const pick = StudyBank.take('test', list, TOTAL, me());
     const flip = Math.random() < .5;
     const qs = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
-    S = { user:me(), category:cat, queue:qs, total:qs.length, done:0, first:0, retryOk:0, combo:0, ended:false, ids:pick.map(f=>f.key) };
+    S = { clientId:crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2), user:me(), category:cat, queue:qs, total:qs.length, done:0, first:0, retryOk:0, combo:0, ended:false, ids:pick.map(f=>f.key) };
     g('cz-poolmeta').textContent = (cat || 'Tüm dersler') + ' · ' + list.length + ' farklı konu';
     g('cz-end').hidden = true; g('cz-play').hidden = false; g('cz-mascot').style.display = '';
     next();
@@ -222,68 +221,25 @@ function calcPoints(first, retry, total) {
     return Math.min(POINTS_FULL, Math.round(first * per + retry * per * 0.48));
 }
 const gradeOf = p => p >= 95 ? ['Kusursuz', 'crown'] : p >= 80 ? ['Harika', 'trophy'] : p >= 60 ? ['Çok iyi', 'medal'] : p >= 35 ? ['İyi gidiyor', 'target'] : ['Devam et', 'refresh'];
-const me = () => (typeof currentUser === 'string' && currentUser) ? currentUser : null;
-
-const pendingList=()=>{
-    try {
-        const list=JSON.parse(localStorage.getItem(PENDING_KEY));if(!Array.isArray(list))return [];
-        let changed=false;
-        for(const e of list)if(!e.clientId){e.clientId=crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2);changed=true;}
-        if(changed)localStorage.setItem(PENDING_KEY,JSON.stringify(list));
-        return list;
-    } catch {return [];}
-};
-const setPending = a => { try { localStorage.setItem(PENDING_KEY, JSON.stringify(a)); return true; } catch (e) { return false; } };
+const me = () => backendLeague.getUsername();
+const flushPending = () => backendLeague.flush();
 async function api(fn,body) {
-    if(fn==='submitScore')return LeagueBackend.submitRound(body);
-    if(fn==='getLeague')return LeagueBackend.getView(body.username,'league');
-    if(fn==='getLeaderboard')return LeagueBackend.getView(body.username,'global');
+    if(fn==='getLeague')return backendLeague.getView(body.username,'league');
+    if(fn==='getLeaderboard')return backendLeague.getView(body.username,'global');
+    if(fn==='submitScore')return backendLeague.submitRound(body);
     throw new Error('Bilinmeyen bulut işlemi');
 }
-// Tek gönderim kuyruğu; yeni turlar eklenirken önceki kayıtlar silinmez.
-let flushJob = null, flushAgain = false;
-const delivered = new Map();
-function flushPending() {
-    if (flushJob) { flushAgain = true; return flushJob; }
-    flushJob = (async () => {
-        const u = me(); if (!u) return;
-        for (let sent = 0; sent < 20; sent++) {
-            if(u!==me())break;
-            const identity=SupabaseLeague.identity();
-            const entry=pendingList().find(p=>p.username===u && (!p.ownerId || p.ownerId===identity?.ownerId));
-            if (!entry) break;
-            const signature = JSON.stringify(entry);
-            try {
-                const result = await api('submitScore', entry);
-                const list = pendingList(), at = list.findIndex(p => JSON.stringify(p) === signature);
-                let removed=true;
-                if (at >= 0) { list.splice(at,1); removed=setPending(list); }
-                if (entry.clientId) {
-                    if (delivered.size > 100) delivered.delete(delivered.keys().next().value);
-                    delivered.set(entry.clientId,result);
-                }
-                if(!removed){flushAgain=false;break;}
-                if(sent===19 && list.some(p=>p.username===u))flushAgain=true;
-            } catch (e) { break; } // Auth, oran sınırı ve ağ hataları kayıtları yok etmez.
-        }
-    })().finally(() => {
-        flushJob=null;
-        if(flushAgain){flushAgain=false;setTimeout(()=>flushPending(),300);}
-    });
-    return flushJob;
-}
-async function submitRound(first, retry, total) {
-    const u = me(); if (!u) return null;
-    const clientId = crypto.randomUUID?.() || Date.now() + '-' + Math.random().toString(36).slice(2);
-    const payload = {username:u, first, retry, total, clientId, ownerId:SupabaseLeague.identity()?.ownerId || null};
-    const list = pendingList(); list.push(payload);
-    if (!setPending(list)) {
-        // Depolama kapalıyken de çevrimiçi tur doğrudan gönderilebilir.
-        try{return await api('submitScore',payload);}catch{return {offline:true,storageFull:true};}
-    }
-    await flushPending();
-    const result = delivered.get(clientId); delivered.delete(clientId);
-    return result || {offline:true};
+
+function renderScoreResult(result,line=g('cz-rank')) {
+    if(!line?.isConnected || !result)return;
+    if(result.saved)line.innerHTML=`${Ico.html('medal',16)} Lig sıran: <b>#${Number(result.rank)}</b> <span class="mut">· ${Number(result.totalPoints ?? result.score)} haftalık puan</span>`;
+    else if(result.code==='SETUP_REQUIRED')line.textContent='Turun cihazda bekliyor. Bulut skor kurulumu tamamlanınca otomatik gönderilecek.';
+    else if(result.code==='ANONYMOUS_DISABLED')line.textContent='Turun cihazda bekliyor. Buluta göndermek için hesabına giriş yap.';
+    else if(result.code==='ACCOUNT_REQUIRED')line.textContent='Turun korunuyor. Bu rumuzun kendi hesabına giriş yaparak puanı gönderebilirsin.';
+    else if(result.code==='EXPIRED_SCORE')line.textContent='Tur önceki haftaya ait; yeni haftanın puanına eklenmedi.';
+    else if(result.storageFull)line.textContent='Turun bu oturumda bekliyor; tarayıcı kalıcı kayda izin vermedi.';
+    else if(result.pending)line.textContent='Turun cihazda kaydedildi; bağlantı gelince puanın gönderilecek.';
+    else line.textContent='Skor verisi gönderilemedi; yeni bir tur başlatabilirsin.';
 }
 
 function ring(p) {
@@ -300,6 +256,7 @@ function animateRing(e, p) {
 const REDUCED_MOTION = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function finish() {
+    if(!S || S.ended)return;
     S.ended = true;
     g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full');
     g('cz-play').hidden = true;
@@ -331,19 +288,24 @@ ${ring(pts)}
     g('cz-home').onclick = () => switchTab('reels');
     mood('happy'); sfx('win');
 
-    const line = g('cz-rank'), roundUser=me();
-    if (!me()) { line.innerHTML = `${Ico.html('lock', 16)} Sıralamaya girmek için giriş yapmalısın`; return; }
-    submitRound(S.first, S.retryOk, S.total).then(r => {
-        if (!line.isConnected || roundUser!==me()) return;
-        if (!r) return;
-        if (r.storageFull) line.innerHTML = `${Ico.html('info', 16)} Depolama dolu; turun sunucuya gönderilmek üzere kaydedilemedi.`;
-        else if (r.offline) line.innerHTML = `${Ico.html('wifioff', 16)} Turun cihazda kaydedildi; sunucuya gönderilmeyi bekliyor.`;
-        else line.innerHTML = `${Ico.html('medal', 16)} Lig sıran: <b>#${r.rank}</b> <span class="mut">${r.totalPoints != null ? '· ' + r.totalPoints + ' haftalık puan' : ''}</span>`;
+    const line=g('cz-rank'),roundId=S.clientId;
+    backendLeague.saveScore(pts,{
+        username:S.user || me(),clientId:roundId,
+        round:{first:S.first,retry:S.retryOk,total:S.total}
+    }).then(result=>{
+        if(S?.clientId!==roundId || !line.isConnected)return;
+        renderScoreResult(result,line);
+    }).catch(()=>{
+        if(S?.clientId===roundId && line.isConnected)line.textContent='Puan gönderimi bekliyor; derslere devam edebilirsin.';
     });
 }
 
 // ---------- Supabase lig ve genel sıralama ----------
 let boardBusy=false,boardAgain=false,boardScope='league',liveStop=null,liveState='CLOSED',refreshTimer=0,pollTimer=0;
+window.addEventListener('lessogro:score-saved',event=>{
+    if(S?.ended && S.clientId===event.detail.clientId)renderScoreResult(event.detail);
+});
+window.addEventListener('lessogro:leaderboard-refreshed',()=>{if(boardVisible())loadBoard(true);});
 const boardVisible=()=>g('cloze-page')?.classList.contains('active') && !g('cz-boardview').hidden && !document.hidden;
 function scheduleBoard() {
     if(!boardVisible())return;

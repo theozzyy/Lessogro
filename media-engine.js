@@ -1,12 +1,12 @@
 /* Lessogro Medya Motoru
    Katalog -> konuya ait CDN fotoğrafı -> sessiz video. Yerel medya dosyası yok.
-   CSS ders teması hiçbir harici isteğin sonucunu beklemez. */
+   CSS ders teması + konu şeması harici isteği beklemez; fotoğraf hazır olunca öne geçer. */
 (() => {
     'use strict';
     const catalog=window.StudyMediaCatalog || {}, states=new WeakMap(), targets=new WeakMap();
     const tracked=new Set(), owners=new Map(), failed=new Set();
     const byId=new Map(StudyBank.facts.map(f=>[f.id,f.key]));
-    const TIMEOUT=3000, motion=matchMedia('(prefers-reduced-motion: reduce)');
+    const TIMEOUT=5000, PHOTO_LIMIT=12000, SOURCE_LIMIT=20000, motion=matchMedia('(prefers-reduced-motion: reduce)');
     let badgeId=0, scheduled=0;
     const keyOf=n=>String(n.contentKey || n.key || byId.get(n.id) || 'user-'+n.id);
     const alive=s=>!s.disposed && states.get(s.img)===s;
@@ -102,17 +102,24 @@
         }
         s.panel.replaceChildren(...children);
     }
-    const localCredit={provider:'Lessogro',license:'CSS ders teması'};
+    const localCredit={provider:'Lessogro',license:'Konu şeması'};
     function local(s) {
         if(!alive(s))return;
         s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
         s.img.classList.add('media-fallback');s.root.dataset.mediaState='theme';
+        if(!s.schematic && s.entry && !s.quiz && window.StudyFallback) {
+            s.schematic=document.createElement('div');s.schematic.className='media-schematic';
+            StudyFallback.mount(s.schematic,s.note,{landscape:s.landscape});
+            s.root.insertBefore(s.schematic,s.img);
+        }
+        if(s.schematic)s.schematic.hidden=s.quiz;
         if(!s.video?.classList.contains('media-ready') && !s.photo?.classList.contains('media-ready'))
-            credit(s,localCredit,s.note.course+' için renk teması');
+            credit(s,s.schematic?localCredit:{provider:'Lessogro',license:'CSS ders teması'},
+                s.schematic?(s.entry?.topic || s.note.topic || s.note.course)+' için konu çizimi':s.note.course+' için renk teması');
     }
     async function photoFor(s) {
         if(s.entry) {
-            const resolved=await StudyMediaSources.resolve(s.entry,s.key,()=>s.root.classList.contains('active-reel')?2:visible(s)?1:0);
+            const resolved=await StudyMediaSources.resolve(s.entry,s.key,()=>!alive(s) || !s.img.isConnected?-1:s.root.classList.contains('active-reel')?2:visible(s)?1:0);
             if(resolved){s.note.bg=resolved.url;return {url:resolved.url,meta:resolved.attribution,fit:resolved.fit};}
             return null;
         }
@@ -131,7 +138,7 @@
                 const img=new Image();img.loading='eager';img.decoding='async';img.setAttribute('fetchpriority','low');
                 let done=false;
                 const finish=()=>{if(done)return;done=true;clearTimeout(timer);img.onload=null;img.onerror=null;resolve();};
-                const timer=setTimeout(()=>{img.removeAttribute('src');finish();},TIMEOUT);
+                const timer=setTimeout(()=>{img.removeAttribute('src');finish();},PHOTO_LIMIT);
                 s.cancelPrefetch=()=>{img.removeAttribute('src');finish();};
                 img.onload=finish;img.onerror=finish;img.src=url;
                 if(img.complete)finish();
@@ -139,12 +146,12 @@
         }).catch(()=>{});
     }
     async function showPhoto(s) {
-        if(!alive(s) || !s.started || s.quiz || s.phase==='loading')return;
+        if(!alive(s) || !s.started || s.quiz || ['resolving','loading','waiting'].includes(s.phase))return;
         s.cancelPhoto?.();const generation=++s.version;
-        let settled=false,image=null,url='';
-        s.phase='loading';s.root.dataset.mediaState='loading';
+        let settled=false,image=null,url='',timer=null,softTimer=null;
+        s.phase='resolving';s.root.dataset.mediaState='theme';
         const valid=()=>alive(s) && generation===s.version && !settled;
-        const cleanup=()=>{clearTimeout(timer);if(image){image.onload=null;image.onerror=null;}};
+        const cleanup=()=>{clearTimeout(timer);clearTimeout(softTimer);if(image){image.onload=null;image.onerror=null;}};
         const hide=()=>{
             if(image){image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');}
             s.primaryMeta=null;s.phase='theme';local(s);
@@ -156,8 +163,9 @@
             if(broken && url){failed.add(url);window.StudyMediaSources?.invalidate(s.key);}
             hide();
         };
-        // Süre, konu çözümlemesini de kapsar. Geç gelen callback temayı tekrar kapatamaz.
-        const timer=setTimeout(()=>fail(false),TIMEOUT);
+        // Kaynak bulma ve gerçek fotoğraf indirme ayrı sürelerdir.
+        // Kaynak API'si gecikse bile konu şeması ekranda hazır kalır.
+        timer=setTimeout(()=>fail(false),SOURCE_LIMIT);
         s.cancelPhoto=()=>{settled=true;cleanup();if(image && !image.classList.contains('media-ready')){image.hidden=true;image.removeAttribute('src');}s.phase='theme';};
         s.photo?.remove();s.photo=null;
         let photo;
@@ -166,6 +174,11 @@
         if(!photo){fail(false);return;}
         url=safeUrl(photo.url);
         if(!url || failed.has(url) || !own(url,s.key)){fail(false);return;}
+        clearTimeout(timer);s.phase='loading';s.root.dataset.mediaState='loading';
+        // Beş saniyede temiz şemaya geç. İndirme sürer; tam fotoğraf sonradan hazırsa göster.
+        // Bu süre aşıldığında bir load dinleyicisini kalıcı olarak iptal etmek eski kilidin nedeniydi.
+        softTimer=setTimeout(()=>{if(valid()){s.phase='waiting';local(s);}},TIMEOUT);
+        timer=setTimeout(()=>fail(false),PHOTO_LIMIT);
         // IntersectionObserver / warm kart seçimini zaten geciktirdi. Burada native lazy
         // kullanmak, ekran dışındaki bir sonraki görselin indirilmesini tekrar durdururdu.
         image=new Image();s.photo=image;image.className='media-photo';image.alt='';
@@ -301,7 +314,7 @@
         makeBadge(s);local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
-            s.cancelPhoto?.();s.cancelPrefetch?.();stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();
+            s.cancelPhoto?.();s.cancelPrefetch?.();stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();s.schematic?.remove();
             img.onload=null;img.onerror=null;lazyObserver?.unobserve(root);playbackObserver?.unobserve(root);
             tracked.delete(s);states.delete(img);if(targets.get(root)===s)targets.delete(root);
         };
@@ -312,7 +325,7 @@
     function warm(container){
         if(navigator.connection?.saveData || document.hidden)return;
         const s=container && targets.get(container);
-        if(s)start(s); // Tek sonraki kart: gerçek CDN bitmap'i eager olarak önceden indirilir.
+        if(s)prefetch(s); // Gelecek kartın kaynağı + bitmap; DOM gösterimi görünür olunca başlar.
     }
     function reveal(img) {
         const s=states.get(img);if(!s)return;

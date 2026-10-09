@@ -6,8 +6,8 @@
     const cfg=window.LessogroConfig || {}, CORE='id,username,score,league,updated_at';
     const CACHE='Lessogro_PublicBoard_v3::', PAGE=500;
     let schema=null,schemaJob=null,snapshotJob=null;
-    const read=key=>{try{return JSON.parse(localStorage.getItem(key));}catch{return null;}};
-    const save=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));}catch{}};
+    const read=key=>{try{return JSON.parse(StudyStorage.getItem(key));}catch{return null;}};
+    const save=(key,value)=>{try{StudyStorage.setItem(key,JSON.stringify(value));}catch{}};
     function weekAt(value=Date.now()) {
         const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(value));
         const p=Object.fromEntries(parts.map(part=>[part.type,part.value]));
@@ -106,7 +106,16 @@
         const league=own?.league || guessed;
         return {...scopeOf(data,scope==='global'?null:league,username),league,scope};
     }
-    window.StudyLeaderboard={getLeague:async(name='Tahta')=>scopeOf(await snapshot(),String(name).trim()),
+    let refreshJob=null;
+    function refresh() {
+        if(refreshJob)return refreshJob;
+        refreshJob=(async()=>{
+            if(snapshotJob)await snapshotJob.catch(()=>{});
+            if(schemaJob)await schemaJob.catch(()=>{});
+            schema=null;return snapshot();
+        })().finally(()=>{refreshJob=null;});return refreshJob;
+    }
+    window.StudyLeaderboard={refresh,getLeague:async(name='Tahta')=>scopeOf(await snapshot(),String(name).trim()),
         getLeaderboard:async()=>scopeOf(await snapshot()),getView};
     window.addEventListener('online',()=>{schema=null;});
 })();

@@ -5,7 +5,7 @@
   const CACHE='Lessogro_MediaURLs_v3',TTL=7*86400000,queue=[],jobs=new Map(),owners=new Map(),failures=new Map(),priorities=new Map();
   const directSeeds=new Map(Object.entries(window.StudyMediaCatalog || {}).filter(([,e])=>e.bg && e.attribution?.license)
     .map(([key,e])=>[key,{bg:e.bg,attribution:e.attribution}]));
-  let active=0,saved={},blockedUntil=0;try{saved=JSON.parse(localStorage.getItem(CACHE)) || {};}catch{}
+  let active=0,saved={},blockedUntil=0;try{saved=JSON.parse(StudyStorage.getItem(CACHE)) || {};}catch{}
   const clean=(value,max=180)=>{
     const doc=new DOMParser().parseFromString(String(value || ''),'text/html');
     doc.querySelectorAll('style,script,template').forEach(el=>el.remove());
@@ -24,16 +24,24 @@
     if(value.at && Date.now()-value.at<TTL && value.record?.url && claim(value.record,key))continue;
     delete saved[key];
   }
+  function saveCache() {
+    const recent=Object.entries(saved).filter(([,v])=>Date.now()-v.at<TTL)
+      .sort((a,b)=>b[1].at-a[1].at).slice(0,96);
+    StudyStorage.setItem(CACHE,JSON.stringify(Object.fromEntries(recent)));
+  }
   function persist(key,record) {
     saved[key]={at:Date.now(),record};
     const entry=StudyMediaCatalog[key];if(entry){entry.bg=record.url;entry.attribution=record.attribution;}
     const fact=StudyBank.facts.find(f=>f.key===key);if(fact)fact.bg=record.url;
-    try{localStorage.setItem(CACHE,JSON.stringify(saved));}catch{}
+    saveCache();
   }
   function pump() {
-    queue.sort((a,b)=>(priorities.get(b.key)?.() || 0)-(priorities.get(a.key)?.() || 0));
+    const priority=key=>Math.max(-1,...[...(priorities.get(key) || [])].map(fn=>fn()));
+    queue.sort((a,b)=>priority(b.key)-priority(a.key));
     while(active<2 && queue.length) {
-      const item=queue.shift();active++;
+      const item=queue.shift();
+      if(priority(item.key)<0){item.resolve(null);continue;}
+      active++;
       Promise.resolve().then(item.run).then(item.resolve,()=>item.resolve(null)).finally(()=>{active--;pump();});
     }
   }
@@ -90,8 +98,9 @@
       }
       const language=entry.sourceWiki?.language || 'tr';
       const titles=entry.sourceWiki?[entry.sourceWiki.title]:entry.wikiTitles;
-      let files=await articleFiles(language,titles,controller.signal);
-      if(entry.englishTitle)files.push(...await articleFiles('en',[entry.englishTitle],controller.signal));
+      const articles=await Promise.allSettled([articleFiles(language,titles,controller.signal),
+        entry.englishTitle?articleFiles('en',[entry.englishTitle],controller.signal):Promise.resolve([])]);
+      const files=articles.flatMap(result=>result.status==='fulfilled'?result.value:[]);
       let selected=pick(await fileRecords(files,entry,controller.signal),key);if(selected)return selected;
       const term=entry.englishTitle || entry.topic;
       // Sayısal cevap veya genel ders adına görsel aramak alakasız sonuç üretir.
@@ -129,7 +138,8 @@
     const ready=direct(entry,key);if(ready)return Promise.resolve(ready);
     if(!navigator.onLine || Date.now()<blockedUntil)return Promise.resolve(null);
     if(Date.now()-(failures.get(key) || 0)<60000)return Promise.resolve(null);
-    priorities.set(key,priority);
+    if(!priorities.has(key))priorities.set(key,new Set());
+    priorities.get(key).add(priority);
     if(jobs.has(key))return jobs.get(key);
     const task=new Promise(resolve=>{queue.push({key,resolve,run:()=>find(entry,key)});pump();}).then(record=>{
       if(record){record.url=directUrl(record.url);persist(key,record);}else failures.set(key,Date.now());return record;
@@ -138,7 +148,7 @@
   function invalidate(key) {
     delete saved[key];failures.set(key,Date.now());
     const entry=StudyMediaCatalog[key];if(entry){entry.bg='';entry.attribution=null;}
-    try{localStorage.setItem(CACHE,JSON.stringify(saved));}catch{}
+    saveCache();
   }
   window.addEventListener('online',()=>{
     failures.clear();blockedUntil=0;

@@ -7,8 +7,8 @@
     const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1';
     let weekCache=null, upsertJob=null;
     const upsertResults=new Map();
-    const read=(key,fallback=null)=>{try{return JSON.parse(localStorage.getItem(key)) || fallback;}catch{return fallback;}};
-    const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{return false;}};
+    const read=(key,fallback=null)=>{try{return JSON.parse(StudyStorage.getItem(key)) || fallback;}catch{return fallback;}};
+    const write=(key,value)=>{try{return StudyStorage.setItem(key,JSON.stringify(value));}catch{return false;}};
     function weekHint() {
         const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
         const value=Object.fromEntries(parts.map(p=>[p.type,p.value]));
@@ -30,10 +30,10 @@
     const listeners=new Set(), statusListeners=new Set();
     const error=(code,message)=>Object.assign(new Error(message),{code});
     const nameOf=value=>String(value || '').trim().toLowerCase();
-    function cachedIdentity() {try{return JSON.parse(localStorage.getItem(AUTH_CACHE));}catch{return null;}}
+    function cachedIdentity() {try{return JSON.parse(StudyStorage.getItem(AUTH_CACHE));}catch{return null;}}
     function remember(user,row) {
         profile={...row,ownerId:user.id};
-        try{localStorage.setItem(AUTH_CACHE,JSON.stringify({username:row.username,ownerId:user.id,league:row.league,week:row.week}));}catch{}
+        try{StudyStorage.setItem(AUTH_CACHE,JSON.stringify({username:row.username,ownerId:user.id,league:row.league,week:row.week}));}catch{}
         return profile;
     }
     function sdk() {
@@ -67,11 +67,11 @@
         // SDK bekleyen eşzamanlı çağrılar tek istemci ve tek Auth oturumu kullanır.
         if(client)return client;
         client=api.createClient(cfg.supabaseUrl,key,{global:{fetch:timedFetch},
-            auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:AUTH_STORAGE},
+            auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:AUTH_STORAGE,storage:StudyStorage},
             realtime:{params:{eventsPerSecond:5}}});
         client.auth.onAuthStateChange((event,session)=>{
             if(profile && session?.user.id!==profile.ownerId)profile=null;
-            if(event==='SIGNED_OUT') {profile=null;try{localStorage.removeItem(AUTH_CACHE);}catch{}}
+            if(event==='SIGNED_OUT') {profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}}
             // Callback içinde Auth/API çağrısı yapma; SDK kilidinden çıkınca uygulamaya bildir.
             setTimeout(()=>window.dispatchEvent(new CustomEvent('lessogro:cloud-auth',{detail:{event,userId:session?.user.id || null}})),0);
         });
@@ -121,7 +121,7 @@
     }
     async function restore() {
         const c=await getClient(), {data,error:e}=await c.auth.getSession();if(e)throw e;
-        if(!data.session){profile=null;try{localStorage.removeItem(AUTH_CACHE);}catch{}return read(GUEST);}
+        if(!data.session){profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}return read(GUEST);}
         return myProfile(true);
     }
     async function enterGuest() {
@@ -134,7 +134,7 @@
                 const result=await c.auth.signInAnonymously({options:{data:{username:guest.username}}});if(result.error)throw result.error;
             }
             const result=await myProfile(true);
-            try{localStorage.removeItem(GUEST);}catch{}return result;
+            try{StudyStorage.removeItem(GUEST);}catch{}return result;
         } catch {return guest;} // Anonim Auth kapalı veya ağ yok: dersler cihazda açılır.
     }
     async function signOut() {
@@ -142,7 +142,7 @@
             const c=await getClient(), {error:e}=await c.auth.signOut({scope:'local'});if(e)throw e;
         } finally {
             profile=null;
-            try{localStorage.removeItem(GUEST);localStorage.removeItem(AUTH_CACHE);localStorage.removeItem(AUTH_STORAGE);localStorage.removeItem(AUTH_STORAGE+'-code-verifier');}catch{}
+            try{StudyStorage.removeItem(GUEST);StudyStorage.removeItem(AUTH_CACHE);StudyStorage.removeItem(AUTH_STORAGE);StudyStorage.removeItem(AUTH_STORAGE+'-code-verifier');}catch{}
         }
     }
     // Toplam puan UPSERT'i. Quiz turları atomik submitRound kullanır.

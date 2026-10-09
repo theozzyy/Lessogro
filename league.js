@@ -35,9 +35,9 @@ async function render(box,user,api,options={}) {
         data=await api(scope==='global'?'getLeaderboard':'getLeague',{username:user || ''});
         if(!Array.isArray(data?.rows))throw new Error('Sıralama verisi eksik');
         cached=data.source==='cache';
-        if(data.source==='supabase')try{localStorage.setItem(cacheKey,JSON.stringify(data));}catch{}
+        if(data.source==='supabase')try{StudyStorage.setItem(cacheKey,JSON.stringify(data));}catch{}
     } catch(e) {
-        problem=e;try{data=JSON.parse(localStorage.getItem(cacheKey));cached=Array.isArray(data?.rows);if(!cached)data=null;}catch{}
+        problem=e;try{data=JSON.parse(StudyStorage.getItem(cacheKey));cached=Array.isArray(data?.rows);if(!cached)data=null;}catch{}
     }
     if(requests.get(box)!==version || !box.isConnected)return;
     const tier=TIERS.find(t=>t.n===data?.league) || {n:data?.league || 'Tahta',i:'trophy',c:'#9aa3ad',d:'Bulut sıralaması'};

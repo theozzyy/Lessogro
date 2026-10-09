@@ -47,8 +47,8 @@
     const valid = f => f && locate(f.text, f.blank) >= 0 && Array.isArray(f.wrong)
         && f.wrong.length >= 3 && new Set([f.blank, ...f.wrong.slice(0,3)].map(normalize)).size === 4;
     const keyOf = f => String(f.contentKey || f.key || ('note-' + f.id));
-    const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } };
-    const write = (key, data) => { try { localStorage.setItem(key, JSON.stringify(data)); } catch { /* Bellekteki seçim yine tekildir. */ } };
+    const read = (key, fallback) => { try { return JSON.parse(StudyStorage.getItem(key)) || fallback; } catch { return fallback; } };
+    const write = (key, data) => { try { StudyStorage.setItem(key, JSON.stringify(data)); } catch { /* Bellekteki seçim yine tekildir. */ } };
     const memory = new Map();
     const prefix = user => 'Lessogro_ContentHistory_v1::' + (user || '_guest');
     function stateFor(track, user) {

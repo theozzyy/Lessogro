@@ -4,11 +4,9 @@
 // ---------- Yardımcılar ----------
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const load = (k, fb) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? fb : v; } catch (e) { return fb; } };
-const store = (k, v) => {
-    try { localStorage.setItem(k, JSON.stringify(v)); return true; }
-    catch (e) { console.warn('Kayıt başarısız:', e); showToast('Depolama doldu, kayıt yapılamadı.'); return false; }
-};
+const load = (k, fb) => { try { const v = JSON.parse(StudyStorage.getItem(k)); return v == null ? fb : v; } catch { return fb; } };
+// Açılış, seri ve arka plan kayıtları kullanıcıya depolama hatası yağdırmaz.
+const store = (k, v) => StudyStorage.setItem(k, JSON.stringify(v));
 const shuffle = a => { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -184,7 +182,7 @@ const MAX_REELS = 12;
 const STREAK_GOAL = 5;
 
 let registeredUsers = load(USERS_KEY, []);
-let currentUser = localStorage.getItem(SESSION_KEY);
+let currentUser = StudyStorage.getItem(SESSION_KEY);
 // Her hesabın beğeni / kayıt / seri / test verisi KENDİ anahtarında tutulur (anahtar::kullanici)
 const userKey = k => k + '::' + currentUser;
 const loadUser = (k, fb) => currentUser ? load(userKey(k), fb) : fb;
@@ -202,6 +200,7 @@ let cardCounter = 0;
 let activeUid = null;
 
 // ---------- Veritabanı: sürümleme + kalıcı kimlikler ----------
+let defaultComments = new Map();
 function buildDatabase() {
     const source = StudyBank.facts;
     const compliments = [
@@ -224,24 +223,38 @@ function buildDatabase() {
     }));
 }
 
+// Hazır ders metinleri, URL'ler ve şemalar JS dosyalarında durur; localStorage'a kopyalanmaz.
+// Aynı anahtardaki eski büyük kayıt küçük kayıtla değiştirilir: çift kopya/quota gerektirmez.
+function compactDatabase(items) {
+    const posts=items.filter(n=>n && n.id>1e11);
+    const comments={};
+    for(const note of items) {
+        if(!defaultComments.has(note.id) || !Array.isArray(note.comments))continue;
+        if(JSON.stringify(note.comments)!==defaultComments.get(note.id))comments[note.id]=note.comments;
+    }
+    return {format:'user-data-v1',v:DATA_VERSION,posts,comments};
+}
 function loadDatabase() {
-    const raw = load(DB_KEY, null);
-    const isNew = !raw || raw.v !== DATA_VERSION || !Array.isArray(raw.items) || !raw.items.length;
-    if (!isNew) return raw.items;
-
-    const fresh = buildDatabase();
-    // Kullanıcının kendi ürettiği içerik ve yorumları koru
-    const old = (raw && Array.isArray(raw.items)) ? raw.items : (Array.isArray(raw) ? raw : []);
-    const mine = old.filter(n => n && n.id > 1e11);   // kullanıcı gönderileri (id = Date.now())
-    const oldComments = {};
-    old.forEach(n => { if (n && n.comments && n.comments.length) oldComments[n.id] = n.comments; });
-    fresh.forEach(n => { if (oldComments[n.id]) n.comments = oldComments[n.id]; });
-    const merged = fresh.concat(mine);
-    store(DB_KEY, { v: DATA_VERSION, items: merged });
+    const raw=load(DB_KEY,null),fresh=buildDatabase();
+    defaultComments=new Map(fresh.map(n=>[n.id,JSON.stringify(n.comments)]));
+    const old=Array.isArray(raw?.items)?raw.items:Array.isArray(raw)?raw:[];
+    const compact=raw?.format==='user-data-v1';
+    const posts=(compact && Array.isArray(raw.posts)?raw.posts:old.filter(n=>n && n.id>1e11));
+    const comments=compact && raw.comments && typeof raw.comments==='object'?raw.comments:{};
+    if(!compact)for(const note of old)if(note && Array.isArray(note.comments))comments[note.id]=note.comments;
+    for(const note of fresh)if(Array.isArray(comments[note.id]))note.comments=comments[note.id];
+    const merged=fresh.concat(posts);
+    if(raw && !compact)store(DB_KEY,compactDatabase(merged));
     return merged;
 }
 let notesDatabase = loadDatabase();
-const saveDB = () => store(DB_KEY, { v: DATA_VERSION, items: notesDatabase });
+const saveDB = (notify=true) => {
+    const saved=store(DB_KEY,compactDatabase(notesDatabase));
+    if(!saved && notify)showToast(StudyStorage.issue==='quota'
+        ? 'Tarayıcının site kayıt sınırına ulaşıldı. Bu değişiklik yalnız bu oturumda tutuluyor.'
+        : 'Tarayıcı kalıcı kayda izin vermiyor. Bu değişiklik yalnız bu oturumda tutuluyor.');
+    return saved;
+};
 
 // ---------- Günlük seri (yerel saat dilimine göre) ----------
 const dateStr = (d = new Date()) => {
@@ -731,9 +744,10 @@ const svgComment = `<svg viewBox="0 0 24 24" width="28" height="28" fill="none" 
 const svgShare = `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>`;
 
 function preloadNextImage(el) {
-    // Motor bir sonraki kartın gerçek resmini indirir; tek kartlık ön yükleme.
-    if (!el || document.hidden) return;
-    StudyPhotos.warm(el.nextElementSibling);
+    if(!el || document.hidden || navigator.connection?.saveData)return;
+    // Gelecek beş kartın hem kaynak adresi hem gerçek resmi önceden hazırlanır.
+    let next=el.nextElementSibling;
+    for(let count=0;next && count<5;count++,next=next.nextElementSibling)StudyPhotos.warm(next);
 }
 
 function createReelElement(note, targetContainer = reelsContainer, isModal = false) {
@@ -930,6 +944,11 @@ function answerQuiz(btn, uid, userChoice) {
     saveUser(QUIZ_KEY, quizStats);    // quiz sonucu hesaba özel saklanır
     feedback.style.display = 'block';
     updateQuizStatUI();
+    // Hızlı testte doğru cevap +10 puan; aynı kart ikinci kez yanıtlanamaz.
+    if(isCorrect)backendLeague.saveScore(10,{
+        username:backendLeague.getUsername(),
+        clientId:note.scoreClientId || (note.scoreClientId=crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2))
+    }).catch(()=>{});
 }
 
 async function shareNote(id) {
@@ -1084,18 +1103,16 @@ function setCategory(course, chipElement) {
 // Eski sürümde tüm hesaplar aynı anahtarları paylaşıyordu: bu eski veri bir kez, mevcut/ilk hesaba taşınır
 // ve paylaşılan anahtarlar silinir; böylece yeni açılan hesaplar sıfırdan başlar.
 function migrateLegacyData() {
-    const legacy = [LIKES_KEY, SAVES_KEY, STREAK_KEY, QUIZ_KEY];
-    if (!legacy.some(k => localStorage.getItem(k) !== null)) return;
-    const owner = (registeredUsers[0] && registeredUsers[0].username) || currentUser;
-    if (owner) {
-        legacy.forEach(k => {
-            const v = localStorage.getItem(k);
-            if (v !== null && localStorage.getItem(k + '::' + owner) === null) {
-                try { localStorage.setItem(k + '::' + owner, v); } catch (e) { }
-            }
-        });
+    const legacy=[LIKES_KEY,SAVES_KEY,STREAK_KEY,QUIZ_KEY];
+    const owner=(registeredUsers[0] && registeredUsers[0].username) || currentUser;
+    if(!owner)return;
+    for(const key of legacy) {
+        const value=StudyStorage.getItem(key),target=key+'::'+owner;
+        if(value===null)continue;
+        // Kaynak ancak aynı veri hedefte kalıcı olarak kaydedilebilirse silinir.
+        const targetValue=StudyStorage.getItem(target);
+        if(targetValue===value && StudyStorage.isPersistent(target) || targetValue===null && StudyStorage.setItem(target,value))StudyStorage.removeItem(key);
     }
-    legacy.forEach(k => localStorage.removeItem(k));
 }
 
 function loadUserState() {
@@ -1157,7 +1174,7 @@ async function handleAuth() {
 function loginSuccess(username) {
     cloudNeedsUsername=false;
     currentUser = username;
-    localStorage.setItem(SESSION_KEY, currentUser);
+    StudyStorage.setItem(SESSION_KEY, currentUser);
     $('setup-page').style.display = 'none';
     $('display-username').textContent = '@' + currentUser;
     $('setup-password').value = ''; $('setup-username').value = ''; $('setup-email').value = '';
@@ -1173,7 +1190,7 @@ function loginSuccess(username) {
 
 function logout() {
     askConfirm('Çıkış yap', 'Hesabınızdan çıkış yapmak istediğinize emin misiniz?', () => {
-        localStorage.removeItem(SESSION_KEY);
+        StudyStorage.removeItem(SESSION_KEY);
         currentUser = null;
         SupabaseLeague.signOut().catch(() => {});
         window.dispatchEvent(new Event('lessogro:account-ready'));
@@ -1351,7 +1368,7 @@ function showProfilePic(src) {
     profilePlaceholder.style.display = 'none';
 }
 function loadProfilePic() {
-    const saved = currentUser ? localStorage.getItem('LessogroPP_' + currentUser) : null;
+    const saved = currentUser ? StudyStorage.getItem('LessogroPP_' + currentUser) : null;
     if (saved) showProfilePic(saved);
     else if (profileImage) { profileImage.style.display = 'none'; profilePlaceholder.style.display = 'flex'; }
 }
@@ -1369,8 +1386,8 @@ $('pp-upload').addEventListener('change', e => {
             canvas.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, size, size);
             const data = canvas.toDataURL('image/jpeg', 0.8);
             // DİKKAT: burada store() kullanılmaz — JSON sarmalaması data URL'yi bozar
-            try { localStorage.setItem('LessogroPP_' + currentUser, data); }
-            catch (err) { showToast('Depolama dolu, fotoğraf kaydedilemedi.'); return; }
+            const saved=StudyStorage.setItem('LessogroPP_' + currentUser,data);
+            if(!saved){showProfilePic(data);showToast('Fotoğraf bu oturumda gösteriliyor; tarayıcı kalıcı kayda izin vermedi.');return;}
             showProfilePic(data);
             showToast('Profil fotoğrafı güncellendi.');
         };
@@ -1388,7 +1405,7 @@ const COURSES = ["Tarih", "Coğrafya", "Vatandaşlık", "Müzecilik", "Edebiyat"
 // herkese açmak istersen STUDIO_OPEN değerini true yap.
 const STUDIO_OPEN = false;
 let studioImage = null, studioAudio = null;
-try { localStorage.removeItem('Lessogro_CreatorMode'); } catch (e) { }   // eski ayarı temizle
+try { StudyStorage.removeItem('Lessogro_CreatorMode'); } catch (e) { }   // eski ayarı temizle
 
 function applyStudioAccess() {
     const form = $('add-note-form');
@@ -1502,7 +1519,7 @@ function onStudioSubmit(e) {
         fakeLikes: 0,
         comments: []
     });
-    if (!saveDB()) { notesDatabase.shift(); return; }
+    if (!saveDB(false)) { notesDatabase.shift(); saveDB(false); showToast('Gönderi kalıcı kaydedilemedi. Formdaki içeriğin korunuyor.'); return; }
     e.target.reset();
     $('bg-preview').textContent = ''; $('audio-preview').textContent = '';
     studioImage = null; studioAudio = null;
@@ -1562,13 +1579,13 @@ function hideInstallBanner() {
 }
 function dismissInstallBanner() {
     hideInstallBanner();
-    try { localStorage.setItem(INSTALL_DISMISS_KEY, String(Date.now())); } catch (e) { }
+    try { StudyStorage.setItem(INSTALL_DISMISS_KEY, String(Date.now())); } catch (e) { }
 }
 function maybeShowInstallBanner() {
     const b = $('install-banner');
     if (!b || isStandalone()) return;
     let last = 0;
-    try { last = Number(localStorage.getItem(INSTALL_DISMISS_KEY)) || 0; } catch (e) { }
+    try { last = Number(StudyStorage.getItem(INSTALL_DISMISS_KEY)) || 0; } catch (e) { }
     if (Date.now() - last < 7 * 86400000) return;              // kapatılınca 7 gün sorma
     if (!deferredInstall && !isIOS()) return;                  // Android/PC: tarayıcı hazır olunca; iOS: her zaman
     if ($('setup-page').style.display === 'flex') return;      // giriş ekranındayken rahatsız etme
@@ -1614,7 +1631,7 @@ async function syncCloudAccount() {
         if (account && account.username !== currentUser) loginSuccess(account.username);
         else if (account) window.dispatchEvent(new Event('lessogro:account-ready'));
         else if (!account && currentUser) {
-            currentUser = null; localStorage.removeItem(SESSION_KEY);
+            currentUser = null; StudyStorage.removeItem(SESSION_KEY);
             loadUserState(); checkUserSetup(); updateProfileUI(); syncFeedButtons();
             window.dispatchEvent(new Event('lessogro:account-ready'));
         }

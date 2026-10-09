@@ -96,7 +96,7 @@
 .media-surface .media-photo[hidden],.media-surface .media-video[hidden],
 .media-surface .media-fallback[hidden] {display:none!important}
 .media-surface .media-photo.media-ready {opacity:1!important;filter:none!important}
-.media-surface .media-photo.media-fit-contain {background:#eef3f8}
+.media-surface .media-photo.media-fit-contain {background:#182533}
 .reel-item.media-surface .media-photo.media-fit-contain {animation:none;transform:none}
 .media-surface[data-media-state="loading"] .media-photo,
 .media-surface[data-media-state="theme"] .media-photo {opacity:0!important;filter:none!important}
@@ -104,3 +104,15 @@
 @media (prefers-reduced-motion:reduce) {
     .media-surface .media-photo,.media-surface .media-video {transition:none}
 }
+
+/* Ağdan bağımsız gerçek konu çizimi. SVG DOM'da üretilir, depolamaya yazılmaz. */
+.media-schematic {
+    position:absolute;inset:0;z-index:0;pointer-events:none;
+    width:100%;height:100%;opacity:1;transition:opacity .28s ease;
+}
+.media-schematic[hidden] {display:none!important}
+.media-schematic svg {display:block;width:100%;height:100%}
+.media-surface[data-media-state="ready"] .media-schematic {opacity:0}
+.grid-note .media-schematic svg {width:100%;height:100%}
+.cz-visual .media-schematic {height:var(--media-height)}
+@media (prefers-reduced-motion:reduce) {.media-schematic {transition:none}}

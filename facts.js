@@ -1,7 +1,7 @@
 /* Lessogro v20: değişmeyen ders havuzu + kart başına açık konu ve doğrudan CDN eşlemesi.
    Bilinen görseller API aranmadan yüklenir. Diğerleri aynı konu üzerinden çözülür;
    harici kaynak gecikirse CSS ders teması kalır. Medya dosyası depolanmaz. */
-const FACTS_VERSION = 11;
+const FACTS_VERSION = 12;
 
 // bg/videoUrl, fit, attribution. Commons formatı korunur; Unsplash WebP destekler.
 window.LessogroMediaExamples = {
@@ -683,7 +683,14 @@ window.LessogroMediaExamples = {
   "legacy-10101": {
     "topic": "Skinner ve edimsel koşullanma",
     "englishTitle": "Operant conditioning",
-    "reset": true
+    "reset": true,
+    "bg": "https://upload.wikimedia.org/wikipedia/commons/3/3f/B.F._Skinner_at_Harvard_circa_1950.jpg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons", "author": "Silly rabbit", "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    }
   },
   "legacy-10102": {
     "topic": "Stroop etkisi",

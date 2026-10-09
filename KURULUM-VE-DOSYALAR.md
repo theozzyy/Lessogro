@@ -1,78 +1,68 @@
-# Lessogro v20 — görsel render ve lig düzeltmesi
+# Lessogro v22 — Puan yazımı ve beş kart ön yükleme
 
-## Kullanım
+## Yapılacaklar
 
-ZIP içindeki `dersreels` klasörünün dosyalarını projenin köküne birlikte yükleyin. Vercel giriş dosyası `index.html` olmalı. Yeni `leaderboard-reader.js` dosyasını da ekleyin. Yayın sonrasında sayfayı yeniden yükleyin; telefonda açık PWA'yı kapatıp yeniden açın.
+1. Supabase **SQL Editor**'da bu paketin **`supabase-online.sql` dosyasının tamamını** bir kez çalıştırın. Yalnız en sondaki yeni fonksiyonu çalıştırmak yeterli değildir: canlı tabloda `user_id` yok ve eski puan fonksiyonları kurulu değil. Betik eksik alanları, kendi satırına yazma yetkilerini, haftalık benzersizliği, makbuz tablosunu ve puan fonksiyonlarını birlikte kurar. Mevcut satırlar silinmez.
+2. Rumuzla giriş yapan misafirlerin de puan yazması için Supabase **Authentication → Sign In / Providers → Anonymous Sign-Ins** ayarını etkinleştirin. E-posta/şifreyle giriş yapan kullanıcılar mevcut Auth oturumunu kullanır. Anonim giriş, publishable anahtardan ayrı bir oyuncu kimliği oluşturur: [Supabase açıklaması](https://supabase.com/docs/guides/auth/auth-anonymous).
+3. ZIP'teki `dersreels` klasörünün bütün dosyalarını proje köküne birlikte yükleyin. `index.html` kökte kalmalı. Vercel yayını bitince PWA'yı kapatıp açın veya sayfayı yeniden yükleyin. Kabuk sürümü `lessogro-v22`.
 
-Canlı sürümün `config.js` dosyası korundu. Publishable anahtarın `0O0` dizisi ve mevcut yapılandırma alanları değişmedi.
+SQL bu çalışma sırasında canlı veritabanında çalıştırılmadı. Erişilen salt okunur uçlar `leaderboard.user_id` için **42703**, `lessogro_current_week` için **PGRST202** döndürdü. Liste okumasının çalışması, puan yazma altyapısının kurulu olduğu anlamına gelmiyor.
 
-## Görsel yükleme
+## Skor köprüsü
 
-- `facts.js`: 165 eski kartın gerçek konu adı açıkça tanımlandı. Sadece cevap sözcüğünü arayıp farklı bir konuya gitme sorunu giderildi. Mevcut 745 bilgi kartının ders metinleri, cevapları ve kimlikleri korundu.
-- 72 farklı kart için sanatçı/kaynak/lisans bilgisiyle doğrudan CDN URL'si eklendi. Bu kartlarda fotoğrafı göstermek için Wikipedia API'si beklenmez.
-- Diğer 673 kartın görseli kendi kavramı üzerinden çözümlenir. API hız sınırı, bağlantı hatası veya uygun kaynak bulunamaması halinde kategorinin renk teması gösterilir.
-- Görsel yükleme için **toplam 3 saniye** ayrılır. Bu süre konu çözümlemesini ve resmin indirilmesini birlikte kapsar. Süre aşımında resim gizlenir, `src` kaldırılır ve tema görünür kalır. Geç gelen yanıt ekrandaki durumu değiştirmez.
-- `onload` yanında `complete`, `naturalWidth` ve `naturalHeight` kontrol edilir. Önbellekten gelen görseller de açılır. `decode()` arayüzün görünmesini bekleten bir koşul değildir.
-- Fotoğrafın hazır hali `filter:none` ve `opacity:1` ile gösterilir; geçiş süresi 280 ms'dir. Kırık resim simgesi gösterilmez.
-- Kart seçimi IntersectionObserver ile geciktirilir. Seçilmiş kartın resmi `eager` indirilir; native lazy ikinci bir bekleme oluşturmaz. Akışta tek sonraki kartın gerçek resmi önceden indirilir. Veri tasarrufu açıkken ekran dışı ön yükleme yapılmaz.
-- Harita/şemalarda `contain`, fotoğraflarda `cover` kullanılır. Şemalar büyütme animasyonundan çıkarıldı ve açık renk zeminle okunur tutuldu. Fotoğrafların mevcut yumuşak hareketi, sessiz video ve azaltılmış hareket tercihi korundu.
-- Quiz görsellerinin cevap açıklanmadan önce gizlenmesi korundu; bitmap önceden hazırlanabilir.
-- Kaynak rozeti kaynak/lisans bağlantılarını içerir. HTML, CSS ve ham makine mesajları sanatçı adı olarak gösterilmez.
+`backend-league.js` artık `window.backendLeague` ve geriye uyumluluk için `window.LeagueBackend` olarak aynı servisi sunar:
 
-### CDN formatları
+```js
+const result = await backendLeague.saveScore(75, {
+    username: backendLeague.getUsername(),
+    clientId: crypto.randomUUID(),
+    round: { first: 4, retry: 1, total: 6 }
+});
+// round verilirse gerçek puan sunucuda mevcut formülle hesaplanır.
+// 4 doğru + 1 tekrar doğru, 6 soru: yaklaşık 75 puan.
+```
 
-Wikimedia'nın desteklediği 960 px thumbnail boyutu kullanılır. Commons görseline çalışmayan bir `.webp` uzantısı eklenmez; kaynağın JPEG/PNG biçimi korunur. Unsplash örneği `fm=webp&fit=crop&w=720&h=1280&q=62` kullanır. 720 × 1280, 9:16 oranındadır. Özgün harita ve şemalar kırpılmadan gösterilir.
+- `saveScore(points, options)` **kazanılan puanı** alır; toplam skoru almaz. Tek işlem 0–100 puan aralığındadır. `round` verildiğinde istemcinin puanı yerine mevcut quiz formülü sunucuda hesaplanır: tur en çok 100, ilk doğru tam, tekrar doğru 0,48 ağırlık.
+- Var olan cihaz/profil rumuzu kullanılır. Hiçbiri yoksa localStorage'a `Kullanıcı_1234` biçiminde dört haneli rumuz kaydedilir. Mevcut kullanıcı adı kuralları gereği bulut anahtarı ASCII/küçük harf biçiminde `kullanici_1234` olur. Bu rumuz her soruda yeniden üretilmez.
+- Auth oturumu yoksa anonim Supabase oturumu açılır. Başka bir kullanıcıya ait satır salt isim eşleşmesiyle devralınmaz. Üretilen rumuz çakışırsa yeni dört haneli rumuz denenir.
+- `lessogro_save_score` SQL fonksiyonu kendi oyuncu satırına **`ON CONFLICT(id) DO UPDATE`** ile mevcut puan + kazanılan puan yazar. Güncelleme veritabanında tek işlem olduğu için eşzamanlı iki cihazın puanı birbirini ezmez. Kullanıcının ligi korunur; yeni oyuncu Tahta'da başlar.
+- Her turun `clientId` değeri tur başında bir kez oluşturulur. Aynı makbuz yeniden gelirse puan ikinci kez eklenmez. Eski bekleyen tur kuyruğu aynı `Lessogro_ScorePending_v1` anahtarında devralınır.
+- Çevrimdışı veya kurulum eksikse kayıt kuyrukta kalır. Bağlantı geldiğinde, hesaba giriş yapıldığında ve Lig sekmesi açıldığında tekrar gönderilir. Depolama engellenmişse yalnız açık oturumun bellek yedeği kullanılabilir.
+- Önceki haftaya ait yeni gönderimler güncel haftaya taşınmaz. Süresi geçmiş kuyruk kayıtları korunur ve yeni turların gönderimini engellemez.
+- Başarılı yazı `lessogro:score-saved` olayını üretir. Sonuç ekranı sunucunun puan/sırasını gösterir; sıralama okuyucusu yeniden sorgulanır. `lessogro:leaderboard-refreshed` ile açık Lig listesi yenilenir. Mevcut Realtime aboneliği korunur.
 
-Görsel `<img>` ile doğrudan yüklenir; `crossOrigin` zorlanmaz. Wikipedia metadata istekleri `origin=*` ve `credentials:omit` kullanır. API 429 verirse sorgular 60 saniye bekletilir; hazır CDN bağlantıları bundan etkilenmez.
+### Eski kimliksiz satırlar
 
-Kaynaklar: [MediaWiki thumbnail boyutları](https://www.mediawiki.org/wiki/Common_thumbnail_sizes/en), [MDN complete kontrolü](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/complete), [Unsplash lisansı](https://unsplash.com/license).
+Mevcut beş sütunlu tablonun `user_id` içermeyen eski satırlarını bir cihazdaki rumuzla güvenli biçimde ilişkilendirmek mümkün değildir. SQL bunları silmez veya rastgele Auth hesaplarına devretmez. Aynı rumuz eski kimliksiz satırda varsa o satırın sahibinin Auth UUID'si yönetici tarafından doğrulanıp bağlanmalıdır; başka bir gerçek kullanıcının puanını güncelleme izni verilmez.
 
-## Lig neden görünmüyordu?
+## Test bitişi
 
-9 Ekim 2026 tarihinde paylaşılan Vercel kaynak dosyaları ve Supabase'in herkese açık okuma uçları incelendi:
+- `cloze.js`: Tur başında kalıcı `clientId`; `finish()` içinde `backendLeague.saveScore(...)`; iki kez bitiş tetiklenmesine karşı koruma. Mevcut boşluk doldurma/çoktan seçmeli soru akışı, sesler, maskotlar ve puan formülü korunur.
+- `app.js`: Hızlı Test kartında doğru cevap +10 puan gönderir; yanlış cevap puan eklemez. Aynı kart yeniden cevaplanamaz. Normal bilgi kartını yalnız görüntülemek puan kazandırmaz.
+- Eski `cloze.js` puan kuyruğunu ayrıca bırakmayın. Tam güncellenmiş dosyada tek kuyruk backend'e taşındı; paralel iki kayıt köprüsü çalıştırılmaz.
 
-- Anahtar geçerli; sıralama okuması HTTP 200 döndü.
-- Canlı tablo `id, username, score, league, updated_at` alanlarını içeriyor. `user_id` ve `week` bulunmuyor.
-- `lessogro_current_week` RPC'si PGRST202/404 döndürüyor.
-- 6 satır, 3 farklı kullanıcıya ait tekrar kayıtlar içeriyor. Mevcut puanlar kullanıcı başına 120, 95 ve 80.
+## Görseller
 
-Önceki istemci bu eksik alanları ve RPC'yi liste okumak için zorunlu tutuyordu. Yeni `leaderboard-reader.js`, sıralamayı doğrudan herkese açık REST uç noktasından okur; Auth/SDK/RPC ve bekleyen puan gönderimleri listeyi açmayı engellemez.
+- Görselin temiz yedeğe dönme eşiği **5 saniye** oldu. Kaynak API çözümünün üst sınırı 20 saniye, resmin gerçek indirme üst sınırı 12 saniye olarak korunuyor. Görsel gerçekten hazırsa beş saniyeden sonra da gösterilebilir.
+- Aktif karttan sonraki **5 kartın** kaynak çözümü ve gerçek bitmap indirmesi önceden başlatılır. Bunlar ekranda görünmeden oynatılmaz.
+- Aktif/görünür kartlar kuyrukta önce gelir. İki eşzamanlı kaynak çözümüyle API istekleri sınırlandırılır. DOM'dan kaldırılan kartların bekleyen araması sırada kaynak tüketmez.
+- Veri tasarrufu açıkken ekran dışı ön yükleme yapılmaz. Harici CDN'nin veya Wikipedia API'sinin erişilemez olduğu durumda konu şeması yedeği devam eder; yalnız süre artırımı tüm ağ hatalarını ortadan kaldıramaz.
 
-Eski tablo **kayıtlı toplam puan** olarak gösterilir. `week` alanı olan şema otomatik algılanır ve güncel hafta filtrelenir. Eski kayıtlar haftalık puan diye etiketlenmez.
-
-Her kullanıcı tek kez görünür. Tekrar kayıtlarda en yüksek puan; eşitse en güncel kayıt seçilir. Veritabanındaki satırlar silinmez veya birleştirilmez. Puanlar azalan sırada, eşit puanlar kullanıcı adına göre sıralanır. Genel listede tüm kullanıcılar; Ligim'de ilk 50 ve gerekiyorsa kullanıcının ayrıca kendi sırası gösterilir. Kayıtlar 500 satırlık sayfalarla okunur.
-
-Realtime dinleyicisi korundu. Açık tablo, yayın ayarı eksik olsa bile 20 saniyede bir tekrar okunur. Bağlantı kesildiğinde son alınan gerçek liste, tarih bilgisiyle gösterilir.
-
-### SQL ne zaman gerekli?
-
-**Mevcut sıralamanın görünmesi için SQL'i yeniden çalıştırmak gerekmez.**
-
-Hesaba bağlı haftalık puanların ve atomik quiz turu gönderiminin çalışması için `supabase-online.sql` dosyasının tamamını Supabase SQL Editor'da uygulayın. Canlı projede bu fonksiyonlar ve kimlik/hafta alanları henüz bulunmuyor. Kod, eksik olduklarında puan turunu cihazın gönderim kuyruğunda tutar.
-
-Bu SQL dosyası `user_id`, `week`, tur makbuzları, RLS ve Realtime yayını dahil tam kurulumu içerir. Tekrar eklenmiş kimliksiz başlangıç satırlarını korur; gerçek hesaplar için ad/hafta benzersizliği uygular. Sunucu sıralamaları da kişi başına tek kayıt kullanır. SQL bu çalışma sırasında sunucuda çalıştırılmadı.
-
-## Dosya değişiklikleri
+## Dosyalar
 
 | Dosya | Değişiklik |
-|---|---|
-| `leaderboard-reader.js` — yeni | Eski/yeni tabloyu okur, tekrarları ayıklar, sıralar, önbelleği yönetir. |
-| `supabase.js` | Liste sorguları yeni okuyucuya bağlandı; Auth ve puan yazma fonksiyonları korundu. |
-| `league.js` | Toplam/haftalık puan etiketi, açık bağlantı mesajı ve liste durumu. |
-| `cloze.js` | Liste açılırken puan kuyruğu arka planda gönderilir; görünür tabloda yedek yenileme. |
-| `facts.js` | Gerçek konu adları, 72 CDN eşlemesi, temiz kaynak bilgileri; veri sürümü 11. |
-| `media-catalog.js` | Düzeltilmiş konu eşlemesi eski, alakasız görseli devralmaz. |
-| `media-sources.js` | Hazır URL önceliği, standart thumbnail, WebP parametreleri, 429 beklemesi, URL önbelleği v3. |
-| `media-engine.js` | 3 saniye, önbellek/load/error yönetimi, ön yükleme ve temiz attribution. |
-| `media.css` | Kesin boyutlandırma, blur temizliği, fade, şemaların okunabilir zemini. |
-| `cloze.css` | Lig alanının kalan yüksekliği doldurması ve kendi içinde kaydırılması. |
-| `app.js` | Sonraki kartı ön yükleme çağrısı. |
-| `index.html` | Yeni okuyucunun yüklenme sırası. |
-| `sw.js` | Yalnız kabuk listesi/cache adı v20; PWA olay işleyicileri korundu. |
-| `supabase-online.sql` | Başlangıç kayıtlarının tekrarlarıyla uyumlu benzersizlik ve sıralama. |
+| --- | --- |
+| `backend-league.js` | Tam `saveScore` servisi, username/Anon Auth, ortak kuyruk, tekrar gönderim ve olaylar. |
+| `cloze.js` | Bitiş tetikleyicisi, tur makbuzu, sonuç/lig yenileme ve tek kuyruk bağlantısı. |
+| `app.js` | Beş gelecek kartın ön yüklemesi ve Hızlı Test puanı. |
+| `media-engine.js` | 5 saniye, görünmeden kaynak/bitmap ön yükleme, kaldırılmış kartın düşük önceliği. |
+| `media-sources.js` | Kartların kaynak önceliklerini birleştirme; kaldırılan kartların aramalarını sıradan çıkarma. |
+| `leaderboard-reader.js` | Başarılı puan yazımı sonrası yeni sorgu için `refresh()`. |
+| `supabase-online.sql` | Eksiksiz kurulum + `lessogro_save_score` atomik puan UPSERT'i. |
+| `sw.js` | Kabuk sürümü v22. |
 
-## Yapılan kontroller
+Önceki görsel/depolama düzeltmesi korunmuştur. Bu teslim canlı Vercel'e yayınlanmadı, Supabase'de yazma işlemi yapılmadı; uygulama/telefon testi çalıştırılmadı.
 
-72 doğrudan görsel URL'sinin tamamı HTTP HEAD ile **200** döndü; WebP örneğinin içerik tipi `image/webp`. Resim dosyası indirilmedi. Supabase sorgularında alanlar, kayıt sayısı, kullanıcı tekrarları ve puan sırası okundu.
+Tam `backend-league.js` ve `cloze.js` kod blokları paket içindeki `KOPYALA-YAPISTIR.md` dosyasında bulunur. Aynı kodlar ayrı JS dosyalarında da hazırdır. Önce SQL adımını tamamlayın, ardından dosyaları birlikte güncelleyin.
 
-Kaynak karşılaştırmasında 14 korunan dosya aynı kaldı. Quiz/ses/maskot bölümü, ana ses motoru, temel bilgi dizisi ve service worker olay işleyicileri değişmedi. Tarayıcı veya telefon üzerinde uygulama testi çalıştırılmadı; canlı Vercel yayını değiştirilmedi.
+Kaynaklar: [Supabase UPSERT](https://supabase.com/docs/reference/javascript/upsert), [SQL fonksiyonları](https://supabase.com/docs/guides/database/functions), [RLS](https://supabase.com/docs/guides/database/postgres/row-level-security).
