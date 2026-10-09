@@ -188,3 +188,131 @@
 /* Lig görünümü her telefon yüksekliğinde kalan alanı doldurur ve kendi içinde kayar. */
 #cz-boardview:not([hidden]) {display:flex;flex:1 1 0;min-height:0;min-width:0}
 #cz-board {flex:1 1 0;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+
+/* ===== v23: Sikke, soru ipucu ve reklam simülasyonu ===== */
+.cz-economy {
+    display:flex; flex:0 0 auto; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    gap:7px 10px; min-width:0; margin:0 12px 8px;
+}
+.cz-wallet {
+    display:flex; flex:0 1 auto; align-items:center; gap:8px; min-width:0;
+    min-height:48px; padding:5px 13px 5px 7px;
+    border:1px solid rgba(236,187,81,.35); border-radius:15px;
+    background:linear-gradient(135deg,rgba(220,164,46,.17),rgba(131,90,20,.08));
+    box-shadow:inset 0 1px 0 rgba(255,232,167,.09);
+}
+.cz-coin { display:block; width:36px; height:32px; flex:0 0 auto; overflow:visible; }
+.cz-balance-label { display:flex; flex-direction:column; gap:1px; color:#e5c678; font-size:11px; font-weight:700; line-height:1.15; }
+#cz-balance { color:#fff0bc; font-size:21px; font-weight:900; font-variant-numeric:tabular-nums; letter-spacing:.01em; }
+.cz-ad-btn {
+    display:flex; align-items:center; justify-content:center; gap:7px;
+    flex:0 1 auto; min-width:0; min-height:48px; padding:7px 10px;
+    border:1px solid #39332a; border-radius:13px; background:#211e18; color:#e9e1d1;
+    font-family:inherit; font-size:12px; line-height:1.25; font-weight:700; cursor:pointer; touch-action:manipulation;
+    transition:background .16s,border-color .16s,transform .16s;
+}
+.cz-ad-btn .ico { color:#e5c678; }
+.cz-ad-btn small { display:block; color:#e8c96e; font-size:10px; font-weight:700; line-height:1.25; }
+.cz-ad-btn:not(:disabled):hover { background:#30281c; border-color:#8f733a; }
+.cz-ad-btn:not(:disabled):active { transform:translateY(1px); }
+.cz-ad-btn:disabled { opacity:.55; cursor:wait; }
+.cz-economy-status {
+    flex:1 1 100%; min-width:0; margin:0; padding:7px 10px; border-radius:10px;
+    color:#e8d5a5; background:rgba(214,168,70,.08); font-size:12px; line-height:1.4;
+    overflow-wrap:anywhere;
+}
+.cz-tools { display:flex; justify-content:center; align-items:center; width:100%; min-width:0; margin:1px 0 13px; }
+.cz-hint-btn {
+    display:inline-flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:7px;
+    min-height:46px; max-width:100%; padding:9px 15px; border:1px solid #735a28;
+    border-bottom-width:3px; border-radius:13px; background:linear-gradient(180deg,#322819,#241f15);
+    color:#ffe6a3; font-family:inherit; font-size:14px; line-height:1.25; font-weight:800;
+    cursor:pointer; touch-action:manipulation; transition:background .16s,border-color .16s,transform .16s;
+}
+.cz-hint-cost { padding:3px 6px; border-radius:6px; color:#e8c97d; background:rgba(231,185,85,.1); font-size:10px; font-weight:700; white-space:nowrap; }
+.cz-hint-btn:not(:disabled):hover { border-color:#b38d3f; background:#3c2e1b; }
+.cz-hint-btn:not(:disabled):active { transform:translateY(2px); }
+.cz-hint-btn:disabled { color:#9e9583; background:#22201c; border-color:#403b32; cursor:default; opacity:.6; }
+.cz-hint-btn:disabled .cz-hint-cost { color:#a59b84; }
+.cz-opt.cz-eliminated { display:none!important; }
+.cz-box.hint-fixed:not(.ok):not(.bad) {
+    color:#ffe8a6; background:#342919; border-color:#b18a3b;
+    box-shadow:inset 0 1px 0 rgba(255,235,171,.11);
+}
+.cz-ad-btn:focus-visible,.cz-hint-btn:focus-visible,.cz-ad-start:focus-visible,.cz-ad-close:focus-visible {
+    outline:2px solid #ffd879; outline-offset:3px;
+}
+
+/* Demo ödülü gerçek reklam SDK'sı bağlanana kadar yalnızca yerel ekonomiye yazılır. */
+.cz-ad-modal {
+    position:fixed; inset:0; z-index:12000; display:flex; align-items:center; justify-content:center;
+    padding:calc(16px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-right,0px))
+        calc(16px + env(safe-area-inset-bottom,0px)) calc(16px + env(safe-area-inset-left,0px));
+    background:rgba(0,0,0,.78); overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
+}
+.cz-ad-dialog {
+    position:relative; flex:0 1 350px; width:100%; min-width:0; margin:auto;
+    max-height:calc(100vh - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+    padding:20px; overflow-y:auto; border:1px solid #4b3d28; border-radius:22px;
+    background:radial-gradient(ellipse at 15% 0%,rgba(209,157,48,.11),transparent 65%),#171615;
+    color:#f4efe5; box-shadow:0 22px 90px rgba(0,0,0,.5); -webkit-overflow-scrolling:touch;
+}
+@supports (height:100dvh) {
+    .cz-ad-dialog { max-height:calc(100dvh - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)); }
+}
+.cz-ad-heading { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:0 0 10px; }
+.cz-ad-heading .cz-coin { width:46px; height:40px; }
+#cz-ad-title { margin:0; min-width:0; font-size:20px; line-height:1.25; font-weight:900; overflow-wrap:anywhere; }
+#cz-ad-description { margin:0 0 16px; color:#b9b2a6; font-size:13px; line-height:1.55; overflow-wrap:anywhere; }
+.cz-ad-stage {
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    min-height:132px; padding:16px; margin:0 0 16px;
+    border:1px solid #383025; border-radius:15px; background:linear-gradient(135deg,#262017,#1c1a17);
+    text-align:center; color:#ebd6a3; font-size:13px; line-height:1.45;
+}
+.cz-ad-stage > .ico { color:#e8c677; width:30px; height:30px; }
+.cz-ad-loader { width:28px; height:28px; flex:none; border:3px solid #4e422d; border-top-color:#f3d183; border-radius:50%; }
+.is-running .cz-ad-loader { animation:czAdSpin .85s linear infinite; }
+#cz-ad-countdown { color:#fff0ba; font-size:20px; line-height:1.2; font-weight:900; font-variant-numeric:tabular-nums; }
+#cz-ad-progress { display:block; width:100%; height:5px; overflow:hidden; border:0; border-radius:99px; background:#3a3022; accent-color:#dfb967; }
+#cz-ad-progress::-webkit-progress-bar { background:#3a3022; border-radius:99px; }
+#cz-ad-progress::-webkit-progress-value { background:linear-gradient(90deg,#b88a39,#f4d68b); border-radius:99px; transition:width .2s linear; }
+#cz-ad-progress::-moz-progress-bar { background:#dfb967; border-radius:99px; }
+.cz-ad-start {
+    display:block; width:100%; min-height:48px; padding:12px 10px; border:0; border-bottom:3px solid #a5752c;
+    border-radius:13px; background:linear-gradient(180deg,#f3d287,#d6ae58); color:#352512;
+    font-family:inherit; font-size:13px; line-height:1.3; font-weight:900; cursor:pointer; touch-action:manipulation;
+}
+.cz-ad-start:not(:disabled):active { transform:translateY(2px); }
+.cz-ad-start:disabled { color:#b8a07c; background:#4b3e28; border-bottom-color:#3a3020; cursor:wait; }
+.cz-ad-close {
+    display:flex; align-items:center; justify-content:center; gap:5px; min-height:44px; min-width:44px;
+    padding:8px; border:0; border-radius:10px; background:transparent; color:#aaa195;
+    font-family:inherit; font-size:13px; line-height:1.3; font-weight:700; cursor:pointer; touch-action:manipulation;
+}
+.cz-ad-dialog > .cz-ad-close { width:100%; margin-top:5px; }
+.cz-ad-heading .cz-ad-close { flex:0 0 auto; margin:-8px -8px -8px 0; }
+.cz-ad-close:hover { color:#f6e0b3; background:rgba(226,192,113,.06); }
+@keyframes czAdSpin { to { transform:rotate(360deg); } }
+
+@media (max-width:340px) {
+    .cz-economy { margin-left:8px; margin-right:8px; gap:6px; }
+    .cz-wallet { padding-right:10px; gap:6px; }
+    .cz-ad-btn { padding-left:8px; padding-right:8px; gap:6px; }
+    .cz-ad-dialog { padding:16px; border-radius:18px; }
+    #cz-ad-title { font-size:18px; }
+    .cz-hint-btn { font-size:13px; padding-left:12px; padding-right:12px; }
+}
+@media (max-height:520px) {
+    .cz-economy { margin-bottom:5px; }
+    .cz-wallet,.cz-ad-btn { min-height:44px; }
+    .cz-wallet .cz-coin { width:31px; height:27px; }
+    .cz-tools { margin-bottom:9px; }
+    .cz-ad-modal { align-items:flex-start; }
+    .cz-ad-dialog { margin:auto; padding:16px; }
+    .cz-ad-stage { min-height:96px; padding:12px; margin-bottom:12px; gap:7px; }
+}
+@media (prefers-reduced-motion:reduce) {
+    .cz-ad-btn,.cz-hint-btn,#cz-ad-progress::-webkit-progress-value { transition:none; }
+    .is-running .cz-ad-loader { animation:none; }
+}

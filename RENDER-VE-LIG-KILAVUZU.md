@@ -1,68 +1,54 @@
-# Lessogro v22 — Puan yazımı ve beş kart ön yükleme
+# Lessogro v23 — Sikke, ipucu ve reklam simülasyonu
 
-## Yapılacaklar
+## Kurulum
 
-1. Supabase **SQL Editor**'da bu paketin **`supabase-online.sql` dosyasının tamamını** bir kez çalıştırın. Yalnız en sondaki yeni fonksiyonu çalıştırmak yeterli değildir: canlı tabloda `user_id` yok ve eski puan fonksiyonları kurulu değil. Betik eksik alanları, kendi satırına yazma yetkilerini, haftalık benzersizliği, makbuz tablosunu ve puan fonksiyonlarını birlikte kurar. Mevcut satırlar silinmez.
-2. Rumuzla giriş yapan misafirlerin de puan yazması için Supabase **Authentication → Sign In / Providers → Anonymous Sign-Ins** ayarını etkinleştirin. E-posta/şifreyle giriş yapan kullanıcılar mevcut Auth oturumunu kullanır. Anonim giriş, publishable anahtardan ayrı bir oyuncu kimliği oluşturur: [Supabase açıklaması](https://supabase.com/docs/guides/auth/auth-anonymous).
-3. ZIP'teki `dersreels` klasörünün bütün dosyalarını proje köküne birlikte yükleyin. `index.html` kökte kalmalı. Vercel yayını bitince PWA'yı kapatıp açın veya sayfayı yeniden yükleyin. Kabuk sürümü `lessogro-v22`.
+Tam ZIP içindeki `dersreels` klasörünün dosyalarını mevcut projenin köküne birlikte yükleyin. `index.html` proje kökünde kalır. Bu güncelleme için yeni CDN, reklam SDK'sı veya Supabase SQL işlemi gerekmez. Sikke ekonomisi cihazda tutulur; v22'deki bulut lig servisi aynı şekilde çalışır.
 
-SQL bu çalışma sırasında canlı veritabanında çalıştırılmadı. Erişilen salt okunur uçlar `leaderboard.user_id` için **42703**, `lessogro_current_week` için **PGRST202** döndürdü. Liste okumasının çalışması, puan yazma altyapısının kurulu olduğu anlamına gelmiyor.
+Yalnız v22'ye ekleme yapacaksanız **`cloze.js`, `cloze.css`, `sw.js`** dosyalarının tamamını değiştirmeniz yeterli. Eski dosyaların sonuna ikinci bir Test modülü eklemeyin. Kabuk önbelleği `lessogro-v23` oldu; yayından sonra sayfayı yeniden yükleyin veya PWA'yı kapatıp açın. Tarayıcı verilerini temizlemek gerekli değildir; temizlerseniz yerel bakiyeniz de silinir.
 
-## Skor köprüsü
+Tam JavaScript, CSS ve SVG kod blokları **`KOPYALA-YAPISTIR.md`** dosyasında bulunur. Ayrı dosyalar kullanıma hazırdır.
 
-`backend-league.js` artık `window.backendLeague` ve geriye uyumluluk için `window.LeagueBackend` olarak aynı servisi sunar:
+## Sikke cüzdanı
 
-```js
-const result = await backendLeague.saveScore(75, {
-    username: backendLeague.getUsername(),
-    clientId: crypto.randomUUID(),
-    round: { first: 4, retry: 1, total: 6 }
-});
-// round verilirse gerçek puan sunucuda mevcut formülle hesaplanır.
-// 4 doğru + 1 tekrar doğru, 6 soru: yaklaşık 75 puan.
-```
+- Yeni kullanıcı/ziyaretçi **50 Sikke** ile başlar. Var olan bakiyesi 0 ise yeniden 50 verilmez.
+- Anahtar: `Lessogro_Sikke_v1::[rumuz]`. Örnek: `Lessogro_Sikke_v1::kullanici_1234`. v22'nin `backendLeague.getUsername()` kimliği kullanılır; profil yoksa mevcut kalıcı misafir rumuzu kullanılır. Kimlik servisi kullanılamazsa son yedek `guest` olur.
+- `StudyStorage` üzerinden saklanır. Depolama engelli/dolu ise uygulama oturum belleğiyle devam eder; başlangıçta depolama uyarısı açmaz. Kalıcı kayıt yapılamayan bir harcama/ödülde sayaç güncellenir ve kısa durum mesajı bu oturum sınırlamasını açıklar.
+- Farklı rumuzlar ayrı cüzdan kullanır. Sikke bu sürümde Supabase'e eşitlenmez; başka cihazda aynı kullanıcı için ayrı yerel bakiye vardır.
+- Aynı sekmedeki işlemler sıraya alınır. Web Locks bulunan tarayıcılarda aynı origin'deki sekmelerde cüzdan işlemleri de sırayla yapılır. Bu API bulunmayan tarayıcılarda taze bakiye okuması ve sekme içi işlem kuyruğu kullanılır; localStorage sekmeler arasında tam bir veritabanı işlemi sağlamaz.
+- Sikke, lig puanı ve quiz başarı puanı birbirinden bağımsızdır. İpucu kullanımı mevcut puan formülünü değiştirmez.
 
-- `saveScore(points, options)` **kazanılan puanı** alır; toplam skoru almaz. Tek işlem 0–100 puan aralığındadır. `round` verildiğinde istemcinin puanı yerine mevcut quiz formülü sunucuda hesaplanır: tur en çok 100, ilk doğru tam, tekrar doğru 0,48 ağırlık.
-- Var olan cihaz/profil rumuzu kullanılır. Hiçbiri yoksa localStorage'a `Kullanıcı_1234` biçiminde dört haneli rumuz kaydedilir. Mevcut kullanıcı adı kuralları gereği bulut anahtarı ASCII/küçük harf biçiminde `kullanici_1234` olur. Bu rumuz her soruda yeniden üretilmez.
-- Auth oturumu yoksa anonim Supabase oturumu açılır. Başka bir kullanıcıya ait satır salt isim eşleşmesiyle devralınmaz. Üretilen rumuz çakışırsa yeni dört haneli rumuz denenir.
-- `lessogro_save_score` SQL fonksiyonu kendi oyuncu satırına **`ON CONFLICT(id) DO UPDATE`** ile mevcut puan + kazanılan puan yazar. Güncelleme veritabanında tek işlem olduğu için eşzamanlı iki cihazın puanı birbirini ezmez. Kullanıcının ligi korunur; yeni oyuncu Tahta'da başlar.
-- Her turun `clientId` değeri tur başında bir kez oluşturulur. Aynı makbuz yeniden gelirse puan ikinci kez eklenmez. Eski bekleyen tur kuyruğu aynı `Lessogro_ScorePending_v1` anahtarında devralınır.
-- Çevrimdışı veya kurulum eksikse kayıt kuyrukta kalır. Bağlantı geldiğinde, hesaba giriş yapıldığında ve Lig sekmesi açıldığında tekrar gönderilir. Depolama engellenmişse yalnız açık oturumun bellek yedeği kullanılabilir.
-- Önceki haftaya ait yeni gönderimler güncel haftaya taşınmaz. Süresi geçmiş kuyruk kayıtları korunur ve yeni turların gönderimini engellemez.
-- Başarılı yazı `lessogro:score-saved` olayını üretir. Sonuç ekranı sunucunun puan/sırasını gösterir; sıralama okuyucusu yeniden sorgulanır. `lessogro:leaderboard-refreshed` ile açık Lig listesi yenilenir. Mevcut Realtime aboneliği korunur.
+## İpucu — 10 Sikke
 
-### Eski kimliksiz satırlar
+Test ekranındaki **İpucu Kullan · 10 Sikke** düğmesi iki soru türünde de bulunur.
 
-Mevcut beş sütunlu tablonun `user_id` içermeyen eski satırlarını bir cihazdaki rumuzla güvenli biçimde ilişkilendirmek mümkün değildir. SQL bunları silmez veya rastgele Auth hesaplarına devretmez. Aynı rumuz eski kimliksiz satırda varsa o satırın sahibinin Auth UUID'si yönetici tarafından doğrulanıp bağlanmalıdır; başka bir gerçek kullanıcının puanını güncelleme izni verilmez.
+- **4 şıklı soru:** Yanlış seçeneklerden rastgele ikisi gizlenir ve pasifleştirilir. Doğru seçenek ve bir yanlış seçenek kalır. Elenen seçenekler A–D / 1–4 kısayollarıyla seçilemez.
+- **Boşluk doldurma:** Henüz boş olan kutulardan en fazla ikisine doğru harf yazılır. Hem `S.chars` hem `S.boxes` güncellenir. Bu harfler altın renkle işaretlenir ve Sil düğmesi/Backspace ile silinmez. Uzun kelimelerdeki mevcut ücretsiz ilk harf korunur.
+- Yalnız bir boş kutu kaldıysa bir harf açılır ve ipucunun sabit 10 Sikke maliyeti uygulanır. Hiç boş kutu kalmadıysa düğme pasiftir ve ücret kesilmez. Yanlış yazılmış harflerin üzerine otomatik yazılmaz.
+- Her soru **bir kez** ipucu kullanır. Yanlış cevaplanan soru turun sonunda tekrar geldiğinde aynı ipucu geri uygulanır; ikinci ücret kesilmez. Yeni turda yeni soru için yeniden ipucu kullanılabilir.
+- Bakiye 10'dan azsa ipucu pasif olur ve reklamla Sikke kazanma bilgisi gösterilir. Cevap kontrol edilirken ve sonuç gösterilirken ipucu kullanılamaz.
+- Çift dokunma, hesap/soru değişimi ve bekleyen işlem için koruma vardır; koşullar ödeme anında tekrar kontrol edilir.
 
-## Test bitişi
+## Reklam simülasyonu — +10 Sikke
 
-- `cloze.js`: Tur başında kalıcı `clientId`; `finish()` içinde `backendLeague.saveScore(...)`; iki kez bitiş tetiklenmesine karşı koruma. Mevcut boşluk doldurma/çoktan seçmeli soru akışı, sesler, maskotlar ve puan formülü korunur.
-- `app.js`: Hızlı Test kartında doğru cevap +10 puan gönderir; yanlış cevap puan eklemez. Aynı kart yeniden cevaplanamaz. Normal bilgi kartını yalnız görüntülemek puan kazandırmaz.
-- Eski `cloze.js` puan kuyruğunu ayrıca bırakmayın. Tam güncellenmiş dosyada tek kuyruk backend'e taşındı; paralel iki kayıt köprüsü çalıştırılmaz.
+Sayaç yanındaki **🎬 Reklam İzle · +10 Sikke** düğmesi, **Reklam simülasyonu** etiketli pencereyi açar ve 2,5 saniyelik demoyu doğrudan başlatır. Gerçek reklam isteği veya SDK çağrısı yoktur.
 
-## Görseller
+- Sayaç ve ilerleme çubuğu gösterilir. Tamamlandığında cüzdana bir kez **10 Sikke** eklenir: “Reklam izlendi! +10 Sikke kazanıldı.”
+- Kapatma, Escape, pencere dışına dokunma, başka sekmeye/sayfaya geçme, uygulamayı arka plana alma veya farklı hesaba geçme simülasyonu iptal eder; ödül verilmez.
+- Ödül başlangıçtaki rumuza bağlıdır; başka hesaba geçişte aktarılmaz. Çift tıklama aynı reklamı iki kez başlatmaz veya ödüllendirmez.
+- Modal odağı kendi içinde tutar; arka plandaki Test ve alt gezinme düğmeleri geçici olarak etkileşime kapatılır. Kapanınca önceki odak geri verilir.
+- Bu taslakta tekrar izleme limiti/cooldown yoktur. Gerçek reklam eklendiğinde ödül, SDK'nın tamamlanma olayı ve sunucu doğrulamasıyla bağlanmalıdır.
 
-- Görselin temiz yedeğe dönme eşiği **5 saniye** oldu. Kaynak API çözümünün üst sınırı 20 saniye, resmin gerçek indirme üst sınırı 12 saniye olarak korunuyor. Görsel gerçekten hazırsa beş saniyeden sonra da gösterilebilir.
-- Aktif karttan sonraki **5 kartın** kaynak çözümü ve gerçek bitmap indirmesi önceden başlatılır. Bunlar ekranda görünmeden oynatılmaz.
-- Aktif/görünür kartlar kuyrukta önce gelir. İki eşzamanlı kaynak çözümüyle API istekleri sınırlandırılır. DOM'dan kaldırılan kartların bekleyen araması sırada kaynak tüketmez.
-- Veri tasarrufu açıkken ekran dışı ön yükleme yapılmaz. Harici CDN'nin veya Wikipedia API'sinin erişilemez olduğu durumda konu şeması yedeği devam eder; yalnız süre artırımı tüm ağ hatalarını ortadan kaldıramaz.
-
-## Dosyalar
+## Dosya değişiklikleri
 
 | Dosya | Değişiklik |
 | --- | --- |
-| `backend-league.js` | Tam `saveScore` servisi, username/Anon Auth, ortak kuyruk, tekrar gönderim ve olaylar. |
-| `cloze.js` | Bitiş tetikleyicisi, tur makbuzu, sonuç/lig yenileme ve tek kuyruk bağlantısı. |
-| `app.js` | Beş gelecek kartın ön yüklemesi ve Hızlı Test puanı. |
-| `media-engine.js` | 5 saniye, görünmeden kaynak/bitmap ön yükleme, kaldırılmış kartın düşük önceliği. |
-| `media-sources.js` | Kartların kaynak önceliklerini birleştirme; kaldırılan kartların aramalarını sıradan çıkarma. |
-| `leaderboard-reader.js` | Başarılı puan yazımı sonrası yeni sorgu için `refresh()`. |
-| `supabase-online.sql` | Eksiksiz kurulum + `lessogro_save_score` atomik puan UPSERT'i. |
-| `sw.js` | Kabuk sürümü v22. |
+| `cloze.js` | Kullanıcıya ait Sikke cüzdanı, sayaç, soru bazlı ipucu durumu, MC eleme, Cloze harf açma, reklam simülasyonu ve yaşam döngüsü korumaları. |
+| `cloze.css` | Altın Sikke sayacı, ipucu düğmesi, açılan harfler, elenen şıklar, küçük ekran ve azaltılmış hareket desteği olan modal. |
+| `lydia-coin.svg` | Paylaşılan referanstaki karşılıklı aslan/boğa figürlerini temsil eden özgün vektör ikon. |
+| `sw.js` | Yalnız kabuk sürümü v22 → v23. Mevcut ağ/önbellek davranışı korunur. |
 
-Önceki görsel/depolama düzeltmesi korunmuştur. Bu teslim canlı Vercel'e yayınlanmadı, Supabase'de yazma işlemi yapılmadı; uygulama/telefon testi çalıştırılmadı.
+SVG, `cloze.js` içinde gömülüdür; ikon için ayrıca resim indirilmez. Her SVG örneğinin başlık ve gradient kimlikleri benzersizdir. `lydia-coin.svg` ayrıca düzenlenebilir kaynak olarak pakettedir; uygulamanın çalışması için ayrı bir görsel dosyası yüklemek gerekmez.
 
-Tam `backend-league.js` ve `cloze.js` kod blokları paket içindeki `KOPYALA-YAPISTIR.md` dosyasında bulunur. Aynı kodlar ayrı JS dosyalarında da hazırdır. Önce SQL adımını tamamlayın, ardından dosyaları birlikte güncelleyin.
+v22'nin içerik havuzu, medya motoru, sonraki beş kart ön yüklemesi, ses efektleri, maskotu, ders filtreleri, bulut skor köprüsü ve lig arayüzü korunmuştur. Önceki Supabase kurulum açıklaması `SKOR-KOPRUSU-KILAVUZU.md` içinde kalır; Sikke eklemek için bu SQL'yi yeniden çalıştırmayın.
 
-Kaynaklar: [Supabase UPSERT](https://supabase.com/docs/reference/javascript/upsert), [SQL fonksiyonları](https://supabase.com/docs/guides/database/functions), [RLS](https://supabase.com/docs/guides/database/postgres/row-level-security).
+Bu teslimde kaynak kod statik olarak incelendi. Uygulama/telefon testi çalıştırılmadı; canlı Vercel'e yayın veya Supabase'e yazma yapılmadı.
