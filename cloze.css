@@ -184,3 +184,7 @@
 .cz-ghost2{margin-top:10px;padding:10px}
 .cz-ghost{margin-top:6px}
 @media (max-height:700px){.cz-end .cz-ring,.cz-end .cz-ring svg{width:104px;height:104px}.rg-num b{font-size:30px}}
+
+/* Lig görünümü her telefon yüksekliğinde kalan alanı doldurur ve kendi içinde kayar. */
+#cz-boardview:not([hidden]) {display:flex;flex:1 1 0;min-height:0;min-width:0}
+#cz-board {flex:1 1 0;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}

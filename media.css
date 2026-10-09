@@ -87,3 +87,20 @@
 .media-surface{background-color:#244957}
 .cz-visual.media-surface{min-height:var(--media-height)}
 .cz-visual .media-photo{object-position:center}
+
+/* v20: yükleme durumunun tek sahibi medya motorudur; eski blur-up stilleri kilitlemez. */
+.media-surface .media-photo,.media-surface .media-video {
+    display:block;box-sizing:border-box;width:100%;height:100%;max-width:none;max-height:none;
+    object-position:center;filter:none;transition:opacity .28s ease,filter .28s ease;
+}
+.media-surface .media-photo[hidden],.media-surface .media-video[hidden],
+.media-surface .media-fallback[hidden] {display:none!important}
+.media-surface .media-photo.media-ready {opacity:1!important;filter:none!important}
+.media-surface .media-photo.media-fit-contain {background:#eef3f8}
+.reel-item.media-surface .media-photo.media-fit-contain {animation:none;transform:none}
+.media-surface[data-media-state="loading"] .media-photo,
+.media-surface[data-media-state="theme"] .media-photo {opacity:0!important;filter:none!important}
+.cz-visual.media-surface .media-photo,.cz-visual.media-surface .media-video {height:var(--media-height)}
+@media (prefers-reduced-motion:reduce) {
+    .media-surface .media-photo,.media-surface .media-video {transition:none}
+}

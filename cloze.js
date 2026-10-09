@@ -344,7 +344,6 @@ ${ring(pts)}
 
 // ---------- Supabase lig ve genel sıralama ----------
 let boardBusy=false,boardAgain=false,boardScope='league',liveStop=null,liveState='CLOSED',refreshTimer=0,pollTimer=0;
-let boardHealthy=false;
 const boardVisible=()=>g('cloze-page')?.classList.contains('active') && !g('cz-boardview').hidden && !document.hidden;
 function scheduleBoard() {
     if(!boardVisible())return;
@@ -359,8 +358,9 @@ function startLiveBoard() {
     liveStop=SupabaseLeague.subscribeLeaderboard(scheduleBoard,state=>{
         liveState=state;League.status(g('cz-board'),state);
     });
-    // WebSocket geçici olarak engellendiğinde yalnız açık tablo için kontrollü yedek sorgu.
-    pollTimer=setInterval(()=>{if(liveState!=='SUBSCRIBED' || !boardHealthy)scheduleBoard();},20000);
+    // Yayına tablo eklenmemiş olsa bile WebSocket SUBSCRIBED dönebilir.
+    // Açık tablo 20 saniyede bir doğrulanır; Realtime olayları ayrıca hemen yeniler.
+    pollTimer=setInterval(scheduleBoard,20000);
 }
 async function loadBoard(force) {
     if(!boardVisible())return;
@@ -369,13 +369,13 @@ async function loadBoard(force) {
     boardBusy=true;
     const u=me(),scope=boardScope;
     try {
-        await flushPending();
+        // Puan kuyruğu arka planda gönderilir; listeyi açmak yazma/RPC yanıtını beklemez.
+        flushPending().catch(()=>{});
         if(!boardVisible() || u!==me() || scope!==boardScope)return;
-        const result=await League.render(g('cz-board'),u,api,{scope,liveState,
+        await League.render(g('cz-board'),u,api,{scope,liveState,
             onRefresh:()=>loadBoard(true),
             onScopeChange:next=>{if(next===boardScope)return;boardScope=next;League.invalidate(g('cz-board'));loadBoard(true);}
         });
-        if(result && u===me() && scope===boardScope)boardHealthy=result.source==='supabase';
     } catch { /* Ağ/Realtime kopması quiz arayüzünü kilitlemez. */ }
     finally {boardBusy=false;if(boardAgain){boardAgain=false;scheduleBoard();}}
 }

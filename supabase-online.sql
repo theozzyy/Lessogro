@@ -64,7 +64,8 @@ do $$ declare r record; begin
   loop execute format('drop index %s',r.name); end loop;
 end $$;
 create unique index if not exists lessogro_user_week_unique on public.leaderboard(user_id,week);
-create unique index if not exists lessogro_name_week_unique on public.leaderboard(username,week);
+-- Tekrar eklenmiş kimliksiz başlangıç satırları korunur; gerçek hesap adları tekildir.
+create unique index if not exists lessogro_name_week_unique on public.leaderboard(username,week) where user_id is not null;
 create index if not exists lessogro_week_league_score on public.leaderboard(week,league,score desc,username);
 create index if not exists lessogro_week_score on public.leaderboard(week,score desc,username);
 create table if not exists public.leaderboard_rounds (
@@ -136,16 +137,20 @@ declare name text; begin
 end $$;
 create or replace function public.lessogro_my_rank(p_league text default null)
 returns jsonb language sql stable security definer set search_path='' as $$
-  with ranked as(select *,row_number() over(order by score desc nulls last,username asc) as rank
-    from public.leaderboard where week=public.lessogro_current_week() and (p_league is null or league=p_league))
+  with unique_players as(select distinct on (username) * from public.leaderboard
+    where week=public.lessogro_current_week() order by username,score desc nulls last,updated_at desc,id asc),
+  ranked as(select *,row_number() over(order by score desc nulls last,username asc) as rank
+    from unique_players where p_league is null or league=p_league)
   select jsonb_build_object('id',id,'username',username,'score',score,'league',league,'week',week,'rank',rank)
     from ranked where user_id=auth.uid();
 $$;
 create or replace function public.lessogro_global_board(p_week date)
 returns jsonb language sql stable security invoker set search_path='' as $$
-  with ranked as(select id,username,score,league,week,updated_at,
+  with unique_players as(select distinct on (username) * from public.leaderboard
+    where week=coalesce(p_week,public.lessogro_current_week()) order by username,score desc nulls last,updated_at desc,id asc),
+  ranked as(select id,username,score,league,week,updated_at,
     row_number() over(order by score desc nulls last,username asc) as rank
-    from public.leaderboard where week=coalesce(p_week,public.lessogro_current_week()))
+    from unique_players)
   select jsonb_build_object('players',count(*),'week',coalesce(p_week,public.lessogro_current_week()),'rows',coalesce(jsonb_agg(
     jsonb_build_object('id',id,'username',username,'score',score,'league',league,'week',week,'updated_at',updated_at,'rank',rank)
     order by rank),'[]'::jsonb)) from ranked;
@@ -177,7 +182,8 @@ begin
     update public.leaderboard as lb set score=coalesce(lb.score,0)+pts,updated_at=now()
       where lb.user_id=uid and lb.week=w returning * into r;
   end if;
-  select count(*)+1 into position from public.leaderboard lb where lb.week=w and lb.league=r.league
+  select count(*)+1 into position from (select distinct on (username) * from public.leaderboard
+    where week=w order by username,score desc nulls last,updated_at desc,id asc) lb where lb.league=r.league
     and (coalesce(lb.score,0)>r.score or (coalesce(lb.score,0)=r.score and lb.username<r.username));
   return jsonb_build_object('rank',position,'points',pts,'score',r.score,'totalPoints',r.score,'league',r.league,'week',w,'duplicate',duplicate);
 end $$;

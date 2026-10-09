@@ -6,7 +6,7 @@
     const catalog=window.StudyMediaCatalog || {}, states=new WeakMap(), targets=new WeakMap();
     const tracked=new Set(), owners=new Map(), failed=new Set();
     const byId=new Map(StudyBank.facts.map(f=>[f.id,f.key]));
-    const TIMEOUT=8000, motion=matchMedia('(prefers-reduced-motion: reduce)');
+    const TIMEOUT=3000, motion=matchMedia('(prefers-reduced-motion: reduce)');
     let badgeId=0, scheduled=0;
     const keyOf=n=>String(n.contentKey || n.key || byId.get(n.id) || 'user-'+n.id);
     const alive=s=>!s.disposed && states.get(s.img)===s;
@@ -29,7 +29,7 @@
                 u.origin+decodeURIComponent(u.pathname);
         } catch {return value;}
     }
-    // Aynı medya iki ayrı içerik kimliğine verilirse ikinci içerik kendi çizimini kullanır.
+    // Aynı medya iki ayrı içerik kimliğine verilirse ikinci içerik kendi ders temasını kullanır.
     for(const [key,entry] of Object.entries(catalog)) {
         for(const url of [entry.bg,entry.videoUrl].filter(Boolean)) {
             const id=identity(url);if(!owners.has(id))owners.set(id,key);
@@ -43,10 +43,13 @@
     }
     function plain(value,max=120) {
         const doc=new DOMParser().parseFromString(String(value || ''),'text/html');
+        doc.querySelectorAll('style,script,template').forEach(el=>el.remove());
         return (doc.body.textContent || '').replace(/[\u0000-\u001f]/g,' ').replace(/\s+/g,' ').trim().slice(0,max);
     }
     function cleanArtist(value) {
-        return plain(value,100).replace(/\bUser:/gi,'').split(/no machine-readable|author provided|assumed|see below/i)[0]
+        const text=plain(value,220);
+        if(/\.mw-parser|font-size|box-sizing/i.test(text))return '';
+        return text.replace(/\bUser:/gi,'').split(/no machine-readable|author provided|assumed|see below/i)[0]
             .replace(/\b(own work|unknown|not provided|anonymous)\b/gi,'').replace(/[\s,;:.]+$/,'').trim();
     }
     function cleanLicense(value) {
@@ -118,44 +121,76 @@
         if(!url || /\/assets\/media\//i.test(url))return null;
         return {url,meta:s.note.mediaAttribution || {provider:'Paylaşan kullanıcı',license:'Paylaşım görseli'},fit:'cover'};
     }
+    function prefetch(s) {
+        if(s.prefetchJob || navigator.connection?.saveData || !alive(s))return;
+        // Quiz resmi cevap açıklanana kadar gizlidir; gerçek bitmap önceden hazır olabilir.
+        s.prefetchJob=photoFor(s).then(photo=>{
+            if(!alive(s) || !photo)return;
+            const url=safeUrl(photo.url);if(!url || failed.has(url) || !own(url,s.key))return;
+            return new Promise(resolve=>{
+                const img=new Image();img.loading='eager';img.decoding='async';img.setAttribute('fetchpriority','low');
+                let done=false;
+                const finish=()=>{if(done)return;done=true;clearTimeout(timer);img.onload=null;img.onerror=null;resolve();};
+                const timer=setTimeout(()=>{img.removeAttribute('src');finish();},TIMEOUT);
+                s.cancelPrefetch=()=>{img.removeAttribute('src');finish();};
+                img.onload=finish;img.onerror=finish;img.src=url;
+                if(img.complete)finish();
+            });
+        }).catch(()=>{});
+    }
     async function showPhoto(s) {
-        if(!alive(s) || !s.started || s.quiz)return;
+        if(!alive(s) || !s.started || s.quiz || s.phase==='loading')return;
         s.cancelPhoto?.();const generation=++s.version;
-        const photo=await photoFor(s);
-        if(!alive(s) || generation!==s.version || !photo)return;
-        const url=safeUrl(photo.url);if(!url || failed.has(url) || !own(url,s.key))return;
-        if(!s.photo) {
-            s.photo=document.createElement('img');s.photo.className='media-photo';s.photo.alt='';
-            s.photo.setAttribute('aria-hidden','true');s.photo.decoding='async';s.photo.hidden=true;
-            s.img.insertAdjacentElement('afterend',s.photo);
-        }
-        const image=s.photo;let timer,settled=false;
-        const cancel=()=>{clearTimeout(timer);image.onload=null;image.onerror=null;};
-        const fail=()=>{
-            if(settled || !alive(s) || generation!==s.version)return;
-            settled=true;cancel();failed.add(url);StudyMediaSources.invalidate(s.key);
-            image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');s.primaryMeta=null;local(s);
+        let settled=false,image=null,url='';
+        s.phase='loading';s.root.dataset.mediaState='loading';
+        const valid=()=>alive(s) && generation===s.version && !settled;
+        const cleanup=()=>{clearTimeout(timer);if(image){image.onload=null;image.onerror=null;}};
+        const hide=()=>{
+            if(image){image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');}
+            s.primaryMeta=null;s.phase='theme';local(s);
         };
-        s.cancelPhoto=()=>{settled=true;cancel();};
-        image.classList.remove('media-ready');image.hidden=false;image.loading='lazy';image.style.objectFit=photo.fit || 'cover';
-        image.onload=async()=>{
-            if(settled || !alive(s) || generation!==s.version)return;
-            if(!image.naturalWidth){fail();return;}
-            try{if(image.decode)await image.decode();}catch{fail();return;}
-            if(settled || !alive(s) || generation!==s.version)return;
-            settled=true;cancel();image.hidden=false;
-            image.onerror=()=>{
-                if(!alive(s) || generation!==s.version)return;
-                s.version++;failed.add(url);StudyMediaSources.invalidate(s.key);
-                image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');s.primaryMeta=null;local(s);
-            };
-            requestAnimationFrame(()=>requestAnimationFrame(()=>{
-                if(alive(s) && generation===s.version){image.classList.add('media-ready');s.root.dataset.mediaState='ready';}
-            }));
+        const fail=(broken=false)=>{
+            if(!valid())return;
+            settled=true;cleanup();
+            // Yavaş bağlantıyı kırık URL sayma: bir sonraki girişte önbellekten yeniden denenebilir.
+            if(broken && url){failed.add(url);window.StudyMediaSources?.invalidate(s.key);}
+            hide();
+        };
+        // Süre, konu çözümlemesini de kapsar. Geç gelen callback temayı tekrar kapatamaz.
+        const timer=setTimeout(()=>fail(false),TIMEOUT);
+        s.cancelPhoto=()=>{settled=true;cleanup();if(image && !image.classList.contains('media-ready')){image.hidden=true;image.removeAttribute('src');}s.phase='theme';};
+        s.photo?.remove();s.photo=null;
+        let photo;
+        try{photo=await photoFor(s);}catch{fail(false);return;}
+        if(!valid())return;
+        if(!photo){fail(false);return;}
+        url=safeUrl(photo.url);
+        if(!url || failed.has(url) || !own(url,s.key)){fail(false);return;}
+        // IntersectionObserver / warm kart seçimini zaten geciktirdi. Burada native lazy
+        // kullanmak, ekran dışındaki bir sonraki görselin indirilmesini tekrar durdururdu.
+        image=new Image();s.photo=image;image.className='media-photo';image.alt='';
+        image.setAttribute('aria-hidden','true');image.decoding='async';image.loading='eager';
+        image.setAttribute('fetchpriority',s.root.classList.contains('active-reel')?'high':'low');
+        image.style.objectFit=photo.fit || 'cover';image.style.filter='none';
+        image.classList.toggle('media-fit-contain',photo.fit==='contain');
+        image.hidden=false;s.img.insertAdjacentElement('afterend',image);
+        const ready=()=>{
+            if(!valid() || !image.complete || image.naturalWidth<=0 || image.naturalHeight<=0)return;
+            settled=true;cleanup();image.hidden=false;s.phase='ready';
+            // onload zaten tam görseli doğrular; decode() bir UI kilidi olarak beklenmez.
+            image.style.filter='none';image.classList.add('media-ready');s.root.dataset.mediaState='ready';
             s.primaryMeta=photo.meta || localCredit;
             if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta);
+            image.onerror=()=>{
+                if(!alive(s) || generation!==s.version)return;
+                image.onerror=null;
+                failed.add(url);window.StudyMediaSources?.invalidate(s.key);hide();
+            };
         };
-        image.onerror=fail;timer=setTimeout(fail,TIMEOUT);image.src=url;
+        image.onload=()=>{if(image.naturalWidth>0)ready();else fail(true);};
+        image.onerror=()=>fail(true);image.src=url;
+        // Önbellekteki görselde load olayı kaçsa bile complete + naturalWidth yeterlidir.
+        queueMicrotask(()=>{if(!valid())return;if(image.complete){if(image.naturalWidth>0)ready();else fail(true);}});
     }
     function visible(s) {
         if(!s.img.isConnected || document.hidden)return false;
@@ -234,17 +269,22 @@
             const moving=s.root.matches('.reel-item') && visible(s) && !document.hidden &&
                 s.root.classList.contains('active-reel') && !s.root.classList.contains('paused');
             s.root.classList.toggle('media-moving',moving);
+            const active=s.root.classList.contains('active-reel') && visible(s);
+            if(active && !s.wasActive){if(!s.started)start(s);else if(s.phase==='theme')showPhoto(s);}
+            s.wasActive=active;
             if(s===winner)startVideo(s);else if(s.video && (!s.video.paused || s.video.classList.contains('media-ready')))stopVideo(s);
         }
     }
     function schedule(){if(!scheduled)scheduled=requestAnimationFrame(activity);}
     function start(s) {
         if(!alive(s) || !s.img.isConnected || s.started)return;
-        s.started=true;lazyObserver?.unobserve(s.root);showPhoto(s);schedule();
+        s.started=true;lazyObserver?.unobserve(s.root);
+        if(s.quiz)prefetch(s);else showPhoto(s);
+        schedule();
     }
     const lazyObserver=window.IntersectionObserver?new IntersectionObserver(entries=>{
         for(const e of entries)if(e.isIntersecting){const s=targets.get(e.target);if(s)start(s);}
-    },{rootMargin:'180px 0px'}):null;
+    },{rootMargin:navigator.connection?.saveData?'0px':'180px 0px'}):null;
     const playbackObserver=window.IntersectionObserver?new IntersectionObserver(()=>schedule(),{threshold:[0,.6,1]}):null;
     function mount(img,note,options={}) {
         if(!img || !note)return;
@@ -252,7 +292,7 @@
         const root=img.closest('.reel-item,.grid-note,figure') || img.parentElement;
         const key=keyOf(note), entry=catalog[key];
         const s={img,note,key,entry,root,credit:options.credit,quiz:!!options.quiz,landscape:root.matches('figure'),
-            started:false,disposed:false,version:0,playVersion:0,videoStarted:false,videoFailed:false};
+            started:false,disposed:false,phase:'theme',wasActive:false,version:0,playVersion:0,videoStarted:false,videoFailed:false};
         states.set(img,s);targets.set(root,s);tracked.add(s);
         root.classList.add('media-surface');root.style.background=entry?.gradient || note.gradient ||
             'radial-gradient(ellipse at 35% 20%,#30506e,transparent 70%),linear-gradient(140deg,#243848,#142332)';
@@ -261,7 +301,7 @@
         makeBadge(s);local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
-            s.cancelPhoto?.();stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();
+            s.cancelPhoto?.();s.cancelPrefetch?.();stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();
             img.onload=null;img.onerror=null;lazyObserver?.unobserve(root);playbackObserver?.unobserve(root);
             tracked.delete(s);states.delete(img);if(targets.get(root)===s)targets.delete(root);
         };
@@ -269,7 +309,11 @@
         if(options.lazy!==false && lazyObserver)lazyObserver.observe(root);
         else requestAnimationFrame(()=>start(s));
     }
-    function warm(container){const s=container && targets.get(container);if(s)start(s);}
+    function warm(container){
+        if(navigator.connection?.saveData || document.hidden)return;
+        const s=container && targets.get(container);
+        if(s)start(s); // Tek sonraki kart: gerçek CDN bitmap'i eager olarak önceden indirilir.
+    }
     function reveal(img) {
         const s=states.get(img);if(!s)return;
         s.quiz=false;s.cancelPhoto?.();s.version++;
@@ -289,7 +333,10 @@
     }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class'],attributeOldValue:true});
     window.addEventListener('online',()=>{
         failed.clear();
-        for(const s of tracked)if(visible(s) && s.started){showPhoto(s);s.videoFailed=false;}
+        for(const s of tracked)if(visible(s) && s.started){
+            if(s.phase!=='ready')showPhoto(s);s.videoFailed=false;
+            if(s.quiz){s.prefetchJob=null;prefetch(s);}
+        }
         schedule();
     });
     window.StudyMedia={mount,warm,reveal,preview:n=>catalog[keyOf(n)]?.bg || n.bg || n.img || '',

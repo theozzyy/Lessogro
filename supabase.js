@@ -4,7 +4,7 @@
     const cfg=window.LessogroConfig || {}, FIELDS='id,user_id,username,score,league,week,updated_at';
     const TIMEOUT=10000, AUTH_CACHE='Lessogro_CloudUser_v1', AUTH_STORAGE='Lessogro_SupabaseAuth_v1';
     let client=null, sdkJob=null, profile=null, channel=null, retryTimer=0, realtimeState='CLOSED';
-    const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1', SNAPSHOT='Lessogro_CloudRead_v2::';
+    const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1';
     let weekCache=null, upsertJob=null;
     const upsertResults=new Map();
     const read=(key,fallback=null)=>{try{return JSON.parse(localStorage.getItem(key)) || fallback;}catch{return fallback;}};
@@ -145,9 +145,6 @@
             try{localStorage.removeItem(GUEST);localStorage.removeItem(AUTH_CACHE);localStorage.removeItem(AUTH_STORAGE);localStorage.removeItem(AUTH_STORAGE+'-code-verifier');}catch{}
         }
     }
-    function normalized(rows,offset=0) {
-        return (rows || []).map((r,i)=>({...r,score:Number(r.score) || 0,points:Number(r.score) || 0,rank:offset+i+1}));
-    }
     // Toplam puan UPSERT'i. Quiz turları atomik submitRound kullanır.
     async function sendScore(entry) {
         const p=await assertUser(entry.username,true);
@@ -190,39 +187,10 @@
             if(sent && !stopped && read(UPSERTS,[]).some(e=>e.username===identity()?.username))setTimeout(flushScores,300);
         });return upsertJob;
     }
-    function fallbackBoard(key,league='Tahta') {
-        const cached=read(SNAPSHOT+key);
-        return cached?{...cached,source:'cache'}:{rows:[],players:0,league,week:weekHint(),source:'unavailable',syncedAt:null};
-    }
-    async function getLeague(leagueName='Tahta') {
-        const name=String(leagueName).trim(),key='league::'+name;
-        try {
-            const week=await currentWeek(),c=await getClient();
-            const {data,error:e,count}=await c.from('leaderboard').select(FIELDS,{count:'exact'}).eq('week',week).eq('league',name)
-                .order('score',{ascending:false,nullsFirst:false}).order('username',{ascending:true}).limit(50);
-            if(e)throw e;
-            const result={league:name,week,rows:normalized(data),players:count || 0,source:'supabase',syncedAt:Date.now()};write(SNAPSHOT+key,result);return result;
-        } catch {return fallbackBoard(key,name);}
-    }
-    async function getLeaderboard() {
-        try {
-            const week=await currentWeek(),c=await getClient(),r=await c.rpc('lessogro_global_board',{p_week:week});
-            if(r.error)throw r.error;if(!Array.isArray(r.data?.rows))throw error('INVALID_RESPONSE','Sıralama eksik.');
-            const result={rows:normalized(r.data.rows),players:Number(r.data.players) || 0,week,source:'supabase',syncedAt:Date.now()};write(SNAPSHOT+'global',result);return result;
-        } catch {return fallbackBoard('global');}
-    }
-    async function getView(username,scope='league') {
-        let p=null;
-        if(username && !identity()?.localGuest)try{p=await myProfile(true,true);}catch{}
-        if(p && p.username!==nameOf(username))p=null;
-        const league=p?.league || 'Tahta',data=scope==='global'?await getLeaderboard():await getLeague(league);
-        let mine=data.rows.find(r=>r.username===username) || null;
-        if(p && !p.pending && data.source==='supabase')try {
-            const c=await getClient(),r=await c.rpc('lessogro_my_rank',{p_league:scope==='global'?null:league});
-            if(!r.error && r.data)mine={...r.data,points:Number(r.data.score) || 0,rank:Number(r.data.rank)};
-        }catch{}
-        return {...data,league,me:mine,scope};
-    }
+    // Liste okuma: eski/yeni tablo şemasını destekler; Auth ve RPC beklemez.
+    const getLeague=(name='Tahta')=>StudyLeaderboard.getLeague(name);
+    const getLeaderboard=()=>StudyLeaderboard.getLeaderboard();
+    const getView=(username,scope='league')=>StudyLeaderboard.getView(username,scope,profile || cachedIdentity() || {});
     async function submitRound(entry) {
         const p=await assertUser(entry.username);
         if(entry.ownerId && entry.ownerId!==p.ownerId)throw error('AUTH_REQUIRED','Tur başka bir hesaba ait.');

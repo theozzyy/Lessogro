@@ -27,7 +27,7 @@ function status(box,state) {
 async function render(box,user,api,options={}) {
     if(!box)return;
     const scope=options.scope || 'league', version=(requests.get(box) || 0)+1;
-    requests.set(box,version);
+    requests.set(box,version);box.setAttribute('aria-busy','true');
     const cacheKey='Lessogro_SupabaseBoard_v2::'+(user || '_guest')+'::'+scope;
     if(!box.querySelector('.cz-list'))box.innerHTML='<div class="cz-empty"><span class="cz-dots big"><i></i><i></i><i></i></span><p>Sıralama yükleniyor</p></div>';
     let data=null, cached=false, problem=null;
@@ -44,17 +44,17 @@ async function render(box,user,api,options={}) {
     let html='<div class="cz-bh lg-toolbar"><div class="lg-scopes" role="group" aria-label="Sıralama kapsamı"><button type="button" data-scope="league" aria-pressed="'+(scope==='league')+'">Ligim</button><button type="button" data-scope="global" aria-pressed="'+(scope==='global')+'">Genel</button></div><button id="lg-ref" class="cz-iconbtn" aria-label="Sıralamayı yenile">'+Ico.html('refresh',20)+'</button></div>';
     html+='<div class="lg-hero" style="--c:'+tier.c+'"><div class="lg-badge">'+Ico.html(scope==='global'?'trophy':tier.i,34)+'</div><div><h2>'+esc(scope==='global'?'Genel Sıralama':tier.n+' Ligi')+'</h2><p>'+esc(scope==='global'?'Bütün liglerden gerçek oyuncular':tier.d)+'</p></div></div>';
     if(cached)html+='<p class="lg-status" role="status">Son alınan sıralama · '+esc(new Date(data.syncedAt).toLocaleString('tr-TR'))+'. Bağlantı gelince yenilenecek.</p>';
-    else if(data?.source==='supabase')html+='<div class="lg-cloud-line"><span data-live-status>'+((options.liveState==='SUBSCRIBED')?'Canlı':'Bağlanıyor')+'</span><span>Bu haftanın test puanı</span></div>';
+    else if(data?.source==='supabase')html+='<div class="lg-cloud-line"><span data-live-status>'+((options.liveState==='SUBSCRIBED')?'Canlı':'Bağlanıyor')+'</span><span>'+esc(data.scoreLabel || 'Bu haftanın test puanı')+'</span></div>';
     if(data) {
         if(data.week)html+='<p class="cz-bsub">Hafta başlangıcı: '+esc(new Date(data.week+'T12:00:00').toLocaleDateString('tr-TR'))+'</p>';
         if(data.source!=='unavailable')html+='<p class="cz-bsub">'+Ico.html('users',15)+' '+Number(data.players || 0)+' oyuncu'+(scope==='league'?' · ilk 50':'')+'</p>';
         const rows=data.rows;
-        if(data.source==='unavailable')html+='<p class="lg-status">Bağlantı hazır olduğunda sıralama burada görünecek. Test çözmeye devam edebilirsin.</p>';
+        if(data.source==='unavailable')html+='<p class="lg-status" role="status">'+esc(data.problem || 'Bağlantı gelince sıralama yenilenecek.')+'</p>';
         if(rows.length)html+='<ol class="cz-list">'+rows.map(r=>row(r,user,scope==='global')).join('')+'</ol>';
-        else if(data.source!=='unavailable')html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>Bu hafta henüz oyuncu yok. İlk turunu tamamla.</p></div>';
+        else if(data.source!=='unavailable')html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>'+esc(data.legacy?'Henüz sıralama kaydı yok.':'Bu hafta henüz oyuncu yok. İlk turunu tamamla.')+'</p></div>';
         if(data.me && !rows.some(r=>r.username===data.me.username))html+='<p class="cz-bsub">Senin sıran</p><ol class="cz-list">'+row(data.me,user,scope==='global')+'</ol>';
     } else html+='<div class="cz-empty">'+Ico.html('wifioff',34)+'<p>'+esc(SupabaseLeague.message(problem))+'</p></div>';
-    box.innerHTML=html;
+    box.innerHTML=html;box.setAttribute('aria-busy','false');
     box.querySelector('#lg-ref').onclick=()=>options.onRefresh?.();
     box.querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>options.onScopeChange?.(b.dataset.scope));
     status(box,options.liveState);

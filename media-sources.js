@@ -2,10 +2,13 @@
    Depoya fotoğraf/SVG yazmaz. Başarılı URL + lisans kaydı cihazda önbelleğe alınır. */
 (() => {
   'use strict';
-  const CACHE='Lessogro_MediaURLs_v2',TTL=7*86400000,queue=[],jobs=new Map(),owners=new Map(),failures=new Map(),priorities=new Map();
-  let active=0,saved={};try{saved=JSON.parse(localStorage.getItem(CACHE)) || {};}catch{}
+  const CACHE='Lessogro_MediaURLs_v3',TTL=7*86400000,queue=[],jobs=new Map(),owners=new Map(),failures=new Map(),priorities=new Map();
+  const directSeeds=new Map(Object.entries(window.StudyMediaCatalog || {}).filter(([,e])=>e.bg && e.attribution?.license)
+    .map(([key,e])=>[key,{bg:e.bg,attribution:e.attribution}]));
+  let active=0,saved={},blockedUntil=0;try{saved=JSON.parse(localStorage.getItem(CACHE)) || {};}catch{}
   const clean=(value,max=180)=>{
     const doc=new DOMParser().parseFromString(String(value || ''),'text/html');
+    doc.querySelectorAll('style,script,template').forEach(el=>el.remove());
     return (doc.body.textContent || '').replace(/\s+/g,' ').trim().slice(0,max);
   };
   const normalize=s=>String(s).toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -38,10 +41,11 @@
     const host=language==='commons'?'commons.wikimedia.org':language+'.wikipedia.org';
     const qs=new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',...parameters});
     const response=await fetch('https://'+host+'/w/api.php?'+qs,{signal,credentials:'omit'});
+    if(response.status===429)blockedUntil=Date.now()+60000;
     if(!response.ok)throw new Error('MEDIA_UNAVAILABLE');
     const data=await response.json();if(data.error)throw new Error('MEDIA_UNAVAILABLE');return data;
   }
-  const infoFields={prop:'imageinfo',iiprop:'url|size|mime|extmetadata',iiurlwidth:'1440',
+  const infoFields={prop:'imageinfo',iiprop:'url|size|mime|extmetadata',iiurlwidth:'960',
     iiextmetadatafilter:'Artist|LicenseShortName|LicenseUrl|ImageDescription',iiextmetadatalanguage:'en'};
   function recordFor(page,entry) {
     const info=page.imageinfo?.[0];if(!info || page.missing)return null;
@@ -50,7 +54,7 @@
     if(!/^(CC[ -]?BY(?:[ -]?SA)?(?:\s|$)|CC0(?:\s|$)|Public domain(?:\s|$))/i.test(license))return null;
     const url=info.thumburl || info.url;
     try{const u=new URL(url);if(u.protocol!=='https:' || !/^(upload|thumb)\.wikimedia\.org$/.test(u.hostname))return null;}catch{return null;}
-    if(!/^image\/(jpeg|png|webp|gif|svg\+xml)$/.test(info.mime || ''))return null;
+    if(!/^image\/(jpeg|png|webp|svg\+xml)$/.test(info.mime || ''))return null;
     if(info.width<900 && info.height<1200 && info.mime!=='image/svg+xml')return null;
     const author=clean(extra.Artist?.value,100).replace(/User:/gi,'').split(/no machine-readable|author provided|assumed/i)[0].trim();
     if(/^CC[ -]?BY/i.test(license) && !author)return null;
@@ -75,6 +79,7 @@
     return records.slice().sort((a,b)=>Math.abs(a.width/a.height-9/16)-Math.abs(b.width/b.height-9/16)).find(r=>claim(r,key)) || null;
   }
   async function find(entry,key) {
+    if(Date.now()<blockedUntil)return null;
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
     try {
       if(entry.attribution?.license && entry.bg) {
@@ -97,15 +102,37 @@
       selected=pick(pages.map(p=>recordFor(p,entry)).filter(Boolean),key);return selected;
     } catch {return null;}finally{clearTimeout(timer);}
   }
+  function directUrl(value) {
+    try {
+      const u=new URL(value);if(u.protocol!=='https:')return '';
+      if(u.hostname==='images.unsplash.com') {
+        const quality=Math.min(76,Math.max(45,Number(u.searchParams.get('q')) || 68));
+        u.searchParams.set('fm','webp');u.searchParams.set('q',String(quality));u.searchParams.set('fit','crop');
+        u.searchParams.set('w','720');u.searchParams.set('h','1280');
+      } else if(/^(thumb|upload)\.wikimedia\.org$/.test(u.hostname) && u.pathname.includes('/thumb/')) {
+        // Commons yalnız standart thumbnail boyutlarını kabul eder; format eki uydurulmaz.
+        u.pathname=u.pathname.replace(/\/\d+px-([^/]+)$/, '/960px-$1');
+      }
+      return u.href;
+    }catch{return '';}
+  }
+  function direct(entry,key) {
+    if(!entry?.bg || !entry.attribution?.license)return null;
+    const url=directUrl(entry.bg);if(!url)return null;
+    const record={url,file:entry.file || null,fit:entry.fit,attribution:entry.attribution};
+    return claim(record,key)?record:null;
+  }
   function resolve(entry,key,priority=()=>0) {
     if(!entry)return Promise.resolve(null);
     const cached=saved[key];if(cached && Date.now()-cached.at<TTL){entry.bg=cached.record.url;return Promise.resolve(cached.record);}
-    if(!navigator.onLine)return Promise.resolve(null);
+    // Hazır URL, API kuyruğuna ya da Wikipedia hız sınırına takılmaz.
+    const ready=direct(entry,key);if(ready)return Promise.resolve(ready);
+    if(!navigator.onLine || Date.now()<blockedUntil)return Promise.resolve(null);
     if(Date.now()-(failures.get(key) || 0)<60000)return Promise.resolve(null);
     priorities.set(key,priority);
     if(jobs.has(key))return jobs.get(key);
     const task=new Promise(resolve=>{queue.push({key,resolve,run:()=>find(entry,key)});pump();}).then(record=>{
-      if(record)persist(key,record);else failures.set(key,Date.now());return record;
+      if(record){record.url=directUrl(record.url);persist(key,record);}else failures.set(key,Date.now());return record;
     }).finally(()=>{jobs.delete(key);priorities.delete(key);});jobs.set(key,task);return task;
   }
   function invalidate(key) {
@@ -113,6 +140,9 @@
     const entry=StudyMediaCatalog[key];if(entry){entry.bg='';entry.attribution=null;}
     try{localStorage.setItem(CACHE,JSON.stringify(saved));}catch{}
   }
-  window.addEventListener('online',()=>failures.clear());
-  window.StudyMediaSources={resolve,invalidate};
+  window.addEventListener('online',()=>{
+    failures.clear();blockedUntil=0;
+    for(const [key,seed] of directSeeds)if(!saved[key] && StudyMediaCatalog[key])Object.assign(StudyMediaCatalog[key],seed);
+  });
+  window.StudyMediaSources={resolve,invalidate,directUrl};
 })();

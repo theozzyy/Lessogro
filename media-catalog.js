@@ -68,7 +68,7 @@
     const hint=f.key.startsWith('legacy-')?legacyHints.find(([pattern])=>pattern.test(f.text)):null;
     const topic=override.topic || f.mediaTopic || hint?.[1] || f.topic;
     const seed=StudyBank.hash(f.key),hue=hues[f.course] || 210;
-    let bg=override.bg || f.bg || f.img || '',file=fileName(bg);
+    let bg=override.bg || (override.reset?'':f.bg || f.img || ''),file=fileName(bg);
     // Aynı Wikimedia dosyasının farklı boyutlarını farklı arka plan sayma.
     if(file && files.has(file.toLowerCase())){bg='';file='';}else if(file)files.add(file.toLowerCase());
     if(bg && !/^https:\/\//.test(bg))bg='';
@@ -78,7 +78,7 @@
       candidates.push(f.visual.focus);
     const wikiTitles=[...new Set(candidates.filter(t=>/[\p{L}]{3}/u.test(t || '') && String(t).length<90))];
     let sourceWiki=null;
-    try {const u=new URL(f.source);if(/^[a-z-]+\.wikipedia\.org$/.test(u.hostname) && u.pathname.startsWith('/wiki/'))
+    try {const u=new URL(f.source);if(!override.reset && /^[a-z-]+\.wikipedia\.org$/.test(u.hostname) && u.pathname.startsWith('/wiki/'))
       sourceWiki={language:u.hostname.split('.')[0],title:decodeURIComponent(u.pathname.slice(6)).replace(/_/g,' ')};}catch{}
     const entry={id:f.id,topic,bg,file,sourceWiki,wikiTitles,englishTitle:override.englishTitle || hint?.[2] || aliases[topic] || null,
       gradient:`radial-gradient(ellipse at ${25+seed%51}% ${15+(seed>>>8)%46}%,hsla(${hue},65%,50%,.48),transparent 70%),linear-gradient(${125+seed%61}deg,hsl(${hue},42%,24%),hsl(${hue+22},38%,14%))`,

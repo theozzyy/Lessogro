@@ -1,17 +1,1709 @@
-/* Lessogro — facts.js  (ders verisi + her bilgiye özel, konuyla ilgili görsel) */
-/* CDN örnekleri aşağıda; diğer kartların kendi kavram sorgusu media-catalog.js ile eklenir. */
-const FACTS_VERSION = 10;
+/* Lessogro v20: değişmeyen ders havuzu + kart başına açık konu ve doğrudan CDN eşlemesi.
+   Bilinen görseller API aranmadan yüklenir. Diğerleri aynı konu üzerinden çözülür;
+   harici kaynak gecikirse CSS ders teması kalır. Medya dosyası depolanmaz. */
+const FACTS_VERSION = 11;
 
-// Dosya URL'si + açık lisans + gerçek kaynak birlikte tanımlanır.
-// Yeni eşlemeleri içerik kimliğiyle ekleyin; genel/rastgele fotoğraf URL'si kullanmayın.
-window.LessogroMediaExamples={
-    'legacy-10000':{topic:'Kaime',englishTitle:'Kaime'},
-    'legacy-10011':{
-        topic:'Mariana Çukuru',englishTitle:'Mariana Trench',fit:'contain',
-        bg:'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mariana_trench.png/1280px-Mariana_trench.png',
-        attribution:{provider:'Wikimedia Commons',author:'astrobob',license:'CC BY-SA 4.0',
-            source:'https://commons.wikimedia.org/wiki/File:Mariana_trench.png',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+// bg/videoUrl, fit, attribution. Commons formatı korunur; Unsplash WebP destekler.
+window.LessogroMediaExamples = {
+  "legacy-10000": {
+    "topic": "Kaime",
+    "englishTitle": "Kaime",
+    "reset": true
+  },
+  "legacy-10001": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Do%C4%9Fu_anadolu_b%C3%B6lgesi.jpg/960px-Do%C4%9Fu_anadolu_b%C3%B6lgesi.jpg",
+    "file": "Doğu_anadolu_bölgesi.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Son kahraman",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Do%C4%9Fu_anadolu_b%C3%B6lgesi.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Doğu Anadolu Bölgesi",
+    "englishTitle": "Eastern Anatolia Region",
+    "reset": true
+  },
+  "legacy-10002": {
+    "topic": "Türkiye genel seçimleri",
+    "englishTitle": "Elections in Turkey",
+    "reset": true
+  },
+  "legacy-10003": {
+    "topic": "Ashmolean Müzesi",
+    "englishTitle": "Ashmolean Museum",
+    "reset": true
+  },
+  "legacy-10004": {
+    "topic": "Taaşşuk-ı Talat ve Fitnat",
+    "englishTitle": "Taaşşuk-ı Talat ve Fitnat",
+    "reset": true
+  },
+  "legacy-10005": {
+    "topic": "Klasik koşullanma",
+    "englishTitle": "Classical conditioning",
+    "reset": true
+  },
+  "legacy-10006": {
+    "topic": "Kara delik",
+    "englishTitle": "Black hole",
+    "reset": true
+  },
+  "legacy-10007": {
+    "topic": "İnsan DNA'sı",
+    "englishTitle": "Human genome",
+    "reset": true
+  },
+  "legacy-10008": {
+    "topic": "Mona Lisa",
+    "file": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Leonardo da Vinci · C2RMF",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "englishTitle": "Mona Lisa",
+    "reset": true
+  },
+  "legacy-10009": {
+    "topic": "Sokrates ve kaynakları",
+    "englishTitle": "Socrates",
+    "reset": true
+  },
+  "legacy-10010": {
+    "topic": "Kadeş Antlaşması",
+    "englishTitle": "Egyptian–Hittite peace treaty",
+    "reset": true
+  },
+  "legacy-10011": {
+    "topic": "Mariana Çukuru",
+    "file": "Mariana_trench.png",
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mariana_trench.png/960px-Mariana_trench.png",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "astrobob",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mariana_trench.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "englishTitle": "Mariana Trench",
+    "reset": true
+  },
+  "legacy-10012": {
+    "topic": "Işık hızı",
+    "englishTitle": "Speed of light",
+    "reset": true
+  },
+  "legacy-10013": {
+    "topic": "Buzun yoğunluğu",
+    "englishTitle": "Ice",
+    "reset": true
+  },
+  "legacy-10014": {
+    "topic": "Ahtapot",
+    "englishTitle": "Octopus",
+    "reset": true
+  },
+  "legacy-10015": {
+    "topic": "Uranüs'ün dönme ekseni",
+    "englishTitle": "Uranus",
+    "reset": true
+  },
+  "legacy-10016": {
+    "topic": "Sıfır ve Brahmagupta",
+    "englishTitle": "Brahmagupta",
+    "reset": true
+  },
+  "legacy-10017": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cervantes_J%C3%A1uregui.jpg/960px-Cervantes_J%C3%A1uregui.jpg",
+    "file": "Cervantes_Jáuregui.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Don Kişot ve Cervantes",
+    "englishTitle": "Don Quixote",
+    "reset": true
+  },
+  "legacy-10018": {
+    "topic": "Mandela etkisi",
+    "englishTitle": "False memory",
+    "reset": true
+  },
+  "legacy-10019": {
+    "topic": "Masseter kası",
+    "englishTitle": "Masseter muscle",
+    "reset": true
+  },
+  "legacy-10020": {
+    "topic": "Beethoven'ın 9. Senfonisi",
+    "englishTitle": "Symphony No. 9 (Beethoven)",
+    "reset": true
+  },
+  "legacy-10021": {
+    "topic": "Mısır piramitleri",
+    "englishTitle": "Egyptian pyramids",
+    "reset": true
+  },
+  "legacy-10022": {
+    "topic": "Eiffel Kulesi",
+    "englishTitle": "Eiffel Tower",
+    "reset": true
+  },
+  "legacy-10023": {
+    "topic": "René Descartes",
+    "englishTitle": "René Descartes",
+    "reset": true
+  },
+  "legacy-10024": {
+    "topic": "İnsan iskeleti",
+    "englishTitle": "Human skeleton",
+    "reset": true
+  },
+  "legacy-10025": {
+    "topic": "Lut Gölü",
+    "englishTitle": "Dead Sea",
+    "reset": true
+  },
+  "legacy-10026": {
+    "topic": "Güneş'te enerji aktarımı",
+    "englishTitle": "Sun",
+    "reset": true
+  },
+  "legacy-10027": {
+    "topic": "Eylül romanı",
+    "englishTitle": "September (novel)",
+    "reset": true
+  },
+  "legacy-10028": {
+    "topic": "Vincent van Gogh",
+    "englishTitle": "Vincent van Gogh",
+    "reset": true
+  },
+  "legacy-10029": {
+    "topic": "Zeigarnik etkisi",
+    "englishTitle": "Zeigarnik effect",
+    "reset": true
+  },
+  "legacy-10030": {
+    "topic": "Sakarya Meydan Muharebesi",
+    "englishTitle": "Battle of the Sakarya",
+    "reset": true
+  },
+  "legacy-10031": {
+    "topic": "Ay'ın uzaklaşması",
+    "englishTitle": "Lunar distance",
+    "reset": true
+  },
+  "legacy-10032": {
+    "topic": "Beynin enerji tüketimi",
+    "englishTitle": "Human brain",
+    "reset": true
+  },
+  "legacy-10033": {
+    "topic": "Elmas ve grafit",
+    "englishTitle": "Allotropes of carbon",
+    "reset": true
+  },
+  "legacy-10034": {
+    "topic": "Amazon Yağmur Ormanları",
+    "englishTitle": "Amazon rainforest",
+    "reset": true
+  },
+  "legacy-10035": {
+    "topic": "Dunning-Kruger etkisi",
+    "englishTitle": "Dunning–Kruger effect",
+    "reset": true
+  },
+  "legacy-10036": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/960px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+    "file": "Göbekli_Tepe,_Urfa.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Teomancimit",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Göbeklitepe",
+    "englishTitle": "Göbekli Tepe",
+    "reset": true
+  },
+  "legacy-10037": {
+    "topic": "Küçük Prens",
+    "englishTitle": "The Little Prince",
+    "reset": true
+  },
+  "legacy-10038": {
+    "topic": "Ada Lovelace",
+    "englishTitle": "Ada Lovelace",
+    "reset": true
+  },
+  "legacy-10039": {
+    "topic": "Louvre Piramidi",
+    "englishTitle": "Louvre Pyramid",
+    "reset": true
+  },
+  "legacy-10040": {
+    "topic": "Plasebo etkisi",
+    "englishTitle": "Placebo",
+    "reset": true
+  },
+  "legacy-10041": {
+    "topic": "Kuantum dolanıklık",
+    "englishTitle": "Quantum entanglement",
+    "reset": true
+  },
+  "legacy-10042": {
+    "topic": "Magna Carta",
+    "englishTitle": "Magna Carta",
+    "reset": true
+  },
+  "legacy-10043": {
+    "topic": "Bukalemun",
+    "englishTitle": "Chameleon",
+    "reset": true
+  },
+  "legacy-10044": {
+    "topic": "Michelangelo'nun Davut heykeli",
+    "englishTitle": "David (Michelangelo)",
+    "reset": true
+  },
+  "legacy-10045": {
+    "topic": "Atacama Çölü",
+    "englishTitle": "Atacama Desert",
+    "reset": true
+  },
+  "legacy-10046": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Shakespeare.jpg/960px-Shakespeare.jpg",
+    "file": "Shakespeare.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Attributed to John Taylor (1781–1864) Description British publisher and bookseller",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "William Shakespeare",
+    "englishTitle": "William Shakespeare",
+    "reset": true
+  },
+  "legacy-10047": {
+    "topic": "Bilişsel çelişki",
+    "englishTitle": "Cognitive dissonance",
+    "reset": true
+  },
+  "legacy-10048": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/960px-Jupiter_OPAL_2024.png",
+    "file": "Jupiter_OPAL_2024.png",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "NASA/STSCI (S.T.A.R.S)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Jüpiter'in Büyük Kırmızı Lekesi",
+    "englishTitle": "Great Red Spot",
+    "reset": true
+  },
+  "legacy-10049": {
+    "topic": "Konstantinopolis'in kuruluşu",
+    "englishTitle": "Constantinople",
+    "reset": true
+  },
+  "legacy-10050": {
+    "topic": "Nil Nehri",
+    "englishTitle": "Nile",
+    "reset": true
+  },
+  "legacy-10051": {
+    "topic": "Sesin sudaki hızı",
+    "englishTitle": "Speed of sound",
+    "reset": true
+  },
+  "legacy-10052": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/DIMendeleevCab.jpg/960px-DIMendeleevCab.jpg",
+    "file": "DIMendeleevCab.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:DIMendeleevCab.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Mendeleyev ve periyodik tablo",
+    "englishTitle": "Dmitri Mendeleev",
+    "reset": true
+  },
+  "legacy-10053": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Greek_lc_pi_icon.svg/960px-Greek_lc_pi_icon.svg.png",
+    "file": "Greek_lc_pi_icon.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Mrmw",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Greek_lc_pi_icon.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Pi sayısının irrasyonelliği",
+    "englishTitle": "Pi",
+    "reset": true
+  },
+  "legacy-10054": {
+    "topic": "İnsan derisi",
+    "englishTitle": "Human skin",
+    "reset": true
+  },
+  "legacy-10055": {
+    "topic": "Olympus Mons",
+    "englishTitle": "Olympus Mons",
+    "reset": true
+  },
+  "legacy-10056": {
+    "topic": "Aralıklı tekrar",
+    "englishTitle": "Spaced repetition",
+    "reset": true
+  },
+  "legacy-10057": {
+    "topic": "Karabibik",
+    "englishTitle": "Karabibik",
+    "reset": true
+  },
+  "legacy-10058": {
+    "topic": "Edvard Munch'ın Çığlık eseri",
+    "englishTitle": "The Scream",
+    "reset": true
+  },
+  "legacy-10059": {
+    "topic": "Platon'un Mağara alegorisi",
+    "englishTitle": "Allegory of the cave",
+    "reset": true
+  },
+  "legacy-10060": {
+    "topic": "Kalp atışları",
+    "englishTitle": "Heart",
+    "reset": true
+  },
+  "legacy-10061": {
+    "topic": "Piyano mekanizması",
+    "englishTitle": "Piano",
+    "reset": true
+  },
+  "legacy-10062": {
+    "topic": "Seçme hakkı",
+    "englishTitle": "Suffrage",
+    "reset": true
+  },
+  "legacy-10063": {
+    "topic": "Müze-i Hümayun",
+    "englishTitle": "Istanbul Archaeology Museums",
+    "reset": true
+  },
+  "legacy-10064": {
+    "topic": "ARPANET'in ilk mesajı",
+    "englishTitle": "ARPANET",
+    "reset": true
+  },
+  "legacy-10065": {
+    "topic": "Gotik mimari",
+    "englishTitle": "Gothic architecture",
+    "reset": true
+  },
+  "legacy-10066": {
+    "topic": "Sümer çivi yazısı",
+    "englishTitle": "Cuneiform",
+    "reset": true
+  },
+  "legacy-10067": {
+    "topic": "Arılarda haplodiploidi",
+    "englishTitle": "Haplodiploidy",
+    "reset": true
+  },
+  "legacy-10068": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Melatonin.svg/960px-Melatonin.svg.png",
+    "file": "Melatonin.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Lukáš Mižoch",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Melatonin.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Melatonin ve ışık",
+    "englishTitle": "Melatonin",
+    "reset": true
+  },
+  "legacy-10069": {
+    "topic": "Malazgirt Meydan Muharebesi",
+    "englishTitle": "Battle of Manzikert",
+    "reset": true
+  },
+  "legacy-10070": {
+    "topic": "İstanbul'un fethi",
+    "englishTitle": "Fall of Constantinople",
+    "reset": true
+  },
+  "legacy-10071": {
+    "topic": "Fransız İhtilali",
+    "englishTitle": "French Revolution",
+    "reset": true
+  },
+  "legacy-10072": {
+    "topic": "Lozan Antlaşması",
+    "englishTitle": "Treaty of Lausanne",
+    "reset": true
+  },
+  "legacy-10073": {
+    "topic": "Osman Bey",
+    "englishTitle": "Osman I",
+    "reset": true
+  },
+  "legacy-10074": {
+    "topic": "Mustafa Kemal'in Samsun'a çıkışı",
+    "englishTitle": "Mustafa Kemal's landing at Samsun",
+    "reset": true
+  },
+  "legacy-10075": {
+    "topic": "Çanakkale Kara Savaşları",
+    "englishTitle": "Gallipoli campaign",
+    "reset": true
+  },
+  "legacy-10076": {
+    "topic": "Ağrı Dağı",
+    "englishTitle": "Mount Ararat",
+    "reset": true
+  },
+  "legacy-10077": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/K%C4%B1z%C4%B1l%C4%B1rmak_Sivas.jpg/960px-K%C4%B1z%C4%B1l%C4%B1rmak_Sivas.jpg",
+    "file": "Kızılırmak_Sivas.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Hey  Türkiye",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1l%C4%B1rmak_Sivas.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "topic": "Kızılırmak",
+    "englishTitle": "Kızılırmak",
+    "reset": true
+  },
+  "legacy-10078": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pacific_Ocean_laea_relief_location_map.jpg/960px-Pacific_Ocean_laea_relief_location_map.jpg",
+    "file": "Pacific_Ocean_laea_relief_location_map.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_laea_relief_location_map.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Pasifik Okyanusu",
+    "englishTitle": "Pacific Ocean",
+    "reset": true
+  },
+  "legacy-10079": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/World_map_with_equator.svg/960px-World_map_with_equator.svg.png",
+    "file": "World_map_with_equator.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Thesevenseas",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:World_map_with_equator.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Ekvator çizgisi",
+    "englishTitle": "Equator",
+    "reset": true
+  },
+  "legacy-10080": {
+    "topic": "And Dağları",
+    "englishTitle": "Andes",
+    "reset": true
+  },
+  "legacy-10081": {
+    "topic": "Van Gölü",
+    "englishTitle": "Lake Van",
+    "reset": true
+  },
+  "legacy-10082": {
+    "topic": "Türkiye Cumhuriyeti'nin ilanı",
+    "englishTitle": "Proclamation of the Republic of Turkey",
+    "reset": true
+  },
+  "legacy-10083": {
+    "topic": "Türkiye'de Cumhurbaşkanlığı",
+    "englishTitle": "President of Turkey",
+    "reset": true
+  },
+  "legacy-10084": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Seal_of_the_Turkish_Parliament_%28T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi%29.svg/960px-Seal_of_the_Turkish_Parliament_%28T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi%29.svg.png",
+    "file": "Seal_of_the_Turkish_Parliament_(Türkiye_Büyük_Millet_Meclisi).svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Juris Tiltins",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Seal_of_the_Turkish_Parliament_(T%C3%BCrkiye_B%C3%BCy%C3%BCk_Millet_Meclisi).svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Türkiye Büyük Millet Meclisi",
+    "englishTitle": "Grand National Assembly of Turkey",
+    "reset": true
+  },
+  "legacy-10085": {
+    "topic": "Danıştay",
+    "englishTitle": "Council of State (Turkey)",
+    "reset": true
+  },
+  "legacy-10086": {
+    "topic": "Milletvekili seçimleri",
+    "englishTitle": "Elections in Turkey",
+    "reset": true
+  },
+  "legacy-10087": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Topkap%C4%B1_-_01.jpg/960px-Topkap%C4%B1_-_01.jpg",
+    "file": "Topkapı_-_01.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Topkapı Sarayı",
+    "englishTitle": "Topkapı Palace",
+    "reset": true
+  },
+  "legacy-10088": {
+    "topic": "Uluslararası Müzeler Konseyi",
+    "englishTitle": "International Council of Museums",
+    "reset": true
+  },
+  "legacy-10089": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Louvre_Museum_icon_1.svg/960px-Louvre_Museum_icon_1.svg.png",
+    "file": "Louvre_Museum_icon_1.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Paris 16",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_icon_1.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Louvre Müzesi",
+    "englishTitle": "Louvre",
+    "reset": true
+  },
+  "legacy-10090": {
+    "topic": "Müzede önleyici koruma",
+    "englishTitle": "Preventive conservation",
+    "reset": true
+  },
+  "legacy-10091": {
+    "topic": "Müze envanteri",
+    "englishTitle": "Collections management",
+    "reset": true
+  },
+  "legacy-10092": {
+    "topic": "Gazel",
+    "englishTitle": "Ghazal",
+    "reset": true
+  },
+  "legacy-10093": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Karaman_Yunus_Emre_monument_4725.jpg/960px-Karaman_Yunus_Emre_monument_4725.jpg",
+    "file": "Karaman_Yunus_Emre_monument_4725.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Karaman_Yunus_Emre_monument_4725.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Yunus Emre",
+    "englishTitle": "Yunus Emre",
+    "reset": true
+  },
+  "legacy-10094": {
+    "topic": "Orhun Yazıtları",
+    "englishTitle": "Orkhon inscriptions",
+    "reset": true
+  },
+  "legacy-10095": {
+    "topic": "Vatan yahut Silistre",
+    "englishTitle": "Vatan yahut Silistre",
+    "reset": true
+  },
+  "legacy-10096": {
+    "topic": "Sefiller",
+    "englishTitle": "Les Misérables",
+    "reset": true
+  },
+  "legacy-10097": {
+    "topic": "Çalıkuşu",
+    "englishTitle": "Çalıkuşu",
+    "reset": true
+  },
+  "legacy-10098": {
+    "topic": "Freud ve psikanaliz",
+    "englishTitle": "Sigmund Freud",
+    "reset": true
+  },
+  "legacy-10099": {
+    "topic": "Maslow'un ihtiyaçlar hiyerarşisi",
+    "englishTitle": "Maslow's hierarchy of needs",
+    "reset": true
+  },
+  "legacy-10100": {
+    "topic": "Piaget'nin bilişsel gelişim kuramı",
+    "englishTitle": "Piaget's theory of cognitive development",
+    "reset": true
+  },
+  "legacy-10101": {
+    "topic": "Skinner ve edimsel koşullanma",
+    "englishTitle": "Operant conditioning",
+    "reset": true
+  },
+  "legacy-10102": {
+    "topic": "Stroop etkisi",
+    "englishTitle": "Stroop effect",
+    "reset": true
+  },
+  "legacy-10103": {
+    "topic": "Milgram deneyi",
+    "englishTitle": "Milgram experiment",
+    "reset": true
+  },
+  "legacy-10104": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg/960px-PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
+    "file": "PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Venüs",
+    "englishTitle": "Venus",
+    "reset": true
+  },
+  "legacy-10105": {
+    "topic": "Samanyolu",
+    "englishTitle": "Milky Way",
+    "reset": true
+  },
+  "legacy-10106": {
+    "topic": "Güneş ışığının Dünya'ya ulaşması",
+    "englishTitle": "Sunlight",
+    "reset": true
+  },
+  "legacy-10107": {
+    "topic": "Mars'ın yüzeyi",
+    "englishTitle": "Mars",
+    "reset": true
+  },
+  "legacy-10108": {
+    "topic": "Satürn'ün halkaları",
+    "englishTitle": "Rings of Saturn",
+    "reset": true
+  },
+  "legacy-10109": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Carbon-dioxide-2D-dimensions.svg/960px-Carbon-dioxide-2D-dimensions.svg.png",
+    "file": "Carbon-dioxide-2D-dimensions.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Alessio Damato",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Carbon-dioxide-2D-dimensions.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Fotosentez",
+    "englishTitle": "Photosynthesis",
+    "reset": true
+  },
+  "legacy-10110": {
+    "topic": "Mitokondri",
+    "englishTitle": "Mitochondrion",
+    "reset": true
+  },
+  "legacy-10111": {
+    "topic": "DNA'nın çift sarmal yapısı",
+    "file": "DNA Structure+Key+Labelled.pn NoBB.png",
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png/960px-DNA_Structure%2BKey%2BLabelled.pn_NoBB.png",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Zephyris",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DNA%20Structure%2BKey%2BLabelled.pn%20NoBB.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "englishTitle": "DNA",
+    "reset": true
+  },
+  "legacy-10112": {
+    "topic": "Eritrosit naklinde kan grupları",
+    "englishTitle": "Blood type",
+    "reset": true
+  },
+  "legacy-10113": {
+    "topic": "Darwin ve doğal seçilim",
+    "englishTitle": "Charles Darwin",
+    "reset": true
+  },
+  "legacy-10114": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NCI_peas_in_pod.jpg/960px-NCI_peas_in_pod.jpg",
+    "file": "NCI_peas_in_pod.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Renee Comet (photographer)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:NCI_peas_in_pod.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Mendel'in bezelye deneyleri",
+    "englishTitle": "Gregor Mendel",
+    "reset": true
+  },
+  "legacy-10115": {
+    "topic": "Son Akşam Yemeği",
+    "englishTitle": "The Last Supper (Leonardo)",
+    "reset": true
+  },
+  "legacy-10116": {
+    "topic": "Picasso ve Kübizm",
+    "englishTitle": "Pablo Picasso",
+    "reset": true
+  },
+  "legacy-10117": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Claude_Monet%2C_Impression%2C_soleil_levant.jpg/960px-Claude_Monet%2C_Impression%2C_soleil_levant.jpg",
+    "file": "Claude_Monet,_Impression,_soleil_levant.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Claude Monet (1840–1926)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Impression%2C_soleil_levant.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Monet'nin İzlenim Gün Doğumu eseri",
+    "englishTitle": "Impression, Sunrise",
+    "reset": true
+  },
+  "legacy-10118": {
+    "topic": "Rönesans",
+    "englishTitle": "Renaissance",
+    "reset": true
+  },
+  "legacy-10119": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/London_Dali_Exhibition.jpg/960px-London_Dali_Exhibition.jpg",
+    "file": "London_Dali_Exhibition.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Marion Golsteijn",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Dali_Exhibition.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Salvador Dalí ve Sürrealizm",
+    "englishTitle": "Salvador Dalí",
+    "reset": true
+  },
+  "legacy-10120": {
+    "topic": "Aristoteles ve Büyük İskender",
+    "englishTitle": "Aristotle",
+    "reset": true
+  },
+  "legacy-10121": {
+    "topic": "Kant'ın bilgi kuramı",
+    "englishTitle": "Immanuel Kant",
+    "reset": true
+  },
+  "legacy-10122": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Illustrerad_Verldshistoria_band_I_Ill_107.jpg/960px-Illustrerad_Verldshistoria_band_I_Ill_107.jpg",
+    "file": "Illustrerad_Verldshistoria_band_I_Ill_107.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Wilhelm Meyer (1844–1944)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Illustrerad_Verldshistoria_band_I_Ill_107.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Thales",
+    "englishTitle": "Thales of Miletus",
+    "reset": true
+  },
+  "legacy-10123": {
+    "topic": "Sokrates'in ebelik yöntemi",
+    "englishTitle": "Socratic method",
+    "reset": true
+  },
+  "legacy-10124": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nietzsche187a.jpg/960px-Nietzsche187a.jpg",
+    "file": "Nietzsche187a.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Friedrich Hermann Hartmann (1822–1902) Alternative names Friedrich Hartmann",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Nietzsche",
+    "englishTitle": "Friedrich Nietzsche",
+    "reset": true
+  },
+  "legacy-10125": {
+    "topic": "Newton'un eylemsizlik ilkesi",
+    "englishTitle": "Inertia",
+    "reset": true
+  },
+  "legacy-10126": {
+    "topic": "Elektrik akımı",
+    "englishTitle": "Electric current",
+    "reset": true
+  },
+  "legacy-10127": {
+    "topic": "Sesin yayılması",
+    "englishTitle": "Sound",
+    "reset": true
+  },
+  "legacy-10128": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/960px-Albert_Einstein_Head_cleaned.jpg",
+    "file": "Albert_Einstein_Head_cleaned.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Oren Jack Turner (1889–1968) Alternative names Oren Jack Turner Sr.; Orren Jack Turner Sr.; Orren Jack Turner",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Einstein ve kütle-enerji eşdeğerliği",
+    "englishTitle": "Albert Einstein",
+    "reset": true
+  },
+  "legacy-10129": {
+    "topic": "Kelvin sıcaklık ölçeği",
+    "englishTitle": "Kelvin",
+    "reset": true
+  },
+  "legacy-10130": {
+    "topic": "Işığın kırılması",
+    "englishTitle": "Refraction",
+    "reset": true
+  },
+  "legacy-10131": {
+    "topic": "Hidrojen",
+    "englishTitle": "Hydrogen",
+    "reset": true
+  },
+  "legacy-10132": {
+    "topic": "pH ve nötr çözelti",
+    "englishTitle": "PH",
+    "reset": true
+  },
+  "legacy-10133": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Selpologne.jpg/960px-Selpologne.jpg",
+    "file": "Selpologne.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Didier Descouens",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Selpologne.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Sodyum klorür",
+    "englishTitle": "Sodium chloride",
+    "reset": true
+  },
+  "legacy-10134": {
+    "topic": "Altın ve gümüş",
+    "englishTitle": "Gold",
+    "reset": true
+  },
+  "legacy-10135": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Stacheldraht_93.jpg/960px-Stacheldraht_93.jpg",
+    "file": "Stacheldraht_93.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Waugsberg",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stacheldraht_93.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Demirin paslanması",
+    "englishTitle": "Rust",
+    "reset": true
+  },
+  "legacy-10136": {
+    "topic": "Süblimleşme",
+    "englishTitle": "Sublimation (phase transition)",
+    "reset": true
+  },
+  "legacy-10137": {
+    "topic": "Pisagor teoremi",
+    "englishTitle": "Pythagorean theorem",
+    "reset": true
+  },
+  "legacy-10138": {
+    "topic": "Pi ve çember",
+    "englishTitle": "Pi",
+    "reset": true
+  },
+  "legacy-10139": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Primes-vs-composites.svg/960px-Primes-vs-composites.svg.png",
+    "file": "Primes-vs-composites.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "David Eppstein",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Primes-vs-composites.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "topic": "Asal sayılar",
+    "englishTitle": "Prime number",
+    "reset": true
+  },
+  "legacy-10140": {
+    "topic": "Üçgenin iç açıları",
+    "englishTitle": "Triangle",
+    "reset": true
+  },
+  "legacy-10141": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Leonardo_da_Pisa.jpg/960px-Leonardo_da_Pisa.jpg",
+    "file": "Leonardo_da_Pisa.jpg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Hans-Peter Postel",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Pisa.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    },
+    "topic": "Fibonacci dizisi",
+    "englishTitle": "Fibonacci sequence",
+    "reset": true
+  },
+  "legacy-10142": {
+    "topic": "Üslü sayılar",
+    "englishTitle": "Exponentiation",
+    "reset": true
+  },
+  "legacy-10143": {
+    "topic": "Uyluk kemiği",
+    "englishTitle": "Femur",
+    "reset": true
+  },
+  "legacy-10144": {
+    "topic": "Trombosit",
+    "englishTitle": "Platelet",
+    "reset": true
+  },
+  "legacy-10145": {
+    "topic": "Kalbin odacıkları",
+    "englishTitle": "Heart",
+    "reset": true
+  },
+  "legacy-10146": {
+    "topic": "Fleming ve penisilin",
+    "englishTitle": "Alexander Fleming",
+    "reset": true
+  },
+  "legacy-10147": {
+    "topic": "Pankreas ve insülin",
+    "englishTitle": "Pancreas",
+    "reset": true
+  },
+  "legacy-10148": {
+    "topic": "Jenner ve çiçek aşısı",
+    "englishTitle": "Edward Jenner",
+    "reset": true
+  },
+  "legacy-10149": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/960px-Wolfgang-amadeus-mozart_1.jpg",
+    "file": "Wolfgang-amadeus-mozart_1.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Barbara Krafft (1764–1825)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Wolfgang Amadeus Mozart",
+    "englishTitle": "Wolfgang Amadeus Mozart",
+    "reset": true
+  },
+  "legacy-10150": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vivaldi.jpg/960px-Vivaldi.jpg",
+    "file": "Vivaldi.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Vivaldi ve Dört Mevsim",
+    "englishTitle": "Antonio Vivaldi",
+    "reset": true
+  },
+  "legacy-10151": {
+    "topic": "Yaylı çalgılar",
+    "englishTitle": "Bowed string instrument",
+    "reset": true
+  },
+  "legacy-10152": {
+    "topic": "Müzikte gürlük",
+    "englishTitle": "Dynamics (music)",
+    "reset": true
+  },
+  "legacy-10153": {
+    "topic": "Bağlama",
+    "englishTitle": "Bağlama",
+    "reset": true
+  },
+  "legacy-10154": {
+    "topic": "Selimiye Camii",
+    "englishTitle": "Selimiye Mosque, Edirne",
+    "reset": true
+  },
+  "legacy-10155": {
+    "topic": "Ayasofya",
+    "englishTitle": "Hagia Sophia",
+    "reset": true
+  },
+  "legacy-10156": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Italy_-_Pisa.jpg/960px-Italy_-_Pisa.jpg",
+    "file": "Italy_-_Pisa.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "© Arne Müseler Arne Müseler",
+      "license": "CC BY-SA 3.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    },
+    "topic": "Pisa Kulesi",
+    "englishTitle": "Leaning Tower of Pisa",
+    "reset": true
+  },
+  "legacy-10157": {
+    "topic": "Çin Seddi",
+    "englishTitle": "Great Wall of China",
+    "reset": true
+  },
+  "legacy-10158": {
+    "topic": "Barok mimari",
+    "englishTitle": "Baroque architecture",
+    "reset": true
+  },
+  "legacy-10159": {
+    "topic": "World Wide Web",
+    "englishTitle": "World Wide Web",
+    "reset": true
+  },
+  "legacy-10160": {
+    "topic": "İşlemci",
+    "englishTitle": "Central processing unit",
+    "reset": true
+  },
+  "legacy-10161": {
+    "topic": "Ağ paketleri",
+    "englishTitle": "Network packet",
+    "reset": true
+  },
+  "legacy-10162": {
+    "topic": "HTTPS",
+    "englishTitle": "HTTPS",
+    "reset": true
+  },
+  "legacy-10163": {
+    "topic": "Makine öğrenmesi",
+    "englishTitle": "Machine learning",
+    "reset": true
+  },
+  "legacy-10164": {
+    "topic": "Bayt",
+    "englishTitle": "Byte",
+    "reset": true
+  },
+  "science-astronomi-isik-yili": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1e15m_comparison_light_year_month_comet_1910a1.png/960px-1e15m_comparison_light_year_month_comet_1910a1.png",
+    "file": "1e15m_comparison_light_year_month_comet_1910a1.png",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Paul Stansifer , and 84user (see \"source\")",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1e15m_comparison_light_year_month_comet_1910a1.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Işık yılı",
+    "englishTitle": "Light-year"
+  },
+  "science-astronomi-yildiz-paralaksi": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Stellarparallax_parsec1_tr.svg/960px-Stellarparallax_parsec1_tr.svg.png",
+    "file": "Stellarparallax_parsec1_tr.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Stellarparallax_parsec1_tr.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Yıldız paralaksı",
+    "englishTitle": "Stellar parallax"
+  },
+  "science-astronomi-gunes-tutulmasi": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Solar_eclipse_1999_4.jpg/960px-Solar_eclipse_1999_4.jpg",
+    "file": "Solar_eclipse_1999_4.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Güneş tutulması",
+    "englishTitle": "Solar eclipse"
+  },
+  "science-astronomi-titan-atmosfer": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Titan-Complex_%27Anti-greenhouse%27.jpg/960px-Titan-Complex_%27Anti-greenhouse%27.jpg",
+    "file": "Titan-Complex_'Anti-greenhouse'.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Titan-Complex_'Anti-greenhouse'.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Titan'ın atmosferi",
+    "englishTitle": "Atmosphere of Titan"
+  },
+  "science-astronomi-notron-yildizi": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Moving_heart_of_the_Crab_Nebula.jpg/960px-Moving_heart_of_the_Crab_Nebula.jpg",
+    "file": "Moving_heart_of_the_Crab_Nebula.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "NASA, ESA",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moving_heart_of_the_Crab_Nebula.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "topic": "Nötron yıldızı",
+    "englishTitle": "Neutron star"
+  },
+  "science-astronomi-pulsar": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg/960px-PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg",
+    "file": "PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "NASA/CXC/SAO (X-Ray); NASA/JPL-Caltech (Infrared)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Pulsar",
+    "englishTitle": "Pulsar"
+  },
+  "science-astronomi-bulutsu": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Fairy_of_Eagle_Nebula.jpg/960px-Fairy_of_Eagle_Nebula.jpg",
+    "file": "Fairy_of_Eagle_Nebula.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Fairy_of_Eagle_Nebula.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Bulutsu",
+    "englishTitle": null
+  },
+  "science-biyoloji-lizozom": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Biological_cell.svg/960px-Biological_cell.svg.png",
+    "file": "Biological_cell.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "MesserWoland and Szczepan1990",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Biological_cell.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Lizozom",
+    "englishTitle": "Lysosome"
+  },
+  "science-biyoloji-aktif-tasima": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Scheme_sodium-potassium_pump-en.svg/960px-Scheme_sodium-potassium_pump-en.svg.png",
+    "file": "Scheme_sodium-potassium_pump-en.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "LadyofHats Mariana Ruiz Villarreal",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Scheme_sodium-potassium_pump-en.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Aktif taşıma",
+    "englishTitle": null
+  },
+  "science-biyoloji-mayoz": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mayoz_Diyagram.svg/960px-Mayoz_Diyagram.svg.png",
+    "file": "Mayoz_Diyagram.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Hellomtfk",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mayoz_Diyagram.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Mayoz",
+    "englishTitle": "Meiosis"
+  },
+  "science-biyoloji-liken": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Haeckel_Lichenes.jpg/960px-Haeckel_Lichenes.jpg",
+    "file": "Haeckel_Lichenes.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Ernst Haeckel (1834–1919)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Haeckel_Lichenes.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Liken",
+    "englishTitle": null
+  },
+  "science-biyoloji-floem": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Xylem_and_phloem_diagram.svg/960px-Xylem_and_phloem_diagram.svg.png",
+    "file": "Xylem_and_phloem_diagram.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Nefronus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xylem_and_phloem_diagram.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Floem",
+    "englishTitle": null
+  },
+  "science-biyoloji-stoma": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Tomato_leaf_stomate_1.jpg/960px-Tomato_leaf_stomate_1.jpg",
+    "file": "Tomato_leaf_stomate_1.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomato_leaf_stomate_1.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Stoma",
+    "englishTitle": null
+  },
+  "science-biyoloji-tozlasma": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bee_pollinating_a_rose.jpg/960px-Bee_pollinating_a_rose.jpg",
+    "file": "Bee_pollinating_a_rose.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Debivort",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bee_pollinating_a_rose.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "topic": "Tozlaşma",
+    "englishTitle": null
+  },
+  "science-fizik-kaldirma-kuvveti": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Buoyancy_tr.svg/960px-Buoyancy_tr.svg.png",
+    "file": "Buoyancy_tr.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Yupi666",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buoyancy_tr.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Arşimet ilkesi",
+    "englishTitle": null
+  },
+  "science-fizik-doppler": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Doppler_effect.svg/960px-Doppler_effect.svg.png",
+    "file": "Doppler_effect.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Pbroks13",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Doppler_effect.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Doppler etkisi",
+    "englishTitle": "Doppler effect"
+  },
+  "science-fizik-kirinim": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Two-Slit_Diffraction.png/960px-Two-Slit_Diffraction.png",
+    "file": "Two-Slit_Diffraction.png",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Peo~commonswiki",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Two-Slit_Diffraction.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "topic": "Kırınım",
+    "englishTitle": "Diffraction"
+  },
+  "science-fizik-polarizasyon": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Polarisation_%28Linear%29.svg/960px-Polarisation_%28Linear%29.svg.png",
+    "file": "Polarisation_(Linear).svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "inductiveload",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Polarisation_(Linear).svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Polarizasyon",
+    "englishTitle": null
+  },
+  "science-fizik-kondansator": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Electronic_component_electrolytic_capacitors.jpg/960px-Electronic_component_electrolytic_capacitors.jpg",
+    "file": "Electronic_component_electrolytic_capacitors.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "FDominec",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Electronic_component_electrolytic_capacitors.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Kondansatör",
+    "englishTitle": null
+  },
+  "science-fizik-transformator": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Transformer_under_load.svg/960px-Transformer_under_load.svg.png",
+    "file": "Transformer_under_load.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "BillC",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Transformer_under_load.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "topic": "Transformatör",
+    "englishTitle": null
+  },
+  "science-kimya-atom-numarasi": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Atomic_number_depiction-tr.svg/960px-Atomic_number_depiction-tr.svg.png",
+    "file": "Atomic_number_depiction-tr.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "VectorVoyager : translation",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Atomic_number_depiction-tr.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Atom numarası",
+    "englishTitle": null
+  },
+  "science-kimya-iyon": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ionic_bonding.svg/960px-Ionic_bonding.svg.png",
+    "file": "Ionic_bonding.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "EliseEtc",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ionic_bonding.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "İyon",
+    "englishTitle": null
+  },
+  "science-kimya-kovalent-bag": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Covalent_bond_hydrogen.svg/960px-Covalent_bond_hydrogen.svg.png",
+    "file": "Covalent_bond_hydrogen.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Jacek FH",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Covalent_bond_hydrogen.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Kovalent bağ",
+    "englishTitle": "Covalent bond"
+  },
+  "science-kimya-metalik-bag": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Metallic_bonding.svg/960px-Metallic_bonding.svg.png",
+    "file": "Metallic_bonding.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Muskid",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Metallic_bonding.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Metalik bağ",
+    "englishTitle": "Metallic bonding"
+  },
+  "science-kimya-hidrojen-bagi": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Liquid_water_simulation.jpg/960px-Liquid_water_simulation.jpg",
+    "file": "Liquid_water_simulation.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Itub at English Wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Liquid_water_simulation.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Hidrojen bağı",
+    "englishTitle": null
+  },
+  "science-kimya-damitma": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Simple_distillation_apparatus.svg/960px-Simple_distillation_apparatus.svg.png",
+    "file": "Simple_distillation_apparatus.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Original PNG by Quantockgoblin , SVG adaptation by Slashme",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Damıtma",
+    "englishTitle": "Distillation"
+  },
+  "science-kimya-hidrokarbon": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Methane-3D-balls.png/960px-Methane-3D-balls.png",
+    "file": "Methane-3D-balls.png",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Methane-3D-balls.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Hidrokarbon",
+    "englishTitle": null
+  },
+  "science-matematik-rasyonel": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/U%2B211A.svg/960px-U%2B211A.svg.png",
+    "file": "U+211A.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Joey-das-WBF at English Wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:U%2B211A.svg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "topic": "Rasyonel sayı",
+    "englishTitle": null
+  },
+  "science-matematik-moduler-aritmetik": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Clock_group.svg/960px-Clock_group.svg.png",
+    "file": "Clock_group.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "The original uploader was Spindled at English Wikipedia .",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Clock_group.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "topic": "Modüler aritmetik",
+    "englishTitle": null
+  },
+  "science-matematik-mutlak-deger": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Absolute_value.svg/960px-Absolute_value.svg.png",
+    "file": "Absolute_value.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Original: Ævar Arnfjörð Bjarmason Vector: Qef",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Absolute_value.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "topic": "Mutlak değer",
+    "englishTitle": null
+  },
+  "science-matematik-yuzde": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Web-browser_usage_on_Wikimedia.svg/960px-Web-browser_usage_on_Wikimedia.svg.png",
+    "file": "Web-browser_usage_on_Wikimedia.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Joliv",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Web-browser_usage_on_Wikimedia.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Yüzde",
+    "englishTitle": null
+  },
+  "science-matematik-logaritma": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Binary_logarithm_plot_with_ticks.svg/960px-Binary_logarithm_plot_with_ticks.svg.png",
+    "file": "Binary_logarithm_plot_with_ticks.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Krishnavedala",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Binary_logarithm_plot_with_ticks.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Logaritma",
+    "englishTitle": null
+  },
+  "science-matematik-diskriminant": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Quadratic_eq_discriminant.svg/960px-Quadratic_eq_discriminant.svg.png",
+    "file": "Quadratic_eq_discriminant.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Olin",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quadratic_eq_discriminant.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Diskriminant",
+    "englishTitle": null
+  },
+  "science-matematik-aritmetik-ortalama": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Seesaw_with_mean.svg/960px-Seesaw_with_mean.svg.png",
+    "file": "Seesaw_with_mean.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Maphry",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Seesaw_with_mean.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Aritmetik ortalama",
+    "englishTitle": null
+  },
+  "science-matematik-sanal-birim": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ImaginaryUnit5.svg/960px-ImaginaryUnit5.svg.png",
+    "file": "ImaginaryUnit5.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Loadmaster",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ImaginaryUnit5.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Sanal birim",
+    "englishTitle": null
+  },
+  "science-tip-miyelin": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Neuron_Hand-tuned.svg/960px-Neuron_Hand-tuned.svg.png",
+    "file": "Neuron_Hand-tuned.svg",
+    "fit": "contain",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Quasar Jarosz at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Neuron_Hand-tuned.svg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Miyelin",
+    "englishTitle": null
+  },
+  "science-tip-ligament": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ligament.jpg/960px-Ligament.jpg",
+    "file": "Ligament.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "www.scientificanimations.com",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ligament.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "topic": "Ligament",
+    "englishTitle": null
+  },
+  "social-kanun-onunde-esitlik": {
+    "bg": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Place_de_la_R%C3%A9publique_-_%C3%89galit%C3%A9.jpg/960px-Place_de_la_R%C3%A9publique_-_%C3%89galit%C3%A9.jpg",
+    "file": "Place_de_la_République_-_Égalité.jpg",
+    "fit": "cover",
+    "attribution": {
+      "provider": "Wikimedia Commons",
+      "author": "Coyau",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Place_de_la_R%C3%A9publique_-_%C3%89galit%C3%A9.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "topic": "Kanun önünde eşitlik",
+    "englishTitle": null
+  },
+  "science-biyoloji-biyocesitlilik": {
+    "topic": "Biyoçeşitlilik",
+    "fit": "cover",
+    "bg": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?fm=webp&fit=crop&w=720&h=1280&q=62",
+    "attribution": {
+      "provider": "Unsplash",
+      "author": "Sebastian Unrau",
+      "license": "Unsplash License",
+      "source": "https://unsplash.com/photos/sp-p7uuT0tw",
+      "licenseUrl": "https://unsplash.com/license"
     }
+  }
 };
 
 const baseFacts = [
