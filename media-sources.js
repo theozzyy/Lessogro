@@ -133,6 +133,8 @@
   }
   function resolve(entry,key,priority=()=>0) {
     if(!entry)return Promise.resolve(null);
+    // Dilbilgisi kartı: konuya ait örnek/çeviri şeması, alakasız fotoğraf araması yok.
+    if(entry.localOnly)return Promise.resolve(null);
     const cached=saved[key];if(cached && Date.now()-cached.at<TTL){entry.bg=cached.record.url;return Promise.resolve(cached.record);}
     // Hazır URL, API kuyruğuna ya da Wikipedia hız sınırına takılmaz.
     const ready=direct(entry,key);if(ready)return Promise.resolve(ready);

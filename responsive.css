@@ -101,9 +101,13 @@ body {
     flex:0 0 auto; min-height:0; max-height:55%; transform:none;
     padding:12px clamp(12px,4vw,20px) 16px;
     overflow-y:auto; overscroll-behavior-y:contain; -webkit-overflow-scrolling:touch;
-    overflow-wrap:anywhere; transition:none; pointer-events:none;
+    overflow-wrap:anywhere; pointer-events:none;
 }
-.cz-drawer.show { display:block; pointer-events:auto; }
+.cz-drawer.show { display:block; pointer-events:auto; animation:czDrawerEnter .3s cubic-bezier(.2,.9,.3,1.1); }
+@keyframes czDrawerEnter {
+    from { opacity:0; transform:translateY(24px); }
+    to { opacity:1; transform:translateY(0); }
+}
 .cz-drawer h3 { flex-wrap:wrap; font-size:clamp(16px,4.6vw,20px); }
 .cz-drawer button { min-height:44px; }
 .cz-board {
@@ -178,7 +182,6 @@ body {
     :root { --nav-height:48px; }
     .cz-tabs { margin-top:4px; }
     .cz-tabbtn { min-height:44px; padding:8px; }
-    .cz-stage .cz-mascot { display:none; }
     .cz-visual img { height:88px; }
     .cz-poolmeta { margin-bottom:5px; }
     .quiz-question { font-size:17px; margin-bottom:12px; }

@@ -1,0 +1,324 @@
+/* Lessogro v33 · Mevcut StudyBank içeriğinden ders yolu.
+   Bu modül puan, Sikke veya lig hesabı yapmaz; yalnızca gerçek ders bitişini kaydeder. */
+(() => {
+    'use strict';
+    const bank = window.StudyBank;
+    if (!bank) return;
+    const courseCodes = {
+        Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
+        Edebiyat:'edebiyat', Psikoloji:'psikoloji', Astronomi:'astronomi', Biyoloji:'biyoloji',
+        Sanat:'sanat', Felsefe:'felsefe', Fizik:'fizik', Kimya:'kimya', Matematik:'matematik',
+        Tıp:'tip', Müzik:'muzik', Mimari:'mimari', Teknoloji:'teknoloji', İngilizce:'english'
+    };
+    const normalize = value => bank.normalize(value);
+    const keyOf = fact => bank.keyOf(fact);
+    const courses = Object.keys(bank.counts).filter(course => bank.facts.some(f => f.course === course && bank.valid(f)));
+    const byId = new Map(), byCourse = new Map();
+
+    // Kurallar konu/anahtar metnini sınıflandırır; içerik üretmez veya soruları değiştirmez.
+    // Küçük bir konu kümesi, beş farklı soru verebilmesi için komşu üniteyle birleştirilir.
+    const unitRules = {
+        Tarih:[
+            ['sources','Tarih araştırması ve ilk uygarlıklar', /kronoloji|arkeoloji|kaynak|katman|neolitik|göbekli|piramit|kadeş|hattuş|rosetta|fenike|polis|roma|olimpia|iskenderiye|çivi|paleografi|takvim/],
+            ['ottoman','Osmanlı ve tarihî kurumlar', /osman|kaime|tahrir|vakanüvis|vakanuvis|medrese|tımar|timar|vakıf|vakif|lonca|narh|tanzimat|kanuniesasi|kervansaray|ipek yolu|malazgirt|1071|1453/],
+            ['modern','Değişen dünya ve Cumhuriyet', /samsun|sakarya|lozan|çanakkale|tbmm|amasya|sivas|mudanya|tevhid|harf|sanayi|feodal|reform|gutenberg|diplomasi|1789|magna/]
+        ],
+        Coğrafya:[
+            ['maps','Harita, konum ve yeryüzü', /harita|izohips|lejanti|meridyen|yerel saat|enlem|projeksiyon|ekvator|ağrı|and dağ|levha|deprem|ayrışma|erozyon|karst|dolin|sarkıt|sarkit|buzul|moren|kumul/],
+            ['water','Su, deniz ve havzalar', /mariana|akarsu|amazon|kızılırmak|kizilirmak|delta|menderes|havza|akifer|su bölümü|su-bolumu|okyanus|pasifik|kıta sahan|tuzlu|van gölü|göl/],
+            ['climate','İklim, canlı çevre ve nüfus', /yağış|yagis|muson|meltem|fön|fon|troposfer|iklim|hava|nem|çiy|ciy|mangrov|tundra|savan|nüfus|nufus|göç|goc|kent|atacama/]
+        ],
+        Vatandaşlık:[
+            ['state','Anayasa, devlet ve hukuk', /anayasa|egemen|yasama|yargı|yargi|mahkeme|kanun|ceza|masum|danıştay|kuvvet|hukuk devleti|cumhuriyet|1923/],
+            ['participation','Demokrasi ve katılım', /demokrasi|temsil|referandum|oy|seçim|secil|600|18|çoğul|cogul|azınlık|azinlik|sivil|katıl|katil|örgüt|muzakere/],
+            ['rights','Haklar ve kamusal sorumluluk', /hak|onur|ayrım|ayrim|özgür|ozgur|sorumlu|hoşgörü|hosgoru|ifade|toplanma|hesap|şeffaf|seffaf|kamu|yerel|vergi|dilekçe|dilekce|arabulucu|erişile|erisile/]
+        ],
+        Müzecilik:[
+            ['collections','Koleksiyon, kayıt ve koruma', /provenans|envanter|depo|ödünç|odunc|durum raporu|dijital|metadata|üstveri|uv|ışık|isik|zararlı|zararli|destek|önleyici|koru/],
+            ['display','Sergileme ve ziyaretçi deneyimi', /küratör|kurator|müzeografi|muzeografi|sergi|replika|diorama|dokunsal|betimleme|etiket|etkileşim/],
+            ['heritage','Müzeler ve kültürel miras', /müze|muze|ashmolean|louvre|hümayun|icom|arkeolojik|in situ|ekomüze|etnograf|numizmatik|epigraf|paleont|miras/]
+        ],
+        Edebiyat:[
+            ['poetry','Şiir biçimleri ve ses', /şiir|siir|nazım|nazim|gazel|ilahi|sone|haiku|akrostiş|akrostis|aliterasyon|asonans/],
+            ['narrative','Anlatım ve söz sanatları', /alegori|ironi|teşbih|tesbih|teşhis|teshis|mübalağa|mubalaga|bilinç akışı|bilinc-akisi|monolog|anlatıcı|anlatici|çerçeve|cerceve|geriye dönüş|geriye-donus|sezdirme/],
+            ['genres','Türler, eserler ve yazarlar', /roman|hikâye|hikaye|fabl|anı|ani-turu|biyograf|gezi|günlük|gunluk|deneme|tragedya|şemsettin|cervantes|eylül|prens|shakespeare|karabibik|göktürk|silistre|hugo|feride/]
+        ],
+        Psikoloji:[
+            ['memory','Bellek, dikkat ve biliş', /bellek|mandela|zeigarnik|aralıklı|stroop|geri getirme|geri-getirme|gruplama|ket vurma|girisim|dikkat|körlük|korlugu|üstbiliş|ustbilis|bilişsel yük|bilissel-yuk|yanlı|yanli|kestirme|çapa|capalama|dunning/],
+            ['learning','Öğrenme ve güdülenme', /koşul|kosul|pekiştirme|pekistirme|skinner|habituasyon|sönme|sonme|gözlemsel|gozlemsel|yeterlik|güdü|gudu|maslow|fizyolojik|piaget|psikanaliz|melatonin/],
+            ['research','Psikolojik araştırma ve ölçme', /korelasyon|rastgele atama|rastgele-atama|kontrol grubu|kontrol-grubu|güvenirlik|guvenirlik|geçerlik|gecerlik|işlemsel|operasyonel|onam|bağımsız değişken|bagimsiz-degisken|milgram/]
+        ],
+        Astronomi:[
+            ['solar','Güneş Sistemi ve yörüngeler', /ay|tutulma|gelgit|kilidi|kuyruk|asteroit|kuiper|oort|ceres|ganymede|titan|europa|io|ekliptik|kepler|uranüs|uranu|venüs|venu|jüpiter|jupiter|olympus|8|buz|düşüş|dusus/],
+            ['stars','Yıldızlar ve evren', /delik|sarmal|demir|kozmolojik|tayf|spektrum|yıldız rengi|yildiz-renk|füzyon|fuzyon|beyaz cüce|beyaz-cuce|nötron|notron|pulsar|süpernova|supernova|bulutsu|çift yıldız|cift-yildiz|mikrodalga|foton/],
+            ['observations','Uzaklıklar ve gökbilim gözlemleri', /astronomik|ışık yılı|isik-yili|paralaks|ötegezegen|otegezegen|teleskop|optik|santimetre/]
+        ],
+        Biyoloji:[
+            ['cells','Hücre ve yaşamsal süreçler', /ribozom|lizozom|golgi|retikulum|hücre|hucre|osmoz|taşıma|tasima|enzim|protein|denatür|denatur|homeost|mitokond|watt|deridir|206|bakır/],
+            ['genetics','Kalıtım ve hücre bölünmesi', /dna|genetik|mitoz|mayoz|krossing|alel|kodon|transkripsiyon|haplodiplo|bağımsız|bezelye|1953|darwin/],
+            ['living','Canlılar, bitkiler ve ekosistem', /mutual|ayrıştır|ayristir|besin|üretici|uretic|ekosistem|enerji akışı|enerji-akisi|biyoçeşit|biyocesit|virüs|virus|bakteri|mantar|liken|ksilem|floem|stoma|oksin|tozlaş|tozlas|kurbağa|kurbaga|eklem bacak|eklembacak|knidosit|evrensel|karbondioksit/]
+        ],
+        Sanat:[
+            ['materials','Teknikler, malzemeler ve yüzey', /fresk|mozaik|vitray|suluboya|tempera|lazur|impasto|kolaj|asamblaj|rölyef|rolyef|kazıma|kazima|oyma|baskı|baski|litografi|serigrafi|kaligrafi|ebru/],
+            ['visual','Kompozisyon, ışık ve renk', /negatif alan|negatif-alan|perspektif|chiaroscuro|sfumato|pointilizm|renk|doygunluk|natürmort|peyzaj|otoportre|kontrapposto/],
+            ['history','Sanat akımları ve eserler', /mona lisa|kaşlar|ölümünden|davut|munch|milano|kübizm|empresyonizm|italya|sürrealizm|enstalasyon/]
+        ],
+        Felsefe:[
+            ['argument','Mantık ve akıl yürütme', /mantık|mantik|tümdengelim|tumdengelim|tümevarım|tumevarim|argüman|arguman|ad-hominem|kişiye saldırı|saman|ikilem|döngü|dairesel|kanıt|kanit|ockham/],
+            ['knowledge','Bilgi, varlık ve felsefî düşünce', /epistemoloji|ontoloji|empirizm|rasyonalizm|şüphe|suphe|pragmatizm|determinizm|özgür irade|ozgur-irade|dualizm|monizm|fenomenoloji|varoluş|varolus|düşünce deneyi|dusunce-deneyi|descartes|mağara|thales|platon|iskender|ebelik|eleştiricilik|nietzsche/],
+            ['ethics','Etik ve değerler', /etik|estetik|faydacılık|faydacilik|ödev|odev|erdem|kategorik/]
+        ],
+        Fizik:[
+            ['mechanics','Hareket, kuvvet ve enerji', /newton|eylemsiz|vektör|vektor|mekanik|kinetik|potansiyel|hooke|enerji|momentum|tork|basınç|basinc|pascal|arşimet|kaldirma|bernoulli|ısı|isi|ısıl|isil|hâl|kelvin/],
+            ['waves','Dalgalar, ses ve ışık', /ışık|isik|ses|suda|boşlukta|doppler|dalga|girişim|girisim|kırınım|kirinim|polarizasyon|yansıma|yansima|kırılma|kirilma|mercek/],
+            ['electric','Elektrik ve modern fizik', /amper|ohm|devre|manyetik|indüksiyon|induksiyon|kondansatör|kondansator|transformatör|transformator|fotoelektrik|yarı ömür|yari-omur|dolanıklık|einstein/]
+        ],
+        Kimya:[
+            ['atoms','Atomlar, periyodik tablo ve bağlar', /atom|izotop|iyon|orbital|periyot|grup|bağ|bag|mendeleyev|hidrojen|sodyum|oksijen|au|karbondan/],
+            ['reactions','Tepkimeler, enerji ve denge', /mol|kütle|kutle|tepkime|denkleş|denkles|ekzotermik|endotermik|denge|chatelier|redoks|yükseltgen|elektrol|galvanik/],
+            ['materials','Çözeltiler, karışımlar ve organik kimya', /yoğun|7|süblim|cozelti|çözelti|damıtma|damitma|kromatografi|süzme|suzme|alaşım|alasim|polimer|hidrokarbon|alkol|izomer|tampon|gaz/]
+        ],
+        Matematik:[
+            ['numbers','Sayılar, işlemler ve cebir', /hintli|irrasyonel|fibonacci|sıfırıncı|rasyonel|modüler|moduler|mutlak|çarpma|carpma|kesir|yüzde|yuzde|orantı|oranti|kuvvet|üs-|logaritma|kümelerin|kume-|fonksiyon|birebir|diskriminant|asal|sanal|faktöriyel|faktoriyel/],
+            ['geometry','Geometri ve değişim', /pisagor|çapına|180|eğim|egim|koordinat|uzaklık|uzaklik|üçgen|ucgen|şekil|sekil|benzerlik|daire|radyan|türev|turev|integral|limit|graf/],
+            ['probability','Olasılık ve istatistik', /tümleyen|tumleyen|olay|olasılık|olasilik|ortalama|medyan|mod|varyans|permütasyon|permutasyon|kombinasyon/]
+        ],
+        Tıp:[
+            ['circulation','Solunum, kan ve dolaşım', /alveol|diyafram|hemoglobin|alyuvar|akyuvar|kalp|kulakçık|sinoatriyal|atardamar|dolaşım|dolasim|kılcal|kilcal|trombosit|lenf|dalak/],
+            ['organs','Organlar, sindirim ve iç denge', /nefron|glomer|safra|bağırsak|villus|peristaltizm|pepsin|tiroid|adh|hipotalamus|pankreas|fleming|jenner|plasebo/],
+            ['nerves','Sinir, duyu ve hareket', /masseter|femur|milyar|beyincik|refleks|miyelin|sinaps|retina|çubuk|cubuk|koni|koklea|vestibüler|vestibuler|kemik|kıkırdak|kikirdak|tendon|ligament|kasıl|kayan/]
+        ],
+        Müzik:[
+            ['sound','Ritim, melodi ve ses yapısı', /tempo|ritim|ölçü|olcu|melodi|armoni|tını|tini|oktav|yarım ses|yarim-ses|majör|major|pentatonik|kromatik|monofoni|polifoni|homofoni|kanon|füg|fug/],
+            ['expression','Nota, ifade ve icra', /senkop|staccato|legato|crescendo|diminuendo|fermata|sus|anahtar|transpozisyon|tremolo|forte|makam|usul/],
+            ['instruments','Çalgılar ve müzik tarihi', /işitme|çelik|mozart|vivaldi|yaylı|bağlama|klavsen|klarnet/]
+        ],
+        Mimari:[
+            ['structure','Çizim ve taşıyıcı yapılar', /plan|cephe|kesit|ölçek|olcek|konsol|taşıyıcı|tasiyici|kubbe|tonoz|pandantif|kilit taşı|kilit-tasi|lento|genleş/],
+            ['spaces','Mekânlar ve tarihî mimari', /oculus|atrium|avlu|eyvan|revak|pilaster|sütun|sutun|sivri|selimiye|537|pisa|savunma|süslü|bauhaus|brütalizm|brutalizm|yerel/],
+            ['sustainability','Erişilebilir ve sürdürülebilir tasarım', /rampa|havalandırma|havalandirma|güneş|gunes|yeşil çatı|yesil-cati|pasif|işlev|islev|modüler|moduler/]
+        ],
+        Teknoloji:[
+            ['software','Programlama ve bilgisayar', /lovelace|işlemci|algoritma|akış|akis|değişken|degisken|döngü|dongu|koşul|kosul|ikili|mantık|mantik|ram|rom|ssd|işletim|isletim|derleyici|hata|api|öğrenmesi|bayt|açık kaynak|acik-kaynak|sürüm|surum|veritabani/],
+            ['networks','Ağlar ve bağlantılar', /1969|1989|paket|dns|ip-adresi|router|lan|gecikme|bant|wifi|fiber|usb|bluetooth|gps/],
+            ['data','Dijital medya ve güvenlik', /şifre|sifre|qr|piksel|vektör|vektor|rgb|sıkıştır|sikistir|yedek|oltalama|mfa|hash|baskı|baski/]
+        ]
+    };
+    const englishTitles = {
+        1:['Selamlaşma ve kibar ifadeler','Özne zamirleri'],
+        2:['To be: olumlu, olumsuz ve soru','İyelik sıfatları'],
+        3:['Artikeller ve çoğula giriş','Çoğullar ve miktar'],
+        4:['Present simple: fiil ve soru','Olumsuzluk ve sıklık'],
+        5:['Şimdiki zaman biçimleri','Şimdiki zaman kullanımı'],
+        6:['Geçmiş zaman fiilleri','Geçmiş zaman: soru ve olumsuz'],
+        7:['Gelecek: teklif, söz ve soru','Gelecek planları ve zaman'],
+        8:['Beceri ve tavsiye','Zorunluluk, izin ve ihtimal'],
+        9:['Yer edatları','Konum ve zaman edatları'],
+        10:['Karşılaştırma biçimleri','Üstünlük ve eşitlik'],
+        11:['Günlük yaşam kelimeleri','Yolculuk ve yön tarifleri'],
+        12:['Present perfect ve koşula giriş','Koşullar ve cümle bağlantıları']
+    };
+
+    function score(rule, fact) {
+        const matches = value => rule.test(normalize(value));
+        return (matches(fact.key) ? 6 : 0) + (matches(fact.topic) ? 4 : 0)
+            + (matches(fact.visual?.title) ? 2 : 0) + (matches(fact.text) ? 1 : 0);
+    }
+    function poolsFor(facts) {
+        const pools = [];
+        for (let start = 0; start < facts.length; start += 5) pools.push(facts.slice(start, start + 5));
+        if (pools.length > 1 && pools.at(-1).length < 5) pools.at(-2).push(...pools.pop());
+        return pools;
+    }
+    function makeUnit(course, group) {
+        const unit = {id:courseCodes[course] + '-' + group.id, title:group.title,
+            level:group.level || '', number:group.number || null, lessons:[]};
+        poolsFor(group.facts).forEach((facts, index) => {
+            const topics = [...new Set(facts.map(f => f.topic))];
+            // Eski kartlarda topic bazen yalnızca cevap ("5", "yoğun" vb.) idi.
+            // Ders başlığında bu cevapları kullanmak yerine gerçek konu kümesini göster.
+            const authoredTopics = [...new Set(facts.filter(f => !f.key.startsWith('legacy-')).map(f => f.topic))];
+            const title = group.lessonTitles?.[index]
+                || (authoredTopics.length ? authoredTopics.slice(0,2).join(' ve ') : group.title + ' · Temel bilgiler');
+            const levels = [...new Set(facts.map(f => f.level).filter(Boolean))].sort();
+            const id = course === 'İngilizce' ? unit.id + '-l' + (index + 1)
+                : unit.id + '-' + keyOf(facts[0]);
+            const lesson = {id,course,unitId:unit.id,unitTitle:unit.title,title,topics,
+                level:levels.join(' / '),levels,factKeys:facts.map(keyOf),facts:[...facts],
+                index:index + 1};
+            unit.lessons.push(lesson); byId.set(id,lesson);
+        });
+        unit.levels = [...new Set(unit.lessons.flatMap(lesson => lesson.levels))];
+        unit.level = unit.levels.join(' / ');
+        return unit;
+    }
+    function build(course) {
+        const facts = bank.facts.filter(f => f.course === course && bank.valid(f));
+        if (course === 'İngilizce') {
+            const groups = new Map();
+            facts.forEach(f => {
+                const number = Number(f.unit) || 1;
+                if (!groups.has(number)) groups.set(number,{id:'u' + number,number,
+                    title:f.unitTitle || 'İngilizce',level:f.level || '',
+                    lessonTitles:englishTitles[number],facts:[]});
+                groups.get(number).facts.push(f);
+            });
+            return [...groups.values()].sort((a,b) => a.number - b.number).map(g => makeUnit(course,g));
+        }
+        const rules = unitRules[course] || [['fundamentals',course + ' konuları',/.*/]];
+        const groups = rules.map(([id,title]) => ({id,title,facts:[]}));
+        facts.forEach(f => {
+            let best = 0, bestScore = -1;
+            rules.forEach((rule,index) => {
+                const weight = score(rule[2],f);
+                if (weight > bestScore) { best = index; bestScore = weight; }
+            });
+            groups[best].facts.push(f);
+        });
+        // Beşten az soruluk bir ünite test açamaz; komşu başlığı koruyarak birleştir.
+        for (let i = groups.length - 1; i >= 0; i--) {
+            if (!groups[i].facts.length) { groups.splice(i,1); continue; }
+            if (groups[i].facts.length >= 5 || groups.length === 1) continue;
+            const target = i > 0 ? i - 1 : 1;
+            groups[target].facts.push(...groups[i].facts);
+            groups[target].title += ' · ' + groups[i].title;
+            groups.splice(i,1);
+        }
+        return groups.map(g => makeUnit(course,g));
+    }
+    courses.forEach(course => byCourse.set(course,build(course)));
+    const unitsFor = course => byCourse.get(course) || [];
+    const getLesson = id => byId.get(String(id)) || null;
+    const lessonsFor = course => unitsFor(course).flatMap(unit => unit.lessons);
+    const completed = (lesson,progress) => {
+        const record = progress?.lessons?.[lesson.id];
+        return !!record && record.completed === true && record.total === 5 && record.done === 5;
+    };
+    function state(lesson,progress) {
+        if (!lesson || !byId.has(lesson.id)) return 'locked';
+        if (completed(lesson,progress)) return 'completed';
+        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
+        return index >= 0 && lessons.slice(0,index).every(l => completed(l,progress)) ? 'next' : 'locked';
+    }
+    function nextLesson(lesson,progress) {
+        if (!lesson) return null;
+        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
+        return lessons.slice(index + 1).find(l => state(l,progress) === 'next') || null;
+    }
+    function complete(progress,lesson,round) {
+        if (!progress || !lesson || !byId.has(lesson.id) || round?.ended !== true
+            || round.total !== 5 || round.done !== 5 || round.lessonId !== lesson.id
+            || typeof round.clientId !== 'string' || !round.clientId) return false;
+        if (state(lesson,progress) === 'locked') return false;
+        if (!progress.lessons || typeof progress.lessons !== 'object' || Array.isArray(progress.lessons)) progress.lessons = {};
+        const previous = progress.lessons[lesson.id];
+        if ((Array.isArray(previous?.receipts) && previous.receipts.includes(round.clientId)) || previous?.clientId === round.clientId) return false;
+        const first = Math.max(0,Math.min(5,Number(round.first) || 0));
+        const pts = Math.max(0,Number(round.pts) || 0);
+        progress.lessons[lesson.id] = {
+            completed:true,total:5,done:5,course:lesson.course,unitId:lesson.unitId,
+            completedAt:previous?.completedAt || new Date().toISOString(),
+            lastCompletedAt:new Date().toISOString(), clientId:round.clientId,
+            first,bestFirst:Math.max(Number(previous?.bestFirst) || 0,first),
+            pts,bestPts:Math.max(Number(previous?.bestPts) || 0,pts),
+            rounds:(Number(previous?.rounds) || 0) + 1,
+            receipts:[...(Array.isArray(previous?.receipts) ? previous.receipts : []),round.clientId].slice(-256)
+        };
+        return true;
+    }
+
+    const svg = {
+        completed:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>',
+        next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"/></svg>',
+        locked:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',
+        chevron:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>'
+    };
+    function element(tag,className,text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+    }
+    function render(container,{course='İngilizce',unit='',topic='',level='',progress={},onOpen=()=>{}}={}) {
+        if (!container) return;
+        // “Tüm dersler” seçimi boş/null course gönderir. Bu, İngilizce'ye örtük
+        // yönlendirilmek yerine her dersin kendi gerçek ilerlemesini gösterir.
+        if (course === null || course === '') {
+            container.replaceChildren(); container.classList.add('lp-path');
+            const selectedUnit = String(unit || '');
+            const visibleCourses = courses.filter(name => unitsFor(name).some(u =>
+                (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
+                && u.lessons.some(l => (!topic || l.topics.includes(topic))
+                    && (!level || (l.levels.length === 1 && l.levels[0] === level)))));
+            visibleCourses.forEach(name => {
+                const group = element('section','lp-course-group');
+                group.dataset.course = name;
+                render(group,{course:name,unit,topic,level,progress,onOpen});
+                container.append(group);
+            });
+            if (!visibleCourses.length) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+            return;
+        }
+        if (!byCourse.has(course)) course = byCourse.has('İngilizce') ? 'İngilizce' : courses[0];
+        container.replaceChildren();
+        container.classList.add('lp-path');
+        const all = lessonsFor(course), done = all.filter(l => completed(l,progress)).length;
+        const percent = all.length ? Math.round(done / all.length * 100) : 0;
+        const available = all.find(l => state(l,progress) === 'next');
+        const hero = element('header','lp-hero'), copy = element('div','lp-hero-copy');
+        const description = !all.length ? 'Bu derse ait kullanılabilir test henüz bulunmuyor.'
+            : available ? available.unitTitle + (available.level ? ' · ' + available.level : '')
+            : done === all.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
+            : 'Derslerini tamamlayarak öğrenme yolunda ilerleyebilirsin.';
+        copy.append(element('span','lp-eyebrow','Ders yolu'),element('h2','',course + ' Yolculuğu'),
+            element('p','lp-description',description));
+        const owl = element('img','lp-hero-owl'); owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1254; owl.height = 1254;
+        owl.setAttribute('aria-hidden','true'); hero.append(copy,owl); container.append(hero);
+        const summary = element('section','lp-summary'), summaryCopy = element('div','lp-summary-copy');
+        summaryCopy.append(element('strong','',done + ' / ' + all.length),element('span','','ders tamamlandı'));
+        const bar = element('div','lp-progressbar'); bar.setAttribute('role','progressbar');
+        bar.setAttribute('aria-label',course + ' ders ilerlemesi'); bar.setAttribute('aria-valuemin','0');
+        bar.setAttribute('aria-valuemax',String(all.length)); bar.setAttribute('aria-valuenow',String(done));
+        const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill); summary.append(summaryCopy,bar); container.append(summary);
+        let visible = 0, availableVisible = false;
+        const selectedUnit = String(unit);
+        unitsFor(course).forEach((u,unitIndex) => {
+            if (selectedUnit && selectedUnit !== u.id && selectedUnit !== String(u.number)) return;
+            const lessons = u.lessons.filter(l => (!topic || l.topics.includes(topic))
+                && (!level || (l.levels.length === 1 && l.levels[0] === level)));
+            if (!lessons.length) return;
+            const details = element('details','lp-unit');
+            details.open = !!selectedUnit || lessons.some(l => state(l,progress) === 'next') || (unitIndex === 0 && !available);
+            const heading = element('summary');
+            heading.append(element('span','lp-unit-title','Ünite ' + (u.number || unitIndex + 1) + ' · ' + u.title),
+                element('span','lp-unit-progress',u.lessons.filter(l => completed(l,progress)).length + ' / ' + u.lessons.length));
+            details.append(heading);
+            const nodes = element('ol','lp-nodes');
+            lessons.forEach(lesson => {
+                const status = state(lesson,progress); visible++; if (status === 'next') availableVisible = true;
+                const row = element('li','lp-node lp-' + status), marker = element('span','lp-marker');
+                marker.innerHTML = svg[status]; marker.setAttribute('aria-hidden','true');
+                const button = element('button','lp-lesson'); button.type = 'button';
+                button.dataset.lessonId = lesson.id; button.disabled = status === 'locked';
+                const label = status === 'completed' ? 'Tamamlandı · Yeniden çöz' : status === 'next' ? 'Devam et' : 'Önceki dersi tamamla';
+                button.setAttribute('aria-label',lesson.title + ' · ' + label + ' · 5 soru');
+                if (status === 'next') button.setAttribute('aria-current','step');
+                const text = element('span','lp-lesson-copy');
+                text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
+                    element('strong','lp-lesson-title',lesson.title),element('span','lp-lesson-topics',lesson.topics.join(' · ')));
+                const badge = element('span','lp-lesson-state',label); badge.insertAdjacentHTML('beforeend',svg.chevron);
+                button.append(text,badge);
+                if (!button.disabled) button.addEventListener('click',() => onOpen(lesson));
+                row.append(marker,button); nodes.append(row);
+            });
+            details.append(nodes); container.append(details);
+        });
+        if (!visible) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+        if (level && unitsFor(course).some(u => (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
+            && u.lessons.some(l => l.levels.length > 1 && l.levels.includes(level)))) {
+            container.append(element('p','lp-next-hint','A2 / B1 gibi birden fazla düzey içeren dersler, seçtiğin düzeyin dışına çıkmamak için burada gösterilmez. Bu dersleri görmek için düzey filtresinde Tümünü seç.'));
+        }
+        if (available && !availableVisible) container.append(element('p','lp-next-hint','Sıradaki ders: ' + available.title + '. Kilit açmak için önce bu dersi tamamla; filtreleri temizleyerek görebilirsin.'));
+    }
+    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render};
+})();

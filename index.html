@@ -26,6 +26,7 @@
     <link rel="stylesheet" href="media.css">
     <link rel="stylesheet" href="password-reset.css">
     <link rel="stylesheet" href="preferences.css">
+    <link rel="stylesheet" href="learning-path.css">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -124,6 +125,7 @@
             <!-- Ders Filtre Çipleri -->
             <div class="category-filter-bar" id="category-filter-bar">
                 <button class="filter-chip active" data-course="all" onclick="setCategory('all', this)">Tümü</button>
+                <button class="filter-chip" data-course="İngilizce" onclick="setCategory('İngilizce', this)">İngilizce</button>
                 <button class="filter-chip" data-course="Tarih" onclick="setCategory('Tarih', this)">Tarih</button>
                 <button class="filter-chip" data-course="Coğrafya" onclick="setCategory('Coğrafya', this)">Coğrafya</button>
                 <button class="filter-chip" data-course="Astronomi" onclick="setCategory('Astronomi', this)">Astronomi</button>
@@ -270,7 +272,7 @@
                     <div class="preference-effects-row mt-5 flex items-center justify-between gap-4">
                         <div>
                             <span id="pref-effects-label" class="preference-label text-sm font-medium">Performans modu</span>
-                            <p id="pref-effects-description" class="preferences-description mt-2 text-sm text-zinc-400">Animasyonlar ve ses efektleri kapalı. Müzik tercihin ayrı tutulur.</p>
+                            <p id="pref-effects-description" class="preferences-description mt-2 text-sm text-zinc-400">Ses efektleri kapalı. Müzik tercihin ayrı tutulur.</p>
                         </div>
                         <button type="button" id="pref-effects-toggle" class="preference-switch rounded-full" role="switch" aria-checked="true" aria-labelledby="pref-effects-label" aria-describedby="pref-effects-description">
                             <span class="preference-switch-thumb" aria-hidden="true"></span>
@@ -315,7 +317,9 @@
     <script src="extra-facts-science.js"></script>
     <script src="extra-facts-social.js"></script>
     <script src="extra-facts-humanities.js"></script>
+    <script src="extra-facts-english.js"></script>
     <script src="content-engine.js"></script>
+    <script src="learning-path.js"></script>
     <script src="media-catalog.js"></script>
     <script src="media-sources.js"></script>
     <script src="fallback-scenes.js"></script>

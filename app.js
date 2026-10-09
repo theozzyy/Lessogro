@@ -8,8 +8,6 @@ const load = (k, fb) => { try { const v = JSON.parse(StudyStorage.getItem(k)); r
 // Açılış, seri ve arka plan kayıtları kullanıcıya depolama hatası yağdırmaz.
 const store = (k, v) => StudyStorage.setItem(k, JSON.stringify(v));
 const shuffle = a => { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
-const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-const lessogroReduceMotion = () => REDUCED || window.StudyPreferences?.get().effects === false;
 
 function showToast(msg, icon) {
     const t = $('toast');
@@ -52,6 +50,7 @@ const GRADIENTS = {
     "Biyoloji":   "linear-gradient(135deg, #082415 0%, #010d06 100%)",
     "Sanat":      "linear-gradient(135deg, #2b1124 0%, #0c0209 100%)",
     "Edebiyat":   "linear-gradient(135deg, #241c14 0%, #0a0704 100%)",
+    "İngilizce":  "linear-gradient(135deg, #183c4d 0%, #061420 100%)",
     "Psikoloji":  "linear-gradient(135deg, #181928 0%, #05060d 100%)",
     "Felsefe":    "linear-gradient(135deg, #1a1420 0%, #060309 100%)",
     "Fizik":      "linear-gradient(135deg, #0a1a2b 0%, #02060d 100%)",
@@ -146,7 +145,8 @@ const COURSE_MOOD = {
     'Tarih': ['calm', 'ambient'], 'Edebiyat': ['calm', 'lofi'], 'Felsefe': ['calm', 'ambient'], 'Sanat': ['calm', 'chill'], 'Müzecilik': ['calm', 'ambient'],
     'Astronomi': ['ambient', 'chill'], 'Uzay': ['ambient', 'chill'], 'Fizik': ['ambient', 'chill'], 'Matematik': ['chill', 'ambient'],
     'Coğrafya': ['chill', 'ambient'], 'Teknoloji': ['chill', 'lofi'], 'Mimari': ['calm', 'chill'], 'Müzik': ['calm', 'chill'],
-    'Biyoloji': ['lofi', 'chill'], 'Kimya': ['lofi', 'chill'], 'Tıp': ['lofi', 'calm'], 'Psikoloji': ['lofi', 'calm'], 'Vatandaşlık': ['lofi', 'chill']
+    'Biyoloji': ['lofi', 'chill'], 'Kimya': ['lofi', 'chill'], 'Tıp': ['lofi', 'calm'], 'Psikoloji': ['lofi', 'calm'], 'Vatandaşlık': ['lofi', 'chill'],
+    'İngilizce': ['chill', 'lofi']
 };
 
 // Son çalınan parçalar: aynı parça (veya son 6 parçadan biri) tekrar gelmesin.
@@ -212,6 +212,9 @@ function buildDatabase() {
     return source.map((base, i) => ({
         id: base.id,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
         contentKey: base.key, topic: base.topic, visual: base.visual, source: base.source || null,
+        ...(base.language === 'en' ? { language:base.language, level:base.level, unit:base.unit,
+            unitTitle:base.unitTitle, example:base.example, translation:base.translation,
+            explanation:base.explanation } : {}),
         bg: base.bg, originalUrl: base.originalUrl || null, videoUrl: base.videoUrl || null,
         course: base.course,
         text: base.text,
@@ -647,29 +650,24 @@ player.volume = 0.5;
 player.preload = 'none';
 let isMuted = !(window.StudyPreferences?.get().effects ?? false);
 let currentAudioKey = '';
-// İlk boyamada uygulanan tercih, klasik betiğin lexical ses durumuna bağlanır.
+// Efekt tercihi yalnız ses efektlerine aittir; animasyonlar ve müzik ayrı çalışır.
 window.addEventListener('lessogro:preferences-changed', event => {
     const effects = event.detail?.effects;
     if (typeof effects !== 'boolean' || isMuted === !effects) return;
     isMuted = !effects;
-    if (!effects) {
-        document.querySelectorAll('.quiz-fx').forEach(element => element.remove());
-        document.querySelectorAll('.animate-big-heart, .quiz-shake-ok, .quiz-shake-bad').forEach(element => {
-            element.classList.remove('animate-big-heart', 'quiz-shake-ok', 'quiz-shake-bad');
-        });
-    }
     window.dispatchEvent(new Event('lessogro:effects-changed'));
 });
 
 const audioIsPlaying = () => Synth.playing() || !player.paused;
 function pauseAudio() { player.pause(); Synth.stop(); }
+const legacyMusicEnabled = () => load('Lessogro_AudioPrefs_v1', { music:true }).music !== false;
 function mainFlowAudioAllowed() {
     return !!$('reels-page')?.classList.contains('active') && !$('single-note-modal')?.classList.contains('active')
         && !window.LessogroPasswordReset?.isOpen() && !window.SupabaseLeague?.passwordRecoveryState?.()?.pending
         && (!$('setup-page') || $('setup-page').style.display === 'none');
 }
 function startAudio(track) {
-    if (!mainFlowAudioAllowed()) { pauseAudio(); return; }
+    if (!mainFlowAudioAllowed() || !legacyMusicEnabled()) { pauseAudio(); return; }
     // v24: müzik tercihi efektlerden bağımsızdır; iki müzik motoru üst üste çalmaz.
     if (window.LessogroAudio?.managesMusic) { pauseAudio(); return; }
     if (track.synth) {
@@ -685,8 +683,8 @@ function setAudio(track) {
     if (!track) return;
     if (track.key !== currentAudioKey) {
         currentAudioKey = track.key;
-        if (!isMuted) startAudio(track);
-    } else if (!isMuted && !audioIsPlaying()) {
+        startAudio(track);
+    } else if (!audioIsPlaying()) {
         startAudio(track);
     }
 }
@@ -695,8 +693,8 @@ player.addEventListener('error', () => {
     if (!mainFlowAudioAllowed()) { pauseAudio(); return; }
     if (!player.dataset.k) return;
     const n = activeUid ? renderedNotes[activeUid] : null;
-    if (n && !n.isQuiz) { n.customAudio = null; const t = currentTrack(n); player.dataset.k = ''; currentAudioKey = t.key; if (!isMuted) startAudio(t); }
-    if (!isMuted) showToast('Ses dosyası çalınamadı, ders müziği açıldı.');
+    if (n && !n.isQuiz) { n.customAudio = null; const t = currentTrack(n); player.dataset.k = ''; currentAudioKey = t.key; startAudio(t); }
+    if (legacyMusicEnabled()) showToast('Ses dosyası çalınamadı, ders müziği açıldı.');
 });
 
 function currentTrack(note) {
@@ -768,7 +766,7 @@ function selectVisibleReel() {
     selectNoteAudio(note, winner, changed); // Aynı kartın IO tekrarları yeni parça başlatmaz.
     if (changed) {
         if (!note.isQuiz && !note.isEmpty) markCardViewed(note.id);
-        if (!isMuted) { if (note.isQuiz || note.isEmpty) { pauseAudio(); currentAudioKey = ''; } else playActive(); }
+        if (note.isQuiz || note.isEmpty) { pauseAudio(); currentAudioKey = ''; } else playActive();
         ensureUpcomingReels(winner);
         preloadNextImage(winner);
     }
@@ -925,14 +923,14 @@ function togglePlayback(reel, uid, isModal) {
         ind.classList.add('flash');
         setTimeout(() => ind.classList.remove('flash'), 650);
     }
-    if (!isModal && uid === activeUid && !isMuted) {
+    if (!isModal && uid === activeUid) {
         if (pausing) pauseAudio(); else playActive();
     }
 }
 
 let quizCombo = 0;
 function quizFx(reel, ok) {
-    if (!reel || lessogroReduceMotion()) return;
+    if (!reel) return;
     const fx = document.createElement('div');
     fx.className = 'quiz-fx ' + (ok ? 'fx-ok' : 'fx-bad');
     reel.appendChild(fx);
@@ -1060,7 +1058,7 @@ function loadInitialReels(reshuffle = false) {
     activeUid = null;
     for (let i = 0; i < 6; i++) createReelElement(getNextNote());
     if (reelsContainer.firstElementChild) activeUid = reelsContainer.firstElementChild.dataset.id;
-    if (!isMuted) playActive();
+    playActive();
     selectVisibleReel();
 }
 
@@ -1079,8 +1077,8 @@ document.addEventListener('keydown', e => {
     if (!document.getElementById('reels-page').classList.contains('active')) return;
     if (document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
     const h = reelsContainer.clientHeight;
-    if (e.key === 'ArrowDown' || e.key === 'PageDown') { reelsContainer.scrollBy({ top: h, behavior: lessogroReduceMotion() ? 'auto' : 'smooth' }); e.preventDefault(); }
-    if (e.key === 'ArrowUp' || e.key === 'PageUp') { reelsContainer.scrollBy({ top: -h, behavior: lessogroReduceMotion() ? 'auto' : 'smooth' }); e.preventDefault(); }
+    if (e.key === 'ArrowDown' || e.key === 'PageDown') { reelsContainer.scrollBy({ top: h, behavior: 'smooth' }); e.preventDefault(); }
+    if (e.key === 'ArrowUp' || e.key === 'PageUp') { reelsContainer.scrollBy({ top: -h, behavior: 'smooth' }); e.preventDefault(); }
 });
 
 // ---------- Sekmeler ----------
@@ -1102,7 +1100,7 @@ function switchTab(tabName) {
 
     if (tabName === 'profile') updateProfileUI();
     syncVisibleAudio();
-    if (tabName === 'reels' && !isMuted) playActive();
+    if (tabName === 'reels') playActive();
 }
 
 // Ana sayfa simgesi: başka sekmedeysen akışa döner, zaten akıştaysan animasyonlu YENİLER
@@ -1130,8 +1128,8 @@ function refreshFeed() {
             reelsContainer.classList.remove('refresh-in');
             home.classList.remove('spin');
             refreshing = false;
-        }, lessogroReduceMotion() ? 0 : 600);
-    }, lessogroReduceMotion() ? 0 : 650);
+        }, 600);
+    }, 650);
 }
 
 function showStreakInfo() {
@@ -1150,7 +1148,7 @@ function setCategory(course, chipElement) {
     currentCategory = course;
     document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
     if (chipElement) chipElement.classList.add('active');
-    if (chipElement) chipElement.scrollIntoView({ behavior: lessogroReduceMotion() ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
+    if (chipElement) chipElement.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
     cardCounter = 0;
     loadInitialReels(true);
 }
@@ -1298,7 +1296,6 @@ document.addEventListener('keydown', event => {
 
 // ---------- Beğeni / Kaydet ----------
 function showBigHeart(reelElement) {
-    if (lessogroReduceMotion()) return;
     const heart = reelElement.querySelector('.big-heart-animation');
     if (!heart) return;
     heart.classList.remove('animate-big-heart');
@@ -1492,7 +1489,7 @@ $('pp-upload').addEventListener('change', e => {
 
 // ---------- İÇERİK STÜDYOSU (artık gerçekten çalışıyor) ----------
 const COURSES = ["Tarih", "Coğrafya", "Vatandaşlık", "Müzecilik", "Edebiyat", "Psikoloji", "Astronomi", "Biyoloji",
-    "Sanat", "Felsefe", "Fizik", "Kimya", "Matematik", "Müzik", "Tıp", "Teknoloji", "Mimari"];
+    "Sanat", "Felsefe", "Fizik", "Kimya", "Matematik", "Müzik", "Tıp", "Teknoloji", "Mimari", "İngilizce"];
 
 // Üretici Modu ayarı kaldırıldı. İçerik Stüdyosu şimdilik herkese kilitli;
 // herkese açmak istersen STUDIO_OPEN değerini true yap.
@@ -1692,7 +1689,7 @@ document.addEventListener('visibilitychange', () => {
     if (document.hidden) pauseAudio();
     else {
         syncVisibleAudio();
-        if (!isMuted && $('reels-page').classList.contains('active')) playActive();
+        if ($('reels-page').classList.contains('active')) playActive();
     }
 });
 

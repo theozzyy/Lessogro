@@ -1,11 +1,13 @@
-/* Lessogro v28 — Test + Lig + sınırlı günlük Sikke ödülleri + ana akış sesleri.
+/* Lessogro v33 — Ders yolu + beş soruluk Test + Lig + mevcut Sikke ve ses kuralları.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
-const TOTAL = 6, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
+const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
 const PRAISE = ['Harika gidiyorsun!', 'Tam isabet!', 'Süpersin!', 'Muhteşem!'];
 const POINTS_FULL = 100;                       // tur = 100 puan
 const g = id => document.getElementById(id);
-const lc = s => s.toLocaleLowerCase('tr'), uc = s => s.toLocaleUpperCase('tr');
+const lang = f => f?.language === 'en' ? 'en' : 'tr';
+const lc = (s, f = S?.q?.f) => String(s).toLocaleLowerCase(lang(f));
+const uc = (s, f = S?.q?.f) => String(s).toLocaleUpperCase(lang(f));
 const isCh = c => /^[\p{L}\p{N}]$/u.test(c);
 const prog = () => {
     try {
@@ -23,6 +25,9 @@ const prog = () => {
 };
 const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + (me() || '_guest'), JSON.stringify(p)); } catch (e) { } };
 let S = null;
+let selection = { course:null, unit:'', topic:'', level:'' }, selectionChosen = false;
+let viewMode = 'path';
+const DRAFT_KEY = 'Lessogro_LessonDraft_v1::';
 
 const SIKKE = Object.freeze({ prefix:'Lessogro_Sikke_v1::', initial:50, hint:10, reward:10, adMs:2500 });
 const DAILY_COINS = Object.freeze({ prefix:'Lessogro_Streak_v1::', testCap:10, login:3, receipts:64 });
@@ -42,25 +47,17 @@ const SVG = (p) => `<svg viewBox="0 0 24 24" width="22" height="22" stroke="curr
 const ICON_MUSIC = SVG('<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>');
 const MUSIC_BUTTON_CONTENT = ICON_MUSIC.replace('<svg ', '<svg class="focus-music-icon" aria-hidden="true" ') + '<span class="focus-music-dot" aria-hidden="true"></span>';
 
-const MASCOT = `<svg id="cz-mascot" class="cz-mascot" viewBox="0 0 120 120" role="img" aria-label="Lessogro maskotu">
-<ellipse cx="60" cy="112" rx="28" ry="5" fill="rgba(0,0,0,.4)"/>
-<g class="m-body"><path d="M60 14c-26 0-42 20-42 46 0 26 16 46 42 46s42-20 42-46c0-26-16-46-42-46z" fill="#58cc02"/>
-<path d="M60 14c0-9 6-13 15-13-1 9-6 13-15 13z" fill="#43a302"/><ellipse cx="60" cy="76" rx="24" ry="22" fill="#89e219"/>
-<g class="m-eyes"><ellipse class="m-eye" cx="45" cy="52" rx="8" ry="10" fill="#fff"/><ellipse class="m-eye" cx="75" cy="52" rx="8" ry="10" fill="#fff"/>
-<circle cx="46" cy="54" r="4" fill="#1b1b1b"/><circle cx="74" cy="54" r="4" fill="#1b1b1b"/></g>
-<circle cx="33" cy="68" r="5" fill="#ff8aa0" opacity=".6"/><circle cx="87" cy="68" r="5" fill="#ff8aa0" opacity=".6"/>
-<path class="mo-i" d="M52 70q8 6 16 0" stroke="#1b1b1b" stroke-width="3" fill="none" stroke-linecap="round"/>
-<path class="mo-h" d="M47 68q13 18 26 0z" fill="#7a1f2b"/><path class="mo-s" d="M50 77q10-10 20 0" stroke="#1b1b1b" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>`;
+const MASCOT = `<div id="cz-mascot" class="cz-mascot"><div class="cz-owl-breathe"><img class="cz-owl-image" src="mascot-owl.png" alt="Lessogro baykuş maskotu" decoding="async"></div></div>`;
 
 const MARKUP = `<div class="cz-wrap">
 <div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
-<div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div></div>
+<div id="cz-test-top" class="cz-top" hidden><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-top-stepwrap"><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><span id="cz-step" aria-live="polite">1 / 5</span></div></div>
 <div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">50</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
-<div class="cz-stage">${MASCOT}
-<div id="cz-play"><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
+<details id="cz-selection" class="cz-selection"><summary><span>Test konusu</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
+<div id="cz-play"><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
 <div id="cz-cloze"><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
-<div id="cz-bank" class="cz-bank"></div>
+<label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
 <div class="cz-actions"><button id="cz-del" class="cz-del" aria-label="Sil"><span data-ico="backsp" data-size="22"></span></button><button id="cz-check" class="cz-check" disabled>Kontrol Et</button></div></div>
 <div id="cz-mc" role="group" aria-label="Seçenekler"></div><div class="cz-tools"><button type="button" id="cz-hint-btn" class="cz-hint-btn" aria-describedby="cz-economy-status"><span aria-hidden="true">💡</span><span id="cz-hint-label">İpucu Kullan</span><span class="cz-hint-cost">10 Sikke</span></button></div></div>
 <div id="cz-end" class="cz-end" hidden></div></div>
@@ -280,13 +277,13 @@ function renderCoinReward(round, outcome, line) {
 function availableHint(q = S?.q) {
     if (!q || q.hintUsed) return [];
     if (q.kind === 'mc') return q.opts.map((value, index) => ({ value, index }))
-        .filter(item => lc(item.value) !== lc(q.word)).map(item => item.index);
-    return S.chars.map((ch, index) => !ch && index >= S.start ? index : -1).filter(index => index >= 0);
+        .filter(item => lc(item.value, q.f) !== lc(q.word, q.f)).map(item => item.index);
+    return S.chars.map((ch, index) => !ch && index >= S.start && isCh([...q.word][index]) ? index : -1).filter(index => index >= 0);
 }
 function updateHint() {
     const btn = g('cz-hint-btn'); if (!btn) return;
     const q = S?.q, candidates = availableHint(q);
-    const playable = !!S && !S.locked && !S.ended;
+    const playable = !!S && viewMode === 'quiz' && !S.locked && !S.ended;
     const enoughSlots = q?.kind === 'mc' ? candidates.length >= 2 : candidates.length > 0;
     btn.disabled = !playable || !!adJob || hintBusy || !!q?.hintUsed || !enoughSlots || walletBalance < SIKKE.hint;
     g('cz-hint-label').textContent = q?.hintUsed ? 'İpucu Kullanıldı' : 'İpucu Kullan';
@@ -300,7 +297,7 @@ function updateHint() {
 }
 function restoreHint(q) {
     if (q.kind === 'cloze') {
-        q.hintPositions.forEach(index => { S.chars[index] = lc(q.word[index]); });
+        q.hintPositions.forEach(index => { S.chars[index] = lc([...q.word][index], q.f); });
     } else {
         q.eliminatedIndices.forEach(index => {
             const btn = S.optBtns[index]; if (!btn) return;
@@ -326,6 +323,7 @@ async function useHint() {
                 if (q.kind === 'mc') q.eliminatedIndices = chosen; else q.hintPositions = chosen;
                 restoreHint(q);
                 if (q.kind === 'cloze') paint();
+                persistDraft();
             } };
         });
         if (S !== round || S.q !== q || owner !== economyOwner()) return;
@@ -907,113 +905,305 @@ function sfx(kind) { FocusAudio.sfx(kind); }
 
 // ---------- Soru verisi ----------
 // Anahtar terimi cümlede tam kelime olarak bulur (harf/rakam komşusu olmamalı).
-function locate(text, word) {
-    const t = lc(text), w = lc(word); let i = -1;
-    while ((i = t.indexOf(w, i + 1)) >= 0) {
-        const a = t[i - 1], b = t[i + w.length];
-        if (!(a && isCh(a)) && !(b && isCh(b))) return i;
-    }
-    return -1;
+function locate(text, word, fact) {
+    return StudyBank.locate(text, word, lang(fact));
 }
 function makeQ(x, kind) {
-    const f = x.f, i = locate(f.text, f.blank), word = f.text.slice(i, i + f.blank.length);
-    if (!/^[\p{L}\p{N}]{1,12}$/u.test(word)) kind = 'mc';
-    return { f, id: x.i, kind, i, word, retried: false, hintUsed:false, hintPositions:[], eliminatedIndices:[],
-        opts: kind === 'mc' ? shuffle([word, ...f.wrong.slice(0, 3)]) : null };
+    const f = x.f, i = locate(f.text, f.blank, f), word = f.text.slice(i, i + f.blank.length);
+    const aliases = [word, ...(Array.isArray(f.acceptedAnswers) ? f.acceptedAnswers : []),
+        ...(Array.isArray(f.answers) ? f.answers : [])].filter(value => typeof value === 'string' && value.trim());
+    const excluded = new Set(aliases.map(value => StudyBank.normalize(value,lang(f))));
+    const candidates = [...f.wrong, ...StudyBank.facts.filter(item => item.course === f.course).flatMap(item => item.wrong || [])];
+    const wrong = [...new Map(candidates.filter(value => typeof value === 'string' && !excluded.has(StudyBank.normalize(value,lang(f))))
+        .map(value => [StudyBank.normalize(value,lang(f)),value])).values()].slice(0,3);
+    return { f, id:x.i, kind, i, word, accepted:aliases, retried:false, feedback:false,
+        hintUsed:false, hintPositions:[], eliminatedIndices:[], attempts:[], draftChars:[],
+        opts:kind === 'mc' ? shuffle([word, ...wrong]) : null };
 }
-function start() {
-    closeAd(false); economyNotice(); refreshWallet();
-    const cat = (typeof currentCategory === 'string' && currentCategory !== 'all') ? currentCategory : null;
-    const list = StudyBank.facts.filter(f => StudyBank.valid(f) && (!cat || f.course === cat));
-    const pick = StudyBank.take('test', list, TOTAL, me());
-    const flip = Math.random() < .5;
-    const qs = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
-    S = { clientId:crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2), user:me(), economyOwner:economyOwner(), category:cat, queue:qs, total:qs.length, done:0, first:0, retryOk:0, combo:0, ended:false, ids:pick.map(f=>f.key) };
-    g('cz-poolmeta').textContent = (cat || 'Tüm dersler') + ' · ' + list.length + ' farklı konu';
-    g('cz-end').hidden = true; g('cz-play').hidden = false; g('cz-mascot').style.display = '';
-    next();
+const answerNorm = (value, fact) => StudyBank.normalize(value, lang(fact));
+const correctAnswer = (value, q) => q.accepted.some(answer => answerNorm(value, q.f) === answerNorm(answer, q.f));
+const feedCourse = () => (typeof currentCategory === 'string' && currentCategory !== 'all') ? currentCategory : null;
+function eligibleUnits() {
+    const courses = selection.course ? [selection.course] : StudyLessons.courses;
+    return courses.flatMap(course => StudyLessons.unitsFor(course)).map(unit => ({...unit,
+        lessons:unit.lessons.filter(lesson => !selection.level || (lesson.levels?.length === 1 && lesson.levels[0] === selection.level))
+    })).filter(unit => unit.lessons.length);
+}
+function selectedFacts() {
+    const lessons = eligibleUnits().filter(unit => !selection.unit || unit.id === selection.unit)
+        .flatMap(unit => unit.lessons).filter(lesson => !selection.topic || lesson.topics.includes(selection.topic));
+    return [...new Map(lessons.flatMap(lesson => lesson.facts).map(f => [f.key,f])).values()];
+}
+function selectOptions(element, entries, allText, value) {
+    element.textContent = '';
+    const all = document.createElement('option'); all.value = ''; all.textContent = allText; element.append(all);
+    entries.forEach(([key, label]) => {
+        const option = document.createElement('option'); option.value = key; option.textContent = label; element.append(option);
+    });
+    element.value = entries.some(([key]) => key === value) ? value : '';
+    return element.value;
+}
+function refreshSelection() {
+    const facts = StudyBank.facts.filter(f => StudyBank.valid(f));
+    const courses = StudyLessons.courses;
+    selection.course = selectOptions(g('cz-course-select'), courses.map(course => [course, course]), 'Tüm dersler', selection.course || '') || null;
+    const courseFacts = facts.filter(f => f.course === selection.course);
+    const english = courseFacts.some(f => f.language === 'en');
+    g('cz-unit-field').hidden = !selection.course; g('cz-level-field').hidden = !english;
+    const levels = english ? ['A1','A2','B1'].filter(level => courseFacts.some(f => f.level === level)) : [];
+    selection.level = selectOptions(g('cz-level-select'), levels.map(level => [level, level]), 'Tüm seviyeler', selection.level);
+    const units = selection.course ? eligibleUnits() : [];
+    selection.unit = selectOptions(g('cz-unit-select'), units.map(unit => [unit.id, unit.title]), 'Tüm üniteler', selection.unit);
+    const topicLessons = units.filter(unit => !selection.unit || unit.id === selection.unit).flatMap(unit => unit.lessons);
+    const topics = [...new Set(topicLessons.flatMap(lesson => lesson.topics))];
+    selection.topic = selectOptions(g('cz-topic-select'), topics.map(topic => [topic, topic]), 'Tüm konular', selection.topic);
+    g('cz-topic-select').disabled = !selection.course;
+    updateSelectionSummary();
+    if (viewMode === 'path') renderPath();
+}
+function updateSelectionSummary() {
+    const unit = selection.course && StudyLessons.unitsFor(selection.course).find(item => item.id === selection.unit);
+    const label = [selection.course || 'Tüm dersler', selection.level, unit?.title || '', selection.topic].filter(Boolean).join(' · ');
+    g('cz-selection-label').textContent = label;
+    const P = prog(), course = selection.course ? P.courses?.[selection.course] : P;
+    g('cz-selection-progress').textContent = selectedFacts().length + ' soru'
+        + (course?.played ? ' · ' + course.played + ' tur tamamlandı · En iyi: ' + (course.bestPts || 0) + ' puan' : ' · İlk dersine başlayabilirsin');
+}
+function applySelection() { selectionChosen = true; g('cz-selection').open = false; showPath(); }
+function draftKey(owner = economyOwner()) { return DRAFT_KEY + owner; }
+function clearDraft(round = S) {
+    try { StudyStorage.removeItem(draftKey(round?.economyOwner || economyOwner())); } catch (_) { }
+}
+function persistDraft(force = false) {
+    if (!S || (S.ended && !force) || S.economyOwner !== economyOwner() || S.user !== me()) return;
+    if (S.q) { S.q.draftChars = S.chars.slice(); S.q.answerText = S.answerText || ''; }
+    const questions = S.questions.map(q => ({ key:q.f.key, kind:q.kind, retried:q.retried, feedback:q.feedback,
+        hintUsed:q.hintUsed, hintPositions:q.hintPositions, eliminatedIndices:q.eliminatedIndices,
+        opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '',
+        draftChars:q.draftChars || [], answerText:q.answerText || '' }));
+    const data = { version:1, clientId:S.clientId, user:S.user, economyOwner:S.economyOwner,
+        lessonId:S.lessonId, done:S.done, first:S.first, retryOk:S.retryOk, combo:S.combo, completionPending:S.ended, questions };
+    try { StudyStorage.setItem(draftKey(S.economyOwner), JSON.stringify(data)); } catch (_) { }
+}
+function readDraft() {
+    try {
+        const draft = JSON.parse(StudyStorage.getItem(draftKey()) || 'null');
+        const lesson = draft && StudyLessons.getLesson(draft.lessonId);
+        if (!lesson || draft.version !== 1 || draft.user !== me() || draft.economyOwner !== economyOwner()
+            || typeof draft.clientId !== 'string' || !Array.isArray(draft.questions) || draft.questions.length !== TOTAL
+            || new Set(draft.questions.map(q => q.key)).size !== TOTAL
+            || !Number.isInteger(draft.done) || draft.done < 0 || (draft.done > TOTAL || (draft.done === TOTAL && !draft.completionPending))
+            || !Number.isInteger(draft.first) || !Number.isInteger(draft.retryOk) || draft.first < 0 || draft.retryOk < 0 || draft.first + draft.retryOk > TOTAL
+            || draft.questions.some(q => !lesson.factKeys.includes(q.key) || !['cloze','mc'].includes(q.kind)
+                || !Array.isArray(q.attempts) || q.attempts.length > 2 || q.attempts.some(a => !a || typeof a.answer !== 'string')
+                || !Array.isArray(q.hintPositions) || q.hintPositions.length > 2
+                || q.hintPositions.some(index => !Number.isInteger(index) || index < 0 || index >= [...lesson.facts.find(f => f.key === q.key).blank].length)
+                || !Array.isArray(q.eliminatedIndices) || q.eliminatedIndices.length > 2
+                || q.eliminatedIndices.some(index => !Number.isInteger(index) || index < 0 || index > 3)
+                || !Array.isArray(q.draftChars) || typeof q.answerText !== 'string'
+                || (q.kind === 'mc' && (!Array.isArray(q.opts) || q.opts.length !== 4 || q.opts.some(v => typeof v !== 'string'))))
+            || !draft.questions.some(q => q.kind === 'cloze') || !draft.questions.some(q => q.kind === 'mc')) return null;
+        return draft;
+    } catch (_) { return null; }
+}
+function renderPath() {
+    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), onOpen:start });
+    const draft = readDraft();
+    if (draft) {
+        const button = document.createElement('button'); button.type = 'button'; button.className = 'cz-resume';
+        button.textContent = draft.completionPending ? 'Tamamlanan test sonucunu getir' : 'Yarım kalan derse devam et · ' + (draft.done + 1) + '/5';
+        button.onclick = resumeDraft; g('cz-path').prepend(button);
+    }
+}
+function setView(mode) {
+    viewMode = mode;
+    g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path';
+    g('cz-test-top').hidden = mode === 'path'; g('cz-stage').hidden = mode === 'path';
+    g('cz-play').hidden = mode !== 'quiz'; g('cz-end').hidden = mode !== 'result';
+    g('cz-mascot').style.display = mode === 'quiz' ? '' : 'none';
+    g('cz-watch-ad').disabled = !!adJob; updateHint();
+}
+function showPath() {
+    persistDraft(); closeDrawer(); closeAd(false); setView('path'); refreshSelection();
+    StudyPhotos.unmount?.(g('cz-art'));
+}
+function buildRound(lesson, questions, base = {}) {
+    const courseStats = { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
+    return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
+        user:me(), economyOwner:economyOwner(), category:lesson.course, lessonId:lesson.id,
+        selection:{...selection}, courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
+        done:base.done || 0, first:base.first || 0, retryOk:base.retryOk || 0, combo:base.combo || 0,
+        ended:false, ids:questions.map(q => q.f.key), chars:[], boxes:[], optBtns:[] };
+}
+function start(lesson) {
+    if (!lesson?.id) lesson = S?.lessonId ? StudyLessons.getLesson(S.lessonId) : null;
+    if (!lesson || StudyLessons.state(lesson, prog()) === 'locked') return;
+    const draft = readDraft();
+    // İlerleme ve cüzdan kaydı tamamlanmadan tur nesnesi değiştirilmez.
+    // Bulut gönderimi kendi kalıcı kuyruğunda sürer; ders seçimi onu beklemez.
+    if (S?.finalizing && S.economyOwner === economyOwner() && S.user === me()) {
+        showTab('quiz', true); setView('result'); return;
+    }
+    if (draft?.completionPending && !(S?.ended && S.clientId === draft.clientId)) return resumeDraft();
+    const begin = () => {
+        closeAd(false); economyNotice(); refreshWallet(); clearDraft({economyOwner:economyOwner()});
+        selectionChosen = true; selection.course = lesson.course;
+        const pool = lesson.facts.filter(f => StudyBank.valid(f));
+        const pick = StudyBank.take('lesson::' + lesson.id, pool, TOTAL, me());
+        if (pick.length !== TOTAL) { economyNotice('Bu dersin beş soruluk havuzu hazır değil.', 5000); return showPath(); }
+        const flip = Math.random() < .5;
+        const questions = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
+        S = buildRound(lesson, questions);
+        g('cz-lesson-title').textContent = lesson.title;
+        g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
+        showTab('quiz', true); setView('quiz'); next();
+    };
+    if (((draft && !draft.completionPending) || (S && !S.ended && (S.done > 0 || S.q?.attempts.length || S.q?.hintUsed))) && typeof askConfirm === 'function')
+        askConfirm('Yeni derse başlansın mı?', 'Yarım kalan test silinir; tamamlanan dersler ve Sikke bakiyen korunur.', begin);
+    else begin();
+}
+function resumeDraft() {
+    const draft = readDraft(); if (!draft) return showPath();
+    if (S?.ended && S.clientId === draft.clientId && S.economyOwner === economyOwner() && S.user === me()) {
+        showTab('quiz', true); setView('result'); return;
+    }
+    const lesson = StudyLessons.getLesson(draft.lessonId);
+    const questions = draft.questions.map(saved => {
+        const fact = lesson.facts.find(f => f.key === saved.key);
+        return Object.assign(makeQ({f:fact,i:fact.key}, saved.kind), saved, { f:fact });
+    });
+    S = buildRound(lesson, questions, draft);
+    g('cz-lesson-title').textContent = lesson.title; g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
+    showTab('quiz', true); setView('quiz'); next(true);
 }
 
-// ---------- Soru çizimi ----------
-function next() {
+function hideOtherAnswers(text, word, fact) {
+    let remaining = String(text), hidden = '', index;
+    while ((index = locate(remaining,word,fact)) >= 0) {
+        hidden += remaining.slice(0,index) + '…'; remaining = remaining.slice(index+word.length);
+    }
+    return hidden + remaining;
+}
+// ---------- Soru çizimi: her adım yalnızca bir konu sorusudur ----------
+function next(restoring = false) {
     closeDrawer(); mood(null); economyNotice();
-    g('cz-fill').style.width = (S.total ? S.done / S.total * 100 : 0) + '%';
-    g('cz-fill').classList.remove('full');
+    g('cz-fill').style.width = (S.done / TOTAL * 100) + '%'; g('cz-fill').classList.remove('full');
     if (!S.queue.length) return finish();
-    const q = S.q = S.queue.shift(), n = q.word.length, cloze = q.kind === 'cloze';
-    S.locked = false; S.chars = []; S.boxes = []; S.optBtns = [];
+    S.q = S.queue.shift(); drawQuestion(S.q, restoring);
+}
+function drawQuestion(q, restoring = false) {
+    const n = [...q.word].length, cloze = q.kind === 'cloze';
+    S.locked = false; S.chars = []; S.boxes = []; S.optBtns = []; S.answerText = '';
+    g('cz-step').textContent = (S.done + 1) + ' / 5';
     g('cz-course').textContent = q.f.course;
-    StudyPhotos.mount(g('cz-art'),q.f,{lazy:false,quiz:true,credit:g('cz-artcredit')});
-    g('cz-artcap').textContent = 'Konu görseli';
+    g('cz-input').lang = g('cz-answer-text').lang = g('cz-bank').lang = g('cz-mc').lang = lang(q.f);
+    const answerInput = g('cz-answer-text'); answerInput.value = ''; answerInput.disabled = false;
+    answerInput.classList.remove('is-correct','is-incorrect'); answerInput.removeAttribute('aria-invalid');
+    StudyPhotos.mount(g('cz-art'), q.f, {lazy:false,quiz:true,credit:g('cz-artcredit')});
+    g('cz-artcap').textContent = q.f.unitTitle || q.f.topic || 'Konu görseli';
     g('cz-prompt').textContent = cloze ? 'Boşluğu doldur' : 'Doğru seçeneği işaretle';
     g('cz-cloze').hidden = !cloze; g('cz-mc').hidden = cloze;
-    const el = g('cz-sentence'); el.textContent = '';
-    const w = document.createElement('span');
+    const el = g('cz-sentence'); el.textContent = ''; el.lang = 'tr';
+    const w = document.createElement('span'); w.lang = lang(q.f);
     if (cloze) {
-        w.className = 'cz-word' + (n > 7 ? ' sm' : '');
-        w.onclick = () => g('cz-input').focus({ preventScroll: true });
-        S.start = (n >= 8 && !/\d/.test(q.word)) ? 1 : 0;                      // uzun kelimede ilk harf ipucu
-        S.chars = Array(n).fill(''); if (S.start) S.chars[0] = lc(q.word[0]);
-        S.boxes = [...q.word].map(() => { const b = document.createElement('span'); b.className = 'cz-box'; w.append(b); return b; });
-        const set = new Set([...lc(q.word)]), pool = /\d/.test(q.word) ? DIG : TR;
+        const short = /^[\p{L}\p{N}]{1,12}$/u.test(q.word);
+        S.start = short && n >= 8 && !/\d/.test(q.word) ? 1 : 0;
+        S.chars = [...q.word].map((ch, index) => !isCh(ch) || index < S.start ? lc(ch, q.f) : '');
+        if (short) {
+            w.className = 'cz-word' + (n > 7 ? ' sm' : '');
+            w.onclick = () => answerInput.focus({ preventScroll:true });
+            S.boxes = [...q.word].map(() => { const b = document.createElement('span'); b.className = 'cz-box'; w.append(b); return b; });
+        } else { w.className = 'cz-blank'; w.textContent = '_____'; S.blank = w; }
+        const set = new Set([...lc(q.word,q.f)].filter(isCh)), pool = /\d/.test(q.word) ? DIG : q.f.language === 'en' ? EN : TR;
         const keys = shuffle([...set, ...shuffle([...pool].filter(c => !set.has(c))).slice(0, 3)]);
-        g('cz-bank').textContent = '';
-        keys.forEach(ch => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cz-key'; b.textContent = uc(ch); b.onclick = () => put(ch); g('cz-bank').append(b); });
+        g('cz-bank').textContent = ''; g('cz-bank').hidden = !short; g('cz-del').hidden = !short;
+        keys.forEach(ch => { const b = document.createElement('button'); b.type = 'button'; b.className = 'cz-key'; b.textContent = uc(ch,q.f); b.onclick = () => put(ch); g('cz-bank').append(b); });
+        if (restoring && q.draftChars.length === n) S.chars = q.draftChars.slice();
+        restoreHint(q);
+        S.answerText = restoring ? q.answerText || '' : S.start ? S.chars[0] : '';
+        answerInput.value = S.answerText;
     } else {
         w.className = 'cz-blank'; w.textContent = '_____'; S.blank = w;
         const box = g('cz-mc'); box.textContent = '';
-        S.optBtns = q.opts.map((o, k) => {
+        S.optBtns = q.opts.map((o,k) => {
             const b = document.createElement('button'), l = document.createElement('span'), t = document.createElement('span');
             b.type = 'button'; b.className = 'cz-opt'; l.className = 'cz-ltr'; l.textContent = 'ABCD'[k]; t.textContent = o;
-            b.append(l, t); b.onclick = () => answerMC(b, o); box.append(b); return b;
+            b.append(l,t); b.onclick = () => answerMC(b,o); box.append(b); return b;
         });
+        restoreHint(q);
     }
-    el.append(q.f.text.slice(0, q.i), w, q.f.text.slice(q.i + n));
-    restoreHint(q);
-    if (cloze) paint(); else updateHint();
+    el.append(hideOtherAnswers(q.f.text.slice(0,q.i),q.word,q.f), w, hideOtherAnswers(q.f.text.slice(q.i+q.word.length),q.word,q.f));
+    if (cloze) paint(false); else updateHint();
+    if (restoring && q.feedback) {
+        S.locked = true;
+        if (cloze) markCloze(q.status !== 'wrong');
+        else {
+            S.optBtns.forEach(b => { b.disabled = true; if (correctAnswer(b.lastChild.textContent,q)) b.classList.add('ok'); });
+            S.blank.textContent = q.word;
+        }
+        result(q.status !== 'wrong', false);
+    }
+    persistDraft();
 }
 
-// ---------- Boşluk doldurma girişi ----------
-function paint() {
-    const cur = S.chars.findIndex((c, k) => k >= S.start && !c);
-    S.boxes.forEach((b, k) => {
-        b.textContent = uc(S.chars[k] || '');
+// ---------- Boşluk doldurma: metin alanı + mevcut kısa kelime kutuları ----------
+function paint(syncText = true) {
+    if (!S?.q || S.q.kind !== 'cloze') return;
+    const cur = S.chars.findIndex((c,k) => k >= S.start && !c && isCh([...S.q.word][k]));
+    S.boxes.forEach((b,k) => {
+        b.textContent = uc(S.chars[k] || '', S.q.f);
         b.classList.toggle('cur', !S.locked && k === cur);
         b.classList.toggle('hint', k < S.start || S.q.hintPositions.includes(k));
         b.classList.toggle('hint-fixed', S.q.hintPositions.includes(k));
     });
-    g('cz-check').disabled = S.locked || S.chars.some(c => !c);
-    updateHint();
+    if (syncText) {
+        S.answerText = S.chars.map((c,k) => c || (isCh([...S.q.word][k]) ? ' ' : [...S.q.word][k])).join('');
+        g('cz-answer-text').value = S.answerText;
+    }
+    const hints = g('cz-hint-letters'), revealed = S.q.hintPositions.length || S.start;
+    hints.hidden = !revealed;
+    hints.textContent = revealed ? 'Açılan harfler: ' + [...S.q.word].map((ch,k) => !isCh(ch) || k < S.start || S.q.hintPositions.includes(k) ? uc(ch,S.q.f) : '·').join('') : '';
+    g('cz-check').disabled = S.locked || !String(S.answerText).trim();
+    updateHint(); persistDraft();
+}
+function editAnswer(value) {
+    if (!active() || S.locked || adJob || S.q.kind !== 'cloze') return;
+    S.answerText = value;
+    const entered = [...lc(String(value).trim(), S.q.f)];
+    S.chars = [...S.q.word].map((ch,k) => !isCh(ch) || k < S.start || S.q.hintPositions.includes(k) ? lc(ch,S.q.f) : entered[k] || '');
+    paint(false);
 }
 function put(ch) {
-    if (!S || S.locked || adJob || S.q.kind !== 'cloze') return;
-    const k = S.chars.findIndex((c, i) => i >= S.start && !c);
+    if (!active() || S.locked || adJob || S.q.kind !== 'cloze') return;
+    const k = S.chars.findIndex((c,i) => i >= S.start && !c && isCh([...S.q.word][i]));
     if (k < 0) return;
-    S.chars[k] = lc(ch); sfx('tap'); paint();                                  // sonraki kutuya otomatik geçer
+    S.chars[k] = lc(ch); sfx('tap'); paint();
 }
 function del() {
-    if (!S || S.locked || adJob || S.q.kind !== 'cloze') return;
-    for (let k = S.chars.length - 1; k >= S.start; k--) if (S.chars[k] && !S.q.hintPositions.includes(k)) { S.chars[k] = ''; sfx('tap'); break; }
+    if (!active() || S.locked || adJob || S.q.kind !== 'cloze') return;
+    for (let k = S.chars.length-1; k >= S.start; k--) if (S.chars[k] && isCh([...S.q.word][k]) && !S.q.hintPositions.includes(k)) { S.chars[k] = ''; sfx('tap'); break; }
     paint();
 }
-function check() {
-    if (!S || S.locked || adJob || S.q.kind !== 'cloze' || S.chars.some(c => !c)) return;
-    sfx('tap'); S.locked = true; g('cz-input').blur();
-    const ok = S.chars.join('') === lc(S.q.word);
+function markCloze(ok) {
     S.boxes.forEach(b => { b.classList.remove('cur'); b.classList.add(ok ? 'ok' : 'bad'); });
-    g('cz-check').disabled = true;
-    result(ok);
+    const input = g('cz-answer-text'); input.disabled = true; input.classList.add(ok ? 'is-correct' : 'is-incorrect');
+    input.setAttribute('aria-invalid',String(!ok)); g('cz-check').disabled = true;
+}
+function check() {
+    if (!active() || S.locked || adJob || S.q.kind !== 'cloze' || !String(S.answerText).trim()) return;
+    sfx('tap'); S.locked = true; g('cz-input').blur(); g('cz-answer-text').blur();
+    S.q.lastAnswer = String(S.answerText).trim();
+    const ok = correctAnswer(S.q.lastAnswer, S.q); markCloze(ok); result(ok);
 }
 
 // ---------- 4 şıklı giriş ----------
-function answerMC(btn, val) {
-    if (!S || S.locked || adJob || btn.disabled || btn.hidden || S.q.kind !== 'mc') return;
+function answerMC(btn,val) {
+    if (!active() || S.locked || adJob || btn.disabled || btn.hidden || S.q.kind !== 'mc') return;
     sfx('tap'); S.locked = true;
-    const q = S.q, ok = lc(val) === lc(q.word);
-    S.optBtns.forEach(b => { b.disabled = true; if (lc(b.lastChild.textContent) === lc(q.word)) b.classList.add('ok'); });
+    const q = S.q, ok = correctAnswer(val,q); q.lastAnswer = val;
+    S.optBtns.forEach(b => { b.disabled = true; if (correctAnswer(b.lastChild.textContent,q)) b.classList.add('ok'); });
     btn.classList.add(ok ? 'glow' : 'bad', ...(ok ? [] : ['shake']));
-    S.blank.textContent = q.word; S.blank.classList.add(ok ? 'ok' : 'bad');
-    result(ok);
+    S.blank.textContent = q.word; S.blank.classList.add(ok ? 'ok' : 'bad'); result(ok);
 }
 
 // ---------- Ortak: maskot + ses + alt çekmece ----------
@@ -1021,32 +1211,52 @@ function mood(c) {
     const m = g('cz-mascot'); m.classList.remove('happy', 'sad'); void m.getBoundingClientRect();
     if (c) m.classList.add(c);
 }
-function result(ok) {
-    const q = S.q; S.ok = ok;
+function authoredExplanation(fact) {
+    const text = String(fact.explanation || '').trim();
+    if (!text) return '';
+    const model = String(fact.example || '').trim(), html = esc(text);
+    return fact.language === 'en' && model && text.includes(model)
+        ? html.replace(esc(model), () => `<span lang="en">${esc(model)}</span>`) : html;
+}
+function result(ok, count = true) {
+    const q = S.q; S.ok = ok; q.feedback = true;
+    if (count) {
+        q.attempts.push({ answer:q.lastAnswer, correct:ok, retry:q.retried });
+        q.status = ok ? (q.retried ? 'retry' : 'first') : 'wrong';
+    }
     updateHint();
     StudyPhotos.reveal(g('cz-art'));
     g('cz-art').alt = q.f.topic + ' ile ilgili görsel';
     g('cz-artcap').textContent = q.f.topic;
-    if (ok) { if (!q.retried) S.first++; else S.retryOk++; S.combo++; } else S.combo = 0;
+    if (count && ok) {
+        if (!q.retried) { S.first++; S.courseStats[q.f.course].first++; }
+        else { S.retryOk++; S.courseStats[q.f.course].retry++; }
+        S.combo++;
+    } else if (count) S.combo = 0;
     mood(ok ? 'happy' : 'sad'); sfx(ok ? (S.combo >= 3 ? 'combo' : 'ok') : 'bad');
     const t = q.f.text, d = g('cz-drawer');
-    const sent = `${esc(t.slice(0, q.i))}<mark>${esc(q.word)}</mark>${esc(t.slice(q.i + q.word.length))}`;
-    const head = ok ? (S.combo >= 3 ? `${Ico.html('flame', 20)} ${S.combo} üst üste doğru!` : `${Ico.html('checkc', 20)} ${PRAISE[S.done % PRAISE.length]}`) : `${Ico.html('xc', 20)} Doğru cevap: ${esc(uc(q.word))}`;
+    const sent = `${esc(t.slice(0, q.i))}<mark lang="${lang(q.f)}">${esc(q.word)}</mark>${esc(t.slice(q.i + q.word.length))}`;
+    const head = ok ? (S.combo >= 3 ? `${Ico.html('flame', 20)} ${S.combo} üst üste doğru!` : `${Ico.html('checkc', 20)} ${PRAISE[S.done % PRAISE.length]}`) : `${Ico.html('xc', 20)} Doğru cevap: <span lang="${lang(q.f)}">${esc(uc(q.word, q.f))}</span>`;
     d.className = 'cz-drawer ' + (ok ? 'ok' : 'bad');
-    d.innerHTML = `<h3>${head}</h3><p>${sent}</p>${q.f.source ? `<a class="cz-source" href="${esc(q.f.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}<button id="cz-next">${ok ? 'Devam Et' : 'Anladım'}</button>`;
+    const explanation = authoredExplanation(q.f);
+    d.innerHTML = `<h3>${head}</h3><p lang="tr">${sent}</p>${explanation ? `<p class="cz-explanation" lang="tr">${explanation}</p>` : ''}${q.f.source ? `<a class="cz-source" href="${esc(q.f.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}<div class="cz-feedback-actions">${!ok && !q.retried ? '<button type="button" id="cz-retry" class="cz-retry">Tekrar Dene</button>' : ''}<button type="button" id="cz-next">Devam Et</button></div>`;
     g('cz-next').onclick = onNext;
+    if (g('cz-retry')) g('cz-retry').onclick = retryQuestion;
+    persistDraft();
     requestAnimationFrame(() => d.classList.add('show'));
 }
 function closeDrawer() { g('cz-drawer').classList.remove('show'); }
+function retryQuestion() {
+    if (!active() || !S.locked || S.ok || S.q.retried || !g('cz-drawer').classList.contains('show')) return;
+    const q = S.q; q.retried = true; q.feedback = false; q.answerText = ''; q.draftChars = [];
+    closeDrawer(); mood(null); drawQuestion(q); // Aynı adım, aynı ipucu makbuzu; kuyruk uzamaz.
+}
 function onNext() {
-    if (!S || !g('cz-drawer').classList.contains('show')) return;
-    if (S.ok) S.done++;
-    else if (!S.q.retried) { S.q.retried = true; S.queue.push(S.q); }         // yanlış soru turun sonunda bir kez daha sorulur
-    else S.done++;
-    next();
+    if (!active() || !S.locked || !g('cz-drawer').classList.contains('show')) return;
+    S.q.feedback = false; S.done++; persistDraft(); next();
 }
 // ---------- Puan sistemi ----------
-// Tur = 100 puan (şu an 6 soru ≈ 16,7 puan/soru). İlk denemede doğru = tam puan, tekrar sorusunda doğru = yaklaşık yarısı, yanlış = 0.
+// Tur = 100 puan (5 soru; ilk denemede soru başına 20 puan). İlk denemede doğru = tam puan, tekrar sorusunda doğru = yaklaşık yarısı, yanlış = 0.
 // Sunucudaki formülle birebir aynıdır; kesin değeri sunucu döndürür.
 function calcPoints(first, retry, total) {
     const per = POINTS_FULL / total;
@@ -1080,67 +1290,84 @@ function ring(p) {
 }
 function animateRing(e, p) {
     const fg = e.querySelector('.rg-fg'), num = e.querySelector('#cz-pts'); if (!fg || !num) return;
-    if (REDUCED_MOTION || window.StudyPreferences?.get().effects === false) {
-        fg.style.strokeDashoffset = fg.dataset.off; num.textContent = p; return;
-    }
     requestAnimationFrame(() => { fg.style.strokeDashoffset = fg.dataset.off; });
     const t0 = performance.now(), D = 900;
     (function tick(t) {
-        if (window.StudyPreferences?.get().effects === false) { num.textContent = p; return; }
         const k = Math.min(1, (t - t0) / D); num.textContent = Math.round(p * (1 - Math.pow(1 - k, 3)));
         if (k < 1) requestAnimationFrame(tick);
     })(t0);
 }
-const REDUCED_MOTION = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-function finish() {
-    if(!S || S.ended)return;
-    S.ended = true;
-    updateHint();
-    g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full');
-    g('cz-play').hidden = true;
-    g('cz-mascot').style.display = 'none';
-    const e = g('cz-end'); e.hidden = false;
-    if (!S.total) {
-        e.innerHTML = `<h2>Henüz soru yok</h2><p>Bu ders için soru verisi bulunamadı.</p><button class="cz-ghost" id="cz-home">Ana Sayfa</button>`;
-        g('cz-home').onclick = () => switchTab('reels');
-        return;
+function reviewAnswers(round) {
+    return `<details id="cz-review" class="cz-round-review"><summary>Doğru ve yanlış cevapları gözden geçir (${round.total})</summary>${round.questions.map((q,index) => {
+        const right = q.status === 'first' || q.status === 'retry';
+        const status = q.status === 'first' ? 'İlk denemede doğru' : q.status === 'retry' ? 'Tekrar denemede doğru' : 'Yanlış';
+        const attempts = q.attempts.map(attempt => `<span>${attempt.retry ? 'Tekrar: ' : 'Cevabın: '}${esc(attempt.answer || '—')}</span>`).join('<br>');
+        return `<article class="cz-review-item ${right ? 'is-correct' : 'is-incorrect'}"><strong class="cz-review-status">${index+1}. ${status} · ${q.kind === 'mc' ? 'Çoktan seçmeli' : 'Boşluk doldurma'}</strong><p class="cz-review-prompt">${esc(q.f.text)}</p><p class="cz-review-answer">${attempts}<br>Doğru cevap: <b lang="${lang(q.f)}">${esc(q.word)}</b></p>${authoredExplanation(q.f) ? `<p class="cz-review-explanation">${authoredExplanation(q.f)}</p>` : ''}</article>`;
+    }).join('')}</details>`;
+}
+async function finish() {
+    if (!S || S.ended || S.done !== TOTAL || S.total !== TOTAL || S.economyOwner !== economyOwner() || S.user !== me()) return;
+    const completedRound = S; S.ended = true; S.finalizing = true; persistDraft(true); updateHint(); setView('result');
+    g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full'); g('cz-step').textContent = '5 / 5';
+    const e = g('cz-end'); e.innerHTML = '<p>Test sonucun kaydediliyor…</p>';
+    const pts = calcPoints(S.first,S.retryOk,S.total), [label,icon] = gradeOf(pts); S.pts = pts;
+    const lesson = StudyLessons.getLesson(S.lessonId);
+    const commit = () => {
+        if (S !== completedRound || S.economyOwner !== economyOwner() || S.user !== me()) return null;
+        const P = prog(), receipts = Array.isArray(P.roundReceipts) ? P.roundReceipts : [];
+        if (!receipts.includes(S.clientId)) {
+            P.best = Math.max(P.best || 0,S.first); P.bestPts = Math.max(P.bestPts || 0,pts); P.played = (P.played || 0)+1;
+            P.courses = P.courses && typeof P.courses === 'object' ? P.courses : {};
+            Object.entries(S.courseStats).forEach(([course,stats]) => {
+                const old = P.courses[course] || {}, coursePts = calcPoints(stats.first,stats.retry,stats.total);
+                P.courses[course] = { ...old, played:(old.played || 0)+1, bestPts:Math.max(old.bestPts || 0,coursePts),
+                    answered:(old.answered || 0)+stats.total, first:(old.first || 0)+stats.first, retry:(old.retry || 0)+stats.retry };
+            });
+            StudyLessons.complete(P,lesson,S); P.roundReceipts = [...receipts,S.clientId].slice(-256); saveProg(P);
+        }
+        return P;
+    };
+    let P;
+    try { P = navigator.locks?.request ? await navigator.locks.request('lessogro-progress:' + KEY + '::' + completedRound.economyOwner, commit) : commit(); }
+    catch (_) { P = commit(); }
+    if (!P || S !== completedRound || completedRound.economyOwner !== economyOwner() || completedRound.user !== me()) {
+        completedRound.finalizing = false; return;
     }
-    const pts = calcPoints(S.first, S.retryOk, S.total), [label, icon] = gradeOf(pts);
-    const P = prog();
-    P.best = Math.max(P.best || 0, S.first); P.bestPts = Math.max(P.bestPts || 0, pts); P.played = (P.played || 0) + 1;
-    saveProg(P);
-
-    const stars = pts >= 85 ? 3 : pts >= 55 ? 2 : 1;
-    e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon, 24)} ${label}</h2>
-${ring(pts)}
-<div class="cz-stars" aria-label="${stars} yıldız">${[1, 2, 3].map(n => `<span class="${n <= stars ? 'on' : ''}">${Ico.html('star', 30)}</span>`).join('')}</div>
-<p class="cz-sum">${S.first}/${S.total} soruyu ilk denemede bildin.<br>En iyi turun: <b>${P.bestPts} puan</b></p>
+    updateSelectionSummary();
+    const stars = pts >= 85 ? 3 : pts >= 55 ? 2 : 1, correct = S.first + S.retryOk;
+    const following = StudyLessons.nextLesson(lesson,P);
+    e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon,24)} ${label}</h2><p>${esc(lesson.title)}</p>
+${ring(pts)}<div class="cz-stars" aria-label="${stars} yıldız">${[1,2,3].map(n => `<span class="${n <= stars ? 'on' : ''}">${Ico.html('star',30)}</span>`).join('')}</div>
+<p class="cz-sum">${correct}/5 doğru · ${5-correct}/5 yanlış<br>${S.first}/5 ilk denemede doğru · ${S.retryOk} tekrar denemede doğru<br>En iyi turun: <b>${P.bestPts} puan</b></p>
 <p id="cz-coin-reward" class="cz-rankline" role="status" aria-live="polite">Test ödülü hesaplanıyor…</p>
 <div id="cz-rank" class="cz-rankline"><span class="cz-dots"><i></i><i></i><i></i></span> Sıralaman hesaplanıyor</div>
-<button class="cz-again" id="cz-again">Yeniden Oyna</button>
-<button class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Ligi Gör</button>
-<button class="cz-ghost" id="cz-home">Ana Sayfa</button>`;
-    Ico.fill(e);
-    animateRing(e, pts);
-    g('cz-again').onclick = start;
-    g('cz-showboard').onclick = () => showTab('board');
-    g('cz-home').onclick = () => switchTab('reels');
+${reviewAnswers(S)}<div class="cz-result-actions">${following ? '<button type="button" class="cz-again" id="cz-nextlesson">Sıradaki Derse Geç</button>' : ''}
+<button type="button" class="cz-again" id="cz-again">Bu Dersi Yeniden Çöz</button><button type="button" class="cz-ghost2" id="cz-backpath">Ders Yoluna Dön</button>
+<button type="button" class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Ligi Gör</button><button type="button" class="cz-ghost" id="cz-home">Ana Sayfa</button></div>`;
+    Ico.fill(e); animateRing(e,pts);
+    g('cz-again').onclick = () => start(lesson);
+    if (g('cz-nextlesson')) g('cz-nextlesson').onclick = () => start(following);
+    g('cz-backpath').onclick = showPath; g('cz-showboard').onclick = () => showTab('board'); g('cz-home').onclick = () => switchTab('reels');
     mood('happy'); sfx('win');
-
-    const completedRound = S, coinLine = g('cz-coin-reward');
-    awardTestCoins(completedRound, pts).then(outcome => renderCoinReward(completedRound, outcome, coinLine))
-        .catch(() => renderCoinReward(completedRound, { ok:false, reason:'storage' }, coinLine));
-
-    const line=g('cz-rank'),roundId=S.clientId;
-    backendLeague.saveScore(pts,{
-        username:S.user || me(),clientId:roundId,
-        round:{first:S.first,retry:S.retryOk,total:S.total}
-    }).then(result=>{
-        if(S?.clientId!==roundId || !line.isConnected)return;
+    const coinLine = g('cz-coin-reward');
+    const coinJob = awardTestCoins(completedRound,pts).then(outcome => renderCoinReward(completedRound,outcome,coinLine))
+        .catch(() => renderCoinReward(completedRound,{ok:false,reason:'storage'},coinLine));
+    const line = g('cz-rank'), roundId = S.clientId;
+    const scoreJob = backendLeague.saveScore(pts,{ username:completedRound.user || me(), clientId:roundId,
+        round:{first:completedRound.first,retry:completedRound.retryOk,total:TOTAL} }).then(result => {
+        if (S?.clientId !== roundId || !line.isConnected || completedRound.economyOwner !== economyOwner()) return;
         renderScoreResult(result,line);
-    }).catch(()=>{
-        if(S?.clientId===roundId && line.isConnected)line.textContent='Puan gönderimi bekliyor; derslere devam edebilirsin.';
+    }).catch(() => {
+        if (S?.clientId === roundId && line.isConnected) line.textContent = 'Puan gönderimi bekliyor; derslere devam edebilirsin.';
+    });
+    // Skor yukarıda kuyruğa yazıldı. Sikke işlemi bittikten sonra yeni tur güvenle açılabilir.
+    coinJob.finally(() => { completedRound.finalizing = false; });
+    Promise.allSettled([coinJob,scoreJob]).then(() => {
+        try {
+            const saved = JSON.parse(StudyStorage.getItem(draftKey(completedRound.economyOwner)) || 'null');
+            if (saved?.clientId === completedRound.clientId) clearDraft(completedRound);
+        } catch (_) { }
     });
 }
 
@@ -1185,14 +1412,14 @@ async function loadBoard(force) {
     } catch { /* Ağ/Realtime kopması quiz arayüzünü kilitlemez. */ }
     finally {boardBusy=false;if(boardAgain){boardAgain=false;scheduleBoard();}}
 }
-function showTab(which) {
+function showTab(which, preserveQuiz = false) {
     if (which === 'board') closeAd(false);
     const board=which==='board';
     g('cz-quizview').hidden=board;g('cz-boardview').hidden=!board;
     g('cz-tab-quiz').classList.toggle('on',!board);g('cz-tab-board').classList.toggle('on',board);
     g('cz-tab-quiz').setAttribute('aria-selected',String(!board));g('cz-tab-board').setAttribute('aria-selected',String(board));
     g('cz-tab-quiz').tabIndex=board?-1:0;g('cz-tab-board').tabIndex=board?0:-1;
-    if(board){g('cz-input').blur();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));}
+    if(board){persistDraft();g('cz-input').blur();g('cz-answer-text').blur();closeDrawer();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));if(!preserveQuiz)showPath();}
 }
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{
@@ -1202,20 +1429,25 @@ window.addEventListener('lessogro:account-ready',()=>{
     checkDailyAccess();
     SupabaseLeague.flushScores();
     stopLiveBoard();League.invalidate(g('cz-board'));
-    if(S && S.user!==me() && g('cloze-page')?.classList.contains('active')){start();showTab('quiz');}
+    if(S && (S.user!==me() || S.economyOwner!==economyOwner())) {S=null;closeDrawer();showPath();}
     flushPending();if(boardVisible())loadBoard(true);
 });
 document.addEventListener('visibilitychange',()=>{
-    if(document.hidden){closeAd(false);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
+    if(document.hidden){persistDraft();closeAd(false);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
     else {refreshWallet();checkDailyAccess();if(boardVisible())loadBoard(true);}
 });
-window.addEventListener('pagehide',()=>{closeAd(false);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
+window.addEventListener('pagehide',()=>{persistDraft();closeAd(false);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
 window.addEventListener('pageshow',()=>checkDailyAccess());
+window.addEventListener('storage',event=>{
+    if (event.key === KEY + '::' + (me() || '_guest') && viewMode === 'path') {
+        updateSelectionSummary(); renderPath();
+    }
+});
 document.addEventListener('DOMContentLoaded', checkDailyAccess, { once:true });
 
 // ---------- Kurulum ----------
 const syncAudioControls = () => FocusAudio.sync();
-const active = () => S && g('cloze-page').classList.contains('active') && !g('cz-quizview').hidden;
+const active = () => S && !S.ended && viewMode === 'quiz' && g('cloze-page').classList.contains('active') && !g('cz-quizview').hidden;
 
 function init() {
     const nav = document.querySelector('.bottom-nav');
@@ -1241,6 +1473,14 @@ function init() {
     }
 
     Ico.fill(page);
+    g('cz-course-select').onchange = event => {
+        selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
+    };
+    g('cz-unit-select').onchange = event => { selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
+    g('cz-topic-select').onchange = event => { selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
+    g('cz-level-select').onchange = event => { selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
+    g('cz-start-selection').onclick = applySelection;
+    selection.course = feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
     g('cz-tab-quiz').onclick = () => showTab('quiz');
     g('cz-tab-board').onclick = () => showTab('board');
     page.querySelector('.cz-tabs').addEventListener('keydown', e => {
@@ -1262,10 +1502,14 @@ function init() {
     // Test/Lig yalnız ayarlarda seçilen efekt kanalını kullanır.
     syncAudioControls();
     g('cz-close').onclick = () => {
-        const leave = () => { S = null; switchTab('reels'); };
-        if (S && !S.ended && S.done > 0 && typeof askConfirm === 'function') askConfirm('Turdan çıkılsın mı?', 'Bu turdaki ilerleme kaybolacak.', leave);
+        const leave = () => { persistDraft(); showPath(); };
+        if (S && !S.ended && (S.done > 0 || S.q?.attempts.length || S.q?.hintUsed) && typeof askConfirm === 'function')
+            askConfirm('Ders yoluna dönülsün mü?', 'Testin kaydedilir. Ders yolundaki Devam Et düğmesinden aynı soruya dönebilirsin; bitirmeden puan veya ödül verilmez.', leave);
         else leave();
     };
+    const textInput = g('cz-answer-text');
+    textInput.addEventListener('input', () => editAnswer(textInput.value));
+    textInput.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); check(); } });
     const inp = g('cz-input'); inp.value = ' ';
     inp.addEventListener('input', () => {                                      // mobil klavye; ' ' nöbetçi karakteri Backspace'i yakalar
         const v = inp.value; inp.value = ' ';
@@ -1273,7 +1517,7 @@ function init() {
     });
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
     document.addEventListener('keydown', e => {                                // fiziksel klavye
-        if (!active() || adJob || e.target === inp || e.ctrlKey || e.metaKey || e.altKey) return;
+        if (!active() || adJob || e.target === inp || e.target === textInput || e.ctrlKey || e.metaKey || e.altKey) return;
         // Odaktaki düğmenin Enter/Space davranışını test kısayolları engellemesin.
         if (e.target.closest('button,a,input,textarea,select,[contenteditable]')) return;
         const open = g('cz-drawer').classList.contains('show');
@@ -1302,12 +1546,12 @@ function init() {
         orig(t);
         if (t === 'cloze') {
             syncAudioControls(); refreshWallet();
-            const cat = currentCategory === 'all' ? null : currentCategory;
-            if (!S || S.user !== me() || S.category !== cat) { start(); showTab('quiz'); }
-            flushPending();
-            if (!g('cz-boardview').hidden) loadBoard(true);
-        } else {closeAd(false);inp.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
+            if (S && (S.user !== me() || S.economyOwner !== economyOwner())) S = null;
+            if (!selectionChosen) selection.course = feedCourse() || selection.course;
+            showTab('quiz'); flushPending();
+        } else {persistDraft();closeAd(false);inp.blur();textInput.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
     };
+    setView('path'); renderPath();
 }
 init();
 checkDailyAccess();

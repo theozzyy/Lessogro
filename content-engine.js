@@ -1,13 +1,17 @@
 /* Lessogro: konu kimliği, soru doğrulama ve hesap başına kalıcı tekrar geçmişi. */
 (() => {
-    const normalize = s => String(s ?? '').toLocaleLowerCase('tr').normalize('NFKC').replace(/\s+/g, ' ').trim();
+    const normalize = (s, language = 'tr') => String(s ?? '').toLocaleLowerCase(language === 'en' ? 'en' : 'tr').normalize('NFKC').replace(/\s+/g, ' ').trim();
     const letter = c => !!c && /^[\p{L}\p{N}]$/u.test(c);
-    function locate(text, answer) {
-        const t = String(text).toLocaleLowerCase('tr'), a = String(answer).toLocaleLowerCase('tr');
+    function locate(text, answer, language = 'tr') {
+        const locale = language === 'en' ? 'en' : 'tr';
+        const original = String(text), target = String(answer), a = target.toLocaleLowerCase(locale);
         if (!a) return -1;
-        let pos = -1;
-        while ((pos = t.indexOf(a, pos + 1)) >= 0) {
-            if (!letter(t[pos - 1]) && !letter(t[pos + a.length])) return pos;
+        // İngilizce küçük harfe çevrilince Türkçe İ iki kod noktasına açılabilir.
+        // Döndürülen konum daima özgün metne aittir; bütün metni dönüştürüp dilimleme.
+        for (let pos = 0; pos <= original.length - target.length; pos++) {
+            const end = pos + target.length;
+            if (!letter(original[pos - 1]) && !letter(original[end])
+                && original.slice(pos, end).toLocaleLowerCase(locale) === a) return pos;
         }
         return -1;
     }
@@ -20,7 +24,7 @@
         Tarih:'timeline', Coğrafya:'map', Vatandaşlık:'document', Müzecilik:'museum',
         Edebiyat:'book', Psikoloji:'mind', Astronomi:'orbit', Biyoloji:'cell', Sanat:'art',
         Felsefe:'portrait', Fizik:'wave', Kimya:'molecule', Matematik:'geometry',
-        Tıp:'body', Müzik:'music', Mimari:'architecture', Teknoloji:'network'
+        Tıp:'body', Müzik:'music', Mimari:'architecture', Teknoloji:'network', İngilizce:'english'
     };
     function legacyVisual(f) {
         let kind = defaults[f.course] || 'document';
@@ -44,8 +48,8 @@
         if (texts.has(text)) return false;
         texts.add(text); return true;
     });
-    const valid = f => f && locate(f.text, f.blank) >= 0 && Array.isArray(f.wrong)
-        && f.wrong.length >= 3 && new Set([f.blank, ...f.wrong.slice(0,3)].map(normalize)).size === 4;
+    const valid = f => f && locate(f.text, f.blank, f.language) >= 0 && Array.isArray(f.wrong)
+        && f.wrong.length >= 3 && new Set([f.blank, ...f.wrong.slice(0,3)].map(s => normalize(s, f.language))).size === 4;
     const keyOf = f => String(f.contentKey || f.key || ('note-' + f.id));
     const read = (key, fallback) => { try { return JSON.parse(StudyStorage.getItem(key)) || fallback; } catch { return fallback; } };
     const write = (key, data) => { try { StudyStorage.setItem(key, JSON.stringify(data)); } catch { /* Bellekteki seçim yine tekildir. */ } };

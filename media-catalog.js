@@ -30,7 +30,7 @@
     'Lovelace':'Ada Lovelace','İşlemci':'Central processing unit','HTTPS':'HTTPS','Makine öğrenmesi':'Machine learning'
   };
   const hues={Tarih:30,'Coğrafya':165,'Vatandaşlık':43,'Müzecilik':36,Edebiyat:335,Psikoloji:260,
-    Astronomi:226,Biyoloji:142,Sanat:315,Felsefe:275,Fizik:193,Kimya:171,Matematik:214,'Tıp':351,'Müzik':287,Mimari:39,Teknoloji:200};
+    Astronomi:226,Biyoloji:142,Sanat:315,Felsefe:275,Fizik:193,Kimya:171,Matematik:214,'Tıp':351,'Müzik':287,Mimari:39,Teknoloji:200,'İngilizce':152};
   // Eski kartlarda topic bazen yalnız "2", "1924", "çapına" gibi cevap sözcüğüydü.
   // Metindeki açık kavramdan konu üret; sayısal cevabı görsel araması olarak kullanma.
   const legacyHints=[
@@ -68,6 +68,15 @@
     const hint=f.key.startsWith('legacy-')?legacyHints.find(([pattern])=>pattern.test(f.text)):null;
     const topic=override.topic || f.mediaTopic || hint?.[1] || f.topic;
     const seed=StudyBank.hash(f.key),hue=hues[f.course] || 210;
+    // İngilizce kurallarının anlamı örnek cümle ve kalıptadır; rastgele makale fotoğrafı arama.
+    if(f.language==='en' || f.course==='İngilizce') {
+      const gradient=`radial-gradient(ellipse at ${25+seed%51}% 25%,hsla(${hue},55%,42%,.34),transparent 70%),linear-gradient(145deg,#193c39,#102226)`;
+      catalog[f.key]={id:f.id,topic,bg:'',originalUrl:'',file:'',sourceWiki:null,wikiTitles:[],englishTitle:null,
+        gradient,fit:'contain',videoUrl:null,localOnly:true,
+        attribution:{provider:'Lessogro',license:'Özgün İngilizce ders şeması'},context:f.unitTitle+' · '+f.level};
+      Object.assign(f,{bg:'',originalUrl:'',videoUrl:null,mediaTopic:topic,gradient});
+      continue;
+    }
     let bg=override.bg || (override.reset?'':f.bg || f.img || ''),file=fileName(bg);
     // Aynı Wikimedia dosyasının farklı boyutlarını farklı arka plan sayma.
     if(file && files.has(file.toLowerCase())){bg='';file='';}else if(file)files.add(file.toLowerCase());

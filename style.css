@@ -266,12 +266,6 @@ body { background-color: var(--bg-color); color: white; display: flex; justify-c
 :focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
 .action-btn:focus-visible, .quiz-opt-btn:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
 
-/* HAREKET AZALTMA TERCİHİ */
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
-    .reels-container { scroll-behavior: auto; }
-}
-
 /* KISA EKRANLAR */
 @media (max-height: 620px) {
     .note-content { font-size: 18px; }
@@ -356,7 +350,6 @@ input, textarea { -webkit-user-select: text; user-select: text; font-size: 16px;
 .confetti { position: absolute; top: 55%; width: 8px; height: 14px; border-radius: 2px; opacity: 0; animation: confettiFly 0.95s cubic-bezier(.2,.7,.3,1) forwards; }
 @keyframes confettiFly { 0% { opacity: 1; transform: translate(0,0) rotate(0); } 100% { opacity: 0; transform: translate(var(--dx), calc(var(--dy) + 260px)) rotate(var(--rot)); } }
 .quiz-opt-btn.correct-hint { border-color: #10b981; box-shadow: 0 0 14px rgba(16,185,129,0.45); }
-@media (prefers-reduced-motion: reduce) { .quiz-shake-ok, .quiz-shake-bad, .quiz-fx { animation: none !important; } }
 
 /* ===== simge sistemi (emoji yerine) ===== */
 .ico{display:inline-block;vertical-align:-0.18em;flex:none}

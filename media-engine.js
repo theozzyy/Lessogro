@@ -6,7 +6,7 @@
     const catalog=window.StudyMediaCatalog || {}, states=new WeakMap(), targets=new WeakMap();
     const tracked=new Set(), owners=new Map();
     const byId=new Map(StudyBank.facts.map(f=>[f.id,f.key]));
-    const TIMEOUT=5000, motion=matchMedia('(prefers-reduced-motion: reduce)');
+    const TIMEOUT=5000;
     let queue=null,queueJob=null,queueRetryAt=0,queueRetryTimer=null;
     // StudyMedia senkron hazırdır; ES module arkada açılırken konu şemaları görünür.
     function getQueue() {
@@ -193,6 +193,7 @@
         s.subscription?.();s.subscription=null;s.subscriptionJob=null;s.snapshot=null;
     }
     async function subscribePhoto(s) {
+        if(s.entry?.localOnly)return;
         if(!alive(s) || s.subscription || s.subscriptionJob)return s.subscriptionJob;
         const token=s.subscribeVersion=(s.subscribeVersion || 0)+1;
         const job=getQueue().then(loader=>{
@@ -239,10 +240,9 @@
         return rect.width>0 && rect.height>0 && rect.bottom>0 && rect.right>0 && rect.top<innerHeight && rect.left<innerWidth;
     }
     function wantsVideo(s) {
-        return alive(s) && !s.quiz && !s.landscape && s.root.matches('.reel-item') && !motion.matches &&
-            document.documentElement.dataset.effects!=='off' &&
+        return alive(s) && !s.quiz && !s.landscape && s.root.matches('.reel-item') &&
             !!(s.entry?.videoUrl || s.note.videoUrl || s.note.video) &&
-            !navigator.connection?.saveData && !document.hidden && visible(s) &&
+            !document.hidden && visible(s) &&
             s.root.classList.contains('active-reel') && !s.root.classList.contains('paused');
     }
     function stopVideo(s,release=false) {
@@ -319,7 +319,6 @@
         }
         for(const s of tracked) {
             const moving=s.root.matches('.reel-item') && visible(s) && !document.hidden &&
-                document.documentElement.dataset.effects!=='off' &&
                 s.root.classList.contains('active-reel') && !s.root.classList.contains('paused');
             s.root.classList.toggle('media-moving',moving);
             const active=s.root.classList.contains('active-reel') && visible(s);
@@ -382,7 +381,6 @@
     document.addEventListener('visibilitychange',schedule);
     window.addEventListener('resize',schedule,{passive:true});
     window.addEventListener('scroll',schedule,{passive:true,capture:true});
-    if(motion.addEventListener)motion.addEventListener('change',schedule);else motion.addListener?.(schedule);
     navigator.connection?.addEventListener?.('change',schedule);
     // Sayfa/modal kapanınca gizli akışın kuyruğunu ve DOM bitmap'lerini serbest bırak.
     if(window.MutationObserver)new MutationObserver(records=>{
@@ -396,7 +394,6 @@
         }
         schedule();
     });
-    window.addEventListener('lessogro:preferences-changed',schedule);
     window.StudyMedia={mount,warm,reveal,prefetchNext,preview:n=>n.originalUrl || catalog[keyOf(n)]?.originalUrl || catalog[keyOf(n)]?.bg || n.bg || n.img || '',
         get:n=>catalog[keyOf(n)] || null};
 })();

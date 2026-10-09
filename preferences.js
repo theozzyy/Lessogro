@@ -34,8 +34,8 @@
         document.getElementById('pref-effects-toggle')?.setAttribute('aria-checked', String(!state.effects));
         const description = document.getElementById('pref-effects-description');
         if (description) description.textContent = state.effects
-            ? 'Animasyonlar ve ses efektleri açık. Müzik tercihin ayrı tutulur.'
-            : 'Animasyonlar ve ses efektleri kapalı. Müzik tercihin ayrı tutulur.';
+            ? 'Ses efektleri açık. Müzik tercihin ayrı tutulur.'
+            : 'Ses efektleri kapalı. Müzik tercihin ayrı tutulur.';
         const status = document.getElementById('preferences-status');
         if (status) {
             status.dataset.state = persistent ? 'saved' : 'error';
@@ -47,6 +47,7 @@
     function apply(source) {
         const root = document.documentElement;
         root.dataset.theme = state.theme;
+        // data-effects yalnız SFX durumunu bildirir; görsel hareketi değiştirmez.
         root.dataset.effects = state.effects ? 'on' : 'off';
         root.style.colorScheme = state.theme;
         document.querySelector('meta[name="theme-color"]')?.setAttribute('content', state.theme === 'dark' ? '#000000' : '#ffffff');

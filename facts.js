@@ -1,7 +1,7 @@
 /* Lessogro v20: değişmeyen ders havuzu + kart başına açık konu ve doğrudan CDN eşlemesi.
    Bilinen görseller API aranmadan yüklenir. Diğerleri aynı konu üzerinden çözülür;
    harici kaynak gecikirse CSS ders teması kalır. Medya dosyası depolanmaz. */
-const FACTS_VERSION = 12;
+const FACTS_VERSION = 13;
 
 // bg/videoUrl, fit, attribution. Commons formatı korunur; Unsplash WebP destekler.
 window.LessogroMediaExamples = {

@@ -7,7 +7,7 @@
         Astronomi:['#97b8ff','#3b469a'],Biyoloji:['#85e98f','#236746'],Sanat:['#f598c6','#833a76'],
         Felsefe:['#d9bbfa','#644c86'],Fizik:['#78ddf3','#226179'],Kimya:['#a5ede2','#277966'],
         Matematik:['#99c9ff','#395f98'],Tıp:['#f59d9d','#805162'],Müzik:['#fdca88','#7a4878'],
-        Mimari:['#edbc81','#79623e'],Teknoloji:['#84dcef','#3a567a']
+        Mimari:['#edbc81','#79623e'],Teknoloji:['#84dcef','#3a567a'],İngilizce:['#99e5bb','#2d6e5a']
     };
     const circle = (x,y,r,fill,extra='') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${extra}/>`;
     const line = (x1,y1,x2,y2,c,w=4,extra='') => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" ${extra}/>`;
@@ -68,6 +68,19 @@
         }
         return '';
     }
+    function englishLesson(v,f,c) {
+        const centered='text-anchor="middle"',pale='#edf8f2';
+        const model=wrap(v.model || f.example || f.text,35,3);
+        const translation=wrap(v.translation || f.translation || '',43,2);
+        const pattern=wrap(v.pattern || v.labels?.[0] || '',39,2);
+        return `<rect x="135" y="277" width="630" height="472" rx="32" fill="#102826" fill-opacity=".82" stroke="${c}" stroke-opacity=".55" stroke-width="3"/>`
+            +text(176,324,'ENGLISH · '+(f.level || 'A1'),22,c,'letter-spacing="3"')
+            +`<path d="M176 352h548" fill="none" stroke="${c}" stroke-opacity=".3" stroke-width="2"/>`
+            +pattern.map((s,i)=>text(450,396+i*32,s,25,c,centered)).join('')
+            +model.map((s,i)=>text(450,488+i*41,s,34,pale,centered+' lang="en"')).join('')
+            +`<path d="M416 611h68m-11-8 11 8-11 8" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`
+            +translation.map((s,i)=>text(450,657+i*33,s,26,'#cae4d7',centered)).join('');
+    }
     function drawing(kind,c,seed,topic,course) {
         const chemical = course === 'Kimya' && chemistry(kind,c,seed,topic);
         if (chemical) return chemical;
@@ -119,7 +132,8 @@
         const title=v.title || f.topic || f.course;
         const view=opts.landscape?'0 230 900 610':'0 0 900 1500';
         const heading=wrap(title,33,2).map((s,i)=>text(450,815+i*40,s,29,'#eff7ff','text-anchor="middle"')).join('');
-        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${view}" aria-hidden="true"><defs><radialGradient id="planet" cx=".3" cy=".2"><stop stop-color="#eef8ff"/><stop offset=".35" stop-color="${c}"/><stop offset="1" stop-color="${b}"/></radialGradient></defs><g>${drawing(v.kind,c,seed,topic,f.course)}</g>${!opts.landscape?heading:''}</svg>`;
+        const scene=v.kind==='english'?englishLesson(v,f,c):drawing(v.kind,c,seed,topic,f.course);
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${view}" aria-hidden="true"><defs><radialGradient id="planet" cx=".3" cy=".2"><stop stop-color="#eef8ff"/><stop offset=".35" stop-color="${c}"/><stop offset="1" stop-color="${b}"/></radialGradient></defs><g>${scene}</g>${!opts.landscape?heading:''}</svg>`;
     }
     let counter=0;
     function mount(container,note,options={}) {

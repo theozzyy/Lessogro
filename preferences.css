@@ -1,4 +1,4 @@
-/* Lessogro v31 — appearance and performance preferences.
+/* Lessogro v32 — appearance and sound effect preferences.
    Loaded after the component styles. Media keeps its own readable overlay palette. */
 :root,
 :root[data-theme="dark"] {
@@ -301,6 +301,11 @@ body { color: var(--app-text); }
 
 /* Test and league chrome. Correct/incorrect cards retain their green/red states. */
 .cz-wrap { background: var(--surface-color); color: var(--app-text); }
+.cz-selection { background: var(--surface-light); border-color: var(--app-border); }
+.cz-selection summary, .cz-selection-progress strong { color: var(--app-text); }
+.cz-selection label, .cz-selection-progress { color: var(--text-muted); }
+.cz-selection select { background: var(--app-field); color: var(--app-text); border-color: var(--app-border-strong); color-scheme:inherit; }
+.cz-selection select:focus { border-color: var(--app-focus); }
 .cz-tabs { background: var(--surface-light); }
 .cz-tabbtn { color: var(--text-muted); }
 .cz-tabbtn.on { background: var(--app-hover); color: var(--app-text); }
@@ -408,51 +413,5 @@ body { color: var(--app-text); }
 .pw-forgot:hover { color: var(--app-accent-text); background: var(--app-accent-bg); }
 .pw-toast { background: var(--surface-color); color: var(--app-text); border-color: var(--app-accent-border); box-shadow: var(--app-shadow); }
 
-/* Performance mode stops decorative work while keeping state changes immediate. */
-:root[data-effects="off"] :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast),
-:root[data-effects="off"] :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast) *,
-:root[data-effects="off"] :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast) *::before,
-:root[data-effects="off"] :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast) *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-}
-:root[data-effects="off"] .pw-dialog::backdrop { backdrop-filter: none; -webkit-backdrop-filter: none; }
-:root[data-effects="off"] .reel-item .bg-media { animation: none !important; transform: none; will-change: auto; }
-:root[data-effects="off"] :is(.quiz-fx, .confetti, .big-heart-animation) { display: none !important; }
-:root[data-effects="off"] :is(.quiz-card, .streak-badge, .quiz-opt-btn.correct, .quiz-opt-btn.correct-hint, .lg-badge, .lg-step.cur, .cz-stars .on) { box-shadow: none; }
-:root[data-effects="off"] .cz-stars .on { filter: none; text-shadow: none; }
-:root[data-effects="off"] .reels-container.refreshing { opacity: 1; transform: none; }
-:root[data-effects="off"] .quiz-opt-btn.correct { transform: none; }
-:root[data-effects="off"] .quiz-reel .bg-media { filter: none; }
-:root[data-effects="off"] :is(.quiz-card, .course-tag, .filter-chip:not(.active), #mute-btn, #focus-music-btn.focus-music-btn, .play-indicator, .back-btn) {
-    background-color: #09090be8;
-}
-:root[data-effects="off"] .streak-badge { background-color: #18181be8; }
-
-/* The schematic-to-photo handoff remains a short, inexpensive opacity fade. */
-:root[data-effects="off"] .app-container :is(.media-photo, .media-schematic) {
-    transition: opacity 180ms ease !important;
-}
-
-/* The OS motion preference also applies when the effects switch is enabled. */
-@media (prefers-reduced-motion: reduce) {
-    :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast),
-    :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast) *,
-    :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast) *::before,
-    :is(.app-container, .setup-overlay, .ask-overlay, .pw-dialog, .pw-toast, .cz-ad-modal, .toast) *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
-    }
-    .reel-item .bg-media { animation: none !important; transform: none; will-change: auto; }
-    .quiz-fx, .confetti, .big-heart-animation { display: none !important; }
-    .reels-container.refreshing { opacity: 1; transform: none; }
-    .quiz-opt-btn.correct { transform: none; }
-    :root .app-container :is(.media-photo, .media-schematic),
-    :root[data-effects="off"] .app-container :is(.media-photo, .media-schematic) {
-        transition: none !important;
-    }
-}
+/* Performance mode controls SFX through preferences.js. Visual styles and motion
+   stay at their component defaults for every preference and device setting. */
