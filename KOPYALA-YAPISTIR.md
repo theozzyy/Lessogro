@@ -1,385 +1,340 @@
-# Lessogro v34 — Tam dosya kodları
+# Lessogro v35 — Doğrudan yapıştırılabilir tam dosyalar
 
-Yeni ink-engine.js ve ink.css dosyalarını proje köküne ekleyin. cloze.js, index.html ve sw.js dosyalarını bütünüyle değiştirin. Sağlanan hokka görselinin paketteki inkwell-pair.png kopyasını da yükleyin. Tam uygulama ZIP içinde; mimari ve kurulum MUREKKEP-KILAVUZU.md içinde.
+v34 projesine practice-engine.js ve test-layout.css dosyalarını ekleyin. cloze.js, learning-path.js, index.html ve sw.js dosyalarını aşağıdaki tam içeriklerle bütünüyle değiştirin. Kodları dosyaların sonuna tekrar eklemeyin. Bütün uygulama ZIP içinde; açıklamalar SADE-TEST-KILAVUZU.md dosyasında.
 
-## ink-engine.js
+Mevcut mascot-owl.png, inkwell-pair.png, ink-engine.js ve diğer uygulama dosyaları korunur. ZIP dışında elle güncelliyorsanız bu varlıkları silmeyin. Yeni SQL gerekmez; v35 önbelleğini almak için yayın sonrası PWA ve sekmeleri yeniden açın.
+
+## practice-engine.js
 
 ```js
-/* Lessogro v34: saf Mürekkep hesabı. Kalıcı yazımı cloze.js/changeWallet yapar. */
+/* Lessogro v35 — yalnızca ücretsiz alıştırma için tüm derslerden karma seçim.
+   Puanlı ders, reels havuzu, kilit açma ve ekonomi kurallarına dokunmaz. */
 (() => {
-    'use strict';
+    const ROUND_SIZE = 5, PREFIX = 'Lessogro_MixedPracticePool_v1::';
+    const memory = new Map();
 
-    const MAX = 5;
-    const INTERVAL_MS = 30 * 60 * 1000;
-    const COST = 30;
-    const RECEIPTS = 512;
-    const MAX_TIME = 8640000000000000 - INTERVAL_MS;
-
-    const object = value => value && typeof value === 'object' && !Array.isArray(value);
-    const timestamp = value => Number.isSafeInteger(value) && value > 0 && value <= MAX_TIME;
-    const identifier = value => typeof value === 'string' && value.length > 0 && value.length <= 256;
-    function nowValue(value) {
-        return timestamp(value) ? value : Date.now();
+    function read(key) {
+        try {
+            const saved = JSON.parse(StudyStorage.getItem(key) || 'null');
+            if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+        } catch (_) { /* Depolama yoksa seçim aynı sekmede bellekte devam eder. */ }
+        return memory.get(key) || {};
     }
-    function cleanReceipts(value) {
-        if (!Array.isArray(value)) return [];
-        return [...new Set(value.filter(id => typeof id === 'string' && id.length > 0 && id.length <= 1100))]
-            .slice(-RECEIPTS);
-    }
-    function receipt(roundId, questionKey) {
-        // JSON çifti, anahtarlardaki ':' gibi karakterlerle çakışmaz.
-        return identifier(roundId) && identifier(questionKey) ? JSON.stringify([roundId, questionKey]) : '';
-    }
-    function validInk(value) {
-        return object(value) && value.version === 1
-            && Number.isInteger(value.level) && value.level >= 0 && value.level <= MAX
-            && (value.level === MAX ? value.nextAt === 0 : timestamp(value.nextAt)
-                && value.nextAt > value.lastObservedAt && value.nextAt - value.lastObservedAt <= INTERVAL_MS)
-            && timestamp(value.lastObservedAt)
-            && Array.isArray(value.consumed) && Array.isArray(value.purchases);
+    function write(key, state) {
+        memory.set(key, state);
+        try { StudyStorage.setItem(key, JSON.stringify(state)); } catch (_) { }
     }
 
-    /**
-     * StudyStorage/günlük cüzdan kaydını değiştirmeden görünümünü hesaplar.
-     * nextAt bir sonraki yenilenmenin mutlak zamanı; tam doluyken 0'dır.
-     * Uygulama kapalıyken geçen süre için interval/timer çalışmasına ihtiyaç yoktur.
-     */
-    function state(record, now = Date.now()) {
-        const observed = nowValue(now);
-        const raw = object(record) ? record.ink : undefined;
-        const missing = raw === undefined;
-        const valid = validInk(raw);
-        let ink;
-        if (missing) {
-            // İlk kurulum / önceki sürümden geçiş, bakiye 50'yi etkilemez.
-            ink = { version:1, level:MAX, nextAt:0, lastObservedAt:observed, consumed:[], purchases:[] };
-        } else if (valid) {
-            ink = { version:1, level:raw.level, nextAt:raw.nextAt,
-                lastObservedAt:raw.lastObservedAt,
-                consumed:cleanReceipts(raw.consumed), purchases:cleanReceipts(raw.purchases) };
-        } else {
-            // Bozuk mevcut kayıt bedelsiz 5 kademe üretmez. Geçerli makbuzları koru.
-            const lastObservedAt = object(raw) && timestamp(raw.lastObservedAt)
-                ? Math.max(observed, raw.lastObservedAt) : observed;
-            ink = { version:1, level:0, nextAt:lastObservedAt + INTERVAL_MS, lastObservedAt,
-                consumed:cleanReceipts(raw?.consumed), purchases:cleanReceipts(raw?.purchases) };
+    function remember(fact, user = '') {
+        if (!fact?.course) return;
+        const key = PREFIX + (user || '_guest');
+        // Yarım bırakılan turda sonraki seçim, planlanan son soruyu değil,
+        // kullanıcının gerçekten gördüğü son sorunun dersini dikkate alır.
+        write(key, {...read(key), lastCourse:fact.course});
+    }
+
+    function take(user = '') {
+        // Seçili ders/ünite/konu/seviye veya kilit durumu bu havuza uygulanmaz.
+        // Uygulamanın gerçek soru kaynağı StudyBank'tir; Supabase lig için kullanılır.
+        const pool = [...new Map(StudyBank.facts.filter(StudyBank.valid)
+            .map(fact => [StudyBank.keyOf(fact), fact])).values()];
+        if (pool.length < ROUND_SIZE) return [];
+        const key = PREFIX + (user || '_guest'), saved = read(key);
+        const availableKeys = new Set(pool.map(StudyBank.keyOf));
+        const seen = new Set((Array.isArray(saved.seen) ? saved.seen : [])
+            .filter(id => availableKeys.has(id)));
+        const picked = new Set(), usedCourses = new Set(), questions = [];
+        let previousCourse = String(saved.lastCourse || '');
+
+        for (let index = 0; index < ROUND_SIZE; index++) {
+            if (seen.size === pool.length) seen.clear();
+            let candidates = pool.filter(fact => !picked.has(StudyBank.keyOf(fact)));
+            // Mevcut havuzda yeterli ders varsa beş soru beş farklı dersten gelir.
+            const differentCourses = candidates.filter(fact => !usedCourses.has(fact.course)
+                && fact.course !== previousCourse);
+            if (differentCourses.length) candidates = differentCourses;
+            else {
+                const differentPrevious = candidates.filter(fact => fact.course !== previousCourse);
+                if (differentPrevious.length) candidates = differentPrevious;
+            }
+            const unseen = candidates.filter(fact => !seen.has(StudyBank.keyOf(fact)));
+            if (unseen.length) candidates = unseen;
+            // Seed veya sabit sıra yok: kalan uygun gerçek sorulardan rastgele seç.
+            const fact = candidates[Math.floor(Math.random() * candidates.length)];
+            const id = StudyBank.keyOf(fact);
+            questions.push(fact); picked.add(id); seen.add(id);
+            usedCourses.add(fact.course); previousCourse = fact.course;
         }
 
-        // Saat geri alınmışsa daha önce görülmüş zamandan geriye gidip serbest
-        // yenilenme başlatılmaz. Countdown gerçek yerel saatten hesaplanır.
-        const effectiveNow = Math.max(observed, ink.lastObservedAt);
-        let regenerated = 0;
-        if (ink.level < MAX && effectiveNow >= ink.nextAt) {
-            const elapsedSteps = Math.floor((effectiveNow - ink.nextAt) / INTERVAL_MS) + 1;
-            regenerated = Math.min(MAX - ink.level, elapsedSteps);
-            ink.level += regenerated;
-            ink.nextAt = ink.level === MAX ? 0 : ink.nextAt + elapsedSteps * INTERVAL_MS;
-        }
-        if (ink.level === MAX) ink.nextAt = 0; // Dolu hokkada süre birikmez.
-        ink.lastObservedAt = effectiveNow;
-        const remainingMs = ink.nextAt ? Math.max(0, ink.nextAt - observed) : 0;
-        const needsCommit = missing || !valid || ink.level !== raw.level || ink.nextAt !== raw.nextAt
-            || ink.consumed.length !== raw.consumed.length || ink.purchases.length !== raw.purchases.length;
-        return { level:ink.level, nextAt:ink.nextAt, remainingMs, full:ink.level === MAX,
-            canBuy:ink.level < MAX, exhausted:ink.level === 0, regenerated, needsCommit, ink };
+        const state = {version:1, seen:[...seen], lastCourse:previousCourse};
+        write(key, state);
+        return questions;
     }
 
-    function plan(view, action, detail = {}, delta = 0, paid = false) {
-        return { delta, record:{ ink:view.ink }, requireLock:true, requirePersistent:paid,
-            result:{ kind:'ink', action, level:view.ink.level, nextAt:view.ink.nextAt,
-                exhausted:view.ink.level === 0, consumed:false, purchased:false,
-                regenerated:view.regenerated, ...detail } };
-    }
-
-    function regenerate(record, now = Date.now()) {
-        const view = state(record, now);
-        return plan(view, 'regenerate', { reason:view.regenerated ? 'regenerated' : 'unchanged' });
-    }
-
-    /** Her soru (roundId + fact.key) yanlış olduğunda yalnızca ilk kez tüketilir. */
-    function consume(record, roundId, questionKey, now = Date.now()) {
-        const view = state(record, now), id = receipt(roundId, questionKey);
-        if (!id) return plan(view, 'consume', { reason:'invalid' });
-        if (view.ink.consumed.includes(id)) return plan(view, 'consume', { reason:'duplicate' });
-        if (!view.ink.level) return plan(view, 'consume', { reason:'empty' });
-        const wasFull = view.ink.level === MAX;
-        view.ink.level--;
-        view.ink.consumed = [...view.ink.consumed, id].slice(-RECEIPTS);
-        if (wasFull) view.ink.nextAt = view.ink.lastObservedAt + INTERVAL_MS;
-        // Birden fazla yanlış, devam eden 30 dakikalık zamanı sıfırlamaz.
-        return plan(view, 'consume', { reason:'consumed', consumed:true, receipt:id }, 0, true);
-    }
-
-    /**
-     * Kullanıcı onayladıktan sonra changeWallet'ın kilitli callback'inde çağrılır.
-     * Bakiye, +1 kademe ve makbuz aynı JSON yazımında atomik olarak tamamlanır.
-     */
-    function purchase(balance, record, transactionId, now = Date.now()) {
-        const view = state(record, now);
-        if (!identifier(transactionId)) return plan(view, 'purchase', { reason:'invalid' });
-        if (view.ink.purchases.includes(transactionId))
-            return plan(view, 'purchase', { reason:'duplicate', transactionId });
-        if (view.full) return plan(view, 'purchase', { reason:'full' });
-        if (!Number.isSafeInteger(balance) || balance < COST)
-            return plan(view, 'purchase', { reason:'insufficient' });
-        view.ink.level++;
-        if (view.ink.level === MAX) view.ink.nextAt = 0;
-        view.ink.purchases = [...view.ink.purchases, transactionId].slice(-RECEIPTS);
-        // 5/5'e erişmedikçe nextAt aynen korunur; her satın alma sadece +1'dir.
-        return plan(view, 'purchase', { reason:'purchased', purchased:true, transactionId,
-            cost:COST, added:1 }, -COST, true);
-    }
-
-    window.StudyInk = Object.freeze({ MAX, INTERVAL_MS, COST, RECEIPTS, state, regenerate, consume, purchase });
+    window.StudyPractice = Object.freeze({take, remember, ROUND_SIZE});
 })();
-
 ```
 
-## ink.css
+## test-layout.css
 
 ```css
-/* Lessogro v34 — Mürekkep, a distinct free-practice route and an inline pause screen.
-   The supplied 1774 × 887 PNG stays unchanged: two complete 887 × 887 sprites.
-   Audio/performance preferences never alter these animations. */
+/* Lessogro v35 — Test/ders yolu düzeni. En son yüklenir.
+   Animasyon, ses, ekonomi ve diğer sayfaların stillerini değiştirmez. */
 #cloze-page {
-    --ink-full: #85efac;
-    --ink-empty: #71717a;
-    --ink-edge: #3c6550;
-    --ink-surface: #0d1d16;
-    --ink-practice-text: #bae6fd;
-    --ink-practice-surface: #0b1d2c;
-    --ink-practice-edge: #31566e;
+    --test-card: linear-gradient(140deg, #202226, #151619);
+    --test-card-edge: #34373d;
+    --test-tabs: #121315;
+    --test-tab-active: linear-gradient(135deg, #292c31, #212327);
+    --test-muted: #b4b6c2;
+    --test-gap: 12px;
 }
 :root[data-theme="light"] #cloze-page {
-    --ink-full: #15803d;
-    --ink-empty: #71717a;
-    --ink-edge: #a8cdb5;
-    --ink-surface: #f0fdf4;
-    --ink-practice-text: #075985;
-    --ink-practice-surface: #f0f9ff;
-    --ink-practice-edge: #7dd3fc;
+    --test-card: linear-gradient(140deg, #fff, #f4f4f5);
+    --test-card-edge: #d4d4d8;
+    --test-tabs: #e9e9ed;
+    --test-tab-active: #fff;
+    --test-muted: #52525b;
 }
-
-/* Background positioning chooses a whole half; the quill is never cropped. */
-.cz-inkwell {
-    display: block;
-    flex: 0 0 64px;
-    width: 64px;
-    height: 64px;
-    aspect-ratio: 1;
-    background-image: url('inkwell-pair.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 50%;
-    transform-origin: center 80%;
-}
-.cz-inkwell.is-empty, .is-empty > .cz-inkwell { background-position: 100% 50%; }
-.cz-ink-panel {
-    display: flex;
-    flex: 0 0 auto;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 12px;
-    min-width: 0;
-    padding: 9px 12px;
-    border: 1px solid var(--ink-edge);
-    border-radius: 17px;
-    color: var(--app-text);
-    background: var(--ink-surface);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
-}
-.cz-ink-copy { display: flex; flex: 1 1 auto; flex-direction: column; gap: 4px; min-width: 0; }
-.cz-ink-label { color: var(--text-muted); font-size: 11px; font-weight: 700; line-height: 1.3; }
-.cz-ink-count { color: var(--app-text); font-size: 15px; font-weight: 850; line-height: 1.35; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-.cz-ink-drops { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 4px; min-height: 20px; }
-.cz-ink-drop {
-    display: inline-grid;
-    place-items: center;
-    flex: 0 0 15px;
-    width: 15px;
-    height: 19px;
-    color: var(--ink-empty);
-    font-size: 18px;
-    line-height: 1;
-    transition: color .25s ease;
-}
-.cz-ink-drop svg { display: block; width: 15px; height: 19px; fill: currentColor; stroke: none; }
-.cz-ink-drop.is-filled { color: var(--ink-full); }
-.cz-ink-timer { margin: 0; color: var(--text-muted); font-size: 11px; font-weight: 550; line-height: 1.45; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-.cz-ink-timer strong { color: var(--app-secondary); font-weight: 750; }
-.cz-ink-tools { display: flex; flex: 1 1 100%; flex-wrap: wrap; align-items: stretch; gap: 8px; min-width: 0; padding-top: 6px; }
-.cz-ink-panel.is-empty { border-color: var(--app-border-strong); background: var(--surface-light); }
-
-/* Compact header sits beside the existing five-question progress indicator. */
-#cz-ink-header.is-compact {
-    flex: 0 1 146px;
-    flex-wrap: nowrap;
-    gap: 5px;
-    min-width: 128px;
-    padding: 5px 7px 5px 4px;
-    border-radius: 13px;
-}
-#cz-ink-header .cz-inkwell { flex-basis: 44px; width: 44px; height: 44px; }
-#cz-ink-header .cz-ink-copy { flex: 1 1 0; gap: 2px; }
-#cz-ink-header .cz-ink-label { font-size: 10px; }
-#cz-ink-header .cz-ink-count { font-size: 12px; }
-#cz-ink-header .cz-ink-drops { gap: 2px; min-height: 16px; }
-#cz-ink-header .cz-ink-drop, #cz-ink-header .cz-ink-drop svg { flex-basis: 11px; width: 11px; height: 14px; }
-#cz-ink-header .cz-ink-timer { font-size: 10px; line-height: 1.35; }
-#cz-ink-path {
+#cloze-page .cz-tabs {
+    align-self: center;
     width: calc(100% - 24px);
     max-width: 660px;
-    align-self: center;
-    margin: 0 12px 8px;
+    margin: 8px 12px 10px;
+    padding: 4px;
+    gap: 4px;
+    border: 1px solid var(--app-border);
+    border-radius: 18px;
+    background: var(--test-tabs);
 }
-/* Ders yolunda bütün kontroller aynı kaydırma alanını paylaşır; kısa ekranlarda
-   sabit paneller ders düğümlerinin alanını tüketmez. Test sahnesi değişmez. */
-#cz-quizview[data-test-view="path"] {
-    overflow-x: hidden;
-    overflow-y: auto;
-    overscroll-behavior-y: contain;
-    -webkit-overflow-scrolling: touch;
+#cloze-page .cz-tabbtn {
+    min-height: 48px;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    font-size: 16px;
+    color: var(--test-muted);
 }
-#cz-quizview[data-test-view="path"] > #cz-path {
-    flex: 0 0 auto;
-    overflow: visible;
-}
-
-/* The balance is numeric as well as pictorial; loss only animates its real state. */
-.cz-ink-panel.is-losing .cz-inkwell { animation: czInkLoss .7s ease-in-out; }
-.cz-ink-drop.is-lost { animation: czInkDropLoss .7s ease-in-out; }
-@keyframes czInkLoss {
-    0%, 100% { transform: translateY(0) rotate(0); }
-    30% { transform: translateY(2px) rotate(-3deg); }
-    65% { transform: translateY(-1px) rotate(2deg); }
-}
-@keyframes czInkDropLoss {
-    0% { color: var(--ink-full); transform: translateY(0) scale(1); }
-    45% { color: var(--ink-full); transform: translateY(4px) scale(.8); }
-    100% { color: var(--ink-empty); transform: translateY(0) scale(1); }
-}
-
-.cz-ink-buy, .cz-practice-btn, .cz-ink-pause-actions button {
-    display: inline-flex;
-    flex: 1 1 138px;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    min-width: 0;
-    min-height: 46px;
-    padding: 10px 12px;
-    border: 1px solid var(--app-border-strong);
-    border-bottom-width: 3px;
-    border-radius: 13px;
-    background: var(--surface-light);
+#cloze-page .cz-tabbtn.on {
+    border-color: var(--test-card-edge);
+    background: var(--test-tab-active);
     color: var(--app-text);
-    font-family: inherit;
-    font-size: 12px;
-    font-weight: 800;
-    line-height: 1.45;
-    text-align: center;
-    overflow-wrap: anywhere;
-    cursor: pointer;
-    touch-action: manipulation;
-    transition: background .18s ease, border-color .18s ease, transform .12s ease;
 }
-.cz-ink-buy, .cz-ink-pause-actions .cz-ink-buy { background: var(--app-accent-bg); color: var(--app-accent-text); border-color: var(--app-accent-border); }
-.cz-practice-btn, .cz-ink-pause-actions .cz-practice-btn { background: var(--ink-practice-surface); color: var(--ink-practice-text); border-color: var(--ink-practice-edge); }
-.cz-ink-buy:not(:disabled):active, .cz-practice-btn:not(:disabled):active, .cz-ink-pause-actions button:not(:disabled):active { transform: translateY(2px); }
-.cz-ink-buy:disabled, .cz-practice-btn:disabled, .cz-ink-pause-actions button:disabled { cursor: default; opacity: .55; }
-.cz-ink-buy:focus-visible, .cz-practice-btn:focus-visible, .cz-ink-pause-actions button:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
-.cz-ink-buy small, .cz-practice-btn small { display: block; font-size: 10px; line-height: 1.4; font-weight: 650; }
-.cz-practice-badge {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    width: fit-content;
-    max-width: 100%;
-    margin: 3px 0 9px;
-    padding: 6px 10px;
-    border: 1px solid var(--ink-practice-edge);
-    border-radius: 99px;
-    background: var(--ink-practice-surface);
-    color: var(--ink-practice-text);
-    font-size: 11px;
-    font-weight: 750;
-    line-height: 1.5;
-    text-align: center;
-    overflow-wrap: anywhere;
-}
+#cloze-page #cz-quizview { container-type: inline-size; container-name: lessogro-test; }
 
-/* Paused is an inline view, with its own scroll and navigation still available. */
-#cz-ink-pause {
-    display: flex;
-    flex: 1 1 0;
-    flex-direction: column;
-    align-items: center;
-    min-width: 0;
-    min-height: 0;
-    overflow-x: hidden;
-    overflow-y: auto;
-    padding: 8px clamp(12px, 4vw, 20px) 24px;
-    color: var(--app-text);
-    overscroll-behavior-y: contain;
-    -webkit-overflow-scrolling: touch;
+/* Sekmeler yerinde kalır. Bakiye ve bütün ders yolu tek alanda kaydırılır. */
+#cloze-page #cz-quizview[data-test-view="path"] {
+    gap: var(--test-gap);
+    padding-bottom: 20px;
     scrollbar-width: thin;
     scrollbar-color: var(--app-border-strong) transparent;
 }
-#cz-ink-pause > * { flex-shrink: 0; width: 100%; max-width: 420px; min-width: 0; }
-#cz-ink-pause > .cz-inkwell, .cz-ink-pause-art .cz-inkwell { flex-basis: auto; width: 108px; height: 108px; margin: 4px auto 8px; }
-.cz-ink-pause-art { display: flex; align-items: center; justify-content: center; }
-.cz-ink-pause-title, #cz-ink-pause h2 { margin: 4px 0 8px; color: var(--app-text); font-size: 23px; font-weight: 850; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
-.cz-ink-pause-description { margin: 0 0 14px; color: var(--text-muted); font-size: 13px; line-height: 1.65; text-align: center; overflow-wrap: anywhere; }
-#cz-ink-checkpoint { padding: 10px 12px; border: 1px solid var(--ink-edge); border-radius: 12px; background: var(--ink-surface); color: var(--app-text); font-weight: 700; font-variant-numeric: tabular-nums; }
-.cz-ink-answerfeedback {
-    padding: 14px;
-    margin: 0 0 14px;
-    border: 1px solid var(--app-border);
-    border-left: 3px solid var(--app-accent-border);
-    border-radius: 13px;
-    background: var(--surface-light);
-    color: var(--app-secondary);
+#cloze-page #cz-quizview[data-test-view="path"] > :is(#cz-economy, #cz-ink-path, #cz-selection, #cz-resume-slot) {
+    align-self: center;
+    flex: 0 0 auto;
+    width: calc(100% - 24px);
+    max-width: 660px;
+    min-width: 0;
+    margin: 0 12px;
+}
+#cloze-page #cz-quizview[data-test-view="path"] #cz-economy { gap: 8px 12px; }
+#cloze-page #cz-quizview[data-test-view="path"] .cz-wallet {
+    min-height: 54px;
+    padding: 7px 13px 7px 8px;
+    border-radius: 16px;
+}
+#cloze-page #cz-quizview[data-test-view="path"] .cz-wallet .cz-coin { width: 38px; height: 34px; }
+#cloze-page #cz-quizview[data-test-view="path"] .cz-balance-label { font-size: 12px; line-height: 1.3; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-balance { font-size: 24px; line-height: 1.15; }
+#cloze-page #cz-quizview[data-test-view="path"] .cz-ad-btn {
+    min-height: 54px;
+    padding: 8px 12px;
+    border-radius: 16px;
     font-size: 13px;
-    line-height: 1.65;
+    line-height: 1.4;
+}
+#cloze-page #cz-quizview[data-test-view="path"] .cz-ad-btn small { font-size: 12px; line-height: 1.4; }
+
+/* Hokka, miktar ve damlalar aynı grup; iki eylem de açıkça erişilebilir. */
+#cloze-page #cz-ink-path {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 8px 10px;
+    padding: 10px 12px;
+    border-radius: 19px;
+    background: linear-gradient(115deg, var(--ink-surface), var(--surface-color));
+}
+#cloze-page #cz-ink-path .cz-inkwell { width: 56px; height: 56px; }
+#cloze-page #cz-ink-path .cz-ink-copy { gap: 3px; }
+#cloze-page #cz-ink-path .cz-ink-label { color: var(--app-secondary); font-size: 13px; line-height: 1.4; }
+#cloze-page #cz-ink-path .cz-ink-level { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; }
+#cloze-page #cz-ink-path .cz-ink-count { font-size: 20px; line-height: 1.3; }
+#cloze-page #cz-ink-path .cz-ink-drops { gap: 3px; }
+#cloze-page #cz-ink-path .cz-ink-drop, #cloze-page #cz-ink-path .cz-ink-drop svg { width: 14px; height: 18px; }
+#cloze-page #cz-ink-path .cz-ink-timer { font-size: 12px; line-height: 1.45; }
+#cloze-page #cz-ink-path .cz-ink-tools {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0;
+}
+#cloze-page #cz-ink-path :is(.cz-ink-buy, .cz-practice-btn) {
+    min-height: 46px;
+    padding: 9px 10px;
+    border-bottom-width: 1px;
+    border-radius: 13px;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.4;
+    white-space: normal;
     overflow-wrap: anywhere;
 }
-.cz-ink-answerfeedback strong, .cz-ink-answerfeedback b { color: var(--app-text); font-weight: 800; }
-.cz-ink-answerfeedback p { margin: 6px 0 0; color: inherit; font-size: inherit; line-height: inherit; }
-.cz-ink-answerfeedback a { color: var(--app-accent-text); text-underline-offset: 3px; }
-.cz-ink-pause-actions { display: flex; flex-direction: column; gap: 9px; margin-top: 4px; }
-.cz-ink-pause-actions button { flex: 0 0 auto; width: 100%; min-height: 48px; font-size: 13px; }
-#cz-ink-resume:not(:disabled) { border-color: var(--ink-edge); background: var(--ink-surface); color: var(--ink-full); }
-#cz-end .cz-practice-result { width: 100%; max-width: 420px; margin: 8px 0 12px; padding: 12px 14px; border: 1px solid var(--ink-practice-edge); border-radius: 14px; background: var(--ink-practice-surface); color: var(--ink-practice-text); font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
-.cz-ink-endnote { width: 100%; max-width: 420px; margin: 8px 0; color: var(--text-muted); font-size: 12px; line-height: 1.6; text-align: center; overflow-wrap: anywhere; }
 
-@media (hover: hover) and (pointer: fine) {
-    .cz-ink-buy:not(:disabled):hover { border-color: var(--app-focus); }
-    .cz-practice-btn:not(:disabled):hover { border-color: var(--ink-practice-text); }
-    .cz-ink-pause-actions button:not(:disabled):hover { filter: brightness(1.08); }
+/* Kapalı seçici tek satır hiyerarşisinde; uzun seçimler serbestçe sarılır. */
+#cloze-page #cz-selection { border: 1px solid var(--test-card-edge); border-radius: 17px; background: var(--test-card); }
+#cloze-page #cz-selection > summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 56px;
+    padding: 12px 14px;
+    list-style: none;
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+    touch-action: manipulation;
 }
-/* Size adaptations only: every animation keeps its original duration and motion. */
-@media (max-width: 360px) {
-    #cz-ink-header.is-compact { flex-basis: 132px; min-width: 122px; padding-right: 5px; }
-    #cz-ink-header .cz-inkwell { flex-basis: 38px; width: 38px; height: 38px; }
-    #cz-ink-path { width: calc(100% - 20px); margin-left: 10px; margin-right: 10px; padding: 8px 10px; gap: 7px 9px; }
-    #cz-ink-path .cz-inkwell { flex-basis: 54px; width: 54px; height: 54px; }
-    .cz-ink-tools { gap: 7px; }
-    .cz-ink-buy, .cz-practice-btn { flex-basis: 118px; padding-left: 9px; padding-right: 9px; font-size: 11px; }
+#cloze-page #cz-selection > summary::-webkit-details-marker { display: none; }
+#cloze-page #cz-selection > summary > span { flex: 0 0 auto; font-weight: 700; }
+#cloze-page #cz-selection-label { flex: 1 1 auto; min-width: 0; color: var(--app-accent-text); font-size: 15px; white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+#cloze-page #cz-selection > summary::after {
+    content: '⌄';
+    flex: 0 0 20px;
+    margin-left: auto;
+    color: var(--test-muted);
+    font-size: 24px;
+    line-height: 1;
+    text-align: center;
+    transition: transform .2s ease;
 }
-@media (max-height: 540px) {
-    #cz-ink-path { padding-top: 6px; padding-bottom: 6px; margin-bottom: 6px; }
-    #cz-ink-path .cz-inkwell { flex-basis: 48px; width: 48px; height: 48px; }
-    #cz-ink-pause { padding-top: 2px; }
-    #cz-ink-pause > .cz-inkwell, .cz-ink-pause-art .cz-inkwell { width: 92px; height: 92px; margin-top: 2px; }
-}
+#cloze-page #cz-selection[open] > summary::after { transform: rotate(180deg); }
+#cloze-page #cz-selection:not([open]) .cz-selection-progress { display: none; }
+#cloze-page #cz-selection .cz-selection-fields { padding: 0 14px 12px; gap: 12px; }
+#cloze-page #cz-selection label, #cloze-page #cz-selection select { font-size: 14px; }
+#cloze-page #cz-selection-progress { padding: 0 14px 12px; margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-selection > summary:focus-visible { outline: 2px solid var(--app-focus); outline-offset: -3px; border-radius: inherit; }
 
+#cloze-page .cz-resume {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 58px;
+    margin: 0;
+    padding: 11px 14px;
+    border-radius: 16px;
+    text-align: left;
+}
+#cloze-page .cz-resume-copy { flex: 1 1 auto; min-width: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page .cz-resume-icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: var(--app-accent-bg);
+    background: var(--app-accent-text);
+}
+#cloze-page .cz-resume-icon svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+#cloze-page .cz-resume-arrow { display: flex; flex: 0 0 22px; }
+
+/* Gerçek ilerleme + tüm üniteler. Metinlerde sabit yükseklik/kırpma yok. */
+#cloze-page #cz-quizview[data-test-view="path"] > #cz-path { padding: 4px 12px 8px; }
+#cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 98px; gap: 10px; padding: 8px 0 16px; }
+#cloze-page #cz-path .lp-hero-owl { width: 98px; height: 128px; }
+#cloze-page #cz-path .lp-eyebrow { display: block; font-size: 12px; margin-bottom: 6px; }
+#cloze-page #cz-path .lp-hero h2 { font-size: 28px; line-height: 1.18; }
+#cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: block; }
+#cloze-page #cz-path .lp-description { font-size: 14px; line-height: 1.5; }
+#cloze-page #cz-path .lp-summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border-color: var(--test-card-edge);
+    border-radius: 18px;
+    background: var(--test-card);
+}
+#cloze-page #cz-path .lp-summary-copy strong { font-size: 26px; }
+#cloze-page #cz-path .lp-summary-copy span { color: var(--test-muted); font-size: 14px; }
+#cloze-page #cz-path .lp-progressbar { width: 100%; min-width: 0; height: 10px; }
+#cloze-page #cz-path .lp-unit { margin-top: 12px; margin-bottom: 16px; }
+#cloze-page #cz-path .lp-unit > summary {
+    min-height: 60px;
+    gap: 10px;
+    padding: 13px 14px;
+    border-color: var(--test-card-edge);
+    border-radius: 17px;
+    background: var(--test-card);
+}
+#cloze-page #cz-path .lp-unit-title { font-size: 16px; line-height: 1.45; }
+#cloze-page #cz-path .lp-unit-progress { color: var(--test-muted); font-size: 13px; }
+#cloze-page #cz-path .lp-node { grid-template-columns: 50px minmax(0, 1fr); gap: 10px; }
+#cloze-page #cz-path .lp-node::before { left: 23px; }
+#cloze-page #cz-path .lp-lesson {
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 0;
+    padding: 14px;
+    border-bottom-width: 1px;
+    border-radius: 18px;
+    background: var(--test-card);
+}
+#cloze-page #cz-path :is(.lp-next, .lp-completed) .lp-lesson { background: var(--lp-green-soft); }
+#cloze-page #cz-path .lp-lesson-copy { flex: 1 1 100%; gap: 6px; }
+#cloze-page #cz-path .lp-lesson-kicker { color: var(--test-muted); font-size: 12px; line-height: 1.5; }
+#cloze-page #cz-path .lp-lesson-title { font-size: 18px; line-height: 1.4; }
+#cloze-page #cz-path .lp-lesson-topics { color: var(--test-muted); font-size: 13px; line-height: 1.6; }
+#cloze-page #cz-path .lp-lesson-state {
+    flex: 0 1 auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    margin-left: auto;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+#cloze-page #cz-path .lp-next .lp-lesson-state { padding: 8px 12px; }
+#cloze-page #cz-path .lp-lesson-requirement { color: var(--test-muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+
+/* Konteyner boyutu kullanılır: geniş tarayıcıdaki dar PWA da doğru düzenlenir. */
+@container lessogro-test (min-width: 560px) {
+    #cloze-page #cz-ink-path { grid-template-columns: 56px minmax(140px, 1fr) minmax(270px, 1.4fr); }
+    #cloze-page #cz-ink-path .cz-ink-tools { grid-column: 3; grid-row: 1; }
+    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 140px; }
+    #cloze-page #cz-path .lp-hero-owl { width: 140px; height: 156px; }
+    #cloze-page #cz-path .lp-hero h2 { font-size: 34px; }
+    #cloze-page #cz-path .lp-node { grid-template-columns: 58px minmax(0, 1fr); }
+    #cloze-page #cz-path .lp-node::before { left: 27px; }
+    #cloze-page #cz-path .lp-lesson { flex-wrap: nowrap; }
+    #cloze-page #cz-path .lp-lesson-copy { flex: 1 1 auto; }
+    #cloze-page #cz-path .lp-lesson-state { flex: 0 0 108px; max-width: 108px; flex-direction: column; text-align: center; }
+}
+@container lessogro-test (max-width: 300px) {
+    #cloze-page #cz-ink-path .cz-ink-tools { grid-template-columns: minmax(0, 1fr); }
+    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr); }
+    #cloze-page #cz-path .lp-hero-owl { justify-self: end; }
+    #cloze-page #cz-selection > summary { flex-wrap: wrap; }
+    #cloze-page #cz-selection-label { flex-basis: 60%; }
+}
 ```
 
 ## cloze.js
 
 ```js
-/* Lessogro v33 — Ders yolu + beş soruluk Test + Lig + mevcut Sikke ve ses kuralları.
+/* Lessogro v35 — Kompakt ders yolu + karma ücretsiz alıştırma + mevcut ekonomi.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -435,14 +390,17 @@ const MASCOT = `<div id="cz-mascot" class="cz-mascot"><div class="cz-owl-breathe
 
 const INK_DROP = '<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 2C9 7 4 12 4 18a8 8 0 0 0 16 0c0-6-5-11-8-16Z"/></svg>';
 function inkPanel(id, compact = false) {
-    return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span><strong class="cz-ink-count">5 / 5</strong><span class="cz-ink-drops" aria-hidden="true">${Array.from({length:5},() => '<span class="cz-ink-drop is-filled">' + INK_DROP + '</span>').join('')}</span><p class="cz-ink-timer">Dolu</p></div>${compact ? '' : '<div class="cz-ink-tools"><button type="button" id="cz-ink-buy-path" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-practice-path" class="cz-practice-btn">Ücretsiz Alıştırma</button></div>'}</section>`;
+    const drops = `<span class="cz-ink-drops" aria-hidden="true">${Array.from({length:5},() => '<span class="cz-ink-drop">' + INK_DROP + '</span>').join('')}</span>`;
+    const count = '<strong class="cz-ink-count">—</strong>';
+    const level = compact ? count + drops : '<div class="cz-ink-level">' + count + drops + '</div>';
+    return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span>${level}<p class="cz-ink-timer"></p></div>${compact ? '' : '<div class="cz-ink-tools"><button type="button" id="cz-ink-buy-path" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-practice-path" class="cz-practice-btn">Ücretsiz Alıştırma</button></div>'}</section>`;
 }
 const MARKUP = `<div class="cz-wrap">
 <div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
 <div id="cz-test-top" class="cz-top" hidden><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-top-stepwrap"><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><span id="cz-step" aria-live="polite">1 / 5</span></div>${inkPanel('cz-ink-header',true)}</div>
-<div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">50</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
-${inkPanel('cz-ink-path')}<details id="cz-selection" class="cz-selection"><summary><span>Test konusu</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
+<div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
+${inkPanel('cz-ink-path')}<details id="cz-selection" class="cz-selection"><summary><span>Test konusu</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-resume-slot" hidden></div><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
 <div id="cz-play"><p id="cz-practice-badge" class="cz-practice-badge" hidden>ÜCRETSİZ ALIŞTIRMA · Puan ve ödül yok</p><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
 <div id="cz-cloze"><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
 <label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
@@ -672,7 +630,7 @@ async function resumeScored() {
     if (!S || S.ended || S.economyOwner !== economyOwner() || S.user !== me()) {
         const saved = readDraft();
         if (saved) return resumeDraft();
-        const lesson = StudyLessons.getLesson(inkOfferLessonId) || choosePracticeLesson();
+        const lesson = StudyLessons.getLesson(inkOfferLessonId) || chooseScoredLesson();
         if (lesson) return start(lesson);
         return showPath();
     }
@@ -687,7 +645,8 @@ async function resumeScored() {
     if (round.done === TOTAL) return finish();
     drawQuestion(q,true);
 }
-function choosePracticeLesson() {
+// Yalnız puanlı oturuma dönüş için: karma alıştırma bu seçiciyi kullanmaz.
+function chooseScoredLesson() {
     const eligible = eligibleUnits().flatMap(unit => unit.lessons).filter(lesson => StudyLessons.state(lesson,prog()) !== 'locked');
     const offered = StudyLessons.getLesson(inkOfferLessonId);
     if (offered && StudyLessons.state(offered,prog()) !== 'locked' && (viewMode === 'paused' || eligible.some(lesson => lesson.id === offered.id))) return offered;
@@ -697,17 +656,15 @@ function choosePracticeLesson() {
     if (savedLesson && eligible.some(lesson => lesson.id === savedLesson.id)) return savedLesson;
     return eligible[0] || null;
 }
-function startPractice(lesson = choosePracticeLesson()) {
-    if (!lesson) return economyNotice('Ücretsiz alıştırma için ders yolundan erişilebilir bir ders seç.',5000);
+function startPractice() {
     if (S?.finalizing) return economyNotice('Test sonucunun kaydı tamamlanıyor; birazdan alıştırmaya geçebilirsin.',4000);
+    const pick = StudyPractice.take(me());
+    if (pick.length !== TOTAL) return economyNotice('Karma alıştırma için beş kullanılabilir soru bulunamadı.',5000);
     persistDraft(); closeAd(false); economyNotice();
     if (S && !S.practice && !S.ended) scoredRound = S;
-    const pick = StudyBank.take('practice::' + lesson.id,lesson.facts.filter(f => StudyBank.valid(f)),TOTAL,me());
-    if (pick.length !== TOTAL) return economyNotice('Bu dersin alıştırma havuzu hazır değil.',5000);
     const flip = Math.random() < .5;
     const questions = pick.map((f,k) => makeQ({f,i:f.key},((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
-    S = buildRound(lesson,questions,{practice:true});
-    g('cz-lesson-title').textContent = lesson.title; g('cz-poolmeta').textContent = 'Ücretsiz alıştırma · 5 soru · Puan ve ödül yok';
+    S = buildRound(null,questions,{practice:true});
     showTab('quiz',true); setView('quiz'); next();
 }
 function closeInkPurchase(keepBusy = false) {
@@ -1601,16 +1558,23 @@ function readDraft() {
 }
 function renderPath() {
     StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), onOpen:start });
-    const draft = readDraft();
+    const draft = readDraft(), slot = g('cz-resume-slot');
+    slot.replaceChildren(); slot.hidden = viewMode !== 'path' || !draft;
     if (draft) {
         const button = document.createElement('button'); button.type = 'button'; button.className = 'cz-resume';
-        button.textContent = draft.completionPending ? 'Tamamlanan test sonucunu getir' : (draft.paused ? 'Duraklanan teste dön · ' : 'Yarım kalan derse devam et · ') + (draft.done + 1) + '/5';
-        button.onclick = resumeDraft; g('cz-path').prepend(button);
+        const icon = document.createElement('span'); icon.className = 'cz-resume-icon'; icon.setAttribute('aria-hidden','true');
+        icon.innerHTML = SVG('<path d="m9 5 10 7-10 7z"/>');
+        const text = document.createElement('span'); text.className = 'cz-resume-copy';
+        text.textContent = draft.completionPending ? 'Tamamlanan test sonucunu getir' : (draft.paused ? 'Duraklanan teste dön · ' : 'Yarım kalan derse devam et · ') + (draft.done + 1) + '/' + TOTAL;
+        const arrow = document.createElement('span'); arrow.className = 'cz-resume-arrow'; arrow.setAttribute('aria-hidden','true');
+        arrow.innerHTML = SVG('<path d="m9 5 7 7-7 7"/>');
+        button.append(icon,text,arrow); button.onclick = resumeDraft; slot.append(button);
     }
 }
 function setView(mode) {
     viewMode = mode; g('cz-quizview').dataset.testView = mode;
     g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path'; g('cz-ink-path').hidden = mode !== 'path';
+    g('cz-resume-slot').hidden = mode !== 'path' || !g('cz-resume-slot').childElementCount;
     g('cz-test-top').hidden = mode === 'path' || (mode === 'paused' && (!S || S.ended));
     g('cz-stage').hidden = mode === 'path' || mode === 'paused'; g('cz-ink-pause').hidden = mode !== 'paused';
     g('cz-play').hidden = mode !== 'quiz'; g('cz-end').hidden = mode !== 'result';
@@ -1628,10 +1592,13 @@ function showPath() {
     StudyPhotos.unmount?.(g('cz-art'));
 }
 function buildRound(lesson, questions, base = {}) {
-    const courseStats = { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
+    // Karma pratik hiçbir puanlı dersin kimliğini/ilerlemesini devralmaz.
+    const courseStats = base.practice ? questions.reduce((stats,q) => {
+        const course = stats[q.f.course] ||= {total:0, first:0, retry:0}; course.total++; return stats;
+    },{}) : { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
     return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
-        user:me(), economyOwner:economyOwner(), category:lesson.course, lessonId:lesson.id,
-        selection:{...selection}, courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
+        user:me(), economyOwner:economyOwner(), category:base.practice ? 'Karma alıştırma' : lesson.course, lessonId:base.practice ? null : lesson.id,
+        selection:base.practice ? null : {...selection}, courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
         done:base.done || 0, first:base.first || 0, retryOk:base.retryOk || 0, combo:base.combo || 0,
         ended:false, practice:!!base.practice, paused:!!base.paused, pauseReason:base.pauseReason || '', ids:questions.map(q => q.f.key), chars:[], boxes:[], optBtns:[] };
 }
@@ -1710,6 +1677,11 @@ function drawQuestion(q, restoring = false) {
     S.locked = false; S.chars = []; S.boxes = []; S.optBtns = []; S.answerText = '';
     g('cz-step').textContent = (S.done + 1) + ' / 5';
     g('cz-course').textContent = q.f.course;
+    if (S.practice) {
+        StudyPractice.remember(q.f,me());
+        g('cz-lesson-title').textContent = q.f.topic || q.f.unitTitle || q.f.course;
+        g('cz-poolmeta').textContent = [q.f.unitTitle,q.f.level,'Karma havuz',TOTAL + ' soru','Puan ve ödül yok'].filter(Boolean).join(' · ');
+    }
     g('cz-input').lang = g('cz-answer-text').lang = g('cz-bank').lang = g('cz-mc').lang = lang(q.f);
     const answerInput = g('cz-answer-text'); answerInput.value = ''; answerInput.disabled = false;
     answerInput.classList.remove('is-correct','is-incorrect'); answerInput.removeAttribute('aria-invalid');
@@ -1932,11 +1904,12 @@ function finishPractice() {
     try {
         const key = PRACTICE_HISTORY_KEY + round.economyOwner, raw = JSON.parse(StudyStorage.getItem(key) || '[]');
         const history = Array.isArray(raw) ? raw : [];
-        if (!history.some(item => item.clientId === round.clientId)) StudyStorage.setItem(key,JSON.stringify([...history,{clientId:round.clientId,lessonId:round.lessonId,correct,total:TOTAL,at:Date.now()}].slice(-32)));
+        if (!history.some(item => item.clientId === round.clientId)) StudyStorage.setItem(key,JSON.stringify([...history,{clientId:round.clientId,mode:'mixed',correct,total:TOTAL,at:Date.now(),questions:round.questions.map(q => ({key:q.f.key,course:q.f.course,topic:q.f.topic,kind:q.kind,status:q.status}))}].slice(-32)));
     } catch (_) { }
     const e = g('cz-end');
     e.innerHTML = `<h2 class="cz-endh">Alıştırma tamamlandı</h2><p class="cz-practice-badge">ÜCRETSİZ ALIŞTIRMA</p><div class="cz-practice-result">${correct}/5 doğru · ${5-correct}/5 yanlış<br>${round.first} ilk denemede, ${round.retryOk} tekrar denemede doğru.</div><p class="cz-ink-endnote">Bu alıştırma Mürekkep tüketmez. Puan, lig, Sikke ödülü ve gerçek ders ilerlemesi değişmedi. Kayıtlı puanlı testin korunuyor.</p>${reviewAnswers(round)}<div class="cz-result-actions"><button type="button" id="cz-practice-again" class="cz-practice-btn">Alıştırmayı Yeniden Çöz</button><button type="button" id="cz-practice-resume" class="cz-ghost2">Puanlı Teste Dön</button><button type="button" id="cz-practice-backpath" class="cz-ghost2">Ders Yoluna Dön</button></div>`;
-    g('cz-practice-again').onclick = () => startPractice(StudyLessons.getLesson(round.lessonId));
+    g('cz-practice-again').textContent = 'Yeni Karma Alıştırma';
+    g('cz-practice-again').onclick = startPractice;
     g('cz-practice-resume').onclick = () => {if(inkState().level > 0)resumeScored();else {S=scoredRound && scoredRound.economyOwner === economyOwner() ? scoredRound : null;pauseScored('empty',S);}};
     g('cz-practice-backpath').onclick = showPath; mood('happy'); sfx('win');
 }
@@ -2208,7 +2181,348 @@ checkDailyAccess();
 window.syncVisibleAudio?.(); // app.js'in ilk görünür kartı ortak motor hazır olduktan sonra seçilir.
 flushPending();
 })();
+```
 
+## learning-path.js
+
+```js
+/* Lessogro v33 · Mevcut StudyBank içeriğinden ders yolu.
+   Bu modül puan, Sikke veya lig hesabı yapmaz; yalnızca gerçek ders bitişini kaydeder. */
+(() => {
+    'use strict';
+    const bank = window.StudyBank;
+    if (!bank) return;
+    const courseCodes = {
+        Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
+        Edebiyat:'edebiyat', Psikoloji:'psikoloji', Astronomi:'astronomi', Biyoloji:'biyoloji',
+        Sanat:'sanat', Felsefe:'felsefe', Fizik:'fizik', Kimya:'kimya', Matematik:'matematik',
+        Tıp:'tip', Müzik:'muzik', Mimari:'mimari', Teknoloji:'teknoloji', İngilizce:'english'
+    };
+    const normalize = value => bank.normalize(value);
+    const keyOf = fact => bank.keyOf(fact);
+    const courses = Object.keys(bank.counts).filter(course => bank.facts.some(f => f.course === course && bank.valid(f)));
+    const byId = new Map(), byCourse = new Map();
+
+    // Kurallar konu/anahtar metnini sınıflandırır; içerik üretmez veya soruları değiştirmez.
+    // Küçük bir konu kümesi, beş farklı soru verebilmesi için komşu üniteyle birleştirilir.
+    const unitRules = {
+        Tarih:[
+            ['sources','Tarih araştırması ve ilk uygarlıklar', /kronoloji|arkeoloji|kaynak|katman|neolitik|göbekli|piramit|kadeş|hattuş|rosetta|fenike|polis|roma|olimpia|iskenderiye|çivi|paleografi|takvim/],
+            ['ottoman','Osmanlı ve tarihî kurumlar', /osman|kaime|tahrir|vakanüvis|vakanuvis|medrese|tımar|timar|vakıf|vakif|lonca|narh|tanzimat|kanuniesasi|kervansaray|ipek yolu|malazgirt|1071|1453/],
+            ['modern','Değişen dünya ve Cumhuriyet', /samsun|sakarya|lozan|çanakkale|tbmm|amasya|sivas|mudanya|tevhid|harf|sanayi|feodal|reform|gutenberg|diplomasi|1789|magna/]
+        ],
+        Coğrafya:[
+            ['maps','Harita, konum ve yeryüzü', /harita|izohips|lejanti|meridyen|yerel saat|enlem|projeksiyon|ekvator|ağrı|and dağ|levha|deprem|ayrışma|erozyon|karst|dolin|sarkıt|sarkit|buzul|moren|kumul/],
+            ['water','Su, deniz ve havzalar', /mariana|akarsu|amazon|kızılırmak|kizilirmak|delta|menderes|havza|akifer|su bölümü|su-bolumu|okyanus|pasifik|kıta sahan|tuzlu|van gölü|göl/],
+            ['climate','İklim, canlı çevre ve nüfus', /yağış|yagis|muson|meltem|fön|fon|troposfer|iklim|hava|nem|çiy|ciy|mangrov|tundra|savan|nüfus|nufus|göç|goc|kent|atacama/]
+        ],
+        Vatandaşlık:[
+            ['state','Anayasa, devlet ve hukuk', /anayasa|egemen|yasama|yargı|yargi|mahkeme|kanun|ceza|masum|danıştay|kuvvet|hukuk devleti|cumhuriyet|1923/],
+            ['participation','Demokrasi ve katılım', /demokrasi|temsil|referandum|oy|seçim|secil|600|18|çoğul|cogul|azınlık|azinlik|sivil|katıl|katil|örgüt|muzakere/],
+            ['rights','Haklar ve kamusal sorumluluk', /hak|onur|ayrım|ayrim|özgür|ozgur|sorumlu|hoşgörü|hosgoru|ifade|toplanma|hesap|şeffaf|seffaf|kamu|yerel|vergi|dilekçe|dilekce|arabulucu|erişile|erisile/]
+        ],
+        Müzecilik:[
+            ['collections','Koleksiyon, kayıt ve koruma', /provenans|envanter|depo|ödünç|odunc|durum raporu|dijital|metadata|üstveri|uv|ışık|isik|zararlı|zararli|destek|önleyici|koru/],
+            ['display','Sergileme ve ziyaretçi deneyimi', /küratör|kurator|müzeografi|muzeografi|sergi|replika|diorama|dokunsal|betimleme|etiket|etkileşim/],
+            ['heritage','Müzeler ve kültürel miras', /müze|muze|ashmolean|louvre|hümayun|icom|arkeolojik|in situ|ekomüze|etnograf|numizmatik|epigraf|paleont|miras/]
+        ],
+        Edebiyat:[
+            ['poetry','Şiir biçimleri ve ses', /şiir|siir|nazım|nazim|gazel|ilahi|sone|haiku|akrostiş|akrostis|aliterasyon|asonans/],
+            ['narrative','Anlatım ve söz sanatları', /alegori|ironi|teşbih|tesbih|teşhis|teshis|mübalağa|mubalaga|bilinç akışı|bilinc-akisi|monolog|anlatıcı|anlatici|çerçeve|cerceve|geriye dönüş|geriye-donus|sezdirme/],
+            ['genres','Türler, eserler ve yazarlar', /roman|hikâye|hikaye|fabl|anı|ani-turu|biyograf|gezi|günlük|gunluk|deneme|tragedya|şemsettin|cervantes|eylül|prens|shakespeare|karabibik|göktürk|silistre|hugo|feride/]
+        ],
+        Psikoloji:[
+            ['memory','Bellek, dikkat ve biliş', /bellek|mandela|zeigarnik|aralıklı|stroop|geri getirme|geri-getirme|gruplama|ket vurma|girisim|dikkat|körlük|korlugu|üstbiliş|ustbilis|bilişsel yük|bilissel-yuk|yanlı|yanli|kestirme|çapa|capalama|dunning/],
+            ['learning','Öğrenme ve güdülenme', /koşul|kosul|pekiştirme|pekistirme|skinner|habituasyon|sönme|sonme|gözlemsel|gozlemsel|yeterlik|güdü|gudu|maslow|fizyolojik|piaget|psikanaliz|melatonin/],
+            ['research','Psikolojik araştırma ve ölçme', /korelasyon|rastgele atama|rastgele-atama|kontrol grubu|kontrol-grubu|güvenirlik|guvenirlik|geçerlik|gecerlik|işlemsel|operasyonel|onam|bağımsız değişken|bagimsiz-degisken|milgram/]
+        ],
+        Astronomi:[
+            ['solar','Güneş Sistemi ve yörüngeler', /ay|tutulma|gelgit|kilidi|kuyruk|asteroit|kuiper|oort|ceres|ganymede|titan|europa|io|ekliptik|kepler|uranüs|uranu|venüs|venu|jüpiter|jupiter|olympus|8|buz|düşüş|dusus/],
+            ['stars','Yıldızlar ve evren', /delik|sarmal|demir|kozmolojik|tayf|spektrum|yıldız rengi|yildiz-renk|füzyon|fuzyon|beyaz cüce|beyaz-cuce|nötron|notron|pulsar|süpernova|supernova|bulutsu|çift yıldız|cift-yildiz|mikrodalga|foton/],
+            ['observations','Uzaklıklar ve gökbilim gözlemleri', /astronomik|ışık yılı|isik-yili|paralaks|ötegezegen|otegezegen|teleskop|optik|santimetre/]
+        ],
+        Biyoloji:[
+            ['cells','Hücre ve yaşamsal süreçler', /ribozom|lizozom|golgi|retikulum|hücre|hucre|osmoz|taşıma|tasima|enzim|protein|denatür|denatur|homeost|mitokond|watt|deridir|206|bakır/],
+            ['genetics','Kalıtım ve hücre bölünmesi', /dna|genetik|mitoz|mayoz|krossing|alel|kodon|transkripsiyon|haplodiplo|bağımsız|bezelye|1953|darwin/],
+            ['living','Canlılar, bitkiler ve ekosistem', /mutual|ayrıştır|ayristir|besin|üretici|uretic|ekosistem|enerji akışı|enerji-akisi|biyoçeşit|biyocesit|virüs|virus|bakteri|mantar|liken|ksilem|floem|stoma|oksin|tozlaş|tozlas|kurbağa|kurbaga|eklem bacak|eklembacak|knidosit|evrensel|karbondioksit/]
+        ],
+        Sanat:[
+            ['materials','Teknikler, malzemeler ve yüzey', /fresk|mozaik|vitray|suluboya|tempera|lazur|impasto|kolaj|asamblaj|rölyef|rolyef|kazıma|kazima|oyma|baskı|baski|litografi|serigrafi|kaligrafi|ebru/],
+            ['visual','Kompozisyon, ışık ve renk', /negatif alan|negatif-alan|perspektif|chiaroscuro|sfumato|pointilizm|renk|doygunluk|natürmort|peyzaj|otoportre|kontrapposto/],
+            ['history','Sanat akımları ve eserler', /mona lisa|kaşlar|ölümünden|davut|munch|milano|kübizm|empresyonizm|italya|sürrealizm|enstalasyon/]
+        ],
+        Felsefe:[
+            ['argument','Mantık ve akıl yürütme', /mantık|mantik|tümdengelim|tumdengelim|tümevarım|tumevarim|argüman|arguman|ad-hominem|kişiye saldırı|saman|ikilem|döngü|dairesel|kanıt|kanit|ockham/],
+            ['knowledge','Bilgi, varlık ve felsefî düşünce', /epistemoloji|ontoloji|empirizm|rasyonalizm|şüphe|suphe|pragmatizm|determinizm|özgür irade|ozgur-irade|dualizm|monizm|fenomenoloji|varoluş|varolus|düşünce deneyi|dusunce-deneyi|descartes|mağara|thales|platon|iskender|ebelik|eleştiricilik|nietzsche/],
+            ['ethics','Etik ve değerler', /etik|estetik|faydacılık|faydacilik|ödev|odev|erdem|kategorik/]
+        ],
+        Fizik:[
+            ['mechanics','Hareket, kuvvet ve enerji', /newton|eylemsiz|vektör|vektor|mekanik|kinetik|potansiyel|hooke|enerji|momentum|tork|basınç|basinc|pascal|arşimet|kaldirma|bernoulli|ısı|isi|ısıl|isil|hâl|kelvin/],
+            ['waves','Dalgalar, ses ve ışık', /ışık|isik|ses|suda|boşlukta|doppler|dalga|girişim|girisim|kırınım|kirinim|polarizasyon|yansıma|yansima|kırılma|kirilma|mercek/],
+            ['electric','Elektrik ve modern fizik', /amper|ohm|devre|manyetik|indüksiyon|induksiyon|kondansatör|kondansator|transformatör|transformator|fotoelektrik|yarı ömür|yari-omur|dolanıklık|einstein/]
+        ],
+        Kimya:[
+            ['atoms','Atomlar, periyodik tablo ve bağlar', /atom|izotop|iyon|orbital|periyot|grup|bağ|bag|mendeleyev|hidrojen|sodyum|oksijen|au|karbondan/],
+            ['reactions','Tepkimeler, enerji ve denge', /mol|kütle|kutle|tepkime|denkleş|denkles|ekzotermik|endotermik|denge|chatelier|redoks|yükseltgen|elektrol|galvanik/],
+            ['materials','Çözeltiler, karışımlar ve organik kimya', /yoğun|7|süblim|cozelti|çözelti|damıtma|damitma|kromatografi|süzme|suzme|alaşım|alasim|polimer|hidrokarbon|alkol|izomer|tampon|gaz/]
+        ],
+        Matematik:[
+            ['numbers','Sayılar, işlemler ve cebir', /hintli|irrasyonel|fibonacci|sıfırıncı|rasyonel|modüler|moduler|mutlak|çarpma|carpma|kesir|yüzde|yuzde|orantı|oranti|kuvvet|üs-|logaritma|kümelerin|kume-|fonksiyon|birebir|diskriminant|asal|sanal|faktöriyel|faktoriyel/],
+            ['geometry','Geometri ve değişim', /pisagor|çapına|180|eğim|egim|koordinat|uzaklık|uzaklik|üçgen|ucgen|şekil|sekil|benzerlik|daire|radyan|türev|turev|integral|limit|graf/],
+            ['probability','Olasılık ve istatistik', /tümleyen|tumleyen|olay|olasılık|olasilik|ortalama|medyan|mod|varyans|permütasyon|permutasyon|kombinasyon/]
+        ],
+        Tıp:[
+            ['circulation','Solunum, kan ve dolaşım', /alveol|diyafram|hemoglobin|alyuvar|akyuvar|kalp|kulakçık|sinoatriyal|atardamar|dolaşım|dolasim|kılcal|kilcal|trombosit|lenf|dalak/],
+            ['organs','Organlar, sindirim ve iç denge', /nefron|glomer|safra|bağırsak|villus|peristaltizm|pepsin|tiroid|adh|hipotalamus|pankreas|fleming|jenner|plasebo/],
+            ['nerves','Sinir, duyu ve hareket', /masseter|femur|milyar|beyincik|refleks|miyelin|sinaps|retina|çubuk|cubuk|koni|koklea|vestibüler|vestibuler|kemik|kıkırdak|kikirdak|tendon|ligament|kasıl|kayan/]
+        ],
+        Müzik:[
+            ['sound','Ritim, melodi ve ses yapısı', /tempo|ritim|ölçü|olcu|melodi|armoni|tını|tini|oktav|yarım ses|yarim-ses|majör|major|pentatonik|kromatik|monofoni|polifoni|homofoni|kanon|füg|fug/],
+            ['expression','Nota, ifade ve icra', /senkop|staccato|legato|crescendo|diminuendo|fermata|sus|anahtar|transpozisyon|tremolo|forte|makam|usul/],
+            ['instruments','Çalgılar ve müzik tarihi', /işitme|çelik|mozart|vivaldi|yaylı|bağlama|klavsen|klarnet/]
+        ],
+        Mimari:[
+            ['structure','Çizim ve taşıyıcı yapılar', /plan|cephe|kesit|ölçek|olcek|konsol|taşıyıcı|tasiyici|kubbe|tonoz|pandantif|kilit taşı|kilit-tasi|lento|genleş/],
+            ['spaces','Mekânlar ve tarihî mimari', /oculus|atrium|avlu|eyvan|revak|pilaster|sütun|sutun|sivri|selimiye|537|pisa|savunma|süslü|bauhaus|brütalizm|brutalizm|yerel/],
+            ['sustainability','Erişilebilir ve sürdürülebilir tasarım', /rampa|havalandırma|havalandirma|güneş|gunes|yeşil çatı|yesil-cati|pasif|işlev|islev|modüler|moduler/]
+        ],
+        Teknoloji:[
+            ['software','Programlama ve bilgisayar', /lovelace|işlemci|algoritma|akış|akis|değişken|degisken|döngü|dongu|koşul|kosul|ikili|mantık|mantik|ram|rom|ssd|işletim|isletim|derleyici|hata|api|öğrenmesi|bayt|açık kaynak|acik-kaynak|sürüm|surum|veritabani/],
+            ['networks','Ağlar ve bağlantılar', /1969|1989|paket|dns|ip-adresi|router|lan|gecikme|bant|wifi|fiber|usb|bluetooth|gps/],
+            ['data','Dijital medya ve güvenlik', /şifre|sifre|qr|piksel|vektör|vektor|rgb|sıkıştır|sikistir|yedek|oltalama|mfa|hash|baskı|baski/]
+        ]
+    };
+    const englishTitles = {
+        1:['Selamlaşma ve kibar ifadeler','Özne zamirleri'],
+        2:['To be: olumlu, olumsuz ve soru','İyelik sıfatları'],
+        3:['Artikeller ve çoğula giriş','Çoğullar ve miktar'],
+        4:['Present simple: fiil ve soru','Olumsuzluk ve sıklık'],
+        5:['Şimdiki zaman biçimleri','Şimdiki zaman kullanımı'],
+        6:['Geçmiş zaman fiilleri','Geçmiş zaman: soru ve olumsuz'],
+        7:['Gelecek: teklif, söz ve soru','Gelecek planları ve zaman'],
+        8:['Beceri ve tavsiye','Zorunluluk, izin ve ihtimal'],
+        9:['Yer edatları','Konum ve zaman edatları'],
+        10:['Karşılaştırma biçimleri','Üstünlük ve eşitlik'],
+        11:['Günlük yaşam kelimeleri','Yolculuk ve yön tarifleri'],
+        12:['Present perfect ve koşula giriş','Koşullar ve cümle bağlantıları']
+    };
+
+    function score(rule, fact) {
+        const matches = value => rule.test(normalize(value));
+        return (matches(fact.key) ? 6 : 0) + (matches(fact.topic) ? 4 : 0)
+            + (matches(fact.visual?.title) ? 2 : 0) + (matches(fact.text) ? 1 : 0);
+    }
+    function poolsFor(facts) {
+        const pools = [];
+        for (let start = 0; start < facts.length; start += 5) pools.push(facts.slice(start, start + 5));
+        if (pools.length > 1 && pools.at(-1).length < 5) pools.at(-2).push(...pools.pop());
+        return pools;
+    }
+    function makeUnit(course, group) {
+        const unit = {id:courseCodes[course] + '-' + group.id, title:group.title,
+            level:group.level || '', number:group.number || null, lessons:[]};
+        poolsFor(group.facts).forEach((facts, index) => {
+            const topics = [...new Set(facts.map(f => f.topic))];
+            // Eski kartlarda topic bazen yalnızca cevap ("5", "yoğun" vb.) idi.
+            // Ders başlığında bu cevapları kullanmak yerine gerçek konu kümesini göster.
+            const authoredTopics = [...new Set(facts.filter(f => !f.key.startsWith('legacy-')).map(f => f.topic))];
+            const title = group.lessonTitles?.[index]
+                || (authoredTopics.length ? authoredTopics.slice(0,2).join(' ve ') : group.title + ' · Temel bilgiler');
+            const levels = [...new Set(facts.map(f => f.level).filter(Boolean))].sort();
+            const id = course === 'İngilizce' ? unit.id + '-l' + (index + 1)
+                : unit.id + '-' + keyOf(facts[0]);
+            const lesson = {id,course,unitId:unit.id,unitTitle:unit.title,title,topics,
+                level:levels.join(' / '),levels,factKeys:facts.map(keyOf),facts:[...facts],
+                index:index + 1};
+            unit.lessons.push(lesson); byId.set(id,lesson);
+        });
+        unit.levels = [...new Set(unit.lessons.flatMap(lesson => lesson.levels))];
+        unit.level = unit.levels.join(' / ');
+        return unit;
+    }
+    function build(course) {
+        const facts = bank.facts.filter(f => f.course === course && bank.valid(f));
+        if (course === 'İngilizce') {
+            const groups = new Map();
+            facts.forEach(f => {
+                const number = Number(f.unit) || 1;
+                if (!groups.has(number)) groups.set(number,{id:'u' + number,number,
+                    title:f.unitTitle || 'İngilizce',level:f.level || '',
+                    lessonTitles:englishTitles[number],facts:[]});
+                groups.get(number).facts.push(f);
+            });
+            return [...groups.values()].sort((a,b) => a.number - b.number).map(g => makeUnit(course,g));
+        }
+        const rules = unitRules[course] || [['fundamentals',course + ' konuları',/.*/]];
+        const groups = rules.map(([id,title]) => ({id,title,facts:[]}));
+        facts.forEach(f => {
+            let best = 0, bestScore = -1;
+            rules.forEach((rule,index) => {
+                const weight = score(rule[2],f);
+                if (weight > bestScore) { best = index; bestScore = weight; }
+            });
+            groups[best].facts.push(f);
+        });
+        // Beşten az soruluk bir ünite test açamaz; komşu başlığı koruyarak birleştir.
+        for (let i = groups.length - 1; i >= 0; i--) {
+            if (!groups[i].facts.length) { groups.splice(i,1); continue; }
+            if (groups[i].facts.length >= 5 || groups.length === 1) continue;
+            const target = i > 0 ? i - 1 : 1;
+            groups[target].facts.push(...groups[i].facts);
+            groups[target].title += ' · ' + groups[i].title;
+            groups.splice(i,1);
+        }
+        return groups.map(g => makeUnit(course,g));
+    }
+    courses.forEach(course => byCourse.set(course,build(course)));
+    const unitsFor = course => byCourse.get(course) || [];
+    const getLesson = id => byId.get(String(id)) || null;
+    const lessonsFor = course => unitsFor(course).flatMap(unit => unit.lessons);
+    const completed = (lesson,progress) => {
+        const record = progress?.lessons?.[lesson.id];
+        return !!record && record.completed === true && record.total === 5 && record.done === 5;
+    };
+    function state(lesson,progress) {
+        if (!lesson || !byId.has(lesson.id)) return 'locked';
+        if (completed(lesson,progress)) return 'completed';
+        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
+        return index >= 0 && lessons.slice(0,index).every(l => completed(l,progress)) ? 'next' : 'locked';
+    }
+    function nextLesson(lesson,progress) {
+        if (!lesson) return null;
+        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
+        return lessons.slice(index + 1).find(l => state(l,progress) === 'next') || null;
+    }
+    function complete(progress,lesson,round) {
+        if (!progress || !lesson || !byId.has(lesson.id) || round?.ended !== true
+            || round.total !== 5 || round.done !== 5 || round.lessonId !== lesson.id
+            || typeof round.clientId !== 'string' || !round.clientId) return false;
+        if (state(lesson,progress) === 'locked') return false;
+        if (!progress.lessons || typeof progress.lessons !== 'object' || Array.isArray(progress.lessons)) progress.lessons = {};
+        const previous = progress.lessons[lesson.id];
+        if ((Array.isArray(previous?.receipts) && previous.receipts.includes(round.clientId)) || previous?.clientId === round.clientId) return false;
+        const first = Math.max(0,Math.min(5,Number(round.first) || 0));
+        const pts = Math.max(0,Number(round.pts) || 0);
+        progress.lessons[lesson.id] = {
+            completed:true,total:5,done:5,course:lesson.course,unitId:lesson.unitId,
+            completedAt:previous?.completedAt || new Date().toISOString(),
+            lastCompletedAt:new Date().toISOString(), clientId:round.clientId,
+            first,bestFirst:Math.max(Number(previous?.bestFirst) || 0,first),
+            pts,bestPts:Math.max(Number(previous?.bestPts) || 0,pts),
+            rounds:(Number(previous?.rounds) || 0) + 1,
+            receipts:[...(Array.isArray(previous?.receipts) ? previous.receipts : []),round.clientId].slice(-256)
+        };
+        return true;
+    }
+
+    const svg = {
+        completed:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>',
+        next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"/></svg>',
+        locked:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',
+        chevron:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>'
+    };
+    function element(tag,className,text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+    }
+    const unitOpen = new Map(); // Görünüm tercihi; tamamlama/kilit verisi değildir.
+    function render(container,{course='İngilizce',unit='',topic='',level='',progress={},onOpen=()=>{}}={}) {
+        if (!container) return;
+        container.querySelectorAll('details.lp-unit[data-unit-id]').forEach(details => {
+            unitOpen.set(details.dataset.unitId, details.open);
+        });
+        // “Tüm dersler” seçimi boş/null course gönderir. Bu, İngilizce'ye örtük
+        // yönlendirilmek yerine her dersin kendi gerçek ilerlemesini gösterir.
+        if (course === null || course === '') {
+            container.replaceChildren(); container.classList.add('lp-path');
+            const selectedUnit = String(unit || '');
+            const visibleCourses = courses.filter(name => unitsFor(name).some(u =>
+                (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
+                && u.lessons.some(l => (!topic || l.topics.includes(topic))
+                    && (!level || (l.levels.length === 1 && l.levels[0] === level)))));
+            visibleCourses.forEach(name => {
+                const group = element('section','lp-course-group');
+                group.dataset.course = name;
+                render(group,{course:name,unit,topic,level,progress,onOpen});
+                container.append(group);
+            });
+            if (!visibleCourses.length) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+            return;
+        }
+        if (!byCourse.has(course)) course = byCourse.has('İngilizce') ? 'İngilizce' : courses[0];
+        container.replaceChildren();
+        container.classList.add('lp-path');
+        const all = lessonsFor(course), done = all.filter(l => completed(l,progress)).length;
+        const percent = all.length ? Math.round(done / all.length * 100) : 0;
+        const available = all.find(l => state(l,progress) === 'next');
+        const hero = element('header','lp-hero'), copy = element('div','lp-hero-copy');
+        const selected = unitsFor(course).find(u => u.id === String(unit) || String(u.number) === String(unit));
+        const context = [selected?.title || available?.unitTitle,topic,level || selected?.level || available?.level].filter(Boolean);
+        const description = !all.length ? 'Bu derse ait kullanılabilir test henüz bulunmuyor.'
+            : (selected || topic || level || available) ? context.join(' · ')
+            : done === all.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
+            : 'Derslerini tamamlayarak öğrenme yolunda ilerleyebilirsin.';
+        const title = element('h2');
+        title.append(element('span','lp-course-title',course),document.createTextNode(' '),element('span','lp-journey-title','Yolculuğu'));
+        copy.append(element('span','lp-eyebrow','Ders yolu'),title,element('p','lp-description',description));
+        const owl = element('img','lp-hero-owl'); owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1254; owl.height = 1254;
+        owl.setAttribute('aria-hidden','true'); hero.append(copy,owl); container.append(hero);
+        const summary = element('section','lp-summary'), summaryCopy = element('div','lp-summary-copy');
+        summaryCopy.append(element('strong','',done + ' / ' + all.length),element('span','','ders tamamlandı'));
+        const bar = element('div','lp-progressbar'); bar.setAttribute('role','progressbar');
+        bar.setAttribute('aria-label',course + ' ders ilerlemesi'); bar.setAttribute('aria-valuemin','0');
+        bar.setAttribute('aria-valuemax',String(all.length)); bar.setAttribute('aria-valuenow',String(done));
+        const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill); summary.append(summaryCopy,bar); container.append(summary);
+        let visible = 0, availableVisible = false;
+        const selectedUnit = String(unit);
+        unitsFor(course).forEach((u,unitIndex) => {
+            if (selectedUnit && selectedUnit !== u.id && selectedUnit !== String(u.number)) return;
+            const lessons = u.lessons.filter(l => (!topic || l.topics.includes(topic))
+                && (!level || (l.levels.length === 1 && l.levels[0] === level)));
+            if (!lessons.length) return;
+            const details = element('details','lp-unit');
+            details.dataset.unitId = u.id;
+            details.open = unitOpen.has(u.id) ? unitOpen.get(u.id)
+                : !!selectedUnit || lessons.some(l => state(l,progress) === 'next') || (unitIndex === 0 && !available);
+            const heading = element('summary');
+            heading.append(element('span','lp-unit-title','Ünite ' + (u.number || unitIndex + 1) + ' · ' + u.title),
+                element('span','lp-unit-progress',u.lessons.filter(l => completed(l,progress)).length + ' / ' + u.lessons.length));
+            details.append(heading);
+            const nodes = element('ol','lp-nodes');
+            lessons.forEach(lesson => {
+                const status = state(lesson,progress); visible++; if (status === 'next') availableVisible = true;
+                const row = element('li','lp-node lp-' + status), marker = element('span','lp-marker');
+                marker.innerHTML = svg[status]; marker.setAttribute('aria-hidden','true');
+                const button = element('button','lp-lesson'); button.type = 'button';
+                button.dataset.lessonId = lesson.id; button.disabled = status === 'locked';
+                const label = status === 'completed' ? 'Tamamlandı · Yeniden çöz' : status === 'next' ? 'Devam et' : 'Önceki dersi tamamla';
+                button.setAttribute('aria-label',lesson.title + ' · ' + label + ' · 5 soru');
+                if (status === 'next') button.setAttribute('aria-current','step');
+                const text = element('span','lp-lesson-copy');
+                text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
+                    element('strong','lp-lesson-title',lesson.title),element('span','lp-lesson-topics',lesson.topics.join(' · ')));
+                if (status === 'locked') {
+                    const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
+                    if (previous) text.append(element('span','lp-lesson-requirement','Ön koşul: ' + previous.title));
+                }
+                const badge = element('span','lp-lesson-state',label); badge.insertAdjacentHTML('beforeend',svg.chevron);
+                button.append(text,badge);
+                if (!button.disabled) button.addEventListener('click',() => onOpen(lesson));
+                row.append(marker,button); nodes.append(row);
+            });
+            details.append(nodes); container.append(details);
+        });
+        if (!visible) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+        if (level && unitsFor(course).some(u => (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
+            && u.lessons.some(l => l.levels.length > 1 && l.levels.includes(level)))) {
+            container.append(element('p','lp-next-hint','A2 / B1 gibi birden fazla düzey içeren dersler, seçtiğin düzeyin dışına çıkmamak için burada gösterilmez. Bu dersleri görmek için düzey filtresinde Tümünü seç.'));
+        }
+        if (available && !availableVisible) container.append(element('p','lp-next-hint','Sıradaki ders: ' + available.title + '. Kilit açmak için önce bu dersi tamamla; filtreleri temizleyerek görebilirsin.'));
+    }
+    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render};
+})();
 ```
 
 ## index.html
@@ -2244,6 +2558,7 @@ flushPending();
     <link rel="stylesheet" href="preferences.css">
     <link rel="stylesheet" href="learning-path.css">
     <link rel="stylesheet" href="ink.css">
+    <link rel="stylesheet" href="test-layout.css">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -2536,6 +2851,7 @@ flushPending();
     <script src="extra-facts-humanities.js"></script>
     <script src="extra-facts-english.js"></script>
     <script src="content-engine.js"></script>
+    <script src="practice-engine.js"></script>
     <script src="learning-path.js"></script>
     <script src="ink-engine.js"></script>
     <script src="media-catalog.js"></script>
@@ -2551,23 +2867,23 @@ flushPending();
     <script type="module" src="password-reset.js"></script>
 </body>
 </html>
-
 ```
 
 ## sw.js
 
 ```js
-/* Lessogro — Service Worker (v34)
+/* Lessogro — Service Worker (v35)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v34';
+const CACHE = 'lessogro-v35';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
 SHELL.push('extra-facts-english.js', 'mascot-owl.png');
 SHELL.push('learning-path.js', 'learning-path.css');
 SHELL.push('ink-engine.js', 'ink.css', 'inkwell-pair.png');
+SHELL.push('practice-engine.js', 'test-layout.css');
 
 self.addEventListener('install', event => {
     self.skipWaiting();
@@ -2607,6 +2923,5 @@ self.addEventListener('fetch', event => {
         }).catch(() => caches.match(req).then(r => r || (req.mode === 'navigate' ? caches.match('index.html') : undefined)))
     );
 });
-
 ```
 

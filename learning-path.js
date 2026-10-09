@@ -239,8 +239,12 @@
         if (text !== undefined) node.textContent = text;
         return node;
     }
+    const unitOpen = new Map(); // Görünüm tercihi; tamamlama/kilit verisi değildir.
     function render(container,{course='İngilizce',unit='',topic='',level='',progress={},onOpen=()=>{}}={}) {
         if (!container) return;
+        container.querySelectorAll('details.lp-unit[data-unit-id]').forEach(details => {
+            unitOpen.set(details.dataset.unitId, details.open);
+        });
         // “Tüm dersler” seçimi boş/null course gönderir. Bu, İngilizce'ye örtük
         // yönlendirilmek yerine her dersin kendi gerçek ilerlemesini gösterir.
         if (course === null || course === '') {
@@ -266,12 +270,15 @@
         const percent = all.length ? Math.round(done / all.length * 100) : 0;
         const available = all.find(l => state(l,progress) === 'next');
         const hero = element('header','lp-hero'), copy = element('div','lp-hero-copy');
+        const selected = unitsFor(course).find(u => u.id === String(unit) || String(u.number) === String(unit));
+        const context = [selected?.title || available?.unitTitle,topic,level || selected?.level || available?.level].filter(Boolean);
         const description = !all.length ? 'Bu derse ait kullanılabilir test henüz bulunmuyor.'
-            : available ? available.unitTitle + (available.level ? ' · ' + available.level : '')
+            : (selected || topic || level || available) ? context.join(' · ')
             : done === all.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
             : 'Derslerini tamamlayarak öğrenme yolunda ilerleyebilirsin.';
-        copy.append(element('span','lp-eyebrow','Ders yolu'),element('h2','',course + ' Yolculuğu'),
-            element('p','lp-description',description));
+        const title = element('h2');
+        title.append(element('span','lp-course-title',course),document.createTextNode(' '),element('span','lp-journey-title','Yolculuğu'));
+        copy.append(element('span','lp-eyebrow','Ders yolu'),title,element('p','lp-description',description));
         const owl = element('img','lp-hero-owl'); owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1254; owl.height = 1254;
         owl.setAttribute('aria-hidden','true'); hero.append(copy,owl); container.append(hero);
         const summary = element('section','lp-summary'), summaryCopy = element('div','lp-summary-copy');
@@ -288,7 +295,9 @@
                 && (!level || (l.levels.length === 1 && l.levels[0] === level)));
             if (!lessons.length) return;
             const details = element('details','lp-unit');
-            details.open = !!selectedUnit || lessons.some(l => state(l,progress) === 'next') || (unitIndex === 0 && !available);
+            details.dataset.unitId = u.id;
+            details.open = unitOpen.has(u.id) ? unitOpen.get(u.id)
+                : !!selectedUnit || lessons.some(l => state(l,progress) === 'next') || (unitIndex === 0 && !available);
             const heading = element('summary');
             heading.append(element('span','lp-unit-title','Ünite ' + (u.number || unitIndex + 1) + ' · ' + u.title),
                 element('span','lp-unit-progress',u.lessons.filter(l => completed(l,progress)).length + ' / ' + u.lessons.length));
@@ -306,6 +315,10 @@
                 const text = element('span','lp-lesson-copy');
                 text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
                     element('strong','lp-lesson-title',lesson.title),element('span','lp-lesson-topics',lesson.topics.join(' · ')));
+                if (status === 'locked') {
+                    const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
+                    if (previous) text.append(element('span','lp-lesson-requirement','Ön koşul: ' + previous.title));
+                }
                 const badge = element('span','lp-lesson-state',label); badge.insertAdjacentHTML('beforeend',svg.chevron);
                 button.append(text,badge);
                 if (!button.disabled) button.addEventListener('click',() => onOpen(lesson));

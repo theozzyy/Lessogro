@@ -1,0 +1,251 @@
+/* Lessogro v35 — Test/ders yolu düzeni. En son yüklenir.
+   Animasyon, ses, ekonomi ve diğer sayfaların stillerini değiştirmez. */
+#cloze-page {
+    --test-card: linear-gradient(140deg, #202226, #151619);
+    --test-card-edge: #34373d;
+    --test-tabs: #121315;
+    --test-tab-active: linear-gradient(135deg, #292c31, #212327);
+    --test-muted: #b4b6c2;
+    --test-gap: 12px;
+}
+:root[data-theme="light"] #cloze-page {
+    --test-card: linear-gradient(140deg, #fff, #f4f4f5);
+    --test-card-edge: #d4d4d8;
+    --test-tabs: #e9e9ed;
+    --test-tab-active: #fff;
+    --test-muted: #52525b;
+}
+#cloze-page .cz-tabs {
+    align-self: center;
+    width: calc(100% - 24px);
+    max-width: 660px;
+    margin: 8px 12px 10px;
+    padding: 4px;
+    gap: 4px;
+    border: 1px solid var(--app-border);
+    border-radius: 18px;
+    background: var(--test-tabs);
+}
+#cloze-page .cz-tabbtn {
+    min-height: 48px;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    font-size: 16px;
+    color: var(--test-muted);
+}
+#cloze-page .cz-tabbtn.on {
+    border-color: var(--test-card-edge);
+    background: var(--test-tab-active);
+    color: var(--app-text);
+}
+#cloze-page #cz-quizview { container-type: inline-size; container-name: lessogro-test; }
+
+/* Sekmeler yerinde kalır. Bakiye ve bütün ders yolu tek alanda kaydırılır. */
+#cloze-page #cz-quizview[data-test-view="path"] {
+    gap: var(--test-gap);
+    padding-bottom: 20px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--app-border-strong) transparent;
+}
+#cloze-page #cz-quizview[data-test-view="path"] > :is(#cz-economy, #cz-ink-path, #cz-selection, #cz-resume-slot) {
+    align-self: center;
+    flex: 0 0 auto;
+    width: calc(100% - 24px);
+    max-width: 660px;
+    min-width: 0;
+    margin: 0 12px;
+}
+#cloze-page #cz-quizview[data-test-view="path"] #cz-economy { gap: 8px 12px; }
+#cloze-page #cz-quizview[data-test-view="path"] .cz-wallet {
+    min-height: 54px;
+    padding: 7px 13px 7px 8px;
+    border-radius: 16px;
+}
+#cloze-page #cz-quizview[data-test-view="path"] .cz-wallet .cz-coin { width: 38px; height: 34px; }
+#cloze-page #cz-quizview[data-test-view="path"] .cz-balance-label { font-size: 12px; line-height: 1.3; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-balance { font-size: 24px; line-height: 1.15; }
+#cloze-page #cz-quizview[data-test-view="path"] .cz-ad-btn {
+    min-height: 54px;
+    padding: 8px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+#cloze-page #cz-quizview[data-test-view="path"] .cz-ad-btn small { font-size: 12px; line-height: 1.4; }
+
+/* Hokka, miktar ve damlalar aynı grup; iki eylem de açıkça erişilebilir. */
+#cloze-page #cz-ink-path {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 8px 10px;
+    padding: 10px 12px;
+    border-radius: 19px;
+    background: linear-gradient(115deg, var(--ink-surface), var(--surface-color));
+}
+#cloze-page #cz-ink-path .cz-inkwell { width: 56px; height: 56px; }
+#cloze-page #cz-ink-path .cz-ink-copy { gap: 3px; }
+#cloze-page #cz-ink-path .cz-ink-label { color: var(--app-secondary); font-size: 13px; line-height: 1.4; }
+#cloze-page #cz-ink-path .cz-ink-level { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; }
+#cloze-page #cz-ink-path .cz-ink-count { font-size: 20px; line-height: 1.3; }
+#cloze-page #cz-ink-path .cz-ink-drops { gap: 3px; }
+#cloze-page #cz-ink-path .cz-ink-drop, #cloze-page #cz-ink-path .cz-ink-drop svg { width: 14px; height: 18px; }
+#cloze-page #cz-ink-path .cz-ink-timer { font-size: 12px; line-height: 1.45; }
+#cloze-page #cz-ink-path .cz-ink-tools {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0;
+}
+#cloze-page #cz-ink-path :is(.cz-ink-buy, .cz-practice-btn) {
+    min-height: 46px;
+    padding: 9px 10px;
+    border-bottom-width: 1px;
+    border-radius: 13px;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Kapalı seçici tek satır hiyerarşisinde; uzun seçimler serbestçe sarılır. */
+#cloze-page #cz-selection { border: 1px solid var(--test-card-edge); border-radius: 17px; background: var(--test-card); }
+#cloze-page #cz-selection > summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 56px;
+    padding: 12px 14px;
+    list-style: none;
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+#cloze-page #cz-selection > summary::-webkit-details-marker { display: none; }
+#cloze-page #cz-selection > summary > span { flex: 0 0 auto; font-weight: 700; }
+#cloze-page #cz-selection-label { flex: 1 1 auto; min-width: 0; color: var(--app-accent-text); font-size: 15px; white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+#cloze-page #cz-selection > summary::after {
+    content: '⌄';
+    flex: 0 0 20px;
+    margin-left: auto;
+    color: var(--test-muted);
+    font-size: 24px;
+    line-height: 1;
+    text-align: center;
+    transition: transform .2s ease;
+}
+#cloze-page #cz-selection[open] > summary::after { transform: rotate(180deg); }
+#cloze-page #cz-selection:not([open]) .cz-selection-progress { display: none; }
+#cloze-page #cz-selection .cz-selection-fields { padding: 0 14px 12px; gap: 12px; }
+#cloze-page #cz-selection label, #cloze-page #cz-selection select { font-size: 14px; }
+#cloze-page #cz-selection-progress { padding: 0 14px 12px; margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-selection > summary:focus-visible { outline: 2px solid var(--app-focus); outline-offset: -3px; border-radius: inherit; }
+
+#cloze-page .cz-resume {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 58px;
+    margin: 0;
+    padding: 11px 14px;
+    border-radius: 16px;
+    text-align: left;
+}
+#cloze-page .cz-resume-copy { flex: 1 1 auto; min-width: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page .cz-resume-icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: var(--app-accent-bg);
+    background: var(--app-accent-text);
+}
+#cloze-page .cz-resume-icon svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+#cloze-page .cz-resume-arrow { display: flex; flex: 0 0 22px; }
+
+/* Gerçek ilerleme + tüm üniteler. Metinlerde sabit yükseklik/kırpma yok. */
+#cloze-page #cz-quizview[data-test-view="path"] > #cz-path { padding: 4px 12px 8px; }
+#cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 98px; gap: 10px; padding: 8px 0 16px; }
+#cloze-page #cz-path .lp-hero-owl { width: 98px; height: 128px; }
+#cloze-page #cz-path .lp-eyebrow { display: block; font-size: 12px; margin-bottom: 6px; }
+#cloze-page #cz-path .lp-hero h2 { font-size: 28px; line-height: 1.18; }
+#cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: block; }
+#cloze-page #cz-path .lp-description { font-size: 14px; line-height: 1.5; }
+#cloze-page #cz-path .lp-summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border-color: var(--test-card-edge);
+    border-radius: 18px;
+    background: var(--test-card);
+}
+#cloze-page #cz-path .lp-summary-copy strong { font-size: 26px; }
+#cloze-page #cz-path .lp-summary-copy span { color: var(--test-muted); font-size: 14px; }
+#cloze-page #cz-path .lp-progressbar { width: 100%; min-width: 0; height: 10px; }
+#cloze-page #cz-path .lp-unit { margin-top: 12px; margin-bottom: 16px; }
+#cloze-page #cz-path .lp-unit > summary {
+    min-height: 60px;
+    gap: 10px;
+    padding: 13px 14px;
+    border-color: var(--test-card-edge);
+    border-radius: 17px;
+    background: var(--test-card);
+}
+#cloze-page #cz-path .lp-unit-title { font-size: 16px; line-height: 1.45; }
+#cloze-page #cz-path .lp-unit-progress { color: var(--test-muted); font-size: 13px; }
+#cloze-page #cz-path .lp-node { grid-template-columns: 50px minmax(0, 1fr); gap: 10px; }
+#cloze-page #cz-path .lp-node::before { left: 23px; }
+#cloze-page #cz-path .lp-lesson {
+    flex-wrap: wrap;
+    gap: 10px;
+    min-height: 0;
+    padding: 14px;
+    border-bottom-width: 1px;
+    border-radius: 18px;
+    background: var(--test-card);
+}
+#cloze-page #cz-path :is(.lp-next, .lp-completed) .lp-lesson { background: var(--lp-green-soft); }
+#cloze-page #cz-path .lp-lesson-copy { flex: 1 1 100%; gap: 6px; }
+#cloze-page #cz-path .lp-lesson-kicker { color: var(--test-muted); font-size: 12px; line-height: 1.5; }
+#cloze-page #cz-path .lp-lesson-title { font-size: 18px; line-height: 1.4; }
+#cloze-page #cz-path .lp-lesson-topics { color: var(--test-muted); font-size: 13px; line-height: 1.6; }
+#cloze-page #cz-path .lp-lesson-state {
+    flex: 0 1 auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    margin-left: auto;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+#cloze-page #cz-path .lp-next .lp-lesson-state { padding: 8px 12px; }
+#cloze-page #cz-path .lp-lesson-requirement { color: var(--test-muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+
+/* Konteyner boyutu kullanılır: geniş tarayıcıdaki dar PWA da doğru düzenlenir. */
+@container lessogro-test (min-width: 560px) {
+    #cloze-page #cz-ink-path { grid-template-columns: 56px minmax(140px, 1fr) minmax(270px, 1.4fr); }
+    #cloze-page #cz-ink-path .cz-ink-tools { grid-column: 3; grid-row: 1; }
+    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 140px; }
+    #cloze-page #cz-path .lp-hero-owl { width: 140px; height: 156px; }
+    #cloze-page #cz-path .lp-hero h2 { font-size: 34px; }
+    #cloze-page #cz-path .lp-node { grid-template-columns: 58px minmax(0, 1fr); }
+    #cloze-page #cz-path .lp-node::before { left: 27px; }
+    #cloze-page #cz-path .lp-lesson { flex-wrap: nowrap; }
+    #cloze-page #cz-path .lp-lesson-copy { flex: 1 1 auto; }
+    #cloze-page #cz-path .lp-lesson-state { flex: 0 0 108px; max-width: 108px; flex-direction: column; text-align: center; }
+}
+@container lessogro-test (max-width: 300px) {
+    #cloze-page #cz-ink-path .cz-ink-tools { grid-template-columns: minmax(0, 1fr); }
+    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr); }
+    #cloze-page #cz-path .lp-hero-owl { justify-self: end; }
+    #cloze-page #cz-selection > summary { flex-wrap: wrap; }
+    #cloze-page #cz-selection-label { flex-basis: 60%; }
+}
