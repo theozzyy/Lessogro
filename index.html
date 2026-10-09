@@ -23,6 +23,8 @@
     <link rel="stylesheet" href="responsive.css">
     <link rel="stylesheet" href="media.css">
     <link rel="preconnect" href="https://upload.wikimedia.org">
+    <link rel="preconnect" href="https://thumb.wikimedia.org">
+    <link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
     <link rel="preconnect" href="https://images.unsplash.com">
 </head>
 <body>
@@ -48,6 +50,7 @@
             </div>
             
             <button onclick="handleAuth()" class="setup-btn" id="auth-btn">Kayıt Ol</button>
+            <button type="button" id="auth-guest" class="auth-guest" onclick="continueAsGuest()">Misafir olarak devam et</button>
             <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
         </div>
     </div>
@@ -235,14 +238,14 @@
     <script src="config.js"></script>
     <script id="supabase-sdk" async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase.js"></script>
+    <script src="backend-league.js"></script>
     <script src="facts.js"></script>
     <script src="extra-facts-science.js"></script>
     <script src="extra-facts-social.js"></script>
     <script src="extra-facts-humanities.js"></script>
     <script src="content-engine.js"></script>
-    <script src="visual-scenes.js"></script>
-    <script src="visuals.js"></script>
     <script src="media-catalog.js"></script>
+    <script src="media-sources.js"></script>
     <script src="media-engine.js"></script>
     <script src="photos.js"></script>
     <script src="app.js"></script>

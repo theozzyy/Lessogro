@@ -1,9 +1,9 @@
-/* Lessogro — Service Worker (v18)
+/* Lessogro — Service Worker (v19)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v18';
-const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'media.css', 'media-catalog.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'supabase.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'visual-scenes.js', 'visuals.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const CACHE = 'lessogro-v19';
+const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', event => {
     self.skipWaiting();

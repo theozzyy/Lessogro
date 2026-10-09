@@ -82,3 +82,8 @@
     .reel-item.media-surface .bg-media,.reel-item.media-surface .media-photo { animation:none; transform:none; }
     .media-photo,.media-video,.media-tooltip { transition:none; }
 }
+
+/* Tema katmanı görüntü olmadan da reel/soru alanını doldurur. */
+.media-surface{background-color:#244957}
+.cz-visual.media-surface{min-height:var(--media-height)}
+.cz-visual .media-photo{object-position:center}

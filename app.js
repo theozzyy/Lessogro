@@ -1616,6 +1616,7 @@ async function syncCloudAccount() {
             loadUserState(); checkUserSetup(); updateProfileUI(); syncFeedButtons();
             window.dispatchEvent(new Event('lessogro:account-ready'));
         }
+        SupabaseLeague.flushScores();
     } catch { /* Çevrimdışında son hesabın cihazdaki dersleri erişilebilir kalır. */ }
 }
 window.addEventListener('lessogro:cloud-auth', e => {
@@ -1625,3 +1626,10 @@ window.addEventListener('lessogro:cloud-auth', e => {
 
 
 
+
+// Lig kurulumu/ağ hatası ders akışının girişini engellemez.
+async function continueAsGuest() {
+    const b=$('auth-guest');b.disabled=true;
+    try {const p=await SupabaseLeague.enterGuest();loginSuccess(p.username);}finally{b.disabled=false;}
+}
+window.addEventListener('lessogro:guest-ready',e=>{if(currentUser===e.detail.username)window.dispatchEvent(new Event('lessogro:account-ready'));});

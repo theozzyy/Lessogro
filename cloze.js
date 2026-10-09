@@ -235,9 +235,9 @@ const pendingList=()=>{
 };
 const setPending = a => { try { localStorage.setItem(PENDING_KEY, JSON.stringify(a)); return true; } catch (e) { return false; } };
 async function api(fn,body) {
-    if(fn==='submitScore')return SupabaseLeague.submitRound(body);
-    if(fn==='getLeague')return SupabaseLeague.getView(body.username,'league');
-    if(fn==='getLeaderboard')return SupabaseLeague.getView(body.username,'global');
+    if(fn==='submitScore')return LeagueBackend.submitRound(body);
+    if(fn==='getLeague')return LeagueBackend.getView(body.username,'league');
+    if(fn==='getLeaderboard')return LeagueBackend.getView(body.username,'global');
     throw new Error('Bilinmeyen bulut işlemi');
 }
 // Tek gönderim kuyruğu; yeni turlar eklenirken önceki kayıtlar silinmez.
@@ -338,12 +338,13 @@ ${ring(pts)}
         if (!r) return;
         if (r.storageFull) line.innerHTML = `${Ico.html('info', 16)} Depolama dolu; turun sunucuya gönderilmek üzere kaydedilemedi.`;
         else if (r.offline) line.innerHTML = `${Ico.html('wifioff', 16)} Turun cihazda kaydedildi; sunucuya gönderilmeyi bekliyor.`;
-        else line.innerHTML = `${Ico.html('medal', 16)} Lig sıran: <b>#${r.rank}</b> <span class="mut">${r.totalPoints != null ? '· ' + r.totalPoints + ' toplam puan' : ''}</span>`;
+        else line.innerHTML = `${Ico.html('medal', 16)} Lig sıran: <b>#${r.rank}</b> <span class="mut">${r.totalPoints != null ? '· ' + r.totalPoints + ' haftalık puan' : ''}</span>`;
     });
 }
 
 // ---------- Supabase lig ve genel sıralama ----------
 let boardBusy=false,boardAgain=false,boardScope='league',liveStop=null,liveState='CLOSED',refreshTimer=0,pollTimer=0;
+let boardHealthy=false;
 const boardVisible=()=>g('cloze-page')?.classList.contains('active') && !g('cz-boardview').hidden && !document.hidden;
 function scheduleBoard() {
     if(!boardVisible())return;
@@ -359,7 +360,7 @@ function startLiveBoard() {
         liveState=state;League.status(g('cz-board'),state);
     });
     // WebSocket geçici olarak engellendiğinde yalnız açık tablo için kontrollü yedek sorgu.
-    pollTimer=setInterval(()=>{if(liveState!=='SUBSCRIBED')scheduleBoard();},20000);
+    pollTimer=setInterval(()=>{if(liveState!=='SUBSCRIBED' || !boardHealthy)scheduleBoard();},20000);
 }
 async function loadBoard(force) {
     if(!boardVisible())return;
@@ -370,10 +371,11 @@ async function loadBoard(force) {
     try {
         await flushPending();
         if(!boardVisible() || u!==me() || scope!==boardScope)return;
-        await League.render(g('cz-board'),u,api,{scope,liveState,
+        const result=await League.render(g('cz-board'),u,api,{scope,liveState,
             onRefresh:()=>loadBoard(true),
             onScopeChange:next=>{if(next===boardScope)return;boardScope=next;League.invalidate(g('cz-board'));loadBoard(true);}
         });
+        if(result && u===me() && scope===boardScope)boardHealthy=result.source==='supabase';
     } catch { /* Ağ/Realtime kopması quiz arayüzünü kilitlemez. */ }
     finally {boardBusy=false;if(boardAgain){boardAgain=false;scheduleBoard();}}
 }
@@ -387,6 +389,7 @@ function showTab(which) {
 }
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{
+    SupabaseLeague.flushScores();
     stopLiveBoard();League.invalidate(g('cz-board'));
     if(S && S.user!==me() && g('cloze-page')?.classList.contains('active')){start();showTab('quiz');}
     flushPending();if(boardVisible())loadBoard(true);

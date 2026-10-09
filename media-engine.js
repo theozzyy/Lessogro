@@ -1,23 +1,13 @@
 /* Lessogro Medya Motoru
-   Katalog -> sabit bg/video; yerel konu resmi -> harici resim -> sessiz video.
-   CSS tema ve yerel resim hiçbir harici isteğin sonucunu beklemez. */
+   Katalog -> konuya ait CDN fotoğrafı -> sessiz video. Yerel medya dosyası yok.
+   CSS ders teması hiçbir harici isteğin sonucunu beklemez. */
 (() => {
     'use strict';
     const catalog=window.StudyMediaCatalog || {}, states=new WeakMap(), targets=new WeakMap();
-    const tracked=new Set(), owners=new Map(), failed=new Set(), metadataTasks=new Map();
+    const tracked=new Set(), owners=new Map(), failed=new Set();
     const byId=new Map(StudyBank.facts.map(f=>[f.id,f.key]));
     const TIMEOUT=8000, motion=matchMedia('(prefers-reduced-motion: reduce)');
     let badgeId=0, scheduled=0;
-    const metadataQueue=[];let metadataActive=0;
-    function limitedMetadata(fn) {
-        return new Promise(resolve=>{metadataQueue.push({fn,resolve});pumpMetadata();});
-    }
-    function pumpMetadata() {
-        while(metadataActive<3 && metadataQueue.length) {
-            const {fn,resolve}=metadataQueue.shift();metadataActive++;
-            Promise.resolve().then(fn).then(resolve,()=>resolve(null)).finally(()=>{metadataActive--;pumpMetadata();});
-        }
-    }
     const keyOf=n=>String(n.contentKey || n.key || byId.get(n.id) || 'user-'+n.id);
     const alive=s=>!s.disposed && states.get(s.img)===s;
     const safeUrl=value=>{
@@ -109,96 +99,62 @@
         }
         s.panel.replaceChildren(...children);
     }
-    const localCredit={author:'Lessogro',provider:'Lessogro',license:'Konuya özel çizim'};
+    const localCredit={provider:'Lessogro',license:'CSS ders teması'};
     function local(s) {
         if(!alive(s))return;
-        let url='';try{url=StudyVisuals.url(s.note,{quiz:s.quiz,landscape:s.landscape});}catch{}
-        s.img.onerror=()=>{
-            if(!alive(s))return;s.img.hidden=true;s.root.dataset.mediaState='theme';
-            if(!s.video?.classList.contains('media-ready') && !s.photo?.classList.contains('media-ready'))
-                credit(s,{provider:'Lessogro',license:'Ders teması'});
-        };
-        s.img.onload=()=>{if(alive(s))s.root.dataset.mediaState='ready';};
-        if(url){s.img.src=url;s.img.hidden=false;}else s.img.hidden=true;
-        s.img.classList.add('media-fallback');s.img.classList.remove('source-illustration','topic-visual');
-        if(!s.video?.classList.contains('media-ready'))credit(s,localCredit);
-        s.root.dataset.mediaState='ready';
+        s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
+        s.img.classList.add('media-fallback');s.root.dataset.mediaState='theme';
+        if(!s.video?.classList.contains('media-ready') && !s.photo?.classList.contains('media-ready'))
+            credit(s,localCredit,s.note.course+' için renk teması');
     }
-    // Atıf bilgisi fotoğraf seçmez veya bg adresini değiştirmez.
-    function metadata(meta) {
-        if(!meta?.file)return Promise.resolve(meta);
-        const name=meta.file;
-        if(metadataTasks.has(name))return metadataTasks.get(name);
-        const task=limitedMetadata(async()=>{
-            const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),TIMEOUT);
-            try {
-                const query=new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',
-                    prop:'imageinfo',titles:'File:'+name,iiprop:'extmetadata',
-                    iiextmetadatafilter:'Artist|LicenseShortName|LicenseUrl',iiextmetadatalanguage:'en'});
-                const res=await fetch('https://commons.wikimedia.org/w/api.php?'+query,{signal:controller.signal,credentials:'omit'});
-                if(!res.ok)return meta;
-                const data=await res.json(), extra=data.query?.pages?.[0]?.imageinfo?.[0]?.extmetadata;
-                if(!extra)return meta;
-                return {...meta,author:cleanArtist(extra.Artist?.value) || meta.author,
-                    license:cleanLicense(extra.LicenseShortName?.value || meta.license),
-                    licenseUrl:safeUrl(extra.LicenseUrl?.value) || meta.licenseUrl};
-            } catch {return meta;}finally{clearTimeout(timer);}
-        });
-        metadataTasks.set(name,task);return task;
-    }
-    function photoFor(s) {
-        const e=s.entry;
-        if(e) {
-            // Soru sırasında cevap başlığını/etiketlerini göstermeyen sabit varyant.
-            const bg=s.quiz?(s.landscape?e.quizLandscapeBg:e.quizBg):
-                s.landscape && e.bg===e.fallback?e.quizLandscapeBg:e.bg;
-            return {url:bg,meta:s.quiz?localCredit:e.attribution,
-                local:!external(safeUrl(bg)),fit:s.quiz?'contain':e.fit,context:s.quiz?'':e.context};
+    async function photoFor(s) {
+        if(s.entry) {
+            const resolved=await StudyMediaSources.resolve(s.entry,s.key,()=>s.root.classList.contains('active-reel')?2:visible(s)?1:0);
+            if(resolved){s.note.bg=resolved.url;return {url:resolved.url,meta:resolved.attribution,fit:resolved.fit};}
+            return null;
         }
-        const url=s.note.bg || s.note.img;
-        return {url,meta:s.note.mediaAttribution || {provider:'Paylaşan kullanıcı',license:'Paylaşım görseli'},
-            local:false,fit:s.note.mediaFit || 'cover'};
+        const url=safeUrl(s.note.bg || s.note.img);
+        // Eski cihaz verisinden gelen assets/media yolları yeniden istenmez.
+        if(!url || /\/assets\/media\//i.test(url))return null;
+        return {url,meta:s.note.mediaAttribution || {provider:'Paylaşan kullanıcı',license:'Paylaşım görseli'},fit:'cover'};
     }
-    function showPhoto(s) {
-        if(!alive(s) || !s.started)return;
-        s.cancelPhoto?.();
-        const photo=photoFor(s), url=safeUrl(photo.url);
-        if(!url || failed.has(url) || !own(url,s.key))return;
+    async function showPhoto(s) {
+        if(!alive(s) || !s.started || s.quiz)return;
+        s.cancelPhoto?.();const generation=++s.version;
+        const photo=await photoFor(s);
+        if(!alive(s) || generation!==s.version || !photo)return;
+        const url=safeUrl(photo.url);if(!url || failed.has(url) || !own(url,s.key))return;
         if(!s.photo) {
             s.photo=document.createElement('img');s.photo.className='media-photo';s.photo.alt='';
-            s.photo.setAttribute('aria-hidden','true');s.photo.decoding='async';
+            s.photo.setAttribute('aria-hidden','true');s.photo.decoding='async';s.photo.hidden=true;
             s.img.insertAdjacentElement('afterend',s.photo);
         }
-        const image=s.photo, generation=++s.version;
-        let timer, settled=false;
+        const image=s.photo;let timer,settled=false;
         const cancel=()=>{clearTimeout(timer);image.onload=null;image.onerror=null;};
         const fail=()=>{
             if(settled || !alive(s) || generation!==s.version)return;
-            settled=true;cancel();failed.add(url);image.classList.remove('media-ready');
-            image.removeAttribute('src');s.primaryMeta=null;local(s);
+            settled=true;cancel();failed.add(url);StudyMediaSources.invalidate(s.key);
+            image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');s.primaryMeta=null;local(s);
         };
         s.cancelPhoto=()=>{settled=true;cancel();};
-        image.classList.remove('media-ready');image.loading='eager'; // Yakın kartlar IO tarafından zaten seçildi.
-        image.style.objectFit=photo.fit || 'cover';
+        image.classList.remove('media-ready');image.hidden=false;image.loading='lazy';image.style.objectFit=photo.fit || 'cover';
         image.onload=async()=>{
             if(settled || !alive(s) || generation!==s.version)return;
             if(!image.naturalWidth){fail();return;}
-            try {if(image.decode)await image.decode();}catch{fail();return;}
+            try{if(image.decode)await image.decode();}catch{fail();return;}
             if(settled || !alive(s) || generation!==s.version)return;
-            settled=true;cancel();
-            // Daha sonra ağ/çözümleme hatası oluşursa da alttaki yerel katman korunur.
-            image.onerror=()=>{if(alive(s) && generation===s.version){s.version++;failed.add(url);image.classList.remove('media-ready');s.primaryMeta=null;local(s);}};
-            requestAnimationFrame(()=>{if(alive(s) && generation===s.version)image.classList.add('media-ready');});
+            settled=true;cancel();image.hidden=false;
+            image.onerror=()=>{
+                if(!alive(s) || generation!==s.version)return;
+                s.version++;failed.add(url);StudyMediaSources.invalidate(s.key);
+                image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');s.primaryMeta=null;local(s);
+            };
+            requestAnimationFrame(()=>requestAnimationFrame(()=>{
+                if(alive(s) && generation===s.version){image.classList.add('media-ready');s.root.dataset.mediaState='ready';}
+            }));
             s.primaryMeta=photo.meta || localCredit;
-            if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta,photo.context);
-            s.root.classList.toggle('media-art',!!photo.local);
-            if(photo.meta?.file)metadata(photo.meta).then(meta=>{
-                if(alive(s) && generation===s.version) {
-                    s.primaryMeta=meta || photo.meta;if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta,photo.context);
-                }
-            });
+            if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta);
         };
-        // Bu katman başarısız olsa dahi daima hazır tema/yerel SVG ekranda kalır.
         image.onerror=fail;timer=setTimeout(fail,TIMEOUT);image.src=url;
     }
     function visible(s) {
@@ -301,7 +257,7 @@
         root.classList.add('media-surface');root.style.background=entry?.gradient || note.gradient ||
             'radial-gradient(ellipse at 35% 20%,#30506e,transparent 70%),linear-gradient(140deg,#243848,#142332)';
         img.loading=options.lazy===false?'eager':'lazy';img.decoding='async';
-        img.alt=s.quiz?note.course+' için konu çizimi':(entry?.topic || note.topic || note.course)+' ile ilgili görsel';
+        img.alt=s.quiz?note.course+' için ders teması':(entry?.topic || note.topic || note.course)+' ile ilgili görsel';
         makeBadge(s);local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
@@ -332,7 +288,7 @@
             (!r.oldValue || ['active-reel','paused'].some(c=>r.oldValue.split(/\s+/).includes(c)!==r.target.classList.contains(c)))))schedule();
     }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class'],attributeOldValue:true});
     window.addEventListener('online',()=>{
-        failed.clear();metadataTasks.clear();
+        failed.clear();
         for(const s of tracked)if(visible(s) && s.started){showPhoto(s);s.videoFailed=false;}
         schedule();
     });

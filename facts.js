@@ -1,6 +1,18 @@
 /* Lessogro — facts.js  (ders verisi + her bilgiye özel, konuyla ilgili görsel) */
-/* Her kartın sabit bg/video alanı media-catalog.js tarafından konu kimliğiyle eklenir. */
-const FACTS_VERSION = 9;
+/* CDN örnekleri aşağıda; diğer kartların kendi kavram sorgusu media-catalog.js ile eklenir. */
+const FACTS_VERSION = 10;
+
+// Dosya URL'si + açık lisans + gerçek kaynak birlikte tanımlanır.
+// Yeni eşlemeleri içerik kimliğiyle ekleyin; genel/rastgele fotoğraf URL'si kullanmayın.
+window.LessogroMediaExamples={
+    'legacy-10000':{topic:'Kaime',englishTitle:'Kaime'},
+    'legacy-10011':{
+        topic:'Mariana Çukuru',englishTitle:'Mariana Trench',fit:'contain',
+        bg:'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mariana_trench.png/1280px-Mariana_trench.png',
+        attribution:{provider:'Wikimedia Commons',author:'astrobob',license:'CC BY-SA 4.0',
+            source:'https://commons.wikimedia.org/wiki/File:Mariana_trench.png',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+    }
+};
 
 const baseFacts = [
     { course: "Tarih", author: "tarih_arsivi", img: null, blank: "Kaime", wrong: ["Sikke", "Akçe", "Kuruş"], text: "Osmanlı'da ilk kağıt para (Kaime) Sultan Abdülmecid döneminde basılmıştır." },
