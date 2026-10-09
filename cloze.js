@@ -1,4 +1,4 @@
-/* Lessogro v23 — Boşluk Doldurma + 4 Şıklı Test + Puan Sistemi + Lig + Sikke.
+/* Lessogro v26 — Test + Lig + Sikke + sıcak akustik ses DNA'sı ve zengin efektler.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 6, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -38,6 +38,8 @@ function coinIcon(prefix) {
 const SVG = (p) => `<svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 const ICON_OFF = SVG('<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>');
 const ICON_ON = SVG('<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>');
+const ICON_MUSIC = SVG('<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>');
+const MUSIC_BUTTON_CONTENT = ICON_MUSIC.replace('<svg ', '<svg class="focus-music-icon" aria-hidden="true" ') + '<span class="focus-music-dot" aria-hidden="true"></span>';
 
 const MASCOT = `<svg id="cz-mascot" class="cz-mascot" viewBox="0 0 120 120" role="img" aria-label="Lessogro maskotu">
 <ellipse cx="60" cy="112" rx="28" ry="5" fill="rgba(0,0,0,.4)"/>
@@ -52,7 +54,7 @@ const MASCOT = `<svg id="cz-mascot" class="cz-mascot" viewBox="0 0 120 120" role
 const MARKUP = `<div class="cz-wrap">
 <div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
-<div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><button id="cz-snd" class="cz-snd" aria-label="Sesi aç/kapat"></button></div>
+<div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><button type="button" id="cz-snd" class="cz-snd cz-audio-btn" aria-label="Efektleri aç" aria-pressed="false"></button><button type="button" id="cz-music" class="cz-music" aria-label="Müziği kapat" aria-pressed="true">${MUSIC_BUTTON_CONTENT}</button></div>
 <div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">50</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
 <div class="cz-stage">${MASCOT}
 <div id="cz-play"><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
@@ -166,8 +168,11 @@ async function useHint() {
             } };
         });
         if (S !== round || S.q !== q || owner !== economyOwner()) return;
-        if (outcome.ok) economyNotice((q.kind === 'mc' ? 'İki yanlış seçenek elendi.' : q.hintPositions.length + ' doğru harf yerleştirildi.')
-            + ' −10 Sikke.' + (outcome.persistent ? '' : ' Bakiye bu oturumda korunuyor; kalıcı depolama kullanılamıyor.'), 6000);
+        if (outcome.ok) {
+            sfx('coin'); sfx('hint');
+            economyNotice((q.kind === 'mc' ? 'İki yanlış seçenek elendi.' : q.hintPositions.length + ' doğru harf yerleştirildi.')
+                + ' −10 Sikke.' + (outcome.persistent ? '' : ' Bakiye bu oturumda korunuyor; kalıcı depolama kullanılamıyor.'), 6000);
+        }
         else if (lack) economyNotice('Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.');
         else if (outcome.reason === 'storage') economyNotice('İpucu şu anda uygulanamadı; tekrar deneyebilirsin.', 5000);
     } finally { hintBusy = false; refreshWallet(); }
@@ -217,8 +222,11 @@ function startAd() {
         });
         if (adJob !== job) return;
         closeAd();
-        if (outcome.ok) economyNotice('Reklam izlendi! +10 Sikke kazanıldı.'
-            + (outcome.persistent ? '' : ' Bakiye bu oturumda korunuyor; kalıcı depolama kullanılamıyor.'), 6000);
+        if (outcome.ok) {
+            sfx('coin');
+            economyNotice('Reklam izlendi! +10 Sikke kazanıldı.'
+                + (outcome.persistent ? '' : ' Bakiye bu oturumda korunuyor; kalıcı depolama kullanılamıyor.'), 6000);
+        }
         else economyNotice('Simülasyon tamamlanamadı; tekrar deneyebilirsin.', 5000);
     }, SIKKE.adMs);
 }
@@ -237,32 +245,516 @@ window.addEventListener('storage', event => {
     if (event.key === null || event.key === walletKey(economyOwner())) refreshWallet();
 });
 
-// ---------- Ses: Web Audio (harici dosya yok). Sessiz modda hiçbiri çalmaz ----------
-let ac = null;
-function sfx(kind) {
-    if (typeof isMuted !== 'undefined' && isMuted) return;
-    try {
-        ac = ac || new (window.AudioContext || window.webkitAudioContext)();
-        if (ac.state === 'suspended') ac.resume();
-        const t0 = ac.currentTime;
-        const tone = (f, at, d, type = 'sine', v = .2, f2) => {
-            const o = ac.createOscillator(), gn = ac.createGain();
-            o.type = type; o.frequency.setValueAtTime(f, t0 + at);
-            if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + at + d);
-            gn.gain.setValueAtTime(.0001, t0 + at);
-            gn.gain.exponentialRampToValueAtTime(v, t0 + at + .02);
-            gn.gain.exponentialRampToValueAtTime(.0001, t0 + at + d);
-            o.connect(gn); gn.connect(ac.destination); o.start(t0 + at); o.stop(t0 + at + d + .05);
-        };
-        if (kind === 'ok') { tone(784, 0, .16, 'triangle'); tone(1175, .13, .32, 'triangle'); }        // ding-ding
-        else if (kind === 'bad') tone(190, 0, .3, 'triangle', .25, 130);                                // düt
-        else if (kind === 'key') tone(660, 0, .05, 'sine', .06);
-        else if (kind === 'win') {
-            [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .12, .26, 'triangle', .2));
-            [523, 659, 784, 1047].forEach(f => tone(f, .55, .8, 'sine', .1));
+// ---------- v27: yalnız ana akışta, bağımsız kart parçaları ve ayrı efekt kanalı ----------
+const FocusAudio = (() => {
+    const PREF_KEY = 'Lessogro_AudioPrefs_v1';
+    const Context = window.AudioContext || window.webkitAudioContext;
+    const supported = !!Context;
+    const FALLBACK_DNA = Object.freeze({ id:'acoustic-fallback', seed:1, root:36, scale:[0,2,4,5,7,9,11],
+        mode:'major', bpm:56, stepSeconds:60/56/2, stepsPerBar:8, progression:[0,5,3,4],
+        voicing:[0,2,4,6], arp:[0,null,null,null,null,null,2,null], rhythm:[.55,0,0,0,0,0,.45,0],
+        wave:'sine', padWave:'sine', cutoff:900, swing:.04, attack:1.7, detune:0, release:2.8,
+        timbre:'piano', pianoAttack:.06, pianoRelease:4, stringsAttack:1.7, stringRelease:2.8,
+        pianoColor:.45, stringBrightness:.35, padDepth:.24, pan:0, phraseBars:4,
+        leadLow:52, leadHigh:76, chordLow:45, chordHigh:72, bassLow:34, bassHigh:52,
+        leadOctave:12, leadDensity:.375, stepsPerChord:16, layerStyle:'mixed',
+        instrumentPalette:['piano','strings','piano','piano','strings','piano','piano','strings'],
+        accentPattern:[1,.7,.8,.7,1,.7,.8,.7] });
+    function describeSound(fact, seed) {
+        try { return window.LessogroSoundDNA?.describe(fact, seed) || fallbackSound(fact, seed); }
+        catch { return fallbackSound(fact, seed); } // DNA modülü olmasa da quiz ve efektler çalışır.
+    }
+    function fallbackSound(fact, seed) {
+        // CDN gerektirmeyen veri modülü eksikse de farklı ziyaretler tek melodiye kilitlenmez.
+        const identity = JSON.stringify([fact.key || fact.contentKey || '', fact.text || fact.explanation || '', seed]);
+        return { ...FALLBACK_DNA, id:'fallback:' + identity, seed, root:36 + seed % 12,
+            stepSeconds:60 / (48 + seed % 30) / 2, cutoff:760 + seed % 650,
+            progression:seed & 1 ? [0,4,1,5] : [5,2,4,0] };
+    }
+    let prefs = {};
+    try { prefs = JSON.parse(StudyStorage.getItem(PREF_KEY)) || {}; } catch { }
+    let musicEnabled = typeof prefs.music === 'boolean' ? prefs.music : true;
+    if (typeof prefs.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !prefs.effects;
+    let ctx = null, musicBus = null, fxBus = null, musicFilter = null, suspendPending = null;
+    let roomImpulse = null, roomNodes = null;
+    let unlocked = false, frozen = false, mediaPaused = false, flowActive = false, revision = 0, fxEpoch = 0;
+    let timer = 0, idleTimer = 0, lastTap = -Infinity;
+    let desiredDNA = null, selectedIdentity = '', currentLayer = null, lastDNA = null, visit = 0;
+    const fxVoices = new Set();
+    const visible = () => !document.hidden && !frozen;
+    const effectsEnabled = () => typeof isMuted === 'undefined' || !isMuted;
+    const mainFlowVisible = () => !!g('reels-page')?.classList.contains('active')
+        && !g('single-note-modal')?.classList.contains('active')
+        && (!g('setup-page') || g('setup-page').style.display === 'none');
+    const wantsMusic = () => supported && musicEnabled && flowActive && mainFlowVisible()
+        && !!desiredDNA && !mediaPaused && visible() && unlocked;
+    const hz = midi => 440 * Math.pow(2, (midi - 69) / 12);
+    function persist() {
+        StudyStorage.setItem(PREF_KEY, JSON.stringify({ music:musicEnabled, effects:effectsEnabled() }));
+    }
+    function sync() {
+        const playing = wantsMusic() && ctx?.state === 'running' && !!timer;
+        [g('focus-music-btn')].filter(Boolean).forEach(button => {
+            button.disabled = !supported;
+            button.setAttribute('aria-pressed', String(musicEnabled && supported));
+            button.classList.toggle('is-paused', !!musicEnabled && !playing);
+            button.title = !supported ? 'Bu tarayıcı Web Audio desteklemiyor.' : !musicEnabled ? 'Ana akış müziğini aç'
+                : playing ? 'Ana akış müziğini kapat' : !mainFlowVisible() ? 'Müzik yalnız ana akışta çalar.'
+                : 'Müzik bekliyor; devam etmek için ekrana dokun.';
+            button.setAttribute('aria-label', !musicEnabled ? 'Müziği aç' : 'Müziği kapat');
+        });
+        const sound = effectsEnabled(), button = g('cz-snd');
+        if (button) {
+            button.innerHTML = sound ? ICON_ON : ICON_OFF;
+            button.setAttribute('aria-pressed', String(sound));
+            button.setAttribute('aria-label', sound ? 'Efektleri kapat' : 'Efektleri aç');
+            button.title = sound ? 'Efektleri kapat' : 'Efektleri aç';
         }
-    } catch (e) { }
-}
+        if (g('icon-muted')) g('icon-muted').style.display = sound ? 'none' : 'inline';
+        if (g('icon-unmuted')) g('icon-unmuted').style.display = sound ? 'inline' : 'none';
+        if (g('mute-btn')) {
+            g('mute-btn').setAttribute('aria-pressed', String(sound));
+            g('mute-btn').setAttribute('aria-label', sound ? 'Efektleri kapat' : 'Efektleri aç');
+            g('mute-btn').title = sound ? 'Efektleri kapat' : 'Efektleri aç';
+        }
+    }
+    function ensure() {
+        if (!supported || !unlocked || !visible()) return false;
+        if (ctx && ctx.state !== 'closed') return true;
+        try {
+            if (ctx) { stopMusic(); clearVoices(fxVoices); fxEpoch++; }
+            ctx = new Context(); acousticWaves.clear(); roomImpulse = null; roomNodes = null;
+            const master = ctx.createGain(), limiter = ctx.createDynamicsCompressor();
+            master.gain.value = .65;
+            limiter.threshold.value = -16; limiter.knee.value = 12; limiter.ratio.value = 3;
+            limiter.attack.value = .008; limiter.release.value = .25;
+            musicBus = ctx.createGain(); musicBus.gain.value = 0;
+            fxBus = ctx.createGain(); fxBus.gain.value = .5;
+            musicFilter = ctx.createBiquadFilter(); musicFilter.type = 'lowpass';
+            musicFilter.frequency.value = 1900; musicFilter.Q.value = .45;
+            musicFilter.connect(musicBus); musicBus.connect(master); fxBus.connect(master);
+            master.connect(limiter); limiter.connect(ctx.destination);
+            // Yankı yalnız çalınan kart için kurulur; sonraki karta kuyruğu taşınmaz.
+            ctx.onstatechange = () => {
+                if (ctx.state !== 'running') stopTimer();
+                else if (wantsMusic()) startMusic();
+                else { stopMusic(); if (!visible()) suspend(); }
+                sync();
+            };
+            return true;
+        } catch { ctx = null; sync(); return false; }
+    }
+    function voice(frequency, at, duration, volume, type, bus, collection, attack = .02, target, detune = 0) {
+        if (collection.size >= (collection === fxVoices ? 40 : 32)) return;
+        const oscillator = ctx.createOscillator(), gain = ctx.createGain();
+        const item = { oscillator, gain };
+        oscillator.type = type; oscillator.frequency.setValueAtTime(frequency, at);
+        oscillator.detune.value = detune;
+        if (target) oscillator.frequency.exponentialRampToValueAtTime(target, at + duration);
+        gain.gain.setValueAtTime(.0001, at);
+        gain.gain.exponentialRampToValueAtTime(volume, at + Math.min(attack, duration * .45));
+        gain.gain.exponentialRampToValueAtTime(.0001, at + duration);
+        oscillator.connect(gain); gain.connect(bus); collection.add(item);
+        oscillator.onended = () => {
+            oscillator.disconnect(); gain.disconnect(); collection.delete(item);
+        };
+        oscillator.start(at); oscillator.stop(at + duration + .025);
+    }
+    function clearVoices(collection) {
+        for (const item of collection) {
+            item.oscillator.onended = null;
+            try { item.oscillator.stop(); } catch { }
+            try { item.oscillator.disconnect(); item.gain.disconnect(); } catch { }
+            for (const node of item.nodes || []) { try { node.disconnect(); } catch { } }
+        }
+        collection.clear();
+    }
+    // ---------- Akustik benzeri tınılar: tek oscillator içinde yumuşak harmonikler ----------
+    const acousticWaves = new Map();
+    function acousticWave(kind, dna) {
+        const colour = kind === 'piano' ? (dna.pianoColor ?? .45) : (dna.stringBrightness ?? .35);
+        const bucket = Math.max(0, Math.min(7, Math.round(colour * 12)));
+        const key = kind + ':' + bucket;
+        if (acousticWaves.has(key)) return acousticWaves.get(key);
+        const real = new Float32Array(9), imag = new Float32Array(9), shade = bucket / 7;
+        const harmonics = kind === 'piano'
+            ? [1, .22 + shade * .17, .11, .055, .026, .012, .005, .002]
+            : [1, .28 + shade * .12, .17, .085, .037, .017, .007, .003];
+        harmonics.forEach((weight, index) => { imag[index + 1] = weight; });
+        // Varsayılan normalizasyon dalganın tepe değerini 1 ile sınırlar.
+        const wave = ctx.createPeriodicWave(real, imag);
+        acousticWaves.set(key, wave); return wave;
+    }
+    function createRoomImpulse() {
+        const length = Math.ceil(ctx.sampleRate * 1.8), buffer = ctx.createBuffer(2, length, ctx.sampleRate);
+        for (let channel = 0; channel < 2; channel++) {
+            const data = buffer.getChannelData(channel);
+            let state = (0x7134ac19 + channel * 0x9e3779b9) >>> 0, smooth = 0;
+            for (let index = 0; index < length; index++) {
+                state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+                const noise = state / 2147483648 - 1;
+                smooth = smooth * .86 + noise * .14;
+                const remaining = 1 - index / length;
+                const onset = Math.min(1, index / (ctx.sampleRate * .018));
+                data[index] = smooth * remaining * remaining * remaining * onset;
+            }
+            // İlk yansımalar küçük, yayılmış kümeler; ayrı vuruş/klik sesi oluşturmaz.
+            [.027, .049, .078, .119].forEach((seconds, reflection) => {
+                const offset = Math.floor((seconds + channel * .002) * ctx.sampleRate);
+                for (let tap = 0; tap < 32; tap++) data[offset + tap] +=
+                    Math.sin(tap / 31 * Math.PI) * .03 / (reflection + 1);
+            });
+        }
+        return buffer;
+    }
+    function foldPitch(note, low, high) {
+        while (note > high) note -= 12;
+        while (note < low) note += 12;
+        return note;
+    }
+    function warmVoice(layer, midi, at, hold, level, kind, role = 'lead') {
+        if (layer.voices.size >= 24 || layer.disposed) return;
+        const dna = layer.dna, oscillator = ctx.createOscillator(), gain = ctx.createGain();
+        const toneFilter = ctx.createBiquadFilter(); toneFilter.type = 'lowpass'; toneFilter.Q.value = .38;
+        const item = { oscillator, gain, nodes:[toneFilter] };
+        oscillator.setPeriodicWave(acousticWave(kind, dna));
+        oscillator.frequency.setValueAtTime(hz(midi), at);
+        oscillator.detune.value = dna.detune * .5;
+        const attack = kind === 'piano' ? (dna.pianoAttack ?? .06)
+            : role === 'lead' ? Math.min(.28, dna.stringsAttack ?? 1.7) : (dna.stringsAttack ?? 1.7);
+        const release = kind === 'piano' ? (dna.pianoRelease ?? 4) : (dna.stringRelease ?? 2.8);
+        const end = at + attack + (kind === 'piano' ? 0 : hold) + release;
+        gain.gain.setValueAtTime(0, at);
+        gain.gain.linearRampToValueAtTime(level * .22, at + attack * .35);
+        gain.gain.linearRampToValueAtTime(level, at + attack);
+        if (kind === 'piano') {
+            gain.gain.exponentialRampToValueAtTime(level * .22, at + attack + release * .52);
+        } else {
+            gain.gain.linearRampToValueAtTime(level * .86, at + attack + hold * .75);
+            gain.gain.linearRampToValueAtTime(level * .78, at + attack + hold);
+        }
+        gain.gain.exponentialRampToValueAtTime(.00001, end - .03);
+        gain.gain.linearRampToValueAtTime(0, end);
+        const cutoff = dna.cutoff;
+        toneFilter.frequency.setValueAtTime(Math.min(2100, cutoff * (kind === 'piano' ? 1.3 : 1.12)), at);
+        toneFilter.frequency.exponentialRampToValueAtTime(Math.max(430, cutoff * .72), end);
+        oscillator.connect(toneFilter); toneFilter.connect(gain); gain.connect(layer.filter);
+        layer.voices.add(item);
+        oscillator.onended = () => {
+            oscillator.disconnect(); toneFilter.disconnect(); gain.disconnect(); layer.voices.delete(item);
+        };
+        oscillator.start(at); oscillator.stop(end + .012);
+    }
+    // ---------- Tek bağımsız kart katmanı: eski notalar ve yankı anında kesilir ----------
+    function degreeNote(dna, degree, octave = 12) {
+        const count = dna.scale.length, index = ((degree % count) + count) % count;
+        return dna.root + dna.scale[index] + 12 * Math.floor(degree / count) + octave;
+    }
+    function disposeLayer(layer) {
+        if (!layer || layer.disposed) return;
+        layer.disposed = true;
+        try { layer.gain.gain.cancelScheduledValues(ctx.currentTime); layer.gain.gain.setValueAtTime(0, ctx.currentTime); } catch { }
+        clearVoices(layer.voices);
+        for (const node of layer.nodes) { try { node.disconnect(); } catch { } }
+    }
+    function clearMusicLayers() {
+        disposeLayer(currentLayer); currentLayer = null;
+    }
+    function destroyRoom() {
+        if (!roomNodes) return;
+        // Kaynak kesilse bile Convolver kuyruğu sürebilir: ıslak çıkışı ve işlemciyi ayır.
+        try { roomNodes.wet.gain.cancelScheduledValues(ctx.currentTime); roomNodes.wet.gain.setValueAtTime(0, ctx.currentTime); } catch { }
+        try { musicFilter.disconnect(roomNodes.room); } catch { }
+        for (const node of Object.values(roomNodes)) { try { node.disconnect(); } catch { } }
+        try { roomNodes.room.buffer = null; } catch { }
+        roomNodes = null;
+    }
+    function createRoom() {
+        destroyRoom();
+        try {
+            const room = ctx.createConvolver(), roomFilter = ctx.createBiquadFilter(), wet = ctx.createGain();
+            if (!roomImpulse) roomImpulse = createRoomImpulse();
+            room.normalize = true; room.buffer = roomImpulse;
+            roomFilter.type = 'lowpass'; roomFilter.frequency.value = 1350; roomFilter.Q.value = .4;
+            wet.gain.value = .12;
+            roomNodes = { room, roomFilter, wet };
+            musicFilter.connect(room); room.connect(roomFilter); roomFilter.connect(wet); wet.connect(musicBus);
+        } catch { destroyRoom(); /* Kuru ses yolu çalışmaya devam eder. */ }
+    }
+    function stopTimer() { clearInterval(timer); timer = 0; }
+    function stopMusic() {
+        stopTimer();
+        if (ctx && musicBus) {
+            try { musicBus.gain.cancelScheduledValues(ctx.currentTime); musicBus.gain.setValueAtTime(0, ctx.currentTime); } catch { }
+        }
+        clearMusicLayers(); destroyRoom();
+    }
+    function createLayer(dna) {
+        const now = ctx.currentTime, gain = ctx.createGain(), filter = ctx.createBiquadFilter();
+        filter.type = 'lowpass'; filter.Q.value = .45;
+        filter.frequency.setValueAtTime(dna.cutoff, now); gain.gain.value = 1;
+        const nodes = [filter, gain];
+        if (ctx.createStereoPanner) {
+            const pan = ctx.createStereoPanner(); pan.pan.value = dna.pan;
+            filter.connect(pan); pan.connect(gain); nodes.push(pan);
+        } else filter.connect(gain);
+        gain.connect(musicFilter);
+        // Her ziyaret sıfırıncı adımla başlar. Önceki kartın fazı/akorları taşınmaz.
+        return { dna, gain, filter, nodes, voices:new Set(), disposed:false,
+            step:0, nextTime:now + .004, lastChordIndex:-1 };
+    }
+    function chordSteps(dna) { return dna.stepsPerChord || dna.stepsPerBar * 2; }
+    function chordDegree(layer) {
+        const chordIndex = Math.floor(layer.step / chordSteps(layer.dna));
+        return layer.dna.progression[chordIndex % layer.dna.progression.length];
+    }
+    function pad(layer, at) {
+        const dna = layer.dna, degree = chordDegree(layer), span = dna.stepSeconds * chordSteps(dna);
+        const kind = dna.layerStyle === 'piano' ? 'piano' : 'strings';
+        const hold = Math.max(.35, span - (dna.stringsAttack ?? 1.7) + .25);
+        const notes = dna.voicing.map(offset => foldPitch(degreeNote(dna, degree + offset),
+            dna.chordLow ?? 45, dna.chordHigh ?? 72));
+        const uniqueNotes = [...new Set(notes)];
+        const level = (.017 + (dna.padDepth ?? .24) * .013) / Math.sqrt(uniqueNotes.length);
+        const spread = kind === 'piano' ? .025 + variation(dna.seed, layer.step + 71) * .12 : .025;
+        uniqueNotes.forEach((note, index) => warmVoice(layer, note, at + index * spread, hold, level, kind, 'chord'));
+        const bass = foldPitch(degreeNote(dna, degree, 0), dna.bassLow ?? 34, dna.bassHigh ?? 52);
+        warmVoice(layer, bass, at, hold, .012, kind, 'chord');
+        layer.lastChordIndex = Math.floor(layer.step / chordSteps(dna));
+    }
+    function variation(seed, step) {
+        let value = Math.imul(seed ^ step, 0x45d9f3b);
+        value = Math.imul(value ^ (value >>> 16), 0x45d9f3b);
+        return ((value ^ (value >>> 16)) >>> 0) / 4294967296;
+    }
+    function scheduleLayer(layer, now) {
+        if (!layer || layer.disposed) return;
+        const dna = layer.dna;
+        if (layer.nextTime < now - .25) layer.nextTime = now + .004;
+        while (layer.nextTime < now + .25) {
+            const beat = layer.step % dna.stepsPerBar;
+            const bar = Math.floor(layer.step / dna.stepsPerBar), degree = chordDegree(layer);
+            if (Math.floor(layer.step / chordSteps(dna)) !== layer.lastChordIndex) pad(layer, layer.nextTime);
+            const arp = dna.arp[beat];
+            if (arp !== null && arp !== undefined && dna.rhythm[beat] > 0) {
+                const shade = variation(dna.seed, layer.step);
+                const phrase = Math.floor(bar / (dna.phraseBars || 4));
+                const contour = phrase % 3 === 1 ? -1 : 1;
+                const offset = contour * arp + (phrase % 3 === 2 ? 2 : 0);
+                const low = dna.leadLow ?? 52, high = Math.min(84, dna.leadHigh ?? 76);
+                const note = foldPitch(degreeNote(dna, degree + offset, dna.leadOctave ?? 12), low, high);
+                const at = Math.max(now + .003, layer.nextTime + (beat % 2 ? dna.swing * dna.stepSeconds : 0)
+                    + (shade - .5) * .024);
+                const accent = dna.accentPattern?.[beat] ?? 1;
+                const density = dna.leadDensity ?? .375;
+                const level = .029 * dna.rhythm[beat] * accent * (.94 + shade * .12)
+                    * (density > .6 ? .82 : 1) * (note >= 76 ? .8 : 1);
+                const kind = dna.layerStyle === 'piano' ? 'piano' : dna.layerStyle === 'strings' ? 'strings'
+                    : dna.instrumentPalette?.[beat] || dna.timbre || 'piano';
+                warmVoice(layer, note, at, .55 + shade * .65, level, kind);
+            }
+            layer.nextTime += dna.stepSeconds; layer.step++;
+        }
+    }
+    function schedule() {
+        if (!wantsMusic()) { stopMusic(); sync(); return; }
+        if (ctx?.state !== 'running') { stopTimer(); return; }
+        scheduleLayer(currentLayer, ctx.currentTime);
+    }
+    function startMusic() {
+        if (!wantsMusic() || ctx?.state !== 'running' || timer) return;
+        if (!currentLayer || currentLayer.dna.id !== desiredDNA.id) {
+            stopMusic(); createRoom(); currentLayer = createLayer(desiredDNA);
+        }
+        musicBus.gain.cancelScheduledValues(ctx.currentTime);
+        musicBus.gain.setValueAtTime(0, ctx.currentTime);
+        // Yalnız yeni sesin 4 ms güvenli başlangıcı; eski kartla karışan crossfade yok.
+        musicBus.gain.linearRampToValueAtTime(.52, ctx.currentTime + .004);
+        schedule();
+        if (wantsMusic() && currentLayer) timer = setInterval(schedule, 80);
+        sync();
+    }
+    function freshSeed() {
+        visit++;
+        let value;
+        try { const words = new Uint32Array(1); window.crypto.getRandomValues(words); value = words[0]; }
+        catch { value = Math.floor(Math.random() * 4294967296); }
+        return (value ^ Math.imul(visit, 0x9e3779b9)) >>> 0;
+    }
+    function differenceFromPrevious(dna) {
+        if (!lastDNA) return 9;
+        // Sadece seed/id değil, kulakta fark oluşturan bağımsız boyutlar karşılaştırılır.
+        return [dna.root % 12 !== lastDNA.root % 12, dna.mode !== lastDNA.mode,
+            dna.leadLow !== lastDNA.leadLow, dna.layerStyle !== lastDNA.layerStyle,
+            dna.texture !== lastDNA.texture, Math.abs(dna.bpm - lastDNA.bpm) >= 8,
+            dna.stepsPerChord !== lastDNA.stepsPerChord,
+            String(dna.progression) !== String(lastDNA.progression), String(dna.arp) !== String(lastDNA.arp)]
+            .reduce((score, changed) => score + Number(changed), 0);
+    }
+    function setFact(fact, options = {}) {
+        const valid = fact && typeof fact === 'object' && [fact.key, fact.contentKey, fact.id,
+            fact.text, fact.explanation, fact.question].some(value => String(value ?? '').trim());
+        if (!mainFlowVisible() || !valid) {
+            selectedIdentity = ''; desiredDNA = null; stopMusic(); reconcile(); return;
+        }
+        const identity = JSON.stringify([fact.key || fact.contentKey || fact.id || '',
+            fact.text || fact.explanation || fact.question || '', fact.course || '', fact.topic || '']);
+        if (identity === selectedIdentity && desiredDNA && !options.restart) return;
+        // flowActive henüz açılmamışsa gerçek ana akış kartını yalnız hazırlayabiliriz.
+        stopMusic();
+        let next = null, bestRank = -1;
+        for (let attempt = 0; attempt < 8; attempt++) {
+            const candidate = describeSound(fact, freshSeed()), score = differenceFromPrevious(candidate);
+            const distinctTexture = !lastDNA || (candidate.leadLow !== lastDNA.leadLow
+                && (candidate.layerStyle !== lastDNA.layerStyle || candidate.texture !== lastDNA.texture));
+            const rank = score + (distinctTexture ? 10 : 0);
+            if (rank > bestRank) { next = candidate; bestRank = rank; }
+            if (!lastDNA || (score >= 6 && distinctTexture)) break;
+        }
+        selectedIdentity = identity; desiredDNA = next; lastDNA = next;
+        reconcile();
+    }
+    function setFlowActive(active) {
+        const next = !!active && mainFlowVisible();
+        if (!next) {
+            flowActive = false; selectedIdentity = ''; desiredDNA = null;
+            ++revision; clearTimeout(idleTimer); stopMusic(); reconcile(); return;
+        }
+        if (flowActive) return;
+        flowActive = true; reconcile();
+    }
+
+    function suspend() {
+        stopTimer(); fxEpoch++; clearVoices(fxVoices);
+        if (ctx && musicBus) {
+            musicBus.gain.cancelScheduledValues(ctx.currentTime);
+            musicBus.gain.setValueAtTime(0, ctx.currentTime);
+        }
+        if (ctx && ctx.state !== 'closed' && !suspendPending) {
+            try {
+                const pending = ctx.suspend().catch(() => {});
+                suspendPending = pending;
+                pending.then(() => { if (suspendPending === pending) suspendPending = null; });
+            } catch { }
+        }
+        sync(); // Aynı kartın AudioContext zamanı donabilir; sekme kapısı yine denetlenir.
+    }
+    function reconcile() {
+        clearTimeout(idleTimer);
+        const request = ++revision;
+        if (!visible()) { suspend(); return; }
+        // Hızlı arka plan/ön plan geçişinde eski suspend yeni resume'yi sonradan durdurmasın.
+        if (suspendPending) {
+            suspendPending.then(() => { if (request === revision && visible()) reconcile(); }).catch(() => sync());
+            sync(); return;
+        }
+        if (!wantsMusic()) stopMusic();
+        if (!unlocked || (!wantsMusic() && !effectsEnabled()) || !ensure()) {
+            if (ctx?.state === 'running' && !wantsMusic() && !effectsEnabled()) {
+                idleTimer = setTimeout(() => {
+                    if (request === revision && !wantsMusic() && !effectsEnabled()) suspend();
+                }, 150); // İki kanal da kapalıyken context CPU tüketmesin.
+            }
+            sync(); return;
+        }
+        try {
+            if (ctx.state !== 'running') {
+                musicBus.gain.cancelScheduledValues(ctx.currentTime);
+                musicBus.gain.setValueAtTime(0, ctx.currentTime);
+            }
+            const resumed = ctx.state === 'running' ? Promise.resolve() : ctx.resume();
+            resumed.then(() => {
+                if (request !== revision) return;
+                if (!visible()) { suspend(); return; }
+                if (wantsMusic()) startMusic(); else stopMusic();
+                sync();
+            }).catch(() => sync()); // Safari yeniden dokunma isterse sessizce bekler.
+        } catch { sync(); }
+    }
+    function unlock(event) {
+        if (!event.isTrusted || !visible()) return;
+        if (event.type === 'keydown' && (event.ctrlKey || event.metaKey || event.altKey || event.key === 'Escape')) return;
+        unlocked = true;
+        // AudioContext/resume güvenilir etkileşimin içinde, await veya timer öncesinde çağrılır.
+        if (!ctx || ctx.state !== 'running' || (wantsMusic() && !timer)) reconcile();
+    }
+    function toggleMusic() {
+        if (!supported) return;
+        musicEnabled = !musicEnabled; mediaPaused = false;
+        if (!musicEnabled) stopMusic();
+        persist(); pauseAudio(); reconcile(); sync();
+    }
+    function effect(kind) {
+        if (!supported || !unlocked || !visible() || !effectsEnabled() || !ensure()) return;
+        if ((kind === 'tap' || kind === 'key') && performance.now() - lastTap < 35) return;
+        if (kind === 'tap' || kind === 'key') lastTap = performance.now();
+        const epoch = fxEpoch;
+        const play = () => {
+            if (epoch !== fxEpoch || !visible() || !effectsEnabled() || ctx?.state !== 'running') return;
+            if (fxVoices.size > 36) return; // Hızlı girişte ses ve kaynak sayısı sınırlıdır.
+            const start = ctx.currentTime + .005;
+            const tone = (frequency, offset, duration, type = 'sine', volume = .16, target) =>
+                voice(frequency, start + offset, duration, volume, type, fxBus, fxVoices, .012, target);
+            if (kind === 'ok') { tone(784, 0, .16, 'triangle'); tone(1175, .13, .30, 'triangle'); }
+            else if (kind === 'bad') tone(190, 0, .28, 'triangle', .18, 130);
+            else if (kind === 'tap' || kind === 'key') tone(520, 0, .035, 'sine', .055, 310);
+            else if (kind === 'coin') {
+                [1319,1760,2093].forEach((frequency, index) => {
+                    tone(frequency, index * .045, .20, 'sine', .13);
+                    tone(frequency * 1.5, index * .045, .12, 'sine', .035);
+                });
+            } else if (kind === 'hint') {
+                [659,988,1319].forEach((frequency, index) => tone(frequency, .17 + index * .08, .30, 'sine', .11));
+            } else if (kind === 'combo') {
+                [659,784,988,1319].forEach((frequency, index) => tone(frequency, index * .075, .22, 'triangle', .14));
+            } else if (kind === 'win') {
+                [523,659,784,1047].forEach((frequency, index) => tone(frequency, index * .12, .26, 'triangle', .16));
+                [523,659,784,1047].forEach(frequency => tone(frequency, .55, .65, 'sine', .07));
+            }
+        };
+        try {
+            const resumeEffect = () => {
+                if (epoch !== fxEpoch || !visible() || !effectsEnabled()) return;
+                if (ctx.state === 'running') play(); else ctx.resume().then(play).catch(() => sync());
+            };
+            if (suspendPending) suspendPending.then(resumeEffect).catch(() => sync()); else resumeEffect();
+        } catch { }
+    }
+    function setMediaPaused(paused) {
+        const next = !!paused; if (mediaPaused === next) return;
+        mediaPaused = next;
+        if (next) stopMusic();
+        reconcile();
+    }
+    window.addEventListener('lessogro:effects-changed', () => {
+        if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices); }
+        persist(); reconcile(); sync();
+    });
+    window.addEventListener('storage', event => {
+        if (event.key !== PREF_KEY && event.key !== null) return;
+        let value;
+        try { value = JSON.parse(StudyStorage.getItem(PREF_KEY)); } catch { return; }
+        if (!value) return;
+        if (typeof value.music === 'boolean') musicEnabled = value.music;
+        if (typeof value.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !value.effects;
+        if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices); }
+        pauseAudio(); reconcile(); sync();
+    });
+    document.addEventListener('pointerup', unlock, true);
+    document.addEventListener('click', unlock, true);
+    document.addEventListener('keydown', unlock, true);
+    if (!window.PointerEvent) document.addEventListener('touchend', unlock, { capture:true, passive:true });
+    document.addEventListener('visibilitychange', reconcile);
+    window.addEventListener('pagehide', () => { frozen = true; reconcile(); });
+    window.addEventListener('pageshow', () => { frozen = false; reconcile(); });
+    return { toggleMusic, sync, sfx:effect, reconcile, setMediaPaused, setFact, setFlowActive,
+        currentDNA:() => desiredDNA,
+        get managesMusic() { return supported; },
+        playing:() => !!timer && ctx?.state === 'running' && wantsMusic() };
+})();
+window.LessogroAudio = FocusAudio;
+function sfx(kind) { FocusAudio.sfx(kind); }
+
 
 // ---------- Soru verisi ----------
 // Anahtar terimi cümlede tam kelime olarak bulur (harf/rakam komşusu olmamalı).
@@ -348,16 +840,16 @@ function put(ch) {
     if (!S || S.locked || adJob || S.q.kind !== 'cloze') return;
     const k = S.chars.findIndex((c, i) => i >= S.start && !c);
     if (k < 0) return;
-    S.chars[k] = lc(ch); sfx('key'); paint();                                  // sonraki kutuya otomatik geçer
+    S.chars[k] = lc(ch); sfx('tap'); paint();                                  // sonraki kutuya otomatik geçer
 }
 function del() {
     if (!S || S.locked || adJob || S.q.kind !== 'cloze') return;
-    for (let k = S.chars.length - 1; k >= S.start; k--) if (S.chars[k] && !S.q.hintPositions.includes(k)) { S.chars[k] = ''; break; }
+    for (let k = S.chars.length - 1; k >= S.start; k--) if (S.chars[k] && !S.q.hintPositions.includes(k)) { S.chars[k] = ''; sfx('tap'); break; }
     paint();
 }
 function check() {
     if (!S || S.locked || adJob || S.q.kind !== 'cloze' || S.chars.some(c => !c)) return;
-    S.locked = true; g('cz-input').blur();
+    sfx('tap'); S.locked = true; g('cz-input').blur();
     const ok = S.chars.join('') === lc(S.q.word);
     S.boxes.forEach(b => { b.classList.remove('cur'); b.classList.add(ok ? 'ok' : 'bad'); });
     g('cz-check').disabled = true;
@@ -367,7 +859,7 @@ function check() {
 // ---------- 4 şıklı giriş ----------
 function answerMC(btn, val) {
     if (!S || S.locked || adJob || btn.disabled || btn.hidden || S.q.kind !== 'mc') return;
-    S.locked = true;
+    sfx('tap'); S.locked = true;
     const q = S.q, ok = lc(val) === lc(q.word);
     S.optBtns.forEach(b => { b.disabled = true; if (lc(b.lastChild.textContent) === lc(q.word)) b.classList.add('ok'); });
     btn.classList.add(ok ? 'glow' : 'bad', ...(ok ? [] : ['shake']));
@@ -387,7 +879,7 @@ function result(ok) {
     g('cz-art').alt = q.f.topic + ' ile ilgili görsel';
     g('cz-artcap').textContent = q.f.topic;
     if (ok) { if (!q.retried) S.first++; else S.retryOk++; S.combo++; } else S.combo = 0;
-    mood(ok ? 'happy' : 'sad'); sfx(ok ? 'ok' : 'bad');
+    mood(ok ? 'happy' : 'sad'); sfx(ok ? (S.combo >= 3 ? 'combo' : 'ok') : 'bad');
     const t = q.f.text, d = g('cz-drawer');
     const sent = `${esc(t.slice(0, q.i))}<mark>${esc(q.word)}</mark>${esc(t.slice(q.i + q.word.length))}`;
     const head = ok ? (S.combo >= 3 ? `${Ico.html('flame', 20)} ${S.combo} üst üste doğru!` : `${Ico.html('checkc', 20)} ${PRAISE[S.done % PRAISE.length]}`) : `${Ico.html('xc', 20)} Doğru cevap: ${esc(uc(q.word))}`;
@@ -559,7 +1051,7 @@ document.addEventListener('visibilitychange',()=>{
 window.addEventListener('pagehide',()=>closeAd(false));
 
 // ---------- Kurulum ----------
-const syncSnd = () => { g('cz-snd').innerHTML = (typeof isMuted !== 'undefined' && isMuted) ? ICON_OFF : ICON_ON; };
+const syncSnd = () => FocusAudio.sync();
 const active = () => S && g('cloze-page').classList.contains('active') && !g('cz-quizview').hidden;
 
 function init() {
@@ -573,6 +1065,17 @@ function init() {
     const page = document.createElement('div');
     page.id = 'cloze-page'; page.className = 'page'; page.innerHTML = MARKUP;
     nav.parentNode.insertBefore(page, nav);
+
+    // Ana akışta aynı müzik tercihi; eski hoparlör yerinde kalır.
+    const speaker = g('mute-btn');
+    if (speaker && !g('focus-music-btn')) {
+        const controls = document.createElement('div'); controls.className = 'top-right';
+        speaker.parentNode.insertBefore(controls, speaker); controls.append(speaker);
+        const music = document.createElement('button');
+        music.type = 'button'; music.id = 'focus-music-btn'; music.className = 'focus-music-btn';
+        music.innerHTML = MUSIC_BUTTON_CONTENT; music.onclick = () => FocusAudio.toggleMusic();
+        controls.append(music);
+    }
 
     Ico.fill(page);
     g('cz-tab-quiz').onclick = () => showTab('quiz');
@@ -593,7 +1096,11 @@ function init() {
     g('cz-ad-modal').onclick = event => { if (event.target === g('cz-ad-modal')) closeAd(); };
     document.addEventListener('keydown', adKeyboard, true);
     refreshWallet();
-    g('cz-snd').onclick = () => { toggleMute(); pauseAudio(); syncSnd(); };    // bu sekmede müzik çalmaz, sadece efektler
+    g('cz-snd').onclick = () => { toggleMute(); syncSnd(); };
+    // Test/Lig yalnız efekt kanalını kullanır; ana akış müzik kontrolü burada gösterilmez.
+    g('cz-music').hidden = true; g('cz-music').style.display = 'none';
+    g('cz-music').disabled = true; g('cz-music').title = 'Müzik yalnız ana akışta kullanılabilir.';
+    syncSnd();
     g('cz-close').onclick = () => {
         const leave = () => { S = null; switchTab('reels'); };
         if (S && !S.ended && S.done > 0 && typeof askConfirm === 'function') askConfirm('Turdan çıkılsın mı?', 'Bu turdaki ilerleme kaybolacak.', leave);
@@ -618,9 +1125,20 @@ function init() {
         } else if (e.key === 'Backspace') { e.preventDefault(); del(); }
         else if (e.key.length === 1 && isCh(e.key)) put(e.key);
     });
+    document.addEventListener('click', event => {
+        const button = event.target.closest?.('button');
+        if (!button || button.disabled || button.closest('[inert]')) return;
+        // Harf/şık girişleri fiziksel klavye için kendi tap sesini de üretir.
+        if (!button.matches('.cz-key,.cz-opt,#cz-del')) sfx('tap');
+    });
+    window.addEventListener('lessogro:audio-source-request', () => {
+        if (g('reels-page').classList.contains('active')) window.syncVisibleAudio?.();
+        else FocusAudio.setFlowActive(false);
+    });
 
     const orig = window.switchTab;                                              // app.js'i değiştirmeden sekmeye bağlan
     window.switchTab = function (t) {
+        if (t !== 'reels') FocusAudio.setFlowActive(false);
         orig(t);
         if (t === 'cloze') {
             syncSnd(); refreshWallet();
@@ -628,9 +1146,10 @@ function init() {
             if (!S || S.user !== me() || S.category !== cat) { start(); showTab('quiz'); }
             flushPending();
             if (!g('cz-boardview').hidden) loadBoard(true);
-        } else {closeAd(false);inp.blur();stopLiveBoard();League.invalidate(g('cz-board'));}
+        } else {closeAd(false);inp.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
     };
 }
 init();
+window.syncVisibleAudio?.(); // app.js'in ilk görünür kartı ortak motor hazır olduktan sonra seçilir.
 flushPending();
 })();

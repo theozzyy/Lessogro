@@ -1,54 +1,77 @@
-# Lessogro v23 — Sikke, ipucu ve reklam simülasyonu
+# Lessogro v27 — Yalnız ana akışta bağımsız kart müziği
 
-## Kurulum
+## Kurulum ve tam kodlar
 
-Tam ZIP içindeki `dersreels` klasörünün dosyalarını mevcut projenin köküne birlikte yükleyin. `index.html` proje kökünde kalır. Bu güncelleme için yeni CDN, reklam SDK'sı veya Supabase SQL işlemi gerekmez. Sikke ekonomisi cihazda tutulur; v22'deki bulut lig servisi aynı şekilde çalışır.
+Tam ZIP içindeki `dersreels` klasörünün dosyalarını mevcut projenizin köküne birlikte yükleyin. `index.html` kökte kalır.
 
-Yalnız v22'ye ekleme yapacaksanız **`cloze.js`, `cloze.css`, `sw.js`** dosyalarının tamamını değiştirmeniz yeterli. Eski dosyaların sonuna ikinci bir Test modülü eklemeyin. Kabuk önbelleği `lessogro-v23` oldu; yayından sonra sayfayı yeniden yükleyin veya PWA'yı kapatıp açın. Tarayıcı verilerini temizlemek gerekli değildir; temizlerseniz yerel bakiyeniz de silinir.
+V26 üzerine yalnız bu güncellemeyi uygulamak için aşağıdaki dört dosyayı **tamamen değiştirin**:
 
-Tam JavaScript, CSS ve SVG kod blokları **`KOPYALA-YAPISTIR.md`** dosyasında bulunur. Ayrı dosyalar kullanıma hazırdır.
+1. `app.js`: ana akış izni, görünür kart seçimi ve doğrudan kart değişimi köprüsü.
+2. `cloze.js`: mevcut ortak ses motorunda tek kart katmanı, anında durdurma ve Test müziğinin kaldırılması.
+3. `audio-dna.js`: içerik + ziyaret varyasyonundan geniş akustik parametreler.
+4. `sw.js`: PWA önbellek sürümü `lessogro-v27`.
 
-## Sikke cüzdanı
+Eksiksiz kod blokları `KOPYALA-YAPISTIR.md` içinde bulunur. Eski dosyaların altına ikinci bir motor eklemeyin. HTML/CSS değişikliği, npm paketi, yeni Supabase SQL veya harici ses dosyası gerekmez.
 
-- Yeni kullanıcı/ziyaretçi **50 Sikke** ile başlar. Var olan bakiyesi 0 ise yeniden 50 verilmez.
-- Anahtar: `Lessogro_Sikke_v1::[rumuz]`. Örnek: `Lessogro_Sikke_v1::kullanici_1234`. v22'nin `backendLeague.getUsername()` kimliği kullanılır; profil yoksa mevcut kalıcı misafir rumuzu kullanılır. Kimlik servisi kullanılamazsa son yedek `guest` olur.
-- `StudyStorage` üzerinden saklanır. Depolama engelli/dolu ise uygulama oturum belleğiyle devam eder; başlangıçta depolama uyarısı açmaz. Kalıcı kayıt yapılamayan bir harcama/ödülde sayaç güncellenir ve kısa durum mesajı bu oturum sınırlamasını açıklar.
-- Farklı rumuzlar ayrı cüzdan kullanır. Sikke bu sürümde Supabase'e eşitlenmez; başka cihazda aynı kullanıcı için ayrı yerel bakiye vardır.
-- Aynı sekmedeki işlemler sıraya alınır. Web Locks bulunan tarayıcılarda aynı origin'deki sekmelerde cüzdan işlemleri de sırayla yapılır. Bu API bulunmayan tarayıcılarda taze bakiye okuması ve sekme içi işlem kuyruğu kullanılır; localStorage sekmeler arasında tam bir veritabanı işlemi sağlamaz.
-- Sikke, lig puanı ve quiz başarı puanı birbirinden bağımsızdır. İpucu kullanımı mevcut puan formülünü değiştirmez.
+Yükleme sonrası sayfayı yeniden yükleyin veya PWA'yı kapatıp açın. Kullanıcı verilerini silmek gerekmez.
 
-## İpucu — 10 Sikke
+## 1. Ana akış izni
 
-Test ekranındaki **İpucu Kullan · 10 Sikke** düğmesi iki soru türünde de bulunur.
+Arka plan müziği ancak şu koşullar birlikte sağlanırsa çalışır:
 
-- **4 şıklı soru:** Yanlış seçeneklerden rastgele ikisi gizlenir ve pasifleştirilir. Doğru seçenek ve bir yanlış seçenek kalır. Elenen seçenekler A–D / 1–4 kısayollarıyla seçilemez.
-- **Boşluk doldurma:** Henüz boş olan kutulardan en fazla ikisine doğru harf yazılır. Hem `S.chars` hem `S.boxes` güncellenir. Bu harfler altın renkle işaretlenir ve Sil düğmesi/Backspace ile silinmez. Uzun kelimelerdeki mevcut ücretsiz ilk harf korunur.
-- Yalnız bir boş kutu kaldıysa bir harf açılır ve ipucunun sabit 10 Sikke maliyeti uygulanır. Hiç boş kutu kalmadıysa düğme pasiftir ve ücret kesilmez. Yanlış yazılmış harflerin üzerine otomatik yazılmaz.
-- Her soru **bir kez** ipucu kullanır. Yanlış cevaplanan soru turun sonunda tekrar geldiğinde aynı ipucu geri uygulanır; ikinci ücret kesilmez. Yeni turda yeni soru için yeniden ipucu kullanılabilir.
-- Bakiye 10'dan azsa ipucu pasif olur ve reklamla Sikke kazanma bilgisi gösterilir. Cevap kontrol edilirken ve sonuç gösterilirken ipucu kullanılamaz.
-- Çift dokunma, hesap/soru değişimi ve bekleyen işlem için koruma vardır; koşullar ödeme anında tekrar kontrol edilir.
+- `reels-page` aktif.
+- Profildeki tek kart penceresi (`single-note-modal`) açık değil.
+- Giriş/kayıt ekranı kapalı.
+- Görünür ve geçerli bir kart seçilmiş.
+- Müzik tercihi açık; kart kullanıcı tarafından duraklatılmamış.
+- Sayfa görünür ve tarayıcı ses için kullanıcı etkileşimi almış.
 
-## Reklam simülasyonu — +10 Sikke
+`app.js` ana akıştan ayrılmanın **aynı çağrısında** `setFlowActive(false)` çağırır. Ortak motor da gerçek DOM durumunu kontrol eder; Test, Lig, profil veya giriş ekranındaki bir dokunuş arka plan müziğini başlatamaz. Profil kartı açılırken de izin kapanır.
 
-Sayaç yanındaki **🎬 Reklam İzle · +10 Sikke** düğmesi, **Reklam simülasyonu** etiketli pencereyi açar ve 2,5 saniyelik demoyu doğrudan başlatır. Gerçek reklam isteği veya SDK çağrısı yoktur.
+Test soruları artık `setFact(q.f)` ile arka plan müziği seçmez. Test'teki arka plan müzik düğmesi gösterilmez. Ana akış üst menüsündeki müzik düğmesi ve tercihi devam eder. Mevcut kısa quiz/İpucu/Sikke geri bildirim efektleri bağımsız efekt kanalında kalır; bu kural arka plan müziğine uygulanır.
 
-- Sayaç ve ilerleme çubuğu gösterilir. Tamamlandığında cüzdana bir kez **10 Sikke** eklenir: “Reklam izlendi! +10 Sikke kazanıldı.”
-- Kapatma, Escape, pencere dışına dokunma, başka sekmeye/sayfaya geçme, uygulamayı arka plana alma veya farklı hesaba geçme simülasyonu iptal eder; ödül verilmez.
-- Ödül başlangıçtaki rumuza bağlıdır; başka hesaba geçişte aktarılmaz. Çift tıklama aynı reklamı iki kez başlatmaz veya ödüllendirmez.
-- Modal odağı kendi içinde tutar; arka plandaki Test ve alt gezinme düğmeleri geçici olarak etkileşime kapatılır. Kapanınca önceki odak geri verilir.
-- Bu taslakta tekrar izleme limiti/cooldown yoktur. Gerçek reklam eklendiğinde ödül, SDK'nın tamamlanma olayı ve sunucu doğrulamasıyla bağlanmalıdır.
+## 2. Kart değişimi: doğrudan kes ve yeniden başlat
 
-## Dosya değişiklikleri
+Yeni görünür kart seçildiğinde önceki kartın zamanlayıcısı, osilatörleri, gain/filtre bağlantıları ve yankı düğümleri hemen temizlenir. Yeni kart tek ve bağımsız bir katmanla başlar.
 
-| Dosya | Değişiklik |
+- Crossfade, iki kartın üst üste çalması, eski akoru yeni karta taşıma ve eski kartın transport konumunu geri yükleme kaldırıldı.
+- Kart değişiminde eski yankı kuyruğu da kesilir; yeni kartın yankısı temiz bir Convolver üzerinden oluşur.
+- Ortak oda tamponu ses bağlamı başına bir kez üretilir; kart değişiminde ağ isteği veya yeniden ses dosyası üretimi yapılmaz.
+- Piyano/yaylı notalarının kendi yumuşak zarfları kalır. Bu, eski parçayla yeni parçanın karışması değildir; yeni enstrümanın nota başlangıcıdır.
+- Aynı kart için tekrarlanan IntersectionObserver/scroll bildirimleri parçayı sıfırlamaz. Yeniden başlatma yalnız seçili kart değiştiğinde istenir.
+
+## 3. Geniş müzikal çeşitlilik
+
+İçeriğin kalıcı anahtarı, tam açıklaması, ders ve konu hâlâ temel ses kimliğini oluşturur. Bunun üzerine her yeni kart ziyareti için yeni bir oturum varyasyonu eklenir. Aynı karta geri dönüldüğünde de yeni bir doku üretilebilir; varyasyonlar kalıcı depolamaya yazılmaz.
+
+Yeni parametreler sadece kök notayı değiştirmekle kalmaz; farklı oktav bölgelerini, modları, akor yürüyüşlerini, akor dizilişlerini, arpej yönünü, nota yoğunluğunu, vurgu dağılımını, piyano/yaylı dağılımını ve filtre rengini birlikte değiştirir. Sesler akustik benzeri harmonik tınılarla üretilir; sert kare/testere müzik dalgaları kullanılmaz.
+
+| Alan | V27 havuzu |
 | --- | --- |
-| `cloze.js` | Kullanıcıya ait Sikke cüzdanı, sayaç, soru bazlı ipucu durumu, MC eleme, Cloze harf açma, reklam simülasyonu ve yaşam döngüsü korumaları. |
-| `cloze.css` | Altın Sikke sayacı, ipucu düğmesi, açılan harfler, elenen şıklar, küçük ekran ve azaltılmış hareket desteği olan modal. |
-| `lydia-coin.svg` | Paylaşılan referanstaki karşılıklı aslan/boğa figürlerini temsil eden özgün vektör ikon. |
-| `sw.js` | Yalnız kabuk sürümü v22 → v23. Mevcut ağ/önbellek davranışı korunur. |
+| Mod / akor şablonu | 11 mod ve 22 akor yürüyüşü; sıra, başlangıç derecesi ve ara akor varyasyonları. |
+| Akor dizilişi / melodi | 16 voicing ve 14 melodik kontur; yön, faz ve cümle varyasyonları. |
+| Akustik üslup | 8 piyano, yaylı veya karışık doku; farklı ritim ve vurgu dağılımı. |
+| Tempo / yoğunluk | Yaklaşık 44–88 BPM; sekiz adımda 2–6 melodi notası. |
+| Oktav bölgeleri | Melodi 6 bölge içinde MIDI 45–84; akor 36–79; bas 28–59. |
+| Akor değişim aralığı | Üsluba göre 8, 16 veya 24 adım. |
 
-SVG, `cloze.js` içinde gömülüdür; ikon için ayrıca resim indirilmez. Her SVG örneğinin başlık ve gradient kimlikleri benzersizdir. `lydia-coin.svg` ayrıca düzenlenebilir kaynak olarak pakettedir; uygulamanın çalışması için ayrı bir görsel dosyası yüklemek gerekmez.
+Ziyaret seed'i mümkünse `crypto.getRandomValues` ile alınır; desteklenmezse hafif yerel rastgelelik kullanılır. İçerik ve ziyaret seed'i birlikte deterministik descriptor üretir. Müzikal alan sonlu olduğundan bütün kartların sonsuza kadar matematiksel olarak benzersiz olacağı garanti edilmez; kartlar arasındaki çeşitlilik genişletilmiştir.
 
-v22'nin içerik havuzu, medya motoru, sonraki beş kart ön yüklemesi, ses efektleri, maskotu, ders filtreleri, bulut skor köprüsü ve lig arayüzü korunmuştur. Önceki Supabase kurulum açıklaması `SKOR-KOPRUSU-KILAVUZU.md` içinde kalır; Sikke eklemek için bu SQL'yi yeniden çalıştırmayın.
+Motor bir önceki parçayla kök, mod, oktav bölgesi, doku, tempo, akor süresi ve melodi/akor desenlerini karşılaştırır. En fazla sekiz aday içinden farklılığı daha yüksek olanı seçer; özellikle oktav bölgesi ve akustik üslubun birlikte değişmesini tercih eder. Descriptor önbelleği 64 kayıtla, çalan müzik tek katman ve 24 nota kaynağıyla sınırlıdır.
 
-Bu teslimde kaynak kod statik olarak incelendi. Uygulama/telefon testi çalıştırılmadı; canlı Vercel'e yayın veya Supabase'e yazma yapılmadı.
+## 4. Dosya sorumlulukları
+
+| Dosya | Sorumluluk |
+| --- | --- |
+| `app.js` | `mainFlowAudioAllowed`, `stopFlowAudio`, görünür kartın orijinal fact eşleşmesi, `setFact(fact, {restart})` ve akış izni. |
+| `cloze.js` | Gerçekte çalan ortak `FocusAudio` motoru; `setFlowActive`, tek katman ve yankı temizliği, kullanıcı etkileşimi/visibility yönetimi. |
+| `audio-dna.js` | Saf parametre üreticisi; `describe(fact, variationSeed)` ve sınırlı descriptor önbelleği. |
+| `sw.js` | Yeni dosyaların PWA sürümüne alınması. |
+
+Ana akış motoru bu projede ortak `cloze.js` motoruna bağlı olduğundan yalnız `app.js` dosyasını değiştirmek yeterli değildir. Dört dosya birlikte hazırlanmıştır.
+
+## İnceleme kapsamı
+
+Bu teslimde statik kaynak incelemesi yapıldı. Tarayıcı/telefon çalıştırması, ses dinleme ve otomatik test çalıştırılmadı. Ses seviyesi ve akustik doku gerçek cihazda dinlenerek değerlendirilmedi.
+
+Önceki ses kılavuzları tarihsel referanstır. V27 için güncel davranış ve kurulum bu belgededir.

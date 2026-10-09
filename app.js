@@ -1,4 +1,4 @@
-/* Lessogro — app.js (geniş havuz, kalıcı konu geçmişi ve kaynak görselleri).
+/* Lessogro v27 — app.js (yalnız ana akışta bağımsız kart sesleri).
    HTML'deki mevcut onclick isimleri korunmuştur. */
 
 // ---------- Yardımcılar ----------
@@ -649,7 +649,14 @@ let unmuteHinted = false;
 
 const audioIsPlaying = () => Synth.playing() || !player.paused;
 function pauseAudio() { player.pause(); Synth.stop(); }
+function mainFlowAudioAllowed() {
+    return !!$('reels-page')?.classList.contains('active') && !$('single-note-modal')?.classList.contains('active')
+        && (!$('setup-page') || $('setup-page').style.display === 'none');
+}
 function startAudio(track) {
+    if (!mainFlowAudioAllowed()) { pauseAudio(); return; }
+    // v24: müzik tercihi efektlerden bağımsızdır; iki müzik motoru üst üste çalmaz.
+    if (window.LessogroAudio?.managesMusic) { pauseAudio(); return; }
     if (track.synth) {
         player.pause();
         Synth.play(track);
@@ -670,6 +677,7 @@ function setAudio(track) {
 }
 // Kullanıcının kendi dosyası çalmazsa kartın ders parçasına dön (hata olursa hepsi aynı parçaya düşmez)
 player.addEventListener('error', () => {
+    if (!mainFlowAudioAllowed()) { pauseAudio(); return; }
     if (!player.dataset.k) return;
     const n = activeUid ? renderedNotes[activeUid] : null;
     if (n && !n.isQuiz) { n.customAudio = null; const t = currentTrack(n); player.dataset.k = ''; currentAudioKey = t.key; if (!isMuted) startAudio(t); }
@@ -687,6 +695,7 @@ function currentTrack(note) {
 }
 
 function playActive() {
+    if (!mainFlowAudioAllowed()) { pauseAudio(); return; }
     const note = activeUid ? renderedNotes[activeUid] : null;
     if (!note || note.isQuiz) return;
     const el = reelsContainer.querySelector('[data-id="' + activeUid + '"]');
@@ -700,6 +709,11 @@ function toggleMute() {
     $('icon-muted').style.display = isMuted ? 'inline' : 'none';
     $('icon-unmuted').style.display = isMuted ? 'none' : 'inline';
     $('mute-btn').classList.remove('hint-pulse');
+    if (window.LessogroAudio?.managesMusic) {
+        window.dispatchEvent(new Event('lessogro:effects-changed'));
+        showToast(isMuted ? 'Efektler kapalı' : 'Efektler açık');
+        return;
+    }
     if (isMuted) { pauseAudio(); showToast('Ses kapalı'); return; }
     // DÜZELTME: ilk kartın değil, EKRANDA GÖRÜNEN kartın müziği çalar
     playActive();
@@ -712,27 +726,61 @@ function hintUnmute() {
     unmuteHinted = true;
     const b = $('mute-btn');
     if (b && !REDUCED) b.classList.add('hint-pulse');
-    setTimeout(() => showToast('Sesi açmak için sağ üstteki hoparlöre dokun', 'music'), 1200);
+    setTimeout(() => showToast(window.LessogroAudio?.managesMusic ? 'Efektleri açmak için sağ üstteki hoparlöre dokun' : 'Sesi açmak için sağ üstteki hoparlöre dokun', 'music'), 1200);
 }
 
-const reelObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        const el = entry.target;
-        if (!entry.isIntersecting) {
-            // ekrandan çıkan kart: animasyon durur, duraklatma sıfırlanır
-            el.classList.remove('active-reel', 'paused');
-            return;
+// Ana akıştaki kartın orijinal fact kimliği ve ziyaret varyasyonu birlikte seslenir.
+const soundFactsByKey = new Map(StudyBank.facts.map(fact => [fact.key, fact]));
+let lastSelectedReelUid = null;
+function stopFlowAudio() {
+    window.LessogroAudio?.setFlowActive(false);
+    pauseAudio(); currentAudioKey = ''; lastSelectedReelUid = null;
+}
+function selectNoteAudio(note, element, restart = false) {
+    if (!mainFlowAudioAllowed()) { stopFlowAudio(); return; }
+    if (!window.LessogroAudio) return;
+    const fact = note?.isEmpty ? null : soundFactsByKey.get(note?.contentKey) || note;
+    window.LessogroAudio.setFact(fact, { restart });
+    window.LessogroAudio.setMediaPaused(!!element?.classList.contains('paused'));
+    window.LessogroAudio.setFlowActive(true);
+}
+function selectVisibleReel() {
+    if (!mainFlowAudioAllowed()) { stopFlowAudio(); return; }
+    if (document.hidden) return;
+    const bounds = reelsContainer.getBoundingClientRect();
+    const top = Math.max(0, bounds.top), bottom = Math.min(window.innerHeight, bounds.bottom);
+    if (bottom <= top) { stopFlowAudio(); return; }
+    let winner = null, largest = 0, nearest = Infinity;
+    const centre = (top + bottom) / 2;
+    for (const element of reelsContainer.children) {
+        const rect = element.getBoundingClientRect();
+        const pixels = Math.max(0, Math.min(bottom, rect.bottom) - Math.max(top, rect.top));
+        const distance = Math.abs((rect.top + rect.bottom) / 2 - centre);
+        if (!pixels) element.classList.remove('paused');
+        const tied = Math.abs(pixels - largest) < .5;
+        if (pixels > largest + .5 || (pixels > 0 && tied && (distance < nearest - .5 || element.dataset.id === activeUid))) {
+            winner = element; largest = pixels; nearest = distance;
         }
-        el.classList.add('active-reel');
-        const uid = el.dataset.id;
-        activeUid = uid;
-        const note = renderedNotes[uid];
-        if (!note) return;
+    }
+    if (!winner) { stopFlowAudio(); return; }
+    for (const element of reelsContainer.children) element.classList.toggle('active-reel', element === winner);
+    const uid = winner.dataset.id, changed = uid !== lastSelectedReelUid;
+    lastSelectedReelUid = uid;
+    activeUid = uid;
+    const note = renderedNotes[uid]; if (!note) { stopFlowAudio(); return; }
+    selectNoteAudio(note, winner, changed); // Aynı kartın IO tekrarları yeni parça başlatmaz.
+    if (changed) {
         if (!note.isQuiz && !note.isEmpty) markCardViewed(note.id);
         if (!isMuted) { if (note.isQuiz || note.isEmpty) { pauseAudio(); currentAudioKey = ''; } else playActive(); }
-        preloadNextImage(el);
-    });
-}, { threshold: 0.6 });
+        preloadNextImage(winner);
+    }
+}
+function syncVisibleAudio() {
+    if (mainFlowAudioAllowed()) selectVisibleReel();
+    else stopFlowAudio();
+}
+// IO çıktısı sırasına göre birden fazla kart seçmek yerine tek görünür kazanan kullanılır.
+const reelObserver = new IntersectionObserver(() => selectVisibleReel(), { threshold:[0, .25, .5, .6, .75, 1] });
 
 // ---------- Reels ----------
 const reelsContainer = $('reels-container');
@@ -831,7 +879,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
         <div class="content-area">
             <div class="course-tag">${esc(note.course)}</div>
             <div class="note-content">${esc(note.text)}</div>
-            <div class="music-info">${track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
+            <div class="music-info">${window.LessogroAudio?.managesMusic ? `${Ico.html('music', 13, 'ico-inline')} Lessogro Stüdyo – Piyano &amp; Yaylılar <span class="lic">ÖZGÜN</span>` : track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
             <div class="img-credit"><span class="photo-credit"></span>${note.source ? ` · <a href="${esc(note.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}</div>
         </div>
         <svg class="big-heart-animation" viewBox="0 0 24 24" width="100" height="100"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
@@ -871,6 +919,7 @@ function togglePlayback(reel, uid, isModal) {
     if (!ind) return;
     const pausing = !reel.classList.contains('paused');
     reel.classList.toggle('paused', pausing);
+    if (!isModal && mainFlowAudioAllowed() && uid === activeUid) window.LessogroAudio?.setMediaPaused(pausing);
     ind.classList.remove('flash');
     if (!pausing) {                              // devam: kısa süre "duraklat" simgesi parlar
         void ind.offsetWidth;
@@ -994,6 +1043,7 @@ function addNextReel() {
 }
 
 function loadInitialReels(reshuffle = false) {
+    stopFlowAudio();
     Array.from(reelsContainer.children).forEach(el => reelObserver.unobserve(el));
     Object.keys(renderedNotes).forEach(k => { if (k.startsWith('id_')) delete renderedNotes[k]; });
     reelsContainer.innerHTML = '';
@@ -1006,6 +1056,7 @@ function loadInitialReels(reshuffle = false) {
     for (let i = 0; i < 3; i++) createReelElement(getNextNote());
     if (reelsContainer.firstElementChild) activeUid = reelsContainer.firstElementChild.dataset.id;
     if (!isMuted) playActive();
+    selectVisibleReel();
     hintUnmute();
 }
 
@@ -1015,6 +1066,7 @@ reelsContainer.addEventListener('scroll', () => {
     scrollTicking = true;
     requestAnimationFrame(() => {
         scrollTicking = false;
+        selectVisibleReel();
         const remaining = reelsContainer.scrollHeight - reelsContainer.scrollTop - reelsContainer.clientHeight;
         if (remaining < reelsContainer.clientHeight * 1.5) addNextReel();
     });
@@ -1031,6 +1083,7 @@ document.addEventListener('keydown', e => {
 
 // ---------- Sekmeler ----------
 function switchTab(tabName) {
+    if (tabName !== 'reels') stopFlowAudio(); // Sayfa değişiminin aynı çağrısında sesi/yankıyı kes.
     const targetPage = $(tabName + '-page');
     $('top-controls').style.display = (tabName === 'reels') ? 'flex' : 'none';
     $('install-banner').classList.toggle('off-page',tabName !== 'reels');
@@ -1040,12 +1093,13 @@ function switchTab(tabName) {
     if (tabName !== 'reels') pauseAudio();
 
     // DÜZELTME: zaten reels'teyse akışı baştan yükleme
-    if (tabName === 'reels' && targetPage.classList.contains('active')) return;
+    if (tabName === 'reels' && targetPage.classList.contains('active')) { syncVisibleAudio(); return; }
 
     document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
     targetPage.classList.add('active');
 
     if (tabName === 'profile') updateProfileUI();
+    syncVisibleAudio();
     if (tabName === 'reels' && !isMuted) playActive();
 }
 
@@ -1130,6 +1184,7 @@ function loadUserState() {
 function checkUserSetup() {
     if (!currentUser) $('setup-page').style.display = 'flex';
     else { $('setup-page').style.display = 'none'; $('display-username').textContent = '@' + currentUser; }
+    syncVisibleAudio();
 }
 
 function toggleAuthMode() {
@@ -1185,6 +1240,7 @@ function loginSuccess(username) {
     applyStudioAccess();
     showToast('Hoş geldin @' + username);
     window.dispatchEvent(new Event('lessogro:account-ready'));
+    syncVisibleAudio();
     setTimeout(maybeShowInstallBanner, 4000);
 }
 
@@ -1195,7 +1251,7 @@ function logout() {
         SupabaseLeague.signOut().catch(() => {});
         window.dispatchEvent(new Event('lessogro:account-ready'));
         loadUserState();             // önceki hesabın verisi bellekte kalmasın
-        pauseAudio();
+        stopFlowAudio();
         closeSettings();
         checkUserSetup();
         loadProfilePic();
@@ -1329,6 +1385,8 @@ function updateProfileUI() {
 function openSingleNote(type, noteId) {
     const note = notesDatabase.find(n => n.id === noteId);
     if (!note) return;
+    stopFlowAudio();
+    $('single-note-modal').classList.add('active');
     if (modalUid) delete renderedNotes[modalUid];
     const container = $('single-note-container');
     container.innerHTML = '';
@@ -1336,12 +1394,13 @@ function openSingleNote(type, noteId) {
         ? `<button class="delete-btn" aria-label="Sil" onclick="deleteMyNote(${note.id})"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>`
         : '';
     createReelElement(note, container, true);
-    $('single-note-modal').classList.add('active');
+    selectNoteAudio(note, container.querySelector('.reel-item'));
 }
 
 function closeSingleNote() {
     $('single-note-modal').classList.remove('active');
     pauseAudio();
+    syncVisibleAudio();
 }
 
 function deleteMyNote(id) {
@@ -1597,7 +1656,10 @@ function maybeShowInstallBanner() {
 // Uygulama arka plana gidince müzik dursun, dönünce kaldığı kartın müziği devam etsin
 document.addEventListener('visibilitychange', () => {
     if (document.hidden) pauseAudio();
-    else if (!isMuted && $('reels-page').classList.contains('active')) playActive();
+    else {
+        syncVisibleAudio();
+        if (!isMuted && $('reels-page').classList.contains('active')) playActive();
+    }
 });
 
 function setupPWA() {
