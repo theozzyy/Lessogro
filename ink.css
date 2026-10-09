@@ -1,0 +1,235 @@
+/* Lessogro v34 — Mürekkep, a distinct free-practice route and an inline pause screen.
+   The supplied 1774 × 887 PNG stays unchanged: two complete 887 × 887 sprites.
+   Audio/performance preferences never alter these animations. */
+#cloze-page {
+    --ink-full: #85efac;
+    --ink-empty: #71717a;
+    --ink-edge: #3c6550;
+    --ink-surface: #0d1d16;
+    --ink-practice-text: #bae6fd;
+    --ink-practice-surface: #0b1d2c;
+    --ink-practice-edge: #31566e;
+}
+:root[data-theme="light"] #cloze-page {
+    --ink-full: #15803d;
+    --ink-empty: #71717a;
+    --ink-edge: #a8cdb5;
+    --ink-surface: #f0fdf4;
+    --ink-practice-text: #075985;
+    --ink-practice-surface: #f0f9ff;
+    --ink-practice-edge: #7dd3fc;
+}
+
+/* Background positioning chooses a whole half; the quill is never cropped. */
+.cz-inkwell {
+    display: block;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    aspect-ratio: 1;
+    background-image: url('inkwell-pair.png');
+    background-repeat: no-repeat;
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    transform-origin: center 80%;
+}
+.cz-inkwell.is-empty, .is-empty > .cz-inkwell { background-position: 100% 50%; }
+.cz-ink-panel {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    min-width: 0;
+    padding: 9px 12px;
+    border: 1px solid var(--ink-edge);
+    border-radius: 17px;
+    color: var(--app-text);
+    background: var(--ink-surface);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+.cz-ink-copy { display: flex; flex: 1 1 auto; flex-direction: column; gap: 4px; min-width: 0; }
+.cz-ink-label { color: var(--text-muted); font-size: 11px; font-weight: 700; line-height: 1.3; }
+.cz-ink-count { color: var(--app-text); font-size: 15px; font-weight: 850; line-height: 1.35; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.cz-ink-drops { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 4px; min-height: 20px; }
+.cz-ink-drop {
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 15px;
+    width: 15px;
+    height: 19px;
+    color: var(--ink-empty);
+    font-size: 18px;
+    line-height: 1;
+    transition: color .25s ease;
+}
+.cz-ink-drop svg { display: block; width: 15px; height: 19px; fill: currentColor; stroke: none; }
+.cz-ink-drop.is-filled { color: var(--ink-full); }
+.cz-ink-timer { margin: 0; color: var(--text-muted); font-size: 11px; font-weight: 550; line-height: 1.45; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.cz-ink-timer strong { color: var(--app-secondary); font-weight: 750; }
+.cz-ink-tools { display: flex; flex: 1 1 100%; flex-wrap: wrap; align-items: stretch; gap: 8px; min-width: 0; padding-top: 6px; }
+.cz-ink-panel.is-empty { border-color: var(--app-border-strong); background: var(--surface-light); }
+
+/* Compact header sits beside the existing five-question progress indicator. */
+#cz-ink-header.is-compact {
+    flex: 0 1 146px;
+    flex-wrap: nowrap;
+    gap: 5px;
+    min-width: 128px;
+    padding: 5px 7px 5px 4px;
+    border-radius: 13px;
+}
+#cz-ink-header .cz-inkwell { flex-basis: 44px; width: 44px; height: 44px; }
+#cz-ink-header .cz-ink-copy { flex: 1 1 0; gap: 2px; }
+#cz-ink-header .cz-ink-label { font-size: 10px; }
+#cz-ink-header .cz-ink-count { font-size: 12px; }
+#cz-ink-header .cz-ink-drops { gap: 2px; min-height: 16px; }
+#cz-ink-header .cz-ink-drop, #cz-ink-header .cz-ink-drop svg { flex-basis: 11px; width: 11px; height: 14px; }
+#cz-ink-header .cz-ink-timer { font-size: 10px; line-height: 1.35; }
+#cz-ink-path {
+    width: calc(100% - 24px);
+    max-width: 660px;
+    align-self: center;
+    margin: 0 12px 8px;
+}
+/* Ders yolunda bütün kontroller aynı kaydırma alanını paylaşır; kısa ekranlarda
+   sabit paneller ders düğümlerinin alanını tüketmez. Test sahnesi değişmez. */
+#cz-quizview[data-test-view="path"] {
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+}
+#cz-quizview[data-test-view="path"] > #cz-path {
+    flex: 0 0 auto;
+    overflow: visible;
+}
+
+/* The balance is numeric as well as pictorial; loss only animates its real state. */
+.cz-ink-panel.is-losing .cz-inkwell { animation: czInkLoss .7s ease-in-out; }
+.cz-ink-drop.is-lost { animation: czInkDropLoss .7s ease-in-out; }
+@keyframes czInkLoss {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    30% { transform: translateY(2px) rotate(-3deg); }
+    65% { transform: translateY(-1px) rotate(2deg); }
+}
+@keyframes czInkDropLoss {
+    0% { color: var(--ink-full); transform: translateY(0) scale(1); }
+    45% { color: var(--ink-full); transform: translateY(4px) scale(.8); }
+    100% { color: var(--ink-empty); transform: translateY(0) scale(1); }
+}
+
+.cz-ink-buy, .cz-practice-btn, .cz-ink-pause-actions button {
+    display: inline-flex;
+    flex: 1 1 138px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 0;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid var(--app-border-strong);
+    border-bottom-width: 3px;
+    border-radius: 13px;
+    background: var(--surface-light);
+    color: var(--app-text);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.45;
+    text-align: center;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: background .18s ease, border-color .18s ease, transform .12s ease;
+}
+.cz-ink-buy, .cz-ink-pause-actions .cz-ink-buy { background: var(--app-accent-bg); color: var(--app-accent-text); border-color: var(--app-accent-border); }
+.cz-practice-btn, .cz-ink-pause-actions .cz-practice-btn { background: var(--ink-practice-surface); color: var(--ink-practice-text); border-color: var(--ink-practice-edge); }
+.cz-ink-buy:not(:disabled):active, .cz-practice-btn:not(:disabled):active, .cz-ink-pause-actions button:not(:disabled):active { transform: translateY(2px); }
+.cz-ink-buy:disabled, .cz-practice-btn:disabled, .cz-ink-pause-actions button:disabled { cursor: default; opacity: .55; }
+.cz-ink-buy:focus-visible, .cz-practice-btn:focus-visible, .cz-ink-pause-actions button:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+.cz-ink-buy small, .cz-practice-btn small { display: block; font-size: 10px; line-height: 1.4; font-weight: 650; }
+.cz-practice-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 3px 0 9px;
+    padding: 6px 10px;
+    border: 1px solid var(--ink-practice-edge);
+    border-radius: 99px;
+    background: var(--ink-practice-surface);
+    color: var(--ink-practice-text);
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.5;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Paused is an inline view, with its own scroll and navigation still available. */
+#cz-ink-pause {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 8px clamp(12px, 4vw, 20px) 24px;
+    color: var(--app-text);
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: var(--app-border-strong) transparent;
+}
+#cz-ink-pause > * { flex-shrink: 0; width: 100%; max-width: 420px; min-width: 0; }
+#cz-ink-pause > .cz-inkwell, .cz-ink-pause-art .cz-inkwell { flex-basis: auto; width: 108px; height: 108px; margin: 4px auto 8px; }
+.cz-ink-pause-art { display: flex; align-items: center; justify-content: center; }
+.cz-ink-pause-title, #cz-ink-pause h2 { margin: 4px 0 8px; color: var(--app-text); font-size: 23px; font-weight: 850; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+.cz-ink-pause-description { margin: 0 0 14px; color: var(--text-muted); font-size: 13px; line-height: 1.65; text-align: center; overflow-wrap: anywhere; }
+#cz-ink-checkpoint { padding: 10px 12px; border: 1px solid var(--ink-edge); border-radius: 12px; background: var(--ink-surface); color: var(--app-text); font-weight: 700; font-variant-numeric: tabular-nums; }
+.cz-ink-answerfeedback {
+    padding: 14px;
+    margin: 0 0 14px;
+    border: 1px solid var(--app-border);
+    border-left: 3px solid var(--app-accent-border);
+    border-radius: 13px;
+    background: var(--surface-light);
+    color: var(--app-secondary);
+    font-size: 13px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+.cz-ink-answerfeedback strong, .cz-ink-answerfeedback b { color: var(--app-text); font-weight: 800; }
+.cz-ink-answerfeedback p { margin: 6px 0 0; color: inherit; font-size: inherit; line-height: inherit; }
+.cz-ink-answerfeedback a { color: var(--app-accent-text); text-underline-offset: 3px; }
+.cz-ink-pause-actions { display: flex; flex-direction: column; gap: 9px; margin-top: 4px; }
+.cz-ink-pause-actions button { flex: 0 0 auto; width: 100%; min-height: 48px; font-size: 13px; }
+#cz-ink-resume:not(:disabled) { border-color: var(--ink-edge); background: var(--ink-surface); color: var(--ink-full); }
+#cz-end .cz-practice-result { width: 100%; max-width: 420px; margin: 8px 0 12px; padding: 12px 14px; border: 1px solid var(--ink-practice-edge); border-radius: 14px; background: var(--ink-practice-surface); color: var(--ink-practice-text); font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+.cz-ink-endnote { width: 100%; max-width: 420px; margin: 8px 0; color: var(--text-muted); font-size: 12px; line-height: 1.6; text-align: center; overflow-wrap: anywhere; }
+
+@media (hover: hover) and (pointer: fine) {
+    .cz-ink-buy:not(:disabled):hover { border-color: var(--app-focus); }
+    .cz-practice-btn:not(:disabled):hover { border-color: var(--ink-practice-text); }
+    .cz-ink-pause-actions button:not(:disabled):hover { filter: brightness(1.08); }
+}
+/* Size adaptations only: every animation keeps its original duration and motion. */
+@media (max-width: 360px) {
+    #cz-ink-header.is-compact { flex-basis: 132px; min-width: 122px; padding-right: 5px; }
+    #cz-ink-header .cz-inkwell { flex-basis: 38px; width: 38px; height: 38px; }
+    #cz-ink-path { width: calc(100% - 20px); margin-left: 10px; margin-right: 10px; padding: 8px 10px; gap: 7px 9px; }
+    #cz-ink-path .cz-inkwell { flex-basis: 54px; width: 54px; height: 54px; }
+    .cz-ink-tools { gap: 7px; }
+    .cz-ink-buy, .cz-practice-btn { flex-basis: 118px; padding-left: 9px; padding-right: 9px; font-size: 11px; }
+}
+@media (max-height: 540px) {
+    #cz-ink-path { padding-top: 6px; padding-bottom: 6px; margin-bottom: 6px; }
+    #cz-ink-path .cz-inkwell { flex-basis: 48px; width: 48px; height: 48px; }
+    #cz-ink-pause { padding-top: 2px; }
+    #cz-ink-pause > .cz-inkwell, .cz-ink-pause-art .cz-inkwell { width: 92px; height: 92px; margin-top: 2px; }
+}

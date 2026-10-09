@@ -1,13 +1,14 @@
-/* Lessogro — Service Worker (v33)
+/* Lessogro — Service Worker (v34)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v33';
+const CACHE = 'lessogro-v34';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
 SHELL.push('extra-facts-english.js', 'mascot-owl.png');
 SHELL.push('learning-path.js', 'learning-path.css');
+SHELL.push('ink-engine.js', 'ink.css', 'inkwell-pair.png');
 
 self.addEventListener('install', event => {
     self.skipWaiting();
@@ -34,7 +35,7 @@ self.addEventListener('fetch', event => {
     try { url = new URL(req.url); } catch (e) { return; }
 
     if (url.origin !== self.location.origin) return;
-    const shellImage = /\/(?:mascot-owl|apple-touch-icon|icon-192|icon-512)\.png$/i.test(url.pathname);
+    const shellImage = /\/(?:mascot-owl|inkwell-pair|apple-touch-icon|icon-192|icon-512)\.png$/i.test(url.pathname);
     if (/\.(mp3|ogg|m4a|wav|mp4|webm|png|jpe?g|webp|gif|svg)$/i.test(url.pathname) && !shellImage) return;
 
     event.respondWith(

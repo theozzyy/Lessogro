@@ -1,34 +1,33 @@
-# Lessogro v33 — Ders yolu ve beş soruluk testler
+# Lessogro v34 — Mürekkep Hokkası ve Tüy Kalem
 
-v32 üzerine gerçek ders ilerlemesini gösteren bağlı bir öğrenme yolu eklendi. Her erişilebilir ders, kendi mevcut içeriklerinden seçilen tam beş soruyla açılır; çoktan seçmeli ve boşluk doldurma soruları her turda birlikte bulunur.
+v33'teki ders yolu ve beş soruluk testlere, her kullanıcıya ait, testler arasında ortak bir mürekkep kaynağı eklendi. Her kullanıcıda en fazla 5 kademe vardır; aynı sorunun ilk yanlış cevabı bir kademe tüketir. Yeni test başlamak mürekkebi sıfırlamaz ve giriş ücretsizdir.
 
 ## Kurulum
 
-ZIP içindeki **dersreels** klasörünün bütün içeriğini proje köküne birlikte yükleyin; `index.html` kökte olmalı. Mevcut dosyaları paketteki güncel dosyalarla değiştirin. Uygulamayı HTTP/HTTPS üzerinden açın; yayın sonrası açık sekmeleri ve PWA'yı yeniden açın. Önbellek sürümü **lessogro-v33**. Mevcut kullanıcı verilerini silmeyin.
+ZIP içindeki **dersreels** klasörünün bütün içeriğini proje köküne birlikte yükleyin; `index.html` kökte olmalı. Mevcut dosyaları paketteki güncel dosyalarla değiştirin. Yeni **ink-engine.js**, **ink.css** ve **inkwell-pair.png** dosyalarını da yükleyin.
 
-Yeni SQL veya Supabase ayarı gerekmez. Bu paket canlı siteyi kendiliğinden yayınlamaz.
+Uygulamayı HTTP/HTTPS üzerinden açın. Yayın sonrası açık sekmeleri ve PWA'yı kapatıp yeniden açın; önbellek sürümü **lessogro-v34**. Mürekkep, taslak, ilerleme ve Sikke kayıtlarını korumak için mevcut tarayıcı verilerini silmeyin.
 
-- Güncel kapsam, veri modeli, dosyalar ve kayıt kuralları: [DERS-YOLU-KILAVUZU.md](DERS-YOLU-KILAVUZU.md)
-- Değişen/yeni altı metin dosyasının tam kodları: [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md)
+Yeni SQL veya Supabase Auth ayarı gerekmez. Bu paket canlı siteyi kendiliğinden yayınlamaz.
 
-## v33 davranışı
+- Mürekkep, pratik, satın alma ve dosya mimarisi: [MUREKKEP-KILAVUZU.md](MUREKKEP-KILAVUZU.md)
+- Güncellenen/yeni metin dosyalarının tam kodları: [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md)
+- Ders yolu ve beş soruluk Test modeli: [DERS-YOLU-KILAVUZU.md](DERS-YOLU-KILAVUZU.md)
 
-- **Ders yolu:** Mevcut 865 kart, 18 ders alanında 151 ders düğümü. İngilizce: 12 ünite ve 24 ders. Ders/ünite/konu/seviye seçimi korunur.
-- **Gerçek ilerleme:** Beş soru tamamlanınca ders kaydedilir ve sıradaki düğüm açılır. Tamamlanan, sıradaki ve kilitli dersler farklı gösterilir. Eski toplam istatistiklerden yeni düğümlere sahte tamamlanma yazılmaz.
-- **Test:** Tam beş farklı soru; A–D seçenekler ve metinle boşluk doldurma. Dil kurallarına göre cevap normalizasyonu, mevcut açıklamalar ve aynı soruda bir tekrar hakkı vardır.
-- **Sonuç:** Beş cevabın dökümü, gerçek puan/Sikke/lig durumu, yeniden çözme ve sıradaki ders. Yarım kalan tur aynı kimlik ve ipucu durumuyla devam eder.
-- **Ödüller:** Puan formülü, Sikke başlangıcı 50, ipucu 10, reklam simülasyonu +10, günlük giriş +3 ve günlük test ödülü sınırı 10 korunur.
-- **Baykuş:** Sağlanan orijinal şeffaf PNG, oranı korunarak Test deneyiminde kullanılır.
-- **Animasyon ve ses:** Performans modu yalnız ses efektlerini yönetir; animasyon kalitesine etkisi yoktur. Müzik ayrı ayarıyla yalnız ana akışta çalar.
-- **Medya/PWA/lig:** Mevcut görsel kuyruğu, reels akışı, Auth ve skor köprüsü korunur. Yeni ders yolu dosyaları PWA kabuğuna eklendi.
+## v34 davranışı
 
-## Kontrol kapsamı
-
-28 JavaScript dosyasının sözdizimi kontrolü, kaynak kod incelemesi, içerik envanteri ve önceki sürümle dosya karşılaştırması tamamlandı. Bu sürüm için tarayıcı/telefon veya canlı Supabase çalışma zamanı denemesi yapılmadı. Ayrıntılar güncel kılavuzda.
+- **Ayrı göstergeler:** 1/5 soru adımı yanında hokka, beş mürekkep damlası ve sayı/metin etiketi.
+- **Kalıcı kaynak:** Testler arasında ortak mürekkep; yanlışta bir kademe, doğru/geri dönme/yenileme/ipucunda tüketim yok. Aynı sorunun tekrar denemesi ikinci bir tüketim oluşturmaz.
+- **Zamanla dolum:** Eksik hokka her 30 dakikada bir kademe kazanır. Uygulama kapalıyken geçen süre hesaplanır; doluyken süre birikmez.
+- **İsteğe bağlı satın alma:** Onayla 30 Sikke karşılığı yalnız bir kademe. Cüzdan, mürekkep ve işlem makbuzu aynı güvenli kayda yazılır; mevcut sayaç doluma kadar korunur.
+- **Duraklama:** Sıfır mürekkepte puanlı tur ve cevaplar korunur. Mürekkep gelince aynı tura devam edilir.
+- **Ücretsiz pratik:** Ayrı görünüm ve kayıt; mürekkep, puan, lig, Sikke veya puanlı ders tamamlama ödülü üretmez.
+- **Mevcut sistemler:** Baykuş, ders yolu, puan formülü, Sikke/ipuçları/reklam ödülü, lig ve medya akışı korunur. Performans modu yalnız ses efektlerini yönetir.
+- **Görsel:** Sağlanan dolu/boş hokka ve tüy kalem PNG'si değiştirilmeden kullanılır; iki durum CSS ile ayrı gösterilir.
 
 ## Önceki özelliklerin belgeleri
 
-- İngilizce ve baykuş eklenmesi: [V32-GUNCELLEME-KILAVUZU.md](V32-GUNCELLEME-KILAVUZU.md)
+- İngilizce ve baykuş: [V32-GUNCELLEME-KILAVUZU.md](V32-GUNCELLEME-KILAVUZU.md)
 - Görsel kuyruğu ve Profil ayarları: [PROGRESSIVE-AYARLAR-KILAVUZU.md](PROGRESSIVE-AYARLAR-KILAVUZU.md)
 - Şifre sıfırlama: [SIFRE-SIFIRLAMA-KILAVUZU.md](SIFRE-SIFIRLAMA-KILAVUZU.md)
 - Gmail SMTP: [AUTH-SMTP-KILAVUZU.md](AUTH-SMTP-KILAVUZU.md)
@@ -37,4 +36,4 @@ Yeni SQL veya Supabase ayarı gerekmez. Bu paket canlı siteyi kendiliğinden ya
 - Ana akış sesleri: [ANA-AKIS-SES-KILAVUZU.md](ANA-AKIS-SES-KILAVUZU.md)
 - Skor köprüsü: [SKOR-KOPRUSU-KILAVUZU.md](SKOR-KOPRUSU-KILAVUZU.md)
 
-Önceki sürümlerin belgeleri tarihseldir. Güncel Test soru sayısı, ders yolu ve kontrol kapsamı için bu README ile **DERS-YOLU-KILAVUZU.md** esas alınır; önceki sürüm kontrolleri v33 doğrulaması sayılmaz.
+Önceki sürüm belgeleri kendi sürümlerini anlatır. Mürekkep ve pratik davranışı için v34 kılavuzu esas alınır. Kontrol kapsamı güncel kılavuzda ayrıca belirtilir.
