@@ -1,27 +1,34 @@
-# Lessogro v30 — Auth hata düzeltmesi
+# Lessogro v31 — Progressive görseller ve Profil ayarları
 
-v29 üzerine giriş/kayıt ve şifre sıfırlama hata mesajları düzeltildi. Misafir ekranı ile skor köprüsü ortak anonim oturum oluşturur; Supabase'te misafir girişi kapalıysa aynı sayfada tekrarlı giriş isteği göndermez.
-
-Paylaşılan Auth kayıtlarında e-posta gönderiminin nedeni **Gmail SMTP `535 5.7.8 Username and Password not accepted`** olarak kesinleşti. SMTP hesabının kullanıcı adı ve Uygulama Şifresi Supabase panelinde düzeltilmelidir. Kod güncellemesi tek başına bu sunucu ayarını değiştirmez.
+Son v30 üzerine kademeli görsel yükleme, öncelikli beşli prefetch ve kalıcı tema/performans ayarları entegre edildi.
 
 ## Kurulum
 
-ZIP içindeki `dersreels` klasörünün içeriğini projenin köküne yükleyin; `index.html` kökte olmalı. V29'u güncellemek için `supabase.js`, `backend-league.js`, `app.js`, `password-reset.js` ve `sw.js` dosyalarını birlikte değiştirin.
+ZIP içindeki `dersreels` klasörünün içeriğini projenin köküne yükleyin; `index.html` kökte olmalı. Dosyaları birlikte yayınlayın ve PWA'yı yeniden açın. Önbellek sürümü `lessogro-v31` oldu.
 
-1. **[AUTH-SMTP-KILAVUZU.md](AUTH-SMTP-KILAVUZU.md)** içindeki Gmail ve Supabase SMTP ayarlarını uygulayın.
-2. Misafirlerin bulut ligine katılması isteniyorsa Supabase'te Anonymous Sign-Ins özelliğini açın ve sayfayı yenileyin. Kapalıyken yerel misafir ilerlemesi devam eder.
-3. Yayın sonrası PWA'yı yeniden açın; eski açık sekmeleri yenileyin. Önbellek sürümü `lessogro-v30` oldu.
+- Yeni dosyalar: `image-loader.js`, `preferences.js`, `preferences.css`.
+- Güncellenen dosyalar: `index.html`, `app.js`, `cloze.js`, `media-engine.js`, `media-sources.js`, `media-catalog.js`, `media.css`, `sw.js`.
+- **Tam dosya kodları:** [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md).
+- **Kurulum, mimari ve API:** [PROGRESSIVE-AYARLAR-KILAVUZU.md](PROGRESSIVE-AYARLAR-KILAVUZU.md).
 
-Değişen beş dosyanın tam kodları: **[KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md)**.
-Mevcut publishable yapılandırması ve ortak Supabase istemcisi kullanılır. Bu güncelleme için SQL gerekmez. Uygulamayı HTTP/HTTPS üzerinden sunun.
+ES module HTTP/HTTPS üzerinden yüklenir. `image-loader.js` mevcut medya motoru tarafından dinamik import edilir; klasik script etiketiyle eklemeyin. Büyük Tailwind CDN çalışma zamanı eklenmedi; Tailwind sınıfları ile birlikte yeni scoped CSS hazırdır.
 
-## Özellik kılavuzları
+## Davranış
+
+- Konu şeması/gradient hemen hazır; asıl fotoğraf bitince net olarak üzerine geçer.
+- Yavaş fotoğraf indirmesi 5/12 saniyede iptal edilmez; aktif hata durumunda kontrollü yeniden deneme yapılır.
+- Aktif kart öncelikli, sonraki beş içerik arka planda sırayla hazırlanır.
+- Profil > Ayarlar: Siyah/Beyaz tema ve Performans modu. Tercihler localStorage üzerinde kalıcıdır.
+- Performans modu dekoratif hareket, video hareketi ve ses efektlerini kapatır; fotoğraf ve kısa geçiş çalışır. Müzik bağımsız kalır.
+
+Yeni SQL gerekmez. Önceki Gmail SMTP ayarı için [AUTH-SMTP-KILAVUZU.md](AUTH-SMTP-KILAVUZU.md) geçerlidir.
+
+## Mevcut özellikler
 
 - Şifre sıfırlama: [SIFRE-SIFIRLAMA-KILAVUZU.md](SIFRE-SIFIRLAMA-KILAVUZU.md)
 - Günlük Sikke / test ödülleri: [GUNLUK-SIKKE-KILAVUZU.md](GUNLUK-SIKKE-KILAVUZU.md)
-- İpucu ve reklam simülasyonu: [SIKKE-IPUCU-KILAVUZU.md](SIKKE-IPUCU-KILAVUZU.md)
+- İpucu / reklam simülasyonu: [SIKKE-IPUCU-KILAVUZU.md](SIKKE-IPUCU-KILAVUZU.md)
 - Ana akış sesleri: [ANA-AKIS-SES-KILAVUZU.md](ANA-AKIS-SES-KILAVUZU.md)
 - Skor köprüsü: [SKOR-KOPRUSU-KILAVUZU.md](SKOR-KOPRUSU-KILAVUZU.md)
-- Görsel / lig: [RENDER-VE-LIG-KILAVUZU.md](RENDER-VE-LIG-KILAVUZU.md)
 
-Auth kayıtları ve kaynak kod incelendi. Canlı e-posta gönderimi, şifre değiştirme veya otomatik test çalıştırılmadı; SMTP panelindeki bilgiler tarafımızdan değiştirilmedi.
+Kaynak kod incelendi. Otomatik/tarayıcı testleri veya telefonlarda performans ölçümü çalıştırılmadı; canlı yayın yapılmadı.

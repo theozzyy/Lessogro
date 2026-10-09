@@ -100,6 +100,9 @@
 .reel-item.media-surface .media-photo.media-fit-contain {animation:none;transform:none}
 .media-surface[data-media-state="loading"] .media-photo,
 .media-surface[data-media-state="theme"] .media-photo {opacity:0!important;filter:none!important}
+/* Kuyruğun ürettiği tam bitmap dışında blur/yarım görsel gösterilmez. */
+.media-photo.opacity-0 {opacity:0}
+.media-photo.opacity-100 {opacity:1}
 .cz-visual.media-surface .media-photo,.cz-visual.media-surface .media-video {height:var(--media-height)}
 @media (prefers-reduced-motion:reduce) {
     .media-surface .media-photo,.media-surface .media-video {transition:none}

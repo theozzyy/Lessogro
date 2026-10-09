@@ -68,7 +68,7 @@
     if(/^CC[ -]?BY/i.test(license) && !author)return null;
     let licenseUrl=extra.LicenseUrl?.value || '';
     try{const u=new URL(licenseUrl);if(u.protocol!=='https:' && u.protocol!=='http:')licenseUrl='';}catch{licenseUrl='';}
-    return {url,file:String(page.title || '').replace(/^File:/,''),fit:info.mime==='image/svg+xml'?'contain':entry.fit || 'cover',
+    return {url,originalUrl:url,file:String(page.title || '').replace(/^File:/,''),fit:info.mime==='image/svg+xml'?'contain':entry.fit || 'cover',
       width:info.width,height:info.height,attribution:{provider:'Wikimedia Commons',author,license,
         source:info.descriptionurl || 'https://commons.wikimedia.org/wiki/'+encodeURIComponent(page.title),licenseUrl}};
   }
@@ -128,7 +128,7 @@
   function direct(entry,key) {
     if(!entry?.bg || !entry.attribution?.license)return null;
     const url=directUrl(entry.bg);if(!url)return null;
-    const record={url,file:entry.file || null,fit:entry.fit,attribution:entry.attribution};
+    const record={url,originalUrl:entry.originalUrl || url,file:entry.file || null,fit:entry.fit,attribution:entry.attribution};
     return claim(record,key)?record:null;
   }
   function resolve(entry,key,priority=()=>0) {
@@ -142,7 +142,7 @@
     priorities.get(key).add(priority);
     if(jobs.has(key))return jobs.get(key);
     const task=new Promise(resolve=>{queue.push({key,resolve,run:()=>find(entry,key)});pump();}).then(record=>{
-      if(record){record.url=directUrl(record.url);persist(key,record);}else failures.set(key,Date.now());return record;
+      if(record){record.url=directUrl(record.url);record.originalUrl=entry.originalUrl || record.url;persist(key,record);}else failures.set(key,Date.now());return record;
     }).finally(()=>{jobs.delete(key);priorities.delete(key);});jobs.set(key,task);return task;
   }
   function invalidate(key) {

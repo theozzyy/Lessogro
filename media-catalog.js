@@ -80,11 +80,12 @@
     let sourceWiki=null;
     try {const u=new URL(f.source);if(!override.reset && /^[a-z-]+\.wikipedia\.org$/.test(u.hostname) && u.pathname.startsWith('/wiki/'))
       sourceWiki={language:u.hostname.split('.')[0],title:decodeURIComponent(u.pathname.slice(6)).replace(/_/g,' ')};}catch{}
-    const entry={id:f.id,topic,bg,file,sourceWiki,wikiTitles,englishTitle:override.englishTitle || hint?.[2] || aliases[topic] || null,
+    const originalUrl=override.originalUrl || (!override.reset?f.originalUrl:'') || '';
+    const entry={id:f.id,topic,bg,originalUrl,file,sourceWiki,wikiTitles,englishTitle:override.englishTitle || hint?.[2] || aliases[topic] || null,
       gradient:`radial-gradient(ellipse at ${25+seed%51}% ${15+(seed>>>8)%46}%,hsla(${hue},65%,50%,.48),transparent 70%),linear-gradient(${125+seed%61}deg,hsl(${hue},42%,24%),hsl(${hue+22},38%,14%))`,
       fit:override.fit || (/\.svg(?:\?|$)/i.test(bg)?'contain':'cover'),videoUrl:override.videoUrl || f.videoUrl || null,
       attribution:override.attribution || null};
-    catalog[f.key]=entry;Object.assign(f,{bg,videoUrl:entry.videoUrl,mediaTopic:topic});
+    catalog[f.key]=entry;Object.assign(f,{bg,originalUrl,videoUrl:entry.videoUrl,mediaTopic:topic});
   }
   window.StudyMediaCatalog=catalog;
 })();

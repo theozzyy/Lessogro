@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="dark" data-effects="off">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
@@ -8,6 +8,8 @@
     <!-- PWA: ana ekrana ekle → adres çubuğu olmadan tam ekran uygulama -->
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#000000">
+    <script src="storage.js"></script>
+    <script src="preferences.js"></script>
     <meta name="application-name" content="Lessogro">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -23,6 +25,8 @@
     <link rel="stylesheet" href="responsive.css">
     <link rel="stylesheet" href="media.css">
     <link rel="stylesheet" href="password-reset.css">
+    <link rel="stylesheet" href="preferences.css">
+    <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
     <link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
@@ -115,10 +119,6 @@
                         <span class="streak-ico" data-ico="flame" data-size="16"></span><span id="streak-count">1</span>
                     </div>
                 </div>
-                <button id="mute-btn" onclick="toggleMute()" aria-label="Sesi Aç/Kapat">
-                    <svg id="icon-muted" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
-                    <svg id="icon-unmuted" style="display:none;" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                </button>
             </div>
 
             <!-- Ders Filtre Çipleri -->
@@ -191,7 +191,7 @@
 
         <div id="profile-page" class="page">
             <div class="profile-header">
-                <button class="settings-btn" onclick="openSettings()">
+                <button type="button" class="settings-btn" onclick="openSettings()" aria-label="Ayarları aç" aria-haspopup="dialog" aria-controls="settings-modal">
                     <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
                 </button>
 
@@ -247,12 +247,37 @@
             </div>
         </div>
 
-        <div id="settings-modal" class="settings-modal">
+        <div id="settings-modal" class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title" tabindex="-1">
             <div class="settings-header">
-                <h3>Ayarlar</h3>
+                <h3 id="settings-title">Ayarlar</h3>
                 <button onclick="closeSettings()" aria-label="Kapat"><span data-ico="close" data-size="22"></span></button>
             </div>
             <div class="settings-content">
+                <section class="preferences-panel rounded-2xl border border-zinc-800 bg-zinc-950 p-5" aria-labelledby="preferences-title">
+                    <h4 id="preferences-title" class="preferences-heading text-base font-semibold">Görünüm ve performans</h4>
+                    <p class="preferences-description mt-2 text-sm text-zinc-400">Lessogro’yu sana uygun şekilde kullan.</p>
+                    <fieldset class="preference-group mt-5">
+                        <legend class="preference-label text-sm font-medium">Tema</legend>
+                        <div class="theme-options mt-2 grid grid-cols-2 gap-3">
+                            <button type="button" id="pref-theme-dark" class="theme-option rounded-xl border px-4 py-3" aria-pressed="true">
+                                <span class="theme-swatch theme-swatch-dark" aria-hidden="true"></span><span>Siyah</span>
+                            </button>
+                            <button type="button" id="pref-theme-light" class="theme-option rounded-xl border px-4 py-3" aria-pressed="false">
+                                <span class="theme-swatch theme-swatch-light" aria-hidden="true"></span><span>Açık</span>
+                            </button>
+                        </div>
+                    </fieldset>
+                    <div class="preference-effects-row mt-5 flex items-center justify-between gap-4">
+                        <div>
+                            <span id="pref-effects-label" class="preference-label text-sm font-medium">Performans modu</span>
+                            <p id="pref-effects-description" class="preferences-description mt-2 text-sm text-zinc-400">Animasyonlar ve ses efektleri kapalı. Müzik tercihin ayrı tutulur.</p>
+                        </div>
+                        <button type="button" id="pref-effects-toggle" class="preference-switch rounded-full" role="switch" aria-checked="true" aria-labelledby="pref-effects-label" aria-describedby="pref-effects-description">
+                            <span class="preference-switch-thumb" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <p id="preferences-status" class="preference-status mt-4 text-xs text-zinc-400" role="status" aria-live="polite" aria-atomic="true"></p>
+                </section>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
                     Ana Ekrana Ekle (Uygulamayı Yükle)
@@ -281,7 +306,6 @@
 
     <script src="viewport.js"></script>
     <script src="icons.js"></script>
-    <script src="storage.js"></script>
     <script src="config.js"></script>
     <script id="supabase-sdk" async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="leaderboard-reader.js"></script>

@@ -4,9 +4,21 @@
 (() => {
     'use strict';
     const catalog=window.StudyMediaCatalog || {}, states=new WeakMap(), targets=new WeakMap();
-    const tracked=new Set(), owners=new Map(), failed=new Set();
+    const tracked=new Set(), owners=new Map();
     const byId=new Map(StudyBank.facts.map(f=>[f.id,f.key]));
-    const TIMEOUT=5000, PHOTO_LIMIT=12000, SOURCE_LIMIT=20000, motion=matchMedia('(prefers-reduced-motion: reduce)');
+    const TIMEOUT=5000, motion=matchMedia('(prefers-reduced-motion: reduce)');
+    let queue=null,queueJob=null,queueRetryAt=0,queueRetryTimer=null;
+    // StudyMedia senkron hazırdır; ES module arkada açılırken konu şemaları görünür.
+    function getQueue() {
+        if(Date.now()<queueRetryAt)return Promise.resolve(null);
+        if(!queueJob)queueJob=import('./image-loader.js').then(module=>{
+            queue=module.imageQueue;window.StudyImageQueue=queue;schedule();return queue;
+        }).catch(()=>{
+            queueJob=null;queueRetryAt=Date.now()+5000;
+            clearTimeout(queueRetryTimer);queueRetryTimer=setTimeout(schedule,5000);return null;
+        });
+        return queueJob;
+    }
     let badgeId=0, scheduled=0;
     const keyOf=n=>String(n.contentKey || n.key || byId.get(n.id) || 'user-'+n.id);
     const alive=s=>!s.disposed && states.get(s.img)===s;
@@ -31,7 +43,7 @@
     }
     // Aynı medya iki ayrı içerik kimliğine verilirse ikinci içerik kendi ders temasını kullanır.
     for(const [key,entry] of Object.entries(catalog)) {
-        for(const url of [entry.bg,entry.videoUrl].filter(Boolean)) {
+        for(const url of [entry.originalUrl,entry.bg,entry.videoUrl].filter(Boolean)) {
             const id=identity(url);if(!owners.has(id))owners.set(id,key);
         }
     }
@@ -107,7 +119,8 @@
         if(!alive(s))return;
         s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
         s.img.classList.add('media-fallback');s.root.dataset.mediaState='theme';
-        if(!s.schematic && s.entry && !s.quiz && window.StudyFallback) {
+        if(!s.schematic && !s.quiz && window.StudyFallback &&
+            (s.root.matches('.reel-item') || s.started || s.landscape)) {
             s.schematic=document.createElement('div');s.schematic.className='media-schematic';
             StudyFallback.mount(s.schematic,s.note,{landscape:s.landscape});
             s.root.insertBefore(s.schematic,s.img);
@@ -117,93 +130,108 @@
             credit(s,s.schematic?localCredit:{provider:'Lessogro',license:'CSS ders teması'},
                 s.schematic?(s.entry?.topic || s.note.topic || s.note.course)+' için konu çizimi':s.note.course+' için renk teması');
     }
-    async function photoFor(s) {
-        if(s.entry) {
-            const resolved=await StudyMediaSources.resolve(s.entry,s.key,()=>!alive(s) || !s.img.isConnected?-1:s.root.classList.contains('active-reel')?2:visible(s)?1:0);
-            if(resolved){s.note.bg=resolved.url;return {url:resolved.url,meta:resolved.attribution,fit:resolved.fit};}
-            return null;
+    async function photoFor(s,task={}) {
+        const avoid=task.avoidUrls || new Set();
+        const candidate=(value,meta,fit)=>{
+            const url=safeUrl(value);
+            if(!url || avoid.has(url) || /\/assets\/media\//i.test(url) || !own(url,s.key))return null;
+            return {url,originalUrl:url,meta,fit:fit || 'cover'};
+        };
+        const meta=s.note.mediaAttribution || s.entry?.attribution || {provider:'Paylaşan kullanıcı',license:'Paylaşım görseli'};
+        // Kartta açıkça verilen yüksek kaliteli URL API çözümünü beklemez.
+        for(const value of [s.note.originalUrl,s.entry?.originalUrl]) {
+            const photo=candidate(value,meta,s.entry?.fit);if(photo)return photo;
         }
-        const url=safeUrl(s.note.bg || s.note.img);
-        // Eski cihaz verisinden gelen assets/media yolları yeniden istenmez.
-        if(!url || /\/assets\/media\//i.test(url))return null;
-        return {url,meta:s.note.mediaAttribution || {provider:'Paylaşan kullanıcı',license:'Paylaşım görseli'},fit:'cover'};
+        if(s.entry) {
+            const resolved=await StudyMediaSources.resolve(s.entry,s.key,task.priority || (()=>queue?.priority(s.key) || 0));
+            if(resolved) {
+                for(const value of [resolved.originalUrl,resolved.url]) {
+                    const photo=candidate(value,resolved.attribution,resolved.fit);
+                    if(photo){s.note.bg=photo.url;return photo;}
+                }
+                // Yalnız gerçek onerror sonrası adresi tekrar çöz; yavaş indirme başarısız sayılmaz.
+                if(avoid.has(resolved.originalUrl || resolved.url))StudyMediaSources.invalidate(s.key);
+            }
+        }
+        return candidate(s.note.bg || s.note.img,meta,s.entry?.fit);
     }
-    function prefetch(s) {
-        if(s.prefetchJob || navigator.connection?.saveData || !alive(s))return;
-        // Quiz resmi cevap açıklanana kadar gizlidir; gerçek bitmap önceden hazır olabilir.
-        s.prefetchJob=photoFor(s).then(photo=>{
-            if(!alive(s) || !photo)return;
-            const url=safeUrl(photo.url);if(!url || failed.has(url) || !own(url,s.key))return;
-            return new Promise(resolve=>{
-                const img=new Image();img.loading='eager';img.decoding='async';img.setAttribute('fetchpriority','low');
-                let done=false;
-                const finish=()=>{if(done)return;done=true;clearTimeout(timer);img.onload=null;img.onerror=null;resolve();};
-                const timer=setTimeout(()=>{img.removeAttribute('src');finish();},PHOTO_LIMIT);
-                s.cancelPrefetch=()=>{img.removeAttribute('src');finish();};
-                img.onload=finish;img.onerror=finish;img.src=url;
-                if(img.complete)finish();
-            });
-        }).catch(()=>{});
+    function releasePhoto(s) {
+        s.version++;
+        if(s.photo){s.photo.onload=null;s.photo.onerror=null;s.photo.removeAttribute('src');s.photo.remove();s.photo=null;}
+        s.primaryMeta=null;s.phase='theme';
+        if(alive(s))local(s);
     }
-    async function showPhoto(s) {
-        if(!alive(s) || !s.started || s.quiz || ['resolving','loading','waiting'].includes(s.phase))return;
-        s.cancelPhoto?.();const generation=++s.version;
-        let settled=false,image=null,url='',timer=null,softTimer=null;
-        s.phase='resolving';s.root.dataset.mediaState='theme';
-        const valid=()=>alive(s) && generation===s.version && !settled;
-        const cleanup=()=>{clearTimeout(timer);clearTimeout(softTimer);if(image){image.onload=null;image.onerror=null;}};
-        const hide=()=>{
-            if(image){image.classList.remove('media-ready');image.hidden=true;image.removeAttribute('src');}
-            s.primaryMeta=null;s.phase='theme';local(s);
-        };
-        const fail=(broken=false)=>{
-            if(!valid())return;
-            settled=true;cleanup();
-            // Yavaş bağlantıyı kırık URL sayma: bir sonraki girişte önbellekten yeniden denenebilir.
-            if(broken && url){failed.add(url);window.StudyMediaSources?.invalidate(s.key);}
-            hide();
-        };
-        // Kaynak bulma ve gerçek fotoğraf indirme ayrı sürelerdir.
-        // Kaynak API'si gecikse bile konu şeması ekranda hazır kalır.
-        timer=setTimeout(()=>fail(false),SOURCE_LIMIT);
-        s.cancelPhoto=()=>{settled=true;cleanup();if(image && !image.classList.contains('media-ready')){image.hidden=true;image.removeAttribute('src');}s.phase='theme';};
-        s.photo?.remove();s.photo=null;
-        let photo;
-        try{photo=await photoFor(s);}catch{fail(false);return;}
-        if(!valid())return;
-        if(!photo){fail(false);return;}
-        url=safeUrl(photo.url);
-        if(!url || failed.has(url) || !own(url,s.key)){fail(false);return;}
-        clearTimeout(timer);s.phase='loading';s.root.dataset.mediaState='loading';
-        // Beş saniyede temiz şemaya geç. İndirme sürer; tam fotoğraf sonradan hazırsa göster.
-        // Bu süre aşıldığında bir load dinleyicisini kalıcı olarak iptal etmek eski kilidin nedeniydi.
-        softTimer=setTimeout(()=>{if(valid()){s.phase='waiting';local(s);}},TIMEOUT);
-        timer=setTimeout(()=>fail(false),PHOTO_LIMIT);
-        // IntersectionObserver / warm kart seçimini zaten geciktirdi. Burada native lazy
-        // kullanmak, ekran dışındaki bir sonraki görselin indirilmesini tekrar durdururdu.
-        image=new Image();s.photo=image;image.className='media-photo';image.alt='';
-        image.setAttribute('aria-hidden','true');image.decoding='async';image.loading='eager';
+    function renderPhoto(s,snapshot) {
+        if(!alive(s) || s.quiz || !s.started || !visible(s) || snapshot?.status!=='ready')return;
+        const photo=snapshot.photo,url=safeUrl(photo?.originalUrl || photo?.url);if(!url)return;
+        if(s.photo?.getAttribute('src')===url)return;
+        releasePhoto(s);const generation=++s.version;
+        const image=new Image();s.photo=image;s.phase='loading';s.root.dataset.mediaState='loading';
+        image.className='media-photo opacity-0';image.alt='';image.setAttribute('aria-hidden','true');
+        image.loading='eager';image.decoding='async';
         image.setAttribute('fetchpriority',s.root.classList.contains('active-reel')?'high':'low');
         image.style.objectFit=photo.fit || 'cover';image.style.filter='none';
         image.classList.toggle('media-fit-contain',photo.fit==='contain');
-        image.hidden=false;s.img.insertAdjacentElement('afterend',image);
+        const valid=()=>alive(s) && generation===s.version && s.photo===image;
         const ready=()=>{
-            if(!valid() || !image.complete || image.naturalWidth<=0 || image.naturalHeight<=0)return;
-            settled=true;cleanup();image.hidden=false;s.phase='ready';
-            // onload zaten tam görseli doğrular; decode() bir UI kilidi olarak beklenmez.
-            image.style.filter='none';image.classList.add('media-ready');s.root.dataset.mediaState='ready';
-            s.primaryMeta=photo.meta || localCredit;
+            if(!valid() || !image.complete || !image.naturalWidth || !image.naturalHeight)return;
+            image.onload=null;image.onerror=null;
+            // DOM kopyası yalnız paylaşılan bitmap tamamlandıktan sonra açılır.
+            // Offscreen bitmap browser HTTP cache üzerinden tekrar kullanılabilir.
+            s.phase='ready';image.classList.remove('opacity-0');image.classList.add('media-ready','opacity-100');
+            s.root.dataset.mediaState='ready';s.primaryMeta=photo.meta || localCredit;
             if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta);
-            image.onerror=()=>{
-                if(!alive(s) || generation!==s.version)return;
-                image.onerror=null;
-                failed.add(url);window.StudyMediaSources?.invalidate(s.key);hide();
-            };
         };
-        image.onload=()=>{if(image.naturalWidth>0)ready();else fail(true);};
-        image.onerror=()=>fail(true);image.src=url;
-        // Önbellekteki görselde load olayı kaçsa bile complete + naturalWidth yeterlidir.
-        queueMicrotask(()=>{if(!valid())return;if(image.complete){if(image.naturalWidth>0)ready();else fail(true);}});
+        image.onload=ready;image.onerror=()=>{
+            if(!valid())return;releasePhoto(s);queue?.rejectReady(s.key,url);
+        };
+        s.img.insertAdjacentElement('afterend',image);image.src=url;
+        queueMicrotask(()=>{if(valid() && image.complete){if(image.naturalWidth)ready();else {releasePhoto(s);queue?.rejectReady(s.key,url);}}});
+    }
+    function unsubscribePhoto(s) {
+        s.subscribeVersion=(s.subscribeVersion || 0)+1;
+        s.subscription?.();s.subscription=null;s.subscriptionJob=null;s.snapshot=null;
+    }
+    async function subscribePhoto(s) {
+        if(!alive(s) || s.subscription || s.subscriptionJob)return s.subscriptionJob;
+        const token=s.subscribeVersion=(s.subscribeVersion || 0)+1;
+        const job=getQueue().then(loader=>{
+            if(!loader || !alive(s) || token!==s.subscribeVersion || s.subscription)return;
+            s.subscription=loader.subscribe(s.key,task=>photoFor(s,task),snapshot=>{
+                if(!alive(s))return;
+                s.snapshot=snapshot;
+                if(snapshot.status==='ready')renderPhoto(s,snapshot);
+                else if(snapshot.status==='error' || snapshot.status==='idle') {
+                    if(!s.photo?.classList.contains('media-ready')){s.phase='theme';local(s);}
+                }
+            },()=>{
+                if(!alive(s) || !s.started || !visible(s))return 0;
+                if(s.root.matches('.reel-item'))return s.root.classList.contains('active-reel')?3:0;
+                // Profil thumbnail'ları birer birer; açık test görseli önceliklidir.
+                return s.landscape?2:1;
+            });
+        });
+        s.subscriptionJob=job;
+        return job.finally(()=>{if(s.subscriptionJob===job)s.subscriptionJob=null;});
+    }
+    function prefetch(s) {if(alive(s))subscribePhoto(s).then(()=>queue?.refresh());}
+    function showPhoto(s) {
+        if(!alive(s) || !s.started)return;
+        subscribePhoto(s).then(()=>{if(alive(s)){renderPhoto(s,queue?.peek(s.key));queue?.refresh();}});
+    }
+    function prefetchNext(container) {
+        if(!container || document.hidden)return;
+        const active=targets.get(container);if(!active || !alive(active))return;
+        const next=[];let sibling=container.nextElementSibling;
+        // Beş içerik sayılır; görseli olmayan boş kart gereksiz iş oluşturmaz.
+        for(let count=0;sibling && count<5;count++,sibling=sibling.nextElementSibling) {
+            const state=targets.get(sibling);if(state && alive(state)){next.push(state);subscribePhoto(state);}
+        }
+        subscribePhoto(active);
+        getQueue().then(loader=>{
+            if(loader && alive(active) && active.root.classList.contains('active-reel') && visible(active))
+                loader.setWindow(active.key,next.map(state=>state.key));
+        });
     }
     function visible(s) {
         if(!s.img.isConnected || document.hidden)return false;
@@ -212,6 +240,7 @@
     }
     function wantsVideo(s) {
         return alive(s) && !s.quiz && !s.landscape && s.root.matches('.reel-item') && !motion.matches &&
+            document.documentElement.dataset.effects!=='off' &&
             !!(s.entry?.videoUrl || s.note.videoUrl || s.note.video) &&
             !navigator.connection?.saveData && !document.hidden && visible(s) &&
             s.root.classList.contains('active-reel') && !s.root.classList.contains('paused');
@@ -270,28 +299,45 @@
         playVideo(s);
     }
     function activity() {
-        scheduled=0;let winner=null;
+        scheduled=0;let winner=null,photoWinner=null;
         // Tek görünür reel video oynatır. Modal reel varsa o önceliklidir.
         for(const s of tracked) {
             if(!s.img.isConnected){s.dispose();continue;}
+            if(s.root.matches('.reel-item') && s.root.classList.contains('active-reel') && visible(s)) {
+                if(!photoWinner || s.root.dataset.id?.startsWith('modal_'))photoWinner=s;
+            }
             if(wantsVideo(s)) {
                 if(!winner || s.root.dataset.id?.startsWith('modal_'))winner=s;
             }
         }
+        const upcoming=new Set();
+        if(photoWinner) {
+            let next=photoWinner.root.nextElementSibling;
+            for(let count=0;next && count<5;count++,next=next.nextElementSibling) {
+                const state=targets.get(next);if(state)upcoming.add(state);
+            }
+        }
         for(const s of tracked) {
             const moving=s.root.matches('.reel-item') && visible(s) && !document.hidden &&
+                document.documentElement.dataset.effects!=='off' &&
                 s.root.classList.contains('active-reel') && !s.root.classList.contains('paused');
             s.root.classList.toggle('media-moving',moving);
             const active=s.root.classList.contains('active-reel') && visible(s);
-            if(active && !s.wasActive){if(!s.started)start(s);else if(s.phase==='theme')showPhoto(s);}
+            if(active && !s.wasActive){if(!s.started)start(s);else showPhoto(s);}
+            if(s.started && visible(s) && !s.subscription && !s.subscriptionJob)showPhoto(s);
+            if(s.started && visible(s))renderPhoto(s,queue?.peek(s.key) || s.snapshot);
+            else if(s.photo)releasePhoto(s); // Gizli profil/modal/önceki kartın DOM bitmap'ini bırak.
+            if(!visible(s) && !upcoming.has(s) && (s.subscription || s.subscriptionJob))unsubscribePhoto(s);
             s.wasActive=active;
             if(s===winner)startVideo(s);else if(s.video && (!s.video.paused || s.video.classList.contains('media-ready')))stopVideo(s);
         }
+        if(photoWinner)prefetchNext(photoWinner.root);
+        else {queue?.setWindow(null);queue?.refresh();}
     }
     function schedule(){if(!scheduled)scheduled=requestAnimationFrame(activity);}
     function start(s) {
         if(!alive(s) || !s.img.isConnected || s.started)return;
-        s.started=true;lazyObserver?.unobserve(s.root);
+        s.started=true;lazyObserver?.unobserve(s.root);local(s);
         if(s.quiz)prefetch(s);else showPhoto(s);
         schedule();
     }
@@ -314,7 +360,7 @@
         makeBadge(s);local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
-            s.cancelPhoto?.();s.cancelPrefetch?.();stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();s.schematic?.remove();
+            unsubscribePhoto(s);stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();s.schematic?.remove();
             img.onload=null;img.onerror=null;lazyObserver?.unobserve(root);playbackObserver?.unobserve(root);
             tracked.delete(s);states.delete(img);if(targets.get(root)===s)targets.delete(root);
         };
@@ -325,12 +371,11 @@
     function warm(container){
         if(navigator.connection?.saveData || document.hidden)return;
         const s=container && targets.get(container);
-        if(s)prefetch(s); // Gelecek kartın kaynağı + bitmap; DOM gösterimi görünür olunca başlar.
+        if(s)prefetch(s); // Eski API korunur; asıl beşli pencere activity/prefetchNext ile seçilir.
     }
     function reveal(img) {
         const s=states.get(img);if(!s)return;
-        s.quiz=false;s.cancelPhoto?.();s.version++;
-        s.photo?.classList.remove('media-ready');local(s);if(s.started)showPhoto(s);schedule();
+        s.quiz=false;releasePhoto(s);if(s.started)showPhoto(s);schedule();
     }
     document.addEventListener('pointerdown',e=>{if(!e.target.closest('.media-attribution'))closeBadges();});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBadges();});
@@ -339,19 +384,19 @@
     window.addEventListener('scroll',schedule,{passive:true,capture:true});
     if(motion.addEventListener)motion.addEventListener('change',schedule);else motion.addListener?.(schedule);
     navigator.connection?.addEventListener?.('change',schedule);
-    // Sadece reel sınıf değişiklikleri: uygulamanın aktif/duraklat durumuna uyum.
+    // Sayfa/modal kapanınca gizli akışın kuyruğunu ve DOM bitmap'lerini serbest bırak.
     if(window.MutationObserver)new MutationObserver(records=>{
-        if(records.some(r=>r.type==='childList' || r.target.matches?.('.reel-item') &&
-            (!r.oldValue || ['active-reel','paused'].some(c=>r.oldValue.split(/\s+/).includes(c)!==r.target.classList.contains(c)))))schedule();
+        if(records.some(r=>r.type==='childList' || r.target.matches?.('.reel-item,.page,.full-screen-modal,.profile-content') &&
+            (!r.oldValue || ['active-reel','paused','active'].some(c=>r.oldValue.split(/\s+/).includes(c)!==r.target.classList.contains(c)))))schedule();
     }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class'],attributeOldValue:true});
     window.addEventListener('online',()=>{
-        failed.clear();
         for(const s of tracked)if(visible(s) && s.started){
             if(s.phase!=='ready')showPhoto(s);s.videoFailed=false;
-            if(s.quiz){s.prefetchJob=null;prefetch(s);}
+            if(s.quiz)prefetch(s);
         }
         schedule();
     });
-    window.StudyMedia={mount,warm,reveal,preview:n=>catalog[keyOf(n)]?.bg || n.bg || n.img || '',
+    window.addEventListener('lessogro:preferences-changed',schedule);
+    window.StudyMedia={mount,warm,reveal,prefetchNext,preview:n=>n.originalUrl || catalog[keyOf(n)]?.originalUrl || catalog[keyOf(n)]?.bg || n.bg || n.img || '',
         get:n=>catalog[keyOf(n)] || null};
 })();

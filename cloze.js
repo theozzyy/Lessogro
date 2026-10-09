@@ -39,8 +39,6 @@ function coinIcon(prefix) {
 }
 
 const SVG = (p) => `<svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
-const ICON_OFF = SVG('<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>');
-const ICON_ON = SVG('<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>');
 const ICON_MUSIC = SVG('<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>');
 const MUSIC_BUTTON_CONTENT = ICON_MUSIC.replace('<svg ', '<svg class="focus-music-icon" aria-hidden="true" ') + '<span class="focus-music-dot" aria-hidden="true"></span>';
 
@@ -57,7 +55,7 @@ const MASCOT = `<svg id="cz-mascot" class="cz-mascot" viewBox="0 0 120 120" role
 const MARKUP = `<div class="cz-wrap">
 <div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
-<div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><button type="button" id="cz-snd" class="cz-snd cz-audio-btn" aria-label="Efektleri aç" aria-pressed="false"></button><button type="button" id="cz-music" class="cz-music" aria-label="Müziği kapat" aria-pressed="true">${MUSIC_BUTTON_CONTENT}</button></div>
+<div class="cz-top"><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div></div>
 <div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">50</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
 <div class="cz-stage">${MASCOT}
 <div id="cz-play"><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
@@ -192,9 +190,9 @@ function showLoginRewardNotice() {
         notice.style.cssText = 'position:fixed;top:max(14px,env(safe-area-inset-top));left:50%;'
             + 'transform:translateX(-50%);z-index:10001;max-width:calc(100vw - 32px);'
             + 'box-sizing:border-box;padding:11px 16px;border-radius:16px;'
-            + 'background:rgba(32,27,17,.97);border:1px solid rgba(223,185,103,.4);'
-            + 'color:#ffe7ad;font:600 13px/1.45 system-ui,sans-serif;text-align:center;'
-            + 'box-shadow:0 8px 28px rgba(0,0,0,.25);pointer-events:none';
+            + 'background:var(--app-accent-bg,#201b11);border:1px solid var(--app-accent-border,#8a642c);'
+            + 'color:var(--app-accent-text,#fbbf24);font:600 13px/1.45 system-ui,sans-serif;text-align:center;'
+            + 'box-shadow:var(--app-shadow,0 8px 28px rgba(0,0,0,.25));pointer-events:none';
         document.body.append(notice);
     }
     clearTimeout(loginNoticeTimer);
@@ -438,7 +436,7 @@ const FocusAudio = (() => {
     let prefs = {};
     try { prefs = JSON.parse(StudyStorage.getItem(PREF_KEY)) || {}; } catch { }
     let musicEnabled = typeof prefs.music === 'boolean' ? prefs.music : true;
-    if (typeof prefs.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !prefs.effects;
+    if (!window.StudyPreferences && typeof prefs.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !prefs.effects;
     let ctx = null, musicBus = null, fxBus = null, musicFilter = null, suspendPending = null;
     let roomImpulse = null, roomNodes = null;
     let unlocked = false, frozen = false, mediaPaused = false, flowActive = false, revision = 0, fxEpoch = 0;
@@ -446,7 +444,8 @@ const FocusAudio = (() => {
     let desiredDNA = null, selectedIdentity = '', currentLayer = null, lastDNA = null, visit = 0;
     const fxVoices = new Set();
     const visible = () => !document.hidden && !frozen;
-    const effectsEnabled = () => typeof isMuted === 'undefined' || !isMuted;
+    const effectsEnabled = () => window.StudyPreferences
+        ? window.StudyPreferences.get().effects : typeof isMuted === 'undefined' || !isMuted;
     const mainFlowVisible = () => !!g('reels-page')?.classList.contains('active')
         && !g('single-note-modal')?.classList.contains('active')
         && (!g('setup-page') || g('setup-page').style.display === 'none');
@@ -454,7 +453,7 @@ const FocusAudio = (() => {
         && !!desiredDNA && !mediaPaused && visible() && unlocked;
     const hz = midi => 440 * Math.pow(2, (midi - 69) / 12);
     function persist() {
-        StudyStorage.setItem(PREF_KEY, JSON.stringify({ music:musicEnabled, effects:effectsEnabled() }));
+        StudyStorage.setItem(PREF_KEY, JSON.stringify({ music:musicEnabled }));
     }
     function sync() {
         const playing = wantsMusic() && ctx?.state === 'running' && !!timer;
@@ -467,20 +466,6 @@ const FocusAudio = (() => {
                 : 'Müzik bekliyor; devam etmek için ekrana dokun.';
             button.setAttribute('aria-label', !musicEnabled ? 'Müziği aç' : 'Müziği kapat');
         });
-        const sound = effectsEnabled(), button = g('cz-snd');
-        if (button) {
-            button.innerHTML = sound ? ICON_ON : ICON_OFF;
-            button.setAttribute('aria-pressed', String(sound));
-            button.setAttribute('aria-label', sound ? 'Efektleri kapat' : 'Efektleri aç');
-            button.title = sound ? 'Efektleri kapat' : 'Efektleri aç';
-        }
-        if (g('icon-muted')) g('icon-muted').style.display = sound ? 'none' : 'inline';
-        if (g('icon-unmuted')) g('icon-unmuted').style.display = sound ? 'inline' : 'none';
-        if (g('mute-btn')) {
-            g('mute-btn').setAttribute('aria-pressed', String(sound));
-            g('mute-btn').setAttribute('aria-label', sound ? 'Efektleri kapat' : 'Efektleri aç');
-            g('mute-btn').title = sound ? 'Efektleri kapat' : 'Efektleri aç';
-        }
     }
     function ensure() {
         if (!supported || !unlocked || !visible()) return false;
@@ -892,7 +877,7 @@ const FocusAudio = (() => {
     }
     window.addEventListener('lessogro:effects-changed', () => {
         if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices); }
-        persist(); reconcile(); sync();
+        reconcile(); sync();
     });
     window.addEventListener('storage', event => {
         if (event.key !== PREF_KEY && event.key !== null) return;
@@ -900,7 +885,7 @@ const FocusAudio = (() => {
         try { value = JSON.parse(StudyStorage.getItem(PREF_KEY)); } catch { return; }
         if (!value) return;
         if (typeof value.music === 'boolean') musicEnabled = value.music;
-        if (typeof value.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !value.effects;
+        if (!window.StudyPreferences && typeof value.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !value.effects;
         if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices); }
         pauseAudio(); reconcile(); sync();
     });
@@ -1095,10 +1080,16 @@ function ring(p) {
 }
 function animateRing(e, p) {
     const fg = e.querySelector('.rg-fg'), num = e.querySelector('#cz-pts'); if (!fg || !num) return;
+    if (REDUCED_MOTION || window.StudyPreferences?.get().effects === false) {
+        fg.style.strokeDashoffset = fg.dataset.off; num.textContent = p; return;
+    }
     requestAnimationFrame(() => { fg.style.strokeDashoffset = fg.dataset.off; });
-    if (REDUCED_MOTION) { num.textContent = p; return; }
     const t0 = performance.now(), D = 900;
-    (function tick(t) { const k = Math.min(1, (t - t0) / D); num.textContent = Math.round(p * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); })(t0);
+    (function tick(t) {
+        if (window.StudyPreferences?.get().effects === false) { num.textContent = p; return; }
+        const k = Math.min(1, (t - t0) / D); num.textContent = Math.round(p * (1 - Math.pow(1 - k, 3)));
+        if (k < 1) requestAnimationFrame(tick);
+    })(t0);
 }
 const REDUCED_MOTION = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -1223,7 +1214,7 @@ window.addEventListener('pageshow',()=>checkDailyAccess());
 document.addEventListener('DOMContentLoaded', checkDailyAccess, { once:true });
 
 // ---------- Kurulum ----------
-const syncSnd = () => FocusAudio.sync();
+const syncAudioControls = () => FocusAudio.sync();
 const active = () => S && g('cloze-page').classList.contains('active') && !g('cz-quizview').hidden;
 
 function init() {
@@ -1238,11 +1229,11 @@ function init() {
     page.id = 'cloze-page'; page.className = 'page'; page.innerHTML = MARKUP;
     nav.parentNode.insertBefore(page, nav);
 
-    // Ana akışta aynı müzik tercihi; eski hoparlör yerinde kalır.
-    const speaker = g('mute-btn');
-    if (speaker && !g('focus-music-btn')) {
+    // Müzik düğmesi efekt ayarlarından bağımsız olarak ana akışta kurulur.
+    const header = document.querySelector('.top-header-row');
+    if (header && !g('focus-music-btn')) {
         const controls = document.createElement('div'); controls.className = 'top-right';
-        speaker.parentNode.insertBefore(controls, speaker); controls.append(speaker);
+        header.append(controls);
         const music = document.createElement('button');
         music.type = 'button'; music.id = 'focus-music-btn'; music.className = 'focus-music-btn';
         music.innerHTML = MUSIC_BUTTON_CONTENT; music.onclick = () => FocusAudio.toggleMusic();
@@ -1268,11 +1259,8 @@ function init() {
     g('cz-ad-modal').onclick = event => { if (event.target === g('cz-ad-modal')) closeAd(); };
     document.addEventListener('keydown', adKeyboard, true);
     refreshWallet();
-    g('cz-snd').onclick = () => { toggleMute(); syncSnd(); };
-    // Test/Lig yalnız efekt kanalını kullanır; ana akış müzik kontrolü burada gösterilmez.
-    g('cz-music').hidden = true; g('cz-music').style.display = 'none';
-    g('cz-music').disabled = true; g('cz-music').title = 'Müzik yalnız ana akışta kullanılabilir.';
-    syncSnd();
+    // Test/Lig yalnız ayarlarda seçilen efekt kanalını kullanır.
+    syncAudioControls();
     g('cz-close').onclick = () => {
         const leave = () => { S = null; switchTab('reels'); };
         if (S && !S.ended && S.done > 0 && typeof askConfirm === 'function') askConfirm('Turdan çıkılsın mı?', 'Bu turdaki ilerleme kaybolacak.', leave);
@@ -1313,7 +1301,7 @@ function init() {
         if (t !== 'reels') FocusAudio.setFlowActive(false);
         orig(t);
         if (t === 'cloze') {
-            syncSnd(); refreshWallet();
+            syncAudioControls(); refreshWallet();
             const cat = currentCategory === 'all' ? null : currentCategory;
             if (!S || S.user !== me() || S.category !== cat) { start(); showTab('quiz'); }
             flushPending();

@@ -9,6 +9,7 @@ const load = (k, fb) => { try { const v = JSON.parse(StudyStorage.getItem(k)); r
 const store = (k, v) => StudyStorage.setItem(k, JSON.stringify(v));
 const shuffle = a => { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lessogroReduceMotion = () => REDUCED || window.StudyPreferences?.get().effects === false;
 
 function showToast(msg, icon) {
     const t = $('toast');
@@ -211,7 +212,7 @@ function buildDatabase() {
     return source.map((base, i) => ({
         id: base.id,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
         contentKey: base.key, topic: base.topic, visual: base.visual, source: base.source || null,
-        bg: base.bg, videoUrl: base.videoUrl || null,
+        bg: base.bg, originalUrl: base.originalUrl || null, videoUrl: base.videoUrl || null,
         course: base.course,
         text: base.text,
         author: base.author,
@@ -344,6 +345,7 @@ function nextQuizNote() {
     lastQuizAns = correct; lastQuizCourse = f.course;
     return {
         id:99000 + (++uidCounter), isQuiz:true, contentKey:f.key, visual:f.visual,
+        originalUrl:f.originalUrl || null, source:f.source || null,
         course:f.course, question, correct, explanation:f.text,
         gradient:gradientFor(f.course), img:null
     };
@@ -643,9 +645,21 @@ const player = new Audio();      // sadece kullanıcının yüklediği kendi ses
 player.loop = true;
 player.volume = 0.5;
 player.preload = 'none';
-let isMuted = true;
+let isMuted = !(window.StudyPreferences?.get().effects ?? false);
 let currentAudioKey = '';
-let unmuteHinted = false;
+// İlk boyamada uygulanan tercih, klasik betiğin lexical ses durumuna bağlanır.
+window.addEventListener('lessogro:preferences-changed', event => {
+    const effects = event.detail?.effects;
+    if (typeof effects !== 'boolean' || isMuted === !effects) return;
+    isMuted = !effects;
+    if (!effects) {
+        document.querySelectorAll('.quiz-fx').forEach(element => element.remove());
+        document.querySelectorAll('.animate-big-heart, .quiz-shake-ok, .quiz-shake-bad').forEach(element => {
+            element.classList.remove('animate-big-heart', 'quiz-shake-ok', 'quiz-shake-bad');
+        });
+    }
+    window.dispatchEvent(new Event('lessogro:effects-changed'));
+});
 
 const audioIsPlaying = () => Synth.playing() || !player.paused;
 function pauseAudio() { player.pause(); Synth.stop(); }
@@ -706,28 +720,10 @@ function playActive() {
 }
 
 function toggleMute() {
+    // Eski çağıranlar korunur; efekt tercihi yalnız ayarlardan gösterilir.
+    if (window.StudyPreferences) return window.StudyPreferences.setEffects(isMuted);
     isMuted = !isMuted;
-    $('icon-muted').style.display = isMuted ? 'inline' : 'none';
-    $('icon-unmuted').style.display = isMuted ? 'none' : 'inline';
-    $('mute-btn').classList.remove('hint-pulse');
-    if (window.LessogroAudio?.managesMusic) {
-        window.dispatchEvent(new Event('lessogro:effects-changed'));
-        showToast(isMuted ? 'Efektler kapalı' : 'Efektler açık');
-        return;
-    }
-    if (isMuted) { pauseAudio(); showToast('Ses kapalı'); return; }
-    // DÜZELTME: ilk kartın değil, EKRANDA GÖRÜNEN kartın müziği çalar
-    playActive();
-    const t = currentTrack(activeUid ? renderedNotes[activeUid] : null);
-    showToast(t ? `${t.artist} – ${t.title}` : 'Ses açıldı', 'music');
-}
-
-function hintUnmute() {
-    if (unmuteHinted || !isMuted) return;
-    unmuteHinted = true;
-    const b = $('mute-btn');
-    if (b && !REDUCED) b.classList.add('hint-pulse');
-    setTimeout(() => showToast(window.LessogroAudio?.managesMusic ? 'Efektleri açmak için sağ üstteki hoparlöre dokun' : 'Sesi açmak için sağ üstteki hoparlöre dokun', 'music'), 1200);
+    window.dispatchEvent(new Event('lessogro:effects-changed'));
 }
 
 // Ana akıştaki kartın orijinal fact kimliği ve ziyaret varyasyonu birlikte seslenir.
@@ -773,6 +769,7 @@ function selectVisibleReel() {
     if (changed) {
         if (!note.isQuiz && !note.isEmpty) markCardViewed(note.id);
         if (!isMuted) { if (note.isQuiz || note.isEmpty) { pauseAudio(); currentAudioKey = ''; } else playActive(); }
+        ensureUpcomingReels(winner);
         preloadNextImage(winner);
     }
 }
@@ -794,6 +791,7 @@ const svgShare = `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" st
 
 function preloadNextImage(el) {
     if(!el || document.hidden || navigator.connection?.saveData)return;
+    if(window.StudyMedia?.prefetchNext) { window.StudyMedia.prefetchNext(el); return; }
     // Gelecek beş kartın hem kaynak adresi hem gerçek resmi önceden hazırlanır.
     let next=el.nextElementSibling;
     for(let count=0;next && count<5;count++,next=next.nextElementSibling)StudyPhotos.warm(next);
@@ -934,7 +932,7 @@ function togglePlayback(reel, uid, isModal) {
 
 let quizCombo = 0;
 function quizFx(reel, ok) {
-    if (!reel || REDUCED) return;
+    if (!reel || lessogroReduceMotion()) return;
     const fx = document.createElement('div');
     fx.className = 'quiz-fx ' + (ok ? 'fx-ok' : 'fx-bad');
     reel.appendChild(fx);
@@ -1029,6 +1027,12 @@ async function shareNote(id) {
 }
 
 // Bellek penceresi
+function ensureUpcomingReels(element) {
+    if (!element || element.parentNode !== reelsContainer) return;
+    let upcoming = 0;
+    for (let next = element.nextElementSibling; next; next = next.nextElementSibling) upcoming++;
+    while (upcoming < 5) { addNextReel(); upcoming++; }
+}
 function addNextReel() {
     createReelElement(getNextNote());
     while (reelsContainer.children.length > MAX_REELS) {
@@ -1054,11 +1058,10 @@ function loadInitialReels(reshuffle = false) {
     cardCounter = 0;
     quizQueue = []; lastQuizAns = null; lastQuizCourse = null; quizTruthRun = 0;
     activeUid = null;
-    for (let i = 0; i < 3; i++) createReelElement(getNextNote());
+    for (let i = 0; i < 6; i++) createReelElement(getNextNote());
     if (reelsContainer.firstElementChild) activeUid = reelsContainer.firstElementChild.dataset.id;
     if (!isMuted) playActive();
     selectVisibleReel();
-    hintUnmute();
 }
 
 let scrollTicking = false;
@@ -1068,8 +1071,6 @@ reelsContainer.addEventListener('scroll', () => {
     requestAnimationFrame(() => {
         scrollTicking = false;
         selectVisibleReel();
-        const remaining = reelsContainer.scrollHeight - reelsContainer.scrollTop - reelsContainer.clientHeight;
-        if (remaining < reelsContainer.clientHeight * 1.5) addNextReel();
     });
 });
 
@@ -1078,8 +1079,8 @@ document.addEventListener('keydown', e => {
     if (!document.getElementById('reels-page').classList.contains('active')) return;
     if (document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
     const h = reelsContainer.clientHeight;
-    if (e.key === 'ArrowDown' || e.key === 'PageDown') { reelsContainer.scrollBy({ top: h, behavior: REDUCED ? 'auto' : 'smooth' }); e.preventDefault(); }
-    if (e.key === 'ArrowUp' || e.key === 'PageUp') { reelsContainer.scrollBy({ top: -h, behavior: REDUCED ? 'auto' : 'smooth' }); e.preventDefault(); }
+    if (e.key === 'ArrowDown' || e.key === 'PageDown') { reelsContainer.scrollBy({ top: h, behavior: lessogroReduceMotion() ? 'auto' : 'smooth' }); e.preventDefault(); }
+    if (e.key === 'ArrowUp' || e.key === 'PageUp') { reelsContainer.scrollBy({ top: -h, behavior: lessogroReduceMotion() ? 'auto' : 'smooth' }); e.preventDefault(); }
 });
 
 // ---------- Sekmeler ----------
@@ -1129,8 +1130,8 @@ function refreshFeed() {
             reelsContainer.classList.remove('refresh-in');
             home.classList.remove('spin');
             refreshing = false;
-        }, REDUCED ? 0 : 600);
-    }, REDUCED ? 0 : 650);
+        }, lessogroReduceMotion() ? 0 : 600);
+    }, lessogroReduceMotion() ? 0 : 650);
 }
 
 function showStreakInfo() {
@@ -1149,7 +1150,7 @@ function setCategory(course, chipElement) {
     currentCategory = course;
     document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
     if (chipElement) chipElement.classList.add('active');
-    if (chipElement) chipElement.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
+    if (chipElement) chipElement.scrollIntoView({ behavior: lessogroReduceMotion() ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
     cardCounter = 0;
     loadInitialReels(true);
 }
@@ -1266,11 +1267,38 @@ function logout() {
     });
 }
 
-function openSettings() { refreshInstallUI(); $('settings-modal').classList.add('active'); }
-function closeSettings() { $('settings-modal').classList.remove('active'); }
+let settingsReturnFocus = null;
+function openSettings() {
+    refreshInstallUI();
+    window.StudyPreferences?.sync();
+    settingsReturnFocus = document.activeElement;
+    const modal = $('settings-modal');
+    modal.classList.add('active');
+    modal.focus({ preventScroll:true });
+}
+function closeSettings() {
+    const modal = $('settings-modal'), wasOpen = modal.classList.contains('active');
+    modal.classList.remove('active');
+    if (wasOpen && settingsReturnFocus?.isConnected) settingsReturnFocus.focus({ preventScroll:true });
+    settingsReturnFocus = null;
+}
+document.addEventListener('keydown', event => {
+    const modal = $('settings-modal');
+    if (!modal.classList.contains('active')) return;
+    // Üstteki çıkış onayı/şifre dialogu kendi klavye akışını kullanır.
+    if (event.defaultPrevented || document.querySelector('.ask-overlay') || document.querySelector('dialog[open]')) return;
+    if (event.key === 'Escape') { event.preventDefault(); closeSettings(); return; }
+    if (event.key !== 'Tab') return;
+    const controls = [...modal.querySelectorAll('button:not(:disabled), [tabindex="0"]')].filter(element => element.getClientRects().length);
+    const first = controls[0], last = controls[controls.length - 1];
+    if (!first) { event.preventDefault(); return; }
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === modal)) { event.preventDefault(); last.focus(); }
+    else if (!event.shiftKey && (document.activeElement === last || document.activeElement === modal)) { event.preventDefault(); first.focus(); }
+});
 
 // ---------- Beğeni / Kaydet ----------
 function showBigHeart(reelElement) {
+    if (lessogroReduceMotion()) return;
     const heart = reelElement.querySelector('.big-heart-animation');
     if (!heart) return;
     heart.classList.remove('animate-big-heart');
