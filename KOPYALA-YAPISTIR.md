@@ -1,340 +1,11 @@
-# Lessogro v35 — Doğrudan yapıştırılabilir tam dosyalar
+# Lessogro v38 — Doğrudan kopyalanacak dosyalar
 
-v34 projesine practice-engine.js ve test-layout.css dosyalarını ekleyin. cloze.js, learning-path.js, index.html ve sw.js dosyalarını aşağıdaki tam içeriklerle bütünüyle değiştirin. Kodları dosyaların sonuna tekrar eklemeyin. Bütün uygulama ZIP içinde; açıklamalar SADE-TEST-KILAVUZU.md dosyasında.
-
-Mevcut mascot-owl.png, inkwell-pair.png, ink-engine.js ve diğer uygulama dosyaları korunur. ZIP dışında elle güncelliyorsanız bu varlıkları silmeyin. Yeni SQL gerekmez; v35 önbelleğini almak için yayın sonrası PWA ve sekmeleri yeniden açın.
-
-## practice-engine.js
-
-```js
-/* Lessogro v35 — yalnızca ücretsiz alıştırma için tüm derslerden karma seçim.
-   Puanlı ders, reels havuzu, kilit açma ve ekonomi kurallarına dokunmaz. */
-(() => {
-    const ROUND_SIZE = 5, PREFIX = 'Lessogro_MixedPracticePool_v1::';
-    const memory = new Map();
-
-    function read(key) {
-        try {
-            const saved = JSON.parse(StudyStorage.getItem(key) || 'null');
-            if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
-        } catch (_) { /* Depolama yoksa seçim aynı sekmede bellekte devam eder. */ }
-        return memory.get(key) || {};
-    }
-    function write(key, state) {
-        memory.set(key, state);
-        try { StudyStorage.setItem(key, JSON.stringify(state)); } catch (_) { }
-    }
-
-    function remember(fact, user = '') {
-        if (!fact?.course) return;
-        const key = PREFIX + (user || '_guest');
-        // Yarım bırakılan turda sonraki seçim, planlanan son soruyu değil,
-        // kullanıcının gerçekten gördüğü son sorunun dersini dikkate alır.
-        write(key, {...read(key), lastCourse:fact.course});
-    }
-
-    function take(user = '') {
-        // Seçili ders/ünite/konu/seviye veya kilit durumu bu havuza uygulanmaz.
-        // Uygulamanın gerçek soru kaynağı StudyBank'tir; Supabase lig için kullanılır.
-        const pool = [...new Map(StudyBank.facts.filter(StudyBank.valid)
-            .map(fact => [StudyBank.keyOf(fact), fact])).values()];
-        if (pool.length < ROUND_SIZE) return [];
-        const key = PREFIX + (user || '_guest'), saved = read(key);
-        const availableKeys = new Set(pool.map(StudyBank.keyOf));
-        const seen = new Set((Array.isArray(saved.seen) ? saved.seen : [])
-            .filter(id => availableKeys.has(id)));
-        const picked = new Set(), usedCourses = new Set(), questions = [];
-        let previousCourse = String(saved.lastCourse || '');
-
-        for (let index = 0; index < ROUND_SIZE; index++) {
-            if (seen.size === pool.length) seen.clear();
-            let candidates = pool.filter(fact => !picked.has(StudyBank.keyOf(fact)));
-            // Mevcut havuzda yeterli ders varsa beş soru beş farklı dersten gelir.
-            const differentCourses = candidates.filter(fact => !usedCourses.has(fact.course)
-                && fact.course !== previousCourse);
-            if (differentCourses.length) candidates = differentCourses;
-            else {
-                const differentPrevious = candidates.filter(fact => fact.course !== previousCourse);
-                if (differentPrevious.length) candidates = differentPrevious;
-            }
-            const unseen = candidates.filter(fact => !seen.has(StudyBank.keyOf(fact)));
-            if (unseen.length) candidates = unseen;
-            // Seed veya sabit sıra yok: kalan uygun gerçek sorulardan rastgele seç.
-            const fact = candidates[Math.floor(Math.random() * candidates.length)];
-            const id = StudyBank.keyOf(fact);
-            questions.push(fact); picked.add(id); seen.add(id);
-            usedCourses.add(fact.course); previousCourse = fact.course;
-        }
-
-        const state = {version:1, seen:[...seen], lastCourse:previousCourse};
-        write(key, state);
-        return questions;
-    }
-
-    window.StudyPractice = Object.freeze({take, remember, ROUND_SIZE});
-})();
-```
-
-## test-layout.css
-
-```css
-/* Lessogro v35 — Test/ders yolu düzeni. En son yüklenir.
-   Animasyon, ses, ekonomi ve diğer sayfaların stillerini değiştirmez. */
-#cloze-page {
-    --test-card: linear-gradient(140deg, #202226, #151619);
-    --test-card-edge: #34373d;
-    --test-tabs: #121315;
-    --test-tab-active: linear-gradient(135deg, #292c31, #212327);
-    --test-muted: #b4b6c2;
-    --test-gap: 12px;
-}
-:root[data-theme="light"] #cloze-page {
-    --test-card: linear-gradient(140deg, #fff, #f4f4f5);
-    --test-card-edge: #d4d4d8;
-    --test-tabs: #e9e9ed;
-    --test-tab-active: #fff;
-    --test-muted: #52525b;
-}
-#cloze-page .cz-tabs {
-    align-self: center;
-    width: calc(100% - 24px);
-    max-width: 660px;
-    margin: 8px 12px 10px;
-    padding: 4px;
-    gap: 4px;
-    border: 1px solid var(--app-border);
-    border-radius: 18px;
-    background: var(--test-tabs);
-}
-#cloze-page .cz-tabbtn {
-    min-height: 48px;
-    border: 1px solid transparent;
-    border-radius: 14px;
-    font-size: 16px;
-    color: var(--test-muted);
-}
-#cloze-page .cz-tabbtn.on {
-    border-color: var(--test-card-edge);
-    background: var(--test-tab-active);
-    color: var(--app-text);
-}
-#cloze-page #cz-quizview { container-type: inline-size; container-name: lessogro-test; }
-
-/* Sekmeler yerinde kalır. Bakiye ve bütün ders yolu tek alanda kaydırılır. */
-#cloze-page #cz-quizview[data-test-view="path"] {
-    gap: var(--test-gap);
-    padding-bottom: 20px;
-    scrollbar-width: thin;
-    scrollbar-color: var(--app-border-strong) transparent;
-}
-#cloze-page #cz-quizview[data-test-view="path"] > :is(#cz-economy, #cz-ink-path, #cz-selection, #cz-resume-slot) {
-    align-self: center;
-    flex: 0 0 auto;
-    width: calc(100% - 24px);
-    max-width: 660px;
-    min-width: 0;
-    margin: 0 12px;
-}
-#cloze-page #cz-quizview[data-test-view="path"] #cz-economy { gap: 8px 12px; }
-#cloze-page #cz-quizview[data-test-view="path"] .cz-wallet {
-    min-height: 54px;
-    padding: 7px 13px 7px 8px;
-    border-radius: 16px;
-}
-#cloze-page #cz-quizview[data-test-view="path"] .cz-wallet .cz-coin { width: 38px; height: 34px; }
-#cloze-page #cz-quizview[data-test-view="path"] .cz-balance-label { font-size: 12px; line-height: 1.3; }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-balance { font-size: 24px; line-height: 1.15; }
-#cloze-page #cz-quizview[data-test-view="path"] .cz-ad-btn {
-    min-height: 54px;
-    padding: 8px 12px;
-    border-radius: 16px;
-    font-size: 13px;
-    line-height: 1.4;
-}
-#cloze-page #cz-quizview[data-test-view="path"] .cz-ad-btn small { font-size: 12px; line-height: 1.4; }
-
-/* Hokka, miktar ve damlalar aynı grup; iki eylem de açıkça erişilebilir. */
-#cloze-page #cz-ink-path {
-    display: grid;
-    grid-template-columns: 56px minmax(0, 1fr);
-    gap: 8px 10px;
-    padding: 10px 12px;
-    border-radius: 19px;
-    background: linear-gradient(115deg, var(--ink-surface), var(--surface-color));
-}
-#cloze-page #cz-ink-path .cz-inkwell { width: 56px; height: 56px; }
-#cloze-page #cz-ink-path .cz-ink-copy { gap: 3px; }
-#cloze-page #cz-ink-path .cz-ink-label { color: var(--app-secondary); font-size: 13px; line-height: 1.4; }
-#cloze-page #cz-ink-path .cz-ink-level { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; }
-#cloze-page #cz-ink-path .cz-ink-count { font-size: 20px; line-height: 1.3; }
-#cloze-page #cz-ink-path .cz-ink-drops { gap: 3px; }
-#cloze-page #cz-ink-path .cz-ink-drop, #cloze-page #cz-ink-path .cz-ink-drop svg { width: 14px; height: 18px; }
-#cloze-page #cz-ink-path .cz-ink-timer { font-size: 12px; line-height: 1.45; }
-#cloze-page #cz-ink-path .cz-ink-tools {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-    padding: 0;
-}
-#cloze-page #cz-ink-path :is(.cz-ink-buy, .cz-practice-btn) {
-    min-height: 46px;
-    padding: 9px 10px;
-    border-bottom-width: 1px;
-    border-radius: 13px;
-    font-size: 13px;
-    font-weight: 750;
-    line-height: 1.4;
-    white-space: normal;
-    overflow-wrap: anywhere;
-}
-
-/* Kapalı seçici tek satır hiyerarşisinde; uzun seçimler serbestçe sarılır. */
-#cloze-page #cz-selection { border: 1px solid var(--test-card-edge); border-radius: 17px; background: var(--test-card); }
-#cloze-page #cz-selection > summary {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 56px;
-    padding: 12px 14px;
-    list-style: none;
-    font-size: 14px;
-    line-height: 1.5;
-    cursor: pointer;
-    touch-action: manipulation;
-}
-#cloze-page #cz-selection > summary::-webkit-details-marker { display: none; }
-#cloze-page #cz-selection > summary > span { flex: 0 0 auto; font-weight: 700; }
-#cloze-page #cz-selection-label { flex: 1 1 auto; min-width: 0; color: var(--app-accent-text); font-size: 15px; white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
-#cloze-page #cz-selection > summary::after {
-    content: '⌄';
-    flex: 0 0 20px;
-    margin-left: auto;
-    color: var(--test-muted);
-    font-size: 24px;
-    line-height: 1;
-    text-align: center;
-    transition: transform .2s ease;
-}
-#cloze-page #cz-selection[open] > summary::after { transform: rotate(180deg); }
-#cloze-page #cz-selection:not([open]) .cz-selection-progress { display: none; }
-#cloze-page #cz-selection .cz-selection-fields { padding: 0 14px 12px; gap: 12px; }
-#cloze-page #cz-selection label, #cloze-page #cz-selection select { font-size: 14px; }
-#cloze-page #cz-selection-progress { padding: 0 14px 12px; margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
-#cloze-page #cz-selection > summary:focus-visible { outline: 2px solid var(--app-focus); outline-offset: -3px; border-radius: inherit; }
-
-#cloze-page .cz-resume {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 58px;
-    margin: 0;
-    padding: 11px 14px;
-    border-radius: 16px;
-    text-align: left;
-}
-#cloze-page .cz-resume-copy { flex: 1 1 auto; min-width: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
-#cloze-page .cz-resume-icon {
-    display: grid;
-    place-items: center;
-    flex: 0 0 32px;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    color: var(--app-accent-bg);
-    background: var(--app-accent-text);
-}
-#cloze-page .cz-resume-icon svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
-#cloze-page .cz-resume-arrow { display: flex; flex: 0 0 22px; }
-
-/* Gerçek ilerleme + tüm üniteler. Metinlerde sabit yükseklik/kırpma yok. */
-#cloze-page #cz-quizview[data-test-view="path"] > #cz-path { padding: 4px 12px 8px; }
-#cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 98px; gap: 10px; padding: 8px 0 16px; }
-#cloze-page #cz-path .lp-hero-owl { width: 98px; height: 128px; }
-#cloze-page #cz-path .lp-eyebrow { display: block; font-size: 12px; margin-bottom: 6px; }
-#cloze-page #cz-path .lp-hero h2 { font-size: 28px; line-height: 1.18; }
-#cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: block; }
-#cloze-page #cz-path .lp-description { font-size: 14px; line-height: 1.5; }
-#cloze-page #cz-path .lp-summary {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
-    padding: 14px 16px;
-    margin-bottom: 16px;
-    border-color: var(--test-card-edge);
-    border-radius: 18px;
-    background: var(--test-card);
-}
-#cloze-page #cz-path .lp-summary-copy strong { font-size: 26px; }
-#cloze-page #cz-path .lp-summary-copy span { color: var(--test-muted); font-size: 14px; }
-#cloze-page #cz-path .lp-progressbar { width: 100%; min-width: 0; height: 10px; }
-#cloze-page #cz-path .lp-unit { margin-top: 12px; margin-bottom: 16px; }
-#cloze-page #cz-path .lp-unit > summary {
-    min-height: 60px;
-    gap: 10px;
-    padding: 13px 14px;
-    border-color: var(--test-card-edge);
-    border-radius: 17px;
-    background: var(--test-card);
-}
-#cloze-page #cz-path .lp-unit-title { font-size: 16px; line-height: 1.45; }
-#cloze-page #cz-path .lp-unit-progress { color: var(--test-muted); font-size: 13px; }
-#cloze-page #cz-path .lp-node { grid-template-columns: 50px minmax(0, 1fr); gap: 10px; }
-#cloze-page #cz-path .lp-node::before { left: 23px; }
-#cloze-page #cz-path .lp-lesson {
-    flex-wrap: wrap;
-    gap: 10px;
-    min-height: 0;
-    padding: 14px;
-    border-bottom-width: 1px;
-    border-radius: 18px;
-    background: var(--test-card);
-}
-#cloze-page #cz-path :is(.lp-next, .lp-completed) .lp-lesson { background: var(--lp-green-soft); }
-#cloze-page #cz-path .lp-lesson-copy { flex: 1 1 100%; gap: 6px; }
-#cloze-page #cz-path .lp-lesson-kicker { color: var(--test-muted); font-size: 12px; line-height: 1.5; }
-#cloze-page #cz-path .lp-lesson-title { font-size: 18px; line-height: 1.4; }
-#cloze-page #cz-path .lp-lesson-topics { color: var(--test-muted); font-size: 13px; line-height: 1.6; }
-#cloze-page #cz-path .lp-lesson-state {
-    flex: 0 1 auto;
-    flex-direction: row;
-    align-items: center;
-    gap: 8px;
-    max-width: 100%;
-    margin-left: auto;
-    font-size: 13px;
-    line-height: 1.5;
-    overflow-wrap: anywhere;
-}
-#cloze-page #cz-path .lp-next .lp-lesson-state { padding: 8px 12px; }
-#cloze-page #cz-path .lp-lesson-requirement { color: var(--test-muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
-
-/* Konteyner boyutu kullanılır: geniş tarayıcıdaki dar PWA da doğru düzenlenir. */
-@container lessogro-test (min-width: 560px) {
-    #cloze-page #cz-ink-path { grid-template-columns: 56px minmax(140px, 1fr) minmax(270px, 1.4fr); }
-    #cloze-page #cz-ink-path .cz-ink-tools { grid-column: 3; grid-row: 1; }
-    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 140px; }
-    #cloze-page #cz-path .lp-hero-owl { width: 140px; height: 156px; }
-    #cloze-page #cz-path .lp-hero h2 { font-size: 34px; }
-    #cloze-page #cz-path .lp-node { grid-template-columns: 58px minmax(0, 1fr); }
-    #cloze-page #cz-path .lp-node::before { left: 27px; }
-    #cloze-page #cz-path .lp-lesson { flex-wrap: nowrap; }
-    #cloze-page #cz-path .lp-lesson-copy { flex: 1 1 auto; }
-    #cloze-page #cz-path .lp-lesson-state { flex: 0 0 108px; max-width: 108px; flex-direction: column; text-align: center; }
-}
-@container lessogro-test (max-width: 300px) {
-    #cloze-page #cz-ink-path .cz-ink-tools { grid-template-columns: minmax(0, 1fr); }
-    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr); }
-    #cloze-page #cz-path .lp-hero-owl { justify-self: end; }
-    #cloze-page #cz-selection > summary { flex-wrap: wrap; }
-    #cloze-page #cz-selection-label { flex-basis: 60%; }
-}
-```
+v37 üzerine uygulanır. Yeni path-screen.css dosyasını ekleyin; dört mevcut dosyayı bütünüyle değiştirin. Ayrıntılı kurulum: KAYNAK-KAPSULU-KILAVUZU.md. Yeni SQL veya bağımlılık kurulumu gerekmez.
 
 ## cloze.js
 
-```js
-/* Lessogro v35 — Kompakt ders yolu + karma ücretsiz alıştırma + mevcut ekonomi.
+```javascript
+/* Lessogro v38 — Ders yolunda kaynak kapsülü ve kart içinde test devamı.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -365,6 +36,7 @@ let selection = { course:null, unit:'', topic:'', level:'' }, selectionChosen = 
 let viewMode = 'path', scoredRound = null, inkOfferLessonId = '';
 let inkTimer = 0, inkSyncJob = null, inkBuyBusy = false, inkBuyConfirmation = null;
 let lastInkOwner = '', lastInkLevel = null;
+let resourcePanel = null;
 const PRACTICE_DRAFT_KEY = 'Lessogro_PracticeDraft_v1::', PRACTICE_HISTORY_KEY = 'Lessogro_PracticeHistory_v1::';
 const DRAFT_KEY = 'Lessogro_LessonDraft_v1::';
 
@@ -393,14 +65,15 @@ function inkPanel(id, compact = false) {
     const drops = `<span class="cz-ink-drops" aria-hidden="true">${Array.from({length:5},() => '<span class="cz-ink-drop">' + INK_DROP + '</span>').join('')}</span>`;
     const count = '<strong class="cz-ink-count">—</strong>';
     const level = compact ? count + drops : '<div class="cz-ink-level">' + count + drops + '</div>';
-    return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span>${level}<p class="cz-ink-timer"></p></div>${compact ? '' : '<div class="cz-ink-tools"><button type="button" id="cz-ink-buy-path" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-practice-path" class="cz-practice-btn">Ücretsiz Alıştırma</button></div>'}</section>`;
+    const tools = compact ? '' : `<div class="cz-ink-tools"><button type="button" id="cz-ink-buy-path" class="cz-ink-buy"><span class="cz-ink-buy-title">+1 Mürekkep</span><span class="cz-ink-buy-price"><span aria-hidden="true">${coinIcon('ink-buy')}</span><span>· 30 Sikke</span></span></button><button type="button" id="cz-practice-path" class="cz-practice-btn"><span>Ücretsiz</span> <span>Alıştırma</span></button></div>`;
+    return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span>${level}<p class="cz-ink-timer"></p></div>${tools}</section>`;
 }
 const MARKUP = `<div class="cz-wrap">
-<div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
+<div class="cz-heading" data-path-header="true"><div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div><button type="button" id="cz-resource-pill" class="cz-resource-pill" aria-label="Sikke ve Mürekkep kaynaklarını göster" aria-haspopup="dialog" aria-controls="cz-resource-dialog" aria-expanded="false"><span class="cz-resource-coins"><span aria-hidden="true">${coinIcon('capsule')}</span><strong id="cz-resource-coins">—</strong></span><span class="cz-resource-divider" aria-hidden="true"></span><span class="cz-resource-ink"><span class="cz-inkwell" aria-hidden="true"></span><strong id="cz-resource-ink">—</strong></span><span class="cz-resource-chevron" aria-hidden="true">${SVG('<path d="m9 5 7 7-7 7"/>')}</span></button></div>
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
 <div id="cz-test-top" class="cz-top" hidden><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-top-stepwrap"><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><span id="cz-step" aria-live="polite">1 / 5</span></div>${inkPanel('cz-ink-header',true)}</div>
-<div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
-${inkPanel('cz-ink-path')}<details id="cz-selection" class="cz-selection"><summary><span>Test konusu</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-resume-slot" hidden></div><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
+<div id="cz-economy-home" hidden></div><div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
+<p id="cz-path-notice" class="cz-path-notice" role="status" aria-live="polite" hidden></p><details id="cz-selection" class="cz-selection"><summary aria-label="Ders ve konu seçimi"><span class="cz-selection-caption">Ders</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
 <div id="cz-play"><p id="cz-practice-badge" class="cz-practice-badge" hidden>ÜCRETSİZ ALIŞTIRMA · Puan ve ödül yok</p><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
 <div id="cz-cloze"><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
 <label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
@@ -409,6 +82,7 @@ ${inkPanel('cz-ink-path')}<details id="cz-selection" class="cz-selection"><summa
 <div id="cz-end" class="cz-end" hidden></div></div>
 <section id="cz-ink-pause" class="cz-ink-pause" role="region" aria-labelledby="cz-ink-pause-title" hidden><h2 id="cz-ink-pause-title" class="cz-ink-pause-title" tabindex="-1">Mürekkep bitti</h2><div class="cz-ink-pause-art"><span class="cz-inkwell is-empty" aria-hidden="true"></span></div><p id="cz-ink-pause-description" class="cz-ink-pause-description"></p><p id="cz-ink-pause-timer" class="cz-ink-timer" aria-live="off"></p><p id="cz-ink-checkpoint" class="cz-ink-pause-description" hidden></p><div id="cz-ink-answerfeedback" class="cz-ink-answerfeedback" hidden></div><div class="cz-ink-pause-actions"><button type="button" id="cz-ink-resume" class="cz-ghost2" disabled>Teste Devam Et</button><button type="button" id="cz-ink-buy" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-ink-practice" class="cz-practice-btn">Ücretsiz Alıştırma</button><button type="button" id="cz-ink-path-btn" class="cz-ghost2">Ders Yoluna Dön</button><button type="button" id="cz-ink-league" class="cz-ghost2">Ligi Gör</button></div></section><div id="cz-drawer" class="cz-drawer" aria-live="polite"></div></div>
 <div id="cz-boardview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-board" hidden><div id="cz-board" class="cz-board"></div></div></div>
+<div id="cz-resource-overlay" class="cz-resource-overlay" hidden><section id="cz-resource-dialog" class="cz-resource-sheet" role="dialog" aria-modal="true" aria-labelledby="cz-resource-title" aria-describedby="cz-resource-description" tabindex="-1"><div class="cz-resource-heading"><h2 id="cz-resource-title">Kaynaklar</h2><button type="button" id="cz-resource-close" aria-label="Kaynak panelini kapat">${SVG('<path d="m6 6 12 12M18 6 6 18"/>')}</button></div><p id="cz-resource-description">Test girişleri ücretsiz. Mürekkebini bekleyerek veya isteğe bağlı bir kademe satın alarak yenileyebilirsin.</p><div id="cz-resource-wallet-slot"></div>${inkPanel('cz-ink-path')}</section></div>
 <div id="cz-ad-modal" class="cz-ad-modal" role="dialog" aria-modal="true" aria-labelledby="cz-ad-title" aria-describedby="cz-ad-description" hidden><div class="cz-ad-dialog" tabindex="-1"><div class="cz-ad-heading">${coinIcon('ad')}<h2 id="cz-ad-title">Reklam simülasyonu</h2><button type="button" id="cz-ad-close" class="cz-ad-close" aria-label="Simülasyonu kapat">✕</button></div><p id="cz-ad-description">Bu bir reklam demosudur. 2,5 saniyelik simülasyonu tamamlayarak 10 Sikke kazanabilirsin. Kapatırsan veya uygulamadan ayrılırsan ödül verilmez.</p><div id="cz-ad-stage" class="cz-ad-stage"><div class="cz-ad-loader" aria-hidden="true"></div><strong id="cz-ad-countdown" role="status">+10 Sikke</strong><progress id="cz-ad-progress" max="100" value="0" aria-label="Reklam simülasyonu ilerlemesi"></progress></div><button type="button" id="cz-ad-start" class="cz-ad-start">Simülasyonu Başlat (+10 Sikke)</button></div></div>`;
 
 // ---------- Yerel Sikke cüzdanı: lig puanından bağımsız ----------
@@ -463,6 +137,8 @@ function economyNotice(text = '', ms = 0) {
     clearTimeout(economyTimer);
     const line = g('cz-economy-status'); if (!line) return;
     line.textContent = text; line.hidden = !text;
+    const pathLine = g('cz-path-notice');
+    if (pathLine) { pathLine.textContent = text; pathLine.hidden = !text || viewMode !== 'path' || g('cz-quizview').hidden || !!resourcePanel; }
     if (text && ms) economyTimer = setTimeout(() => { economyNotice(); updateHint(); }, ms);
 }
 function refreshWallet() {
@@ -473,8 +149,54 @@ function refreshWallet() {
         changeWallet(owner, () => ({ delta:0 })).finally(() => walletInitialising.delete(owner));
     }
     if (g('cz-balance')) g('cz-balance').textContent = String(walletBalance);
+    if (g('cz-resource-coins')) g('cz-resource-coins').textContent = String(walletBalance);
     if (g('cz-watch-ad')) g('cz-watch-ad').disabled = !!adJob;
     updateHint(); refreshInk();
+}
+
+// Yalnız görünüm: mevcut kaynak kontrolleri taşınır, bakiye/işlem mantığı çoğaltılmaz.
+function syncResourceVisibility() {
+    const path = viewMode === 'path' && !g('cz-quizview').hidden;
+    g('cz-resource-pill').hidden = !path;
+    g('cloze-page').querySelector('.cz-heading').dataset.pathHeader = String(path);
+    const line = g('cz-path-notice');
+    line.hidden = !path || !line.textContent || !!resourcePanel;
+}
+function closeResources(restoreFocus = true) {
+    const job = resourcePanel; if (!job) return;
+    resourcePanel = null;
+    document.removeEventListener('keydown',job.keyboard,true);
+    g('cz-resource-overlay').hidden = true;
+    g('cz-resource-pill').setAttribute('aria-expanded','false');
+    g('cz-economy-home').after(g('cz-economy'));
+    g('cz-ink-path').hidden = true;
+    job.inert.forEach(([node,previous]) => { node.inert = previous; });
+    syncResourceVisibility();
+    if (restoreFocus && viewMode === 'path' && !g('cz-quizview').hidden && g('cloze-page').classList.contains('active'))
+        g('cz-resource-pill').focus({preventScroll:true});
+}
+function openResources() {
+    if (resourcePanel || viewMode !== 'path' || g('cz-quizview').hidden || !g('cloze-page').classList.contains('active')
+        || document.hidden || adJob || inkBuyConfirmation) return;
+    const overlay = g('cz-resource-overlay'), dialog = g('cz-resource-dialog');
+    const job = {owner:economyOwner(),inert:[]};
+    job.keyboard = event => {
+        if (resourcePanel !== job) return;
+        if (event.key === 'Escape') {event.preventDefault();event.stopImmediatePropagation();closeResources();return;}
+        if (event.key !== 'Tab') return;
+        const buttons = [...dialog.querySelectorAll('button:not(:disabled)')].filter(button => button.getClientRects().length && !button.closest('[hidden]'));
+        const first = buttons[0], last = buttons[buttons.length-1];
+        if (!first) {event.preventDefault();dialog.focus();return;}
+        if (event.shiftKey && (document.activeElement === first || !dialog.contains(document.activeElement))) {event.preventDefault();last.focus();}
+        else if (!event.shiftKey && (document.activeElement === last || !dialog.contains(document.activeElement))) {event.preventDefault();first.focus();}
+    };
+    resourcePanel = job;
+    [g('cloze-page').querySelector('.cz-wrap'),document.querySelector('.bottom-nav')].filter(Boolean).forEach(node => {job.inert.push([node,node.inert]);node.inert = true;});
+    g('cz-resource-wallet-slot').append(g('cz-economy'));
+    g('cz-ink-path').hidden = false; overlay.hidden = false;
+    g('cz-resource-pill').setAttribute('aria-expanded','true');
+    document.addEventListener('keydown',job.keyboard,true);
+    refreshWallet(); syncResourceVisibility(); g('cz-resource-close').focus({preventScroll:true});
 }
 // Aynı owner için bütün cüzdan işlemleri aynı Web Lock'u kullanır.
 // Bakiye ve günlük makbuz tek StudyStorage kaydına birlikte yazılır; ayrı iki yazımın
@@ -526,6 +248,12 @@ function refreshInk(allowSync = true) {
     if (!window.StudyInk || !g('cz-ink-header')) return;
     const owner = economyOwner(), view = inkState();
     const lost = lastInkOwner === owner && lastInkLevel !== null && view.level < lastInkLevel;
+    const capsule = g('cz-resource-pill');
+    g('cz-resource-ink').textContent = view.level + '/5';
+    capsule.setAttribute('aria-label',walletBalance + ' Sikke. Mürekkep: ' + view.level + ' / 5. Kaynak seçeneklerini aç');
+    capsule.title = inkCountdown(view);
+    capsule.querySelector('.cz-inkwell').classList.toggle('is-empty',view.level === 0);
+    if (lost) {capsule.classList.remove('is-losing');void capsule.getBoundingClientRect();capsule.classList.add('is-losing');setTimeout(() => capsule.classList.remove('is-losing'),700);}
     [g('cz-ink-header'),g('cz-ink-path')].forEach(panel => {
         panel.classList.toggle('is-empty',view.level === 0);
         panel.setAttribute('aria-label','Mürekkep: ' + view.level + ' / 5. ' + inkCountdown(view));
@@ -1512,10 +1240,11 @@ function refreshSelection() {
 }
 function updateSelectionSummary() {
     const unit = selection.course && StudyLessons.unitsFor(selection.course).find(item => item.id === selection.unit);
-    const label = [selection.course || 'Tüm dersler', selection.level, unit?.title || '', selection.topic].filter(Boolean).join(' · ');
-    g('cz-selection-label').textContent = label;
+    const context = [selection.level, unit?.title || '', selection.topic].filter(Boolean).join(' · ');
+    g('cz-selection-label').textContent = selection.course || 'Tüm dersler';
+    g('cz-selection').querySelector('summary').setAttribute('aria-label','Ders seçimi: ' + (selection.course || 'Tüm dersler') + (context ? ' · ' + context : ''));
     const P = prog(), course = selection.course ? P.courses?.[selection.course] : P;
-    g('cz-selection-progress').textContent = selectedFacts().length + ' soru'
+    g('cz-selection-progress').textContent = (context ? context + ' · ' : '') + selectedFacts().length + ' soru'
         + (course?.played ? ' · ' + course.played + ' tur tamamlandı · En iyi: ' + (course.bestPts || 0) + ' puan' : ' · İlk dersine başlayabilirsin');
 }
 function applySelection() { selectionChosen = true; g('cz-selection').open = false; showPath(); }
@@ -1557,24 +1286,13 @@ function readDraft() {
     } catch (_) { return null; }
 }
 function renderPath() {
-    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), onOpen:start });
-    const draft = readDraft(), slot = g('cz-resume-slot');
-    slot.replaceChildren(); slot.hidden = viewMode !== 'path' || !draft;
-    if (draft) {
-        const button = document.createElement('button'); button.type = 'button'; button.className = 'cz-resume';
-        const icon = document.createElement('span'); icon.className = 'cz-resume-icon'; icon.setAttribute('aria-hidden','true');
-        icon.innerHTML = SVG('<path d="m9 5 10 7-10 7z"/>');
-        const text = document.createElement('span'); text.className = 'cz-resume-copy';
-        text.textContent = draft.completionPending ? 'Tamamlanan test sonucunu getir' : (draft.paused ? 'Duraklanan teste dön · ' : 'Yarım kalan derse devam et · ') + (draft.done + 1) + '/' + TOTAL;
-        const arrow = document.createElement('span'); arrow.className = 'cz-resume-arrow'; arrow.setAttribute('aria-hidden','true');
-        arrow.innerHTML = SVG('<path d="m9 5 7 7-7 7"/>');
-        button.append(icon,text,arrow); button.onclick = resumeDraft; slot.append(button);
-    }
+    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), draft:readDraft(), onOpen:start, onResume:resumeDraft });
 }
 function setView(mode) {
+    closeResources(false);
     viewMode = mode; g('cz-quizview').dataset.testView = mode;
-    g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path'; g('cz-ink-path').hidden = mode !== 'path';
-    g('cz-resume-slot').hidden = mode !== 'path' || !g('cz-resume-slot').childElementCount;
+    g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path'; g('cz-ink-path').hidden = true;
+    syncResourceVisibility();
     g('cz-test-top').hidden = mode === 'path' || (mode === 'paused' && (!S || S.ended));
     g('cz-stage').hidden = mode === 'path' || mode === 'paused'; g('cz-ink-pause').hidden = mode !== 'paused';
     g('cz-play').hidden = mode !== 'quiz'; g('cz-end').hidden = mode !== 'result';
@@ -2029,16 +1747,19 @@ async function loadBoard(force) {
     finally {boardBusy=false;if(boardAgain){boardAgain=false;scheduleBoard();}}
 }
 function showTab(which, preserveQuiz = false) {
+    closeResources(false);
     if (which === 'board') closeAd(false);
     const board=which==='board';
     g('cz-quizview').hidden=board;g('cz-boardview').hidden=!board;
     g('cz-tab-quiz').classList.toggle('on',!board);g('cz-tab-board').classList.toggle('on',board);
     g('cz-tab-quiz').setAttribute('aria-selected',String(!board));g('cz-tab-board').setAttribute('aria-selected',String(board));
     g('cz-tab-quiz').tabIndex=board?-1:0;g('cz-tab-board').tabIndex=board?0:-1;
+    syncResourceVisibility();
     if(board){persistDraft();g('cz-input').blur();g('cz-answer-text').blur();closeDrawer();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));if(!preserveQuiz)showPath();}
 }
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{
+    if(resourcePanel && resourcePanel.owner!==economyOwner())closeResources(false);
     if(adJob && adJob.owner!==economyOwner())closeAd(false);
     if(inkBuyConfirmation && inkBuyConfirmation.owner!==economyOwner())closeInkPurchase();
     if(scoredRound && (scoredRound.user!==me() || scoredRound.economyOwner!==economyOwner()))scoredRound=null;
@@ -2049,12 +1770,13 @@ window.addEventListener('lessogro:account-ready',()=>{
     stopLiveBoard();League.invalidate(g('cz-board'));
     if(S && (S.user!==me() || S.economyOwner!==economyOwner())) {S=null;closeDrawer();showPath();}
     syncInk();refreshInk(false);flushPending();if(boardVisible())loadBoard(true);
+    if(viewMode === 'path') {updateSelectionSummary();renderPath();}
 });
 document.addEventListener('visibilitychange',()=>{
-    if(document.hidden){persistDraft();closeAd(false);closeInkPurchase();clearInterval(inkTimer);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
+    if(document.hidden){persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
     else {refreshWallet();syncInk();if(g('cloze-page')?.classList.contains('active'))startInkClock();checkDailyAccess();if(boardVisible())loadBoard(true);}
 });
-window.addEventListener('pagehide',()=>{persistDraft();closeAd(false);closeInkPurchase();clearInterval(inkTimer);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
+window.addEventListener('pagehide',()=>{persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
 window.addEventListener('pageshow',()=>{syncInk();if(g('cloze-page')?.classList.contains('active'))startInkClock();checkDailyAccess();});
 window.addEventListener('storage',event=>{
     if ((event.key === null || event.key === KEY + '::' + (me() || '_guest') || event.key === draftKey()) && viewMode === 'path') {
@@ -2091,14 +1813,19 @@ function init() {
     }
 
     Ico.fill(page);
+    g('cz-resource-pill').onclick = openResources;
+    g('cz-resource-close').onclick = () => closeResources();
+    g('cz-resource-overlay').onclick = event => {if(event.target === g('cz-resource-overlay'))closeResources();};
     g('cz-course-select').onchange = event => {
-        selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
+        selectionChosen = true; selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
     };
     g('cz-unit-select').onchange = event => { selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
     g('cz-topic-select').onchange = event => { selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
     g('cz-level-select').onchange = event => { selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
     g('cz-start-selection').onclick = applySelection;
-    selection.course = feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
+    const initialDraftLesson = StudyLessons.getLesson(readDraft()?.lessonId);
+    selectionChosen = !!initialDraftLesson;
+    selection.course = initialDraftLesson?.course || feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
     g('cz-tab-quiz').onclick = () => showTab('quiz');
     g('cz-tab-board').onclick = () => showTab('board');
     page.querySelector('.cz-tabs').addEventListener('keydown', e => {
@@ -2111,9 +1838,9 @@ function init() {
     g('cz-del').onclick = del;
     g('cz-check').onclick = check;
     g('cz-hint-btn').onclick = useHint;
-    g('cz-watch-ad').onclick = openAd;
-    g('cz-ink-buy-path').onclick = buyInk; g('cz-ink-buy').onclick = buyInk;
-    g('cz-practice-path').onclick = () => startPractice(); g('cz-ink-practice').onclick = () => startPractice();
+    g('cz-watch-ad').onclick = () => {closeResources();openAd();};
+    g('cz-ink-buy-path').onclick = () => {closeResources();buyInk();}; g('cz-ink-buy').onclick = buyInk;
+    g('cz-practice-path').onclick = () => {closeResources();startPractice();}; g('cz-ink-practice').onclick = () => startPractice();
     g('cz-ink-resume').onclick = resumeScored; g('cz-ink-path-btn').onclick = showPath;
     g('cz-ink-league').onclick = () => showTab('board');
     g('cz-ad-start').onclick = startAd;
@@ -2172,7 +1899,7 @@ function init() {
             if (scoredRound && (scoredRound.user !== me() || scoredRound.economyOwner !== economyOwner())) scoredRound = null;
             if (!selectionChosen) selection.course = feedCourse() || selection.course;
             showTab('quiz'); flushPending();
-        } else {persistDraft();closeAd(false);closeInkPurchase();clearInterval(inkTimer);inp.blur();textInput.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
+        } else {persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);inp.blur();textInput.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
     };
     setView('path'); renderPath(); syncInk();
 }
@@ -2185,7 +1912,7 @@ flushPending();
 
 ## learning-path.js
 
-```js
+```javascript
 /* Lessogro v33 · Mevcut StudyBank içeriğinden ders yolu.
    Bu modül puan, Sikke veya lig hesabı yapmaz; yalnızca gerçek ders bitişini kaydeder. */
 (() => {
@@ -2428,24 +2155,84 @@ flushPending();
         return node;
     }
     const unitOpen = new Map(); // Görünüm tercihi; tamamlama/kilit verisi değildir.
-    function render(container,{course='İngilizce',unit='',topic='',level='',progress={},onOpen=()=>{}}={}) {
+    function render(container,{course='İngilizce',unit='',topic='',level='',progress={},onOpen=()=>{},draft=null,onResume=()=>{},includeDraft=true}={}) {
         if (!container) return;
         container.querySelectorAll('details.lp-unit[data-unit-id]').forEach(details => {
             unitOpen.set(details.dataset.unitId, details.open);
         });
+        const draftLesson = draft && getLesson(draft.lessonId);
+        const selectedUnit = String(unit || '');
+        const matchesLesson = lesson => {
+            const lessonUnit = unitsFor(lesson.course).find(u => u.id === lesson.unitId);
+            return (!selectedUnit || selectedUnit === lesson.unitId || selectedUnit === String(lessonUnit?.number))
+                && (!topic || lesson.topics.includes(topic))
+                && (!level || (lesson.levels.length === 1 && lesson.levels[0] === level));
+        };
+        // Yol simgesi yalnızca durum gösterir. Her dersin tek etkileşimli
+        // eylemi aşağıdaki düğmedir; test, kilit ve ödül kuralları değişmez.
+        function lessonRow(lesson,active=false) {
+            const status = state(lesson,progress), isDraft = lesson.id === draftLesson?.id;
+            const row = element('li','lp-node lp-' + status + (active ? ' lp-active' : '') + (isDraft ? ' lp-draft' : ''));
+            row.dataset.lessonId = lesson.id;
+            const card = element('article','lp-lesson'); card.dataset.lessonId = lesson.id;
+            if (active) card.setAttribute('aria-current','step');
+            const text = element('span','lp-lesson-copy');
+            text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
+                element('strong','lp-lesson-title',lesson.title),element('span','lp-lesson-topics',lesson.topics.join(' · ')));
+            if (status === 'locked') {
+                const courseLessons = lessonsFor(lesson.course);
+                const previous = courseLessons[courseLessons.findIndex(item => item.id === lesson.id) - 1];
+                if (previous) text.append(element('span','lp-lesson-requirement','Ön koşul: ' + previous.title));
+            }
+            const marker = element('span','lp-marker'); marker.setAttribute('aria-hidden','true');
+            marker.innerHTML = svg[isDraft && status !== 'locked' ? 'next' : status];
+            const stateText = status === 'locked' ? 'Kilitli'
+                : isDraft ? (status === 'completed' ? 'Tekrar oturumu' : 'Devam eden ders')
+                : status === 'completed' ? 'Tamamlandı' : 'Sıradaki ders';
+            const badge = element('span','lp-lesson-state',stateText);
+            const draftStep = Math.max(1,Math.min(5,(Number(draft?.done) || 0) + 1));
+            const sessionText = isDraft
+                ? draft.completionPending ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
+                    : draft.paused ? 'Mürekkep bekleniyor · ' + draftStep + '/5'
+                    : 'Yarım kalan test · ' + draftStep + '/5'
+                : '5 soru' + (lesson.level ? ' · ' + lesson.level : '');
+            const footer = element('div','lp-lesson-footer');
+            // Soru sayısı/düzeyi üst bilgide zaten var; oturum durumu yalnız bir kez gösterilir.
+            if (isDraft) footer.append(element('span','lp-lesson-session',sessionText));
+            if (status !== 'locked') {
+                const actionText = active ? (isDraft && draft.completionPending ? 'Sonucu getir' : 'Devam et')
+                    : status === 'completed' ? 'Yeniden çöz' : 'Başla';
+                const action = element('button','lp-lesson-action',actionText); action.type = 'button';
+                action.setAttribute('aria-label',actionText + ' · ' + lesson.title + ' · ' + sessionText);
+                action.insertAdjacentHTML('beforeend',svg.chevron);
+                action.addEventListener('click',() => isDraft ? onResume() : onOpen(lesson));
+                footer.append(action);
+            }
+            card.append(text,marker,badge);
+            if (footer.childElementCount) card.append(footer);
+            row.append(card); return row;
+        }
+        function draftContext() {
+            const context = element('section','lp-draft-context');
+            context.append(element('h3','lp-draft-context-title',draftLesson.course + ' · ' + draftLesson.unitTitle));
+            const nodes = element('ol','lp-nodes'); nodes.append(lessonRow(draftLesson,true)); context.append(nodes);
+            return context;
+        }
         // “Tüm dersler” seçimi boş/null course gönderir. Bu, İngilizce'ye örtük
         // yönlendirilmek yerine her dersin kendi gerçek ilerlemesini gösterir.
         if (course === null || course === '') {
             container.replaceChildren(); container.classList.add('lp-path');
-            const selectedUnit = String(unit || '');
             const visibleCourses = courses.filter(name => unitsFor(name).some(u =>
                 (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
                 && u.lessons.some(l => (!topic || l.topics.includes(topic))
                     && (!level || (l.levels.length === 1 && l.levels[0] === level)))));
+            if (includeDraft && draftLesson && (!visibleCourses.includes(draftLesson.course) || !matchesLesson(draftLesson))) {
+                container.append(draftContext());
+            }
             visibleCourses.forEach(name => {
                 const group = element('section','lp-course-group');
                 group.dataset.course = name;
-                render(group,{course:name,unit,topic,level,progress,onOpen});
+                render(group,{course:name,unit,topic,level,progress,onOpen,draft,onResume,includeDraft:false});
                 container.append(group);
             });
             if (!visibleCourses.length) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
@@ -2457,11 +2244,12 @@ flushPending();
         const all = lessonsFor(course), done = all.filter(l => completed(l,progress)).length;
         const percent = all.length ? Math.round(done / all.length * 100) : 0;
         const available = all.find(l => state(l,progress) === 'next');
+        const current = draftLesson?.course === course ? draftLesson : available;
         const hero = element('header','lp-hero'), copy = element('div','lp-hero-copy');
         const selected = unitsFor(course).find(u => u.id === String(unit) || String(u.number) === String(unit));
-        const context = [selected?.title || available?.unitTitle,topic,level || selected?.level || available?.level].filter(Boolean);
+        const context = [selected?.title || current?.unitTitle,topic,level || selected?.level || current?.level].filter(Boolean);
         const description = !all.length ? 'Bu derse ait kullanılabilir test henüz bulunmuyor.'
-            : (selected || topic || level || available) ? context.join(' · ')
+            : (selected || topic || level || current) ? context.join(' · ')
             : done === all.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
             : 'Derslerini tamamlayarak öğrenme yolunda ilerleyebilirsin.';
         const title = element('h2');
@@ -2475,8 +2263,10 @@ flushPending();
         bar.setAttribute('aria-label',course + ' ders ilerlemesi'); bar.setAttribute('aria-valuemin','0');
         bar.setAttribute('aria-valuemax',String(all.length)); bar.setAttribute('aria-valuenow',String(done));
         const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill); summary.append(summaryCopy,bar); container.append(summary);
+        if (includeDraft && draftLesson && (draftLesson.course !== course || !matchesLesson(draftLesson))) {
+            container.append(draftContext());
+        }
         let visible = 0, availableVisible = false;
-        const selectedUnit = String(unit);
         unitsFor(course).forEach((u,unitIndex) => {
             if (selectedUnit && selectedUnit !== u.id && selectedUnit !== String(u.number)) return;
             const lessons = u.lessons.filter(l => (!topic || l.topics.includes(topic))
@@ -2485,7 +2275,7 @@ flushPending();
             const details = element('details','lp-unit');
             details.dataset.unitId = u.id;
             details.open = unitOpen.has(u.id) ? unitOpen.get(u.id)
-                : !!selectedUnit || lessons.some(l => state(l,progress) === 'next') || (unitIndex === 0 && !available);
+                : !!selectedUnit || u.id === current?.unitId || (unitIndex === 0 && !current);
             const heading = element('summary');
             heading.append(element('span','lp-unit-title','Ünite ' + (u.number || unitIndex + 1) + ' · ' + u.title),
                 element('span','lp-unit-progress',u.lessons.filter(l => completed(l,progress)).length + ' / ' + u.lessons.length));
@@ -2493,24 +2283,7 @@ flushPending();
             const nodes = element('ol','lp-nodes');
             lessons.forEach(lesson => {
                 const status = state(lesson,progress); visible++; if (status === 'next') availableVisible = true;
-                const row = element('li','lp-node lp-' + status), marker = element('span','lp-marker');
-                marker.innerHTML = svg[status]; marker.setAttribute('aria-hidden','true');
-                const button = element('button','lp-lesson'); button.type = 'button';
-                button.dataset.lessonId = lesson.id; button.disabled = status === 'locked';
-                const label = status === 'completed' ? 'Tamamlandı · Yeniden çöz' : status === 'next' ? 'Devam et' : 'Önceki dersi tamamla';
-                button.setAttribute('aria-label',lesson.title + ' · ' + label + ' · 5 soru');
-                if (status === 'next') button.setAttribute('aria-current','step');
-                const text = element('span','lp-lesson-copy');
-                text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
-                    element('strong','lp-lesson-title',lesson.title),element('span','lp-lesson-topics',lesson.topics.join(' · ')));
-                if (status === 'locked') {
-                    const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
-                    if (previous) text.append(element('span','lp-lesson-requirement','Ön koşul: ' + previous.title));
-                }
-                const badge = element('span','lp-lesson-state',label); badge.insertAdjacentHTML('beforeend',svg.chevron);
-                button.append(text,badge);
-                if (!button.disabled) button.addEventListener('click',() => onOpen(lesson));
-                row.append(marker,button); nodes.append(row);
+                nodes.append(lessonRow(lesson,lesson.id === current?.id));
             });
             details.append(nodes); container.append(details);
         });
@@ -2523,6 +2296,310 @@ flushPending();
     }
     window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render};
 })();
+```
+
+## path-screen.css
+
+```css
+/* Lessogram v38 — gerçek ders yolu ve açılır kaynak kapsülü.
+   Yalnız ders yolu başlığı/alanı ve kaynak paneli kapsamındadır.
+   Test sahnesi, Lig, alt gezinme ve mevcut hareket/ses ayarları korunur. */
+
+/* Sekmeler ve gerçek Sikke/Mürekkep değerleri aynı kompakt başlıkta. */
+#cloze-page .cz-heading[data-path-header="false"] { display: contents; }
+#cloze-page .cz-heading[data-path-header="true"] {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 10px 12px 8px;
+}
+#cloze-page .cz-heading[data-path-header="true"] .cz-tabs {
+    flex: 1 1 164px;
+    align-self: auto;
+    width: auto;
+    min-width: 164px;
+    margin: 0;
+    padding: 3px;
+    border-radius: 19px;
+    background: var(--test-tabs);
+}
+#cloze-page .cz-heading[data-path-header="true"] .cz-tabbtn {
+    min-height: 44px;
+    padding: 9px 8px;
+    border-radius: 16px;
+    font-size: 15px;
+}
+#cloze-page .cz-heading[data-path-header="true"] .cz-tabbtn .ico { width: 18px; height: 18px; }
+#cloze-page #cz-resource-pill {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 0;
+    min-height: 48px;
+    max-width: 100%;
+    padding: 7px 10px;
+    border: 1px solid var(--app-accent-border);
+    border-radius: 25px;
+    background: linear-gradient(140deg, var(--app-accent-bg), var(--surface-color));
+    color: var(--app-text);
+    box-shadow: inset 0 1px 0 #ffe5a714;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.35;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: background .18s ease, border-color .18s ease, transform .12s ease;
+}
+#cloze-page #cz-resource-pill:active { transform: translateY(1px); }
+#cloze-page #cz-resource-pill:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-resource-pill :is(.cz-resource-coins, .cz-resource-ink) { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+#cloze-page #cz-resource-pill .cz-resource-coins { color: var(--app-accent-text); }
+#cloze-page #cz-resource-pill .cz-coin { width: 27px; height: 25px; }
+#cloze-page #cz-resource-pill .cz-inkwell { flex: 0 0 26px; width: 26px; height: 26px; }
+#cloze-page #cz-resource-pill strong { min-width: 0; overflow-wrap: anywhere; }
+#cloze-page #cz-resource-pill.is-losing .cz-inkwell { animation: czInkLoss .7s ease-in-out; }
+#cloze-page #cz-resource-pill .cz-resource-divider { flex: 0 0 1px; width: 1px; height: 23px; background: var(--app-accent-border); opacity: .8; }
+#cloze-page #cz-resource-pill .cz-resource-chevron { display: flex; flex: 0 0 16px; }
+#cloze-page #cz-resource-pill .cz-resource-chevron svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+/* Bir dış kaydırma alanı bütün ders/üniteleri erişilebilir tutar. */
+#cloze-page #cz-quizview[data-test-view="path"] {
+    gap: 0;
+    padding-bottom: 18px;
+    background: radial-gradient(ellipse at 5% 52%, #17331624, transparent 58%), var(--surface-color);
+}
+#cloze-page #cz-quizview[data-test-view="path"] > :is(#cz-economy, #cz-ink-path, #cz-resume-slot) { display: none; }
+#cloze-page #cz-quizview[data-test-view="path"] > #cz-selection {
+    align-self: flex-start;
+    width: fit-content;
+    min-width: 0;
+    max-width: calc(100% - 28px);
+    margin: 12px 14px 8px;
+    border-radius: 23px;
+    background: var(--test-card);
+    overflow: visible;
+}
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection > summary {
+    gap: 12px;
+    min-height: 46px;
+    padding: 9px 15px;
+    border-radius: inherit;
+}
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection > summary > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection-label { color: var(--app-text); font-size: 17px; line-height: 1.4; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection[open] { align-self: center; width: calc(100% - 28px); }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 8px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection :is(select, .cz-selection-start) { min-height: 44px; font-size: 14px; }
+#cloze-page #cz-quizview[data-test-view="path"] > #cz-path { padding: 4px 14px 12px; background: transparent; }
+#cloze-page #cz-path-notice { margin: 4px 14px 8px; color: var(--app-accent-text); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+
+/* Titreşimsiz görsel hiyerarşi: küçük baykuş, başlık ve kart olmayan ilerleme. */
+#cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 82px; gap: 10px; padding: 10px 0 18px; }
+#cloze-page #cz-path .lp-hero h2 { font-size: 28px; line-height: 1.18; letter-spacing: -.025em; }
+#cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: inline; }
+#cloze-page #cz-path .lp-description { margin-top: 9px; font-size: 15px; line-height: 1.5; color: var(--test-muted); }
+#cloze-page #cz-path .lp-hero-owl { width: 82px; height: 110px; object-fit: contain; object-position: center; }
+#cloze-page #cz-path .lp-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 9px;
+    margin: 0 0 20px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+#cloze-page #cz-path .lp-summary-copy { gap: 6px 10px; }
+#cloze-page #cz-path .lp-summary-copy strong { font-size: 26px; }
+#cloze-page #cz-path .lp-summary-copy span { color: var(--test-muted); font-size: 14px; }
+#cloze-page #cz-path .lp-progressbar { flex: 0 0 auto; width: 100%; height: 7px; }
+#cloze-page #cz-path .lp-unit { margin: 0 0 12px; }
+#cloze-page #cz-path .lp-unit > summary {
+    min-height: 54px;
+    gap: 8px;
+    padding: 12px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+#cloze-page #cz-path .lp-unit-title { font-size: 18px; line-height: 1.45; }
+#cloze-page #cz-path .lp-unit-progress { color: var(--test-muted); font-size: 14px; }
+#cloze-page #cz-path .lp-unit > summary::after { font-size: 26px; }
+#cloze-page #cz-path .lp-nodes { gap: 0; padding: 4px 0 0; }
+#cloze-page #cz-path .lp-node { display: block; margin: 0; }
+#cloze-page #cz-path .lp-node::before { content: none; }
+
+/* Seçili/yarım kalan ders tek belirgin kart; simge yalnız durum göstergesi. */
+#cloze-page #cz-path .lp-lesson {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) auto;
+    grid-template-areas: "marker copy state" ". footer footer";
+    align-items: start;
+    gap: 9px 11px;
+    min-height: 0;
+    padding: 16px 0;
+    border: 0;
+    border-bottom: 1px solid var(--test-card-edge);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    cursor: default;
+}
+#cloze-page #cz-path .lp-lesson-copy { grid-area: copy; display: flex; min-width: 0; gap: 6px; }
+#cloze-page #cz-path .lp-node:not(.lp-active):not(.lp-draft) .lp-lesson { background: transparent; }
+#cloze-page #cz-path .lp-lesson-kicker { color: var(--test-muted); font-size: 14px; line-height: 1.5; }
+#cloze-page #cz-path .lp-lesson-title { font-size: 20px; line-height: 1.35; }
+#cloze-page #cz-path .lp-lesson-topics { color: var(--test-muted); font-size: 14px; line-height: 1.55; }
+#cloze-page #cz-path .lp-lesson-requirement { color: var(--test-muted); font-size: 14px; line-height: 1.5; }
+#cloze-page #cz-path .lp-marker { grid-area: marker; width: 32px; height: 32px; margin: 2px 0 0; border-width: 2px; color: var(--test-muted); box-shadow: none; pointer-events: none; }
+#cloze-page #cz-path .lp-marker svg { width: 17px; height: 17px; }
+#cloze-page #cz-path .lp-lesson-state { grid-area: state; align-self: start; margin: 0; padding: 0; max-width: 90px; color: var(--test-muted); background: transparent; font-size: 14px; line-height: 1.5; text-align: right; }
+#cloze-page #cz-path .lp-completed .lp-lesson-state { color: var(--lp-green-ink); }
+#cloze-page #cz-path .lp-lesson-footer { grid-area: footer; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; min-width: 0; }
+#cloze-page #cz-path .lp-lesson-session { display: flex; align-items: center; flex: 1 1 120px; gap: 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-path .lp-lesson-session svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+#cloze-page #cz-path .lp-lesson-action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; min-height: 44px; max-width: 100%; padding: 10px 15px; border: 1px solid var(--test-card-edge); border-radius: 13px; color: var(--app-text); background: var(--test-card); font-family: inherit; font-size: 14px; font-weight: 800; line-height: 1.4; overflow-wrap: anywhere; cursor: pointer; touch-action: manipulation; transition: transform .18s ease, background .18s ease, border-color .18s ease; }
+#cloze-page #cz-path .lp-lesson-action svg { flex: 0 0 19px; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+#cloze-page #cz-path .lp-lesson-action:active { transform: translateY(2px); }
+#cloze-page #cz-path .lp-lesson-action:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) { margin: 6px 0 12px; }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson {
+    grid-template-columns: minmax(0, 1fr) 56px;
+    grid-template-areas: "copy marker" "state state" "footer footer";
+    gap: 13px 12px;
+    padding: 18px;
+    border: 1px solid var(--lp-green-border);
+    border-radius: 19px;
+    background: radial-gradient(ellipse at 85% 12%, var(--lp-node-shadow), transparent 60%), var(--lp-green-soft);
+    box-shadow: var(--lp-card-shadow);
+}
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { align-self: center; width: 56px; height: 56px; margin: 0; border-color: var(--lp-green); color: #fff; background: linear-gradient(145deg, #43882f, #24621b); }
+#cloze-page #cz-path .lp-active .lp-marker { animation: lpNodeGlow 3s ease-in-out infinite; }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker svg { width: 26px; height: 26px; }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-title { font-size: 22px; }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-state { justify-self: start; max-width: 100%; text-align: left; color: var(--lp-green-ink); }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-action { margin-left: auto; min-height: 48px; padding: 12px 20px; color: #12260b; background: linear-gradient(135deg, #9eef5b, #7edf3e); border-color: #92eb50; font-size: 16px; }
+#cloze-page #cz-path .lp-draft-context { margin: 12px 0 18px; }
+#cloze-page #cz-path .lp-draft-context > h3 { margin: 0 0 9px; color: var(--app-secondary); font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-path .lp-next-hint { margin-top: 10px; font-size: 14px; }
+
+/* Kaynak işlemleri yalnız kapsülden açılan küçük alt panelde. */
+#cloze-page .cz-resource-overlay {
+    position: fixed;
+    z-index: 4000;
+    inset: var(--viewport-top) 0 auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: var(--app-height);
+    min-height: 0;
+    padding: 12px max(8px, env(safe-area-inset-right, 0px)) 0 max(8px, env(safe-area-inset-left, 0px));
+    background: var(--app-overlay);
+}
+#cloze-page .cz-resource-sheet {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+    max-width: 428px;
+    max-height: 80%;
+    min-width: 0;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 18px 16px calc(20px + var(--safe-bottom));
+    border: 1px solid var(--app-accent-border);
+    border-bottom: 0;
+    border-radius: 24px 24px 0 0;
+    background: linear-gradient(160deg, var(--surface-light), var(--surface-color));
+    color: var(--app-text);
+    box-shadow: var(--app-shadow);
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+}
+#cloze-page .cz-resource-sheet > * { flex: 0 0 auto; min-width: 0; }
+#cloze-page .cz-resource-sheet { animation: czDrawerEnter .3s cubic-bezier(.2,.9,.3,1.1); }
+#cloze-page #cz-resource-description { color: var(--test-muted); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page .cz-resource-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+#cloze-page .cz-resource-heading h2 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 800; overflow-wrap: anywhere; }
+#cloze-page #cz-resource-close { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; border: 1px solid var(--app-border-strong); border-radius: 14px; background: var(--surface-light); color: var(--app-secondary); font-family: inherit; font-size: 24px; line-height: 1; cursor: pointer; touch-action: manipulation; }
+#cloze-page #cz-resource-close:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page .cz-resource-sheet #cz-economy { margin: 0; width: 100%; gap: 10px; }
+#cloze-page .cz-resource-sheet .cz-wallet { min-height: 54px; padding: 8px 12px; border-radius: 16px; }
+#cloze-page .cz-resource-sheet .cz-wallet .cz-coin { width: 36px; height: 32px; }
+#cloze-page .cz-resource-sheet .cz-balance-label { font-size: 14px; line-height: 1.35; }
+#cloze-page .cz-resource-sheet #cz-balance { font-size: 24px; line-height: 1.25; }
+#cloze-page .cz-resource-sheet .cz-ad-btn { min-height: 54px; padding: 9px 12px; font-size: 14px; line-height: 1.4; }
+#cloze-page .cz-resource-sheet .cz-ad-btn small { font-size: 14px; line-height: 1.35; }
+#cloze-page .cz-resource-sheet .cz-economy-status { font-size: 14px; line-height: 1.5; }
+#cloze-page .cz-resource-sheet #cz-ink-path {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 13px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, var(--ink-surface), var(--surface-color));
+}
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-inkwell { width: 56px; height: 56px; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-copy { gap: 5px; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-label { font-size: 14px; line-height: 1.4; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-level { gap: 5px 8px; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-count { font-size: 20px; line-height: 1.35; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-drops { gap: 3px; min-height: 20px; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-drop { flex: 0 0 13px; width: 13px; height: 18px; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-drop svg { width: 13px; height: 18px; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-timer { font-size: 14px; line-height: 1.5; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-tools { grid-column: 1 / -1; grid-row: auto; display: flex; flex-wrap: wrap; gap: 8px; padding-top: 5px; }
+#cloze-page .cz-resource-sheet #cz-ink-path :is(.cz-ink-buy, .cz-practice-btn) { flex: 1 1 126px; flex-direction: row; flex-wrap: wrap; gap: 5px; min-height: 48px; padding: 10px; border-radius: 13px; font-size: 14px; line-height: 1.45; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-buy-price { font-size: 14px; line-height: 1.4; }
+#cloze-page .cz-resource-sheet #cz-ink-path .cz-ink-buy-price .cz-coin { width: 17px; height: 16px; }
+
+/* Yalnız ölçüler uyarlanır; mevcut üç saniyelik baykuş/yol animasyonları aynı kalır. */
+@media (max-width: 340px) {
+    #cloze-page .cz-heading[data-path-header="true"] { flex-wrap: wrap; gap: 8px; }
+    #cloze-page .cz-heading[data-path-header="true"] .cz-tabs { flex: 1 1 100%; }
+    #cloze-page #cz-resource-pill { margin-left: auto; }
+    #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 70px; gap: 8px; }
+    #cloze-page #cz-path .lp-hero-owl { width: 70px; height: 96px; }
+    #cloze-page #cz-path .lp-hero h2 { font-size: 26px; }
+    #cloze-page #cz-path .lp-lesson { grid-template-columns: 32px minmax(0, 1fr); grid-template-areas: "marker copy" ". state" ". footer"; }
+    #cloze-page #cz-path .lp-lesson-state { justify-self: start; max-width: 100%; text-align: left; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: minmax(0, 1fr) 46px; grid-template-areas: "copy marker" "state state" "footer footer"; padding: 15px; gap: 11px; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { width: 46px; height: 46px; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-title { font-size: 20px; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-action { flex: 1 1 100%; }
+    #cloze-page .cz-resource-sheet #cz-economy { align-items: stretch; }
+    #cloze-page .cz-resource-sheet .cz-ad-btn { flex: 1 1 128px; }
+}
+@media (max-width: 280px) {
+    #cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: minmax(0, 1fr); }
+    #cloze-page .cz-resource-sheet #cz-ink-path { grid-template-columns: 42px minmax(0, 1fr); padding: 10px; }
+    #cloze-page .cz-resource-sheet #cz-ink-path .cz-inkwell { width: 42px; height: 42px; }
+}
 ```
 
 ## index.html
@@ -2559,6 +2636,8 @@ flushPending();
     <link rel="stylesheet" href="learning-path.css">
     <link rel="stylesheet" href="ink.css">
     <link rel="stylesheet" href="test-layout.css">
+    <link rel="stylesheet" href="course-search.css">
+    <link rel="stylesheet" href="path-screen.css">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -2654,27 +2733,12 @@ flushPending();
                 </div>
             </div>
 
-            <!-- Ders Filtre Çipleri -->
+            <!-- v37: yalnız seçili ders; diğer dersler arama alanında. -->
             <div class="category-filter-bar" id="category-filter-bar">
-                <button class="filter-chip active" data-course="all" onclick="setCategory('all', this)">Tümü</button>
-                <button class="filter-chip" data-course="İngilizce" onclick="setCategory('İngilizce', this)">İngilizce</button>
-                <button class="filter-chip" data-course="Tarih" onclick="setCategory('Tarih', this)">Tarih</button>
-                <button class="filter-chip" data-course="Coğrafya" onclick="setCategory('Coğrafya', this)">Coğrafya</button>
-                <button class="filter-chip" data-course="Astronomi" onclick="setCategory('Astronomi', this)">Astronomi</button>
-                <button class="filter-chip" data-course="Biyoloji" onclick="setCategory('Biyoloji', this)">Biyoloji</button>
-                <button class="filter-chip" data-course="Edebiyat" onclick="setCategory('Edebiyat', this)">Edebiyat</button>
-                <button class="filter-chip" data-course="Psikoloji" onclick="setCategory('Psikoloji', this)">Psikoloji</button>
-                <button class="filter-chip" data-course="Felsefe" onclick="setCategory('Felsefe', this)">Felsefe</button>
-                <button class="filter-chip" data-course="Sanat" onclick="setCategory('Sanat', this)">Sanat</button>
-                <button class="filter-chip" data-course="Fizik" onclick="setCategory('Fizik', this)">Fizik</button>
-                <button class="filter-chip" data-course="Kimya" onclick="setCategory('Kimya', this)">Kimya</button>
-                <button class="filter-chip" data-course="Matematik" onclick="setCategory('Matematik', this)">Matematik</button>
-                <button class="filter-chip" data-course="Müzik" onclick="setCategory('Müzik', this)">Müzik</button>
-                <button class="filter-chip" data-course="Tıp" onclick="setCategory('Tıp', this)">Tıp</button>
-                <button class="filter-chip" data-course="Vatandaşlık" onclick="setCategory('Vatandaşlık', this)">Vatandaşlık</button>
-                <button class="filter-chip" data-course="Müzecilik" onclick="setCategory('Müzecilik', this)">Müzecilik</button>
-                <button class="filter-chip" data-course="Mimari" onclick="setCategory('Mimari', this)">Mimari</button>
-                <button class="filter-chip" data-course="Teknoloji" onclick="setCategory('Teknoloji', this)">Teknoloji</button>
+                <button type="button" id="selected-course-chip" class="filter-chip active" data-course="all" aria-haspopup="dialog" aria-controls="course-search-dialog" aria-expanded="false">
+                    <span id="selected-course-label">Tümü</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
             </div>
         </div>
 
@@ -2864,6 +2928,7 @@ flushPending();
     <script src="app.js"></script>
     <script src="league.js"></script>
     <script src="cloze.js"></script>
+    <script src="course-search.js"></script>
     <script type="module" src="password-reset.js"></script>
 </body>
 </html>
@@ -2871,12 +2936,12 @@ flushPending();
 
 ## sw.js
 
-```js
-/* Lessogro — Service Worker (v35)
+```javascript
+/* Lessogro — Service Worker (v38)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v35';
+const CACHE = 'lessogro-v38';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -2884,6 +2949,8 @@ SHELL.push('extra-facts-english.js', 'mascot-owl.png');
 SHELL.push('learning-path.js', 'learning-path.css');
 SHELL.push('ink-engine.js', 'ink.css', 'inkwell-pair.png');
 SHELL.push('practice-engine.js', 'test-layout.css');
+SHELL.push('course-search.js', 'course-search.css');
+SHELL.push('path-screen.css');
 
 self.addEventListener('install', event => {
     self.skipWaiting();

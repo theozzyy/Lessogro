@@ -1,4 +1,4 @@
-/* Lessogro v36 — Tek satır Mürekkep alanı; v35 test ve ekonomi kuralları korunur.
+/* Lessogro v38 — Ders yolunda kaynak kapsülü ve kart içinde test devamı.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -29,6 +29,7 @@ let selection = { course:null, unit:'', topic:'', level:'' }, selectionChosen = 
 let viewMode = 'path', scoredRound = null, inkOfferLessonId = '';
 let inkTimer = 0, inkSyncJob = null, inkBuyBusy = false, inkBuyConfirmation = null;
 let lastInkOwner = '', lastInkLevel = null;
+let resourcePanel = null;
 const PRACTICE_DRAFT_KEY = 'Lessogro_PracticeDraft_v1::', PRACTICE_HISTORY_KEY = 'Lessogro_PracticeHistory_v1::';
 const DRAFT_KEY = 'Lessogro_LessonDraft_v1::';
 
@@ -61,11 +62,11 @@ function inkPanel(id, compact = false) {
     return `<section id="${id}" class="cz-ink-panel${compact ? ' is-compact' : ''}" aria-label="Mürekkep durumu"><span class="cz-inkwell" aria-hidden="true"></span><div class="cz-ink-copy"><span class="cz-ink-label">Mürekkep</span>${level}<p class="cz-ink-timer"></p></div>${tools}</section>`;
 }
 const MARKUP = `<div class="cz-wrap">
-<div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div>
+<div class="cz-heading" data-path-header="true"><div class="cz-tabs" role="tablist" aria-label="Test ve lig"><button type="button" id="cz-tab-quiz" class="cz-tabbtn on" role="tab" aria-controls="cz-quizview" aria-selected="true" tabindex="0"><span data-ico="pencil" data-size="16"></span>Test</button><button type="button" id="cz-tab-board" class="cz-tabbtn" role="tab" aria-controls="cz-boardview" aria-selected="false" tabindex="-1"><span data-ico="trophy" data-size="16"></span>Lig</button></div><button type="button" id="cz-resource-pill" class="cz-resource-pill" aria-label="Sikke ve Mürekkep kaynaklarını göster" aria-haspopup="dialog" aria-controls="cz-resource-dialog" aria-expanded="false"><span class="cz-resource-coins"><span aria-hidden="true">${coinIcon('capsule')}</span><strong id="cz-resource-coins">—</strong></span><span class="cz-resource-divider" aria-hidden="true"></span><span class="cz-resource-ink"><span class="cz-inkwell" aria-hidden="true"></span><strong id="cz-resource-ink">—</strong></span><span class="cz-resource-chevron" aria-hidden="true">${SVG('<path d="m9 5 7 7-7 7"/>')}</span></button></div>
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
 <div id="cz-test-top" class="cz-top" hidden><button id="cz-close" class="cz-close" aria-label="Turdan çık"><span data-ico="close" data-size="22"></span></button><div class="cz-top-stepwrap"><div class="cz-bar"><div id="cz-fill" class="cz-fill"></div></div><span id="cz-step" aria-live="polite">1 / 5</span></div>${inkPanel('cz-ink-header',true)}</div>
-<div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
-${inkPanel('cz-ink-path')}<details id="cz-selection" class="cz-selection"><summary><span>Test konusu</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-resume-slot" hidden></div><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
+<div id="cz-economy-home" hidden></div><div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
+<p id="cz-path-notice" class="cz-path-notice" role="status" aria-live="polite" hidden></p><details id="cz-selection" class="cz-selection"><summary aria-label="Ders ve konu seçimi"><span class="cz-selection-caption">Ders</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden>${MASCOT}
 <div id="cz-play"><p id="cz-practice-badge" class="cz-practice-badge" hidden>ÜCRETSİZ ALIŞTIRMA · Puan ve ödül yok</p><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-course" class="cz-course"></div><div id="cz-poolmeta" class="cz-poolmeta"></div><figure class="cz-visual"><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><div id="cz-prompt" class="cz-prompt"></div><p id="cz-sentence" class="cz-sentence"></p>
 <div id="cz-cloze"><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
 <label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
@@ -74,6 +75,7 @@ ${inkPanel('cz-ink-path')}<details id="cz-selection" class="cz-selection"><summa
 <div id="cz-end" class="cz-end" hidden></div></div>
 <section id="cz-ink-pause" class="cz-ink-pause" role="region" aria-labelledby="cz-ink-pause-title" hidden><h2 id="cz-ink-pause-title" class="cz-ink-pause-title" tabindex="-1">Mürekkep bitti</h2><div class="cz-ink-pause-art"><span class="cz-inkwell is-empty" aria-hidden="true"></span></div><p id="cz-ink-pause-description" class="cz-ink-pause-description"></p><p id="cz-ink-pause-timer" class="cz-ink-timer" aria-live="off"></p><p id="cz-ink-checkpoint" class="cz-ink-pause-description" hidden></p><div id="cz-ink-answerfeedback" class="cz-ink-answerfeedback" hidden></div><div class="cz-ink-pause-actions"><button type="button" id="cz-ink-resume" class="cz-ghost2" disabled>Teste Devam Et</button><button type="button" id="cz-ink-buy" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-ink-practice" class="cz-practice-btn">Ücretsiz Alıştırma</button><button type="button" id="cz-ink-path-btn" class="cz-ghost2">Ders Yoluna Dön</button><button type="button" id="cz-ink-league" class="cz-ghost2">Ligi Gör</button></div></section><div id="cz-drawer" class="cz-drawer" aria-live="polite"></div></div>
 <div id="cz-boardview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-board" hidden><div id="cz-board" class="cz-board"></div></div></div>
+<div id="cz-resource-overlay" class="cz-resource-overlay" hidden><section id="cz-resource-dialog" class="cz-resource-sheet" role="dialog" aria-modal="true" aria-labelledby="cz-resource-title" aria-describedby="cz-resource-description" tabindex="-1"><div class="cz-resource-heading"><h2 id="cz-resource-title">Kaynaklar</h2><button type="button" id="cz-resource-close" aria-label="Kaynak panelini kapat">${SVG('<path d="m6 6 12 12M18 6 6 18"/>')}</button></div><p id="cz-resource-description">Test girişleri ücretsiz. Mürekkebini bekleyerek veya isteğe bağlı bir kademe satın alarak yenileyebilirsin.</p><div id="cz-resource-wallet-slot"></div>${inkPanel('cz-ink-path')}</section></div>
 <div id="cz-ad-modal" class="cz-ad-modal" role="dialog" aria-modal="true" aria-labelledby="cz-ad-title" aria-describedby="cz-ad-description" hidden><div class="cz-ad-dialog" tabindex="-1"><div class="cz-ad-heading">${coinIcon('ad')}<h2 id="cz-ad-title">Reklam simülasyonu</h2><button type="button" id="cz-ad-close" class="cz-ad-close" aria-label="Simülasyonu kapat">✕</button></div><p id="cz-ad-description">Bu bir reklam demosudur. 2,5 saniyelik simülasyonu tamamlayarak 10 Sikke kazanabilirsin. Kapatırsan veya uygulamadan ayrılırsan ödül verilmez.</p><div id="cz-ad-stage" class="cz-ad-stage"><div class="cz-ad-loader" aria-hidden="true"></div><strong id="cz-ad-countdown" role="status">+10 Sikke</strong><progress id="cz-ad-progress" max="100" value="0" aria-label="Reklam simülasyonu ilerlemesi"></progress></div><button type="button" id="cz-ad-start" class="cz-ad-start">Simülasyonu Başlat (+10 Sikke)</button></div></div>`;
 
 // ---------- Yerel Sikke cüzdanı: lig puanından bağımsız ----------
@@ -128,6 +130,8 @@ function economyNotice(text = '', ms = 0) {
     clearTimeout(economyTimer);
     const line = g('cz-economy-status'); if (!line) return;
     line.textContent = text; line.hidden = !text;
+    const pathLine = g('cz-path-notice');
+    if (pathLine) { pathLine.textContent = text; pathLine.hidden = !text || viewMode !== 'path' || g('cz-quizview').hidden || !!resourcePanel; }
     if (text && ms) economyTimer = setTimeout(() => { economyNotice(); updateHint(); }, ms);
 }
 function refreshWallet() {
@@ -138,8 +142,54 @@ function refreshWallet() {
         changeWallet(owner, () => ({ delta:0 })).finally(() => walletInitialising.delete(owner));
     }
     if (g('cz-balance')) g('cz-balance').textContent = String(walletBalance);
+    if (g('cz-resource-coins')) g('cz-resource-coins').textContent = String(walletBalance);
     if (g('cz-watch-ad')) g('cz-watch-ad').disabled = !!adJob;
     updateHint(); refreshInk();
+}
+
+// Yalnız görünüm: mevcut kaynak kontrolleri taşınır, bakiye/işlem mantığı çoğaltılmaz.
+function syncResourceVisibility() {
+    const path = viewMode === 'path' && !g('cz-quizview').hidden;
+    g('cz-resource-pill').hidden = !path;
+    g('cloze-page').querySelector('.cz-heading').dataset.pathHeader = String(path);
+    const line = g('cz-path-notice');
+    line.hidden = !path || !line.textContent || !!resourcePanel;
+}
+function closeResources(restoreFocus = true) {
+    const job = resourcePanel; if (!job) return;
+    resourcePanel = null;
+    document.removeEventListener('keydown',job.keyboard,true);
+    g('cz-resource-overlay').hidden = true;
+    g('cz-resource-pill').setAttribute('aria-expanded','false');
+    g('cz-economy-home').after(g('cz-economy'));
+    g('cz-ink-path').hidden = true;
+    job.inert.forEach(([node,previous]) => { node.inert = previous; });
+    syncResourceVisibility();
+    if (restoreFocus && viewMode === 'path' && !g('cz-quizview').hidden && g('cloze-page').classList.contains('active'))
+        g('cz-resource-pill').focus({preventScroll:true});
+}
+function openResources() {
+    if (resourcePanel || viewMode !== 'path' || g('cz-quizview').hidden || !g('cloze-page').classList.contains('active')
+        || document.hidden || adJob || inkBuyConfirmation) return;
+    const overlay = g('cz-resource-overlay'), dialog = g('cz-resource-dialog');
+    const job = {owner:economyOwner(),inert:[]};
+    job.keyboard = event => {
+        if (resourcePanel !== job) return;
+        if (event.key === 'Escape') {event.preventDefault();event.stopImmediatePropagation();closeResources();return;}
+        if (event.key !== 'Tab') return;
+        const buttons = [...dialog.querySelectorAll('button:not(:disabled)')].filter(button => button.getClientRects().length && !button.closest('[hidden]'));
+        const first = buttons[0], last = buttons[buttons.length-1];
+        if (!first) {event.preventDefault();dialog.focus();return;}
+        if (event.shiftKey && (document.activeElement === first || !dialog.contains(document.activeElement))) {event.preventDefault();last.focus();}
+        else if (!event.shiftKey && (document.activeElement === last || !dialog.contains(document.activeElement))) {event.preventDefault();first.focus();}
+    };
+    resourcePanel = job;
+    [g('cloze-page').querySelector('.cz-wrap'),document.querySelector('.bottom-nav')].filter(Boolean).forEach(node => {job.inert.push([node,node.inert]);node.inert = true;});
+    g('cz-resource-wallet-slot').append(g('cz-economy'));
+    g('cz-ink-path').hidden = false; overlay.hidden = false;
+    g('cz-resource-pill').setAttribute('aria-expanded','true');
+    document.addEventListener('keydown',job.keyboard,true);
+    refreshWallet(); syncResourceVisibility(); g('cz-resource-close').focus({preventScroll:true});
 }
 // Aynı owner için bütün cüzdan işlemleri aynı Web Lock'u kullanır.
 // Bakiye ve günlük makbuz tek StudyStorage kaydına birlikte yazılır; ayrı iki yazımın
@@ -191,6 +241,12 @@ function refreshInk(allowSync = true) {
     if (!window.StudyInk || !g('cz-ink-header')) return;
     const owner = economyOwner(), view = inkState();
     const lost = lastInkOwner === owner && lastInkLevel !== null && view.level < lastInkLevel;
+    const capsule = g('cz-resource-pill');
+    g('cz-resource-ink').textContent = view.level + '/5';
+    capsule.setAttribute('aria-label',walletBalance + ' Sikke. Mürekkep: ' + view.level + ' / 5. Kaynak seçeneklerini aç');
+    capsule.title = inkCountdown(view);
+    capsule.querySelector('.cz-inkwell').classList.toggle('is-empty',view.level === 0);
+    if (lost) {capsule.classList.remove('is-losing');void capsule.getBoundingClientRect();capsule.classList.add('is-losing');setTimeout(() => capsule.classList.remove('is-losing'),700);}
     [g('cz-ink-header'),g('cz-ink-path')].forEach(panel => {
         panel.classList.toggle('is-empty',view.level === 0);
         panel.setAttribute('aria-label','Mürekkep: ' + view.level + ' / 5. ' + inkCountdown(view));
@@ -1177,10 +1233,11 @@ function refreshSelection() {
 }
 function updateSelectionSummary() {
     const unit = selection.course && StudyLessons.unitsFor(selection.course).find(item => item.id === selection.unit);
-    const label = [selection.course || 'Tüm dersler', selection.level, unit?.title || '', selection.topic].filter(Boolean).join(' · ');
-    g('cz-selection-label').textContent = label;
+    const context = [selection.level, unit?.title || '', selection.topic].filter(Boolean).join(' · ');
+    g('cz-selection-label').textContent = selection.course || 'Tüm dersler';
+    g('cz-selection').querySelector('summary').setAttribute('aria-label','Ders seçimi: ' + (selection.course || 'Tüm dersler') + (context ? ' · ' + context : ''));
     const P = prog(), course = selection.course ? P.courses?.[selection.course] : P;
-    g('cz-selection-progress').textContent = selectedFacts().length + ' soru'
+    g('cz-selection-progress').textContent = (context ? context + ' · ' : '') + selectedFacts().length + ' soru'
         + (course?.played ? ' · ' + course.played + ' tur tamamlandı · En iyi: ' + (course.bestPts || 0) + ' puan' : ' · İlk dersine başlayabilirsin');
 }
 function applySelection() { selectionChosen = true; g('cz-selection').open = false; showPath(); }
@@ -1222,24 +1279,13 @@ function readDraft() {
     } catch (_) { return null; }
 }
 function renderPath() {
-    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), onOpen:start });
-    const draft = readDraft(), slot = g('cz-resume-slot');
-    slot.replaceChildren(); slot.hidden = viewMode !== 'path' || !draft;
-    if (draft) {
-        const button = document.createElement('button'); button.type = 'button'; button.className = 'cz-resume';
-        const icon = document.createElement('span'); icon.className = 'cz-resume-icon'; icon.setAttribute('aria-hidden','true');
-        icon.innerHTML = SVG('<path d="m9 5 10 7-10 7z"/>');
-        const text = document.createElement('span'); text.className = 'cz-resume-copy';
-        text.textContent = draft.completionPending ? 'Tamamlanan test sonucunu getir' : (draft.paused ? 'Duraklanan teste dön · ' : 'Yarım kalan derse devam et · ') + (draft.done + 1) + '/' + TOTAL;
-        const arrow = document.createElement('span'); arrow.className = 'cz-resume-arrow'; arrow.setAttribute('aria-hidden','true');
-        arrow.innerHTML = SVG('<path d="m9 5 7 7-7 7"/>');
-        button.append(icon,text,arrow); button.onclick = resumeDraft; slot.append(button);
-    }
+    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), draft:readDraft(), onOpen:start, onResume:resumeDraft });
 }
 function setView(mode) {
+    closeResources(false);
     viewMode = mode; g('cz-quizview').dataset.testView = mode;
-    g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path'; g('cz-ink-path').hidden = mode !== 'path';
-    g('cz-resume-slot').hidden = mode !== 'path' || !g('cz-resume-slot').childElementCount;
+    g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path'; g('cz-ink-path').hidden = true;
+    syncResourceVisibility();
     g('cz-test-top').hidden = mode === 'path' || (mode === 'paused' && (!S || S.ended));
     g('cz-stage').hidden = mode === 'path' || mode === 'paused'; g('cz-ink-pause').hidden = mode !== 'paused';
     g('cz-play').hidden = mode !== 'quiz'; g('cz-end').hidden = mode !== 'result';
@@ -1694,16 +1740,19 @@ async function loadBoard(force) {
     finally {boardBusy=false;if(boardAgain){boardAgain=false;scheduleBoard();}}
 }
 function showTab(which, preserveQuiz = false) {
+    closeResources(false);
     if (which === 'board') closeAd(false);
     const board=which==='board';
     g('cz-quizview').hidden=board;g('cz-boardview').hidden=!board;
     g('cz-tab-quiz').classList.toggle('on',!board);g('cz-tab-board').classList.toggle('on',board);
     g('cz-tab-quiz').setAttribute('aria-selected',String(!board));g('cz-tab-board').setAttribute('aria-selected',String(board));
     g('cz-tab-quiz').tabIndex=board?-1:0;g('cz-tab-board').tabIndex=board?0:-1;
+    syncResourceVisibility();
     if(board){persistDraft();g('cz-input').blur();g('cz-answer-text').blur();closeDrawer();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));if(!preserveQuiz)showPath();}
 }
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{
+    if(resourcePanel && resourcePanel.owner!==economyOwner())closeResources(false);
     if(adJob && adJob.owner!==economyOwner())closeAd(false);
     if(inkBuyConfirmation && inkBuyConfirmation.owner!==economyOwner())closeInkPurchase();
     if(scoredRound && (scoredRound.user!==me() || scoredRound.economyOwner!==economyOwner()))scoredRound=null;
@@ -1714,12 +1763,13 @@ window.addEventListener('lessogro:account-ready',()=>{
     stopLiveBoard();League.invalidate(g('cz-board'));
     if(S && (S.user!==me() || S.economyOwner!==economyOwner())) {S=null;closeDrawer();showPath();}
     syncInk();refreshInk(false);flushPending();if(boardVisible())loadBoard(true);
+    if(viewMode === 'path') {updateSelectionSummary();renderPath();}
 });
 document.addEventListener('visibilitychange',()=>{
-    if(document.hidden){persistDraft();closeAd(false);closeInkPurchase();clearInterval(inkTimer);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
+    if(document.hidden){persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
     else {refreshWallet();syncInk();if(g('cloze-page')?.classList.contains('active'))startInkClock();checkDailyAccess();if(boardVisible())loadBoard(true);}
 });
-window.addEventListener('pagehide',()=>{persistDraft();closeAd(false);closeInkPurchase();clearInterval(inkTimer);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
+window.addEventListener('pagehide',()=>{persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();});
 window.addEventListener('pageshow',()=>{syncInk();if(g('cloze-page')?.classList.contains('active'))startInkClock();checkDailyAccess();});
 window.addEventListener('storage',event=>{
     if ((event.key === null || event.key === KEY + '::' + (me() || '_guest') || event.key === draftKey()) && viewMode === 'path') {
@@ -1756,14 +1806,19 @@ function init() {
     }
 
     Ico.fill(page);
+    g('cz-resource-pill').onclick = openResources;
+    g('cz-resource-close').onclick = () => closeResources();
+    g('cz-resource-overlay').onclick = event => {if(event.target === g('cz-resource-overlay'))closeResources();};
     g('cz-course-select').onchange = event => {
-        selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
+        selectionChosen = true; selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
     };
     g('cz-unit-select').onchange = event => { selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
     g('cz-topic-select').onchange = event => { selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
     g('cz-level-select').onchange = event => { selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
     g('cz-start-selection').onclick = applySelection;
-    selection.course = feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
+    const initialDraftLesson = StudyLessons.getLesson(readDraft()?.lessonId);
+    selectionChosen = !!initialDraftLesson;
+    selection.course = initialDraftLesson?.course || feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
     g('cz-tab-quiz').onclick = () => showTab('quiz');
     g('cz-tab-board').onclick = () => showTab('board');
     page.querySelector('.cz-tabs').addEventListener('keydown', e => {
@@ -1776,9 +1831,9 @@ function init() {
     g('cz-del').onclick = del;
     g('cz-check').onclick = check;
     g('cz-hint-btn').onclick = useHint;
-    g('cz-watch-ad').onclick = openAd;
-    g('cz-ink-buy-path').onclick = buyInk; g('cz-ink-buy').onclick = buyInk;
-    g('cz-practice-path').onclick = () => startPractice(); g('cz-ink-practice').onclick = () => startPractice();
+    g('cz-watch-ad').onclick = () => {closeResources();openAd();};
+    g('cz-ink-buy-path').onclick = () => {closeResources();buyInk();}; g('cz-ink-buy').onclick = buyInk;
+    g('cz-practice-path').onclick = () => {closeResources();startPractice();}; g('cz-ink-practice').onclick = () => startPractice();
     g('cz-ink-resume').onclick = resumeScored; g('cz-ink-path-btn').onclick = showPath;
     g('cz-ink-league').onclick = () => showTab('board');
     g('cz-ad-start').onclick = startAd;
@@ -1837,7 +1892,7 @@ function init() {
             if (scoredRound && (scoredRound.user !== me() || scoredRound.economyOwner !== economyOwner())) scoredRound = null;
             if (!selectionChosen) selection.course = feedCourse() || selection.course;
             showTab('quiz'); flushPending();
-        } else {persistDraft();closeAd(false);closeInkPurchase();clearInterval(inkTimer);inp.blur();textInput.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
+        } else {persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);inp.blur();textInput.blur();stopLiveBoard();League.invalidate(g('cz-board'));window.syncVisibleAudio?.();}
     };
     setView('path'); renderPath(); syncInk();
 }

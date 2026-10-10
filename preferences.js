@@ -4,7 +4,7 @@
     'use strict';
     const KEY = 'Lessogro_Preferences_v1';
     const LEGACY_AUDIO_KEY = 'Lessogro_AudioPrefs_v1';
-    const DEFAULTS = Object.freeze({ theme:'dark', effects:false });
+    const DEFAULTS = Object.freeze({ theme:'dark', effects:false, feedCourse:'all' });
     const storage = window.StudyStorage;
     const read = key => {
         try {
@@ -14,7 +14,9 @@
     };
     const normalize = value => ({
         theme:value?.theme === 'light' ? 'light' : DEFAULTS.theme,
-        effects:typeof value?.effects === 'boolean' ? value.effects : DEFAULTS.effects
+        effects:typeof value?.effects === 'boolean' ? value.effects : DEFAULTS.effects,
+        feedCourse:typeof value?.feedCourse === 'string' && value.feedCourse.trim().length > 0
+            && value.feedCourse.trim().length <= 80 ? value.feedCourse.trim() : DEFAULTS.feedCourse
     });
     const saved = read(KEY);
     // Eski hoparlör tercihi bir kez taşınır; müzik kendi anahtarında kalır.
@@ -68,6 +70,8 @@
         get:() => Object.freeze({ ...state }),
         setTheme:theme => ['dark', 'light'].includes(theme) ? update({ theme }) : false,
         setEffects:effects => typeof effects === 'boolean' ? update({ effects }) : false,
+        setFeedCourse:course => typeof course === 'string' && course.trim().length > 0 && course.trim().length <= 80
+            ? update({feedCourse:course.trim()}) : false,
         sync:syncUI,
         get persistent() { return persistent; }
     });

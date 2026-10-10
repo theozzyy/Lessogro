@@ -1,4 +1,4 @@
-/* Lessogro v27 — app.js (yalnız ana akışta bağımsız kart sesleri).
+/* Lessogro v37 — Ana akış ders seçimi; mevcut bağımsız kart sesleri korunur.
    HTML'deki mevcut onclick isimleri korunmuştur. */
 
 // ---------- Yardımcılar ----------
@@ -193,7 +193,7 @@ let savedNoteIds = [];
 let isLoginMode = false;
 let cloudNeedsUsername = false;
 let currentCommentNoteId = null;
-let currentCategory = 'all';
+let currentCategory = window.StudyPreferences?.get().feedCourse || 'all';
 let renderedNotes = {};
 let uidCounter = 0;
 let modalUid = null;
@@ -305,10 +305,12 @@ function markCardViewed(noteId) {
 // ---------- Filtreleme / akış ----------
 // Konu geçmişi StudyBank tarafından hesap bazında, yenilemeler arasında tutulur.
 
+const matchesFeedCourse = course => currentCategory === 'all'
+    || StudyBank.normalize(course) === StudyBank.normalize(currentCategory);
 function getFilteredPool() {
     if (currentCategory === 'all') return notesDatabase;
-    const c = currentCategory.toLowerCase();
-    return notesDatabase.filter(n => (n.course || '').toLowerCase() === c);
+    // Yalnız gerçek ders etiketi; başlık/metin üzerinden tahmin yapılmaz.
+    return notesDatabase.filter(n => matchesFeedCourse(n.course || ''));
 }
 
 function nextOrderedNote(pool) {
@@ -336,7 +338,7 @@ const newQuizStats = () => ({ correct:0, wrong:0, answered:[] });
 let quizStats = newQuizStats();
 let lastQuizAns = null, lastQuizCourse = null, quizTruthRun = 0;
 function nextQuizNote() {
-    const eligible = quizPool.filter(f => currentCategory === 'all' || f.course.toLocaleLowerCase('tr') === currentCategory.toLocaleLowerCase('tr'));
+    const eligible = quizPool.filter(f => matchesFeedCourse(f.course));
     const f = StudyBank.take('feed', eligible, 1, currentUser)[0];
     if (!f) return null;
     let correct = Math.random() < .5;
@@ -781,6 +783,7 @@ const reelObserver = new IntersectionObserver(() => selectVisibleReel(), { thres
 // ---------- Reels ----------
 const reelsContainer = $('reels-container');
 reelsContainer.style.overflowAnchor = 'none';
+let removedFeedReels = 0; // Sanal pencere daraltmaları yukarı kaydırma sayılmaz.
 
 const svgHeart = filled => `<svg viewBox="0 0 24 24" width="28" height="28" fill="${filled ? '#E1306C' : 'none'}" stroke="${filled ? '#E1306C' : 'white'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`;
 const svgBookmark = filled => `<svg viewBox="0 0 24 24" width="28" height="28" fill="${filled ? 'white' : 'none'}" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
@@ -815,8 +818,10 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             <div class="quiz-card">
                 <span class="quiz-badge">${esc(note.course)}</span>
                 <div class="quiz-question">Bu derste henüz içerik yok.</div>
-                <p class="empty-note">Yakında bu derse ait bilgi kartları eklenecek. Şimdilik “Tümü” sekmesinden devam edebilirsin.</p>
+                <p class="empty-note">Seçtiğin dersle ilişkili içerik bulunamadı. Başka bir ders veya Tümü seçeneğini seçebilirsin.</p>
+                <button type="button" class="feed-empty-change">Ders Seçimini Değiştir</button>
             </div>`;
+        reel.querySelector('.feed-empty-change').onclick = () => window.StudyCourseSearch?.open();
         targetContainer.appendChild(reel);
         if (!isModal) reelObserver.observe(reel);
         return;
@@ -1026,7 +1031,7 @@ async function shareNote(id) {
 
 // Bellek penceresi
 function ensureUpcomingReels(element) {
-    if (!element || element.parentNode !== reelsContainer) return;
+    if (!element || element.parentNode !== reelsContainer || renderedNotes[element.dataset.id]?.isEmpty) return;
     let upcoming = 0;
     for (let next = element.nextElementSibling; next; next = next.nextElementSibling) upcoming++;
     while (upcoming < 5) { addNextReel(); upcoming++; }
@@ -1039,6 +1044,7 @@ function addNextReel() {
         reelObserver.unobserve(first);
         delete renderedNotes[first.dataset.id];
         first.remove();
+        removedFeedReels++;
         reelsContainer.style.scrollBehavior = 'auto';
         reelsContainer.scrollTop -= h;
         reelsContainer.style.scrollBehavior = '';
@@ -1053,10 +1059,13 @@ function loadInitialReels(reshuffle = false) {
     reelsContainer.style.scrollBehavior = 'auto';
     reelsContainer.scrollTop = 0;
     reelsContainer.style.scrollBehavior = '';
+    removedFeedReels = 0;
+    window.dispatchEvent(new Event('lessogro:feed-reset'));
     cardCounter = 0;
     quizQueue = []; lastQuizAns = null; lastQuizCourse = null; quizTruthRun = 0;
     activeUid = null;
-    for (let i = 0; i < 6; i++) createReelElement(getNextNote());
+    const initialCount = getFilteredPool().length ? 6 : 1;
+    for (let i = 0; i < initialCount; i++) createReelElement(getNextNote());
     if (reelsContainer.firstElementChild) activeUid = reelsContainer.firstElementChild.dataset.id;
     playActive();
     selectVisibleReel();
@@ -1097,6 +1106,7 @@ function switchTab(tabName) {
 
     document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
     targetPage.classList.add('active');
+    window.dispatchEvent(new CustomEvent('lessogro:page-changed', {detail:{page:tabName}}));
 
     if (tabName === 'profile') updateProfileUI();
     syncVisibleAudio();
@@ -1144,14 +1154,30 @@ function switchProfileTab(tabId, btnElement) {
 }
 
 function setCategory(course, chipElement) {
-    if (currentCategory === course) { loadInitialReels(true); return; }
+    if (typeof course !== 'string' || !course.trim() || course.trim().length > 80) return;
+    course = course.trim();
+    if (currentCategory === course) return;
     currentCategory = course;
-    document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
-    if (chipElement) chipElement.classList.add('active');
-    if (chipElement) chipElement.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    if (window.StudyPreferences?.get().feedCourse !== course) StudyPreferences.setFeedCourse(course);
+    window.dispatchEvent(new CustomEvent('lessogro:feed-category', {detail:{course}}));
     cardCounter = 0;
     loadInitialReels(true);
 }
+
+// Küçük arayüz köprüsü: yeni seçim alanı mevcut akış motorunu kullanır.
+window.StudyFeed = Object.freeze({
+    getSelected:() => currentCategory,
+    select:setCategory,
+    getRemovedCount:() => removedFeedReels,
+    getCourses:() => {
+        const names = new Map();
+        [...StudyBank.facts, ...notesDatabase].forEach(note => {
+            const name = String(note.course || '').trim(), key = StudyBank.normalize(name);
+            if (name && key !== 'all' && !names.has(key)) names.set(key,name);
+        });
+        return [...names.values()];
+    }
+});
 
 // ---------- Hesap verisi (hesap değişince tamamen yeniden yüklenir) ----------
 // Eski sürümde tüm hesaplar aynı anahtarları paylaşıyordu: bu eski veri bir kez, mevcut/ilk hesaba taşınır

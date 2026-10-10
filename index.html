@@ -29,6 +29,8 @@
     <link rel="stylesheet" href="learning-path.css">
     <link rel="stylesheet" href="ink.css">
     <link rel="stylesheet" href="test-layout.css">
+    <link rel="stylesheet" href="course-search.css">
+    <link rel="stylesheet" href="path-screen.css">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -124,27 +126,12 @@
                 </div>
             </div>
 
-            <!-- Ders Filtre Çipleri -->
+            <!-- v37: yalnız seçili ders; diğer dersler arama alanında. -->
             <div class="category-filter-bar" id="category-filter-bar">
-                <button class="filter-chip active" data-course="all" onclick="setCategory('all', this)">Tümü</button>
-                <button class="filter-chip" data-course="İngilizce" onclick="setCategory('İngilizce', this)">İngilizce</button>
-                <button class="filter-chip" data-course="Tarih" onclick="setCategory('Tarih', this)">Tarih</button>
-                <button class="filter-chip" data-course="Coğrafya" onclick="setCategory('Coğrafya', this)">Coğrafya</button>
-                <button class="filter-chip" data-course="Astronomi" onclick="setCategory('Astronomi', this)">Astronomi</button>
-                <button class="filter-chip" data-course="Biyoloji" onclick="setCategory('Biyoloji', this)">Biyoloji</button>
-                <button class="filter-chip" data-course="Edebiyat" onclick="setCategory('Edebiyat', this)">Edebiyat</button>
-                <button class="filter-chip" data-course="Psikoloji" onclick="setCategory('Psikoloji', this)">Psikoloji</button>
-                <button class="filter-chip" data-course="Felsefe" onclick="setCategory('Felsefe', this)">Felsefe</button>
-                <button class="filter-chip" data-course="Sanat" onclick="setCategory('Sanat', this)">Sanat</button>
-                <button class="filter-chip" data-course="Fizik" onclick="setCategory('Fizik', this)">Fizik</button>
-                <button class="filter-chip" data-course="Kimya" onclick="setCategory('Kimya', this)">Kimya</button>
-                <button class="filter-chip" data-course="Matematik" onclick="setCategory('Matematik', this)">Matematik</button>
-                <button class="filter-chip" data-course="Müzik" onclick="setCategory('Müzik', this)">Müzik</button>
-                <button class="filter-chip" data-course="Tıp" onclick="setCategory('Tıp', this)">Tıp</button>
-                <button class="filter-chip" data-course="Vatandaşlık" onclick="setCategory('Vatandaşlık', this)">Vatandaşlık</button>
-                <button class="filter-chip" data-course="Müzecilik" onclick="setCategory('Müzecilik', this)">Müzecilik</button>
-                <button class="filter-chip" data-course="Mimari" onclick="setCategory('Mimari', this)">Mimari</button>
-                <button class="filter-chip" data-course="Teknoloji" onclick="setCategory('Teknoloji', this)">Teknoloji</button>
+                <button type="button" id="selected-course-chip" class="filter-chip active" data-course="all" aria-haspopup="dialog" aria-controls="course-search-dialog" aria-expanded="false">
+                    <span id="selected-course-label">Tümü</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
             </div>
         </div>
 
@@ -334,6 +321,7 @@
     <script src="app.js"></script>
     <script src="league.js"></script>
     <script src="cloze.js"></script>
+    <script src="course-search.js"></script>
     <script type="module" src="password-reset.js"></script>
 </body>
 </html>
