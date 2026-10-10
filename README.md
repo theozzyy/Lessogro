@@ -1,36 +1,29 @@
-# Lessogro v40 — Onaylı İçerik Stüdyosu
+# Lessogro v41 — Aynı testte yalnız puan farkı
 
-v39 üzerine tek hesaba bağlı, sunucuda denetlenen içerik üreticisi erişimi eklendi. İçerik Stüdyosu mevcut Supabase Auth istemcisini kullanır; yayınlanan gönderiler korumalı sunucu işleviyle kaydedilir.
+v40 üzerine, aynı ders testinin tekrar çözülmesiyle tam puanın yeniden eklenmesini engelleyen sunucu puan kaydı eklendi. Testin kendi sonucu 100 üzerinden kalır; lige yalnız önceki en iyi puanı aşan fark eklenir.
+
+**70 → 100: ilk denemede +70, ikinci denemede yalnız +30.** Sonraki 85 puanlık sonuç +0 kazandırır; en iyi puan 100 kalır. Farklı testler ayrı izlenir.
 
 ## Kurulum
 
-1. Ayrı teslim edilen **YONETICI-STUDYO-KURULUMU.sql** dosyasını Supabase **SQL Editor** içinde yönetici olarak çalıştırın. Script mevcut gerçek hesapta tam kullanıcı adı, doğrulanmış tam e-posta ve tek kullanıcı kimliği eşleşmesini arar. Eşleşme yoksa veya belirsizse tüm işlem geri alınır; yeni hesap oluşturulmaz.
-2. Tam ZIP içindeki **dersreels** klasörünün içeriğini mevcut uygulama köküne aktarın. v39 için güncelleme ZIP’i de kullanılabilir.
-3. Yeni dosyaları yayımlayın; PWA’yı kapatıp yeniden açın. Mevcut hesabınızla İçerik Stüdyosu’na girin. Kullanıcı verilerini silmeyin.
+1. ZIP kökündeki **TEST-PUAN-GOCU.sql** dosyasını mevcut Supabase projenizin SQL Editor'ında çalıştırın.
+2. **dersreels** klasöründeki dosyaları uygulama köküne aktarın ve yayımlayın. Güncelleme ZIP'i v40 üzerine yalnız değişen dosyaları içerir.
+3. PWA'yı kapatıp açın. Kullanıcı verilerini veya yerel depolamayı temizlemeyin.
 
-**Yönetici SQL dosyası web ZIP’ine dahil edilmemiştir. Bu dosyayı herkese açık GitHub/Vercel yayın klasörüne koymayın.**
+Yeni veritabanı kurulumu için **supabase-online.sql**, temel lig ile yeni puan kurallarını birlikte içerir. Mevcut kurulumda ayrı yükseltme SQL'i yeterlidir.
 
-Bu paket canlı Supabase veritabanında SQL çalıştırmaz ve Vercel yayınını otomatik yapmaz. SQL adımı tamamlanmadan canlı hesap onayı verilmiş sayılmaz.
+Kurulum, dosya listesi, kimlik modeli ve eski kayıtların sınırları: [TEST-PUAN-KILAVUZU.md](TEST-PUAN-KILAVUZU.md).
+Tam dosya kodları: [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md).
 
-## Dosyalar
+## Korunanlar
 
-- **studio-service.js**: yeni dosya; güncel Auth kimliğini ve sunucu üretici onayını doğrular. Paylaşım, listeleme ve kendi gönderisini silme hizmetleri.
-- **app.js**: Stüdyo formu izin sonucu ile açılır; Paylaş korumalı RPC’ye bağlanır. Eski yerel içerikler ve kullanıcı etkileşimleri korunur; bulut görsel/ses verisi localStorage’da çoğaltılmaz.
-- **index.html**: yeni hizmet yüklenir; Stüdyo bağlantı durumu ve yeniden deneme kontrolü.
-- **sw.js**: yeni dosya uygulama kabuğuna eklenir; önbellek sürümü **lessogro-v40**.
+Mevcut puanlar düşürülmez; test ilerlemesi, lig kayıtları, ders/soru içerikleri, Sikke, Mürekkep, ipucu, reklam ve test ödülü kuralları korunur. Ses, animasyon, tema ve ekran düzeni değiştirilmedi. Ana akıştaki hızlı soruların mevcut 10 puanlık formülü de aynı içerikte tekrar kazanç vermeyen kayda bağlandı.
 
-Kurulum ayrıntıları: [STUDYO-YETKI-KILAVUZU.md](STUDYO-YETKI-KILAVUZU.md). Tam dosya kodları: [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md).
+Eski makbuzda test kimliği yoksa tüm geçmiş en iyi puanlar kesin çıkarılamaz. Toplamlar tahminle yeniden hesaplanmaz. Kimliği bilinen eski kayıtlar ve doğrulanabilir ders makbuzları kullanılır; bulunamayan testlerin takibi ilk doğrulanmış v41 denemesinden başlar. Ayrıntı kılavuzdadır.
 
-## Kapsam ve korunan davranışlar
+Kaynak ve JavaScript sözdizimi incelemesi yapıldı. Canlı Supabase SQL'i çalıştırılmadı; Vercel yayını ve davranış testi yapılmadı.
 
-Tek hesap politikası mevcut Auth kaydının yönetici tarafından yazılabilen onay alanına bağlanır. Her yayınlama/silme isteği sunucuda tekrar denetlenir; e-posta profil veya içerik yanıtlarında bulunmaz. Yönetici ya da moderatör rolü eklenmez.
+## Önceki kurulumlar
 
-Diğer hesapların mevcut başvuru düğmesi korunur. v39’daki düğme başvuru sisteminin henüz açılmadığını bildiren bir taslaktır; bu güncelleme yeni bir başvuru iş akışı oluşturmaz.
-
-Test/ders yolu, ders ve ünite verileri, beş soruluk testler, mürekkep/sikke, puan/lig, ipucu, ödüller, arama, kaydırma, müzik, animasyonlar, alt gezinme ve tema dosyaları değişmedi. Yeni Stüdyo onayı dışında mevcut veri tabanındaki kullanıcı, puan ve içerik kayıtları değiştirilmez veya silinmez.
-
-Kaynak ve JavaScript sözdizimi incelemesi yapıldı. Canlı Supabase yönetici erişimi olmadığı için gerçek hesap eşleşmesi veya canlı yayın işlemi doğrulanmadı; davranış testi çalıştırılmadı.
-
-## Önceki sürüm belgeleri
-
-v39 ders/mobil değişiklikleri [DERS-FILTRE-MOBIL-KILAVUZU.md](DERS-FILTRE-MOBIL-KILAVUZU.md) dosyasındadır. Diğer mevcut kılavuzlar kendi sürümlerini anlatır; v40 kurulumu için bu belgeyi kullanın.
+v40 İçerik Stüdyosu erişimi korunur; özel yönetici SQL'i web ZIP'ine eklenmez. Önceki yetki kurulumunu yeniden yapmanız gerekmez. İlgili geçmiş belge: [STUDYO-YETKI-KILAVUZU.md](STUDYO-YETKI-KILAVUZU.md).
+Diğer belgeler kendi sürümlerini anlatır; v41 puan güncellemesinde bu README ve TEST-PUAN-KILAVUZU esas alınmalıdır.

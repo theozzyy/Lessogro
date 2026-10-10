@@ -36,8 +36,7 @@
     let client=null, sdkJob=null, profile=null, channel=null, retryTimer=0, realtimeState='CLOSED';
     let anonymousJob=null, anonymousDisabled=false;
     const GUEST='Lessogro_Guest_v1', UPSERTS='Lessogro_UpsertPending_v1';
-    let weekCache=null, upsertJob=null;
-    const upsertResults=new Map();
+    let weekCache=null;
     const read=(key,fallback=null)=>{try{return JSON.parse(StudyStorage.getItem(key)) || fallback;}catch{return fallback;}};
     const write=(key,value)=>{try{return StudyStorage.setItem(key,JSON.stringify(value));}catch{return false;}};
     function weekHint() {
@@ -197,60 +196,37 @@
             try{StudyStorage.removeItem(GUEST);StudyStorage.removeItem(AUTH_CACHE);StudyStorage.removeItem(AUTH_STORAGE);StudyStorage.removeItem(AUTH_STORAGE+'-code-verifier');}catch{}
         }
     }
-    // Toplam puan UPSERT'i. Quiz turları atomik submitRound kullanır.
-    async function sendScore(entry) {
-        const p=await assertUser(entry.username,true);
-        if(entry.ownerId && entry.ownerId!==p.ownerId)throw error('AUTH_REQUIRED','Skor başka hesaba ait.');
-        const week=await currentWeek();
-        if(entry.week!==week)throw error('EXPIRED_SCORE','Eski haftanın toplamı yeni haftaya taşınamaz.');
-        const c=await getClient(),r=await c.from('leaderboard').upsert({user_id:p.ownerId,username:p.username,
-            score:entry.score,league:entry.league,week,updated_at:new Date().toISOString()}, {onConflict:'user_id,week'}).select(FIELDS).single();
-        if(r.error)throw r.error;profile={...r.data,ownerId:p.ownerId};return {...r.data,pending:false};
+    // Eski toplam UPSERT'i bir testin 100 puan sınırını atlayamaz.
+    async function submitScore() {
+        throw error('TOTAL_SCORE_DISABLED','Toplam lig puanı doğrudan değiştirilemez. Sabit kimliği olan test sonucunu gönder.');
     }
-    async function submitScore(username,score,league='Tahta') {
-        const value=Number(score),name=nameOf(username),tier=String(league).trim(),saved=identity();
-        if(!/^[a-z0-9_]{3,20}$/.test(name) || !Number.isSafeInteger(value) || value<0 || value>2147483647 || !tier || tier.length>64)
-            throw error('INVALID_SCORE','Kullanıcı adı, puan veya lig geçersiz.');
-        if(saved?.username!==name)throw error('AUTH_REQUIRED','Yalnız kendi skorunu gönderebilirsin.');
-        const entry={username:name,score:value,league:tier,ownerId:saved.ownerId || null,week:weekHint(),clientId:crypto.randomUUID?.() || Date.now()+'-'+Math.random()};
-        const list=read(UPSERTS,[]).filter(r=>!(r.username===name && r.week===entry.week));list.push(entry);
-        if(!write(UPSERTS,list)) {
-            try{return await sendScore(entry);}catch{return {...entry,pending:true,stored:false};}
-        }
-        await flushScores();
-        const result=upsertResults.get(entry.clientId);upsertResults.delete(entry.clientId);
-        return result || {...entry,pending:true,stored:true};
-    }
-    function flushScores() {
-        if(upsertJob)return upsertJob;
-        let sent=false,stopped=false;
-        upsertJob=(async()=>{
-            const saved=identity();if(!saved || saved.localGuest)return;
-            for(const entry of read(UPSERTS,[]).filter(e=>e.username===saved.username && (!e.ownerId || e.ownerId===saved.ownerId))) {
-                let result;
-                try {result=await sendScore(entry);}catch(e){if(e.code!=='EXPIRED_SCORE'){stopped=true;break;}result={pending:false,expired:true};}
-                sent=true;
-                if(upsertResults.size>100)upsertResults.delete(upsertResults.keys().next().value);
-                upsertResults.set(entry.clientId,result);
-                if(!write(UPSERTS,read(UPSERTS,[]).filter(e=>e.clientId!==entry.clientId))){stopped=true;break;}
-            }
-        })().finally(()=>{
-            upsertJob=null;
-            if(sent && !stopped && read(UPSERTS,[]).some(e=>e.username===identity()?.username))setTimeout(flushScores,300);
-        });return upsertJob;
+    async function flushScores() {
+        // Kimliği bilinmeyen eski toplamlar gönderilmez; kayıtlar silinmez veya değiştirilmez.
+        const raw=read(UPSERTS,[]),saved=identity();
+        const entries=Array.isArray(raw)?raw.filter(entry=>entry && entry.username===saved?.username &&
+            (!entry.ownerId || entry.ownerId===saved?.ownerId)):[];
+        return {saved:false,pending:entries.length>0,retained:true,modified:false,
+            code:'TOTAL_SCORE_DISABLED',count:entries.length};
     }
     // Liste okuma: eski/yeni tablo şemasını destekler; Auth ve RPC beklemez.
     const getLeague=(name='Tahta')=>StudyLeaderboard.getLeague(name);
     const getLeaderboard=()=>StudyLeaderboard.getLeaderboard();
     const getView=(username,scope='league')=>StudyLeaderboard.getView(username,scope,profile || cachedIdentity() || {});
     async function submitRound(entry) {
-        const p=await assertUser(entry.username);
-        if(entry.ownerId && entry.ownerId!==p.ownerId)throw error('AUTH_REQUIRED','Tur başka bir hesaba ait.');
-        const c=await getClient(), {data,error:e}=await c.rpc('lessogro_submit_round',{
-            p_username:p.username,p_first:entry.first,p_retry:entry.retry,p_total:entry.total,p_client_id:String(entry.clientId)
-        });
-        if(e)throw e;if(!(Number(data?.rank)>=1))throw error('INVALID_RESPONSE','Puan onayı eksik.');
-        if(data.week===weekHint())profile={...profile,score:Number(data.score),league:data.league,week:data.week};return data;
+        if(!window.backendLeague?.submitRound)throw error('SCORE_BRIDGE_UNAVAILABLE','Test sonucu köprüsü hazırlanamadı. Yeniden dene.');
+        return backendLeague.submitRound(entry);
+    }
+    async function getTestBest(testId) {
+        if(typeof testId!=='string' || testId.length>512 || !/^(lesson|quick):[a-zA-Z0-9_.:-]+$/.test(testId))
+            throw error('INVALID_TEST_ID','Test kimliği geçersiz.');
+        const {c,user}=await requireUser();
+        const {data,error:e}=await c.rpc('lessogro_get_test_best',{p_test_id:testId});
+        if(e)throw e;
+        const latest=await c.auth.getSession();
+        if(latest.error || latest.data?.session?.user?.id!==user.id)throw error('AUTH_REQUIRED','Hesap değişti. Test sonucunu kendi hesabından yeniden aç.');
+        if(!data || data.testId!==testId || !Number.isInteger(data.bestPoints) || data.bestPoints<0 || data.bestPoints>100 ||
+            (data.ownerId && data.ownerId!==user.id))throw error('INVALID_RESPONSE','Testin en iyi puanı doğrulanamadı.');
+        return {...data,ownerId:user.id};
     }
     function notifyStatus(state) {
         realtimeState=state;for(const fn of statusListeners)try{fn(state);}catch{}
@@ -345,7 +321,7 @@
         return 'Bulut bağlantısı kurulamadı. İnternetini kontrol edip yeniden dene.';
     }
     const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId}:read(GUEST) || cachedIdentity();
-    window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,currentWeek,enterGuest,flushScores,
+    window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,getTestBest,currentWeek,enterGuest,flushScores,
         subscribeLeaderboard,signUp,signIn,restore,signOut,message,authMessage,
         identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery,ensureAnonymousSession};
 })();

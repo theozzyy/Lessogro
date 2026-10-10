@@ -964,6 +964,19 @@ function quizFx(reel, ok) {
     try { if (navigator.vibrate) navigator.vibrate(ok ? [30, 40, 30] : 120); } catch (e) { }
 }
 
+const quickScoreViews = new Map();
+function renderQuickScore(result) {
+    quickScoreViews.forEach((view,id)=>{if(!view.line.isConnected)quickScoreViews.delete(id);});
+    const view=quickScoreViews.get(result?.clientId);
+    if(!view || (result.testId && result.testId!==view.testId) || view.username!==backendLeague.getUsername())return;
+    const owner=SupabaseLeague.identity()?.ownerId;
+    if(result.ownerId && ((owner && owner!==result.ownerId) || (view.ownerId && view.ownerId!==result.ownerId)))return;
+    if(result.saved && !result.legacy)view.line.textContent='Lig katkısı: +' + (Number(result.delta ?? result.points) || 0)
+        + ' · Bu sorunun en iyi puanı: ' + Number(result.bestPoints) + '/10';
+    else if(result.saved)view.line.textContent='Bu gönderim önceden kaydedilmiş; tekrar puan eklenmedi.';
+    else view.line.textContent='Lig katkısı bekliyor; aynı sorudan yalnız en iyi puanındaki artış eklenir.';
+}
+window.addEventListener('lessogro:score-saved',event=>renderQuickScore(event.detail));
 function answerQuiz(btn, uid, userChoice) {
     const note = renderedNotes[uid];
     if (!note || note.answered) return;
@@ -999,11 +1012,17 @@ function answerQuiz(btn, uid, userChoice) {
     saveUser(QUIZ_KEY, quizStats);    // quiz sonucu hesaba özel saklanır
     feedback.style.display = 'block';
     updateQuizStatUI();
-    // Hızlı testte doğru cevap +10 puan; aynı kart ikinci kez yanıtlanamaz.
-    if(isCorrect)backendLeague.saveScore(10,{
-        username:backendLeague.getUsername(),
-        clientId:note.scoreClientId || (note.scoreClientId=crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2))
-    }).catch(()=>{});
+    // Aynı bilgi kartı yeniden oluşturulsa da test kimliği değişmez. Ham +10
+    // formülü korunur; yalnız önceki en iyi puanı aşan katkıyı sunucu ekler.
+    if(isCorrect) {
+        const username=backendLeague.getUsername(), testId=StudyTestScores.forQuick(note.contentKey);
+        const clientId=note.scoreClientId || (note.scoreClientId=crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2));
+        const scoreLine=document.createElement('small'); scoreLine.style.display='block';
+        scoreLine.textContent='Lig katkısı: sunucu onayı bekleniyor.'; feedback.append(scoreLine);
+        quickScoreViews.set(clientId,{line:scoreLine,username,testId,ownerId:SupabaseLeague.identity()?.ownerId || null});
+        backendLeague.saveScore(10,{username,clientId,testId}).then(renderQuickScore)
+            .catch(()=>{if(scoreLine.isConnected)scoreLine.textContent='Lig katkısı bağlantı gelince hesaplanacak.';});
+    }
 }
 
 async function shareNote(id) {

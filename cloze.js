@@ -1271,7 +1271,7 @@ function persistDraft(force = false, round = S) {
         hintUsed:q.hintUsed, hintPositions:q.hintPositions, eliminatedIndices:q.eliminatedIndices,
         opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '',
         draftChars:q.draftChars || [], answerText:q.answerText || '', inkCharged:!!q.inkCharged, inkPending:!!q.inkPending }));
-    const data = { version:1, clientId:round.clientId, user:round.user, economyOwner:round.economyOwner,
+    const data = { version:1, clientId:round.clientId, testId:round.testId, legacyClientIds:round.legacyClientIds, scoreOwnerId:round.scoreOwnerId, user:round.user, economyOwner:round.economyOwner,
         selection:round.practice ? null : lessonContext(StudyLessons.getLesson(round.lessonId),round.selection),
         lessonId:round.lessonId, done:round.done, first:round.first, retryOk:round.retryOk, combo:round.combo, completionPending:round.ended || round.done === TOTAL, paused:!!round.paused, pauseReason:round.pauseReason || '', practice:!!round.practice, questions };
     try { StudyStorage.setItem(round.practice ? PRACTICE_DRAFT_KEY + round.economyOwner : draftKey(round.economyOwner), JSON.stringify(data)); } catch (_) { }
@@ -1281,6 +1281,7 @@ function readDraft() {
         const draft = JSON.parse(StudyStorage.getItem(draftKey()) || 'null');
         const lesson = draft && StudyLessons.getLesson(draft.lessonId);
         if (!lesson || draft.practice || draft.version !== 1 || draft.user !== me() || draft.economyOwner !== economyOwner()
+            || (draft.testId && draft.testId !== StudyTestScores.forLesson(lesson))
             || typeof draft.clientId !== 'string' || !Array.isArray(draft.questions) || draft.questions.length !== TOTAL
             || new Set(draft.questions.map(q => q.key)).size !== TOTAL
             || !Number.isInteger(draft.done) || draft.done < 0 || (draft.done > TOTAL || (draft.done === TOTAL && !draft.completionPending))
@@ -1360,6 +1361,8 @@ function buildRound(lesson, questions, base = {}) {
     },{}) : { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
     return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
         user:me(), economyOwner:economyOwner(), category:base.practice ? 'Karma alıştırma' : lesson.course, lessonId:base.practice ? null : lesson.id,
+        testId:base.practice ? null : StudyTestScores.forLesson(lesson), scoreOwnerId:base.scoreOwnerId || SupabaseLeague.identity()?.ownerId || null,
+        legacyClientIds:Array.isArray(base.legacyClientIds) ? base.legacyClientIds.filter(id => typeof id === 'string' && id.length >= 6 && id.length <= 128).slice(-256) : null,
         selection:base.practice ? null : lessonContext(lesson,base.selection || selection), courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
         done:base.done || 0, first:base.first || 0, retryOk:base.retryOk || 0, combo:base.combo || 0,
         ended:false, practice:!!base.practice, paused:!!base.paused, pauseReason:base.pauseReason || '', ids:questions.map(q => q.f.key), chars:[], boxes:[], optBtns:[] };
@@ -1375,7 +1378,7 @@ function start(lesson) {
         else economyNotice('Önceki testin sonucu kaydediliyor. Birazdan seçtiğin dersi açabilirsin.',5000);
         return;
     }
-    if (draft?.completionPending && !(S?.ended && S.clientId === draft.clientId)) {
+    if (draft?.completionPending && !(S?.ended && S.scoreDurable && S.clientId === draft.clientId)) {
         if (draft.lessonId === lesson.id) return resumeDraft(lesson.id);
         return economyNotice('Yarım kalan testin sonucu korunuyor. Önce Yarım kalan ders alanından sonucunu kaydet, ardından bu dersi açabilirsin.',6000);
     }
@@ -1415,7 +1418,9 @@ function resumeDraft(expectedId) {
     selectionChosen = true; inkStartIntent = null; inkOfferLessonId = draft.lessonId;
     if (S?.practice) persistDraft();
     if (S?.ended && S.clientId === draft.clientId && S.economyOwner === economyOwner() && S.user === me()) {
-        showTab('quiz',true); setView('result'); return;
+        showTab('quiz',true); setView('result');
+        if (!S.scoreDurable && !S.finalizing) retryCompletedScore(S);
+        return;
     }
     const lesson = StudyLessons.getLesson(draft.lessonId);
     if (scoredRound && !scoredRound.ended && scoredRound.clientId === draft.clientId && scoredRound.economyOwner === economyOwner() && scoredRound.user === me()) {
@@ -1639,16 +1644,78 @@ async function api(fn,body) {
     throw new Error('Bilinmeyen bulut işlemi');
 }
 
-function renderScoreResult(result,line=g('cz-rank')) {
-    if(!line?.isConnected || !result)return;
-    if(result.saved)line.innerHTML=`${Ico.html('medal',16)} Lig sıran: <b>#${Number(result.rank)}</b> <span class="mut">· ${Number(result.totalPoints ?? result.score)} haftalık puan</span>`;
+function scoreResultMatches(round,result) {
+    const identity = SupabaseLeague.identity();
+    return round && !round.practice && round.user === me() && round.economyOwner === economyOwner()
+        && (!result.clientId || result.clientId === round.clientId)
+        && (!result.testId || result.testId === round.testId)
+        && (!result.ownerId || ((!identity?.ownerId || identity.ownerId === result.ownerId) && (!round.scoreOwnerId || round.scoreOwnerId === result.ownerId)));
+}
+function renderScoreResult(result,line=g('cz-rank'),round=S) {
+    if(!line?.isConnected || !result || !scoreResultMatches(round,result))return;
+    const rewardLine = g('cz-score-award'), bestLine = g('cz-test-best');
+    if(result.saved) {
+        const delta = Math.max(0,Number(result.delta ?? result.points) || 0);
+        const best = result.bestPoints == null ? null : Number(result.bestPoints);
+        if(bestLine && Number.isFinite(best))bestLine.textContent='Bu testin en iyi puanı: ' + best + '/100';
+        if(rewardLine)rewardLine.textContent=result.legacy
+            ? 'Yeni lig kazanımı: +0 · Bu eski gönderim zaten kaydedilmiş; tekrar puan eklenmedi.'
+            : 'Bu denemenin lig katkısı: +' + delta + ' puan'
+                + (result.duplicate ? ' · Daha önce kaydedildi; tekrar puan eklenmedi.' : delta === 0 ? ' · Önceki en iyi puanı aşmadın.' : '');
+        line.innerHTML=`${Ico.html('medal',16)} Lig sıran: <b>#${Number(result.rank)}</b> <span class="mut">· ${Number(result.totalPoints ?? result.score)} haftalık puan</span>`;
+    }
     else if(result.code==='SETUP_REQUIRED')line.textContent='Turun cihazda bekliyor. Bulut skor kurulumu tamamlanınca otomatik gönderilecek.';
     else if(result.code==='ANONYMOUS_DISABLED')line.textContent='Turun cihazda bekliyor. Buluta göndermek için hesabına giriş yap.';
     else if(result.code==='ACCOUNT_REQUIRED')line.textContent='Turun korunuyor. Bu rumuzun kendi hesabına giriş yaparak puanı gönderebilirsin.';
     else if(result.code==='EXPIRED_SCORE')line.textContent='Tur önceki haftaya ait; yeni haftanın puanına eklenmedi.';
+    else if(result.code==='LEGACY_TEST_ID_REQUIRED')line.textContent='Eski turun test kimliği belirlenemedi; kayıt korunuyor ve tahmini puan eklenmiyor.';
+    else if(['TEST_ID_REQUIRED','UNKNOWN_TEST','INVALID_TEST_ID','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND'].includes(result.code))line.textContent='Skor kaydı doğrulanamadı; test sonucun korunuyor.';
     else if(result.storageFull)line.textContent='Turun bu oturumda bekliyor; tarayıcı kalıcı kayda izin vermedi.';
-    else if(result.pending)line.textContent='Turun cihazda kaydedildi; bağlantı gelince puanın gönderilecek.';
+    else if(result.pending)line.textContent='Turun cihazda kaydedildi; bağlantı gelince yalnız en iyi puanındaki artış gönderilecek.';
     else line.textContent='Skor verisi gönderilemedi; yeni bir tur başlatabilirsin.';
+    if(!result.saved && rewardLine)rewardLine.textContent='Yeni lig kazanımı: sunucu onayı bekleniyor; test puanın ' + round.pts + '/100.';
+    if(!result.saved && !(result.queued && result.persistent)) {
+        const retry = document.createElement('button'); retry.type='button'; retry.className='cz-ghost2';
+        retry.textContent='Puan kaydını yeniden dene'; retry.onclick=()=>retryCompletedScore(round); line.append(retry);
+    }
+}
+function clearCompletedScoreDraft(round) {
+    try {
+        const saved=JSON.parse(StudyStorage.getItem(draftKey(round.economyOwner)) || 'null');
+        if(saved?.clientId===round.clientId && !saved.practice)clearDraft(round);
+    } catch (_) { }
+}
+function markScoreDurable(round,outcome) {
+    if(!outcome || outcome.clientId!==round.clientId || outcome.testId!==round.testId) return;
+    if(outcome.saved || (outcome.queued && outcome.persistent))round.scoreDurable=true;
+    if(round.scoreDurable && round.coinsSettled) {
+        round.finalizing=false; clearCompletedScoreDraft(round);
+    }
+}
+function sendCompletedScore(round,line=g('cz-rank')) {
+    if(round.scoreSending)return round.scoreSending;
+    round.scoreSending=backendLeague.saveScore(round.pts,{username:round.user,clientId:round.clientId,testId:round.testId,
+        legacyClientIds:round.legacyClientIds,ownerId:round.scoreOwnerId || undefined,
+        round:{first:round.first,retry:round.retryOk,total:TOTAL},onQueued:outcome=>markScoreDurable(round,outcome)
+    }).then(result=>{
+        markScoreDurable(round,result);
+        if(S?.clientId===round.clientId && line?.isConnected && scoreResultMatches(round,result))renderScoreResult(result,line,round);
+        return result;
+    }).catch(()=>{
+        if(S?.clientId===round.clientId && line?.isConnected) {
+            line.textContent='Puan kaydı bekliyor; tamamlanan testin korunuyor.';
+            const retry=document.createElement('button');retry.type='button';retry.className='cz-ghost2';
+            retry.textContent='Puan kaydını yeniden dene';retry.onclick=()=>retryCompletedScore(round);line.append(retry);
+        }
+        return null;
+    }).finally(()=>{round.scoreSending=null;});
+    return round.scoreSending;
+}
+function retryCompletedScore(round) {
+    if(S!==round || !round.ended || round.practice || !round.coinsSettled || round.scoreSending
+        || round.user!==me() || round.economyOwner!==economyOwner())return;
+    round.finalizing=true;
+    sendCompletedScore(round).finally(()=>{if(!round.scoreDurable)round.finalizing=false;});
 }
 
 function ring(p) {
@@ -1694,11 +1761,16 @@ async function finish() {
     if (!S || S.ended || S.done !== TOTAL || S.total !== TOTAL || S.economyOwner !== economyOwner() || S.user !== me()) return;
     if (S.practice) return finishPractice();
     if (inkState().level < 1 || S.q?.inkPending) return pauseScored(S.q?.inkPending ? 'pending' : 'empty',S);
-    const completedRound = S; S.ended = true; S.finalizing = true; persistDraft(true); updateHint(); setView('result');
+    const completedRound = S, lesson = StudyLessons.getLesson(S.lessonId);
+    if (!lesson || S.testId !== StudyTestScores.forLesson(lesson)) return;
+    // İsteğin yardımcı eski makbuz listesi, yeniden açılan aynı taslakta değişmez.
+    if (!Array.isArray(S.legacyClientIds)) S.legacyClientIds = StudyTestScores.legacyReceipts(lesson.id,S.user,S.clientId);
+    S.ended = true; S.finalizing = true; persistDraft(true); updateHint(); setView('result');
     g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full'); g('cz-step').textContent = '5 / 5';
     const e = g('cz-end'); e.innerHTML = '<p>Test sonucun kaydediliyor…</p>';
     const pts = calcPoints(S.first,S.retryOk,S.total), [label,icon] = gradeOf(pts); S.pts = pts;
-    const lesson = StudyLessons.getLesson(S.lessonId);
+    // Yerel en iyi sonuç bulut ödülünün kanıtı değildir. Yalnız eski makbuz kimlikleri
+    // gönderilir; sunucu aynı kullanıcının gerçek eski makbuzlarını doğrular.
     let inkStopped = false;
     const commit = () => {
         if (S !== completedRound || S.economyOwner !== economyOwner() || S.user !== me()) return null;
@@ -1732,7 +1804,8 @@ async function finish() {
     const following = StudyLessons.nextLesson(lesson,P);
     e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon,24)} ${label}</h2><p>${esc(lesson.title)}</p>
 ${ring(pts)}<div class="cz-stars" aria-label="${stars} yıldız">${[1,2,3].map(n => `<span class="${n <= stars ? 'on' : ''}">${Ico.html('star',30)}</span>`).join('')}</div>
-<p class="cz-sum">${correct}/5 doğru · ${5-correct}/5 yanlış<br>${S.first}/5 ilk denemede doğru · ${S.retryOk} tekrar denemede doğru<br>En iyi turun: <b>${P.bestPts} puan</b></p>
+<p class="cz-sum">${correct}/5 doğru · ${5-correct}/5 yanlış<br>${S.first}/5 ilk denemede doğru · ${S.retryOk} tekrar denemede doğru<br><span id="cz-test-best">Bu testin cihazdaki en iyi sonucu: ${Number(P.lessons?.[lesson.id]?.bestPts) || pts}/100</span></p>
+<p id="cz-score-award" class="cz-rankline" role="status" aria-live="polite">Yeni lig kazanımı: sunucu onayı bekleniyor.</p>
 <p id="cz-coin-reward" class="cz-rankline" role="status" aria-live="polite">Test ödülü hesaplanıyor…</p>
 <div id="cz-rank" class="cz-rankline"><span class="cz-dots"><i></i><i></i><i></i></span> Sıralaman hesaplanıyor</div>
 ${reviewAnswers(S)}<div class="cz-result-actions">${following ? '<button type="button" class="cz-again" id="cz-nextlesson">Sıradaki Derse Geç</button>' : ''}
@@ -1746,28 +1819,27 @@ ${reviewAnswers(S)}<div class="cz-result-actions">${following ? '<button type="b
     const coinLine = g('cz-coin-reward');
     const coinJob = awardTestCoins(completedRound,pts).then(outcome => renderCoinReward(completedRound,outcome,coinLine))
         .catch(() => renderCoinReward(completedRound,{ok:false,reason:'storage'},coinLine));
-    const line = g('cz-rank'), roundId = S.clientId;
-    const scoreJob = backendLeague.saveScore(pts,{ username:completedRound.user || me(), clientId:roundId,
-        round:{first:completedRound.first,retry:completedRound.retryOk,total:TOTAL} }).then(result => {
-        if (S?.clientId !== roundId || !line.isConnected || completedRound.economyOwner !== economyOwner()) return;
-        renderScoreResult(result,line);
-    }).catch(() => {
-        if (S?.clientId === roundId && line.isConnected) line.textContent = 'Puan gönderimi bekliyor; derslere devam edebilirsin.';
-    });
-    // Skor yukarıda kuyruğa yazıldı. Sikke işlemi bittikten sonra yeni tur güvenle açılabilir.
-    coinJob.finally(() => { completedRound.finalizing = false; });
+    const scoreJob = sendCompletedScore(completedRound);
+    const settleCoins = () => {
+        completedRound.coinsSettled=true;
+        if(completedRound.scoreDurable) {completedRound.finalizing=false;clearCompletedScoreDraft(completedRound);}
+    };
+    coinJob.then(settleCoins,settleCoins);
+    // Web Lock beklenirken tamamlanma taslağı korunur. Yeni tur, cüzdan ve
+    // kalıcı skor kuyruğu işlemleri sonuçlandıktan sonra açılabilir; ağ beklenmez.
     Promise.allSettled([coinJob,scoreJob]).then(() => {
-        try {
-            const saved = JSON.parse(StudyStorage.getItem(draftKey(completedRound.economyOwner)) || 'null');
-            if (saved?.clientId === completedRound.clientId) clearDraft(completedRound);
-        } catch (_) { }
+        completedRound.finalizing = false;
+        if(completedRound.scoreDurable)clearCompletedScoreDraft(completedRound);
     });
 }
 
 // ---------- Supabase lig ve genel sıralama ----------
 let boardBusy=false,boardAgain=false,boardScope='league',liveStop=null,liveState='CLOSED',refreshTimer=0,pollTimer=0;
 window.addEventListener('lessogro:score-saved',event=>{
-    if(S?.ended && !S.practice && S.clientId===event.detail.clientId)renderScoreResult(event.detail);
+    if(S?.ended && !S.practice && event.detail && S.clientId===event.detail.clientId && scoreResultMatches(S,event.detail)) {
+        renderScoreResult(event.detail);
+        markScoreDurable(S,event.detail);
+    }
 });
 window.addEventListener('lessogro:leaderboard-refreshed',()=>{if(boardVisible())loadBoard(true);});
 const boardVisible=()=>g('cloze-page')?.classList.contains('active') && !g('cz-boardview').hidden && !document.hidden;
