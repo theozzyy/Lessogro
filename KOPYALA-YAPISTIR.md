@@ -1,11 +1,11 @@
-# Lessogro v38 — Doğrudan kopyalanacak dosyalar
+# Lessogram v39 — Doğrudan kopyalanacak dosyalar
 
-v37 üzerine uygulanır. Yeni path-screen.css dosyasını ekleyin; dört mevcut dosyayı bütünüyle değiştirin. Ayrıntılı kurulum: KAYNAK-KAPSULU-KILAVUZU.md. Yeni SQL veya bağımlılık kurulumu gerekmez.
+v38 üzerine bu dört dosyayı bütünüyle değiştirin. index.html dosyasındaki mevcut path-screen.css bağlantısı korunur. Kurulum ve değişiklikler: DERS-FILTRE-MOBIL-KILAVUZU.md. Yeni SQL veya bağımlılık kurulumu gerekmez.
 
 ## cloze.js
 
 ```javascript
-/* Lessogro v38 — Ders yolunda kaynak kapsülü ve kart içinde test devamı.
+/* Lessogro v39 — Seçili ders yolu, güvenli başlat/devam ve mobil kart düzeni.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -34,6 +34,7 @@ const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + (me() || '_guest
 let S = null;
 let selection = { course:null, unit:'', topic:'', level:'' }, selectionChosen = false;
 let viewMode = 'path', scoredRound = null, inkOfferLessonId = '';
+let pathOpening = false, inkStartIntent = null;
 let inkTimer = 0, inkSyncJob = null, inkBuyBusy = false, inkBuyConfirmation = null;
 let lastInkOwner = '', lastInkLevel = null;
 let resourcePanel = null;
@@ -303,13 +304,16 @@ function scoreReady() {
     return true;
 }
 function renderInkPause() {
-    const round = S && !S.practice && !S.ended ? S : null, view = inkState();
+    const offered = inkStartIntent?.owner === economyOwner() && inkStartIntent.user === me()
+        ? StudyLessons.getLesson(inkStartIntent.lessonId) : null;
+    const round = !offered && S && !S.practice && !S.ended ? S : null, view = inkState();
     const reason = round?.pauseReason || 'empty';
     g('cz-ink-pause-title').textContent = view.level === 0 ? 'Mürekkep bitti' : 'Testin duraklatıldı';
     g('cz-ink-pause-description').textContent = reason === 'storage' || reason === 'lock' || reason === 'pending'
         ? 'Yanlış cevabın kaydı henüz tamamlanmadı. Testin ve kazandığın doğru cevaplar korunuyor. Güvenli kayıt için tekrar deneyebilir veya ücretsiz alıştırmaya geçebilirsin.'
         : 'Her yanlış soru yalnızca bir kademe tüketir. Testin, cevapların ve kazandığın doğru cevaplar korunuyor. Mürekkep 30 dakikada bir yenilenir; satın almak zorunda değilsin.';
     if (!round) g('cz-ink-pause-description').textContent = 'Puanlı bir teste başlamak için en az bir kademe gerekir; başlangıçta Mürekkep harcanmaz. Kayıtlı testin varsa korunur. 30 dakikalık yenilenmeyi bekleyebilir veya ücretsiz alıştırma yapabilirsin.';
+    if (offered) g('cz-ink-pause-description').textContent = offered.course + ' · ' + offered.title + ' için Mürekkep bekleniyor. Kayıtlı diğer testin korunur; Mürekkep hazır olduğunda seçtiğin ders açılır. Ücretsiz alıştırma yapabilirsin.';
     else if (view.level > 0 && !round.q?.inkPending) g('cz-ink-pause-description').textContent = 'Mürekkebin hazır. Cevapların ve tur puanın korunuyor; Aynı Teste Devam Et ile kaldığın yerden sürdürebilirsin.';
     const checkpoint = g('cz-ink-checkpoint'); checkpoint.hidden = !round;
     if (round) checkpoint.textContent = 'Yanıtlanan: ' + Math.min(TOTAL,round.done + (round.q?.feedback ? 1 : 0)) + '/5 · Korunan tur puanı: ' + calcPoints(round.first,round.retryOk,round.total) + '/100 (test bitince kaydedilir).';
@@ -354,6 +358,11 @@ function updateFeedbackControls() {
 }
 async function resumeScored() {
     if (inkState().level < 1) return refreshInk();
+    if (inkStartIntent?.owner === economyOwner() && inkStartIntent.user === me()) {
+        const offered = StudyLessons.getLesson(inkStartIntent.lessonId);
+        if (offered && StudyLessons.state(offered,prog()) !== 'locked') return start(offered);
+        inkStartIntent = null;
+    }
     if (S?.practice) { persistDraft(); S = scoredRound && scoredRound.economyOwner === economyOwner() ? scoredRound : null; }
     if (!S || S.ended || S.economyOwner !== economyOwner() || S.user !== me()) {
         const saved = readDraft();
@@ -1247,6 +1256,15 @@ function updateSelectionSummary() {
     g('cz-selection-progress').textContent = (context ? context + ' · ' : '') + selectedFacts().length + ' soru'
         + (course?.played ? ' · ' + course.played + ' tur tamamlandı · En iyi: ' + (course.bestPts || 0) + ' puan' : ' · İlk dersine başlayabilirsin');
 }
+// Ekrandaki filtreler gezinmenin kaynağıdır. Oturum bağlamı ise yalnız gerçek
+// ders kimliğinden türetilir; yabancı bir taslak gezinme seçimini değiştirmez.
+function lessonContext(lesson, preferred = selection) {
+    const sameCourse = preferred?.course === lesson.course;
+    return { course:lesson.course,
+        unit:sameCourse && (!preferred.unit || preferred.unit === lesson.unitId) ? preferred.unit || '' : lesson.unitId,
+        topic:sameCourse && lesson.topics.includes(preferred.topic) ? preferred.topic : '',
+        level:sameCourse && lesson.levels.length === 1 && lesson.levels[0] === preferred.level ? preferred.level : '' };
+}
 function applySelection() { selectionChosen = true; g('cz-selection').open = false; showPath(); }
 function draftKey(owner = economyOwner()) { return DRAFT_KEY + owner; }
 function clearDraft(round = S) {
@@ -1261,6 +1279,7 @@ function persistDraft(force = false, round = S) {
         opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '',
         draftChars:q.draftChars || [], answerText:q.answerText || '', inkCharged:!!q.inkCharged, inkPending:!!q.inkPending }));
     const data = { version:1, clientId:round.clientId, user:round.user, economyOwner:round.economyOwner,
+        selection:round.practice ? null : lessonContext(StudyLessons.getLesson(round.lessonId),round.selection),
         lessonId:round.lessonId, done:round.done, first:round.first, retryOk:round.retryOk, combo:round.combo, completionPending:round.ended || round.done === TOTAL, paused:!!round.paused, pauseReason:round.pauseReason || '', practice:!!round.practice, questions };
     try { StudyStorage.setItem(round.practice ? PRACTICE_DRAFT_KEY + round.economyOwner : draftKey(round.economyOwner), JSON.stringify(data)); } catch (_) { }
 }
@@ -1282,11 +1301,42 @@ function readDraft() {
                 || !Array.isArray(q.draftChars) || typeof q.answerText !== 'string'
                 || (q.kind === 'mc' && (!Array.isArray(q.opts) || q.opts.length !== 4 || q.opts.some(v => typeof v !== 'string'))))
             || !draft.questions.some(q => q.kind === 'cloze') || !draft.questions.some(q => q.kind === 'mc')) return null;
+        draft.selection = lessonContext(lesson,draft.selection || {course:lesson.course,unit:lesson.unitId,topic:'',level:''});
         return draft;
     } catch (_) { return null; }
 }
 function renderPath() {
-    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), draft:readDraft(), onOpen:start, onResume:resumeDraft });
+    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), draft:readDraft(), onOpen:openPathLesson, onResume:resumePathDraft });
+}
+function pathAction(callback) {
+    if (pathOpening || viewMode !== 'path' || document.querySelector('.ask-overlay')) return;
+    pathOpening = true;
+    try { return callback(); }
+    catch (_) { economyNotice('Ders açılamadı. Tekrar deneyebilirsin; kayıtlı testin korunuyor.',5000); }
+    finally { pathOpening = false; }
+}
+function openPathLesson(item) {
+    return pathAction(() => {
+        const lesson = StudyLessons.getLesson(item?.id);
+        if (!lesson || StudyLessons.state(lesson,prog()) === 'locked') return;
+        const draft = readDraft();
+        const sameFilter = (!selection.course || selection.course === lesson.course)
+            && (!selection.unit || selection.unit === lesson.unitId)
+            && (!selection.topic || (lesson.topics.includes(selection.topic)
+                && (!draft?.selection.topic || draft.selection.topic === selection.topic)))
+            && (!selection.level || (lesson.levels.length === 1 && lesson.levels[0] === selection.level));
+        return draft?.lessonId === lesson.id && sameFilter ? resumeDraft(lesson.id) : start(lesson);
+    });
+}
+function resumePathDraft(expectedId, expectedClientId) {
+    return pathAction(() => {
+        const draft = readDraft();
+        if (draft && (draft.lessonId !== expectedId || draft.clientId !== expectedClientId)) {
+            renderPath(); return economyNotice('Kayıtlı oturum güncellendi. Yarım kalan ders alanından tekrar devam edebilirsin.',5000);
+        }
+        if (draft) return resumeDraft(draft.lessonId);
+        renderPath();
+    });
 }
 function setView(mode) {
     closeResources(false);
@@ -1305,6 +1355,7 @@ function setView(mode) {
 }
 function showPath() {
     persistDraft();
+    inkStartIntent = null;
     if (S?.practice) S = scoredRound && scoredRound.economyOwner === economyOwner() && scoredRound.user === me() ? scoredRound : null;
     closeDrawer(); closeAd(false); setView('path'); refreshSelection();
     StudyPhotos.unmount?.(g('cz-art'));
@@ -1316,7 +1367,7 @@ function buildRound(lesson, questions, base = {}) {
     },{}) : { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
     return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
         user:me(), economyOwner:economyOwner(), category:base.practice ? 'Karma alıştırma' : lesson.course, lessonId:base.practice ? null : lesson.id,
-        selection:base.practice ? null : {...selection}, courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
+        selection:base.practice ? null : lessonContext(lesson,base.selection || selection), courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
         done:base.done || 0, first:base.first || 0, retryOk:base.retryOk || 0, combo:base.combo || 0,
         ended:false, practice:!!base.practice, paused:!!base.paused, pauseReason:base.pauseReason || '', ids:questions.map(q => q.f.key), chars:[], boxes:[], optBtns:[] };
 }
@@ -1327,21 +1378,33 @@ function start(lesson) {
     // İlerleme ve cüzdan kaydı tamamlanmadan tur nesnesi değiştirilmez.
     // Bulut gönderimi kendi kalıcı kuyruğunda sürer; ders seçimi onu beklemez.
     if (S?.finalizing && S.economyOwner === economyOwner() && S.user === me()) {
-        showTab('quiz', true); setView('result'); return;
+        if (S.lessonId === lesson.id) { showTab('quiz', true); setView('result'); }
+        else economyNotice('Önceki testin sonucu kaydediliyor. Birazdan seçtiğin dersi açabilirsin.',5000);
+        return;
     }
-    if (draft?.completionPending && !(S?.ended && S.clientId === draft.clientId)) return resumeDraft();
+    if (draft?.completionPending && !(S?.ended && S.clientId === draft.clientId)) {
+        if (draft.lessonId === lesson.id) return resumeDraft(lesson.id);
+        return economyNotice('Yarım kalan testin sonucu korunuyor. Önce Yarım kalan ders alanından sonucunu kaydet, ardından bu dersi açabilirsin.',6000);
+    }
     inkOfferLessonId = lesson.id;
     if (inkState().level < 1) {
+        inkStartIntent = {lessonId:lesson.id,owner:economyOwner(),user:me()};
         if (S?.practice) {persistDraft();S=scoredRound && scoredRound.economyOwner === economyOwner() ? scoredRound : null;}
-        return pauseScored('empty',S);
+        persistDraft(); return pauseScored('empty',null);
     }
+    const owner = economyOwner(), user = me();
+    let begun = false;
     const begin = () => {
-        if (inkState().level < 1) return pauseScored('empty',S);
-        closeAd(false); economyNotice(); refreshWallet(); clearDraft({economyOwner:economyOwner()});
-        selectionChosen = true; selection.course = lesson.course;
+        if (begun || owner !== economyOwner() || user !== me() || StudyLessons.state(lesson,prog()) === 'locked') return;
+        begun = true;
+        if (inkState().level < 1) {
+            inkStartIntent = {lessonId:lesson.id,owner,user}; persistDraft(); return pauseScored('empty',null);
+        }
         const pool = lesson.facts.filter(f => StudyBank.valid(f));
         const pick = StudyBank.take('lesson::' + lesson.id, pool, TOTAL, me());
         if (pick.length !== TOTAL) { economyNotice('Bu dersin beş soruluk havuzu hazır değil.', 5000); return showPath(); }
+        closeAd(false); economyNotice(); refreshWallet(); clearDraft({economyOwner:owner});
+        selectionChosen = true; inkStartIntent = null;
         const flip = Math.random() < .5;
         const questions = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
         S = buildRound(lesson, questions); scoredRound = S;
@@ -1353,8 +1416,10 @@ function start(lesson) {
         askConfirm('Yeni derse başlansın mı?', 'Yarım kalan test silinir; tamamlanan dersler ve Sikke bakiyen korunur.', begin);
     else begin();
 }
-function resumeDraft() {
+function resumeDraft(expectedId) {
     const draft = readDraft(); if (!draft) return showPath();
+    if (typeof expectedId === 'string' && expectedId !== draft.lessonId) return;
+    selectionChosen = true; inkStartIntent = null; inkOfferLessonId = draft.lessonId;
     if (S?.practice) persistDraft();
     if (S?.ended && S.clientId === draft.clientId && S.economyOwner === economyOwner() && S.user === me()) {
         showTab('quiz',true); setView('result'); return;
@@ -1362,6 +1427,7 @@ function resumeDraft() {
     const lesson = StudyLessons.getLesson(draft.lessonId);
     if (scoredRound && !scoredRound.ended && scoredRound.clientId === draft.clientId && scoredRound.economyOwner === economyOwner() && scoredRound.user === me()) {
         S = scoredRound; S.paused = false; S.pauseReason = '';
+        S.selection = lessonContext(lesson,draft.selection);
         g('cz-lesson-title').textContent = lesson.title; g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
         showTab('quiz',true); setView('quiz');
         if (S.done === TOTAL) return finish();
@@ -1819,13 +1885,11 @@ function init() {
     g('cz-course-select').onchange = event => {
         selectionChosen = true; selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
     };
-    g('cz-unit-select').onchange = event => { selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
-    g('cz-topic-select').onchange = event => { selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
-    g('cz-level-select').onchange = event => { selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
+    g('cz-unit-select').onchange = event => { selectionChosen = true; selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
+    g('cz-topic-select').onchange = event => { selectionChosen = true; selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
+    g('cz-level-select').onchange = event => { selectionChosen = true; selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
     g('cz-start-selection').onclick = applySelection;
-    const initialDraftLesson = StudyLessons.getLesson(readDraft()?.lessonId);
-    selectionChosen = !!initialDraftLesson;
-    selection.course = initialDraftLesson?.course || feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
+    selection.course = feedCourse() || StudyLessons.courses[0] || null; refreshSelection();
     g('cz-tab-quiz').onclick = () => showTab('quiz');
     g('cz-tab-board').onclick = () => showTab('board');
     page.querySelector('.cz-tabs').addEventListener('keydown', e => {
@@ -2155,7 +2219,7 @@ flushPending();
         return node;
     }
     const unitOpen = new Map(); // Görünüm tercihi; tamamlama/kilit verisi değildir.
-    function render(container,{course='İngilizce',unit='',topic='',level='',progress={},onOpen=()=>{},draft=null,onResume=()=>{},includeDraft=true}={}) {
+    function render(container,{course=null,unit='',topic='',level='',progress={},onOpen=()=>{},draft=null,onResume=()=>{},includeDraft=true}={}) {
         if (!container) return;
         container.querySelectorAll('details.lp-unit[data-unit-id]').forEach(details => {
             unitOpen.set(details.dataset.unitId, details.open);
@@ -2168,29 +2232,41 @@ flushPending();
                 && (!topic || lesson.topics.includes(topic))
                 && (!level || (lesson.levels.length === 1 && lesson.levels[0] === level));
         };
-        // Yol simgesi yalnızca durum gösterir. Her dersin tek etkileşimli
-        // eylemi aşağıdaki düğmedir; test, kilit ve ödül kuralları değişmez.
+        // Yeni oturumlar gerçek seçim bağlamını da taşır. Eski kayıtlar için
+        // yalnızca ders verisindeki doğrulanabilir ilişkiler kullanılır.
+        const savedSelection = draft?.selection || {};
+        const draftTopic = draftLesson?.topics.includes(savedSelection.topic) ? savedSelection.topic : '';
+        const draftUnitInfo = draftLesson && unitsFor(draftLesson.course).find(u => u.id === draftLesson.unitId);
+        const draftUnit = draftUnitInfo && (String(savedSelection.unit || '') === draftUnitInfo.id
+            || String(savedSelection.unit || '') === String(draftUnitInfo.number)) ? draftUnitInfo.id : '';
+        const draftLevel = draftLesson?.levels.includes(savedSelection.level) ? savedSelection.level : '';
+        const draftMatchesFilters = !!draftLesson && matchesLesson(draftLesson)
+            && (!topic || !draftTopic || topic === draftTopic)
+            && (!selectedUnit || !draftUnit || selectedUnit === draftUnit || selectedUnit === String(draftUnitInfo.number))
+            && (!level || !draftLevel || level === draftLevel);
+        const draftStep = Math.max(1,Math.min(5,(Number(draft?.done) || 0) + 1));
+        // Oynat ve metin düğmesi aynı gerçek ders kimliğini teslim eder.
+        // Başlat/devam kararı ve yinelenen dokunma koruması test akışına aittir.
         function lessonRow(lesson,active=false) {
-            const status = state(lesson,progress), isDraft = lesson.id === draftLesson?.id;
+            const status = state(lesson,progress), isDraft = lesson.id === draftLesson?.id && draftMatchesFilters;
             const row = element('li','lp-node lp-' + status + (active ? ' lp-active' : '') + (isDraft ? ' lp-draft' : ''));
-            row.dataset.lessonId = lesson.id;
+            row.dataset.lessonId = lesson.id; row.dataset.course = lesson.course; row.dataset.unitId = lesson.unitId;
             const card = element('article','lp-lesson'); card.dataset.lessonId = lesson.id;
             if (active) card.setAttribute('aria-current','step');
             const text = element('span','lp-lesson-copy');
+            const topics = element('span','lp-lesson-topics');
+            lesson.topics.forEach(name => topics.append(element('span','lp-topic',name)));
             text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
-                element('strong','lp-lesson-title',lesson.title),element('span','lp-lesson-topics',lesson.topics.join(' · ')));
+                element('strong','lp-lesson-title',lesson.title),topics);
             if (status === 'locked') {
                 const courseLessons = lessonsFor(lesson.course);
                 const previous = courseLessons[courseLessons.findIndex(item => item.id === lesson.id) - 1];
                 if (previous) text.append(element('span','lp-lesson-requirement','Ön koşul: ' + previous.title));
             }
-            const marker = element('span','lp-marker'); marker.setAttribute('aria-hidden','true');
-            marker.innerHTML = svg[isDraft && status !== 'locked' ? 'next' : status];
             const stateText = status === 'locked' ? 'Kilitli'
                 : isDraft ? (status === 'completed' ? 'Tekrar oturumu' : 'Devam eden ders')
                 : status === 'completed' ? 'Tamamlandı' : 'Sıradaki ders';
             const badge = element('span','lp-lesson-state',stateText);
-            const draftStep = Math.max(1,Math.min(5,(Number(draft?.done) || 0) + 1));
             const sessionText = isDraft
                 ? draft.completionPending ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
                     : draft.paused ? 'Mürekkep bekleniyor · ' + draftStep + '/5'
@@ -2199,24 +2275,50 @@ flushPending();
             const footer = element('div','lp-lesson-footer');
             // Soru sayısı/düzeyi üst bilgide zaten var; oturum durumu yalnız bir kez gösterilir.
             if (isDraft) footer.append(element('span','lp-lesson-session',sessionText));
+            const openLesson = () => onOpen(lesson);
+            const marker = element(status === 'locked' ? 'span' : 'button','lp-marker');
+            marker.innerHTML = svg[isDraft && status !== 'locked' ? 'next' : status];
+            if (status === 'locked') {
+                marker.setAttribute('role','img'); marker.setAttribute('aria-label','Kilitli ders');
+            } else {
+                marker.type = 'button'; marker.dataset.lessonOpen = lesson.id;
+                marker.setAttribute('aria-label',(isDraft ? 'Derse devam et' : status === 'completed' ? 'Dersi yeniden çöz' : 'Dersi başlat') + ' · ' + lesson.title);
+                marker.addEventListener('click',openLesson);
+            }
             if (status !== 'locked') {
                 const actionText = active ? (isDraft && draft.completionPending ? 'Sonucu getir' : 'Devam et')
                     : status === 'completed' ? 'Yeniden çöz' : 'Başla';
                 const action = element('button','lp-lesson-action',actionText); action.type = 'button';
+                action.dataset.lessonOpen = lesson.id;
                 action.setAttribute('aria-label',actionText + ' · ' + lesson.title + ' · ' + sessionText);
                 action.insertAdjacentHTML('beforeend',svg.chevron);
-                action.addEventListener('click',() => isDraft ? onResume() : onOpen(lesson));
+                action.addEventListener('click',openLesson);
                 footer.append(action);
             }
             card.append(text,marker,badge);
             if (footer.childElementCount) card.append(footer);
             row.append(card); return row;
         }
-        function draftContext() {
-            const context = element('section','lp-draft-context');
-            context.append(element('h3','lp-draft-context-title',draftLesson.course + ' · ' + draftLesson.unitTitle));
-            const nodes = element('ol','lp-nodes'); nodes.append(lessonRow(draftLesson,true)); context.append(nodes);
-            return context;
+        function externalDraft() {
+            // Bu bölüm seçili dersin kartı değildir. Başka filtrede kalan
+            // gerçek oturumu kendi bağlamıyla, seçili içerikten sonra sunar.
+            const slot = element('li','lp-external-draft-slot');
+            const context = element('section','lp-external-draft');
+            context.dataset.lessonId = draftLesson.id; context.dataset.course = draftLesson.course;
+            const draftContext = [draftLesson.course,draftLesson.unitTitle,draftTopic].filter(Boolean).join(' · ');
+            context.setAttribute('aria-label','Yarım kalan ders · ' + draftContext);
+            const copy = element('div','lp-external-draft-copy');
+            copy.append(element('h3','lp-external-draft-title','Yarım kalan ders'),
+                element('p','lp-external-draft-context',draftContext),
+                element('strong','lp-external-draft-lesson',draftLesson.title),
+                element('span','lp-external-draft-progress',draft.completionPending ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
+                    : 'Soru ' + draftStep + '/5' + (draft.paused ? ' · Mürekkep bekleniyor' : '')));
+            const action = element('button','lp-external-draft-action',draft.completionPending ? 'Sonucu getir' : 'Devam et');
+            action.type = 'button'; action.dataset.draftResume = draftLesson.id;
+            action.setAttribute('aria-label',action.textContent + ' · Yarım kalan ders · ' + draftLesson.course + ' · ' + draftLesson.title);
+            action.insertAdjacentHTML('beforeend',svg.chevron);
+            action.addEventListener('click',() => onResume(draftLesson.id,draft.clientId));
+            context.append(copy,action); slot.append(context); return slot;
         }
         // “Tüm dersler” seçimi boş/null course gönderir. Bu, İngilizce'ye örtük
         // yönlendirilmek yerine her dersin kendi gerçek ilerlemesini gösterir.
@@ -2226,9 +2328,6 @@ flushPending();
                 (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
                 && u.lessons.some(l => (!topic || l.topics.includes(topic))
                     && (!level || (l.levels.length === 1 && l.levels[0] === level)))));
-            if (includeDraft && draftLesson && (!visibleCourses.includes(draftLesson.course) || !matchesLesson(draftLesson))) {
-                container.append(draftContext());
-            }
             visibleCourses.forEach(name => {
                 const group = element('section','lp-course-group');
                 group.dataset.course = name;
@@ -2236,21 +2335,39 @@ flushPending();
                 container.append(group);
             });
             if (!visibleCourses.length) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+            if (includeDraft && draftLesson && (!visibleCourses.includes(draftLesson.course) || !draftMatchesFilters)) {
+                const firstSelected = container.querySelector('.lp-node.lp-active') || container.querySelector('.lp-node');
+                if (firstSelected) firstSelected.insertAdjacentElement('afterend',externalDraft());
+                else {
+                    const drafts = element('ol','lp-external-drafts'); drafts.append(externalDraft()); container.append(drafts);
+                }
+            }
             return;
         }
-        if (!byCourse.has(course)) course = byCourse.has('İngilizce') ? 'İngilizce' : courses[0];
         container.replaceChildren();
         container.classList.add('lp-path');
-        const all = lessonsFor(course), done = all.filter(l => completed(l,progress)).length;
-        const percent = all.length ? Math.round(done / all.length * 100) : 0;
-        const available = all.find(l => state(l,progress) === 'next');
-        const current = draftLesson?.course === course ? draftLesson : available;
+        if (!byCourse.has(course)) {
+            container.append(element('p','lp-empty','Seçilen derse ait kullanılabilir test bulunamadı. Ders seçimini değiştirebilirsin.'));
+            return;
+        }
+        const all = lessonsFor(course), available = all.find(l => state(l,progress) === 'next');
+        const visibleUnits = unitsFor(course).map((u,index) => ({unit:u,index,lessons:u.lessons.filter(matchesLesson)}))
+            .filter(group => group.lessons.length);
+        const visibleLessons = visibleUnits.flatMap(group => group.lessons);
+        const sameFilterDraft = draftLesson?.course === course && draftMatchesFilters
+            && visibleLessons.some(lesson => lesson.id === draftLesson.id);
+        const current = sameFilterDraft ? draftLesson
+            : visibleLessons.find(lesson => state(lesson,progress) === 'next')
+                || visibleLessons.find(lesson => state(lesson,progress) !== 'locked') || visibleLessons[0];
+        const done = visibleLessons.filter(lesson => completed(lesson,progress)).length;
+        const percent = visibleLessons.length ? Math.round(done / visibleLessons.length * 100) : 0;
+        const showExternalDraft = includeDraft && draftLesson && !sameFilterDraft;
         const hero = element('header','lp-hero'), copy = element('div','lp-hero-copy');
-        const selected = unitsFor(course).find(u => u.id === String(unit) || String(u.number) === String(unit));
+        const selected = selectedUnit && unitsFor(course).find(u => u.id === selectedUnit || String(u.number) === selectedUnit);
         const context = [selected?.title || current?.unitTitle,topic,level || selected?.level || current?.level].filter(Boolean);
-        const description = !all.length ? 'Bu derse ait kullanılabilir test henüz bulunmuyor.'
+        const description = !visibleLessons.length ? 'Bu seçime uygun kullanılabilir test bulunmuyor.'
             : (selected || topic || level || current) ? context.join(' · ')
-            : done === all.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
+            : done === visibleLessons.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
             : 'Derslerini tamamlayarak öğrenme yolunda ilerleyebilirsin.';
         const title = element('h2');
         title.append(element('span','lp-course-title',course),document.createTextNode(' '),element('span','lp-journey-title','Yolculuğu'));
@@ -2258,36 +2375,37 @@ flushPending();
         const owl = element('img','lp-hero-owl'); owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1254; owl.height = 1254;
         owl.setAttribute('aria-hidden','true'); hero.append(copy,owl); container.append(hero);
         const summary = element('section','lp-summary'), summaryCopy = element('div','lp-summary-copy');
-        summaryCopy.append(element('strong','',done + ' / ' + all.length),element('span','','ders tamamlandı'));
+        summaryCopy.append(element('strong','',done + ' / ' + visibleLessons.length),element('span','','ders tamamlandı'));
         const bar = element('div','lp-progressbar'); bar.setAttribute('role','progressbar');
-        bar.setAttribute('aria-label',course + ' ders ilerlemesi'); bar.setAttribute('aria-valuemin','0');
-        bar.setAttribute('aria-valuemax',String(all.length)); bar.setAttribute('aria-valuenow',String(done));
+        bar.setAttribute('aria-label',[course,selected?.title,topic,level].filter(Boolean).join(' · ') + ' ders ilerlemesi'); bar.setAttribute('aria-valuemin','0');
+        bar.setAttribute('aria-valuemax',String(visibleLessons.length)); bar.setAttribute('aria-valuenow',String(done));
         const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill); summary.append(summaryCopy,bar); container.append(summary);
-        if (includeDraft && draftLesson && (draftLesson.course !== course || !matchesLesson(draftLesson))) {
-            container.append(draftContext());
-        }
-        let visible = 0, availableVisible = false;
-        unitsFor(course).forEach((u,unitIndex) => {
-            if (selectedUnit && selectedUnit !== u.id && selectedUnit !== String(u.number)) return;
-            const lessons = u.lessons.filter(l => (!topic || l.topics.includes(topic))
-                && (!level || (l.levels.length === 1 && l.levels[0] === level)));
-            if (!lessons.length) return;
+        let availableVisible = false, externalInserted = false;
+        visibleUnits.forEach(({unit:u,index:unitIndex,lessons}) => {
             const details = element('details','lp-unit');
             details.dataset.unitId = u.id;
             details.open = unitOpen.has(u.id) ? unitOpen.get(u.id)
                 : !!selectedUnit || u.id === current?.unitId || (unitIndex === 0 && !current);
             const heading = element('summary');
             heading.append(element('span','lp-unit-title','Ünite ' + (u.number || unitIndex + 1) + ' · ' + u.title),
-                element('span','lp-unit-progress',u.lessons.filter(l => completed(l,progress)).length + ' / ' + u.lessons.length));
+                element('span','lp-unit-progress',lessons.filter(l => completed(l,progress)).length + ' / ' + lessons.length));
             details.append(heading);
             const nodes = element('ol','lp-nodes');
             lessons.forEach(lesson => {
-                const status = state(lesson,progress); visible++; if (status === 'next') availableVisible = true;
-                nodes.append(lessonRow(lesson,lesson.id === current?.id));
+                const status = state(lesson,progress); if (status === 'next') availableVisible = true;
+                nodes.append(lessonRow(lesson,lesson.id === current?.id && status !== 'locked'));
+                if (showExternalDraft && !externalInserted && lesson.id === current?.id) {
+                    nodes.append(externalDraft()); externalInserted = true;
+                }
             });
             details.append(nodes); container.append(details);
         });
-        if (!visible) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+        if (!visibleLessons.length) {
+            container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+            if (showExternalDraft) {
+                const drafts = element('ol','lp-external-drafts'); drafts.append(externalDraft()); container.append(drafts);
+            }
+        }
         if (level && unitsFor(course).some(u => (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
             && u.lessons.some(l => l.levels.length > 1 && l.levels.includes(level)))) {
             container.append(element('p','lp-next-hint','A2 / B1 gibi birden fazla düzey içeren dersler, seçtiğin düzeyin dışına çıkmamak için burada gösterilmez. Bu dersleri görmek için düzey filtresinde Tümünü seç.'));
@@ -2301,7 +2419,7 @@ flushPending();
 ## path-screen.css
 
 ```css
-/* Lessogram v38 — gerçek ders yolu ve açılır kaynak kapsülü.
+/* Lessogram v39 — seçili ders yolu, okunaklı mobil kartlar ve kaynak kapsülü.
    Yalnız ders yolu başlığı/alanı ve kaynak paneli kapsamındadır.
    Test sahnesi, Lig, alt gezinme ve mevcut hareket/ses ayarları korunur. */
 
@@ -2377,8 +2495,8 @@ flushPending();
 }
 #cloze-page #cz-quizview[data-test-view="path"] > :is(#cz-economy, #cz-ink-path, #cz-resume-slot) { display: none; }
 #cloze-page #cz-quizview[data-test-view="path"] > #cz-selection {
-    align-self: flex-start;
-    width: fit-content;
+    align-self: center;
+    width: calc(100% - 28px);
     min-width: 0;
     max-width: calc(100% - 28px);
     margin: 12px 14px 8px;
@@ -2403,19 +2521,37 @@ flushPending();
     white-space: nowrap;
     border: 0;
 }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-selection-label { color: var(--app-text); font-size: 17px; line-height: 1.4; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection-label {
+    flex: 1 1 auto;
+    min-width: 0;
+    color: var(--app-text);
+    font-size: 17px;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
 #cloze-page #cz-quizview[data-test-view="path"] #cz-selection[open] { align-self: center; width: calc(100% - 28px); }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 8px; }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-selection :is(select, .cz-selection-start) { min-height: 44px; font-size: 14px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: minmax(0, 1fr); padding-top: 8px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection :is(select, .cz-selection-start) { width: 100%; min-width: 0; max-width: 100%; min-height: 44px; font-size: 16px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection label { min-width: 0; white-space: normal; overflow-wrap: normal; word-break: normal; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection > summary { flex-wrap: nowrap; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection > summary::after { flex: 0 0 20px; }
 #cloze-page #cz-quizview[data-test-view="path"] > #cz-path { padding: 4px 14px 12px; background: transparent; }
 #cloze-page #cz-path-notice { margin: 4px 14px 8px; color: var(--app-accent-text); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
 
 /* Titreşimsiz görsel hiyerarşi: küçük baykuş, başlık ve kart olmayan ilerleme. */
 #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 82px; gap: 10px; padding: 10px 0 18px; }
+#cloze-page #cz-path .lp-hero-copy { display: contents; }
+#cloze-page #cz-path .lp-eyebrow { grid-column: 1 / -1; grid-row: 1; }
 #cloze-page #cz-path .lp-hero h2 { font-size: 28px; line-height: 1.18; letter-spacing: -.025em; }
+#cloze-page #cz-path .lp-hero h2 { grid-column: 1 / -1; grid-row: 2; }
 #cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: inline; }
 #cloze-page #cz-path .lp-description { margin-top: 9px; font-size: 15px; line-height: 1.5; color: var(--test-muted); }
+#cloze-page #cz-path .lp-description { grid-column: 1; grid-row: 3; align-self: center; }
 #cloze-page #cz-path .lp-hero-owl { width: 82px; height: 110px; object-fit: contain; object-position: center; }
+#cloze-page #cz-path .lp-hero-owl { grid-column: 2; grid-row: 3; }
 #cloze-page #cz-path .lp-summary {
     display: flex;
     flex-direction: column;
@@ -2450,11 +2586,11 @@ flushPending();
 #cloze-page #cz-path .lp-node { display: block; margin: 0; }
 #cloze-page #cz-path .lp-node::before { content: none; }
 
-/* Seçili/yarım kalan ders tek belirgin kart; simge yalnız durum göstergesi. */
+/* Metin mobilde tam genişlikte; iki başlatma kontrolü içerikten sonra gelir. */
 #cloze-page #cz-path .lp-lesson {
     display: grid;
-    grid-template-columns: 34px minmax(0, 1fr) auto;
-    grid-template-areas: "marker copy state" ". footer footer";
+    grid-template-columns: 44px minmax(0, 1fr);
+    grid-template-areas: "copy copy" "state state" "marker footer";
     align-items: start;
     gap: 9px 11px;
     min-height: 0;
@@ -2470,23 +2606,28 @@ flushPending();
 #cloze-page #cz-path .lp-node:not(.lp-active):not(.lp-draft) .lp-lesson { background: transparent; }
 #cloze-page #cz-path .lp-lesson-kicker { color: var(--test-muted); font-size: 14px; line-height: 1.5; }
 #cloze-page #cz-path .lp-lesson-title { font-size: 20px; line-height: 1.35; }
-#cloze-page #cz-path .lp-lesson-topics { color: var(--test-muted); font-size: 14px; line-height: 1.55; }
+#cloze-page #cz-path .lp-lesson-topics { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.55; }
+#cloze-page #cz-path .lp-topic { display: inline-block; min-width: 0; max-width: 100%; padding: 3px 8px; border: 1px solid var(--test-card-edge); border-radius: 9px; background: var(--test-card); color: inherit; white-space: normal; overflow-wrap: normal; word-break: normal; }
 #cloze-page #cz-path .lp-lesson-requirement { color: var(--test-muted); font-size: 14px; line-height: 1.5; }
-#cloze-page #cz-path .lp-marker { grid-area: marker; width: 32px; height: 32px; margin: 2px 0 0; border-width: 2px; color: var(--test-muted); box-shadow: none; pointer-events: none; }
+#cloze-page #cz-path .lp-marker { grid-area: marker; align-self: end; width: 44px; height: 44px; margin: 0; padding: 0; border-width: 2px; color: var(--test-muted); box-shadow: none; }
+#cloze-page #cz-path button.lp-marker { z-index: 1; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#cloze-page #cz-path button.lp-marker:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path button.lp-marker:disabled { cursor: wait; }
 #cloze-page #cz-path .lp-marker svg { width: 17px; height: 17px; }
-#cloze-page #cz-path .lp-lesson-state { grid-area: state; align-self: start; margin: 0; padding: 0; max-width: 90px; color: var(--test-muted); background: transparent; font-size: 14px; line-height: 1.5; text-align: right; }
+#cloze-page #cz-path .lp-lesson-state { grid-area: state; align-self: start; justify-self: start; align-items: flex-start; margin: 0; padding: 0; max-width: 100%; color: var(--test-muted); background: transparent; font-size: 14px; line-height: 1.5; text-align: left; }
 #cloze-page #cz-path .lp-completed .lp-lesson-state { color: var(--lp-green-ink); }
 #cloze-page #cz-path .lp-lesson-footer { grid-area: footer; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; min-width: 0; }
-#cloze-page #cz-path .lp-lesson-session { display: flex; align-items: center; flex: 1 1 120px; gap: 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-path .lp-lesson-session { display: flex; align-items: center; flex: 1 1 100%; gap: 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.5; overflow-wrap: normal; }
 #cloze-page #cz-path .lp-lesson-session svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
 #cloze-page #cz-path .lp-lesson-action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; min-height: 44px; max-width: 100%; padding: 10px 15px; border: 1px solid var(--test-card-edge); border-radius: 13px; color: var(--app-text); background: var(--test-card); font-family: inherit; font-size: 14px; font-weight: 800; line-height: 1.4; overflow-wrap: anywhere; cursor: pointer; touch-action: manipulation; transition: transform .18s ease, background .18s ease, border-color .18s ease; }
 #cloze-page #cz-path .lp-lesson-action svg { flex: 0 0 19px; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2.5; }
 #cloze-page #cz-path .lp-lesson-action:active { transform: translateY(2px); }
 #cloze-page #cz-path .lp-lesson-action:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path .lp-lesson-action:disabled { cursor: wait; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) { margin: 6px 0 12px; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson {
-    grid-template-columns: minmax(0, 1fr) 56px;
-    grid-template-areas: "copy marker" "state state" "footer footer";
+    grid-template-columns: 56px minmax(0, 1fr);
+    grid-template-areas: "copy copy" "state state" "marker footer";
     gap: 13px 12px;
     padding: 18px;
     border: 1px solid var(--lp-green-border);
@@ -2494,15 +2635,90 @@ flushPending();
     background: radial-gradient(ellipse at 85% 12%, var(--lp-node-shadow), transparent 60%), var(--lp-green-soft);
     box-shadow: var(--lp-card-shadow);
 }
-#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { align-self: center; width: 56px; height: 56px; margin: 0; border-color: var(--lp-green); color: #fff; background: linear-gradient(145deg, #43882f, #24621b); }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { align-self: end; width: 56px; height: 56px; margin: 0; border-color: var(--lp-green); color: #fff; background: linear-gradient(145deg, #43882f, #24621b); }
 #cloze-page #cz-path .lp-active .lp-marker { animation: lpNodeGlow 3s ease-in-out infinite; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker svg { width: 26px; height: 26px; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-title { font-size: 22px; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-state { justify-self: start; max-width: 100%; text-align: left; color: var(--lp-green-ink); }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-action { margin-left: auto; min-height: 48px; padding: 12px 20px; color: #12260b; background: linear-gradient(135deg, #9eef5b, #7edf3e); border-color: #92eb50; font-size: 16px; }
-#cloze-page #cz-path .lp-draft-context { margin: 12px 0 18px; }
-#cloze-page #cz-path .lp-draft-context > h3 { margin: 0 0 9px; color: var(--app-secondary); font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-path :is(.lp-hero h2, .lp-description, .lp-unit-title, .lp-lesson-kicker, .lp-lesson-title, .lp-lesson-topics, .lp-lesson-requirement, .lp-lesson-state, .lp-lesson-session, .lp-lesson-action, .lp-next-hint, .lp-empty) {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
 #cloze-page #cz-path .lp-next-hint { margin-top: 10px; font-size: 14px; }
+
+/* Başka filtreye ait oturum ders yoluna karışmadan kendi etiketiyle görünür. */
+#cloze-page #cz-path .lp-external-drafts { margin: 0; padding: 0; list-style: none; }
+#cloze-page #cz-path .lp-external-draft-slot { min-width: 0; margin: 8px 0 18px; padding: 0; list-style: none; }
+#cloze-page #cz-path .lp-external-draft {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--test-card-edge);
+    border-radius: 15px;
+    background: var(--test-card);
+    color: var(--app-secondary);
+}
+#cloze-page #cz-path .lp-external-draft-copy { display: flex; flex: 1 1 auto; flex-direction: column; gap: 5px; min-width: 0; }
+#cloze-page #cz-path .lp-external-draft :is(.lp-external-draft-title, .lp-external-draft-context, .lp-external-draft-lesson, .lp-external-draft-progress) {
+    margin: 0;
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+#cloze-page #cz-path .lp-external-draft-title { color: var(--app-accent-text); font-weight: 800; }
+#cloze-page #cz-path .lp-external-draft-context { color: var(--test-muted); }
+#cloze-page #cz-path .lp-external-draft-lesson { color: var(--app-text); }
+#cloze-page #cz-path .lp-external-draft-progress { color: var(--test-muted); font-variant-numeric: tabular-nums; }
+#cloze-page #cz-path .lp-external-draft-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--app-accent-border);
+    border-radius: 12px;
+    background: var(--app-accent-bg);
+    color: var(--app-accent-text);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+#cloze-page #cz-path .lp-external-draft-action svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+#cloze-page #cz-path .lp-external-draft-action:active { transform: translateY(2px); }
+#cloze-page #cz-path .lp-external-draft-action:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path .lp-external-draft-action:disabled { cursor: wait; }
+
+/* Geniş ders alanında iki sütun kullanılabilir; mobil metin alanı daralmaz. */
+@container lessogro-test (min-width: 560px) {
+    #cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #cloze-page #cz-path .lp-hero-copy { display: block; }
+    #cloze-page #cz-path .lp-hero-owl { grid-column: auto; grid-row: auto; }
+    #cloze-page #cz-path .lp-lesson { grid-template-columns: minmax(0, 1fr) 56px; grid-template-areas: "copy marker" "state state" "footer footer"; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: minmax(0, 1fr) 56px; grid-template-areas: "copy marker" "state state" "footer footer"; }
+    #cloze-page #cz-path .lp-marker { align-self: center; }
+    #cloze-page #cz-path .lp-lesson-session { flex-basis: 160px; }
+    #cloze-page #cz-path .lp-external-draft { flex-direction: row; align-items: center; }
+    #cloze-page #cz-path .lp-external-draft-action { flex: 0 0 auto; }
+}
 
 /* Kaynak işlemleri yalnız kapsülden açılan küçük alt panelde. */
 #cloze-page .cz-resource-overlay {
@@ -2586,9 +2802,9 @@ flushPending();
     #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 70px; gap: 8px; }
     #cloze-page #cz-path .lp-hero-owl { width: 70px; height: 96px; }
     #cloze-page #cz-path .lp-hero h2 { font-size: 26px; }
-    #cloze-page #cz-path .lp-lesson { grid-template-columns: 32px minmax(0, 1fr); grid-template-areas: "marker copy" ". state" ". footer"; }
+    #cloze-page #cz-path .lp-lesson { grid-template-columns: 44px minmax(0, 1fr); grid-template-areas: "copy copy" "state state" "marker footer"; }
     #cloze-page #cz-path .lp-lesson-state { justify-self: start; max-width: 100%; text-align: left; }
-    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: minmax(0, 1fr) 46px; grid-template-areas: "copy marker" "state state" "footer footer"; padding: 15px; gap: 11px; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: 46px minmax(0, 1fr); grid-template-areas: "copy copy" "state state" "marker footer"; padding: 15px; gap: 11px; }
     #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { width: 46px; height: 46px; }
     #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-title { font-size: 20px; }
     #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-action { flex: 1 1 100%; }
@@ -2602,346 +2818,14 @@ flushPending();
 }
 ```
 
-## index.html
-
-```html
-<!DOCTYPE html>
-<html lang="tr" data-theme="dark" data-effects="off">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
-    <title>Lessogro</title>
-
-    <!-- PWA: ana ekrana ekle → adres çubuğu olmadan tam ekran uygulama -->
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#000000">
-    <script src="storage.js"></script>
-    <script src="preferences.js"></script>
-    <meta name="application-name" content="Lessogro">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Lessogro">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="format-detection" content="telephone=no">
-    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="cloze.css">
-    <link rel="stylesheet" href="league.css">
-    <link rel="stylesheet" href="responsive.css">
-    <link rel="stylesheet" href="media.css">
-    <link rel="stylesheet" href="password-reset.css">
-    <link rel="stylesheet" href="preferences.css">
-    <link rel="stylesheet" href="learning-path.css">
-    <link rel="stylesheet" href="ink.css">
-    <link rel="stylesheet" href="test-layout.css">
-    <link rel="stylesheet" href="course-search.css">
-    <link rel="stylesheet" href="path-screen.css">
-    <link rel="modulepreload" href="image-loader.js">
-    <link rel="preconnect" href="https://upload.wikimedia.org">
-    <link rel="preconnect" href="https://thumb.wikimedia.org">
-    <link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
-    <link rel="preconnect" href="https://images.unsplash.com">
-</head>
-<body>
-
-    <div id="setup-page" class="setup-overlay">
-        <div class="setup-box">
-            <div class="setup-logo">Lessogro</div>
-            <h2 id="auth-title">Kayıt Ol</h2>
-            <p id="auth-desc">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
-            
-            <div class="input-wrapper" id="auth-username-field">
-                <span class="at-symbol">@</span>
-                <input type="text" id="setup-username" placeholder="kullanici_adi" autocomplete="off">
-            </div>
-            <div class="input-wrapper">
-                <span class="at-symbol">✉</span>
-                <input type="email" id="setup-email" placeholder="E-posta adresin" autocomplete="email" aria-label="E-posta adresin">
-            </div>
-            
-            <div class="input-wrapper">
-                <span class="at-symbol" data-ico="lock" data-size="16"></span>
-                <input type="password" id="setup-password" placeholder="Şifreniz (en az 8 karakter)" autocomplete="new-password">
-            </div>
-            
-            <button onclick="handleAuth()" class="setup-btn" id="auth-btn">Kayıt Ol</button>
-            <button type="button" id="auth-forgot" class="pw-forgot text-sm text-amber-500 hover:text-amber-400" aria-haspopup="dialog" aria-controls="forgot-password-modal" hidden>Şifremi Unuttum?</button>
-            <button type="button" id="auth-guest" class="auth-guest" onclick="continueAsGuest()">Misafir olarak devam et</button>
-            <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
-        </div>
-    </div>
-
-    <!-- Toast Bildirimi (Paylaşım vb. için) -->
-    <div id="toast" class="toast"></div>
-
-    <!-- v29: Tailwind sınıfları + mevcut projeye özel password-reset.css. -->
-    <dialog id="forgot-password-modal" class="pw-dialog rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-100 shadow-2xl" aria-labelledby="forgot-password-title" aria-describedby="forgot-password-desc">
-        <form id="forgot-password-form" class="pw-panel p-6 sm:p-8">
-            <div class="pw-heading flex items-start justify-between gap-4">
-                <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500">LESSOGRO</span>
-                    <h2 id="forgot-password-title" class="pw-title mt-2 text-xl font-semibold">Şifremi Unuttum</h2>
-                </div>
-                <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request" aria-label="Şifre sıfırlama penceresini kapat">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-                </button>
-            </div>
-            <p id="forgot-password-desc" class="pw-description mt-3 text-sm leading-relaxed text-zinc-400">Hesabına bağlı e-posta adresini yaz. Yeni şifreni belirlemek için sana bir bağlantı gönderelim.</p>
-            <label for="forgot-password-email" class="pw-label mt-6 block text-sm font-medium">E-posta adresi</label>
-            <input id="forgot-password-email" name="email" type="email" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="ornek@eposta.com" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required aria-describedby="forgot-password-status">
-            <p id="forgot-password-status" class="pw-status mt-4 text-sm" role="status" aria-live="polite" aria-atomic="true"></p>
-            <button id="forgot-password-submit" type="submit" class="pw-primary mt-5 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-zinc-950 hover:bg-amber-600 disabled:cursor-wait disabled:opacity-60">Bağlantıyı Gönder</button>
-            <button type="button" class="pw-secondary mt-3 w-full rounded-xl px-4 py-3 text-sm text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request">Girişe Dön</button>
-        </form>
-    </dialog>
-
-    <dialog id="new-password-modal" class="pw-dialog rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-100 shadow-2xl" aria-labelledby="new-password-title" aria-describedby="new-password-desc">
-        <form id="new-password-form" class="pw-panel p-6 sm:p-8">
-            <div class="pw-heading flex items-start justify-between gap-4">
-                <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500">HESAP GÜVENLİĞİ</span>
-                    <h2 id="new-password-title" class="pw-title mt-2 text-xl font-semibold">Yeni Şifre Belirle</h2>
-                </div>
-                <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="recovery" aria-label="Yeni şifre penceresini kapat">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-                </button>
-            </div>
-            <p id="new-password-desc" class="pw-description mt-3 text-sm leading-relaxed text-zinc-400">Hesabın için yeni bir şifre seç. En az 6 karakter kullanmalısın.</p>
-            <label for="new-password-input" class="pw-label mt-6 block text-sm font-medium">Yeni şifre</label>
-            <input id="new-password-input" name="password" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="En az 6 karakter" autocomplete="new-password" minlength="6" required aria-describedby="new-password-status">
-            <label for="new-password-confirm" class="pw-label mt-4 block text-sm font-medium">Yeni şifre (tekrar)</label>
-            <input id="new-password-confirm" name="passwordConfirm" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="Yeni şifreni tekrar yaz" autocomplete="new-password" minlength="6" required aria-describedby="new-password-status">
-            <p id="new-password-status" class="pw-status mt-4 text-sm" role="status" aria-live="polite" aria-atomic="true"></p>
-            <button id="new-password-submit" type="submit" class="pw-primary mt-5 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-zinc-950 hover:bg-amber-600 disabled:cursor-wait disabled:opacity-60">Şifreyi Güncelle</button>
-            <button type="button" class="pw-secondary mt-3 w-full rounded-xl px-4 py-3 text-sm text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="recovery">Şimdi değil</button>
-        </form>
-    </dialog>
-    <div id="password-reset-toast" class="pw-toast rounded-2xl border border-amber-500/30 bg-zinc-900 text-zinc-100" role="status" aria-live="polite" aria-atomic="true" hidden></div>
-
-    <div class="app-container">
-        
-        <div id="top-controls" class="top-controls">
-            <div class="top-header-row">
-                <div class="brand-group">
-                    <div class="logo">Lessogro</div>
-                    <!-- AŞAMA 2: Günlük Seri Rozeti -->
-                    <div class="streak-badge" id="streak-badge" onclick="showStreakInfo()">
-                        <span class="streak-ico" data-ico="flame" data-size="16"></span><span id="streak-count">1</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- v37: yalnız seçili ders; diğer dersler arama alanında. -->
-            <div class="category-filter-bar" id="category-filter-bar">
-                <button type="button" id="selected-course-chip" class="filter-chip active" data-course="all" aria-haspopup="dialog" aria-controls="course-search-dialog" aria-expanded="false">
-                    <span id="selected-course-label">Tümü</span>
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                </button>
-            </div>
-        </div>
-
-        <!-- Ana sayfa yenileme göstergesi -->
-        <div id="refresh-indicator" class="refresh-indicator" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22" stroke="white" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.2-8.56"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
-        </div>
-
-        <div id="reels-page" class="page active">
-            <div class="reels-container" id="reels-container"></div>
-        </div>
-
-        <div id="add-page" class="page">
-            <div class="page-title">İçerik Stüdyosu</div>
-            <div class="locked-state">
-                <div class="lock-icon-wrapper">
-                    <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                </div>
-                <h3>Onaylı İçerik Üreticisi Değilsiniz</h3>
-                <p>Platformdaki eğitim ve içerik kalitesini korumak adına, şu an sadece onaylı hesaplar gönderi paylaşabilir.</p>
-                <button class="apply-btn" onclick="alert('İçerik üreticisi başvuru sistemi çok yakında aktif edilecektir. Anlayışınız için teşekkürler!')">Üretici Başvurusu Yap</button>
-            </div>
-
-            <form id="add-note-form" class="add-form" style="display: none;">
-                <div class="input-group">
-                    <label>Dersin Adı</label>
-                    <input type="text" id="add-course" placeholder="Örn: Coğrafya" required autocomplete="off">
-                </div>
-                <div class="input-group">
-                    <label>Not İçeriği</label>
-                    <textarea id="add-text" placeholder="Bilinmesi gereken önemli detay..." required></textarea>
-                </div>
-                <div class="input-group">
-                    <label>Arka Plan Görseli</label>
-                    <button type="button" class="upload-btn" onclick="document.getElementById('upload-bg').click()">Galeriden Seç</button>
-                    <input type="file" id="upload-bg" accept="image/*" style="display: none;">
-                    <div id="bg-preview" class="file-preview"></div>
-                </div>
-                <div class="input-group">
-                    <label>Müzik (İsteğe Bağlı)</label>
-                    <button type="button" class="upload-btn" onclick="document.getElementById('upload-audio').click()">Ses Dosyası Yükle</button>
-                    <input type="file" id="upload-audio" accept="audio/*" style="display: none;">
-                    <div id="audio-preview" class="file-preview"></div>
-                </div>
-                <button type="submit" class="submit-btn">Paylaş</button>
-            </form>
-        </div>
-
-        <div id="profile-page" class="page">
-            <div class="profile-header">
-                <button type="button" class="settings-btn" onclick="openSettings()" aria-label="Ayarları aç" aria-haspopup="dialog" aria-controls="settings-modal">
-                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-                </button>
-
-                <div class="profile-pic-wrapper" onclick="document.getElementById('pp-upload').click()">
-                    <img id="profile-image" src="" alt="PP" style="display: none;">
-                    <div id="profile-placeholder" class="profile-pic">
-                        <svg viewBox="0 0 24 24" width="40" height="40" stroke="#666" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                    </div>
-                    <div class="edit-badge">
-                        <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
-                    </div>
-                </div>
-                <input type="file" id="pp-upload" accept="image/*" style="display: none;">
-                
-                <h2 id="display-username">@kullanici</h2>
-                <div class="profile-stats">
-                    <div class="stat"><strong id="stat-posts">0</strong><span>Gönderi</span></div>
-                    <div class="stat"><strong id="stat-likes">0</strong><span>Beğeni</span></div>
-                    <div class="stat"><strong id="stat-saves">0</strong><span>Kaydedilen</span></div>
-                    <!-- AŞAMA 2: Profil Seri Göstergesi -->
-                    <div class="stat"><strong id="stat-streak"><span data-ico="flame" data-size="20"></span><span>1</span></strong><span>Seri</span></div>
-                </div>
-            </div>
-            
-            <div class="profile-tabs">
-                <div class="tab-btn active" onclick="switchProfileTab('my-posts-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg></div>
-                <div class="tab-btn" onclick="switchProfileTab('liked-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
-                <div class="tab-btn" onclick="switchProfileTab('saved-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg></div>
-            </div>
-
-            <div id="my-posts-tab" class="profile-content active"></div>
-            <div id="liked-tab" class="profile-content"></div>
-            <div id="saved-tab" class="profile-content"></div>
-        </div>
-
-        <div id="single-note-modal" class="full-screen-modal">
-            <div class="modal-header-controls">
-                <button class="back-btn" onclick="closeSingleNote()"><svg viewBox="0 0 24 24" width="24" height="24" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></button>
-                <div id="modal-delete-container"></div>
-            </div>
-            <div id="single-note-container" class="reel-item" style="padding-bottom:0;"></div>
-        </div>
-
-        <div id="comments-modal" class="comments-modal">
-            <div class="comments-header">
-                <h3>Yorumlar</h3>
-                <button onclick="closeComments()" aria-label="Kapat"><span data-ico="close" data-size="22"></span></button>
-            </div>
-            <div id="comments-list" class="comments-list"></div>
-            <div class="comment-input-area">
-                <input type="text" id="comment-input" placeholder="Bir yorum ekle..." autocomplete="off">
-                <button onclick="postComment()">Paylaş</button>
-            </div>
-        </div>
-
-        <div id="settings-modal" class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title" tabindex="-1">
-            <div class="settings-header">
-                <h3 id="settings-title">Ayarlar</h3>
-                <button onclick="closeSettings()" aria-label="Kapat"><span data-ico="close" data-size="22"></span></button>
-            </div>
-            <div class="settings-content">
-                <section class="preferences-panel rounded-2xl border border-zinc-800 bg-zinc-950 p-5" aria-labelledby="preferences-title">
-                    <h4 id="preferences-title" class="preferences-heading text-base font-semibold">Görünüm ve performans</h4>
-                    <p class="preferences-description mt-2 text-sm text-zinc-400">Lessogro’yu sana uygun şekilde kullan.</p>
-                    <fieldset class="preference-group mt-5">
-                        <legend class="preference-label text-sm font-medium">Tema</legend>
-                        <div class="theme-options mt-2 grid grid-cols-2 gap-3">
-                            <button type="button" id="pref-theme-dark" class="theme-option rounded-xl border px-4 py-3" aria-pressed="true">
-                                <span class="theme-swatch theme-swatch-dark" aria-hidden="true"></span><span>Siyah</span>
-                            </button>
-                            <button type="button" id="pref-theme-light" class="theme-option rounded-xl border px-4 py-3" aria-pressed="false">
-                                <span class="theme-swatch theme-swatch-light" aria-hidden="true"></span><span>Açık</span>
-                            </button>
-                        </div>
-                    </fieldset>
-                    <div class="preference-effects-row mt-5 flex items-center justify-between gap-4">
-                        <div>
-                            <span id="pref-effects-label" class="preference-label text-sm font-medium">Performans modu</span>
-                            <p id="pref-effects-description" class="preferences-description mt-2 text-sm text-zinc-400">Ses efektleri kapalı. Müzik tercihin ayrı tutulur.</p>
-                        </div>
-                        <button type="button" id="pref-effects-toggle" class="preference-switch rounded-full" role="switch" aria-checked="true" aria-labelledby="pref-effects-label" aria-describedby="pref-effects-description">
-                            <span class="preference-switch-thumb" aria-hidden="true"></span>
-                        </button>
-                    </div>
-                    <p id="preferences-status" class="preference-status mt-4 text-xs text-zinc-400" role="status" aria-live="polite" aria-atomic="true"></p>
-                </section>
-                <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
-                    Ana Ekrana Ekle (Uygulamayı Yükle)
-                </button>
-                <button class="settings-option text-danger" onclick="logout()">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
-                    Hesaptan Çıkış Yap
-                </button>
-            </div>
-        </div>
-
-        <div id="install-banner" class="install-banner" role="region" aria-label="Uygulamayı yükle">
-            <img src="icon-192.png" alt="" width="40" height="40">
-            <span id="install-banner-text">Ana ekrana ekle, tam ekran kullan</span>
-            <button id="install-banner-btn" onclick="installApp()">Yükle</button>
-            <button class="install-x" aria-label="Kapat" onclick="dismissInstallBanner()"><span data-ico="close" data-size="16"></span></button>
-        </div>
-
-        <nav class="bottom-nav">
-            <button class="nav-btn active" id="nav-reels" aria-label="Ana sayfa (yenile)" onclick="onHomeTap()"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></button>
-            <button class="nav-btn" id="nav-add" aria-label="İçerik ekle" onclick="switchTab('add')"><div class="add-icon-wrapper"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div></button>
-            <button class="nav-btn" id="nav-profile" aria-label="Profil" onclick="switchTab('profile')"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></button>
-        </nav>
-
-    </div>
-
-    <script src="viewport.js"></script>
-    <script src="icons.js"></script>
-    <script src="config.js"></script>
-    <script id="supabase-sdk" async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="leaderboard-reader.js"></script>
-    <script src="supabase.js"></script>
-    <script src="backend-league.js"></script>
-    <script src="facts.js"></script>
-    <script src="extra-facts-science.js"></script>
-    <script src="extra-facts-social.js"></script>
-    <script src="extra-facts-humanities.js"></script>
-    <script src="extra-facts-english.js"></script>
-    <script src="content-engine.js"></script>
-    <script src="practice-engine.js"></script>
-    <script src="learning-path.js"></script>
-    <script src="ink-engine.js"></script>
-    <script src="media-catalog.js"></script>
-    <script src="media-sources.js"></script>
-    <script src="fallback-scenes.js"></script>
-    <script src="fallback-visuals.js"></script>
-    <script src="media-engine.js"></script>
-    <script src="photos.js"></script>
-    <script src="audio-dna.js"></script>
-    <script src="app.js"></script>
-    <script src="league.js"></script>
-    <script src="cloze.js"></script>
-    <script src="course-search.js"></script>
-    <script type="module" src="password-reset.js"></script>
-</body>
-</html>
-```
-
 ## sw.js
 
 ```javascript
-/* Lessogro — Service Worker (v38)
+/* Lessogro — Service Worker (v39)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v38';
+const CACHE = 'lessogro-v39';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');

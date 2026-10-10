@@ -1,4 +1,4 @@
-/* Lessogro v38 — Ders yolunda kaynak kapsülü ve kart içinde test devamı.
+/* Lessogro v39 — Seçili ders yolu, güvenli başlat/devam ve mobil kart düzeni.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -27,6 +27,7 @@ const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + (me() || '_guest
 let S = null;
 let selection = { course:null, unit:'', topic:'', level:'' }, selectionChosen = false;
 let viewMode = 'path', scoredRound = null, inkOfferLessonId = '';
+let pathOpening = false, inkStartIntent = null;
 let inkTimer = 0, inkSyncJob = null, inkBuyBusy = false, inkBuyConfirmation = null;
 let lastInkOwner = '', lastInkLevel = null;
 let resourcePanel = null;
@@ -296,13 +297,16 @@ function scoreReady() {
     return true;
 }
 function renderInkPause() {
-    const round = S && !S.practice && !S.ended ? S : null, view = inkState();
+    const offered = inkStartIntent?.owner === economyOwner() && inkStartIntent.user === me()
+        ? StudyLessons.getLesson(inkStartIntent.lessonId) : null;
+    const round = !offered && S && !S.practice && !S.ended ? S : null, view = inkState();
     const reason = round?.pauseReason || 'empty';
     g('cz-ink-pause-title').textContent = view.level === 0 ? 'Mürekkep bitti' : 'Testin duraklatıldı';
     g('cz-ink-pause-description').textContent = reason === 'storage' || reason === 'lock' || reason === 'pending'
         ? 'Yanlış cevabın kaydı henüz tamamlanmadı. Testin ve kazandığın doğru cevaplar korunuyor. Güvenli kayıt için tekrar deneyebilir veya ücretsiz alıştırmaya geçebilirsin.'
         : 'Her yanlış soru yalnızca bir kademe tüketir. Testin, cevapların ve kazandığın doğru cevaplar korunuyor. Mürekkep 30 dakikada bir yenilenir; satın almak zorunda değilsin.';
     if (!round) g('cz-ink-pause-description').textContent = 'Puanlı bir teste başlamak için en az bir kademe gerekir; başlangıçta Mürekkep harcanmaz. Kayıtlı testin varsa korunur. 30 dakikalık yenilenmeyi bekleyebilir veya ücretsiz alıştırma yapabilirsin.';
+    if (offered) g('cz-ink-pause-description').textContent = offered.course + ' · ' + offered.title + ' için Mürekkep bekleniyor. Kayıtlı diğer testin korunur; Mürekkep hazır olduğunda seçtiğin ders açılır. Ücretsiz alıştırma yapabilirsin.';
     else if (view.level > 0 && !round.q?.inkPending) g('cz-ink-pause-description').textContent = 'Mürekkebin hazır. Cevapların ve tur puanın korunuyor; Aynı Teste Devam Et ile kaldığın yerden sürdürebilirsin.';
     const checkpoint = g('cz-ink-checkpoint'); checkpoint.hidden = !round;
     if (round) checkpoint.textContent = 'Yanıtlanan: ' + Math.min(TOTAL,round.done + (round.q?.feedback ? 1 : 0)) + '/5 · Korunan tur puanı: ' + calcPoints(round.first,round.retryOk,round.total) + '/100 (test bitince kaydedilir).';
@@ -347,6 +351,11 @@ function updateFeedbackControls() {
 }
 async function resumeScored() {
     if (inkState().level < 1) return refreshInk();
+    if (inkStartIntent?.owner === economyOwner() && inkStartIntent.user === me()) {
+        const offered = StudyLessons.getLesson(inkStartIntent.lessonId);
+        if (offered && StudyLessons.state(offered,prog()) !== 'locked') return start(offered);
+        inkStartIntent = null;
+    }
     if (S?.practice) { persistDraft(); S = scoredRound && scoredRound.economyOwner === economyOwner() ? scoredRound : null; }
     if (!S || S.ended || S.economyOwner !== economyOwner() || S.user !== me()) {
         const saved = readDraft();
@@ -1240,6 +1249,15 @@ function updateSelectionSummary() {
     g('cz-selection-progress').textContent = (context ? context + ' · ' : '') + selectedFacts().length + ' soru'
         + (course?.played ? ' · ' + course.played + ' tur tamamlandı · En iyi: ' + (course.bestPts || 0) + ' puan' : ' · İlk dersine başlayabilirsin');
 }
+// Ekrandaki filtreler gezinmenin kaynağıdır. Oturum bağlamı ise yalnız gerçek
+// ders kimliğinden türetilir; yabancı bir taslak gezinme seçimini değiştirmez.
+function lessonContext(lesson, preferred = selection) {
+    const sameCourse = preferred?.course === lesson.course;
+    return { course:lesson.course,
+        unit:sameCourse && (!preferred.unit || preferred.unit === lesson.unitId) ? preferred.unit || '' : lesson.unitId,
+        topic:sameCourse && lesson.topics.includes(preferred.topic) ? preferred.topic : '',
+        level:sameCourse && lesson.levels.length === 1 && lesson.levels[0] === preferred.level ? preferred.level : '' };
+}
 function applySelection() { selectionChosen = true; g('cz-selection').open = false; showPath(); }
 function draftKey(owner = economyOwner()) { return DRAFT_KEY + owner; }
 function clearDraft(round = S) {
@@ -1254,6 +1272,7 @@ function persistDraft(force = false, round = S) {
         opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '',
         draftChars:q.draftChars || [], answerText:q.answerText || '', inkCharged:!!q.inkCharged, inkPending:!!q.inkPending }));
     const data = { version:1, clientId:round.clientId, user:round.user, economyOwner:round.economyOwner,
+        selection:round.practice ? null : lessonContext(StudyLessons.getLesson(round.lessonId),round.selection),
         lessonId:round.lessonId, done:round.done, first:round.first, retryOk:round.retryOk, combo:round.combo, completionPending:round.ended || round.done === TOTAL, paused:!!round.paused, pauseReason:round.pauseReason || '', practice:!!round.practice, questions };
     try { StudyStorage.setItem(round.practice ? PRACTICE_DRAFT_KEY + round.economyOwner : draftKey(round.economyOwner), JSON.stringify(data)); } catch (_) { }
 }
@@ -1275,11 +1294,42 @@ function readDraft() {
                 || !Array.isArray(q.draftChars) || typeof q.answerText !== 'string'
                 || (q.kind === 'mc' && (!Array.isArray(q.opts) || q.opts.length !== 4 || q.opts.some(v => typeof v !== 'string'))))
             || !draft.questions.some(q => q.kind === 'cloze') || !draft.questions.some(q => q.kind === 'mc')) return null;
+        draft.selection = lessonContext(lesson,draft.selection || {course:lesson.course,unit:lesson.unitId,topic:'',level:''});
         return draft;
     } catch (_) { return null; }
 }
 function renderPath() {
-    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), draft:readDraft(), onOpen:start, onResume:resumeDraft });
+    StudyLessons.render(g('cz-path'), { ...selection, progress:prog(), draft:readDraft(), onOpen:openPathLesson, onResume:resumePathDraft });
+}
+function pathAction(callback) {
+    if (pathOpening || viewMode !== 'path' || document.querySelector('.ask-overlay')) return;
+    pathOpening = true;
+    try { return callback(); }
+    catch (_) { economyNotice('Ders açılamadı. Tekrar deneyebilirsin; kayıtlı testin korunuyor.',5000); }
+    finally { pathOpening = false; }
+}
+function openPathLesson(item) {
+    return pathAction(() => {
+        const lesson = StudyLessons.getLesson(item?.id);
+        if (!lesson || StudyLessons.state(lesson,prog()) === 'locked') return;
+        const draft = readDraft();
+        const sameFilter = (!selection.course || selection.course === lesson.course)
+            && (!selection.unit || selection.unit === lesson.unitId)
+            && (!selection.topic || (lesson.topics.includes(selection.topic)
+                && (!draft?.selection.topic || draft.selection.topic === selection.topic)))
+            && (!selection.level || (lesson.levels.length === 1 && lesson.levels[0] === selection.level));
+        return draft?.lessonId === lesson.id && sameFilter ? resumeDraft(lesson.id) : start(lesson);
+    });
+}
+function resumePathDraft(expectedId, expectedClientId) {
+    return pathAction(() => {
+        const draft = readDraft();
+        if (draft && (draft.lessonId !== expectedId || draft.clientId !== expectedClientId)) {
+            renderPath(); return economyNotice('Kayıtlı oturum güncellendi. Yarım kalan ders alanından tekrar devam edebilirsin.',5000);
+        }
+        if (draft) return resumeDraft(draft.lessonId);
+        renderPath();
+    });
 }
 function setView(mode) {
     closeResources(false);
@@ -1298,6 +1348,7 @@ function setView(mode) {
 }
 function showPath() {
     persistDraft();
+    inkStartIntent = null;
     if (S?.practice) S = scoredRound && scoredRound.economyOwner === economyOwner() && scoredRound.user === me() ? scoredRound : null;
     closeDrawer(); closeAd(false); setView('path'); refreshSelection();
     StudyPhotos.unmount?.(g('cz-art'));
@@ -1309,7 +1360,7 @@ function buildRound(lesson, questions, base = {}) {
     },{}) : { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
     return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
         user:me(), economyOwner:economyOwner(), category:base.practice ? 'Karma alıştırma' : lesson.course, lessonId:base.practice ? null : lesson.id,
-        selection:base.practice ? null : {...selection}, courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
+        selection:base.practice ? null : lessonContext(lesson,base.selection || selection), courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
         done:base.done || 0, first:base.first || 0, retryOk:base.retryOk || 0, combo:base.combo || 0,
         ended:false, practice:!!base.practice, paused:!!base.paused, pauseReason:base.pauseReason || '', ids:questions.map(q => q.f.key), chars:[], boxes:[], optBtns:[] };
 }
@@ -1320,21 +1371,33 @@ function start(lesson) {
     // İlerleme ve cüzdan kaydı tamamlanmadan tur nesnesi değiştirilmez.
     // Bulut gönderimi kendi kalıcı kuyruğunda sürer; ders seçimi onu beklemez.
     if (S?.finalizing && S.economyOwner === economyOwner() && S.user === me()) {
-        showTab('quiz', true); setView('result'); return;
+        if (S.lessonId === lesson.id) { showTab('quiz', true); setView('result'); }
+        else economyNotice('Önceki testin sonucu kaydediliyor. Birazdan seçtiğin dersi açabilirsin.',5000);
+        return;
     }
-    if (draft?.completionPending && !(S?.ended && S.clientId === draft.clientId)) return resumeDraft();
+    if (draft?.completionPending && !(S?.ended && S.clientId === draft.clientId)) {
+        if (draft.lessonId === lesson.id) return resumeDraft(lesson.id);
+        return economyNotice('Yarım kalan testin sonucu korunuyor. Önce Yarım kalan ders alanından sonucunu kaydet, ardından bu dersi açabilirsin.',6000);
+    }
     inkOfferLessonId = lesson.id;
     if (inkState().level < 1) {
+        inkStartIntent = {lessonId:lesson.id,owner:economyOwner(),user:me()};
         if (S?.practice) {persistDraft();S=scoredRound && scoredRound.economyOwner === economyOwner() ? scoredRound : null;}
-        return pauseScored('empty',S);
+        persistDraft(); return pauseScored('empty',null);
     }
+    const owner = economyOwner(), user = me();
+    let begun = false;
     const begin = () => {
-        if (inkState().level < 1) return pauseScored('empty',S);
-        closeAd(false); economyNotice(); refreshWallet(); clearDraft({economyOwner:economyOwner()});
-        selectionChosen = true; selection.course = lesson.course;
+        if (begun || owner !== economyOwner() || user !== me() || StudyLessons.state(lesson,prog()) === 'locked') return;
+        begun = true;
+        if (inkState().level < 1) {
+            inkStartIntent = {lessonId:lesson.id,owner,user}; persistDraft(); return pauseScored('empty',null);
+        }
         const pool = lesson.facts.filter(f => StudyBank.valid(f));
         const pick = StudyBank.take('lesson::' + lesson.id, pool, TOTAL, me());
         if (pick.length !== TOTAL) { economyNotice('Bu dersin beş soruluk havuzu hazır değil.', 5000); return showPath(); }
+        closeAd(false); economyNotice(); refreshWallet(); clearDraft({economyOwner:owner});
+        selectionChosen = true; inkStartIntent = null;
         const flip = Math.random() < .5;
         const questions = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
         S = buildRound(lesson, questions); scoredRound = S;
@@ -1346,8 +1409,10 @@ function start(lesson) {
         askConfirm('Yeni derse başlansın mı?', 'Yarım kalan test silinir; tamamlanan dersler ve Sikke bakiyen korunur.', begin);
     else begin();
 }
-function resumeDraft() {
+function resumeDraft(expectedId) {
     const draft = readDraft(); if (!draft) return showPath();
+    if (typeof expectedId === 'string' && expectedId !== draft.lessonId) return;
+    selectionChosen = true; inkStartIntent = null; inkOfferLessonId = draft.lessonId;
     if (S?.practice) persistDraft();
     if (S?.ended && S.clientId === draft.clientId && S.economyOwner === economyOwner() && S.user === me()) {
         showTab('quiz',true); setView('result'); return;
@@ -1355,6 +1420,7 @@ function resumeDraft() {
     const lesson = StudyLessons.getLesson(draft.lessonId);
     if (scoredRound && !scoredRound.ended && scoredRound.clientId === draft.clientId && scoredRound.economyOwner === economyOwner() && scoredRound.user === me()) {
         S = scoredRound; S.paused = false; S.pauseReason = '';
+        S.selection = lessonContext(lesson,draft.selection);
         g('cz-lesson-title').textContent = lesson.title; g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
         showTab('quiz',true); setView('quiz');
         if (S.done === TOTAL) return finish();
@@ -1812,13 +1878,11 @@ function init() {
     g('cz-course-select').onchange = event => {
         selectionChosen = true; selection.course = event.target.value || null; selection.unit = selection.topic = selection.level = ''; refreshSelection();
     };
-    g('cz-unit-select').onchange = event => { selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
-    g('cz-topic-select').onchange = event => { selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
-    g('cz-level-select').onchange = event => { selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
+    g('cz-unit-select').onchange = event => { selectionChosen = true; selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
+    g('cz-topic-select').onchange = event => { selectionChosen = true; selection.topic = event.target.value; updateSelectionSummary(); renderPath(); };
+    g('cz-level-select').onchange = event => { selectionChosen = true; selection.level = event.target.value; selection.unit = selection.topic = ''; refreshSelection(); };
     g('cz-start-selection').onclick = applySelection;
-    const initialDraftLesson = StudyLessons.getLesson(readDraft()?.lessonId);
-    selectionChosen = !!initialDraftLesson;
-    selection.course = initialDraftLesson?.course || feedCourse() || (StudyLessons.courses.includes('İngilizce') ? 'İngilizce' : StudyLessons.courses[0]); refreshSelection();
+    selection.course = feedCourse() || StudyLessons.courses[0] || null; refreshSelection();
     g('cz-tab-quiz').onclick = () => showTab('quiz');
     g('cz-tab-board').onclick = () => showTab('board');
     page.querySelector('.cz-tabs').addEventListener('keydown', e => {

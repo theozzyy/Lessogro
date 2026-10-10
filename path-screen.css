@@ -1,4 +1,4 @@
-/* Lessogram v38 — gerçek ders yolu ve açılır kaynak kapsülü.
+/* Lessogram v39 — seçili ders yolu, okunaklı mobil kartlar ve kaynak kapsülü.
    Yalnız ders yolu başlığı/alanı ve kaynak paneli kapsamındadır.
    Test sahnesi, Lig, alt gezinme ve mevcut hareket/ses ayarları korunur. */
 
@@ -74,8 +74,8 @@
 }
 #cloze-page #cz-quizview[data-test-view="path"] > :is(#cz-economy, #cz-ink-path, #cz-resume-slot) { display: none; }
 #cloze-page #cz-quizview[data-test-view="path"] > #cz-selection {
-    align-self: flex-start;
-    width: fit-content;
+    align-self: center;
+    width: calc(100% - 28px);
     min-width: 0;
     max-width: calc(100% - 28px);
     margin: 12px 14px 8px;
@@ -100,19 +100,37 @@
     white-space: nowrap;
     border: 0;
 }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-selection-label { color: var(--app-text); font-size: 17px; line-height: 1.4; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection-label {
+    flex: 1 1 auto;
+    min-width: 0;
+    color: var(--app-text);
+    font-size: 17px;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
 #cloze-page #cz-quizview[data-test-view="path"] #cz-selection[open] { align-self: center; width: calc(100% - 28px); }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 8px; }
-#cloze-page #cz-quizview[data-test-view="path"] #cz-selection :is(select, .cz-selection-start) { min-height: 44px; font-size: 14px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: minmax(0, 1fr); padding-top: 8px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection :is(select, .cz-selection-start) { width: 100%; min-width: 0; max-width: 100%; min-height: 44px; font-size: 16px; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection label { min-width: 0; white-space: normal; overflow-wrap: normal; word-break: normal; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection > summary { flex-wrap: nowrap; }
+#cloze-page #cz-quizview[data-test-view="path"] #cz-selection > summary::after { flex: 0 0 20px; }
 #cloze-page #cz-quizview[data-test-view="path"] > #cz-path { padding: 4px 14px 12px; background: transparent; }
 #cloze-page #cz-path-notice { margin: 4px 14px 8px; color: var(--app-accent-text); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
 
 /* Titreşimsiz görsel hiyerarşi: küçük baykuş, başlık ve kart olmayan ilerleme. */
 #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 82px; gap: 10px; padding: 10px 0 18px; }
+#cloze-page #cz-path .lp-hero-copy { display: contents; }
+#cloze-page #cz-path .lp-eyebrow { grid-column: 1 / -1; grid-row: 1; }
 #cloze-page #cz-path .lp-hero h2 { font-size: 28px; line-height: 1.18; letter-spacing: -.025em; }
+#cloze-page #cz-path .lp-hero h2 { grid-column: 1 / -1; grid-row: 2; }
 #cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: inline; }
 #cloze-page #cz-path .lp-description { margin-top: 9px; font-size: 15px; line-height: 1.5; color: var(--test-muted); }
+#cloze-page #cz-path .lp-description { grid-column: 1; grid-row: 3; align-self: center; }
 #cloze-page #cz-path .lp-hero-owl { width: 82px; height: 110px; object-fit: contain; object-position: center; }
+#cloze-page #cz-path .lp-hero-owl { grid-column: 2; grid-row: 3; }
 #cloze-page #cz-path .lp-summary {
     display: flex;
     flex-direction: column;
@@ -147,11 +165,11 @@
 #cloze-page #cz-path .lp-node { display: block; margin: 0; }
 #cloze-page #cz-path .lp-node::before { content: none; }
 
-/* Seçili/yarım kalan ders tek belirgin kart; simge yalnız durum göstergesi. */
+/* Metin mobilde tam genişlikte; iki başlatma kontrolü içerikten sonra gelir. */
 #cloze-page #cz-path .lp-lesson {
     display: grid;
-    grid-template-columns: 34px minmax(0, 1fr) auto;
-    grid-template-areas: "marker copy state" ". footer footer";
+    grid-template-columns: 44px minmax(0, 1fr);
+    grid-template-areas: "copy copy" "state state" "marker footer";
     align-items: start;
     gap: 9px 11px;
     min-height: 0;
@@ -167,23 +185,28 @@
 #cloze-page #cz-path .lp-node:not(.lp-active):not(.lp-draft) .lp-lesson { background: transparent; }
 #cloze-page #cz-path .lp-lesson-kicker { color: var(--test-muted); font-size: 14px; line-height: 1.5; }
 #cloze-page #cz-path .lp-lesson-title { font-size: 20px; line-height: 1.35; }
-#cloze-page #cz-path .lp-lesson-topics { color: var(--test-muted); font-size: 14px; line-height: 1.55; }
+#cloze-page #cz-path .lp-lesson-topics { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.55; }
+#cloze-page #cz-path .lp-topic { display: inline-block; min-width: 0; max-width: 100%; padding: 3px 8px; border: 1px solid var(--test-card-edge); border-radius: 9px; background: var(--test-card); color: inherit; white-space: normal; overflow-wrap: normal; word-break: normal; }
 #cloze-page #cz-path .lp-lesson-requirement { color: var(--test-muted); font-size: 14px; line-height: 1.5; }
-#cloze-page #cz-path .lp-marker { grid-area: marker; width: 32px; height: 32px; margin: 2px 0 0; border-width: 2px; color: var(--test-muted); box-shadow: none; pointer-events: none; }
+#cloze-page #cz-path .lp-marker { grid-area: marker; align-self: end; width: 44px; height: 44px; margin: 0; padding: 0; border-width: 2px; color: var(--test-muted); box-shadow: none; }
+#cloze-page #cz-path button.lp-marker { z-index: 1; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#cloze-page #cz-path button.lp-marker:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path button.lp-marker:disabled { cursor: wait; }
 #cloze-page #cz-path .lp-marker svg { width: 17px; height: 17px; }
-#cloze-page #cz-path .lp-lesson-state { grid-area: state; align-self: start; margin: 0; padding: 0; max-width: 90px; color: var(--test-muted); background: transparent; font-size: 14px; line-height: 1.5; text-align: right; }
+#cloze-page #cz-path .lp-lesson-state { grid-area: state; align-self: start; justify-self: start; align-items: flex-start; margin: 0; padding: 0; max-width: 100%; color: var(--test-muted); background: transparent; font-size: 14px; line-height: 1.5; text-align: left; }
 #cloze-page #cz-path .lp-completed .lp-lesson-state { color: var(--lp-green-ink); }
 #cloze-page #cz-path .lp-lesson-footer { grid-area: footer; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; min-width: 0; }
-#cloze-page #cz-path .lp-lesson-session { display: flex; align-items: center; flex: 1 1 120px; gap: 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-path .lp-lesson-session { display: flex; align-items: center; flex: 1 1 100%; gap: 7px; min-width: 0; color: var(--test-muted); font-size: 14px; line-height: 1.5; overflow-wrap: normal; }
 #cloze-page #cz-path .lp-lesson-session svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
 #cloze-page #cz-path .lp-lesson-action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; min-height: 44px; max-width: 100%; padding: 10px 15px; border: 1px solid var(--test-card-edge); border-radius: 13px; color: var(--app-text); background: var(--test-card); font-family: inherit; font-size: 14px; font-weight: 800; line-height: 1.4; overflow-wrap: anywhere; cursor: pointer; touch-action: manipulation; transition: transform .18s ease, background .18s ease, border-color .18s ease; }
 #cloze-page #cz-path .lp-lesson-action svg { flex: 0 0 19px; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2.5; }
 #cloze-page #cz-path .lp-lesson-action:active { transform: translateY(2px); }
 #cloze-page #cz-path .lp-lesson-action:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path .lp-lesson-action:disabled { cursor: wait; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) { margin: 6px 0 12px; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson {
-    grid-template-columns: minmax(0, 1fr) 56px;
-    grid-template-areas: "copy marker" "state state" "footer footer";
+    grid-template-columns: 56px minmax(0, 1fr);
+    grid-template-areas: "copy copy" "state state" "marker footer";
     gap: 13px 12px;
     padding: 18px;
     border: 1px solid var(--lp-green-border);
@@ -191,15 +214,90 @@
     background: radial-gradient(ellipse at 85% 12%, var(--lp-node-shadow), transparent 60%), var(--lp-green-soft);
     box-shadow: var(--lp-card-shadow);
 }
-#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { align-self: center; width: 56px; height: 56px; margin: 0; border-color: var(--lp-green); color: #fff; background: linear-gradient(145deg, #43882f, #24621b); }
+#cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { align-self: end; width: 56px; height: 56px; margin: 0; border-color: var(--lp-green); color: #fff; background: linear-gradient(145deg, #43882f, #24621b); }
 #cloze-page #cz-path .lp-active .lp-marker { animation: lpNodeGlow 3s ease-in-out infinite; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker svg { width: 26px; height: 26px; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-title { font-size: 22px; }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-state { justify-self: start; max-width: 100%; text-align: left; color: var(--lp-green-ink); }
 #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-action { margin-left: auto; min-height: 48px; padding: 12px 20px; color: #12260b; background: linear-gradient(135deg, #9eef5b, #7edf3e); border-color: #92eb50; font-size: 16px; }
-#cloze-page #cz-path .lp-draft-context { margin: 12px 0 18px; }
-#cloze-page #cz-path .lp-draft-context > h3 { margin: 0 0 9px; color: var(--app-secondary); font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+#cloze-page #cz-path :is(.lp-hero h2, .lp-description, .lp-unit-title, .lp-lesson-kicker, .lp-lesson-title, .lp-lesson-topics, .lp-lesson-requirement, .lp-lesson-state, .lp-lesson-session, .lp-lesson-action, .lp-next-hint, .lp-empty) {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
 #cloze-page #cz-path .lp-next-hint { margin-top: 10px; font-size: 14px; }
+
+/* Başka filtreye ait oturum ders yoluna karışmadan kendi etiketiyle görünür. */
+#cloze-page #cz-path .lp-external-drafts { margin: 0; padding: 0; list-style: none; }
+#cloze-page #cz-path .lp-external-draft-slot { min-width: 0; margin: 8px 0 18px; padding: 0; list-style: none; }
+#cloze-page #cz-path .lp-external-draft {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--test-card-edge);
+    border-radius: 15px;
+    background: var(--test-card);
+    color: var(--app-secondary);
+}
+#cloze-page #cz-path .lp-external-draft-copy { display: flex; flex: 1 1 auto; flex-direction: column; gap: 5px; min-width: 0; }
+#cloze-page #cz-path .lp-external-draft :is(.lp-external-draft-title, .lp-external-draft-context, .lp-external-draft-lesson, .lp-external-draft-progress) {
+    margin: 0;
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+#cloze-page #cz-path .lp-external-draft-title { color: var(--app-accent-text); font-weight: 800; }
+#cloze-page #cz-path .lp-external-draft-context { color: var(--test-muted); }
+#cloze-page #cz-path .lp-external-draft-lesson { color: var(--app-text); }
+#cloze-page #cz-path .lp-external-draft-progress { color: var(--test-muted); font-variant-numeric: tabular-nums; }
+#cloze-page #cz-path .lp-external-draft-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--app-accent-border);
+    border-radius: 12px;
+    background: var(--app-accent-bg);
+    color: var(--app-accent-text);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+#cloze-page #cz-path .lp-external-draft-action svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+#cloze-page #cz-path .lp-external-draft-action:active { transform: translateY(2px); }
+#cloze-page #cz-path .lp-external-draft-action:focus-visible { outline: 2px solid var(--app-focus); outline-offset: 3px; }
+#cloze-page #cz-path .lp-external-draft-action:disabled { cursor: wait; }
+
+/* Geniş ders alanında iki sütun kullanılabilir; mobil metin alanı daralmaz. */
+@container lessogro-test (min-width: 560px) {
+    #cloze-page #cz-quizview[data-test-view="path"] #cz-selection .cz-selection-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #cloze-page #cz-path .lp-hero-copy { display: block; }
+    #cloze-page #cz-path .lp-hero-owl { grid-column: auto; grid-row: auto; }
+    #cloze-page #cz-path .lp-lesson { grid-template-columns: minmax(0, 1fr) 56px; grid-template-areas: "copy marker" "state state" "footer footer"; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: minmax(0, 1fr) 56px; grid-template-areas: "copy marker" "state state" "footer footer"; }
+    #cloze-page #cz-path .lp-marker { align-self: center; }
+    #cloze-page #cz-path .lp-lesson-session { flex-basis: 160px; }
+    #cloze-page #cz-path .lp-external-draft { flex-direction: row; align-items: center; }
+    #cloze-page #cz-path .lp-external-draft-action { flex: 0 0 auto; }
+}
 
 /* Kaynak işlemleri yalnız kapsülden açılan küçük alt panelde. */
 #cloze-page .cz-resource-overlay {
@@ -283,9 +381,9 @@
     #cloze-page #cz-path .lp-hero { grid-template-columns: minmax(0, 1fr) 70px; gap: 8px; }
     #cloze-page #cz-path .lp-hero-owl { width: 70px; height: 96px; }
     #cloze-page #cz-path .lp-hero h2 { font-size: 26px; }
-    #cloze-page #cz-path .lp-lesson { grid-template-columns: 32px minmax(0, 1fr); grid-template-areas: "marker copy" ". state" ". footer"; }
+    #cloze-page #cz-path .lp-lesson { grid-template-columns: 44px minmax(0, 1fr); grid-template-areas: "copy copy" "state state" "marker footer"; }
     #cloze-page #cz-path .lp-lesson-state { justify-self: start; max-width: 100%; text-align: left; }
-    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: minmax(0, 1fr) 46px; grid-template-areas: "copy marker" "state state" "footer footer"; padding: 15px; gap: 11px; }
+    #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson { grid-template-columns: 46px minmax(0, 1fr); grid-template-areas: "copy copy" "state state" "marker footer"; padding: 15px; gap: 11px; }
     #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-marker { width: 46px; height: 46px; }
     #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-title { font-size: 20px; }
     #cloze-page #cz-path :is(.lp-active, .lp-draft) .lp-lesson-action { flex: 1 1 100%; }
