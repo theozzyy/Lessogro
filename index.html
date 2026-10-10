@@ -152,6 +152,8 @@
                 </div>
                 <h3>Onaylı İçerik Üreticisi Değilsiniz</h3>
                 <p>Platformdaki eğitim ve içerik kalitesini korumak adına, şu an sadece onaylı hesaplar gönderi paylaşabilir.</p>
+                <p id="studio-access-status" role="status" aria-live="polite" hidden></p>
+                <button id="studio-retry" type="button" class="apply-btn" onclick="applyStudioAccess()" hidden>Yeniden dene</button>
                 <button class="apply-btn" onclick="alert('İçerik üreticisi başvuru sistemi çok yakında aktif edilecektir. Anlayışınız için teşekkürler!')">Üretici Başvurusu Yap</button>
             </div>
 
@@ -301,6 +303,7 @@
     <script id="supabase-sdk" async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="leaderboard-reader.js"></script>
     <script src="supabase.js"></script>
+    <script src="studio-service.js"></script>
     <script src="backend-league.js"></script>
     <script src="facts.js"></script>
     <script src="extra-facts-science.js"></script>

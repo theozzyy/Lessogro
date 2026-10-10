@@ -1,4 +1,4 @@
-/* Lessogro v37 — Ana akış ders seçimi; mevcut bağımsız kart sesleri korunur.
+/* Lessogro v40 — Supabase onaylı İçerik Stüdyosu; mevcut akış ve testler korunur.
    HTML'deki mevcut onclick isimleri korunmuştur. */
 
 // ---------- Yardımcılar ----------
@@ -230,9 +230,13 @@ function buildDatabase() {
 // Hazır ders metinleri, URL'ler ve şemalar JS dosyalarında durur; localStorage'a kopyalanmaz.
 // Aynı anahtardaki eski büyük kayıt küçük kayıtla değiştirilir: çift kopya/quota gerektirmez.
 function compactDatabase(items) {
-    const posts=items.filter(n=>n && n.id>1e11);
+    const posts=items.filter(n=>n && n.id>1e11 && !n.cloudBacked);
     const comments={};
     for(const note of items) {
+        // Bulut medyasını cihaz kaydında çoğaltma; cihazdaki mevcut yorumları koru.
+        if(note.cloudBacked && Array.isArray(note.comments) && note.comments.length) {
+            comments[note.id]=note.comments;continue;
+        }
         if(!defaultComments.has(note.id) || !Array.isArray(note.comments))continue;
         if(JSON.stringify(note.comments)!==defaultComments.get(note.id))comments[note.id]=note.comments;
     }
@@ -1109,6 +1113,8 @@ function switchTab(tabName) {
     window.dispatchEvent(new CustomEvent('lessogro:page-changed', {detail:{page:tabName}}));
 
     if (tabName === 'profile') updateProfileUI();
+    if (tabName === 'add') applyStudioAccess();
+    if (tabName === 'profile') syncStudioPosts();
     syncVisibleAudio();
     if (tabName === 'reels') playActive();
 }
@@ -1268,7 +1274,6 @@ function loginSuccess(username, { notify = true } = {}) {
     loadProfilePic();
     updateProfileUI();
     syncFeedButtons();
-    applyStudioAccess();
     if (notify) showToast('Hoş geldin @' + username);
     window.dispatchEvent(new Event('lessogro:account-ready'));
     syncVisibleAudio();
@@ -1279,6 +1284,8 @@ function logout() {
     askConfirm('Çıkış yap', 'Hesabınızdan çıkış yapmak istediğinize emin misiniz?', () => {
         StudyStorage.removeItem(SESSION_KEY);
         currentUser = null;
+        window.LessogroStudio?.clear();
+        resetStudioDraft();
         SupabaseLeague.signOut().catch(() => {});
         window.dispatchEvent(new Event('lessogro:account-ready'));
         loadUserState();             // önceki hesabın verisi bellekte kalmasın
@@ -1447,7 +1454,9 @@ function openSingleNote(type, noteId) {
     if (modalUid) delete renderedNotes[modalUid];
     const container = $('single-note-container');
     container.innerHTML = '';
-    $('modal-delete-container').innerHTML = note.author === currentUser
+    const canDelete = note.cloudBacked ? window.LessogroStudio?.canOwn(note)
+        : note.id > 1e11 && note.author === currentUser;
+    $('modal-delete-container').innerHTML = canDelete
         ? `<button class="delete-btn" aria-label="Sil" onclick="deleteMyNote(${note.id})"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>`
         : '';
     createReelElement(note, container, true);
@@ -1460,17 +1469,31 @@ function closeSingleNote() {
     syncVisibleAudio();
 }
 
+const deletingStudioPosts = new Set();
 function deleteMyNote(id) {
-    askConfirm('Gönderiyi sil', 'Bu gönderi kalıcı olarak silinecek. Emin misiniz?', () => {
-        notesDatabase = notesDatabase.filter(n => n.id !== id);
-        saveDB();
-        likedNoteIds = likedNoteIds.filter(x => x !== id);
-        savedNoteIds = savedNoteIds.filter(x => x !== id);
-        saveUser(LIKES_KEY, likedNoteIds);
-        saveUser(SAVES_KEY, savedNoteIds);
-        closeSingleNote();
-        updateProfileUI();
-        loadInitialReels();
+    const note = notesDatabase.find(n => n.id === id), owner = currentUser;
+    if (!note || deletingStudioPosts.has(id)) return;
+    const owns = () => currentUser === owner && (note.cloudBacked
+        ? window.LessogroStudio?.canOwn(note) : note.id > 1e11 && note.author === owner);
+    if (!owns()) { showToast('Yalnız kendi gönderini silebilirsin.'); return; }
+    askConfirm('Gönderiyi sil', 'Bu gönderi kalıcı olarak silinecek. Emin misiniz?', async () => {
+        if (deletingStudioPosts.has(id) || !owns()) return;
+        deletingStudioPosts.add(id);
+        try {
+            // Sahiplik ve güncel üretici izni sunucuda tekrar denetlenir.
+            if (note.cloudBacked) await LessogroStudio.remove(id);
+            if (note.cloudBacked) ++studioPostsMutation;
+            notesDatabase = notesDatabase.filter(n => n.id !== id);
+            saveDB();
+            if (currentUser === owner) {
+                likedNoteIds = likedNoteIds.filter(x => x !== id);
+                savedNoteIds = savedNoteIds.filter(x => x !== id);
+                saveUser(LIKES_KEY, likedNoteIds);
+                saveUser(SAVES_KEY, savedNoteIds);
+            }
+            closeSingleNote(); updateProfileUI(); loadInitialReels();
+        } catch (error) { showToast(error.message || 'Gönderi silinemedi. Yeniden deneyebilirsin.'); }
+        finally { deletingStudioPosts.delete(id); }
     });
 }
 
@@ -1513,23 +1536,80 @@ $('pp-upload').addEventListener('change', e => {
     e.target.value = '';
 });
 
-// ---------- İÇERİK STÜDYOSU (artık gerçekten çalışıyor) ----------
+// ---------- İÇERİK STÜDYOSU — mevcut Supabase Auth onayı ----------
 const COURSES = ["Tarih", "Coğrafya", "Vatandaşlık", "Müzecilik", "Edebiyat", "Psikoloji", "Astronomi", "Biyoloji",
     "Sanat", "Felsefe", "Fizik", "Kimya", "Matematik", "Müzik", "Tıp", "Teknoloji", "Mimari", "İngilizce"];
 
-// Üretici Modu ayarı kaldırıldı. İçerik Stüdyosu şimdilik herkese kilitli;
-// herkese açmak istersen STUDIO_OPEN değerini true yap.
-const STUDIO_OPEN = false;
 let studioImage = null, studioAudio = null;
+let studioAccessVersion = 0, studioDraftVersion = 0, studioOwner = null, studioAuthId = null;
+let studioBusy = false, studioSubmission = null, studioImageLoading = false, studioAudioLoading = false;
 try { StudyStorage.removeItem('Lessogro_CreatorMode'); } catch (e) { }   // eski ayarı temizle
 
-function applyStudioAccess() {
+function showStudioAccess(approved, message = '') {
     const form = $('add-note-form');
-    const locked = document.querySelector('.locked-state');
+    const locked = document.querySelector('#add-page .locked-state');
     if (!form || !locked) return;
-    form.style.display = STUDIO_OPEN ? 'flex' : 'none';
-    locked.style.display = STUDIO_OPEN ? 'none' : 'flex';
-    if (STUDIO_OPEN) buildStudioForm();
+    form.style.display = approved ? 'flex' : 'none';
+    locked.style.display = approved ? 'none' : 'flex';
+    if ($('studio-access-status')) {
+        $('studio-access-status').textContent = message;
+        $('studio-access-status').hidden = !message;
+    }
+    if ($('studio-retry')) $('studio-retry').hidden = approved || !message
+        || !currentUser || message === 'Üretici erişimi doğrulanıyor…';
+    if (approved) buildStudioForm();
+}
+function resetStudioDraft() {
+    ++studioDraftVersion;
+    studioOwner = currentUser; studioImage = null; studioAudio = null; studioSubmission = null;
+    studioImageLoading = false; studioAudioLoading = false;
+    $('add-note-form')?.reset();
+    if ($('bg-preview')) $('bg-preview').textContent = '';
+    if ($('audio-preview')) $('audio-preview').textContent = '';
+}
+async function applyStudioAccess() {
+    const version = ++studioAccessVersion, owner = currentUser;
+    if (studioOwner !== owner) resetStudioDraft();
+    // Ekran kilidi izin sonucu gelmeden kaldırılmaz. Bu sonuç paylaşım yetkisi değildir.
+    showStudioAccess(false, owner ? 'Üretici erişimi doğrulanıyor…' : 'Paylaşmak için hesabına giriş yap.');
+    if (!owner || !window.LessogroStudio) return;
+    try {
+        const access = await LessogroStudio.access({force:true});
+        if (version !== studioAccessVersion || owner !== currentUser) return;
+        showStudioAccess(access.approved && access.username === owner);
+    } catch (error) {
+        if (version === studioAccessVersion && owner === currentUser)
+            showStudioAccess(false, error.message || 'Üretici erişimi doğrulanamadı. Yeniden deneyebilirsin.');
+    }
+}
+let studioPostsJob = null, studioPostsMutation = 0;
+async function syncStudioPosts() {
+    if (studioPostsJob || !window.LessogroStudio || !navigator.onLine) return studioPostsJob;
+    const version = studioPostsMutation;
+    studioPostsJob = (async () => {
+        try {
+            const posts = await LessogroStudio.list();
+            // Eski bir liste yanıtı yeni yayınlanan/silinen gönderiyi geri alamaz.
+            if (version !== studioPostsMutation) return;
+            const previous = new Map(notesDatabase.map(n => [n.id,n]));
+            const savedComments = load(DB_KEY,null)?.comments || {};
+            const incoming = new Map(posts.map(n => {
+                n.gradient = gradientFor(n.course);
+                n.comments = previous.get(n.id)?.comments || savedComments[n.id] || [];
+                return [n.id,n];
+            }));
+            const merged = notesDatabase.filter(n => !n.cloudBacked || incoming.has(n.id))
+                .map(n => incoming.get(n.id) || n);
+            const newPosts = posts.filter(n => !previous.has(n.id));
+            notesDatabase = newPosts.concat(merged);
+            updateProfileUI(); // Mevcut akışı/sesleri yeniden başlatma veya kaydırma konumunu sıfırlama.
+        } catch { /* Ağ/kurulum hatası içerikleri ve diğer ekranları kilitlemez. */ }
+        finally {
+            studioPostsJob = null;
+            if (version !== studioPostsMutation) setTimeout(syncStudioPosts,0);
+        }
+    })();
+    return studioPostsJob;
 }
 
 function buildStudioForm() {
@@ -1590,58 +1670,120 @@ function compressImage(file, maxW, quality) {
 async function onStudioImage(e) {
     const file = e.target.files[0];
     if (!file) return;
-    let data = await compressImage(file, 1080, 0.78);
-    if (data && data.length > 900000) data = await compressImage(file, 800, 0.6);   // localStorage'ı şişirmesin
-    studioImage = data;
-    $('bg-preview').innerHTML = data
-        ? `<img src="${data}" alt="" class="thumb-preview"> Görsel hazır`
-        : 'Görsel okunamadı.';
-    e.target.value = '';
+    const version = studioDraftVersion;
+    studioImageLoading = true;
+    try {
+        let data = await compressImage(file, 1080, 0.78);
+        if (data && data.length > 900000) data = await compressImage(file, 800, 0.6);
+        if (version !== studioDraftVersion) return;
+        if (data?.length > 900000) { showToast('Görsel çok büyük. Daha küçük bir görsel seçebilirsin.'); data = null; }
+        studioImage = data;
+        $('bg-preview').innerHTML = data
+            ? `<img src="${data}" alt="" class="thumb-preview"> Görsel hazır`
+            : 'Görsel okunamadı.';
+    } finally {
+        if (version === studioDraftVersion) studioImageLoading = false;
+        e.target.value = '';
+    }
 }
 
 function onStudioAudio(e) {
     const file = e.target.files[0];
     if (!file) return;
+    const version = studioDraftVersion;
     if (file.size > 1.5 * 1024 * 1024) {
         studioAudio = null;
         $('audio-preview').textContent = 'Dosya çok büyük (en fazla 1.5 MB). Kütüphaneden bir parça seçebilirsin.';
         e.target.value = '';
         return;
     }
+    const extension = file.name.split('.').pop().toLowerCase();
+    const fallbackMime = {mp3:'audio/mpeg',m4a:'audio/mp4',mp4:'audio/mp4',ogg:'audio/ogg',
+        wav:'audio/wav',webm:'audio/webm',aac:'audio/aac',flac:'audio/flac'};
+    const mime = /^audio\/(mpeg|mp3|mp4|ogg|wav|x-wav|webm|aac|x-m4a|m4a|flac)$/.test(file.type)
+        ? file.type : fallbackMime[extension];
+    if (!mime) {
+        studioAudio = null;
+        $('audio-preview').textContent = 'Ses biçimi desteklenmiyor. MP3, M4A, WAV, OGG veya WebM seçebilirsin.';
+        e.target.value = ''; return;
+    }
+    studioAudioLoading = true;
     const fr = new FileReader();
-    fr.onload = () => { studioAudio = fr.result; $('audio-preview').textContent = 'Ses dosyası hazır'; };
-    fr.onerror = () => { $('audio-preview').textContent = 'Ses dosyası okunamadı.'; };
+    fr.onload = () => {
+        if (version !== studioDraftVersion) return;
+        studioAudioLoading = false;
+        studioAudio = String(fr.result).replace(/^data:[^,]*,/,`data:${mime};base64,`);
+        $('audio-preview').textContent = 'Ses dosyası hazır';
+    };
+    fr.onerror = () => {
+        if (version !== studioDraftVersion) return;
+        studioAudioLoading = false; $('audio-preview').textContent = 'Ses dosyası okunamadı.';
+    };
     fr.readAsDataURL(file);
     e.target.value = '';
 }
 
-function onStudioSubmit(e) {
+async function onStudioSubmit(e) {
     e.preventDefault();
+    if (studioBusy) return;
     if (!currentUser) { showToast('Paylaşmak için önce giriş yapmalısın.'); return; }
+    if (studioImageLoading || studioAudioLoading) { showToast('Dosyanın hazırlanması bitince paylaşabilirsin.'); return; }
     const courseEl = $('add-course');
     const course = (courseEl.value || '').trim();
     const text = ($('add-text').value || '').trim().slice(0, 400);
     if (!course || text.length < 10) { showToast('Ders seçin ve en az 10 karakterlik bir not yazın.'); return; }
 
-    const id = Date.now();
     const musicIdx = $('add-music') ? $('add-music').value : 'auto';
-    notesDatabase.unshift({
-        id, course, text, author: currentUser,
-        img: studioImage || null,
-        gradient: gradientFor(course),
-        audioSeed: id,
-        customAudio: studioAudio || null,
-        musicIndex: musicIdx === 'auto' ? null : Number(musicIdx),
-        fakeLikes: 0,
-        comments: []
-    });
-    if (!saveDB(false)) { notesDatabase.shift(); saveDB(false); showToast('Gönderi kalıcı kaydedilemedi. Formdaki içeriğin korunuyor.'); return; }
-    e.target.reset();
-    $('bg-preview').textContent = ''; $('audio-preview').textContent = '';
-    studioImage = null; studioAudio = null;
-    showToast('Gönderiniz yayınlandı!', 'party');
-    switchTab('profile');
+    const owner = currentUser, version = studioDraftVersion;
+    const payload = {course,text,img:studioImage || null,customAudio:studioAudio || null,
+        musicIndex:musicIdx === 'auto' ? null : Number(musicIdx)};
+    const signature = JSON.stringify(payload);
+    const button = e.target.querySelector('[type="submit"]');
+    const controls = [...e.target.querySelectorAll('input,select,textarea,button')]
+        .map(el => ({el,disabled:el.disabled}));
+    controls.forEach(({el}) => { el.disabled = true; });
+    studioBusy = true; button.disabled = true; button.textContent = 'Paylaşılıyor…';
+    try {
+        if (!studioSubmission || studioSubmission.owner !== owner || studioSubmission.signature !== signature)
+            studioSubmission = {owner,signature,clientId:LessogroStudio.newClientId()};
+        // Yazma izni ve author/owner sunucudan gelir; yerel kayıtla izin atlanamaz.
+        const note = await LessogroStudio.publish({...payload,clientId:studioSubmission.clientId});
+        ++studioPostsMutation;
+        if (version !== studioDraftVersion || owner !== currentUser) return;
+        if (!notesDatabase.some(n => n.id === note.id)) {
+            note.gradient = gradientFor(note.course); notesDatabase.unshift(note);
+        }
+        resetStudioDraft(); updateProfileUI();
+        showToast('Gönderiniz yayınlandı!', 'party'); switchTab('profile');
+    } catch (error) {
+        if (version === studioDraftVersion && owner === currentUser) {
+            showToast(error.message || 'Gönderi kaydedilemedi. Formdaki içeriğin korunuyor.');
+            applyStudioAccess();
+        }
+    } finally {
+        studioBusy = false; button.disabled = false; button.textContent = 'Paylaş';
+        controls.forEach(({el,disabled}) => { el.disabled = disabled; });
+    }
 }
+
+window.addEventListener('lessogro:studio-access', e => {
+    if (!e.detail?.approved) {
+        if (e.detail?.reason === 'clear') ++studioAccessVersion;
+        showStudioAccess(false);
+    }
+});
+window.addEventListener('lessogro:account-ready', () => { applyStudioAccess(); });
+window.addEventListener('lessogro:cloud-auth', e => {
+    if (studioAuthId !== (e.detail?.userId || null)) {
+        studioAuthId = e.detail?.userId || null; resetStudioDraft();
+    }
+    if (e.detail?.event === 'SIGNED_OUT' || e.detail?.recovering) {
+        ++studioAccessVersion; showStudioAccess(false); resetStudioDraft(); return;
+    }
+    // Auth callback tamamlandıktan sonra; içinde tekrar Auth çağrısı yapılmaz.
+    if (currentUser) applyStudioAccess();
+});
+window.addEventListener('online', () => { applyStudioAccess(); syncStudioPosts(); });
 
 // ---------- PWA: ana ekrana ekleme ----------
 // Meta etiketler, manifest ve ikonlar index.html içinde sabit durur (iOS Safari bunları baştan görmek zorunda).
@@ -1739,6 +1881,7 @@ document.addEventListener('DOMContentLoaded', () => {
     loadInitialReels();
     setupPWA();
     syncCloudAccount();
+    syncStudioPosts();
 });
 
 let cloudAccountVersion = 0;

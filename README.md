@@ -1,31 +1,36 @@
-# Lessogram v39 — Doğru ders sırası ve mobil kart düzeni
+# Lessogro v40 — Onaylı İçerik Stüdyosu
 
-v38 üzerine Test/ders yolunun filtre sırası, yarım kalan oturum yerleşimi, oynat/devam yönlendirmesi ve mobil kartları düzeltildi. Sikke ve Mürekkep mevcut kaynak kapsülündedir; gerçek ders ve kullanıcı ilerlemesi kullanılır.
+v39 üzerine tek hesaba bağlı, sunucuda denetlenen içerik üreticisi erişimi eklendi. İçerik Stüdyosu mevcut Supabase Auth istemcisini kullanır; yayınlanan gönderiler korumalı sunucu işleviyle kaydedilir.
 
 ## Kurulum
 
-Tam ZIP içindeki **dersreels** klasörünün içeriğini proje köküne aktarın. v38 üzerine güncelleme yapıyorsanız **cloze.js**, **learning-path.js**, **path-screen.css** ve **sw.js** dosyalarını değiştirin.
+1. Ayrı teslim edilen **YONETICI-STUDYO-KURULUMU.sql** dosyasını Supabase **SQL Editor** içinde yönetici olarak çalıştırın. Script mevcut gerçek hesapta tam kullanıcı adı, doğrulanmış tam e-posta ve tek kullanıcı kimliği eşleşmesini arar. Eşleşme yoksa veya belirsizse tüm işlem geri alınır; yeni hesap oluşturulmaz.
+2. Tam ZIP içindeki **dersreels** klasörünün içeriğini mevcut uygulama köküne aktarın. v39 için güncelleme ZIP’i de kullanılabilir.
+3. Yeni dosyaları yayımlayın; PWA’yı kapatıp yeniden açın. Mevcut hesabınızla İçerik Stüdyosu’na girin. Kullanıcı verilerini silmeyin.
 
-- Kurulum ve değişiklikler: [DERS-FILTRE-MOBIL-KILAVUZU.md](DERS-FILTRE-MOBIL-KILAVUZU.md)
-- Dört dosyanın eksiksiz kodu: [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md)
+**Yönetici SQL dosyası web ZIP’ine dahil edilmemiştir. Bu dosyayı herkese açık GitHub/Vercel yayın klasörüne koymayın.**
 
-Yeni SQL veya Supabase ayarı gerekmez. Önbellek sürümü **lessogro-v39**. Paket canlı siteyi kendiliğinden yayımlamaz. Yayın sonrası PWA/sekmesini kapatıp yeniden açın; kullanıcı verilerini silmeyin.
+Bu paket canlı Supabase veritabanında SQL çalıştırmaz ve Vercel yayınını otomatik yapmaz. SQL adımı tamamlanmadan canlı hesap onayı verilmiş sayılmaz.
 
-## Yeni görünüm
+## Dosyalar
 
-Seçili ders ve konu; başlık, alt başlık, ilerleme, ünite ve kartları belirler. Başka derste kalan test ilk kartın ardından kendi adıyla **Yarım kalan ders** bölümündedir. Aynı seçimdeki oturum kendi kartında soru ilerlemesini gösterir. Dairesel oynat ve **Devam et**, aynı dersin başlat/devam akışını kullanır. Kilitler ve ön koşullar korunur.
+- **studio-service.js**: yeni dosya; güncel Auth kimliğini ve sunucu üretici onayını doğrular. Paylaşım, listeleme ve kendi gönderisini silme hizmetleri.
+- **app.js**: Stüdyo formu izin sonucu ile açılır; Paylaş korumalı RPC’ye bağlanır. Eski yerel içerikler ve kullanıcı etkileşimleri korunur; bulut görsel/ses verisi localStorage’da çoğaltılmaz.
+- **index.html**: yeni hizmet yüklenir; Stüdyo bağlantı durumu ve yeniden deneme kontrolü.
+- **sw.js**: yeni dosya uygulama kabuğuna eklenir; önbellek sürümü **lessogro-v40**.
 
-Mobilde başlık ve bütün konu etiketleri tam genişliktedir; eylemler metinden sonra gelir. Uzun ders adları kelime ortasından bölünmez. Baykuş, kaynak kapsülü ve alt gezinme korunur.
+Kurulum ayrıntıları: [STUDYO-YETKI-KILAVUZU.md](STUDYO-YETKI-KILAVUZU.md). Tam dosya kodları: [KOPYALA-YAPISTIR.md](KOPYALA-YAPISTIR.md).
 
-Kaynak panelinde mevcut reklam ödülü, yenilenme süresi, onaylı **30 Sikke → +1 Mürekkep** ve ücretsiz alıştırma bulunur. Ekonomi, mürekkep, beş soruluk test, puan/lig, ders tamamlama ve pratik kuralları aynıdır. Ana sayfanın v37 araması, içerik akışı, müzik ve alt gezinme korunur.
+## Kapsam ve korunan davranışlar
 
-İzole yerel tarayıcıda başlat/devam, farklı ders taslağı, konu filtresi, tekrar onay ve mürekkep sıfırken doğru derse dönüş kontrol edildi. 320, 360, 390, 428 ve 768 px genişliklerde mobil yerleşim incelendi; yatay taşma veya Astronomi adında bölünme görülmedi. JavaScript sözdizimi ve değişiklik kapsamı ayrıca kontrol edildi. Fiziksel telefon veya canlı Supabase yazma testi yapılmadı.
+Tek hesap politikası mevcut Auth kaydının yönetici tarafından yazılabilen onay alanına bağlanır. Her yayınlama/silme isteği sunucuda tekrar denetlenir; e-posta profil veya içerik yanıtlarında bulunmaz. Yönetici ya da moderatör rolü eklenmez.
+
+Diğer hesapların mevcut başvuru düğmesi korunur. v39’daki düğme başvuru sisteminin henüz açılmadığını bildiren bir taslaktır; bu güncelleme yeni bir başvuru iş akışı oluşturmaz.
+
+Test/ders yolu, ders ve ünite verileri, beş soruluk testler, mürekkep/sikke, puan/lig, ipucu, ödüller, arama, kaydırma, müzik, animasyonlar, alt gezinme ve tema dosyaları değişmedi. Yeni Stüdyo onayı dışında mevcut veri tabanındaki kullanıcı, puan ve içerik kayıtları değiştirilmez veya silinmez.
+
+Kaynak ve JavaScript sözdizimi incelemesi yapıldı. Canlı Supabase yönetici erişimi olmadığı için gerçek hesap eşleşmesi veya canlı yayın işlemi doğrulanmadı; davranış testi çalıştırılmadı.
 
 ## Önceki sürüm belgeleri
 
-- Ana sayfa ders araması: [ARAMA-AKIS-KILAVUZU.md](ARAMA-AKIS-KILAVUZU.md)
-- Kompakt mürekkep: [KOMPAKT-MUREKKEP-KILAVUZU.md](KOMPAKT-MUREKKEP-KILAVUZU.md)
-- Mürekkep ve güvenli ekonomi: [MUREKKEP-KILAVUZU.md](MUREKKEP-KILAVUZU.md)
-- Ders/test modeli: [DERS-YOLU-KILAVUZU.md](DERS-YOLU-KILAVUZU.md)
-
-Bu belgeler kendi sürümlerini anlatır; v39 kurulumu için DERS-FILTRE-MOBIL-KILAVUZU.md dosyasını kullanın.
+v39 ders/mobil değişiklikleri [DERS-FILTRE-MOBIL-KILAVUZU.md](DERS-FILTRE-MOBIL-KILAVUZU.md) dosyasındadır. Diğer mevcut kılavuzlar kendi sürümlerini anlatır; v40 kurulumu için bu belgeyi kullanın.
