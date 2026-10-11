@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v41)
+/* Lessogro — Service Worker (v42)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v41';
+const CACHE = 'lessogro-v42';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -14,6 +14,7 @@ SHELL.push('course-search.js', 'course-search.css');
 SHELL.push('path-screen.css');
 SHELL.push('studio-service.js');
 SHELL.push('test-scores.js');
+SHELL.push('mobile-ui-v42.css', 'learning-screen-v42.css');
 
 self.addEventListener('install', event => {
     self.skipWaiting();

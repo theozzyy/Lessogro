@@ -229,7 +229,7 @@
 
     const svg = {
         completed:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>',
-        next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"/></svg>',
+        next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg>',
         locked:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',
         chevron:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>'
     };
@@ -239,199 +239,212 @@
         if (text !== undefined) node.textContent = text;
         return node;
     }
-    const unitOpen = new Map(); // Görünüm tercihi; tamamlama/kilit verisi değildir.
-    function render(container,{course=null,unit='',topic='',level='',progress={},onOpen=()=>{},draft=null,onResume=()=>{},includeDraft=true}={}) {
+
+    // Bir oturum yalnız onu başlatan ders/ünite/konu/düzey seçiminde görünür.
+    // Boş seçim (Tümü), belirli bir seçime denk sayılmaz; oturum silinmez.
+    function canonicalSelection(lesson,selection) {
+        if (!lesson || !selection || selection.course !== lesson.course) return null;
+        const unit = unitsFor(lesson.course).find(item => item.id === lesson.unitId);
+        const selectedUnit = String(selection.unit || '');
+        if (selectedUnit && selectedUnit !== unit?.id
+            && (!unit?.number || selectedUnit !== String(unit.number))) return null;
+        const topic = String(selection.topic || '');
+        if (topic && !lesson.topics.includes(topic)) return null;
+        const level = String(selection.level || '');
+        if (level && (lesson.levels.length !== 1 || lesson.levels[0] !== level)) return null;
+        return {course:lesson.course,unit:selectedUnit ? unit.id : '',topic,level};
+    }
+    function selectionMatchesDraft(selection,draft) {
+        if (!draft || draft.practice) return false;
+        const lesson = getLesson(draft.lessonId);
+        const selected = canonicalSelection(lesson,selection);
+        const saved = canonicalSelection(lesson,draft.selection);
+        return !!selected && !!saved
+            && ['course','unit','topic','level'].every(key => selected[key] === saved[key]);
+    }
+
+    function render(container,{course=null,unit='',topic='',level='',progress={},onOpen=()=>{},draft=null,onResume=()=>{}}={}) {
         if (!container) return;
-        container.querySelectorAll('details.lp-unit[data-unit-id]').forEach(details => {
-            unitOpen.set(details.dataset.unitId, details.open);
-        });
-        const draftLesson = draft && getLesson(draft.lessonId);
+        container.replaceChildren();
+        container.classList.add('lp-path');
         const selectedUnit = String(unit || '');
+        const selection = {course,unit:selectedUnit,topic,level};
         const matchesLesson = lesson => {
-            const lessonUnit = unitsFor(lesson.course).find(u => u.id === lesson.unitId);
-            return (!selectedUnit || selectedUnit === lesson.unitId || selectedUnit === String(lessonUnit?.number))
+            const lessonUnit = unitsFor(lesson.course).find(item => item.id === lesson.unitId);
+            return (!selectedUnit || selectedUnit === lesson.unitId
+                    || (lessonUnit?.number && selectedUnit === String(lessonUnit.number)))
                 && (!topic || lesson.topics.includes(topic))
                 && (!level || (lesson.levels.length === 1 && lesson.levels[0] === level));
         };
-        // Yeni oturumlar gerçek seçim bağlamını da taşır. Eski kayıtlar için
-        // yalnızca ders verisindeki doğrulanabilir ilişkiler kullanılır.
-        const savedSelection = draft?.selection || {};
-        const draftTopic = draftLesson?.topics.includes(savedSelection.topic) ? savedSelection.topic : '';
-        const draftUnitInfo = draftLesson && unitsFor(draftLesson.course).find(u => u.id === draftLesson.unitId);
-        const draftUnit = draftUnitInfo && (String(savedSelection.unit || '') === draftUnitInfo.id
-            || String(savedSelection.unit || '') === String(draftUnitInfo.number)) ? draftUnitInfo.id : '';
-        const draftLevel = draftLesson?.levels.includes(savedSelection.level) ? savedSelection.level : '';
-        const draftMatchesFilters = !!draftLesson && matchesLesson(draftLesson)
-            && (!topic || !draftTopic || topic === draftTopic)
-            && (!selectedUnit || !draftUnit || selectedUnit === draftUnit || selectedUnit === String(draftUnitInfo.number))
-            && (!level || !draftLevel || level === draftLevel);
-        const draftStep = Math.max(1,Math.min(5,(Number(draft?.done) || 0) + 1));
-        // Oynat ve metin düğmesi aynı gerçek ders kimliğini teslim eder.
-        // Başlat/devam kararı ve yinelenen dokunma koruması test akışına aittir.
-        function lessonRow(lesson,active=false) {
-            const status = state(lesson,progress), isDraft = lesson.id === draftLesson?.id && draftMatchesFilters;
-            const row = element('li','lp-node lp-' + status + (active ? ' lp-active' : '') + (isDraft ? ' lp-draft' : ''));
-            row.dataset.lessonId = lesson.id; row.dataset.course = lesson.course; row.dataset.unitId = lesson.unitId;
-            const card = element('article','lp-lesson'); card.dataset.lessonId = lesson.id;
-            if (active) card.setAttribute('aria-current','step');
-            const text = element('span','lp-lesson-copy');
-            const topics = element('span','lp-lesson-topics');
-            lesson.topics.forEach(name => topics.append(element('span','lp-topic',name)));
-            text.append(element('span','lp-lesson-kicker','Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '')),
-                element('strong','lp-lesson-title',lesson.title),topics);
-            if (status === 'locked') {
-                const courseLessons = lessonsFor(lesson.course);
-                const previous = courseLessons[courseLessons.findIndex(item => item.id === lesson.id) - 1];
-                if (previous) text.append(element('span','lp-lesson-requirement','Ön koşul: ' + previous.title));
-            }
-            const stateText = status === 'locked' ? 'Kilitli'
-                : isDraft ? (status === 'completed' ? 'Tekrar oturumu' : 'Devam eden ders')
-                : status === 'completed' ? 'Tamamlandı' : 'Sıradaki ders';
-            const badge = element('span','lp-lesson-state',stateText);
-            const sessionText = isDraft
-                ? draft.completionPending ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
-                    : draft.paused ? 'Mürekkep bekleniyor · ' + draftStep + '/5'
-                    : 'Yarım kalan test · ' + draftStep + '/5'
-                : '5 soru' + (lesson.level ? ' · ' + lesson.level : '');
-            const footer = element('div','lp-lesson-footer');
-            // Soru sayısı/düzeyi üst bilgide zaten var; oturum durumu yalnız bir kez gösterilir.
-            if (isDraft) footer.append(element('span','lp-lesson-session',sessionText));
-            const openLesson = () => onOpen(lesson);
-            const marker = element(status === 'locked' ? 'span' : 'button','lp-marker');
-            marker.innerHTML = svg[isDraft && status !== 'locked' ? 'next' : status];
-            if (status === 'locked') {
-                marker.setAttribute('role','img'); marker.setAttribute('aria-label','Kilitli ders');
-            } else {
-                marker.type = 'button'; marker.dataset.lessonOpen = lesson.id;
-                marker.setAttribute('aria-label',(isDraft ? 'Derse devam et' : status === 'completed' ? 'Dersi yeniden çöz' : 'Dersi başlat') + ' · ' + lesson.title);
-                marker.addEventListener('click',openLesson);
-            }
-            if (status !== 'locked') {
-                const actionText = active ? (isDraft && draft.completionPending ? 'Sonucu getir' : 'Devam et')
-                    : status === 'completed' ? 'Yeniden çöz' : 'Başla';
-                const action = element('button','lp-lesson-action',actionText); action.type = 'button';
-                action.dataset.lessonOpen = lesson.id;
-                action.setAttribute('aria-label',actionText + ' · ' + lesson.title + ' · ' + sessionText);
-                action.insertAdjacentHTML('beforeend',svg.chevron);
-                action.addEventListener('click',openLesson);
-                footer.append(action);
-            }
-            card.append(text,marker,badge);
-            if (footer.childElementCount) card.append(footer);
-            row.append(card); return row;
-        }
-        function externalDraft() {
-            // Bu bölüm seçili dersin kartı değildir. Başka filtrede kalan
-            // gerçek oturumu kendi bağlamıyla, seçili içerikten sonra sunar.
-            const slot = element('li','lp-external-draft-slot');
-            const context = element('section','lp-external-draft');
-            context.dataset.lessonId = draftLesson.id; context.dataset.course = draftLesson.course;
-            const draftContext = [draftLesson.course,draftLesson.unitTitle,draftTopic].filter(Boolean).join(' · ');
-            context.setAttribute('aria-label','Yarım kalan ders · ' + draftContext);
-            const copy = element('div','lp-external-draft-copy');
-            copy.append(element('h3','lp-external-draft-title','Yarım kalan ders'),
-                element('p','lp-external-draft-context',draftContext),
-                element('strong','lp-external-draft-lesson',draftLesson.title),
-                element('span','lp-external-draft-progress',draft.completionPending ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
-                    : 'Soru ' + draftStep + '/5' + (draft.paused ? ' · Mürekkep bekleniyor' : '')));
-            const action = element('button','lp-external-draft-action',draft.completionPending ? 'Sonucu getir' : 'Devam et');
-            action.type = 'button'; action.dataset.draftResume = draftLesson.id;
-            action.setAttribute('aria-label',action.textContent + ' · Yarım kalan ders · ' + draftLesson.course + ' · ' + draftLesson.title);
-            action.insertAdjacentHTML('beforeend',svg.chevron);
-            action.addEventListener('click',() => onResume(draftLesson.id,draft.clientId));
-            context.append(copy,action); slot.append(context); return slot;
-        }
-        // “Tüm dersler” seçimi boş/null course gönderir. Bu, İngilizce'ye örtük
-        // yönlendirilmek yerine her dersin kendi gerçek ilerlemesini gösterir.
+
+        // Tüm dersler görünümü mevcut derslerden oluşur. Başka konuya ait
+        // yarım oturum bu genel görünümde seçili bir konunun yerine geçmez.
         if (course === null || course === '') {
-            container.replaceChildren(); container.classList.add('lp-path');
-            const visibleCourses = courses.filter(name => unitsFor(name).some(u =>
-                (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
-                && u.lessons.some(l => (!topic || l.topics.includes(topic))
-                    && (!level || (l.levels.length === 1 && l.levels[0] === level)))));
+            const visibleCourses = courses.filter(name => lessonsFor(name).some(matchesLesson));
             visibleCourses.forEach(name => {
                 const group = element('section','lp-course-group');
                 group.dataset.course = name;
-                render(group,{course:name,unit,topic,level,progress,onOpen,draft,onResume,includeDraft:false});
+                render(group,{course:name,unit,topic,level,progress,onOpen,onResume,draft:null});
                 container.append(group);
             });
-            if (!visibleCourses.length) container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
-            if (includeDraft && draftLesson && (!visibleCourses.includes(draftLesson.course) || !draftMatchesFilters)) {
-                const firstSelected = container.querySelector('.lp-node.lp-active') || container.querySelector('.lp-node');
-                if (firstSelected) firstSelected.insertAdjacentElement('afterend',externalDraft());
-                else {
-                    const drafts = element('ol','lp-external-drafts'); drafts.append(externalDraft()); container.append(drafts);
-                }
-            }
+            if (!visibleCourses.length) container.append(element('p','lp-empty',
+                'Bu seçime uygun test bulunamadı. Ders veya konu seçimini değiştirebilirsin.'));
             return;
         }
-        container.replaceChildren();
-        container.classList.add('lp-path');
         if (!byCourse.has(course)) {
             container.append(element('p','lp-empty','Seçilen derse ait kullanılabilir test bulunamadı. Ders seçimini değiştirebilirsin.'));
             return;
         }
-        const all = lessonsFor(course), available = all.find(l => state(l,progress) === 'next');
-        const visibleUnits = unitsFor(course).map((u,index) => ({unit:u,index,lessons:u.lessons.filter(matchesLesson)}))
-            .filter(group => group.lessons.length);
-        const visibleLessons = visibleUnits.flatMap(group => group.lessons);
-        const sameFilterDraft = draftLesson?.course === course && draftMatchesFilters
-            && visibleLessons.some(lesson => lesson.id === draftLesson.id);
-        const current = sameFilterDraft ? draftLesson
+
+        const all = lessonsFor(course);
+        const visibleLessons = all.filter(matchesLesson);
+        const draftLesson = getLesson(draft?.lessonId);
+        const sameSelectionDraft = selectionMatchesDraft(selection,draft)
+            && visibleLessons.some(lesson => lesson.id === draftLesson?.id);
+        const current = sameSelectionDraft ? draftLesson
             : visibleLessons.find(lesson => state(lesson,progress) === 'next')
-                || visibleLessons.find(lesson => state(lesson,progress) !== 'locked') || visibleLessons[0];
+                || visibleLessons.find(lesson => state(lesson,progress) !== 'locked')
+                || visibleLessons[0];
         const done = visibleLessons.filter(lesson => completed(lesson,progress)).length;
         const percent = visibleLessons.length ? Math.round(done / visibleLessons.length * 100) : 0;
-        const showExternalDraft = includeDraft && draftLesson && !sameFilterDraft;
-        const hero = element('header','lp-hero'), copy = element('div','lp-hero-copy');
-        const selected = selectedUnit && unitsFor(course).find(u => u.id === selectedUnit || String(u.number) === selectedUnit);
-        const context = [selected?.title || current?.unitTitle,topic,level || selected?.level || current?.level].filter(Boolean);
-        const description = !visibleLessons.length ? 'Bu seçime uygun kullanılabilir test bulunmuyor.'
-            : (selected || topic || level || current) ? context.join(' · ')
-            : done === visibleLessons.length ? 'Bu dersin tüm testleri tamamlandı. Bilgilerini tazelemek için yeniden çözebilirsin.'
-            : 'Derslerini tamamlayarak öğrenme yolunda ilerleyebilirsin.';
+        const selected = selectedUnit && unitsFor(course).find(item => item.id === selectedUnit
+            || (item.number && String(item.number) === selectedUnit));
+        const context = [...new Set([selected?.title || current?.unitTitle,topic,
+            level || selected?.level || current?.level].filter(Boolean))];
+
+        const hero = element('header','lp-hero');
         const title = element('h2');
-        title.append(element('span','lp-course-title',course),document.createTextNode(' '),element('span','lp-journey-title','Yolculuğu'));
-        copy.append(element('span','lp-eyebrow','Ders yolu'),title,element('p','lp-description',description));
-        const owl = element('img','lp-hero-owl'); owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1254; owl.height = 1254;
-        owl.setAttribute('aria-hidden','true'); hero.append(copy,owl); container.append(hero);
-        const summary = element('section','lp-summary'), summaryCopy = element('div','lp-summary-copy');
-        summaryCopy.append(element('strong','',done + ' / ' + visibleLessons.length),element('span','','ders tamamlandı'));
-        const bar = element('div','lp-progressbar'); bar.setAttribute('role','progressbar');
-        bar.setAttribute('aria-label',[course,selected?.title,topic,level].filter(Boolean).join(' · ') + ' ders ilerlemesi'); bar.setAttribute('aria-valuemin','0');
-        bar.setAttribute('aria-valuemax',String(visibleLessons.length)); bar.setAttribute('aria-valuenow',String(done));
-        const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill); summary.append(summaryCopy,bar); container.append(summary);
-        let availableVisible = false, externalInserted = false;
-        visibleUnits.forEach(({unit:u,index:unitIndex,lessons}) => {
-            const details = element('details','lp-unit');
-            details.dataset.unitId = u.id;
-            details.open = unitOpen.has(u.id) ? unitOpen.get(u.id)
-                : !!selectedUnit || u.id === current?.unitId || (unitIndex === 0 && !current);
-            const heading = element('summary');
-            heading.append(element('span','lp-unit-title','Ünite ' + (u.number || unitIndex + 1) + ' · ' + u.title),
-                element('span','lp-unit-progress',lessons.filter(l => completed(l,progress)).length + ' / ' + lessons.length));
-            details.append(heading);
-            const nodes = element('ol','lp-nodes');
-            lessons.forEach(lesson => {
-                const status = state(lesson,progress); if (status === 'next') availableVisible = true;
-                nodes.append(lessonRow(lesson,lesson.id === current?.id && status !== 'locked'));
-                if (showExternalDraft && !externalInserted && lesson.id === current?.id) {
-                    nodes.append(externalDraft()); externalInserted = true;
-                }
-            });
-            details.append(nodes); container.append(details);
-        });
-        if (!visibleLessons.length) {
-            container.append(element('p','lp-empty','Bu seçime uygun ders bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
-            if (showExternalDraft) {
-                const drafts = element('ol','lp-external-drafts'); drafts.append(externalDraft()); container.append(drafts);
+        title.append(element('span','lp-course-title',course),document.createTextNode(' '),
+            element('span','lp-journey-title','Yolculuğu'));
+        hero.append(title,element('p','lp-description',visibleLessons.length ? context.join(' · ')
+            : 'Bu seçime uygun kullanılabilir test bulunmuyor.'));
+        container.append(hero);
+        const summary = element('section','lp-summary');
+        const summaryCopy = element('div','lp-summary-copy');
+        summaryCopy.append(element('strong','',done + ' / ' + visibleLessons.length),
+            element('span','','ders tamamlandı'));
+        const bar = element('div','lp-progressbar');
+        bar.setAttribute('role','progressbar');
+        bar.setAttribute('aria-label',[course,selected?.title,topic,level].filter(Boolean).join(' · ') + ' ders ilerlemesi');
+        bar.setAttribute('aria-valuemin','0');
+        bar.setAttribute('aria-valuemax',String(visibleLessons.length));
+        bar.setAttribute('aria-valuenow',String(done));
+        const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill);
+        summary.append(summaryCopy,bar); container.append(summary);
+
+        function unitContext(lesson) {
+            const units = unitsFor(lesson.course);
+            const info = units.find(item => item.id === lesson.unitId);
+            return 'Ünite ' + (info?.number || units.findIndex(item => item.id === lesson.unitId) + 1)
+                + ' · ' + lesson.unitTitle;
+        }
+        function requirement(lesson) {
+            const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
+            return previous ? 'Ön koşul: ' + previous.title : 'Önce önceki dersleri tamamla.';
+        }
+        function lessonMeta(lesson) {
+            return 'Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '');
+        }
+        function openAction(lesson,isDraft) {
+            return () => {
+                if (state(lesson,progress) === 'locked') return;
+                if (isDraft) onResume(lesson.id,draft.clientId);
+                else onOpen(lesson);
+            };
+        }
+        function lessonCopy(lesson,isPrimary=false) {
+            const copy = element('div','lp-test-copy');
+            copy.append(element('p','lp-test-unit',unitContext(lesson)),
+                element('p','lp-test-meta',lessonMeta(lesson)),
+                element(isPrimary ? 'h3' : 'strong','lp-test-title',lesson.title));
+            // Konular tam metin halinde korunur; etiket veya kırpılmış özet değildir.
+            const topics = element('p','lp-test-description',lesson.topics.join(' · '));
+            if (topics.textContent) copy.append(topics);
+            return copy;
+        }
+
+        if (current) {
+            const status = state(current,progress);
+            const activeSection = element('section','lp-current-section');
+            activeSection.setAttribute('aria-label',sameSelectionDraft ? 'Kaldığın yer' : 'Sıradaki test');
+            const heading = element('div','lp-current-heading');
+            heading.append(element('h3','lp-section-title',sameSelectionDraft ? 'Kaldığın yer'
+                : status === 'completed' ? 'Bilgini tazele' : 'Sıradaki test'));
+            const owl = element('img','lp-current-owl');
+            owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1117; owl.height = 1368;
+            owl.setAttribute('aria-hidden','true');
+            heading.append(owl); activeSection.append(heading);
+            const card = element('article','lp-test-card lp-test-' + status
+                + (sameSelectionDraft ? ' lp-test-draft' : ''));
+            card.dataset.lessonId = current.id; card.dataset.course = current.course;
+            card.dataset.unitId = current.unitId; card.setAttribute('aria-current','step');
+            card.append(lessonCopy(current,true));
+            if (sameSelectionDraft) {
+                const step = Math.max(1,Math.min(5,(Number(draft.done) || 0) + 1));
+                card.append(element('p','lp-test-session',draft.completionPending
+                    ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
+                    : (draft.paused ? 'Mürekkep bekleniyor · ' : 'Soru ') + step + '/5'));
             }
+            if (status === 'locked') card.append(element('p','lp-test-requirement',requirement(current)));
+            else {
+                const actionText = sameSelectionDraft ? 'Teste devam et'
+                    : status === 'completed' ? 'Testi tekrar çöz' : 'Teste başla';
+                const action = element('button','lp-test-action',actionText); action.type = 'button';
+                action.dataset.lessonOpen = current.id;
+                action.setAttribute('aria-label',actionText + ' · ' + current.title);
+                action.insertAdjacentHTML('beforeend',svg.chevron);
+                action.addEventListener('click',openAction(current,sameSelectionDraft));
+                card.append(action);
+            }
+            activeSection.append(card); container.append(activeSection);
         }
-        if (level && unitsFor(course).some(u => (!selectedUnit || selectedUnit === u.id || selectedUnit === String(u.number))
-            && u.lessons.some(l => l.levels.length > 1 && l.levels.includes(level)))) {
-            container.append(element('p','lp-next-hint','A2 / B1 gibi birden fazla düzey içeren dersler, seçtiğin düzeyin dışına çıkmamak için burada gösterilmez. Bu dersleri görmek için düzey filtresinde Tümünü seç.'));
+
+        const remaining = visibleLessons.filter(lesson => lesson.id !== current?.id);
+        const lists = [
+            {title:'Sıradaki testler',lessons:remaining.filter(lesson => !completed(lesson,progress))},
+            {title:'Tamamlanan testler',lessons:remaining.filter(lesson => completed(lesson,progress))}
+        ];
+        lists.forEach(group => {
+            if (!group.lessons.length) return;
+            const listSection = element('section','lp-list-section');
+            listSection.append(element('h3','lp-section-title',group.title));
+            const list = element('ol','lp-test-list');
+            group.lessons.forEach(lesson => {
+                const status = state(lesson,progress);
+                const row = element('li','lp-test-row lp-test-' + status);
+                row.dataset.lessonId = lesson.id; row.dataset.course = lesson.course;
+                row.dataset.unitId = lesson.unitId;
+                const icon = element('span','lp-test-icon'); icon.innerHTML = svg[status];
+                icon.setAttribute('aria-hidden','true');
+                const copy = lessonCopy(lesson);
+                const stateLabel = status === 'completed' ? 'Tamamlandı' : status === 'locked' ? 'Kilitli' : 'Sıradaki';
+                copy.append(element('span','lp-test-status',stateLabel));
+                if (status === 'locked') copy.append(element('p','lp-test-requirement',requirement(lesson)));
+                row.append(icon,copy);
+                if (status !== 'locked') {
+                    const actionText = status === 'completed' ? 'Yeniden çöz' : 'Başla';
+                    const action = element('button','lp-test-row-action',actionText);
+                    action.type = 'button'; action.dataset.lessonOpen = lesson.id;
+                    action.setAttribute('aria-label',actionText + ' · ' + lesson.title);
+                    action.insertAdjacentHTML('beforeend',svg.chevron);
+                    action.addEventListener('click',openAction(lesson,false)); row.append(action);
+                }
+                list.append(row);
+            });
+            listSection.append(list); container.append(listSection);
+        });
+        if (!visibleLessons.length) container.append(element('p','lp-empty',
+            'Bu seçime uygun test bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
+        if (level && unitsFor(course).some(info => (!selectedUnit || selectedUnit === info.id
+            || (info.number && selectedUnit === String(info.number)))
+            && info.lessons.some(lesson => lesson.levels.length > 1 && lesson.levels.includes(level)))) {
+            container.append(element('p','lp-next-hint','Birden fazla düzey içeren dersleri görmek için seviye filtresinde Tüm seviyeleri seç.'));
         }
-        if (available && !availableVisible) container.append(element('p','lp-next-hint','Sıradaki ders: ' + available.title + '. Kilit açmak için önce bu dersi tamamla; filtreleri temizleyerek görebilirsin.'));
+        const available = all.find(lesson => state(lesson,progress) === 'next');
+        if (available && !visibleLessons.some(lesson => lesson.id === available.id)) {
+            container.append(element('p','lp-next-hint','Sıradaki ders: ' + available.title
+                + '. Bu ders seçili filtrelerin dışında; kilit açmak için önce onu tamamla. Filtreleri değiştirerek görebilirsin.'));
+        }
     }
-    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render};
+    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render,selectionMatchesDraft};
 })();

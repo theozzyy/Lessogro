@@ -1,0 +1,285 @@
+/* v42: gerçek ders verileriyle tek aktif test kartı ve sade test sırası.
+   Ses/performance tercihleri bu yerleşimi veya animasyonları değiştirmez. */
+#cloze-page #cz-quizview[data-test-view="path"] > #cz-path {
+    padding: 4px 14px 28px;
+    background: transparent;
+}
+#cloze-page #cz-path .lp-hero {
+    display: block;
+    min-width: 0;
+    padding: 16px 0 18px;
+}
+#cloze-page #cz-path .lp-hero h2 {
+    margin: 0;
+    color: var(--app-text);
+    font-size: clamp(27px, 7.2vw, 34px);
+    line-height: 1.2;
+    font-weight: 850;
+    letter-spacing: -.025em;
+}
+#cloze-page #cz-path :is(.lp-course-title, .lp-journey-title) { display: inline; }
+#cloze-page #cz-path .lp-description {
+    margin: 9px 0 0;
+    color: var(--app-secondary);
+    font-size: 15px;
+    line-height: 1.55;
+}
+#cloze-page #cz-path .lp-summary {
+    display: block;
+    margin: 0 0 20px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+#cloze-page #cz-path .lp-summary-copy {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 9px;
+}
+#cloze-page #cz-path .lp-summary-copy strong {
+    color: var(--lp-green-ink);
+    font-size: 25px;
+    line-height: 1.25;
+    font-weight: 850;
+    font-variant-numeric: tabular-nums;
+}
+#cloze-page #cz-path .lp-summary-copy span {
+    color: var(--app-secondary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+#cloze-page #cz-path .lp-progressbar {
+    width: 100%;
+    height: 7px;
+    margin-top: 10px;
+    background: var(--app-hover);
+}
+#cloze-page #cz-path .lp-progressbar > span {
+    background: linear-gradient(90deg, #77e94d, #99ef62);
+    box-shadow: none;
+    transition: width .4s ease;
+}
+#cloze-page #cz-path .lp-current-section { min-width: 0; margin-bottom: 25px; }
+#cloze-page #cz-path .lp-current-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 76px;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    min-height: 90px;
+    margin-bottom: 8px;
+}
+#cloze-page #cz-path .lp-section-title {
+    margin: 0;
+    color: var(--app-text);
+    font-size: 21px;
+    line-height: 1.35;
+    font-weight: 800;
+    letter-spacing: -.015em;
+}
+#cloze-page #cz-path .lp-current-owl {
+    display: block;
+    width: 76px;
+    height: 90px;
+    object-fit: contain;
+    object-position: center bottom;
+    justify-self: end;
+    background: transparent;
+    transform-origin: center bottom;
+    animation: czBreathe 3s ease-in-out infinite;
+}
+#cloze-page #cz-path .lp-test-card {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 18px 16px;
+    border: 1px solid var(--lp-green-border);
+    border-radius: 19px;
+    color: var(--app-text);
+    background: linear-gradient(125deg, rgba(52, 107, 33, .18), transparent 78%), var(--lp-green-soft);
+}
+#cloze-page #cz-path .lp-test-card.lp-test-locked {
+    border-color: var(--app-border);
+    background: var(--surface-light);
+}
+#cloze-page #cz-path .lp-test-copy { min-width: 0; }
+#cloze-page #cz-path .lp-test-unit {
+    margin: 0 0 8px;
+    color: var(--app-secondary);
+    font-size: 14px;
+    line-height: 1.55;
+}
+#cloze-page #cz-path .lp-test-meta {
+    margin: 0 0 7px;
+    color: var(--app-secondary);
+    font-size: 13px;
+    line-height: 1.55;
+}
+#cloze-page #cz-path .lp-test-title {
+    display: block;
+    margin: 0;
+    color: var(--app-text);
+    font-size: 23px;
+    line-height: 1.4;
+    font-weight: 800;
+    letter-spacing: -.015em;
+}
+#cloze-page #cz-path .lp-test-description {
+    margin: 9px 0 0;
+    color: var(--app-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+#cloze-page #cz-path :is(.lp-test-session, .lp-test-requirement) {
+    margin: 12px 0 0;
+    color: var(--app-secondary);
+    font-size: 14px;
+    line-height: 1.55;
+}
+#cloze-page #cz-path .lp-test-session { font-variant-numeric: tabular-nums; }
+#cloze-page #cz-path .lp-test-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    min-height: 50px;
+    margin-top: 18px;
+    padding: 12px 16px;
+    border: 1px solid #84e34f;
+    border-radius: 14px;
+    color: #11210a;
+    background: linear-gradient(115deg, #96ed62, #78e748);
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 800;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+#cloze-page #cz-path :is(.lp-test-action, .lp-test-row-action) svg {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+#cloze-page #cz-path :is(.lp-test-action, .lp-test-row-action):active { transform: translateY(2px); }
+#cloze-page #cz-path :is(.lp-test-action, .lp-test-row-action):focus-visible {
+    outline: 2px solid var(--app-focus);
+    outline-offset: 3px;
+}
+#cloze-page #cz-path :is(.lp-test-action, .lp-test-row-action):disabled { cursor: wait; }
+#cloze-page #cz-path .lp-list-section > .lp-section-title { margin: 0 0 13px; }
+#cloze-page #cz-path .lp-test-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#cloze-page #cz-path .lp-test-row {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+    min-width: 0;
+    padding: 15px 13px;
+    border: 1px solid var(--app-border);
+    border-radius: 16px;
+    background: var(--surface-light);
+}
+#cloze-page #cz-path .lp-test-icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--app-hover);
+    color: var(--app-secondary);
+}
+#cloze-page #cz-path .lp-test-icon svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+#cloze-page #cz-path .lp-test-row .lp-test-unit { margin: 0 0 4px; font-size: 12px; }
+#cloze-page #cz-path .lp-test-row .lp-test-meta { margin: 0 0 5px; font-size: 12px; }
+#cloze-page #cz-path .lp-test-row .lp-test-title { font-size: 16px; line-height: 1.45; }
+#cloze-page #cz-path .lp-test-row .lp-test-description { margin-top: 7px; font-size: 13px; }
+#cloze-page #cz-path .lp-test-row .lp-test-requirement { margin-top: 7px; font-size: 13px; }
+#cloze-page #cz-path .lp-test-status {
+    display: inline-block;
+    margin-top: 9px;
+    color: var(--app-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+#cloze-page #cz-path .lp-test-row.lp-test-next .lp-test-status { color: var(--app-accent-text); }
+#cloze-page #cz-path .lp-test-row-action {
+    grid-column: 2;
+    display: inline-flex;
+    justify-self: start;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    min-width: 44px;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 0;
+    border: 0;
+    border-radius: 9px;
+    color: var(--app-accent-text);
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 750;
+    line-height: 1.5;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+#cloze-page #cz-path :is(.lp-hero h2, .lp-description, .lp-section-title, .lp-test-unit,
+    .lp-test-meta, .lp-test-title, .lp-test-description, .lp-test-session,
+    .lp-test-requirement, .lp-test-action, .lp-test-row-action, .lp-next-hint, .lp-empty) {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+#cloze-page #cz-path .lp-next-hint {
+    margin: 15px 0 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    color: var(--app-secondary);
+    background: transparent;
+    font-size: 14px;
+    line-height: 1.6;
+}
+#cloze-page #cz-path .lp-course-group + .lp-course-group { margin-top: 30px; padding-top: 22px; }
+@media (min-width: 560px) {
+    #cloze-page #cz-path .lp-test-row {
+        grid-template-columns: 42px minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 14px;
+    }
+    #cloze-page #cz-path .lp-test-row-action { grid-column: 3; grid-row: 1; padding: 8px 5px; }
+}

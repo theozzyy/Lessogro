@@ -1,0 +1,414 @@
+/* Lessogro v42 — shared mobile chrome, feed and profile.
+   Loaded last, after the existing component and theme styles.
+   Data, media loading, scroll snapping, motion and audio remain component owned. */
+:root {
+    --nav-height: 66px;
+    --nav-total: calc(var(--nav-height) + var(--safe-bottom, env(safe-area-inset-bottom, 0px)));
+    --ui-gold: #f5cf46;
+    --ui-gold-edge: #806d2e;
+    --ui-canvas: #090b0c;
+    --ui-surface: #171a1e;
+    --ui-edge: #2b3036;
+    --ui-secondary: #b2b7c1;
+}
+:root[data-theme="light"] {
+    --ui-gold: #9a6504;
+    --ui-gold-edge: #bd881d;
+    --ui-canvas: #ffffff;
+    --ui-surface: #f4f4f5;
+    --ui-edge: #d4d4d8;
+    --ui-secondary: #52525b;
+}
+
+/* One shared four-item navigation stays in its existing grid row. Its safe-area
+   space is included in --nav-total, so no page is covered by a fixed footer. */
+.app-container > .bottom-nav {
+    height: var(--nav-total);
+    min-height: var(--nav-total);
+    padding: 0 4px var(--safe-bottom, env(safe-area-inset-bottom, 0px));
+    background: var(--ui-canvas);
+    border-top: 1px solid var(--ui-edge);
+    align-items: stretch;
+    gap: 0;
+}
+.bottom-nav .nav-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 44px;
+    padding: 7px 3px 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: var(--ui-secondary);
+    line-height: 1.2;
+    text-align: center;
+    touch-action: manipulation;
+}
+.bottom-nav .nav-btn.active {
+    color: var(--ui-gold);
+}
+.bottom-nav .nav-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 28px;
+    height: 28px;
+}
+.bottom-nav .nav-btn > svg,
+.bottom-nav .nav-icon > svg {
+    width: 26px;
+    height: 26px;
+    flex: 0 0 auto;
+}
+.bottom-nav .add-icon-wrapper {
+    width: 26px;
+    height: 26px;
+    border-width: 1.7px;
+    border-radius: 7px;
+}
+.bottom-nav .add-icon-wrapper > svg {
+    width: 19px;
+    height: 19px;
+}
+.bottom-nav .nav-label {
+    max-width: 100%;
+    color: inherit;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+.bottom-nav .nav-btn.active .nav-label { font-weight: 700; }
+.bottom-nav .nav-btn:focus-visible {
+    outline: 2px solid var(--ui-gold);
+    outline-offset: -4px;
+    border-radius: 12px;
+}
+
+/* Feed controls retain their overlay and independent music/search actions. */
+#top-controls {
+    padding-left: 14px;
+    padding-right: 14px;
+    gap: 0;
+}
+#top-controls .top-header-row {
+    align-items: center;
+    gap: 8px;
+}
+#top-controls .brand-group { gap: 7px; }
+#top-controls .logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.65px;
+}
+#top-controls .streak-badge {
+    padding: 5px 8px;
+    min-height: 29px;
+    border-color: rgba(224, 167, 49, .5);
+    background: rgba(34, 28, 13, .68);
+    color: #f5cf46;
+    box-shadow: inset 0 1px 0 rgba(255, 229, 164, .08);
+    font-size: 12px;
+}
+#top-controls .streak-ico .ico { color: #f5bd3b; }
+#top-controls .top-right { gap: 5px; }
+#top-controls :is(#focus-music-btn.focus-music-btn, .course-search-btn) {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    flex-basis: 44px;
+    background: rgba(8, 10, 11, .48);
+    border-color: rgba(231, 234, 241, .3);
+    color: #f4f4f5;
+}
+#top-controls #focus-music-btn.focus-music-btn[aria-pressed="true"] {
+    color: #f5cf46;
+    border-color: rgba(245, 207, 70, .65);
+    background: rgba(41, 33, 13, .74);
+}
+#top-controls #category-filter-bar {
+    margin-top: 7px;
+    padding-left: 0;
+    padding-right: 0;
+}
+#top-controls #category-filter-bar.course-bubble-hidden {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+#top-controls #selected-course-chip {
+    padding: 9px 14px;
+    border-radius: 15px;
+    border-color: #f4f4f5;
+    background: #f4f4f5;
+    color: #101113;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .16);
+}
+
+/* A fixed action gutter is shared by the photo, text and long-scroll states.
+   Long text gets its existing internal scroll area, not a line clamp. */
+#reels-page .reel-item:not(.quiz-reel) { padding-bottom: 13px; }
+#reels-page .reel-item:not(.quiz-reel) .content-area {
+    width: calc(100% - 62px);
+    min-width: 0;
+    padding-left: 14px;
+    padding-right: 8px;
+    padding-bottom: 8px;
+    max-height: calc(100% - var(--feed-top, 116px) - 20px);
+    overflow-y: auto;
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: none;
+}
+#reels-page .course-tag {
+    max-width: 100%;
+    margin-bottom: 9px;
+    padding: 4px 9px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, .15);
+    font-size: 12px;
+    line-height: 1.4;
+}
+#reels-page .note-content {
+    font-size: clamp(18px, 4.8vw, 21px);
+    line-height: 1.38;
+    font-weight: 700;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+#reels-page .music-info {
+    margin-top: 10px;
+    gap: 5px;
+    font-size: 11px;
+    font-weight: 450;
+    line-height: 1.6;
+    color: #d4d7df;
+}
+#reels-page .music-info .lic {
+    font-size: 9px;
+    padding: 1px 5px;
+    border: 0;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, .13);
+}
+#reels-page .img-credit { margin-top: 8px; line-height: 1.5; }
+#reels-page .actions {
+    right: 8px;
+    bottom: 21px;
+    width: 48px;
+    gap: clamp(8px, 2vh, 15px);
+}
+#reels-page .action-group { width: 100%; gap: 2px; }
+#reels-page .action-btn { width: 44px; height: 44px; }
+#reels-page .action-btn svg { max-width: 28px; max-height: 28px; }
+#reels-page .action-label { font-size: 11px; line-height: 1.3; }
+
+/* Profile reflects the existing account and all five live statistics. */
+#profile-page { background: var(--ui-canvas); }
+#profile-page .profile-header {
+    padding: 28px 14px 18px;
+    min-width: 0;
+}
+#profile-page .settings-btn { top: 13px; right: 10px; }
+#profile-page .settings-btn > svg { width: 23px; height: 23px; }
+#profile-page .profile-pic-wrapper {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 12px;
+}
+#profile-page .profile-pic {
+    background: var(--ui-surface);
+    border-color: var(--ui-edge);
+}
+#profile-page .edit-badge {
+    width: 25px;
+    height: 25px;
+    border-color: var(--ui-canvas);
+    background: var(--ui-surface);
+}
+#profile-page #display-username {
+    margin-bottom: 22px;
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+#profile-page .profile-stats {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+    width: 100%;
+    align-items: start;
+}
+#profile-page .stat { min-width: 0; text-align: center; }
+#profile-page .stat strong {
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 1.35;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+#profile-page .stat span {
+    max-width: 100%;
+    margin-top: 4px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--ui-secondary);
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+#profile-page #stat-streak { justify-content: center; flex-wrap: wrap; gap: 4px; }
+#profile-page .profile-tabs { border-color: var(--ui-edge); }
+#profile-page .tab-btn {
+    min-height: 48px;
+    padding: 11px;
+    color: var(--ui-secondary);
+    border-bottom-width: 2px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    background: transparent;
+    font-family: inherit;
+}
+#profile-page .tab-btn.active {
+    color: var(--app-text);
+    border-bottom-color: var(--ui-gold);
+}
+#profile-page .tab-btn > svg { width: 23px; height: 23px; }
+#profile-page .profile-content { padding-top: 3px; }
+#profile-page .empty-state {
+    height: auto;
+    min-height: max(210px, calc(var(--app-height, 100dvh) - var(--nav-total) - 286px));
+    padding: 24px 20px;
+    gap: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ui-secondary);
+}
+#profile-page .empty-state > svg,
+#profile-page .empty-state > .ico { width: 42px; height: 42px; }
+
+/* Learning header: resource counts above the Test/Lig switch. Lesson cards and
+   their layout are owned by learning-screen-v42.css. */
+#cloze-page .cz-wrap { background: var(--ui-canvas); }
+#cloze-page .cz-stage .cz-mascot { width: 64px; height: 78px; }
+#cloze-page .cz-pending-recovery {
+    display: block;
+    max-width: 100%;
+    min-height: 44px;
+    margin-top: 8px;
+    padding: 8px 12px;
+    border: 1px solid var(--ui-gold-edge);
+    border-radius: 10px;
+    background: var(--app-accent-bg);
+    color: var(--app-accent-text);
+    font: inherit;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: normal;
+    cursor: pointer;
+}
+#cloze-page .cz-brand-row {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 0;
+    gap: 8px 12px;
+    padding: 16px 14px 15px;
+}
+#cloze-page .cz-brand-row[hidden] { display: none; }
+#cloze-page .cz-brand {
+    max-width: 100%;
+    color: var(--app-text);
+    font-size: clamp(26px, 8vw, 32px);
+    font-weight: 800;
+    letter-spacing: -.9px;
+    line-height: 1.15;
+}
+#cloze-page .cz-brand > span { color: var(--ui-gold); }
+#cloze-page .cz-brand-row #cz-resource-pill {
+    margin-left: auto;
+    min-height: 44px;
+    padding: 7px 10px;
+    gap: 7px;
+    border-color: var(--ui-gold-edge);
+    background: var(--ui-canvas);
+    box-shadow: inset 0 1px 0 rgba(250, 220, 114, .05);
+    font-size: 16px;
+    line-height: 1.3;
+}
+#cloze-page .cz-brand-row #cz-resource-pill strong { white-space: nowrap; overflow-wrap: normal; }
+#cloze-page .cz-brand-row #cz-resource-pill .cz-resource-coins { color: var(--ui-gold); }
+#cloze-page .cz-brand-row #cz-resource-pill .cz-coin { width: 25px; height: 24px; }
+#cloze-page .cz-brand-row #cz-resource-pill .cz-inkwell { flex-basis: 28px; width: 28px; height: 28px; }
+#cloze-page .cz-brand-row #cz-resource-pill .cz-resource-chevron { flex-basis: 12px; }
+#cloze-page .cz-brand-row #cz-resource-pill .cz-resource-chevron svg { width: 12px; height: 14px; }
+#cloze-page .cz-brand-row #cz-resource-pill .cz-resource-divider { background: var(--ui-edge); }
+#cloze-page .cz-heading[data-path-header] {
+    display: block;
+    flex: 0 0 auto;
+    min-width: 0;
+    padding: 0 14px 12px;
+}
+#cloze-page .cz-heading[data-path-header] .cz-tabs {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+    border: 1px solid var(--ui-edge);
+    border-radius: 17px;
+    background: var(--ui-canvas);
+}
+#cloze-page .cz-heading[data-path-header] .cz-tabbtn {
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 48px;
+    padding: 10px 8px;
+    border: 1px solid transparent;
+    border-radius: 16px;
+    background: transparent;
+    color: var(--ui-secondary);
+    font-size: 16px;
+    line-height: 1.4;
+}
+#cloze-page .cz-heading[data-path-header] .cz-tabbtn.on {
+    background: var(--app-accent-bg);
+    border-color: var(--ui-gold-edge);
+    color: var(--app-text);
+    box-shadow: inset 0 -3px 0 var(--ui-gold);
+}
+#cloze-page .cz-heading[data-path-header] .cz-tabbtn.on .ico { color: var(--ui-gold); }
+#cloze-page .cz-heading[data-path-header] .cz-tabbtn .ico { width: 20px; height: 20px; }
+
+/* Wider type settings and narrower phones can wrap whole controls naturally.
+   No animation, transition or effect preference is changed in these rules. */
+@media (max-width: 340px) {
+    #top-controls { padding-left: 10px; padding-right: 10px; }
+    #top-controls .brand-group { gap: 5px; }
+    #top-controls .logo { font-size: 21px; }
+    #top-controls .streak-badge { padding-left: 7px; padding-right: 7px; }
+    #profile-page .profile-header { padding-left: 10px; padding-right: 10px; }
+    #cloze-page .cz-brand-row { padding-left: 12px; padding-right: 12px; gap: 8px; }
+    #cloze-page .cz-heading[data-path-header] { padding-left: 12px; padding-right: 12px; }
+}

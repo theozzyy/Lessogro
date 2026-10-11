@@ -1119,8 +1119,9 @@ function switchTab(tabName) {
     const targetPage = $(tabName + '-page');
     $('top-controls').style.display = (tabName === 'reels') ? 'flex' : 'none';
     $('install-banner').classList.toggle('off-page',tabName !== 'reels');
-    document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(btn => { btn.classList.remove('active'); btn.removeAttribute('aria-current'); });
     $('nav-' + tabName).classList.add('active');
+    $('nav-' + tabName).setAttribute('aria-current', 'page');
 
     if (tabName !== 'reels') pauseAudio();
 
@@ -1172,9 +1173,10 @@ function showStreakInfo() {
 }
 
 function switchProfileTab(tabId, btnElement) {
-    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.profile-tabs .tab-btn').forEach(btn => { btn.classList.remove('active'); btn.setAttribute('aria-selected','false'); });
     document.querySelectorAll('.profile-content').forEach(content => content.classList.remove('active'));
     btnElement.classList.add('active');
+    btnElement.setAttribute('aria-selected','true');
     $(tabId).classList.add('active');
 }
 
