@@ -16,7 +16,7 @@
     }
     function legacyReceipts(lessonId, user = username(), exclude = '') {
         if (!forLesson(lessonId) || !user || user !== username()) return [];
-        const record = read(PROGRESS + user)?.lessons?.[lessonId];
+        const record = read(PROGRESS + (window.StudyAccount?.owner() || user))?.lessons?.[lessonId];
         if (!record || record.course !== StudyLessons.getLesson(lessonId).course) return [];
         return [...new Set([...(Array.isArray(record.receipts) ? record.receipts : []), record.clientId]
             .filter(id => receiptId(id) && id !== exclude))].slice(-256);
@@ -26,15 +26,15 @@
         if (!entry || entry.testId || !receiptId(entry.clientId) || !entry.username || entry.username !== username()) return null;
         const identity = window.SupabaseLeague?.identity?.();
         if (entry.ownerId && identity?.ownerId && entry.ownerId !== identity.ownerId) return null;
-        const matches = new Set(), progress = read(PROGRESS + entry.username);
+        const matches = new Set(), progress = read(PROGRESS + (window.StudyAccount?.owner() || entry.username));
         Object.entries(progress?.lessons || {}).forEach(([id, record]) => {
             const lesson = StudyLessons.getLesson(id);
             if (!lesson || record?.course !== lesson.course) return;
             if (record.clientId === entry.clientId || (Array.isArray(record.receipts) && record.receipts.includes(entry.clientId))) matches.add(id);
         });
-        const draft = read(DRAFT + entry.username), lesson = draft && StudyLessons.getLesson(draft.lessonId);
+        const draft = read(DRAFT + (window.StudyAccount?.owner() || entry.username)), lesson = draft && StudyLessons.getLesson(draft.lessonId);
         if (lesson && !draft.practice && draft.version === 1 && draft.user === entry.username
-            && draft.economyOwner === entry.username && draft.clientId === entry.clientId
+            && draft.economyOwner === (window.StudyAccount?.owner() || entry.username) && draft.clientId === entry.clientId
             && (!draft.testId || draft.testId === forLesson(lesson))
             && Array.isArray(draft.questions) && draft.questions.length === 5
             && new Set(draft.questions.map(q => q?.key)).size === 5

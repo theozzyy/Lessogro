@@ -1,0 +1,35 @@
+/* Hesap eşitleme durumu: hiçbir tutar sıfırmış gibi gösterilmez. */
+.account-sync-status[hidden] { display: none; }
+html[data-account-pending="true"] .app-container .page { visibility: hidden; }
+.account-sync-status {
+    position: fixed; z-index: 12000; inset: auto 12px calc(var(--nav-h, 74px) + env(safe-area-inset-bottom, 0px) + 12px);
+    display: flex; align-items: center; gap: 12px;
+    max-width: 600px; margin-inline: auto; padding: 12px 14px;
+    border: 1px solid #62502b; border-radius: 14px;
+    color: #f5f3ec; background: #202016; box-shadow: 0 6px 24px #0006;
+    font: 500 13px/1.5 system-ui, sans-serif;
+}
+.account-sync-status span { flex: 1; min-width: 0; overflow-wrap: normal; }
+.account-sync-status button {
+    flex: 0 0 auto; min-height: 44px; padding: 8px 12px;
+    border: 1px solid #9a7836; border-radius: 10px; color: #f6d36c;
+    background: #302817; font: inherit; cursor: pointer;
+}
+.account-sync-status button:disabled { opacity: .65; cursor: wait; }
+.account-sync-status button:focus-visible { outline: 2px solid #f6d36c; outline-offset: 3px; }
+.account-history-dialog {
+    width: min(94vw, 540px); max-height: 78dvh; padding: 20px;
+    color: #f5f3ec; background: #141719; border: 1px solid #373c40; border-radius: 20px;
+}
+.account-history-dialog::backdrop { background: #000b; }
+.account-history-dialog header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.account-history-dialog h2 { flex: 1; margin: 0; font-size: 20px; }
+.account-history-dialog button { min-height: 44px; padding: 10px 14px; color: #f5f3ec; background: #272b2e; border: 1px solid #3c4246; border-radius: 10px; font: inherit; }
+.account-history-dialog article { padding: 14px 0; border-bottom: 1px solid #303539; }
+.account-history-dialog h3 { margin: 0 0 6px; font-size: 16px; line-height: 1.5; }
+.account-history-dialog p { margin: 4px 0; color: #b9c0c5; line-height: 1.6; }
+.account-history-dialog details { margin-top: 10px; }
+.account-history-dialog summary { cursor: pointer; min-height: 44px; padding-block: 10px; color: #f6d36c; }
+.account-history-dialog section { padding: 8px 0; border-top: 1px solid #303539; }
+#profile-page .stat[data-account-history] { cursor: pointer; }
+#profile-page .stat[data-account-history]:focus-visible { outline: 2px solid #f6d36c; outline-offset: 4px; border-radius: 6px; }

@@ -185,7 +185,8 @@ const STREAK_GOAL = 5;
 let registeredUsers = load(USERS_KEY, []);
 let currentUser = StudyStorage.getItem(SESSION_KEY);
 // Her hesabın beğeni / kayıt / seri / test verisi KENDİ anahtarında tutulur (anahtar::kullanici)
-const userKey = k => k + '::' + currentUser;
+// Seri/test önbelleği doğrulanmış sabit hesap kimliğinde; sosyal cihaz kayıtları aynı kalır.
+const userKey = k => k + '::' + ([STREAK_KEY,QUIZ_KEY].includes(k) && window.StudyAccount?.owner() || currentUser);
 const loadUser = (k, fb) => currentUser ? load(userKey(k), fb) : fb;
 const saveUser = (k, v) => currentUser ? store(userKey(k), v) : true;
 let likedNoteIds = [];
@@ -279,6 +280,7 @@ function normStreak(x) {
     return st;
 }
 let streak = newStreak();
+const cloudViewRequests = new Map();
 
 function refreshStreakUI() {
     if ($('streak-count')) $('streak-count').textContent = streak.count;
@@ -287,6 +289,21 @@ function refreshStreakUI() {
 
 // Sadece GERÇEKTEN görüntülenen kart sayılır (sekme/filtre değişimi saymaz)
 function markCardViewed(noteId) {
+    if (window.StudyAccount?.isCloud()) {
+        if (!StudyAccount.isReady() || document.documentElement.dataset.boot === 'loading') return;
+        const note = notesDatabase.find(item => item.id === noteId);
+        const cardKey = String(note?.contentKey || noteId);
+        const day = StudyAccount.day();
+        if(streak.day===day && streak.viewed.includes(cardKey))return;
+        const id='view:' + day + ':' + cardKey,owner=StudyAccount.owner(),key=owner+':'+id;
+        if(cloudViewRequests.has(key))return;
+        let payload={key:cardKey,at:StudyAccount.now()};
+        try{const pending=JSON.parse(StudyStorage.getItem('Lessogro_AccountPending_v1::'+owner)||'[]');const old=pending.find(item=>item.id===id && item.kind==='activity');if(old)payload=old.payload;}catch{}
+        cloudViewRequests.set(key,true);
+        if(cloudViewRequests.size>2048)cloudViewRequests.delete(cloudViewRequests.keys().next().value);
+        StudyAccount.operation('activity',id,payload).then(outcome=>{if(!outcome.ok && !outcome.pending)cloudViewRequests.delete(key);}).catch(()=>cloudViewRequests.delete(key));
+        return;
+    }
     const today = dateStr();
     const yesterday = dateStr(new Date(Date.now() - 86400000));
     if (streak.day !== today) {
@@ -668,7 +685,8 @@ const audioIsPlaying = () => Synth.playing() || !player.paused;
 function pauseAudio() { player.pause(); Synth.stop(); }
 const legacyMusicEnabled = () => load('Lessogro_AudioPrefs_v1', { music:true }).music !== false;
 function mainFlowAudioAllowed() {
-    return !!$('reels-page')?.classList.contains('active') && !$('single-note-modal')?.classList.contains('active')
+    return document.documentElement.dataset.boot !== 'loading' && document.documentElement.dataset.accountPending !== 'true'
+        && !!$('reels-page')?.classList.contains('active') && !$('single-note-modal')?.classList.contains('active')
         && !window.LessogroPasswordReset?.isOpen() && !window.SupabaseLeague?.passwordRecoveryState?.()?.pending
         && (!$('setup-page') || $('setup-page').style.display === 'none');
 }
@@ -770,8 +788,8 @@ function selectVisibleReel() {
     activeUid = uid;
     const note = renderedNotes[uid]; if (!note) { stopFlowAudio(); return; }
     selectNoteAudio(note, winner, changed); // Aynı kartın IO tekrarları yeni parça başlatmaz.
+    if (!note.isQuiz && !note.isEmpty) markCardViewed(note.id);
     if (changed) {
-        if (!note.isQuiz && !note.isEmpty) markCardViewed(note.id);
         if (note.isQuiz || note.isEmpty) { pauseAudio(); currentAudioKey = ''; } else playActive();
         ensureUpcomingReels(winner);
         preloadNextImage(winner);
@@ -978,6 +996,7 @@ function renderQuickScore(result) {
 }
 window.addEventListener('lessogro:score-saved',event=>renderQuickScore(event.detail));
 function answerQuiz(btn, uid, userChoice) {
+    if(StudyAccount.isCloud() && !StudyAccount.isReady())return showToast('Hesap verileri eşitleniyor. Ücretsiz alıştırma kullanabilirsin.');
     const note = renderedNotes[uid];
     if (!note || note.answered) return;
     note.answered = true;
@@ -1009,7 +1028,10 @@ function answerQuiz(btn, uid, userChoice) {
     if (typeof note.quizIndex === 'number' && !quizStats.answered.includes(note.quizIndex)) {
         quizStats.answered.push(note.quizIndex);
     }
-    saveUser(QUIZ_KEY, quizStats);    // quiz sonucu hesaba özel saklanır
+    if (window.StudyAccount?.isCloud()) {
+        const quizId = note.scoreClientId || (note.scoreClientId = crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2));
+        StudyAccount.operation('quick_history','quick:' + quizId,{clientId:quizId,key:note.contentKey,correct:isCorrect,answer:String(userChoice),testId:StudyTestScores.forQuick(note.contentKey)}).catch(() => {});
+    } else saveUser(QUIZ_KEY, quizStats);    // Yerel misafir; bulut hesabında kalıcı sonuç işlemi.
     feedback.style.display = 'block';
     updateQuizStatUI();
     // Aynı bilgi kartı yeniden oluşturulsa da test kimliği değişmez. Ham +10
@@ -1269,7 +1291,7 @@ async function handleAuth() {
             if (!isLoginMode) toggleAuthMode();
             $('auth-desc').textContent = 'E-postandaki doğrulama bağlantısını aç, ardından giriş yap.';
             showToast('Doğrulama bağlantısı için e-postanı kontrol et.');
-        } else loginSuccess(result.profile.username);
+        } else await loginSuccess(result.profile.username);
     } catch (e) {
         if (/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(String(e.message))) {
             cloudNeedsUsername=true;
@@ -1284,7 +1306,15 @@ async function handleAuth() {
     finally { button.disabled = false; button.textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol'; }
 }
 
-function loginSuccess(username, { notify = true } = {}) {
+async function loginSuccess(username, { notify = true } = {}) {
+    const profile = SupabaseLeague.identity();
+    if (profile?.ownerId) {
+        currentUser=username;StudyStorage.setItem(SESSION_KEY,username);
+        const account=await StudyAccount.load({...profile,username});
+        if(!account.ok && !account.hasCache) throw Object.assign(new Error(account.reason || 'ACCOUNT_NOT_READY'),{code:account.reason});
+    }
+    else StudyAccount.reset();
+    if (profile?.ownerId && SupabaseLeague.identity()?.ownerId !== profile.ownerId) return;
     cloudNeedsUsername=false;
     currentUser = username;
     StudyStorage.setItem(SESSION_KEY, currentUser);
@@ -1302,12 +1332,15 @@ function loginSuccess(username, { notify = true } = {}) {
 }
 
 function logout() {
-    askConfirm('Çıkış yap', 'Hesabınızdan çıkış yapmak istediğinize emin misiniz?', () => {
+    askConfirm('Çıkış yap', 'Hesabınızdan çıkış yapmak istediğinize emin misiniz?', async () => {
+        ++cloudAccountVersion;
+        try {await SupabaseLeague.signOut();} catch (_) {showToast('Çıkış tamamlanamadı. Yeniden dene.');return;}
+        StudyAccount.reset();
         StudyStorage.removeItem(SESSION_KEY);
         currentUser = null;
         window.LessogroStudio?.clear();
         resetStudioDraft();
-        SupabaseLeague.signOut().catch(() => {});
+        // Sunucu hesabı/verileri korunur; yalnız bu cihazın Auth oturumu kapanır.
         window.dispatchEvent(new Event('lessogro:account-ready'));
         loadUserState();             // önceki hesabın verisi bellekte kalmasın
         stopFlowAudio();
@@ -1890,46 +1923,104 @@ function setupPWA() {
     setTimeout(maybeShowInstallBanner, 6000);
 }
 
-// ---------- Başlat ----------
-// Dış CDN beklenirken de içerik/PWA açılabilsin.
-document.addEventListener('DOMContentLoaded', () => {
-    migrateLegacyData();
-    loadUserState();
-    checkUserSetup();
-    applyStudioAccess();
-    if (currentUser) { loadProfilePic(); updateProfileUI(); }
-    refreshStreakUI();
-    loadInitialReels();
-    setupPWA();
-    syncCloudAccount();
-    syncStudioPosts();
+// ---------- Başlat: ilk arayüz hazır oturum ve hesap verisinden sonra açılır ----------
+let cloudAccountVersion = 0, cloudAccountJob = null, initialFeedReady = false;
+let authAccountOwner=SupabaseLeague.identity()?.ownerId || null;
+function stylesReady() {
+    return Promise.all([...document.querySelectorAll('link[data-app-style]')].map(link => {
+        if (link.dataset.ready === '1') return Promise.resolve();
+        if (link.dataset.failed === '1') return Promise.reject(new Error('STYLE_LOAD_FAILED'));
+        return new Promise((resolve,reject) => {
+            const timer = setTimeout(() => {clean();reject(new Error('STYLE_LOAD_TIMEOUT'));},15000);
+            const clean = () => {clearTimeout(timer);link.removeEventListener('load',done);link.removeEventListener('error',fail);};
+            const done = () => {clean();link.media='all';link.dataset.ready='1';resolve();};
+            const fail = () => {clean();reject(new Error('STYLE_LOAD_FAILED'));};
+            link.addEventListener('load',done);link.addEventListener('error',fail);
+        });
+    }));
+}
+async function syncCloudAccount({notify=false}={}) {
+    if (cloudAccountJob) return cloudAccountJob;
+    cloudAccountJob = (async () => {
+        for(;;) {
+            const version=cloudAccountVersion;
+            try {
+                if (SupabaseLeague.passwordRecoveryState?.()?.pending) {checkUserSetup();return;}
+                const account = await SupabaseLeague.restore();
+                if(version!==cloudAccountVersion)continue;
+                if(SupabaseLeague.passwordRecoveryState?.()?.pending)return;
+                if(account)await loginSuccess(account.username,{notify});
+                else {
+                    StudyAccount.reset();currentUser=null;StudyStorage.removeItem(SESSION_KEY);
+                    loadUserState();checkUserSetup();updateProfileUI();syncFeedButtons();
+                    window.dispatchEvent(new Event('lessogro:account-ready'));
+                }
+                if(version!==cloudAccountVersion)continue;
+                SupabaseLeague.flushScores();return;
+            } catch(error){if(version!==cloudAccountVersion)continue;throw error;}
+        }
+    })().finally(() => {cloudAccountJob=null;});
+    return cloudAccountJob;
+}
+async function startApplication() {
+    StudyBoot.waiting();
+    try {
+        await stylesReady();
+        if (window.__lessogroBootFailure) throw new Error('APP_LOAD_FAILED');
+        await syncCloudAccount();
+        migrateLegacyData();loadUserState();checkUserSetup();
+        loadProfilePic();updateProfileUI();refreshStreakUI();
+        if (!initialFeedReady) {loadInitialReels();initialFeedReady=true;}
+        setupPWA();applyStudioAccess();syncStudioPosts();
+        StudyBoot.ready();
+        syncVisibleAudio();
+    } catch (error) {
+        const setup = /PGRST|SETUP_REQUIRED|ACCOUNT_SETUP_REQUIRED|function.*does not exist/i.test(String(error?.code||'')+' '+String(error?.message||''));
+        StudyBoot.error(setup ? 'Hesap eşitlemesi henüz hazır değil. Kurulumdaki SQL adımını tamamlayıp yeniden dene.' : 'Açılış tamamlanamadı. İnternet bağlantını kontrol edip yeniden dene.', () => {
+            if (/STYLE_|APP_LOAD_/.test(String(error?.message||''))) location.reload();else return startApplication();
+        });
+    }
+}
+document.addEventListener('DOMContentLoaded',startApplication,{once:true});
+window.addEventListener('lessogro:boot-finished',syncVisibleAudio);
+window.addEventListener('lessogro:account-data',event => {
+    if (event.detail?.ownerId !== StudyAccount.owner() || !currentUser) return;
+    $('display-username').textContent='@'+currentUser;loadUserState();updateProfileUI();refreshStreakUI();
+});
+window.addEventListener('lessogro:account-status',() => {
+    const status = StudyAccount.status();
+    let line=$('account-sync-status');
+    if (!line) {
+        line=document.createElement('div');line.id='account-sync-status';line.className='account-sync-status';line.setAttribute('role','status');
+        line.innerHTML='<span></span><button type="button">Yeniden dene</button>';
+        line.querySelector('button').onclick=()=>syncCloudAccount().catch(()=>{});
+        document.querySelector('.app-container').append(line);
+    }
+    const cloud=StudyAccount.isCloud(), ready=StudyAccount.isReady();
+    const block=cloud && !ready && !StudyAccount.hasCache();
+    document.documentElement.dataset.accountPending=String(block);
+    if(block)stopFlowAudio();
+    document.querySelectorAll('.app-container .page,.bottom-nav').forEach(node=>{
+        if(block && !node.inert){node.dataset.accountInert='1';node.inert=true;}
+        else if(!block && node.dataset.accountInert==='1'){delete node.dataset.accountInert;node.inert=false;}
+    });
+    line.hidden=!cloud || ready;
+    line.querySelector('span').textContent=status.state==='loading' ? 'Hesap verilerin yükleniyor…' : StudyAccount.hasCache() ? 'Son eşitlenen kayıtlar gösteriliyor. Bağlantı gelene kadar ücretsiz alıştırma yapabilirsin.' : 'Hesap verileri yüklenemedi; bakiye ve geçmiş sıfırlanmadı.';
+    line.querySelector('button').disabled=status?.state==='loading';
+    if(ready)syncVisibleAudio();
 });
 
-let cloudAccountVersion = 0;
-async function syncCloudAccount({ notify = true } = {}) {
-    const version = ++cloudAccountVersion;
-    if (SupabaseLeague.passwordRecoveryState?.()?.pending) return;
-    try {
-        const account = await SupabaseLeague.restore();
-        if (version !== cloudAccountVersion || SupabaseLeague.passwordRecoveryState?.()?.pending) return;
-        if (account && account.username !== currentUser) loginSuccess(account.username, { notify });
-        else if (account) { checkUserSetup(); window.dispatchEvent(new Event('lessogro:account-ready')); }
-        else if (!account && currentUser) {
-            currentUser = null; StudyStorage.removeItem(SESSION_KEY);
-            loadUserState(); checkUserSetup(); updateProfileUI(); syncFeedButtons();
-            window.dispatchEvent(new Event('lessogro:account-ready'));
-        }
-        SupabaseLeague.flushScores();
-    } catch { checkUserSetup(); /* Çevrimdışında son hesabın cihazdaki dersleri erişilebilir kalır. */ }
-}
 window.addEventListener('lessogro:cloud-auth', e => {
+    const id=e.detail.userId || null;
+    if(id!==authAccountOwner){authAccountOwner=id;++cloudAccountVersion;}
+    if(e.detail.event==='SIGNED_OUT'){currentUser=null;StudyStorage.removeItem(SESSION_KEY);checkUserSetup();window.dispatchEvent(new Event('lessogro:account-ready'));}
     if (e.detail.event === 'PASSWORD_RECOVERY') { ++cloudAccountVersion; stopFlowAudio(); checkUserSetup(); return; }
     if (e.detail.recovering || SupabaseLeague.passwordRecoveryState?.()?.pending) return;
-    if (['INITIAL_SESSION','SIGNED_IN','SIGNED_OUT','USER_UPDATED'].includes(e.detail.event)) syncCloudAccount();
+    if (['INITIAL_SESSION','SIGNED_IN','SIGNED_OUT','USER_UPDATED'].includes(e.detail.event)) syncCloudAccount().catch(() => {if(document.documentElement.dataset.boot !== 'loading') showToast('Hesap verileri eşitlenemedi. Yeniden dene.');});
 });
 window.addEventListener('lessogro:auth-dialog', syncVisibleAudio);
 window.addEventListener('lessogro:recovery-finished', () => {
-    syncCloudAccount({ notify: false });
+    syncCloudAccount({ notify: false }).catch(() => {});
     syncVisibleAudio();
 });
 
@@ -1941,7 +2032,7 @@ window.addEventListener('lessogro:recovery-finished', () => {
 async function continueAsGuest() {
     const b=$('auth-guest');b.disabled=true;
     try {
-        const p=await SupabaseLeague.enterGuest();loginSuccess(p.username);
+        const p=await SupabaseLeague.enterGuest();await loginSuccess(p.username);
         if(p.localGuest && p.reason==='anonymous_provider_disabled')showToast('Misafir ilerlemen bu cihazda saklanır. Bulut ligi için hesabına giriş yap.');
     } finally {b.disabled=false;}
 }

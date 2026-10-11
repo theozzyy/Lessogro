@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v43)
+/* Lessogro — Service Worker (v44)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v43';
+const CACHE = 'lessogro-v44';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -16,6 +16,7 @@ SHELL.push('studio-service.js');
 SHELL.push('test-scores.js');
 SHELL.push('mobile-ui-v42.css', 'learning-screen-v42.css');
 SHELL.push('quiz-screen-v43.css', 'maskable-192.png', 'maskable-512.png', 'favicon-16.png', 'favicon-32.png', 'favicon.ico');
+SHELL.push('boot-screen.js', 'boot-screen.css', 'account-sync.js', 'account-sync.css', 'account-history.js');
 
 self.addEventListener('install', event => {
     self.skipWaiting();
@@ -28,7 +29,7 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
     event.waitUntil(
-        caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+        caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('lessogro-') && k !== CACHE).map(k => caches.delete(k))))
             .then(() => self.clients.claim())
             .catch(() => { })
     );
@@ -42,6 +43,23 @@ self.addEventListener('fetch', event => {
     try { url = new URL(req.url); } catch (e) { return; }
 
     if (url.origin !== self.location.origin) return;
+    if(req.mode==='navigate') {
+        // Navigasyon ağı sonsuza dek beklerse HTML bile boyanamaz. Kısa
+        // zaman aşımından sonra mevcut aynı uygulama kabuğunu aç.
+        event.respondWith((async()=>{
+            const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4500);
+            try {
+                const response=await fetch(req,{signal:controller.signal});
+                if(!response.ok)throw new Error('NAVIGATION_FAILED');
+                const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put('index.html',copy)).catch(()=>{}));
+                return response;
+            } catch {
+                const cached=await caches.match('index.html');if(cached)return cached;
+                return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>Lessogro</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+            } finally {clearTimeout(timer);}
+        })());
+        return;
+    }
     const shellImage = /\/(?:mascot-owl|inkwell-pair|apple-touch-icon|icon-192|icon-512|maskable-192|maskable-512|favicon-16|favicon-32)\.png$/i.test(url.pathname);
     if (/\.(mp3|ogg|m4a|wav|mp4|webm|png|jpe?g|webp|gif|svg)$/i.test(url.pathname) && !shellImage) return;
 

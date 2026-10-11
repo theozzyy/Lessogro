@@ -11,10 +11,10 @@ const uc = (s, f = S?.q?.f) => String(s).toLocaleUpperCase(lang(f));
 const isCh = c => /^[\p{L}\p{N}]$/u.test(c);
 const prog = () => {
     try {
-        const u = me() || '_guest', scoped = KEY + '::' + u;
+        const u = economyOwner(), scoped = KEY + '::' + u;
         const saved = StudyStorage.getItem(scoped);
         if (saved) return JSON.parse(saved) || {};
-        if (u !== '_guest' && !StudyStorage.getItem(KEY + '::migrated')) {
+        if (document.documentElement.dataset.boot !== 'loading' && !cloudMode() && u !== '_guest' && !StudyStorage.getItem(KEY + '::migrated')) {
             const old = JSON.parse(StudyStorage.getItem(KEY)) || {};
             StudyStorage.setItem(scoped, JSON.stringify(old));
             StudyStorage.setItem(KEY + '::migrated', u);
@@ -23,7 +23,7 @@ const prog = () => {
     } catch (e) { }
     return {};
 };
-const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + (me() || '_guest'), JSON.stringify(p)); } catch (e) { } };
+const saveProg = p => { try { StudyStorage.setItem(KEY + '::' + economyOwner(), JSON.stringify(p)); } catch (e) { } };
 let S = null;
 let selection = { course:null, unit:'', topic:'', level:'' }, selectionChosen = false;
 let viewMode = 'path', scoredRound = null, inkOfferLessonId = '';
@@ -97,12 +97,19 @@ const MARKUP = `<div class="cz-wrap">
 <div id="cz-ad-modal" class="cz-ad-modal" role="dialog" aria-modal="true" aria-labelledby="cz-ad-title" aria-describedby="cz-ad-description" hidden><div class="cz-ad-dialog" tabindex="-1"><div class="cz-ad-heading">${coinIcon('ad')}<h2 id="cz-ad-title">Reklam simülasyonu</h2><button type="button" id="cz-ad-close" class="cz-ad-close" aria-label="Simülasyonu kapat">✕</button></div><p id="cz-ad-description">Bu bir reklam demosudur. 2,5 saniyelik simülasyonu tamamlayarak 10 Sikke kazanabilirsin. Kapatırsan veya uygulamadan ayrılırsan ödül verilmez.</p><div id="cz-ad-stage" class="cz-ad-stage"><div class="cz-ad-loader" aria-hidden="true"></div><strong id="cz-ad-countdown" role="status">+10 Sikke</strong><progress id="cz-ad-progress" max="100" value="0" aria-label="Reklam simülasyonu ilerlemesi"></progress></div><button type="button" id="cz-ad-start" class="cz-ad-start">Simülasyonu Başlat (+10 Sikke)</button></div></div>`;
 
 // ---------- Yerel Sikke cüzdanı: lig puanından bağımsız ----------
+const cloudMode = () => !!window.StudyAccount?.isCloud();
+const cloudReady = () => !cloudMode() || StudyAccount.isReady();
 function economyOwner() {
-    try { return me() || 'guest'; } catch { return 'guest'; }
+    try { return StudyAccount.owner() || me() || 'guest'; } catch { return 'guest'; }
+}
+function cloudOperation(kind,id,payload={}) {
+    return StudyAccount.operation(kind,id,payload).then(outcome => {refreshWallet();return outcome;}).catch(() => ({ok:false,reason:'connection'}));
 }
 const walletKey = owner => SIKKE.prefix + owner;
 const dailyKey = owner => DAILY_COINS.prefix + owner;
-function localRewardDay(date = new Date()) {
+function localRewardDay(date = null) {
+    if (cloudMode() && StudyAccount.snapshot()) return StudyAccount.day(date || new Date(StudyAccount.now()));
+    date ||= new Date();
     return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0')
         + '-' + String(date.getDate()).padStart(2, '0'); // UTC/toISOString kullanılmaz.
 }
@@ -127,7 +134,7 @@ function storedBalance(owner) {
     const value = rawDailyRecord(owner).walletBalance;
     return Number.isSafeInteger(value) && value >= 0 ? value : legacyBalance(owner);
 }
-const readBalance = owner => storedBalance(owner) ?? SIKKE.initial; // 0 bakiye yeniden 50 olmaz.
+const readBalance = owner => storedBalance(owner) ?? (cloudMode() ? null : SIKKE.initial); // 0 bakiye yeniden 50 olmaz.
 function readDailyRecord(owner) {
     const record = rawDailyRecord(owner), today = localRewardDay();
     const savedDay = validRewardDay(record.rewardDay) ? record.rewardDay : today;
@@ -164,13 +171,13 @@ function syncQuestionNotice() {
 function refreshWallet() {
     walletOwner = economyOwner(); walletBalance = readBalance(walletOwner);
     // Başlangıç kaydı da harcamalarla aynı kilitte yapılır; diğer sekmenin yeni bakiyesini ezmez.
-    if (storedBalance(walletOwner) === null && !walletInitialising.has(walletOwner)) {
+    if (document.documentElement.dataset.boot !== 'loading' && !cloudMode() && storedBalance(walletOwner) === null && !walletInitialising.has(walletOwner)) {
         const owner = walletOwner; walletInitialising.add(owner);
         changeWallet(owner, () => ({ delta:0 })).finally(() => walletInitialising.delete(owner));
     }
-    if (g('cz-balance')) g('cz-balance').textContent = String(walletBalance);
-    if (g('cz-resource-coins')) g('cz-resource-coins').textContent = String(walletBalance);
-    if (g('cz-quiz-coins')) g('cz-quiz-coins').textContent = String(walletBalance);
+    if (g('cz-balance')) g('cz-balance').textContent = walletBalance === null ? '—' : String(walletBalance);
+    if (g('cz-resource-coins')) g('cz-resource-coins').textContent = walletBalance === null ? '—' : String(walletBalance);
+    if (g('cz-quiz-coins')) g('cz-quiz-coins').textContent = walletBalance === null ? '—' : String(walletBalance);
     if (g('cz-watch-ad')) g('cz-watch-ad').disabled = !!adJob;
     updateHint(); refreshInk();
 }
@@ -233,6 +240,9 @@ function openResources(trigger) {
 // Bakiye ve günlük makbuz tek StudyStorage kaydına birlikte yazılır; ayrı iki yazımın
 // arasında kapanan sayfa çift ödül oluşturamaz. Eski Sikke anahtarı sayısal aynadır.
 function changeWallet(owner, operation) {
+    if(document.documentElement.dataset.boot==='loading') return Promise.resolve({ok:false,reason:'loading'});
+    // Auth hesabında bakiye yalnız sunucunun adlandırılmış atomik işlemleriyle değişir.
+    if (cloudMode()) return Promise.resolve({ok:false,reason:'cloud_required'});
     const commit = locked => {
         if (owner !== economyOwner()) return { ok:false, reason:'changed' };
         const record = readDailyRecord(owner), balance = record.walletBalance, plan = operation(balance, record);
@@ -269,7 +279,7 @@ function changeWallet(owner, operation) {
 }
 
 // ---------- Kalıcı Mürekkep: Sikke ile aynı kayıt ve aynı Web Lock ----------
-function inkState() { return StudyInk.state(readDailyRecord(economyOwner())); }
+function inkState() { return StudyInk.state(readDailyRecord(economyOwner()),cloudMode() ? StudyAccount.now() : Date.now()); }
 function inkCountdown(view) {
     if (view.full) return 'Dolu · En fazla 5 kademe';
     const seconds = Math.max(0,Math.ceil(view.remainingMs / 1000));
@@ -277,7 +287,13 @@ function inkCountdown(view) {
 }
 function refreshInk(allowSync = true) {
     if (!window.StudyInk || !g('cz-ink-header')) return;
-    const owner = economyOwner(), view = inkState();
+    const owner = economyOwner();
+    if (cloudMode() && !StudyAccount.hasCache()) {
+        for (const id of ['cz-resource-ink','cz-quiz-ink']) g(id).textContent='—/5';
+        document.querySelectorAll('#cloze-page .cz-ink-buy').forEach(button=>{button.disabled=true;});
+        return;
+    }
+    const view = inkState();
     const lost = lastInkOwner === owner && lastInkLevel !== null && view.level < lastInkLevel;
     const capsule = g('cz-resource-pill'), quizCapsule = g('cz-quiz-resources');
     g('cz-resource-ink').textContent = view.level + '/5';
@@ -307,8 +323,8 @@ function refreshInk(allowSync = true) {
     });
     lastInkOwner = owner; lastInkLevel = view.level;
     document.querySelectorAll('#cloze-page .cz-ink-buy').forEach(button => {
-        button.disabled = inkBuyBusy || view.full || !navigator.locks?.request || !!S?.practice;
-        button.title = view.full ? 'Mürekkep zaten 5/5.' : !navigator.locks?.request ? 'Güvenli satın alma bu tarayıcıda desteklenmiyor. Ücretsiz alıştırma yapabilirsin.'
+        button.disabled = inkBuyBusy || view.full || (!cloudMode() && !navigator.locks?.request) || !cloudReady() || !!S?.practice;
+        button.title = view.full ? 'Mürekkep zaten 5/5.' : !cloudMode() && !navigator.locks?.request ? 'Güvenli satın alma bu tarayıcıda desteklenmiyor. Ücretsiz alıştırma yapabilirsin.'
             : readBalance(owner) < StudyInk.COST ? 'Bir kademe için 30 Sikke gerekir. Beklemek veya ücretsiz alıştırma yapmak da mümkün.' : 'Onayından sonra 30 Sikke ile yalnızca bir kademe eklenir.';
     });
     g('cz-ink-pause-timer').textContent = inkCountdown(view);
@@ -316,13 +332,14 @@ function refreshInk(allowSync = true) {
     resume.textContent = S && !S.practice && !S.ended ? 'Aynı Teste Devam Et' : 'Teste Başla';
     g('cz-ink-pause').querySelector('.cz-inkwell').classList.toggle('is-empty',view.level === 0);
     if (view.level === 0 && S && S.economyOwner === owner && S.user === me() && !S.practice && !S.ended && viewMode === 'quiz') pauseScored('empty',S);
-    if (allowSync && view.needsCommit && !inkSyncJob && navigator.locks?.request) syncInk();
+    if (allowSync && view.needsCommit && !inkSyncJob && cloudReady() && (cloudMode() || navigator.locks?.request)) syncInk();
 }
 function syncInk() {
-    if (inkSyncJob || !window.StudyInk) return inkSyncJob || Promise.resolve(null);
+    if(document.documentElement.dataset.boot==='loading' && !StudyAccount.isReady())return Promise.resolve(null);
+    if (inkSyncJob || !window.StudyInk || (cloudMode() && !StudyAccount.hasCache())) return inkSyncJob || Promise.resolve(null);
     const owner = economyOwner();
-    const job = changeWallet(owner,(_balance,record) => StudyInk.regenerate(record)); inkSyncJob = job;
-    job.finally(() => { if (inkSyncJob === job) inkSyncJob = null; refreshInk(false); });
+    const job = cloudMode() ? StudyAccount.sync().then(() => ({ok:true})) : changeWallet(owner,(_balance,record) => StudyInk.regenerate(record)); inkSyncJob = job;
+    job.catch(() => {}).finally(() => { if (inkSyncJob === job) inkSyncJob = null; refreshInk(false); });
     return job;
 }
 function startInkClock() {
@@ -333,6 +350,7 @@ function startInkClock() {
 }
 function scoreReady() {
     if (!S || S.practice) return !!S;
+    if (!cloudReady()) {economyNotice('Hesap eşitleniyor. Bağlantı gelene kadar ücretsiz alıştırma yapabilirsin.',5000);return false;}
     if (S.paused || S.q?.inkPending || inkState().level < 1) {
         pauseScored(S.q?.inkPending ? 'pending' : 'empty',S); return false;
     }
@@ -349,7 +367,7 @@ function renderInkPause() {
         : 'Her yanlış soru yalnızca bir kademe tüketir. Testin, cevapların ve kazandığın doğru cevaplar korunuyor. Mürekkep 30 dakikada bir yenilenir; satın almak zorunda değilsin.';
     if (!round) g('cz-ink-pause-description').textContent = 'Puanlı bir teste başlamak için en az bir kademe gerekir; başlangıçta Mürekkep harcanmaz. Kayıtlı testin varsa korunur. 30 dakikalık yenilenmeyi bekleyebilir veya ücretsiz alıştırma yapabilirsin.';
     if (offered) g('cz-ink-pause-description').textContent = offered.course + ' · ' + offered.title + ' için Mürekkep bekleniyor. Kayıtlı diğer testin korunur; Mürekkep hazır olduğunda seçtiğin ders açılır. Ücretsiz alıştırma yapabilirsin.';
-    else if (view.level > 0 && !round.q?.inkPending) g('cz-ink-pause-description').textContent = 'Mürekkebin hazır. Cevapların ve tur puanın korunuyor; Aynı Teste Devam Et ile kaldığın yerden sürdürebilirsin.';
+    else if (view.level > 0 && !round?.q?.inkPending) g('cz-ink-pause-description').textContent = 'Mürekkebin hazır. Cevapların ve tur puanın korunuyor; Aynı Teste Devam Et ile kaldığın yerden sürdürebilirsin.';
     const checkpoint = g('cz-ink-checkpoint'); checkpoint.hidden = !round;
     if (round) checkpoint.textContent = 'Yanıtlanan: ' + Math.min(TOTAL,round.done + (round.q?.feedback ? 1 : 0)) + '/5 · Korunan tur puanı: ' + calcPoints(round.first,round.retryOk,round.total) + '/100 (test bitince kaydedilir).';
     const feedback = g('cz-ink-answerfeedback'), q = round?.q;
@@ -371,7 +389,7 @@ async function consumeWrongInk(round,q) {
     q.inkPending = true; q.inkBusy = true; persistDraft(false,round);
     let outcome;
     try {
-        outcome = await changeWallet(round.economyOwner,(_balance,record) => StudyInk.consume(record,round.clientId,q.f.key));
+        outcome = cloudMode() ? await cloudOperation('ink_consume','ink:' + round.clientId + ':' + q.f.key,{roundId:round.clientId,questionKey:q.f.key}) : await changeWallet(round.economyOwner,(_balance,record) => StudyInk.consume(record,round.clientId,q.f.key));
     } catch (_) { outcome = {ok:false,reason:'storage'}; }
     q.inkBusy = false;
     if (round.economyOwner !== economyOwner() || round.user !== me()) return;
@@ -454,7 +472,8 @@ function buyInk() {
     const owner = economyOwner(), view = inkState();
     if (view.full) return economyNotice('Mürekkep zaten 5/5.',4000);
     if (readBalance(owner) < StudyInk.COST) return economyNotice('Bir kademe için 30 Sikke gerekir. Bekleyebilir veya ücretsiz alıştırma yapabilirsin.',6000);
-    if (!navigator.locks?.request) return economyNotice('Güvenli satın alma bu tarayıcıda desteklenmiyor. Ücretsiz alıştırma yapabilirsin.',6000);
+    if (!cloudReady()) return economyNotice('Hesap eşitlenemedi. Bağlantı gelene kadar ücretsiz alıştırma yapabilirsin.',5000);
+    if (!cloudMode() && !navigator.locks?.request) return economyNotice('Güvenli satın alma bu tarayıcıda desteklenmiyor. Ücretsiz alıştırma yapabilirsin.',6000);
     inkBuyBusy = true;
     const transactionId = crypto.randomUUID?.() || 'ink-' + Date.now() + '-' + Math.random().toString(36).slice(2);
     const wrap = document.createElement('div'); wrap.className = 'ask-overlay';
@@ -477,7 +496,7 @@ function buyInk() {
         if (job.confirmed || inkBuyConfirmation !== job || owner !== economyOwner()) return;
         job.confirmed = true; wrap.querySelectorAll('button').forEach(button => {button.disabled = true;}); closeInkPurchase(true);
         try {
-            const outcome = await changeWallet(owner,(balance,record) => StudyInk.purchase(balance,record,transactionId));
+            const outcome = cloudMode() ? await cloudOperation('ink_purchase','purchase:' + transactionId,{transactionId}) : await changeWallet(owner,(balance,record) => StudyInk.purchase(balance,record,transactionId));
             if (owner !== economyOwner()) return;
             const reason = outcome.result?.reason;
             if (outcome.ok && (reason === 'purchased' || reason === 'duplicate')) {
@@ -492,7 +511,7 @@ function buyInk() {
 // ---------- Sınırlı günlük ödüller: cüzdanla aynı kilit ve aynı atomik kayıt ----------
 function dailySessionReady() {
     const setup = g('setup-page');
-    return !document.hidden && (!setup || setup.style.display === 'none');
+    return document.documentElement.dataset.boot!=='loading' && !document.hidden && (!setup || setup.style.display === 'none');
 }
 function hideLoginRewardNotice() {
     clearTimeout(loginNoticeTimer);
@@ -517,6 +536,17 @@ function showLoginRewardNotice() {
     loginNoticeTimer = setTimeout(hideLoginRewardNotice, 2000);
 }
 function claimDailyLogin() {
+    if (cloudMode()) {
+        if (!StudyAccount.isReady() || !dailySessionReady()) return Promise.resolve({ok:false,reason:'loading'});
+        const day=StudyAccount.day(),owner=economyOwner();
+        if(StudyAccount.snapshot()?.daily?.lastLoginDate>=day)return Promise.resolve({ok:true,result:{coins:0,reason:'claimed'}});
+        if(loginRewardJobs.has(owner))return loginRewardJobs.get(owner);
+        const job=cloudOperation('login','login:' + day,{day}).then(outcome=>{
+            if(owner===economyOwner() && dailySessionReady() && outcome.ok && outcome.result?.coins>0){showLoginRewardNotice();sfx('coin');}
+            return outcome;
+        }).finally(()=>{if(loginRewardJobs.get(owner)===job)loginRewardJobs.delete(owner);});
+        loginRewardJobs.set(owner,job);return job;
+    }
     if (!dailySessionReady()) return Promise.resolve({ ok:false, reason:'inactive' });
     const owner = economyOwner();
     if (loginRewardJobs.has(owner)) return loginRewardJobs.get(owner);
@@ -539,6 +569,14 @@ function claimDailyLogin() {
 function scheduleDailyBoundary() {
     clearTimeout(dailyBoundaryTimer);
     if (document.hidden) return;
+    if (cloudMode()) {
+        // Hesabın saat dilimi cihaz değişince değişmez; en yakın gün sınırını bul.
+        const now=StudyAccount.now(),today=StudyAccount.day(new Date(now));
+        let low=now,high=now+27*60*60*1000;
+        while(high-low>1000){const mid=Math.floor((low+high)/2);if(StudyAccount.day(new Date(mid))===today)low=mid;else high=mid;}
+        dailyBoundaryTimer=setTimeout(()=>{StudyAccount.sync().then(checkDailyAccess).catch(()=>scheduleDailyBoundary());},Math.max(100,high-now+100));
+        return;
+    }
     const midnight = new Date(); midnight.setHours(24, 0, 0, 100);
     dailyBoundaryTimer = setTimeout(() => {
         claimDailyLogin(); scheduleDailyBoundary();
@@ -550,6 +588,16 @@ function checkDailyAccess() {
     Promise.resolve().then(() => claimDailyLogin());
 }
 function awardTestCoins(round, points) {
+    if (cloudMode() && !round.practice) {
+        if (round.coinRewardJob) return round.coinRewardJob;
+        round.coinRewardJob = cloudOperation('test_complete','test:' + round.clientId,{
+            username:round.user,clientId:round.clientId,testId:round.testId,points,
+            first:round.first,retry:round.retryOk,total:round.total,week:round.scoreWeek || null,completedAt:round.completedAt,
+            legacyClientIds:round.legacyClientIds || [],lessonId:round.lessonId,course:round.category,
+            questions:round.questions.map(q=>({key:q.f.key,kind:q.kind,status:q.status,attempts:q.attempts,lastAnswer:q.lastAnswer || ''}))
+        });
+        return round.coinRewardJob;
+    }
     if (round.practice) return Promise.resolve({ok:false,reason:'practice'});
     if (round.coinRewardJob) return round.coinRewardJob;
     const owner = round.economyOwner;
@@ -576,8 +624,10 @@ function awardTestCoins(round, points) {
 }
 function renderCoinReward(round, outcome, line) {
     if (S !== round || !line?.isConnected || round.economyOwner !== economyOwner()) return;
+    if (cloudMode() && outcome?.pending) {line.textContent='Test geçmişi ve Sikke ödülü eşitleme kuyruğunda; bağlantı gelince bir kez kaydedilecek.';return;}
     if (!outcome.ok) {
         line.textContent = outcome.reason === 'changed' ? '' : 'Sikke ödülü şu anda kaydedilemedi; bakiyen değişmedi.';
+        if(cloudMode() && !outcome.pending){const retry=document.createElement('button');retry.type='button';retry.className='cz-ghost2';retry.textContent='Hesap kaydını yeniden dene';retry.onclick=()=>retryCompletedScore(round);line.append(retry);}
         return;
     }
     const reward = outcome.result;
@@ -605,7 +655,7 @@ function updateHint() {
     const btn = g('cz-hint-btn'); if (!btn) return;
     g('cz-hint-cost').textContent = SIKKE.hint + ' Sikke';
     const q = S?.q, candidates = availableHint(q);
-    const playable = !!S && !S.practice && !S.paused && viewMode === 'quiz' && !S.locked && !S.ended;
+    const playable = cloudReady() && !!S && !S.practice && !S.paused && viewMode === 'quiz' && !S.locked && !S.ended;
     const enoughSlots = q?.kind === 'mc' ? candidates.length >= 2 : candidates.length > 0;
     btn.disabled = !playable || !!adJob || hintBusy || !!q?.hintUsed || !enoughSlots || walletBalance < SIKKE.hint;
     g('cz-low-balance').hidden = !playable || !!q?.hintUsed || walletBalance >= SIKKE.hint;
@@ -634,6 +684,7 @@ function restoreHint(q) {
     updateCheckButton();
 }
 async function useHint() {
+    if (cloudMode()) return useCloudHint();
     if (!active() || S.practice || !scoreReady() || S.locked || S.ended || hintBusy || adJob || S.q.hintUsed) return;
     const round = S, q = S.q, owner = economyOwner();
     hintBusy = true; updateHint();
@@ -664,6 +715,25 @@ async function useHint() {
     } finally { hintBusy = false; refreshWallet(); }
 }
 
+async function useCloudHint() {
+    if (!active() || !cloudReady() || S.practice || !scoreReady() || S.locked || S.ended || hintBusy || adJob || S.q.hintUsed) return;
+    const round=S,q=S.q,owner=economyOwner(),candidates=availableHint(q);
+    if (walletBalance < SIKKE.hint || !candidates.length || (q.kind==='mc' && candidates.length<2)) return;
+    q.hintRequest ||= shuffle(candidates.slice()).slice(0,2); persistDraft();
+    hintBusy=true;updateHint();
+    try {
+        const outcome=await cloudOperation('hint','hint:' + round.clientId + ':' + q.f.key,{roundId:round.clientId,questionKey:q.f.key,kind:q.kind,positions:q.hintRequest});
+        if (S!==round || S.q!==q || owner!==economyOwner()) return;
+        if (outcome.ok) {
+            const positions=outcome.result?.positions || q.hintRequest;
+            q.hintUsed=true;
+            if(q.kind==='mc')q.eliminatedIndices=positions;else q.hintPositions=positions;
+            restoreHint(q);if(q.kind==='cloze')paint();persistDraft();sfx('coin');sfx('hint');
+            economyNotice('İpucu uygulandı. −' + SIKKE.hint + ' Sikke.',5000);
+        } else economyNotice(outcome.reason==='insufficient' ? 'Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.' : 'İpucu kaydı bekliyor. Aynı soruda tekrar deneyebilirsin.',5000);
+    } finally {hintBusy=false;refreshWallet();}
+}
+
 // ---------- Mock ödüllü reklam: gerçek reklam SDK'sı çağrılmaz ----------
 function closeAd(restoreFocus = true) {
     const job = adJob; if (!job) return;
@@ -676,7 +746,7 @@ function closeAd(restoreFocus = true) {
 function openAd() {
     if (S?.practice || adJob || !g('cloze-page').classList.contains('active') || document.hidden) return;
     g('cz-input').blur();
-    adJob = { owner:economyOwner(), running:false, credited:false, focus:document.activeElement, inert:[] };
+    adJob = { owner:economyOwner(), adId:crypto.randomUUID?.() || 'ad-' + Date.now() + '-' + Math.random().toString(36).slice(2), running:false, credited:false, focus:document.activeElement, inert:[] };
     [g('cloze-page').querySelector('.cz-wrap'), document.querySelector('.bottom-nav')].filter(Boolean).forEach(node => {
         adJob.inert.push([node, node.inert]); node.inert = true;
     });
@@ -685,10 +755,17 @@ function openAd() {
     g('cz-ad-countdown').textContent = '+10 Sikke'; g('cz-ad-progress').value = 0;
     refreshWallet(); startAd(); g('cz-ad-close').focus({ preventScroll:true });
 }
-function startAd() {
+async function startAd() {
     const job = adJob;
     if (S?.practice || !job || job.running || job.owner !== economyOwner() || document.hidden) return;
-    job.running = true; job.started = performance.now();
+    job.running = true;
+    if (cloudMode()) {
+        g('cz-ad-start').disabled=true;g('cz-ad-start').textContent='Simülasyon hazırlanıyor…';
+        const reservation=await cloudOperation('ad_start','ad-start:' + job.adId,{adId:job.adId});
+        if(adJob!==job)return;
+        if(!reservation.ok){closeAd();economyNotice('Reklam ödülü için bağlantı gerekiyor. Ücretsiz alıştırma yapabilirsin.',5000);return;}
+    }
+    job.started = performance.now();
     g('cz-ad-start').disabled = true; g('cz-ad-start').textContent = 'Simülasyon oynatılıyor…';
     g('cz-ad-modal').classList.add('is-running');
     const tick = () => {
@@ -702,7 +779,7 @@ function startAd() {
         if (adJob !== job || job.credited || document.hidden) return;
         clearInterval(job.tick); g('cz-ad-progress').value = 100;
         g('cz-ad-countdown').textContent = 'Tamamlandı';
-        const outcome = await changeWallet(job.owner, () => {
+        const outcome = cloudMode() ? await cloudOperation('ad_claim','ad-claim:' + job.adId,{adId:job.adId}) : await changeWallet(job.owner, () => {
             if (adJob !== job || job.credited || document.hidden || !g('cloze-page').classList.contains('active')) return null;
             return { delta:SIKKE.reward, apply:() => { job.credited = true; } };
         });
@@ -1324,10 +1401,10 @@ function persistDraft(force = false, round = S) {
     }
     if (round.q && round === S) { round.q.draftChars = round.chars.slice(); round.q.answerText = round.answerText || ''; }
     const questions = round.questions.map(q => ({ key:q.f.key, kind:q.kind, retried:q.retried, feedback:q.feedback,
-        hintUsed:q.hintUsed, hintPositions:q.hintPositions, eliminatedIndices:q.eliminatedIndices,
+        hintUsed:q.hintUsed, hintRequest:q.hintRequest || null, hintPositions:q.hintPositions, eliminatedIndices:q.eliminatedIndices,
         opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '',
         draftChars:q.draftChars || [], answerText:q.answerText || '', selectedIndex:Number.isInteger(q.selectedIndex) ? q.selectedIndex : -1, inkCharged:!!q.inkCharged, inkPending:!!q.inkPending }));
-    const data = { version:1, clientId:round.clientId, testId:round.testId, legacyClientIds:round.legacyClientIds, scoreOwnerId:round.scoreOwnerId, user:round.user, economyOwner:round.economyOwner,
+    const data = { version:1, clientId:round.clientId, testId:round.testId, scoreWeek:round.scoreWeek, completedAt:round.completedAt, legacyClientIds:round.legacyClientIds, scoreOwnerId:round.scoreOwnerId, user:round.user, economyOwner:round.economyOwner,
         selection:round.practice ? null : lessonContext(StudyLessons.getLesson(round.lessonId),round.selection),
         lessonId:round.lessonId, done:round.done, first:round.first, retryOk:round.retryOk, combo:round.combo, completionPending:round.ended || round.done === TOTAL, paused:!!round.paused, pauseReason:round.pauseReason || '', practice:!!round.practice, questions };
     try { StudyStorage.setItem(round.practice ? PRACTICE_DRAFT_KEY + round.economyOwner : draftKey(round.economyOwner), JSON.stringify(data)); } catch (_) { }
@@ -1337,6 +1414,7 @@ function readDraft() {
         const draft = JSON.parse(StudyStorage.getItem(draftKey()) || 'null');
         const lesson = draft && StudyLessons.getLesson(draft.lessonId);
         if (!lesson || draft.practice || draft.version !== 1 || draft.user !== me() || draft.economyOwner !== economyOwner()
+            || (draft.scoreWeek != null && (!/^\d{4}-\d{2}-\d{2}$/.test(draft.scoreWeek) || !Number.isFinite(Date.parse(draft.scoreWeek+'T00:00:00Z')) || new Date(draft.scoreWeek+'T00:00:00Z').toISOString().slice(0,10)!==draft.scoreWeek))
             || (draft.testId && draft.testId !== StudyTestScores.forLesson(lesson))
             || typeof draft.clientId !== 'string' || !Array.isArray(draft.questions) || draft.questions.length !== TOTAL
             || new Set(draft.questions.map(q => q.key)).size !== TOTAL
@@ -1345,6 +1423,7 @@ function readDraft() {
             || draft.questions.some(q => !lesson.factKeys.includes(q.key) || !['cloze','mc'].includes(q.kind)
                 || !Array.isArray(q.attempts) || q.attempts.length > 2 || q.attempts.some(a => !a || typeof a.answer !== 'string')
                 || !Array.isArray(q.hintPositions) || q.hintPositions.length > 2
+                || (q.hintRequest != null && (!Array.isArray(q.hintRequest) || q.hintRequest.length>2 || q.hintRequest.some(i=>!Number.isInteger(i) || i<0 || i>(q.kind==='mc'?3:63))))
                 || q.hintPositions.some(index => !Number.isInteger(index) || index < 0 || index >= [...lesson.facts.find(f => f.key === q.key).blank].length)
                 || !Array.isArray(q.eliminatedIndices) || q.eliminatedIndices.length > 2
                 || q.eliminatedIndices.some(index => !Number.isInteger(index) || index < 0 || index > 3)
@@ -1416,13 +1495,14 @@ function buildRound(lesson, questions, base = {}) {
     },{}) : { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
     return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
         user:me(), economyOwner:economyOwner(), category:base.practice ? 'Karma alıştırma' : lesson.course, lessonId:base.practice ? null : lesson.id,
-        testId:base.practice ? null : StudyTestScores.forLesson(lesson), scoreOwnerId:base.scoreOwnerId || SupabaseLeague.identity()?.ownerId || null,
+        testId:base.practice ? null : StudyTestScores.forLesson(lesson), scoreWeek:base.scoreWeek || null, completedAt:Number.isSafeInteger(base.completedAt)?base.completedAt:null, scoreOwnerId:base.scoreOwnerId || SupabaseLeague.identity()?.ownerId || null,
         legacyClientIds:Array.isArray(base.legacyClientIds) ? base.legacyClientIds.filter(id => typeof id === 'string' && id.length >= 6 && id.length <= 128).slice(-256) : null,
         selection:base.practice ? null : lessonContext(lesson,base.selection || selection), courseStats, questions, queue:questions.slice(base.done || 0), total:TOTAL,
         done:base.done || 0, first:base.first || 0, retryOk:base.retryOk || 0, combo:base.combo || 0,
         ended:false, practice:!!base.practice, paused:!!base.paused, pauseReason:base.pauseReason || '', ids:questions.map(q => q.f.key), chars:[], boxes:[], optBtns:[] };
 }
 function start(lesson) {
+    if (cloudMode() && !cloudReady()) return economyNotice('Hesap eşitlenemedi. Kaynak panelinden ücretsiz alıştırma yapabilir veya bağlantıyı yeniden deneyebilirsin.',5000);
     if (!lesson?.id) lesson = S?.lessonId ? StudyLessons.getLesson(S.lessonId) : null;
     if (!lesson || StudyLessons.state(lesson, prog()) === 'locked') return;
     const draft = readDraft();
@@ -1644,7 +1724,7 @@ function clozeReady() {
 function updateCheckButton() {
     const q = S?.q, selected = S?.optBtns?.[q?.selectedIndex];
     const ready = q?.kind === 'mc' ? !!selected && !selected.disabled && !selected.hidden : clozeReady();
-    g('cz-check').disabled = !q || !active() || S.locked || !!adJob || !ready;
+    g('cz-check').disabled = !q || !active() || (!S.practice && !cloudReady()) || S.locked || !!adJob || !ready;
 }
 function syncChoiceSelection() {
     if (S?.q?.kind !== 'mc') return;
@@ -1801,7 +1881,7 @@ function markScoreDurable(round,outcome) {
 function sendCompletedScore(round,line=g('cz-rank')) {
     if(round.scoreSending)return round.scoreSending;
     round.scoreSending=backendLeague.saveScore(round.pts,{username:round.user,clientId:round.clientId,testId:round.testId,
-        legacyClientIds:round.legacyClientIds,ownerId:round.scoreOwnerId || undefined,
+        legacyClientIds:round.legacyClientIds,ownerId:round.scoreOwnerId || undefined,week:round.scoreWeek,
         round:{first:round.first,retry:round.retryOk,total:TOTAL},onQueued:outcome=>markScoreDurable(round,outcome)
     }).then(result=>{
         markScoreDurable(round,result);
@@ -1818,10 +1898,18 @@ function sendCompletedScore(round,line=g('cz-rank')) {
     return round.scoreSending;
 }
 function retryCompletedScore(round) {
-    if(S!==round || !round.ended || round.practice || !round.coinsSettled || round.scoreSending
+    if(S!==round || !round.ended || round.practice || round.scoreSending
         || round.user!==me() || round.economyOwner!==economyOwner())return;
     round.finalizing=true;
-    sendCompletedScore(round).finally(()=>{if(!round.scoreDurable)round.finalizing=false;});
+    if(cloudMode() && !round.coinsSettled) {
+        round.coinRewardJob=null;
+        awardTestCoins(round,round.pts).then(outcome=>{
+            renderCoinReward(round,outcome,g('cz-coin-reward'));
+            round.coinsSettled=!!outcome.ok || !!(outcome.pending && outcome.persistent);
+            if(round.coinsSettled && round.scoreDurable)clearCompletedScoreDraft(round);
+        }).finally(()=>{round.finalizing=false;});
+    }
+    sendCompletedScore(round).finally(()=>{if(!round.scoreDurable || !round.coinsSettled)round.finalizing=false;});
 }
 
 function ring(p) {
@@ -1871,6 +1959,9 @@ async function finish() {
     if (!lesson || S.testId !== StudyTestScores.forLesson(lesson)) return;
     // İsteğin yardımcı eski makbuz listesi, yeniden açılan aynı taslakta değişmez.
     if (!Array.isArray(S.legacyClientIds)) S.legacyClientIds = StudyTestScores.legacyReceipts(lesson.id,S.user,S.clientId);
+    // Lig ve hesap işlemi aynı değişmez haftayı/makbuzu kullanır.
+    S.scoreWeek ||= (()=>{const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(cloudMode()?StudyAccount.now():Date.now()));const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));const d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10);})();
+    S.completedAt ||= cloudMode()?StudyAccount.now():Date.now();
     S.ended = true; S.finalizing = true; persistDraft(true); updateHint(); setView('result');
     g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full'); g('cz-step').textContent = '5 / 5';
     const e = g('cz-end'); e.innerHTML = '<p>Test sonucun kaydediliyor…</p>';
@@ -1923,22 +2014,28 @@ ${reviewAnswers(S)}<div class="cz-result-actions">${following ? '<button type="b
     g('cz-backpath').onclick = showPath; g('cz-showboard').onclick = () => showTab('board'); g('cz-home').onclick = () => switchTab('reels');
     mood('happy'); sfx('win');
     const coinLine = g('cz-coin-reward');
-    const coinJob = awardTestCoins(completedRound,pts).then(outcome => renderCoinReward(completedRound,outcome,coinLine))
+    const coinJob = awardTestCoins(completedRound,pts).then(outcome => {renderCoinReward(completedRound,outcome,coinLine);return outcome;})
         .catch(() => renderCoinReward(completedRound,{ok:false,reason:'storage'},coinLine));
     const scoreJob = sendCompletedScore(completedRound);
-    const settleCoins = () => {
-        completedRound.coinsSettled=true;
-        if(completedRound.scoreDurable) {completedRound.finalizing=false;clearCompletedScoreDraft(completedRound);}
+    const settleCoins = outcome => {
+        completedRound.coinsSettled=!cloudMode() || !!outcome?.ok || !!(outcome?.pending && outcome?.persistent);
+        if(completedRound.scoreDurable && completedRound.coinsSettled) {completedRound.finalizing=false;clearCompletedScoreDraft(completedRound);}
     };
     coinJob.then(settleCoins,settleCoins);
     // Web Lock beklenirken tamamlanma taslağı korunur. Yeni tur, cüzdan ve
     // kalıcı skor kuyruğu işlemleri sonuçlandıktan sonra açılabilir; ağ beklenmez.
     Promise.allSettled([coinJob,scoreJob]).then(() => {
         completedRound.finalizing = false;
-        if(completedRound.scoreDurable)clearCompletedScoreDraft(completedRound);
+        if(completedRound.scoreDurable && completedRound.coinsSettled)clearCompletedScoreDraft(completedRound);
     });
 }
 
+// Sunucu snapshot'ı yerel görünümü yeniler; eski hesabın işlem yanıtı uygulanmaz.
+window.addEventListener('lessogro:account-data',event=>{
+    if(event.detail?.ownerId!==economyOwner())return;
+    refreshWallet();updateCheckButton();
+    if(viewMode==='path'){updateSelectionSummary();renderPath();}
+});
 // ---------- Supabase lig ve genel sıralama ----------
 let boardBusy=false,boardAgain=false,boardScope='league',liveStop=null,liveState='CLOSED',refreshTimer=0,pollTimer=0;
 window.addEventListener('lessogro:score-saved',event=>{
@@ -2010,6 +2107,11 @@ window.addEventListener('lessogro:account-ready',()=>{
     syncInk();refreshInk(false);flushPending();if(boardVisible())loadBoard(true);
     if(viewMode === 'path') {updateSelectionSummary();renderPath();}
 });
+window.addEventListener('lessogro:boot-finished',()=>{refreshWallet();syncInk();checkDailyAccess();});
+window.addEventListener('lessogro:account-status',()=>{
+    if(g('cloze-page')){refreshWallet();updateCheckButton();}
+    if(cloudMode() && StudyAccount.isReady() && !(StudyAccount.snapshot()?.daily?.lastLoginDate>=StudyAccount.day()))checkDailyAccess();
+});
 document.addEventListener('visibilitychange',()=>{
     if(document.hidden){persistDraft();closeResources(false);closeAd(false);closeInkPurchase();clearInterval(inkTimer);stopLiveBoard();clearTimeout(dailyBoundaryTimer);hideLoginRewardNotice();}
     else {refreshWallet();syncInk();if(g('cloze-page')?.classList.contains('active'))startInkClock();checkDailyAccess();if(boardVisible())loadBoard(true);}
@@ -2025,7 +2127,7 @@ window.addEventListener('storage',event=>{
             if (!S.ended && !S.finalizing) {S = null;scoredRound = null;closeDrawer();showPath();}
         }
     }
-    if ((event.key === null || event.key === KEY + '::' + (me() || '_guest') || event.key === draftKey()) && viewMode === 'path') {
+    if ((event.key === null || event.key === KEY + '::' + economyOwner() || event.key === draftKey()) && viewMode === 'path') {
         updateSelectionSummary(); renderPath();
     }
 });

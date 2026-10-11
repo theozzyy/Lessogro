@@ -113,7 +113,7 @@
         return client;
     }
     async function requireUser() {
-        const c=await getClient(), {data,error:e}=await c.auth.getSession();if(e)throw e;
+        const c=await getClient(), {data,error:e}=await startupSession(c);if(e)throw e;
         if(!data.session?.user)throw error('AUTH_REQUIRED','Bulut hesabına giriş yapmalısın.');
         return {c,user:data.session.user};
     }
@@ -154,8 +154,27 @@
         }
         return {profile:await myProfile(true)};
     }
+    async function startupSession(c) {
+        let timer;
+        try {return await Promise.race([c.auth.getSession(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(error('AUTH_LOAD_TIMEOUT','Oturum kontrolü zaman aşımına uğradı. Yeniden dene.')),15000);})]);}
+        finally {clearTimeout(timer);}
+    }
     async function restore() {
-        const c=await getClient(), {data,error:e}=await c.auth.getSession();if(e)throw e;
+        if(recoveryPending)return null;
+        function offlineProfile() {
+            const cached=cachedIdentity(),saved=read(AUTH_STORAGE),user=saved?.user || saved?.currentSession?.user;
+            if(cached?.ownerId && user?.id===cached.ownerId && !user.is_anonymous && /^[a-z0-9_]{3,20}$/.test(cached.username || '')) {
+                // Yalnız daha önce aynı Auth UID ile saklanan görünüm. Hesap
+                // modülü bunu salt okunur tutar; sunucu izni olarak kullanmaz.
+                profile={...cached,pending:true,offline:true};return profile;
+            }
+            return read(GUEST);
+        }
+        if(!navigator.onLine){const cached=offlineProfile();if(cached)return cached;}
+        let c,session;
+        try {c=await getClient();session=await startupSession(c);if(session.error)throw session.error;}
+        catch(e){if(softError(e)){const cached=offlineProfile();if(cached)return cached;}throw e;}
+        const data=session.data;
         // Recovery tamamlanmadan lig profili oluşturma / normal giriş ekranına geçme.
         if(recoveryPending)return null;
         if(!data.session){profile=null;try{StudyStorage.removeItem(AUTH_CACHE);}catch{}return read(GUEST);}
@@ -320,7 +339,7 @@
         if(/password/i.test(text))return 'Şifre en az 8 karakter olmalı; proje şifre kurallarını da karşılamalı.';
         return 'Bulut bağlantısı kurulamadı. İnternetini kontrol edip yeniden dene.';
     }
-    const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId}:read(GUEST) || cachedIdentity();
+    const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId,offline:!!profile.offline}:read(GUEST) || cachedIdentity();
     window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,getTestBest,currentWeek,enterGuest,flushScores,
         subscribeLeaderboard,signUp,signIn,restore,signOut,message,authMessage,
         identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery,ensureAnonymousSession};
