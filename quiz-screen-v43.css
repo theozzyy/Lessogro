@@ -1,0 +1,523 @@
+/* Lessogro v43 — question screen only.
+   Existing answer/ink animations, navigation, learning path and resource rules
+   stay owned by their original components. This layer is loaded last. */
+#cloze-page .cz-wrap[data-solving="true"] {
+    --quiz-canvas: #090c0e;
+    --quiz-surface: #14181c;
+    --quiz-field: #22262b;
+    --quiz-edge: #343a41;
+    --quiz-text: #f4f4f5;
+    --quiz-muted: #b1b6c0;
+    --quiz-gold: #f6cd53;
+    --quiz-gold-edge: #8e7437;
+    --quiz-gold-soft: #262217;
+    --quiz-green: #299563;
+    --quiz-green-edge: #4db984;
+    background: var(--quiz-canvas);
+    color: var(--quiz-text);
+}
+:root[data-theme="light"] #cloze-page .cz-wrap[data-solving="true"] {
+    --quiz-canvas: #ffffff;
+    --quiz-surface: #f5f6f7;
+    --quiz-field: #ffffff;
+    --quiz-edge: #cbd0d7;
+    --quiz-text: #18181b;
+    --quiz-muted: #52525b;
+    --quiz-gold: #946008;
+    --quiz-gold-edge: #b88a2d;
+    --quiz-gold-soft: #fff8e7;
+    --quiz-green: #187949;
+    --quiz-green-edge: #166c40;
+}
+
+/* The top bar stays outside the scrollable question region. The old supplied
+   inkwell sprite is reused without changing its image, crop or loss animation. */
+#cloze-page .cz-wrap[data-solving="true"] #cz-test-top {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 12px 12px 10px;
+    border-bottom: 1px solid var(--quiz-edge);
+    background: var(--quiz-canvas);
+}
+#cloze-page .cz-wrap[data-solving="true"] #cz-close {
+    display: inline-flex;
+    flex: 0 0 44px;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--quiz-edge);
+    border-radius: 50%;
+    background: var(--quiz-field);
+    color: var(--quiz-text);
+    touch-action: manipulation;
+}
+#cloze-page .cz-wrap[data-solving="true"] #cz-close :is(.ico, svg) {
+    width: 23px;
+    height: 23px;
+    pointer-events: none;
+}
+#cloze-page .cz-wrap[data-solving="true"] .cz-test-heading {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    color: var(--quiz-text);
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.3;
+    text-align: center;
+}
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 7px 9px;
+    border: 1px solid var(--quiz-gold-edge);
+    border-radius: 18px;
+    background: var(--quiz-canvas);
+    color: var(--quiz-text);
+    font: inherit;
+    font-size: 17px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources :is(.cz-resource-coins, .cz-resource-ink) {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+}
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-coins { color: var(--quiz-gold); }
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources strong { white-space: nowrap; }
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources .cz-coin { width: 26px; height: 24px; }
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources .cz-inkwell { flex-basis: 28px; width: 28px; height: 28px; }
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources .cz-resource-divider {
+    flex: 0 0 1px;
+    width: 1px;
+    height: 24px;
+    background: var(--quiz-edge);
+}
+#cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources.is-losing .cz-inkwell {
+    animation: czInkLoss .7s ease-in-out;
+}
+#cloze-page .cz-wrap[data-solving="true"] :is(#cz-close, #cz-quiz-resources):focus-visible {
+    outline: 2px solid var(--quiz-gold);
+    outline-offset: 3px;
+}
+
+/* Actual 1–5 question state remains separate from the persistent ink balance. */
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="paused"], [data-test-view="result"]) {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    background: var(--quiz-canvas);
+}
+/* The same wallet/ad controls become visible in the resource sheet when moved
+   there; their home position must not add a second balance/banner to the quiz. */
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="paused"], [data-test-view="result"]) > #cz-economy {
+    display: none;
+}
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="paused"], [data-test-view="result"]) #cz-question-progress {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    padding: 13px 16px 12px;
+}
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="paused"], [data-test-view="result"]) #cz-question-progress .cz-bar {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 8px;
+    border-radius: 99px;
+    background: var(--quiz-field);
+}
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="paused"], [data-test-view="result"]) #cz-fill:not(.full) {
+    border-radius: 99px;
+    background: linear-gradient(90deg, #d5a83c, #f6cf62);
+}
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="paused"], [data-test-view="result"]) #cz-step {
+    flex: 0 0 auto;
+    color: var(--quiz-text);
+    font-size: 15px;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+/* The question body scrolls inside the existing page row. No fixed action
+   footer is placed over the question or the shared bottom navigation. */
+#cloze-page #cz-quizview:is([data-test-view="quiz"], [data-test-view="result"]) #cz-stage {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    padding: 0 12px 22px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: var(--quiz-edge) transparent;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-question-context {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 440px;
+    min-width: 0;
+    margin: 1px 0 12px;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-question-context #cz-mascot {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 64px;
+    margin: 0;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-question-context-copy {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-course {
+    margin: 0;
+    color: var(--quiz-text);
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-lesson-title {
+    margin: 0;
+    color: var(--quiz-muted);
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.5;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-poolmeta {
+    margin: 0;
+    color: var(--quiz-muted);
+    font-size: 11px;
+    line-height: 1.45;
+    text-align: left;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-play {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 440px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--quiz-edge);
+    border-radius: 20px;
+    background: var(--quiz-surface);
+}
+
+/* A real media source is mounted by the renderer. [hidden] prevents empty
+   color panels when the current question has no source. Fade behavior remains
+   controlled by media.css and its ready/error state. */
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-visual {
+    --media-height: clamp(100px, 21vh, 160px);
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 12px;
+    border: 1px solid var(--quiz-edge);
+    border-radius: 13px;
+    background: var(--quiz-field);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-visual[hidden] { display: none !important; }
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-visual img { height: var(--media-height); object-fit: contain; }
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-visual figcaption {
+    min-height: 28px;
+    padding: 6px 42px;
+    color: var(--quiz-muted);
+    background: var(--quiz-surface);
+    font-size: 10px;
+    line-height: 1.4;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-sentence {
+    width: 100%;
+    margin: 3px 0 13px;
+    color: var(--quiz-text);
+    font-size: clamp(18px, 4.8vw, 21px);
+    font-weight: 600;
+    line-height: 1.75;
+    text-align: center;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-blank:not(.ok):not(.bad) {
+    color: var(--quiz-gold);
+    border-color: var(--quiz-gold);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-prompt {
+    width: 100%;
+    margin: 0 0 12px;
+    color: var(--quiz-muted);
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.5;
+    text-align: center;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 13px;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-word {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    max-width: 100%;
+    margin: 0;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-box {
+    width: 31px;
+    height: 43px;
+    margin: 0;
+    border: 1px solid var(--quiz-edge);
+    border-bottom-width: 3px;
+    border-radius: 10px;
+    font-size: 21px;
+    line-height: 1;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-box.cur:not(.ok):not(.bad):not(.hint-fixed) {
+    border-color: var(--quiz-gold);
+    background: var(--quiz-gold-soft);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-box.hint-fixed:not(.ok):not(.bad) {
+    color: var(--quiz-gold);
+    border-color: var(--quiz-gold-edge);
+    background: var(--quiz-gold-soft);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-box.ok {
+    color: #ffffff;
+    border-color: #4bb881;
+    background: #183b2a;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-box.bad {
+    color: #ffffff;
+    border-color: #d76872;
+    background: #401e25;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-text-answer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 11px;
+    color: var(--quiz-muted);
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.45;
+    text-align: left;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-text {
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid var(--quiz-edge);
+    border-radius: 12px;
+    background: var(--quiz-field);
+    color: var(--quiz-text);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-text::placeholder { color: var(--quiz-muted); font-weight: 450; }
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-text:focus { border-color: var(--quiz-gold); outline: 2px solid var(--quiz-gold-soft); }
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-text.is-correct { border-color: #4bb881; }
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-text.is-incorrect { border-color: #d76872; }
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-hint-letters {
+    width: 100%;
+    margin: 0 0 10px;
+    color: var(--quiz-gold);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-bank {
+    width: 100%;
+    gap: 7px;
+    margin: 0 0 14px;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-key {
+    min-width: 44px;
+    min-height: 48px;
+    height: auto;
+    padding: 8px 10px;
+    border: 1px solid var(--quiz-edge);
+    border-bottom-width: 3px;
+    border-radius: 12px;
+    background: var(--quiz-field);
+    color: var(--quiz-text);
+    font-size: 20px;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+/* Selecting an MC option only prepares it. The shared check action submits
+   both answer types and preserves the original correct/wrong feedback classes. */
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-mc {
+    width: 100%;
+    max-width: none;
+    gap: 9px;
+    margin: 0 0 14px;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-opt {
+    min-height: 48px;
+    height: auto;
+    padding: 11px;
+    gap: 10px;
+    border-width: 1px;
+    border-bottom-width: 3px;
+    border-radius: 13px;
+    font-size: 16px;
+    line-height: 1.45;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-opt:not(.ok):not(.bad) {
+    background: var(--quiz-field);
+    border-color: var(--quiz-edge);
+    color: var(--quiz-text);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-opt.is-selected:not(.ok):not(.bad) {
+    background: var(--quiz-gold-soft);
+    border-color: var(--quiz-gold);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-opt > span:last-child {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-opt.is-selected:not(.ok):not(.bad) .cz-ltr {
+    color: var(--quiz-gold);
+    border-color: var(--quiz-gold-edge);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-answer-controls {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0 0 14px;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-check {
+    display: inline-flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 0;
+    min-height: 50px;
+    padding: 12px 10px;
+    border: 1px solid var(--quiz-green-edge);
+    border-radius: 15px;
+    background: var(--quiz-green);
+    color: #ffffff;
+    box-shadow: 0 4px 0 #176441;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-check:disabled {
+    color: var(--quiz-muted);
+    border-color: var(--quiz-edge);
+    background: var(--quiz-field);
+    box-shadow: 0 4px 0 var(--quiz-edge);
+    cursor: default;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-del {
+    flex: 0 0 46px;
+    width: 46px;
+    min-height: 50px;
+    border: 1px solid var(--quiz-edge);
+    border-radius: 13px;
+    background: var(--quiz-field);
+    color: var(--quiz-muted);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-tools { margin: 0; flex-direction: column; gap: 10px; }
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-hint-btn {
+    min-height: 46px;
+    max-width: 100%;
+    padding: 10px 16px;
+    border-color: var(--quiz-gold-edge);
+    border-radius: 14px;
+    background: var(--quiz-gold-soft);
+    color: var(--quiz-gold);
+    font-size: 14px;
+    line-height: 1.4;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] #cz-hint-btn:disabled { color: var(--quiz-muted); border-color: var(--quiz-edge); background: var(--quiz-field); }
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-hint-cost { color: inherit; background: transparent; font-size: inherit; font-weight: 650; padding: 0; }
+#cloze-page #cz-quizview[data-test-view="quiz"] :is(.cz-opt, .cz-key, #cz-del, #cz-check, #cz-hint-btn):focus-visible {
+    outline: 2px solid var(--quiz-gold);
+    outline-offset: 3px;
+}
+
+/* Feedback still enters with the original drawer animation and keeps all
+   explanations and answer actions scrollable on short screens. */
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-drawer {
+    border: 1px solid var(--quiz-edge);
+    border-radius: 18px 18px 0 0;
+    background: var(--quiz-surface);
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-drawer.ok { color: #7fe0a6; }
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-drawer.bad { color: #f29ba3; }
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-drawer :is(p, .cz-source) { color: var(--quiz-text); }
+:root[data-theme="light"] #cloze-page #cz-quizview[data-test-view="quiz"] .cz-drawer.ok { color: #176441; }
+:root[data-theme="light"] #cloze-page #cz-quizview[data-test-view="quiz"] .cz-drawer.bad { color: #a72436; }
+
+/* Layout adaptations preserve every animation and duration. Longer questions
+   use the scroll region rather than smaller type, clipping or a fixed height. */
+@media (max-width: 340px) {
+    #cloze-page .cz-wrap[data-solving="true"] #cz-test-top { gap: 6px; padding-left: 10px; padding-right: 10px; }
+    #cloze-page .cz-wrap[data-solving="true"] #cz-quiz-resources { gap: 5px; padding-left: 7px; padding-right: 7px; }
+    #cloze-page #cz-quizview[data-test-view="quiz"] #cz-play { padding: 10px; }
+    #cloze-page #cz-quizview[data-test-view="quiz"] #cz-answer-boxes .cz-box { width: 28px; }
+    #cloze-page #cz-quizview[data-test-view="quiz"] #cz-bank { gap: 6px; }
+}
+@media (max-height: 560px) {
+    #cloze-page #cz-quizview[data-test-view="quiz"] .cz-visual { --media-height: 100px; }
+}
+
+/* Low balance stays discoverable without a permanent ad banner. */
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-resource-link {
+    min-height: 44px; padding: 8px 10px; border: 0; background: transparent;
+    color: var(--quiz-gold); font: inherit; font-size: 13px; line-height: 1.5;
+    text-align: center; white-space: normal; cursor: pointer;
+}
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-resource-link:focus-visible { outline: 2px solid var(--quiz-gold); outline-offset: 2px; border-radius: 8px; }
+#cloze-page #cz-quizview[data-test-view="quiz"] .cz-question-notice {
+    margin: 12px 0 0; color: var(--quiz-muted); font-size: 13px; line-height: 1.55; text-align: center;
+}

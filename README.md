@@ -1,35 +1,35 @@
-# Lessogro v42 — Sade mobil arayüz
+# Lessogro v43 — Test çözme ekranı ve yeni uygulama simgesi
 
-v41 üzerine, gönderilen ana sayfa / profil / öğrenme referansları gerçek arayüz bileşenleriyle entegre edildi. Taslaklar arka plan olarak kullanılmadı; örnek bakiyeler, kullanıcı adları veya ilerlemeler eklenmedi.
+v42 üzerine dar kapsamlı güncelleme. Gönderilen test tasarımı gerçek, etkileşimli bileşenlerle uygulandı. Sorular, seçenekler, Sikke, Mürekkep ve ilerleme mevcut verilerden gelir. Taslak görsel arka plan olarak kullanılmaz.
 
 ## Yükleme
 
-1. Tam ZIP içindeki **dersreels** klasörünün içeriğini uygulama köküne aktarın. v41 kuruluysa **Lessogro-v42-guncelleme.zip** yalnız değişen dosyaları içerir; klasör yapısını koruyarak mevcut dosyaların üzerine aktarın.
-2. Yayımdan sonra PWA'yı kapatıp açın. v42 servis çalışanı yeni stilleri ve maskotu önbelleğe alır. Kullanıcı kayıtlarını veya tarayıcı depolamasını temizlemeyin.
-3. **v42 arayüzü için yeni SQL gerekmez.** v41 puan güncellemesi henüz kurulmadıysa ZIP kökündeki **TEST-PUAN-GOCU.sql** mevcut Supabase SQL Editor'da bir kez çalıştırılmalıdır. Kurulu v41 veritabanında bunu tekrar çalıştırmanız gerekmez.
+1. Tam ZIP içindeki **dersreels** klasörünün içeriğini uygulama köküne aktarın. v42 kuruluysa **Lessogro-v43-guncelleme.zip** yalnız değişen ve yeni dosyaları içerir; dosyaları aynı konumlara yerleştirin.
+2. JavaScript, CSS, manifest ve bütün simge dosyalarını birlikte yükleyin. PNG/ICO dosyaları için ZIP'i kullanın; metin dosyalarının eksiksiz kodları **KOPYALA-YAPISTIR.md** içindedir.
+3. Yayımdan sonra PWA'yı kapatıp açın. v43 servis çalışanı yeni stilleri ve simgeleri önbelleğe alır. Bakiyeleri veya ilerlemeyi korumak için tarayıcı depolamasını temizlemeyin.
+4. **v43 için yeni SQL gerekmez.** Tam paketteki TEST-PUAN-GOCU.sql önceki v41 puan güncellemesini henüz kurmamış projeler içindir. v41/v42 backend kuruluysa yeniden çalıştırmanız gerekmez.
 
-Yeni veritabanı kurulumları için supabase-online.sql korunmuştur. Özel İçerik Stüdyosu yönetici SQL'i dağıtım ZIP'ine dahil değildir.
+## Test ekranı
 
-## Güncellenenler
+- Geri düğmesi, Test başlığı ve yan yana gerçek Sikke / Mürekkep sayaçları.
+- İnce soru çubuğu ve ayrı gerçek soru sayacı.
+- Küçük mevcut baykuş, gerçek ders/konu ve sınırlı yükseklikte mevcut soru görseli. Medya kaynağı olmayan soru boş görsel kutusu göstermez.
+- Soru metni, cevap kutuları / metin alanı veya A–D seçenekleri, ortak **Kontrol et**, ikincil İpucu.
+- Çoktan seçmeli şık önce seçilir; Kontrol et mevcut cevap değerlendirmesini çağırır. Seçilmemiş veya tamamlanmamış cevapta kontrol pasiftir.
+- Reklam, Mürekkep yenilenmesi, isteğe bağlı satın alma ve ücretsiz alıştırma üst kaynak sayacından açılan mevcut panelde kalır. Yetersiz Sikke durumunda bu panele erişen küçük bağlantı gösterilir.
 
-- Ana sayfa: kompakt başlık, müzik / arama kontrolleri ve seçili ders baloncuğu; içerikle çakışmayan yan eylem alanı.
-- Profil: gerçek avatar, kullanıcı adı ve beş mevcut istatistik; sade sekmeler ve boş durum.
-- Öğrenme: logo / kaynak satırı, altın aktif Test-Lig sekmeleri, ders seçimi, gerçek ilerleme, tek aktif test kartı ve sade diğer test satırları. Konular tam metin halinde erişilebilir; etiket çipleri ve tekrarlı ünite akordeonları kaldırıldı.
-- Ortak alt gezinme: Ana sayfa / Ekle / Öğren / Profil; aktif bölüm altın rengiyle gösterilir.
-- Sağlanan yeni baykuş PNG'si değiştirilmeden kullanılır; küçük ve ikincil gösterilir.
+**Mevcut dolu/boş hokka ve tüy kalem görseli aynen korunur.** Referanstaki farklı Mürekkep simgesi kullanılmaz. Beş kademe, 30 dakikalık yenilenme, 30 Sikke karşılığında yalnız bir kademe ve onay/tekilleştirme kuralları değişmez.
 
-## Yarım test kuralı
+## Uygulama simgesi
 
-Puanlı yarım test kullanıcı başına tek kayıttır. Ders / ünite / konu / düzey değişimi bu kaydı silmez. **Kaldığın yer** yalnız kaydedilen seçimle birebir eşleşmede görünür. Başka bir test başlatma onayı önceki yarım testi değiştirir; tamamlanmış ders verilerini silmez. Ders seçimi mevcut StudyStorage üzerinden kullanıcıya göre saklanır.
+Sağlanan krem kitap/L ve altın tüy görseli değiştirilmeden kaynak olarak kullanılır. Eski mor L'nin yerini PWA simgeleri, maskable Android ana ekranı simgeleri, iPhone apple-touch-icon ve tarayıcı favicon dosyalarında alır. Kelime logosu değişmez.
 
-Bitmiş fakat kaydı henüz tamamlanmamış sonuç silinmez. Böyle bir durumda eski sonucu güvenle kaydetmek için açık bir sonuç kurtarma kontrolü sunulur. Puanın kalıcı kuyruğa alınması ve Sikke kaydı tamamlanınca başka teste geçilebilir.
+Proje web/PWA'dır; yerel Android veya iOS proje dosyası yoktur. Android'in uyarlanabilir kırpımı manifestteki ayrı maskable dosyalarıyla desteklenir. Kare görsel esnetilmez/kırpılmaz; maskable sürümlerde güvenli koyu boşluk eklenir. İşletim sistemi kurulu PWA simgesini ayrı önbelleğe aldıysa simge güncellemesi platformun yenileme zamanına bağlı olabilir.
 
-Pratik oturumu mevcut ayrı kaydını kullanır; puan / ödül üretmeme kuralları aynıdır. Normal sekme değişimi, yenileme ve geri dönüş ilerleme veya mürekkep tüketmez.
+## Korunanlar
 
-## Korunan sistemler
+Beş soru, ders içeriği ve kilitler, yarım test, testId/clientId, 100 puanlık formül ve en iyi puan farkı, bulut lig/çevrimdışı kuyruk, Sikke/ipucu/reklam ödülleri, Mürekkep/pratik, ilerleme, animasyonlar, sesler ve ortak dört sekmeli alt gezinme korunur. Performans ayarı yalnız efekt sesleriyle ilgilidir.
 
-Ders ve soru havuzu, kararlı test kimlikleri, beş soruluk testler, kilitler, puan farkı kuralı, Supabase/lig, çevrimdışı puan kuyruğu, Sikke, ipucu, reklam ödülü, Mürekkep ve yenilenme/satın alma kuralları korunur. Animasyon tanımları ve ses motorları değiştirilmedi; performans tercihi yalnız ses efektlerine bağlı kalır. Açık tema seçimi de korunur.
+Dosya ve entegrasyon ayrıntıları: **TEST-EKRANI-SIMGE-KILAVUZU.md**. Değişen metin dosyalarının tam kodu: **KOPYALA-YAPISTIR.md**.
 
-Dosya listesi ve entegrasyon açıklaması: **MOBIL-ARAYUZ-KILAVUZU.md**. Eksiksiz değişen metin dosyaları: **KOPYALA-YAPISTIR.md**. Önceki puan kurulumu / geçmiş kayıt sınırları: **TEST-PUAN-KILAVUZU.md**.
-
-Kaynak karşılaştırması ve JavaScript sözdizimi kontrolü yapıldı. Canlı siteye veya Supabase'e bu çalışma içinde değişiklik gönderilmedi; cihazda davranış testi çalıştırılmadı.
+Kaynak karşılaştırması, simge boyutu/referans denetimi ve JavaScript sözdizimi kontrolü yapıldı. Cihazda davranış testi çalıştırılmadı. Canlı site veya Supabase'e bu çalışma içinde değişiklik gönderilmedi.
