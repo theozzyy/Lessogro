@@ -1,4 +1,4 @@
-/* Lessogro v43 — Test sorusu ekranı ve ortak Kontrol et eylemi.
+/* Lessogro v45 — Adil cevap karşılaştırması ve tek yazım uyarısı.
    StudyBank'teki konu havuzunu kullanır; app.js ve league.js'ten sonra yüklenir. */
 (() => {
 const TOTAL = 5, TR = 'abcçdefgğhıijklmnoöprsştuüvyz', EN = 'abcdefghijklmnopqrstuvwxyz', DIG = '0123456789', KEY = 'Lessogro_ClozeProg_v1';
@@ -87,7 +87,7 @@ const MARKUP = `<div class="cz-wrap">
 <p id="cz-path-notice" class="cz-path-notice" role="status" aria-live="polite" hidden></p><details id="cz-selection" class="cz-selection"><summary aria-label="Ders ve konu seçimi"><span class="cz-selection-caption">Ders</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden><div id="cz-question-context" class="cz-question-context">${MASCOT}<div class="cz-question-context-copy"><div id="cz-course" class="cz-course"></div><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-poolmeta" class="cz-poolmeta"></div></div></div>
 <div id="cz-play"><p id="cz-practice-badge" class="cz-practice-badge" hidden>ÜCRETSİZ ALIŞTIRMA · Puan ve ödül yok</p><figure class="cz-visual" hidden><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><p id="cz-sentence" class="cz-sentence"></p><div id="cz-prompt" class="cz-prompt"></div>
 <div id="cz-cloze"><div id="cz-answer-boxes" class="cz-answer-boxes" role="group" aria-label="Cevap kutuları" hidden></div><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
-<label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
+<label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters cz-question-notice"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
 </div>
 <div id="cz-mc" role="group" aria-label="Seçenekler"></div><div class="cz-actions cz-answer-controls"><button type="button" id="cz-del" class="cz-del" aria-label="Son harfi sil"><span data-ico="backsp" data-size="22"></span></button><button type="button" id="cz-check" class="cz-check" disabled><span data-ico="checkc" data-size="20"></span><span>Kontrol et</span></button></div><div class="cz-tools"><button type="button" id="cz-hint-btn" class="cz-hint-btn" aria-describedby="cz-question-notice"><span aria-hidden="true">💡</span><span id="cz-hint-label">İpucu Kullan</span><span id="cz-hint-cost" class="cz-hint-cost"></span></button><button type="button" id="cz-low-balance" class="cz-resource-link" aria-haspopup="dialog" aria-controls="cz-resource-dialog" hidden>İpucu için Sikke yetersiz · Kaynakları aç</button></div><p id="cz-question-notice" class="cz-question-notice" role="status" hidden></p></div>
 <div id="cz-end" class="cz-end" hidden></div></div>
@@ -163,7 +163,7 @@ function economyNotice(text = '', ms = 0) {
 // Küçük işlem geri bildirimi; reklam/yenileme kontrolleri kaynak panelinde kalır.
 function syncQuestionNotice() {
     const line = g('cz-question-notice'); if (!line) return;
-    const text = g('cz-economy-status')?.textContent || '';
+    const text = (!S?.locked && S?.q?.spellingNotice) || g('cz-economy-status')?.textContent || '';
     line.textContent = text;
     line.hidden = !text || text === 'Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.'
         || viewMode !== 'quiz' || g('cz-quizview').hidden || !!resourcePanel;
@@ -591,10 +591,10 @@ function awardTestCoins(round, points) {
     if (cloudMode() && !round.practice) {
         if (round.coinRewardJob) return round.coinRewardJob;
         round.coinRewardJob = cloudOperation('test_complete','test:' + round.clientId,{
-            username:round.user,clientId:round.clientId,testId:round.testId,points,
+            username:round.user,clientId:round.clientId,testId:round.testId,points,answerPolicyVersion:round.answerPolicyVersion,
             first:round.first,retry:round.retryOk,total:round.total,week:round.scoreWeek || null,completedAt:round.completedAt,
             legacyClientIds:round.legacyClientIds || [],lessonId:round.lessonId,course:round.category,
-            questions:round.questions.map(q=>({key:q.f.key,kind:q.kind,status:q.status,attempts:q.attempts,lastAnswer:q.lastAnswer || ''}))
+            questions:round.questions.map(q=>({key:q.f.key,kind:q.kind,status:q.status,attempts:q.attempts,lastAnswer:q.lastAnswer || '',spellingWarningUsed:!!q.spellingWarningUsed}))
         });
         return round.coinRewardJob;
     }
@@ -648,7 +648,7 @@ function renderCoinReward(round, outcome, line) {
 function availableHint(q = S?.q) {
     if (!q || q.hintUsed) return [];
     if (q.kind === 'mc') return q.opts.map((value, index) => ({ value, index }))
-        .filter(item => lc(item.value, q.f) !== lc(q.word, q.f)).map(item => item.index);
+        .filter(item => !correctAnswer(item.value, q)).map(item => item.index);
     return S.chars.map((ch, index) => !ch && index >= S.start && isCh([...q.word][index]) ? index : -1).filter(index => index >= 0);
 }
 function updateHint() {
@@ -1314,18 +1314,34 @@ function locate(text, word, fact) {
 }
 function makeQ(x, kind) {
     const f = x.f, i = locate(f.text, f.blank, f), word = f.text.slice(i, i + f.blank.length);
-    const aliases = [word, ...(Array.isArray(f.acceptedAnswers) ? f.acceptedAnswers : []),
-        ...(Array.isArray(f.answers) ? f.answers : [])].filter(value => typeof value === 'string' && value.trim());
-    const excluded = new Set(aliases.map(value => StudyBank.normalize(value,lang(f))));
+    const aliases = StudyAnswers.aliases(f, word);
     const candidates = [...f.wrong, ...StudyBank.facts.filter(item => item.course === f.course).flatMap(item => item.wrong || [])];
-    const wrong = [...new Map(candidates.filter(value => typeof value === 'string' && !excluded.has(StudyBank.normalize(value,lang(f))))
-        .map(value => [StudyBank.normalize(value,lang(f)),value])).values()].slice(0,3);
+    const wrong = [...new Map(candidates.filter(value => typeof value === 'string'
+        && StudyAnswers.candidate(value,f,{canonical:word,accepted:aliases,allowReview:false}).status !== 'correct')
+        .map(value => [answerNorm(value,f),value])).values()].slice(0,3);
     return { f, id:x.i, kind, i, word, accepted:aliases, retried:false, feedback:false,
         hintUsed:false, hintPositions:[], eliminatedIndices:[], attempts:[], draftChars:[], inkCharged:false, inkPending:false, inkBusy:false,
+        spellingWarningUsed:false, spellingNotice:'', reviewWords:knownReviewWords(f),
         selectedIndex:-1, opts:kind === 'mc' ? shuffle([word, ...wrong]) : null };
 }
-const answerNorm = (value, fact) => StudyBank.normalize(value, lang(fact));
-const correctAnswer = (value, q) => q.accepted.some(answer => answerNorm(value, q.f) === answerNorm(answer, q.f));
+const answerNorm = (value, fact) => StudyAnswers.normalize(value, lang(fact));
+const answerCandidate = (value, q, options = {}) => StudyAnswers.candidate(value,q.f,{canonical:q.word,
+    accepted:q.accepted,wrong:q.opts,knownWords:q.reviewWords,spellingWarningUsed:q.spellingWarningUsed,...options});
+const correctAnswer = (value, q) => answerCandidate(value,q,{allowReview:false}).status === 'correct';
+let reviewVocabulary = null;
+function knownReviewWords(fact) {
+    if (!reviewVocabulary) {
+        reviewVocabulary = {en:new Set(),tr:new Set()};
+        StudyBank.facts.forEach(item => {
+            const words = [item.text,item.example,item.blank,...StudyAnswers.aliases(item),...(item.wrong || [])];
+            words.forEach(text => {
+                const tokens = answerNorm(text,item).match(/[\p{L}]+(?:'[\p{L}]+)*/gu) || [];
+                tokens.forEach(token => reviewVocabulary[lang(item)].add(token));
+            });
+        });
+    }
+    return reviewVocabulary[lang(fact)];
+}
 const feedCourse = () => (typeof currentCategory === 'string' && currentCategory !== 'all') ? currentCategory : null;
 function eligibleUnits() {
     const courses = selection.course ? [selection.course] : StudyLessons.courses;
@@ -1402,9 +1418,9 @@ function persistDraft(force = false, round = S) {
     if (round.q && round === S) { round.q.draftChars = round.chars.slice(); round.q.answerText = round.answerText || ''; }
     const questions = round.questions.map(q => ({ key:q.f.key, kind:q.kind, retried:q.retried, feedback:q.feedback,
         hintUsed:q.hintUsed, hintRequest:q.hintRequest || null, hintPositions:q.hintPositions, eliminatedIndices:q.eliminatedIndices,
-        opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '',
+        opts:q.opts, attempts:q.attempts, status:q.status || '', lastAnswer:q.lastAnswer || '', spellingWarningUsed:!!q.spellingWarningUsed,
         draftChars:q.draftChars || [], answerText:q.answerText || '', selectedIndex:Number.isInteger(q.selectedIndex) ? q.selectedIndex : -1, inkCharged:!!q.inkCharged, inkPending:!!q.inkPending }));
-    const data = { version:1, clientId:round.clientId, testId:round.testId, scoreWeek:round.scoreWeek, completedAt:round.completedAt, legacyClientIds:round.legacyClientIds, scoreOwnerId:round.scoreOwnerId, user:round.user, economyOwner:round.economyOwner,
+    const data = { version:1, answerPolicyVersion:round.answerPolicyVersion, clientId:round.clientId, testId:round.testId, scoreWeek:round.scoreWeek, completedAt:round.completedAt, legacyClientIds:round.legacyClientIds, scoreOwnerId:round.scoreOwnerId, user:round.user, economyOwner:round.economyOwner,
         selection:round.practice ? null : lessonContext(StudyLessons.getLesson(round.lessonId),round.selection),
         lessonId:round.lessonId, done:round.done, first:round.first, retryOk:round.retryOk, combo:round.combo, completionPending:round.ended || round.done === TOTAL, paused:!!round.paused, pauseReason:round.pauseReason || '', practice:!!round.practice, questions };
     try { StudyStorage.setItem(round.practice ? PRACTICE_DRAFT_KEY + round.economyOwner : draftKey(round.economyOwner), JSON.stringify(data)); } catch (_) { }
@@ -1414,6 +1430,7 @@ function readDraft() {
         const draft = JSON.parse(StudyStorage.getItem(draftKey()) || 'null');
         const lesson = draft && StudyLessons.getLesson(draft.lessonId);
         if (!lesson || draft.practice || draft.version !== 1 || draft.user !== me() || draft.economyOwner !== economyOwner()
+            || (draft.answerPolicyVersion != null && !['v44','v45'].includes(draft.answerPolicyVersion))
             || (draft.scoreWeek != null && (!/^\d{4}-\d{2}-\d{2}$/.test(draft.scoreWeek) || !Number.isFinite(Date.parse(draft.scoreWeek+'T00:00:00Z')) || new Date(draft.scoreWeek+'T00:00:00Z').toISOString().slice(0,10)!==draft.scoreWeek))
             || (draft.testId && draft.testId !== StudyTestScores.forLesson(lesson))
             || typeof draft.clientId !== 'string' || !Array.isArray(draft.questions) || draft.questions.length !== TOTAL
@@ -1421,6 +1438,7 @@ function readDraft() {
             || !Number.isInteger(draft.done) || draft.done < 0 || (draft.done > TOTAL || (draft.done === TOTAL && !draft.completionPending))
             || !Number.isInteger(draft.first) || !Number.isInteger(draft.retryOk) || draft.first < 0 || draft.retryOk < 0 || draft.first + draft.retryOk > TOTAL
             || draft.questions.some(q => !lesson.factKeys.includes(q.key) || !['cloze','mc'].includes(q.kind)
+                || (q.spellingWarningUsed !== undefined && typeof q.spellingWarningUsed !== 'boolean')
                 || !Array.isArray(q.attempts) || q.attempts.length > 2 || q.attempts.some(a => !a || typeof a.answer !== 'string')
                 || !Array.isArray(q.hintPositions) || q.hintPositions.length > 2
                 || (q.hintRequest != null && (!Array.isArray(q.hintRequest) || q.hintRequest.length>2 || q.hintRequest.some(i=>!Number.isInteger(i) || i<0 || i>(q.kind==='mc'?3:63))))
@@ -1494,6 +1512,8 @@ function buildRound(lesson, questions, base = {}) {
         const course = stats[q.f.course] ||= {total:0, first:0, retry:0}; course.total++; return stats;
     },{}) : { [lesson.course]:{total:TOTAL, first:base.first || 0, retry:base.retryOk || 0} };
     return { clientId:base.clientId || crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2),
+        // Old completed/resumed drafts retain their original grading provenance.
+        answerPolicyVersion:base.answerPolicyVersion || (Array.isArray(base.questions) ? 'v44' : 'v45'),
         user:me(), economyOwner:economyOwner(), category:base.practice ? 'Karma alıştırma' : lesson.course, lessonId:base.practice ? null : lesson.id,
         testId:base.practice ? null : StudyTestScores.forLesson(lesson), scoreWeek:base.scoreWeek || null, completedAt:Number.isSafeInteger(base.completedAt)?base.completedAt:null, scoreOwnerId:base.scoreOwnerId || SupabaseLeague.identity()?.ownerId || null,
         legacyClientIds:Array.isArray(base.legacyClientIds) ? base.legacyClientIds.filter(id => typeof id === 'string' && id.length >= 6 && id.length <= 128).slice(-256) : null,
@@ -1601,6 +1621,8 @@ function next(restoring = false) {
 function drawQuestion(q, restoring = false) {
     const n = [...q.word].length, cloze = q.kind === 'cloze';
     S.locked = false; S.chars = []; S.boxes = []; S.optBtns = []; S.answerText = '';
+    q.spellingNotice = restoring && q.spellingWarningUsed && !q.feedback
+        ? 'Bu sorudaki tek yazım uyarısı kullanıldı. Yazımını kontrol edip cevabını tekrar gönderebilirsin.' : '';
     g('cz-answer-boxes').replaceChildren(); g('cz-answer-boxes').hidden = true;
     g('cz-check').disabled = true; g('cz-del').hidden = true;
     g('cz-step').textContent = (S.done + 1) + ' / ' + TOTAL;
@@ -1665,7 +1687,7 @@ function drawQuestion(q, restoring = false) {
         }
         result(q.status !== 'wrong', false);
     }
-    updateCheckButton(); persistDraft();
+    updateCheckButton(); syncQuestionNotice(); persistDraft();
     if (!S.practice && (inkState().level < 1 || S.q.inkPending)) pauseScored(S.q.inkPending ? 'pending' : 'empty',S);
 }
 
@@ -1679,10 +1701,12 @@ function paint(syncText = true) {
         b.classList.toggle('hint', k < S.start || S.q.hintPositions.includes(k));
         b.classList.toggle('hint-fixed', S.q.hintPositions.includes(k));
     });
-    if (syncText) {
+    if (syncText && S.boxes.length) {
         S.answerText = S.chars.map((c,k) => c || (isCh([...S.q.word][k]) ? ' ' : [...S.q.word][k])).join('');
         g('cz-answer-text').value = S.answerText;
     }
+    // For phrases, punctuation and numbers the actual typed text is the answer.
+    // Hint display must not silently reinsert an omitted apostrophe or symbol.
     const hints = g('cz-hint-letters'), revealed = S.q.hintPositions.length || S.start;
     hints.hidden = !revealed;
     hints.textContent = revealed ? 'Açılan harfler: ' + [...S.q.word].map((ch,k) => !isCh(ch) || k < S.start || S.q.hintPositions.includes(k) ? uc(ch,S.q.f) : '·').join('') : '';
@@ -1691,19 +1715,38 @@ function paint(syncText = true) {
 }
 function editAnswer(value) {
     if (!active() || !scoreReady() || S.locked || adJob || S.q.kind !== 'cloze') return;
-    S.answerText = value;
-    const entered = [...lc(String(value).trim(), S.q.f)];
-    S.chars = [...S.q.word].map((ch,k) => !isCh(ch) || k < S.start || S.q.hintPositions.includes(k) ? lc(ch,S.q.f) : entered[k] || '');
+    S.answerText = value; S.q.spellingNotice = ''; syncQuestionNotice();
+    const entered = [...answerNorm(value, S.q.f)]; let cursor = 0;
+    S.chars = [...S.q.word].map((ch,k) => {
+        if (!isCh(ch)) {
+            // Align the display across an optional apostrophe without changing
+            // the raw text that the answer policy grades.
+            if (entered[cursor] === answerNorm(ch,S.q.f)) cursor++;
+            return lc(ch,S.q.f);
+        }
+        const typed = entered[cursor++] || '';
+        return k < S.start || S.q.hintPositions.includes(k) ? lc(ch,S.q.f) : typed;
+    });
     paint(false);
 }
 function put(ch) {
     if (!active() || !scoreReady() || S.locked || adJob || S.q.kind !== 'cloze') return;
+    if (!S.boxes.length) {
+        const value = String(S.answerText || '') + ch; g('cz-answer-text').value = value;
+        editAnswer(value); sfx('tap'); return;
+    }
+    S.q.spellingNotice = ''; syncQuestionNotice();
     const k = S.chars.findIndex((c,i) => i >= S.start && !c && isCh([...S.q.word][i]));
     if (k < 0) return;
     S.chars[k] = lc(ch); sfx('tap'); paint();
 }
 function del() {
     if (!active() || !scoreReady() || S.locked || adJob || S.q.kind !== 'cloze') return;
+    if (!S.boxes.length) {
+        const value = [...String(S.answerText || '')].slice(0,-1).join(''); g('cz-answer-text').value = value;
+        editAnswer(value); sfx('tap'); return;
+    }
+    S.q.spellingNotice = ''; syncQuestionNotice();
     for (let k = S.chars.length-1; k >= S.start; k--) if (S.chars[k] && isCh([...S.q.word][k]) && !S.q.hintPositions.includes(k)) { S.chars[k] = ''; sfx('tap'); break; }
     paint();
 }
@@ -1717,6 +1760,9 @@ function clozeReady() {
     const value = String(S?.answerText || '').trim(), q = S?.q;
     if (!value || !q) return false;
     if (!S.boxes.length || correctAnswer(value,q)) return true;
+    // A one-letter omission must be submittable both for its single warning and
+    // for the following graded attempt; the warning never becomes a length gate.
+    if (answerCandidate(value,q,{spellingWarningUsed:false}).status === 'review') return true;
     const count = text => [...answerNorm(text,q.f)].filter(isCh).length;
     const minimum = Math.min(...q.accepted.map(count).filter(length => length > 0));
     return count(value) >= minimum;
@@ -1746,9 +1792,17 @@ function check() {
         return;
     }
     if (!clozeReady()) return;
-    sfx('tap'); S.locked = true; g('cz-input').blur(); g('cz-answer-text').blur();
-    S.q.lastAnswer = String(S.answerText).trim();
-    const ok = correctAnswer(S.q.lastAnswer, S.q); markCloze(ok); result(ok);
+    const q = S.q, value = String(S.answerText).trim(), decision = answerCandidate(value,q);
+    sfx('tap');
+    if (decision.status === 'review') {
+        q.spellingWarningUsed = true;
+        q.spellingNotice = 'Cevabında küçük bir yazım veya kesme işareti farkı olabilir. Cevabını kontrol edip tekrar deneyebilirsin. Bu uyarı bu soruda bir kez verilir; henüz deneme, puan veya Mürekkep düşülmedi.';
+        syncQuestionNotice(); persistDraft(); updateCheckButton();
+        g('cz-answer-text').focus({preventScroll:true}); return;
+    }
+    q.spellingNotice = ''; S.locked = true; syncQuestionNotice(); g('cz-input').blur(); g('cz-answer-text').blur();
+    q.lastAnswer = value;
+    const ok = decision.status === 'correct'; markCloze(ok); result(ok);
 }
 
 // ---------- 4 şıklı giriş ----------
@@ -1795,7 +1849,9 @@ async function result(ok, count = true) {
     const head = ok ? (S.combo >= 3 ? `${Ico.html('flame', 20)} ${S.combo} üst üste doğru!` : `${Ico.html('checkc', 20)} ${PRAISE[S.done % PRAISE.length]}`) : `${Ico.html('xc', 20)} Doğru cevap: <span lang="${lang(q.f)}">${esc(uc(q.word, q.f))}</span>`;
     d.className = 'cz-drawer ' + (ok ? 'ok' : 'bad');
     const explanation = authoredExplanation(q.f);
-    d.innerHTML = `<h3>${head}</h3><p lang="tr">${sent}</p>${explanation ? `<p class="cz-explanation" lang="tr">${explanation}</p>` : ''}${q.f.source ? `<a class="cz-source" href="${esc(q.f.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}<div class="cz-feedback-actions">${!ok && !q.retried ? '<button type="button" id="cz-retry" class="cz-retry">Tekrar Dene</button>' : ''}<button type="button" id="cz-next">Devam Et</button></div>`;
+    const matched = ok ? answerCandidate(q.lastAnswer,q,{allowReview:false}) : null;
+    const variant = matched?.variant ? `<p class="cz-explanation">${matched.reason === 'alias' ? 'Bu cevap da kabul edilir. Örnek cevap:' : 'Cevabın kabul edildi. Standart yazım:'} <b lang="${lang(q.f)}">${esc(matched.reason === 'alias' ? q.word : matched.acceptedAnswer)}</b></p>` : '';
+    d.innerHTML = `<h3>${head}</h3><p lang="tr">${sent}</p>${variant}${explanation ? `<p class="cz-explanation" lang="tr">${explanation}</p>` : ''}${q.f.source ? `<a class="cz-source" href="${esc(q.f.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}<div class="cz-feedback-actions">${!ok && !q.retried ? '<button type="button" id="cz-retry" class="cz-retry">Tekrar Dene</button>' : ''}<button type="button" id="cz-next">Devam Et</button></div>`;
     g('cz-next').onclick = onNext;
     if (g('cz-retry')) g('cz-retry').onclick = retryQuestion;
     persistDraft(); updateFeedbackControls();
@@ -1837,6 +1893,51 @@ function scoreResultMatches(round,result) {
         && (!result.testId || result.testId === round.testId)
         && (!result.ownerId || ((!identity?.ownerId || identity.ownerId === result.ownerId) && (!round.scoreOwnerId || round.scoreOwnerId === result.ownerId)));
 }
+const accountScorePath = round => cloudMode() && !round?.practice && round?.answerPolicyVersion === 'v45';
+const publishedAccountScores = new Set();
+function completedAccountScore(round,outcome) {
+    const identity = {clientId:round.clientId,testId:round.testId,ownerId:round.scoreOwnerId || round.economyOwner};
+    const base = {...identity,saved:false,pending:false,queued:false,persistent:false,accountCompletion:true};
+    const detail = outcome?.result, score = detail?.score;
+    const object = value => !!value && typeof value === 'object' && !Array.isArray(value);
+    if ((outcome?.ownerId && outcome.ownerId !== identity.ownerId)
+        || (outcome?.snapshot?.ownerId && outcome.snapshot.ownerId !== identity.ownerId)
+        || (detail?.clientId && detail.clientId !== identity.clientId)
+        || (detail?.testId && detail.testId !== identity.testId)
+        || (score?.ownerId && score.ownerId !== identity.ownerId)
+        || (score?.clientId && score.clientId !== identity.clientId)
+        || (score?.testId && score.testId !== identity.testId)) return {...base,code:'INVALID_SCORE_RESPONSE'};
+    if (!outcome?.ok) {
+        const queued = !!(outcome?.pending && outcome?.persistent);
+        return {...base,code:outcome?.code || outcome?.reason || 'CONNECTION_UNAVAILABLE',
+            pending:!!outcome?.pending,queued,persistent:queued,
+            storageFull:outcome?.code === 'STORAGE_UNAVAILABLE',attemptPoints:round.pts};
+    }
+    if (!object(score)) return {...base,code:'INVALID_SCORE_RESPONSE'};
+    // The atomic operation has recorded the completed test even when its week
+    // expired; that terminal outcome must never be displayed as a saved score.
+    if (score.saved === false || score.code) return {...score,...base,code:score.code || 'INVALID_SCORE_RESPONSE',
+        persistent:true,accountCompleted:score.code === 'EXPIRED_SCORE'};
+    const metric = value => value != null && Number.isFinite(Number(value)) && Number(value) >= 0 && Number(value) <= POINTS_FULL;
+    if (!Number.isFinite(Number(score.score ?? score.totalPoints)) || Number(score.score ?? score.totalPoints) < 0
+        || !Number.isFinite(Number(score.rank)) || Number(score.rank) < 1
+        || !metric(score.attemptPoints) || !metric(score.previousBest) || !metric(score.bestPoints)
+        || !metric(score.delta ?? score.points) || !metric(score.appliedPoints)) return {...base,code:'INVALID_SCORE_RESPONSE'};
+    const duplicate = !!(outcome.duplicate || score.duplicate);
+    return {...score,...identity,duplicate,appliedPoints:duplicate ? 0 : score.appliedPoints,
+        saved:true,pending:false,queued:false,persistent:true,accountCompletion:true,accountCompleted:true};
+}
+function publishAccountScore(result,notifyResult=true) {
+    if (!result?.saved || result.ownerId !== economyOwner()) return;
+    const key = result.ownerId + ':' + result.clientId;
+    if (publishedAccountScores.has(key)) return;
+    if (publishedAccountScores.size >= 256) publishedAccountScores.delete(publishedAccountScores.values().next().value);
+    publishedAccountScores.add(key);
+    let refresh;
+    try { refresh = window.StudyLeaderboard?.refresh?.(); } catch (_) {}
+    if (notifyResult) window.dispatchEvent(new CustomEvent('lessogro:score-saved',{detail:result}));
+    Promise.resolve(refresh).then(()=>window.dispatchEvent(new Event('lessogro:leaderboard-refreshed'))).catch(()=>{});
+}
 function renderScoreResult(result,line=g('cz-rank'),round=S) {
     if(!line?.isConnected || !result || !scoreResultMatches(round,result))return;
     const rewardLine = g('cz-score-award'), bestLine = g('cz-test-best');
@@ -1855,12 +1956,16 @@ function renderScoreResult(result,line=g('cz-rank'),round=S) {
     else if(result.code==='ACCOUNT_REQUIRED')line.textContent='Turun korunuyor. Bu rumuzun kendi hesabına giriş yaparak puanı gönderebilirsin.';
     else if(result.code==='EXPIRED_SCORE')line.textContent='Tur önceki haftaya ait; yeni haftanın puanına eklenmedi.';
     else if(result.code==='LEGACY_TEST_ID_REQUIRED')line.textContent='Eski turun test kimliği belirlenemedi; kayıt korunuyor ve tahmini puan eklenmiyor.';
-    else if(['TEST_ID_REQUIRED','UNKNOWN_TEST','INVALID_TEST_ID','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND'].includes(result.code))line.textContent='Skor kaydı doğrulanamadı; test sonucun korunuyor.';
+    else if(['TEST_ID_REQUIRED','UNKNOWN_TEST','INVALID_TEST_ID','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND','INVALID_ANSWERS','ANSWER_POLICY_MISMATCH','UNSUPPORTED_ANSWER_POLICY','UNVERIFIED_TEST_RECEIPT','INVALID_SCORE_RESPONSE'].includes(result.code))line.textContent='Skor kaydı doğrulanamadı; test sonucun korunuyor.';
     else if(result.storageFull)line.textContent='Turun bu oturumda bekliyor; tarayıcı kalıcı kayda izin vermedi.';
-    else if(result.pending)line.textContent='Turun cihazda kaydedildi; bağlantı gelince yalnız en iyi puanındaki artış gönderilecek.';
+    else if(result.pending)line.textContent=result.accountCompletion
+        ? 'Testin tamamlanma kaydı cihazda korunuyor; bağlantı gelince cevapların doğrulanıp puanın bir kez kaydedilecek.'
+        : 'Turun cihazda kaydedildi; bağlantı gelince yalnız en iyi puanındaki artış gönderilecek.';
     else line.textContent='Skor verisi gönderilemedi; yeni bir tur başlatabilirsin.';
-    if(!result.saved && rewardLine)rewardLine.textContent='Yeni lig kazanımı: sunucu onayı bekleniyor; test puanın ' + round.pts + '/100.';
-    if(!result.saved && !(result.queued && result.persistent)) {
+    if(!result.saved && rewardLine)rewardLine.textContent=result.accountCompleted && result.code==='EXPIRED_SCORE'
+        ? 'Yeni lig kazanımı: +0 · Bu test önceki haftaya ait.'
+        : 'Yeni lig kazanımı: sunucu onayı bekleniyor; test puanın ' + round.pts + '/100.';
+    if(!result.saved && !result.accountCompleted && !(result.queued && result.persistent)) {
         const retry = document.createElement('button'); retry.type='button'; retry.className='cz-ghost2';
         retry.textContent='Puan kaydını yeniden dene'; retry.onclick=()=>retryCompletedScore(round); line.append(retry);
     }
@@ -1873,19 +1978,27 @@ function clearCompletedScoreDraft(round) {
 }
 function markScoreDurable(round,outcome) {
     if(!outcome || outcome.clientId!==round.clientId || outcome.testId!==round.testId) return;
-    if(outcome.saved || (outcome.queued && outcome.persistent))round.scoreDurable=true;
+    if(outcome.saved || (outcome.queued && outcome.persistent) || (outcome.accountCompleted && outcome.code==='EXPIRED_SCORE'))round.scoreDurable=true;
     if(round.scoreDurable && round.coinsSettled) {
         round.finalizing=false; clearCompletedScoreDraft(round);
     }
 }
 function sendCompletedScore(round,line=g('cz-rank')) {
     if(round.scoreSending)return round.scoreSending;
-    round.scoreSending=backendLeague.saveScore(round.pts,{username:round.user,clientId:round.clientId,testId:round.testId,
+    // v45 cloud tests submit one immutable completion proof. Its atomic server
+    // operation owns both the score and reward; no separate score queue is made.
+    const accountCompletion = accountScorePath(round);
+    const job = accountCompletion ? awardTestCoins(round,round.pts).then(outcome=>{
+        round.coinsSettled=!!outcome?.ok || !!(outcome?.pending && outcome?.persistent);
+        return completedAccountScore(round,outcome);
+    }) : backendLeague.saveScore(round.pts,{username:round.user,clientId:round.clientId,testId:round.testId,
         legacyClientIds:round.legacyClientIds,ownerId:round.scoreOwnerId || undefined,week:round.scoreWeek,
         round:{first:round.first,retry:round.retryOk,total:TOTAL},onQueued:outcome=>markScoreDurable(round,outcome)
-    }).then(result=>{
+    });
+    round.scoreSending=job.then(result=>{
         markScoreDurable(round,result);
         if(S?.clientId===round.clientId && line?.isConnected && scoreResultMatches(round,result))renderScoreResult(result,line,round);
+        if(accountCompletion)publishAccountScore(result);
         return result;
     }).catch(()=>{
         if(S?.clientId===round.clientId && line?.isConnected) {
@@ -1901,6 +2014,20 @@ function retryCompletedScore(round) {
     if(S!==round || !round.ended || round.practice || round.scoreSending
         || round.user!==me() || round.economyOwner!==economyOwner())return;
     round.finalizing=true;
+    if(accountScorePath(round)) {
+        round.coinRewardJob=null;
+        const coinJob=awardTestCoins(round,round.pts).then(outcome=>{
+            renderCoinReward(round,outcome,g('cz-coin-reward'));
+            round.coinsSettled=!!outcome?.ok || !!(outcome?.pending && outcome?.persistent);
+            if(round.coinsSettled && round.scoreDurable)clearCompletedScoreDraft(round);
+        });
+        const scoreJob=sendCompletedScore(round);
+        Promise.allSettled([coinJob,scoreJob]).then(()=>{
+            round.finalizing=false;
+            if(round.coinsSettled && round.scoreDurable)clearCompletedScoreDraft(round);
+        });
+        return;
+    }
     if(cloudMode() && !round.coinsSettled) {
         round.coinRewardJob=null;
         awardTestCoins(round,round.pts).then(outcome=>{
@@ -2042,6 +2169,33 @@ window.addEventListener('lessogro:score-saved',event=>{
     if(S?.ended && !S.practice && event.detail && S.clientId===event.detail.clientId && scoreResultMatches(S,event.detail)) {
         renderScoreResult(event.detail);
         markScoreDurable(S,event.detail);
+    }
+});
+window.addEventListener('lessogro:account-operation',event=>{
+    const outcome=event.detail;
+    if(!cloudMode() || outcome?.kind!=='test_complete' || outcome.ownerId!==economyOwner()
+        || typeof outcome.id!=='string' || !outcome.id.startsWith('test:'))return;
+    const clientId=outcome.id.slice(5), detail=outcome.result;
+    const round=[S,scoredRound].find(value=>value?.ended && accountScorePath(value)
+        && value.clientId===clientId && value.economyOwner===outcome.ownerId && value.user===me());
+    if(round) {
+        const result=completedAccountScore(round,outcome);
+        // An immediate operation is rendered by finish/retry. Only a later
+        // queued flush renders the coin line here, avoiding a duplicate sound.
+        if(!round.scoreSending) {
+            round.coinRewardJob=Promise.resolve(outcome);
+            renderCoinReward(round,outcome,g('cz-coin-reward'));
+        }
+        round.coinsSettled=!!outcome.ok || !!(outcome.pending && outcome.persistent);
+        markScoreDurable(round,result);
+        if(S===round)renderScoreResult(result,g('cz-rank'),round);
+        publishAccountScore(result);
+    } else if(outcome.ok && detail?.testId) {
+        // A completed queue item may flush after another test has opened. It
+        // still refreshes the leaderboard, without changing the active result.
+        const result=completedAccountScore({clientId,testId:detail.testId,
+            scoreOwnerId:outcome.ownerId,economyOwner:outcome.ownerId},outcome);
+        publishAccountScore(result,false);
     }
 });
 window.addEventListener('lessogro:leaderboard-refreshed',()=>{if(boardVisible())loadBoard(true);});

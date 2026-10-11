@@ -14,7 +14,8 @@
         'INVALID_TEST_ID','INVALID_ROUND','INVALID_SCORE','AUTH_REQUIRED','TEST_NOT_FOUND',
         'INVALID_OPERATION_KIND','INVALID_QUESTION_OPERATION','INVALID_QUICK','INVALID_HINT',
         'INVALID_ACTIVITY','EXPIRED_ACTIVITY','LESSON_LOCKED','INVALID_ANSWERS',
-        'ANSWER_COUNT_MISMATCH','UNVERIFIED_TEST_RECEIPT','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED']);
+        'ANSWER_COUNT_MISMATCH','ANSWER_POLICY_MISMATCH','UNSUPPORTED_ANSWER_POLICY',
+        'UNVERIFIED_TEST_RECEIPT','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED']);
     const MAX_PENDING = 512;
     const object = value => value && typeof value === 'object' && !Array.isArray(value);
     const uid = value => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
@@ -37,14 +38,14 @@
     function errorCode(error) {
         const message = String(error?.message || ''), code = String(error?.code || '');
         if(['PGRST202','PGRST204','PGRST205','42P01','42703','42883'].includes(code)
-            || /function .*does not exist|schema cache|ACCOUNT_MIGRATION_REQUIRED/i.test(message)) return 'SETUP_REQUIRED';
+            || /function .*does not exist|schema cache|ACCOUNT_MIGRATION_REQUIRED|ANSWER_CATALOG_REQUIRED/i.test(message)) return 'SETUP_REQUIRED';
         for(const value of STOPPED) if(message.includes(value) || code === value) return value;
         if(/JWT|token.*expired/i.test(message) || ['PGRST301','401'].includes(code)) return 'AUTH_REQUIRED';
         return code || 'CONNECTION_UNAVAILABLE';
     }
     function publicError(code) {
         return {code,message:code === 'SETUP_REQUIRED'
-            ? 'Hesap eşitlemesi için v44 veritabanı güncellemesi gerekli.'
+            ? 'Hesap ve cevap eşitlemesi için v44/v45 veritabanı güncellemeleri gerekli.'
             : code === 'AUTH_REQUIRED' ? 'Oturum doğrulanamadı. Yeniden giriş yapmalısın.'
             : code === 'STORAGE_UNAVAILABLE' ? 'Bekleyen işlem güvenle kaydedilemedi. Bakiye değişmedi.'
             : 'Hesap verileri yüklenemedi. Bağlantını kontrol edip yeniden deneyebilirsin.'};

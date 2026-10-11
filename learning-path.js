@@ -153,7 +153,26 @@
         return unit;
     }
     function build(course) {
-        const facts = bank.facts.filter(f => f.course === course && bank.valid(f));
+        const allFacts = bank.facts.filter(f => f.course === course && bank.valid(f));
+        // Yeni üniteler sona eklenir. Eski derslerin soru kümeleri ve kimlikleri
+        // yeniden bölünmez; kayıtlı ilerleme ve devam eden oturumlar korunur.
+        const facts = allFacts.filter(f => !f.expansionUnit);
+        const appendUnits = units => {
+            const additions=new Map();
+            allFacts.filter(f=>f.expansionUnit).forEach(f=>{
+                const info=f.expansionUnit;
+                if(!info || !/^[a-z0-9-]+$/.test(info.id) || !info.title)return;
+                if(!additions.has(info.id))additions.set(info.id,{id:info.id,title:info.title,facts:[]});
+                additions.get(info.id).facts.push(f);
+            });
+            for(const group of additions.values()) {
+                if(group.facts.length<5)continue;
+                group.number=units.length+1;
+                group.lessonTitles=poolsFor(group.facts).map(pool=>pool[0]?.lessonTitle);
+                units.push(makeUnit(course,group));
+            }
+            return units;
+        };
         if (course === 'İngilizce') {
             const groups = new Map();
             facts.forEach(f => {
@@ -163,7 +182,7 @@
                     lessonTitles:englishTitles[number],facts:[]});
                 groups.get(number).facts.push(f);
             });
-            return [...groups.values()].sort((a,b) => a.number - b.number).map(g => makeUnit(course,g));
+            return appendUnits([...groups.values()].sort((a,b) => a.number - b.number).map(g => makeUnit(course,g)));
         }
         const rules = unitRules[course] || [['fundamentals',course + ' konuları',/.*/]];
         const groups = rules.map(([id,title]) => ({id,title,facts:[]}));
@@ -184,7 +203,7 @@
             groups[target].title += ' · ' + groups[i].title;
             groups.splice(i,1);
         }
-        return groups.map(g => makeUnit(course,g));
+        return appendUnits(groups.map(g => makeUnit(course,g)));
     }
     courses.forEach(course => byCourse.set(course,build(course)));
     const unitsFor = course => byCourse.get(course) || [];

@@ -364,8 +364,12 @@ function nextQuizNote() {
     if (!f) return null;
     let correct = Math.random() < .5;
     if (quizTruthRun >= 3 && correct === lastQuizAns) correct = !correct;
-    const at = StudyBank.locate(f.text, f.blank);
-    const wrong = f.wrong[Math.floor(Math.random() * 3)];
+    const at = StudyBank.locate(f.text, f.blank, f.language);
+    // Eşdeğer yazımlar ve kabul edilen alternatifler yanlış cümle üretemez.
+    const distractors = f.wrong.slice(0,3).filter(answer =>
+        StudyAnswers.candidate(answer,f,{allowReview:false}).status !== 'correct');
+    if (!distractors.length) correct = true;
+    const wrong = distractors[Math.floor(Math.random() * distractors.length)];
     const question = correct ? f.text : f.text.slice(0,at) + wrong + f.text.slice(at + f.blank.length);
     quizTruthRun = correct === lastQuizAns ? quizTruthRun + 1 : 1;
     lastQuizAns = correct; lastQuizCourse = f.course;
