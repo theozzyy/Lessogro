@@ -1,6 +1,6 @@
-# Lessogro v45 — Eksiksiz güncelleme kodları
+# Lessogro v46 — Lig dönemleri, aylık ödüller ve profil çerçeveleri
 
-Önce README ve CEVAP-ICERIK-KILAVUZU.md kurulum sırasını uygula. Dosyaları belirtilen yollarla bütünüyle değiştir; aynı işlevin ikinci kopyasını eski kodun altına ekleme. Tam ZIP mevcut varlıkları da içerir.
+README.md kurulum sırasını uygula. Aşağıdaki dosyaları bütünüyle değiştir; aynı işlevi eski kodun altına ikinci kez ekleme. Tam paket mevcut varlıkları da içerir.
 
 ## dersreels/account-sync.js
 
@@ -22,7 +22,7 @@
         'INVALID_OPERATION_KIND','INVALID_QUESTION_OPERATION','INVALID_QUICK','INVALID_HINT',
         'INVALID_ACTIVITY','EXPIRED_ACTIVITY','LESSON_LOCKED','INVALID_ANSWERS',
         'ANSWER_COUNT_MISMATCH','ANSWER_POLICY_MISMATCH','UNSUPPORTED_ANSWER_POLICY',
-        'UNVERIFIED_TEST_RECEIPT','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED']);
+        'UNVERIFIED_TEST_RECEIPT','UNVERIFIED_SCORE','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED']);
     const MAX_PENDING = 512;
     const object = value => value && typeof value === 'object' && !Array.isArray(value);
     const uid = value => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
@@ -464,1049 +464,6 @@
 })();
 ```
 
-## dersreels/answer-metadata-v45.js
-
-```javascript
-/* Lessogro v45 · Bu anahtarlı sözcük/cümle sorularında son noktalama
- * anlam ölçütü değildir. Matematik, sayısal ifadeler ve iç noktalama korunur.
- * Liste yeni sorulara otomatik genişlemez; kabul kuralları SQL'e de aktarılır. */
-(() => {
-    'use strict';
-    const punctuationKeys=new Set([
-    "legacy-10000",
-    "legacy-10001",
-    "legacy-10003",
-    "legacy-10004",
-    "legacy-10005",
-    "legacy-10006",
-    "legacy-10007",
-    "legacy-10008",
-    "legacy-10009",
-    "legacy-10010",
-    "legacy-10011",
-    "legacy-10012",
-    "legacy-10013",
-    "legacy-10014",
-    "legacy-10015",
-    "legacy-10017",
-    "legacy-10018",
-    "legacy-10019",
-    "legacy-10020",
-    "legacy-10021",
-    "legacy-10022",
-    "legacy-10023",
-    "legacy-10025",
-    "legacy-10026",
-    "legacy-10027",
-    "legacy-10028",
-    "legacy-10029",
-    "legacy-10030",
-    "legacy-10031",
-    "legacy-10032",
-    "legacy-10033",
-    "legacy-10034",
-    "legacy-10035",
-    "legacy-10036",
-    "legacy-10037",
-    "legacy-10038",
-    "legacy-10040",
-    "legacy-10041",
-    "legacy-10043",
-    "legacy-10044",
-    "legacy-10045",
-    "legacy-10046",
-    "legacy-10047",
-    "legacy-10048",
-    "legacy-10051",
-    "legacy-10052",
-    "legacy-10054",
-    "legacy-10055",
-    "legacy-10056",
-    "legacy-10057",
-    "legacy-10058",
-    "legacy-10059",
-    "legacy-10060",
-    "legacy-10061",
-    "legacy-10063",
-    "legacy-10065",
-    "legacy-10066",
-    "legacy-10067",
-    "legacy-10068",
-    "legacy-10072",
-    "legacy-10073",
-    "legacy-10074",
-    "legacy-10076",
-    "legacy-10077",
-    "legacy-10078",
-    "legacy-10079",
-    "legacy-10080",
-    "legacy-10081",
-    "legacy-10083",
-    "legacy-10085",
-    "legacy-10088",
-    "legacy-10089",
-    "legacy-10090",
-    "legacy-10091",
-    "legacy-10092",
-    "legacy-10093",
-    "legacy-10094",
-    "legacy-10095",
-    "legacy-10096",
-    "legacy-10097",
-    "legacy-10098",
-    "legacy-10099",
-    "legacy-10100",
-    "legacy-10101",
-    "legacy-10102",
-    "legacy-10103",
-    "legacy-10104",
-    "legacy-10105",
-    "legacy-10107",
-    "legacy-10108",
-    "legacy-10109",
-    "legacy-10110",
-    "legacy-10112",
-    "legacy-10113",
-    "legacy-10114",
-    "legacy-10115",
-    "legacy-10116",
-    "legacy-10117",
-    "legacy-10118",
-    "legacy-10119",
-    "legacy-10120",
-    "legacy-10121",
-    "legacy-10122",
-    "legacy-10123",
-    "legacy-10124",
-    "legacy-10125",
-    "legacy-10126",
-    "legacy-10127",
-    "legacy-10128",
-    "legacy-10129",
-    "legacy-10130",
-    "legacy-10131",
-    "legacy-10133",
-    "legacy-10134",
-    "legacy-10135",
-    "legacy-10136",
-    "legacy-10143",
-    "legacy-10144",
-    "legacy-10145",
-    "legacy-10146",
-    "legacy-10147",
-    "legacy-10148",
-    "legacy-10149",
-    "legacy-10150",
-    "legacy-10151",
-    "legacy-10152",
-    "legacy-10153",
-    "legacy-10154",
-    "legacy-10156",
-    "legacy-10157",
-    "legacy-10158",
-    "legacy-10160",
-    "legacy-10161",
-    "legacy-10162",
-    "legacy-10163",
-    "legacy-10164",
-    "science-astronomi-astronomik-birim",
-    "science-astronomi-isik-yili",
-    "science-astronomi-yildiz-paralaksi",
-    "science-astronomi-ay-evreleri",
-    "science-astronomi-gunes-tutulmasi",
-    "science-astronomi-ay-tutulmasi",
-    "science-astronomi-kutlecekim-kilidi",
-    "science-astronomi-gelgit",
-    "science-astronomi-kuyrukluyildiz",
-    "science-astronomi-asteroit-kusagi",
-    "science-astronomi-kuiper-kusagi",
-    "science-astronomi-oort-bulutu",
-    "science-astronomi-ceres",
-    "science-astronomi-ganymede",
-    "science-astronomi-titan-atmosfer",
-    "science-astronomi-europa-okyanusu",
-    "science-astronomi-io-volkanlari",
-    "science-astronomi-efemeris-ekliptik",
-    "science-astronomi-kepler-ellips",
-    "science-astronomi-kepler-alan",
-    "science-astronomi-kozmolojik-kirmizi",
-    "science-astronomi-yildiz-spektrum",
-    "science-astronomi-yildiz-renkleri",
-    "science-astronomi-gunes-fuzyon",
-    "science-astronomi-beyaz-cuce",
-    "science-astronomi-notron-yildizi",
-    "science-astronomi-pulsar",
-    "science-astronomi-supernova",
-    "science-astronomi-bulutsu",
-    "science-astronomi-cift-yildiz",
-    "science-astronomi-otegezegen-gecis",
-    "science-astronomi-radyo-teleskop",
-    "science-astronomi-uyarlamali-optik",
-    "science-astronomi-kozmik-mikrodalga",
-    "science-astronomi-yorungede-serbest-dusus",
-    "science-biyoloji-ribozom",
-    "science-biyoloji-lizozom",
-    "science-biyoloji-golgi",
-    "science-biyoloji-granullu-er",
-    "science-biyoloji-bitki-duvari",
-    "science-biyoloji-fosfolipit-zar",
-    "science-biyoloji-prokaryot",
-    "science-biyoloji-osmoz",
-    "science-biyoloji-aktif-tasima",
-    "science-biyoloji-mitoz",
-    "science-biyoloji-mayoz",
-    "science-biyoloji-krossing-over",
-    "science-biyoloji-alel",
-    "science-biyoloji-kodon",
-    "science-biyoloji-transkripsiyon",
-    "science-biyoloji-enzim",
-    "science-biyoloji-denaturasyon",
-    "science-biyoloji-homeostazi",
-    "science-biyoloji-mutualizm",
-    "science-biyoloji-ayristiricilar",
-    "science-biyoloji-ureticiler",
-    "science-biyoloji-enerji-akisi",
-    "science-biyoloji-biyocesitlilik",
-    "science-biyoloji-virus-konak",
-    "science-biyoloji-bakteri-bolunme",
-    "science-biyoloji-mantar-kitin",
-    "science-biyoloji-liken",
-    "science-biyoloji-ksilem",
-    "science-biyoloji-floem",
-    "science-biyoloji-stoma",
-    "science-biyoloji-oksin-isik",
-    "science-biyoloji-tozlasma",
-    "science-biyoloji-kurbaga-baskalasim",
-    "science-biyoloji-eklembacakli",
-    "science-biyoloji-knidosit",
-    "science-fizik-ikinci-yasa",
-    "science-fizik-vektor",
-    "science-fizik-is",
-    "science-fizik-kinetik-enerji",
-    "science-fizik-potansiyel-enerji",
-    "science-fizik-hooke",
-    "science-fizik-enerji-korunumu",
-    "science-fizik-momentum",
-    "science-fizik-acisal-momentum",
-    "science-fizik-tork",
-    "science-fizik-basinc",
-    "science-fizik-pascal",
-    "science-fizik-kaldirma-kuvveti",
-    "science-fizik-bernoulli",
-    "science-fizik-isi-iletimi",
-    "science-fizik-isi-tasinimi",
-    "science-fizik-isil-isinim",
-    "science-fizik-oz-isi",
-    "science-fizik-gizli-isi",
-    "science-fizik-doppler",
-    "science-fizik-dalga-hizi",
-    "science-fizik-girisim",
-    "science-fizik-kirinim",
-    "science-fizik-polarizasyon",
-    "science-fizik-yansima",
-    "science-fizik-ince-kenarli-mercek",
-    "science-fizik-ohm",
-    "science-fizik-seri-devre",
-    "science-fizik-paralel-devre",
-    "science-fizik-manyetik-kuvvet",
-    "science-fizik-induksiyon",
-    "science-fizik-kondansator",
-    "science-fizik-transformator",
-    "science-fizik-fotoelektrik",
-    "science-fizik-yari-omur",
-    "science-kimya-atom-numarasi",
-    "science-kimya-kutle-numarasi",
-    "science-kimya-izotop",
-    "science-kimya-iyon",
-    "science-kimya-notr-atom",
-    "science-kimya-orbital",
-    "science-kimya-periyot",
-    "science-kimya-grup",
-    "science-kimya-iyonik-bag",
-    "science-kimya-kovalent-bag",
-    "science-kimya-metalik-bag",
-    "science-kimya-hidrojen-bagi",
-    "science-kimya-mol",
-    "science-kimya-molar-kutle",
-    "science-kimya-kutle-korunumu",
-    "science-kimya-denklestirme",
-    "science-kimya-ekzotermik",
-    "science-kimya-endotermik",
-    "science-kimya-dinamik-denge",
-    "science-kimya-le-chatelier",
-    "science-kimya-redoks",
-    "science-kimya-elektroliz",
-    "science-kimya-galvanik-hucre",
-    "science-kimya-elektrolit",
-    "science-kimya-doygun-cozelti",
-    "science-kimya-damitma",
-    "science-kimya-kromatografi",
-    "science-kimya-suzme",
-    "science-kimya-alasim",
-    "science-kimya-polimer",
-    "science-kimya-hidrokarbon",
-    "science-kimya-alkol-hidroksil",
-    "science-kimya-izomer",
-    "science-kimya-tampon",
-    "science-kimya-ideal-gaz",
-    "science-tip-alveol",
-    "science-tip-diyafram",
-    "science-tip-hemoglobin",
-    "science-tip-alyuvar-cekirdek",
-    "science-tip-akyuvar",
-    "science-tip-sinoatriyal-dugum",
-    "science-tip-kalp-kapaklari",
-    "science-tip-atardamar",
-    "science-tip-kucuk-dolasim",
-    "science-tip-kilcal-damar",
-    "science-tip-nefron",
-    "science-tip-glomerulus",
-    "science-tip-safra",
-    "science-tip-safra-kesesi",
-    "science-tip-villus",
-    "science-tip-peristaltizm",
-    "science-tip-pepsin",
-    "science-tip-tiroid-iyot",
-    "science-tip-adh",
-    "science-tip-hipotalamus",
-    "science-tip-beyincik",
-    "science-tip-refleks-yayi",
-    "science-tip-miyelin",
-    "science-tip-sinaps",
-    "science-tip-retina",
-    "science-tip-cubuk-koni",
-    "science-tip-koklea",
-    "science-tip-vestibuler",
-    "science-tip-kemik-iligi",
-    "science-tip-eklem-kikirdagi",
-    "science-tip-tendon",
-    "science-tip-ligament",
-    "science-tip-lenf-sistemi",
-    "science-tip-dalak",
-    "science-tip-kayan-filament",
-    "social-kronoloji",
-    "social-arkeoloji",
-    "social-birincil-kaynak",
-    "social-sozlu-tarih",
-    "social-tahrir-defteri",
-    "social-paleografi",
-    "social-tarih-kaynak-elestirisi",
-    "social-arkeolojik-katman",
-    "social-neolitik-tarim",
-    "social-vakanuvis",
-    "social-hattusa",
-    "social-rosetta",
-    "social-fenike-alfabesi",
-    "social-polis",
-    "social-roma-yollari",
-    "social-roma-su-kemeri",
-    "social-roma-senatosu",
-    "social-olimpia",
-    "social-iskenderiye-kutuphanesi",
-    "social-ipek-yolu",
-    "social-kervansaray",
-    "social-medrese",
-    "social-timar",
-    "social-vakif",
-    "social-lonca",
-    "social-narh",
-    "social-tanzimat",
-    "social-kanuniesasi",
-    "social-tbmm-acilisi",
-    "social-amasya-genelgesi",
-    "social-sivas-kongresi",
-    "social-mudanya",
-    "social-tevhid",
-    "social-harf-devrimi",
-    "social-sanayi-devrimi",
-    "social-feodalite",
-    "social-reform",
-    "social-gutenberg",
-    "social-diplomasi",
-    "social-takvim-kaynak",
-    "social-izohips",
-    "social-harita-lejanti",
-    "social-meridyen",
-    "social-yerel-saat",
-    "social-enlem",
-    "social-projeksiyon",
-    "social-levha-tektonigi",
-    "social-deprem-episantiri",
-    "social-fiziksel-ayrisma",
-    "social-erozyon",
-    "social-delta",
-    "social-menderes",
-    "social-su-bolumu",
-    "social-akifer",
-    "social-karst",
-    "social-dolin",
-    "social-sarkit",
-    "social-buzul-vadisi",
-    "social-moren",
-    "social-kumul",
-    "social-orografik-yagis",
-    "social-yagis-golgesi",
-    "social-muson",
-    "social-deniz-meltemi",
-    "social-fon",
-    "social-troposfer",
-    "social-hava-iklim",
-    "social-bagil-nem",
-    "social-ciy-noktasi",
-    "social-okyanus-akintisi",
-    "social-kita-sahanligi",
-    "social-deniz-tuzlulugu",
-    "social-mangrov",
-    "social-tundra",
-    "social-savan",
-    "social-akdeniz-iklimi",
-    "social-nufus-yogunlugu",
-    "social-goc-etkenleri",
-    "social-kentlesme",
-    "social-kapali-havza",
-    "social-egemenlik",
-    "social-yasama",
-    "social-bagimsiz-yargi",
-    "social-anayasa-ustunlugu",
-    "social-kanun-onunde-esitlik",
-    "social-adil-yargilanma",
-    "social-masumiyet",
-    "social-ceza-kanunilik",
-    "social-ceza-sahsilik",
-    "social-kanuni-hakim",
-    "social-demokrasi",
-    "social-temsili-demokrasi",
-    "social-dogrudan-demokrasi",
-    "social-referandum",
-    "social-gizli-oy",
-    "social-esit-oy",
-    "social-cogulculuk",
-    "social-azinlik-haklari",
-    "social-sivil-katilim",
-    "social-sivil-toplum",
-    "social-insan-haklari-evrensel",
-    "social-insan-onuru",
-    "social-haklar-bolunmez",
-    "social-ayrimcilik",
-    "social-ozgurluk-sorumluluk",
-    "social-hosgoru",
-    "social-ifade-ozgurlugu",
-    "social-bariscil-toplanma",
-    "social-kuvvetler-ayriligi",
-    "social-hukuk-devleti",
-    "social-hesap-verebilirlik",
-    "social-seffaflik",
-    "social-kamu-yarari",
-    "social-yerel-yonetim",
-    "social-kamu-butcesi",
-    "social-vergi-kamu",
-    "social-dilekce",
-    "social-arabuluculuk",
-    "social-erisilebilirlik",
-    "social-kamusal-muzakere",
-    "social-algoritma",
-    "social-akis-semasi",
-    "social-degisken",
-    "social-dongu",
-    "social-kosullu-ifade",
-    "social-mantik-ve",
-    "social-ram",
-    "social-rom",
-    "social-ssd",
-    "social-isletim-sistemi",
-    "social-derleyici",
-    "social-hata-ayiklama",
-    "social-api",
-    "social-dns",
-    "social-ip-adresi",
-    "social-router",
-    "social-lan",
-    "social-gecikme",
-    "social-bant-genisligi",
-    "social-wifi",
-    "social-fiber",
-    "social-usb",
-    "social-bluetooth",
-    "social-qr",
-    "social-piksel",
-    "social-vektor",
-    "social-kayipsiz-sikistirma",
-    "social-kayipli-sikistirma",
-    "social-yedekleme",
-    "social-oltalama",
-    "social-mfa",
-    "social-hash",
-    "social-sifreleme",
-    "social-acik-kaynak",
-    "social-surum-kontrolu",
-    "social-veritabani-anahtar",
-    "social-gps",
-    "social-uc-boyutlu-baski",
-    "humanities-epik-siir",
-    "humanities-lirik-siir",
-    "humanities-pastoral-siir",
-    "humanities-didaktik-siir",
-    "humanities-satirik-siir",
-    "humanities-sone-bicimi",
-    "humanities-haiku-gelenegi",
-    "humanities-akrostis",
-    "humanities-aliterasyon",
-    "humanities-asonans",
-    "humanities-alegori",
-    "humanities-ironi",
-    "humanities-tesbih",
-    "humanities-teshis",
-    "humanities-mubalaga",
-    "humanities-bilinc-akisi",
-    "humanities-ic-monolog",
-    "humanities-hakim-anlatici",
-    "humanities-kahraman-anlatici",
-    "humanities-cerceve-hikaye",
-    "humanities-geriye-donus",
-    "humanities-onceden-sezdirme",
-    "humanities-fabl",
-    "humanities-ani-turu",
-    "humanities-biyografi",
-    "humanities-gezi-yazisi",
-    "humanities-gunluk-turu",
-    "humanities-deneme-turu",
-    "humanities-tragedya",
-    "humanities-serbest-nazim",
-    "humanities-fresk",
-    "humanities-mozaik",
-    "humanities-vitray",
-    "humanities-suluboya",
-    "humanities-tempera",
-    "humanities-lazur",
-    "humanities-impasto",
-    "humanities-kolaj",
-    "humanities-asamblaj",
-    "humanities-rolyef",
-    "humanities-negatif-alan",
-    "humanities-lineer-perspektif",
-    "humanities-atmosferik-perspektif",
-    "humanities-chiaroscuro",
-    "humanities-sfumato",
-    "humanities-pointilizm",
-    "humanities-tamamlayici-renk",
-    "humanities-doygunluk",
-    "humanities-natürmort",
-    "humanities-peyzaj",
-    "humanities-otoportre",
-    "humanities-kuru-kazima",
-    "humanities-asitli-oyma",
-    "humanities-ahsap-baski",
-    "humanities-litografi",
-    "humanities-serigrafi",
-    "humanities-kaligrafi",
-    "humanities-ebru",
-    "humanities-enstalasyon",
-    "humanities-kontrapposto",
-    "humanities-epistemoloji",
-    "humanities-ontoloji",
-    "humanities-etik",
-    "humanities-estetik",
-    "humanities-mantik",
-    "humanities-tumdengelim",
-    "humanities-tumevarim",
-    "humanities-gecerli-arguman",
-    "humanities-saglam-arguman",
-    "humanities-ad-hominem",
-    "humanities-saman-adam",
-    "humanities-yanlis-ikilem",
-    "humanities-dairesel-akil-yurutme",
-    "humanities-kanit-yuku",
-    "humanities-ockham",
-    "humanities-empirizm",
-    "humanities-rasyonalizm",
-    "humanities-suphecilik",
-    "humanities-pragmatizm",
-    "humanities-faydacilik",
-    "humanities-odev-etigi",
-    "humanities-erdem-etigi",
-    "humanities-kategorik-buyruk",
-    "humanities-determinizm",
-    "humanities-ozgur-irade",
-    "humanities-dualizm",
-    "humanities-monizm",
-    "humanities-fenomenoloji",
-    "humanities-varolusculuk",
-    "humanities-dusunce-deneyi",
-    "humanities-calisma-bellegi",
-    "humanities-episodik-bellek",
-    "humanities-anlamsal-bellek",
-    "humanities-islemsel-bellek",
-    "humanities-geri-getirme",
-    "humanities-gruplama",
-    "humanities-proaktif-girisim",
-    "humanities-secici-dikkat",
-    "humanities-bolunmus-dikkat",
-    "humanities-degisim-korlugu",
-    "humanities-habituasyon",
-    "humanities-olumlu-pekistirme",
-    "humanities-olumsuz-pekistirme",
-    "humanities-sonme",
-    "humanities-gozlemsel-ogrenme",
-    "humanities-oz-yeterlik",
-    "humanities-icsel-gudulenme",
-    "humanities-ustbilis",
-    "humanities-bilissel-yuk",
-    "humanities-dogrulama-yanliligi",
-    "humanities-erisilebilirlik",
-    "humanities-capalama",
-    "humanities-korelasyon",
-    "humanities-rastgele-atama",
-    "humanities-kontrol-grubu",
-    "humanities-guvenirlik",
-    "humanities-gecerlik",
-    "humanities-operasyonel-tanim",
-    "humanities-bilgilendirilmis-onam",
-    "humanities-bagimsiz-degisken",
-    "humanities-provenans",
-    "humanities-kurator",
-    "humanities-muzeoloji",
-    "humanities-muzeografi",
-    "humanities-koleksiyon-deposu",
-    "humanities-gecici-sergi",
-    "humanities-eser-odunc",
-    "humanities-durum-raporu",
-    "humanities-dijitallestirme",
-    "humanities-arkeolojik-baglam",
-    "humanities-in-situ",
-    "humanities-replika",
-    "humanities-diorama",
-    "humanities-dokunsal-kopya",
-    "humanities-sesli-betimleme",
-    "humanities-metadata",
-    "humanities-eser-etiketi",
-    "humanities-uv-filtre",
-    "humanities-isik-dozu",
-    "humanities-zararli-izleme",
-    "humanities-eser-destegi",
-    "humanities-ekomuze",
-    "humanities-acik-hava-muzesi",
-    "humanities-doga-tarihi",
-    "humanities-etnografya",
-    "humanities-etkilesimli-sergi",
-    "humanities-numizmatik",
-    "humanities-epigrafi",
-    "humanities-paleontoloji",
-    "humanities-somut-olmayan-miras",
-    "humanities-tempo",
-    "humanities-ritim",
-    "humanities-olcu",
-    "humanities-melodi",
-    "humanities-armoni",
-    "humanities-tini",
-    "humanities-oktav",
-    "humanities-yarim-ses",
-    "humanities-major-dizi",
-    "humanities-pentatonik",
-    "humanities-kromatik-dizi",
-    "humanities-monofoni",
-    "humanities-polifoni",
-    "humanities-homofoni",
-    "humanities-kanon",
-    "humanities-fug",
-    "humanities-senkop",
-    "humanities-staccato",
-    "humanities-legato",
-    "humanities-crescendo",
-    "humanities-diminuendo",
-    "humanities-fermata",
-    "humanities-sus-isareti",
-    "humanities-anahtar",
-    "humanities-transpozisyon",
-    "humanities-tremolo",
-    "humanities-klavsen",
-    "humanities-klarnet-kamis",
-    "humanities-makam",
-    "humanities-usul",
-    "humanities-kat-plani",
-    "humanities-cephe-cizimi",
-    "humanities-mimari-kesit",
-    "humanities-konsol",
-    "humanities-tasiyici-duvar",
-    "humanities-giydirme-cephe",
-    "humanities-kubbe",
-    "humanities-besik-tonoz",
-    "humanities-capraz-tonoz",
-    "humanities-pandantif",
-    "humanities-oculus",
-    "humanities-atrium",
-    "humanities-avlu",
-    "humanities-eyvan",
-    "humanities-revak",
-    "humanities-pilaster",
-    "humanities-sutun-basligi",
-    "humanities-kilit-tasi",
-    "humanities-lento",
-    "humanities-rampa",
-    "humanities-capraz-havalandirma",
-    "humanities-gunes-kirici",
-    "humanities-yesil-cati",
-    "humanities-pasif-gunes",
-    "humanities-yeniden-islevlendirme",
-    "humanities-bauhaus",
-    "humanities-brutalizm",
-    "humanities-moduler-tasarim",
-    "humanities-yerel-mimari",
-    "english-hello",
-    "english-good-morning",
-    "english-good-night",
-    "english-thank-you",
-    "english-please",
-    "english-subject-i",
-    "english-subject-she",
-    "english-subject-they",
-    "english-subject-we",
-    "english-subject-you",
-    "english-be-am",
-    "english-be-is",
-    "english-be-are",
-    "english-be-negative",
-    "english-be-question",
-    "english-possessive-my",
-    "english-possessive-your",
-    "english-possessive-his",
-    "english-possessive-our",
-    "english-possessive-its",
-    "english-article-a",
-    "english-article-an",
-    "english-article-hour",
-    "english-article-the",
-    "english-plural-books",
-    "english-plural-boxes",
-    "english-plural-children",
-    "english-plural-women",
-    "english-quantity-many",
-    "english-quantity-much",
-    "english-simple-drinks",
-    "english-simple-goes",
-    "english-simple-studies",
-    "english-simple-do-question",
-    "english-simple-does-question",
-    "english-simple-dont",
-    "english-simple-doesnt",
-    "english-simple-usually",
-    "english-simple-never",
-    "english-simple-has",
-    "english-continuous-am",
-    "english-continuous-is",
-    "english-continuous-are",
-    "english-continuous-running",
-    "english-continuous-making",
-    "english-continuous-lying",
-    "english-continuous-question",
-    "english-continuous-negative",
-    "english-continuous-now",
-    "english-continuous-habit-contrast",
-    "english-past-walked",
-    "english-past-watched",
-    "english-past-went",
-    "english-past-bought",
-    "english-past-had",
-    "english-past-was",
-    "english-past-were",
-    "english-past-did-question",
-    "english-past-didnt",
-    "english-past-yesterday",
-    "english-future-going-to",
-    "english-future-will-offer",
-    "english-future-will-promise",
-    "english-future-wont",
-    "english-future-will-question",
-    "english-future-arrangement",
-    "english-future-schedule",
-    "english-future-evidence",
-    "english-future-tomorrow",
-    "english-future-time-clause",
-    "english-modal-can",
-    "english-modal-cant",
-    "english-modal-could-past",
-    "english-modal-should",
-    "english-modal-shouldnt",
-    "english-modal-must",
-    "english-modal-mustnt",
-    "english-modal-no-obligation",
-    "english-modal-may",
-    "english-modal-might",
-    "english-preposition-in",
-    "english-preposition-on",
-    "english-preposition-at-place",
-    "english-preposition-under",
-    "english-preposition-between",
-    "english-preposition-next-to",
-    "english-preposition-front",
-    "english-preposition-at-time",
-    "english-preposition-on-day",
-    "english-preposition-in-month",
-    "english-comparative-taller",
-    "english-comparative-bigger",
-    "english-comparative-cheaper",
-    "english-comparative-more-interesting",
-    "english-comparative-better",
-    "english-comparative-worse",
-    "english-comparative-than",
-    "english-superlative-tallest",
-    "english-superlative-most",
-    "english-equal-as",
-    "english-vocab-receipt",
-    "english-vocab-recipe",
-    "english-vocab-borrow",
-    "english-vocab-lend",
-    "english-vocab-appointment",
-    "english-vocab-ingredients",
-    "english-vocab-platform",
-    "english-vocab-luggage",
-    "english-vocab-turn-left",
-    "english-vocab-excuse-me",
-    "english-perfect-have",
-    "english-perfect-has",
-    "english-perfect-since",
-    "english-perfect-for",
-    "english-conditional-first",
-    "english-conditional-zero",
-    "english-link-because",
-    "english-link-although",
-    "english-link-unless",
-    "english-link-who",
-    "v45-music-dotted-note",
-    "v45-music-tie",
-    "v45-music-ledger-line",
-    "v45-music-enharmonic",
-    "v45-music-key-signature",
-    "v45-music-triplet",
-    "v45-music-triad",
-    "v45-music-chord-inversion",
-    "v45-music-relative-minor",
-    "v45-music-half-cadence",
-    "v45-architecture-doric",
-    "v45-architecture-ionic",
-    "v45-architecture-corinthian",
-    "v45-architecture-entablature",
-    "v45-architecture-architrave",
-    "v45-architecture-frieze",
-    "v45-architecture-cornice",
-    "v45-architecture-pediment",
-    "v45-architecture-nave",
-    "v45-architecture-clerestory",
-    "v45-philosophy-premise",
-    "v45-philosophy-conclusion",
-    "v45-philosophy-necessary-condition",
-    "v45-philosophy-sufficient-condition",
-    "v45-philosophy-counterexample",
-    "v45-philosophy-modus-ponens",
-    "v45-philosophy-modus-tollens",
-    "v45-philosophy-affirming-consequent",
-    "v45-philosophy-denying-antecedent",
-    "v45-philosophy-abduction",
-    "v45-museum-accessioning",
-    "v45-museum-deaccessioning",
-    "v45-museum-dissociation",
-    "v45-museum-handling-base",
-    "v45-museum-location-update",
-    "v45-museum-padded-cart",
-    "v45-museum-metal-fingerprints",
-    "v45-museum-silica-gel",
-    "v45-museum-wood-offgassing",
-    "v45-museum-emergency-plan",
-    "v45-art-frottage",
-    "v45-art-grattage",
-    "v45-art-decalcomania",
-    "v45-art-photomontage",
-    "v45-art-readymade",
-    "v45-art-kinetic",
-    "v45-art-mobile",
-    "v45-art-land",
-    "v45-art-site-specific",
-    "v45-art-performance",
-    "v45-literature-enjambment",
-    "v45-literature-caesura",
-    "v45-literature-refrain",
-    "v45-literature-end-stopped",
-    "v45-literature-couplet",
-    "v45-literature-tercet",
-    "v45-literature-blank-verse",
-    "v45-literature-ekphrasis",
-    "v45-literature-elegy",
-    "v45-literature-dramatic-monologue",
-    "v45-english-message-dont",
-    "v45-english-message-were",
-    "v45-english-message-its",
-    "v45-english-possessive-its",
-    "v45-english-invitation-writing",
-    "v45-english-has-in-context",
-    "v45-english-would-in-context",
-    "v45-english-had-in-context",
-    "v45-english-contrast-writing",
-    "v45-english-purpose-reading"
-]);
-    baseFacts.forEach((fact,index)=>{
-        const key=fact.key || 'legacy-'+(10000+index);
-        if(!punctuationKeys.has(key))return;
-        fact.answerPolicy={permittedPunctuation:['.',',','!','?',';',':'],...fact.answerPolicy};
-    });
-})();
-```
-
-## dersreels/answer-policy.js
-
-```javascript
-/* Lessogro v45: conservative answer equivalence and a single spelling review.
-   Keep the correctness rules aligned with the private server matcher. */
-(() => {
-    const SAFE_CONTRACTIONS = new Set([
-        "don't", "doesn't", "didn't", "isn't", "aren't", "wasn't", "weren't",
-        "hasn't", "haven't", "hadn't", "can't", "couldn't", "shouldn't", "wouldn't",
-        "mustn't", "needn't", "shan't", "mightn't", "won't", "i'm", "i've",
-        "you're", "you've", "they'll", "they're", "they've", "we've", "that'll",
-        "that's", "what's", "who's", "where's", "when's", "why's", "how's",
-        "there's", "here's"
-    ]);
-    // These are real words as well as apostrophe-less contractions. Only an
-    // authored alias may make them equivalent; they must not trigger a review.
-    const AMBIGUOUS = new Set([
-        'its', "it's", 'were', "we're", 'ill', "i'll", 'well', "we'll",
-        'shell', "she'll", 'hell', "he'll", 'shed', "she'd", 'wed', "we'd",
-        'id', "i'd", 'lets', "let's", 'whore', "who're", 'whod', "who'd"
-    ]);
-    const TRAILING_PUNCTUATION = new Set(['.', ',', '!', '?', ';', ':']);
-    const languageOf = value => (typeof value === 'object' ? value?.language : value) === 'en' ? 'en' : 'tr';
-    const normalize = (value, language = 'tr') => String(value ?? '').normalize('NFKC')
-        .toLocaleLowerCase(languageOf(language)).replace(/[\u2018\u2019]/g, "'")
-        .replace(/\s+/g, ' ').trim();
-
-    function aliases(fact, canonical = fact?.blank) {
-        const values = [canonical, ...(Array.isArray(fact?.acceptedAnswers) ? fact.acceptedAnswers : []),
-            ...(Array.isArray(fact?.answers) ? fact.answers : [])];
-        const seen = new Set();
-        return values.filter(value => {
-            if (typeof value !== 'string') return false;
-            const key = normalize(value, fact);
-            if (!key || seen.has(key)) return false;
-            seen.add(key); return true;
-        });
-    }
-
-    function permittedTrailing(value, fact) {
-        const configured = fact?.answerPolicy?.permittedPunctuation;
-        const entries = Array.isArray(configured) ? configured : typeof configured === 'string' ? [configured] : [];
-        const permitted = new Set(entries.filter(entry => typeof entry === 'string')
-            .flatMap(entry => [...entry]).filter(ch => TRAILING_PUNCTUATION.has(ch)));
-        // A decimal, a signed number or any numeric expression stays intact.
-        if (!permitted.size || !/\p{L}/u.test(value) || /\p{N}/u.test(value)) return value;
-        let result = value;
-        while (result && permitted.has(result.slice(-1))) result = result.slice(0, -1).trimEnd();
-        return result;
-    }
-
-    function omitSafeApostrophes(value, fact) {
-        if (languageOf(fact) !== 'en' || fact?.answerPolicy?.allowApostropheOmission === false) return value;
-        return value.replace(/[a-z]+(?:'[a-z]+)+/g, (token, offset, whole) => {
-            // Unicode letter/number neighbours must not turn a token fragment
-            // into a contraction (for example within a name or formula).
-            const before = [...whole.slice(0, offset)].pop(), after = [...whole.slice(offset + token.length)][0];
-            if ((before && /[\p{L}\p{N}']/u.test(before)) || (after && /[\p{L}\p{N}']/u.test(after))) return token;
-            return SAFE_CONTRACTIONS.has(token) ? token.replace("'", '') : token;
-        });
-    }
-
-    function correctMatch(value, fact, accepted, canonical) {
-        const normalized = normalize(value, fact), prepared = permittedTrailing(normalized, fact);
-        if (!normalized) return null;
-        for (const answer of accepted) {
-            const target = normalize(answer, fact), targetPrepared = permittedTrailing(target, fact);
-            let reason = '';
-            if (normalized === target) reason = target === normalize(canonical, fact) ? 'exact' : 'alias';
-            else if (prepared === targetPrepared) reason = 'permitted-punctuation';
-            // Omission is authorized by an authored contraction target. A plain
-            // word such as "cant" or "wont" cannot accept "can't" or "won't".
-            else if (omitSafeApostrophes(targetPrepared, fact) !== targetPrepared
-                && omitSafeApostrophes(prepared, fact) === omitSafeApostrophes(targetPrepared, fact)) reason = 'apostrophe-omission';
-            if (reason) return {status:'correct', normalized, canonical, acceptedAnswer:answer,
-                variant:reason === 'alias' || reason === 'permitted-punctuation' || reason === 'apostrophe-omission', reason};
-        }
-        return null;
-    }
-
-    function misplacedApostrophe(value, fact, accepted, canonical, options) {
-        if (languageOf(fact) !== 'en' || fact?.answerPolicy?.allowApostropheOmission === false) return false;
-        const prepared = permittedTrailing(value, fact);
-        // Review only a misplaced single interior apostrophe, with every letter
-        // intact. Quotes, repeated apostrophes and changes to letters stay wrong.
-        if (!/^[a-z]+'[a-z]+$/.test(prepared)) return false;
-        const letters = prepared.replace("'", '');
-        const knownCollision = word => options.knownWords?.has?.(word)
-            && !correctMatch(word, fact, accepted, canonical);
-        if (AMBIGUOUS.has(prepared) || AMBIGUOUS.has(letters)
-            || knownCollision(prepared) || knownCollision(letters)) return false;
-        // q.opts includes the correct option. Exclude that option from collision
-        // checks while retaining the author's actual wrong answers.
-        const optionWrong = (Array.isArray(options.wrong) ? options.wrong : [])
-            .filter(answer => !correctMatch(answer, fact, accepted, canonical));
-        const excluded = [...(Array.isArray(fact?.wrong) ? fact.wrong : []), ...optionWrong];
-        if (excluded.some(answer => {
-            const target = permittedTrailing(normalize(answer, fact), fact);
-            return /^[a-z]+(?:'[a-z]+)*$/.test(target) && target.replace(/'/g, '') === letters;
-        })) return false;
-        return accepted.some(answer => {
-            const target = permittedTrailing(normalize(answer, fact), fact);
-            return SAFE_CONTRACTIONS.has(target) && target !== prepared
-                && !AMBIGUOUS.has(target) && target.replace("'", '') === letters;
-        });
-    }
-
-    function oneLetterEdit(left, right) {
-        const a = [...left], b = [...right];
-        if (Math.abs(a.length - b.length) > 1 || left === right) return false;
-        if (a.length === b.length) {
-            const differences = a.reduce((indices, ch, i) => { if (ch !== b[i]) indices.push(i); return indices; }, []);
-            if (differences.length === 1) return true;
-            return differences.length === 2 && differences[1] === differences[0] + 1
-                && a[differences[0]] === b[differences[1]] && a[differences[1]] === b[differences[0]];
-        }
-        const shorter = a.length < b.length ? a : b, longer = a.length < b.length ? b : a;
-        let i = 0, j = 0, skipped = false;
-        while (i < shorter.length && j < longer.length) {
-            if (shorter[i] === longer[j]) { i++; j++; }
-            else if (skipped) return false;
-            else { skipped = true; j++; }
-        }
-        return true;
-    }
-
-    function candidate(value, fact, options = {}) {
-        const canonical = typeof options.canonical === 'string' ? options.canonical : String(fact?.blank ?? '');
-        const accepted = Array.isArray(options.accepted) ? options.accepted.filter(answer => typeof answer === 'string' && normalize(answer, fact)) : aliases(fact, canonical);
-        const normalized = normalize(value, fact), match = correctMatch(value, fact, accepted, canonical);
-        if (match) return match;
-        const wrong = {status:'wrong', normalized, canonical, acceptedAnswer:'', variant:false, reason:'different'};
-        if (options.allowReview === false || AMBIGUOUS.has(normalized)) return wrong;
-        const excluded = [...(Array.isArray(fact?.wrong) ? fact.wrong : []), ...(Array.isArray(options.wrong) ? options.wrong : [])];
-        if (excluded.some(answer => normalize(answer, fact) === normalized) || options.knownWords?.has?.(normalized)) return wrong;
-        if (misplacedApostrophe(normalized, fact, accepted, canonical, options)) {
-            return options.spellingWarningUsed ? {...wrong, reason:'spelling-warning-used'}
-                : {...wrong, status:'review', reason:'apostrophe-spelling'};
-        }
-        if (!/^[\p{L}]{4,}$/u.test(normalized)) return wrong;
-        const near = accepted.some(answer => {
-            const target = normalize(answer, fact);
-            if (!/^[\p{L}]{4,}$/u.test(target) || AMBIGUOUS.has(target)) return false;
-            // A singular/plural or present-tense alternative has grammatical
-            // meaning, so it does not receive a spelling review.
-            if (languageOf(fact) === 'en' && (normalized + 's' === target || target + 's' === normalized)) return false;
-            return oneLetterEdit(normalized, target);
-        });
-        if (!near) return wrong;
-        if (options.spellingWarningUsed) return {...wrong, reason:'spelling-warning-used'};
-        return {...wrong, status:'review', reason:'spelling'};
-    }
-
-    window.StudyAnswers = Object.freeze({version:45, normalize, aliases, candidate});
-})();
-```
-
 ## dersreels/app.js
 
 ```javascript
@@ -1888,7 +845,7 @@ function nextQuizNote() {
     return {
         id:99000 + (++uidCounter), isQuiz:true, contentKey:f.key, visual:f.visual,
         originalUrl:f.originalUrl || null, source:f.source || null,
-        course:f.course, question, correct, explanation:f.text,
+        course:f.course, question, correct, explanation:f.text,scoreCandidate:correct?f.blank:wrong,
         gradient:gradientFor(f.course), img:null
     };
 }
@@ -2546,7 +1503,8 @@ function answerQuiz(btn, uid, userChoice) {
     }
     if (window.StudyAccount?.isCloud()) {
         const quizId = note.scoreClientId || (note.scoreClientId = crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2));
-        StudyAccount.operation('quick_history','quick:' + quizId,{clientId:quizId,key:note.contentKey,correct:isCorrect,answer:String(userChoice),testId:StudyTestScores.forQuick(note.contentKey)}).catch(() => {});
+        StudyAccount.operation('quick_history','quick:' + quizId,{clientId:quizId,key:note.contentKey,correct:isCorrect,answer:String(userChoice),testId:StudyTestScores.forQuick(note.contentKey),
+            validation:{kind:'quick',key:note.contentKey,candidate:note.scoreCandidate,choice:userChoice}}).catch(() => {});
     } else saveUser(QUIZ_KEY, quizStats);    // Yerel misafir; bulut hesabında kalıcı sonuç işlemi.
     feedback.style.display = 'block';
     updateQuizStatUI();
@@ -2558,7 +1516,8 @@ function answerQuiz(btn, uid, userChoice) {
         const scoreLine=document.createElement('small'); scoreLine.style.display='block';
         scoreLine.textContent='Lig katkısı: sunucu onayı bekleniyor.'; feedback.append(scoreLine);
         quickScoreViews.set(clientId,{line:scoreLine,username,testId,ownerId:SupabaseLeague.identity()?.ownerId || null});
-        backendLeague.saveScore(10,{username,clientId,testId}).then(renderQuickScore)
+        backendLeague.saveScore(10,{username,clientId,testId,
+            validation:{kind:'quick',key:note.contentKey,candidate:note.scoreCandidate,choice:userChoice}}).then(renderQuickScore)
             .catch(()=>{if(scoreLine.isConnected)scoreLine.textContent='Lig katkısı bağlantı gelince hesaplanacak.';});
     }
 }
@@ -3014,6 +1973,7 @@ function updateProfileUI() {
     fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz bir not paylaşmadın.', true);
     fillGrid('liked-tab', 'liked', byIds(likedNoteIds), 'Beğendiğin notlar burada görünür.', false);
     fillGrid('saved-tab', 'saved', byIds(savedNoteIds), 'Kaydettiğin notlar burada görünür.', false);
+    window.ProfileFrames?.mount?.();
 }
 
 function openSingleNote(type, noteId) {
@@ -3553,6 +2513,352 @@ async function continueAsGuest() {
     } finally {b.disabled=false;}
 }
 window.addEventListener('lessogro:guest-ready',e=>{if(currentUser===e.detail.username)window.dispatchEvent(new Event('lessogro:account-ready'));});
+```
+
+## dersreels/assets/frames/monthly-bronze.svg
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs><linearGradient id="rim" x1="17" y1="12" x2="103" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#f4d8bc"/><stop offset=".38" stop-color="#c28f63"/><stop offset=".7" stop-color="#805539"/><stop offset="1" stop-color="#dfb38a"/></linearGradient></defs>
+  <circle cx="64" cy="64" r="56.5" stroke="url(#rim)" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="60.5" stroke="#c28f63" stroke-opacity=".4"/>
+  <path d="m64 2 4 5-4 5-4-5z" fill="#dfb38a"/>
+  <path d="M15 92c-5-12-7-25-4-37M113 92c5-12 7-25 4-37" stroke="#c28f63" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="m12 80-6-6 1 8 6 5m-3-21-4-7-1 8 5 6m107 7 6-6-1 8-6 5m3-21 4-7 1 8-5 6" fill="#c28f63"/>
+  <rect x="52" y="109" width="24" height="16" rx="8" fill="#1a1410" stroke="url(#rim)" stroke-width="1.5"/>
+  <path d="M61 115c2-2 6-1 6 1 0 1-1 2-3 2 2 0 3 1 3 2 0 2-4 3-6 1" stroke="#dfb38a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+```
+
+## dersreels/assets/frames/monthly-gold.svg
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs><linearGradient id="rim" x1="17" y1="12" x2="103" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0bb"/><stop offset=".38" stop-color="#d5aa49"/><stop offset=".7" stop-color="#9a6f26"/><stop offset="1" stop-color="#efd188"/></linearGradient></defs>
+  <circle cx="64" cy="64" r="56.5" stroke="url(#rim)" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="60.5" stroke="#d5aa49" stroke-opacity=".4"/>
+  <path d="m64 2 4 5-4 5-4-5z" fill="#efd188"/>
+  <path d="M15 92c-5-12-7-25-4-37M113 92c5-12 7-25 4-37" stroke="#d5aa49" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="m12 80-6-6 1 8 6 5m-3-21-4-7-1 8 5 6m107 7 6-6-1 8-6 5m3-21 4-7 1 8-5 6" fill="#d5aa49"/>
+  <rect x="52" y="109" width="24" height="16" rx="8" fill="#171510" stroke="url(#rim)" stroke-width="1.5"/>
+  <path d="m62 115 2-1v7m-2 0h4" stroke="#efd188" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+```
+
+## dersreels/assets/frames/monthly-silver.svg
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs><linearGradient id="rim" x1="17" y1="12" x2="103" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#f0f4f7"/><stop offset=".38" stop-color="#aebdc8"/><stop offset=".7" stop-color="#697987"/><stop offset="1" stop-color="#d4dfe6"/></linearGradient></defs>
+  <circle cx="64" cy="64" r="56.5" stroke="url(#rim)" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="60.5" stroke="#aebdc8" stroke-opacity=".4"/>
+  <path d="m64 2 4 5-4 5-4-5z" fill="#d4dfe6"/>
+  <path d="M15 92c-5-12-7-25-4-37M113 92c5-12 7-25 4-37" stroke="#aebdc8" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="m12 80-6-6 1 8 6 5m-3-21-4-7-1 8 5 6m107 7 6-6-1 8-6 5m3-21 4-7 1 8-5 6" fill="#aebdc8"/>
+  <rect x="52" y="109" width="24" height="16" rx="8" fill="#12171a" stroke="url(#rim)" stroke-width="1.5"/>
+  <path d="M61 116c0-3 6-3 6 0 0 2-6 3-6 5h6" stroke="#d4dfe6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+```
+
+## dersreels/backend-league.js
+
+```javascript
+/* Lessogro v41: sabit test kimliği ve sunucuda hesaplanan en iyi puan farkı.
+ * Kuyruk tam tur sonucunu taşır; kazanılan lig puanını sunucu belirler. */
+(() => {
+    'use strict';
+    const QUEUE='Lessogro_ScorePending_v1',ALIAS='Lessogro_ScoreAlias_v1';
+    const results=new Map();
+    let flushJob=null,again=false,queueJob=Promise.resolve();
+    const read=(key,fallback)=>{try{return JSON.parse(StudyStorage.getItem(key)) ?? fallback;}catch{return fallback;}};
+    const write=(key,value)=>{try{return StudyStorage.setItem(key,JSON.stringify(value));}catch{return false;}};
+    const canonical=value=>String(value || '').trim().toLocaleLowerCase('tr').replace(/ı/g,'i')
+        .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    const validName=value=>/^[a-z0-9_]{3,20}$/.test(canonical(value));
+    const validTestId=value=>typeof value==='string' && value.length<=512 && /^(lesson|quick):[a-zA-Z0-9_.:-]+$/.test(value);
+    const validClientId=value=>typeof value==='string' && value.length>=6 && value.length<=128;
+    const validOwner=value=>value==null || typeof value==='string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
+    const validWeek=value=>typeof value==='string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+        && Number.isFinite(Date.parse(value+'T00:00:00Z')) && new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
+    const STOPPED=new Set(['EXPIRED_SCORE','LEGACY_TEST_ID_REQUIRED','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND','INVALID_TEST_ID','TEST_ID_REQUIRED','UNVERIFIED_SCORE','INVALID_ANSWERS','ANSWER_COUNT_MISMATCH','UNSUPPORTED_ANSWER_POLICY']);
+    const newId=()=>crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2);
+    function newAlias() {
+        const word=new Uint32Array(1);crypto.getRandomValues(word);
+        const name='Kullanıcı_'+(1000+word[0]%9000);
+        StudyStorage.setItem(ALIAS,name);return canonical(name);
+    }
+    function getUsername() {
+        const device=typeof currentUser==='string'?currentUser:null;
+        for(const value of [device,StudyStorage.getItem('lessogroSession'),SupabaseLeague.identity()?.username])
+            if(validName(value))return canonical(value);
+        const alias=StudyStorage.getItem(ALIAS);
+        return validName(alias)?canonical(alias):newAlias();
+    }
+    function pending() {
+        const raw=read(QUEUE,[]);return Array.isArray(raw)?raw:[];
+    }
+    // Aynı dosyadaki çağrılar da sıraya girer. Kilit yalnız kayıt değişiminde tutulur.
+    function mutateQueue(change) {
+        const job=queueJob.then(async()=>{
+            const update=()=>{
+                const list=pending(),outcome=change(list) || {};
+                const stored=outcome.list ? write(QUEUE,outcome.list) : StudyStorage.isPersistent?.(QUEUE)!==false;
+                return {...outcome,stored};
+            };
+            if(navigator.locks?.request) {
+                try{return await navigator.locks.request('lessogro-score-queue:'+QUEUE,update);}
+                catch(error){if(!['SecurityError','NotSupportedError'].includes(error?.name))throw error;}
+            }
+            return update();
+        });
+        queueJob=job.catch(()=>{});return job;
+    }
+    function legacyIds(value) {
+        if(value==null)return [];
+        if(!Array.isArray(value) || value.length>256 || value.some(id=>!validClientId(id)))throw new Error('INVALID_SCORE');
+        return [...new Set(value)].sort();
+    }
+    function requestBody(entry) {
+        // Eski makbuz listesi isteğe bağlı göç ipucudur; turun değişmez kimliği değildir.
+        return JSON.stringify([entry.testId,Number(entry.points),entry.first ?? null,entry.retry ?? null,
+            entry.total ?? null,entry.week ?? null,entry.validation ?? null]);
+    }
+    function sameRequest(a,b) {
+        try{return requestBody(a)===requestBody(b)
+            && !(a.ownerId && b.ownerId && a.ownerId!==b.ownerId)
+            && (canonical(a.username)===canonical(b.username) || (a.generated && b.generated && a.ownerId && a.ownerId===b.ownerId));}
+        catch{return false;}
+    }
+    async function updateEntry(entry,change) {
+        return mutateQueue(list=>{
+            let updated=null,conflict=false;
+            const next=list.map(item=>{
+                if(!item || item.clientId!==entry.clientId)return item;
+                if(!sameRequest(item,entry)){conflict=true;return item;}
+                updated={...item,...change};return updated;
+            });
+            if(conflict)throw new Error('REQUEST_CONFLICT');
+            return {list:next,entry:updated};
+        });
+    }
+    async function resolveLegacy(username) {
+        const identity=SupabaseLeague.identity();
+        return mutateQueue(list=>{
+            let changed=false;
+            const next=list.map(item=>{
+                if(!item || item.testId || canonical(item.username)!==username ||
+                    (item.ownerId && identity?.ownerId && item.ownerId!==identity.ownerId))return item;
+                let match=null;
+                try {match=window.StudyTestScores?.resolveLegacyEntry?.(item);} catch {}
+                let ids=[];
+                try {ids=legacyIds(match?.legacyClientIds);} catch {match=null;}
+                if(validClientId(item.clientId) && validTestId(match?.testId)) {
+                    changed=true;
+                    const updated={...item,testId:match.testId,legacyClientIds:ids};
+                    if(updated.errorCode==='LEGACY_TEST_ID_REQUIRED')delete updated.errorCode;
+                    return updated;
+                }
+                if(item.errorCode!=='LEGACY_TEST_ID_REQUIRED'){changed=true;return {...item,errorCode:'LEGACY_TEST_ID_REQUIRED'};}
+                return item;
+            });
+            return changed?{list:next}:{};
+        });
+    }
+    function pointsFor(entry) {
+        if(Number.isInteger(entry.total) && entry.total>0)
+            return Math.min(100,Math.round(100/entry.total*(Number(entry.first)+Number(entry.retry)*0.48)));
+        return Number(entry.points);
+    }
+    function classify(error) {
+        const text=String(error?.message || ''),code=String(error?.code || '');
+        if(['PGRST202','PGRST204','42703','42883','42P01'].includes(code) || /schema cache|does not exist/.test(text))return 'SETUP_REQUIRED';
+        if(/SCORE_MIGRATION_REQUIRED/.test(text))return 'SETUP_REQUIRED';
+        if(/anonymous.*disabled/i.test(text) || code==='anonymous_provider_disabled')return 'ANONYMOUS_DISABLED';
+        if(/USERNAME_TAKEN|USERNAME_LOCKED|AUTH_REQUIRED|PROFILE_REQUIRED/.test(text))return 'ACCOUNT_REQUIRED';
+        if(/EXPIRED_SCORE/.test(text))return 'EXPIRED_SCORE';
+        if(/REQUEST_CONFLICT/.test(text))return 'REQUEST_CONFLICT';
+        if(/UNVERIFIED_SCORE/.test(text))return 'UNVERIFIED_SCORE';
+        if(/ANSWER_COUNT_MISMATCH/.test(text))return 'ANSWER_COUNT_MISMATCH';
+        if(/INVALID_ANSWERS/.test(text))return 'INVALID_ANSWERS';
+        if(/UNSUPPORTED_ANSWER_POLICY/.test(text))return 'UNSUPPORTED_ANSWER_POLICY';
+        if(/LEGACY_TEST_ID_REQUIRED/.test(text))return 'LEGACY_TEST_ID_REQUIRED';
+        if(/INVALID_TEST_ID|INVALID_TEST|UNKNOWN_TEST|TEST_NOT_FOUND/.test(text))return 'INVALID_TEST_ID';
+        if(/TEST_ID_REQUIRED/.test(text))return 'TEST_ID_REQUIRED';
+        if(/INVALID_ROUND/.test(text))return 'INVALID_ROUND';
+        if(/INVALID_SCORE|INVALID_CLIENT|SCORE_MISMATCH|INVALID_LEGACY_IDS/.test(text))return 'INVALID_SCORE';
+        return code || 'CONNECTION_UNAVAILABLE';
+    }
+    async function sessionFor(c,entry) {
+        const session=await c.auth.getSession();if(session.error)throw session.error;
+        if(session.data.session)return session.data.session.user;
+        // Önceki gerçek hesaba ait kayıt başka bir anonim oturuma taşınmaz.
+        if(entry.ownerId)throw new Error('AUTH_REQUIRED');
+        return SupabaseLeague.ensureAnonymousSession(canonical(entry.username));
+    }
+    async function send(entry) {
+        if(!validTestId(entry.testId))throw new Error('TEST_ID_REQUIRED');
+        if(!validClientId(entry.clientId) || !Number.isInteger(Number(entry.points)) || Number(entry.points)<0 || Number(entry.points)>100 ||
+            (entry.week!=null && !validWeek(entry.week)))throw new Error('INVALID_SCORE');
+        const c=await SupabaseLeague.getClient(),user=await sessionFor(c,entry);
+        if(entry.ownerId && entry.ownerId!==user.id)throw new Error('AUTH_REQUIRED');
+        if(!entry.ownerId && user.user_metadata?.username && canonical(user.user_metadata.username)!==canonical(entry.username))
+            throw new Error('AUTH_REQUIRED');
+        const bound=await updateEntry(entry,{ownerId:user.id});
+        // Başka sekme makbuzu alıp kaydı kaldırdıysa aynı değişmez isteği yeniden
+        // göndeririz. Sunucu yeni puan eklemeden mevcut makbuzu döndürür.
+        entry=bound.entry || {...entry,ownerId:user.id};
+        let response;
+        for(let attempt=0;attempt<5;attempt++) {
+            const scoreRequest={p_username:canonical(entry.username),p_test_id:entry.testId,p_points:Number(entry.points),p_client_id:entry.clientId,
+                p_first:entry.total?entry.first:null,p_retry:entry.total?entry.retry:null,p_total:entry.total || null,
+                p_legacy_client_ids:legacyIds(entry.legacyClientIds)};
+            // Eski makbuzlar aynı kimlikle okunabilir. Yeni puanlar gerçek cevap
+            // verisiyle sunucuda doğrulanır; cihaz haftayı veya puanı belirlemez.
+            response=entry.validation
+                ? await c.rpc('lessogro_submit_validated_test',{...scoreRequest,p_validation:entry.validation})
+                : await c.rpc('lessogro_submit_test',{...scoreRequest,p_week:entry.week || null});
+            if(!response.error)break;
+            // Ay sınırında kapanış kilidiyle yarışan işlem tamamen geri alınır.
+            // Aynı clientId ile yeni sunucu döneminde güvenle yeniden gönderilir.
+            if(/LEAGUE_PERIOD_CLOSED/.test(response.error.message || '') && attempt<4)continue;
+            // Dört haneli rastgele rumuz başka hesapta varsa o hesabın satırına dokunma.
+            if(!entry.generated || !/USERNAME_TAKEN/.test(response.error.message || '') || attempt===4)throw response.error;
+            const username=newAlias();
+            const update=await c.auth.updateUser({data:{username}});if(update.error)throw update.error;
+            const renamed=await updateEntry(entry,{username});
+            entry=renamed.entry || {...entry,username};
+        }
+        const data=response.data;
+        const inRange=value=>value!==null && value!==undefined && (typeof value==='number' ||
+            (typeof value==='string' && /^\d+$/.test(value))) && Number.isInteger(Number(value)) && Number(value)>=0 && Number(value)<=100;
+        const legacyReplay=data?.legacy===true && data.duplicate===true && data.appliedPoints===0 &&
+            data.ownerId===user.id && data.clientId===entry.clientId;
+        const metric=value=>(legacyReplay && value==null) || inRange(value);
+        if(!data || !Number.isFinite(Number(data.score)) || Number(data.score)<0 || Number(data.rank)<1 ||
+            (!(legacyReplay && data.testId==null) && data.testId!==entry.testId) ||
+            data.ownerId!==user.id || data.clientId!==entry.clientId ||
+            !metric(data.attemptPoints) || !metric(data.previousBest) || !metric(data.bestPoints) ||
+            !inRange(data.delta ?? data.points) || !inRange(data.appliedPoints))throw new Error('INVALID_SCORE_RESPONSE');
+        if(canonical(data.username)!==canonical(entry.username))throw new Error('AUTH_REQUIRED');
+        if(canonical(entry.username)===getUsername())write('Lessogro_CloudUser_v1',{username:data.username,ownerId:user.id,league:data.league,week:data.week});
+        return {...data,username:data.username,ownerId:user.id,clientId:entry.clientId,testId:entry.testId,saved:true,pending:false};
+    }
+    function changed(result) {
+        // Yazımdan önce başlamış okuma tamamlandıktan sonra yeni snapshot alınır.
+        let refresh;
+        try{refresh=window.StudyLeaderboard?.refresh?.();}catch{}
+        window.dispatchEvent(new CustomEvent('lessogro:score-saved',{detail:result}));
+        Promise.resolve(refresh).then(()=>window.dispatchEvent(new Event('lessogro:leaderboard-refreshed'))).catch(()=>{});
+    }
+    function flush() {
+        if(flushJob){again=true;return flushJob;}
+        flushJob=(async()=>{
+            if(!navigator.onLine)return;
+            let username=getUsername();
+            await resolveLegacy(username);
+            const attempted=new Set();
+            for(let count=0;count<20;count++) {
+                if(username!==getUsername())break;
+                const identity=SupabaseLeague.identity();
+                const entry=pending().find(item=>item && !STOPPED.has(item.errorCode) && !attempted.has(item.clientId) && canonical(item.username)===username &&
+                    (!item.ownerId || !identity?.ownerId || item.ownerId===identity.ownerId));
+                if(!entry)break;
+                try {
+                    const result=await send(entry);
+                    if(results.size>100)results.delete(results.keys().next().value);
+                    results.set(entry.clientId,{request:{...entry,ownerId:result.ownerId,username:result.username},result});
+                    await mutateQueue(list=>({list:list.filter(item=>!item || item.clientId!==entry.clientId || !sameRequest(item,{...entry,ownerId:result.ownerId,username:result.username}))}));
+                    changed(result);
+                    if(entry.generated && canonical(result.username)!==username)username=canonical(result.username);
+                    if(count===19)again=true;
+                } catch(error) {
+                    const code=classify(error);
+                    results.set(entry.clientId,{request:entry,result:{saved:false,pending:true,offline:true,code,clientId:entry.clientId,testId:entry.testId}});
+                    if(STOPPED.has(code)){
+                        await updateEntry(entry,{errorCode:code}).catch(()=>{});
+                        attempted.add(entry.clientId);continue;
+                    }
+                    again=false;break; // Aynı kayda tekrar puan ekleyen kör yeniden deneme yok.
+                }
+            }
+        })().finally(()=>{
+            flushJob=null;
+            if(again){again=false;setTimeout(flush,300);}
+        });return flushJob;
+    }
+    async function saveScore(points,options={}) {
+        const value=Number(points),username=canonical(options.username || getUsername());
+        if(!Number.isInteger(value) || value<0 || value>100 || !validName(username))
+            return {saved:false,pending:false,code:'INVALID_SCORE'};
+        if(!validTestId(options.testId))return {saved:false,pending:false,code:'TEST_ID_REQUIRED'};
+        const clientId=options.clientId || newId();
+        if(!validClientId(clientId))return {saved:false,pending:false,code:'INVALID_SCORE'};
+        if(!validOwner(options.ownerId))return {saved:false,pending:false,code:'INVALID_SCORE'};
+        let validation=null;
+        if(options.validation != null) {
+            try {
+                if(typeof options.validation!=='object' || Array.isArray(options.validation))throw new Error('INVALID_ANSWERS');
+                const serialized=JSON.stringify(options.validation);
+                if(serialized.length>50000)throw new Error('INVALID_ANSWERS');
+                validation=JSON.parse(serialized);
+            } catch {return {saved:false,pending:false,code:'INVALID_ANSWERS'};}
+        }
+        let ids;
+        try {ids=legacyIds(options.legacyClientIds);} catch {return {saved:false,pending:false,code:'INVALID_SCORE'};}
+        if(options.round && (!Number.isInteger(options.round.total) || options.round.total<1 || options.round.total>50 ||
+            !Number.isInteger(options.round.first) || !Number.isInteger(options.round.retry) || options.round.first<0 || options.round.retry<0 ||
+            options.round.first+options.round.retry>options.round.total || pointsFor(options.round)!==value))
+            return {saved:false,pending:false,code:'INVALID_ROUND'};
+        const remembered=results.get(clientId);
+        // V46: yeni isteğin dönemini sunucu seçer. Mevcut kuyruk makbuzlarının
+        // değişmez week alanı yeniden gönderimde aynı kalır.
+        const requestedWeek=options.week!=null ? options.week : remembered ? remembered.request.week ?? null : null;
+        if(requestedWeek!=null && !validWeek(requestedWeek))return {saved:false,pending:false,queued:false,persistent:false,code:'INVALID_SCORE'};
+        const entry={
+            username,points:value,clientId,testId:options.testId,legacyClientIds:ids,week:requestedWeek,
+            ownerId:options.ownerId || SupabaseLeague.identity()?.ownerId || null,
+            generated:username===canonical(StudyStorage.getItem(ALIAS)),
+            ...(validation?{validation}:{}),
+            ...(options.round?{first:options.round.first,retry:options.round.retry,total:options.round.total}:{})
+        };
+        if(remembered && !sameRequest(remembered.request,entry))return {saved:false,pending:false,queued:false,persistent:false,code:'REQUEST_CONFLICT',clientId,testId:entry.testId};
+        if(remembered?.result.saved)return {...remembered.result,duplicate:true,appliedPoints:0,queued:false,persistent:false};
+        const queued=await mutateQueue(list=>{
+            const previous=list.find(item=>item?.clientId===clientId);
+            if(previous && options.week==null)entry.week=previous.week ?? null;
+            if(previous && !sameRequest(previous,entry))return {code:'REQUEST_CONFLICT'};
+            return previous?{entry:previous}:{list:[...list,entry],entry};
+        });
+        if(queued.code)return {saved:false,pending:false,queued:false,persistent:false,code:queued.code,clientId,testId:entry.testId};
+        const stored=queued.stored;
+        // Kalıcı kuyruk onayı ağ yanıtını beklemeden arayüzü serbest bırakabilir.
+        // Çağrı kayıt kilidi bırakıldıktan sonra yapılır; bildirim hatası puanı etkilemez.
+        try {
+            Promise.resolve(options.onQueued?.({clientId,testId:entry.testId,queued:true,
+                persistent:stored && StudyStorage.isPersistent?.(QUEUE)!==false,
+                week:entry.week,ownerId:entry.ownerId})).catch(()=>{});
+        } catch {}
+        await flush();
+        const result=results.get(clientId)?.result;
+        const stillQueued=pending().some(item=>item?.clientId===clientId && sameRequest(item,entry));
+        const persistent=stillQueued && StudyStorage.isPersistent?.(QUEUE)!==false;
+        return result?{...result,stored,storageFull:stillQueued && !persistent,queued:stillQueued,persistent}:
+            {saved:false,pending:true,offline:true,stored,storageFull:stillQueued && !persistent,queued:stillQueued,persistent,clientId,testId:entry.testId,attemptPoints:value};
+    }
+    const api=Object.freeze({getUsername,saveScore,flush,
+        submitRound:entry=>saveScore(pointsFor(entry),{username:entry.username,clientId:entry.clientId,
+            testId:entry.testId,legacyClientIds:entry.legacyClientIds,week:entry.week,ownerId:entry.ownerId,validation:entry.validation,
+            round:{first:entry.first,retry:entry.retry,total:entry.total}}),
+        submitScore:(username,score,league)=>SupabaseLeague.submitScore(username,score,league),
+        getLeague:league=>SupabaseLeague.getLeague(league),getLeaderboard:()=>SupabaseLeague.getLeaderboard(),
+        getView:(username,scope)=>SupabaseLeague.getView(username || getUsername(),scope),
+        getTestBest:testId=>SupabaseLeague.getTestBest(testId),
+        subscribe:(onChange,onStatus)=>SupabaseLeague.subscribeLeaderboard(onChange,onStatus)
+    });
+    window.backendLeague=api;window.LeagueBackend=api;
+    window.addEventListener('online',flush);
+    window.addEventListener('lessogro:account-ready',flush);
+})();
 ```
 
 ## dersreels/cloze.js
@@ -5516,6 +4822,7 @@ function renderScoreResult(result,line=g('cz-rank'),round=S) {
     else if(result.code==='ACCOUNT_REQUIRED')line.textContent='Turun korunuyor. Bu rumuzun kendi hesabına giriş yaparak puanı gönderebilirsin.';
     else if(result.code==='EXPIRED_SCORE')line.textContent='Tur önceki haftaya ait; yeni haftanın puanına eklenmedi.';
     else if(result.code==='LEGACY_TEST_ID_REQUIRED')line.textContent='Eski turun test kimliği belirlenemedi; kayıt korunuyor ve tahmini puan eklenmiyor.';
+    else if(result.code==='UNVERIFIED_SCORE')line.textContent='Eski turun cevap kanıtı bulunamadı. Kaydı korunuyor; yeni puan için güncel sürümde testi tekrar çözebilirsin.';
     else if(['TEST_ID_REQUIRED','UNKNOWN_TEST','INVALID_TEST_ID','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND','INVALID_ANSWERS','ANSWER_POLICY_MISMATCH','UNSUPPORTED_ANSWER_POLICY','UNVERIFIED_TEST_RECEIPT','INVALID_SCORE_RESPONSE'].includes(result.code))line.textContent='Skor kaydı doğrulanamadı; test sonucun korunuyor.';
     else if(result.storageFull)line.textContent='Turun bu oturumda bekliyor; tarayıcı kalıcı kayda izin vermedi.';
     else if(result.pending)line.textContent=result.accountCompletion
@@ -5553,6 +4860,8 @@ function sendCompletedScore(round,line=g('cz-rank')) {
         return completedAccountScore(round,outcome);
     }) : backendLeague.saveScore(round.pts,{username:round.user,clientId:round.clientId,testId:round.testId,
         legacyClientIds:round.legacyClientIds,ownerId:round.scoreOwnerId || undefined,week:round.scoreWeek,
+        validation:{kind:'lesson',lessonId:round.lessonId,answerPolicyVersion:round.answerPolicyVersion,
+            questions:round.questions.map(q=>({key:q.f.key,kind:q.kind,status:q.status,attempts:q.attempts,lastAnswer:q.lastAnswer || '',spellingWarningUsed:!!q.spellingWarningUsed}))},
         round:{first:round.first,retry:round.retryOk,total:TOTAL},onQueued:outcome=>markScoreDurable(round,outcome)
     });
     round.scoreSending=job.then(result=>{
@@ -5972,433 +5281,6 @@ flushPending();
 })();
 ```
 
-## dersreels/extra-facts-v45.js
-
-```javascript
-/* Lessogro v45 · 7 yeni ünite, 70 özgün kart.
-   Kaynaklar bilgiyi/dil kuralını destekler; metinler ve örnekler uygulama için yazıldı.
-   İlk beş ve son beş kart, ayrı ders başlıkları ve seviyeler taşır. */
-(() => {
-    'use strict';
-    const units = {
-        'Müzik': {id:'v45-music-reading', title:'Nota okuma ve armonik ilişkiler'},
-        'Mimari': {id:'v45-architecture-elements', title:'Klasik öğeler ve mekân okuma'},
-        'Felsefe': {id:'v45-philosophy-arguments', title:'Argümanlar ve koşullar'},
-        'Müzecilik': {id:'v45-museum-care', title:'Koleksiyon bakımı ve kayıt'},
-        'Sanat': {id:'v45-art-practices', title:'Yüzeyden mekâna sanat uygulamaları'},
-        'Edebiyat': {id:'v45-literature-reading', title:'Şiirde biçim ve okuma'},
-        'İngilizce': {id:'v45-english-context', title:'Mesajları oku, bağlama göre yaz', number:13}
-    };
-    const authors = {'Müzik':'muzik_atolyesi', 'Mimari':'mimari_defteri',
-        'Felsefe':'felsefe_defteri', 'Müzecilik':'muze_rehberi', 'Sanat':'sanat_atolyesi',
-        'Edebiyat':'edebiyat_atolyesi', 'İngilizce':'ingilizce_atolyesi'};
-    const kinds = {'Müzik':'music', 'Mimari':'architecture', 'Felsefe':'mind',
-        'Müzecilik':'museum', 'Sanat':'art', 'Edebiyat':'book', 'İngilizce':'english'};
-    const OMT = 'https://openmusictheory.github.io/';
-    const philosophy = 'https://openstax.org/books/introduction-philosophy/pages/';
-    const CCI = 'https://www.canada.ca/en/conservation-institute/services/';
-    const getty = 'https://www.getty.edu/education/teachers/classroom_resources/curricula/art_architecture/downloads/arch_vocabulary.pdf';
-    const met = 'https://www.metmuseum.org/es/essays/architecture-in-ancient-greece';
-    const moma = 'https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/glossary/';
-    const poetry = 'https://www.poetryfoundation.org/education/glossary/';
-    const contracts = 'https://dictionary.cambridge.org/us/grammar/british-grammar/contractions';
-    const apostrophe = 'https://dictionary.cambridge.org/grammar/british-grammar/contraction';
-    const cards = [];
-    function add(course, slug, topic, text, blank, wrong, explanation, source, level, lessonTitle, extra = {}) {
-        cards.push({key:'v45-' + slug, course, author:authors[course], topic, text, blank,
-            wrong, explanation, source, language:course === 'İngilizce' ? 'en' : 'tr',
-            level, expansionUnit:{...units[course]}, lessonTitle,
-            visual:{kind:kinds[course], title:topic, focus:blank,
-                labels:[level, units[course].title], detail:explanation},
-            mediaMode:'schematic', ...extra});
-    }
-
-    // Müzik · Temel: süre ve nota yazısı / Orta: tonal ilişkiler.
-    add('Müzik','music-dotted-note','Noktalı nota',
-        'Notanın sağına konan süre noktası, notanın kendi süresinin yarısı kadar ek süre verir. Bir vuruşluk nota böylece bir buçuk vuruş sürer.',
-        'yarısı',['iki katı','dört katı','onda biri'],
-        'Nokta, başlangıç süresine onun yüzde ellisini ekler; sesi daha güçlü çalma işareti değildir.',
-        OMT+'rhythmicValues.html','Temel','Süreleri ve notaları oku');
-    add('Müzik','music-tie','Uzatma bağı',
-        'Aynı yükseklikteki ardışık iki notayı uzatma bağı birleştirdiğinde, süreleri toplanır ve ikinci nota yeniden başlatılmaz.',
-        'uzatma bağı',['sus işareti','nota anahtarı','gürlük işareti'],
-        'Bağın iki ucu aynı ses olmalıdır; farklı sesleri bağlayan cümleleme bağıyla karıştırılmamalıdır.',
-        OMT+'rhythmicValues.html','Temel','Süreleri ve notaları oku');
-    add('Müzik','music-ledger-line','Ek çizgi',
-        'Portenin beş çizgisinin dışına çıkan notaların yerini göstermek için kısa ek çizgiler kullanılır.',
-        'ek çizgiler',['ölçü çizgileri','tekrar işaretleri','gürlük çizgileri'],
-        'Ek çizgi porteyi yukarı veya aşağı doğru yerel olarak sürdürür; tüm sayfayı boydan boya kesmez.',
-        OMT+'basicNotation.html','Temel','Süreleri ve notaları oku');
-    add('Müzik','music-enharmonic','Enharmonik eşitlik',
-        'Eşit aralıklı akortta do diyez ile re bemol aynı tuşta duyulur; farklı yazılan bu seslerin ilişkisi enharmonik eşitliktir.',
-        'enharmonik eşitliktir',['ritmik eşitliktir','ölçü değişimidir','gürlük karşıtlığıdır'],
-        'Ses aynı duyulsa da nota adı armonik göreve göre seçilir; bu yüzden yazımlar her bağlamda değiştirilemez.',
-        OMT+'pitches.html','Temel','Süreleri ve notaları oku');
-    add('Müzik','music-key-signature','Donanım',
-        'Portenin başındaki diyez veya bemollerin oluşturduğu donanım, parçada hangi nota adlarının değiştirileceğini topluca gösterir.',
-        'donanım',['metronom','fermata','sus'],
-        'Donanım sayesinde aynı değiştirici işaretin her ilgili notanın yanına yeniden yazılması gerekmez.',
-        OMT+'keySignatures.html','Temel','Süreleri ve notaları oku');
-    add('Müzik','music-triplet','Üçleme',
-        'İki eşit nota için ayrılan süreye üç eşit nota yerleştirilen ritmik gruba üçleme denir.',
-        'üçleme',['senkop','oktav','crescendo'],
-        'Örneğin üç sekizlik, iki sekizliğin toplam süresine eşit çalınabilir; her birinin süresi buna göre kısalır.',
-        OMT+'beams.html','Orta','Ritim ve akor ilişkilerini çöz');
-    add('Müzik','music-triad','Üçlü akor',
-        'Sesleri üçlü aralıklarla üst üste düzenlenebilen üç farklı ses sınıfından oluşan akora üçlü akor denir.',
-        'üçlü akor',['kromatik dizi','sus grubu','ölçü çizgisi'],
-        'Temel konumda akorun üyeleri kök, üçlü ve beşli olarak adlandırılır; örnek olarak do–mi–sol düşünülebilir.',
-        OMT+'triads.html','Orta','Ritim ve akor ilişkilerini çöz');
-    add('Müzik','music-chord-inversion','Akor çevrimi',
-        'Bir akorun en alttaki sesi kökü yerine başka bir akor sesi olduğunda akor çevrimi oluşur. Do–mi–sol akorunda mi en altta olabilir.',
-        'akor çevrimi',['tempo artışı','ölçü kaybı','sus uzatması'],
-        'Bas sesi değişir, fakat akorun kökü değişmez; mi baslı do majör akor yine do köklüdür.',
-        OMT+'triads.html','Orta','Ritim ve akor ilişkilerini çöz');
-    add('Müzik','music-relative-minor','İlgili minör',
-        'Do majörün ilgili minörü la minördür. Bu iki tonalite aynı donanımı paylaşır, fakat karar sesleri farklıdır.',
-        'la minördür',['do minördür','re minördür','sol minördür'],
-        'İlgili majör ve minörün donanımı aynı olabilir; bu, ikisinin tonal merkezinin aynı olduğu anlamına gelmez.',
-        OMT+'keySignatures.html','Orta','Ritim ve akor ilişkilerini çöz');
-    add('Müzik','music-half-cadence','Yarım kadans',
-        'Klasik tonal müzikte bir cümlenin dominant akorda, yani V üzerinde sona ermesi yarım kadans olarak adlandırılır.',
-        'yarım kadans',['üçleme','nota çevrimi','unison'],
-        'Bu bitiş, tonik akora ulaşan güçlü kapanıştan farklıdır ve çoğu bağlamda devam beklentisi yaratır.',
-        OMT+'cadenceTypes.html','Orta','Ritim ve akor ilişkilerini çöz');
-
-    // Mimari · Klasik düzenlerde biçim ve parça ilişkileri.
-    add('Mimari','architecture-doric','Dor düzeni',
-        'Antik Yunan Dor düzeninde sütunlar genellikle ayrı bir kaide olmadan platforma oturur; başlıkları yalın biçimlidir.',
-        'Dor',['İyon','Korint','Kompozit'],
-        'Bu özellik Yunan Dor düzenini kaideli İyon ve Korint örneklerinden ayırt etmeye yardım eder.',
-        met,'Temel','Klasik düzenleri tanı');
-    add('Mimari','architecture-ionic','İyon başlığı',
-        'İyon sütun başlığının belirgin özelliği, iki yanda bulunan volüt adlı spiral kıvrımlardır.',
-        'volüt',['metop','triglif','pronaos'],
-        'Spiral biçim başlığı tanımaya yardım eder; volüt bir mekân veya çatı parçası değildir.',
-        met,'Temel','Klasik düzenleri tanı');
-    add('Mimari','architecture-corinthian','Korint başlığı',
-        'Korint sütun başlığında akantus yapraklarını andıran bezemeler görülür.',
-        'akantus',['zeytin','asma','defne'],
-        'Yapraklı ve ayrıntılı başlık, Korint düzenini tanımada temel görsel ipucudur.',
-        met,'Temel','Klasik düzenleri tanı');
-    add('Mimari','architecture-entablature','Entablatür',
-        'Klasik mimaride sütunların üzerindeki arşitrav, friz ve kornişten oluşan bütün entablatür olarak adlandırılır.',
-        'entablatür',['avlu','pandantif','oculus'],
-        'Terim tek bir şeridi değil, üç yatay bölümün bütününü anlatır.',
-        getty,'Temel','Klasik düzenleri tanı');
-    add('Mimari','architecture-architrave','Arşitrav',
-        'Entablatürün doğrudan sütun başlıklarına oturan en alt yatay bölümü arşitravdır.',
-        'arşitravdır',['frizdir','korniştir','alınlıktır'],
-        'Öğeleri aşağıdan yukarı okurken ilk bölüm burada yer alır.',
-        getty,'Temel','Klasik düzenleri tanı');
-    add('Mimari','architecture-frieze','Friz',
-        'Klasik entablatürde arşitravın üstünde, kornişin altında yer alan yatay bölüm frizdir.',
-        'frizdir',['kaidedir','arşitravdır','pronaostur'],
-        'Friz bezemeli veya sade olabilir; ayırt edici bilgi konumudur.',
-        getty,'Orta','Cepheyi ve iç mekânı oku');
-    add('Mimari','architecture-cornice','Korniş',
-        'Klasik entablatürün frizin üzerinde bulunan üst bölümü korniştir.',
-        'korniştir',['arşitravdır','kaidedir','avludur'],
-        'Korniş, yatay üst yapının son bölümünü oluşturur.',
-        getty,'Orta','Cepheyi ve iç mekânı oku');
-    add('Mimari','architecture-pediment','Alınlık',
-        'Klasik bir tapınağın cephesinde entablatürün üstündeki üçgen biçimli bölüme alınlık denir.',
-        'alınlık',['lento','pilaster','rampa'],
-        'Üçgen yüzey, heykel veya başka bezemeler için kullanılabilir.',
-        getty,'Orta','Cepheyi ve iç mekânı oku');
-    add('Mimari','architecture-nave','Orta nef',
-        'Bazilikal bir kilisede yan sahınlar arasında uzanan ana mekân orta nef olarak adlandırılır.',
-        'orta nef',['sütun kaidesi','çatı saçağı','kilit taşı'],
-        'Planı okurken nef, yapının uzunlamasına ana bölümünü gösterir; çevresindeki yan sahınlardan ayrılır.',
-        'https://resources.metmuseum.org/resources/metpublications/pdf/The_Cloisters_Medieval_Art_and_Architecture_2005.pdf','Orta','Cepheyi ve iç mekânı oku');
-    add('Mimari','architecture-clerestory','Üst pencere kuşağı',
-        'Bazilikalarda orta nefin yan sahın çatılarının üzerinde yükselen bölümündeki pencere kuşağına clerestory denir.',
-        'clerestory',['pronaos','arşitrav','volüt'],
-        'Ana mekânın daha yüksek olması, yan çatılardan bağımsız olarak içeri gün ışığı alınmasını sağlar.',
-        'https://www.nationalgallery.org.uk/paintings/glossary/basilicas','Orta','Cepheyi ve iç mekânı oku');
-
-    // Felsefe · Özgün basit örneklerle gerekçe, koşul ve çıkarım.
-    add('Felsefe','philosophy-premise','Öncül',
-        'Bir argümanda sonucu desteklemek üzere sunulan ifade öncüldür. Gerekçeler bu ifadelerle kurulur.',
-        'öncüldür',['sonuçtur','slogandır','sorudur'],
-        'Öncül bir dayanak sunar; doğru olup olmadığı ayrıca değerlendirilir.',
-        philosophy+'5-3-arguments','Temel','Gerekçeleri ve koşulları ayır');
-    add('Felsefe','philosophy-conclusion','Argümanın sonucu',
-        'Bir argümanda öncüllerin desteklemeyi amaçladığı iddia sonuçtur.',
-        'sonuçtur',['öncüldür','soru kipidir','ses tonudur'],
-        'Dolayısıyla gibi sözcükler sonucu işaret edebilir; sonucun metnin en son cümlesinde olması zorunlu değildir.',
-        philosophy+'5-3-arguments','Temel','Gerekçeleri ve koşulları ayır');
-    add('Felsefe','philosophy-necessary-condition','Gerekli koşul',
-        'Bir şeklin kare olması için dört kenarlı olması gerekli koşuldur; dört kenarlı her şekil kare değildir.',
-        'gerekli koşuldur',['yeterli koşuldur','karşı örnektir','sonuç göstergesidir'],
-        'Gerekli koşul olmadan hedef özellik gerçekleşmez; tek başına hedef özelliği sağlaması gerekmez.',
-        philosophy+'5-2-logical-statements','Temel','Gerekçeleri ve koşulları ayır');
-    add('Felsefe','philosophy-sufficient-condition','Yeterli koşul',
-        'Bir tam sayının dördün katı olması, çift olması için yeterli koşuldur; bütün çift sayılar dördün katı değildir.',
-        'yeterli koşuldur',['gerekli koşuldur','yanlış ikilemdir','kişiye saldırıdır'],
-        'Bu özellik hedefi garanti eder; hedefin başka yollarla gerçekleşmesine engel olmaz.',
-        philosophy+'5-2-logical-statements','Temel','Gerekçeleri ve koşulları ayır');
-    add('Felsefe','philosophy-counterexample','Karşı örnek',
-        '“Bütün kuşlar uçar” iddiasına karşı penguen göstermek bir karşı örnek sunmaktır.',
-        'karşı örnek',['otorite övgüsü','tanım tekrarı','duygu çağrısı'],
-        'Bütün üyeler hakkındaki iddiayı çürütmek için şartı sağlamayan tek bir gerçek örnek yeterlidir.',
-        philosophy+'5-2-logical-statements','Temel','Gerekçeleri ve koşulları ayır');
-    add('Felsefe','philosophy-modus-ponens','Modus ponens',
-        '“P ise Q; P; öyleyse Q” biçimindeki geçerli çıkarım modus ponens olarak adlandırılır.',
-        'modus ponens',['modus tollens','sonucu onaylama','ön bileşeni inkâr'],
-        'Koşullu ifade ve ön bileşen doğru kabul edildiğinde sonuç zorunlu olarak izler.',
-        philosophy+'5-4-types-of-inferences','Orta','Çıkarım biçimlerini değerlendir');
-    add('Felsefe','philosophy-modus-tollens','Modus tollens',
-        '“P ise Q; Q değil; öyleyse P değil” biçimindeki geçerli çıkarım modus tollens olarak adlandırılır.',
-        'modus tollens',['modus ponens','sonucu onaylama','ön bileşeni inkâr'],
-        'P doğru olsaydı Q gerekirdi; Q olmadığında P de olamaz.',
-        philosophy+'5-4-types-of-inferences','Orta','Çıkarım biçimlerini değerlendir');
-    add('Felsefe','philosophy-affirming-consequent','Sonucu onaylama',
-        '“P ise Q; Q; öyleyse P” biçimi sonucu onaylama hatasıdır.',
-        'sonucu onaylama',['modus ponens','modus tollens','geçerli ayrık kıyas'],
-        'Q, P dışındaki nedenlerle de doğru olabilir; bu yapı P sonucunu garanti etmez.',
-        philosophy+'5-4-types-of-inferences','Orta','Çıkarım biçimlerini değerlendir');
-    add('Felsefe','philosophy-denying-antecedent','Ön bileşeni inkâr',
-        '“P ise Q; P değil; öyleyse Q değil” biçimi ön bileşeni inkâr hatasıdır.',
-        'ön bileşeni inkâr',['modus tollens','modus ponens','geçerli ayrık kıyas'],
-        'P olmadan da Q gerçekleşebilir; P’nin yokluğu Q’nun yokluğunu garanti etmez.',
-        philosophy+'5-4-types-of-inferences','Orta','Çıkarım biçimlerini değerlendir');
-    add('Felsefe','philosophy-abduction','Abdüksiyon',
-        'Bir gözlemi en iyi açıkladığı düşünülen açıklamaya yönelen akıl yürütme abdüksiyon olarak adlandırılır.',
-        'abdüksiyon',['özdeşlik ilkesi','tanım gereği doğruluk','geçerli kıyas'],
-        'Bu çıkarım açıklama seçer; yeni bilgi daha iyi bir açıklama gösterdiğinde sonuç değişebilir.',
-        'https://plato.stanford.edu/entries/abduction/','Orta','Çıkarım biçimlerini değerlendir');
-
-    // Müzecilik · Belge ile nesnenin ilişkisi, hareket ve malzeme bakımı.
-    add('Müzecilik','museum-accessioning','Koleksiyona resmî kabul',
-        'Bir nesnenin kalıcı koleksiyona resmen eklenmesi ve bu eklemenin belgelenmesi accessioning olarak adlandırılır.',
-        'accessioning',['deaccessioning','restorasyon','dijitalleştirme'],
-        'Bir nesnenin binaya gelmesi tek başına kalıcı koleksiyona kabul edildiğini göstermez; resmî kayıt gerekir.',
-        'https://repository.si.edu/bitstream/handle/10088/17230/opanda_CMExecSum.pdf','Temel','Kayıt ve taşıma kararları');
-    add('Müzecilik','museum-deaccessioning','Koleksiyondan resmî çıkarma',
-        'Bir nesnenin kalıcı koleksiyonun sorumluluğundan resmen çıkarılmasına deaccessioning denir.',
-        'deaccessioning',['accessioning','geçici ödünç','rutin yer değişimi'],
-        'Bu işlem geçici bir ödünç değildir; çıkarma kararı ve kayıtları koleksiyon yönetiminde belgelenir.',
-        'https://www.usgs.gov/scientific-collections/glossary-terms','Temel','Kayıt ve taşıma kararları');
-    add('Müzecilik','museum-dissociation','Nesne ile kaydın ayrılması',
-        'Bir eser sağlam kalsa bile kimlik bilgisiyle bağı kaybolabilir. Nesne ile verisinin ilişkisinin kaybı dissociation riskidir.',
-        'dissociation',['korozyon','aşınma','kırılma'],
-        'Etiketin kopması veya kaydın bulunamaması, fiziksel hasar olmadan da eserin araştırma değerini azaltabilir.',
-        CCI+'agents-deterioration/dissociation.html','Temel','Kayıt ve taşıma kararları');
-    add('Müzecilik','museum-handling-base','Taşırken ağırlığı destekleme',
-        'Kırılgan bir müze nesnesi taşınırken ağırlığı tabanından desteklenir; eski kulplar sağlam görünse bile yükü taşımayabilir.',
-        'tabanından',['üst kulpundan','ince süsünden','etiketinden'],
-        'Sağlam taşıma noktası seçilir ve ikinci el denge sağlar; nesnenin eski kullanım biçimi bugünkü dayanıklılığını garanti etmez.',
-        CCI+'preventive-conservation/guidelines-collections/handling-heritage-objects.html','Temel','Kayıt ve taşıma kararları');
-    add('Müzecilik','museum-location-update','Yeni konumu kaydetme',
-        'Bir eser başka depoya taşındığında nesne dosyasındaki konum bilgisi güncellenir.',
-        'konum',['yapım yılı','malzeme','eser adı'],
-        'Hareketin kaydedilmesi eserin yeniden bulunmasını sağlar; kimlik numarası aynı kalsa da bulunduğu yer değişmiştir.',
-        CCI+'preventive-conservation/guidelines-collections/handling-heritage-objects.html','Temel','Kayıt ve taşıma kararları');
-    add('Müzecilik','museum-padded-cart','Taşıma arabasında yastıklama',
-        'Müze nesnelerinin taşıma arabasındaki uygun yastıklama, hareketi sınırlayıp titreşimi azaltmaya yardımcı olur.',
-        'titreşimi',['bağıl nemi','ışık dozunu','kimyasal tepkimeyi'],
-        'Yüzeydeki küçük düzensizlikler tekerlekler üzerinden nesneye hareket aktarabilir; destekler bu etkiyi azaltır.',
-        CCI+'preventive-conservation/guidelines-collections/handling-heritage-objects.html','Orta','Malzemeye göre koruma');
-    add('Müzecilik','museum-metal-fingerprints','Metal yüzeyde parmak izi',
-        'Metal müze nesnelerine çıplak elle dokunmak parmak izi lekeleri bırakabilir; uygun ve temiz eldiven seçimi önemlidir.',
-        'parmak izi',['kalıp izi','fırça izi','kazıma izi'],
-        'Eldeki kalıntılar metal yüzeyde iz ve korozyon sorununa katkı sağlayabilir; malzemeye uygun tutuş gerekir.',
-        CCI+'preventive-conservation/guidelines-collections/metal-objects.html','Orta','Malzemeye göre koruma');
-    add('Müzecilik','museum-silica-gel','Nem tamponu',
-        'Müze vitrini gibi kapalı hacimlerde uygun biçimde koşullandırılmış silika jel, bağıl nem değişimini tamponlamak için kullanılabilir.',
-        'silika jel',['mermer tozu','yağlıboya','cam pigmenti'],
-        'Malzeme su buharını alıp bırakır; miktarı ve hedef nemi vitrinin koşullarına göre belirlenir.',
-        CCI+'conservation-preservation-publications/technical-bulletins/silica-gel-relative-humidity.html','Orta','Malzemeye göre koruma');
-    add('Müzecilik','museum-wood-offgassing','Vitrin malzemesinden çıkan gazlar',
-        'Bazı ahşap ve ahşap türevi vitrin malzemelerinin yaydığı organik asitler, yakınlarındaki metal nesnelerde korozyona katkı sağlayabilir.',
-        'organik asitler',['inert gazlar','alkali tamponlar','oksijen gidericiler'],
-        'Sergileme malzemesi de bir kirletici kaynağı olabilir; özellikle duyarlı metallerin çevresindeki malzemeler değerlendirilir.',
-        CCI+'preventive-conservation/guidelines-collections/metal-objects.html','Orta','Malzemeye göre koruma');
-    add('Müzecilik','museum-emergency-plan','Acil durum planı',
-        'Müzenin acil durum planı, bir olaydan önce görevleri, iletişim kişilerini ve koleksiyon kurtarma düzenini belirler.',
-        'acil durum planı',['sergi afişi','bilet kataloğu','ziyaretçi anketi'],
-        'Plan önceden hazırlanan ortak bir çalışma düzenidir; olay anında kimin hangi sorumluluğu üstleneceğini netleştirir.',
-        CCI+'preventive-conservation/response-planning-heritage-institutions/emergency-plan-template.html','Orta','Malzemeye göre koruma');
-
-    // Sanat · Yeni üretim teknikleri ve çağdaş sanatın biçimleri.
-    add('Sanat','art-frottage','Frottage',
-        'Dokulu bir yüzeyin üzerine konan kâğıdı kalemle sürterek alttaki kabartıların izini alma tekniği frottage olarak adlandırılır.',
-        'frottage',['fresk','litografi','tempera'],
-        'Çizgi yalnızca elde tasarlanmaz; alttaki yüzeyin dokusu da görüntünün oluşumuna katılır.',
-        'https://www.moma.org/collection/terms/frottage','Temel','Yüzeyle görüntü üret');
-    add('Sanat','art-grattage','Grattage',
-        'Yaş boya yüzeyini kazıyarak alttaki dokunun izlerini ortaya çıkarma tekniği grattage olarak adlandırılır.',
-        'grattage',['vitray','mozaik','suluboya'],
-        'Burada iz sürtme çizimiyle değil, boya tabakasının kazınmasıyla oluşur.',
-        'https://www.nationalgalleries.org/art-and-artists/glossary-terms/grattage','Temel','Yüzeyle görüntü üret');
-    add('Sanat','art-decalcomania','Dekalkomani',
-        'Bir yüzeye sürülen boyayı başka bir yüzeye bastırıp aktararak görüntü üretmeye dekalkomani denir.',
-        'dekalkomani',['rölyef','ahşap baskı','sfumato'],
-        'Yüzeyler ayrıldığında rastlantısal biçimler belirebilir; sanatçı bu izleri geliştirebilir.',
-        'https://www.nationalgalleries.org/art-and-artists/glossary-terms/decalcomania','Temel','Yüzeyle görüntü üret');
-    add('Sanat','art-photomontage','Fotomontaj',
-        'Farklı fotoğraf parçalarının yeni bir görüntüde birleştirilmesi fotomontaj olarak adlandırılır.',
-        'fotomontaj',['fresk','kontrapposto','pointilizm'],
-        'Kaynak görüntüler bir araya gelerek yeni ilişkiler ve anlamlar oluşturur; tek çekimden farklı bir kurgu ortaya çıkar.',
-        'https://www.npg.org.uk/collections/explore/glossary-of-art-terms/photomontage','Temel','Yüzeyle görüntü üret');
-    add('Sanat','art-readymade','Hazır nesne',
-        'Sanatçının üretilmiş gündelik bir nesneyi seçip sanat olarak sunmasına readymade yaklaşımı denir.',
-        'readymade',['suluboya','fresk','kuru kazıma'],
-        'Bu yaklaşımda seçme ve sunma eylemi eserin oluşumunda belirleyicidir; nesnenin elle yeniden üretilmesi şart değildir.',
-        'https://www.moma.org/collection/terms/readymade','Temel','Yüzeyle görüntü üret');
-    add('Sanat','art-kinetic','Kinetik sanat',
-        'Gerçek hareket içeren veya hareket eden bir bölümü bulunan yapıtlar kinetik sanat kapsamında değerlendirilir.',
-        'kinetik sanat',['natürmort','fresk','kaligrafi'],
-        'Hareket motorla ya da hava akımı gibi etkilerle oluşabilir; resimde hareketin yalnızca betimlenmesi aynı şey değildir.',
-        'https://www.moma.org/collection/terms/kinetic-art','Orta','Hareketi ve mekânı yorumla');
-    add('Sanat','art-mobile','Mobil heykel',
-        'Birbirine dengeli biçimde bağlanan ayrı parçaları, çoğunlukla hava akımıyla hareket eden heykel türü mobil olarak adlandırılır.',
-        'mobil',['rölyef','fresk','mozaik'],
-        'Parçaların dengesi ve hareketi yapıtın görünen düzenini zaman içinde değiştirir.',
-        'https://www.moma.org/collection/works/81431','Orta','Hareketi ve mekânı yorumla');
-    add('Sanat','art-land','Arazi sanatı',
-        'Manzaranın ve toprak gibi doğal malzemelerin yapıtın oluşumunda yer aldığı sanat yaklaşımı arazi sanatı olarak adlandırılır.',
-        'arazi sanatı',['serigrafi','tempera','kaligrafi'],
-        'Michael Heizer’ın Double Negative yapıtı, arazide açılan iki büyük yarıkla bu yaklaşıma örnek olur.',
-        'https://www.moca.org/artworks/double-negative-2','Orta','Hareketi ve mekânı yorumla');
-    add('Sanat','art-site-specific','Mekâna özgü sanat',
-        'Belirli bir konum için tasarlanan yapıt, mekâna özgü sanat kapsamında değerlendirilir.',
-        'mekâna özgü sanat',['rastgele sergileme','her yerde aynı kurgu','standart çoğaltma'],
-        'Tasarlanan yer, yapıtı okurken dikkate alınır; konum eserin kuruluşunun bir parçasıdır.',
-        moma,'Orta','Hareketi ve mekânı yorumla');
-    add('Sanat','art-performance','Performans sanatı',
-        'Eylem, hareket veya jest gibi canlı sunumları yapıtın parçası yapan yaklaşım performans sanatıdır.',
-        'performans sanatıdır',['natürmorttur','mozaiktir','vitraydır'],
-        'Sunum fotoğraf, video ve yazılı belgelerle de kayıt altına alınabilir; eylemin kendisi sanatın malzemesi olur.',
-        moma,'Orta','Hareketi ve mekânı yorumla');
-
-    // Edebiyat · Yeni şiir terimleri, satırın ve konuşmacının yorumlanması.
-    add('Edebiyat','literature-enjambment','Dize taşması',
-        'Bir düşüncenin dilbilgisel olarak tamamlanmadan sonraki dizeye akmasına anjambman, yani dize taşması denir.',
-        'anjambman',['akrostiş','aliterasyon','mübalağa'],
-        'Dize sonu, cümle sonu olmak zorunda değildir; anlam sonraki dizeyle tamamlanabilir.',
-        'https://www.poetryfoundation.org/articles/70144/learning-the-poetic-line','Temel','Dizenin akışını oku');
-    add('Edebiyat','literature-caesura','Dize içi durak',
-        'Ölçülü bir dizede cümlecik sınırı veya noktalama ile belirebilen iç durak caesura olarak adlandırılır.',
-        'caesura',['akrostiş','asonans','enjambman'],
-        'Durak dize içinde bulunur ve okuma ritmini böler; satırın mutlaka ortasında olması gerekmez.',
-        poetry+'caesura','Temel','Dizenin akışını oku');
-    add('Edebiyat','literature-refrain','Nakarat',
-        'Şiirde belirli aralıklarla tekrarlanan söz veya dize, nakarat görevini üstlenir.',
-        'nakarat',['sütun başlığı','öncül','dipnot'],
-        'Tekrarlanan bölüm, kıtalar arasında bağ kurabilir ve okurun belleğinde bir vurgu oluşturabilir.',
-        'https://poetryarchive.org/glossary/refrain/','Temel','Dizenin akışını oku');
-    add('Edebiyat','literature-end-stopped','Dize sonunda tamamlanma',
-        'Anlamın veya dilbilgisel ifadenin satır sonunda tamamlandığı dize, İngilizce şiir incelemesinde end-stopped olarak adlandırılır.',
-        'end-stopped',['enjambed','akrostiş','asonans'],
-        'Dize sınırı ile anlam sınırı burada örtüşür; her satır sonunda nokta bulunması şart değildir.',
-        poetry+'end-stopped','Temel','Dizenin akışını oku');
-    add('Edebiyat','literature-couplet','İki dizelik birim',
-        'İngilizce şiir incelemesinde arka arkaya gelen, çoğu kez uyaklı iki dizelik birim couplet olarak adlandırılır.',
-        'couplet',['tercet','quatrain','octave'],
-        'Terim iki dizelik birimi gösterir; uyak yaygın olsa da tanım bütün şiirlerde tek bir uyak düzeni dayatmaz.',
-        'https://poets.org/glossary/couplet','Temel','Dizenin akışını oku');
-    add('Edebiyat','literature-tercet','Üç dizelik birim',
-        'Üç dizeden oluşan şiir birimine tercet denir; bu birim uyaklı ya da uyaksız olabilir.',
-        'tercet',['couplet','octave','sestet'],
-        'Terim dize sayısını belirtir; aynı üçlü düzen farklı uyak örüntüleriyle kullanılabilir.',
-        poetry+'tercet','Orta','Biçimi ve konuşmacıyı yorumla');
-    add('Edebiyat','literature-blank-verse','Blank verse',
-        'İngilizce şiirde uyaksız iambik beşli ölçüyle yazılan dizeler blank verse olarak adlandırılır.',
-        'blank verse',['serbest nazım','akrostiş','haiku'],
-        'Bu biçimde uyak yoktur, fakat düzenli bir ölçü vardır; bu yönüyle serbest nazımdan ayrılır.',
-        poetry+'blank-verse','Orta','Biçimi ve konuşmacıyı yorumla');
-    add('Edebiyat','literature-ekphrasis','Ekfrasis',
-        'Bir şiirin resim veya heykel gibi bir sanat yapıtını betimleyip yorumlaması ekfrasis örneği oluşturabilir.',
-        'ekfrasis',['asonans','aliterasyon','akrostiş'],
-        'Şiir görüntüyü sözcüklerle yeniden kurar; yapıtın ayrıntılarına düşünce ve anlatı ekleyebilir.',
-        poetry+'ekphrasis','Orta','Biçimi ve konuşmacıyı yorumla');
-    add('Edebiyat','literature-elegy','Elegy',
-        'İngilizce şiir geleneğinde kayıp ve yas üzerine düşünmeye yönelen şiir elegy olarak adlandırılır.',
-        'elegy',['fabl','akrostiş','komedya'],
-        'Bu terim modern kullanımında yaslı veya düşünceli şiiri tanımlar; tek bir uyak kalıbı belirtmez.',
-        'https://www.open.edu/openlearn/history-the-arts/literature/what-poetry/content-section-11','Orta','Biçimi ve konuşmacıyı yorumla');
-    add('Edebiyat','literature-dramatic-monologue','Dramatik monolog',
-        'Şiirde belirli bir karakterin sessiz bir dinleyiciye hitap eden konuşması üzerinden kişiliğinin açılması dramatik monolog biçiminin özelliğidir.',
-        'dramatik monolog',['iç monolog','çerçeve hikâye','nesnel rapor'],
-        'Konuşmacı şairle özdeş sayılmaz; söyledikleri karakterin niyetini ve sınırlarını yorumlama imkânı verir.',
-        'https://www.poetryfoundation.org/collections/153447/an-introduction-to-the-victorian-era','Orta','Biçimi ve konuşmacıyı yorumla');
-
-    // İngilizce · Cümleler özgündür. Kabul listeleri yalnızca aynı anlamı koruyan açık biçimlerdir.
-    function english(slug, topic, prompt, example, translation, blank, wrong, explanation, source, level, acceptedAnswers) {
-        add('İngilizce', 'english-' + slug, topic, prompt + ' “' + example + '”', blank,
-            wrong, explanation, source, level, level === 'A2' ? 'Günlük mesajı doğru yaz' : 'Bağlamdan anlamı çöz',
-            {unit:13, unitTitle:units['İngilizce'].title, example, translation,
-                acceptedAnswers:acceptedAnswers || [blank],
-                visual:{kind:'english', title:topic, focus:blank, model:example,
-                    pattern:topic, translation, labels:[level,translation], detail:explanation}});
-    }
-    english('message-dont','Mesajda olumsuz tercih',
-        'Konuşan kişi çay sevmediğini söylüyor. Do not ile aynı anlamdaki daraltmayı tamamla:',
-        "I don't like tea; I prefer water.",'Çayı sevmiyorum; suyu tercih ediyorum.',
-        "don't",["doesn't","isn't","aren't"],
-        'I ile geniş zaman olumsuzluğunda do not kullanılır. Daraltılmış ve açık biçim aynı anlamı taşır.',
-        apostrophe,'A2',["don't",'dont','do not']);
-    english('message-were','Şimdiki buluşma mesajı',
-        'Şimdi hazır olduğumuzu söyleyen mesajda we are daraltmasını tamamla:',
-        "We're ready. Please come in.",'Hazırız. Lütfen içeri gel.',
-        "We're",['Were','Where','We’ve'],
-        'We’re, we are anlamındadır. Were geçmiş zaman biçimidir; bu mesajda aynı anlamı taşımaz.',
-        contracts,'A2',["we're",'we are']);
-    english('message-its','Hava durumu mesajı',
-        'It is raining cümlesinin mesajda kullanılan daraltmasını tamamla:',
-        "It's raining, so bring an umbrella.",'Yağmur yağıyor, bu yüzden şemsiye getir.',
-        "It's",['Its','It','Is'],
-        'Burada it’s, it is anlamına gelir. İyelik bildiren its bu fiil görevini karşılamaz.',
-        apostrophe,'A2',["it's",'it is']);
-    english('possessive-its','Evcil hayvanın eşyası',
-        'Yemek kabının kediye ait olduğunu gösterecek iyelik sözcüğünü tamamla:',
-        'The cat is eating from its bowl.','Kedi kendi kabından yemek yiyor.',
-        'its',["it's",'it','them'],
-        'Its, it zamirinin iyelik biçimidir ve ardından isim gelir. Kesme işareti eklemek anlamı değiştirir.',
-        apostrophe,'A2',['its']);
-    english('invitation-writing','E-postada davet',
-        'Bir arkadaşına kibarca gelmek isteyip istemediğini soran davet kalıbını tamamla:',
-        'Would you like to join us for lunch?','Öğle yemeğinde bize katılmak ister misin?',
-        'Would',['Has','Did','Are'],
-        'Would you like to + fiil bir davet kurar. Alıcının isteğini kibarca sorar.',
-        'https://learnenglishteens.britishcouncil.org/skills/writing/a1-writing/study-date-email','A2',['would']);
-    english('has-in-context','Daraltmada has anlamı',
-        'She’s kısa biçimi bu cümlede tamamlanmış deneyimi anlatıyor. Seen ile kullanılan yardımcı fiili açık biçimde yaz:',
-        'She has seen this film before.','Bu filmi daha önce gördü.',
-        'has',['is','was','does'],
-        'Seen geçmiş ortaçtır. Bu bağlamdaki ’s, has olarak açılır; is olarak açılmaz.',
-        contracts,'B1',['has']);
-    english('would-in-context','Daraltmada would anlamı',
-        'I’d kısa biçimini aşağıdaki kibar istek cümlesinde aç:',
-        'I would like a quiet room, please.','Sessiz bir oda rica ediyorum.',
-        'would',['had','have','did'],
-        'Would like kibar bir istek bildirir. I’d biçimindeki ’d, bu fiil kalıbında would anlamına gelir.',
-        contracts,'B1',['would']);
-    english('had-in-context','Daraltmada had anlamı',
-        'I’d already finished cümlesindeki ’d, geçmişteki başka olaydan önce bitirmeyi anlatır. Açık biçimi tamamla:',
-        'I had already finished when the phone rang.','Telefon çaldığında zaten bitirmiştim.',
-        'had',['would','am','do'],
-        'Finished burada geçmiş ortaçtır; had ile geçmişte daha önce tamamlanan eylem anlatılır.',
-        contracts,'B1',['had']);
-    english('contrast-writing','Yazıda karşıtlık',
-        'İkinci cümle ilk bilginin yarattığı beklentiyi tersine çeviriyor. Karşıtlık geçişini tamamla:',
-        'The room was small. However, it was comfortable.','Oda küçüktü. Ancak rahattı.',
-        'However',['Therefore','For example','As a result'],
-        'However iki bilgi arasında karşıtlık kurar; sonuç bildiren geçişler aynı ilişkiyi vermez.',
-        'https://dictionary.cambridge.org/dictionary/learner-english/however','B1',['however']);
-    english('purpose-reading','Okumada amaç',
-        'Cümle, kütüphaneye gitme amacının kitap ödünç almak olduğunu söylüyor. Amaç bildiren yapıyı tamamla:',
-        'I went to the library to borrow a book.','Bir kitap ödünç almak için kütüphaneye gittim.',
-        'to borrow',['borrowing','borrowed','for borrow'],
-        'To + fiil bir eylemin amacını bildirebilir. Burada neden kütüphaneye gidildiğini açıklar.',
-        'https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives','B1',['to borrow']);
-
-    baseFacts.push(...cards);
-})();
-```
-
 ## dersreels/index.html
 
 ```html
@@ -6551,6 +5433,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <link rel="stylesheet" href="mobile-ui-v42.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="quiz-screen-v43.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="account-sync.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+    <link rel="stylesheet" href="profile-frames.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -6875,6 +5758,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="studio-service.js"></script>
     <script defer src="backend-league.js"></script>
     <script defer src="account-sync.js"></script>
+    <script defer src="profile-frames.js"></script>
     <script defer src="facts.js"></script>
     <script defer src="extra-facts-science.js"></script>
     <script defer src="extra-facts-social.js"></script>
@@ -6905,488 +5789,706 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 </html>
 ```
 
-## dersreels/learning-path.js
+## dersreels/leaderboard-reader.js
 
 ```javascript
-/* Lessogro v33 · Mevcut StudyBank içeriğinden ders yolu.
-   Bu modül puan, Sikke veya lig hesabı yapmaz; yalnızca gerçek ders bitişini kaydeder. */
+/* Lessogro v46: dönem ve sıralama kararı sunucudan gelir.
+ * Eski haftalık/toplam tablo aylık sıralama yerine kullanılmaz. Yerel kayıtlar
+ * yalnız sunucunun verdiği sıralamanın bağlantı kesintisi önbelleğidir. */
 (() => {
     'use strict';
-    const bank = window.StudyBank;
-    if (!bank) return;
-    const courseCodes = {
-        Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
-        Edebiyat:'edebiyat', Psikoloji:'psikoloji', Astronomi:'astronomi', Biyoloji:'biyoloji',
-        Sanat:'sanat', Felsefe:'felsefe', Fizik:'fizik', Kimya:'kimya', Matematik:'matematik',
-        Tıp:'tip', Müzik:'muzik', Mimari:'mimari', Teknoloji:'teknoloji', İngilizce:'english'
-    };
-    const normalize = value => bank.normalize(value);
-    const keyOf = fact => bank.keyOf(fact);
-    const courses = Object.keys(bank.counts).filter(course => bank.facts.some(f => f.course === course && bank.valid(f)));
-    const byId = new Map(), byCourse = new Map();
-
-    // Kurallar konu/anahtar metnini sınıflandırır; içerik üretmez veya soruları değiştirmez.
-    // Küçük bir konu kümesi, beş farklı soru verebilmesi için komşu üniteyle birleştirilir.
-    const unitRules = {
-        Tarih:[
-            ['sources','Tarih araştırması ve ilk uygarlıklar', /kronoloji|arkeoloji|kaynak|katman|neolitik|göbekli|piramit|kadeş|hattuş|rosetta|fenike|polis|roma|olimpia|iskenderiye|çivi|paleografi|takvim/],
-            ['ottoman','Osmanlı ve tarihî kurumlar', /osman|kaime|tahrir|vakanüvis|vakanuvis|medrese|tımar|timar|vakıf|vakif|lonca|narh|tanzimat|kanuniesasi|kervansaray|ipek yolu|malazgirt|1071|1453/],
-            ['modern','Değişen dünya ve Cumhuriyet', /samsun|sakarya|lozan|çanakkale|tbmm|amasya|sivas|mudanya|tevhid|harf|sanayi|feodal|reform|gutenberg|diplomasi|1789|magna/]
-        ],
-        Coğrafya:[
-            ['maps','Harita, konum ve yeryüzü', /harita|izohips|lejanti|meridyen|yerel saat|enlem|projeksiyon|ekvator|ağrı|and dağ|levha|deprem|ayrışma|erozyon|karst|dolin|sarkıt|sarkit|buzul|moren|kumul/],
-            ['water','Su, deniz ve havzalar', /mariana|akarsu|amazon|kızılırmak|kizilirmak|delta|menderes|havza|akifer|su bölümü|su-bolumu|okyanus|pasifik|kıta sahan|tuzlu|van gölü|göl/],
-            ['climate','İklim, canlı çevre ve nüfus', /yağış|yagis|muson|meltem|fön|fon|troposfer|iklim|hava|nem|çiy|ciy|mangrov|tundra|savan|nüfus|nufus|göç|goc|kent|atacama/]
-        ],
-        Vatandaşlık:[
-            ['state','Anayasa, devlet ve hukuk', /anayasa|egemen|yasama|yargı|yargi|mahkeme|kanun|ceza|masum|danıştay|kuvvet|hukuk devleti|cumhuriyet|1923/],
-            ['participation','Demokrasi ve katılım', /demokrasi|temsil|referandum|oy|seçim|secil|600|18|çoğul|cogul|azınlık|azinlik|sivil|katıl|katil|örgüt|muzakere/],
-            ['rights','Haklar ve kamusal sorumluluk', /hak|onur|ayrım|ayrim|özgür|ozgur|sorumlu|hoşgörü|hosgoru|ifade|toplanma|hesap|şeffaf|seffaf|kamu|yerel|vergi|dilekçe|dilekce|arabulucu|erişile|erisile/]
-        ],
-        Müzecilik:[
-            ['collections','Koleksiyon, kayıt ve koruma', /provenans|envanter|depo|ödünç|odunc|durum raporu|dijital|metadata|üstveri|uv|ışık|isik|zararlı|zararli|destek|önleyici|koru/],
-            ['display','Sergileme ve ziyaretçi deneyimi', /küratör|kurator|müzeografi|muzeografi|sergi|replika|diorama|dokunsal|betimleme|etiket|etkileşim/],
-            ['heritage','Müzeler ve kültürel miras', /müze|muze|ashmolean|louvre|hümayun|icom|arkeolojik|in situ|ekomüze|etnograf|numizmatik|epigraf|paleont|miras/]
-        ],
-        Edebiyat:[
-            ['poetry','Şiir biçimleri ve ses', /şiir|siir|nazım|nazim|gazel|ilahi|sone|haiku|akrostiş|akrostis|aliterasyon|asonans/],
-            ['narrative','Anlatım ve söz sanatları', /alegori|ironi|teşbih|tesbih|teşhis|teshis|mübalağa|mubalaga|bilinç akışı|bilinc-akisi|monolog|anlatıcı|anlatici|çerçeve|cerceve|geriye dönüş|geriye-donus|sezdirme/],
-            ['genres','Türler, eserler ve yazarlar', /roman|hikâye|hikaye|fabl|anı|ani-turu|biyograf|gezi|günlük|gunluk|deneme|tragedya|şemsettin|cervantes|eylül|prens|shakespeare|karabibik|göktürk|silistre|hugo|feride/]
-        ],
-        Psikoloji:[
-            ['memory','Bellek, dikkat ve biliş', /bellek|mandela|zeigarnik|aralıklı|stroop|geri getirme|geri-getirme|gruplama|ket vurma|girisim|dikkat|körlük|korlugu|üstbiliş|ustbilis|bilişsel yük|bilissel-yuk|yanlı|yanli|kestirme|çapa|capalama|dunning/],
-            ['learning','Öğrenme ve güdülenme', /koşul|kosul|pekiştirme|pekistirme|skinner|habituasyon|sönme|sonme|gözlemsel|gozlemsel|yeterlik|güdü|gudu|maslow|fizyolojik|piaget|psikanaliz|melatonin/],
-            ['research','Psikolojik araştırma ve ölçme', /korelasyon|rastgele atama|rastgele-atama|kontrol grubu|kontrol-grubu|güvenirlik|guvenirlik|geçerlik|gecerlik|işlemsel|operasyonel|onam|bağımsız değişken|bagimsiz-degisken|milgram/]
-        ],
-        Astronomi:[
-            ['solar','Güneş Sistemi ve yörüngeler', /ay|tutulma|gelgit|kilidi|kuyruk|asteroit|kuiper|oort|ceres|ganymede|titan|europa|io|ekliptik|kepler|uranüs|uranu|venüs|venu|jüpiter|jupiter|olympus|8|buz|düşüş|dusus/],
-            ['stars','Yıldızlar ve evren', /delik|sarmal|demir|kozmolojik|tayf|spektrum|yıldız rengi|yildiz-renk|füzyon|fuzyon|beyaz cüce|beyaz-cuce|nötron|notron|pulsar|süpernova|supernova|bulutsu|çift yıldız|cift-yildiz|mikrodalga|foton/],
-            ['observations','Uzaklıklar ve gökbilim gözlemleri', /astronomik|ışık yılı|isik-yili|paralaks|ötegezegen|otegezegen|teleskop|optik|santimetre/]
-        ],
-        Biyoloji:[
-            ['cells','Hücre ve yaşamsal süreçler', /ribozom|lizozom|golgi|retikulum|hücre|hucre|osmoz|taşıma|tasima|enzim|protein|denatür|denatur|homeost|mitokond|watt|deridir|206|bakır/],
-            ['genetics','Kalıtım ve hücre bölünmesi', /dna|genetik|mitoz|mayoz|krossing|alel|kodon|transkripsiyon|haplodiplo|bağımsız|bezelye|1953|darwin/],
-            ['living','Canlılar, bitkiler ve ekosistem', /mutual|ayrıştır|ayristir|besin|üretici|uretic|ekosistem|enerji akışı|enerji-akisi|biyoçeşit|biyocesit|virüs|virus|bakteri|mantar|liken|ksilem|floem|stoma|oksin|tozlaş|tozlas|kurbağa|kurbaga|eklem bacak|eklembacak|knidosit|evrensel|karbondioksit/]
-        ],
-        Sanat:[
-            ['materials','Teknikler, malzemeler ve yüzey', /fresk|mozaik|vitray|suluboya|tempera|lazur|impasto|kolaj|asamblaj|rölyef|rolyef|kazıma|kazima|oyma|baskı|baski|litografi|serigrafi|kaligrafi|ebru/],
-            ['visual','Kompozisyon, ışık ve renk', /negatif alan|negatif-alan|perspektif|chiaroscuro|sfumato|pointilizm|renk|doygunluk|natürmort|peyzaj|otoportre|kontrapposto/],
-            ['history','Sanat akımları ve eserler', /mona lisa|kaşlar|ölümünden|davut|munch|milano|kübizm|empresyonizm|italya|sürrealizm|enstalasyon/]
-        ],
-        Felsefe:[
-            ['argument','Mantık ve akıl yürütme', /mantık|mantik|tümdengelim|tumdengelim|tümevarım|tumevarim|argüman|arguman|ad-hominem|kişiye saldırı|saman|ikilem|döngü|dairesel|kanıt|kanit|ockham/],
-            ['knowledge','Bilgi, varlık ve felsefî düşünce', /epistemoloji|ontoloji|empirizm|rasyonalizm|şüphe|suphe|pragmatizm|determinizm|özgür irade|ozgur-irade|dualizm|monizm|fenomenoloji|varoluş|varolus|düşünce deneyi|dusunce-deneyi|descartes|mağara|thales|platon|iskender|ebelik|eleştiricilik|nietzsche/],
-            ['ethics','Etik ve değerler', /etik|estetik|faydacılık|faydacilik|ödev|odev|erdem|kategorik/]
-        ],
-        Fizik:[
-            ['mechanics','Hareket, kuvvet ve enerji', /newton|eylemsiz|vektör|vektor|mekanik|kinetik|potansiyel|hooke|enerji|momentum|tork|basınç|basinc|pascal|arşimet|kaldirma|bernoulli|ısı|isi|ısıl|isil|hâl|kelvin/],
-            ['waves','Dalgalar, ses ve ışık', /ışık|isik|ses|suda|boşlukta|doppler|dalga|girişim|girisim|kırınım|kirinim|polarizasyon|yansıma|yansima|kırılma|kirilma|mercek/],
-            ['electric','Elektrik ve modern fizik', /amper|ohm|devre|manyetik|indüksiyon|induksiyon|kondansatör|kondansator|transformatör|transformator|fotoelektrik|yarı ömür|yari-omur|dolanıklık|einstein/]
-        ],
-        Kimya:[
-            ['atoms','Atomlar, periyodik tablo ve bağlar', /atom|izotop|iyon|orbital|periyot|grup|bağ|bag|mendeleyev|hidrojen|sodyum|oksijen|au|karbondan/],
-            ['reactions','Tepkimeler, enerji ve denge', /mol|kütle|kutle|tepkime|denkleş|denkles|ekzotermik|endotermik|denge|chatelier|redoks|yükseltgen|elektrol|galvanik/],
-            ['materials','Çözeltiler, karışımlar ve organik kimya', /yoğun|7|süblim|cozelti|çözelti|damıtma|damitma|kromatografi|süzme|suzme|alaşım|alasim|polimer|hidrokarbon|alkol|izomer|tampon|gaz/]
-        ],
-        Matematik:[
-            ['numbers','Sayılar, işlemler ve cebir', /hintli|irrasyonel|fibonacci|sıfırıncı|rasyonel|modüler|moduler|mutlak|çarpma|carpma|kesir|yüzde|yuzde|orantı|oranti|kuvvet|üs-|logaritma|kümelerin|kume-|fonksiyon|birebir|diskriminant|asal|sanal|faktöriyel|faktoriyel/],
-            ['geometry','Geometri ve değişim', /pisagor|çapına|180|eğim|egim|koordinat|uzaklık|uzaklik|üçgen|ucgen|şekil|sekil|benzerlik|daire|radyan|türev|turev|integral|limit|graf/],
-            ['probability','Olasılık ve istatistik', /tümleyen|tumleyen|olay|olasılık|olasilik|ortalama|medyan|mod|varyans|permütasyon|permutasyon|kombinasyon/]
-        ],
-        Tıp:[
-            ['circulation','Solunum, kan ve dolaşım', /alveol|diyafram|hemoglobin|alyuvar|akyuvar|kalp|kulakçık|sinoatriyal|atardamar|dolaşım|dolasim|kılcal|kilcal|trombosit|lenf|dalak/],
-            ['organs','Organlar, sindirim ve iç denge', /nefron|glomer|safra|bağırsak|villus|peristaltizm|pepsin|tiroid|adh|hipotalamus|pankreas|fleming|jenner|plasebo/],
-            ['nerves','Sinir, duyu ve hareket', /masseter|femur|milyar|beyincik|refleks|miyelin|sinaps|retina|çubuk|cubuk|koni|koklea|vestibüler|vestibuler|kemik|kıkırdak|kikirdak|tendon|ligament|kasıl|kayan/]
-        ],
-        Müzik:[
-            ['sound','Ritim, melodi ve ses yapısı', /tempo|ritim|ölçü|olcu|melodi|armoni|tını|tini|oktav|yarım ses|yarim-ses|majör|major|pentatonik|kromatik|monofoni|polifoni|homofoni|kanon|füg|fug/],
-            ['expression','Nota, ifade ve icra', /senkop|staccato|legato|crescendo|diminuendo|fermata|sus|anahtar|transpozisyon|tremolo|forte|makam|usul/],
-            ['instruments','Çalgılar ve müzik tarihi', /işitme|çelik|mozart|vivaldi|yaylı|bağlama|klavsen|klarnet/]
-        ],
-        Mimari:[
-            ['structure','Çizim ve taşıyıcı yapılar', /plan|cephe|kesit|ölçek|olcek|konsol|taşıyıcı|tasiyici|kubbe|tonoz|pandantif|kilit taşı|kilit-tasi|lento|genleş/],
-            ['spaces','Mekânlar ve tarihî mimari', /oculus|atrium|avlu|eyvan|revak|pilaster|sütun|sutun|sivri|selimiye|537|pisa|savunma|süslü|bauhaus|brütalizm|brutalizm|yerel/],
-            ['sustainability','Erişilebilir ve sürdürülebilir tasarım', /rampa|havalandırma|havalandirma|güneş|gunes|yeşil çatı|yesil-cati|pasif|işlev|islev|modüler|moduler/]
-        ],
-        Teknoloji:[
-            ['software','Programlama ve bilgisayar', /lovelace|işlemci|algoritma|akış|akis|değişken|degisken|döngü|dongu|koşul|kosul|ikili|mantık|mantik|ram|rom|ssd|işletim|isletim|derleyici|hata|api|öğrenmesi|bayt|açık kaynak|acik-kaynak|sürüm|surum|veritabani/],
-            ['networks','Ağlar ve bağlantılar', /1969|1989|paket|dns|ip-adresi|router|lan|gecikme|bant|wifi|fiber|usb|bluetooth|gps/],
-            ['data','Dijital medya ve güvenlik', /şifre|sifre|qr|piksel|vektör|vektor|rgb|sıkıştır|sikistir|yedek|oltalama|mfa|hash|baskı|baski/]
-        ]
-    };
-    const englishTitles = {
-        1:['Selamlaşma ve kibar ifadeler','Özne zamirleri'],
-        2:['To be: olumlu, olumsuz ve soru','İyelik sıfatları'],
-        3:['Artikeller ve çoğula giriş','Çoğullar ve miktar'],
-        4:['Present simple: fiil ve soru','Olumsuzluk ve sıklık'],
-        5:['Şimdiki zaman biçimleri','Şimdiki zaman kullanımı'],
-        6:['Geçmiş zaman fiilleri','Geçmiş zaman: soru ve olumsuz'],
-        7:['Gelecek: teklif, söz ve soru','Gelecek planları ve zaman'],
-        8:['Beceri ve tavsiye','Zorunluluk, izin ve ihtimal'],
-        9:['Yer edatları','Konum ve zaman edatları'],
-        10:['Karşılaştırma biçimleri','Üstünlük ve eşitlik'],
-        11:['Günlük yaşam kelimeleri','Yolculuk ve yön tarifleri'],
-        12:['Present perfect ve koşula giriş','Koşullar ve cümle bağlantıları']
-    };
-
-    function score(rule, fact) {
-        const matches = value => rule.test(normalize(value));
-        return (matches(fact.key) ? 6 : 0) + (matches(fact.topic) ? 4 : 0)
-            + (matches(fact.visual?.title) ? 2 : 0) + (matches(fact.text) ? 1 : 0);
+    const CACHE='Lessogro_PeriodBoard_v46::', jobs=new Map(), latest=new Map();
+    let authEpoch=0;
+    const read=key=>{try{return JSON.parse(StudyStorage.getItem(key));}catch{return null;}};
+    const save=(key,value)=>{try{StudyStorage.setItem(key,JSON.stringify(value));}catch{}};
+    const issue=(code,message)=>Object.assign(new Error(message || code),{code});
+    const identity=()=>window.SupabaseLeague?.identity?.() || {};
+    const epoch=value=>typeof value==='string'?Date.parse(value):NaN;
+    const isScore=value=>Number.isSafeInteger(value) && value>=0;
+    const isRank=value=>Number.isSafeInteger(value) && value>=1;
+    function problem(e) {
+        const code=String(e?.code || ''),message=String(e?.message || '');
+        if(['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA'].includes(code) || /LEAGUE_MIGRATION_REQUIRED/.test(message))
+            return 'Haftalık ve aylık lig kurulumu gerekiyor. Supabase’de LIG-DONEM-ODUL-GOCU.sql dosyasını çalıştırıp yeniden dene.';
+        if(['CONFIG_REQUIRED','PUBLIC_CONFIG','UNSAFE_KEY'].includes(code))return 'Bulut bağlantı ayarları geçerli değil. Derslerine devam edebilirsin.';
+        if(code==='42501' || Number(e?.status)===403)return 'Dönem sıralaması okuma izni açılmamış. Veritabanı kurulumunu kontrol edip yeniden dene.';
+        if(code==='AUTH_REQUIRED' || Number(e?.status)===401)return 'Oturum doğrulanamadı. Yeniden giriş yapıp sıralamayı yenile.';
+        if(code==='PERIOD_NOT_FOUND' || /PERIOD_NOT_FOUND|INVALID_LEAGUE_PERIOD/.test(message))return 'Bu dönemin arşivi bulunamadı. Bu aya dönüp yeniden dene.';
+        return 'Sıralamaya şu an ulaşılamıyor. Bağlantını kontrol edip yeniden dene.';
     }
-    function poolsFor(facts) {
-        const pools = [];
-        for (let start = 0; start < facts.length; start += 5) pools.push(facts.slice(start, start + 5));
-        if (pools.length > 1 && pools.at(-1).length < 5) pools.at(-2).push(...pools.pop());
-        return pools;
+    function validate(data,scope,periodId,ownerId) {
+        const kind=scope==='global'?'monthly':'weekly',p=data?.period;
+        if(data?.schemaVersion!==46 || data.scope!==scope || !Array.isArray(data.rows) ||
+            !p || p.kind!==kind || typeof p.id!=='string' || typeof p.timezone!=='string' || !p.timezone || (periodId && p.id!==periodId) ||
+            !['open','finalizing','closed'].includes(p.status) || !Number.isFinite(epoch(p.startAt)) ||
+            !Number.isFinite(epoch(p.endAt)) || epoch(p.startAt)>=epoch(p.endAt) || !Number.isFinite(epoch(data.serverNow)))throw issue('BOARD_SCHEMA');
+        try{new Intl.DateTimeFormat('tr-TR',{timeZone:p.timezone}).format(new Date(p.startAt));}catch{throw issue('BOARD_SCHEMA');}
+        const owners=new Set();let previousRank=0;
+        const checkRow=r=>{
+            if(!r || typeof r.ownerId!=='string' || typeof r.username!=='string' || !isRank(r.rank) || !isScore(r.score))throw issue('BOARD_SCHEMA');
+            if(r.rewardCoins!=null && (scope!=='global' || r.rank>3 || r.rewardCoins!==[500,400,300][r.rank-1]))throw issue('BOARD_SCHEMA');
+            if(r.frame!=null && (!isRank(r.frame.rank) || r.frame.rank>3 || typeof r.frame.month!=='string'))throw issue('BOARD_SCHEMA');
+        };
+        for(const r of data.rows) {
+            checkRow(r);
+            if(owners.has(r.ownerId) || r.rank<=previousRank)throw issue('BOARD_SCHEMA');
+            owners.add(r.ownerId);previousRank=r.rank;
+        }
+        if(data.me!=null) {checkRow(data.me);if(!ownerId || data.me.ownerId!==ownerId)throw issue('AUTH_REQUIRED');}
+        const archives=Array.isArray(data.archives)?data.archives.filter(a=>a && typeof a.id==='string' &&
+            a.id.startsWith('month:') && Number.isFinite(epoch(a.startAt)) && Number.isFinite(epoch(a.endAt)) &&
+            ['finalizing','closed'].includes(a.status)):[];
+        return {...data,archives,source:'supabase',legacy:false,week:scope==='league'?p.id.slice(5):null,
+            scoreLabel:scope==='global'?'Bu ayın genel puanı':'Bu haftanın lig puanı',syncedAt:Date.now()};
     }
-    function makeUnit(course, group) {
-        const unit = {id:courseCodes[course] + '-' + group.id, title:group.title,
-            level:group.level || '', number:group.number || null, lessons:[]};
-        poolsFor(group.facts).forEach((facts, index) => {
-            const topics = [...new Set(facts.map(f => f.topic))];
-            // Eski kartlarda topic bazen yalnızca cevap ("5", "yoğun" vb.) idi.
-            // Ders başlığında bu cevapları kullanmak yerine gerçek konu kümesini göster.
-            const authoredTopics = [...new Set(facts.filter(f => !f.key.startsWith('legacy-')).map(f => f.topic))];
-            const title = group.lessonTitles?.[index]
-                || (authoredTopics.length ? authoredTopics.slice(0,2).join(' ve ') : group.title + ' · Temel bilgiler');
-            const levels = [...new Set(facts.map(f => f.level).filter(Boolean))].sort();
-            const id = course === 'İngilizce' ? unit.id + '-l' + (index + 1)
-                : unit.id + '-' + keyOf(facts[0]);
-            const lesson = {id,course,unitId:unit.id,unitTitle:unit.title,title,topics,
-                level:levels.join(' / '),levels,factKeys:facts.map(keyOf),facts:[...facts],
-                index:index + 1};
-            unit.lessons.push(lesson); byId.set(id,lesson);
-        });
-        unit.levels = [...new Set(unit.lessons.flatMap(lesson => lesson.levels))];
-        unit.level = unit.levels.join(' / ');
-        return unit;
+    // Dönem bitişi ve sayaç telefonun tarihinden türetilmez. performance.now()
+    // yalnız son sunucu yanıtından beri geçen süreyi ölçer; sıralama üretmez.
+    function serverClock(data) {
+        const elapsed=Number.isFinite(data?._clockAnchor)?Math.max(0,performance.now()-data._clockAnchor):0;
+        return epoch(data?.serverNow)+elapsed;
     }
-    function build(course) {
-        const allFacts = bank.facts.filter(f => f.course === course && bank.valid(f));
-        // Yeni üniteler sona eklenir. Eski derslerin soru kümeleri ve kimlikleri
-        // yeniden bölünmez; kayıtlı ilerleme ve devam eden oturumlar korunur.
-        const facts = allFacts.filter(f => !f.expansionUnit);
-        const appendUnits = units => {
-            const additions=new Map();
-            allFacts.filter(f=>f.expansionUnit).forEach(f=>{
-                const info=f.expansionUnit;
-                if(!info || !/^[a-z0-9-]+$/.test(info.id) || !info.title)return;
-                if(!additions.has(info.id))additions.set(info.id,{id:info.id,title:info.title,facts:[]});
-                additions.get(info.id).facts.push(f);
+    async function fetchView(username,scope,options={}) {
+        const periodId=options.periodId || null,requestEpoch=authEpoch;
+        let ownerId=null,key=null;
+        try {
+            const c=await SupabaseLeague.getClient(),session=await c.auth.getSession();
+            if(session.error)throw session.error;
+            ownerId=session.data?.session?.user?.id || null;
+            key=CACHE+(ownerId || '_public')+'::'+scope+'::'+(periodId || '_current');
+            const {data,error}=await c.rpc('lessogro_league_view',{
+                p_scope:scope,p_username:String(username || ''),p_period_id:periodId
             });
-            for(const group of additions.values()) {
-                if(group.facts.length<5)continue;
-                group.number=units.length+1;
-                group.lessonTitles=poolsFor(group.facts).map(pool=>pool[0]?.lessonTitle);
-                units.push(makeUnit(course,group));
+            if(error)throw error;
+            const now=await c.auth.getSession();
+            if(authEpoch!==requestEpoch || now.error || (now.data?.session?.user?.id || null)!==ownerId)throw issue('AUTH_REQUIRED');
+            const value=validate(data,scope,periodId,ownerId);
+            latest.set(key,{...value,_clockAnchor:performance.now()});
+            save(key,value);return latest.get(key);
+        } catch(e) {
+            // Hesap değiştiyse ağ hatasından sonra önceki hesabın arşivindeki
+            // "me" satırını geri getirme. JWT değişimi eski okumayı geçersiz kılar.
+            if(authEpoch!==requestEpoch)e=issue('AUTH_REQUIRED');
+            // Şema/izin/kimlik hatası eski kurulumu güncelmiş gibi göstermez.
+            const setup=['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA','42501','AUTH_REQUIRED'].includes(String(e?.code || ''));
+            let cached=!setup && key?latest.get(key):null;
+            // Kapalı arşiv değişmez; açık dönemin disk önbelleğini yeni bir
+            // açılışta yerel telefon saatinden "güncel" olarak tahmin etmeyiz.
+            if(!cached && !setup && key && periodId) {
+                const saved=read(key);
+                if(saved?.period?.status==='closed')try{cached=validate(saved,scope,periodId,ownerId);}catch{}
             }
-            return units;
-        };
-        if (course === 'İngilizce') {
-            const groups = new Map();
-            facts.forEach(f => {
-                const number = Number(f.unit) || 1;
-                if (!groups.has(number)) groups.set(number,{id:'u' + number,number,
-                    title:f.unitTitle || 'İngilizce',level:f.level || '',
-                    lessonTitles:englishTitles[number],facts:[]});
-                groups.get(number).facts.push(f);
-            });
-            return appendUnits([...groups.values()].sort((a,b) => a.number - b.number).map(g => makeUnit(course,g)));
+            if(cached) {
+                const expired=cached.period.status==='open' && serverClock(cached)>=epoch(cached.period.endAt);
+                return {...cached,source:'cache',problem:problem(e),
+                    period:{...cached.period,status:expired?'finalizing':cached.period.status}};
+            }
+            return {schemaVersion:46,scope,rows:[],me:null,players:0,source:'unavailable',problem:problem(e),
+                code:String(e?.code || ''),period:null,archives:[],syncedAt:null};
         }
-        const rules = unitRules[course] || [['fundamentals',course + ' konuları',/.*/]];
-        const groups = rules.map(([id,title]) => ({id,title,facts:[]}));
-        facts.forEach(f => {
-            let best = 0, bestScore = -1;
-            rules.forEach((rule,index) => {
-                const weight = score(rule[2],f);
-                if (weight > bestScore) { best = index; bestScore = weight; }
-            });
-            groups[best].facts.push(f);
-        });
-        // Beşten az soruluk bir ünite test açamaz; komşu başlığı koruyarak birleştir.
-        for (let i = groups.length - 1; i >= 0; i--) {
-            if (!groups[i].facts.length) { groups.splice(i,1); continue; }
-            if (groups[i].facts.length >= 5 || groups.length === 1) continue;
-            const target = i > 0 ? i - 1 : 1;
-            groups[target].facts.push(...groups[i].facts);
-            groups[target].title += ' · ' + groups[i].title;
-            groups.splice(i,1);
+    }
+    function getView(username='',scope='league',_identity={},options={}) {
+        scope=scope==='global'?'global':'league';
+        const periodId=scope==='global'?options.periodId || null:null;
+        const key=(identity().ownerId || '_public')+'::'+scope+'::'+(periodId || '_current');
+        if(jobs.has(key))return jobs.get(key);
+        const job=fetchView(username,scope,{periodId}).finally(()=>{if(jobs.get(key)===job)jobs.delete(key);});
+        jobs.set(key,job);return job;
+    }
+    let refreshJob=null;
+    function refresh() {
+        if(refreshJob)return refreshJob;
+        refreshJob=(async()=>{
+            // Bir puan yazımından önce başlamış okumalar tamamlanınca yeniden
+            // sorgula; eski istek yeni sonucu arayüze sonradan yazamaz.
+            await Promise.allSettled([...jobs.values()]);
+            return getView(identity().username || '','league');
+        })().finally(()=>{refreshJob=null;});return refreshJob;
+    }
+    window.StudyLeaderboard={refresh,getView,serverClock,
+        getLeague:async()=>getView(identity().username || '','league'),
+        getLeaderboard:async()=>getView(identity().username || '','global')};
+    window.addEventListener('lessogro:cloud-auth',()=>{authEpoch++;latest.clear();});
+})();
+```
+
+## dersreels/league.css
+
+```css
+/* Lessogro v46 — haftalık/aylık lig; ortak koyu tema ve dar mobil yerleşim. */
+#cz-board .lg-toolbar{gap:10px;margin:8px 0 16px}
+#cz-board .lg-scopes{display:flex;gap:4px;min-width:0;padding:4px;background:var(--surface-light,#17191b);border:1px solid var(--app-border,#303235);border-radius:15px}
+#cz-board .lg-scopes button{display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:1px solid transparent;border-radius:11px;background:transparent;color:var(--app-muted,#a4a6ac);font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
+#cz-board .lg-scopes button small{font-size:11px;font-weight:500}
+#cz-board .lg-scopes button[aria-pressed="true"]{background:var(--app-accent-bg,#302919);color:var(--app-accent-text,#f2cf71);border-color:var(--app-accent-border,#7d6833)}
+#cz-board .lg-scopes button:focus-visible,#cz-board .cz-iconbtn:focus-visible,#cz-board .lg-board-error button:focus-visible,#cz-board .lg-archive-select select:focus-visible,#cz-board .lg-tie-rule summary:focus-visible{outline:2px solid #e9bd52;outline-offset:3px}
+#cz-board .lg-hero{display:flex;align-items:center;gap:12px;padding:16px 0;margin:0 0 12px;background:none;border:none;min-width:0}
+#cz-board .lg-hero h2{margin:0;color:var(--app-text,#f8f8f8);font-size:clamp(21px,5.6vw,26px);line-height:1.2}
+#cz-board .lg-hero p{margin:5px 0 0;color:var(--app-muted,#a4a6ac);font-size:13px;line-height:1.45}
+#cz-board .lg-badge{flex:none;display:flex;align-items:center;justify-content:center;width:50px;height:50px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);border-radius:15px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,var(--surface-light,#17191b));box-shadow:none}
+#cz-board .lg-cloud-line{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 16px;color:var(--app-muted,#a4a6ac);font-size:12px}
+#cz-board .lg-cloud-line [data-live-status]{padding:4px 8px;border-radius:20px;background:var(--surface-light,#22262a);color:var(--app-muted,#bac2ca)}
+#cz-board .lg-cloud-line [data-live-status].live{background:#163829;color:#9ed8b7}
+#cz-board .lg-status{margin:10px 0;padding:11px 12px;border:1px solid var(--app-accent-border,#64532e);border-radius:12px;background:var(--app-accent-bg,#2c2619);color:var(--app-accent-text,#e6c58a);font-size:13px;line-height:1.5}
+#cz-board .lg-period{display:flex;flex-direction:column;gap:9px;padding:12px 14px;border:1px solid var(--app-border,#303235);border-radius:14px;background:var(--surface-light,#17191b)}
+#cz-board .lg-period>div{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#cz-board .lg-period strong{color:var(--app-text,#f4f4f4);font-size:14px}
+#cz-board .lg-period>div>span{color:var(--app-muted,#afb1b6);font-size:12px;line-height:1.5}
+#cz-board .lg-cd{display:block;padding:0;margin:0;background:none;color:var(--app-accent-text,#e6c58a);font-size:12px;line-height:1.5;min-height:18px}
+#cz-board .lg-archive-select{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;color:var(--app-muted,#b1b4bc);font-size:12px;line-height:1.4}
+#cz-board .lg-archive-select select{max-width:70%;min-width:0;min-height:44px;padding:10px 30px 10px 12px;border:1px solid var(--app-border,#36383c);border-radius:11px;background:var(--surface-light,#17191b);color:var(--app-text,#f0f0f0);font:inherit}
+#cz-board .lg-reward-note{margin:12px 0;color:var(--app-muted,#a4a6ac);font-size:12px;line-height:1.55}
+#cz-board .lg-own{display:flex;flex-direction:column;gap:10px;margin:0 0 16px;padding:14px;border-left:2px solid var(--app-accent-border,#bea050);background:var(--surface-light,#17191b);border-radius:0 12px 12px 0}
+#cz-board .lg-own>div>span{color:var(--app-muted,#a4a6ac);font-size:12px}
+#cz-board .lg-own-score{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:7px;color:var(--app-muted,#c3c4c8);font-size:13px}
+#cz-board .lg-own-score strong{color:var(--app-text,#f5f5f5);font-size:21px;font-variant-numeric:tabular-nums}
+#cz-board .lg-own p{margin:0;color:var(--app-muted,#b3b6bd);font-size:12px;line-height:1.6}
+#cz-board .lg-own-note{margin:12px 0 16px;color:var(--app-muted,#aeb0b6);font-size:13px;line-height:1.55}
+#cz-board .lg-rank-row{display:grid;grid-template-columns:24px 38px minmax(0,1fr);column-gap:10px;row-gap:5px;align-items:center;min-width:0;padding:13px 12px;border-width:1px;background:var(--surface-light,#17191b)}
+#cz-board .lg-rank-row.me{border-color:var(--app-accent-border,#7d6833);background:var(--app-accent-bg,#252216)}
+#cz-board .lg-rank-row>.cz-rk,#cz-board .lg-rank-row>.cz-medal{grid-column:1;grid-row:1 / 3;justify-self:center}
+#cz-board .lg-rank-row>.cz-av{grid-column:2;grid-row:1 / 3;width:36px;height:36px;box-sizing:border-box;background:var(--surface-raised,#292d31);color:var(--app-text,#f5f5f5);font-size:14px}
+#cz-board .lg-rank-row>.cz-nm{grid-column:3;grid-row:1;min-width:0}
+#cz-board .lg-rank-row .cz-nm b{font-size:14px;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.45}
+#cz-board .lg-rank-row .cz-nm small{font-size:11px;line-height:1.45;margin-top:1px;color:var(--app-muted,#9fa2a9)}
+#cz-board .lg-rank-row>.cz-sc{grid-column:3;grid-row:2;display:flex;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:6px 10px;flex-wrap:wrap;min-width:0;max-width:none;text-align:left;line-height:1.45}
+#cz-board .lg-score-line{display:inline-flex;align-items:baseline;gap:4px;white-space:nowrap}
+#cz-board .lg-score-line b{font-size:15px;font-variant-numeric:tabular-nums;color:var(--app-text,#f4f4f4)}
+#cz-board .lg-score-line>span{font-size:11px;color:var(--app-muted,#a4a6ac)}
+#cz-board .lg-reward{font-size:12px;font-weight:650;color:var(--app-accent-text,#e9c467);white-space:normal}
+#cz-board .lg-reward::before{content:"·";margin-right:8px;color:var(--app-muted,#a4a6ac)}
+#cz-board .lg-award-pending{font-size:11px;line-height:1.5;color:var(--app-muted,#a4a6ac)}
+#cz-board .lg-avatar-frame{border:2px solid;outline:1px solid;outline-offset:2px}
+#cz-board .lg-avatar-frame.gold{border-color:#e1be5f;outline-color:#89703c}
+#cz-board .lg-avatar-frame.silver{border-color:#c4cbd6;outline-color:#626b7d}
+#cz-board .lg-avatar-frame.bronze{border-color:#c79872;outline-color:#765343}
+#cz-board .lg-rank-row.top.gold{background:linear-gradient(95deg,#b88c2320,var(--surface-light,#17191b) 78%)}
+#cz-board .lg-rank-row.top.silver{background:linear-gradient(95deg,#a4b5ce17,var(--surface-light,#17191b) 78%)}
+#cz-board .lg-rank-row.top.bronze{background:linear-gradient(95deg,#a569381c,var(--surface-light,#17191b) 78%)}
+#cz-board .lg-tie-rule{margin:18px 0 8px;padding-top:14px;border-top:1px solid var(--app-border,#2d3033);color:var(--app-muted,#a4a6ac);font-size:12px}
+#cz-board .lg-tie-rule summary{padding:8px 0;cursor:pointer;line-height:1.5}
+#cz-board .lg-tie-rule p{margin:6px 0 8px;line-height:1.6}
+#cz-board .lg-board-error p{line-height:1.6;max-width:34ch}
+#cz-board .lg-board-error button{min-height:44px;padding:10px 20px;border:1px solid var(--app-accent-border,#7d6833);border-radius:12px;background:var(--app-accent-bg,#2b2518);color:var(--app-accent-text,#e9c467);font:inherit;font-weight:650;cursor:pointer}
+@media(min-width:560px){
+    #cz-board .lg-rank-row{grid-template-columns:24px 38px minmax(0,1fr) minmax(100px,auto)}
+    #cz-board .lg-rank-row>.cz-rk,#cz-board .lg-rank-row>.cz-medal,#cz-board .lg-rank-row>.cz-av{grid-row:1}
+    #cz-board .lg-rank-row>.cz-sc{grid-column:4;grid-row:1;flex-direction:column;align-items:flex-end;text-align:right}
+    #cz-board .lg-reward::before{content:none}
+    #cz-board .lg-score-line b{font-size:18px}
+}
+@media(max-width:340px){
+    #cz-board .lg-scopes button{padding:8px 15px}
+    #cz-board .lg-rank-row{grid-template-columns:20px 32px minmax(0,1fr);column-gap:8px;padding:12px 8px}
+    #cz-board .lg-rank-row>.cz-av{width:30px;height:30px}
+    #cz-board .lg-archive-select{align-items:stretch;flex-direction:column;gap:5px}
+    #cz-board .lg-archive-select select{width:100%;max-width:none}
+}
+.auth-guest{width:100%;min-height:44px;margin-top:12px;padding:10px;border:1px solid #444;border-radius:12px;background:transparent;color:#e3eaf1;cursor:pointer;font:inherit}
+.auth-guest:disabled{opacity:.55}
+```
+
+## dersreels/league.js
+
+```javascript
+/* Lessogro v46: haftalık Ligim, aylık Genel ve sunucu dönem arşivi. */
+(() => {
+'use strict';
+const TIERS = [
+    { n: 'Tahta', i: 'pencil', c: '#9aa3ad', d: 'Bilgiyle keşfe başlayan zihin' },
+    { n: 'Meraklı', i: 'bolt', c: '#4ec9b0', d: 'Her şeyi öğrenmek istiyor' },
+    { n: 'Çırak', i: 'target', c: '#58cc02', d: 'Ustalığın ilk adımları' },
+    { n: 'Kâşif', i: 'rocket', c: '#3ba7ff', d: 'Bilinmeyene yelken açtı' },
+    { n: 'Âlim', i: 'brain', c: '#a36bff', d: 'Derin bilgi sahibi' },
+    { n: 'Filozof', i: 'medal', c: '#ff6bb5', d: 'Soruların peşinde' },
+    { n: 'Dahi', i: 'star', c: '#ff9600', d: 'Parlak bir zihin' },
+    { n: 'Bilge', i: 'trophy', c: '#ffc800', d: 'Bilgelik zirvesinin eşiğinde' },
+    { n: 'Aydınlanmış', i: 'crown', c: '#fff3a0', d: 'Bilgi yolculuğunun en yüksek rozeti' }
+];
+const requests=new WeakMap(),views=new WeakMap(),clocks=new Map();
+const number=value=>Number(value || 0).toLocaleString('tr-TR');
+const safeDate=(value,timezone,options)=> {
+    try{return new Intl.DateTimeFormat('tr-TR',{timeZone:timezone,...options}).format(new Date(value));}
+    catch{return '';}
+};
+const monthName=p=>safeDate(p.startAt,p.timezone,{month:'long',year:'numeric'});
+const range=p=>safeDate(p.startAt,p.timezone,{day:'numeric',month:'long'})+' – '+
+    safeDate(Date.parse(p.endAt)-1,p.timezone,{day:'numeric',month:'long',year:'numeric'});
+function stopClock(box) {clearInterval(clocks.get(box));clocks.delete(box);}
+function invalidate(box) {if(!box)return;requests.set(box,(requests.get(box) || 0)+1);stopClock(box);}
+function visible(box) {
+    return box?.isConnected && !document.hidden && !box.closest('[hidden]') &&
+        (!box.closest('#cloze-page') || box.closest('#cloze-page').classList.contains('active'));
+}
+function countdown(box,data,options) {
+    stopClock(box);
+    const element=box.querySelector('[data-period-countdown]');
+    if(!element || data.period.status!=='open')return;
+    const tick=()=>{
+        if(!visible(box)){stopClock(box);return;}
+        const now=StudyLeaderboard.serverClock(data),left=Math.max(0,Date.parse(data.period.endAt)-now);
+        if(!Number.isFinite(left)){stopClock(box);return;}
+        if(left<=0) {
+            element.textContent='Dönem kapanıyor · sunucu doğrulanıyor';
+            stopClock(box);options.onRefresh?.();return;
         }
-        return appendUnits(groups.map(g => makeUnit(course,g)));
-    }
-    courses.forEach(course => byCourse.set(course,build(course)));
-    const unitsFor = course => byCourse.get(course) || [];
-    const getLesson = id => byId.get(String(id)) || null;
-    const lessonsFor = course => unitsFor(course).flatMap(unit => unit.lessons);
-    const completed = (lesson,progress) => {
-        const record = progress?.lessons?.[lesson.id];
-        return !!record && record.completed === true && record.total === 5 && record.done === 5;
+        const seconds=Math.ceil(left/1000),days=Math.floor(seconds/86400),hours=Math.floor(seconds%86400/3600),minutes=Math.floor(seconds%3600/60);
+        const text=days?days+' gün '+hours+' sa':hours?hours+' sa '+minutes+' dk':minutes?minutes+' dk':seconds+' sn';
+        element.textContent=(data.scope==='global'?'Yeni aya: ':'Yeni haftaya: ')+text;
     };
-    function state(lesson,progress) {
-        if (!lesson || !byId.has(lesson.id)) return 'locked';
-        if (completed(lesson,progress)) return 'completed';
-        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
-        return index >= 0 && lessons.slice(0,index).every(l => completed(l,progress)) ? 'next' : 'locked';
+    tick();if(visible(box) && Date.parse(data.period.endAt)>StudyLeaderboard.serverClock(data))clocks.set(box,setInterval(tick,1000));
+}
+function row(r,data) {
+    const rank=Number(r.rank),global=data.scope==='global',top=rank<=3 && rank>=1;
+    const colour=['gold','silver','bronze'][rank-1],own=data.me?.ownerId===r.ownerId;
+    const potential=global && top && r.rewardCoins!=null;
+    const frame=global && (r.frame || potential);
+    const icon=top?'<span class="cz-medal '+colour+'">'+Ico.html(rank===1?'crown':'medal',18)+'</span>':'<span class="cz-rk">'+number(rank)+'</span>';
+    const reward=potential?'<span class="lg-reward">'+number(r.rewardCoins)+' sikke '+(r.rewardStatus==='awarded'?'verildi':'ödülü')+'</span>':'';
+    const frameTitle=frame?rank+'. sıra çerçevesi · '+monthName(data.period):'';
+    return '<li class="cz-row lg-rank-row'+(own?' me':'')+(global && top?' top '+colour:'')+'">'+icon+
+        '<span class="cz-av'+(frame?' lg-avatar-frame '+colour:'')+'"'+(frame?' title="'+esc(frameTitle)+'"':'')+'>'+esc(String(r.username || '?')[0].toUpperCase())+'</span>'+
+        '<span class="cz-nm"><b>@'+esc(r.username)+'</b>'+(global?'<small>'+esc(r.league || 'Tahta')+' Ligi</small>':'')+
+        (frame?'<small class="lg-frame-caption">'+esc(frameTitle)+'</small>':'')+'</span>'+
+        '<span class="cz-sc"><span class="lg-score-line"><b>'+number(r.score)+'</b><span>puan</span></span>'+reward+
+        (potential && r.rewardStatus==='pending'?'<small class="lg-award-pending">Ödül işleniyor</small>':'')+'</span></li>';
+}
+function toolbar(scope) {
+    return '<div class="cz-bh lg-toolbar"><div class="lg-scopes" role="group" aria-label="Sıralama dönemi">'+
+        '<button type="button" data-scope="league" aria-pressed="'+(scope==='league')+'">Ligim<small>Haftalık</small></button>'+
+        '<button type="button" data-scope="global" aria-pressed="'+(scope==='global')+'">Genel<small>Aylık</small></button>'+
+        '</div><button type="button" data-lg-refresh class="cz-iconbtn" aria-label="Sıralamayı yenile">'+Ico.html('refresh',20)+'</button></div>';
+}
+function bind(box,options) {
+    box.querySelectorAll('[data-lg-refresh]').forEach(b=>b.onclick=()=>options.onRefresh?.());
+    box.querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>options.onScopeChange?.(b.dataset.scope));
+}
+function status(box,state) {
+    const e=box?.querySelector('[data-live-status]');if(!e)return;
+    const cached=box.dataset.lgSource==='cache';
+    e.textContent=cached?'Son alınan liste':state==='SUBSCRIBED'?'Güncel liste':'Yeniden bağlanıyor';
+    e.classList.toggle('live',!cached && state==='SUBSCRIBED');
+}
+function ownSummary(data) {
+    const p=data.period,own=data.me,global=data.scope==='global';
+    if(!own)return '<p class="lg-own-note">Kendi puanını ve sıranı görmek için hesabınla giriş yap.</p>';
+    let text='<strong>'+number(own.score)+' puan</strong><span>'+number(own.rank)+'. sıra</span>';
+    let note='';
+    if(global && p.status==='open') {
+        if(own.rank<=3 && own.rewardCoins!=null)
+            note='Şu an '+number(own.rewardCoins)+' sikke ödülü için ilk üçtesin. Sıralama ay kapanınca kesinleşir.';
+        else if(Number.isSafeInteger(data.pointsToTopThree) && data.pointsToTopThree>0)
+            note='İlk üçe girmek için en az '+number(data.pointsToTopThree)+' puan daha kazanmalısın.';
+        else if(own.score===0)note='Bir puanlı testi tamamlayarak bu ayın sıralamasına katıl.';
+        else note='İlk üç için puanını yükselt. Eşit puanda hedef puana daha önce ulaşan kullanıcı önde olur.';
+    } else if(global && p.status==='finalizing')note='Bu ayın sonuçları ve ödülleri sunucuda kesinleştiriliyor.';
+    else if(global && own.rewardStatus==='awarded')note=number(own.rewardCoins)+' sikke ve '+own.rank+'. sıra çerçevesi hesabına eklendi.';
+    else if(!global && own.score===0)note='Bu haftanın lig puanı için bir testi tamamla.';
+    return '<section class="lg-own" aria-label="Bu dönemdeki durumun"><div><span>'+
+        (global && p.status==='open'?'Bu ayın genel puanın':global?monthName(p)+' sonucun':'Bu haftanın lig puanın')+
+        '</span><div class="lg-own-score">'+text+'</div></div>'+(note?'<p>'+esc(note)+'</p>':'')+'</section>';
+}
+async function render(box,user,api,options={}) {
+    if(!box)return;
+    const scope=options.scope==='global'?'global':'league',owner=SupabaseLeague.identity()?.ownerId || null;
+    let view=views.get(box);
+    if(!view || view.owner!==owner || view.scope!==scope) {
+        view={owner,scope,periodId:null,archives:[]};views.set(box,view);
     }
-    function nextLesson(lesson,progress) {
-        if (!lesson) return null;
-        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
-        return lessons.slice(index + 1).find(l => state(l,progress) === 'next') || null;
+    const version=(requests.get(box) || 0)+1;
+    requests.set(box,version);stopClock(box);box.setAttribute('aria-busy','true');
+    if(box.dataset.lgScope!==scope || (box.dataset.lgPeriod || '')!==(view.periodId || '') || !box.querySelector('.lg-period')) {
+        box.innerHTML=toolbar(scope)+'<div class="cz-empty lg-loading" role="status"><span class="cz-dots big"><i></i><i></i><i></i></span><p>Sıralama yükleniyor</p></div>';
+        bind(box,options);
     }
-    function complete(progress,lesson,round) {
-        if (!progress || !lesson || !byId.has(lesson.id) || round?.ended !== true
-            || round.total !== 5 || round.done !== 5 || round.lessonId !== lesson.id
-            || typeof round.clientId !== 'string' || !round.clientId) return false;
-        if (state(lesson,progress) === 'locked') return false;
-        if (!progress.lessons || typeof progress.lessons !== 'object' || Array.isArray(progress.lessons)) progress.lessons = {};
-        const previous = progress.lessons[lesson.id];
-        if ((Array.isArray(previous?.receipts) && previous.receipts.includes(round.clientId)) || previous?.clientId === round.clientId) return false;
-        const first = Math.max(0,Math.min(5,Number(round.first) || 0));
-        const pts = Math.max(0,Number(round.pts) || 0);
-        progress.lessons[lesson.id] = {
-            completed:true,total:5,done:5,course:lesson.course,unitId:lesson.unitId,
-            completedAt:previous?.completedAt || new Date().toISOString(),
-            lastCompletedAt:new Date().toISOString(), clientId:round.clientId,
-            first,bestFirst:Math.max(Number(previous?.bestFirst) || 0,first),
-            pts,bestPts:Math.max(Number(previous?.bestPts) || 0,pts),
-            rounds:(Number(previous?.rounds) || 0) + 1,
-            receipts:[...(Array.isArray(previous?.receipts) ? previous.receipts : []),round.clientId].slice(-256)
-        };
-        return true;
+    let data;
+    try {
+        data=view.periodId?await StudyLeaderboard.getView(user,scope,SupabaseLeague.identity() || {},{periodId:view.periodId}):
+            await api(scope==='global'?'getLeaderboard':'getLeague',{username:user || ''});
+        if(!Array.isArray(data?.rows) || data.schemaVersion!==46)throw new Error('BOARD_SCHEMA');
+    } catch {
+        data={source:'unavailable',scope,rows:[],period:null,archives:[],problem:'Dönem sıralaması yüklenemedi. Bağlantını ve lig veritabanı kurulumunu kontrol edip yeniden dene.'};
     }
+    if(requests.get(box)!==version || !box.isConnected || (SupabaseLeague.identity()?.ownerId || null)!==owner)return;
+    if(data.archives?.length)view.archives=data.archives;
+    const global=scope==='global',p=data.period;
+    const tier=TIERS.find(t=>t.n===data.league) || {n:data.league || 'Ligim',i:'trophy',c:'#9aa3ad',d:'Bu haftanın lig sıralaması'};
+    let html=toolbar(scope);
+    html+='<div class="lg-hero" style="--c:'+(global?'#d6ae50':tier.c)+'"><div class="lg-badge">'+Ico.html(global?'trophy':tier.i,30)+'</div><div><h2>'+
+        esc(global?'Genel Sıralama':tier.n+' Ligi')+'</h2><p>'+esc(global?(p && p.status!=='open'?monthName(p)+' · tüm kullanıcılar':'Bu ayın genel puanı · tüm kullanıcılar'):tier.d)+'</p></div></div>';
+    if(global && (view.archives.length || view.periodId)) {
+        const archives=[...view.archives];
+        if(p && view.periodId && !archives.some(a=>a.id===p.id))archives.unshift(p);
+        html+='<label class="lg-archive-select"><span>Sıralama dönemi</span><select data-lg-period aria-label="Aylık sıralama arşivi"><option value=""'+(!view.periodId?' selected':'')+'>Bu ay</option>'+
+            archives.map(a=>'<option value="'+esc(a.id)+'"'+(view.periodId===a.id?' selected':'')+'>'+esc(monthName({...a,timezone:p?.timezone || 'Europe/Istanbul'}))+
+                (a.status==='finalizing'?' · Kesinleşiyor':' · Arşiv')+'</option>').join('')+'</select></label>';
+    }
+    if(p) {
+        const state=p.status==='closed'?'Dönem sonucu kesinleşti':p.status==='finalizing'?'Sonuçlar ve ödüller kesinleştiriliyor':null;
+        html+='<section class="lg-period" aria-label="Sunucudaki sıralama dönemi"><div><strong>'+
+            esc(global?monthName(p):'Bu hafta')+'</strong><span>'+esc(range(p))+'</span></div><span class="lg-cd" data-period-countdown>'+
+            esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></section>';
+        if(data.source==='cache')html+='<p class="lg-status" role="status">Bağlantı kesildi. Son alınan liste gösteriliyor; sıra ve ödüller yenilenince doğrulanacak.</p>';
+        else html+='<div class="lg-cloud-line"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
+            (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
+        if(global)html+='<p class="lg-reward-note">'+esc(p.awardsEnabled===false?
+            'Bu dönem ödül sistemi başlamadan önce kapanmıştır. Geçmiş sıralama korunur; bu arşiv için yeni ödül verilmez.':p.status==='open'?
+            'İlk üç için gösterilen sikke ve çerçeveler mevcut sıraya göre tahminidir. Ödüller ay kapandıktan sonra verilir.':
+            p.status==='finalizing'?'Sıralama kapanıyor. Kesin sonuç ve tek seferlik ödüller sunucuda hazırlanıyor.':
+            'Bu ayın sıralaması arşivlendi. Verilen sikke ve çerçeveler kesin sonuçlara aittir.')+'</p>';
+        html+=ownSummary(data);
+        if(data.rows.length) {
+            if(!data.rows.some(r=>r.score>0))html+='<p class="lg-own-note">'+esc(global?'Bu ay henüz puan kazanılmadı.':'Bu hafta henüz puan kazanılmadı.')+'</p>';
+            html+='<ol class="cz-list" aria-label="'+(global?'Aylık genel sıralama':'Haftalık lig sıralaması')+'">'+data.rows.map(r=>row(r,data)).join('')+'</ol>';
+        } else html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>'+esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
+        if(data.me && !data.rows.some(r=>r.ownerId===data.me.ownerId))html+='<p class="cz-bsub">Senin sıran</p><ol class="cz-list">'+row(data.me,data)+'</ol>';
+        html+='<details class="lg-tie-rule"><summary>Eşit puanda sıralama nasıl belirlenir?</summary><p>'+
+            esc(data.tieRule || 'Aynı puana daha önce ulaşan kullanıcı önde yer alır. Bu zaman da eşitse kalıcı hesap kimliğinin sırası kullanılır. Kararı sunucu verir.')+'</p></details>';
+    } else {
+        html+='<div class="cz-empty lg-board-error" role="status">'+Ico.html('wifioff',34)+'<p>'+esc(data.problem || 'Sıralama yüklenemedi.')+
+            '</p><button type="button" data-lg-refresh>Yeniden dene</button></div>';
+    }
+    box.innerHTML=html;box.dataset.lgScope=scope;box.dataset.lgPeriod=view.periodId || '';box.dataset.lgSource=data.source;
+    box.setAttribute('aria-busy','false');bind(box,options);status(box,options.liveState);
+    const select=box.querySelector('[data-lg-period]');
+    if(select)select.onchange=()=>{view.periodId=select.value || null;invalidate(box);render(box,user,api,options);};
+    if(p && data.source!=='unavailable')countdown(box,data,options);
+    return {source:data.source || 'unavailable',periodId:p?.id || null};
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)for(const box of clocks.keys())stopClock(box);});
+window.League={render,invalidate,status,TIERS};
+})();
+```
 
-    const svg = {
-        completed:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>',
-        next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg>',
-        locked:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',
-        chevron:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>'
+## dersreels/profile-frames.css
+
+```css
+/* v46 · Mevcut avatar / düzenleme düğmesi korunur; çerçeve tek katmandır. */
+#profile-page .profile-monthly-frame {
+    position: absolute;
+    inset: -8px;
+    width: calc(100% + 16px);
+    height: calc(100% + 16px);
+    max-width: none;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 1;
+}
+#profile-page .profile-monthly-frame[hidden] { display: none; }
+#profile-page .edit-badge { z-index: 2; }
+.profile-frames-control { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: -12px 0 16px; max-width: 100%; }
+.profile-frames-control[hidden] { display: none; }
+.profile-frame-caption { margin: 0; max-width: 100%; color: var(--ui-secondary, #a5a6ac); font-size: 12px; line-height: 1.45; text-align: center; overflow-wrap: normal; }
+.profile-frame-caption[hidden],.profile-frames-launch[hidden] { display: none; }
+.profile-frames-launch {
+    min-height: 36px;
+    padding: 7px 13px;
+    border: 1px solid rgba(209,170,82,.28);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--app-accent-text, #e0c584);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+.profile-frames-launch:disabled { opacity: .6; cursor: wait; }
+.profile-frames-dialog {
+    box-sizing: border-box;
+    width: min(480px, calc(100vw - 24px));
+    max-height: min(760px, calc(100dvh - 48px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
+    padding: 20px;
+    color: var(--app-text, #f5f5f5);
+    background: var(--ui-surface, #151719);
+    border: 1px solid var(--ui-edge, #33363a);
+    border-radius: 22px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: 0 20px 80px #0009;
+}
+.profile-frames-dialog[open] { animation: frameDialogEnter .24s ease-out; }
+.profile-frames-dialog::backdrop { background: #000b; }
+.profile-frames-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.profile-frames-heading h2 { margin: 0; font-size: 20px; line-height: 1.3; }
+.profile-frames-close { flex: 0 0 44px; width: 44px; height: 44px; border: 1px solid var(--ui-edge, #33363a); border-radius: 50%; background: transparent; color: inherit; font-size: 26px; cursor: pointer; }
+.profile-frames-status,.profile-frames-muted,.profile-frame-empty { margin: 0 0 16px; color: var(--ui-secondary, #a5a6ac); font-size: 14px; line-height: 1.6; }
+.profile-frames-muted { font-size: 12px; }
+.profile-frames-list { display: flex; flex-direction: column; gap: 10px; }
+.profile-frame-row { display: grid; grid-template-columns: 56px minmax(0,1fr) auto; align-items: center; gap: 13px; padding: 12px; background: var(--ui-canvas, #0c0e10); border: 1px solid var(--ui-edge, #33363a); border-radius: 15px; }
+.profile-frame-row.is-equipped { border-color: rgba(209,170,82,.6); }
+.profile-frame-preview { position: relative; width: 56px; height: 56px; display: grid; place-items: center; }
+.profile-frame-preview-avatar { display: grid; place-items: center; width: 45px; height: 45px; border-radius: 50%; background: #24272a; color: #aaaeb2; font-size: 18px; font-weight: 700; }
+.profile-frame-preview img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.profile-frame-copy { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.profile-frame-copy strong { color: var(--app-text, #f5f5f5); font-size: 14px; line-height: 1.45; overflow-wrap: normal; }
+.profile-frame-copy span { color: var(--ui-secondary, #a5a6ac); font-size: 12px; line-height: 1.45; overflow-wrap: normal; }
+.profile-frame-choice,.profile-frame-remove,.profile-frame-retry { min-height: 44px; padding: 9px 14px; border: 1px solid rgba(209,170,82,.45); border-radius: 12px; background: rgba(209,170,82,.1); color: var(--app-accent-text, #f1d995); font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
+.profile-frame-choice:disabled,.profile-frame-remove:disabled,.profile-frame-retry:disabled { opacity: .55; cursor: default; }
+.profile-frame-remove { width: 100%; margin-top: 16px; background: transparent; color: var(--ui-secondary, #a5a6ac); border-color: var(--ui-edge, #33363a); }
+.profile-frame-retry { margin-bottom: 16px; }
+.profile-frames-dialog button:focus-visible,.profile-frames-launch:focus-visible { outline: 2px solid #e8c66d; outline-offset: 3px; }
+@keyframes frameDialogEnter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 360px) {
+    .profile-frames-dialog { padding: 16px; }
+    .profile-frame-row { grid-template-columns: 50px minmax(0,1fr); gap: 10px; }
+    .profile-frame-preview { width: 50px; height: 50px; }
+    .profile-frame-choice { grid-column: 2; justify-self: start; }
+}
+```
+
+## dersreels/profile-frames.js
+
+```javascript
+/* Lessogro v46 · Profil çerçevesinin sahibi ve takılı çerçeve Supabase'den gelir.
+ * Tarayıcı sahiplik üretmez; ödül dağıtımı aylık kapanışta sunucuda yapılır. */
+(() => {
+    'use strict';
+    const ROOT = 'assets/frames/', RANKS = Object.freeze({
+        1:{name:'Altın',asset:'monthly-gold.svg'},
+        2:{name:'Gümüş',asset:'monthly-silver.svg'},
+        3:{name:'Bronz',asset:'monthly-bronze.svg'}
+    });
+    const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+    let owner = null, epoch = 0, revision = 0, state = 'idle', inventory = null;
+    let fetchJob = null, saveJob = null, refreshTimer = 0, lastFetch = 0;
+    let launcher = null, caption = null, overlay = null, dialog = null, returnFocus = null;
+    const currentOwner = () => {
+        const account = window.StudyAccount;
+        const id = account?.isCloud?.() ? account.owner?.() : null;
+        return typeof id === 'string' && UUID.test(id) ? id : null;
     };
-    function element(tag,className,text) {
-        const node = document.createElement(tag);
-        if (className) node.className = className;
-        if (text !== undefined) node.textContent = text;
-        return node;
+    const active = (id,token) => id === owner && id === currentOwner() && token === epoch;
+    const node = (tag,className,text) => {
+        const element=document.createElement(tag);
+        if(className) element.className=className;
+        if(text != null) element.textContent=text;
+        return element;
+    };
+    function monthName(month) {
+        if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month || ''))return 'Aylık Genel';
+        return new Intl.DateTimeFormat('tr-TR',{month:'long',year:'numeric',timeZone:'UTC'})
+            .format(new Date(month+'-01T12:00:00Z'));
     }
-
-    // Bir oturum yalnız onu başlatan ders/ünite/konu/düzey seçiminde görünür.
-    // Boş seçim (Tümü), belirli bir seçime denk sayılmaz; oturum silinmez.
-    function canonicalSelection(lesson,selection) {
-        if (!lesson || !selection || selection.course !== lesson.course) return null;
-        const unit = unitsFor(lesson.course).find(item => item.id === lesson.unitId);
-        const selectedUnit = String(selection.unit || '');
-        if (selectedUnit && selectedUnit !== unit?.id
-            && (!unit?.number || selectedUnit !== String(unit.number))) return null;
-        const topic = String(selection.topic || '');
-        if (topic && !lesson.topics.includes(topic)) return null;
-        const level = String(selection.level || '');
-        if (level && (lesson.levels.length !== 1 || lesson.levels[0] !== level)) return null;
-        return {course:lesson.course,unit:selectedUnit ? unit.id : '',topic,level};
+    const label = frame => monthName(frame.month)+' · Genel '+frame.rank+'. sıra';
+    function errorMessage(error) {
+        const value=String(error?.code || '')+' '+String(error?.message || '');
+        if(/PGRST20[245]|42P01|42883|schema cache|does not exist|MIGRATION_REQUIRED/.test(value))
+            return 'Profil çerçeveleri için aylık lig veritabanı güncellemesi gerekli.';
+        if(/AUTH_REQUIRED|PGRST301|JWT|401/.test(value))return 'Oturum doğrulanamadı. Yeniden giriş yapmalısın.';
+        if(/FRAME_NOT_OWNED|INVALID_FRAME/.test(value))return 'Bu çerçeve hesabına ait değil. Envanterini yenileyebilirsin.';
+        return 'Çerçeveler eşitlenemedi. Bağlantını kontrol edip yeniden dene.';
     }
-    function selectionMatchesDraft(selection,draft) {
-        if (!draft || draft.practice) return false;
-        const lesson = getLesson(draft.lessonId);
-        const selected = canonicalSelection(lesson,selection);
-        const saved = canonicalSelection(lesson,draft.selection);
-        return !!selected && !!saved
-            && ['course','unit','topic','level'].every(key => selected[key] === saved[key]);
+    let lastError = '';
+    function readInventory(data,id) {
+        if(!data || data.schemaVersion !== 46 || data.ownerId !== id || !Array.isArray(data.frames))
+            throw new Error('INVALID_FRAME_RESPONSE');
+        const frames=[],ids=new Set();
+        for(const frame of data.frames) {
+            if(!frame || ![1,2,3].includes(frame.rank) || !/^\d{4}-(0[1-9]|1[0-2])$/.test(frame.month || '')
+                || frame.id !== 'monthly:'+frame.month+':rank:'+frame.rank || ids.has(frame.id))
+                throw new Error('INVALID_FRAME_RESPONSE');
+            ids.add(frame.id);frames.push({...frame});
+        }
+        frames.sort((a,b)=>b.month.localeCompare(a.month) || a.rank-b.rank);
+        const equippedFrameId=data.equippedFrameId ?? null;
+        if(equippedFrameId !== null && !ids.has(equippedFrameId))throw new Error('INVALID_FRAME_RESPONSE');
+        return {frames,equippedFrameId};
     }
-
-    function render(container,{course=null,unit='',topic='',level='',progress={},onOpen=()=>{},draft=null,onResume=()=>{}}={}) {
-        if (!container) return;
-        container.replaceChildren();
-        container.classList.add('lp-path');
-        const selectedUnit = String(unit || '');
-        const selection = {course,unit:selectedUnit,topic,level};
-        const matchesLesson = lesson => {
-            const lessonUnit = unitsFor(lesson.course).find(item => item.id === lesson.unitId);
-            return (!selectedUnit || selectedUnit === lesson.unitId
-                    || (lessonUnit?.number && selectedUnit === String(lessonUnit.number)))
-                && (!topic || lesson.topics.includes(topic))
-                && (!level || (lesson.levels.length === 1 && lesson.levels[0] === level));
-        };
-
-        // Tüm dersler görünümü mevcut derslerden oluşur. Başka konuya ait
-        // yarım oturum bu genel görünümde seçili bir konunun yerine geçmez.
-        if (course === null || course === '') {
-            const visibleCourses = courses.filter(name => lessonsFor(name).some(matchesLesson));
-            visibleCourses.forEach(name => {
-                const group = element('section','lp-course-group');
-                group.dataset.course = name;
-                render(group,{course:name,unit,topic,level,progress,onOpen,onResume,draft:null});
-                container.append(group);
-            });
-            if (!visibleCourses.length) container.append(element('p','lp-empty',
-                'Bu seçime uygun test bulunamadı. Ders veya konu seçimini değiştirebilirsin.'));
+    async function clientFor(id) {
+        const client=await SupabaseLeague.getClient();
+        const result=await client.auth.getSession();
+        if(result.error)throw result.error;
+        if(result.data?.session?.user?.id !== id || id !== currentOwner())throw new Error('AUTH_REQUIRED');
+        return client;
+    }
+    function alignOwner() {
+        const id=currentOwner();
+        if(id === owner)return false;
+        owner=id;epoch++;revision++;inventory=null;state=id?'idle':'guest';lastError='';
+        fetchJob=null;saveJob=null;lastFetch=0;clearTimeout(refreshTimer);refreshTimer=0;
+        close();return true;
+    }
+    function renderAvatar() {
+        const frame=inventory?.frames.find(item=>item.id === inventory.equippedFrameId);
+        if(overlay) {
+            overlay.hidden=!frame;
+            if(frame) {overlay.src=ROOT+RANKS[frame.rank].asset;overlay.alt=label(frame)+' profil çerçevesi';}
+            else {overlay.removeAttribute('src');overlay.alt='';}
+        }
+        if(caption) {
+            caption.hidden=!frame;
+            caption.textContent=frame?label(frame):'';
+        }
+        if(launcher) {
+            launcher.parentElement.hidden=!owner;
+            launcher.hidden=!owner;
+            launcher.textContent='Profil çerçeveleri';
+            launcher.disabled=state === 'loading' && !inventory;
+        }
+    }
+    function renderDialog() {
+        if(!dialog?.open)return;
+        const body=dialog.querySelector('.profile-frames-body');body.replaceChildren();
+        const saving=!!saveJob;
+        const status=node('p','profile-frames-status');status.setAttribute('role','status');
+        if(!owner) status.textContent='Çerçevelerini görmek için hesabına giriş yap.';
+        else if(state === 'loading' && !inventory) status.textContent='Çerçevelerin yükleniyor…';
+        else if(state === 'error')status.textContent=lastError;
+        else if(saving)status.textContent='Profil çerçeven kaydediliyor…';
+        else status.textContent='Aylık Genel sıralamada ilk üçe girerek çerçeve kazanabilirsin. Kazandığın çerçeveler hesabında kalır.';
+        body.append(status);
+        if(state === 'error') {
+            const retry=node('button','profile-frame-retry','Yeniden dene');retry.type='button';
+            retry.disabled=saving;retry.addEventListener('click',()=>refresh(true));body.append(retry);
+            if(inventory)body.append(node('p','profile-frames-muted','Son doğrulanmış envanter gösteriliyor. Seçim yapmak için yeniden eşitle.'));
+        }
+        if(!inventory)return;
+        if(!inventory.frames.length) {
+            body.append(node('p','profile-frame-empty','Henüz kazanılmış çerçeven yok. Aylık sıralama ödülleri ay kapandıktan sonra kesinleşir.'));
             return;
         }
-        if (!byCourse.has(course)) {
-            container.append(element('p','lp-empty','Seçilen derse ait kullanılabilir test bulunamadı. Ders seçimini değiştirebilirsin.'));
-            return;
+        const canSave=state === 'ready' && !saving && !!StudyAccount.isReady?.();
+        const list=node('div','profile-frames-list');
+        for(const frame of inventory.frames) {
+            const selected=frame.id === inventory.equippedFrameId;
+            const row=node('div','profile-frame-row');
+            const preview=node('div','profile-frame-preview');
+            const avatar=node('span','profile-frame-preview-avatar');avatar.textContent='L';avatar.setAttribute('aria-hidden','true');
+            const image=node('img','');image.src=ROOT+RANKS[frame.rank].asset;image.alt='';image.setAttribute('aria-hidden','true');
+            preview.append(avatar,image);
+            const copy=node('div','profile-frame-copy');
+            copy.append(node('strong','',RANKS[frame.rank].name+' · '+frame.rank+'. sıra'),node('span','',monthName(frame.month)+' · Genel sıralama'));
+            const button=node('button','profile-frame-choice',selected?'Takılı':'Tak');button.type='button';
+            button.disabled=!canSave || selected;button.setAttribute('aria-label',label(frame)+(selected?' çerçevesi takılı':' çerçevesini tak'));
+            button.addEventListener('click',()=>equip(frame.id));
+            row.classList.toggle('is-equipped',selected);row.append(preview,copy,button);list.append(row);
         }
-
-        const all = lessonsFor(course);
-        const visibleLessons = all.filter(matchesLesson);
-        const draftLesson = getLesson(draft?.lessonId);
-        const sameSelectionDraft = selectionMatchesDraft(selection,draft)
-            && visibleLessons.some(lesson => lesson.id === draftLesson?.id);
-        const current = sameSelectionDraft ? draftLesson
-            : visibleLessons.find(lesson => state(lesson,progress) === 'next')
-                || visibleLessons.find(lesson => state(lesson,progress) !== 'locked')
-                || visibleLessons[0];
-        const done = visibleLessons.filter(lesson => completed(lesson,progress)).length;
-        const percent = visibleLessons.length ? Math.round(done / visibleLessons.length * 100) : 0;
-        const selected = selectedUnit && unitsFor(course).find(item => item.id === selectedUnit
-            || (item.number && String(item.number) === selectedUnit));
-        const context = [...new Set([selected?.title || current?.unitTitle,topic,
-            level || selected?.level || current?.level].filter(Boolean))];
-
-        const hero = element('header','lp-hero');
-        const title = element('h2');
-        title.append(element('span','lp-course-title',course),document.createTextNode(' '),
-            element('span','lp-journey-title','Yolculuğu'));
-        hero.append(title,element('p','lp-description',visibleLessons.length ? context.join(' · ')
-            : 'Bu seçime uygun kullanılabilir test bulunmuyor.'));
-        container.append(hero);
-        const summary = element('section','lp-summary');
-        const summaryCopy = element('div','lp-summary-copy');
-        summaryCopy.append(element('strong','',done + ' / ' + visibleLessons.length),
-            element('span','','ders tamamlandı'));
-        const bar = element('div','lp-progressbar');
-        bar.setAttribute('role','progressbar');
-        bar.setAttribute('aria-label',[course,selected?.title,topic,level].filter(Boolean).join(' · ') + ' ders ilerlemesi');
-        bar.setAttribute('aria-valuemin','0');
-        bar.setAttribute('aria-valuemax',String(visibleLessons.length));
-        bar.setAttribute('aria-valuenow',String(done));
-        const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill);
-        summary.append(summaryCopy,bar); container.append(summary);
-
-        function unitContext(lesson) {
-            const units = unitsFor(lesson.course);
-            const info = units.find(item => item.id === lesson.unitId);
-            return 'Ünite ' + (info?.number || units.findIndex(item => item.id === lesson.unitId) + 1)
-                + ' · ' + lesson.unitTitle;
-        }
-        function requirement(lesson) {
-            const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
-            return previous ? 'Ön koşul: ' + previous.title : 'Önce önceki dersleri tamamla.';
-        }
-        function lessonMeta(lesson) {
-            return 'Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '');
-        }
-        function openAction(lesson,isDraft) {
-            return () => {
-                if (state(lesson,progress) === 'locked') return;
-                if (isDraft) onResume(lesson.id,draft.clientId);
-                else onOpen(lesson);
-            };
-        }
-        function lessonCopy(lesson,isPrimary=false) {
-            const copy = element('div','lp-test-copy');
-            copy.append(element('p','lp-test-unit',unitContext(lesson)),
-                element('p','lp-test-meta',lessonMeta(lesson)),
-                element(isPrimary ? 'h3' : 'strong','lp-test-title',lesson.title));
-            // Konular tam metin halinde korunur; etiket veya kırpılmış özet değildir.
-            const topics = element('p','lp-test-description',lesson.topics.join(' · '));
-            if (topics.textContent) copy.append(topics);
-            return copy;
-        }
-
-        if (current) {
-            const status = state(current,progress);
-            const activeSection = element('section','lp-current-section');
-            activeSection.setAttribute('aria-label',sameSelectionDraft ? 'Kaldığın yer' : 'Sıradaki test');
-            const heading = element('div','lp-current-heading');
-            heading.append(element('h3','lp-section-title',sameSelectionDraft ? 'Kaldığın yer'
-                : status === 'completed' ? 'Bilgini tazele' : 'Sıradaki test'));
-            const owl = element('img','lp-current-owl');
-            owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1117; owl.height = 1368;
-            owl.setAttribute('aria-hidden','true');
-            heading.append(owl); activeSection.append(heading);
-            const card = element('article','lp-test-card lp-test-' + status
-                + (sameSelectionDraft ? ' lp-test-draft' : ''));
-            card.dataset.lessonId = current.id; card.dataset.course = current.course;
-            card.dataset.unitId = current.unitId; card.setAttribute('aria-current','step');
-            card.append(lessonCopy(current,true));
-            if (sameSelectionDraft) {
-                const step = Math.max(1,Math.min(5,(Number(draft.done) || 0) + 1));
-                card.append(element('p','lp-test-session',draft.completionPending
-                    ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
-                    : (draft.paused ? 'Mürekkep bekleniyor · ' : 'Soru ') + step + '/5'));
-            }
-            if (status === 'locked') card.append(element('p','lp-test-requirement',requirement(current)));
-            else {
-                const actionText = sameSelectionDraft ? 'Teste devam et'
-                    : status === 'completed' ? 'Testi tekrar çöz' : 'Teste başla';
-                const action = element('button','lp-test-action',actionText); action.type = 'button';
-                action.dataset.lessonOpen = current.id;
-                action.setAttribute('aria-label',actionText + ' · ' + current.title);
-                action.insertAdjacentHTML('beforeend',svg.chevron);
-                action.addEventListener('click',openAction(current,sameSelectionDraft));
-                card.append(action);
-            }
-            activeSection.append(card); container.append(activeSection);
-        }
-
-        const remaining = visibleLessons.filter(lesson => lesson.id !== current?.id);
-        const lists = [
-            {title:'Sıradaki testler',lessons:remaining.filter(lesson => !completed(lesson,progress))},
-            {title:'Tamamlanan testler',lessons:remaining.filter(lesson => completed(lesson,progress))}
-        ];
-        lists.forEach(group => {
-            if (!group.lessons.length) return;
-            const listSection = element('section','lp-list-section');
-            listSection.append(element('h3','lp-section-title',group.title));
-            const list = element('ol','lp-test-list');
-            group.lessons.forEach(lesson => {
-                const status = state(lesson,progress);
-                const row = element('li','lp-test-row lp-test-' + status);
-                row.dataset.lessonId = lesson.id; row.dataset.course = lesson.course;
-                row.dataset.unitId = lesson.unitId;
-                const icon = element('span','lp-test-icon'); icon.innerHTML = svg[status];
-                icon.setAttribute('aria-hidden','true');
-                const copy = lessonCopy(lesson);
-                const stateLabel = status === 'completed' ? 'Tamamlandı' : status === 'locked' ? 'Kilitli' : 'Sıradaki';
-                copy.append(element('span','lp-test-status',stateLabel));
-                if (status === 'locked') copy.append(element('p','lp-test-requirement',requirement(lesson)));
-                row.append(icon,copy);
-                if (status !== 'locked') {
-                    const actionText = status === 'completed' ? 'Yeniden çöz' : 'Başla';
-                    const action = element('button','lp-test-row-action',actionText);
-                    action.type = 'button'; action.dataset.lessonOpen = lesson.id;
-                    action.setAttribute('aria-label',actionText + ' · ' + lesson.title);
-                    action.insertAdjacentHTML('beforeend',svg.chevron);
-                    action.addEventListener('click',openAction(lesson,false)); row.append(action);
-                }
-                list.append(row);
-            });
-            listSection.append(list); container.append(listSection);
-        });
-        if (!visibleLessons.length) container.append(element('p','lp-empty',
-            'Bu seçime uygun test bulunamadı. Ders, ünite, konu veya düzey filtresini değiştirebilirsin.'));
-        if (level && unitsFor(course).some(info => (!selectedUnit || selectedUnit === info.id
-            || (info.number && selectedUnit === String(info.number)))
-            && info.lessons.some(lesson => lesson.levels.length > 1 && lesson.levels.includes(level)))) {
-            container.append(element('p','lp-next-hint','Birden fazla düzey içeren dersleri görmek için seviye filtresinde Tüm seviyeleri seç.'));
-        }
-        const available = all.find(lesson => state(lesson,progress) === 'next');
-        if (available && !visibleLessons.some(lesson => lesson.id === available.id)) {
-            container.append(element('p','lp-next-hint','Sıradaki ders: ' + available.title
-                + '. Bu ders seçili filtrelerin dışında; kilit açmak için önce onu tamamla. Filtreleri değiştirerek görebilirsin.'));
+        body.append(list);
+        if(inventory.equippedFrameId) {
+            const remove=node('button','profile-frame-remove','Çerçeveyi çıkar');remove.type='button';remove.disabled=!canSave;
+            remove.addEventListener('click',()=>equip(null));body.append(remove);
         }
     }
-    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render,selectionMatchesDraft};
+    function render() {renderAvatar();renderDialog();}
+    async function refresh(force=false) {
+        alignOwner();
+        if(!owner || document.hidden || saveJob || !window.StudyAccount?.isReady?.()) {render();return null;}
+        if(fetchJob)return fetchJob;
+        if(!force && inventory && Date.now()-lastFetch < 5000) {render();return inventory;}
+        const id=owner, token=epoch, request=++revision;
+        state='loading';lastError='';render();
+        const job=(async()=>{
+            try {
+                const client=await clientFor(id);
+                if(!active(id,token))return null;
+                const response=await client.rpc('lessogro_profile_frames');
+                if(response.error)throw response.error;
+                if(!active(id,token) || request !== revision)return null;
+                inventory=readInventory(response.data,id);lastFetch=Date.now();state='ready';return inventory;
+            } catch(error) {
+                if(active(id,token) && request === revision) {state='error';lastError=errorMessage(error);}
+                return null;
+            } finally {
+                if(active(id,token) && fetchJob === job)fetchJob=null;
+                if(active(id,token))render();
+            }
+        })();
+        fetchJob=job;return job;
+    }
+    async function equip(id) {
+        alignOwner();
+        if(saveJob || !owner || state !== 'ready' || !inventory || !StudyAccount.isReady?.())return;
+        if(id !== null && !inventory.frames.some(frame=>frame.id === id))return;
+        if(id === inventory.equippedFrameId)return;
+        const targetOwner=owner, token=epoch;
+        // Eski envanter isteğinin sonradan gelip yeni seçimi geri çevirmesini önle.
+        revision++;fetchJob=null;
+        const job=(async()=>{
+            try {
+                const client=await clientFor(targetOwner);
+                if(!active(targetOwner,token))return;
+                const response=await client.rpc('lessogro_equip_profile_frame',{p_frame_id:id});
+                if(response.error)throw response.error;
+                if(!active(targetOwner,token))return;
+                inventory=readInventory(response.data,targetOwner);lastFetch=Date.now();state='ready';lastError='';
+                window.showToast?.(id?'Profil çerçeven takıldı.':'Profil çerçeven çıkarıldı.');
+            } catch(error) {
+                if(active(targetOwner,token)) {state='error';lastError=errorMessage(error);}
+            } finally {
+                if(active(targetOwner,token) && saveJob === job) {saveJob=null;render();}
+            }
+        })();
+        saveJob=job;render();return job;
+    }
+    function ensureDialog() {
+        if(dialog)return;
+        dialog=node('dialog','profile-frames-dialog');dialog.id='profile-frames-dialog';
+        dialog.setAttribute('aria-labelledby','profile-frames-title');
+        const head=node('div','profile-frames-heading');
+        const title=node('h2','','Profil çerçeveleri');title.id='profile-frames-title';
+        const exit=node('button','profile-frames-close','×');exit.type='button';exit.setAttribute('aria-label','Çerçeveleri kapat');
+        exit.addEventListener('click',close);head.append(title,exit);
+        dialog.append(head,node('div','profile-frames-body'));document.body.append(dialog);
+        dialog.addEventListener('cancel',event=>{event.preventDefault();close();});
+        dialog.addEventListener('click',event=>{if(event.target === dialog) {const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left || event.clientX>rect.right || event.clientY<rect.top || event.clientY>rect.bottom)close();}});
+        dialog.addEventListener('keydown',event=>{
+            if(event.key === 'Escape') {event.preventDefault();close();return;}
+            if(event.key !== 'Tab')return;
+            const controls=[...dialog.querySelectorAll('button:not(:disabled)')].filter(element=>element.getClientRects().length);
+            const first=controls[0],last=controls[controls.length-1];
+            if(!first) {event.preventDefault();return;}
+            if(event.shiftKey && (document.activeElement === first || document.activeElement === dialog)) {event.preventDefault();last.focus();}
+            else if(!event.shiftKey && document.activeElement === last) {event.preventDefault();first.focus();}
+        });
+    }
+    function open() {
+        mount();if(!owner)return;
+        ensureDialog();returnFocus=document.activeElement;
+        if(!dialog.open)dialog.showModal();renderDialog();refresh(true);
+    }
+    function close() {
+        if(dialog?.open)dialog.close();
+        if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});returnFocus=null;
+    }
+    function mount() {
+        const wrapper=document.querySelector('#profile-page .profile-pic-wrapper');
+        const username=document.getElementById('display-username');
+        if(!wrapper || !username)return;
+        alignOwner();
+        if(!overlay) {
+            overlay=node('img','profile-monthly-frame');overlay.hidden=true;overlay.alt='';wrapper.append(overlay);
+        }
+        if(!launcher) {
+            const control=node('div','profile-frames-control');
+            caption=node('p','profile-frame-caption');caption.hidden=true;
+            launcher=node('button','profile-frames-launch','Profil çerçeveleri');launcher.type='button';
+            launcher.setAttribute('aria-haspopup','dialog');launcher.setAttribute('aria-controls','profile-frames-dialog');
+            launcher.addEventListener('click',open);control.append(caption,launcher);username.after(control);
+        }
+        render();
+        if(owner && StudyAccount.isReady?.() && (!inventory || Date.now()-lastFetch > 60000))refresh();
+    }
+    function queueRefresh(force=false) {
+        clearTimeout(refreshTimer);
+        refreshTimer=setTimeout(()=>{refreshTimer=0;mount();refresh(force);},250);
+    }
+    window.addEventListener('lessogro:cloud-auth',()=>{alignOwner();mount();queueRefresh(true);});
+    window.addEventListener('lessogro:account-data',event=>{
+        if(event.detail?.ownerId === currentOwner())queueRefresh(true);
+    });
+    window.addEventListener('lessogro:account-status',()=>{alignOwner();render();if(StudyAccount.isReady?.())queueRefresh();});
+    window.addEventListener('online',()=>queueRefresh(true));
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)queueRefresh(true);});
+    window.ProfileFrames=Object.freeze({mount,open,refresh});
 })();
 ```
 
 ## dersreels/sw.js
 
 ```javascript
-/* Lessogro — Service Worker (v45)
+/* Lessogro — Service Worker (v46)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v45';
+const CACHE = 'lessogro-v46';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -7402,6 +6504,8 @@ SHELL.push('mobile-ui-v42.css', 'learning-screen-v42.css');
 SHELL.push('quiz-screen-v43.css', 'maskable-192.png', 'maskable-512.png', 'favicon-16.png', 'favicon-32.png', 'favicon.ico');
 SHELL.push('boot-screen.js', 'boot-screen.css', 'account-sync.js', 'account-sync.css', 'account-history.js');
 SHELL.push('extra-facts-v45.js', 'answer-metadata-v45.js', 'answer-policy.js');
+SHELL.push('profile-frames.js', 'profile-frames.css');
+SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
 self.addEventListener('install', event => {
     self.skipWaiting();
@@ -7460,2407 +6564,698 @@ self.addEventListener('fetch', event => {
 });
 ```
 
-## CEVAP-ICERIK-GOCU.sql
+## LIG-DONEM-ODUL-GOCU.sql
 
 ```sql
--- Lessogro v45: yazılmış cevapların aynı güvenli kuralla doğrulanması ve ek içerik.
--- Önce v41 TEST-PUAN-GOCU.sql ve v44 HESAP-ESITLEME.sql kurulu olmalıdır.
--- Bu geçiş UID, geçmiş, lig, test-best, bakiye, mürekkep veya seri verilerini yeniden puanlamaz.
--- Eski/kuyruktaki v44 turlar kendi makbuz ve değerlendirme modelini korur.
+-- Lessogro v46: sunucu dönemleri, arşivler ve tek seferlik aylık ödüller.
+-- Önce v41 TEST-PUAN-GOCU.sql, v44 HESAP-ESITLEME.sql ve v45 CEVAP-ICERIK-GOCU.sql.
+-- Mevcut geçmiş, toplamlar, cüzdan, mürekkep ve test-best kayıtları değiştirilmez.
 begin;
-
 do $$ begin
-  perform pg_advisory_xact_lock(hashtextextended('lessogro:answers:v45',0));
+  perform pg_advisory_xact_lock(hashtextextended('lessogro:league:v46:migration',0));
   if to_regclass('lessogro_private.account_state') is null
-    or to_regclass('lessogro_private.account_questions') is null
-    or to_regclass('lessogro_private.account_lessons') is null
-    or to_regclass('lessogro_private.account_migrations') is null
+    or to_regclass('public.leaderboard_rounds') is null
+    or to_regprocedure('lessogro_private.account_answer_status_v45(jsonb)') is null
     or to_regprocedure('public.lessogro_account_operation(text,text,jsonb)') is null then
-    raise exception 'V44_ACCOUNT_SCHEMA_REQUIRED';
+    raise exception 'V45_ACCOUNT_AND_ANSWER_SCHEMA_REQUIRED';
   end if;
-  if not exists(select 1 from lessogro_private.account_migrations where version='v44') then
-    raise exception 'V44_ACCOUNT_SCHEMA_REQUIRED';end if;
   if obj_description('lessogro_private.account_state'::regclass,'pg_class')
     is distinct from 'Lessogro v44 authoritative account state' then
     raise exception 'ACCOUNT_SCHEMA_REVIEW_REQUIRED';
   end if;
-  if current_setting('server_encoding')<>'UTF8' or current_setting('server_version_num')::integer<130000 then
-    raise exception 'ANSWER_UTF8_NORMALIZATION_REQUIRED';
-  end if;
 end $$;
+-- Göç sırasında yeni makbuzla tarihî backfill'in yarışmasını engeller.
+-- Aynı sıra skor girişinde de profil -> round'dır. Yeni profil üyeliğinin backfill
+-- ile trigger kurulumu arasına düşmesine ve ters tablo kilidi yarışına izin verilmez.
+lock table public.leaderboard,public.leaderboard_rounds in share row exclusive mode;
 
--- ICU yerelleri JS toLocaleLowerCase('en'/'tr') ile aynı harf kurallarını kullanır.
--- Özellikle İngilizce I/i ve Türkçe I/ı, İ/i ayrımı korunur.
-create collation if not exists lessogro_private.answer_en_v45(provider=icu,locale='en',deterministic=true);
-create collation if not exists lessogro_private.answer_tr_v45(provider=icu,locale='tr',deterministic=true);
-alter collation lessogro_private.answer_en_v45 owner to postgres;
-alter collation lessogro_private.answer_tr_v45 owner to postgres;
+create table if not exists lessogro_private.league_config_v46(
+  version text primary key check(version='v46'),
+  timezone text not null default 'Europe/Istanbul' check(timezone='Europe/Istanbul'),
+  awards_from_month date not null,
+  installed_at timestamptz not null default now()
+);
+insert into lessogro_private.league_config_v46(version,awards_from_month)
+  values('v46',date_trunc('month',now() at time zone 'Europe/Istanbul')::date)
+  on conflict(version) do nothing;
 
-alter table lessogro_private.account_questions
-  add column if not exists accepted_answers jsonb not null default '[]'::jsonb,
-  add column if not exists answer_language text not null default 'tr',
-  add column if not exists answer_policy jsonb not null default '{}'::jsonb;
-do $$ begin
-  if not exists(select 1 from pg_constraint where conrelid='lessogro_private.account_questions'::regclass
-    and conname='account_questions_answer_shape_v45') then
-    alter table lessogro_private.account_questions add constraint account_questions_answer_shape_v45 check(
-      jsonb_typeof(accepted_answers)='array' and jsonb_array_length(accepted_answers)<=32
-      and answer_language in ('en','tr') and jsonb_typeof(answer_policy)='object');
-  end if;
-end $$;
-alter table lessogro_private.account_questions owner to postgres;
-revoke all on lessogro_private.account_questions from public,anon,authenticated;
-
--- V45_GENERATED_CONTENT_BEGIN
--- Deterministic client model export. Existing IDs/order are preserved; every upsert is repeatable.
-insert into public.lessogro_test_catalog(test_id,kind,max_points,total) values
-('lesson:tarih-sources-legacy-10010','lesson',100,5),
-('lesson:tarih-sources-social-kronoloji','lesson',100,5),
-('lesson:tarih-sources-social-tarih-kaynak-elestirisi','lesson',100,5),
-('lesson:tarih-sources-social-fenike-alfabesi','lesson',100,5),
-('lesson:tarih-ottoman-legacy-10000','lesson',100,5),
-('lesson:tarih-ottoman-social-tahrir-defteri','lesson',100,5),
-('lesson:tarih-ottoman-social-vakif','lesson',100,5),
-('lesson:tarih-modern-legacy-10030','lesson',100,5),
-('lesson:tarih-modern-social-tbmm-acilisi','lesson',100,5),
-('lesson:tarih-modern-social-harf-devrimi','lesson',100,5),
-('lesson:cografya-maps-legacy-10001','lesson',100,5),
-('lesson:cografya-maps-social-harita-lejanti','lesson',100,5),
-('lesson:cografya-maps-social-levha-tektonigi','lesson',100,5),
-('lesson:cografya-maps-social-dolin','lesson',100,5),
-('lesson:cografya-water-legacy-10011','lesson',100,5),
-('lesson:cografya-water-legacy-10078','lesson',100,5),
-('lesson:cografya-water-social-akifer','lesson',100,5),
-('lesson:cografya-climate-legacy-10045','lesson',100,5),
-('lesson:cografya-climate-social-fon','lesson',100,5),
-('lesson:cografya-climate-social-mangrov','lesson',100,5),
-('lesson:vatandaslik-state-legacy-10002','lesson',100,5),
-('lesson:vatandaslik-state-social-yasama','lesson',100,5),
-('lesson:vatandaslik-state-social-masumiyet','lesson',100,5),
-('lesson:vatandaslik-participation-legacy-10062','lesson',100,5),
-('lesson:vatandaslik-participation-social-dogrudan-demokrasi','lesson',100,5),
-('lesson:vatandaslik-rights-social-insan-haklari-evrensel','lesson',100,5),
-('lesson:vatandaslik-rights-social-hosgoru','lesson',100,5),
-('lesson:vatandaslik-rights-social-kamu-yarari','lesson',100,5),
-('lesson:muzecilik-collections-legacy-10039','lesson',100,5),
-('lesson:muzecilik-collections-humanities-koleksiyon-deposu','lesson',100,5),
-('lesson:muzecilik-collections-humanities-metadata','lesson',100,5),
-('lesson:muzecilik-display-humanities-kurator','lesson',100,5),
-('lesson:muzecilik-heritage-legacy-10003','lesson',100,5),
-('lesson:muzecilik-heritage-humanities-arkeolojik-baglam','lesson',100,5),
-('lesson:muzecilik-v45-museum-care-v45-museum-accessioning','lesson',100,5),
-('lesson:muzecilik-v45-museum-care-v45-museum-padded-cart','lesson',100,5),
-('lesson:edebiyat-poetry-legacy-10092','lesson',100,5),
-('lesson:edebiyat-poetry-humanities-didaktik-siir','lesson',100,5),
-('lesson:edebiyat-narrative-humanities-alegori','lesson',100,5),
-('lesson:edebiyat-narrative-humanities-bilinc-akisi','lesson',100,5),
-('lesson:edebiyat-genres-legacy-10004','lesson',100,5),
-('lesson:edebiyat-genres-legacy-10057','lesson',100,5),
-('lesson:edebiyat-genres-humanities-fabl','lesson',100,5),
-('lesson:edebiyat-v45-literature-reading-v45-literature-enjambment','lesson',100,5),
-('lesson:edebiyat-v45-literature-reading-v45-literature-tercet','lesson',100,5),
-('lesson:psikoloji-memory-legacy-10018','lesson',100,5),
-('lesson:psikoloji-memory-legacy-10102','lesson',100,5),
-('lesson:psikoloji-memory-humanities-geri-getirme','lesson',100,5),
-('lesson:psikoloji-memory-humanities-degisim-korlugu','lesson',100,5),
-('lesson:psikoloji-learning-legacy-10005','lesson',100,5),
-('lesson:psikoloji-learning-legacy-10101','lesson',100,5),
-('lesson:psikoloji-research-legacy-10103','lesson',100,5),
-('lesson:astronomi-solar-legacy-10015','lesson',100,5),
-('lesson:astronomi-solar-legacy-10108','lesson',100,5),
-('lesson:astronomi-solar-science-astronomi-gelgit','lesson',100,5),
-('lesson:astronomi-solar-science-astronomi-ceres','lesson',100,5),
-('lesson:astronomi-stars-legacy-10006','lesson',100,5),
-('lesson:astronomi-stars-science-astronomi-yildiz-spektrum','lesson',100,5),
-('lesson:astronomi-stars-science-astronomi-pulsar','lesson',100,5),
-('lesson:astronomi-observations-legacy-10031','lesson',100,5),
-('lesson:biyoloji-cells-legacy-10014','lesson',100,5),
-('lesson:biyoloji-cells-science-biyoloji-ribozom','lesson',100,5),
-('lesson:biyoloji-cells-science-biyoloji-fosfolipit-zar','lesson',100,5),
-('lesson:biyoloji-genetics-legacy-10007','lesson',100,5),
-('lesson:biyoloji-genetics-legacy-10114','lesson',100,5),
-('lesson:biyoloji-living-legacy-10109','lesson',100,5),
-('lesson:biyoloji-living-science-biyoloji-enerji-akisi','lesson',100,5),
-('lesson:biyoloji-living-science-biyoloji-liken','lesson',100,5),
-('lesson:sanat-materials-humanities-fresk','lesson',100,5),
-('lesson:sanat-materials-humanities-lazur','lesson',100,5),
-('lesson:sanat-materials-humanities-kuru-kazima','lesson',100,5),
-('lesson:sanat-visual-humanities-negatif-alan','lesson',100,5),
-('lesson:sanat-visual-humanities-pointilizm','lesson',100,5),
-('lesson:sanat-history-legacy-10008','lesson',100,5),
-('lesson:sanat-history-legacy-10116','lesson',100,5),
-('lesson:sanat-v45-art-practices-v45-art-frottage','lesson',100,5),
-('lesson:sanat-v45-art-practices-v45-art-kinetic','lesson',100,5),
-('lesson:felsefe-argument-humanities-mantik','lesson',100,5),
-('lesson:felsefe-argument-humanities-ad-hominem','lesson',100,5),
-('lesson:felsefe-knowledge-legacy-10009','lesson',100,5),
-('lesson:felsefe-knowledge-legacy-10122','lesson',100,5),
-('lesson:felsefe-knowledge-humanities-empirizm','lesson',100,5),
-('lesson:felsefe-knowledge-humanities-ozgur-irade','lesson',100,5),
-('lesson:felsefe-ethics-humanities-etik','lesson',100,5),
-('lesson:felsefe-v45-philosophy-arguments-v45-philosophy-premise','lesson',100,5),
-('lesson:felsefe-v45-philosophy-arguments-v45-philosophy-modus-ponens','lesson',100,5),
-('lesson:fizik-mechanics-legacy-10125','lesson',100,5),
-('lesson:fizik-mechanics-science-fizik-kinetik-enerji','lesson',100,5),
-('lesson:fizik-mechanics-science-fizik-acisal-momentum','lesson',100,5),
-('lesson:fizik-mechanics-science-fizik-bernoulli','lesson',100,5),
-('lesson:fizik-waves-legacy-10012','lesson',100,5),
-('lesson:fizik-waves-science-fizik-dalga-hizi','lesson',100,5),
-('lesson:fizik-electric-legacy-10041','lesson',100,5),
-('lesson:fizik-electric-science-fizik-paralel-devre','lesson',100,5),
-('lesson:kimya-atoms-legacy-10033','lesson',100,5),
-('lesson:kimya-atoms-legacy-10135','lesson',100,5),
-('lesson:kimya-atoms-science-kimya-orbital','lesson',100,5),
-('lesson:kimya-reactions-science-kimya-kutle-numarasi','lesson',100,5),
-('lesson:kimya-reactions-science-kimya-ekzotermik','lesson',100,5),
-('lesson:kimya-materials-legacy-10013','lesson',100,5),
-('lesson:kimya-materials-science-kimya-kromatografi','lesson',100,5),
-('lesson:matematik-numbers-legacy-10016','lesson',100,5),
-('lesson:matematik-numbers-science-matematik-rasyonel','lesson',100,5),
-('lesson:matematik-numbers-science-matematik-yuzde','lesson',100,5),
-('lesson:matematik-numbers-science-matematik-kume-kesisim','lesson',100,5),
-('lesson:matematik-geometry-legacy-10137','lesson',100,5),
-('lesson:matematik-geometry-science-matematik-ucgen-alani','lesson',100,5),
-('lesson:matematik-probability-science-matematik-tumleyen-olasilik','lesson',100,5),
-('lesson:tip-circulation-legacy-10144','lesson',100,5),
-('lesson:tip-circulation-science-tip-alyuvar-cekirdek','lesson',100,5),
-('lesson:tip-organs-legacy-10040','lesson',100,5),
-('lesson:tip-organs-science-tip-glomerulus','lesson',100,5),
-('lesson:tip-nerves-legacy-10019','lesson',100,5),
-('lesson:tip-nerves-science-tip-miyelin','lesson',100,5),
-('lesson:tip-nerves-science-tip-vestibuler','lesson',100,5),
-('lesson:muzik-sound-humanities-tempo','lesson',100,5),
-('lesson:muzik-sound-humanities-tini','lesson',100,5),
-('lesson:muzik-sound-humanities-kromatik-dizi','lesson',100,5),
-('lesson:muzik-expression-legacy-10152','lesson',100,5),
-('lesson:muzik-expression-humanities-diminuendo','lesson',100,5),
-('lesson:muzik-instruments-legacy-10020','lesson',100,5),
-('lesson:muzik-v45-music-reading-v45-music-dotted-note','lesson',100,5),
-('lesson:muzik-v45-music-reading-v45-music-triplet','lesson',100,5),
-('lesson:mimari-structure-legacy-10022','lesson',100,5),
-('lesson:mimari-structure-humanities-konsol','lesson',100,5),
-('lesson:mimari-spaces-legacy-10065','lesson',100,5),
-('lesson:mimari-spaces-legacy-10158','lesson',100,5),
-('lesson:mimari-spaces-humanities-revak','lesson',100,5),
-('lesson:mimari-sustainability-humanities-rampa','lesson',100,5),
-('lesson:mimari-v45-architecture-elements-v45-architecture-doric','lesson',100,5),
-('lesson:mimari-v45-architecture-elements-v45-architecture-frieze','lesson',100,5),
-('lesson:teknoloji-software-legacy-10038','lesson',100,5),
-('lesson:teknoloji-software-social-akis-semasi','lesson',100,5),
-('lesson:teknoloji-software-social-mantik-ve','lesson',100,5),
-('lesson:teknoloji-software-social-derleyici','lesson',100,5),
-('lesson:teknoloji-networks-legacy-10064','lesson',100,5),
-('lesson:teknoloji-networks-social-router','lesson',100,5),
-('lesson:teknoloji-data-legacy-10162','lesson',100,5),
-('lesson:teknoloji-data-social-kayipsiz-sikistirma','lesson',100,5),
-('lesson:english-u1-l1','lesson',100,5),
-('lesson:english-u1-l2','lesson',100,5),
-('lesson:english-u2-l1','lesson',100,5),
-('lesson:english-u2-l2','lesson',100,5),
-('lesson:english-u3-l1','lesson',100,5),
-('lesson:english-u3-l2','lesson',100,5),
-('lesson:english-u4-l1','lesson',100,5),
-('lesson:english-u4-l2','lesson',100,5),
-('lesson:english-u5-l1','lesson',100,5),
-('lesson:english-u5-l2','lesson',100,5),
-('lesson:english-u6-l1','lesson',100,5),
-('lesson:english-u6-l2','lesson',100,5),
-('lesson:english-u7-l1','lesson',100,5),
-('lesson:english-u7-l2','lesson',100,5),
-('lesson:english-u8-l1','lesson',100,5),
-('lesson:english-u8-l2','lesson',100,5),
-('lesson:english-u9-l1','lesson',100,5),
-('lesson:english-u9-l2','lesson',100,5),
-('lesson:english-u10-l1','lesson',100,5),
-('lesson:english-u10-l2','lesson',100,5),
-('lesson:english-u11-l1','lesson',100,5),
-('lesson:english-u11-l2','lesson',100,5),
-('lesson:english-u12-l1','lesson',100,5),
-('lesson:english-u12-l2','lesson',100,5),
-('lesson:english-v45-english-context-l1','lesson',100,5),
-('lesson:english-v45-english-context-l2','lesson',100,5),
-('quick:legacy-10000','quick',10,1),
-('quick:legacy-10001','quick',10,1),
-('quick:legacy-10002','quick',10,1),
-('quick:legacy-10003','quick',10,1),
-('quick:legacy-10004','quick',10,1),
-('quick:legacy-10005','quick',10,1),
-('quick:legacy-10006','quick',10,1),
-('quick:legacy-10007','quick',10,1),
-('quick:legacy-10008','quick',10,1),
-('quick:legacy-10009','quick',10,1),
-('quick:legacy-10010','quick',10,1),
-('quick:legacy-10011','quick',10,1),
-('quick:legacy-10012','quick',10,1),
-('quick:legacy-10013','quick',10,1),
-('quick:legacy-10014','quick',10,1),
-('quick:legacy-10015','quick',10,1),
-('quick:legacy-10016','quick',10,1),
-('quick:legacy-10017','quick',10,1),
-('quick:legacy-10018','quick',10,1),
-('quick:legacy-10019','quick',10,1),
-('quick:legacy-10020','quick',10,1),
-('quick:legacy-10021','quick',10,1),
-('quick:legacy-10022','quick',10,1),
-('quick:legacy-10023','quick',10,1),
-('quick:legacy-10024','quick',10,1),
-('quick:legacy-10025','quick',10,1),
-('quick:legacy-10026','quick',10,1),
-('quick:legacy-10027','quick',10,1),
-('quick:legacy-10028','quick',10,1),
-('quick:legacy-10029','quick',10,1),
-('quick:legacy-10030','quick',10,1),
-('quick:legacy-10031','quick',10,1),
-('quick:legacy-10032','quick',10,1),
-('quick:legacy-10033','quick',10,1),
-('quick:legacy-10034','quick',10,1),
-('quick:legacy-10035','quick',10,1),
-('quick:legacy-10036','quick',10,1),
-('quick:legacy-10037','quick',10,1),
-('quick:legacy-10038','quick',10,1),
-('quick:legacy-10039','quick',10,1),
-('quick:legacy-10040','quick',10,1),
-('quick:legacy-10041','quick',10,1),
-('quick:legacy-10042','quick',10,1),
-('quick:legacy-10043','quick',10,1),
-('quick:legacy-10044','quick',10,1),
-('quick:legacy-10045','quick',10,1),
-('quick:legacy-10046','quick',10,1),
-('quick:legacy-10047','quick',10,1),
-('quick:legacy-10048','quick',10,1),
-('quick:legacy-10049','quick',10,1),
-('quick:legacy-10050','quick',10,1),
-('quick:legacy-10051','quick',10,1),
-('quick:legacy-10052','quick',10,1),
-('quick:legacy-10053','quick',10,1),
-('quick:legacy-10054','quick',10,1),
-('quick:legacy-10055','quick',10,1),
-('quick:legacy-10056','quick',10,1),
-('quick:legacy-10057','quick',10,1),
-('quick:legacy-10058','quick',10,1),
-('quick:legacy-10059','quick',10,1),
-('quick:legacy-10060','quick',10,1),
-('quick:legacy-10061','quick',10,1),
-('quick:legacy-10062','quick',10,1),
-('quick:legacy-10063','quick',10,1),
-('quick:legacy-10064','quick',10,1),
-('quick:legacy-10065','quick',10,1),
-('quick:legacy-10066','quick',10,1),
-('quick:legacy-10067','quick',10,1),
-('quick:legacy-10068','quick',10,1),
-('quick:legacy-10069','quick',10,1),
-('quick:legacy-10070','quick',10,1),
-('quick:legacy-10071','quick',10,1),
-('quick:legacy-10072','quick',10,1),
-('quick:legacy-10073','quick',10,1),
-('quick:legacy-10074','quick',10,1),
-('quick:legacy-10075','quick',10,1),
-('quick:legacy-10076','quick',10,1),
-('quick:legacy-10077','quick',10,1),
-('quick:legacy-10078','quick',10,1),
-('quick:legacy-10079','quick',10,1),
-('quick:legacy-10080','quick',10,1),
-('quick:legacy-10081','quick',10,1),
-('quick:legacy-10082','quick',10,1),
-('quick:legacy-10083','quick',10,1),
-('quick:legacy-10084','quick',10,1),
-('quick:legacy-10085','quick',10,1),
-('quick:legacy-10086','quick',10,1),
-('quick:legacy-10087','quick',10,1),
-('quick:legacy-10088','quick',10,1),
-('quick:legacy-10089','quick',10,1),
-('quick:legacy-10090','quick',10,1),
-('quick:legacy-10091','quick',10,1),
-('quick:legacy-10092','quick',10,1),
-('quick:legacy-10093','quick',10,1),
-('quick:legacy-10094','quick',10,1),
-('quick:legacy-10095','quick',10,1),
-('quick:legacy-10096','quick',10,1),
-('quick:legacy-10097','quick',10,1),
-('quick:legacy-10098','quick',10,1),
-('quick:legacy-10099','quick',10,1),
-('quick:legacy-10100','quick',10,1),
-('quick:legacy-10101','quick',10,1),
-('quick:legacy-10102','quick',10,1),
-('quick:legacy-10103','quick',10,1),
-('quick:legacy-10104','quick',10,1),
-('quick:legacy-10105','quick',10,1),
-('quick:legacy-10106','quick',10,1),
-('quick:legacy-10107','quick',10,1),
-('quick:legacy-10108','quick',10,1),
-('quick:legacy-10109','quick',10,1),
-('quick:legacy-10110','quick',10,1),
-('quick:legacy-10111','quick',10,1),
-('quick:legacy-10112','quick',10,1),
-('quick:legacy-10113','quick',10,1),
-('quick:legacy-10114','quick',10,1),
-('quick:legacy-10115','quick',10,1),
-('quick:legacy-10116','quick',10,1),
-('quick:legacy-10117','quick',10,1),
-('quick:legacy-10118','quick',10,1),
-('quick:legacy-10119','quick',10,1),
-('quick:legacy-10120','quick',10,1),
-('quick:legacy-10121','quick',10,1),
-('quick:legacy-10122','quick',10,1),
-('quick:legacy-10123','quick',10,1),
-('quick:legacy-10124','quick',10,1),
-('quick:legacy-10125','quick',10,1),
-('quick:legacy-10126','quick',10,1),
-('quick:legacy-10127','quick',10,1),
-('quick:legacy-10128','quick',10,1),
-('quick:legacy-10129','quick',10,1),
-('quick:legacy-10130','quick',10,1),
-('quick:legacy-10131','quick',10,1),
-('quick:legacy-10132','quick',10,1),
-('quick:legacy-10133','quick',10,1),
-('quick:legacy-10134','quick',10,1),
-('quick:legacy-10135','quick',10,1),
-('quick:legacy-10136','quick',10,1),
-('quick:legacy-10137','quick',10,1),
-('quick:legacy-10138','quick',10,1),
-('quick:legacy-10139','quick',10,1),
-('quick:legacy-10140','quick',10,1),
-('quick:legacy-10141','quick',10,1),
-('quick:legacy-10142','quick',10,1),
-('quick:legacy-10143','quick',10,1),
-('quick:legacy-10144','quick',10,1),
-('quick:legacy-10145','quick',10,1),
-('quick:legacy-10146','quick',10,1),
-('quick:legacy-10147','quick',10,1),
-('quick:legacy-10148','quick',10,1),
-('quick:legacy-10149','quick',10,1),
-('quick:legacy-10150','quick',10,1),
-('quick:legacy-10151','quick',10,1),
-('quick:legacy-10152','quick',10,1),
-('quick:legacy-10153','quick',10,1),
-('quick:legacy-10154','quick',10,1),
-('quick:legacy-10155','quick',10,1),
-('quick:legacy-10156','quick',10,1),
-('quick:legacy-10157','quick',10,1),
-('quick:legacy-10158','quick',10,1),
-('quick:legacy-10159','quick',10,1),
-('quick:legacy-10160','quick',10,1),
-('quick:legacy-10161','quick',10,1),
-('quick:legacy-10162','quick',10,1),
-('quick:legacy-10163','quick',10,1),
-('quick:legacy-10164','quick',10,1),
-('quick:science-astronomi-astronomik-birim','quick',10,1),
-('quick:science-astronomi-isik-yili','quick',10,1),
-('quick:science-astronomi-yildiz-paralaksi','quick',10,1),
-('quick:science-astronomi-ay-evreleri','quick',10,1),
-('quick:science-astronomi-gunes-tutulmasi','quick',10,1),
-('quick:science-astronomi-ay-tutulmasi','quick',10,1),
-('quick:science-astronomi-kutlecekim-kilidi','quick',10,1),
-('quick:science-astronomi-gelgit','quick',10,1),
-('quick:science-astronomi-kuyrukluyildiz','quick',10,1),
-('quick:science-astronomi-asteroit-kusagi','quick',10,1),
-('quick:science-astronomi-kuiper-kusagi','quick',10,1),
-('quick:science-astronomi-oort-bulutu','quick',10,1),
-('quick:science-astronomi-ceres','quick',10,1),
-('quick:science-astronomi-ganymede','quick',10,1),
-('quick:science-astronomi-titan-atmosfer','quick',10,1),
-('quick:science-astronomi-europa-okyanusu','quick',10,1),
-('quick:science-astronomi-io-volkanlari','quick',10,1),
-('quick:science-astronomi-efemeris-ekliptik','quick',10,1),
-('quick:science-astronomi-kepler-ellips','quick',10,1),
-('quick:science-astronomi-kepler-alan','quick',10,1),
-('quick:science-astronomi-kozmolojik-kirmizi','quick',10,1),
-('quick:science-astronomi-yildiz-spektrum','quick',10,1),
-('quick:science-astronomi-yildiz-renkleri','quick',10,1),
-('quick:science-astronomi-gunes-fuzyon','quick',10,1),
-('quick:science-astronomi-beyaz-cuce','quick',10,1),
-('quick:science-astronomi-notron-yildizi','quick',10,1),
-('quick:science-astronomi-pulsar','quick',10,1),
-('quick:science-astronomi-supernova','quick',10,1),
-('quick:science-astronomi-bulutsu','quick',10,1),
-('quick:science-astronomi-cift-yildiz','quick',10,1),
-('quick:science-astronomi-otegezegen-gecis','quick',10,1),
-('quick:science-astronomi-radyo-teleskop','quick',10,1),
-('quick:science-astronomi-uyarlamali-optik','quick',10,1),
-('quick:science-astronomi-kozmik-mikrodalga','quick',10,1),
-('quick:science-astronomi-yorungede-serbest-dusus','quick',10,1),
-('quick:science-biyoloji-ribozom','quick',10,1),
-('quick:science-biyoloji-lizozom','quick',10,1),
-('quick:science-biyoloji-golgi','quick',10,1),
-('quick:science-biyoloji-granullu-er','quick',10,1),
-('quick:science-biyoloji-bitki-duvari','quick',10,1),
-('quick:science-biyoloji-fosfolipit-zar','quick',10,1),
-('quick:science-biyoloji-prokaryot','quick',10,1),
-('quick:science-biyoloji-osmoz','quick',10,1),
-('quick:science-biyoloji-aktif-tasima','quick',10,1),
-('quick:science-biyoloji-mitoz','quick',10,1),
-('quick:science-biyoloji-mayoz','quick',10,1),
-('quick:science-biyoloji-krossing-over','quick',10,1),
-('quick:science-biyoloji-alel','quick',10,1),
-('quick:science-biyoloji-kodon','quick',10,1),
-('quick:science-biyoloji-transkripsiyon','quick',10,1),
-('quick:science-biyoloji-enzim','quick',10,1),
-('quick:science-biyoloji-denaturasyon','quick',10,1),
-('quick:science-biyoloji-homeostazi','quick',10,1),
-('quick:science-biyoloji-mutualizm','quick',10,1),
-('quick:science-biyoloji-ayristiricilar','quick',10,1),
-('quick:science-biyoloji-ureticiler','quick',10,1),
-('quick:science-biyoloji-enerji-akisi','quick',10,1),
-('quick:science-biyoloji-biyocesitlilik','quick',10,1),
-('quick:science-biyoloji-virus-konak','quick',10,1),
-('quick:science-biyoloji-bakteri-bolunme','quick',10,1),
-('quick:science-biyoloji-mantar-kitin','quick',10,1),
-('quick:science-biyoloji-liken','quick',10,1),
-('quick:science-biyoloji-ksilem','quick',10,1),
-('quick:science-biyoloji-floem','quick',10,1),
-('quick:science-biyoloji-stoma','quick',10,1),
-('quick:science-biyoloji-oksin-isik','quick',10,1),
-('quick:science-biyoloji-tozlasma','quick',10,1),
-('quick:science-biyoloji-kurbaga-baskalasim','quick',10,1),
-('quick:science-biyoloji-eklembacakli','quick',10,1),
-('quick:science-biyoloji-knidosit','quick',10,1),
-('quick:science-fizik-ikinci-yasa','quick',10,1),
-('quick:science-fizik-vektor','quick',10,1),
-('quick:science-fizik-is','quick',10,1),
-('quick:science-fizik-kinetik-enerji','quick',10,1),
-('quick:science-fizik-potansiyel-enerji','quick',10,1),
-('quick:science-fizik-hooke','quick',10,1),
-('quick:science-fizik-enerji-korunumu','quick',10,1),
-('quick:science-fizik-momentum','quick',10,1),
-('quick:science-fizik-acisal-momentum','quick',10,1),
-('quick:science-fizik-tork','quick',10,1),
-('quick:science-fizik-basinc','quick',10,1),
-('quick:science-fizik-pascal','quick',10,1),
-('quick:science-fizik-kaldirma-kuvveti','quick',10,1),
-('quick:science-fizik-bernoulli','quick',10,1),
-('quick:science-fizik-isi-iletimi','quick',10,1),
-('quick:science-fizik-isi-tasinimi','quick',10,1),
-('quick:science-fizik-isil-isinim','quick',10,1),
-('quick:science-fizik-oz-isi','quick',10,1),
-('quick:science-fizik-gizli-isi','quick',10,1),
-('quick:science-fizik-doppler','quick',10,1),
-('quick:science-fizik-dalga-hizi','quick',10,1),
-('quick:science-fizik-girisim','quick',10,1),
-('quick:science-fizik-kirinim','quick',10,1),
-('quick:science-fizik-polarizasyon','quick',10,1),
-('quick:science-fizik-yansima','quick',10,1),
-('quick:science-fizik-ince-kenarli-mercek','quick',10,1),
-('quick:science-fizik-ohm','quick',10,1),
-('quick:science-fizik-seri-devre','quick',10,1),
-('quick:science-fizik-paralel-devre','quick',10,1),
-('quick:science-fizik-manyetik-kuvvet','quick',10,1),
-('quick:science-fizik-induksiyon','quick',10,1),
-('quick:science-fizik-kondansator','quick',10,1),
-('quick:science-fizik-transformator','quick',10,1),
-('quick:science-fizik-fotoelektrik','quick',10,1),
-('quick:science-fizik-yari-omur','quick',10,1),
-('quick:science-kimya-atom-numarasi','quick',10,1),
-('quick:science-kimya-kutle-numarasi','quick',10,1),
-('quick:science-kimya-izotop','quick',10,1),
-('quick:science-kimya-iyon','quick',10,1),
-('quick:science-kimya-notr-atom','quick',10,1),
-('quick:science-kimya-orbital','quick',10,1),
-('quick:science-kimya-periyot','quick',10,1),
-('quick:science-kimya-grup','quick',10,1),
-('quick:science-kimya-iyonik-bag','quick',10,1),
-('quick:science-kimya-kovalent-bag','quick',10,1),
-('quick:science-kimya-metalik-bag','quick',10,1),
-('quick:science-kimya-hidrojen-bagi','quick',10,1),
-('quick:science-kimya-mol','quick',10,1),
-('quick:science-kimya-molar-kutle','quick',10,1),
-('quick:science-kimya-kutle-korunumu','quick',10,1),
-('quick:science-kimya-denklestirme','quick',10,1),
-('quick:science-kimya-ekzotermik','quick',10,1),
-('quick:science-kimya-endotermik','quick',10,1),
-('quick:science-kimya-dinamik-denge','quick',10,1),
-('quick:science-kimya-le-chatelier','quick',10,1),
-('quick:science-kimya-redoks','quick',10,1),
-('quick:science-kimya-elektroliz','quick',10,1),
-('quick:science-kimya-galvanik-hucre','quick',10,1),
-('quick:science-kimya-elektrolit','quick',10,1),
-('quick:science-kimya-doygun-cozelti','quick',10,1),
-('quick:science-kimya-damitma','quick',10,1),
-('quick:science-kimya-kromatografi','quick',10,1),
-('quick:science-kimya-suzme','quick',10,1),
-('quick:science-kimya-alasim','quick',10,1),
-('quick:science-kimya-polimer','quick',10,1),
-('quick:science-kimya-hidrokarbon','quick',10,1),
-('quick:science-kimya-alkol-hidroksil','quick',10,1),
-('quick:science-kimya-izomer','quick',10,1),
-('quick:science-kimya-tampon','quick',10,1),
-('quick:science-kimya-ideal-gaz','quick',10,1),
-('quick:science-matematik-rasyonel','quick',10,1),
-('quick:science-matematik-moduler-aritmetik','quick',10,1),
-('quick:science-matematik-mutlak-deger','quick',10,1),
-('quick:science-matematik-carpma-tersi','quick',10,1),
-('quick:science-matematik-kesir-toplama','quick',10,1),
-('quick:science-matematik-yuzde','quick',10,1),
-('quick:science-matematik-dogru-oranti','quick',10,1),
-('quick:science-matematik-ters-oranti','quick',10,1),
-('quick:science-matematik-us-carpimi','quick',10,1),
-('quick:science-matematik-logaritma','quick',10,1),
-('quick:science-matematik-kume-kesisim','quick',10,1),
-('quick:science-matematik-fonksiyon','quick',10,1),
-('quick:science-matematik-birebir','quick',10,1),
-('quick:science-matematik-diskriminant','quick',10,1),
-('quick:science-matematik-egim','quick',10,1),
-('quick:science-matematik-iki-nokta-uzaklik','quick',10,1),
-('quick:science-matematik-ucgen-alani','quick',10,1),
-('quick:science-matematik-benzerlik','quick',10,1),
-('quick:science-matematik-daire-alani','quick',10,1),
-('quick:science-matematik-yay-radyan','quick',10,1),
-('quick:science-matematik-tumleyen-olasilik','quick',10,1),
-('quick:science-matematik-bagimsiz-olay','quick',10,1),
-('quick:science-matematik-aritmetik-ortalama','quick',10,1),
-('quick:science-matematik-medyan','quick',10,1),
-('quick:science-matematik-mod','quick',10,1),
-('quick:science-matematik-varyans','quick',10,1),
-('quick:science-matematik-permutasyon','quick',10,1),
-('quick:science-matematik-kombinasyon','quick',10,1),
-('quick:science-matematik-faktoriyel','quick',10,1),
-('quick:science-matematik-asal-carpan','quick',10,1),
-('quick:science-matematik-sanal-birim','quick',10,1),
-('quick:science-matematik-turev','quick',10,1),
-('quick:science-matematik-integral','quick',10,1),
-('quick:science-matematik-limit','quick',10,1),
-('quick:science-matematik-graf-derece','quick',10,1),
-('quick:science-tip-alveol','quick',10,1),
-('quick:science-tip-diyafram','quick',10,1),
-('quick:science-tip-hemoglobin','quick',10,1),
-('quick:science-tip-alyuvar-cekirdek','quick',10,1),
-('quick:science-tip-akyuvar','quick',10,1),
-('quick:science-tip-sinoatriyal-dugum','quick',10,1),
-('quick:science-tip-kalp-kapaklari','quick',10,1),
-('quick:science-tip-atardamar','quick',10,1),
-('quick:science-tip-kucuk-dolasim','quick',10,1),
-('quick:science-tip-kilcal-damar','quick',10,1),
-('quick:science-tip-nefron','quick',10,1),
-('quick:science-tip-glomerulus','quick',10,1),
-('quick:science-tip-safra','quick',10,1),
-('quick:science-tip-safra-kesesi','quick',10,1),
-('quick:science-tip-villus','quick',10,1),
-('quick:science-tip-peristaltizm','quick',10,1),
-('quick:science-tip-pepsin','quick',10,1),
-('quick:science-tip-tiroid-iyot','quick',10,1),
-('quick:science-tip-adh','quick',10,1),
-('quick:science-tip-hipotalamus','quick',10,1),
-('quick:science-tip-beyincik','quick',10,1),
-('quick:science-tip-refleks-yayi','quick',10,1),
-('quick:science-tip-miyelin','quick',10,1),
-('quick:science-tip-sinaps','quick',10,1),
-('quick:science-tip-retina','quick',10,1),
-('quick:science-tip-cubuk-koni','quick',10,1),
-('quick:science-tip-koklea','quick',10,1),
-('quick:science-tip-vestibuler','quick',10,1),
-('quick:science-tip-kemik-iligi','quick',10,1),
-('quick:science-tip-eklem-kikirdagi','quick',10,1),
-('quick:science-tip-tendon','quick',10,1),
-('quick:science-tip-ligament','quick',10,1),
-('quick:science-tip-lenf-sistemi','quick',10,1),
-('quick:science-tip-dalak','quick',10,1),
-('quick:science-tip-kayan-filament','quick',10,1),
-('quick:social-kronoloji','quick',10,1),
-('quick:social-arkeoloji','quick',10,1),
-('quick:social-birincil-kaynak','quick',10,1),
-('quick:social-sozlu-tarih','quick',10,1),
-('quick:social-tahrir-defteri','quick',10,1),
-('quick:social-paleografi','quick',10,1),
-('quick:social-tarih-kaynak-elestirisi','quick',10,1),
-('quick:social-arkeolojik-katman','quick',10,1),
-('quick:social-neolitik-tarim','quick',10,1),
-('quick:social-vakanuvis','quick',10,1),
-('quick:social-hattusa','quick',10,1),
-('quick:social-rosetta','quick',10,1),
-('quick:social-fenike-alfabesi','quick',10,1),
-('quick:social-polis','quick',10,1),
-('quick:social-roma-yollari','quick',10,1),
-('quick:social-roma-su-kemeri','quick',10,1),
-('quick:social-roma-senatosu','quick',10,1),
-('quick:social-olimpia','quick',10,1),
-('quick:social-iskenderiye-kutuphanesi','quick',10,1),
-('quick:social-ipek-yolu','quick',10,1),
-('quick:social-kervansaray','quick',10,1),
-('quick:social-medrese','quick',10,1),
-('quick:social-timar','quick',10,1),
-('quick:social-vakif','quick',10,1),
-('quick:social-lonca','quick',10,1),
-('quick:social-narh','quick',10,1),
-('quick:social-tanzimat','quick',10,1),
-('quick:social-kanuniesasi','quick',10,1),
-('quick:social-tbmm-acilisi','quick',10,1),
-('quick:social-amasya-genelgesi','quick',10,1),
-('quick:social-sivas-kongresi','quick',10,1),
-('quick:social-mudanya','quick',10,1),
-('quick:social-tevhid','quick',10,1),
-('quick:social-harf-devrimi','quick',10,1),
-('quick:social-sanayi-devrimi','quick',10,1),
-('quick:social-feodalite','quick',10,1),
-('quick:social-reform','quick',10,1),
-('quick:social-gutenberg','quick',10,1),
-('quick:social-diplomasi','quick',10,1),
-('quick:social-takvim-kaynak','quick',10,1),
-('quick:social-izohips','quick',10,1),
-('quick:social-harita-lejanti','quick',10,1),
-('quick:social-meridyen','quick',10,1),
-('quick:social-yerel-saat','quick',10,1),
-('quick:social-enlem','quick',10,1),
-('quick:social-projeksiyon','quick',10,1),
-('quick:social-levha-tektonigi','quick',10,1),
-('quick:social-deprem-episantiri','quick',10,1),
-('quick:social-fiziksel-ayrisma','quick',10,1),
-('quick:social-erozyon','quick',10,1),
-('quick:social-delta','quick',10,1),
-('quick:social-menderes','quick',10,1),
-('quick:social-su-bolumu','quick',10,1),
-('quick:social-akifer','quick',10,1),
-('quick:social-karst','quick',10,1),
-('quick:social-dolin','quick',10,1),
-('quick:social-sarkit','quick',10,1),
-('quick:social-buzul-vadisi','quick',10,1),
-('quick:social-moren','quick',10,1),
-('quick:social-kumul','quick',10,1),
-('quick:social-orografik-yagis','quick',10,1),
-('quick:social-yagis-golgesi','quick',10,1),
-('quick:social-muson','quick',10,1),
-('quick:social-deniz-meltemi','quick',10,1),
-('quick:social-fon','quick',10,1),
-('quick:social-troposfer','quick',10,1),
-('quick:social-hava-iklim','quick',10,1),
-('quick:social-bagil-nem','quick',10,1),
-('quick:social-ciy-noktasi','quick',10,1),
-('quick:social-okyanus-akintisi','quick',10,1),
-('quick:social-kita-sahanligi','quick',10,1),
-('quick:social-deniz-tuzlulugu','quick',10,1),
-('quick:social-mangrov','quick',10,1),
-('quick:social-tundra','quick',10,1),
-('quick:social-savan','quick',10,1),
-('quick:social-akdeniz-iklimi','quick',10,1),
-('quick:social-nufus-yogunlugu','quick',10,1),
-('quick:social-goc-etkenleri','quick',10,1),
-('quick:social-kentlesme','quick',10,1),
-('quick:social-kapali-havza','quick',10,1),
-('quick:social-egemenlik','quick',10,1),
-('quick:social-yasama','quick',10,1),
-('quick:social-bagimsiz-yargi','quick',10,1),
-('quick:social-anayasa-ustunlugu','quick',10,1),
-('quick:social-kanun-onunde-esitlik','quick',10,1),
-('quick:social-adil-yargilanma','quick',10,1),
-('quick:social-masumiyet','quick',10,1),
-('quick:social-ceza-kanunilik','quick',10,1),
-('quick:social-ceza-sahsilik','quick',10,1),
-('quick:social-kanuni-hakim','quick',10,1),
-('quick:social-demokrasi','quick',10,1),
-('quick:social-temsili-demokrasi','quick',10,1),
-('quick:social-dogrudan-demokrasi','quick',10,1),
-('quick:social-referandum','quick',10,1),
-('quick:social-gizli-oy','quick',10,1),
-('quick:social-esit-oy','quick',10,1),
-('quick:social-cogulculuk','quick',10,1),
-('quick:social-azinlik-haklari','quick',10,1),
-('quick:social-sivil-katilim','quick',10,1),
-('quick:social-sivil-toplum','quick',10,1),
-('quick:social-insan-haklari-evrensel','quick',10,1),
-('quick:social-insan-onuru','quick',10,1),
-('quick:social-haklar-bolunmez','quick',10,1),
-('quick:social-ayrimcilik','quick',10,1),
-('quick:social-ozgurluk-sorumluluk','quick',10,1),
-('quick:social-hosgoru','quick',10,1),
-('quick:social-ifade-ozgurlugu','quick',10,1),
-('quick:social-bariscil-toplanma','quick',10,1),
-('quick:social-kuvvetler-ayriligi','quick',10,1),
-('quick:social-hukuk-devleti','quick',10,1),
-('quick:social-hesap-verebilirlik','quick',10,1),
-('quick:social-seffaflik','quick',10,1),
-('quick:social-kamu-yarari','quick',10,1),
-('quick:social-yerel-yonetim','quick',10,1),
-('quick:social-kamu-butcesi','quick',10,1),
-('quick:social-vergi-kamu','quick',10,1),
-('quick:social-dilekce','quick',10,1),
-('quick:social-arabuluculuk','quick',10,1),
-('quick:social-erisilebilirlik','quick',10,1),
-('quick:social-kamusal-muzakere','quick',10,1),
-('quick:social-algoritma','quick',10,1),
-('quick:social-akis-semasi','quick',10,1),
-('quick:social-degisken','quick',10,1),
-('quick:social-dongu','quick',10,1),
-('quick:social-kosullu-ifade','quick',10,1),
-('quick:social-ikili-sistem','quick',10,1),
-('quick:social-mantik-ve','quick',10,1),
-('quick:social-ram','quick',10,1),
-('quick:social-rom','quick',10,1),
-('quick:social-ssd','quick',10,1),
-('quick:social-isletim-sistemi','quick',10,1),
-('quick:social-derleyici','quick',10,1),
-('quick:social-hata-ayiklama','quick',10,1),
-('quick:social-api','quick',10,1),
-('quick:social-dns','quick',10,1),
-('quick:social-ip-adresi','quick',10,1),
-('quick:social-router','quick',10,1),
-('quick:social-lan','quick',10,1),
-('quick:social-gecikme','quick',10,1),
-('quick:social-bant-genisligi','quick',10,1),
-('quick:social-wifi','quick',10,1),
-('quick:social-fiber','quick',10,1),
-('quick:social-usb','quick',10,1),
-('quick:social-bluetooth','quick',10,1),
-('quick:social-qr','quick',10,1),
-('quick:social-piksel','quick',10,1),
-('quick:social-vektor','quick',10,1),
-('quick:social-rgb','quick',10,1),
-('quick:social-kayipsiz-sikistirma','quick',10,1),
-('quick:social-kayipli-sikistirma','quick',10,1),
-('quick:social-yedekleme','quick',10,1),
-('quick:social-oltalama','quick',10,1),
-('quick:social-mfa','quick',10,1),
-('quick:social-hash','quick',10,1),
-('quick:social-sifreleme','quick',10,1),
-('quick:social-acik-kaynak','quick',10,1),
-('quick:social-surum-kontrolu','quick',10,1),
-('quick:social-veritabani-anahtar','quick',10,1),
-('quick:social-gps','quick',10,1),
-('quick:social-uc-boyutlu-baski','quick',10,1),
-('quick:humanities-epik-siir','quick',10,1),
-('quick:humanities-lirik-siir','quick',10,1),
-('quick:humanities-pastoral-siir','quick',10,1),
-('quick:humanities-didaktik-siir','quick',10,1),
-('quick:humanities-satirik-siir','quick',10,1),
-('quick:humanities-sone-bicimi','quick',10,1),
-('quick:humanities-haiku-gelenegi','quick',10,1),
-('quick:humanities-akrostis','quick',10,1),
-('quick:humanities-aliterasyon','quick',10,1),
-('quick:humanities-asonans','quick',10,1),
-('quick:humanities-alegori','quick',10,1),
-('quick:humanities-ironi','quick',10,1),
-('quick:humanities-tesbih','quick',10,1),
-('quick:humanities-teshis','quick',10,1),
-('quick:humanities-mubalaga','quick',10,1),
-('quick:humanities-bilinc-akisi','quick',10,1),
-('quick:humanities-ic-monolog','quick',10,1),
-('quick:humanities-hakim-anlatici','quick',10,1),
-('quick:humanities-kahraman-anlatici','quick',10,1),
-('quick:humanities-cerceve-hikaye','quick',10,1),
-('quick:humanities-geriye-donus','quick',10,1),
-('quick:humanities-onceden-sezdirme','quick',10,1),
-('quick:humanities-fabl','quick',10,1),
-('quick:humanities-ani-turu','quick',10,1),
-('quick:humanities-biyografi','quick',10,1),
-('quick:humanities-gezi-yazisi','quick',10,1),
-('quick:humanities-gunluk-turu','quick',10,1),
-('quick:humanities-deneme-turu','quick',10,1),
-('quick:humanities-tragedya','quick',10,1),
-('quick:humanities-serbest-nazim','quick',10,1),
-('quick:humanities-fresk','quick',10,1),
-('quick:humanities-mozaik','quick',10,1),
-('quick:humanities-vitray','quick',10,1),
-('quick:humanities-suluboya','quick',10,1),
-('quick:humanities-tempera','quick',10,1),
-('quick:humanities-lazur','quick',10,1),
-('quick:humanities-impasto','quick',10,1),
-('quick:humanities-kolaj','quick',10,1),
-('quick:humanities-asamblaj','quick',10,1),
-('quick:humanities-rolyef','quick',10,1),
-('quick:humanities-negatif-alan','quick',10,1),
-('quick:humanities-lineer-perspektif','quick',10,1),
-('quick:humanities-atmosferik-perspektif','quick',10,1),
-('quick:humanities-chiaroscuro','quick',10,1),
-('quick:humanities-sfumato','quick',10,1),
-('quick:humanities-pointilizm','quick',10,1),
-('quick:humanities-tamamlayici-renk','quick',10,1),
-('quick:humanities-doygunluk','quick',10,1),
-('quick:humanities-natürmort','quick',10,1),
-('quick:humanities-peyzaj','quick',10,1),
-('quick:humanities-otoportre','quick',10,1),
-('quick:humanities-kuru-kazima','quick',10,1),
-('quick:humanities-asitli-oyma','quick',10,1),
-('quick:humanities-ahsap-baski','quick',10,1),
-('quick:humanities-litografi','quick',10,1),
-('quick:humanities-serigrafi','quick',10,1),
-('quick:humanities-kaligrafi','quick',10,1),
-('quick:humanities-ebru','quick',10,1),
-('quick:humanities-enstalasyon','quick',10,1),
-('quick:humanities-kontrapposto','quick',10,1),
-('quick:humanities-epistemoloji','quick',10,1),
-('quick:humanities-ontoloji','quick',10,1),
-('quick:humanities-etik','quick',10,1),
-('quick:humanities-estetik','quick',10,1),
-('quick:humanities-mantik','quick',10,1),
-('quick:humanities-tumdengelim','quick',10,1),
-('quick:humanities-tumevarim','quick',10,1),
-('quick:humanities-gecerli-arguman','quick',10,1),
-('quick:humanities-saglam-arguman','quick',10,1),
-('quick:humanities-ad-hominem','quick',10,1),
-('quick:humanities-saman-adam','quick',10,1),
-('quick:humanities-yanlis-ikilem','quick',10,1),
-('quick:humanities-dairesel-akil-yurutme','quick',10,1),
-('quick:humanities-kanit-yuku','quick',10,1),
-('quick:humanities-ockham','quick',10,1),
-('quick:humanities-empirizm','quick',10,1),
-('quick:humanities-rasyonalizm','quick',10,1),
-('quick:humanities-suphecilik','quick',10,1),
-('quick:humanities-pragmatizm','quick',10,1),
-('quick:humanities-faydacilik','quick',10,1),
-('quick:humanities-odev-etigi','quick',10,1),
-('quick:humanities-erdem-etigi','quick',10,1),
-('quick:humanities-kategorik-buyruk','quick',10,1),
-('quick:humanities-determinizm','quick',10,1),
-('quick:humanities-ozgur-irade','quick',10,1),
-('quick:humanities-dualizm','quick',10,1),
-('quick:humanities-monizm','quick',10,1),
-('quick:humanities-fenomenoloji','quick',10,1),
-('quick:humanities-varolusculuk','quick',10,1),
-('quick:humanities-dusunce-deneyi','quick',10,1),
-('quick:humanities-calisma-bellegi','quick',10,1),
-('quick:humanities-episodik-bellek','quick',10,1),
-('quick:humanities-anlamsal-bellek','quick',10,1),
-('quick:humanities-islemsel-bellek','quick',10,1),
-('quick:humanities-geri-getirme','quick',10,1),
-('quick:humanities-gruplama','quick',10,1),
-('quick:humanities-proaktif-girisim','quick',10,1),
-('quick:humanities-secici-dikkat','quick',10,1),
-('quick:humanities-bolunmus-dikkat','quick',10,1),
-('quick:humanities-degisim-korlugu','quick',10,1),
-('quick:humanities-habituasyon','quick',10,1),
-('quick:humanities-olumlu-pekistirme','quick',10,1),
-('quick:humanities-olumsuz-pekistirme','quick',10,1),
-('quick:humanities-sonme','quick',10,1),
-('quick:humanities-gozlemsel-ogrenme','quick',10,1),
-('quick:humanities-oz-yeterlik','quick',10,1),
-('quick:humanities-icsel-gudulenme','quick',10,1),
-('quick:humanities-ustbilis','quick',10,1),
-('quick:humanities-bilissel-yuk','quick',10,1),
-('quick:humanities-dogrulama-yanliligi','quick',10,1),
-('quick:humanities-erisilebilirlik','quick',10,1),
-('quick:humanities-capalama','quick',10,1),
-('quick:humanities-korelasyon','quick',10,1),
-('quick:humanities-rastgele-atama','quick',10,1),
-('quick:humanities-kontrol-grubu','quick',10,1),
-('quick:humanities-guvenirlik','quick',10,1),
-('quick:humanities-gecerlik','quick',10,1),
-('quick:humanities-operasyonel-tanim','quick',10,1),
-('quick:humanities-bilgilendirilmis-onam','quick',10,1),
-('quick:humanities-bagimsiz-degisken','quick',10,1),
-('quick:humanities-provenans','quick',10,1),
-('quick:humanities-kurator','quick',10,1),
-('quick:humanities-muzeoloji','quick',10,1),
-('quick:humanities-muzeografi','quick',10,1),
-('quick:humanities-koleksiyon-deposu','quick',10,1),
-('quick:humanities-gecici-sergi','quick',10,1),
-('quick:humanities-eser-odunc','quick',10,1),
-('quick:humanities-durum-raporu','quick',10,1),
-('quick:humanities-dijitallestirme','quick',10,1),
-('quick:humanities-arkeolojik-baglam','quick',10,1),
-('quick:humanities-in-situ','quick',10,1),
-('quick:humanities-replika','quick',10,1),
-('quick:humanities-diorama','quick',10,1),
-('quick:humanities-dokunsal-kopya','quick',10,1),
-('quick:humanities-sesli-betimleme','quick',10,1),
-('quick:humanities-metadata','quick',10,1),
-('quick:humanities-eser-etiketi','quick',10,1),
-('quick:humanities-uv-filtre','quick',10,1),
-('quick:humanities-isik-dozu','quick',10,1),
-('quick:humanities-zararli-izleme','quick',10,1),
-('quick:humanities-eser-destegi','quick',10,1),
-('quick:humanities-ekomuze','quick',10,1),
-('quick:humanities-acik-hava-muzesi','quick',10,1),
-('quick:humanities-doga-tarihi','quick',10,1),
-('quick:humanities-etnografya','quick',10,1),
-('quick:humanities-etkilesimli-sergi','quick',10,1),
-('quick:humanities-numizmatik','quick',10,1),
-('quick:humanities-epigrafi','quick',10,1),
-('quick:humanities-paleontoloji','quick',10,1),
-('quick:humanities-somut-olmayan-miras','quick',10,1),
-('quick:humanities-tempo','quick',10,1),
-('quick:humanities-ritim','quick',10,1),
-('quick:humanities-olcu','quick',10,1),
-('quick:humanities-melodi','quick',10,1),
-('quick:humanities-armoni','quick',10,1),
-('quick:humanities-tini','quick',10,1),
-('quick:humanities-oktav','quick',10,1),
-('quick:humanities-yarim-ses','quick',10,1),
-('quick:humanities-major-dizi','quick',10,1),
-('quick:humanities-pentatonik','quick',10,1),
-('quick:humanities-kromatik-dizi','quick',10,1),
-('quick:humanities-monofoni','quick',10,1),
-('quick:humanities-polifoni','quick',10,1),
-('quick:humanities-homofoni','quick',10,1),
-('quick:humanities-kanon','quick',10,1),
-('quick:humanities-fug','quick',10,1),
-('quick:humanities-senkop','quick',10,1),
-('quick:humanities-staccato','quick',10,1),
-('quick:humanities-legato','quick',10,1),
-('quick:humanities-crescendo','quick',10,1),
-('quick:humanities-diminuendo','quick',10,1),
-('quick:humanities-fermata','quick',10,1),
-('quick:humanities-sus-isareti','quick',10,1),
-('quick:humanities-anahtar','quick',10,1),
-('quick:humanities-transpozisyon','quick',10,1),
-('quick:humanities-tremolo','quick',10,1),
-('quick:humanities-klavsen','quick',10,1),
-('quick:humanities-klarnet-kamis','quick',10,1),
-('quick:humanities-makam','quick',10,1),
-('quick:humanities-usul','quick',10,1),
-('quick:humanities-kat-plani','quick',10,1),
-('quick:humanities-cephe-cizimi','quick',10,1),
-('quick:humanities-mimari-kesit','quick',10,1),
-('quick:humanities-olcek','quick',10,1),
-('quick:humanities-konsol','quick',10,1),
-('quick:humanities-tasiyici-duvar','quick',10,1),
-('quick:humanities-giydirme-cephe','quick',10,1),
-('quick:humanities-kubbe','quick',10,1),
-('quick:humanities-besik-tonoz','quick',10,1),
-('quick:humanities-capraz-tonoz','quick',10,1),
-('quick:humanities-pandantif','quick',10,1),
-('quick:humanities-oculus','quick',10,1),
-('quick:humanities-atrium','quick',10,1),
-('quick:humanities-avlu','quick',10,1),
-('quick:humanities-eyvan','quick',10,1),
-('quick:humanities-revak','quick',10,1),
-('quick:humanities-pilaster','quick',10,1),
-('quick:humanities-sutun-basligi','quick',10,1),
-('quick:humanities-kilit-tasi','quick',10,1),
-('quick:humanities-lento','quick',10,1),
-('quick:humanities-rampa','quick',10,1),
-('quick:humanities-capraz-havalandirma','quick',10,1),
-('quick:humanities-gunes-kirici','quick',10,1),
-('quick:humanities-yesil-cati','quick',10,1),
-('quick:humanities-pasif-gunes','quick',10,1),
-('quick:humanities-yeniden-islevlendirme','quick',10,1),
-('quick:humanities-bauhaus','quick',10,1),
-('quick:humanities-brutalizm','quick',10,1),
-('quick:humanities-moduler-tasarim','quick',10,1),
-('quick:humanities-yerel-mimari','quick',10,1),
-('quick:english-hello','quick',10,1),
-('quick:english-good-morning','quick',10,1),
-('quick:english-good-night','quick',10,1),
-('quick:english-thank-you','quick',10,1),
-('quick:english-please','quick',10,1),
-('quick:english-subject-i','quick',10,1),
-('quick:english-subject-she','quick',10,1),
-('quick:english-subject-they','quick',10,1),
-('quick:english-subject-we','quick',10,1),
-('quick:english-subject-you','quick',10,1),
-('quick:english-be-am','quick',10,1),
-('quick:english-be-is','quick',10,1),
-('quick:english-be-are','quick',10,1),
-('quick:english-be-negative','quick',10,1),
-('quick:english-be-question','quick',10,1),
-('quick:english-possessive-my','quick',10,1),
-('quick:english-possessive-your','quick',10,1),
-('quick:english-possessive-his','quick',10,1),
-('quick:english-possessive-our','quick',10,1),
-('quick:english-possessive-its','quick',10,1),
-('quick:english-article-a','quick',10,1),
-('quick:english-article-an','quick',10,1),
-('quick:english-article-hour','quick',10,1),
-('quick:english-article-the','quick',10,1),
-('quick:english-plural-books','quick',10,1),
-('quick:english-plural-boxes','quick',10,1),
-('quick:english-plural-children','quick',10,1),
-('quick:english-plural-women','quick',10,1),
-('quick:english-quantity-many','quick',10,1),
-('quick:english-quantity-much','quick',10,1),
-('quick:english-simple-drinks','quick',10,1),
-('quick:english-simple-goes','quick',10,1),
-('quick:english-simple-studies','quick',10,1),
-('quick:english-simple-do-question','quick',10,1),
-('quick:english-simple-does-question','quick',10,1),
-('quick:english-simple-dont','quick',10,1),
-('quick:english-simple-doesnt','quick',10,1),
-('quick:english-simple-usually','quick',10,1),
-('quick:english-simple-never','quick',10,1),
-('quick:english-simple-has','quick',10,1),
-('quick:english-continuous-am','quick',10,1),
-('quick:english-continuous-is','quick',10,1),
-('quick:english-continuous-are','quick',10,1),
-('quick:english-continuous-running','quick',10,1),
-('quick:english-continuous-making','quick',10,1),
-('quick:english-continuous-lying','quick',10,1),
-('quick:english-continuous-question','quick',10,1),
-('quick:english-continuous-negative','quick',10,1),
-('quick:english-continuous-now','quick',10,1),
-('quick:english-continuous-habit-contrast','quick',10,1),
-('quick:english-past-walked','quick',10,1),
-('quick:english-past-watched','quick',10,1),
-('quick:english-past-went','quick',10,1),
-('quick:english-past-bought','quick',10,1),
-('quick:english-past-had','quick',10,1),
-('quick:english-past-was','quick',10,1),
-('quick:english-past-were','quick',10,1),
-('quick:english-past-did-question','quick',10,1),
-('quick:english-past-didnt','quick',10,1),
-('quick:english-past-yesterday','quick',10,1),
-('quick:english-future-going-to','quick',10,1),
-('quick:english-future-will-offer','quick',10,1),
-('quick:english-future-will-promise','quick',10,1),
-('quick:english-future-wont','quick',10,1),
-('quick:english-future-will-question','quick',10,1),
-('quick:english-future-arrangement','quick',10,1),
-('quick:english-future-schedule','quick',10,1),
-('quick:english-future-evidence','quick',10,1),
-('quick:english-future-tomorrow','quick',10,1),
-('quick:english-future-time-clause','quick',10,1),
-('quick:english-modal-can','quick',10,1),
-('quick:english-modal-cant','quick',10,1),
-('quick:english-modal-could-past','quick',10,1),
-('quick:english-modal-should','quick',10,1),
-('quick:english-modal-shouldnt','quick',10,1),
-('quick:english-modal-must','quick',10,1),
-('quick:english-modal-mustnt','quick',10,1),
-('quick:english-modal-no-obligation','quick',10,1),
-('quick:english-modal-may','quick',10,1),
-('quick:english-modal-might','quick',10,1),
-('quick:english-preposition-in','quick',10,1),
-('quick:english-preposition-on','quick',10,1),
-('quick:english-preposition-at-place','quick',10,1),
-('quick:english-preposition-under','quick',10,1),
-('quick:english-preposition-between','quick',10,1),
-('quick:english-preposition-next-to','quick',10,1),
-('quick:english-preposition-front','quick',10,1),
-('quick:english-preposition-at-time','quick',10,1),
-('quick:english-preposition-on-day','quick',10,1),
-('quick:english-preposition-in-month','quick',10,1),
-('quick:english-comparative-taller','quick',10,1),
-('quick:english-comparative-bigger','quick',10,1),
-('quick:english-comparative-cheaper','quick',10,1),
-('quick:english-comparative-more-interesting','quick',10,1),
-('quick:english-comparative-better','quick',10,1),
-('quick:english-comparative-worse','quick',10,1),
-('quick:english-comparative-than','quick',10,1),
-('quick:english-superlative-tallest','quick',10,1),
-('quick:english-superlative-most','quick',10,1),
-('quick:english-equal-as','quick',10,1),
-('quick:english-vocab-receipt','quick',10,1),
-('quick:english-vocab-recipe','quick',10,1),
-('quick:english-vocab-borrow','quick',10,1),
-('quick:english-vocab-lend','quick',10,1),
-('quick:english-vocab-appointment','quick',10,1),
-('quick:english-vocab-ingredients','quick',10,1),
-('quick:english-vocab-platform','quick',10,1),
-('quick:english-vocab-luggage','quick',10,1),
-('quick:english-vocab-turn-left','quick',10,1),
-('quick:english-vocab-excuse-me','quick',10,1),
-('quick:english-perfect-have','quick',10,1),
-('quick:english-perfect-has','quick',10,1),
-('quick:english-perfect-since','quick',10,1),
-('quick:english-perfect-for','quick',10,1),
-('quick:english-conditional-first','quick',10,1),
-('quick:english-conditional-zero','quick',10,1),
-('quick:english-link-because','quick',10,1),
-('quick:english-link-although','quick',10,1),
-('quick:english-link-unless','quick',10,1),
-('quick:english-link-who','quick',10,1),
-('quick:v45-music-dotted-note','quick',10,1),
-('quick:v45-music-tie','quick',10,1),
-('quick:v45-music-ledger-line','quick',10,1),
-('quick:v45-music-enharmonic','quick',10,1),
-('quick:v45-music-key-signature','quick',10,1),
-('quick:v45-music-triplet','quick',10,1),
-('quick:v45-music-triad','quick',10,1),
-('quick:v45-music-chord-inversion','quick',10,1),
-('quick:v45-music-relative-minor','quick',10,1),
-('quick:v45-music-half-cadence','quick',10,1),
-('quick:v45-architecture-doric','quick',10,1),
-('quick:v45-architecture-ionic','quick',10,1),
-('quick:v45-architecture-corinthian','quick',10,1),
-('quick:v45-architecture-entablature','quick',10,1),
-('quick:v45-architecture-architrave','quick',10,1),
-('quick:v45-architecture-frieze','quick',10,1),
-('quick:v45-architecture-cornice','quick',10,1),
-('quick:v45-architecture-pediment','quick',10,1),
-('quick:v45-architecture-nave','quick',10,1),
-('quick:v45-architecture-clerestory','quick',10,1),
-('quick:v45-philosophy-premise','quick',10,1),
-('quick:v45-philosophy-conclusion','quick',10,1),
-('quick:v45-philosophy-necessary-condition','quick',10,1),
-('quick:v45-philosophy-sufficient-condition','quick',10,1),
-('quick:v45-philosophy-counterexample','quick',10,1),
-('quick:v45-philosophy-modus-ponens','quick',10,1),
-('quick:v45-philosophy-modus-tollens','quick',10,1),
-('quick:v45-philosophy-affirming-consequent','quick',10,1),
-('quick:v45-philosophy-denying-antecedent','quick',10,1),
-('quick:v45-philosophy-abduction','quick',10,1),
-('quick:v45-museum-accessioning','quick',10,1),
-('quick:v45-museum-deaccessioning','quick',10,1),
-('quick:v45-museum-dissociation','quick',10,1),
-('quick:v45-museum-handling-base','quick',10,1),
-('quick:v45-museum-location-update','quick',10,1),
-('quick:v45-museum-padded-cart','quick',10,1),
-('quick:v45-museum-metal-fingerprints','quick',10,1),
-('quick:v45-museum-silica-gel','quick',10,1),
-('quick:v45-museum-wood-offgassing','quick',10,1),
-('quick:v45-museum-emergency-plan','quick',10,1),
-('quick:v45-art-frottage','quick',10,1),
-('quick:v45-art-grattage','quick',10,1),
-('quick:v45-art-decalcomania','quick',10,1),
-('quick:v45-art-photomontage','quick',10,1),
-('quick:v45-art-readymade','quick',10,1),
-('quick:v45-art-kinetic','quick',10,1),
-('quick:v45-art-mobile','quick',10,1),
-('quick:v45-art-land','quick',10,1),
-('quick:v45-art-site-specific','quick',10,1),
-('quick:v45-art-performance','quick',10,1),
-('quick:v45-literature-enjambment','quick',10,1),
-('quick:v45-literature-caesura','quick',10,1),
-('quick:v45-literature-refrain','quick',10,1),
-('quick:v45-literature-end-stopped','quick',10,1),
-('quick:v45-literature-couplet','quick',10,1),
-('quick:v45-literature-tercet','quick',10,1),
-('quick:v45-literature-blank-verse','quick',10,1),
-('quick:v45-literature-ekphrasis','quick',10,1),
-('quick:v45-literature-elegy','quick',10,1),
-('quick:v45-literature-dramatic-monologue','quick',10,1),
-('quick:v45-english-message-dont','quick',10,1),
-('quick:v45-english-message-were','quick',10,1),
-('quick:v45-english-message-its','quick',10,1),
-('quick:v45-english-possessive-its','quick',10,1),
-('quick:v45-english-invitation-writing','quick',10,1),
-('quick:v45-english-has-in-context','quick',10,1),
-('quick:v45-english-would-in-context','quick',10,1),
-('quick:v45-english-had-in-context','quick',10,1),
-('quick:v45-english-contrast-writing','quick',10,1),
-('quick:v45-english-purpose-reading','quick',10,1)
-on conflict(test_id) do nothing;
-insert into lessogro_private.account_lessons(lesson_id,test_id,course,unit_id,unit_title,title,ordinal,fact_keys) values
-('tarih-sources-legacy-10010','lesson:tarih-sources-legacy-10010','Tarih','tarih-sources','Tarih araştırması ve ilk uygarlıklar','Tarih araştırması ve ilk uygarlıklar · Temel bilgiler',1,'["legacy-10010","legacy-10021","legacy-10036","legacy-10049","legacy-10066"]'::jsonb),
-('tarih-sources-social-kronoloji','lesson:tarih-sources-social-kronoloji','Tarih','tarih-sources','Tarih araştırması ve ilk uygarlıklar','Olayları sıraya koymak ve Kazıyla gelen bilgi',2,'["social-kronoloji","social-arkeoloji","social-birincil-kaynak","social-sozlu-tarih","social-paleografi"]'::jsonb),
-('tarih-sources-social-tarih-kaynak-elestirisi','lesson:tarih-sources-social-tarih-kaynak-elestirisi','Tarih','tarih-sources','Tarih araştırması ve ilk uygarlıklar','Belgeyi sorgulamak ve Toprağın zaman katmanları',3,'["social-tarih-kaynak-elestirisi","social-arkeolojik-katman","social-neolitik-tarim","social-hattusa","social-rosetta"]'::jsonb),
-('tarih-sources-social-fenike-alfabesi','lesson:tarih-sources-social-fenike-alfabesi','Tarih','tarih-sources','Tarih araştırması ve ilk uygarlıklar','Akdeniz''de alfabe ve Antik kent devleti',4,'["social-fenike-alfabesi","social-polis","social-roma-yollari","social-roma-su-kemeri","social-roma-senatosu","social-olimpia","social-iskenderiye-kutuphanesi","social-ipek-yolu","social-takvim-kaynak"]'::jsonb),
-('tarih-ottoman-legacy-10000','lesson:tarih-ottoman-legacy-10000','Tarih','tarih-ottoman','Osmanlı ve tarihî kurumlar','Osmanlı ve tarihî kurumlar · Temel bilgiler',5,'["legacy-10000","legacy-10069","legacy-10070","legacy-10073","legacy-10075"]'::jsonb),
-('tarih-ottoman-social-tahrir-defteri','lesson:tarih-ottoman-social-tahrir-defteri','Tarih','tarih-ottoman','Osmanlı ve tarihî kurumlar','Osmanlı''nın vergi kayıtları ve Osmanlı''nın resmî tarihçisi',6,'["social-tahrir-defteri","social-vakanuvis","social-kervansaray","social-medrese","social-timar"]'::jsonb),
-('tarih-ottoman-social-vakif','lesson:tarih-ottoman-social-vakif','Tarih','tarih-ottoman','Osmanlı ve tarihî kurumlar','Süreklilik kazanan hayır ve Esnafın meslek örgütü',7,'["social-vakif","social-lonca","social-narh","social-tanzimat","social-kanuniesasi"]'::jsonb),
-('tarih-modern-legacy-10030','lesson:tarih-modern-legacy-10030','Tarih','tarih-modern','Değişen dünya ve Cumhuriyet','Değişen dünya ve Cumhuriyet · Temel bilgiler',8,'["legacy-10030","legacy-10042","legacy-10071","legacy-10072","legacy-10074"]'::jsonb),
-('tarih-modern-social-tbmm-acilisi','lesson:tarih-modern-social-tbmm-acilisi','Tarih','tarih-modern','Değişen dünya ve Cumhuriyet','Ankara''da meclisin açılışı ve Millî iradenin vurgusu',9,'["social-tbmm-acilisi","social-amasya-genelgesi","social-sivas-kongresi","social-mudanya","social-tevhid"]'::jsonb),
-('tarih-modern-social-harf-devrimi','lesson:tarih-modern-social-harf-devrimi','Tarih','tarih-modern','Değişen dünya ve Cumhuriyet','Yeni Türk alfabesi ve Makineleşen üretim',10,'["social-harf-devrimi","social-sanayi-devrimi","social-feodalite","social-reform","social-gutenberg","social-diplomasi"]'::jsonb),
-('cografya-maps-legacy-10001','lesson:cografya-maps-legacy-10001','Coğrafya','cografya-maps','Harita, konum ve yeryüzü','Haritada eş yükselti',1,'["legacy-10001","legacy-10076","legacy-10079","legacy-10080","social-izohips"]'::jsonb),
-('cografya-maps-social-harita-lejanti','lesson:cografya-maps-social-harita-lejanti','Coğrafya','cografya-maps','Harita, konum ve yeryüzü','Harita simgelerinin anahtarı ve Kutupları birleştiren çizgiler',2,'["social-harita-lejanti","social-meridyen","social-yerel-saat","social-enlem","social-projeksiyon"]'::jsonb),
-('cografya-maps-social-levha-tektonigi','lesson:cografya-maps-social-levha-tektonigi','Coğrafya','cografya-maps','Harita, konum ve yeryüzü','Hareketli yerkabuğu ve Depremin yüzeydeki noktası',3,'["social-levha-tektonigi","social-deprem-episantiri","social-fiziksel-ayrisma","social-erozyon","social-karst"]'::jsonb),
-('cografya-maps-social-dolin','lesson:cografya-maps-social-dolin','Coğrafya','cografya-maps','Harita, konum ve yeryüzü','Karstik çukur ve Mağara tavanından sarkan yapı',4,'["social-dolin","social-sarkit","social-buzul-vadisi","social-moren","social-kumul"]'::jsonb),
-('cografya-water-legacy-10011','lesson:cografya-water-legacy-10011','Coğrafya','cografya-water','Su, deniz ve havzalar','Su, deniz ve havzalar · Temel bilgiler',5,'["legacy-10011","legacy-10025","legacy-10034","legacy-10050","legacy-10077"]'::jsonb),
-('cografya-water-legacy-10078','lesson:cografya-water-legacy-10078','Coğrafya','cografya-water','Su, deniz ve havzalar','Akarsu ağzında birikme ve Akarsuyun kıvrımları',6,'["legacy-10078","legacy-10081","social-delta","social-menderes","social-su-bolumu"]'::jsonb),
-('cografya-water-social-akifer','lesson:cografya-water-social-akifer','Coğrafya','cografya-water','Su, deniz ve havzalar','Yeraltında su depolayan katman ve Denizde taşınan ısı',7,'["social-akifer","social-okyanus-akintisi","social-kita-sahanligi","social-deniz-tuzlulugu","social-kapali-havza"]'::jsonb),
-('cografya-climate-legacy-10045','lesson:cografya-climate-legacy-10045','Coğrafya','cografya-climate','İklim, canlı çevre ve nüfus','Dağ yamacında yağış ve Dağın kuru tarafı',8,'["legacy-10045","social-orografik-yagis","social-yagis-golgesi","social-muson","social-deniz-meltemi"]'::jsonb),
-('cografya-climate-social-fon','lesson:cografya-climate-social-fon','Coğrafya','cografya-climate','İklim, canlı çevre ve nüfus','Yamaçtan inen sıcak hava ve Hava olaylarının katmanı',9,'["social-fon","social-troposfer","social-hava-iklim","social-bagil-nem","social-ciy-noktasi"]'::jsonb),
-('cografya-climate-social-mangrov','lesson:cografya-climate-social-mangrov','Coğrafya','cografya-climate','İklim, canlı çevre ve nüfus','Tropik kıyının ağaçları ve Ağaçsız soğuk bölge',10,'["social-mangrov","social-tundra","social-savan","social-akdeniz-iklimi","social-nufus-yogunlugu","social-goc-etkenleri","social-kentlesme"]'::jsonb),
-('vatandaslik-state-legacy-10002','lesson:vatandaslik-state-legacy-10002','Vatandaşlık','vatandaslik-state','Anayasa, devlet ve hukuk','Egemenliğin kaynağı',1,'["legacy-10002","legacy-10082","legacy-10083","legacy-10085","social-egemenlik"]'::jsonb),
-('vatandaslik-state-social-yasama','lesson:vatandaslik-state-social-yasama','Vatandaşlık','vatandaslik-state','Anayasa, devlet ve hukuk','Yasama yetkisi ve Yargının temel niteliği',2,'["social-yasama","social-bagimsiz-yargi","social-anayasa-ustunlugu","social-kanun-onunde-esitlik","social-adil-yargilanma"]'::jsonb),
-('vatandaslik-state-social-masumiyet','lesson:vatandaslik-state-social-masumiyet','Vatandaşlık','vatandaslik-state','Anayasa, devlet ve hukuk','Masumiyet karinesi ve Suçta kanunilik',3,'["social-masumiyet","social-ceza-kanunilik","social-ceza-sahsilik","social-kanuni-hakim","social-kuvvetler-ayriligi","social-hukuk-devleti"]'::jsonb),
-('vatandaslik-participation-legacy-10062','lesson:vatandaslik-participation-legacy-10062','Vatandaşlık','vatandaslik-participation','Demokrasi ve katılım','Halkın yönetime etkisi ve Seçilen temsilciler',4,'["legacy-10062","legacy-10084","legacy-10086","social-demokrasi","social-temsili-demokrasi"]'::jsonb),
-('vatandaslik-participation-social-dogrudan-demokrasi','lesson:vatandaslik-participation-social-dogrudan-demokrasi','Vatandaşlık','vatandaslik-participation','Demokrasi ve katılım','Karara doğrudan katılım ve Bir konu için halkoylaması',5,'["social-dogrudan-demokrasi","social-referandum","social-gizli-oy","social-esit-oy","social-cogulculuk","social-azinlik-haklari","social-sivil-katilim","social-sivil-toplum","social-kamusal-muzakere"]'::jsonb),
-('vatandaslik-rights-social-insan-haklari-evrensel','lesson:vatandaslik-rights-social-insan-haklari-evrensel','Vatandaşlık','vatandaslik-rights','Haklar ve kamusal sorumluluk','Hakların evrenselliği ve İnsan onuru',6,'["social-insan-haklari-evrensel","social-insan-onuru","social-haklar-bolunmez","social-ayrimcilik","social-ozgurluk-sorumluluk"]'::jsonb),
-('vatandaslik-rights-social-hosgoru','lesson:vatandaslik-rights-social-hosgoru','Vatandaşlık','vatandaslik-rights','Haklar ve kamusal sorumluluk','Farklılığa saygı ve Düşünceyi ifade etmek',7,'["social-hosgoru","social-ifade-ozgurlugu","social-bariscil-toplanma","social-hesap-verebilirlik","social-seffaflik"]'::jsonb),
-('vatandaslik-rights-social-kamu-yarari','lesson:vatandaslik-rights-social-kamu-yarari','Vatandaşlık','vatandaslik-rights','Haklar ve kamusal sorumluluk','Toplumun ortak yararı ve Yakındaki ortak hizmetler',8,'["social-kamu-yarari","social-yerel-yonetim","social-kamu-butcesi","social-vergi-kamu","social-dilekce","social-arabuluculuk","social-erisilebilirlik"]'::jsonb),
-('muzecilik-collections-legacy-10039','lesson:muzecilik-collections-legacy-10039','Müzecilik','muzecilik-collections','Koleksiyon, kayıt ve koruma','Provenans',1,'["legacy-10039","legacy-10089","legacy-10090","legacy-10091","humanities-provenans"]'::jsonb),
-('muzecilik-collections-humanities-koleksiyon-deposu','lesson:muzecilik-collections-humanities-koleksiyon-deposu','Müzecilik','muzecilik-collections','Koleksiyon, kayıt ve koruma','Koleksiyon deposu ve Eser ödüncü',2,'["humanities-koleksiyon-deposu","humanities-eser-odunc","humanities-durum-raporu","humanities-dijitallestirme","humanities-in-situ"]'::jsonb),
-('muzecilik-collections-humanities-metadata','lesson:muzecilik-collections-humanities-metadata','Müzecilik','muzecilik-collections','Koleksiyon, kayıt ve koruma','Üstveri ve UV filtresi',3,'["humanities-metadata","humanities-uv-filtre","humanities-isik-dozu","humanities-zararli-izleme","humanities-eser-destegi"]'::jsonb),
-('muzecilik-display-humanities-kurator','lesson:muzecilik-display-humanities-kurator','Müzecilik','muzecilik-display','Sergileme ve ziyaretçi deneyimi','Küratör ve Müzeografi',4,'["humanities-kurator","humanities-muzeografi","humanities-gecici-sergi","humanities-replika","humanities-diorama","humanities-dokunsal-kopya","humanities-sesli-betimleme","humanities-eser-etiketi","humanities-etkilesimli-sergi"]'::jsonb),
-('muzecilik-heritage-legacy-10003','lesson:muzecilik-heritage-legacy-10003','Müzecilik','muzecilik-heritage','Müzeler ve kültürel miras','Müzeoloji',5,'["legacy-10003","legacy-10063","legacy-10087","legacy-10088","humanities-muzeoloji"]'::jsonb),
-('muzecilik-heritage-humanities-arkeolojik-baglam','lesson:muzecilik-heritage-humanities-arkeolojik-baglam','Müzecilik','muzecilik-heritage','Müzeler ve kültürel miras','Arkeolojik bağlam ve Ekomüze',6,'["humanities-arkeolojik-baglam","humanities-ekomuze","humanities-acik-hava-muzesi","humanities-doga-tarihi","humanities-etnografya","humanities-numizmatik","humanities-epigrafi","humanities-paleontoloji","humanities-somut-olmayan-miras"]'::jsonb),
-('muzecilik-v45-museum-care-v45-museum-accessioning','lesson:muzecilik-v45-museum-care-v45-museum-accessioning','Müzecilik','muzecilik-v45-museum-care','Koleksiyon bakımı ve kayıt','Kayıt ve taşıma kararları',7,'["v45-museum-accessioning","v45-museum-deaccessioning","v45-museum-dissociation","v45-museum-handling-base","v45-museum-location-update"]'::jsonb),
-('muzecilik-v45-museum-care-v45-museum-padded-cart','lesson:muzecilik-v45-museum-care-v45-museum-padded-cart','Müzecilik','muzecilik-v45-museum-care','Koleksiyon bakımı ve kayıt','Malzemeye göre koruma',8,'["v45-museum-padded-cart","v45-museum-metal-fingerprints","v45-museum-silica-gel","v45-museum-wood-offgassing","v45-museum-emergency-plan"]'::jsonb),
-('edebiyat-poetry-legacy-10092','lesson:edebiyat-poetry-legacy-10092','Edebiyat','edebiyat-poetry','Şiir biçimleri ve ses','Epik şiir ve Lirik şiir',1,'["legacy-10092","legacy-10093","humanities-epik-siir","humanities-lirik-siir","humanities-pastoral-siir"]'::jsonb),
-('edebiyat-poetry-humanities-didaktik-siir','lesson:edebiyat-poetry-humanities-didaktik-siir','Edebiyat','edebiyat-poetry','Şiir biçimleri ve ses','Didaktik şiir ve Satirik şiir',2,'["humanities-didaktik-siir","humanities-satirik-siir","humanities-sone-bicimi","humanities-haiku-gelenegi","humanities-akrostis","humanities-aliterasyon","humanities-asonans","humanities-serbest-nazim"]'::jsonb),
-('edebiyat-narrative-humanities-alegori','lesson:edebiyat-narrative-humanities-alegori','Edebiyat','edebiyat-narrative','Anlatım ve söz sanatları','Alegori ve İroni',3,'["humanities-alegori","humanities-ironi","humanities-tesbih","humanities-teshis","humanities-mubalaga"]'::jsonb),
-('edebiyat-narrative-humanities-bilinc-akisi','lesson:edebiyat-narrative-humanities-bilinc-akisi','Edebiyat','edebiyat-narrative','Anlatım ve söz sanatları','Bilinç akışı ve İç monolog',4,'["humanities-bilinc-akisi","humanities-ic-monolog","humanities-hakim-anlatici","humanities-kahraman-anlatici","humanities-cerceve-hikaye","humanities-geriye-donus","humanities-onceden-sezdirme"]'::jsonb),
-('edebiyat-genres-legacy-10004','lesson:edebiyat-genres-legacy-10004','Edebiyat','edebiyat-genres','Türler, eserler ve yazarlar','Türler, eserler ve yazarlar · Temel bilgiler',5,'["legacy-10004","legacy-10017","legacy-10027","legacy-10037","legacy-10046"]'::jsonb),
-('edebiyat-genres-legacy-10057','lesson:edebiyat-genres-legacy-10057','Edebiyat','edebiyat-genres','Türler, eserler ve yazarlar','Türler, eserler ve yazarlar · Temel bilgiler',6,'["legacy-10057","legacy-10094","legacy-10095","legacy-10096","legacy-10097"]'::jsonb),
-('edebiyat-genres-humanities-fabl','lesson:edebiyat-genres-humanities-fabl','Edebiyat','edebiyat-genres','Türler, eserler ve yazarlar','Fabl ve Anı',7,'["humanities-fabl","humanities-ani-turu","humanities-biyografi","humanities-gezi-yazisi","humanities-gunluk-turu","humanities-deneme-turu","humanities-tragedya"]'::jsonb),
-('edebiyat-v45-literature-reading-v45-literature-enjambment','lesson:edebiyat-v45-literature-reading-v45-literature-enjambment','Edebiyat','edebiyat-v45-literature-reading','Şiirde biçim ve okuma','Dizenin akışını oku',8,'["v45-literature-enjambment","v45-literature-caesura","v45-literature-refrain","v45-literature-end-stopped","v45-literature-couplet"]'::jsonb),
-('edebiyat-v45-literature-reading-v45-literature-tercet','lesson:edebiyat-v45-literature-reading-v45-literature-tercet','Edebiyat','edebiyat-v45-literature-reading','Şiirde biçim ve okuma','Biçimi ve konuşmacıyı yorumla',9,'["v45-literature-tercet","v45-literature-blank-verse","v45-literature-ekphrasis","v45-literature-elegy","v45-literature-dramatic-monologue"]'::jsonb),
-('psikoloji-memory-legacy-10018','lesson:psikoloji-memory-legacy-10018','Psikoloji','psikoloji-memory','Bellek, dikkat ve biliş','Bellek, dikkat ve biliş · Temel bilgiler',1,'["legacy-10018","legacy-10029","legacy-10035","legacy-10047","legacy-10056"]'::jsonb),
-('psikoloji-memory-legacy-10102','lesson:psikoloji-memory-legacy-10102','Psikoloji','psikoloji-memory','Bellek, dikkat ve biliş','Çalışma belleği ve Episodik bellek',2,'["legacy-10102","humanities-calisma-bellegi","humanities-episodik-bellek","humanities-anlamsal-bellek","humanities-islemsel-bellek"]'::jsonb),
-('psikoloji-memory-humanities-geri-getirme','lesson:psikoloji-memory-humanities-geri-getirme','Psikoloji','psikoloji-memory','Bellek, dikkat ve biliş','Geri getirme alıştırması ve Gruplama',3,'["humanities-geri-getirme","humanities-gruplama","humanities-proaktif-girisim","humanities-secici-dikkat","humanities-bolunmus-dikkat"]'::jsonb),
-('psikoloji-memory-humanities-degisim-korlugu','lesson:psikoloji-memory-humanities-degisim-korlugu','Psikoloji','psikoloji-memory','Bellek, dikkat ve biliş','Değişim körlüğü ve Üstbiliş',4,'["humanities-degisim-korlugu","humanities-ustbilis","humanities-bilissel-yuk","humanities-dogrulama-yanliligi","humanities-erisilebilirlik","humanities-capalama"]'::jsonb),
-('psikoloji-learning-legacy-10005','lesson:psikoloji-learning-legacy-10005','Psikoloji','psikoloji-learning','Öğrenme ve güdülenme','Öğrenme ve güdülenme · Temel bilgiler',5,'["legacy-10005","legacy-10068","legacy-10098","legacy-10099","legacy-10100"]'::jsonb),
-('psikoloji-learning-legacy-10101','lesson:psikoloji-learning-legacy-10101','Psikoloji','psikoloji-learning','Öğrenme ve güdülenme','Habituasyon ve Olumlu pekiştirme',6,'["legacy-10101","humanities-habituasyon","humanities-olumlu-pekistirme","humanities-olumsuz-pekistirme","humanities-sonme","humanities-gozlemsel-ogrenme","humanities-oz-yeterlik","humanities-icsel-gudulenme"]'::jsonb),
-('psikoloji-research-legacy-10103','lesson:psikoloji-research-legacy-10103','Psikoloji','psikoloji-research','Psikolojik araştırma ve ölçme','Korelasyon ve Rastgele atama',7,'["legacy-10103","humanities-korelasyon","humanities-rastgele-atama","humanities-kontrol-grubu","humanities-guvenirlik","humanities-gecerlik","humanities-operasyonel-tanim","humanities-bilgilendirilmis-onam","humanities-bagimsiz-degisken"]'::jsonb),
-('astronomi-solar-legacy-10015','lesson:astronomi-solar-legacy-10015','Astronomi','astronomi-solar','Güneş Sistemi ve yörüngeler','Güneş Sistemi ve yörüngeler · Temel bilgiler',1,'["legacy-10015","legacy-10048","legacy-10055","legacy-10104","legacy-10106"]'::jsonb),
-('astronomi-solar-legacy-10108','lesson:astronomi-solar-legacy-10108','Astronomi','astronomi-solar','Güneş Sistemi ve yörüngeler','Ay''ın evreleri ve Güneş tutulması',2,'["legacy-10108","science-astronomi-ay-evreleri","science-astronomi-gunes-tutulmasi","science-astronomi-ay-tutulmasi","science-astronomi-kutlecekim-kilidi"]'::jsonb),
-('astronomi-solar-science-astronomi-gelgit','lesson:astronomi-solar-science-astronomi-gelgit','Astronomi','astronomi-solar','Güneş Sistemi ve yörüngeler','Gelgitin kaynağı ve Kuyruklu yıldız kuyruğu',3,'["science-astronomi-gelgit","science-astronomi-kuyrukluyildiz","science-astronomi-asteroit-kusagi","science-astronomi-kuiper-kusagi","science-astronomi-oort-bulutu"]'::jsonb),
-('astronomi-solar-science-astronomi-ceres','lesson:astronomi-solar-science-astronomi-ceres','Astronomi','astronomi-solar','Güneş Sistemi ve yörüngeler','Ceres ve Ganymede',4,'["science-astronomi-ceres","science-astronomi-ganymede","science-astronomi-titan-atmosfer","science-astronomi-europa-okyanusu","science-astronomi-io-volkanlari","science-astronomi-efemeris-ekliptik","science-astronomi-kepler-ellips","science-astronomi-kepler-alan","science-astronomi-yorungede-serbest-dusus"]'::jsonb),
-('astronomi-stars-legacy-10006','lesson:astronomi-stars-legacy-10006','Astronomi','astronomi-stars','Yıldızlar ve evren','Kozmolojik kırmızıya kayma',5,'["legacy-10006","legacy-10026","legacy-10105","legacy-10107","science-astronomi-kozmolojik-kirmizi"]'::jsonb),
-('astronomi-stars-science-astronomi-yildiz-spektrum','lesson:astronomi-stars-science-astronomi-yildiz-spektrum','Astronomi','astronomi-stars','Yıldızlar ve evren','Yıldız tayfı ve Yıldız rengi ve sıcaklık',6,'["science-astronomi-yildiz-spektrum","science-astronomi-yildiz-renkleri","science-astronomi-gunes-fuzyon","science-astronomi-beyaz-cuce","science-astronomi-notron-yildizi"]'::jsonb),
-('astronomi-stars-science-astronomi-pulsar','lesson:astronomi-stars-science-astronomi-pulsar','Astronomi','astronomi-stars','Yıldızlar ve evren','Pulsar ve Süpernova',7,'["science-astronomi-pulsar","science-astronomi-supernova","science-astronomi-bulutsu","science-astronomi-cift-yildiz","science-astronomi-kozmik-mikrodalga"]'::jsonb),
-('astronomi-observations-legacy-10031','lesson:astronomi-observations-legacy-10031','Astronomi','astronomi-observations','Uzaklıklar ve gökbilim gözlemleri','Astronomik birim ve Işık yılı',8,'["legacy-10031","science-astronomi-astronomik-birim","science-astronomi-isik-yili","science-astronomi-yildiz-paralaksi","science-astronomi-otegezegen-gecis","science-astronomi-radyo-teleskop","science-astronomi-uyarlamali-optik"]'::jsonb),
-('biyoloji-cells-legacy-10014','lesson:biyoloji-cells-legacy-10014','Biyoloji','biyoloji-cells','Hücre ve yaşamsal süreçler','Hücre ve yaşamsal süreçler · Temel bilgiler',1,'["legacy-10014","legacy-10024","legacy-10032","legacy-10054","legacy-10110"]'::jsonb),
-('biyoloji-cells-science-biyoloji-ribozom','lesson:biyoloji-cells-science-biyoloji-ribozom','Biyoloji','biyoloji-cells','Hücre ve yaşamsal süreçler','Ribozomun görevi ve Lizozom',2,'["science-biyoloji-ribozom","science-biyoloji-lizozom","science-biyoloji-golgi","science-biyoloji-granullu-er","science-biyoloji-bitki-duvari"]'::jsonb),
-('biyoloji-cells-science-biyoloji-fosfolipit-zar','lesson:biyoloji-cells-science-biyoloji-fosfolipit-zar','Biyoloji','biyoloji-cells','Hücre ve yaşamsal süreçler','Hücre zarı ve Prokaryot hücre',3,'["science-biyoloji-fosfolipit-zar","science-biyoloji-prokaryot","science-biyoloji-osmoz","science-biyoloji-aktif-tasima","science-biyoloji-enzim","science-biyoloji-denaturasyon","science-biyoloji-homeostazi","science-biyoloji-knidosit"]'::jsonb),
-('biyoloji-genetics-legacy-10007','lesson:biyoloji-genetics-legacy-10007','Biyoloji','biyoloji-genetics','Kalıtım ve hücre bölünmesi','Kalıtım ve hücre bölünmesi · Temel bilgiler',4,'["legacy-10007","legacy-10043","legacy-10067","legacy-10111","legacy-10113"]'::jsonb),
-('biyoloji-genetics-legacy-10114','lesson:biyoloji-genetics-legacy-10114','Biyoloji','biyoloji-genetics','Kalıtım ve hücre bölünmesi','Mitoz ve Mayoz',5,'["legacy-10114","science-biyoloji-mitoz","science-biyoloji-mayoz","science-biyoloji-krossing-over","science-biyoloji-alel","science-biyoloji-kodon","science-biyoloji-transkripsiyon"]'::jsonb),
-('biyoloji-living-legacy-10109','lesson:biyoloji-living-legacy-10109','Biyoloji','biyoloji-living','Canlılar, bitkiler ve ekosistem','Mutualizm ve Ayrıştırıcılar',6,'["legacy-10109","legacy-10112","science-biyoloji-mutualizm","science-biyoloji-ayristiricilar","science-biyoloji-ureticiler"]'::jsonb),
-('biyoloji-living-science-biyoloji-enerji-akisi','lesson:biyoloji-living-science-biyoloji-enerji-akisi','Biyoloji','biyoloji-living','Canlılar, bitkiler ve ekosistem','Ekosistemde enerji akışı ve Biyoçeşitlilik',7,'["science-biyoloji-enerji-akisi","science-biyoloji-biyocesitlilik","science-biyoloji-virus-konak","science-biyoloji-bakteri-bolunme","science-biyoloji-mantar-kitin"]'::jsonb),
-('biyoloji-living-science-biyoloji-liken','lesson:biyoloji-living-science-biyoloji-liken','Biyoloji','biyoloji-living','Canlılar, bitkiler ve ekosistem','Liken ve Ksilem',8,'["science-biyoloji-liken","science-biyoloji-ksilem","science-biyoloji-floem","science-biyoloji-stoma","science-biyoloji-oksin-isik","science-biyoloji-tozlasma","science-biyoloji-kurbaga-baskalasim","science-biyoloji-eklembacakli"]'::jsonb),
-('sanat-materials-humanities-fresk','lesson:sanat-materials-humanities-fresk','Sanat','sanat-materials','Teknikler, malzemeler ve yüzey','Fresk ve Mozaik',1,'["humanities-fresk","humanities-mozaik","humanities-vitray","humanities-suluboya","humanities-tempera"]'::jsonb),
-('sanat-materials-humanities-lazur','lesson:sanat-materials-humanities-lazur','Sanat','sanat-materials','Teknikler, malzemeler ve yüzey','Lazur katmanı ve Impasto',2,'["humanities-lazur","humanities-impasto","humanities-kolaj","humanities-asamblaj","humanities-rolyef"]'::jsonb),
-('sanat-materials-humanities-kuru-kazima','lesson:sanat-materials-humanities-kuru-kazima','Sanat','sanat-materials','Teknikler, malzemeler ve yüzey','Kuru kazıma ve Asitli oyma',3,'["humanities-kuru-kazima","humanities-asitli-oyma","humanities-ahsap-baski","humanities-litografi","humanities-serigrafi","humanities-kaligrafi","humanities-ebru"]'::jsonb),
-('sanat-visual-humanities-negatif-alan','lesson:sanat-visual-humanities-negatif-alan','Sanat','sanat-visual','Kompozisyon, ışık ve renk','Negatif alan ve Çizgisel perspektif',4,'["humanities-negatif-alan","humanities-lineer-perspektif","humanities-atmosferik-perspektif","humanities-chiaroscuro","humanities-sfumato"]'::jsonb),
-('sanat-visual-humanities-pointilizm','lesson:sanat-visual-humanities-pointilizm','Sanat','sanat-visual','Kompozisyon, ışık ve renk','Pointilizm ve Tamamlayıcı renkler',5,'["humanities-pointilizm","humanities-tamamlayici-renk","humanities-doygunluk","humanities-natürmort","humanities-peyzaj","humanities-otoportre","humanities-kontrapposto"]'::jsonb),
-('sanat-history-legacy-10008','lesson:sanat-history-legacy-10008','Sanat','sanat-history','Sanat akımları ve eserler','Sanat akımları ve eserler · Temel bilgiler',6,'["legacy-10008","legacy-10028","legacy-10044","legacy-10058","legacy-10115"]'::jsonb),
-('sanat-history-legacy-10116','lesson:sanat-history-legacy-10116','Sanat','sanat-history','Sanat akımları ve eserler','Enstalasyon',7,'["legacy-10116","legacy-10117","legacy-10118","legacy-10119","humanities-enstalasyon"]'::jsonb),
-('sanat-v45-art-practices-v45-art-frottage','lesson:sanat-v45-art-practices-v45-art-frottage','Sanat','sanat-v45-art-practices','Yüzeyden mekâna sanat uygulamaları','Yüzeyle görüntü üret',8,'["v45-art-frottage","v45-art-grattage","v45-art-decalcomania","v45-art-photomontage","v45-art-readymade"]'::jsonb),
-('sanat-v45-art-practices-v45-art-kinetic','lesson:sanat-v45-art-practices-v45-art-kinetic','Sanat','sanat-v45-art-practices','Yüzeyden mekâna sanat uygulamaları','Hareketi ve mekânı yorumla',9,'["v45-art-kinetic","v45-art-mobile","v45-art-land","v45-art-site-specific","v45-art-performance"]'::jsonb),
-('felsefe-argument-humanities-mantik','lesson:felsefe-argument-humanities-mantik','Felsefe','felsefe-argument','Mantık ve akıl yürütme','Mantık ve Tümdengelim',1,'["humanities-mantik","humanities-tumdengelim","humanities-tumevarim","humanities-gecerli-arguman","humanities-saglam-arguman"]'::jsonb),
-('felsefe-argument-humanities-ad-hominem','lesson:felsefe-argument-humanities-ad-hominem','Felsefe','felsefe-argument','Mantık ve akıl yürütme','Kişiye saldırı ve Saman adam',2,'["humanities-ad-hominem","humanities-saman-adam","humanities-yanlis-ikilem","humanities-dairesel-akil-yurutme","humanities-kanit-yuku","humanities-ockham"]'::jsonb),
-('felsefe-knowledge-legacy-10009','lesson:felsefe-knowledge-legacy-10009','Felsefe','felsefe-knowledge','Bilgi, varlık ve felsefî düşünce','Bilgi, varlık ve felsefî düşünce · Temel bilgiler',3,'["legacy-10009","legacy-10023","legacy-10059","legacy-10120","legacy-10121"]'::jsonb),
-('felsefe-knowledge-legacy-10122','lesson:felsefe-knowledge-legacy-10122','Felsefe','felsefe-knowledge','Bilgi, varlık ve felsefî düşünce','Epistemoloji ve Ontoloji',4,'["legacy-10122","legacy-10123","legacy-10124","humanities-epistemoloji","humanities-ontoloji"]'::jsonb),
-('felsefe-knowledge-humanities-empirizm','lesson:felsefe-knowledge-humanities-empirizm','Felsefe','felsefe-knowledge','Bilgi, varlık ve felsefî düşünce','Empirizm ve Rasyonalizm',5,'["humanities-empirizm","humanities-rasyonalizm","humanities-suphecilik","humanities-pragmatizm","humanities-determinizm"]'::jsonb),
-('felsefe-knowledge-humanities-ozgur-irade','lesson:felsefe-knowledge-humanities-ozgur-irade','Felsefe','felsefe-knowledge','Bilgi, varlık ve felsefî düşünce','Özgür irade ve Dualizm',6,'["humanities-ozgur-irade","humanities-dualizm","humanities-monizm","humanities-fenomenoloji","humanities-varolusculuk","humanities-dusunce-deneyi"]'::jsonb),
-('felsefe-ethics-humanities-etik','lesson:felsefe-ethics-humanities-etik','Felsefe','felsefe-ethics','Etik ve değerler','Etik ve Estetik',7,'["humanities-etik","humanities-estetik","humanities-faydacilik","humanities-odev-etigi","humanities-erdem-etigi","humanities-kategorik-buyruk"]'::jsonb),
-('felsefe-v45-philosophy-arguments-v45-philosophy-premise','lesson:felsefe-v45-philosophy-arguments-v45-philosophy-premise','Felsefe','felsefe-v45-philosophy-arguments','Argümanlar ve koşullar','Gerekçeleri ve koşulları ayır',8,'["v45-philosophy-premise","v45-philosophy-conclusion","v45-philosophy-necessary-condition","v45-philosophy-sufficient-condition","v45-philosophy-counterexample"]'::jsonb),
-('felsefe-v45-philosophy-arguments-v45-philosophy-modus-ponens','lesson:felsefe-v45-philosophy-arguments-v45-philosophy-modus-ponens','Felsefe','felsefe-v45-philosophy-arguments','Argümanlar ve koşullar','Çıkarım biçimlerini değerlendir',9,'["v45-philosophy-modus-ponens","v45-philosophy-modus-tollens","v45-philosophy-affirming-consequent","v45-philosophy-denying-antecedent","v45-philosophy-abduction"]'::jsonb),
-('fizik-mechanics-legacy-10125','lesson:fizik-mechanics-legacy-10125','Fizik','fizik-mechanics','Hareket, kuvvet ve enerji','Newton''un ikinci yasası ve Vektörel büyüklük',1,'["legacy-10125","legacy-10129","science-fizik-ikinci-yasa","science-fizik-vektor","science-fizik-is"]'::jsonb),
-('fizik-mechanics-science-fizik-kinetik-enerji','lesson:fizik-mechanics-science-fizik-kinetik-enerji','Fizik','fizik-mechanics','Hareket, kuvvet ve enerji','Kinetik enerji ve Yerçekimi potansiyel enerjisi',2,'["science-fizik-kinetik-enerji","science-fizik-potansiyel-enerji","science-fizik-hooke","science-fizik-enerji-korunumu","science-fizik-momentum"]'::jsonb),
-('fizik-mechanics-science-fizik-acisal-momentum','lesson:fizik-mechanics-science-fizik-acisal-momentum','Fizik','fizik-mechanics','Hareket, kuvvet ve enerji','Açısal momentum ve Tork',3,'["science-fizik-acisal-momentum","science-fizik-tork","science-fizik-basinc","science-fizik-pascal","science-fizik-kaldirma-kuvveti"]'::jsonb),
-('fizik-mechanics-science-fizik-bernoulli','lesson:fizik-mechanics-science-fizik-bernoulli','Fizik','fizik-mechanics','Hareket, kuvvet ve enerji','Bernoulli ilkesi ve Isı iletimi',4,'["science-fizik-bernoulli","science-fizik-isi-iletimi","science-fizik-isi-tasinimi","science-fizik-isil-isinim","science-fizik-oz-isi","science-fizik-gizli-isi"]'::jsonb),
-('fizik-waves-legacy-10012','lesson:fizik-waves-legacy-10012','Fizik','fizik-waves','Dalgalar, ses ve ışık','Doppler etkisi',5,'["legacy-10012","legacy-10051","legacy-10127","legacy-10130","science-fizik-doppler"]'::jsonb),
-('fizik-waves-science-fizik-dalga-hizi','lesson:fizik-waves-science-fizik-dalga-hizi','Fizik','fizik-waves','Dalgalar, ses ve ışık','Dalga hızı ilişkisi ve Dalga girişimi',6,'["science-fizik-dalga-hizi","science-fizik-girisim","science-fizik-kirinim","science-fizik-polarizasyon","science-fizik-yansima","science-fizik-ince-kenarli-mercek"]'::jsonb),
-('fizik-electric-legacy-10041','lesson:fizik-electric-legacy-10041','Fizik','fizik-electric','Elektrik ve modern fizik','Ohm yasası ve Seri devrede akım',7,'["legacy-10041","legacy-10126","legacy-10128","science-fizik-ohm","science-fizik-seri-devre"]'::jsonb),
-('fizik-electric-science-fizik-paralel-devre','lesson:fizik-electric-science-fizik-paralel-devre','Fizik','fizik-electric','Elektrik ve modern fizik','Paralel devrede gerilim ve Yüke etki eden manyetik kuvvet',8,'["science-fizik-paralel-devre","science-fizik-manyetik-kuvvet","science-fizik-induksiyon","science-fizik-kondansator","science-fizik-transformator","science-fizik-fotoelektrik","science-fizik-yari-omur"]'::jsonb),
-('kimya-atoms-legacy-10033','lesson:kimya-atoms-legacy-10033','Kimya','kimya-atoms','Atomlar, periyodik tablo ve bağlar','Atomlar, periyodik tablo ve bağlar · Temel bilgiler',1,'["legacy-10033","legacy-10052","legacy-10131","legacy-10133","legacy-10134"]'::jsonb),
-('kimya-atoms-legacy-10135','lesson:kimya-atoms-legacy-10135','Kimya','kimya-atoms','Atomlar, periyodik tablo ve bağlar','Atom numarası ve İzotop',2,'["legacy-10135","science-kimya-atom-numarasi","science-kimya-izotop","science-kimya-iyon","science-kimya-notr-atom"]'::jsonb),
-('kimya-atoms-science-kimya-orbital','lesson:kimya-atoms-science-kimya-orbital','Kimya','kimya-atoms','Atomlar, periyodik tablo ve bağlar','Atomik orbital ve Periyodik tabloda periyot',3,'["science-kimya-orbital","science-kimya-periyot","science-kimya-grup","science-kimya-iyonik-bag","science-kimya-kovalent-bag","science-kimya-metalik-bag","science-kimya-hidrojen-bagi"]'::jsonb),
-('kimya-reactions-science-kimya-kutle-numarasi','lesson:kimya-reactions-science-kimya-kutle-numarasi','Kimya','kimya-reactions','Tepkimeler, enerji ve denge','Kütle numarası ve Mol',4,'["science-kimya-kutle-numarasi","science-kimya-mol","science-kimya-molar-kutle","science-kimya-kutle-korunumu","science-kimya-denklestirme"]'::jsonb),
-('kimya-reactions-science-kimya-ekzotermik','lesson:kimya-reactions-science-kimya-ekzotermik','Kimya','kimya-reactions','Tepkimeler, enerji ve denge','Ekzotermik tepkime ve Endotermik tepkime',5,'["science-kimya-ekzotermik","science-kimya-endotermik","science-kimya-dinamik-denge","science-kimya-le-chatelier","science-kimya-redoks","science-kimya-elektroliz","science-kimya-galvanik-hucre","science-kimya-elektrolit"]'::jsonb),
-('kimya-materials-legacy-10013','lesson:kimya-materials-legacy-10013','Kimya','kimya-materials','Çözeltiler, karışımlar ve organik kimya','Doygun çözelti ve Damıtma',6,'["legacy-10013","legacy-10132","legacy-10136","science-kimya-doygun-cozelti","science-kimya-damitma"]'::jsonb),
-('kimya-materials-science-kimya-kromatografi','lesson:kimya-materials-science-kimya-kromatografi','Kimya','kimya-materials','Çözeltiler, karışımlar ve organik kimya','Kromatografi ve Süzme',7,'["science-kimya-kromatografi","science-kimya-suzme","science-kimya-alasim","science-kimya-polimer","science-kimya-hidrokarbon","science-kimya-alkol-hidroksil","science-kimya-izomer","science-kimya-tampon","science-kimya-ideal-gaz"]'::jsonb),
-('matematik-numbers-legacy-10016','lesson:matematik-numbers-legacy-10016','Matematik','matematik-numbers','Sayılar, işlemler ve cebir','Sayılar, işlemler ve cebir · Temel bilgiler',1,'["legacy-10016","legacy-10053","legacy-10139","legacy-10141","legacy-10142"]'::jsonb),
-('matematik-numbers-science-matematik-rasyonel','lesson:matematik-numbers-science-matematik-rasyonel','Matematik','matematik-numbers','Sayılar, işlemler ve cebir','Rasyonel sayı ve Modüler aritmetik',2,'["science-matematik-rasyonel","science-matematik-moduler-aritmetik","science-matematik-mutlak-deger","science-matematik-carpma-tersi","science-matematik-kesir-toplama"]'::jsonb),
-('matematik-numbers-science-matematik-yuzde','lesson:matematik-numbers-science-matematik-yuzde','Matematik','matematik-numbers','Sayılar, işlemler ve cebir','Yüzde ve Doğru orantı',3,'["science-matematik-yuzde","science-matematik-dogru-oranti","science-matematik-ters-oranti","science-matematik-us-carpimi","science-matematik-logaritma"]'::jsonb),
-('matematik-numbers-science-matematik-kume-kesisim','lesson:matematik-numbers-science-matematik-kume-kesisim','Matematik','matematik-numbers','Sayılar, işlemler ve cebir','Kümelerin kesişimi ve Fonksiyon',4,'["science-matematik-kume-kesisim","science-matematik-fonksiyon","science-matematik-birebir","science-matematik-diskriminant","science-matematik-faktoriyel","science-matematik-asal-carpan","science-matematik-sanal-birim"]'::jsonb),
-('matematik-geometry-legacy-10137','lesson:matematik-geometry-legacy-10137','Matematik','matematik-geometry','Geometri ve değişim','Doğrunun eğimi ve Koordinat düzleminde uzaklık',5,'["legacy-10137","legacy-10138","legacy-10140","science-matematik-egim","science-matematik-iki-nokta-uzaklik"]'::jsonb),
-('matematik-geometry-science-matematik-ucgen-alani','lesson:matematik-geometry-science-matematik-ucgen-alani','Matematik','matematik-geometry','Geometri ve değişim','Üçgenin alanı ve Benzer şekillerde alan',6,'["science-matematik-ucgen-alani","science-matematik-benzerlik","science-matematik-daire-alani","science-matematik-yay-radyan","science-matematik-turev","science-matematik-integral","science-matematik-limit","science-matematik-graf-derece"]'::jsonb),
-('matematik-probability-science-matematik-tumleyen-olasilik','lesson:matematik-probability-science-matematik-tumleyen-olasilik','Matematik','matematik-probability','Olasılık ve istatistik','Tümleyen olay ve Bağımsız olaylar',7,'["science-matematik-tumleyen-olasilik","science-matematik-bagimsiz-olay","science-matematik-aritmetik-ortalama","science-matematik-medyan","science-matematik-mod","science-matematik-varyans","science-matematik-permutasyon","science-matematik-kombinasyon"]'::jsonb),
-('tip-circulation-legacy-10144','lesson:tip-circulation-legacy-10144','Tıp','tip-circulation','Solunum, kan ve dolaşım','Alveollerde gaz alışverişi ve Diyafram',1,'["legacy-10144","legacy-10145","science-tip-alveol","science-tip-diyafram","science-tip-hemoglobin"]'::jsonb),
-('tip-circulation-science-tip-alyuvar-cekirdek','lesson:tip-circulation-science-tip-alyuvar-cekirdek','Tıp','tip-circulation','Solunum, kan ve dolaşım','Olgun alyuvar ve Akyuvarlar',2,'["science-tip-alyuvar-cekirdek","science-tip-akyuvar","science-tip-sinoatriyal-dugum","science-tip-kalp-kapaklari","science-tip-atardamar","science-tip-kucuk-dolasim","science-tip-kilcal-damar","science-tip-lenf-sistemi","science-tip-dalak"]'::jsonb),
-('tip-organs-legacy-10040','lesson:tip-organs-legacy-10040','Tıp','tip-organs','Organlar, sindirim ve iç denge','Nefron',3,'["legacy-10040","legacy-10146","legacy-10147","legacy-10148","science-tip-nefron"]'::jsonb),
-('tip-organs-science-tip-glomerulus','lesson:tip-organs-science-tip-glomerulus','Tıp','tip-organs','Organlar, sindirim ve iç denge','Glomerül süzmesi ve Safranın görevi',4,'["science-tip-glomerulus","science-tip-safra","science-tip-safra-kesesi","science-tip-villus","science-tip-peristaltizm","science-tip-pepsin","science-tip-tiroid-iyot","science-tip-adh","science-tip-hipotalamus"]'::jsonb),
-('tip-nerves-legacy-10019','lesson:tip-nerves-legacy-10019','Tıp','tip-nerves','Sinir, duyu ve hareket','Beyincik ve Refleks yayı',5,'["legacy-10019","legacy-10060","legacy-10143","science-tip-beyincik","science-tip-refleks-yayi"]'::jsonb),
-('tip-nerves-science-tip-miyelin','lesson:tip-nerves-science-tip-miyelin','Tıp','tip-nerves','Sinir, duyu ve hareket','Miyelin ve Kimyasal sinaps',6,'["science-tip-miyelin","science-tip-sinaps","science-tip-retina","science-tip-cubuk-koni","science-tip-koklea"]'::jsonb),
-('tip-nerves-science-tip-vestibuler','lesson:tip-nerves-science-tip-vestibuler','Tıp','tip-nerves','Sinir, duyu ve hareket','Vestibüler sistem ve Kırmızı kemik iliği',7,'["science-tip-vestibuler","science-tip-kemik-iligi","science-tip-eklem-kikirdagi","science-tip-tendon","science-tip-ligament","science-tip-kayan-filament"]'::jsonb),
-('muzik-sound-humanities-tempo','lesson:muzik-sound-humanities-tempo','Müzik','muzik-sound','Ritim, melodi ve ses yapısı','Tempo ve Ritim',1,'["humanities-tempo","humanities-ritim","humanities-olcu","humanities-melodi","humanities-armoni"]'::jsonb),
-('muzik-sound-humanities-tini','lesson:muzik-sound-humanities-tini','Müzik','muzik-sound','Ritim, melodi ve ses yapısı','Tını ve Oktav',2,'["humanities-tini","humanities-oktav","humanities-yarim-ses","humanities-major-dizi","humanities-pentatonik"]'::jsonb),
-('muzik-sound-humanities-kromatik-dizi','lesson:muzik-sound-humanities-kromatik-dizi','Müzik','muzik-sound','Ritim, melodi ve ses yapısı','Kromatik dizi ve Monofoni',3,'["humanities-kromatik-dizi","humanities-monofoni","humanities-polifoni","humanities-homofoni","humanities-kanon","humanities-fug"]'::jsonb),
-('muzik-expression-legacy-10152','lesson:muzik-expression-legacy-10152','Müzik','muzik-expression','Nota, ifade ve icra','Senkop ve Staccato',4,'["legacy-10152","humanities-senkop","humanities-staccato","humanities-legato","humanities-crescendo"]'::jsonb),
-('muzik-expression-humanities-diminuendo','lesson:muzik-expression-humanities-diminuendo','Müzik','muzik-expression','Nota, ifade ve icra','Diminuendo ve Fermata',5,'["humanities-diminuendo","humanities-fermata","humanities-sus-isareti","humanities-anahtar","humanities-transpozisyon","humanities-tremolo","humanities-makam","humanities-usul"]'::jsonb),
-('muzik-instruments-legacy-10020','lesson:muzik-instruments-legacy-10020','Müzik','muzik-instruments','Çalgılar ve müzik tarihi','Klavsen ve Klarnetin kamışı',6,'["legacy-10020","legacy-10061","legacy-10149","legacy-10150","legacy-10151","legacy-10153","humanities-klavsen","humanities-klarnet-kamis"]'::jsonb),
-('muzik-v45-music-reading-v45-music-dotted-note','lesson:muzik-v45-music-reading-v45-music-dotted-note','Müzik','muzik-v45-music-reading','Nota okuma ve armonik ilişkiler','Süreleri ve notaları oku',7,'["v45-music-dotted-note","v45-music-tie","v45-music-ledger-line","v45-music-enharmonic","v45-music-key-signature"]'::jsonb),
-('muzik-v45-music-reading-v45-music-triplet','lesson:muzik-v45-music-reading-v45-music-triplet','Müzik','muzik-v45-music-reading','Nota okuma ve armonik ilişkiler','Ritim ve akor ilişkilerini çöz',8,'["v45-music-triplet","v45-music-triad","v45-music-chord-inversion","v45-music-relative-minor","v45-music-half-cadence"]'::jsonb),
-('mimari-structure-legacy-10022','lesson:mimari-structure-legacy-10022','Mimari','mimari-structure','Çizim ve taşıyıcı yapılar','Kat planı ve Cephe çizimi',1,'["legacy-10022","humanities-kat-plani","humanities-cephe-cizimi","humanities-mimari-kesit","humanities-olcek"]'::jsonb),
-('mimari-structure-humanities-konsol','lesson:mimari-structure-humanities-konsol','Mimari','mimari-structure','Çizim ve taşıyıcı yapılar','Konsol ve Taşıyıcı duvar',2,'["humanities-konsol","humanities-tasiyici-duvar","humanities-giydirme-cephe","humanities-kubbe","humanities-besik-tonoz","humanities-capraz-tonoz","humanities-pandantif","humanities-kilit-tasi","humanities-lento"]'::jsonb),
-('mimari-spaces-legacy-10065','lesson:mimari-spaces-legacy-10065','Mimari','mimari-spaces','Mekânlar ve tarihî mimari','Mekânlar ve tarihî mimari · Temel bilgiler',3,'["legacy-10065","legacy-10154","legacy-10155","legacy-10156","legacy-10157"]'::jsonb),
-('mimari-spaces-legacy-10158','lesson:mimari-spaces-legacy-10158','Mimari','mimari-spaces','Mekânlar ve tarihî mimari','Oculus ve Atrium',4,'["legacy-10158","humanities-oculus","humanities-atrium","humanities-avlu","humanities-eyvan"]'::jsonb),
-('mimari-spaces-humanities-revak','lesson:mimari-spaces-humanities-revak','Mimari','mimari-spaces','Mekânlar ve tarihî mimari','Revak ve Pilaster',5,'["humanities-revak","humanities-pilaster","humanities-sutun-basligi","humanities-bauhaus","humanities-brutalizm","humanities-yerel-mimari"]'::jsonb),
-('mimari-sustainability-humanities-rampa','lesson:mimari-sustainability-humanities-rampa','Mimari','mimari-sustainability','Erişilebilir ve sürdürülebilir tasarım','Rampa ve Çapraz havalandırma',6,'["humanities-rampa","humanities-capraz-havalandirma","humanities-gunes-kirici","humanities-yesil-cati","humanities-pasif-gunes","humanities-yeniden-islevlendirme","humanities-moduler-tasarim"]'::jsonb),
-('mimari-v45-architecture-elements-v45-architecture-doric','lesson:mimari-v45-architecture-elements-v45-architecture-doric','Mimari','mimari-v45-architecture-elements','Klasik öğeler ve mekân okuma','Klasik düzenleri tanı',7,'["v45-architecture-doric","v45-architecture-ionic","v45-architecture-corinthian","v45-architecture-entablature","v45-architecture-architrave"]'::jsonb),
-('mimari-v45-architecture-elements-v45-architecture-frieze','lesson:mimari-v45-architecture-elements-v45-architecture-frieze','Mimari','mimari-v45-architecture-elements','Klasik öğeler ve mekân okuma','Cepheyi ve iç mekânı oku',8,'["v45-architecture-frieze","v45-architecture-cornice","v45-architecture-pediment","v45-architecture-nave","v45-architecture-clerestory"]'::jsonb),
-('teknoloji-software-legacy-10038','lesson:teknoloji-software-legacy-10038','Teknoloji','teknoloji-software','Programlama ve bilgisayar','Çözümün adımları',1,'["legacy-10038","legacy-10160","legacy-10163","legacy-10164","social-algoritma"]'::jsonb),
-('teknoloji-software-social-akis-semasi','lesson:teknoloji-software-social-akis-semasi','Teknoloji','teknoloji-software','Programlama ve bilgisayar','Adımları çizmek ve Programda adlandırılan değer',2,'["social-akis-semasi","social-degisken","social-dongu","social-kosullu-ifade","social-ikili-sistem"]'::jsonb),
-('teknoloji-software-social-mantik-ve','lesson:teknoloji-software-social-mantik-ve','Teknoloji','teknoloji-software','Programlama ve bilgisayar','İki koşul da doğruysa ve Çalışırken kullanılan bellek',3,'["social-mantik-ve","social-ram","social-rom","social-ssd","social-isletim-sistemi"]'::jsonb),
-('teknoloji-software-social-derleyici','lesson:teknoloji-software-social-derleyici','Teknoloji','teknoloji-software','Programlama ve bilgisayar','Kodu başka biçime çevirmek ve Yazılım hatasını bulmak',4,'["social-derleyici","social-hata-ayiklama","social-api","social-acik-kaynak","social-surum-kontrolu","social-veritabani-anahtar"]'::jsonb),
-('teknoloji-networks-legacy-10064','lesson:teknoloji-networks-legacy-10064','Teknoloji','teknoloji-networks','Ağlar ve bağlantılar','Alan adını adrese çevirmek ve Ağdaki adres',5,'["legacy-10064","legacy-10159","legacy-10161","social-dns","social-ip-adresi"]'::jsonb),
-('teknoloji-networks-social-router','lesson:teknoloji-networks-social-router','Teknoloji','teknoloji-networks','Ağlar ve bağlantılar','Ağlar arasında yönlendirme ve Yakındaki aygıtların ağı',6,'["social-router","social-lan","social-gecikme","social-bant-genisligi","social-wifi","social-fiber","social-usb","social-bluetooth","social-gps"]'::jsonb),
-('teknoloji-data-legacy-10162','lesson:teknoloji-data-legacy-10162','Teknoloji','teknoloji-data','Dijital medya ve güvenlik','İki boyutlu kod ve Raster görüntünün parçaları',7,'["legacy-10162","social-qr","social-piksel","social-vektor","social-rgb"]'::jsonb),
-('teknoloji-data-social-kayipsiz-sikistirma','lesson:teknoloji-data-social-kayipsiz-sikistirma','Teknoloji','teknoloji-data','Dijital medya ve güvenlik','Veriyi aynen geri getirmek ve Boyut için ayrıntı azaltmak',8,'["social-kayipsiz-sikistirma","social-kayipli-sikistirma","social-yedekleme","social-oltalama","social-mfa","social-hash","social-sifreleme","social-uc-boyutlu-baski"]'::jsonb),
-('english-u1-l1','lesson:english-u1-l1','İngilizce','english-u1','Selamlaşma ve zamirler','Selamlaşma ve kibar ifadeler',1,'["english-hello","english-good-morning","english-good-night","english-thank-you","english-please"]'::jsonb),
-('english-u1-l2','lesson:english-u1-l2','İngilizce','english-u1','Selamlaşma ve zamirler','Özne zamirleri',2,'["english-subject-i","english-subject-she","english-subject-they","english-subject-we","english-subject-you"]'::jsonb),
-('english-u2-l1','lesson:english-u2-l1','İngilizce','english-u2','To be ve iyelik','To be: olumlu, olumsuz ve soru',3,'["english-be-am","english-be-is","english-be-are","english-be-negative","english-be-question"]'::jsonb),
-('english-u2-l2','lesson:english-u2-l2','İngilizce','english-u2','To be ve iyelik','İyelik sıfatları',4,'["english-possessive-my","english-possessive-your","english-possessive-his","english-possessive-our","english-possessive-its"]'::jsonb),
-('english-u3-l1','lesson:english-u3-l1','İngilizce','english-u3','Artikeller ve çoğullar','Artikeller ve çoğula giriş',5,'["english-article-a","english-article-an","english-article-hour","english-article-the","english-plural-books"]'::jsonb),
-('english-u3-l2','lesson:english-u3-l2','İngilizce','english-u3','Artikeller ve çoğullar','Çoğullar ve miktar',6,'["english-plural-boxes","english-plural-children","english-plural-women","english-quantity-many","english-quantity-much"]'::jsonb),
-('english-u4-l1','lesson:english-u4-l1','İngilizce','english-u4','Present simple','Present simple: fiil ve soru',7,'["english-simple-drinks","english-simple-goes","english-simple-studies","english-simple-do-question","english-simple-does-question"]'::jsonb),
-('english-u4-l2','lesson:english-u4-l2','İngilizce','english-u4','Present simple','Olumsuzluk ve sıklık',8,'["english-simple-dont","english-simple-doesnt","english-simple-usually","english-simple-never","english-simple-has"]'::jsonb),
-('english-u5-l1','lesson:english-u5-l1','İngilizce','english-u5','Present continuous','Şimdiki zaman biçimleri',9,'["english-continuous-am","english-continuous-is","english-continuous-are","english-continuous-running","english-continuous-making"]'::jsonb),
-('english-u5-l2','lesson:english-u5-l2','İngilizce','english-u5','Present continuous','Şimdiki zaman kullanımı',10,'["english-continuous-lying","english-continuous-question","english-continuous-negative","english-continuous-now","english-continuous-habit-contrast"]'::jsonb),
-('english-u6-l1','lesson:english-u6-l1','İngilizce','english-u6','Past simple','Geçmiş zaman fiilleri',11,'["english-past-walked","english-past-watched","english-past-went","english-past-bought","english-past-had"]'::jsonb),
-('english-u6-l2','lesson:english-u6-l2','İngilizce','english-u6','Past simple','Geçmiş zaman: soru ve olumsuz',12,'["english-past-was","english-past-were","english-past-did-question","english-past-didnt","english-past-yesterday"]'::jsonb),
-('english-u7-l1','lesson:english-u7-l1','İngilizce','english-u7','Gelecek planları','Gelecek: teklif, söz ve soru',13,'["english-future-going-to","english-future-will-offer","english-future-will-promise","english-future-wont","english-future-will-question"]'::jsonb),
-('english-u7-l2','lesson:english-u7-l2','İngilizce','english-u7','Gelecek planları','Gelecek planları ve zaman',14,'["english-future-arrangement","english-future-schedule","english-future-evidence","english-future-tomorrow","english-future-time-clause"]'::jsonb),
-('english-u8-l1','lesson:english-u8-l1','İngilizce','english-u8','Modal fiiller','Beceri ve tavsiye',15,'["english-modal-can","english-modal-cant","english-modal-could-past","english-modal-should","english-modal-shouldnt"]'::jsonb),
-('english-u8-l2','lesson:english-u8-l2','İngilizce','english-u8','Modal fiiller','Zorunluluk, izin ve ihtimal',16,'["english-modal-must","english-modal-mustnt","english-modal-no-obligation","english-modal-may","english-modal-might"]'::jsonb),
-('english-u9-l1','lesson:english-u9-l1','İngilizce','english-u9','Yer ve zaman edatları','Yer edatları',17,'["english-preposition-in","english-preposition-on","english-preposition-at-place","english-preposition-under","english-preposition-between"]'::jsonb),
-('english-u9-l2','lesson:english-u9-l2','İngilizce','english-u9','Yer ve zaman edatları','Konum ve zaman edatları',18,'["english-preposition-next-to","english-preposition-front","english-preposition-at-time","english-preposition-on-day","english-preposition-in-month"]'::jsonb),
-('english-u10-l1','lesson:english-u10-l1','İngilizce','english-u10','Karşılaştırmalar','Karşılaştırma biçimleri',19,'["english-comparative-taller","english-comparative-bigger","english-comparative-cheaper","english-comparative-more-interesting","english-comparative-better"]'::jsonb),
-('english-u10-l2','lesson:english-u10-l2','İngilizce','english-u10','Karşılaştırmalar','Üstünlük ve eşitlik',20,'["english-comparative-worse","english-comparative-than","english-superlative-tallest","english-superlative-most","english-equal-as"]'::jsonb),
-('english-u11-l1','lesson:english-u11-l1','İngilizce','english-u11','Günlük kelimeler','Günlük yaşam kelimeleri',21,'["english-vocab-receipt","english-vocab-recipe","english-vocab-borrow","english-vocab-lend","english-vocab-appointment"]'::jsonb),
-('english-u11-l2','lesson:english-u11-l2','İngilizce','english-u11','Günlük kelimeler','Yolculuk ve yön tarifleri',22,'["english-vocab-ingredients","english-vocab-platform","english-vocab-luggage","english-vocab-turn-left","english-vocab-excuse-me"]'::jsonb),
-('english-u12-l1','lesson:english-u12-l1','İngilizce','english-u12','B1 cümle bağlantıları','Present perfect ve koşula giriş',23,'["english-perfect-have","english-perfect-has","english-perfect-since","english-perfect-for","english-conditional-first"]'::jsonb),
-('english-u12-l2','lesson:english-u12-l2','İngilizce','english-u12','B1 cümle bağlantıları','Koşullar ve cümle bağlantıları',24,'["english-conditional-zero","english-link-because","english-link-although","english-link-unless","english-link-who"]'::jsonb),
-('english-v45-english-context-l1','lesson:english-v45-english-context-l1','İngilizce','english-v45-english-context','Mesajları oku, bağlama göre yaz','Günlük mesajı doğru yaz',25,'["v45-english-message-dont","v45-english-message-were","v45-english-message-its","v45-english-possessive-its","v45-english-invitation-writing"]'::jsonb),
-('english-v45-english-context-l2','lesson:english-v45-english-context-l2','İngilizce','english-v45-english-context','Mesajları oku, bağlama göre yaz','Bağlamdan anlamı çöz',26,'["v45-english-has-in-context","v45-english-would-in-context","v45-english-had-in-context","v45-english-contrast-writing","v45-english-purpose-reading"]'::jsonb)
-on conflict(lesson_id) do update set test_id=excluded.test_id,course=excluded.course,unit_id=excluded.unit_id,unit_title=excluded.unit_title,title=excluded.title,ordinal=excluded.ordinal,fact_keys=excluded.fact_keys;
-insert into lessogro_private.account_questions(question_key,note_id,course,topic,accepted_answers,answer_language,answer_policy) values
-('legacy-10000',10000,'Tarih','Kaime','["Kaime"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10001',10001,'Coğrafya','Doğu','["Doğu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10002',10002,'Vatandaşlık','5','["5"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10003',10003,'Müzecilik','Ashmolean','["Ashmolean"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10004',10004,'Edebiyat','Şemsettin','["Şemsettin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10005',10005,'Psikoloji','Klasik','["Klasik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10006',10006,'Astronomi','Delik','["Delik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10007',10007,'Biyoloji','DNA','["DNA"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10008',10008,'Sanat','kaşlar','["kaşlar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10009',10009,'Felsefe','Platon','["Platon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10010',10010,'Tarih','Kadeş','["Kadeş"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10011',10011,'Coğrafya','Mariana','["Mariana"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10012',10012,'Fizik','ışık','["ışık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10013',10013,'Kimya','yoğun','["yoğun"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10014',10014,'Biyoloji','bakır','["bakır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10015',10015,'Astronomi','Uranüs','["Uranüs"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10016',10016,'Matematik','Hintli','["Hintli"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10017',10017,'Edebiyat','Cervantes','["Cervantes"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10018',10018,'Psikoloji','Mandela','["Mandela"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10019',10019,'Tıp','Masseter','["Masseter"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10020',10020,'Müzik','işitme','["işitme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10021',10021,'Tarih','kızaklar','["kızaklar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10022',10022,'Mimari','genleştiği','["genleştiği"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10023',10023,'Felsefe','Descartes','["Descartes"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10024',10024,'Biyoloji','206','["206"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10025',10025,'Coğrafya','tuzludur','["tuzludur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10026',10026,'Astronomi','fotonun','["fotonun"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10027',10027,'Edebiyat','Eylül','["Eylül"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10028',10028,'Sanat','ölümünden','["ölümünden"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10029',10029,'Psikoloji','Zeigarnik','["Zeigarnik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10030',10030,'Tarih','Sakarya','["Sakarya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10031',10031,'Astronomi','santimetre','["santimetre"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10032',10032,'Biyoloji','watt','["watt"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10033',10033,'Kimya','karbondan','["karbondan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10034',10034,'Coğrafya','Amazon','["Amazon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10035',10035,'Psikoloji','Dunning','["Dunning"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10036',10036,'Tarih','Göbeklitepe','["Göbeklitepe"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10037',10037,'Edebiyat','Prens','["Prens"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10038',10038,'Teknoloji','Lovelace','["Lovelace"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10039',10039,'Müzecilik','1989','["1989"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10040',10040,'Tıp','Plasebo','["Plasebo"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10041',10041,'Fizik','Dolanıklık','["Dolanıklık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10042',10042,'Tarih','1215','["1215"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10043',10043,'Biyoloji','bağımsız','["bağımsız"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10044',10044,'Sanat','Davut','["Davut"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10045',10045,'Coğrafya','Atacama','["Atacama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10046',10046,'Edebiyat','Shakespeare','["Shakespeare"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10047',10047,'Psikoloji','Bilişsel','["Bilişsel"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10048',10048,'Astronomi','Jüpiter','["Jüpiter"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10049',10049,'Tarih','330','["330"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10050',10050,'Coğrafya','11','["11"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10051',10051,'Fizik','suda','["suda"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10052',10052,'Kimya','Mendeleyev','["Mendeleyev"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10053',10053,'Matematik','irrasyoneldir','["irrasyoneldir"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10054',10054,'Biyoloji','deridir','["deridir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10055',10055,'Astronomi','Olympus','["Olympus"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10056',10056,'Psikoloji','Aralıklı','["Aralıklı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10057',10057,'Edebiyat','Karabibik','["Karabibik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10058',10058,'Sanat','Munch','["Munch"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10059',10059,'Felsefe','Mağara','["Mağara"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10060',10060,'Tıp','milyar','["milyar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10061',10061,'Müzik','çelik','["çelik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10062',10062,'Vatandaşlık','18','["18"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10063',10063,'Müzecilik','Hümayun','["Hümayun"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10064',10064,'Teknoloji','1969','["1969"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10065',10065,'Mimari','sivri','["sivri"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10066',10066,'Tarih','çivi','["çivi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10067',10067,'Biyoloji','haplodiploidi','["haplodiploidi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10068',10068,'Psikoloji','melatonin','["melatonin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10069',10069,'Tarih','1071','["1071"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10070',10070,'Tarih','1453','["1453"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10071',10071,'Tarih','1789','["1789"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10072',10072,'Tarih','Lozan','["Lozan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10073',10073,'Tarih','Osman','["Osman"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10074',10074,'Tarih','Samsun','["Samsun"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10075',10075,'Tarih','1915','["1915"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10076',10076,'Coğrafya','Ağrı','["Ağrı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10077',10077,'Coğrafya','Kızılırmak','["Kızılırmak"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10078',10078,'Coğrafya','Pasifik','["Pasifik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10079',10079,'Coğrafya','Ekvator','["Ekvator"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10080',10080,'Coğrafya','And','["And"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10081',10081,'Coğrafya','Van','["Van"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10082',10082,'Vatandaşlık','1923','["1923"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10083',10083,'Vatandaşlık','iki','["iki"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10084',10084,'Vatandaşlık','600','["600"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10085',10085,'Vatandaşlık','Danıştay','["Danıştay"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10086',10086,'Vatandaşlık','18','["18"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10087',10087,'Müzecilik','1924','["1924"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10088',10088,'Müzecilik','ICOM','["ICOM"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10089',10089,'Müzecilik','Louvre','["Louvre"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10090',10090,'Müzecilik','önleyici','["önleyici"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10091',10091,'Müzecilik','envanter','["envanter"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10092',10092,'Edebiyat','gazeldir','["gazeldir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10093',10093,'Edebiyat','ilahilerle','["ilahilerle"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10094',10094,'Edebiyat','Göktürkler','["Göktürkler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10095',10095,'Edebiyat','Silistre','["Silistre"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10096',10096,'Edebiyat','Hugo','["Hugo"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10097',10097,'Edebiyat','Feride','["Feride"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10098',10098,'Psikoloji','psikanalizin','["psikanalizin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10099',10099,'Psikoloji','fizyolojik','["fizyolojik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10100',10100,'Psikoloji','Piaget','["Piaget"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10101',10101,'Psikoloji','Skinner','["Skinner"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10102',10102,'Psikoloji','Stroop','["Stroop"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10103',10103,'Psikoloji','Milgram','["Milgram"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10104',10104,'Astronomi','Venüs','["Venüs"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10105',10105,'Astronomi','sarmal','["sarmal"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10106',10106,'Astronomi','8','["8"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10107',10107,'Astronomi','demir','["demir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10108',10108,'Astronomi','buz','["buz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10109',10109,'Biyoloji','karbondioksit','["karbondioksit"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10110',10110,'Biyoloji','mitokondridir','["mitokondridir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10111',10111,'Biyoloji','1953','["1953"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10112',10112,'Biyoloji','evrensel','["evrensel"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10113',10113,'Biyoloji','Darwin','["Darwin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10114',10114,'Biyoloji','bezelye','["bezelye"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10115',10115,'Sanat','Milano','["Milano"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10116',10116,'Sanat','Kübizm','["Kübizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10117',10117,'Sanat','Empresyonizm','["Empresyonizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10118',10118,'Sanat','İtalya','["İtalya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10119',10119,'Sanat','Sürrealizm','["Sürrealizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10120',10120,'Felsefe','İskender','["İskender"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10121',10121,'Felsefe','eleştiricilik','["eleştiricilik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10122',10122,'Felsefe','Thales','["Thales"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10123',10123,'Felsefe','ebelik','["ebelik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10124',10124,'Felsefe','Nietzsche','["Nietzsche"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10125',10125,'Fizik','eylemsizlik','["eylemsizlik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10126',10126,'Fizik','amperdir','["amperdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10127',10127,'Fizik','boşlukta','["boşlukta"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10128',10128,'Fizik','Einstein','["Einstein"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10129',10129,'Fizik','kelvindir','["kelvindir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10130',10130,'Fizik','kırılma','["kırılma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10131',10131,'Kimya','hidrojendir','["hidrojendir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10132',10132,'Kimya','7','["7"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10133',10133,'Kimya','sodyum','["sodyum"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10134',10134,'Kimya','Au','["Au"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10135',10135,'Kimya','oksijen','["oksijen"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10136',10136,'Kimya','süblimleşme','["süblimleşme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10137',10137,'Matematik','Pisagor','["Pisagor"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10138',10138,'Matematik','çapına','["çapına"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10139',10139,'Matematik','2','["2"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10140',10140,'Matematik','180','["180"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10141',10141,'Matematik','Fibonacci','["Fibonacci"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10142',10142,'Matematik','sıfırıncı','["sıfırıncı"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10143',10143,'Tıp','femurdur','["femurdur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10144',10144,'Tıp','trombosit','["trombosit"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10145',10145,'Tıp','kulakçık','["kulakçık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10146',10146,'Tıp','Fleming','["Fleming"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10147',10147,'Tıp','pankreasta','["pankreasta"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10148',10148,'Tıp','Jenner','["Jenner"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10149',10149,'Müzik','Mozart','["Mozart"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10150',10150,'Müzik','Vivaldi','["Vivaldi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10151',10151,'Müzik','yaylı','["yaylı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10152',10152,'Müzik','forte','["forte"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10153',10153,'Müzik','Bağlama','["Bağlama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10154',10154,'Mimari','Selimiye','["Selimiye"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10155',10155,'Mimari','537','["537"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10156',10156,'Mimari','Pisa','["Pisa"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10157',10157,'Mimari','savunma','["savunma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10158',10158,'Mimari','süslü','["süslü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10159',10159,'Teknoloji','1989','["1989"]'::jsonb,'tr','{}'::jsonb),
-('legacy-10160',10160,'Teknoloji','işlemci','["işlemci"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10161',10161,'Teknoloji','paketler','["paketler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10162',10162,'Teknoloji','şifrelenerek','["şifrelenerek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10163',10163,'Teknoloji','öğrenmesi','["öğrenmesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('legacy-10164',10164,'Teknoloji','bayt','["bayt"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-astronomik-birim',3265838140,'Astronomi','Astronomik birim','["astronomik birim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-isik-yili',294754969,'Astronomi','Işık yılı','["uzaklık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-yildiz-paralaksi',2067667271,'Astronomi','Yıldız paralaksı','["paralaks"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-ay-evreleri',546924570,'Astronomi','Ay''ın evreleri','["Güneş"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-gunes-tutulmasi',2005953426,'Astronomi','Güneş tutulması','["Ay"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-ay-tutulmasi',4195590396,'Astronomi','Ay tutulması','["Dünya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kutlecekim-kilidi',4078357442,'Astronomi','Kütleçekim kilidi','["Kütleçekim kilidi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-gelgit',2029420841,'Astronomi','Gelgitin kaynağı','["kütleçekim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kuyrukluyildiz',1568886444,'Astronomi','Kuyruklu yıldız kuyruğu','["Güneş rüzgârı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-asteroit-kusagi',1308730171,'Astronomi','Ana asteroit kuşağı','["Mars ile Jüpiter"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kuiper-kusagi',928974634,'Astronomi','Kuiper Kuşağı','["Neptün"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-oort-bulutu',2549514421,'Astronomi','Oort Bulutu','["Oort Bulutu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-ceres',1418037437,'Astronomi','Ceres','["Ceres"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-ganymede',1038874157,'Astronomi','Ganymede','["Ganymede"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-titan-atmosfer',3374830083,'Astronomi','Titan''ın atmosferi','["azot"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-europa-okyanusu',686075923,'Astronomi','Europa''nın buz örtüsü','["Europa"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-io-volkanlari',2890245371,'Astronomi','Io''nun volkanları','["gelgit ısınması"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-efemeris-ekliptik',1039443153,'Astronomi','Ekliptik','["ekliptik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kepler-ellips',3317141098,'Astronomi','Kepler''in elips yasası','["elips"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kepler-alan',407545243,'Astronomi','Kepler''in alan yasası','["eşit alanlar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kozmolojik-kirmizi',1194789860,'Astronomi','Kozmolojik kırmızıya kayma','["dalga boyu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-yildiz-spektrum',2476418220,'Astronomi','Yıldız tayfı','["tayf çizgileri"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-yildiz-renkleri',3788581395,'Astronomi','Yıldız rengi ve sıcaklık','["Mavi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-gunes-fuzyon',2667726037,'Astronomi','Güneş''in enerji kaynağı','["Nükleer füzyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-beyaz-cuce',124515695,'Astronomi','Beyaz cüce','["beyaz cüce"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-notron-yildizi',3747024452,'Astronomi','Nötron yıldızı','["nötron yıldızı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-pulsar',3783901684,'Astronomi','Pulsar','["Pulsarlar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-supernova',387054822,'Astronomi','Süpernova','["Süpernova"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-bulutsu',3133796593,'Astronomi','Bulutsu','["bulutsu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-cift-yildiz',1076012639,'Astronomi','Çift yıldız sistemi','["ortak kütle merkezi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-otegezegen-gecis',192070150,'Astronomi','Ötegezegen geçişi','["Geçiş yöntemi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-radyo-teleskop',2960699170,'Astronomi','Radyo teleskobu','["radyo dalgaları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-uyarlamali-optik',2163996066,'Astronomi','Uyarlamalı optik','["uyarlamalı optik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-kozmik-mikrodalga',2172270232,'Astronomi','Kozmik mikrodalga arka plan','["Kozmik mikrodalga arka plan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-astronomi-yorungede-serbest-dusus',660493157,'Astronomi','Yörüngede serbest düşüş','["serbest düşüş"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-ribozom',3314946156,'Biyoloji','Ribozomun görevi','["Ribozom"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-lizozom',3505356186,'Biyoloji','Lizozom','["Lizozom"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-golgi',1234042998,'Biyoloji','Golgi aygıtı','["Golgi aygıtı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-granullu-er',3154567952,'Biyoloji','Granüllü endoplazmik retikulum','["ribozomlar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-bitki-duvari',1088596909,'Biyoloji','Bitki hücre duvarı','["selüloz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-fosfolipit-zar',848034233,'Biyoloji','Hücre zarı','["fosfolipit"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-prokaryot',1826590781,'Biyoloji','Prokaryot hücre','["çekirdek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-osmoz',1464870740,'Biyoloji','Osmoz','["osmoz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-aktif-tasima',683827627,'Biyoloji','Aktif taşıma','["aktif taşıma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-mitoz',2406919143,'Biyoloji','Mitoz','["Mitoz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-mayoz',190278968,'Biyoloji','Mayoz','["Mayoz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-krossing-over',2107345085,'Biyoloji','Krossing over','["Krossing over"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-alel',1691738324,'Biyoloji','Alel','["alel"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-kodon',1102777723,'Biyoloji','Kodon','["kodon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-transkripsiyon',2882295024,'Biyoloji','Transkripsiyon','["transkripsiyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-enzim',388415721,'Biyoloji','Enzim ve aktivasyon enerjisi','["aktivasyon enerjisi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-denaturasyon',4111966725,'Biyoloji','Protein denatürasyonu','["Denatürasyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-homeostazi',1061890099,'Biyoloji','Homeostazi','["homeostazi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-mutualizm',596599214,'Biyoloji','Mutualizm','["mutualizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-ayristiricilar',2137262153,'Biyoloji','Ayrıştırıcılar','["Ayrıştırıcı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-ureticiler',4190096556,'Biyoloji','Besin ağında üreticiler','["üreticiler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-enerji-akisi',3140504379,'Biyoloji','Ekosistemde enerji akışı','["ısı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-biyocesitlilik',732902912,'Biyoloji','Biyoçeşitlilik','["Genetik çeşitlilik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-virus-konak',3507764484,'Biyoloji','Virüs ve konak hücre','["konak hücre"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-bakteri-bolunme',2384653629,'Biyoloji','Bakterilerde ikiye bölünme','["ikiye bölünme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-mantar-kitin',746806393,'Biyoloji','Mantar hücre duvarı','["kitin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-liken',3281681151,'Biyoloji','Liken','["Liken"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-ksilem',3331894757,'Biyoloji','Ksilem','["ksilem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-floem',17002561,'Biyoloji','Floem','["floem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-stoma',1166834578,'Biyoloji','Stoma','["stoma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-oksin-isik',4176530399,'Biyoloji','Işığa yönelme','["oksin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-tozlasma',2731155009,'Biyoloji','Tozlaşma','["tozlaşma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-kurbaga-baskalasim',1825197370,'Biyoloji','Kurbağada başkalaşım','["Başkalaşım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-eklembacakli',1183703803,'Biyoloji','Eklem bacaklılar','["eklem bacaklılar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-biyoloji-knidosit',3641188887,'Biyoloji','Sölenterlerde yakıcı hücre','["knidosit"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-ikinci-yasa',446888936,'Fizik','Newton''un ikinci yasası','["ivmenin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-vektor',2913929443,'Fizik','Vektörel büyüklük','["Vektörel"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-is',2043780756,'Fizik','Mekanik iş','["dikse"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-kinetik-enerji',2597814875,'Fizik','Kinetik enerji','["dört"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-potansiyel-enerji',1046425320,'Fizik','Yerçekimi potansiyel enerjisi','["potansiyel enerjisi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-hooke',2969976314,'Fizik','Hooke yasası','["Hooke yasası"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-enerji-korunumu',2678014588,'Fizik','Enerjinin korunumu','["enerji"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-momentum',1762126046,'Fizik','Momentumun korunumu','["momentumu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-acisal-momentum',248019790,'Fizik','Açısal momentum','["açısal momentum"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-tork',2461645546,'Fizik','Tork','["Tork"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-basinc',2367629102,'Fizik','Basınç','["Basınç"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-pascal',1931380672,'Fizik','Pascal ilkesi','["Pascal ilkesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-kaldirma-kuvveti',1507780176,'Fizik','Arşimet ilkesi','["Arşimet ilkesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-bernoulli',3385226964,'Fizik','Bernoulli ilkesi','["basınç"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-isi-iletimi',2916055727,'Fizik','Isı iletimi','["Isı iletimi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-isi-tasinimi',1359743558,'Fizik','Isı taşınımı','["Isı taşınımı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-isil-isinim',1158793561,'Fizik','Isıl ışınım','["elektromanyetik dalgalar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-oz-isi',1963993431,'Fizik','Öz ısı','["Öz ısı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-gizli-isi',2269285611,'Fizik','Hâl değişimi enerjisi','["hâl değişimi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-doppler',4081770352,'Fizik','Doppler etkisi','["Doppler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-dalga-hizi',609778318,'Fizik','Dalga hızı ilişkisi','["dalga boyu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-girisim',170983972,'Fizik','Dalga girişimi','["Faz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-kirinim',755949123,'Fizik','Kırınım','["kırınım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-polarizasyon',3612024379,'Fizik','Polarizasyon','["enine"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-yansima',1700369062,'Fizik','Yansıma yasası','["normal"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-ince-kenarli-mercek',486892138,'Fizik','İnce kenarlı mercek','["ince kenarlı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-ohm',600785210,'Fizik','Ohm yasası','["Ohm yasası"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-seri-devre',3622758886,'Fizik','Seri devrede akım','["aynı akım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-paralel-devre',746089588,'Fizik','Paralel devrede gerilim','["aynı gerilim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-manyetik-kuvvet',3478723160,'Fizik','Yüke etki eden manyetik kuvvet','["diktir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-induksiyon',2718588181,'Fizik','Elektromanyetik indüksiyon','["Elektromanyetik indüksiyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-kondansator',724478412,'Fizik','Kondansatör','["Kondansatör"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-transformator',317415708,'Fizik','Transformatör','["alternatif gerilim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-fotoelektrik',807639753,'Fizik','Fotoelektrik etki','["elektron"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-fizik-yari-omur',821462321,'Fizik','Yarı ömür','["yarı ömür"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-atom-numarasi',2366682466,'Kimya','Atom numarası','["proton"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-kutle-numarasi',3661326052,'Kimya','Kütle numarası','["proton ve nötron"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-izotop',853176027,'Kimya','İzotop','["izotop"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-iyon',3785420507,'Kimya','İyon','["iyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-notr-atom',144312569,'Kimya','Nötr atom','["elektron"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-orbital',3166548769,'Kimya','Atomik orbital','["Orbital"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-periyot',437915278,'Kimya','Periyodik tabloda periyot','["periyot"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-grup',3547006124,'Kimya','Periyodik tabloda grup','["grup"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-iyonik-bag',3179202008,'Kimya','İyonik bağ','["İyonik bağ"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-kovalent-bag',1601486945,'Kimya','Kovalent bağ','["Kovalent bağ"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-metalik-bag',4187608332,'Kimya','Metalik bağ','["değerlik elektronları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-hidrojen-bagi',1853446111,'Kimya','Hidrojen bağı','["Hidrojen bağı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-mol',1721967384,'Kimya','Mol','["Mol"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-molar-kutle',1271264645,'Kimya','Molar kütle','["molar kütle"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-kutle-korunumu',870303278,'Kimya','Kimyasal tepkimede kütle','["kütle"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-denklestirme',4043632369,'Kimya','Tepkime denkleştirme','["katsayılar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-ekzotermik',1341199769,'Kimya','Ekzotermik tepkime','["Ekzotermik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-endotermik',879787888,'Kimya','Endotermik tepkime','["Endotermik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-dinamik-denge',2419735023,'Kimya','Dinamik kimyasal denge','["hızları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-le-chatelier',1435873823,'Kimya','Le Chatelier ilkesi','["Le Chatelier ilkesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-redoks',3655207666,'Kimya','Yükseltgenme ve indirgenme','["elektron"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-elektroliz',261492815,'Kimya','Elektroliz','["Elektroliz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-galvanik-hucre',3453502545,'Kimya','Galvanik hücre','["Galvanik hücre"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-elektrolit',362158529,'Kimya','Elektrolit','["elektrolit"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-doygun-cozelti',3758334433,'Kimya','Doygun çözelti','["doygun"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-damitma',3891485637,'Kimya','Damıtma','["Damıtma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-kromatografi',3022293410,'Kimya','Kromatografi','["Kromatografi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-suzme',203645436,'Kimya','Süzme','["Süzme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-alasim',2800959911,'Kimya','Alaşım','["Alaşım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-polimer',2268737526,'Kimya','Polimer','["Polimerler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-hidrokarbon',3354076171,'Kimya','Hidrokarbon','["karbon ve hidrojen"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-alkol-hidroksil',3613974625,'Kimya','Alkollerde hidroksil grubu','["hidroksil"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-izomer',815112364,'Kimya','İzomer','["izomer"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-tampon',1002792239,'Kimya','Tampon çözelti','["Tampon çözelti"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-kimya-ideal-gaz',4086754790,'Kimya','İdeal gaz denklemi','["kelvin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-matematik-rasyonel',135182381,'Matematik','Rasyonel sayı','["rasyonel"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-moduler-aritmetik',4052877791,'Matematik','Modüler aritmetik','["kalanlarını"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-mutlak-deger',4262457268,'Matematik','Mutlak değer','["mutlak değer"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-carpma-tersi',3322360282,'Matematik','Çarpmaya göre ters','["bir"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-kesir-toplama',4142495033,'Matematik','Kesir toplama','["ortak payda"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-yuzde',2012969475,'Matematik','Yüzde','["yüz"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-dogru-oranti',2604293423,'Matematik','Doğru orantı','["oranı"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-ters-oranti',92108746,'Matematik','Ters orantı','["çarpımı"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-us-carpimi',3911116794,'Matematik','Aynı tabanlı kuvvetler','["toplanır"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-logaritma',2243659062,'Matematik','Logaritma','["Logaritma"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-kume-kesisim',3938013496,'Matematik','Kümelerin kesişimi','["kesişimi"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-fonksiyon',85564846,'Matematik','Fonksiyon','["bir"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-birebir',1420244877,'Matematik','Bire bir fonksiyon','["Bire bir"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-diskriminant',936064961,'Matematik','Diskriminant','["diskriminant"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-egim',3534303858,'Matematik','Doğrunun eğimi','["dikey değişimin"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-iki-nokta-uzaklik',3090166557,'Matematik','Koordinat düzleminde uzaklık','["kareköküdür"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-ucgen-alani',317182798,'Matematik','Üçgenin alanı','["yarısıdır"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-benzerlik',3662846618,'Matematik','Benzer şekillerde alan','["k²"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-daire-alani',2143143723,'Matematik','Dairenin alanı','["πr²"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-yay-radyan',1623361881,'Matematik','Radyan ve yay uzunluğu','["radyan"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-tumleyen-olasilik',341501400,'Matematik','Tümleyen olay','["birdir"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-bagimsiz-olay',1860780048,'Matematik','Bağımsız olaylar','["çarpımıdır"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-aritmetik-ortalama',2443059368,'Matematik','Aritmetik ortalama','["Aritmetik ortalama"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-medyan',973655382,'Matematik','Medyan','["Medyan"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-mod',1162503148,'Matematik','Mod','["mod"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-varyans',4179553052,'Matematik','Varyans','["Varyans"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-permutasyon',3496753815,'Matematik','Permütasyon','["Permütasyon"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-kombinasyon',2449074588,'Matematik','Kombinasyon','["Kombinasyon"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-faktoriyel',1424766948,'Matematik','Faktöriyel','["faktöriyeli"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-asal-carpan',3690593077,'Matematik','Asal çarpanlara ayırma','["asal"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-sanal-birim',248554333,'Matematik','Sanal birim','["−1"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-turev',838778348,'Matematik','Türev','["Türev"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-integral',3335113668,'Matematik','Belirli integral','["işaretli alan"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-limit',3527004043,'Matematik','Limit','["Limit"]'::jsonb,'tr','{}'::jsonb),
-('science-matematik-graf-derece',3867933263,'Matematik','Graf ve düğüm derecesi','["iki"]'::jsonb,'tr','{}'::jsonb),
-('science-tip-alveol',2273489567,'Tıp','Alveollerde gaz alışverişi','["alveoller"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-diyafram',3757567467,'Tıp','Diyafram','["Diyafram"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-hemoglobin',238747510,'Tıp','Hemoglobin','["Hemoglobin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-alyuvar-cekirdek',3722005097,'Tıp','Olgun alyuvar','["çekirdek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-akyuvar',1064475967,'Tıp','Akyuvarlar','["Akyuvarlar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-sinoatriyal-dugum',225398836,'Tıp','Kalbin doğal ritim merkezi','["Sinoatriyal düğüm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-kalp-kapaklari',965684699,'Tıp','Kalp kapakları','["Kalp kapakları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-atardamar',1012905223,'Tıp','Atardamarın tanımı','["kalpten uzaklaştıran"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-kucuk-dolasim',160259509,'Tıp','Küçük dolaşım','["Küçük dolaşım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-kilcal-damar',2547470944,'Tıp','Kılcal damar','["Kılcal damar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-nefron',1026997956,'Tıp','Nefron','["Nefron"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-glomerulus',2644045461,'Tıp','Glomerül süzmesi','["glomerül"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-safra',1467400235,'Tıp','Safranın görevi','["safra"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-safra-kesesi',4134423222,'Tıp','Safra kesesi','["Safra kesesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-villus',3314897597,'Tıp','İnce bağırsak villusları','["villuslar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-peristaltizm',2967702094,'Tıp','Peristaltizm','["peristaltizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-pepsin',1627156245,'Tıp','Pepsin','["Pepsin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-tiroid-iyot',617345909,'Tıp','Tiroid ve iyot','["iyot"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-adh',2355823959,'Tıp','ADH ve su dengesi','["ADH"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-hipotalamus',3295830585,'Tıp','Hipotalamus','["Hipotalamus"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-beyincik',2015434772,'Tıp','Beyincik','["Beyincik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-refleks-yayi',1214457723,'Tıp','Refleks yayı','["omurilik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-miyelin',2860422711,'Tıp','Miyelin','["Miyelin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-sinaps',3784176336,'Tıp','Kimyasal sinaps','["nörotransmiter"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-retina',2244943175,'Tıp','Retina','["Retina"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-cubuk-koni',3334383406,'Tıp','Çubuk ve koni hücreleri','["koni"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-koklea',207426587,'Tıp','Koklea','["koklea"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-vestibuler',3824797551,'Tıp','Vestibüler sistem','["vestibüler sistem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-kemik-iligi',4121246182,'Tıp','Kırmızı kemik iliği','["Kırmızı kemik iliği"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-eklem-kikirdagi',1253741162,'Tıp','Eklem kıkırdağı','["kıkırdak"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-tendon',1116128108,'Tıp','Tendon','["Tendon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-ligament',208717399,'Tıp','Ligament','["Ligamentler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-lenf-sistemi',715286078,'Tıp','Lenf sisteminin sıvı dönüşü','["Lenf sistemi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-dalak',1476986305,'Tıp','Dalak','["Dalak"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('science-tip-kayan-filament',2573975805,'Tıp','Kasılmada kayan filamentler','["sarkomer"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kronoloji',1257157858,'Tarih','Olayları sıraya koymak','["kronoloji"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-arkeoloji',1108059443,'Tarih','Kazıyla gelen bilgi','["maddi kalıntılar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-birincil-kaynak',3587229733,'Tarih','Olayın kendi döneminden','["birincil kaynak"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sozlu-tarih',491282267,'Tarih','Tanıkların anlatıları','["Sözlü tarih"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-tahrir-defteri',206372143,'Tarih','Osmanlı''nın vergi kayıtları','["tahrir defterleri"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-paleografi',3131633435,'Tarih','Eski el yazılarını okumak','["Paleografi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-tarih-kaynak-elestirisi',868296045,'Tarih','Belgeyi sorgulamak','["kaynak eleştirisi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-arkeolojik-katman',3431071163,'Tarih','Toprağın zaman katmanları','["stratigrafi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-neolitik-tarim',1465864346,'Tarih','Üretici yaşama geçiş','["yerleşik yaşamın"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-vakanuvis',308869825,'Tarih','Osmanlı''nın resmî tarihçisi','["vakanüvis"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hattusa',2573992529,'Tarih','Hitit başkenti','["Hattuşa"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-rosetta',3108378509,'Tarih','Bir metin üç yazı','["Rosetta Taşı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-fenike-alfabesi',712720973,'Tarih','Akdeniz''de alfabe','["Fenikelilerin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-polis',1041664340,'Tarih','Antik kent devleti','["polis"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-roma-yollari',724035795,'Tarih','İmparatorluğu bağlayan yollar','["Roma yolları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-roma-su-kemeri',866938621,'Tarih','Antik kente su taşımak','["su kemerleriyle"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-roma-senatosu',2371871795,'Tarih','Roma''da senato','["Senato"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-olimpia',3423202614,'Tarih','Antik Olimpiyatların yeri','["Olympia"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-iskenderiye-kutuphanesi',2933777435,'Tarih','Antik bilgi merkezi','["İskenderiye Kütüphanesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ipek-yolu',318719228,'Tarih','Ticaretle taşınan fikirler','["İpek Yolları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kervansaray',3965822490,'Tarih','Yolcuların konaklama yeri','["Kervansaraylar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-medrese',2939472336,'Tarih','Tarihî eğitim kurumu','["Medreseler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-timar',3481744918,'Tarih','Gelir ve askerî hizmet','["tımar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-vakif',2467327818,'Tarih','Süreklilik kazanan hayır','["vakıflar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-lonca',362441890,'Tarih','Esnafın meslek örgütü','["loncalar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-narh',2770153682,'Tarih','Tarihî fiyat düzenlemesi','["narh"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-tanzimat',241320445,'Tarih','Tanzimat''ın başlangıcı','["Tanzimat Fermanı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kanuniesasi',1802122172,'Tarih','Osmanlı''nın anayasası','["Kanun-ı Esasi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-tbmm-acilisi',2232713876,'Tarih','Ankara''da meclisin açılışı','["Ankara"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-amasya-genelgesi',3384775847,'Tarih','Millî iradenin vurgusu','["Amasya Genelgesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sivas-kongresi',889984124,'Tarih','Cemiyetlerin birleşmesi','["Sivas Kongresi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-mudanya',3709303912,'Tarih','Ateşkes ve barış görüşmeleri','["Mudanya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-tevhid',468307529,'Tarih','Öğretimde birlik','["Tevhid-i Tedrisat"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-harf-devrimi',1037705599,'Tarih','Yeni Türk alfabesi','["Latin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sanayi-devrimi',3215252575,'Tarih','Makineleşen üretim','["fabrika"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-feodalite',2976731286,'Tarih','Toprak ve bağlılık ilişkileri','["feodalite"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-reform',3412348318,'Tarih','Dinî düzenin değişimi','["Reform"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-gutenberg',2600645474,'Tarih','Matbaanın yaygın etkisi','["hareketli metal harfli"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-diplomasi',2034940961,'Tarih','Devletler arasında görüşme','["Diplomasi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-takvim-kaynak',1778103407,'Tarih','Tarihler neden çevrilir?','["takvim farkı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-izohips',1739109445,'Coğrafya','Haritada eş yükselti','["izohips"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-harita-lejanti',928316034,'Coğrafya','Harita simgelerinin anahtarı','["lejant"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-meridyen',3840166286,'Coğrafya','Kutupları birleştiren çizgiler','["boylamı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-yerel-saat',3383953052,'Coğrafya','Doğuda saat ileridir','["ileridir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-enlem',1758726672,'Coğrafya','Kuzey veya güneye uzaklık','["Enlem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-projeksiyon',2056761348,'Coğrafya','Küreyi düzleme aktarmak','["projeksiyonu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-levha-tektonigi',3574603050,'Coğrafya','Hareketli yerkabuğu','["Levha tektoniği"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-deprem-episantiri',388190261,'Coğrafya','Depremin yüzeydeki noktası','["episantır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-fiziksel-ayrisma',499290329,'Coğrafya','Kayaçların parçalanması','["fiziksel ayrışma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-erozyon',930102719,'Coğrafya','Toprağın taşınması','["Erozyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-delta',3478215177,'Coğrafya','Akarsu ağzında birikme','["delta"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-menderes',3927395246,'Coğrafya','Akarsuyun kıvrımları','["menderes"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-su-bolumu',4023151334,'Coğrafya','Havzaları ayıran sınır','["su bölümü çizgisi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-akifer',1622131577,'Coğrafya','Yeraltında su depolayan katman','["akifer"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-karst',3985546854,'Coğrafya','Çözünmeyle oluşan şekiller','["karstik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-dolin',2173510559,'Coğrafya','Karstik çukur','["dolin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sarkit',2728705067,'Coğrafya','Mağara tavanından sarkan yapı','["sarkıt"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-buzul-vadisi',2651351908,'Coğrafya','Buzulun açtığı vadi','["U"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-moren',2890799090,'Coğrafya','Buzulun bıraktığı malzeme','["moren"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kumul',2551878145,'Coğrafya','Rüzgârın kum tepeleri','["kumul"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-orografik-yagis',2180425453,'Coğrafya','Dağ yamacında yağış','["orografik yağış"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-yagis-golgesi',3045717003,'Coğrafya','Dağın kuru tarafı','["yağış gölgesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-muson',2278131677,'Coğrafya','Mevsimle değişen rüzgâr','["Muson"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-deniz-meltemi',3571452145,'Coğrafya','Gündüz kıyıdaki esinti','["denizden karaya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-fon',1106963036,'Coğrafya','Yamaçtan inen sıcak hava','["fön"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-troposfer',1297473255,'Coğrafya','Hava olaylarının katmanı','["troposferde"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hava-iklim',1798105036,'Coğrafya','Hava ile iklim farkı','["iklim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-bagil-nem',3550431929,'Coğrafya','Havanın doygunluğa yakınlığı','["Bağıl nem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ciy-noktasi',4005975586,'Coğrafya','Yoğunlaşmanın başladığı sıcaklık','["çiy noktası"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-okyanus-akintisi',2462570292,'Coğrafya','Denizde taşınan ısı','["ısıyı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kita-sahanligi',3593185987,'Coğrafya','Kıtanın deniz altındaki uzantısı','["Kıta sahanlığı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-deniz-tuzlulugu',688281149,'Coğrafya','Tuzluluk neden değişir?','["buharlaşma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-mangrov',3181789335,'Coğrafya','Tropik kıyının ağaçları','["Mangrov"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-tundra',2221458893,'Coğrafya','Ağaçsız soğuk bölge','["Tundra"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-savan',1987650486,'Coğrafya','Otlar ve seyrek ağaçlar','["Savan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-akdeniz-iklimi',4158318735,'Coğrafya','Yaz kuraklığı','["sıcak ve kurak"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-nufus-yogunlugu',979356670,'Coğrafya','Alan başına nüfus','["yüzölçümüne"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-goc-etkenleri',157852022,'Coğrafya','Göçün itici ve çekici nedenleri','["çekici etken"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kentlesme',2593461383,'Coğrafya','Kentlerde yoğunlaşma','["Kentleşme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kapali-havza',181096850,'Coğrafya','Denize ulaşmayan sular','["kapalı havza"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-egemenlik',3521303364,'Vatandaşlık','Egemenliğin kaynağı','["millete"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-yasama',1305449677,'Vatandaşlık','Yasama yetkisi','["Türkiye Büyük Millet Meclisi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-bagimsiz-yargi',2490420914,'Vatandaşlık','Yargının temel niteliği','["bağımsız ve tarafsız"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-anayasa-ustunlugu',3264885510,'Vatandaşlık','Anayasanın bağlayıcılığı','["Anayasaya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kanun-onunde-esitlik',3799289734,'Vatandaşlık','Kanun önünde eşitlik','["eşitliği"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-adil-yargilanma',3065648633,'Vatandaşlık','Hak arama güvencesi','["adil yargılanma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-masumiyet',1512134925,'Vatandaşlık','Masumiyet karinesi','["Masumiyet karinesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ceza-kanunilik',1111885037,'Vatandaşlık','Suçta kanunilik','["kanunilik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ceza-sahsilik',1795191039,'Vatandaşlık','Ceza sorumluluğu','["şahsi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kanuni-hakim',1614014206,'Vatandaşlık','Önceden belirlenmiş mahkeme','["Kanuni hâkim güvencesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-demokrasi',1774302318,'Vatandaşlık','Halkın yönetime etkisi','["halkın iradesine"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-temsili-demokrasi',233208966,'Vatandaşlık','Seçilen temsilciler','["Temsili demokraside"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-dogrudan-demokrasi',1874939191,'Vatandaşlık','Karara doğrudan katılım','["Doğrudan demokrasi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-referandum',992663044,'Vatandaşlık','Bir konu için halkoylaması','["referandum"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-gizli-oy',3909314449,'Vatandaşlık','Oy tercihinin gizliliği','["Gizli oy"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-esit-oy',3278982335,'Vatandaşlık','Oyların eşit ağırlığı','["Eşit oy"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-cogulculuk',26551135,'Vatandaşlık','Farklı görüşlere alan','["Çoğulculuk"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-azinlik-haklari',1916541164,'Vatandaşlık','Çoğunluğun sınırı','["azınlıkların"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sivil-katilim',3245586406,'Vatandaşlık','Katılım seçimden ibaret değildir','["yurttaş katılımının"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sivil-toplum',751838596,'Vatandaşlık','Ortak amaçla örgütlenmek','["gönüllü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-insan-haklari-evrensel',3061268134,'Vatandaşlık','Hakların evrenselliği','["bütün insanlara"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-insan-onuru',3721766452,'Vatandaşlık','İnsan onuru','["İnsan onuru"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-haklar-bolunmez',829607503,'Vatandaşlık','Haklar birbirini destekler','["bölünmezliği"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ayrimcilik',1505107931,'Vatandaşlık','Ayrımcılığın anlamı','["Ayrımcılık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ozgurluk-sorumluluk',3196346718,'Vatandaşlık','Hakla birlikte sorumluluk','["Başkalarının haklarına"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hosgoru',3330337430,'Vatandaşlık','Farklılığa saygı','["Hoşgörü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ifade-ozgurlugu',143893433,'Vatandaşlık','Düşünceyi ifade etmek','["İfade özgürlüğü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-bariscil-toplanma',1398209549,'Vatandaşlık','Birlikte görüş açıklamak','["Barışçıl toplanma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kuvvetler-ayriligi',2414885322,'Vatandaşlık','Devlet görevlerinin ayrılması','["Kuvvetler ayrılığı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hukuk-devleti',1207835953,'Vatandaşlık','Devlet de hukukla bağlıdır','["Hukuk devleti"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hesap-verebilirlik',2159588105,'Vatandaşlık','Kararların gerekçesi','["Hesap verebilirlik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-seffaflik',2536149506,'Vatandaşlık','Kamusal bilgiye açıklık','["Şeffaflık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kamu-yarari',2918887396,'Vatandaşlık','Toplumun ortak yararı','["Kamu yararı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-yerel-yonetim',1534191142,'Vatandaşlık','Yakındaki ortak hizmetler','["yerel ihtiyaçlarına"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kamu-butcesi',1868977877,'Vatandaşlık','Gelir ve gider planı','["gelir ve giderlerini"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-vergi-kamu',657672563,'Vatandaşlık','Verginin işlevi','["kamu hizmetlerinin"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-dilekce',1214893126,'Vatandaşlık','Yazılı başvuru','["Dilekçe"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-arabuluculuk',660527673,'Vatandaşlık','Anlaşmazlıkta ortak çözüm','["Arabuluculukta"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-erisilebilirlik',399016442,'Vatandaşlık','Hizmete erişimde engeller','["Erişilebilirlik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kamusal-muzakere',593417906,'Vatandaşlık','Karar öncesi ortak tartışma','["Müzakere"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-algoritma',2586748703,'Teknoloji','Çözümün adımları','["Algoritma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-akis-semasi',786877194,'Teknoloji','Adımları çizmek','["Akış şeması"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-degisken',2086625891,'Teknoloji','Programda adlandırılan değer','["değişken"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-dongu',1670984498,'Teknoloji','Tekrarlanan işlemler','["döngü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kosullu-ifade',2873669746,'Teknoloji','Koşula göre karar','["Koşullu ifadeler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ikili-sistem',4171813347,'Teknoloji','Sıfır ve bir','["0 ve 1"]'::jsonb,'tr','{}'::jsonb),
-('social-mantik-ve',3757901593,'Teknoloji','İki koşul da doğruysa','["ikisi de doğru"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ram',2732425803,'Teknoloji','Çalışırken kullanılan bellek','["RAM"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-rom',2797962161,'Teknoloji','Kalıcı temel bellek','["salt okunur bellek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ssd',1131240541,'Teknoloji','Hareketli parçasız depolama','["SSD"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-isletim-sistemi',3218747425,'Teknoloji','Donanım ile programlar arasında','["İşletim sistemi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-derleyici',2842541881,'Teknoloji','Kodu başka biçime çevirmek','["Derleyici"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hata-ayiklama',100984795,'Teknoloji','Yazılım hatasını bulmak','["Hata ayıklama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-api',2974368463,'Teknoloji','Yazılımlar arası arayüz','["API"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-dns',1704784836,'Teknoloji','Alan adını adrese çevirmek','["DNS"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-ip-adresi',2862095499,'Teknoloji','Ağdaki adres','["IP adresi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-router',2363684316,'Teknoloji','Ağlar arasında yönlendirme','["Yönlendirici"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-lan',34687624,'Teknoloji','Yakındaki aygıtların ağı','["Yerel alan ağı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-gecikme',3880457768,'Teknoloji','Veri ne kadar sürede gider?','["milisaniye"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-bant-genisligi',683214482,'Teknoloji','Bağlantının taşıma kapasitesi','["veri miktarıyla"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-wifi',1931650768,'Teknoloji','Kablosuz ağın taşıyıcısı','["radyo dalgaları"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-fiber',734969801,'Teknoloji','Işıkla veri taşımak','["ışık sinyalleriyle"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-usb',2680144377,'Teknoloji','Ortak bağlantı arabirimi','["USB"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-bluetooth',2931945589,'Teknoloji','Kısa mesafede bağlantı','["Bluetooth"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-qr',1007426770,'Teknoloji','İki boyutlu kod','["iki boyutlu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-piksel',487058217,'Teknoloji','Raster görüntünün parçaları','["piksel"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-vektor',3897982306,'Teknoloji','Matematikle çizilen görüntü','["Vektör grafikler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-rgb',3487124468,'Teknoloji','Ekranın temel ışık renkleri','["kırmızı, yeşil ve mavi"]'::jsonb,'tr','{}'::jsonb),
-('social-kayipsiz-sikistirma',2484987562,'Teknoloji','Veriyi aynen geri getirmek','["Kayıpsız sıkıştırma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-kayipli-sikistirma',290316167,'Teknoloji','Boyut için ayrıntı azaltmak','["bazı bilgileri çıkarır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-yedekleme',2897649364,'Teknoloji','Verinin ayrı kopyası','["ayrı bir kopyasını"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-oltalama',4062411008,'Teknoloji','Sahte mesajla bilgi istemek','["Oltalama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-mfa',2352815305,'Teknoloji','Birden fazla doğrulama türü','["farklı türden bir kanıt"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-hash',3648083545,'Teknoloji','Verinin özet değeri','["özet değeri"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-sifreleme',1996726773,'Teknoloji','Anahtarla korunan veri','["Şifreleme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-acik-kaynak',3907222003,'Teknoloji','Kaynak koda erişim','["kaynak kodunun"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-surum-kontrolu',813981730,'Teknoloji','Değişiklik geçmişini tutmak','["Sürüm kontrolü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-veritabani-anahtar',3854989534,'Teknoloji','Kaydı benzersiz tanımlamak','["birincil anahtar"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-gps',3395963643,'Teknoloji','Uydu sinyalleriyle konum','["uydulardan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('social-uc-boyutlu-baski',1837381467,'Teknoloji','Katmanlarla nesne üretmek','["katman katman ekleyerek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-epik-siir',2977469408,'Edebiyat','Epik şiir','["epik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-lirik-siir',1080867772,'Edebiyat','Lirik şiir','["lirik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pastoral-siir',2799468239,'Edebiyat','Pastoral şiir','["pastoral"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-didaktik-siir',191500130,'Edebiyat','Didaktik şiir','["didaktik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-satirik-siir',2875008712,'Edebiyat','Satirik şiir','["satirik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-sone-bicimi',2567128598,'Edebiyat','Sone','["on dört"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-haiku-gelenegi',2705740522,'Edebiyat','Haiku','["haiku"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-akrostis',1136486985,'Edebiyat','Akrostiş','["akrostiş"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-aliterasyon',2292172996,'Edebiyat','Aliterasyon','["aliterasyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-asonans',2014001524,'Edebiyat','Asonans','["asonans"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-alegori',223619828,'Edebiyat','Alegori','["alegori"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ironi',2529090486,'Edebiyat','İroni','["ironi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tesbih',2875950338,'Edebiyat','Teşbih','["teşbih"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-teshis',3702214097,'Edebiyat','Teşhis','["teşhis"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-mubalaga',1441976465,'Edebiyat','Mübalağa','["mübalağa"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-bilinc-akisi',2544392038,'Edebiyat','Bilinç akışı','["bilinç akışı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ic-monolog',1486521359,'Edebiyat','İç monolog','["iç monolog"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-hakim-anlatici',989141491,'Edebiyat','Hâkim anlatıcı','["hâkim anlatıcı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kahraman-anlatici',2991484874,'Edebiyat','Kahraman anlatıcı','["kahraman anlatıcı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-cerceve-hikaye',3802995178,'Edebiyat','Çerçeve hikâye','["çerçeve hikâye"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-geriye-donus',4167991118,'Edebiyat','Geriye dönüş','["geriye dönüş"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-onceden-sezdirme',2554664657,'Edebiyat','Önceden sezdirme','["önceden sezdirme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-fabl',934041462,'Edebiyat','Fabl','["fabldır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ani-turu',1595781690,'Edebiyat','Anı','["anıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-biyografi',2616878429,'Edebiyat','Biyografi','["biyografi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gezi-yazisi',1211554312,'Edebiyat','Gezi yazısı','["gezi yazısıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gunluk-turu',4214088056,'Edebiyat','Günlük','["günlüktür"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-deneme-turu',3653460074,'Edebiyat','Deneme','["deneme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tragedya',3263831600,'Edebiyat','Tragedya','["tragedyadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-serbest-nazim',1235960177,'Edebiyat','Serbest nazım','["serbest nazım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-fresk',4133830946,'Sanat','Fresk','["fresk"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-mozaik',2424007940,'Sanat','Mozaik','["mozaik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-vitray',750295032,'Sanat','Vitray','["vitraydır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-suluboya',1294833663,'Sanat','Suluboya','["suluboyadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tempera',3496532135,'Sanat','Tempera','["tempera"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-lazur',862618795,'Sanat','Lazur katmanı','["lazur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-impasto',2519090712,'Sanat','Impasto','["impasto"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kolaj',2263526710,'Sanat','Kolaj','["kolajdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-asamblaj',266948722,'Sanat','Asamblaj','["asamblaj"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-rolyef',2427644026,'Sanat','Rölyef','["rölyef"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-negatif-alan',762265628,'Sanat','Negatif alan','["negatif alan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-lineer-perspektif',3202333248,'Sanat','Çizgisel perspektif','["çizgisel perspektif"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-atmosferik-perspektif',3738968634,'Sanat','Atmosferik perspektif','["atmosferik perspektif"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-chiaroscuro',866743131,'Sanat','Işık ve gölge','["chiaroscuro"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-sfumato',677529864,'Sanat','Sfumato','["sfumato"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pointilizm',3548030166,'Sanat','Pointilizm','["pointilizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tamamlayici-renk',4260335035,'Sanat','Tamamlayıcı renkler','["tamamlayıcı renkler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-doygunluk',4117914921,'Sanat','Renk doygunluğu','["doygunluk"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-natürmort',1452866148,'Sanat','Natürmort','["natürmort"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-peyzaj',491432362,'Sanat','Peyzaj','["peyzaj"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-otoportre',3688456317,'Sanat','Otoportre','["otoportre"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kuru-kazima',2450670124,'Sanat','Kuru kazıma','["kuru kazımadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-asitli-oyma',403026768,'Sanat','Asitli oyma','["asitle"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ahsap-baski',667585391,'Sanat','Ahşap baskı','["yüksek baskı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-litografi',3358894396,'Sanat','Litografi','["Litografi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-serigrafi',2529305793,'Sanat','Serigrafi','["serigrafidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kaligrafi',195010823,'Sanat','Kaligrafi','["kaligrafi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ebru',2104034379,'Sanat','Ebru','["ebrudur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-enstalasyon',577567550,'Sanat','Enstalasyon','["enstalasyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kontrapposto',4247172579,'Sanat','Kontrapposto','["kontrapposto"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-epistemoloji',366681219,'Felsefe','Epistemoloji','["epistemolojidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ontoloji',3135966229,'Felsefe','Ontoloji','["ontolojidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-etik',346766028,'Felsefe','Etik','["etiktir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-estetik',1034773906,'Felsefe','Estetik','["estetiktir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-mantik',2597596297,'Felsefe','Mantık','["mantıktır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tumdengelim',177371250,'Felsefe','Tümdengelim','["tümdengelim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tumevarim',251120983,'Felsefe','Tümevarım','["tümevarım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gecerli-arguman',3307408578,'Felsefe','Geçerli argüman','["geçerli"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-saglam-arguman',1351979448,'Felsefe','Sağlam argüman','["sağlam"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ad-hominem',3883559056,'Felsefe','Kişiye saldırı','["ad hominem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-saman-adam',3654662877,'Felsefe','Saman adam','["saman adam"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-yanlis-ikilem',1059371895,'Felsefe','Yanlış ikilem','["yanlış ikilem"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-dairesel-akil-yurutme',2931657340,'Felsefe','Kısır döngü','["kısır döngü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kanit-yuku',2717331725,'Felsefe','Kanıt yükü','["kanıt yükü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ockham',3092835574,'Felsefe','Ockham usturası','["Ockham"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-empirizm',3485125524,'Felsefe','Empirizm','["empirizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-rasyonalizm',2726794490,'Felsefe','Rasyonalizm','["rasyonalizmdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-suphecilik',3707266772,'Felsefe','Şüphecilik','["şüphecilik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pragmatizm',3252125619,'Felsefe','Pragmatizm','["pragmatizmdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-faydacilik',2323765552,'Felsefe','Faydacılık','["faydacılıktır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-odev-etigi',3660153924,'Felsefe','Ödev etiği','["ödev etiğidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-erdem-etigi',2688827729,'Felsefe','Erdem etiği','["erdem etiğidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kategorik-buyruk',3452270511,'Felsefe','Kategorik buyruk','["kategorik buyruk"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-determinizm',1411804423,'Felsefe','Determinizm','["determinizmdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ozgur-irade',3995901014,'Felsefe','Özgür irade','["özgür irade"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-dualizm',747652543,'Felsefe','Dualizm','["dualizm"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-monizm',2943822193,'Felsefe','Monizm','["monizmdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-fenomenoloji',1332314994,'Felsefe','Fenomenoloji','["fenomenolojidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-varolusculuk',3837648319,'Felsefe','Varoluşçuluk','["varoluşçuluktur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-dusunce-deneyi',3109882563,'Felsefe','Düşünce deneyi','["düşünce deneyi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-calisma-bellegi',2661008260,'Psikoloji','Çalışma belleği','["çalışma belleği"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-episodik-bellek',4011676243,'Psikoloji','Episodik bellek','["episodik bellek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-anlamsal-bellek',4133555290,'Psikoloji','Anlamsal bellek','["anlamsal bellek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-islemsel-bellek',366880319,'Psikoloji','İşlemsel bellek','["işlemsel bellek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-geri-getirme',2586242076,'Psikoloji','Geri getirme alıştırması','["geri getirme alıştırmasıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gruplama',4017184980,'Psikoloji','Gruplama','["gruplama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-proaktif-girisim',999509962,'Psikoloji','İleriye ket vurma','["ileriye ket vurma"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-secici-dikkat',3181172456,'Psikoloji','Seçici dikkat','["seçici dikkat"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-bolunmus-dikkat',3913753463,'Psikoloji','Bölünmüş dikkat','["bölünmüş dikkat"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-degisim-korlugu',1771030687,'Psikoloji','Değişim körlüğü','["değişim körlüğü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-habituasyon',878956638,'Psikoloji','Habituasyon','["habituasyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-olumlu-pekistirme',3803390871,'Psikoloji','Olumlu pekiştirme','["olumlu pekiştirme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-olumsuz-pekistirme',1948610212,'Psikoloji','Olumsuz pekiştirme','["olumsuz pekiştirme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-sonme',211925157,'Psikoloji','Sönme','["sönme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gozlemsel-ogrenme',1608342737,'Psikoloji','Gözlemsel öğrenme','["gözlemsel öğrenme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-oz-yeterlik',993549080,'Psikoloji','Öz yeterlik','["öz yeterlik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-icsel-gudulenme',494266622,'Psikoloji','İçsel güdülenme','["içsel güdülenmedir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ustbilis',1094935822,'Psikoloji','Üstbiliş','["üstbiliş"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-bilissel-yuk',2117466026,'Psikoloji','Bilişsel yük','["bilişsel yük"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-dogrulama-yanliligi',995420472,'Psikoloji','Doğrulama yanlılığı','["doğrulama yanlılığı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-erisilebilirlik',3387935218,'Psikoloji','Erişilebilirlik kestirmesi','["erişilebilirlik kestirmesidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-capalama',159116539,'Psikoloji','Çapa etkisi','["çapa etkisi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-korelasyon',2147316,'Psikoloji','Korelasyon','["korelasyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-rastgele-atama',3288169023,'Psikoloji','Rastgele atama','["rastgele atama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kontrol-grubu',2786276582,'Psikoloji','Kontrol grubu','["kontrol grubu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-guvenirlik',2673268187,'Psikoloji','Güvenirlik','["güvenirlik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gecerlik',2418943195,'Psikoloji','Geçerlik','["geçerlik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-operasyonel-tanim',2357576240,'Psikoloji','İşlemsel tanım','["işlemsel tanımdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-bilgilendirilmis-onam',4183235490,'Psikoloji','Bilgilendirilmiş onam','["bilgilendirilmiş onam"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-bagimsiz-degisken',2930440216,'Psikoloji','Bağımsız değişken','["bağımsız değişken"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-provenans',4152520739,'Müzecilik','Provenans','["provenans"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kurator',2491535373,'Müzecilik','Küratör','["küratör"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-muzeoloji',3136034335,'Müzecilik','Müzeoloji','["müzeolojidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-muzeografi',883715164,'Müzecilik','Müzeografi','["Müzeografi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-koleksiyon-deposu',3651667926,'Müzecilik','Koleksiyon deposu','["koleksiyon deposu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gecici-sergi',3978483470,'Müzecilik','Geçici sergi','["geçici sergi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-eser-odunc',2633009122,'Müzecilik','Eser ödüncü','["eser ödüncü"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-durum-raporu',2475661152,'Müzecilik','Durum raporu','["durum raporudur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-dijitallestirme',4111004109,'Müzecilik','Dijitalleştirme','["dijitalleştirme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-arkeolojik-baglam',2585737127,'Müzecilik','Arkeolojik bağlam','["arkeolojik bağlam"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-in-situ',2372632418,'Müzecilik','In situ','["in situ"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-replika',620596751,'Müzecilik','Replika','["replika"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-diorama',1163790112,'Müzecilik','Diorama','["dioramadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-dokunsal-kopya',1414338523,'Müzecilik','Dokunsal kopya','["dokunsal kopya"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-sesli-betimleme',1483266508,'Müzecilik','Sesli betimleme','["sesli betimleme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-metadata',1166700832,'Müzecilik','Üstveri','["üstveri"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-eser-etiketi',980058468,'Müzecilik','Eser etiketi','["eser etiketidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-uv-filtre',2549092081,'Müzecilik','UV filtresi','["UV filtresi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-isik-dozu',296134308,'Müzecilik','Birikimli ışık etkisi','["toplam ışık dozu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-zararli-izleme',113060135,'Müzecilik','Zararlı izleme','["zararlı izleme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-eser-destegi',1851979660,'Müzecilik','Koruyucu destek','["koruyucu destek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ekomuze',1570785841,'Müzecilik','Ekomüze','["ekomüze"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-acik-hava-muzesi',671025330,'Müzecilik','Açık hava müzesi','["açık hava müzesidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-doga-tarihi',2027445890,'Müzecilik','Doğa tarihi müzesi','["doğa tarihi müzesi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-etnografya',1220344375,'Müzecilik','Etnografya','["etnografyadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-etkilesimli-sergi',76649594,'Müzecilik','Etkileşimli sergi','["etkileşimli sergidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-numizmatik',914425074,'Müzecilik','Numizmatik','["numizmatiktir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-epigrafi',607442108,'Müzecilik','Epigrafi','["epigrafidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-paleontoloji',631443077,'Müzecilik','Paleontoloji','["paleontolojidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-somut-olmayan-miras',4104036268,'Müzecilik','Somut olmayan miras','["somut olmayan miras"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tempo',1925020632,'Müzik','Tempo','["tempo"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-ritim',3110011122,'Müzik','Ritim','["ritim"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-olcu',2582738542,'Müzik','Ölçü','["üç"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-melodi',842081513,'Müzik','Melodi','["melodi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-armoni',472692971,'Müzik','Armoni','["armoni"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tini',2356743291,'Müzik','Tını','["tını"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-oktav',3688536962,'Müzik','Oktav','["oktavdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-yarim-ses',2620284253,'Müzik','Yarım ses','["on iki"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-major-dizi',515184887,'Müzik','Majör dizi','["Majör"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pentatonik',4138542676,'Müzik','Pentatonik dizi','["pentatonik"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kromatik-dizi',2343377946,'Müzik','Kromatik dizi','["kromatik dizi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-monofoni',2447451500,'Müzik','Monofoni','["monofoni"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-polifoni',4040432981,'Müzik','Polifoni','["polifoni"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-homofoni',1649359414,'Müzik','Homofoni','["homofoni"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kanon',3622321144,'Müzik','Kanon','["kanon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-fug',117648825,'Müzik','Füg','["füg"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-senkop',736302425,'Müzik','Senkop','["senkop"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-staccato',1863769463,'Müzik','Staccato','["staccatodur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-legato',821225879,'Müzik','Legato','["legatodur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-crescendo',1019530911,'Müzik','Crescendo','["crescendo"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-diminuendo',2787340759,'Müzik','Diminuendo','["diminuendo"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-fermata',1022452355,'Müzik','Fermata','["fermatadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-sus-isareti',3625911454,'Müzik','Sus işareti','["sus işareti"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-anahtar',865242510,'Müzik','Nota anahtarı','["nota anahtarıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-transpozisyon',717685424,'Müzik','Transpozisyon','["transpozisyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tremolo',2277906211,'Müzik','Tremolo','["tremolo"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-klavsen',2930648985,'Müzik','Klavsen','["Klavsende"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-klarnet-kamis',456400894,'Müzik','Klarnetin kamışı','["tek kamışın"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-makam',1563521130,'Müzik','Makam','["makam"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-usul',1796857176,'Müzik','Usul','["usul"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kat-plani',3545454780,'Mimari','Kat planı','["kat planı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-cephe-cizimi',2264054748,'Mimari','Cephe çizimi','["cephe çizimidir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-mimari-kesit',2656889229,'Mimari','Mimari kesit','["mimari kesit"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-olcek',3073004751,'Mimari','Çizim ölçeği','["100"]'::jsonb,'tr','{}'::jsonb),
-('humanities-konsol',2429116627,'Mimari','Konsol','["konsol"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-tasiyici-duvar',445967789,'Mimari','Taşıyıcı duvar','["taşıyıcı duvardır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-giydirme-cephe',4098561275,'Mimari','Giydirme cephe','["giydirme cephedir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kubbe',1357444184,'Mimari','Kubbe','["kubbedir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-besik-tonoz',3117916472,'Mimari','Beşik tonoz','["beşik tonozdur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-capraz-tonoz',3779353237,'Mimari','Çapraz tonoz','["çapraz tonoz"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pandantif',2523609210,'Mimari','Pandantif','["pandantif"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-oculus',2117111446,'Mimari','Oculus','["oculus"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-atrium',1039009415,'Mimari','Atrium','["atrium"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-avlu',22106057,'Mimari','Avlu','["avlu"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-eyvan',1629909604,'Mimari','Eyvan','["eyvan"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-revak',9280102,'Mimari','Revak','["revaktır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pilaster',2391666417,'Mimari','Pilaster','["pilaster"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-sutun-basligi',707378460,'Mimari','Sütun başlığı','["sütun başlığıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-kilit-tasi',2952759050,'Mimari','Kilit taşı','["kilit taşıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-lento',3278566629,'Mimari','Lento','["lento"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-rampa',4155751288,'Mimari','Rampa','["rampadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-capraz-havalandirma',820684561,'Mimari','Çapraz havalandırma','["çapraz havalandırmadır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-gunes-kirici',2436952397,'Mimari','Güneş kırıcı','["güneş kırıcıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-yesil-cati',2203564191,'Mimari','Yeşil çatı','["yeşil çatı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-pasif-gunes',36511843,'Mimari','Pasif güneş tasarımı','["pasif güneş tasarımıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-yeniden-islevlendirme',729529547,'Mimari','Yeniden işlevlendirme','["yeniden işlevlendirme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-bauhaus',796607244,'Mimari','Bauhaus','["Walter Gropius"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-brutalizm',1719904545,'Mimari','Brütalizm','["brütalizmdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-moduler-tasarim',3508125085,'Mimari','Modüler tasarım','["modüler tasarımdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('humanities-yerel-mimari',2818985664,'Mimari','Yerel mimari','["yerel mimari"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-hello',1027696874,'İngilizce','Günlük selam','["Hello"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-good-morning',3115590202,'İngilizce','Sabah selamı','["Good morning"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-good-night',2126749924,'İngilizce','Uyumadan önce','["Good night"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-thank-you',1301507312,'İngilizce','Teşekkür etmek','["Thank you"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-please',233906996,'İngilizce','Kibar istek','["please"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-subject-i',476027288,'İngilizce','Ben zamiri','["I"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-subject-she',2962169453,'İngilizce','Kadın için özne zamiri','["She"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-subject-they',613111355,'İngilizce','Onlar zamiri','["They"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-subject-we',3067485765,'İngilizce','Biz zamiri','["We"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-subject-you',434205360,'İngilizce','Sen ve siz zamiri','["You"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-be-am',456196744,'İngilizce','I ile to be','["am"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-be-is',424024602,'İngilizce','She ile to be','["is"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-be-are',3862076384,'İngilizce','They ile to be','["are"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-be-negative',646185433,'İngilizce','To be olumsuzluğu','["not"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-be-question',1449164038,'İngilizce','To be sorusu','["Are"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-possessive-my',1808885437,'İngilizce','Benim eşyam','["my"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-possessive-your',1881747884,'İngilizce','Senin eşyan','["your"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-possessive-his',3575411365,'İngilizce','Erkeğin eşyası','["his"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-possessive-our',3953242583,'İngilizce','Bizim eşyamız','["our"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-possessive-its',1616231939,'İngilizce','Cansız varlıkta iyelik','["its"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-article-a',663645098,'İngilizce','Ünsüz sesle belirsiz artikel','["a"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-article-an',1147669900,'İngilizce','Ünlü sesle belirsiz artikel','["an"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-article-hour',989927321,'İngilizce','Hour ve başlangıç sesi','["an"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-article-the',1608288394,'İngilizce','Belirli nesne','["the"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-plural-books',1529028535,'İngilizce','Düzenli çoğul','["books"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-plural-boxes',3793764864,'İngilizce','Box çoğulu','["boxes"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-plural-children',3878452972,'İngilizce','Düzensiz çoğul','["children"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-plural-women',3728281503,'İngilizce','Woman çoğulu','["women"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-quantity-many',198581189,'İngilizce','Sayılabilir miktar','["many"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-quantity-much',742252315,'İngilizce','Sayılamayan miktar','["much"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-drinks',329049304,'İngilizce','He ve fiile s','["drinks"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-goes',2005524609,'İngilizce','Go fiilinin geniş zamanı','["goes"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-studies',7052772,'İngilizce','Study yazımı','["studies"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-do-question',2398126605,'İngilizce','You ile geniş zaman sorusu','["Do"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-does-question',1707989869,'İngilizce','She ile geniş zaman sorusu','["Does"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-dont',3062622736,'İngilizce','I ile geniş zaman olumsuzu','["don''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-doesnt',2283965808,'İngilizce','He ile geniş zaman olumsuzu','["doesn''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-usually',4045094844,'İngilizce','Alışkanlıkta sıklık','["usually"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-never',4034217603,'İngilizce','Hiç olmayan alışkanlık','["never"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-simple-has',2797275045,'İngilizce','Have ve üçüncü tekil kişi','["has"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-am',1663888338,'İngilizce','I ile devam eden eylem','["am"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-is',1696060480,'İngilizce','She ile devam eden eylem','["is"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-are',572190842,'İngilizce','They ile devam eden eylem','["are"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-running',3032196887,'İngilizce','Run ve çift ünsüz','["running"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-making',1362739029,'İngilizce','Make ve son e','["making"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-lying',3842034473,'İngilizce','Lie ve ie değişimi','["lying"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-question',3439350324,'İngilizce','Devam eden eylemi sormak','["Are"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-negative',838142455,'İngilizce','Şu anda olmayan eylem','["not"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-now',3089328784,'İngilizce','Şimdiki zaman sözcüğü','["now"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-continuous-habit-contrast',3106879799,'İngilizce','Alışkanlık ve şu an','["works"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-walked',2791271993,'İngilizce','Düzenli geçmiş ek','["walked"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-watched',2878213841,'İngilizce','Watch geçmiş biçimi','["watched"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-went',3718739771,'İngilizce','Go geçmiş biçimi','["went"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-bought',2763420326,'İngilizce','Buy geçmiş biçimi','["bought"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-had',2220876922,'İngilizce','Have geçmiş biçimi','["had"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-was',1706219082,'İngilizce','I ile geçmiş to be','["was"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-were',3965769556,'İngilizce','They ile geçmiş to be','["were"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-did-question',1322215321,'İngilizce','Geçmiş zaman sorusu','["Did"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-didnt',3671201508,'İngilizce','Geçmiş zaman olumsuzu','["didn''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-past-yesterday',4040797311,'İngilizce','Bir önceki gün','["yesterday"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-going-to',501583256,'İngilizce','Önceden düşünülmüş plan','["going to"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-will-offer',2982185035,'İngilizce','Konuşma anında teklif','["will"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-will-promise',680006860,'İngilizce','Gelecek için söz vermek','["will"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-wont',2801713696,'İngilizce','Will olumsuz kısaltması','["won''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-will-question',4096240395,'İngilizce','Gelecek zaman sorusu','["Will"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-arrangement',3477150992,'İngilizce','Kesinleşmiş buluşma','["are meeting"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-schedule',814897737,'İngilizce','Tarife ve geniş zaman','["leaves"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-evidence',227907097,'İngilizce','Görünen kanıtla tahmin','["going to"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-tomorrow',2327513235,'İngilizce','Bir sonraki gün','["tomorrow"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-future-time-clause',865743669,'İngilizce','When ve gelecek anlamı','["arrives"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-can',120961064,'İngilizce','Şimdiki beceri','["can"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-cant',4039483604,'İngilizce','Becerinin olmaması','["can''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-could-past',2842782946,'İngilizce','Geçmişte genel beceri','["could"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-should',3455802853,'İngilizce','Olumlu tavsiye','["should"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-shouldnt',3908268735,'İngilizce','Olumsuz tavsiye','["shouldn''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-must',2378778719,'İngilizce','Güçlü zorunluluk','["must"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-mustnt',2407977205,'İngilizce','Yasak bildirmek','["mustn''t"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-no-obligation',149280308,'İngilizce','Zorunlu olmamak','["don''t have to"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-may',4006784663,'İngilizce','Resmî izin sorusu','["May"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-modal-might',2822109869,'İngilizce','Kesin olmayan ihtimal','["might"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-in',1718854468,'İngilizce','Bir şeyin içinde','["in"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-on',2254752538,'İngilizce','Yüzeyin üzerinde','["on"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-at-place',461218812,'İngilizce','Bir noktada','["at"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-under',2716615467,'İngilizce','Altında','["under"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-between',3438658513,'İngilizce','İki nesnenin arasında','["between"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-next-to',3349134616,'İngilizce','Hemen yanında','["next to"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-front',1615948598,'İngilizce','Önünde','["in front of"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-at-time',3054485220,'İngilizce','Saatlerle zaman edatı','["at"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-on-day',1267703821,'İngilizce','Günlerle zaman edatı','["on"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-preposition-in-month',2383305119,'İngilizce','Aylarla zaman edatı','["in"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-taller',4021891710,'İngilizce','Tall karşılaştırması','["taller"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-bigger',2359684118,'İngilizce','Big ve çift ünsüz','["bigger"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-cheaper',1310855226,'İngilizce','Cheap karşılaştırması','["cheaper"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-more-interesting',131894820,'İngilizce','Uzun sıfat','["more"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-better',4262218064,'İngilizce','Good karşılaştırması','["better"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-worse',3750482474,'İngilizce','Bad karşılaştırması','["worse"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-comparative-than',2003918197,'İngilizce','Karşılaştırmanın bağlantısı','["than"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-superlative-tallest',2319596944,'İngilizce','Tall üstünlük biçimi','["tallest"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-superlative-most',2025187100,'İngilizce','Uzun sıfatla üstünlük','["most"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-equal-as',1017401289,'İngilizce','Eşitlik karşılaştırması','["as heavy as"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-receipt',2305020628,'İngilizce','Alışveriş fişi','["receipt"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-recipe',813967646,'İngilizce','Yemek tarifi','["recipe"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-borrow',2328146769,'İngilizce','Ödünç almak','["borrow"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-lend',1549107593,'İngilizce','Ödünç vermek','["lend"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-appointment',2974492589,'İngilizce','Randevu','["appointment"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-ingredients',3935182084,'İngilizce','Malzemeler','["ingredients"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-platform',1993187387,'İngilizce','Tren peronu','["platform"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-luggage',1992846912,'İngilizce','Seyahat bagajı','["luggage"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-turn-left',1239751763,'İngilizce','Yön tarifi','["Turn left"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-vocab-excuse-me',2070236590,'İngilizce','Dikkat çekmek','["Excuse me"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-perfect-have',3242707224,'İngilizce','Present perfect yardımcısı','["have"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-perfect-has',1898324238,'İngilizce','Present perfect ve tekil özne','["has"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-perfect-since',193660488,'İngilizce','Başlangıç zamanı','["since"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-perfect-for',1129327749,'İngilizce','Süre belirtmek','["for"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-conditional-first',2164290961,'İngilizce','Olası gelecek koşulu','["rains"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-conditional-zero',1163811187,'İngilizce','Genel gerçek koşulu','["melts"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-link-because',22446955,'İngilizce','Sebep bildirmek','["because"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-link-although',624514563,'İngilizce','Zıt beklenti','["Although"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-link-unless',409651027,'İngilizce','Olumsuz koşul','["unless"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('english-link-who',615819263,'İngilizce','Kişiyi tanımlamak','["who"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-dotted-note',295899502,'Müzik','Noktalı nota','["yarısı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-tie',4005512919,'Müzik','Uzatma bağı','["uzatma bağı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-ledger-line',2640547803,'Müzik','Ek çizgi','["ek çizgiler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-enharmonic',99823391,'Müzik','Enharmonik eşitlik','["enharmonik eşitliktir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-key-signature',3724253785,'Müzik','Donanım','["donanım"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-triplet',794852293,'Müzik','Üçleme','["üçleme"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-triad',2497942629,'Müzik','Üçlü akor','["üçlü akor"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-chord-inversion',553113307,'Müzik','Akor çevrimi','["akor çevrimi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-relative-minor',3554997903,'Müzik','İlgili minör','["la minördür"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-music-half-cadence',1359949044,'Müzik','Yarım kadans','["yarım kadans"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-doric',3559609306,'Mimari','Dor düzeni','["Dor"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-ionic',1193856065,'Mimari','İyon başlığı','["volüt"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-corinthian',2266224212,'Mimari','Korint başlığı','["akantus"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-entablature',726324484,'Mimari','Entablatür','["entablatür"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-architrave',2524974436,'Mimari','Arşitrav','["arşitravdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-frieze',1427717018,'Mimari','Friz','["frizdir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-cornice',1327252466,'Mimari','Korniş','["korniştir"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-pediment',97140185,'Mimari','Alınlık','["alınlık"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-nave',3419324761,'Mimari','Orta nef','["orta nef"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-architecture-clerestory',3149430161,'Mimari','Üst pencere kuşağı','["clerestory"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-premise',1164604400,'Felsefe','Öncül','["öncüldür"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-conclusion',4259464754,'Felsefe','Argümanın sonucu','["sonuçtur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-necessary-condition',2803665688,'Felsefe','Gerekli koşul','["gerekli koşuldur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-sufficient-condition',1372525709,'Felsefe','Yeterli koşul','["yeterli koşuldur"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-counterexample',3044770959,'Felsefe','Karşı örnek','["karşı örnek"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-modus-ponens',1732695469,'Felsefe','Modus ponens','["modus ponens"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-modus-tollens',3457108237,'Felsefe','Modus tollens','["modus tollens"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-affirming-consequent',3573014234,'Felsefe','Sonucu onaylama','["sonucu onaylama"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-denying-antecedent',2055494105,'Felsefe','Ön bileşeni inkâr','["ön bileşeni inkâr"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-philosophy-abduction',540428360,'Felsefe','Abdüksiyon','["abdüksiyon"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-accessioning',1604384208,'Müzecilik','Koleksiyona resmî kabul','["accessioning"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-deaccessioning',2698245939,'Müzecilik','Koleksiyondan resmî çıkarma','["deaccessioning"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-dissociation',3128661679,'Müzecilik','Nesne ile kaydın ayrılması','["dissociation"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-handling-base',3156992237,'Müzecilik','Taşırken ağırlığı destekleme','["tabanından"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-location-update',2622197947,'Müzecilik','Yeni konumu kaydetme','["konum"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-padded-cart',700877211,'Müzecilik','Taşıma arabasında yastıklama','["titreşimi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-metal-fingerprints',46962847,'Müzecilik','Metal yüzeyde parmak izi','["parmak izi"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-silica-gel',3712596790,'Müzecilik','Nem tamponu','["silika jel"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-wood-offgassing',821300857,'Müzecilik','Vitrin malzemesinden çıkan gazlar','["organik asitler"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-museum-emergency-plan',672081127,'Müzecilik','Acil durum planı','["acil durum planı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-frottage',3527002177,'Sanat','Frottage','["frottage"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-grattage',4041429106,'Sanat','Grattage','["grattage"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-decalcomania',2822218630,'Sanat','Dekalkomani','["dekalkomani"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-photomontage',2391480496,'Sanat','Fotomontaj','["fotomontaj"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-readymade',2537365757,'Sanat','Hazır nesne','["readymade"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-kinetic',4044395904,'Sanat','Kinetik sanat','["kinetik sanat"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-mobile',48707619,'Sanat','Mobil heykel','["mobil"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-land',3170176144,'Sanat','Arazi sanatı','["arazi sanatı"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-site-specific',774976665,'Sanat','Mekâna özgü sanat','["mekâna özgü sanat"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-art-performance',2191918201,'Sanat','Performans sanatı','["performans sanatıdır"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-enjambment',2495173136,'Edebiyat','Dize taşması','["anjambman"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-caesura',1014261337,'Edebiyat','Dize içi durak','["caesura"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-refrain',4221886748,'Edebiyat','Nakarat','["nakarat"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-end-stopped',3828971106,'Edebiyat','Dize sonunda tamamlanma','["end-stopped"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-couplet',191904535,'Edebiyat','İki dizelik birim','["couplet"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-tercet',2543632524,'Edebiyat','Üç dizelik birim','["tercet"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-blank-verse',459351885,'Edebiyat','Blank verse','["blank verse"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-ekphrasis',1332790189,'Edebiyat','Ekfrasis','["ekfrasis"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-elegy',2040526035,'Edebiyat','Elegy','["elegy"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-literature-dramatic-monologue',2725207856,'Edebiyat','Dramatik monolog','["dramatik monolog"]'::jsonb,'tr','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-message-dont',1937136315,'İngilizce','Mesajda olumsuz tercih','["don''t","dont","do not"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-message-were',1974951649,'İngilizce','Şimdiki buluşma mesajı','["We''re","we are"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-message-its',1906616194,'İngilizce','Hava durumu mesajı','["It''s","it is"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-possessive-its',3025612967,'İngilizce','Evcil hayvanın eşyası','["its"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-invitation-writing',1638513872,'İngilizce','E-postada davet','["Would"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-has-in-context',1912559252,'İngilizce','Daraltmada has anlamı','["has"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-would-in-context',4216395139,'İngilizce','Daraltmada would anlamı','["would"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-had-in-context',238440159,'İngilizce','Daraltmada had anlamı','["had"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-contrast-writing',2044914345,'İngilizce','Yazıda karşıtlık','["However"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb),
-('v45-english-purpose-reading',1119133673,'İngilizce','Okumada amaç','["to borrow"]'::jsonb,'en','{"permittedPunctuation":[".",",","!","?",";",":"]}'::jsonb)
-on conflict(question_key) do update set note_id=excluded.note_id,course=excluded.course,topic=excluded.topic,accepted_answers=excluded.accepted_answers,answer_language=excluded.answer_language,answer_policy=excluded.answer_policy;
--- V45_GENERATED_CONTENT_END
-
-create or replace function lessogro_private.account_answer_normalize_v45(p_value text,p_language text default 'tr')
-returns text language plpgsql immutable set search_path='' as $$
-declare normalized text;
-begin
-  normalized:=normalize(coalesce(p_value,''),NFKC);
-  if p_language='en' then normalized:=lower(normalized collate lessogro_private.answer_en_v45);
-  else normalized:=lower(normalized collate lessogro_private.answer_tr_v45);end if;
-  normalized:=replace(replace(normalized,chr(8216),chr(39)),chr(8217),chr(39));
-  -- ECMAScript /\s+/g kümesinin tamamı; U+0085 gibi JS dışı boşluklar eklenmez.
-  return btrim(regexp_replace(normalized,U&'[\0009-\000D\0020\00A0\1680\2000-\200A\2028\2029\202F\205F\3000\FEFF]+',' ','g'));
-end $$;
-
--- V45_UNICODE_CATEGORY_FUNCTIONS_BEGIN
--- JS Unicode L/N sınıfları; sayı olmayan sayısal simgeler tahminen harf sayılmaz.
--- Üretimde yalnız kaynak kod oluşturulmuştur; SQL veya hesap işlemi çalıştırılmaz.
-create or replace function lessogro_private.account_answer_has_letter_v45(p_value text)
-returns boolean language sql immutable set search_path='' as $$
-  select coalesce(p_value,'') collate "C" ~ $v45_letters$[A-Za-zªµºÀ-ÖØ-öø-ˁˆ-ˑˠ-ˤˬˮͰ-ʹͶ-ͷͺ-ͽͿΆΈ-ΊΌΎ-ΡΣ-ϵϷ-ҁҊ-ԯԱ-Ֆՙՠ-ֈא-תׯ-ײؠ-يٮ-ٯٱ-ۓەۥ-ۦۮ-ۯۺ-ۼۿܐܒ-ܯݍ-ޥޱߊ-ߪߴ-ߵߺࠀ-ࠕࠚࠤࠨࡀ-ࡘࡠ-ࡪࡰ-ࢇࢉ-࢏ࢠ-ࣉऄ-हऽॐक़-ॡॱ-ঀঅ-ঌএ-ঐও-নপ-রলশ-হঽৎড়-ঢ়য়-ৡৰ-ৱৼਅ-ਊਏ-ਐਓ-ਨਪ-ਰਲ-ਲ਼ਵ-ਸ਼ਸ-ਹਖ਼-ੜਫ਼ੲ-ੴઅ-ઍએ-ઑઓ-નપ-રલ-ળવ-હઽૐૠ-ૡૹଅ-ଌଏ-ଐଓ-ନପ-ରଲ-ଳଵ-ହଽଡ଼-ଢ଼ୟ-ୡୱஃஅ-ஊஎ-ஐஒ-கங-சஜஞ-டண-தந-பம-ஹௐఅ-ఌఎ-ఐఒ-నప-హఽౘ-ౚ౜-ౝౠ-ౡಀಅ-ಌಎ-ಐಒ-ನಪ-ಳವ-ಹಽ೜-ೞೠ-ೡೱ-ೲഄ-ഌഎ-ഐഒ-ഺഽൎൔ-ൖൟ-ൡൺ-ൿඅ-ඖක-නඳ-රලව-ෆก-ะา-ำเ-ๆກ-ຂຄຆ-ຊຌ-ຣລວ-ະາ-ຳຽເ-ໄໆໜ-ໟༀཀ-ཇཉ-ཬྈ-ྌက-ဪဿၐ-ၕၚ-ၝၡၥ-ၦၮ-ၰၵ-ႁႎႠ-ჅჇჍა-ჺჼ-ቈቊ-ቍቐ-ቖቘቚ-ቝበ-ኈኊ-ኍነ-ኰኲ-ኵኸ-ኾዀዂ-ዅወ-ዖዘ-ጐጒ-ጕጘ-ፚᎀ-ᎏᎠ-Ᏽᏸ-ᏽᐁ-ᙬᙯ-ᙿᚁ-ᚚᚠ-ᛪᛱ-ᛸᜀ-ᜑᜟ-ᜱᝀ-ᝑᝠ-ᝬᝮ-ᝰក-ឳៗៜᠠ-ᡸᢀ-ᢄᢇ-ᢨᢪᢰ-ᣵᤀ-ᤞᥐ-ᥭᥰ-ᥴᦀ-ᦫᦰ-ᧉᨀ-ᨖᨠ-ᩔᪧᬅ-ᬳᭅ-ᭌᮃ-ᮠᮮ-ᮯᮺ-ᯥᰀ-ᰣᱍ-ᱏᱚ-ᱽᲀ-ᲊᲐ-ᲺᲽ-Ჿᳩ-ᳬᳮ-ᳳᳵ-ᳶᳺᴀ-ᶿḀ-ἕἘ-Ἕἠ-ὅὈ-Ὅὐ-ὗὙὛὝὟ-ώᾀ-ᾴᾶ-ᾼιῂ-ῄῆ-ῌῐ-ΐῖ-Ίῠ-Ῥῲ-ῴῶ-ῼⁱⁿₐ-ₜℂℇℊ-ℓℕℙ-ℝℤΩℨK-ℭℯ-ℹℼ-ℿⅅ-ⅉⅎↃ-ↄⰀ-ⳤⳫ-ⳮⳲ-ⳳⴀ-ⴥⴧⴭⴰ-ⵧⵯⶀ-ⶖⶠ-ⶦⶨ-ⶮⶰ-ⶶⶸ-ⶾⷀ-ⷆⷈ-ⷎⷐ-ⷖⷘ-ⷞⸯ々-〆〱-〵〻-〼ぁ-ゖゝ-ゟァ-ヺー-ヿㄅ-ㄯㄱ-ㆎㆠ-ㆿㇰ-ㇿ㐀-䶿一-ꒌꓐ-ꓽꔀ-ꘌꘐ-ꘟꘪ-ꘫꙀ-ꙮꙿ-ꚝꚠ-ꛥꜗ-ꜟꜢ-ꞈꞋ-Ƛ꟱-ꠁꠃ-ꠅꠇ-ꠊꠌ-ꠢꡀ-ꡳꢂ-ꢳꣲ-ꣷꣻꣽ-ꣾꤊ-ꤥꤰ-ꥆꥠ-ꥼꦄ-ꦲꧏꧠ-ꧤꧦ-ꧯꧺ-ꧾꨀ-ꨨꩀ-ꩂꩄ-ꩋꩠ-ꩶꩺꩾ-ꪯꪱꪵ-ꪶꪹ-ꪽꫀꫂꫛ-ꫝꫠ-ꫪꫲ-ꫴꬁ-ꬆꬉ-ꬎꬑ-ꬖꬠ-ꬦꬨ-ꬮꬰ-ꭚꭜ-ꭩꭰ-ꯢ가-힣ힰ-ퟆퟋ-ퟻ豈-舘並-龎ﬀ-ﬆﬓ-ﬗיִײַ-ﬨשׁ-זּטּ-לּמּנּ-סּףּ-פּצּ-ﮱﯓ-ﴽﵐ-ﶏﶒ-ﷇﷰ-ﷻﹰ-ﹴﹶ-ﻼＡ-Ｚａ-ｚｦ-ﾾￂ-ￇￊ-ￏￒ-ￗￚ-ￜ𐀀-𐀋𐀍-𐀦𐀨-𐀺𐀼-𐀽𐀿-𐁍𐁐-𐁝𐂀-𐃺𐊀-𐊜𐊠-𐋐𐌀-𐌟𐌭-𐍀𐍂-𐍉𐍐-𐍵𐎀-𐎝𐎠-𐏃𐏈-𐏏𐐀-𐒝𐒰-𐓓𐓘-𐓻𐔀-𐔧𐔰-𐕣𐕰-𐕺𐕼-𐖊𐖌-𐖒𐖔-𐖕𐖗-𐖡𐖣-𐖱𐖳-𐖹𐖻-𐖼𐗀-𐗳𐘀-𐜶𐝀-𐝕𐝠-𐝧𐞀-𐞅𐞇-𐞰𐞲-𐞺𐠀-𐠅𐠈𐠊-𐠵𐠷-𐠸𐠼𐠿-𐡕𐡠-𐡶𐢀-𐢞𐣠-𐣲𐣴-𐣵𐤀-𐤕𐤠-𐤹𐥀-𐥙𐦀-𐦷𐦾-𐦿𐨀𐨐-𐨓𐨕-𐨗𐨙-𐨵𐩠-𐩼𐪀-𐪜𐫀-𐫇𐫉-𐫤𐬀-𐬵𐭀-𐭕𐭠-𐭲𐮀-𐮑𐰀-𐱈𐲀-𐲲𐳀-𐳲𐴀-𐴣𐵊-𐵥𐵯-𐶅𐺀-𐺩𐺰-𐺱𐻂-𐻇𐼀-𐼜𐼧𐼰-𐽅𐽰-𐾁𐾰-𐿄𐿠-𐿶𑀃-𑀷𑁱-𑁲𑁵𑂃-𑂯𑃐-𑃨𑄃-𑄦𑅄𑅇𑅐-𑅲𑅶𑆃-𑆲𑇁-𑇄𑇚𑇜𑈀-𑈑𑈓-𑈫𑈿-𑉀𑊀-𑊆𑊈𑊊-𑊍𑊏-𑊝𑊟-𑊨𑊰-𑋞𑌅-𑌌𑌏-𑌐𑌓-𑌨𑌪-𑌰𑌲-𑌳𑌵-𑌹𑌽𑍐𑍝-𑍡𑎀-𑎉𑎋𑎎𑎐-𑎵𑎷𑏑𑏓𑐀-𑐴𑑇-𑑊𑑟-𑑡𑒀-𑒯𑓄-𑓅𑓇𑖀-𑖮𑗘-𑗛𑘀-𑘯𑙄𑚀-𑚪𑚸𑜀-𑜚𑝀-𑝆𑠀-𑠫𑢠-𑣟𑣿-𑤆𑤉𑤌-𑤓𑤕-𑤖𑤘-𑤯𑤿𑥁𑦠-𑦧𑦪-𑧐𑧡𑧣𑨀𑨋-𑨲𑨺𑩐𑩜-𑪉𑪝𑪰-𑫸𑯀-𑯠𑰀-𑰈𑰊-𑰮𑱀𑱲-𑲏𑴀-𑴆𑴈-𑴉𑴋-𑴰𑵆𑵠-𑵥𑵧-𑵨𑵪-𑶉𑶘𑶰-𑷛𑻠-𑻲𑼂𑼄-𑼐𑼒-𑼳𑾰𒀀-𒎙𒒀-𒕃𒾐-𒿰𓀀-𓐯𓑁-𓑆𓑠-𔏺𔐀-𔙆𖄀-𖄝𖠀-𖨸𖩀-𖩞𖩰-𖪾𖫐-𖫭𖬀-𖬯𖭀-𖭃𖭣-𖭷𖭽-𖮏𖵀-𖵬𖹀-𖹿𖺠-𖺸𖺻-𖻓𖼀-𖽊𖽐𖾓-𖾟𖿠-𖿡𖿣𖿲-𖿳𗀀-𘳕𘳿-𘴞𘶀-𘷲𚿰-𚿳𚿵-𚿻𚿽-𚿾𛀀-𛄢𛄲𛅐-𛅒𛅕𛅤-𛅧𛅰-𛋻𛰀-𛱪𛱰-𛱼𛲀-𛲈𛲐-𛲙𝐀-𝑔𝑖-𝒜𝒞-𝒟𝒢𝒥-𝒦𝒩-𝒬𝒮-𝒹𝒻𝒽-𝓃𝓅-𝔅𝔇-𝔊𝔍-𝔔𝔖-𝔜𝔞-𝔹𝔻-𝔾𝕀-𝕄𝕆𝕊-𝕐𝕒-𝚥𝚨-𝛀𝛂-𝛚𝛜-𝛺𝛼-𝜔𝜖-𝜴𝜶-𝝎𝝐-𝝮𝝰-𝞈𝞊-𝞨𝞪-𝟂𝟄-𝟋𝼀-𝼞𝼥-𝼪𞀰-𞁭𞄀-𞄬𞄷-𞄽𞅎𞊐-𞊭𞋀-𞋫𞓐-𞓫𞗐-𞗭𞗰𞛀-𞛞𞛠-𞛢𞛤-𞛥𞛧-𞛭𞛰-𞛴𞛾-𞛿𞟠-𞟦𞟨-𞟫𞟭-𞟮𞟰-𞟾𞠀-𞣄𞤀-𞥃𞥋𞸀-𞸃𞸅-𞸟𞸡-𞸢𞸤𞸧𞸩-𞸲𞸴-𞸷𞸹𞸻𞹂𞹇𞹉𞹋𞹍-𞹏𞹑-𞹒𞹔𞹗𞹙𞹛𞹝𞹟𞹡-𞹢𞹤𞹧-𞹪𞹬-𞹲𞹴-𞹷𞹹-𞹼𞹾𞺀-𞺉𞺋-𞺛𞺡-𞺣𞺥-𞺩𞺫-𞺻𠀀-𪛟𪜀-𫠝𫠠-𬺭𬺰-𮯠𮯰-𮹝丽-𪘀𰀀-𱍊𱍐-𳑹]$v45_letters$;
-$$;
-create or replace function lessogro_private.account_answer_has_number_v45(p_value text)
-returns boolean language sql immutable set search_path='' as $$
-  select coalesce(p_value,'') collate "C" ~ $v45_numbers$[0-9²-³¹¼-¾٠-٩۰-۹߀-߉०-९০-৯৴-৹੦-੯૦-૯୦-୯୲-୷௦-௲౦-౯౸-౾೦-೯൘-൞൦-൸෦-෯๐-๙໐-໙༠-༳၀-၉႐-႙፩-፼ᛮ-ᛰ០-៩៰-៹᠐-᠙᥆-᥏᧐-᧚᪀-᪉᪐-᪙᭐-᭙᮰-᮹᱀-᱉᱐-᱙⁰⁴-⁹₀-₉⅐-ↂↅ-↉①-⒛⓪-⓿❶-➓⳽〇〡-〩〸-〺㆒-㆕㈠-㈩㉈-㉏㉑-㉟㊀-㊉㊱-㊿꘠-꘩ꛦ-ꛯ꠰-꠵꣐-꣙꤀-꤉꧐-꧙꧰-꧹꩐-꩙꯰-꯹０-９𐄇-𐄳𐅀-𐅸𐆊-𐆋𐋡-𐋻𐌠-𐌣𐍁𐍊𐏑-𐏕𐒠-𐒩𐡘-𐡟𐡹-𐡿𐢧-𐢯𐣻-𐣿𐤖-𐤛𐦼-𐦽𐧀-𐧏𐧒-𐧿𐩀-𐩈𐩽-𐩾𐪝-𐪟𐫫-𐫯𐭘-𐭟𐭸-𐭿𐮩-𐮯𐳺-𐳿𐴰-𐴹𐵀-𐵉𐹠-𐹾𐼝-𐼦𐽑-𐽔𐿅-𐿋𑁒-𑁯𑃰-𑃹𑄶-𑄿𑇐-𑇙𑇡-𑇴𑋰-𑋹𑑐-𑑙𑓐-𑓙𑙐-𑙙𑛀-𑛉𑛐-𑛣𑜰-𑜻𑣠-𑣲𑥐-𑥙𑯰-𑯹𑱐-𑱬𑵐-𑵙𑶠-𑶩𑷠-𑷩𑽐-𑽙𑿀-𑿔𒐀-𒑮𖄰-𖄹𖩠-𖩩𖫀-𖫉𖭐-𖭙𖭛-𖭡𖵰-𖵹𖺀-𖺖𖿴-𖿶𜳰-𜳹𝋀-𝋓𝋠-𝋳𝍠-𝍸𝟎-𝟿𞅀-𞅉𞋰-𞋹𞓰-𞓹𞗱-𞗺𞣇-𞣏𞥐-𞥙𞱱-𞲫𞲭-𞲯𞲱-𞲴𞴁-𞴭𞴯-𞴽🄀-🄌🯰-🯹]$v45_numbers$;
-$$;
--- V45_UNICODE_CATEGORY_FUNCTIONS_END
-
-create or replace function lessogro_private.account_answer_punctuation_v45(p_value text,p_policy jsonb default '{}')
-returns text language plpgsql immutable set search_path='' as $$
-declare allowed text:='';piece text;answer text:=coalesce(p_value,'');value jsonb;
-begin
-  -- Noktalama yalnız açıkça izin verildiyse ve sayısız metinsel cevapta kaldırılır.
-  -- İşaret, ondalık/ölçü sembolü, apostrof veya iç noktalama silinmez.
-  if not lessogro_private.account_answer_has_letter_v45(answer)
-    or lessogro_private.account_answer_has_number_v45(answer) then return answer;end if;
-  value:=coalesce(p_policy,'{}')->'permittedPunctuation';
-  if jsonb_typeof(value)='string' then allowed:=value#>>'{}';
-  elsif jsonb_typeof(value)='array' then
-    for piece in select x#>>'{}' from jsonb_array_elements(value) x where jsonb_typeof(x)='string' loop
-      allowed:=allowed||piece;
-    end loop;
-  end if;
-  allowed:=regexp_replace(allowed,'[^.,!?;:]','','g');
-  if allowed='' then return answer;end if;
-  while length(answer)>0 and strpos(allowed,right(answer,1))>0 loop
-    answer:=rtrim(substr(answer,1,length(answer)-1));
+create table if not exists lessogro_private.league_periods_v46(
+  period_id text primary key,kind text not null check(kind in ('weekly','monthly')),
+  start_at timestamptz not null,end_at timestamptz not null,
+  start_day date not null,awards_enabled boolean not null default false,
+  finalized_at timestamptz,
+  check(end_at>start_at),unique(kind,start_at)
+);
+create table if not exists lessogro_private.league_scores_v46(
+  period_id text not null references lessogro_private.league_periods_v46(period_id),
+  owner_id uuid not null references auth.users(id) on delete cascade,
+  username text not null,league text not null,
+  score bigint not null default 0 check(score between 0 and 9007199254740991),
+  reached_at timestamptz,
+  primary key(period_id,owner_id)
+);
+create table if not exists lessogro_private.league_members_v46(
+  owner_id uuid primary key references auth.users(id) on delete cascade,
+  joined_at timestamptz not null
+);
+-- Önceden var olan claimed profillerde eldeki en eski sunucu kaydı kullanılır.
+-- joined_at daha sonra score/profile updated_at değişse bile değiştirilmez.
+insert into lessogro_private.league_members_v46(owner_id,joined_at)
+  select lb.user_id,least(min(lb.updated_at),now()) from public.leaderboard lb
+    join auth.users u on u.id=lb.user_id where lb.user_id is not null group by lb.user_id
+  on conflict(owner_id) do nothing;
+create table if not exists lessogro_private.league_events_v46(
+  owner_id uuid not null,client_id text not null,
+  points integer not null check(points between 0 and 100),at timestamptz not null,
+  weekly_period text not null references lessogro_private.league_periods_v46(period_id),
+  monthly_period text not null references lessogro_private.league_periods_v46(period_id),
+  primary key(owner_id,client_id)
+);
+create table if not exists lessogro_private.league_rankings_v46(
+  period_id text not null references lessogro_private.league_periods_v46(period_id),
+  owner_id uuid not null,username text not null,league text not null,
+  rank_no bigint not null check(rank_no>0),score bigint not null check(score>=0),
+  reached_at timestamptz,
+  primary key(period_id,owner_id)
+);
+create table if not exists lessogro_private.league_rewards_v46(
+  period_id text not null references lessogro_private.league_periods_v46(period_id),
+  owner_id uuid not null,rank_no smallint not null check(rank_no between 1 and 3),
+  coins integer not null check(coins in (500,400,300)),frame_id text not null,
+  operation_id text not null unique,status text not null default 'pending' check(status in ('pending','awarded')),
+  created_at timestamptz not null default now(),awarded_at timestamptz,
+  primary key(period_id,owner_id),unique(period_id,rank_no)
+);
+create table if not exists lessogro_private.profile_frames_v46(
+  owner_id uuid not null references auth.users(id) on delete cascade,frame_id text not null,
+  period_id text not null references lessogro_private.league_periods_v46(period_id),
+  rank_no smallint not null check(rank_no between 1 and 3),
+  coins integer not null check(coins in (500,400,300)),earned_at timestamptz not null,
+  primary key(owner_id,frame_id),unique(owner_id,period_id)
+);
+create table if not exists lessogro_private.profile_frame_selection_v46(
+  owner_id uuid primary key references auth.users(id) on delete cascade,frame_id text,
+  updated_at timestamptz not null default now(),
+  foreign key(owner_id,frame_id) references lessogro_private.profile_frames_v46(owner_id,frame_id)
+);
+create index if not exists league_score_order_v46 on lessogro_private.league_scores_v46(period_id,score desc,reached_at,owner_id);
+create index if not exists league_period_due_v46 on lessogro_private.league_periods_v46(end_at) where finalized_at is null;
+create index if not exists league_reward_pending_v46 on lessogro_private.league_rewards_v46(created_at) where status='pending';
+do $$ declare table_name text;begin
+  foreach table_name in array array['league_config_v46','league_periods_v46','league_scores_v46',
+    'league_events_v46','league_rankings_v46','league_rewards_v46','league_members_v46',
+    'profile_frames_v46','profile_frame_selection_v46'] loop
+    execute format('alter table lessogro_private.%I owner to postgres',table_name);
+    execute format('alter table lessogro_private.%I enable row level security',table_name);
+    execute format('revoke all on table lessogro_private.%I from public,anon,authenticated',table_name);
   end loop;
-  return answer;
 end $$;
 
-create or replace function lessogro_private.account_answer_apostrophes_v45(p_value text)
-returns text language plpgsql immutable set search_path='' as $$
-declare answer text:=coalesce(p_value,'');result text:='';token text:='';before_token text:='';ch text;i integer;
-  safe text[]:=array['don''t','doesn''t','didn''t','isn''t','aren''t','wasn''t','weren''t',
-    'hasn''t','haven''t','hadn''t','can''t','couldn''t','shouldn''t','wouldn''t','mustn''t',
-    'needn''t','shan''t','mightn''t','won''t','i''m','i''ve','you''re','you''ve',
-    'they''ll','they''re','they''ve','we''ve','that''ll','that''s','what''s','who''s',
-    'where''s','when''s','why''s','how''s','there''s','here''s'];
+create or replace function lessogro_private.league_profile_insert_v46()
+returns trigger language plpgsql security definer set search_path='' as $$ begin
+  if new.user_id is not null then
+    insert into lessogro_private.league_members_v46(owner_id,joined_at) values(new.user_id,clock_timestamp())
+      on conflict(owner_id) do nothing;
+  end if;
+  return new;
+end $$;
+drop trigger if exists lessogro_league_profile_v46 on public.leaderboard;
+create trigger lessogro_league_profile_v46 after insert on public.leaderboard
+  for each row execute function lessogro_private.league_profile_insert_v46();
+
+create or replace function lessogro_private.league_ensure_period_v46(p_kind text,p_at timestamptz)
+returns text language plpgsql security definer set search_path='' as $$
+declare start_day date;end_day date;period_key text;eligible boolean:=false;
 begin
-  -- Yalnız listedeki bütün sözcükler: its/it's, were/we're, ill/I'll, well/we'll eklenmez.
-  for i in 1..length(answer) loop
-    ch:=substr(answer,i,1);
-    if ch collate "C" ~ '^[a-z]$' or ch=chr(39) then token:=token||ch;
-    else
-      if token<>'' then
-        if token=any(safe)
-          and not lessogro_private.account_answer_has_letter_v45(before_token)
-          and not lessogro_private.account_answer_has_number_v45(before_token)
-          and before_token<>chr(39)
-          and not lessogro_private.account_answer_has_letter_v45(ch)
-          and not lessogro_private.account_answer_has_number_v45(ch) and ch<>chr(39) then
-          token:=replace(token,chr(39),'');
-        end if;
-        result:=result||token;token:='';
-      end if;
-      result:=result||ch;before_token:=ch;
+  if p_kind='weekly' then
+    start_day:=date_trunc('week',p_at at time zone 'Europe/Istanbul')::date;
+    end_day:=start_day+7;period_key:='week:'||start_day::text;
+  elsif p_kind='monthly' then
+    start_day:=date_trunc('month',p_at at time zone 'Europe/Istanbul')::date;
+    end_day:=(start_day+interval '1 month')::date;period_key:='month:'||to_char(start_day,'YYYY-MM');
+    select start_day>=c.awards_from_month into eligible from lessogro_private.league_config_v46 c where version='v46';
+  else raise exception 'INVALID_LEAGUE_PERIOD';end if;
+  insert into lessogro_private.league_periods_v46(period_id,kind,start_at,end_at,start_day,awards_enabled)
+    values(period_key,p_kind,start_day::timestamp at time zone 'Europe/Istanbul',
+      end_day::timestamp at time zone 'Europe/Istanbul',start_day,coalesce(eligible,false))
+    on conflict(period_id) do nothing;
+  return period_key;
+end $$;
+
+-- Mevcut RPC'nin ürettiği değişmez, UID bağlı makbuzdan yalnız delta puanı alınır.
+create or replace function lessogro_private.league_record_round_v46(p_owner uuid,p_client text,p_historical boolean default false)
+returns void language plpgsql security definer set search_path='' as $$
+declare receipt public.leaderboard_rounds%rowtype;week_key text;month_key text;
+  period_row lessogro_private.league_periods_v46%rowtype;name_text text;league_text text;target_key text;
+begin
+  if exists(select 1 from lessogro_private.league_events_v46 where owner_id=p_owner and client_id=p_client) then return;end if;
+  select * into receipt from public.leaderboard_rounds where owner_id=p_owner and client_id=p_client;
+  if not found or receipt.created_at is null or receipt.points not between 0 and 100 then raise exception 'INVALID_LEAGUE_RECEIPT';end if;
+  if receipt.created_at>clock_timestamp()+interval '5 minutes' then raise exception 'INVALID_LEAGUE_RECEIPT';end if;
+  select lb.username,lb.league into name_text,league_text from public.leaderboard lb where lb.user_id=p_owner
+    order by (lb.week=receipt.week) desc,lb.week desc,lb.updated_at desc,lb.id asc limit 1;
+  if name_text is null then
+    if p_historical then return;else raise exception 'PROFILE_REQUIRED';end if;
+  end if;
+  month_key:=lessogro_private.league_ensure_period_v46('monthly',receipt.created_at);
+  week_key:=lessogro_private.league_ensure_period_v46('weekly',receipt.created_at);
+  -- İki dönemi her çağrıda aynı sırada kilitle. Kapanış yalnız tek dönemi kilitler.
+  for period_row in select * from lessogro_private.league_periods_v46
+    where period_id in (week_key,month_key) order by period_id for share loop
+    if period_row.finalized_at is not null then
+      if p_historical then return;end if;
+      raise exception 'LEAGUE_PERIOD_CLOSED';
     end if;
   end loop;
-  if token=any(safe)
-    and not lessogro_private.account_answer_has_letter_v45(before_token)
-    and not lessogro_private.account_answer_has_number_v45(before_token) and before_token<>chr(39) then
-    token:=replace(token,chr(39),'');
+  insert into lessogro_private.league_events_v46(owner_id,client_id,points,at,weekly_period,monthly_period)
+    values(p_owner,p_client,receipt.points,receipt.created_at,week_key,month_key) on conflict do nothing;
+  if not found then return;end if;
+  foreach target_key in array array[week_key,month_key] loop
+    insert into lessogro_private.league_scores_v46 as s(period_id,owner_id,username,league,score,reached_at)
+      values(target_key,p_owner,name_text,coalesce(league_text,'Tahta'),receipt.points,
+        case when receipt.points>0 then receipt.created_at else null end)
+      on conflict(period_id,owner_id) do update set
+        score=s.score+excluded.score,username=excluded.username,league=excluded.league,
+        reached_at=case when excluded.score>0 then greatest(s.reached_at,excluded.reached_at) else s.reached_at end;
+  end loop;
+end $$;
+
+-- Cron, hiç skor/ekran açılışı olmayan ay ve haftaları da sunucuda oluşturur.
+-- Takvim başlangıcı ilk kurulumda sabitlenir; tekrar çalıştırma geçmişi çoğaltmaz.
+create or replace function lessogro_private.league_materialize_periods_v46()
+returns void language plpgsql security definer set search_path='' as $$
+declare config_row lessogro_private.league_config_v46%rowtype;cursor_day date;today_day date;
+begin
+  select * into config_row from lessogro_private.league_config_v46 where version='v46';
+  today_day:=(clock_timestamp() at time zone 'Europe/Istanbul')::date;
+  cursor_day:=config_row.awards_from_month;
+  while cursor_day<=today_day loop
+    perform lessogro_private.league_ensure_period_v46('monthly',cursor_day::timestamp at time zone 'Europe/Istanbul');
+    cursor_day:=(cursor_day+interval '1 month')::date;
+  end loop;
+  cursor_day:=date_trunc('week',config_row.installed_at at time zone 'Europe/Istanbul')::date;
+  while cursor_day<=today_day loop
+    perform lessogro_private.league_ensure_period_v46('weekly',cursor_day::timestamp at time zone 'Europe/Istanbul');
+    cursor_day:=cursor_day+7;
+  end loop;
+end $$;
+
+create or replace function lessogro_private.league_round_insert_v46()
+returns trigger language plpgsql security definer set search_path='' as $$ begin
+  perform lessogro_private.league_record_round_v46(new.owner_id,new.client_id,false);return new;
+end $$;
+drop trigger if exists lessogro_league_round_v46 on public.leaderboard_rounds;
+create trigger lessogro_league_round_v46 after insert on public.leaderboard_rounds
+  for each row execute function lessogro_private.league_round_insert_v46();
+
+-- Sahte/kimliksiz aggregate satırlar kopyalanmaz. Yalnız var olan server makbuzları.
+-- Rerun aynı owner/client event'i atlar; eski puanları yeniden hesaplamaz.
+do $$ declare receipt_row record;begin
+  for receipt_row in select r.owner_id,r.client_id from public.leaderboard_rounds r
+    join auth.users u on u.id=r.owner_id where r.created_at<=now() and r.points between 0 and 100
+    order by r.created_at,r.owner_id,r.client_id loop
+    perform lessogro_private.league_record_round_v46(receipt_row.owner_id,receipt_row.client_id,true);
+  end loop;
+end $$;
+
+-- Sıralama katılımcıları: bu dönemin puanı + mevcut claimed profillerin sıfır puanı.
+create or replace function lessogro_private.league_participants_v46(p_period text)
+returns table(owner_id uuid,username text,league text,score bigint,reached_at timestamptz)
+language sql stable security definer set search_path='' as $$
+  with profiles as (
+    select distinct on(lb.user_id) lb.user_id as owner_id,lb.username,lb.league
+    from public.leaderboard lb join auth.users u on u.id=lb.user_id
+      join lessogro_private.league_members_v46 m on m.owner_id=lb.user_id
+      join lessogro_private.league_periods_v46 p on p.period_id=p_period
+    where lb.user_id is not null and m.joined_at<p.end_at
+    order by lb.user_id,lb.week desc,lb.updated_at desc,lb.id asc
+  )
+  select s.owner_id,s.username,s.league,s.score,s.reached_at from lessogro_private.league_scores_v46 s where s.period_id=p_period
+  union all
+  select p.owner_id,p.username,coalesce(p.league,'Tahta'),0::bigint,null::timestamptz from profiles p
+    where not exists(select 1 from lessogro_private.league_scores_v46 s where s.period_id=p_period and s.owner_id=p.owner_id);
+$$;
+
+-- PHASE A: tek kapanmış dönemi dondurur; cüzdan/UID kilidine hiç girmez.
+-- Cron her dakika çağırır; geçen bütün dönemler en eski sırayla tamamlanır.
+create or replace function public.lessogro_finalize_league_period()
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare period_row lessogro_private.league_periods_v46%rowtype;finalized_time timestamptz:=clock_timestamp();count_n integer;
+begin
+  perform lessogro_private.league_materialize_periods_v46();
+  select * into period_row from lessogro_private.league_periods_v46
+    where finalized_at is null and end_at<=finalized_time order by end_at,period_id
+    limit 1 for update skip locked;
+  if not found then return jsonb_build_object('closed',false,'reason','nothing_due');end if;
+  insert into lessogro_private.league_rankings_v46(period_id,owner_id,username,league,rank_no,score,reached_at)
+  select period_row.period_id,q.owner_id,q.username,q.league,
+    row_number() over(partition by case when period_row.kind='weekly' then q.league else '' end
+      order by q.score desc,q.reached_at asc nulls last,q.owner_id asc),q.score,q.reached_at
+  from lessogro_private.league_participants_v46(period_row.period_id) q on conflict do nothing;
+  if period_row.kind='monthly' and period_row.awards_enabled then
+    insert into lessogro_private.league_rewards_v46(period_id,owner_id,rank_no,coins,frame_id,operation_id)
+    select r.period_id,r.owner_id,r.rank_no::smallint,
+      case r.rank_no when 1 then 500 when 2 then 400 else 300 end,
+      'monthly:'||to_char(period_row.start_day,'YYYY-MM')||':rank:'||r.rank_no,
+      'league-award:'||r.period_id||':rank:'||r.rank_no||':'||r.owner_id
+    from lessogro_private.league_rankings_v46 r join auth.users u on u.id=r.owner_id
+      where r.period_id=period_row.period_id and r.rank_no<=3 on conflict do nothing;
   end if;
-  return result||token;
+  update lessogro_private.league_periods_v46 set finalized_at=finalized_time where period_id=period_row.period_id;
+  select count(*) into count_n from lessogro_private.league_rewards_v46 where period_id=period_row.period_id;
+  return jsonb_build_object('closed',true,'periodId',period_row.period_id,'pendingAwards',count_n);
 end $$;
 
-create or replace function lessogro_private.account_answer_accepts_v45(p_value text,p_answers jsonb,p_language text,p_policy jsonb default '{}')
-returns boolean language plpgsql immutable set search_path='' as $$
-declare answer text;candidate text;value jsonb;punctuation_answer text;punctuation_candidate text;
-  omit boolean:=p_language='en' and coalesce(p_policy,'{}')->'allowApostropheOmission' is distinct from 'false'::jsonb;
+-- PHASE B: kapatılmış dönemin kuyruğunu ayrı transaction içinde işler.
+-- Ledger + mevcut cüzdan + frame + awarded işareti tek atomik transaction.
+create or replace function public.lessogro_distribute_league_rewards(p_limit integer default 100)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare award_row lessogro_private.league_rewards_v46%rowtype;account_row lessogro_private.account_state%rowtype;
+  operation_row lessogro_private.account_operations%rowtype;paid_n integer:=0;waiting_n integer:=0;earned_time timestamptz;
 begin
-  if jsonb_typeof(p_answers) is distinct from 'array' then return false;end if;
-  answer:=lessogro_private.account_answer_normalize_v45(p_value,p_language);
-  if answer='' then return false;end if;
-  punctuation_answer:=lessogro_private.account_answer_punctuation_v45(answer,p_policy);
-  for value in select x from jsonb_array_elements(p_answers) x where jsonb_typeof(x)='string' loop
-    candidate:=lessogro_private.account_answer_normalize_v45(value#>>'{}',p_language);
-    if candidate='' then continue;end if;
-    if answer=candidate then return true;end if;
-    punctuation_candidate:=lessogro_private.account_answer_punctuation_v45(candidate,p_policy);
-    if punctuation_answer<>'' and punctuation_answer=punctuation_candidate then return true;end if;
-    -- Only an authored contraction authorizes omission; bare lexical words
-    -- (cant/wont) do not make the contractions equivalent in the other direction.
-    if omit and punctuation_answer<>''
-      and lessogro_private.account_answer_apostrophes_v45(punctuation_candidate)<>punctuation_candidate
-      and lessogro_private.account_answer_apostrophes_v45(punctuation_answer)
-        =lessogro_private.account_answer_apostrophes_v45(punctuation_candidate) then return true;end if;
+  for award_row in select r.* from lessogro_private.league_rewards_v46 r
+    join lessogro_private.league_periods_v46 p on p.period_id=r.period_id
+    where r.status='pending' and p.finalized_at is not null
+    order by r.created_at,r.period_id,r.rank_no limit greatest(1,least(coalesce(p_limit,100),1000))
+    for update of r skip locked loop
+    -- Başka schedulerlar farklı UID sıralarında kilitlenmesin: UID advisory TRY lock.
+    if not pg_try_advisory_xact_lock(hashtextextended(award_row.owner_id::text,0)) then waiting_n:=waiting_n+1;continue;end if;
+    select * into account_row from lessogro_private.account_state where owner_id=award_row.owner_id for update;
+    if not found then waiting_n:=waiting_n+1;continue;end if;
+    select * into operation_row from lessogro_private.account_operations
+      where owner_id=award_row.owner_id and (operation_id=award_row.operation_id
+        or (kind='monthly_league_reward' and natural_key=award_row.period_id)) limit 1;
+    earned_time:=clock_timestamp();
+    if found then
+      if operation_row.kind<>'monthly_league_reward' or operation_row.natural_key<>award_row.period_id
+        or operation_row.payload->>'rank' is distinct from award_row.rank_no::text
+        or operation_row.outcome->>'delta' is distinct from award_row.coins::text then raise exception 'LEAGUE_REWARD_CONFLICT';end if;
+      earned_time:=operation_row.created_at;
+    else
+      if account_row.wallet_balance+award_row.coins>9007199254740991 then waiting_n:=waiting_n+1;continue;end if;
+      insert into lessogro_private.account_operations(owner_id,operation_id,kind,natural_key,payload,outcome,created_at)
+      values(award_row.owner_id,award_row.operation_id,'monthly_league_reward',award_row.period_id,
+        jsonb_build_object('periodId',award_row.period_id,'rank',award_row.rank_no,'frameId',award_row.frame_id),
+        jsonb_build_object('ok',true,'reason','earned','persistent',true,'delta',award_row.coins,
+          'result',jsonb_build_object('kind','monthly_league_reward','coins',award_row.coins,'rank',award_row.rank_no,
+            'periodId',award_row.period_id,'frameId',award_row.frame_id)),earned_time);
+      update lessogro_private.account_state set wallet_balance=wallet_balance+award_row.coins where owner_id=award_row.owner_id;
+    end if;
+    insert into lessogro_private.profile_frames_v46(owner_id,frame_id,period_id,rank_no,coins,earned_at)
+      values(award_row.owner_id,award_row.frame_id,award_row.period_id,award_row.rank_no,award_row.coins,earned_time)
+      on conflict(owner_id,frame_id) do nothing;
+    update lessogro_private.league_rewards_v46 set status='awarded',awarded_at=earned_time
+      where period_id=award_row.period_id and owner_id=award_row.owner_id;
+    perform lessogro_private.account_touch(award_row.owner_id);paid_n:=paid_n+1;
   end loop;
-  return false;
+  return jsonb_build_object('awarded',paid_n,'waiting',waiting_n);
 end $$;
 
-create or replace function lessogro_private.account_answer_status_v45(p_item jsonb)
-returns text language plpgsql stable set search_path='' as $$
-declare q lessogro_private.account_questions%rowtype;attempt jsonb;accepted boolean;attempt_n integer:=0;
-  previous_correct boolean:=false;status text:='wrong';
+create or replace function lessogro_private.profile_frame_json_v46(p_owner uuid,p_frame text)
+returns jsonb language sql stable security definer set search_path='' as $$
+  select jsonb_build_object('id',f.frame_id,'periodId',f.period_id,'month',to_char(p.start_day,'YYYY-MM'),
+    'rank',f.rank_no,'coins',f.coins,'earnedAt',f.earned_at)
+  from lessogro_private.profile_frames_v46 f join lessogro_private.league_periods_v46 p on p.period_id=f.period_id
+  where f.owner_id=p_owner and f.frame_id=p_frame;
+$$;
+create or replace function public.lessogro_profile_frames()
+returns jsonb language plpgsql stable security definer set search_path='' as $$
+declare uid uuid:=auth.uid();equipped_id text;frames_json jsonb;
 begin
-  select * into q from lessogro_private.account_questions where question_key=p_item->>'key';
-  if not found or jsonb_array_length(q.accepted_answers)=0 then raise exception 'ANSWER_CATALOG_REQUIRED';end if;
-  if jsonb_typeof(p_item->'attempts') is distinct from 'array'
-    or jsonb_array_length(p_item->'attempts') not between 1 and 2 then raise exception 'INVALID_ANSWERS';end if;
-  for attempt in select value from jsonb_array_elements(p_item->'attempts') loop
-    attempt_n:=attempt_n+1;
-    if jsonb_typeof(attempt) is distinct from 'object'
-      or jsonb_typeof(attempt->'answer') is distinct from 'string' or length(attempt->>'answer')>1000
-      or jsonb_typeof(attempt->'correct') is distinct from 'boolean'
-      or jsonb_typeof(attempt->'retry') is distinct from 'boolean'
-      or (attempt->>'retry')::boolean is distinct from (attempt_n=2) or previous_correct then
-      raise exception 'INVALID_ANSWERS';end if;
-    accepted:=lessogro_private.account_answer_accepts_v45(attempt->>'answer',q.accepted_answers,q.answer_language,q.answer_policy);
-    if (attempt->>'correct')::boolean is distinct from accepted then raise exception 'ANSWER_POLICY_MISMATCH';end if;
-    if accepted then status:=case when attempt_n=1 then 'first' else 'retry' end;end if;
-    previous_correct:=accepted;
-  end loop;
-  if p_item->>'status' is distinct from status then raise exception 'ANSWER_POLICY_MISMATCH';end if;
-  return status;
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
+  select s.frame_id into equipped_id from lessogro_private.profile_frame_selection_v46 s where s.owner_id=uid;
+  select coalesce(jsonb_agg(lessogro_private.profile_frame_json_v46(uid,f.frame_id) order by p.start_day desc,f.rank_no),'[]'::jsonb)
+    into frames_json from lessogro_private.profile_frames_v46 f
+    join lessogro_private.league_periods_v46 p on p.period_id=f.period_id where f.owner_id=uid;
+  return jsonb_build_object('schemaVersion',46,'ownerId',uid,'frames',frames_json,'equippedFrameId',equipped_id,
+    'equippedFrame',lessogro_private.profile_frame_json_v46(uid,equipped_id));
+end $$;
+create or replace function public.lessogro_equip_profile_frame(p_frame_id text default null)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid();begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  if p_frame_id is not null and not exists(select 1 from lessogro_private.profile_frames_v46
+    where owner_id=uid and frame_id=p_frame_id) then raise exception 'FRAME_NOT_OWNED' using errcode='42501';end if;
+  insert into lessogro_private.profile_frame_selection_v46(owner_id,frame_id) values(uid,p_frame_id)
+    on conflict(owner_id) do update set frame_id=excluded.frame_id,updated_at=now();
+  perform lessogro_private.account_touch(uid);return public.lessogro_profile_frames();
 end $$;
 
--- V45_ACCOUNT_OPERATION_BEGIN
+create or replace function lessogro_private.league_period_json_v46(p_period text)
+returns jsonb language sql stable security definer set search_path='' as $$
+  select jsonb_build_object('id',p.period_id,'kind',p.kind,'startAt',p.start_at,'endAt',p.end_at,
+    'timezone','Europe/Istanbul','awardsEnabled',p.awards_enabled,
+    'status',case when p.finalized_at is null and p.end_at>now() then 'open'
+      when p.finalized_at is null or exists(select 1 from lessogro_private.league_rewards_v46 r
+        where r.period_id=p.period_id and r.status='pending') then 'finalizing' else 'closed' end,
+    'finalizedAt',p.finalized_at)
+  from lessogro_private.league_periods_v46 p where p.period_id=p_period;
+$$;
+create or replace function lessogro_private.league_player_json_v46(p_period text,p_owner uuid,p_username text,p_league text,
+  p_rank bigint,p_score bigint,p_reached timestamptz)
+returns jsonb language plpgsql stable security definer set search_path='' as $$
+declare period_row lessogro_private.league_periods_v46%rowtype;coins_n integer;reward_status text;frame_json jsonb;
+  award_row lessogro_private.league_rewards_v46%rowtype;
+begin
+  select * into period_row from lessogro_private.league_periods_v46 where period_id=p_period;
+  if period_row.kind='monthly' and period_row.awards_enabled and p_rank<=3 then
+    if period_row.finalized_at is null then
+      coins_n:=case p_rank when 1 then 500 when 2 then 400 else 300 end;reward_status:='estimated';
+    else
+      select * into award_row from lessogro_private.league_rewards_v46 where period_id=p_period and owner_id=p_owner;
+      if found then coins_n:=award_row.coins;reward_status:=award_row.status;end if;
+    end if;
+    if coins_n is not null then frame_json:=jsonb_build_object('id','monthly:'||to_char(period_row.start_day,'YYYY-MM')||':rank:'||p_rank,
+      'month',to_char(period_row.start_day,'YYYY-MM'),'rank',p_rank,'periodId',period_row.period_id);end if;
+  end if;
+  return jsonb_build_object('ownerId',p_owner,'username',p_username,'league',p_league,'rank',p_rank,'score',p_score,
+    'reachedAt',p_reached,'rewardCoins',coins_n,'rewardStatus',reward_status,'frame',frame_json);
+end $$;
+create or replace function public.lessogro_league_view(p_scope text default 'league',p_username text default '',p_period_id text default null)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid();scope_text text:=coalesce(p_scope,'league');period_key text;
+  league_text text:='Tahta';kind_text text;period_row lessogro_private.league_periods_v46%rowtype;
+  rows_json jsonb;me_json jsonb;archives_json jsonb;players_n bigint;cutoff_n bigint;own_score bigint;points_needed bigint;
+begin
+  if scope_text not in ('league','global') then raise exception 'INVALID_LEAGUE_SCOPE';end if;
+  kind_text:=case when scope_text='league' then 'weekly' else 'monthly' end;
+  -- p_username kimliği belirlemez. me her zaman yalnız doğrulanmış UID'dir.
+  if uid is not null then
+    select coalesce(lb.league,'Tahta') into league_text from public.leaderboard lb where lb.user_id=uid
+      order by lb.week desc,lb.updated_at desc,lb.id asc limit 1;
+  end if;
+  league_text:=coalesce(league_text,'Tahta');
+  period_key:=case when p_period_id is null then lessogro_private.league_ensure_period_v46(kind_text,now()) else p_period_id end;
+  select * into period_row from lessogro_private.league_periods_v46 where period_id=period_key;
+  if not found or period_row.kind<>kind_text then raise exception 'INVALID_LEAGUE_PERIOD';end if;
+  if scope_text='league' then
+    league_text:=coalesce((select s.league from lessogro_private.league_scores_v46 s
+      where s.period_id=period_key and s.owner_id=uid),league_text,'Tahta');
+  end if;
+  with participants as (
+    select q.owner_id,q.username,q.league,q.score,q.reached_at from lessogro_private.league_participants_v46(period_key) q
+      where period_row.finalized_at is null
+    union all select r.owner_id,r.username,r.league,r.score,r.reached_at from lessogro_private.league_rankings_v46 r
+      where r.period_id=period_key and period_row.finalized_at is not null
+  ),ranked as (
+    select q.*,row_number() over(order by q.score desc,q.reached_at asc nulls last,q.owner_id asc) as position_n
+      from participants q where scope_text='global' or q.league=league_text
+  ),presentation as (
+    select r.*,lessogro_private.league_player_json_v46(period_key,r.owner_id,r.username,r.league,r.position_n,r.score,r.reached_at) as item
+      from ranked r
+  )
+  select count(*),coalesce(jsonb_agg(p.item order by p.position_n)
+      filter(where p.position_n<=case when scope_text='league' then 50 else 100 end),'[]'::jsonb),
+    (jsonb_agg(p.item) filter(where p.owner_id=uid))->0,
+    max(p.score) filter(where p.position_n=3),max(p.score) filter(where p.owner_id=uid)
+    into players_n,rows_json,me_json,cutoff_n,own_score from presentation p;
+  points_needed:=case when me_json is null or (me_json->>'rank')::bigint<=3 or scope_text<>'global' then null
+    else greatest(1,coalesce(cutoff_n,0)+1-coalesce(own_score,0)) end;
+  select coalesce(jsonb_agg(a.item order by a.start_at desc),'[]'::jsonb) into archives_json from (
+    select p.start_at,lessogro_private.league_period_json_v46(p.period_id) item
+    from lessogro_private.league_periods_v46 p where p.kind='monthly' and p.end_at<=now()
+    order by p.start_at desc limit 24
+  ) a;
+  return jsonb_build_object('schemaVersion',46,'scope',scope_text,'source','supabase','serverNow',clock_timestamp(),
+    'period',lessogro_private.league_period_json_v46(period_key),'league',league_text,'players',players_n,
+    'rows',rows_json,'me',me_json,'cutoffScore',cutoff_n,'pointsToTopThree',points_needed,
+    'scoreLabel',case when scope_text='global' then 'Bu ayın genel puanı' else 'Bu haftanın lig puanı' end,
+    'tieRule','Eşit puanda bu puana önce ulaşan öndedir; zaman da eşitse hesap kimliği sırası kullanılır.',
+    'archives',archives_json);
+end $$;
+
+-- Göç tarihinden önce bitmiş dönemler arşivlenir; eski aylara retroaktif ödül yok.
+-- Yukarıdaki SHARE ROW EXCLUSIVE tablo kilidi yeni profil/round'ları göç sonuna kadar bekletir.
+do $$ declare result_json jsonb;begin
+  loop result_json:=public.lessogro_finalize_league_period();exit when result_json->>'closed'='false';end loop;
+end $$;
+
+-- Puan formülü / global test-best tavanı v41 kaynağından aynen korunur.
+
+create or replace function lessogro_private.test_score_response(p_uid uuid,p_client_id text,p_duplicate boolean)
+returns jsonb language plpgsql volatile security definer set search_path='' as $$
+declare receipt public.leaderboard_rounds%rowtype; r public.leaderboard%rowtype;
+  period_key text;tier_text text;period_closed boolean;position bigint; current_best integer; floor_points integer; real_best integer;
+begin
+  select * into receipt from public.leaderboard_rounds where owner_id=p_uid and client_id=p_client_id;
+  if not found then raise exception 'TEST_ID_REQUIRED'; end if;
+  select * into r from public.leaderboard where user_id=p_uid and week=receipt.week;
+  if not found then raise exception 'PROFILE_REQUIRED'; end if;
+  if receipt.test_id is not null then
+    select b.best_points,b.legacy_floor,b.best_attempt into current_best,floor_points,real_best
+      from public.lessogro_test_best b where b.owner_id=p_uid and b.test_id=receipt.test_id;
+    current_best:=greatest(coalesce(current_best,0),coalesce(receipt.best_points,receipt.attempt_points,0));
+  end if;
+  select count(*)+1 into position from (select distinct on (username) * from public.leaderboard
+    where week=receipt.week order by username,score desc nulls last,updated_at desc,id asc) lb
+    where lb.league=r.league and (coalesce(lb.score,0)>r.score or (coalesce(lb.score,0)=r.score and lb.username<r.username));
+  -- Lig ekranı ve sonuç ekranı aynı sunucu sıralama/eşitlik kuralını kullanır.
+  select e.weekly_period into period_key from lessogro_private.league_events_v46 e
+    where e.owner_id=p_uid and e.client_id=p_client_id;
+  if period_key is not null then
+    select p.finalized_at is not null into period_closed from lessogro_private.league_periods_v46 p where p.period_id=period_key;
+    tier_text:=coalesce((select s.league from lessogro_private.league_scores_v46 s where s.period_id=period_key and s.owner_id=p_uid),r.league);
+    with participants as (
+      select q.owner_id,q.league,q.score,q.reached_at from lessogro_private.league_participants_v46(period_key) q where not period_closed
+      union all select q.owner_id,q.league,q.score,q.reached_at from lessogro_private.league_rankings_v46 q
+        where q.period_id=period_key and period_closed
+    ),ranked as (
+      select q.owner_id,row_number() over(order by q.score desc,q.reached_at asc nulls last,q.owner_id asc) as position_n
+        from participants q where q.league=tier_text
+    ) select q.position_n into position from ranked q where q.owner_id=p_uid;
+    position:=coalesce(position,1);
+  end if;
+  return jsonb_build_object('username',r.username,'ownerId',p_uid,'clientId',receipt.client_id,
+    'testId',receipt.test_id,'attemptPoints',receipt.attempt_points,'previousBest',receipt.previous_best,
+    'bestPoints',current_best,'bestAttemptPoints',real_best,'legacyFloor',floor_points,
+    'points',receipt.points,'delta',receipt.points,'appliedPoints',case when p_duplicate then 0 else receipt.points end,
+    'score',r.score,'totalPoints',r.score,'league',r.league,'week',receipt.week,
+    'rank',position,'duplicate',p_duplicate,'legacy',receipt.test_id is null);
+end $$;
+
+alter function lessogro_private.test_score_response(uuid,text,boolean) owner to postgres;
+
+revoke all on function lessogro_private.test_score_response(uuid,text,boolean) from public,anon,authenticated;
+
+create or replace function lessogro_private.league_claim_profile_v46(p_username text,p_server_week date)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid(); name text:=lower(trim(p_username)); w date:=p_server_week;
+  r public.leaderboard%rowtype; previous public.leaderboard%rowtype;
+begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501'; end if;
+  if name is null or name !~ '^[a-z0-9_]{3,20}$' then raise exception 'INVALID_USERNAME'; end if;
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  select * into previous from public.leaderboard where user_id=uid order by week desc,updated_at desc limit 1;
+  if found and previous.username<>name then raise exception 'USERNAME_LOCKED'; end if;
+  if not public.lessogro_name_available(name) then raise exception 'USERNAME_TAKEN' using errcode='23505'; end if;
+  select * into r from public.leaderboard where user_id=uid and week=w;
+  if found then
+    return jsonb_build_object('id',r.id,'user_id',r.user_id,'username',r.username,'score',r.score,'league',r.league,'week',r.week,'updated_at',r.updated_at);
+  end if;
+  insert into public.leaderboard as lb(user_id,username,score,league,week,updated_at)
+    values(uid,name,0,coalesce(previous.league,'Tahta'),w,now())
+    on conflict(user_id,week) do update set updated_at=lb.updated_at returning * into r;
+  return jsonb_build_object('id',r.id,'user_id',r.user_id,'username',r.username,'score',r.score,'league',r.league,'week',r.week,'updated_at',r.updated_at);
+end $$;
+
+create or replace function lessogro_private.league_submit_test_v46(
+  p_username text,p_test_id text,p_client_id text,p_points integer,p_week date default null,
+  p_first integer default null,p_retry integer default null,p_total integer default null,
+  p_legacy_client_ids text[] default '{}'
+)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare
+  uid uuid:=auth.uid(); name text:=lower(trim(p_username)); w date:=public.lessogro_current_week();
+  catalog public.lessogro_test_catalog%rowtype; receipt public.leaderboard_rounds%rowtype;
+  best public.lessogro_test_best%rowtype; profile public.leaderboard%rowtype;
+  server_at timestamptz;attempt integer; prior integer; next_best integer; delta integer; floor_points integer:=0; cutoff timestamptz;
+begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501'; end if;
+  if name is null or name !~ '^[a-z0-9_]{3,20}$' or p_client_id is null
+    or length(p_client_id) not between 6 and 128 then raise exception 'INVALID_SCORE'; end if;
+  if p_test_id is null then raise exception 'TEST_ID_REQUIRED'; end if;
+  select * into catalog from public.lessogro_test_catalog where test_id=p_test_id;
+  if not found then raise exception 'INVALID_TEST_ID'; end if;
+  if p_points is null or p_points not between 0 and catalog.max_points then raise exception 'INVALID_SCORE'; end if;
+  if catalog.kind='lesson' then
+    if p_total is distinct from catalog.total or p_first is null or p_retry is null
+      or p_first<0 or p_retry<0 or p_first+p_retry>p_total then raise exception 'INVALID_ROUND'; end if;
+    attempt:=least(100,round((100.0/p_total)*(p_first+p_retry*0.48))::integer);
+    if p_points<>attempt then raise exception 'SCORE_MISMATCH'; end if;
+  else
+    if p_first is not null or p_retry is not null or p_total is not null or p_points not in (0,10) then
+      raise exception 'INVALID_ROUND';
+    end if;
+    attempt:=p_points;
+  end if;
+  if cardinality(coalesce(p_legacy_client_ids,'{}'::text[]))>256
+    or coalesce(array_ndims(p_legacy_client_ids),0)>1
+    or exists(select 1 from unnest(coalesce(p_legacy_client_ids,'{}'::text[])) as old_ids(old_id)
+      where old_id is null or length(old_id) not between 6 and 128 or old_id=p_client_id) then
+    raise exception 'INVALID_LEGACY_IDS';
+  end if;
+  -- Profil claim ve eski server RPC'leriyle aynı UID kilidi: iki cihaz yarışamaz.
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  select * into receipt from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id;
+  if found then
+    if receipt.test_id is not null then
+      if receipt.test_id<>p_test_id then raise exception 'REQUEST_CONFLICT'; end if;
+      if receipt.attempt_points is not null and (receipt.attempt_points is distinct from attempt
+        or receipt.score_mode is distinct from catalog.kind
+        or receipt."first" is distinct from p_first or receipt."retry" is distinct from p_retry
+        or receipt."total" is distinct from p_total) then raise exception 'REQUEST_CONFLICT'; end if;
+      -- Daha önce sunucuda etiketlenmiş eski tam-puan makbuzunda ayrıntılar olmayabilir.
+      if receipt.attempt_points is null and receipt.points is distinct from attempt then
+        raise exception 'REQUEST_CONFLICT';
+      end if;
+    end if;
+    -- NULL test_id eski makbuzdur: yeni testle yeniden etiketlenmez ve tekrar puan vermez.
+    return lessogro_private.test_score_response(uid,p_client_id,true);
+  end if;
+  -- p_week is an immutable legacy hint; server time chooses both periods.
+  -- UID kilidi alındıktan sonra tek sunucu anına bağlanır. Telefon saati yoktur.
+  server_at:=clock_timestamp();w:=date_trunc('week',server_at at time zone 'Europe/Istanbul')::date;
+  perform lessogro_private.league_claim_profile_v46(name,w);
+  select * into profile from public.leaderboard where user_id=uid and week=w for update;
+  if not found or profile.username<>name then raise exception 'PROFILE_REQUIRED'; end if;
+  select m.cutoff into cutoff from lessogro_private.score_migrations m where m.version='v41';
+  if cutoff is null then raise exception 'SCORE_MIGRATION_REQUIRED'; end if;
+  -- Yerel ders makbuz listesi ancak aynı UID'nin gerçekten kayıtlı eski makbuzlarıyla
+  -- muhafazakâr bir taban kurabilir. Toplam/sum veya yerel puan değeri kabul edilmez.
+  -- Bu taban yalnız gelecekteki ödülü azaltır; cevap/öğrenme ilerlemesi üretmez.
+  select coalesce(max(r.points),0) into floor_points from public.leaderboard_rounds r
+    where r.owner_id=uid and r.test_id is null and r.created_at<cutoff
+      and r.client_id=any(coalesce(p_legacy_client_ids,'{}'::text[]))
+      and r.points between 0 and catalog.max_points;
+  insert into public.lessogro_test_best(owner_id,test_id) values(uid,p_test_id)
+    on conflict(owner_id,test_id) do nothing;
+  select * into best from public.lessogro_test_best where owner_id=uid and test_id=p_test_id for update;
+  prior:=greatest(best.best_points,floor_points); next_best:=greatest(prior,attempt);
+  delta:=greatest(0,attempt-prior);
+  update public.lessogro_test_best b set best_points=next_best,
+    best_attempt=greatest(b.best_attempt,attempt),legacy_floor=greatest(b.legacy_floor,floor_points),updated_at=now()
+    where b.owner_id=uid and b.test_id=p_test_id;
+  insert into public.leaderboard_rounds(owner_id,client_id,points,week,test_id,attempt_points,
+    previous_best,best_points,"first","retry","total",score_mode,created_at)
+    values(uid,p_client_id,delta,w,p_test_id,attempt,prior,next_best,p_first,p_retry,p_total,catalog.kind,server_at);
+  if delta>0 then
+    update public.leaderboard lb set score=least(2147483647,coalesce(lb.score,0)::bigint+delta),updated_at=now()
+      where lb.user_id=uid and lb.week=w;
+  end if;
+  return lessogro_private.test_score_response(uid,p_client_id,false);
+end $$;
+
+-- Hızlı Doğru/Yanlış: gösterilen aday katalog cevabıyla karşılaştırılır;
+-- istemcinin correct/puan/derece beyanı otorite değildir.
+create or replace function lessogro_private.league_validate_quick_v46(p_test text,p_validation jsonb)
+returns boolean language plpgsql stable security definer set search_path='' as $$
+declare question_row lessogro_private.account_questions%rowtype;truth_value boolean;
+begin
+  if jsonb_typeof(p_validation) is distinct from 'object' or p_validation->>'kind' is distinct from 'quick'
+    or jsonb_typeof(p_validation->'candidate') is distinct from 'string'
+    or length(p_validation->>'candidate') not between 1 and 1000
+    or jsonb_typeof(p_validation->'choice') is distinct from 'boolean'
+    or p_test is distinct from 'quick:'||(p_validation->>'key') then raise exception 'UNVERIFIED_SCORE';end if;
+  select * into question_row from lessogro_private.account_questions where question_key=p_validation->>'key';
+  if not found or jsonb_array_length(question_row.accepted_answers)=0 then raise exception 'ANSWER_CATALOG_REQUIRED';end if;
+  truth_value:=lessogro_private.account_answer_accepts_v45(p_validation->>'candidate',question_row.accepted_answers,
+    question_row.answer_language,question_row.answer_policy);
+  return (p_validation->>'choice')::boolean=truth_value;
+end $$;
+
+create or replace function lessogro_private.league_validate_lesson_v46(p_test text,p_validation jsonb)
+returns jsonb language plpgsql stable security definer set search_path='' as $$
+declare lesson_row lessogro_private.account_lessons%rowtype;question_item jsonb;keys_json jsonb:='[]';
+  first_n integer:=0;retry_n integer:=0;status_text text;uid uuid:=auth.uid();
+begin
+  if jsonb_typeof(p_validation) is distinct from 'object'
+    or p_validation->>'answerPolicyVersion' is distinct from 'v45'
+    or jsonb_typeof(p_validation->'questions') is distinct from 'array'
+    or jsonb_array_length(p_validation->'questions')<>5 then raise exception 'UNVERIFIED_SCORE';end if;
+  select * into lesson_row from lessogro_private.account_lessons
+    where test_id=p_test and lesson_id=p_validation->>'lessonId';
+  if not found then raise exception 'INVALID_TEST_ID';end if;
+  -- Bulut hesabında mevcut sıralı ders kilidi aynen kullanılır.
+  if exists(select 1 from lessogro_private.account_state where owner_id=uid)
+    and not exists(select 1 from lessogro_private.account_state s where s.owner_id=uid
+      and coalesce((s.progress->'lessons'->lesson_row.lesson_id->>'completed')::boolean,false))
+    and exists(select 1 from lessogro_private.account_lessons prev
+      join lessogro_private.account_state s on s.owner_id=uid
+      where prev.course=lesson_row.course and prev.ordinal<lesson_row.ordinal
+        and not coalesce((s.progress->'lessons'->prev.lesson_id->>'completed')::boolean,false)) then raise exception 'LESSON_LOCKED';end if;
+  for question_item in select value from jsonb_array_elements(p_validation->'questions') loop
+    if jsonb_typeof(question_item) is distinct from 'object'
+      or question_item->>'key' is null
+      or not lesson_row.fact_keys @> jsonb_build_array(question_item->>'key')
+      or keys_json @> jsonb_build_array(question_item->>'key')
+      or question_item->>'kind' is null or question_item->>'kind' not in ('mc','cloze') then raise exception 'INVALID_ANSWERS';end if;
+    keys_json:=keys_json||jsonb_build_array(question_item->>'key');
+    status_text:=lessogro_private.account_answer_status_v45(question_item);
+    first_n:=first_n+case when status_text='first' then 1 else 0 end;
+    retry_n:=retry_n+case when status_text='retry' then 1 else 0 end;
+  end loop;
+  return jsonb_build_object('first',first_n,'retry',retry_n,'total',5,
+    'points',least(100,round(20*(first_n+retry_n*0.48))::integer));
+end $$;
+
+-- Eski RPC yalnız var olan UID/clientId makbuzunu okur. Yeni ham puan ekleyemez.
+create or replace function public.lessogro_submit_test(
+  p_username text,p_test_id text,p_client_id text,p_points integer,p_week date default null,
+  p_first integer default null,p_retry integer default null,p_total integer default null,
+  p_legacy_client_ids text[] default '{}'
+)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid();begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  if not exists(select 1 from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id) then
+    raise exception 'UNVERIFIED_SCORE';end if;
+  return lessogro_private.league_submit_test_v46(p_username,p_test_id,p_client_id,p_points,p_week,p_first,p_retry,p_total,p_legacy_client_ids);
+end $$;
+alter function public.lessogro_submit_test(text,text,text,integer,date,integer,integer,integer,text[]) owner to postgres;
+revoke all on function public.lessogro_submit_test(text,text,text,integer,date,integer,integer,integer,text[]) from public,anon,authenticated;
+grant execute on function public.lessogro_submit_test(text,text,text,integer,date,integer,integer,integer,text[]) to authenticated;
+
+create or replace function public.lessogro_submit_validated_test(
+  p_username text,p_test_id text,p_points integer,p_client_id text,
+  p_first integer default null,p_retry integer default null,p_total integer default null,
+  p_legacy_client_ids text[] default '{}',p_validation jsonb default '{}'
+)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid();catalog_row public.lessogro_test_catalog%rowtype;validation_result jsonb;quick_correct boolean;
+begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  -- Önceden kaydedilmiş değişmez eski makbuz için yeni cevap verisi zorunlu değildir.
+  if exists(select 1 from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id) then
+    return lessogro_private.league_submit_test_v46(p_username,p_test_id,p_client_id,p_points,null,p_first,p_retry,p_total,p_legacy_client_ids);
+  end if;
+  select * into catalog_row from public.lessogro_test_catalog where test_id=p_test_id;
+  if not found then raise exception 'INVALID_TEST_ID';end if;
+  if jsonb_typeof(p_validation) is distinct from 'object' or octet_length(p_validation::text)>65536 then
+    raise exception 'UNVERIFIED_SCORE';end if;
+  if catalog_row.kind='lesson' then
+    validation_result:=lessogro_private.league_validate_lesson_v46(p_test_id,p_validation);
+    if p_first is distinct from (validation_result->>'first')::integer
+      or p_retry is distinct from (validation_result->>'retry')::integer
+      or p_total is distinct from 5 or p_points is distinct from (validation_result->>'points')::integer then
+      raise exception 'ANSWER_COUNT_MISMATCH';end if;
+  else
+    quick_correct:=lessogro_private.league_validate_quick_v46(p_test_id,p_validation);
+    if p_points is distinct from case when quick_correct then 10 else 0 end then raise exception 'SCORE_MISMATCH';end if;
+  end if;
+  return lessogro_private.league_submit_test_v46(p_username,p_test_id,p_client_id,p_points,null,p_first,p_retry,p_total,p_legacy_client_ids);
+end $$;
+alter function public.lessogro_submit_validated_test(text,text,integer,text,integer,integer,integer,text[],jsonb) owner to postgres;
+revoke all on function public.lessogro_submit_validated_test(text,text,integer,text,integer,integer,integer,text[],jsonb) from public,anon,authenticated;
+grant execute on function public.lessogro_submit_validated_test(text,text,integer,text,integer,integer,integer,text[],jsonb) to authenticated;
+
+
 create or replace function public.lessogro_account_operation(p_kind text,p_operation_id text,p_payload jsonb default '{}')
 returns jsonb language plpgsql security definer set search_path='' as $$
 declare uid uuid:=auth.uid();s lessogro_private.account_state%rowtype;op lessogro_private.account_operations%rowtype;
-  natural text;round_id text;qkey text;ad_id text;start_op lessogro_private.account_operations%rowtype;
+  operation_key text;round_id text;qkey text;ad_id text;start_op lessogro_private.account_operations%rowtype;
   outcome jsonb;result jsonb;payload jsonb:=coalesce(p_payload,'{}');delta bigint:=0;ok boolean:=true;reason text:='ok';
   today date;coins integer:=0;requested integer:=0;remaining integer;receipt public.leaderboard_rounds%rowtype;
   l lessogro_private.account_lessons%rowtype;score jsonb;cutoff timestamptz;first_n integer;retry_n integer;points_n integer;
@@ -9872,6 +7267,8 @@ begin
     or jsonb_typeof(payload)<>'object' or octet_length(payload::text)>65536 then raise exception 'INVALID_OPERATION';end if;
   if p_kind is null or p_kind not in ('login','hint','ad_start','ad_claim','ink_consume','ink_purchase','test_complete','quick_history','activity') then
     raise exception 'INVALID_OPERATION_KIND';end if;
+  -- Aylık ödül ledger kimliği yalnız sunucu scheduler'ına ayrılmıştır.
+  if p_operation_id like 'league-award:%' then raise exception 'INVALID_OPERATION';end if;
   -- Mevcut v41 skor/profil RPC ile aynı kilit sırası: UID advisory -> hesap satırı -> skor satırı.
   perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
   select * into s from lessogro_private.account_state where owner_id=uid for update;
@@ -9884,21 +7281,21 @@ begin
     round_id:=payload->>'roundId';qkey:=payload->>'questionKey';
     if round_id is null or length(round_id) not between 6 and 128 or not exists(select 1 from lessogro_private.account_questions where question_key=qkey) then
       raise exception 'INVALID_QUESTION_OPERATION';end if;
-    natural:=jsonb_build_array(round_id,qkey)::text;
+    operation_key:=jsonb_build_array(round_id,qkey)::text;
   elsif p_kind='ink_purchase' then
-    natural:=coalesce(payload->>'transactionId',p_operation_id);
-    if length(natural) not between 1 and 256 then raise exception 'INVALID_OPERATION';end if;
+    operation_key:=coalesce(payload->>'transactionId',p_operation_id);
+    if length(operation_key) not between 1 and 256 then raise exception 'INVALID_OPERATION';end if;
   elsif p_kind in ('ad_start','ad_claim') then
     ad_id:=coalesce(payload->>'adId',p_operation_id);
-    if length(ad_id) not between 6 and 256 then raise exception 'INVALID_AD';end if;natural:=ad_id;
+    if length(ad_id) not between 6 and 256 then raise exception 'INVALID_AD';end if;operation_key:=ad_id;
   elsif p_kind='test_complete' then
-    natural:=payload->>'clientId';if natural is null or length(natural) not between 6 and 128 then raise exception 'INVALID_ROUND';end if;
+    operation_key:=payload->>'clientId';if operation_key is null or length(operation_key) not between 6 and 128 then raise exception 'INVALID_ROUND';end if;
   elsif p_kind='quick_history' then
-    natural:=coalesce(payload->>'clientId',p_operation_id);if length(natural) not between 6 and 128 then raise exception 'INVALID_QUICK';end if;
+    operation_key:=coalesce(payload->>'clientId',p_operation_id);if length(operation_key) not between 6 and 128 then raise exception 'INVALID_QUICK';end if;
   elsif p_kind='login' then
     event_day:=coalesce(lessogro_private.account_date(payload->>'day'),today);
     if event_day>today then raise exception 'INVALID_OPERATION';end if;
-    natural:=event_day::text;
+    operation_key:=event_day::text;
   else
     qkey:=payload->>'key';
     select question_key into qkey from lessogro_private.account_questions where question_key=qkey or note_id::text=qkey limit 1;
@@ -9907,12 +7304,12 @@ begin
     event_at:=case when millis is null then now() else to_timestamp(millis/1000.0) end;
     if event_at<now()-interval '7 days' then raise exception 'EXPIRED_ACTIVITY';end if;
     event_day:=(least(event_at,now()) at time zone s.timezone)::date;
-    natural:=jsonb_build_array(event_day,qkey)::text;
+    operation_key:=jsonb_build_array(event_day,qkey)::text;
   end if;
   select * into op from lessogro_private.account_operations
-    where owner_id=uid and (operation_id=p_operation_id or (kind=p_kind and natural_key=natural)) order by operation_id=p_operation_id desc limit 1;
+    where owner_id=uid and (operation_id=p_operation_id or (kind=p_kind and natural_key=operation_key)) order by operation_id=p_operation_id desc limit 1;
   if found then
-    if op.kind<>p_kind or op.natural_key is distinct from natural or (p_kind<>'activity' and op.payload is not null and op.payload<>payload) then
+    if op.kind<>p_kind or op.natural_key is distinct from operation_key or (p_kind<>'activity' and op.payload is not null and op.payload<>payload) then
       raise exception 'REQUEST_CONFLICT';end if;
     outcome:=op.outcome;result:=coalesce(outcome->'result','{}');
     if coalesce((outcome->>'ok')::boolean,false) then
@@ -9934,7 +7331,7 @@ begin
         ink_next_at=case when ink_level=5 then now()+interval '30 minutes' else ink_next_at end where owner_id=uid;
       reason:='consumed';
     end if;
-    result:=jsonb_build_object('kind','ink','action','consume','reason',reason,'consumed',ok,'receipt',natural);
+    result:=jsonb_build_object('kind','ink','action','consume','reason',reason,'consumed',ok,'receipt',operation_key);
   elsif p_kind='ink_purchase' then
     if s.ink_level=5 then reason:='full';ok:=false;
     elsif s.wallet_balance<30 then reason:='insufficient';ok:=false;
@@ -9943,7 +7340,7 @@ begin
       update lessogro_private.account_state set ink_level=ink_level+1,
         ink_next_at=case when ink_level+1=5 then null else ink_next_at end where owner_id=uid;
     end if;
-    result:=jsonb_build_object('kind','ink','action','purchase','reason',reason,'purchased',ok,'transactionId',natural,
+    result:=jsonb_build_object('kind','ink','action','purchase','reason',reason,'purchased',ok,'transactionId',operation_key,
       'cost',case when ok then 30 else 0 end,'added',case when ok then 1 else 0 end);
   elsif p_kind='hint' then
     if payload->>'kind' is null or payload->>'kind' not in ('mc','cloze') or jsonb_typeof(payload->'positions') is distinct from 'array'
@@ -9980,7 +7377,11 @@ begin
     if not coalesce((s.progress->'lessons'->l.lesson_id->>'completed')::boolean,false)
       and exists(select 1 from lessogro_private.account_lessons prev where prev.course=l.course and prev.ordinal<l.ordinal
         and not coalesce((s.progress->'lessons'->prev.lesson_id->>'completed')::boolean,false)) then raise exception 'LESSON_LOCKED';end if;
-    -- V45 yalnız yeni tur makbuzlarında gerçek metni doğrular. V44 kuyruğu değişmez.
+    -- V46: yeni puanlar cevapları doğrulanmış v45 turlarından gelebilir.
+    -- Eski mevcut makbuzlar/işlem sonuçları yeniden puanlandırılmadan okunur.
+    if payload->>'answerPolicyVersion' is distinct from 'v45'
+      and not exists(select 1 from public.leaderboard_rounds where owner_id=uid and client_id=operation_key) then
+      raise exception 'UNVERIFIED_SCORE';end if;
     if payload ? 'answerPolicyVersion' and coalesce(payload->>'answerPolicyVersion','') not in ('v44','v45') then
       raise exception 'UNSUPPORTED_ANSWER_POLICY';end if;
     if payload->>'answerPolicyVersion'='v45' then
@@ -10008,13 +7409,13 @@ begin
     end if;
     -- Aynı clientId/backend kuyruğu v41 makbuzunu tekrar kullanır; 100 puan tavanı değişmez.
     begin
-      score:=public.lessogro_submit_test(payload->>'username',l.test_id,natural,points_n,
+      score:=lessogro_private.league_submit_test_v46(payload->>'username',l.test_id,operation_key,points_n,
         lessogro_private.account_date(payload->>'week'),first_n,retry_n,5,legacy_ids);
     exception when others then
       if sqlerrm<>'EXPIRED_SCORE' then raise;end if;
-      score:=jsonb_build_object('saved',false,'code','EXPIRED_SCORE','delta',0,'testId',l.test_id,'clientId',natural);
+      score:=jsonb_build_object('saved',false,'code','EXPIRED_SCORE','delta',0,'testId',l.test_id,'clientId',operation_key);
     end;
-    select * into receipt from public.leaderboard_rounds where owner_id=uid and client_id=natural;
+    select * into receipt from public.leaderboard_rounds where owner_id=uid and client_id=operation_key;
     if not found and score->>'code'='EXPIRED_SCORE' then
       receipt.test_id:=l.test_id;receipt.attempt_points:=points_n;receipt."first":=first_n;receipt."retry":=retry_n;receipt."total":=5;receipt.points:=0;
       millis:=lessogro_private.account_int(payload->'completedAt',1,round(extract(epoch from now())*1000)::bigint+300000);
@@ -10047,13 +7448,13 @@ begin
       details:=details||jsonb_build_object('questions',arr);
     end if;
     insert into lessogro_private.account_history(owner_id,client_id,kind,test_id,lesson_id,attempt_points,delta,first_correct,retry_correct,total,at,details,source)
-    values(uid,natural,'lesson',l.test_id,l.lesson_id,points_n,receipt.points,first_n,retry_n,5,receipt.created_at,details,'v44')
+    values(uid,operation_key,'lesson',l.test_id,l.lesson_id,points_n,receipt.points,first_n,retry_n,5,receipt.created_at,details,'v44')
     on conflict(owner_id,client_id) do update set details=excluded.details,
       source=case when lessogro_private.account_history.source='legacy' then 'legacy' else 'v44' end;
-    perform lessogro_private.account_apply_test(uid,natural);
+    perform lessogro_private.account_apply_test(uid,operation_key);
     select m.cutoff into cutoff from lessogro_private.account_migrations m where version='v44';
     if score->>'code'='EXPIRED_SCORE' then reason:='date';coins:=0;
-    elsif exists(select 1 from lessogro_private.account_test_rewards where owner_id=uid and client_id=natural) or receipt.created_at<cutoff then
+    elsif exists(select 1 from lessogro_private.account_test_rewards where owner_id=uid and client_id=operation_key) or receipt.created_at<cutoff then
       reason:='claimed';coins:=0;
     elsif (receipt.created_at at time zone s.timezone)<today::timestamp then reason:='date';coins:=0;
     else
@@ -10062,24 +7463,28 @@ begin
       reason:=case when remaining<=0 then 'cap' when requested=0 then 'score' else 'earned' end;
     end if;
     insert into lessogro_private.account_test_rewards(owner_id,client_id,coins,day,source)
-      values(uid,natural,coins,today,case when receipt.created_at<cutoff then 'legacy' else 'v44' end) on conflict do nothing;
+      values(uid,operation_key,coins,today,case when receipt.created_at<cutoff then 'legacy' else 'v44' end) on conflict do nothing;
     if coins>0 then delta:=coins;update lessogro_private.account_state set daily_test_coins=daily_test_coins+coins where owner_id=uid;end if;
     result:=jsonb_build_object('kind','test','reason',reason,'coins',coins,'dailyEarned',s.daily_test_coins+coins,
-      'capped',s.daily_test_coins+coins=10,'score',score,'testId',l.test_id,'clientId',natural);
+      'capped',s.daily_test_coins+coins=10,'score',score,'testId',l.test_id,'clientId',operation_key);
   elsif p_kind='quick_history' then
     quick_key:=coalesce(payload->>'key',payload->>'questionKey');
     if quick_key is null and payload->>'testId' like 'quick:%' then quick_key:=substring(payload->>'testId' from 7);end if;
     if not exists(select 1 from lessogro_private.account_questions where question_key=quick_key)
       or jsonb_typeof(payload->'correct') is distinct from 'boolean' then raise exception 'INVALID_QUICK';end if;
     correct:=(payload->>'correct')::boolean;
+    if payload ? 'validation' then
+      correct:=lessogro_private.league_validate_quick_v46('quick:'||quick_key,payload->'validation');
+      if correct is distinct from (payload->>'correct')::boolean then raise exception 'ANSWER_POLICY_MISMATCH';end if;
+    end if;
     -- Hızlı testte eski +10 / best farkı backend score kuyruğunda kalır; burada ikinci puan yok.
-    insert into lessogro_private.account_applied_quick(owner_id,client_id) values(uid,natural) on conflict do nothing;
+    insert into lessogro_private.account_applied_quick(owner_id,client_id) values(uid,operation_key) on conflict do nothing;
     if found then
       update lessogro_private.account_state set quiz_correct=quiz_correct+case when correct then 1 else 0 end,
         quiz_wrong=quiz_wrong+case when correct then 0 else 1 end where owner_id=uid;
     end if;
     insert into lessogro_private.account_history(owner_id,client_id,kind,test_id,attempt_points,total,at,details,source)
-    values(uid,natural,'quick','quick:'||quick_key,case when correct then 10 else 0 end,1,now(),
+    values(uid,operation_key,'quick','quick:'||quick_key,case when correct then 10 else 0 end,1,now(),
       jsonb_build_object('key',quick_key,'correct',correct,'answer',left(coalesce(payload->>'answer',''),1000)),'v44')
       on conflict(owner_id,client_id) do update set details=lessogro_private.account_history.details||excluded.details;
     result:=jsonb_build_object('kind','quick','reason','recorded','correct',correct);
@@ -10100,25 +7505,64 @@ begin
   update lessogro_private.account_state set wallet_balance=wallet_balance+delta where owner_id=uid;
   outcome:=jsonb_build_object('ok',ok,'reason',reason,'persistent',true,'delta',delta,'result',result);
   insert into lessogro_private.account_operations(owner_id,operation_id,kind,natural_key,payload,outcome)
-    values(uid,p_operation_id,p_kind,natural,payload,outcome);
+    values(uid,p_operation_id,p_kind,operation_key,payload,outcome);
   perform lessogro_private.account_touch(uid);
   select wallet_balance into s.wallet_balance from lessogro_private.account_state where owner_id=uid;
   return outcome||jsonb_build_object('balance',s.wallet_balance,'snapshot',lessogro_private.account_snapshot(uid));
 end $$;
--- V45_ACCOUNT_OPERATION_END
 
-insert into lessogro_private.account_migrations(version) values('v45') on conflict(version) do nothing;
-do $$ declare f record;begin
-  for f in select p.oid::regprocedure signature from pg_proc p join pg_namespace n on n.oid=p.pronamespace
-    where n.nspname='lessogro_private' and p.proname like 'account_answer_%_v45' loop
-    execute format('alter function %s owner to postgres',f.signature);
-    execute format('revoke all on function %s from public,anon,authenticated',f.signature);
+alter function public.lessogro_account_operation(text,text,jsonb) owner to postgres;
+
+revoke all on function public.lessogro_account_operation(text,text,jsonb) from public,anon,authenticated;
+
+grant execute on function public.lessogro_account_operation(text,text,jsonb) to authenticated;
+
+-- Tüm yeni yardımcılar kapalı; scheduler işlemlerine istemci EXECUTE izni verilmez.
+do $$ declare helper record;begin
+  for helper in select p.oid::regprocedure signature from pg_proc p join pg_namespace n on n.oid=p.pronamespace
+    where n.nspname='lessogro_private' and (p.proname like 'league_%_v46' or p.proname like 'profile_%_v46') loop
+    execute format('alter function %s owner to postgres',helper.signature);
+    execute format('revoke all on function %s from public,anon,authenticated',helper.signature);
   end loop;
 end $$;
+alter function public.lessogro_finalize_league_period() owner to postgres;
+alter function public.lessogro_distribute_league_rewards(integer) owner to postgres;
+revoke all on function public.lessogro_finalize_league_period(),public.lessogro_distribute_league_rewards(integer)
+  from public,anon,authenticated;
+grant execute on function public.lessogro_finalize_league_period(),public.lessogro_distribute_league_rewards(integer) to service_role;
+alter function public.lessogro_profile_frames() owner to postgres;
+alter function public.lessogro_equip_profile_frame(text) owner to postgres;
+revoke all on function public.lessogro_profile_frames(),public.lessogro_equip_profile_frame(text) from public,anon,authenticated;
+grant execute on function public.lessogro_profile_frames(),public.lessogro_equip_profile_frame(text) to authenticated;
+alter function public.lessogro_league_view(text,text,text) owner to postgres;
+revoke all on function public.lessogro_league_view(text,text,text) from public,anon,authenticated;
+grant execute on function public.lessogro_league_view(text,text,text) to anon,authenticated;
 revoke all on schema lessogro_private from public,anon,authenticated;
-alter function public.lessogro_account_operation(text,text,jsonb) owner to postgres;
-revoke all on function public.lessogro_account_operation(text,text,jsonb) from public,anon,authenticated;
-grant execute on function public.lessogro_account_operation(text,text,jsonb) to authenticated;
 notify pgrst,'reload schema';
 commit;
+```
+
+## LIG-CRON-KURULUM.sql
+
+```sql
+-- LIG-DONEM-ODUL-GOCU.sql tamamlandıktan sonra Supabase SQL Editor'da çalıştırın.
+-- Dashboard > Integrations > Cron etkin olmalı. pg_cron burada yoksa sorgu açıklayıcı hata verir.
+-- Bu iki ayrı job AYRI transaction'lardır: dönem dondurma, sonra cüzdan/çerçeve ödülü.
+-- İki işlemi tek transaction'a birleştirmeyin; kilit sırası bu ayrımı kullanır.
+begin;
+do $$ begin
+  if to_regprocedure('cron.schedule(text,text,text)') is null then
+    raise exception 'SUPABASE_CRON_REQUIRED: Dashboard > Integrations > Cron etkinleştirip bu dosyayı yeniden çalıştırın.';
+  end if;
+  if to_regprocedure('public.lessogro_finalize_league_period()') is null
+    or to_regprocedure('public.lessogro_distribute_league_rewards(integer)') is null then
+    raise exception 'V46_LEAGUE_MIGRATION_REQUIRED';
+  end if;
+end $$;
+-- İsimli schedule aynı adı günceller; tekrar çalıştırma yeni kopya job üretmez.
+select cron.schedule('lessogro-v46-period-close','* * * * *','select public.lessogro_finalize_league_period();');
+select cron.schedule('lessogro-v46-month-rewards','* * * * *','select public.lessogro_distribute_league_rewards(100);');
+commit;
+-- Dashboard > Cron > Jobs / Job runs üzerinden son çalışma ve hata durumunu izleyin.
+-- Cron kapalıysa veya hata alırsa kapatma/ödül kuyruğu kaybolmaz; tekrar çalışınca tamamlanır.
 ```

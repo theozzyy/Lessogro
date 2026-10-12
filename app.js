@@ -376,7 +376,7 @@ function nextQuizNote() {
     return {
         id:99000 + (++uidCounter), isQuiz:true, contentKey:f.key, visual:f.visual,
         originalUrl:f.originalUrl || null, source:f.source || null,
-        course:f.course, question, correct, explanation:f.text,
+        course:f.course, question, correct, explanation:f.text,scoreCandidate:correct?f.blank:wrong,
         gradient:gradientFor(f.course), img:null
     };
 }
@@ -1034,7 +1034,8 @@ function answerQuiz(btn, uid, userChoice) {
     }
     if (window.StudyAccount?.isCloud()) {
         const quizId = note.scoreClientId || (note.scoreClientId = crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2));
-        StudyAccount.operation('quick_history','quick:' + quizId,{clientId:quizId,key:note.contentKey,correct:isCorrect,answer:String(userChoice),testId:StudyTestScores.forQuick(note.contentKey)}).catch(() => {});
+        StudyAccount.operation('quick_history','quick:' + quizId,{clientId:quizId,key:note.contentKey,correct:isCorrect,answer:String(userChoice),testId:StudyTestScores.forQuick(note.contentKey),
+            validation:{kind:'quick',key:note.contentKey,candidate:note.scoreCandidate,choice:userChoice}}).catch(() => {});
     } else saveUser(QUIZ_KEY, quizStats);    // Yerel misafir; bulut hesabında kalıcı sonuç işlemi.
     feedback.style.display = 'block';
     updateQuizStatUI();
@@ -1046,7 +1047,8 @@ function answerQuiz(btn, uid, userChoice) {
         const scoreLine=document.createElement('small'); scoreLine.style.display='block';
         scoreLine.textContent='Lig katkısı: sunucu onayı bekleniyor.'; feedback.append(scoreLine);
         quickScoreViews.set(clientId,{line:scoreLine,username,testId,ownerId:SupabaseLeague.identity()?.ownerId || null});
-        backendLeague.saveScore(10,{username,clientId,testId}).then(renderQuickScore)
+        backendLeague.saveScore(10,{username,clientId,testId,
+            validation:{kind:'quick',key:note.contentKey,candidate:note.scoreCandidate,choice:userChoice}}).then(renderQuickScore)
             .catch(()=>{if(scoreLine.isConnected)scoreLine.textContent='Lig katkısı bağlantı gelince hesaplanacak.';});
     }
 }
@@ -1502,6 +1504,7 @@ function updateProfileUI() {
     fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz bir not paylaşmadın.', true);
     fillGrid('liked-tab', 'liked', byIds(likedNoteIds), 'Beğendiğin notlar burada görünür.', false);
     fillGrid('saved-tab', 'saved', byIds(savedNoteIds), 'Kaydettiğin notlar burada görünür.', false);
+    window.ProfileFrames?.mount?.();
 }
 
 function openSingleNote(type, noteId) {

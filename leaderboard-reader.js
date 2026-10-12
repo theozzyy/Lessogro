@@ -1,121 +1,118 @@
-/* Herkese açık sıralama okuyucusu. SDK, Auth ve RPC kurulumu listeyi engellemez.
-   5 alanlı eski tablo: kayıtlı toplamlar. week alanlı tablo: yalnız güncel hafta.
-   Yazma yetkileri ve atomik tur gönderimi supabase.js / SQL tarafında korunur. */
+/* Lessogro v46: dönem ve sıralama kararı sunucudan gelir.
+ * Eski haftalık/toplam tablo aylık sıralama yerine kullanılmaz. Yerel kayıtlar
+ * yalnız sunucunun verdiği sıralamanın bağlantı kesintisi önbelleğidir. */
 (() => {
     'use strict';
-    const cfg=window.LessogroConfig || {}, CORE='id,username,score,league,updated_at';
-    const CACHE='Lessogro_PublicBoard_v3::', PAGE=500;
-    let schema=null,schemaJob=null,snapshotJob=null;
+    const CACHE='Lessogro_PeriodBoard_v46::', jobs=new Map(), latest=new Map();
+    let authEpoch=0;
     const read=key=>{try{return JSON.parse(StudyStorage.getItem(key));}catch{return null;}};
     const save=(key,value)=>{try{StudyStorage.setItem(key,JSON.stringify(value));}catch{}};
-    function weekAt(value=Date.now()) {
-        const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(value));
-        const p=Object.fromEntries(parts.map(part=>[part.type,part.value]));
-        const day=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
-        day.setUTCDate(day.getUTCDate()-((day.getUTCDay()+6)%7));return day.toISOString().slice(0,10);
-    }
-    function config() {
-        const key=String(cfg.supabasePublishableKey || cfg.supabaseAnonKey || cfg.supabaseKey || cfg.anonKey || '');
-        if(!cfg.supabaseUrl || !key || key.startsWith('sb_secret_'))throw Object.assign(new Error('PUBLIC_CONFIG'),{code:'PUBLIC_CONFIG'});
-        return {url:String(cfg.supabaseUrl).replace(/\/$/,''),key};
-    }
-    async function request(parameters) {
-        const {url,key}=config(),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6500);
-        try {
-            const response=await fetch(url+'/rest/v1/leaderboard?'+new URLSearchParams(parameters),{
-                headers:{apikey:key,Prefer:'count=exact'},signal:controller.signal,credentials:'omit',cache:'no-store'
-            });
-            const data=await response.json();
-            if(!response.ok)throw Object.assign(new Error(data.message || 'BOARD_UNAVAILABLE'),{code:data.code,status:response.status});
-            if(!Array.isArray(data))throw new Error('INVALID_BOARD');
-            const range=response.headers.get('content-range'),total=Number(range?.split('/')[1]);
-            const serverDate=Date.parse(response.headers.get('date'));
-            return {rows:data,count:Number.isFinite(total)?total:data.length,serverDate:Number.isFinite(serverDate)?serverDate:Date.now()};
-        } finally {clearTimeout(timer);}
-    }
-    async function inspectSchema() {
-        if(schema && Date.now()-schema.at<300000)return schema;
-        if(schemaJob)return schemaJob;
-        schemaJob=(async()=>{
-            try {
-                const result=await request({select:'week',limit:'1'});
-                return schema={weekly:true,week:weekAt(result.serverDate),serverAt:result.serverDate,at:Date.now()};
-            }catch(e) {
-                // Yalnız doğrulanmış eksik week alanında eski şemaya geçilir; ağ/RLS hatası gizlenmez.
-                if(e.code!=='42703' && e.code!=='PGRST204')throw e;
-                return schema={weekly:false,week:null,at:Date.now()};
-            }
-        })().finally(()=>{schemaJob=null;});return schemaJob;
-    }
-    function currentSchema(value) {
-        return value.weekly?{...value,week:weekAt((value.serverAt || value.at)+(Date.now()-value.at))}:value;
-    }
-    function parameters(s,league=null) {
-        const value={select:CORE+(s.weekly?',week':''),order:'score.desc.nullslast,username.asc,id.asc'};
-        if(s.weekly)value.week='eq.'+s.week;
-        if(league!==null)value.league='eq.'+String(league);
-        return value;
-    }
+    const issue=(code,message)=>Object.assign(new Error(message || code),{code});
+    const identity=()=>window.SupabaseLeague?.identity?.() || {};
+    const epoch=value=>typeof value==='string'?Date.parse(value):NaN;
+    const isScore=value=>Number.isSafeInteger(value) && value>=0;
+    const isRank=value=>Number.isSafeInteger(value) && value>=1;
     function problem(e) {
-        if(e.status===401 || e.code==='PUBLIC_CONFIG')return 'Bulut bağlantı ayarları geçerli değil. Derslere devam edebilirsin.';
-        if(e.status===403 || e.code==='42501')return 'Sıralama okuma izni henüz açılmamış. Derslere devam edebilirsin.';
-        if(['42P01','PGRST205','42703','PGRST204'].includes(e.code))return 'Sıralama tablosunun alanları bu sürümle eşleşmiyor. Derslere devam edebilirsin.';
-        return 'Sıralamaya şu an ulaşılamıyor. Bağlantı gelince otomatik yenilenecek.';
+        const code=String(e?.code || ''),message=String(e?.message || '');
+        if(['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA'].includes(code) || /LEAGUE_MIGRATION_REQUIRED/.test(message))
+            return 'Haftalık ve aylık lig kurulumu gerekiyor. Supabase’de LIG-DONEM-ODUL-GOCU.sql dosyasını çalıştırıp yeniden dene.';
+        if(['CONFIG_REQUIRED','PUBLIC_CONFIG','UNSAFE_KEY'].includes(code))return 'Bulut bağlantı ayarları geçerli değil. Derslerine devam edebilirsin.';
+        if(code==='42501' || Number(e?.status)===403)return 'Dönem sıralaması okuma izni açılmamış. Veritabanı kurulumunu kontrol edip yeniden dene.';
+        if(code==='AUTH_REQUIRED' || Number(e?.status)===401)return 'Oturum doğrulanamadı. Yeniden giriş yapıp sıralamayı yenile.';
+        if(code==='PERIOD_NOT_FOUND' || /PERIOD_NOT_FOUND|INVALID_LEAGUE_PERIOD/.test(message))return 'Bu dönemin arşivi bulunamadı. Bu aya dönüp yeniden dene.';
+        return 'Sıralamaya şu an ulaşılamıyor. Bağlantını kontrol edip yeniden dene.';
     }
-    const normalize=rows=>rows.map((r,i)=>({...r,score:Number(r.score) || 0,points:Number(r.score) || 0,rank:i+1}));
-    async function snapshot() {
-        if(snapshotJob)return snapshotJob;
-        snapshotJob=fetchSnapshot().finally(()=>{snapshotJob=null;});return snapshotJob;
+    function validate(data,scope,periodId,ownerId) {
+        const kind=scope==='global'?'monthly':'weekly',p=data?.period;
+        if(data?.schemaVersion!==46 || data.scope!==scope || !Array.isArray(data.rows) ||
+            !p || p.kind!==kind || typeof p.id!=='string' || typeof p.timezone!=='string' || !p.timezone || (periodId && p.id!==periodId) ||
+            !['open','finalizing','closed'].includes(p.status) || !Number.isFinite(epoch(p.startAt)) ||
+            !Number.isFinite(epoch(p.endAt)) || epoch(p.startAt)>=epoch(p.endAt) || !Number.isFinite(epoch(data.serverNow)))throw issue('BOARD_SCHEMA');
+        try{new Intl.DateTimeFormat('tr-TR',{timeZone:p.timezone}).format(new Date(p.startAt));}catch{throw issue('BOARD_SCHEMA');}
+        const owners=new Set();let previousRank=0;
+        const checkRow=r=>{
+            if(!r || typeof r.ownerId!=='string' || typeof r.username!=='string' || !isRank(r.rank) || !isScore(r.score))throw issue('BOARD_SCHEMA');
+            if(r.rewardCoins!=null && (scope!=='global' || r.rank>3 || r.rewardCoins!==[500,400,300][r.rank-1]))throw issue('BOARD_SCHEMA');
+            if(r.frame!=null && (!isRank(r.frame.rank) || r.frame.rank>3 || typeof r.frame.month!=='string'))throw issue('BOARD_SCHEMA');
+        };
+        for(const r of data.rows) {
+            checkRow(r);
+            if(owners.has(r.ownerId) || r.rank<=previousRank)throw issue('BOARD_SCHEMA');
+            owners.add(r.ownerId);previousRank=r.rank;
+        }
+        if(data.me!=null) {checkRow(data.me);if(!ownerId || data.me.ownerId!==ownerId)throw issue('AUTH_REQUIRED');}
+        const archives=Array.isArray(data.archives)?data.archives.filter(a=>a && typeof a.id==='string' &&
+            a.id.startsWith('month:') && Number.isFinite(epoch(a.startAt)) && Number.isFinite(epoch(a.endAt)) &&
+            ['finalizing','closed'].includes(a.status)):[];
+        return {...data,archives,source:'supabase',legacy:false,week:scope==='league'?p.id.slice(5):null,
+            scoreLabel:scope==='global'?'Bu ayın genel puanı':'Bu haftanın lig puanı',syncedAt:Date.now()};
     }
-    async function fetchSnapshot() {
-        const cacheKey=CACHE+'global';
+    // Dönem bitişi ve sayaç telefonun tarihinden türetilmez. performance.now()
+    // yalnız son sunucu yanıtından beri geçen süreyi ölçer; sıralama üretmez.
+    function serverClock(data) {
+        const elapsed=Number.isFinite(data?._clockAnchor)?Math.max(0,performance.now()-data._clockAnchor):0;
+        return epoch(data?.serverNow)+elapsed;
+    }
+    async function fetchView(username,scope,options={}) {
+        const periodId=options.periodId || null,requestEpoch=authEpoch;
+        let ownerId=null,key=null;
         try {
-            const s=currentSchema(await inspectSchema()),unique=new Map();
-            let offset=0,total=0;
-            do {
-                const r=await request({...parameters(s),offset:String(offset),limit:String(PAGE)});
-                total=r.count;
-                for(const row of r.rows) {
-                    const key=String(row.username || ''),previous=unique.get(key);
-                    // Eski başlangıç verilerinin tekrarları silinmez; kişi başına en yüksek puan seçilir.
-                    if(!previous || Number(row.score)>Number(previous.score) ||
-                        Number(row.score)===Number(previous.score) && Date.parse(row.updated_at)>Date.parse(previous.updated_at))unique.set(key,row);
-                }
-                offset+=r.rows.length;
-                if(!r.rows.length)break;
-            }while(offset<total);
-            const rows=[...unique.values()].sort((a,b)=>Number(b.score)-Number(a.score) ||
-                (String(a.username)<String(b.username)?-1:String(a.username)>String(b.username)?1:0));
-            const result={rows:normalize(rows),players:rows.length,records:total,week:s.week,legacy:!s.weekly,
-                scoreLabel:s.weekly?'Bu haftanın test puanı':'Kayıtlı toplam puan',source:'supabase',syncedAt:Date.now()};
-            save(cacheKey,result);return result;
-        }catch(e) {
-            const cached=read(cacheKey);
-            return cached?.rows?{...cached,source:'cache',problem:problem(e)}:
-                {rows:[],players:0,week:null,source:'unavailable',problem:problem(e),syncedAt:null};
+            const c=await SupabaseLeague.getClient(),session=await c.auth.getSession();
+            if(session.error)throw session.error;
+            ownerId=session.data?.session?.user?.id || null;
+            key=CACHE+(ownerId || '_public')+'::'+scope+'::'+(periodId || '_current');
+            const {data,error}=await c.rpc('lessogro_league_view',{
+                p_scope:scope,p_username:String(username || ''),p_period_id:periodId
+            });
+            if(error)throw error;
+            const now=await c.auth.getSession();
+            if(authEpoch!==requestEpoch || now.error || (now.data?.session?.user?.id || null)!==ownerId)throw issue('AUTH_REQUIRED');
+            const value=validate(data,scope,periodId,ownerId);
+            latest.set(key,{...value,_clockAnchor:performance.now()});
+            save(key,value);return latest.get(key);
+        } catch(e) {
+            // Hesap değiştiyse ağ hatasından sonra önceki hesabın arşivindeki
+            // "me" satırını geri getirme. JWT değişimi eski okumayı geçersiz kılar.
+            if(authEpoch!==requestEpoch)e=issue('AUTH_REQUIRED');
+            // Şema/izin/kimlik hatası eski kurulumu güncelmiş gibi göstermez.
+            const setup=['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA','42501','AUTH_REQUIRED'].includes(String(e?.code || ''));
+            let cached=!setup && key?latest.get(key):null;
+            // Kapalı arşiv değişmez; açık dönemin disk önbelleğini yeni bir
+            // açılışta yerel telefon saatinden "güncel" olarak tahmin etmeyiz.
+            if(!cached && !setup && key && periodId) {
+                const saved=read(key);
+                if(saved?.period?.status==='closed')try{cached=validate(saved,scope,periodId,ownerId);}catch{}
+            }
+            if(cached) {
+                const expired=cached.period.status==='open' && serverClock(cached)>=epoch(cached.period.endAt);
+                return {...cached,source:'cache',problem:problem(e),
+                    period:{...cached.period,status:expired?'finalizing':cached.period.status}};
+            }
+            return {schemaVersion:46,scope,rows:[],me:null,players:0,source:'unavailable',problem:problem(e),
+                code:String(e?.code || ''),period:null,archives:[],syncedAt:null};
         }
     }
-    function scopeOf(data,league=null,username='') {
-        const all=league===null?data.rows:normalize(data.rows.filter(row=>row.league===league));
-        return {...data,league,players:all.length,rows:league===null?all:all.slice(0,50),
-            me:all.find(row=>row.username===username) || null};
-    }
-    async function getView(username,scope='league',identity={}) {
-        const data=await snapshot(),own=data.rows.find(row=>row.username===username);
-        const guessed=identity?.username===username?identity.league || 'Tahta':'Tahta';
-        const league=own?.league || guessed;
-        return {...scopeOf(data,scope==='global'?null:league,username),league,scope};
+    function getView(username='',scope='league',_identity={},options={}) {
+        scope=scope==='global'?'global':'league';
+        const periodId=scope==='global'?options.periodId || null:null;
+        const key=(identity().ownerId || '_public')+'::'+scope+'::'+(periodId || '_current');
+        if(jobs.has(key))return jobs.get(key);
+        const job=fetchView(username,scope,{periodId}).finally(()=>{if(jobs.get(key)===job)jobs.delete(key);});
+        jobs.set(key,job);return job;
     }
     let refreshJob=null;
     function refresh() {
         if(refreshJob)return refreshJob;
         refreshJob=(async()=>{
-            if(snapshotJob)await snapshotJob.catch(()=>{});
-            if(schemaJob)await schemaJob.catch(()=>{});
-            schema=null;return snapshot();
+            // Bir puan yazımından önce başlamış okumalar tamamlanınca yeniden
+            // sorgula; eski istek yeni sonucu arayüze sonradan yazamaz.
+            await Promise.allSettled([...jobs.values()]);
+            return getView(identity().username || '','league');
         })().finally(()=>{refreshJob=null;});return refreshJob;
     }
-    window.StudyLeaderboard={refresh,getLeague:async(name='Tahta')=>scopeOf(await snapshot(),String(name).trim()),
-        getLeaderboard:async()=>scopeOf(await snapshot()),getView};
-    window.addEventListener('online',()=>{schema=null;});
+    window.StudyLeaderboard={refresh,getView,serverClock,
+        getLeague:async()=>getView(identity().username || '','league'),
+        getLeaderboard:async()=>getView(identity().username || '','global')};
+    window.addEventListener('lessogro:cloud-auth',()=>{authEpoch++;latest.clear();});
 })();
+

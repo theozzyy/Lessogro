@@ -15,7 +15,7 @@
     const validOwner=value=>value==null || typeof value==='string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
     const validWeek=value=>typeof value==='string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
         && Number.isFinite(Date.parse(value+'T00:00:00Z')) && new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
-    const STOPPED=new Set(['EXPIRED_SCORE','LEGACY_TEST_ID_REQUIRED','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND','INVALID_TEST_ID','TEST_ID_REQUIRED']);
+    const STOPPED=new Set(['EXPIRED_SCORE','LEGACY_TEST_ID_REQUIRED','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND','INVALID_TEST_ID','TEST_ID_REQUIRED','UNVERIFIED_SCORE','INVALID_ANSWERS','ANSWER_COUNT_MISMATCH','UNSUPPORTED_ANSWER_POLICY']);
     const newId=()=>crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2);
     function newAlias() {
         const word=new Uint32Array(1);crypto.getRandomValues(word);
@@ -28,12 +28,6 @@
             if(validName(value))return canonical(value);
         const alias=StudyStorage.getItem(ALIAS);
         return validName(alias)?canonical(alias):newAlias();
-    }
-    function weekHint() {
-        const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
-        const p=Object.fromEntries(parts.map(part=>[part.type,part.value]));
-        const d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
-        d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10);
     }
     function pending() {
         const raw=read(QUEUE,[]);return Array.isArray(raw)?raw:[];
@@ -62,7 +56,7 @@
     function requestBody(entry) {
         // Eski makbuz listesi isteğe bağlı göç ipucudur; turun değişmez kimliği değildir.
         return JSON.stringify([entry.testId,Number(entry.points),entry.first ?? null,entry.retry ?? null,
-            entry.total ?? null,entry.week ?? null]);
+            entry.total ?? null,entry.week ?? null,entry.validation ?? null]);
     }
     function sameRequest(a,b) {
         try{return requestBody(a)===requestBody(b)
@@ -118,6 +112,10 @@
         if(/USERNAME_TAKEN|USERNAME_LOCKED|AUTH_REQUIRED|PROFILE_REQUIRED/.test(text))return 'ACCOUNT_REQUIRED';
         if(/EXPIRED_SCORE/.test(text))return 'EXPIRED_SCORE';
         if(/REQUEST_CONFLICT/.test(text))return 'REQUEST_CONFLICT';
+        if(/UNVERIFIED_SCORE/.test(text))return 'UNVERIFIED_SCORE';
+        if(/ANSWER_COUNT_MISMATCH/.test(text))return 'ANSWER_COUNT_MISMATCH';
+        if(/INVALID_ANSWERS/.test(text))return 'INVALID_ANSWERS';
+        if(/UNSUPPORTED_ANSWER_POLICY/.test(text))return 'UNSUPPORTED_ANSWER_POLICY';
         if(/LEGACY_TEST_ID_REQUIRED/.test(text))return 'LEGACY_TEST_ID_REQUIRED';
         if(/INVALID_TEST_ID|INVALID_TEST|UNKNOWN_TEST|TEST_NOT_FOUND/.test(text))return 'INVALID_TEST_ID';
         if(/TEST_ID_REQUIRED/.test(text))return 'TEST_ID_REQUIRED';
@@ -146,13 +144,18 @@
         entry=bound.entry || {...entry,ownerId:user.id};
         let response;
         for(let attempt=0;attempt<5;attempt++) {
-            response=await c.rpc('lessogro_submit_test',{
-                p_username:canonical(entry.username),p_test_id:entry.testId,p_points:Number(entry.points),p_client_id:entry.clientId,
-                p_week:entry.week || null,p_first:entry.total?entry.first:null,
-                p_retry:entry.total?entry.retry:null,p_total:entry.total || null,
-                p_legacy_client_ids:legacyIds(entry.legacyClientIds)
-            });
+            const scoreRequest={p_username:canonical(entry.username),p_test_id:entry.testId,p_points:Number(entry.points),p_client_id:entry.clientId,
+                p_first:entry.total?entry.first:null,p_retry:entry.total?entry.retry:null,p_total:entry.total || null,
+                p_legacy_client_ids:legacyIds(entry.legacyClientIds)};
+            // Eski makbuzlar aynı kimlikle okunabilir. Yeni puanlar gerçek cevap
+            // verisiyle sunucuda doğrulanır; cihaz haftayı veya puanı belirlemez.
+            response=entry.validation
+                ? await c.rpc('lessogro_submit_validated_test',{...scoreRequest,p_validation:entry.validation})
+                : await c.rpc('lessogro_submit_test',{...scoreRequest,p_week:entry.week || null});
             if(!response.error)break;
+            // Ay sınırında kapanış kilidiyle yarışan işlem tamamen geri alınır.
+            // Aynı clientId ile yeni sunucu döneminde güvenle yeniden gönderilir.
+            if(/LEAGUE_PERIOD_CLOSED/.test(response.error.message || '') && attempt<4)continue;
             // Dört haneli rastgele rumuz başka hesapta varsa o hesabın satırına dokunma.
             if(!entry.generated || !/USERNAME_TAKEN/.test(response.error.message || '') || attempt===4)throw response.error;
             const username=newAlias();
@@ -226,6 +229,15 @@
         const clientId=options.clientId || newId();
         if(!validClientId(clientId))return {saved:false,pending:false,code:'INVALID_SCORE'};
         if(!validOwner(options.ownerId))return {saved:false,pending:false,code:'INVALID_SCORE'};
+        let validation=null;
+        if(options.validation != null) {
+            try {
+                if(typeof options.validation!=='object' || Array.isArray(options.validation))throw new Error('INVALID_ANSWERS');
+                const serialized=JSON.stringify(options.validation);
+                if(serialized.length>50000)throw new Error('INVALID_ANSWERS');
+                validation=JSON.parse(serialized);
+            } catch {return {saved:false,pending:false,code:'INVALID_ANSWERS'};}
+        }
         let ids;
         try {ids=legacyIds(options.legacyClientIds);} catch {return {saved:false,pending:false,code:'INVALID_SCORE'};}
         if(options.round && (!Number.isInteger(options.round.total) || options.round.total<1 || options.round.total>50 ||
@@ -233,12 +245,15 @@
             options.round.first+options.round.retry>options.round.total || pointsFor(options.round)!==value))
             return {saved:false,pending:false,code:'INVALID_ROUND'};
         const remembered=results.get(clientId);
-        const requestedWeek=options.week!=null ? options.week : remembered ? remembered.request.week ?? null : weekHint();
+        // V46: yeni isteğin dönemini sunucu seçer. Mevcut kuyruk makbuzlarının
+        // değişmez week alanı yeniden gönderimde aynı kalır.
+        const requestedWeek=options.week!=null ? options.week : remembered ? remembered.request.week ?? null : null;
         if(requestedWeek!=null && !validWeek(requestedWeek))return {saved:false,pending:false,queued:false,persistent:false,code:'INVALID_SCORE'};
         const entry={
             username,points:value,clientId,testId:options.testId,legacyClientIds:ids,week:requestedWeek,
             ownerId:options.ownerId || SupabaseLeague.identity()?.ownerId || null,
             generated:username===canonical(StudyStorage.getItem(ALIAS)),
+            ...(validation?{validation}:{}),
             ...(options.round?{first:options.round.first,retry:options.round.retry,total:options.round.total}:{})
         };
         if(remembered && !sameRequest(remembered.request,entry))return {saved:false,pending:false,queued:false,persistent:false,code:'REQUEST_CONFLICT',clientId,testId:entry.testId};
@@ -267,7 +282,7 @@
     }
     const api=Object.freeze({getUsername,saveScore,flush,
         submitRound:entry=>saveScore(pointsFor(entry),{username:entry.username,clientId:entry.clientId,
-            testId:entry.testId,legacyClientIds:entry.legacyClientIds,week:entry.week,ownerId:entry.ownerId,
+            testId:entry.testId,legacyClientIds:entry.legacyClientIds,week:entry.week,ownerId:entry.ownerId,validation:entry.validation,
             round:{first:entry.first,retry:entry.retry,total:entry.total}}),
         submitScore:(username,score,league)=>SupabaseLeague.submitScore(username,score,league),
         getLeague:league=>SupabaseLeague.getLeague(league),getLeaderboard:()=>SupabaseLeague.getLeaderboard(),
