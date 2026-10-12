@@ -1498,6 +1498,7 @@ function setView(mode) {
     g('cz-watch-ad').hidden = practice; g('cz-watch-ad').disabled = !!adJob;
     g('cz-hint-btn').closest('.cz-tools').hidden = practice;
     updateHint(); refreshInk(false);
+    window.dispatchEvent(new CustomEvent('lessogro:learning-view',{detail:{tab:'quiz',view:mode}}));
 }
 function showPath() {
     persistDraft();
@@ -2247,6 +2248,7 @@ function showTab(which, preserveQuiz = false) {
     g('cz-tab-quiz').tabIndex=board?-1:0;g('cz-tab-board').tabIndex=board?0:-1;
     syncResourceVisibility();
     if(board){persistDraft();g('cz-input').blur();g('cz-answer-text').blur();closeDrawer();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));if(!preserveQuiz)showPath();}
+    window.dispatchEvent(new CustomEvent('lessogro:learning-view',{detail:{tab:board?'board':'quiz',view:viewMode}}));
 }
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{

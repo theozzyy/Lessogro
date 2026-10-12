@@ -23,16 +23,14 @@
         if(text != null) element.textContent=text;
         return element;
     };
-    function monthName(month) {
-        if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month || ''))return 'Aylık Genel';
-        return new Intl.DateTimeFormat('tr-TR',{month:'long',year:'numeric',timeZone:'UTC'})
-            .format(new Date(month+'-01T12:00:00Z'));
-    }
-    const label = frame => monthName(frame.month)+' · Genel '+frame.rank+'. sıra';
+    // month alanı kararlı kimlik için korunur. Görünen sezon adını sunucu verir.
+    const seasonName = frame => frame.seasonName;
+    const label = frame => seasonName(frame)+' · Genel '+frame.rank+'. sıra';
     function errorMessage(error) {
         const value=String(error?.code || '')+' '+String(error?.message || '');
         if(/PGRST20[245]|42P01|42883|schema cache|does not exist|MIGRATION_REQUIRED/.test(value))
-            return 'Profil çerçeveleri için aylık lig veritabanı güncellemesi gerekli.';
+            return 'Profil çerçeveleri için REHBER-SEZON-GOCU.sql veritabanı güncellemesi gerekli.';
+        if(/INVALID_FRAME_RESPONSE/.test(value))return 'Çerçeve sezon bilgileri doğrulanamadı. Veritabanı güncellemesini kontrol edip yeniden dene.';
         if(/AUTH_REQUIRED|PGRST301|JWT|401/.test(value))return 'Oturum doğrulanamadı. Yeniden giriş yapmalısın.';
         if(/FRAME_NOT_OWNED|INVALID_FRAME/.test(value))return 'Bu çerçeve hesabına ait değil. Envanterini yenileyebilirsin.';
         return 'Çerçeveler eşitlenemedi. Bağlantını kontrol edip yeniden dene.';
@@ -44,7 +42,9 @@
         const frames=[],ids=new Set();
         for(const frame of data.frames) {
             if(!frame || ![1,2,3].includes(frame.rank) || !/^\d{4}-(0[1-9]|1[0-2])$/.test(frame.month || '')
-                || frame.id !== 'monthly:'+frame.month+':rank:'+frame.rank || ids.has(frame.id))
+                || frame.id !== 'monthly:'+frame.month+':rank:'+frame.rank || ids.has(frame.id)
+                || typeof frame.seasonName !== 'string' || !frame.seasonName.trim()
+                || !(frame.seasonNumber === null || Number.isSafeInteger(frame.seasonNumber) && frame.seasonNumber>=1))
                 throw new Error('INVALID_FRAME_RESPONSE');
             ids.add(frame.id);frames.push({...frame});
         }
@@ -94,7 +94,7 @@
         else if(state === 'loading' && !inventory) status.textContent='Çerçevelerin yükleniyor…';
         else if(state === 'error')status.textContent=lastError;
         else if(saving)status.textContent='Profil çerçeven kaydediliyor…';
-        else status.textContent='Aylık Genel sıralamada ilk üçe girerek çerçeve kazanabilirsin. Kazandığın çerçeveler hesabında kalır.';
+        else status.textContent='Genel sıralamada sezonu ilk üçte tamamlayarak çerçeve kazanabilirsin. Kazandığın çerçeveler hesabında kalır.';
         body.append(status);
         if(state === 'error') {
             const retry=node('button','profile-frame-retry','Yeniden dene');retry.type='button';
@@ -103,7 +103,7 @@
         }
         if(!inventory)return;
         if(!inventory.frames.length) {
-            body.append(node('p','profile-frame-empty','Henüz kazanılmış çerçeven yok. Aylık sıralama ödülleri ay kapandıktan sonra kesinleşir.'));
+            body.append(node('p','profile-frame-empty','Henüz kazanılmış çerçeven yok. Ödüller sezon bittikten sonra kesinleşir.'));
             return;
         }
         const canSave=state === 'ready' && !saving && !!StudyAccount.isReady?.();
@@ -116,7 +116,7 @@
             const image=node('img','');image.src=ROOT+RANKS[frame.rank].asset;image.alt='';image.setAttribute('aria-hidden','true');
             preview.append(avatar,image);
             const copy=node('div','profile-frame-copy');
-            copy.append(node('strong','',RANKS[frame.rank].name+' · '+frame.rank+'. sıra'),node('span','',monthName(frame.month)+' · Genel sıralama'));
+            copy.append(node('strong','',RANKS[frame.rank].name+' · '+frame.rank+'. sıra'),node('span','',seasonName(frame)+' · Genel sıralama'));
             const button=node('button','profile-frame-choice',selected?'Takılı':'Tak');button.type='button';
             button.disabled=!canSave || selected;button.setAttribute('aria-label',label(frame)+(selected?' çerçevesi takılı':' çerçevesini tak'));
             button.addEventListener('click',()=>equip(frame.id));

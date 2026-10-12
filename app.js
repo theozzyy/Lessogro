@@ -1373,6 +1373,11 @@ function closeSettings() {
     if (wasOpen && settingsReturnFocus?.isConnected) settingsReturnFocus.focus({ preventScroll:true });
     settingsReturnFocus = null;
 }
+function startOwlGuide() {
+    closeSettings();
+    if (window.OwlGuide?.start) return window.OwlGuide.start({manual:true});
+    showToast('Rehber yüklenemedi. Uygulamayı yenileyip yeniden deneyebilirsin.');
+}
 document.addEventListener('keydown', event => {
     const modal = $('settings-modal');
     if (!modal.classList.contains('active')) return;

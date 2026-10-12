@@ -1,4 +1,4 @@
-/* Lessogro v46: haftalık Ligim, aylık Genel ve sunucu dönem arşivi. */
+/* Lessogro v47: haftalık Ligim, sade Genel ve sunucunun sezon adları. */
 (() => {
 'use strict';
 const TIERS = [
@@ -18,7 +18,7 @@ const safeDate=(value,timezone,options)=> {
     try{return new Intl.DateTimeFormat('tr-TR',{timeZone:timezone,...options}).format(new Date(value));}
     catch{return '';}
 };
-const monthName=p=>safeDate(p.startAt,p.timezone,{month:'long',year:'numeric'});
+const seasonName=p=>p?.seasonName || 'Sezon bilgisi';
 const range=p=>safeDate(p.startAt,p.timezone,{day:'numeric',month:'long'})+' – '+
     safeDate(Date.parse(p.endAt)-1,p.timezone,{day:'numeric',month:'long',year:'numeric'});
 function stopClock(box) {clearInterval(clocks.get(box));clocks.delete(box);}
@@ -41,7 +41,7 @@ function countdown(box,data,options) {
         }
         const seconds=Math.ceil(left/1000),days=Math.floor(seconds/86400),hours=Math.floor(seconds%86400/3600),minutes=Math.floor(seconds%3600/60);
         const text=days?days+' gün '+hours+' sa':hours?hours+' sa '+minutes+' dk':minutes?minutes+' dk':seconds+' sn';
-        element.textContent=(data.scope==='global'?'Yeni aya: ':'Yeni haftaya: ')+text;
+        element.textContent=(data.scope==='global'?'Sezon bitimine: ':'Yeni haftaya: ')+text;
     };
     tick();if(visible(box) && Date.parse(data.period.endAt)>StudyLeaderboard.serverClock(data))clocks.set(box,setInterval(tick,1000));
 }
@@ -52,10 +52,10 @@ function row(r,data) {
     const frame=global && (r.frame || potential);
     const icon=top?'<span class="cz-medal '+colour+'">'+Ico.html(rank===1?'crown':'medal',18)+'</span>':'<span class="cz-rk">'+number(rank)+'</span>';
     const reward=potential?'<span class="lg-reward">'+number(r.rewardCoins)+' sikke '+(r.rewardStatus==='awarded'?'verildi':'ödülü')+'</span>':'';
-    const frameTitle=frame?rank+'. sıra çerçevesi · '+monthName(data.period):'';
+    const frameTitle=frame?seasonName(r.frame || data.period)+' · '+rank+'. sıra çerçevesi':'';
     return '<li class="cz-row lg-rank-row'+(own?' me':'')+(global && top?' top '+colour:'')+'">'+icon+
         '<span class="cz-av'+(frame?' lg-avatar-frame '+colour:'')+'"'+(frame?' title="'+esc(frameTitle)+'"':'')+'>'+esc(String(r.username || '?')[0].toUpperCase())+'</span>'+
-        '<span class="cz-nm"><b>@'+esc(r.username)+'</b>'+(global?'<small>'+esc(r.league || 'Tahta')+' Ligi</small>':'')+
+        '<span class="cz-nm"><b>@'+esc(r.username)+'</b>'+
         (frame?'<small class="lg-frame-caption">'+esc(frameTitle)+'</small>':'')+'</span>'+
         '<span class="cz-sc"><span class="lg-score-line"><b>'+number(r.score)+'</b><span>puan</span></span>'+reward+
         (potential && r.rewardStatus==='pending'?'<small class="lg-award-pending">Ödül işleniyor</small>':'')+'</span></li>';
@@ -63,7 +63,7 @@ function row(r,data) {
 function toolbar(scope) {
     return '<div class="cz-bh lg-toolbar"><div class="lg-scopes" role="group" aria-label="Sıralama dönemi">'+
         '<button type="button" data-scope="league" aria-pressed="'+(scope==='league')+'">Ligim<small>Haftalık</small></button>'+
-        '<button type="button" data-scope="global" aria-pressed="'+(scope==='global')+'">Genel<small>Aylık</small></button>'+
+        '<button type="button" data-scope="global" aria-pressed="'+(scope==='global')+'">Genel<small>Sezon</small></button>'+
         '</div><button type="button" data-lg-refresh class="cz-iconbtn" aria-label="Sıralamayı yenile">'+Ico.html('refresh',20)+'</button></div>';
 }
 function bind(box,options) {
@@ -83,17 +83,35 @@ function ownSummary(data) {
     let note='';
     if(global && p.status==='open') {
         if(own.rank<=3 && own.rewardCoins!=null)
-            note='Şu an '+number(own.rewardCoins)+' sikke ödülü için ilk üçtesin. Sıralama ay kapanınca kesinleşir.';
+            note='Şu an '+number(own.rewardCoins)+' sikke ödülü için ilk üçtesin. Sıralama sezon bitince kesinleşir.';
         else if(Number.isSafeInteger(data.pointsToTopThree) && data.pointsToTopThree>0)
             note='İlk üçe girmek için en az '+number(data.pointsToTopThree)+' puan daha kazanmalısın.';
-        else if(own.score===0)note='Bir puanlı testi tamamlayarak bu ayın sıralamasına katıl.';
+        else if(own.score===0)note='Bir puanlı testi tamamlayarak sezon sıralamasına katıl.';
         else note='İlk üç için puanını yükselt. Eşit puanda hedef puana daha önce ulaşan kullanıcı önde olur.';
-    } else if(global && p.status==='finalizing')note='Bu ayın sonuçları ve ödülleri sunucuda kesinleştiriliyor.';
+    } else if(global && p.status==='finalizing')note='Sezon sonuçları ve ödülleri sunucuda kesinleştiriliyor.';
     else if(global && own.rewardStatus==='awarded')note=number(own.rewardCoins)+' sikke ve '+own.rank+'. sıra çerçevesi hesabına eklendi.';
     else if(!global && own.score===0)note='Bu haftanın lig puanı için bir testi tamamla.';
     return '<section class="lg-own" aria-label="Bu dönemdeki durumun"><div><span>'+
-        (global && p.status==='open'?'Bu ayın genel puanın':global?monthName(p)+' sonucun':'Bu haftanın lig puanın')+
+        (global && p.status==='open'?seasonName(p)+' puanın':global?seasonName(p)+' sonucun':'Bu haftanın lig puanın')+
         '</span><div class="lg-own-score">'+text+'</div></div>'+(note?'<p>'+esc(note)+'</p>':'')+'</section>';
+}
+function rankList(data) {
+    const global=data.scope==='global',p=data.period;
+    let html=data.rows.length?'<ol class="cz-list" aria-label="'+(global?'Genel sezon sıralaması':'Haftalık lig sıralaması')+'">'+
+        data.rows.map(r=>row(r,data)).join('')+'</ol>':'<div class="cz-empty">'+Ico.html('target',34)+'<p>'+
+        esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
+    if(data.me && !data.rows.some(r=>r.ownerId===data.me.ownerId))html+='<p class="cz-bsub">Senin sıran</p><ol class="cz-list">'+row(data.me,data)+'</ol>';
+    return html;
+}
+function archiveSelector(view,p,opened) {
+    if(!view.archives.length && !view.periodId)return '';
+    const archives=[...view.archives];
+    if(p && view.periodId && !archives.some(a=>a.id===p.id))archives.unshift(p);
+    return '<details class="lg-season-details lg-archives" data-lg-disclosure="archives"'+(opened.has('archives')?' open':'')+'><summary>Önceki sezonlar</summary>'+
+        '<label class="lg-archive-select"><span>Sezon seç</span><select data-lg-period aria-label="Genel sezon arşivi"><option value=""'+
+        (!view.periodId?' selected':'')+'>Güncel sezon</option>'+archives.map(a=>'<option value="'+esc(a.id)+'"'+
+            (view.periodId===a.id?' selected':'')+'>'+esc(seasonName(a))+(a.status==='finalizing'?' · Kesinleşiyor':' · Tamamlandı')+
+            '</option>').join('')+'</select></label></details>';
 }
 async function render(box,user,api,options={}) {
     if(!box)return;
@@ -102,6 +120,7 @@ async function render(box,user,api,options={}) {
     if(!view || view.owner!==owner || view.scope!==scope) {
         view={owner,scope,periodId:null,archives:[]};views.set(box,view);
     }
+    const opened=new Set([...box.querySelectorAll('details[data-lg-disclosure][open]')].map(item=>item.dataset.lgDisclosure));
     const version=(requests.get(box) || 0)+1;
     requests.set(box,version);stopClock(box);box.setAttribute('aria-busy','true');
     if(box.dataset.lgScope!==scope || (box.dataset.lgPeriod || '')!==(view.periodId || '') || !box.querySelector('.lg-period')) {
@@ -121,35 +140,37 @@ async function render(box,user,api,options={}) {
     const global=scope==='global',p=data.period;
     const tier=TIERS.find(t=>t.n===data.league) || {n:data.league || 'Ligim',i:'trophy',c:'#9aa3ad',d:'Bu haftanın lig sıralaması'};
     let html=toolbar(scope);
-    html+='<div class="lg-hero" style="--c:'+(global?'#d6ae50':tier.c)+'"><div class="lg-badge">'+Ico.html(global?'trophy':tier.i,30)+'</div><div><h2>'+
-        esc(global?'Genel Sıralama':tier.n+' Ligi')+'</h2><p>'+esc(global?(p && p.status!=='open'?monthName(p)+' · tüm kullanıcılar':'Bu ayın genel puanı · tüm kullanıcılar'):tier.d)+'</p></div></div>';
-    if(global && (view.archives.length || view.periodId)) {
-        const archives=[...view.archives];
-        if(p && view.periodId && !archives.some(a=>a.id===p.id))archives.unshift(p);
-        html+='<label class="lg-archive-select"><span>Sıralama dönemi</span><select data-lg-period aria-label="Aylık sıralama arşivi"><option value=""'+(!view.periodId?' selected':'')+'>Bu ay</option>'+
-            archives.map(a=>'<option value="'+esc(a.id)+'"'+(view.periodId===a.id?' selected':'')+'>'+esc(monthName({...a,timezone:p?.timezone || 'Europe/Istanbul'}))+
-                (a.status==='finalizing'?' · Kesinleşiyor':' · Arşiv')+'</option>').join('')+'</select></label>';
-    }
+    if(!global)html+='<div class="lg-hero" style="--c:'+tier.c+'"><div class="lg-badge">'+Ico.html(tier.i,30)+'</div><div><h2>'+
+        esc(tier.n+' Ligi')+'</h2><p>'+esc(tier.d)+'</p></div></div>';
     if(p) {
         const state=p.status==='closed'?'Dönem sonucu kesinleşti':p.status==='finalizing'?'Sonuçlar ve ödüller kesinleştiriliyor':null;
-        html+='<section class="lg-period" aria-label="Sunucudaki sıralama dönemi"><div><strong>'+
-            esc(global?monthName(p):'Bu hafta')+'</strong><span>'+esc(range(p))+'</span></div><span class="lg-cd" data-period-countdown>'+
-            esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></section>';
-        if(data.source==='cache')html+='<p class="lg-status" role="status">Bağlantı kesildi. Son alınan liste gösteriliyor; sıra ve ödüller yenilenince doğrulanacak.</p>';
-        else html+='<div class="lg-cloud-line"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
-            (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
-        if(global)html+='<p class="lg-reward-note">'+esc(p.awardsEnabled===false?
-            'Bu dönem ödül sistemi başlamadan önce kapanmıştır. Geçmiş sıralama korunur; bu arşiv için yeni ödül verilmez.':p.status==='open'?
-            'İlk üç için gösterilen sikke ve çerçeveler mevcut sıraya göre tahminidir. Ödüller ay kapandıktan sonra verilir.':
-            p.status==='finalizing'?'Sıralama kapanıyor. Kesin sonuç ve tek seferlik ödüller sunucuda hazırlanıyor.':
-            'Bu ayın sıralaması arşivlendi. Verilen sikke ve çerçeveler kesin sonuçlara aittir.')+'</p>';
-        html+=ownSummary(data);
-        if(data.rows.length) {
-            if(!data.rows.some(r=>r.score>0))html+='<p class="lg-own-note">'+esc(global?'Bu ay henüz puan kazanılmadı.':'Bu hafta henüz puan kazanılmadı.')+'</p>';
-            html+='<ol class="cz-list" aria-label="'+(global?'Aylık genel sıralama':'Haftalık lig sıralaması')+'">'+data.rows.map(r=>row(r,data)).join('')+'</ol>';
-        } else html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>'+esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
-        if(data.me && !data.rows.some(r=>r.ownerId===data.me.ownerId))html+='<p class="cz-bsub">Senin sıran</p><ol class="cz-list">'+row(data.me,data)+'</ol>';
-        html+='<details class="lg-tie-rule"><summary>Eşit puanda sıralama nasıl belirlenir?</summary><p>'+
+        if(global) {
+            const phase=p.status==='open'?'Devam ediyor':p.status==='finalizing'?'Kesinleşiyor':'Tamamlandı';
+            html+='<header class="lg-period lg-season-head" aria-label="Genel sıralama sezonu"><div><h2>'+esc(seasonName(p))+
+                '</h2><span class="lg-season-phase">· '+esc(phase)+'</span></div><span class="lg-cd" data-period-countdown>'+
+                esc(p.status==='open'?'Sezon süresi yükleniyor':state)+'</span>'+
+                (data.source==='cache'?'<small class="lg-season-cache" role="status">Çevrimdışı · son alınan liste</small>':'')+'</header>';
+            // Başlık ve sayaçtan sonra doğrudan ilk üç ve diğer gerçek sıralar.
+            html+=rankList(data);
+            html+='<p class="lg-reward-note">'+esc(p.awardsEnabled===false?'Eski dönem arşivi; bu sonuçlar için yeni ödül verilmez.':
+                p.status==='open'?'İlk üç ödülü mevcut sıraya göre tahminidir; sezon sonunda kesinleşir.':
+                p.status==='finalizing'?'Sonuçlar ve tek seferlik ödüller kesinleştiriliyor.':'Sezon sonucu kesinleşti. Gösterilen ödüller hesaplara verildi.')+'</p>';
+            html+='<details class="lg-season-details lg-own-disclosure" data-lg-disclosure="own"'+(opened.has('own')?' open':'')+'><summary>Puan durumum</summary>'+
+                ownSummary(data)+'</details>';
+            html+=archiveSelector(view,p,opened);
+            html+='<div class="lg-cloud-line lg-season-foot"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
+                (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
+        } else {
+            html+='<section class="lg-period" aria-label="Sunucudaki sıralama dönemi"><div><strong>Bu hafta</strong><span>'+
+                esc(range(p))+'</span></div><span class="lg-cd" data-period-countdown>'+esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></section>';
+            if(data.source==='cache')html+='<p class="lg-status" role="status">Bağlantı kesildi. Son alınan liste gösteriliyor; sıra ve ödüller yenilenince doğrulanacak.</p>';
+            else html+='<div class="lg-cloud-line"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
+                (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
+            html+=ownSummary(data);
+            if(data.rows.length && !data.rows.some(r=>r.score>0))html+='<p class="lg-own-note">Bu hafta henüz puan kazanılmadı.</p>';
+            html+=rankList(data);
+        }
+        html+='<details class="lg-tie-rule" data-lg-disclosure="ties"'+(opened.has('ties')?' open':'')+'><summary>Eşit puanda sıralama nasıl belirlenir?</summary><p>'+
             esc(data.tieRule || 'Aynı puana daha önce ulaşan kullanıcı önde yer alır. Bu zaman da eşitse kalıcı hesap kimliğinin sırası kullanılır. Kararı sunucu verir.')+'</p></details>';
     } else {
         html+='<div class="cz-empty lg-board-error" role="status">'+Ico.html('wifioff',34)+'<p>'+esc(data.problem || 'Sıralama yüklenemedi.')+

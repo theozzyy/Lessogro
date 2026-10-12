@@ -148,6 +148,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <link rel="stylesheet" href="quiz-screen-v43.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="account-sync.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="profile-frames.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+    <link rel="stylesheet" href="owl-guide.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -437,6 +438,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     </div>
                     <p id="preferences-status" class="preference-status mt-4 text-xs text-zinc-400" role="status" aria-live="polite" aria-atomic="true"></p>
                 </section>
+                <button type="button" class="settings-option" id="start-owl-guide" onclick="startOwlGuide()" aria-controls="owl-guide">
+                    <span data-ico="book" data-size="20" aria-hidden="true"></span>
+                    Rehberi Başlat
+                </button>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
                     Ana Ekrana Ekle (Uygulamayı Yükle)
@@ -498,6 +503,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="cloze.js"></script>
     <script defer src="account-history.js"></script>
     <script defer src="course-search.js"></script>
+    <script defer src="owl-guide.js"></script>
     <script type="module" src="password-reset.js"></script>
 </body>
 </html>

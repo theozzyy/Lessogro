@@ -1,468 +1,6 @@
-# Lessogro v46 — Lig dönemleri, aylık ödüller ve profil çerçeveleri
+# Lessogro v47 — Baykuş Rehberi ve sade Genel Lig
 
-README.md kurulum sırasını uygula. Aşağıdaki dosyaları bütünüyle değiştir; aynı işlevi eski kodun altına ikinci kez ekleme. Tam paket mevcut varlıkları da içerir.
-
-## dersreels/account-sync.js
-
-```javascript
-/* Lessogro v44 · Hesap verisinin otoritesi mevcut Supabase veritabanıdır.
- * Yerel kayıtlar yalnız UID önbelleği / değişmez istek kuyruğu olarak kullanılır.
- * Cüzdan tutarı veya genel bir delta istemciden sunucuya yazılmaz. */
-(() => {
-    'use strict';
-    const CACHE = 'Lessogro_AccountCache_v1::', QUEUE = 'Lessogro_AccountPending_v1::';
-    const MIGRATION = 'Lessogro_AccountLocalMigration_v1::';
-    const PREFIX = Object.freeze({daily:'Lessogro_Streak_v1::',wallet:'Lessogro_Sikke_v1::',
-        progress:'Lessogro_ClozeProg_v1::',streak:'Lessogro_Streak_v3::',quiz:'Lessogro_Quiz_v3::'});
-    const KINDS = new Set(['hint','ad_start','ad_claim','ink_consume','ink_purchase','login',
-        'test_complete','quick_history','activity']);
-    const DEFERRED = new Set(['test_complete','quick_history','activity']);
-    const STOPPED = new Set(['REQUEST_CONFLICT','INVALID_OPERATION','INVALID_PAYLOAD','INVALID_TEST',
-        'INVALID_TEST_ID','INVALID_ROUND','INVALID_SCORE','AUTH_REQUIRED','TEST_NOT_FOUND',
-        'INVALID_OPERATION_KIND','INVALID_QUESTION_OPERATION','INVALID_QUICK','INVALID_HINT',
-        'INVALID_ACTIVITY','EXPIRED_ACTIVITY','LESSON_LOCKED','INVALID_ANSWERS',
-        'ANSWER_COUNT_MISMATCH','ANSWER_POLICY_MISMATCH','UNSUPPORTED_ANSWER_POLICY',
-        'UNVERIFIED_TEST_RECEIPT','UNVERIFIED_SCORE','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED']);
-    const MAX_PENDING = 512;
-    const object = value => value && typeof value === 'object' && !Array.isArray(value);
-    const uid = value => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
-    const name = value => String(value || '').trim().toLowerCase();
-    const read = (key,fallback=null) => {try {return JSON.parse(StudyStorage.getItem(key)) ?? fallback;} catch {return fallback;}};
-    const write = (key,value) => {try {return StudyStorage.setItem(key,JSON.stringify(value)) === true;} catch {return false;}};
-    const clone = value => JSON.parse(JSON.stringify(value));
-    let accountOwner = null, accountProfile = null, cloud = false, data = null, state = 'idle';
-    let epoch = 0, loadJob = null, syncJob = null, flushJob = null, mutation = Promise.resolve();
-    let lastError = null, retryTimer = 0, retryCount = 0, client = null, subscription = null;
-    let clockServer = 0, clockMonotonic = 0;
-    const resolved = new Map();
-
-    function emit(type,detail) {window.dispatchEvent(new CustomEvent('lessogro:' + type,{detail}));}
-    function status() {
-        return {state,ownerId:accountOwner,cloud,ready:state === 'ready',hasCache:!!data,
-            pending:pending(accountOwner).length,error:lastError};
-    }
-    function setStatus(next,error=null) {state=next;lastError=error;emit('account-status',status());}
-    function errorCode(error) {
-        const message = String(error?.message || ''), code = String(error?.code || '');
-        if(['PGRST202','PGRST204','PGRST205','42P01','42703','42883'].includes(code)
-            || /function .*does not exist|schema cache|ACCOUNT_MIGRATION_REQUIRED|ANSWER_CATALOG_REQUIRED/i.test(message)) return 'SETUP_REQUIRED';
-        for(const value of STOPPED) if(message.includes(value) || code === value) return value;
-        if(/JWT|token.*expired/i.test(message) || ['PGRST301','401'].includes(code)) return 'AUTH_REQUIRED';
-        return code || 'CONNECTION_UNAVAILABLE';
-    }
-    function publicError(code) {
-        return {code,message:code === 'SETUP_REQUIRED'
-            ? 'Hesap ve cevap eşitlemesi için v44/v45 veritabanı güncellemeleri gerekli.'
-            : code === 'AUTH_REQUIRED' ? 'Oturum doğrulanamadı. Yeniden giriş yapmalısın.'
-            : code === 'STORAGE_UNAVAILABLE' ? 'Bekleyen işlem güvenle kaydedilemedi. Bakiye değişmedi.'
-            : 'Hesap verileri yüklenemedi. Bağlantını kontrol edip yeniden deneyebilirsin.'};
-    }
-    function failure(code,pendingResult=false) {
-        return {ok:false,reason:code,code,pending:pendingResult,persistent:pendingResult,
-            balance:data?.walletBalance ?? null,delta:0,result:{reason:code}};
-    }
-    function validSnapshot(value,owner) {
-        return object(value) && value.ownerId === owner && Number.isSafeInteger(value.walletBalance)
-            && value.walletBalance >= 0 && object(value.daily) && object(value.progress)
-            && object(value.streak) && object(value.quiz) && object(value.ink)
-            && value.ink.version === 1 && Number.isInteger(value.ink.level)
-            && value.ink.level >= 0 && value.ink.level <= 5
-            && Number.isSafeInteger(Number(value.revision)) && Number(value.revision) >= 0
-            && Array.isArray(value.ink.consumed) && Array.isArray(value.ink.purchases)
-            && Number.isSafeInteger(value.ink.lastObservedAt) && value.ink.lastObservedAt > 0
-            && Number.isSafeInteger(value.ink.nextAt) && value.ink.nextAt >= 0
-            && Number.isSafeInteger(Number(value.serverTime)) && Number(value.serverTime) > 0
-            && typeof value.timezone === 'string';
-    }
-    function hydrate(snapshot) {
-        // Ana uygulamanın mevcut okuyucuları aynı anahtarları UID kapsamında kullanır.
-        // Bu yazımlar hiçbir sunucu güncellemesini başlatmaz.
-        const owner = snapshot.ownerId;
-        write(PREFIX.daily + owner,{...snapshot.daily,economyVersion:1,
-            walletBalance:snapshot.walletBalance,ink:snapshot.ink});
-        StudyStorage.setItem(PREFIX.wallet + owner,String(snapshot.walletBalance));
-        write(PREFIX.progress + owner,snapshot.progress);
-        write(PREFIX.streak + owner,snapshot.streak);
-        write(PREFIX.quiz + owner,snapshot.quiz);
-    }
-    function apply(snapshot,token,{cached=false,cachedAt=0}={}) {
-        if(token !== epoch || !validSnapshot(snapshot,accountOwner)) throw new Error('INVALID_ACCOUNT_RESPONSE');
-        if(data && Number(snapshot.revision) < Number(data.revision)) return data;
-        data = clone(snapshot);
-        // Çevrimdışı önbellekte geçen süre yalnız okunur sayaç görünümüne eklenir.
-        // Satın alma / ödül kararı her zaman sunucunun kendi saatini kullanır.
-        clockServer = Number(data.serverTime) + (cached && cachedAt ? Math.max(0,Date.now() - cachedAt) : 0);
-        clockMonotonic = performance.now();
-        hydrate(data);
-        if(!cached) write(CACHE + accountOwner,{version:1,ownerId:accountOwner,snapshot:data,cachedAt:Date.now()});
-        emit('account-data',{ownerId:accountOwner,snapshot:clone(data),cached,readonly:cached});
-        return data;
-    }
-    function cacheFor(owner) {
-        const value = read(CACHE + owner);
-        return value?.version === 1 && value.ownerId === owner && validSnapshot(value.snapshot,owner) ? value.snapshot : null;
-    }
-    function now() {return clockServer ? Math.round(clockServer + Math.max(0,performance.now() - clockMonotonic)) : Date.now();}
-    function day(date = new Date(now())) {
-        const zone = data?.timezone || Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Istanbul';
-        const parts = new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
-        const value = Object.fromEntries(parts.map(part => [part.type,part.value]));
-        return value.year + '-' + value.month + '-' + value.day;
-    }
-    function pending(owner) {
-        if(!uid(owner)) return [];
-        const list = read(QUEUE + owner,[]);
-        return Array.isArray(list) ? list.filter(item => item && item.ownerId === owner && KINDS.has(item.kind)
-            && typeof item.id === 'string' && object(item.payload)) : [];
-    }
-    function stable(value) {
-        if(Array.isArray(value)) return '[' + value.map(stable).join(',') + ']';
-        if(object(value)) return '{' + Object.keys(value).sort().map(key => JSON.stringify(key) + ':' + stable(value[key])).join(',') + '}';
-        return JSON.stringify(value);
-    }
-    function requestSignature(entry) {return stable([entry.kind,entry.payload]);}
-    function locked(owner,work) {
-        const run = async () => {
-            if(navigator.locks?.request) {
-                try {return await navigator.locks.request('lessogro-account:' + owner,work);}
-                catch(error) {if(!['SecurityError','NotSupportedError'].includes(error?.name)) throw error;}
-            }
-            return work();
-        };
-        const job = mutation.then(run); mutation = job.catch(() => {}); return job;
-    }
-    async function updateQueue(owner,change) {
-        return locked(owner,() => {
-            const before = pending(owner), changed = change(before);
-            if(!changed?.list) return {...changed,persistent:StudyStorage.isPersistent?.(QUEUE + owner) !== false};
-            const persistent = write(QUEUE + owner,changed.list);
-            return {...changed,persistent};
-        });
-    }
-    function clearSubscription() {
-        if(subscription && client) {try {client.removeChannel(subscription);} catch {}}
-        subscription = null;
-    }
-    function reset({notify=true}={}) {
-        ++epoch; clearTimeout(retryTimer); retryTimer=0; retryCount=0; clearSubscription();
-        loadJob=null;syncJob=null;flushJob=null;accountOwner=null;accountProfile=null;cloud=false;data=null;
-        clockServer=0;clockMonotonic=0;resolved.clear();state='guest';lastError=null;if(notify)emit('account-status',status());
-        // Çıkış hesabın sunucu verisini, önbelleğini veya bekleyen isteklerini silmez.
-    }
-    function matchedUsername(profile,user) {
-        const identity = window.SupabaseLeague?.identity?.();
-        const current = typeof currentUser === 'string' ? currentUser : StudyStorage.getItem('lessogroSession');
-        const username = name(profile?.username);
-        return profile?.ownerId === user.id && identity?.ownerId === user.id && name(identity.username) === username
-            && /^[a-z0-9_]{3,20}$/.test(username) && name(current) === username ? username : null;
-    }
-    function rawLegacy(owner) {
-        const daily = read(PREFIX.daily + owner), progress = read(PREFIX.progress + owner);
-        const streak = read(PREFIX.streak + owner), quiz = read(PREFIX.quiz + owner);
-        const numeric = StudyStorage.getItem(PREFIX.wallet + owner);
-        const balance = Number.isSafeInteger(daily?.walletBalance) && daily.walletBalance >= 0 ? daily.walletBalance
-            : numeric !== null && /^\d+$/.test(numeric) && Number.isSafeInteger(Number(numeric)) ? Number(numeric) : null;
-        return {walletBalance:balance,daily:object(daily) ? daily : null,progress:object(progress) ? progress : null,
-            streak:object(streak) ? streak : null,quiz:object(quiz) ? quiz : null};
-    }
-    function legacyFor(profile,user) {
-        const username = matchedUsername(profile,user); if(!username) return null;
-        // UID anahtarı varsa isim kaydıyla toplama/üstüne yazma yapılmaz.
-        const fromId = rawLegacy(user.id), fromName = rawLegacy(username);
-        const exists = value => value.walletBalance !== null || value.daily || value.progress || value.streak || value.quiz;
-        const source = exists(fromId) ? fromId : fromName;
-        if(!exists(source)) return null;
-        const history = [];
-        for(const [lessonId,record] of Object.entries(source.progress?.lessons || {})) {
-            const lesson = window.StudyLessons?.getLesson?.(lessonId);
-            const at = Date.parse(record?.lastCompletedAt || record?.completedAt || '');
-            if(!lesson || record?.course !== lesson.course || record.completed !== true || record.total !== 5
-                || typeof record.clientId !== 'string' || record.clientId.length < 6 || record.clientId.length > 128
-                || !Number.isInteger(record.pts) || record.pts < 0 || record.pts > 100 || !Number.isFinite(at)) continue;
-            history.push({clientId:record.clientId,testId:'lesson:' + lessonId,lessonId,course:lesson.course,
-                unitId:lesson.unitId,points:record.pts,first:record.first,total:5,at,legacy:true});
-        }
-        // Eski çevrimdışı skor kuyruğundaki bilinen denemeler yerel toplama
-        // zaten dahildir. Sonradan gelen makbuz aynı toplamı artırmamalı.
-        const legacyQueue=read('Lessogro_ScorePending_v1',[]),pendingScores=[];
-        for(const entry of Array.isArray(legacyQueue)?legacyQueue:[]) {
-            if(pendingScores.length>=2048)break;
-            if(!entry || name(entry.username)!==username || (entry.ownerId && entry.ownerId!==user.id)
-                || typeof entry.clientId!=='string' || entry.clientId.length<6 || entry.clientId.length>128)continue;
-            let testId=entry.testId;
-            if(!testId){
-                const matches=Object.entries(source.progress?.lessons || {}).filter(([id,record])=>
-                    window.StudyLessons?.getLesson?.(id) && (record?.clientId===entry.clientId
-                        || Array.isArray(record?.receipts) && record.receipts.includes(entry.clientId)));
-                if(matches.length===1)testId='lesson:'+matches[0][0];
-            }
-            const known=typeof testId==='string' && (testId.startsWith('lesson:')
-                ? !!window.StudyLessons?.getLesson?.(testId.slice(7))
-                : testId.startsWith('quick:') && window.StudyBank?.facts.some(f=>f.key===testId.slice(6)));
-            if(known && !pendingScores.some(item=>item.clientId===entry.clientId))pendingScores.push({clientId:entry.clientId,testId});
-        }
-        return {ownerId:user.id,username,...source,history,pendingScores};
-    }
-    function migrateLocal(profile,user) {
-        if(StudyStorage.getItem(MIGRATION + user.id) === '1') return;
-        const username = matchedUsername(profile,user); if(!username) return;
-        // Yarım oturum yalnız bu cihazda taşınır; eski anahtar yerinde kalır.
-        const draftPrefix = 'Lessogro_LessonDraft_v1::', draft = read(draftPrefix + username);
-        if(!StudyStorage.getItem(draftPrefix + user.id) && object(draft) && draft.version === 1
-            && name(draft.user) === username && draft.economyOwner === username
-            && (!draft.scoreOwnerId || draft.scoreOwnerId === user.id)) {
-            write(draftPrefix + user.id,{...draft,economyOwner:user.id,scoreOwnerId:user.id});
-        }
-        const selectionPrefix = 'Lessogro_LessonSelection_v1::', selection = read(selectionPrefix + username);
-        if(!StudyStorage.getItem(selectionPrefix + user.id) && object(selection)) write(selectionPrefix + user.id,selection);
-        StudyStorage.setItem(MIGRATION + user.id,'1');
-    }
-    async function sessionClient(profile,token) {
-        const api = await SupabaseLeague.getClient();
-        let timer;
-        const session = await Promise.race([api.auth.getSession(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('AUTH_LOAD_TIMEOUT')),15000);})]).finally(()=>clearTimeout(timer));
-        if(session.error) throw session.error;
-        const user = session.data?.session?.user;
-        if(token !== epoch) throw new Error('AUTH_CHANGED');
-        if(!user || user.is_anonymous) return {api,user:null};
-        if(!uid(user.id) || (profile?.ownerId && profile.ownerId !== user.id)) throw new Error('AUTH_REQUIRED');
-        // Her RPC ayrıca gerçek JWT'yi doğrular ve auth.uid() dışında yazmayı reddeder.
-        return {api,user};
-    }
-    function subscribe(owner,token) {
-        clearSubscription();
-        if(!client?.channel) return;
-        try {
-            subscription=client.channel('lessogro-account:' + owner).on('postgres_changes',{
-                event:'*',schema:'public',table:'lessogro_account_versions',filter:'owner_id=eq.' + owner
-            },() => {
-                if(token === epoch && owner === accountOwner) {
-                    clearTimeout(retryTimer); retryTimer=setTimeout(() => {retryTimer=0;sync().catch(() => {});},150);
-                }
-            }).subscribe();
-        } catch { /* Foreground / online eşitlemesi Realtime olmadan da çalışır. */ }
-    }
-    function scheduleRetry(token) {
-        if(token !== epoch || !cloud || !navigator.onLine || retryTimer || lastError?.code === 'SETUP_REQUIRED') return;
-        const delay = Math.min(60000,2000 * Math.pow(2,Math.min(retryCount++,5)));
-        retryTimer = setTimeout(() => {
-            retryTimer=0;
-            if(token === epoch && !document.hidden) sync().catch(() => {});
-        },delay);
-    }
-    function load(profile=window.SupabaseLeague?.identity?.()) {
-        if(loadJob && profile?.ownerId === accountOwner) return loadJob;
-        if(!profile?.ownerId) {reset();return Promise.resolve({guest:true,ok:true});}
-        if(accountOwner !== profile.ownerId) {
-            reset({notify:false});accountOwner=profile.ownerId;accountProfile={ownerId:profile.ownerId,username:profile.username};cloud=true;
-        }
-        accountProfile={ownerId:profile.ownerId,username:profile.username};
-        const token=epoch, owner=accountOwner; setStatus('loading');
-        const job=(async () => {
-            try {
-                if(profile.offline && !navigator.onLine){
-                    const cached=cacheFor(owner);
-                    if(cached){apply(cached,token,{cached:true,cachedAt:Number(read(CACHE+owner)?.cachedAt)||0});setStatus('offline',publicError('CONNECTION_UNAVAILABLE'));return {ok:false,offline:true,hasCache:true,snapshot:clone(data)};}
-                }
-                const {api,user}=await sessionClient(profile,token); client=api;
-                if(!user) {if(token === epoch) reset();return {guest:true,ok:true};}
-                const legacy=legacyFor(profile,user);
-                const timezone=Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Istanbul';
-                const result=await api.rpc('lessogro_account_bootstrap',{p_legacy:legacy,p_timezone:timezone});
-                if(result.error) throw result.error;
-                const snapshot=result.data?.snapshot || result.data;
-                if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-                apply(snapshot,token);migrateLocal(profile,user);setStatus('ready');retryCount=0;
-                subscribe(owner,token);
-                flush().catch(()=>{});
-                if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-                return {ok:true,snapshot:clone(data),offline:false};
-            } catch(error) {
-                if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-                const cached=cacheFor(owner), code=errorCode(error);
-                if(cached) apply(cached,token,{cached:true,cachedAt:Number(read(CACHE + owner)?.cachedAt) || 0});
-                setStatus(cached ? 'offline' : 'error',publicError(code));scheduleRetry(token);
-                return {ok:false,offline:!!cached,hasCache:!!cached,reason:code,snapshot:cached ? clone(data) : null};
-            } finally {if(loadJob === job) loadJob=null;}
-        })();
-        loadJob=job;return job;
-    }
-    function sync() {
-        if(loadJob) return loadJob;
-        if(syncJob) return syncJob;
-        if(!cloud || !accountOwner) return Promise.resolve({ok:true,guest:true});
-        // İlk bootstrap tamamlanmamışsa sync RPC yeni varsayılan hesap yaratmaz.
-        if(!data) return load(accountProfile);
-        const token=epoch,owner=accountOwner;
-        const job=(async () => {
-            try {
-                const {api,user}=await sessionClient(accountProfile,token);
-                if(!user || user.id !== owner) throw new Error('AUTH_REQUIRED');
-                client=api;const result=await api.rpc('lessogro_account_sync');if(result.error) throw result.error;
-                if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-                apply(result.data?.snapshot || result.data,token);setStatus('ready');retryCount=0;
-                flush().catch(()=>{});
-                if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-                return {ok:true,snapshot:clone(data)};
-            } catch(error) {
-                if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-                const code=errorCode(error);setStatus(data ? 'offline' : 'error',publicError(code));scheduleRetry(token);
-                return {ok:false,hasCache:!!data,offline:!!data,reason:code,snapshot:data ? clone(data) : null};
-            } finally {if(syncJob === job) syncJob=null;}
-        })();
-        syncJob=job;return job;
-    }
-    function normalizeResult(response,entry,token) {
-        if(!object(response) || typeof response.ok !== 'boolean' || !validSnapshot(response.snapshot,entry.ownerId))
-            throw new Error('INVALID_ACCOUNT_RESPONSE');
-        apply(response.snapshot,token);
-        return {...response,balance:response.snapshot.walletBalance,persistent:true,pending:false,
-            delta:Number(response.delta) || 0,result:object(response.result) ? response.result : {reason:response.reason},
-            operationId:entry.id};
-    }
-    function flush() {
-        if(flushJob) return flushJob;
-        if(!cloud || state !== 'ready' || !accountOwner || !navigator.onLine) return Promise.resolve({ok:false,pending:true});
-        const token=epoch,owner=accountOwner;
-        const job=(async () => {
-            let last=null;const outcomes=new Map();
-            // Aynı UID'nin tüm sekmeleri aynı kuyruk ve kilidi kullanır; sunucu da makbuzu tekilleştirir.
-            for(let n=0;n<MAX_PENDING;n++) {
-                if(token !== epoch || owner !== accountOwner || state !== 'ready' || !navigator.onLine) break;
-                const outcome=await locked(owner,async () => {
-                    const list=pending(owner), entry=list.find(item => !STOPPED.has(item.errorCode));
-                    if(!entry) return null;
-                    try {
-                        const {api,user}=await sessionClient(accountProfile,token);
-                        if(!user || user.id !== owner) throw new Error('AUTH_REQUIRED');
-                        const response=await api.rpc('lessogro_account_operation',{
-                            p_kind:entry.kind,p_operation_id:entry.id,p_payload:entry.payload});
-                        if(response.error) throw response.error;
-                        if(token !== epoch || owner !== accountOwner) return null;
-                        const result=normalizeResult(response.data,entry,token);
-                        const saved=write(QUEUE + owner,pending(owner).filter(item => item.id !== entry.id));
-                        // Yetersiz bakiye / dolu mürekkep gibi reddedilmiş
-                        // girişimler sonradan aynı niyetle yeniden denenebilir.
-                        if(result.ok) {
-                            if(resolved.size >= 256) resolved.delete(resolved.keys().next().value);
-                            resolved.set(owner + ':' + entry.id,{signature:requestSignature(entry),result});
-                        }
-                        emit('account-operation',{kind:entry.kind,id:entry.id,...result,ownerId:owner});
-                        return {id:entry.id,result,stop:!saved};
-                    } catch(error) {
-                        if(token !== epoch || owner !== accountOwner) return null;
-                        const code=errorCode(error);
-                        if(STOPPED.has(code)) {
-                            write(QUEUE + owner,pending(owner).map(item => item.id === entry.id ? {...item,errorCode:code} : item));
-                            emit('account-operation',{ownerId:owner,kind:entry.kind,id:entry.id,...failure(code),needsAttention:true});
-                            return {id:entry.id,result:failure(code)};
-                        }
-                        setStatus(data ? 'offline' : 'error',publicError(code));scheduleRetry(token);
-                        return {id:entry.id,result:failure(code,true),stop:true};
-                    }
-                });
-                if(!outcome) break;last=outcome.result;outcomes.set(outcome.id,outcome.result);if(outcome.stop) break;
-            }
-            emit('account-status',status());return {...(last || {ok:true,pending:pending(owner).length > 0}),outcomes};
-        })().finally(() => {if(flushJob === job) flushJob=null;});
-        flushJob=job;return job;
-    }
-    async function operation(kind,id,payload={}) {
-        if(!KINDS.has(kind) || typeof id !== 'string' || id.length < 6 || id.length > 256 || !object(payload))
-            return failure('INVALID_OPERATION');
-        const owner=accountOwner,token=epoch;
-        if(!cloud || !uid(owner)) return failure('AUTH_REQUIRED');
-        if(state !== 'ready' && !DEFERRED.has(kind)) return failure(state === 'offline' ? 'OFFLINE' : 'ACCOUNT_NOT_READY');
-        if(!navigator.onLine && !DEFERRED.has(kind)) return failure('OFFLINE');
-        let entry;
-        try {entry={ownerId:owner,kind,id,payload:clone(payload),createdAt:now()};
-            if(requestSignature(entry).length > 128000) return failure('INVALID_PAYLOAD');
-        } catch {return failure('INVALID_PAYLOAD');}
-        const key=owner + ':' + id, signature=requestSignature(entry), known=resolved.get(key);
-        if(known) {
-            if(known.signature!==signature)return failure('REQUEST_CONFLICT');
-            const replay=clone(known.result);replay.balance=data?.walletBalance ?? replay.balance;replay.delta=0;replay.duplicate=true;
-            replay.result={...replay.result,reason:['login','ad_claim','test_complete'].includes(kind)?'claimed':'duplicate'};
-            if(['login','ad_claim','test_complete'].includes(kind))replay.result.coins=0;
-            return replay;
-        }
-        const queued=await updateQueue(owner,list => {
-            if(token !== epoch || owner !== accountOwner) return {changed:true};
-            const found=list.find(item => item.id === id);
-            if(found) return requestSignature(found) === signature ? {entry:found} : {conflict:true};
-            if(list.length >= MAX_PENDING) return {full:true};
-            return {list:[...list,entry],entry};
-        });
-        if(queued.changed || token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-        if(queued.conflict) return failure('REQUEST_CONFLICT');
-        if(queued.full) return failure('QUEUE_FULL');
-        if(!queued.persistent) {
-            // Belleğe düşen bir makbuz ücretli işlem için yeterli güvence değildir.
-            await updateQueue(owner,list => ({list:list.filter(item => item.id !== id)}));
-            return failure('STORAGE_UNAVAILABLE');
-        }
-        let sent=await flush();
-        if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-        // Yeni işlem, bitmek üzere olan başka flush'a çok geç katılmış olabilir.
-        // Eski job tamamlandıktan sonra kendi makbuzu için bir kez daha boşalt.
-        if(!resolved.has(key) && !sent?.outcomes?.has(id) && state === 'ready' && navigator.onLine
-            && pending(owner).some(item => item.id === id && !STOPPED.has(item.errorCode))) {
-            sent=await flush();
-            if(token !== epoch || owner !== accountOwner) return failure('AUTH_CHANGED');
-        }
-        const completed=resolved.get(key);
-        if(completed) return clone(completed.result);
-        const declined=sent?.outcomes?.get(id);
-        if(declined) return clone(declined);
-        const item=pending(owner).find(value => value.id === id);
-        return failure(item?.errorCode || (state === 'ready' ? 'PENDING' : 'CONNECTION_UNAVAILABLE'),true);
-    }
-    async function historyPage(before=null,limit=100) {
-        const token=epoch,owner=accountOwner;
-        if(!cloud || !uid(owner)) return {ok:false,reason:'AUTH_REQUIRED'};
-        try {
-            const {api,user}=await sessionClient(accountProfile,token);
-            if(!user || user.id !== owner) throw new Error('AUTH_REQUIRED');
-            const response=await api.rpc('lessogro_account_history',{p_before:before,p_limit:Math.max(1,Math.min(100,Number(limit) || 100))});
-            if(response.error) throw response.error;
-            if(token !== epoch || owner !== accountOwner) return {ok:false,reason:'AUTH_CHANGED'};
-            const value=response.data;if(!object(value) || !Array.isArray(value.history)) throw new Error('INVALID_ACCOUNT_RESPONSE');
-            return {ok:true,...value};
-        } catch(error) {return {ok:false,reason:errorCode(error)};}
-    }
-
-    // Auth dinleyicisinde tekrar Auth API çağrısı yapılmaz; mevcut uygulama load'u yönetir.
-    window.addEventListener('lessogro:cloud-auth',event => {
-        const id=event.detail?.userId;
-        if(event.detail?.event === 'SIGNED_OUT') reset();
-        else if(uid(id) && id!==accountOwner) {
-            // Geçişte eski UID görünümü/yazımları durur; yeni veri gelene kadar
-            // yerel misafir ekonomisine düşülmez. RPC gerçek oturumu doğrular.
-            reset({notify:false});accountOwner=id;cloud=true;
-            const identity=SupabaseLeague.identity();accountProfile={ownerId:id,username:identity?.ownerId===id?identity.username:null};
-            setStatus('loading');
-        }
-        else if(accountOwner && id === accountOwner && event.detail?.event === 'TOKEN_REFRESHED') sync().catch(() => {});
-    });
-    window.addEventListener('online',() => {if(cloud) {clearTimeout(retryTimer);retryTimer=0;sync().catch(() => {});}});
-    window.addEventListener('offline',() => {if(cloud) setStatus(data ? 'offline' : 'error',publicError('CONNECTION_UNAVAILABLE'));});
-    document.addEventListener('visibilitychange',() => {
-        if(document.hidden) {clearTimeout(retryTimer);retryTimer=0;}
-        else if(cloud) sync().catch(() => {});
-    });
-    window.addEventListener('storage',event => {
-        if(accountOwner && [CACHE + accountOwner,QUEUE + accountOwner].includes(event.key)) {
-            if(event.key === QUEUE + accountOwner) flush().catch(() => {});
-            // İki sekmenin her snapshot yazımında birbirini tekrar sync'e
-            // çağırması sonsuz istek döngüsü oluşturur. Önbellek bildirimi bu
-            // yüzden yalnız bir sonraki foreground/online sync'e bırakılır.
-        }
-    });
-    window.StudyAccount=Object.freeze({load,sync,flush,operation,historyPage,reset,day,now,
-        owner:() => accountOwner,isCloud:() => cloud,isReady:() => state === 'ready',hasCache:() => !!data,
-        snapshot:() => data ? clone(data) : null,status});
-})();
-```
+README.md kurulum sırasını uygula. Aşağıdaki dosyaları bütünüyle değiştir; aynı işlevi eski kodun altına ikinci kez ekleme. Tam uygulama ve güncelleme paketleri README.md yanında teslim edilir. Supabase SQL ayrı çalıştırılır.
 
 ## dersreels/app.js
 
@@ -1842,6 +1380,11 @@ function closeSettings() {
     if (wasOpen && settingsReturnFocus?.isConnected) settingsReturnFocus.focus({ preventScroll:true });
     settingsReturnFocus = null;
 }
+function startOwlGuide() {
+    closeSettings();
+    if (window.OwlGuide?.start) return window.OwlGuide.start({manual:true});
+    showToast('Rehber yüklenemedi. Uygulamayı yenileyip yeniden deneyebilirsin.');
+}
 document.addEventListener('keydown', event => {
     const modal = $('settings-modal');
     if (!modal.classList.contains('active')) return;
@@ -2513,352 +2056,6 @@ async function continueAsGuest() {
     } finally {b.disabled=false;}
 }
 window.addEventListener('lessogro:guest-ready',e=>{if(currentUser===e.detail.username)window.dispatchEvent(new Event('lessogro:account-ready'));});
-```
-
-## dersreels/assets/frames/monthly-bronze.svg
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <defs><linearGradient id="rim" x1="17" y1="12" x2="103" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#f4d8bc"/><stop offset=".38" stop-color="#c28f63"/><stop offset=".7" stop-color="#805539"/><stop offset="1" stop-color="#dfb38a"/></linearGradient></defs>
-  <circle cx="64" cy="64" r="56.5" stroke="url(#rim)" stroke-width="3.5"/>
-  <circle cx="64" cy="64" r="60.5" stroke="#c28f63" stroke-opacity=".4"/>
-  <path d="m64 2 4 5-4 5-4-5z" fill="#dfb38a"/>
-  <path d="M15 92c-5-12-7-25-4-37M113 92c5-12 7-25 4-37" stroke="#c28f63" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="m12 80-6-6 1 8 6 5m-3-21-4-7-1 8 5 6m107 7 6-6-1 8-6 5m3-21 4-7 1 8-5 6" fill="#c28f63"/>
-  <rect x="52" y="109" width="24" height="16" rx="8" fill="#1a1410" stroke="url(#rim)" stroke-width="1.5"/>
-  <path d="M61 115c2-2 6-1 6 1 0 1-1 2-3 2 2 0 3 1 3 2 0 2-4 3-6 1" stroke="#dfb38a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-```
-
-## dersreels/assets/frames/monthly-gold.svg
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <defs><linearGradient id="rim" x1="17" y1="12" x2="103" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0bb"/><stop offset=".38" stop-color="#d5aa49"/><stop offset=".7" stop-color="#9a6f26"/><stop offset="1" stop-color="#efd188"/></linearGradient></defs>
-  <circle cx="64" cy="64" r="56.5" stroke="url(#rim)" stroke-width="3.5"/>
-  <circle cx="64" cy="64" r="60.5" stroke="#d5aa49" stroke-opacity=".4"/>
-  <path d="m64 2 4 5-4 5-4-5z" fill="#efd188"/>
-  <path d="M15 92c-5-12-7-25-4-37M113 92c5-12 7-25 4-37" stroke="#d5aa49" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="m12 80-6-6 1 8 6 5m-3-21-4-7-1 8 5 6m107 7 6-6-1 8-6 5m3-21 4-7 1 8-5 6" fill="#d5aa49"/>
-  <rect x="52" y="109" width="24" height="16" rx="8" fill="#171510" stroke="url(#rim)" stroke-width="1.5"/>
-  <path d="m62 115 2-1v7m-2 0h4" stroke="#efd188" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-```
-
-## dersreels/assets/frames/monthly-silver.svg
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <defs><linearGradient id="rim" x1="17" y1="12" x2="103" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#f0f4f7"/><stop offset=".38" stop-color="#aebdc8"/><stop offset=".7" stop-color="#697987"/><stop offset="1" stop-color="#d4dfe6"/></linearGradient></defs>
-  <circle cx="64" cy="64" r="56.5" stroke="url(#rim)" stroke-width="3.5"/>
-  <circle cx="64" cy="64" r="60.5" stroke="#aebdc8" stroke-opacity=".4"/>
-  <path d="m64 2 4 5-4 5-4-5z" fill="#d4dfe6"/>
-  <path d="M15 92c-5-12-7-25-4-37M113 92c5-12 7-25 4-37" stroke="#aebdc8" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="m12 80-6-6 1 8 6 5m-3-21-4-7-1 8 5 6m107 7 6-6-1 8-6 5m3-21 4-7 1 8-5 6" fill="#aebdc8"/>
-  <rect x="52" y="109" width="24" height="16" rx="8" fill="#12171a" stroke="url(#rim)" stroke-width="1.5"/>
-  <path d="M61 116c0-3 6-3 6 0 0 2-6 3-6 5h6" stroke="#d4dfe6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-```
-
-## dersreels/backend-league.js
-
-```javascript
-/* Lessogro v41: sabit test kimliği ve sunucuda hesaplanan en iyi puan farkı.
- * Kuyruk tam tur sonucunu taşır; kazanılan lig puanını sunucu belirler. */
-(() => {
-    'use strict';
-    const QUEUE='Lessogro_ScorePending_v1',ALIAS='Lessogro_ScoreAlias_v1';
-    const results=new Map();
-    let flushJob=null,again=false,queueJob=Promise.resolve();
-    const read=(key,fallback)=>{try{return JSON.parse(StudyStorage.getItem(key)) ?? fallback;}catch{return fallback;}};
-    const write=(key,value)=>{try{return StudyStorage.setItem(key,JSON.stringify(value));}catch{return false;}};
-    const canonical=value=>String(value || '').trim().toLocaleLowerCase('tr').replace(/ı/g,'i')
-        .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-    const validName=value=>/^[a-z0-9_]{3,20}$/.test(canonical(value));
-    const validTestId=value=>typeof value==='string' && value.length<=512 && /^(lesson|quick):[a-zA-Z0-9_.:-]+$/.test(value);
-    const validClientId=value=>typeof value==='string' && value.length>=6 && value.length<=128;
-    const validOwner=value=>value==null || typeof value==='string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
-    const validWeek=value=>typeof value==='string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
-        && Number.isFinite(Date.parse(value+'T00:00:00Z')) && new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
-    const STOPPED=new Set(['EXPIRED_SCORE','LEGACY_TEST_ID_REQUIRED','REQUEST_CONFLICT','INVALID_SCORE','INVALID_ROUND','INVALID_TEST_ID','TEST_ID_REQUIRED','UNVERIFIED_SCORE','INVALID_ANSWERS','ANSWER_COUNT_MISMATCH','UNSUPPORTED_ANSWER_POLICY']);
-    const newId=()=>crypto.randomUUID?.() || Date.now()+'-'+Math.random().toString(36).slice(2);
-    function newAlias() {
-        const word=new Uint32Array(1);crypto.getRandomValues(word);
-        const name='Kullanıcı_'+(1000+word[0]%9000);
-        StudyStorage.setItem(ALIAS,name);return canonical(name);
-    }
-    function getUsername() {
-        const device=typeof currentUser==='string'?currentUser:null;
-        for(const value of [device,StudyStorage.getItem('lessogroSession'),SupabaseLeague.identity()?.username])
-            if(validName(value))return canonical(value);
-        const alias=StudyStorage.getItem(ALIAS);
-        return validName(alias)?canonical(alias):newAlias();
-    }
-    function pending() {
-        const raw=read(QUEUE,[]);return Array.isArray(raw)?raw:[];
-    }
-    // Aynı dosyadaki çağrılar da sıraya girer. Kilit yalnız kayıt değişiminde tutulur.
-    function mutateQueue(change) {
-        const job=queueJob.then(async()=>{
-            const update=()=>{
-                const list=pending(),outcome=change(list) || {};
-                const stored=outcome.list ? write(QUEUE,outcome.list) : StudyStorage.isPersistent?.(QUEUE)!==false;
-                return {...outcome,stored};
-            };
-            if(navigator.locks?.request) {
-                try{return await navigator.locks.request('lessogro-score-queue:'+QUEUE,update);}
-                catch(error){if(!['SecurityError','NotSupportedError'].includes(error?.name))throw error;}
-            }
-            return update();
-        });
-        queueJob=job.catch(()=>{});return job;
-    }
-    function legacyIds(value) {
-        if(value==null)return [];
-        if(!Array.isArray(value) || value.length>256 || value.some(id=>!validClientId(id)))throw new Error('INVALID_SCORE');
-        return [...new Set(value)].sort();
-    }
-    function requestBody(entry) {
-        // Eski makbuz listesi isteğe bağlı göç ipucudur; turun değişmez kimliği değildir.
-        return JSON.stringify([entry.testId,Number(entry.points),entry.first ?? null,entry.retry ?? null,
-            entry.total ?? null,entry.week ?? null,entry.validation ?? null]);
-    }
-    function sameRequest(a,b) {
-        try{return requestBody(a)===requestBody(b)
-            && !(a.ownerId && b.ownerId && a.ownerId!==b.ownerId)
-            && (canonical(a.username)===canonical(b.username) || (a.generated && b.generated && a.ownerId && a.ownerId===b.ownerId));}
-        catch{return false;}
-    }
-    async function updateEntry(entry,change) {
-        return mutateQueue(list=>{
-            let updated=null,conflict=false;
-            const next=list.map(item=>{
-                if(!item || item.clientId!==entry.clientId)return item;
-                if(!sameRequest(item,entry)){conflict=true;return item;}
-                updated={...item,...change};return updated;
-            });
-            if(conflict)throw new Error('REQUEST_CONFLICT');
-            return {list:next,entry:updated};
-        });
-    }
-    async function resolveLegacy(username) {
-        const identity=SupabaseLeague.identity();
-        return mutateQueue(list=>{
-            let changed=false;
-            const next=list.map(item=>{
-                if(!item || item.testId || canonical(item.username)!==username ||
-                    (item.ownerId && identity?.ownerId && item.ownerId!==identity.ownerId))return item;
-                let match=null;
-                try {match=window.StudyTestScores?.resolveLegacyEntry?.(item);} catch {}
-                let ids=[];
-                try {ids=legacyIds(match?.legacyClientIds);} catch {match=null;}
-                if(validClientId(item.clientId) && validTestId(match?.testId)) {
-                    changed=true;
-                    const updated={...item,testId:match.testId,legacyClientIds:ids};
-                    if(updated.errorCode==='LEGACY_TEST_ID_REQUIRED')delete updated.errorCode;
-                    return updated;
-                }
-                if(item.errorCode!=='LEGACY_TEST_ID_REQUIRED'){changed=true;return {...item,errorCode:'LEGACY_TEST_ID_REQUIRED'};}
-                return item;
-            });
-            return changed?{list:next}:{};
-        });
-    }
-    function pointsFor(entry) {
-        if(Number.isInteger(entry.total) && entry.total>0)
-            return Math.min(100,Math.round(100/entry.total*(Number(entry.first)+Number(entry.retry)*0.48)));
-        return Number(entry.points);
-    }
-    function classify(error) {
-        const text=String(error?.message || ''),code=String(error?.code || '');
-        if(['PGRST202','PGRST204','42703','42883','42P01'].includes(code) || /schema cache|does not exist/.test(text))return 'SETUP_REQUIRED';
-        if(/SCORE_MIGRATION_REQUIRED/.test(text))return 'SETUP_REQUIRED';
-        if(/anonymous.*disabled/i.test(text) || code==='anonymous_provider_disabled')return 'ANONYMOUS_DISABLED';
-        if(/USERNAME_TAKEN|USERNAME_LOCKED|AUTH_REQUIRED|PROFILE_REQUIRED/.test(text))return 'ACCOUNT_REQUIRED';
-        if(/EXPIRED_SCORE/.test(text))return 'EXPIRED_SCORE';
-        if(/REQUEST_CONFLICT/.test(text))return 'REQUEST_CONFLICT';
-        if(/UNVERIFIED_SCORE/.test(text))return 'UNVERIFIED_SCORE';
-        if(/ANSWER_COUNT_MISMATCH/.test(text))return 'ANSWER_COUNT_MISMATCH';
-        if(/INVALID_ANSWERS/.test(text))return 'INVALID_ANSWERS';
-        if(/UNSUPPORTED_ANSWER_POLICY/.test(text))return 'UNSUPPORTED_ANSWER_POLICY';
-        if(/LEGACY_TEST_ID_REQUIRED/.test(text))return 'LEGACY_TEST_ID_REQUIRED';
-        if(/INVALID_TEST_ID|INVALID_TEST|UNKNOWN_TEST|TEST_NOT_FOUND/.test(text))return 'INVALID_TEST_ID';
-        if(/TEST_ID_REQUIRED/.test(text))return 'TEST_ID_REQUIRED';
-        if(/INVALID_ROUND/.test(text))return 'INVALID_ROUND';
-        if(/INVALID_SCORE|INVALID_CLIENT|SCORE_MISMATCH|INVALID_LEGACY_IDS/.test(text))return 'INVALID_SCORE';
-        return code || 'CONNECTION_UNAVAILABLE';
-    }
-    async function sessionFor(c,entry) {
-        const session=await c.auth.getSession();if(session.error)throw session.error;
-        if(session.data.session)return session.data.session.user;
-        // Önceki gerçek hesaba ait kayıt başka bir anonim oturuma taşınmaz.
-        if(entry.ownerId)throw new Error('AUTH_REQUIRED');
-        return SupabaseLeague.ensureAnonymousSession(canonical(entry.username));
-    }
-    async function send(entry) {
-        if(!validTestId(entry.testId))throw new Error('TEST_ID_REQUIRED');
-        if(!validClientId(entry.clientId) || !Number.isInteger(Number(entry.points)) || Number(entry.points)<0 || Number(entry.points)>100 ||
-            (entry.week!=null && !validWeek(entry.week)))throw new Error('INVALID_SCORE');
-        const c=await SupabaseLeague.getClient(),user=await sessionFor(c,entry);
-        if(entry.ownerId && entry.ownerId!==user.id)throw new Error('AUTH_REQUIRED');
-        if(!entry.ownerId && user.user_metadata?.username && canonical(user.user_metadata.username)!==canonical(entry.username))
-            throw new Error('AUTH_REQUIRED');
-        const bound=await updateEntry(entry,{ownerId:user.id});
-        // Başka sekme makbuzu alıp kaydı kaldırdıysa aynı değişmez isteği yeniden
-        // göndeririz. Sunucu yeni puan eklemeden mevcut makbuzu döndürür.
-        entry=bound.entry || {...entry,ownerId:user.id};
-        let response;
-        for(let attempt=0;attempt<5;attempt++) {
-            const scoreRequest={p_username:canonical(entry.username),p_test_id:entry.testId,p_points:Number(entry.points),p_client_id:entry.clientId,
-                p_first:entry.total?entry.first:null,p_retry:entry.total?entry.retry:null,p_total:entry.total || null,
-                p_legacy_client_ids:legacyIds(entry.legacyClientIds)};
-            // Eski makbuzlar aynı kimlikle okunabilir. Yeni puanlar gerçek cevap
-            // verisiyle sunucuda doğrulanır; cihaz haftayı veya puanı belirlemez.
-            response=entry.validation
-                ? await c.rpc('lessogro_submit_validated_test',{...scoreRequest,p_validation:entry.validation})
-                : await c.rpc('lessogro_submit_test',{...scoreRequest,p_week:entry.week || null});
-            if(!response.error)break;
-            // Ay sınırında kapanış kilidiyle yarışan işlem tamamen geri alınır.
-            // Aynı clientId ile yeni sunucu döneminde güvenle yeniden gönderilir.
-            if(/LEAGUE_PERIOD_CLOSED/.test(response.error.message || '') && attempt<4)continue;
-            // Dört haneli rastgele rumuz başka hesapta varsa o hesabın satırına dokunma.
-            if(!entry.generated || !/USERNAME_TAKEN/.test(response.error.message || '') || attempt===4)throw response.error;
-            const username=newAlias();
-            const update=await c.auth.updateUser({data:{username}});if(update.error)throw update.error;
-            const renamed=await updateEntry(entry,{username});
-            entry=renamed.entry || {...entry,username};
-        }
-        const data=response.data;
-        const inRange=value=>value!==null && value!==undefined && (typeof value==='number' ||
-            (typeof value==='string' && /^\d+$/.test(value))) && Number.isInteger(Number(value)) && Number(value)>=0 && Number(value)<=100;
-        const legacyReplay=data?.legacy===true && data.duplicate===true && data.appliedPoints===0 &&
-            data.ownerId===user.id && data.clientId===entry.clientId;
-        const metric=value=>(legacyReplay && value==null) || inRange(value);
-        if(!data || !Number.isFinite(Number(data.score)) || Number(data.score)<0 || Number(data.rank)<1 ||
-            (!(legacyReplay && data.testId==null) && data.testId!==entry.testId) ||
-            data.ownerId!==user.id || data.clientId!==entry.clientId ||
-            !metric(data.attemptPoints) || !metric(data.previousBest) || !metric(data.bestPoints) ||
-            !inRange(data.delta ?? data.points) || !inRange(data.appliedPoints))throw new Error('INVALID_SCORE_RESPONSE');
-        if(canonical(data.username)!==canonical(entry.username))throw new Error('AUTH_REQUIRED');
-        if(canonical(entry.username)===getUsername())write('Lessogro_CloudUser_v1',{username:data.username,ownerId:user.id,league:data.league,week:data.week});
-        return {...data,username:data.username,ownerId:user.id,clientId:entry.clientId,testId:entry.testId,saved:true,pending:false};
-    }
-    function changed(result) {
-        // Yazımdan önce başlamış okuma tamamlandıktan sonra yeni snapshot alınır.
-        let refresh;
-        try{refresh=window.StudyLeaderboard?.refresh?.();}catch{}
-        window.dispatchEvent(new CustomEvent('lessogro:score-saved',{detail:result}));
-        Promise.resolve(refresh).then(()=>window.dispatchEvent(new Event('lessogro:leaderboard-refreshed'))).catch(()=>{});
-    }
-    function flush() {
-        if(flushJob){again=true;return flushJob;}
-        flushJob=(async()=>{
-            if(!navigator.onLine)return;
-            let username=getUsername();
-            await resolveLegacy(username);
-            const attempted=new Set();
-            for(let count=0;count<20;count++) {
-                if(username!==getUsername())break;
-                const identity=SupabaseLeague.identity();
-                const entry=pending().find(item=>item && !STOPPED.has(item.errorCode) && !attempted.has(item.clientId) && canonical(item.username)===username &&
-                    (!item.ownerId || !identity?.ownerId || item.ownerId===identity.ownerId));
-                if(!entry)break;
-                try {
-                    const result=await send(entry);
-                    if(results.size>100)results.delete(results.keys().next().value);
-                    results.set(entry.clientId,{request:{...entry,ownerId:result.ownerId,username:result.username},result});
-                    await mutateQueue(list=>({list:list.filter(item=>!item || item.clientId!==entry.clientId || !sameRequest(item,{...entry,ownerId:result.ownerId,username:result.username}))}));
-                    changed(result);
-                    if(entry.generated && canonical(result.username)!==username)username=canonical(result.username);
-                    if(count===19)again=true;
-                } catch(error) {
-                    const code=classify(error);
-                    results.set(entry.clientId,{request:entry,result:{saved:false,pending:true,offline:true,code,clientId:entry.clientId,testId:entry.testId}});
-                    if(STOPPED.has(code)){
-                        await updateEntry(entry,{errorCode:code}).catch(()=>{});
-                        attempted.add(entry.clientId);continue;
-                    }
-                    again=false;break; // Aynı kayda tekrar puan ekleyen kör yeniden deneme yok.
-                }
-            }
-        })().finally(()=>{
-            flushJob=null;
-            if(again){again=false;setTimeout(flush,300);}
-        });return flushJob;
-    }
-    async function saveScore(points,options={}) {
-        const value=Number(points),username=canonical(options.username || getUsername());
-        if(!Number.isInteger(value) || value<0 || value>100 || !validName(username))
-            return {saved:false,pending:false,code:'INVALID_SCORE'};
-        if(!validTestId(options.testId))return {saved:false,pending:false,code:'TEST_ID_REQUIRED'};
-        const clientId=options.clientId || newId();
-        if(!validClientId(clientId))return {saved:false,pending:false,code:'INVALID_SCORE'};
-        if(!validOwner(options.ownerId))return {saved:false,pending:false,code:'INVALID_SCORE'};
-        let validation=null;
-        if(options.validation != null) {
-            try {
-                if(typeof options.validation!=='object' || Array.isArray(options.validation))throw new Error('INVALID_ANSWERS');
-                const serialized=JSON.stringify(options.validation);
-                if(serialized.length>50000)throw new Error('INVALID_ANSWERS');
-                validation=JSON.parse(serialized);
-            } catch {return {saved:false,pending:false,code:'INVALID_ANSWERS'};}
-        }
-        let ids;
-        try {ids=legacyIds(options.legacyClientIds);} catch {return {saved:false,pending:false,code:'INVALID_SCORE'};}
-        if(options.round && (!Number.isInteger(options.round.total) || options.round.total<1 || options.round.total>50 ||
-            !Number.isInteger(options.round.first) || !Number.isInteger(options.round.retry) || options.round.first<0 || options.round.retry<0 ||
-            options.round.first+options.round.retry>options.round.total || pointsFor(options.round)!==value))
-            return {saved:false,pending:false,code:'INVALID_ROUND'};
-        const remembered=results.get(clientId);
-        // V46: yeni isteğin dönemini sunucu seçer. Mevcut kuyruk makbuzlarının
-        // değişmez week alanı yeniden gönderimde aynı kalır.
-        const requestedWeek=options.week!=null ? options.week : remembered ? remembered.request.week ?? null : null;
-        if(requestedWeek!=null && !validWeek(requestedWeek))return {saved:false,pending:false,queued:false,persistent:false,code:'INVALID_SCORE'};
-        const entry={
-            username,points:value,clientId,testId:options.testId,legacyClientIds:ids,week:requestedWeek,
-            ownerId:options.ownerId || SupabaseLeague.identity()?.ownerId || null,
-            generated:username===canonical(StudyStorage.getItem(ALIAS)),
-            ...(validation?{validation}:{}),
-            ...(options.round?{first:options.round.first,retry:options.round.retry,total:options.round.total}:{})
-        };
-        if(remembered && !sameRequest(remembered.request,entry))return {saved:false,pending:false,queued:false,persistent:false,code:'REQUEST_CONFLICT',clientId,testId:entry.testId};
-        if(remembered?.result.saved)return {...remembered.result,duplicate:true,appliedPoints:0,queued:false,persistent:false};
-        const queued=await mutateQueue(list=>{
-            const previous=list.find(item=>item?.clientId===clientId);
-            if(previous && options.week==null)entry.week=previous.week ?? null;
-            if(previous && !sameRequest(previous,entry))return {code:'REQUEST_CONFLICT'};
-            return previous?{entry:previous}:{list:[...list,entry],entry};
-        });
-        if(queued.code)return {saved:false,pending:false,queued:false,persistent:false,code:queued.code,clientId,testId:entry.testId};
-        const stored=queued.stored;
-        // Kalıcı kuyruk onayı ağ yanıtını beklemeden arayüzü serbest bırakabilir.
-        // Çağrı kayıt kilidi bırakıldıktan sonra yapılır; bildirim hatası puanı etkilemez.
-        try {
-            Promise.resolve(options.onQueued?.({clientId,testId:entry.testId,queued:true,
-                persistent:stored && StudyStorage.isPersistent?.(QUEUE)!==false,
-                week:entry.week,ownerId:entry.ownerId})).catch(()=>{});
-        } catch {}
-        await flush();
-        const result=results.get(clientId)?.result;
-        const stillQueued=pending().some(item=>item?.clientId===clientId && sameRequest(item,entry));
-        const persistent=stillQueued && StudyStorage.isPersistent?.(QUEUE)!==false;
-        return result?{...result,stored,storageFull:stillQueued && !persistent,queued:stillQueued,persistent}:
-            {saved:false,pending:true,offline:true,stored,storageFull:stillQueued && !persistent,queued:stillQueued,persistent,clientId,testId:entry.testId,attemptPoints:value};
-    }
-    const api=Object.freeze({getUsername,saveScore,flush,
-        submitRound:entry=>saveScore(pointsFor(entry),{username:entry.username,clientId:entry.clientId,
-            testId:entry.testId,legacyClientIds:entry.legacyClientIds,week:entry.week,ownerId:entry.ownerId,validation:entry.validation,
-            round:{first:entry.first,retry:entry.retry,total:entry.total}}),
-        submitScore:(username,score,league)=>SupabaseLeague.submitScore(username,score,league),
-        getLeague:league=>SupabaseLeague.getLeague(league),getLeaderboard:()=>SupabaseLeague.getLeaderboard(),
-        getView:(username,scope)=>SupabaseLeague.getView(username || getUsername(),scope),
-        getTestBest:testId=>SupabaseLeague.getTestBest(testId),
-        subscribe:(onChange,onStatus)=>SupabaseLeague.subscribeLeaderboard(onChange,onStatus)
-    });
-    window.backendLeague=api;window.LeagueBackend=api;
-    window.addEventListener('online',flush);
-    window.addEventListener('lessogro:account-ready',flush);
-})();
 ```
 
 ## dersreels/cloze.js
@@ -4364,6 +3561,7 @@ function setView(mode) {
     g('cz-watch-ad').hidden = practice; g('cz-watch-ad').disabled = !!adJob;
     g('cz-hint-btn').closest('.cz-tools').hidden = practice;
     updateHint(); refreshInk(false);
+    window.dispatchEvent(new CustomEvent('lessogro:learning-view',{detail:{tab:'quiz',view:mode}}));
 }
 function showPath() {
     persistDraft();
@@ -5113,6 +4311,7 @@ function showTab(which, preserveQuiz = false) {
     g('cz-tab-quiz').tabIndex=board?-1:0;g('cz-tab-board').tabIndex=board?0:-1;
     syncResourceVisibility();
     if(board){persistDraft();g('cz-input').blur();g('cz-answer-text').blur();closeDrawer();loadBoard(true);}else {stopLiveBoard();League.invalidate(g('cz-board'));if(!preserveQuiz)showPath();}
+    window.dispatchEvent(new CustomEvent('lessogro:learning-view',{detail:{tab:board?'board':'quiz',view:viewMode}}));
 }
 window.addEventListener('online',()=>{flushPending();if(boardVisible()){startLiveBoard();loadBoard(true);}});
 window.addEventListener('lessogro:account-ready',()=>{
@@ -5434,6 +4633,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <link rel="stylesheet" href="quiz-screen-v43.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="account-sync.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="profile-frames.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+    <link rel="stylesheet" href="owl-guide.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -5723,6 +4923,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     </div>
                     <p id="preferences-status" class="preference-status mt-4 text-xs text-zinc-400" role="status" aria-live="polite" aria-atomic="true"></p>
                 </section>
+                <button type="button" class="settings-option" id="start-owl-guide" onclick="startOwlGuide()" aria-controls="owl-guide">
+                    <span data-ico="book" data-size="20" aria-hidden="true"></span>
+                    Rehberi Başlat
+                </button>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
                     Ana Ekrana Ekle (Uygulamayı Yükle)
@@ -5784,6 +4988,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="cloze.js"></script>
     <script defer src="account-history.js"></script>
     <script defer src="course-search.js"></script>
+    <script defer src="owl-guide.js"></script>
     <script type="module" src="password-reset.js"></script>
 </body>
 </html>
@@ -5792,7 +4997,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 ## dersreels/leaderboard-reader.js
 
 ```javascript
-/* Lessogro v46: dönem ve sıralama kararı sunucudan gelir.
+/* Lessogro v47: dönem, sezon adı ve sıralama kararı sunucudan gelir.
  * Eski haftalık/toplam tablo aylık sıralama yerine kullanılmaz. Yerel kayıtlar
  * yalnız sunucunun verdiği sıralamanın bağlantı kesintisi önbelleğidir. */
 (() => {
@@ -5806,14 +5011,17 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     const epoch=value=>typeof value==='string'?Date.parse(value):NaN;
     const isScore=value=>Number.isSafeInteger(value) && value>=0;
     const isRank=value=>Number.isSafeInteger(value) && value>=1;
+    const validSeason=value=>typeof value?.seasonName==='string' && value.seasonName.trim().length>0 &&
+        (value.seasonNumber===null || Number.isSafeInteger(value.seasonNumber) && value.seasonNumber>=1);
     function problem(e) {
         const code=String(e?.code || ''),message=String(e?.message || '');
+        if(code==='SEASON_SCHEMA')return 'Sezon bilgileri için Supabase’de REHBER-SEZON-GOCU.sql güncellemesini çalıştırıp yeniden dene.';
         if(['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA'].includes(code) || /LEAGUE_MIGRATION_REQUIRED/.test(message))
-            return 'Haftalık ve aylık lig kurulumu gerekiyor. Supabase’de LIG-DONEM-ODUL-GOCU.sql dosyasını çalıştırıp yeniden dene.';
+            return 'Lig kurulumu gerekiyor. Supabase’de LIG-DONEM-ODUL-GOCU.sql ve ardından REHBER-SEZON-GOCU.sql dosyalarını çalıştırıp yeniden dene.';
         if(['CONFIG_REQUIRED','PUBLIC_CONFIG','UNSAFE_KEY'].includes(code))return 'Bulut bağlantı ayarları geçerli değil. Derslerine devam edebilirsin.';
         if(code==='42501' || Number(e?.status)===403)return 'Dönem sıralaması okuma izni açılmamış. Veritabanı kurulumunu kontrol edip yeniden dene.';
         if(code==='AUTH_REQUIRED' || Number(e?.status)===401)return 'Oturum doğrulanamadı. Yeniden giriş yapıp sıralamayı yenile.';
-        if(code==='PERIOD_NOT_FOUND' || /PERIOD_NOT_FOUND|INVALID_LEAGUE_PERIOD/.test(message))return 'Bu dönemin arşivi bulunamadı. Bu aya dönüp yeniden dene.';
+        if(code==='PERIOD_NOT_FOUND' || /PERIOD_NOT_FOUND|INVALID_LEAGUE_PERIOD/.test(message))return 'Bu dönemin arşivi bulunamadı. Güncel sezona dönüp yeniden dene.';
         return 'Sıralamaya şu an ulaşılamıyor. Bağlantını kontrol edip yeniden dene.';
     }
     function validate(data,scope,periodId,ownerId) {
@@ -5823,11 +5031,13 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             !['open','finalizing','closed'].includes(p.status) || !Number.isFinite(epoch(p.startAt)) ||
             !Number.isFinite(epoch(p.endAt)) || epoch(p.startAt)>=epoch(p.endAt) || !Number.isFinite(epoch(data.serverNow)))throw issue('BOARD_SCHEMA');
         try{new Intl.DateTimeFormat('tr-TR',{timeZone:p.timezone}).format(new Date(p.startAt));}catch{throw issue('BOARD_SCHEMA');}
+        if(scope==='global' && !validSeason(p))throw issue('SEASON_SCHEMA');
         const owners=new Set();let previousRank=0;
         const checkRow=r=>{
             if(!r || typeof r.ownerId!=='string' || typeof r.username!=='string' || !isRank(r.rank) || !isScore(r.score))throw issue('BOARD_SCHEMA');
             if(r.rewardCoins!=null && (scope!=='global' || r.rank>3 || r.rewardCoins!==[500,400,300][r.rank-1]))throw issue('BOARD_SCHEMA');
             if(r.frame!=null && (!isRank(r.frame.rank) || r.frame.rank>3 || typeof r.frame.month!=='string'))throw issue('BOARD_SCHEMA');
+            if(r.frame!=null && !validSeason(r.frame))throw issue('SEASON_SCHEMA');
         };
         for(const r of data.rows) {
             checkRow(r);
@@ -5838,8 +5048,9 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         const archives=Array.isArray(data.archives)?data.archives.filter(a=>a && typeof a.id==='string' &&
             a.id.startsWith('month:') && Number.isFinite(epoch(a.startAt)) && Number.isFinite(epoch(a.endAt)) &&
             ['finalizing','closed'].includes(a.status)):[];
+        if(scope==='global' && archives.some(a=>!validSeason(a)))throw issue('SEASON_SCHEMA');
         return {...data,archives,source:'supabase',legacy:false,week:scope==='league'?p.id.slice(5):null,
-            scoreLabel:scope==='global'?'Bu ayın genel puanı':'Bu haftanın lig puanı',syncedAt:Date.now()};
+            scoreLabel:scope==='global'?p.seasonName+' puanı':'Bu haftanın lig puanı',syncedAt:Date.now()};
     }
     // Dönem bitişi ve sayaç telefonun tarihinden türetilmez. performance.now()
     // yalnız son sunucu yanıtından beri geçen süreyi ölçer; sıralama üretmez.
@@ -5869,7 +5080,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             // "me" satırını geri getirme. JWT değişimi eski okumayı geçersiz kılar.
             if(authEpoch!==requestEpoch)e=issue('AUTH_REQUIRED');
             // Şema/izin/kimlik hatası eski kurulumu güncelmiş gibi göstermez.
-            const setup=['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA','42501','AUTH_REQUIRED'].includes(String(e?.code || ''));
+            const setup=['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA','SEASON_SCHEMA','42501','AUTH_REQUIRED'].includes(String(e?.code || ''));
             let cached=!setup && key?latest.get(key):null;
             // Kapalı arşiv değişmez; açık dönemin disk önbelleğini yeni bir
             // açılışta yerel telefon saatinden "güncel" olarak tahmin etmeyiz.
@@ -5985,12 +5196,33 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 }
 .auth-guest{width:100%;min-height:44px;margin-top:12px;padding:10px;border:1px solid #444;border-radius:12px;background:transparent;color:#e3eaf1;cursor:pointer;font:inherit}
 .auth-guest:disabled{opacity:.55}
+
+/* Genel: büyük tanıtım/kaynak kartları yerine sezon başlığı ve doğrudan liste. */
+#cz-board[data-lg-scope="global"] .lg-season-head{padding:0 0 14px;margin:0 0 6px;border:none;border-radius:0;background:none;gap:5px}
+#cz-board[data-lg-scope="global"] .lg-season-head>div{justify-content:flex-start;align-items:baseline;gap:7px}
+#cz-board .lg-season-head h2{margin:0;color:var(--app-text,#f4f4f4);font-size:19px;font-weight:700;line-height:1.4}
+#cz-board .lg-season-phase{font-size:12px;color:var(--app-muted,#a4a6ac);line-height:1.5}
+#cz-board[data-lg-scope="global"] .lg-season-head .lg-cd{color:var(--app-muted,#a4a6ac);font-size:12px;min-height:18px}
+#cz-board .lg-season-cache{color:var(--app-accent-text,#e6c58a);font-size:11px;line-height:1.5}
+#cz-board .lg-season-details{margin:0;padding:0;border-top:1px solid var(--app-border,#2d3033);color:var(--app-muted,#b1b4bc);font-size:12px}
+#cz-board .lg-season-details summary{min-height:44px;box-sizing:border-box;padding:12px 0;cursor:pointer;line-height:1.55}
+#cz-board .lg-season-details summary:focus-visible{outline:2px solid #e9bd52;outline-offset:3px}
+#cz-board .lg-season-details .lg-archive-select{padding:6px 0 12px;margin:0}
+#cz-board[data-lg-scope="global"] .lg-own-disclosure .lg-own{border:0;background:none;border-radius:0;padding:0 0 14px;margin:0}
+#cz-board[data-lg-scope="global"] .lg-own-disclosure .lg-own-score strong{font-size:17px}
+#cz-board[data-lg-scope="global"] .lg-own-disclosure .lg-own-note{margin:0 0 14px}
+#cz-board[data-lg-scope="global"] .lg-season-foot{margin:13px 0 0}
+#cz-board[data-lg-scope="global"] .lg-tie-rule{margin-top:12px}
+@media(min-width:560px){
+    #cz-board[data-lg-scope="global"] .lg-rank-row>.cz-sc{flex-direction:row;align-items:baseline;justify-content:flex-end}
+    #cz-board[data-lg-scope="global"] .lg-reward::before{content:"·";margin-right:8px}
+}
 ```
 
 ## dersreels/league.js
 
 ```javascript
-/* Lessogro v46: haftalık Ligim, aylık Genel ve sunucu dönem arşivi. */
+/* Lessogro v47: haftalık Ligim, sade Genel ve sunucunun sezon adları. */
 (() => {
 'use strict';
 const TIERS = [
@@ -6010,7 +5242,7 @@ const safeDate=(value,timezone,options)=> {
     try{return new Intl.DateTimeFormat('tr-TR',{timeZone:timezone,...options}).format(new Date(value));}
     catch{return '';}
 };
-const monthName=p=>safeDate(p.startAt,p.timezone,{month:'long',year:'numeric'});
+const seasonName=p=>p?.seasonName || 'Sezon bilgisi';
 const range=p=>safeDate(p.startAt,p.timezone,{day:'numeric',month:'long'})+' – '+
     safeDate(Date.parse(p.endAt)-1,p.timezone,{day:'numeric',month:'long',year:'numeric'});
 function stopClock(box) {clearInterval(clocks.get(box));clocks.delete(box);}
@@ -6033,7 +5265,7 @@ function countdown(box,data,options) {
         }
         const seconds=Math.ceil(left/1000),days=Math.floor(seconds/86400),hours=Math.floor(seconds%86400/3600),minutes=Math.floor(seconds%3600/60);
         const text=days?days+' gün '+hours+' sa':hours?hours+' sa '+minutes+' dk':minutes?minutes+' dk':seconds+' sn';
-        element.textContent=(data.scope==='global'?'Yeni aya: ':'Yeni haftaya: ')+text;
+        element.textContent=(data.scope==='global'?'Sezon bitimine: ':'Yeni haftaya: ')+text;
     };
     tick();if(visible(box) && Date.parse(data.period.endAt)>StudyLeaderboard.serverClock(data))clocks.set(box,setInterval(tick,1000));
 }
@@ -6044,10 +5276,10 @@ function row(r,data) {
     const frame=global && (r.frame || potential);
     const icon=top?'<span class="cz-medal '+colour+'">'+Ico.html(rank===1?'crown':'medal',18)+'</span>':'<span class="cz-rk">'+number(rank)+'</span>';
     const reward=potential?'<span class="lg-reward">'+number(r.rewardCoins)+' sikke '+(r.rewardStatus==='awarded'?'verildi':'ödülü')+'</span>':'';
-    const frameTitle=frame?rank+'. sıra çerçevesi · '+monthName(data.period):'';
+    const frameTitle=frame?seasonName(r.frame || data.period)+' · '+rank+'. sıra çerçevesi':'';
     return '<li class="cz-row lg-rank-row'+(own?' me':'')+(global && top?' top '+colour:'')+'">'+icon+
         '<span class="cz-av'+(frame?' lg-avatar-frame '+colour:'')+'"'+(frame?' title="'+esc(frameTitle)+'"':'')+'>'+esc(String(r.username || '?')[0].toUpperCase())+'</span>'+
-        '<span class="cz-nm"><b>@'+esc(r.username)+'</b>'+(global?'<small>'+esc(r.league || 'Tahta')+' Ligi</small>':'')+
+        '<span class="cz-nm"><b>@'+esc(r.username)+'</b>'+
         (frame?'<small class="lg-frame-caption">'+esc(frameTitle)+'</small>':'')+'</span>'+
         '<span class="cz-sc"><span class="lg-score-line"><b>'+number(r.score)+'</b><span>puan</span></span>'+reward+
         (potential && r.rewardStatus==='pending'?'<small class="lg-award-pending">Ödül işleniyor</small>':'')+'</span></li>';
@@ -6055,7 +5287,7 @@ function row(r,data) {
 function toolbar(scope) {
     return '<div class="cz-bh lg-toolbar"><div class="lg-scopes" role="group" aria-label="Sıralama dönemi">'+
         '<button type="button" data-scope="league" aria-pressed="'+(scope==='league')+'">Ligim<small>Haftalık</small></button>'+
-        '<button type="button" data-scope="global" aria-pressed="'+(scope==='global')+'">Genel<small>Aylık</small></button>'+
+        '<button type="button" data-scope="global" aria-pressed="'+(scope==='global')+'">Genel<small>Sezon</small></button>'+
         '</div><button type="button" data-lg-refresh class="cz-iconbtn" aria-label="Sıralamayı yenile">'+Ico.html('refresh',20)+'</button></div>';
 }
 function bind(box,options) {
@@ -6075,17 +5307,35 @@ function ownSummary(data) {
     let note='';
     if(global && p.status==='open') {
         if(own.rank<=3 && own.rewardCoins!=null)
-            note='Şu an '+number(own.rewardCoins)+' sikke ödülü için ilk üçtesin. Sıralama ay kapanınca kesinleşir.';
+            note='Şu an '+number(own.rewardCoins)+' sikke ödülü için ilk üçtesin. Sıralama sezon bitince kesinleşir.';
         else if(Number.isSafeInteger(data.pointsToTopThree) && data.pointsToTopThree>0)
             note='İlk üçe girmek için en az '+number(data.pointsToTopThree)+' puan daha kazanmalısın.';
-        else if(own.score===0)note='Bir puanlı testi tamamlayarak bu ayın sıralamasına katıl.';
+        else if(own.score===0)note='Bir puanlı testi tamamlayarak sezon sıralamasına katıl.';
         else note='İlk üç için puanını yükselt. Eşit puanda hedef puana daha önce ulaşan kullanıcı önde olur.';
-    } else if(global && p.status==='finalizing')note='Bu ayın sonuçları ve ödülleri sunucuda kesinleştiriliyor.';
+    } else if(global && p.status==='finalizing')note='Sezon sonuçları ve ödülleri sunucuda kesinleştiriliyor.';
     else if(global && own.rewardStatus==='awarded')note=number(own.rewardCoins)+' sikke ve '+own.rank+'. sıra çerçevesi hesabına eklendi.';
     else if(!global && own.score===0)note='Bu haftanın lig puanı için bir testi tamamla.';
     return '<section class="lg-own" aria-label="Bu dönemdeki durumun"><div><span>'+
-        (global && p.status==='open'?'Bu ayın genel puanın':global?monthName(p)+' sonucun':'Bu haftanın lig puanın')+
+        (global && p.status==='open'?seasonName(p)+' puanın':global?seasonName(p)+' sonucun':'Bu haftanın lig puanın')+
         '</span><div class="lg-own-score">'+text+'</div></div>'+(note?'<p>'+esc(note)+'</p>':'')+'</section>';
+}
+function rankList(data) {
+    const global=data.scope==='global',p=data.period;
+    let html=data.rows.length?'<ol class="cz-list" aria-label="'+(global?'Genel sezon sıralaması':'Haftalık lig sıralaması')+'">'+
+        data.rows.map(r=>row(r,data)).join('')+'</ol>':'<div class="cz-empty">'+Ico.html('target',34)+'<p>'+
+        esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
+    if(data.me && !data.rows.some(r=>r.ownerId===data.me.ownerId))html+='<p class="cz-bsub">Senin sıran</p><ol class="cz-list">'+row(data.me,data)+'</ol>';
+    return html;
+}
+function archiveSelector(view,p,opened) {
+    if(!view.archives.length && !view.periodId)return '';
+    const archives=[...view.archives];
+    if(p && view.periodId && !archives.some(a=>a.id===p.id))archives.unshift(p);
+    return '<details class="lg-season-details lg-archives" data-lg-disclosure="archives"'+(opened.has('archives')?' open':'')+'><summary>Önceki sezonlar</summary>'+
+        '<label class="lg-archive-select"><span>Sezon seç</span><select data-lg-period aria-label="Genel sezon arşivi"><option value=""'+
+        (!view.periodId?' selected':'')+'>Güncel sezon</option>'+archives.map(a=>'<option value="'+esc(a.id)+'"'+
+            (view.periodId===a.id?' selected':'')+'>'+esc(seasonName(a))+(a.status==='finalizing'?' · Kesinleşiyor':' · Tamamlandı')+
+            '</option>').join('')+'</select></label></details>';
 }
 async function render(box,user,api,options={}) {
     if(!box)return;
@@ -6094,6 +5344,7 @@ async function render(box,user,api,options={}) {
     if(!view || view.owner!==owner || view.scope!==scope) {
         view={owner,scope,periodId:null,archives:[]};views.set(box,view);
     }
+    const opened=new Set([...box.querySelectorAll('details[data-lg-disclosure][open]')].map(item=>item.dataset.lgDisclosure));
     const version=(requests.get(box) || 0)+1;
     requests.set(box,version);stopClock(box);box.setAttribute('aria-busy','true');
     if(box.dataset.lgScope!==scope || (box.dataset.lgPeriod || '')!==(view.periodId || '') || !box.querySelector('.lg-period')) {
@@ -6113,35 +5364,37 @@ async function render(box,user,api,options={}) {
     const global=scope==='global',p=data.period;
     const tier=TIERS.find(t=>t.n===data.league) || {n:data.league || 'Ligim',i:'trophy',c:'#9aa3ad',d:'Bu haftanın lig sıralaması'};
     let html=toolbar(scope);
-    html+='<div class="lg-hero" style="--c:'+(global?'#d6ae50':tier.c)+'"><div class="lg-badge">'+Ico.html(global?'trophy':tier.i,30)+'</div><div><h2>'+
-        esc(global?'Genel Sıralama':tier.n+' Ligi')+'</h2><p>'+esc(global?(p && p.status!=='open'?monthName(p)+' · tüm kullanıcılar':'Bu ayın genel puanı · tüm kullanıcılar'):tier.d)+'</p></div></div>';
-    if(global && (view.archives.length || view.periodId)) {
-        const archives=[...view.archives];
-        if(p && view.periodId && !archives.some(a=>a.id===p.id))archives.unshift(p);
-        html+='<label class="lg-archive-select"><span>Sıralama dönemi</span><select data-lg-period aria-label="Aylık sıralama arşivi"><option value=""'+(!view.periodId?' selected':'')+'>Bu ay</option>'+
-            archives.map(a=>'<option value="'+esc(a.id)+'"'+(view.periodId===a.id?' selected':'')+'>'+esc(monthName({...a,timezone:p?.timezone || 'Europe/Istanbul'}))+
-                (a.status==='finalizing'?' · Kesinleşiyor':' · Arşiv')+'</option>').join('')+'</select></label>';
-    }
+    if(!global)html+='<div class="lg-hero" style="--c:'+tier.c+'"><div class="lg-badge">'+Ico.html(tier.i,30)+'</div><div><h2>'+
+        esc(tier.n+' Ligi')+'</h2><p>'+esc(tier.d)+'</p></div></div>';
     if(p) {
         const state=p.status==='closed'?'Dönem sonucu kesinleşti':p.status==='finalizing'?'Sonuçlar ve ödüller kesinleştiriliyor':null;
-        html+='<section class="lg-period" aria-label="Sunucudaki sıralama dönemi"><div><strong>'+
-            esc(global?monthName(p):'Bu hafta')+'</strong><span>'+esc(range(p))+'</span></div><span class="lg-cd" data-period-countdown>'+
-            esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></section>';
-        if(data.source==='cache')html+='<p class="lg-status" role="status">Bağlantı kesildi. Son alınan liste gösteriliyor; sıra ve ödüller yenilenince doğrulanacak.</p>';
-        else html+='<div class="lg-cloud-line"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
-            (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
-        if(global)html+='<p class="lg-reward-note">'+esc(p.awardsEnabled===false?
-            'Bu dönem ödül sistemi başlamadan önce kapanmıştır. Geçmiş sıralama korunur; bu arşiv için yeni ödül verilmez.':p.status==='open'?
-            'İlk üç için gösterilen sikke ve çerçeveler mevcut sıraya göre tahminidir. Ödüller ay kapandıktan sonra verilir.':
-            p.status==='finalizing'?'Sıralama kapanıyor. Kesin sonuç ve tek seferlik ödüller sunucuda hazırlanıyor.':
-            'Bu ayın sıralaması arşivlendi. Verilen sikke ve çerçeveler kesin sonuçlara aittir.')+'</p>';
-        html+=ownSummary(data);
-        if(data.rows.length) {
-            if(!data.rows.some(r=>r.score>0))html+='<p class="lg-own-note">'+esc(global?'Bu ay henüz puan kazanılmadı.':'Bu hafta henüz puan kazanılmadı.')+'</p>';
-            html+='<ol class="cz-list" aria-label="'+(global?'Aylık genel sıralama':'Haftalık lig sıralaması')+'">'+data.rows.map(r=>row(r,data)).join('')+'</ol>';
-        } else html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>'+esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
-        if(data.me && !data.rows.some(r=>r.ownerId===data.me.ownerId))html+='<p class="cz-bsub">Senin sıran</p><ol class="cz-list">'+row(data.me,data)+'</ol>';
-        html+='<details class="lg-tie-rule"><summary>Eşit puanda sıralama nasıl belirlenir?</summary><p>'+
+        if(global) {
+            const phase=p.status==='open'?'Devam ediyor':p.status==='finalizing'?'Kesinleşiyor':'Tamamlandı';
+            html+='<header class="lg-period lg-season-head" aria-label="Genel sıralama sezonu"><div><h2>'+esc(seasonName(p))+
+                '</h2><span class="lg-season-phase">· '+esc(phase)+'</span></div><span class="lg-cd" data-period-countdown>'+
+                esc(p.status==='open'?'Sezon süresi yükleniyor':state)+'</span>'+
+                (data.source==='cache'?'<small class="lg-season-cache" role="status">Çevrimdışı · son alınan liste</small>':'')+'</header>';
+            // Başlık ve sayaçtan sonra doğrudan ilk üç ve diğer gerçek sıralar.
+            html+=rankList(data);
+            html+='<p class="lg-reward-note">'+esc(p.awardsEnabled===false?'Eski dönem arşivi; bu sonuçlar için yeni ödül verilmez.':
+                p.status==='open'?'İlk üç ödülü mevcut sıraya göre tahminidir; sezon sonunda kesinleşir.':
+                p.status==='finalizing'?'Sonuçlar ve tek seferlik ödüller kesinleştiriliyor.':'Sezon sonucu kesinleşti. Gösterilen ödüller hesaplara verildi.')+'</p>';
+            html+='<details class="lg-season-details lg-own-disclosure" data-lg-disclosure="own"'+(opened.has('own')?' open':'')+'><summary>Puan durumum</summary>'+
+                ownSummary(data)+'</details>';
+            html+=archiveSelector(view,p,opened);
+            html+='<div class="lg-cloud-line lg-season-foot"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
+                (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
+        } else {
+            html+='<section class="lg-period" aria-label="Sunucudaki sıralama dönemi"><div><strong>Bu hafta</strong><span>'+
+                esc(range(p))+'</span></div><span class="lg-cd" data-period-countdown>'+esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></section>';
+            if(data.source==='cache')html+='<p class="lg-status" role="status">Bağlantı kesildi. Son alınan liste gösteriliyor; sıra ve ödüller yenilenince doğrulanacak.</p>';
+            else html+='<div class="lg-cloud-line"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
+                (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
+            html+=ownSummary(data);
+            if(data.rows.length && !data.rows.some(r=>r.score>0))html+='<p class="lg-own-note">Bu hafta henüz puan kazanılmadı.</p>';
+            html+=rankList(data);
+        }
+        html+='<details class="lg-tie-rule" data-lg-disclosure="ties"'+(opened.has('ties')?' open':'')+'><summary>Eşit puanda sıralama nasıl belirlenir?</summary><p>'+
             esc(data.tieRule || 'Aynı puana daha önce ulaşan kullanıcı önde yer alır. Bu zaman da eşitse kalıcı hesap kimliğinin sırası kullanılır. Kararı sunucu verir.')+'</p></details>';
     } else {
         html+='<div class="cz-empty lg-board-error" role="status">'+Ico.html('wifioff',34)+'<p>'+esc(data.problem || 'Sıralama yüklenemedi.')+
@@ -6159,79 +5412,319 @@ window.League={render,invalidate,status,TIERS};
 })();
 ```
 
-## dersreels/profile-frames.css
+## dersreels/owl-guide.css
 
 ```css
-/* v46 · Mevcut avatar / düzenleme düğmesi korunur; çerçeve tek katmandır. */
-#profile-page .profile-monthly-frame {
-    position: absolute;
-    inset: -8px;
-    width: calc(100% + 16px);
-    height: calc(100% + 16px);
-    max-width: none;
-    object-fit: contain;
-    pointer-events: none;
-    z-index: 1;
-}
-#profile-page .profile-monthly-frame[hidden] { display: none; }
-#profile-page .edit-badge { z-index: 2; }
-.profile-frames-control { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: -12px 0 16px; max-width: 100%; }
-.profile-frames-control[hidden] { display: none; }
-.profile-frame-caption { margin: 0; max-width: 100%; color: var(--ui-secondary, #a5a6ac); font-size: 12px; line-height: 1.45; text-align: center; overflow-wrap: normal; }
-.profile-frame-caption[hidden],.profile-frames-launch[hidden] { display: none; }
-.profile-frames-launch {
-    min-height: 36px;
-    padding: 7px 13px;
-    border: 1px solid rgba(209,170,82,.28);
-    border-radius: 999px;
-    background: transparent;
-    color: var(--app-accent-text, #e0c584);
-    font: inherit;
-    font-size: 12px;
-    cursor: pointer;
-}
-.profile-frames-launch:disabled { opacity: .6; cursor: wait; }
-.profile-frames-dialog {
-    box-sizing: border-box;
-    width: min(480px, calc(100vw - 24px));
-    max-height: min(760px, calc(100dvh - 48px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
-    padding: 20px;
-    color: var(--app-text, #f5f5f5);
-    background: var(--ui-surface, #151719);
-    border: 1px solid var(--ui-edge, #33363a);
-    border-radius: 22px;
+/* v47 · Sadece rehber açıkken ayrılan kısa satır; sayfalar ve alt gezinme örtülmez. */
+.app-container.owl-guide-active { grid-template-rows: minmax(0, 1fr) auto auto; }
+.app-container.owl-guide-active > .bottom-nav { grid-row: 3; }
+.app-container > .owl-guide {
+    grid-column: 1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+    align-items: end;
+    gap: 8px;
+    min-width: 0;
+    max-height: min(250px, max(160px, 40dvh));
     overflow-y: auto;
     overscroll-behavior: contain;
-    box-shadow: 0 20px 80px #0009;
+    padding: 9px 10px 10px;
+    background: var(--ui-canvas, #090b0c);
+    border-top: 1px solid var(--ui-edge, #2b3036);
+    z-index: 510;
 }
-.profile-frames-dialog[open] { animation: frameDialogEnter .24s ease-out; }
-.profile-frames-dialog::backdrop { background: #000b; }
-.profile-frames-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
-.profile-frames-heading h2 { margin: 0; font-size: 20px; line-height: 1.3; }
-.profile-frames-close { flex: 0 0 44px; width: 44px; height: 44px; border: 1px solid var(--ui-edge, #33363a); border-radius: 50%; background: transparent; color: inherit; font-size: 26px; cursor: pointer; }
-.profile-frames-status,.profile-frames-muted,.profile-frame-empty { margin: 0 0 16px; color: var(--ui-secondary, #a5a6ac); font-size: 14px; line-height: 1.6; }
-.profile-frames-muted { font-size: 12px; }
-.profile-frames-list { display: flex; flex-direction: column; gap: 10px; }
-.profile-frame-row { display: grid; grid-template-columns: 56px minmax(0,1fr) auto; align-items: center; gap: 13px; padding: 12px; background: var(--ui-canvas, #0c0e10); border: 1px solid var(--ui-edge, #33363a); border-radius: 15px; }
-.profile-frame-row.is-equipped { border-color: rgba(209,170,82,.6); }
-.profile-frame-preview { position: relative; width: 56px; height: 56px; display: grid; place-items: center; }
-.profile-frame-preview-avatar { display: grid; place-items: center; width: 45px; height: 45px; border-radius: 50%; background: #24272a; color: #aaaeb2; font-size: 18px; font-weight: 700; }
-.profile-frame-preview img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.profile-frame-copy { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-.profile-frame-copy strong { color: var(--app-text, #f5f5f5); font-size: 14px; line-height: 1.45; overflow-wrap: normal; }
-.profile-frame-copy span { color: var(--ui-secondary, #a5a6ac); font-size: 12px; line-height: 1.45; overflow-wrap: normal; }
-.profile-frame-choice,.profile-frame-remove,.profile-frame-retry { min-height: 44px; padding: 9px 14px; border: 1px solid rgba(209,170,82,.45); border-radius: 12px; background: rgba(209,170,82,.1); color: var(--app-accent-text, #f1d995); font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
-.profile-frame-choice:disabled,.profile-frame-remove:disabled,.profile-frame-retry:disabled { opacity: .55; cursor: default; }
-.profile-frame-remove { width: 100%; margin-top: 16px; background: transparent; color: var(--ui-secondary, #a5a6ac); border-color: var(--ui-edge, #33363a); }
-.profile-frame-retry { margin-bottom: 16px; }
-.profile-frames-dialog button:focus-visible,.profile-frames-launch:focus-visible { outline: 2px solid #e8c66d; outline-offset: 3px; }
-@keyframes frameDialogEnter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
-@media (max-width: 360px) {
-    .profile-frames-dialog { padding: 16px; }
-    .profile-frame-row { grid-template-columns: 50px minmax(0,1fr); gap: 10px; }
-    .profile-frame-preview { width: 50px; height: 50px; }
-    .profile-frame-choice { grid-column: 2; justify-self: start; }
+.app-container > .owl-guide[hidden] { display: none; }
+.owl-guide-mascot { width: 58px; align-self: end; padding-bottom: 7px; pointer-events: none; }
+.owl-guide-mascot img { display: block; width: 58px; height: 70px; object-fit: contain; }
+.owl-guide-balloon {
+    position: relative;
+    min-width: 0;
+    border: 1px solid var(--app-accent-border, #8a642c);
+    border-radius: 17px 17px 17px 5px;
+    padding: 10px 11px;
+    background: var(--ui-surface, #171a1e);
+    color: var(--app-text, #fafafa);
 }
+.owl-guide-heading { display: flex; align-items: center; gap: 6px; min-width: 0; margin-bottom: 4px; }
+.owl-guide-heading h2 { flex: 1; min-width: 0; margin: 0; color: var(--app-text, #fafafa); font-size: 14px; font-weight: 750; line-height: 1.45; overflow-wrap: normal; word-break: normal; }
+.owl-guide-counter { color: var(--app-accent-text, #fbbf24); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.owl-guide-counter[hidden] { display: none; }
+.owl-guide-close { flex: 0 0 44px; width: 44px; height: 44px; margin: -6px -5px -4px 0; border: 0; border-radius: 50%; background: transparent; color: var(--text-muted, #a1a1aa); font-size: 24px; line-height: 1; cursor: pointer; touch-action: manipulation; }
+#owl-guide-text { margin: 0 0 9px; color: var(--app-secondary, #d4d4d8); font-size: 13px; line-height: 1.5; overflow-wrap: normal; word-break: normal; }
+.owl-guide-actions { display: flex; justify-content: flex-end; align-items: stretch; gap: 8px; flex-wrap: wrap; }
+.owl-guide-actions button { min-height: 44px; padding: 9px 12px; border-radius: 11px; font: inherit; font-size: 13px; font-weight: 700; line-height: 1.25; cursor: pointer; touch-action: manipulation; }
+.owl-guide-secondary { border: 1px solid var(--app-border-strong, #3f3f46); background: transparent; color: var(--app-secondary, #d4d4d8); }
+.owl-guide-primary { border: 1px solid var(--app-accent-border, #8a642c); background: var(--app-accent-bg, #271d0e); color: var(--app-accent-text, #fbbf24); }
+.owl-guide-actions button:disabled { opacity: .45; cursor: default; }
+.owl-guide button:focus-visible { outline: 2px solid var(--app-focus, #fbbf24); outline-offset: 2px; }
+.owl-guide-target { outline: 2px solid var(--app-focus, #fbbf24); outline-offset: -2px; }
+.owl-guide-enter .owl-guide-balloon { animation: owlGuideAppear .22s ease-out; }
+@keyframes owlGuideAppear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 330px) {
+    .app-container > .owl-guide { grid-template-columns: 43px minmax(0, 1fr); gap: 6px; padding: 8px; }
+    .owl-guide-mascot,.owl-guide-mascot img { width: 43px; }
+    .owl-guide-mascot img { height: 52px; }
+    .owl-guide-balloon { padding: 9px; }
+    .owl-guide-actions { gap: 6px; }
+    .owl-guide-actions button { padding-inline: 10px; }
+}
+/* Bu tercih yalnız yeni rehberin belirme geçişini etkiler. */
+@media (prefers-reduced-motion: reduce) {
+    .owl-guide-enter .owl-guide-balloon { animation: none; }
+}
+```
+
+## dersreels/owl-guide.js
+
+```javascript
+/* Lessogro v47 · Küçük baykuş rehberi, mevcut sayfaları ve kontrolleri kullanır.
+ * Otomatik gösterim UID + sunucu tercihiyle; misafir tercihi StudyStorage ile izlenir.
+ * Manuel tur tamamlanma tercihini sıfırlamaz. Ekonomi / test verisi yazılmaz. */
+(() => {
+    'use strict';
+    const PREFIX='Lessogro_OwlGuide_v1::', UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+    const STEPS=Object.freeze([
+        {page:'reels',title:'Ana sayfa',target:['#selected-course-chip','#course-search-btn','#nav-reels'],
+            text:'Ders seçerek akışta ilgilendiğin içerikleri görebilirsin. Beğen, yorum yap, kaydet veya paylaş; müzik ve arama kontrolleri üstte.'},
+        {page:'add',title:'Ekle · İçerik Stüdyosu',target:['#add-page .page-title','#nav-add'],
+            text:'İçerik Stüdyosu’nda ders notları hazırlayabilirsin. Paylaşım onaylı üretici hesabı gerektirir; erişim ve başvuru durumun bu ekranda görünür.'},
+        {page:'cloze',tab:'quiz',view:'path',title:'Öğren · Ders yolu',target:['#cz-selection > summary','#cz-tab-quiz','#nav-cloze'],
+            text:'Ders ve konu seçerek öğrenme yolunu takip et. Ders testleri beş sorudur; sikke, mürekkep, ipucu ve ücretsiz alıştırma seçeneklerine kaynak alanından erişebilirsin.'},
+        {page:'cloze',tab:'board',title:'Lig',target:['#cz-board .lg-scopes','#cz-tab-board','#nav-cloze'],
+            text:'Ligim ve Genel sıralamalarını burada takip edebilir, dönem ve ödül bilgilerini görebilirsin. Gösterilen sonuçlar hesabının kayıtlı puanlarına bağlıdır.'},
+        {page:'profile',title:'Profil',target:['#display-username','#profile-page .profile-stats','#nav-profile'],
+            text:'Gönderilerini, beğenilerini, kaydettiklerini ve öğrenme istatistiklerini burada gör. Ayarlardan tercihlerini yönetebilir, Baykuş Rehberi’ni istediğin zaman yeniden açabilirsin.'}
+    ]);
+    let panel=null,app=null,phase='closed',step=-1,manual=false,sessionOwner=null,returnFocus=null;
+    let selfNavigation=0,epoch=0,scheduled=0,target=null,observer=null,frame=0,stepUnavailable=false;
+    const seen=new Set(),memory=new Map(),completionJobs=new Map();
+    const make=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!=null)el.textContent=text;return el;};
+    function identity() {
+        const account=window.StudyAccount;
+        if(account?.isCloud?.()) {
+            const id=account.owner?.();
+            return typeof id==='string' && UUID.test(id)?{key:id,cloud:true}:null;
+        }
+        return {key:'guest',cloud:false};
+    }
+    const sameOwner=owner=>!!owner && identity()?.key===owner.key && identity()?.cloud===owner.cloud;
+    function record(owner) {
+        if(!owner)return null;
+        if(memory.has(owner.key))return memory.get(owner.key);
+        try {const value=JSON.parse(StudyStorage.getItem(PREFIX+owner.key));return value?.version===1 && value.completed===true?value:null;}
+        catch{return null;}
+    }
+    function write(owner,value) {
+        memory.set(owner.key,value);
+        try {return StudyStorage.setItem(PREFIX+owner.key,JSON.stringify(value))!==false;}
+        catch{return false;}
+    }
+    const visible=element=>!!element && !element.hidden && element.getClientRects().length>0 && getComputedStyle(element).visibility!=='hidden';
+    function usable({allowCached=false}={}) {
+        if(document.hidden || window.StudyBoot?.visible || document.documentElement.dataset.boot==='loading')return false;
+        if(visible(document.getElementById('setup-page')))return false;
+        if(window.SupabaseLeague?.passwordRecoveryState?.()?.pending)return false;
+        const owner=identity();
+        if(!owner || owner.cloud && !StudyAccount.isReady?.() && !(allowCached && StudyAccount.hasCache?.()))return false;
+        return !!document.querySelector('.app-container .page.active');
+    }
+    function blocked() {
+        return [...document.querySelectorAll('[aria-modal="true"],dialog[open],.ask-overlay,.settings-modal.active,.course-search-overlay:not([hidden]),.comments-modal.active,.full-screen-modal.active')]
+            .some(visible);
+    }
+    function preference(owner) {
+        if(!owner?.cloud)return {known:true,completed:!!record(owner)};
+        const snapshot=StudyAccount.snapshot?.(),guide=snapshot?.preferences?.guide;
+        if(snapshot?.ownerId!==owner.key || !guide || guide.version!==1
+            || !(guide.completedAt===null || typeof guide.completedAt==='string' && Number.isFinite(Date.parse(guide.completedAt))))
+            return {known:false,completed:false};
+        return {known:true,completed:guide.completedAt!==null};
+    }
+    async function syncCompletion(owner,notify=false) {
+        const local=record(owner);
+        if(!owner?.cloud || !local?.pending || !sameOwner(owner) || !navigator.onLine || !StudyAccount.isReady?.())return null;
+        if(completionJobs.has(owner.key))return completionJobs.get(owner.key);
+        const job=Promise.resolve().then(async()=>{
+            try {
+                const client=await SupabaseLeague.getClient();
+                const session=await client.auth.getSession();
+                if(session.error)throw session.error;
+                if(!sameOwner(owner) || session.data?.session?.user?.id!==owner.key)return null;
+                // SDK isteği gönderirken oturum değişse bile sunucu beklenen UID'yi doğrular.
+                const response=await client.rpc('lessogro_complete_guide',{p_expected_owner:owner.key});
+                if(response.error)throw response.error;
+                const data=response.data;
+                if(!data || data.schemaVersion!==47 || data.ownerId!==owner.key
+                    || typeof data.completedAt!=='string' || !Number.isFinite(Date.parse(data.completedAt)))throw new Error('INVALID_GUIDE_RESPONSE');
+                // Geç gelen cevap yalnız kendi UID işaretini günceller; başka hesabın turunu etkilemez.
+                write(owner,{version:1,completed:true,pending:false,completedAt:data.completedAt});
+                if(sameOwner(owner))await StudyAccount.sync?.();
+                return data;
+            } catch {
+                if(notify && sameOwner(owner) && StudyStorage.isPersistent?.(PREFIX+owner.key)===false)
+                    window.showToast?.('Rehber tercihi henüz kaydedilemedi. Bağlantı gelince yeniden eşitlenecek.');
+                return null;
+            } finally {if(completionJobs.get(owner.key)===job)completionJobs.delete(owner.key);}
+        });
+        completionJobs.set(owner.key,job);return job;
+    }
+    function complete(owner) {
+        if(!owner)return;
+        seen.add(owner.key);
+        const previous=record(owner);
+        if(previous?.completed && !previous.pending)return;
+        const stored=write(owner,{version:1,completed:true,pending:owner.cloud,
+            completedAt:previous?.completedAt || new Date().toISOString()});
+        if(owner.cloud)syncCompletion(owner,true);
+        else if(!stored)window.showToast?.('Rehber bu oturumda kapatıldı; tarayıcı kalıcı tercihi saklayamadı.');
+    }
+    function clearTarget() {if(target)target.classList.remove('owl-guide-target');target=null;}
+    function findTarget() {
+        clearTarget();
+        if(phase!=='steps')return;
+        const config=STEPS[step];
+        const selectors=stepUnavailable?config.target.filter(selector=>selector.startsWith('#nav-')):config.target;
+        target=selectors.map(selector=>document.querySelector(selector)).find(visible) || null;
+        if(target)target.classList.add('owl-guide-target');
+    }
+    function focusAction() {
+        const button=panel?.querySelector('[data-guide-action="next"], [data-guide-action="start"]');
+        if(visible(button))button.focus({preventScroll:true});
+    }
+    function followTarget() {
+        findTarget();
+        if(target && !target.closest('.bottom-nav') && !target.closest('#top-controls'))
+            target.scrollIntoView({block:'nearest',inline:'nearest',behavior:'auto'});
+    }
+    function ensurePanel() {
+        if(panel)return true;
+        app=document.querySelector('.app-container');
+        const nav=app?.querySelector(':scope > .bottom-nav');
+        if(!app || !nav)return false;
+        panel=make('section','owl-guide');panel.id='owl-guide';panel.hidden=true;
+        panel.setAttribute('role','region');panel.setAttribute('aria-labelledby','owl-guide-title');
+        panel.setAttribute('aria-describedby','owl-guide-text');
+        panel.innerHTML='<div class="owl-guide-mascot" aria-hidden="true"><img src="mascot-owl.png" alt="" width="64" height="76" decoding="async"></div><div class="owl-guide-balloon"><div class="owl-guide-heading"><h2 id="owl-guide-title"></h2><span class="owl-guide-counter"></span><button type="button" class="owl-guide-close" data-guide-action="close" aria-label="Baykuş Rehberi’ni kapat">×</button></div><p id="owl-guide-text" role="status" aria-live="polite" aria-atomic="true"></p><div class="owl-guide-actions"></div></div>';
+        nav.before(panel);
+        panel.addEventListener('click',event=>{
+            const button=event.target.closest('[data-guide-action]');
+            if(!button || !panel.contains(button) || button.disabled)return;
+            const action=button.dataset.guideAction;
+            if(action==='close' || action==='skip')return close();
+            if(action==='start')return go(0);
+            if(action==='back')return go(step-1);
+            if(action==='next')return step===STEPS.length-1?close():go(step+1);
+        });
+        return true;
+    }
+    function render() {
+        const intro=phase==='greeting',config=STEPS[step];
+        panel.dataset.phase=phase;panel.dataset.step=intro?'0':String(step+1);
+        panel.querySelector('#owl-guide-title').textContent=intro?'Baykuş Rehberi':config.title;
+        panel.querySelector('#owl-guide-text').textContent=intro?'Merhaba! Lessogro’yu birlikte keşfedelim mi?':config.text
+            +(stepUnavailable?' Bu bölüm şu anda açılamıyor. Rehberde devam edebilir, daha sonra alt gezinmeden yeniden deneyebilirsin.':'');
+        const counter=panel.querySelector('.owl-guide-counter');counter.hidden=intro;counter.textContent=intro?'':(step+1)+' / '+STEPS.length;
+        counter.setAttribute('aria-label',intro?'':'Adım '+(step+1)+' / '+STEPS.length);
+        const actions=panel.querySelector('.owl-guide-actions');actions.replaceChildren();
+        const add=(action,text,primary=false,disabled=false)=>{
+            const button=make('button',primary?'owl-guide-primary':'owl-guide-secondary',text);button.type='button';
+            button.dataset.guideAction=action;button.disabled=disabled;actions.append(button);
+        };
+        if(intro) {add('skip','Şimdi değil');add('start','Başlayalım',true);}
+        else {add('back','Geri',false,step===0);add('next',step===STEPS.length-1?'Bitir':'Devam',true);}
+        panel.classList.remove('owl-guide-enter');void panel.offsetWidth;panel.classList.add('owl-guide-enter');
+        followTarget();focusAction();
+    }
+    function go(index) {
+        if(phase==='closed' || index<0 || index>=STEPS.length || !sameOwner(sessionOwner))return;
+        const config=STEPS[index];
+        const page=document.getElementById(config.page+'-page');
+        const token=++epoch;
+        selfNavigation++;
+        try {
+            phase='steps';step=index;stepUnavailable=!page || typeof window.switchTab!=='function';
+            if(!stepUnavailable) {
+                window.switchTab(config.page);
+                const tabButton=config.tab?document.getElementById(config.tab==='board'?'cz-tab-board':'cz-tab-quiz'):null;
+                if(config.tab && !tabButton)stepUnavailable=true;
+                else tabButton?.click();
+            }
+        } catch {
+            // Bir bölüm yüklenemese de açıklama ve ileri/geri kontrolleri erişilebilir kalır.
+            stepUnavailable=true;
+        } finally {selfNavigation--;}
+        if(phase!=='steps' || token!==epoch)return;
+        render();
+        // Mevcut bileşenin asenkron çizimi bittiğinde gerçek hedef yeniden bulunur.
+        cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{frame=0;if(token===epoch && phase==='steps')followTarget();});
+    }
+    function restoreFocus() {
+        const control=visible(returnFocus)?returnFocus:document.querySelector('.bottom-nav .nav-btn.active');
+        if(visible(control))control.focus({preventScroll:true});returnFocus=null;
+    }
+    function close({persist=true,restore=true}={}) {
+        if(phase==='closed')return;
+        const owner=sessionOwner;
+        phase='closed';step=-1;sessionOwner=null;stepUnavailable=false;epoch++;
+        clearTarget();cancelAnimationFrame(frame);frame=0;observer?.disconnect();observer=null;
+        if(panel) {panel.hidden=true;panel.classList.remove('owl-guide-enter');}
+        app?.classList.remove('owl-guide-active');
+        if(persist)complete(owner);
+        if(restore)restoreFocus();else returnFocus=null;
+    }
+    function start({manual:requestedManual=false}={}) {
+        if(!usable({allowCached:requestedManual===true}) || blocked())return false;
+        const owner=identity();
+        if(!owner || !ensurePanel())return false;
+        if(phase!=='closed')close({persist:false,restore:false});
+        manual=requestedManual===true;sessionOwner=owner;returnFocus=document.activeElement;
+        phase='greeting';step=-1;stepUnavailable=false;epoch++;panel.hidden=false;app.classList.add('owl-guide-active');render();
+        observer=new MutationObserver(()=>{
+            if(frame || phase==='closed')return;
+            frame=requestAnimationFrame(()=>{frame=0;if(phase!=='closed')findTarget();});
+        });
+        observer.observe(app,{childList:true,subtree:true});
+        return true;
+    }
+    function check() {
+        scheduled=0;
+        const owner=identity();
+        if(phase!=='closed' && (!sameOwner(sessionOwner) || !usable({allowCached:true})))close({persist:false,restore:false});
+        if(!owner || !usable())return;
+        const local=record(owner),remote=preference(owner);
+        if(remote.known && remote.completed && local?.pending)write(owner,{...local,pending:false});
+        else if(local?.pending)syncCompletion(owner);
+        if(phase!=='closed' || seen.has(owner.key) || local?.completed || !remote.known || remote.completed || blocked())return;
+        // Bulut tercihi çevrimdışı/önbellekten ilk kez tahmin edilmez.
+        if(owner.cloud && !navigator.onLine)return;
+        if(start({manual:false}))seen.add(owner.key);
+    }
+    function schedule() {clearTimeout(scheduled);scheduled=setTimeout(check,0);}
+    function externalNavigation() {
+        if(selfNavigation || phase==='closed')return;
+        // Kullanıcının seçtiği ekranı geri çevirmeden turu temizle.
+        close({persist:true,restore:false});
+    }
+    window.addEventListener('lessogro:page-changed',externalNavigation);
+    window.addEventListener('lessogro:learning-view',event=>{
+        if(selfNavigation || phase==='closed' || !document.getElementById('cloze-page')?.classList.contains('active'))return;
+        if(phase==='greeting')return externalNavigation();
+        const config=STEPS[step],detail=event.detail || {};
+        if(config.page!=='cloze' || detail.tab!==config.tab || config.view && detail.view!==config.view)externalNavigation();
+    });
+    document.addEventListener('keydown',event=>{if(event.key==='Escape' && phase!=='closed' && !blocked()) {event.preventDefault();close();}});
+    window.addEventListener('lessogro:cloud-auth',()=>{
+        if(phase!=='closed' && (!sameOwner(sessionOwner) || window.SupabaseLeague?.passwordRecoveryState?.()?.pending))close({persist:false,restore:false});
+        schedule();
+    });
+    for(const name of ['lessogro:boot-finished','lessogro:account-ready','lessogro:account-data','lessogro:account-status','online'])window.addEventListener(name,schedule);
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)schedule();});
+    window.addEventListener('storage',event=>{if(event.key===null || event.key?.startsWith(PREFIX)) {memory.delete(identity()?.key);schedule();}});
+    window.OwlGuide=Object.freeze({start,close,
+        status:()=>Object.freeze({active:phase!=='closed',phase,step:phase==='steps'?step+1:0,total:STEPS.length,manual})});
+    schedule();
+})();
 ```
 
 ## dersreels/profile-frames.js
@@ -6262,16 +5755,14 @@ window.League={render,invalidate,status,TIERS};
         if(text != null) element.textContent=text;
         return element;
     };
-    function monthName(month) {
-        if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month || ''))return 'Aylık Genel';
-        return new Intl.DateTimeFormat('tr-TR',{month:'long',year:'numeric',timeZone:'UTC'})
-            .format(new Date(month+'-01T12:00:00Z'));
-    }
-    const label = frame => monthName(frame.month)+' · Genel '+frame.rank+'. sıra';
+    // month alanı kararlı kimlik için korunur. Görünen sezon adını sunucu verir.
+    const seasonName = frame => frame.seasonName;
+    const label = frame => seasonName(frame)+' · Genel '+frame.rank+'. sıra';
     function errorMessage(error) {
         const value=String(error?.code || '')+' '+String(error?.message || '');
         if(/PGRST20[245]|42P01|42883|schema cache|does not exist|MIGRATION_REQUIRED/.test(value))
-            return 'Profil çerçeveleri için aylık lig veritabanı güncellemesi gerekli.';
+            return 'Profil çerçeveleri için REHBER-SEZON-GOCU.sql veritabanı güncellemesi gerekli.';
+        if(/INVALID_FRAME_RESPONSE/.test(value))return 'Çerçeve sezon bilgileri doğrulanamadı. Veritabanı güncellemesini kontrol edip yeniden dene.';
         if(/AUTH_REQUIRED|PGRST301|JWT|401/.test(value))return 'Oturum doğrulanamadı. Yeniden giriş yapmalısın.';
         if(/FRAME_NOT_OWNED|INVALID_FRAME/.test(value))return 'Bu çerçeve hesabına ait değil. Envanterini yenileyebilirsin.';
         return 'Çerçeveler eşitlenemedi. Bağlantını kontrol edip yeniden dene.';
@@ -6283,7 +5774,9 @@ window.League={render,invalidate,status,TIERS};
         const frames=[],ids=new Set();
         for(const frame of data.frames) {
             if(!frame || ![1,2,3].includes(frame.rank) || !/^\d{4}-(0[1-9]|1[0-2])$/.test(frame.month || '')
-                || frame.id !== 'monthly:'+frame.month+':rank:'+frame.rank || ids.has(frame.id))
+                || frame.id !== 'monthly:'+frame.month+':rank:'+frame.rank || ids.has(frame.id)
+                || typeof frame.seasonName !== 'string' || !frame.seasonName.trim()
+                || !(frame.seasonNumber === null || Number.isSafeInteger(frame.seasonNumber) && frame.seasonNumber>=1))
                 throw new Error('INVALID_FRAME_RESPONSE');
             ids.add(frame.id);frames.push({...frame});
         }
@@ -6333,7 +5826,7 @@ window.League={render,invalidate,status,TIERS};
         else if(state === 'loading' && !inventory) status.textContent='Çerçevelerin yükleniyor…';
         else if(state === 'error')status.textContent=lastError;
         else if(saving)status.textContent='Profil çerçeven kaydediliyor…';
-        else status.textContent='Aylık Genel sıralamada ilk üçe girerek çerçeve kazanabilirsin. Kazandığın çerçeveler hesabında kalır.';
+        else status.textContent='Genel sıralamada sezonu ilk üçte tamamlayarak çerçeve kazanabilirsin. Kazandığın çerçeveler hesabında kalır.';
         body.append(status);
         if(state === 'error') {
             const retry=node('button','profile-frame-retry','Yeniden dene');retry.type='button';
@@ -6342,7 +5835,7 @@ window.League={render,invalidate,status,TIERS};
         }
         if(!inventory)return;
         if(!inventory.frames.length) {
-            body.append(node('p','profile-frame-empty','Henüz kazanılmış çerçeven yok. Aylık sıralama ödülleri ay kapandıktan sonra kesinleşir.'));
+            body.append(node('p','profile-frame-empty','Henüz kazanılmış çerçeven yok. Ödüller sezon bittikten sonra kesinleşir.'));
             return;
         }
         const canSave=state === 'ready' && !saving && !!StudyAccount.isReady?.();
@@ -6355,7 +5848,7 @@ window.League={render,invalidate,status,TIERS};
             const image=node('img','');image.src=ROOT+RANKS[frame.rank].asset;image.alt='';image.setAttribute('aria-hidden','true');
             preview.append(avatar,image);
             const copy=node('div','profile-frame-copy');
-            copy.append(node('strong','',RANKS[frame.rank].name+' · '+frame.rank+'. sıra'),node('span','',monthName(frame.month)+' · Genel sıralama'));
+            copy.append(node('strong','',RANKS[frame.rank].name+' · '+frame.rank+'. sıra'),node('span','',seasonName(frame)+' · Genel sıralama'));
             const button=node('button','profile-frame-choice',selected?'Takılı':'Tak');button.type='button';
             button.disabled=!canSave || selected;button.setAttribute('aria-label',label(frame)+(selected?' çerçevesi takılı':' çerçevesini tak'));
             button.addEventListener('click',()=>equip(frame.id));
@@ -6484,11 +5977,11 @@ window.League={render,invalidate,status,TIERS};
 ## dersreels/sw.js
 
 ```javascript
-/* Lessogro — Service Worker (v46)
+/* Lessogro — Service Worker (v47)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v46';
+const CACHE = 'lessogro-v47';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -6505,6 +5998,7 @@ SHELL.push('quiz-screen-v43.css', 'maskable-192.png', 'maskable-512.png', 'favic
 SHELL.push('boot-screen.js', 'boot-screen.css', 'account-sync.js', 'account-sync.css', 'account-history.js');
 SHELL.push('extra-facts-v45.js', 'answer-metadata-v45.js', 'answer-policy.js');
 SHELL.push('profile-frames.js', 'profile-frames.css');
+SHELL.push('owl-guide.js', 'owl-guide.css');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
 self.addEventListener('install', event => {
@@ -6564,343 +6058,66 @@ self.addEventListener('fetch', event => {
 });
 ```
 
-## LIG-DONEM-ODUL-GOCU.sql
+## REHBER-SEZON-GOCU.sql
 
 ```sql
--- Lessogro v46: sunucu dönemleri, arşivler ve tek seferlik aylık ödüller.
--- Önce v41 TEST-PUAN-GOCU.sql, v44 HESAP-ESITLEME.sql ve v45 CEVAP-ICERIK-GOCU.sql.
--- Mevcut geçmiş, toplamlar, cüzdan, mürekkep ve test-best kayıtları değiştirilmez.
+-- Lessogro v47: mevcut aylık dönemlere sezon adları ve hesaba bağlı rehber tercihi.
+-- Önce mevcut v46 LIG-DONEM-ODUL-GOCU.sql kurulu olmalıdır.
+-- Dönem kimlikleri, puanlar, sıralama arşivleri, ödüller ve Cron işleri değiştirilmez.
 begin;
 do $$ begin
-  perform pg_advisory_xact_lock(hashtextextended('lessogro:league:v46:migration',0));
+  perform pg_advisory_xact_lock(hashtextextended('lessogro:guide-season:v47:migration',0));
   if to_regclass('lessogro_private.account_state') is null
-    or to_regclass('public.leaderboard_rounds') is null
-    or to_regprocedure('lessogro_private.account_answer_status_v45(jsonb)') is null
-    or to_regprocedure('public.lessogro_account_operation(text,text,jsonb)') is null then
-    raise exception 'V45_ACCOUNT_AND_ANSWER_SCHEMA_REQUIRED';
+    or to_regclass('lessogro_private.league_config_v46') is null
+    or to_regclass('lessogro_private.league_periods_v46') is null
+    or to_regprocedure('public.lessogro_league_view(text,text,text)') is null
+    or to_regprocedure('lessogro_private.league_period_json_v46(text)') is null
+    or to_regprocedure('lessogro_private.profile_frame_json_v46(uuid,text)') is null
+    or to_regprocedure('public.lessogro_profile_frames()') is null
+    or to_regprocedure('public.lessogro_equip_profile_frame(text)') is null
+    or to_regprocedure('lessogro_private.account_snapshot(uuid)') is null then
+    raise exception 'V46_LEAGUE_AND_ACCOUNT_SCHEMA_REQUIRED';
   end if;
   if obj_description('lessogro_private.account_state'::regclass,'pg_class')
     is distinct from 'Lessogro v44 authoritative account state' then
     raise exception 'ACCOUNT_SCHEMA_REVIEW_REQUIRED';
   end if;
-end $$;
--- Göç sırasında yeni makbuzla tarihî backfill'in yarışmasını engeller.
--- Aynı sıra skor girişinde de profil -> round'dır. Yeni profil üyeliğinin backfill
--- ile trigger kurulumu arasına düşmesine ve ters tablo kilidi yarışına izin verilmez.
-lock table public.leaderboard,public.leaderboard_rounds in share row exclusive mode;
-
-create table if not exists lessogro_private.league_config_v46(
-  version text primary key check(version='v46'),
-  timezone text not null default 'Europe/Istanbul' check(timezone='Europe/Istanbul'),
-  awards_from_month date not null,
-  installed_at timestamptz not null default now()
-);
-insert into lessogro_private.league_config_v46(version,awards_from_month)
-  values('v46',date_trunc('month',now() at time zone 'Europe/Istanbul')::date)
-  on conflict(version) do nothing;
-
-create table if not exists lessogro_private.league_periods_v46(
-  period_id text primary key,kind text not null check(kind in ('weekly','monthly')),
-  start_at timestamptz not null,end_at timestamptz not null,
-  start_day date not null,awards_enabled boolean not null default false,
-  finalized_at timestamptz,
-  check(end_at>start_at),unique(kind,start_at)
-);
-create table if not exists lessogro_private.league_scores_v46(
-  period_id text not null references lessogro_private.league_periods_v46(period_id),
-  owner_id uuid not null references auth.users(id) on delete cascade,
-  username text not null,league text not null,
-  score bigint not null default 0 check(score between 0 and 9007199254740991),
-  reached_at timestamptz,
-  primary key(period_id,owner_id)
-);
-create table if not exists lessogro_private.league_members_v46(
-  owner_id uuid primary key references auth.users(id) on delete cascade,
-  joined_at timestamptz not null
-);
--- Önceden var olan claimed profillerde eldeki en eski sunucu kaydı kullanılır.
--- joined_at daha sonra score/profile updated_at değişse bile değiştirilmez.
-insert into lessogro_private.league_members_v46(owner_id,joined_at)
-  select lb.user_id,least(min(lb.updated_at),now()) from public.leaderboard lb
-    join auth.users u on u.id=lb.user_id where lb.user_id is not null group by lb.user_id
-  on conflict(owner_id) do nothing;
-create table if not exists lessogro_private.league_events_v46(
-  owner_id uuid not null,client_id text not null,
-  points integer not null check(points between 0 and 100),at timestamptz not null,
-  weekly_period text not null references lessogro_private.league_periods_v46(period_id),
-  monthly_period text not null references lessogro_private.league_periods_v46(period_id),
-  primary key(owner_id,client_id)
-);
-create table if not exists lessogro_private.league_rankings_v46(
-  period_id text not null references lessogro_private.league_periods_v46(period_id),
-  owner_id uuid not null,username text not null,league text not null,
-  rank_no bigint not null check(rank_no>0),score bigint not null check(score>=0),
-  reached_at timestamptz,
-  primary key(period_id,owner_id)
-);
-create table if not exists lessogro_private.league_rewards_v46(
-  period_id text not null references lessogro_private.league_periods_v46(period_id),
-  owner_id uuid not null,rank_no smallint not null check(rank_no between 1 and 3),
-  coins integer not null check(coins in (500,400,300)),frame_id text not null,
-  operation_id text not null unique,status text not null default 'pending' check(status in ('pending','awarded')),
-  created_at timestamptz not null default now(),awarded_at timestamptz,
-  primary key(period_id,owner_id),unique(period_id,rank_no)
-);
-create table if not exists lessogro_private.profile_frames_v46(
-  owner_id uuid not null references auth.users(id) on delete cascade,frame_id text not null,
-  period_id text not null references lessogro_private.league_periods_v46(period_id),
-  rank_no smallint not null check(rank_no between 1 and 3),
-  coins integer not null check(coins in (500,400,300)),earned_at timestamptz not null,
-  primary key(owner_id,frame_id),unique(owner_id,period_id)
-);
-create table if not exists lessogro_private.profile_frame_selection_v46(
-  owner_id uuid primary key references auth.users(id) on delete cascade,frame_id text,
-  updated_at timestamptz not null default now(),
-  foreign key(owner_id,frame_id) references lessogro_private.profile_frames_v46(owner_id,frame_id)
-);
-create index if not exists league_score_order_v46 on lessogro_private.league_scores_v46(period_id,score desc,reached_at,owner_id);
-create index if not exists league_period_due_v46 on lessogro_private.league_periods_v46(end_at) where finalized_at is null;
-create index if not exists league_reward_pending_v46 on lessogro_private.league_rewards_v46(created_at) where status='pending';
-do $$ declare table_name text;begin
-  foreach table_name in array array['league_config_v46','league_periods_v46','league_scores_v46',
-    'league_events_v46','league_rankings_v46','league_rewards_v46','league_members_v46',
-    'profile_frames_v46','profile_frame_selection_v46'] loop
-    execute format('alter table lessogro_private.%I owner to postgres',table_name);
-    execute format('alter table lessogro_private.%I enable row level security',table_name);
-    execute format('revoke all on table lessogro_private.%I from public,anon,authenticated',table_name);
-  end loop;
-end $$;
-
-create or replace function lessogro_private.league_profile_insert_v46()
-returns trigger language plpgsql security definer set search_path='' as $$ begin
-  if new.user_id is not null then
-    insert into lessogro_private.league_members_v46(owner_id,joined_at) values(new.user_id,clock_timestamp())
-      on conflict(owner_id) do nothing;
+  if not exists(select 1 from lessogro_private.league_config_v46 where version='v46') then
+    raise exception 'V46_LEAGUE_CONFIG_REQUIRED';
   end if;
-  return new;
-end $$;
-drop trigger if exists lessogro_league_profile_v46 on public.leaderboard;
-create trigger lessogro_league_profile_v46 after insert on public.leaderboard
-  for each row execute function lessogro_private.league_profile_insert_v46();
-
-create or replace function lessogro_private.league_ensure_period_v46(p_kind text,p_at timestamptz)
-returns text language plpgsql security definer set search_path='' as $$
-declare start_day date;end_day date;period_key text;eligible boolean:=false;
-begin
-  if p_kind='weekly' then
-    start_day:=date_trunc('week',p_at at time zone 'Europe/Istanbul')::date;
-    end_day:=start_day+7;period_key:='week:'||start_day::text;
-  elsif p_kind='monthly' then
-    start_day:=date_trunc('month',p_at at time zone 'Europe/Istanbul')::date;
-    end_day:=(start_day+interval '1 month')::date;period_key:='month:'||to_char(start_day,'YYYY-MM');
-    select start_day>=c.awards_from_month into eligible from lessogro_private.league_config_v46 c where version='v46';
-  else raise exception 'INVALID_LEAGUE_PERIOD';end if;
-  insert into lessogro_private.league_periods_v46(period_id,kind,start_at,end_at,start_day,awards_enabled)
-    values(period_key,p_kind,start_day::timestamp at time zone 'Europe/Istanbul',
-      end_day::timestamp at time zone 'Europe/Istanbul',start_day,coalesce(eligible,false))
-    on conflict(period_id) do nothing;
-  return period_key;
 end $$;
 
--- Mevcut RPC'nin ürettiği değişmez, UID bağlı makbuzdan yalnız delta puanı alınır.
-create or replace function lessogro_private.league_record_round_v46(p_owner uuid,p_client text,p_historical boolean default false)
-returns void language plpgsql security definer set search_path='' as $$
-declare receipt public.leaderboard_rounds%rowtype;week_key text;month_key text;
-  period_row lessogro_private.league_periods_v46%rowtype;name_text text;league_text text;target_key text;
-begin
-  if exists(select 1 from lessogro_private.league_events_v46 where owner_id=p_owner and client_id=p_client) then return;end if;
-  select * into receipt from public.leaderboard_rounds where owner_id=p_owner and client_id=p_client;
-  if not found or receipt.created_at is null or receipt.points not between 0 and 100 then raise exception 'INVALID_LEAGUE_RECEIPT';end if;
-  if receipt.created_at>clock_timestamp()+interval '5 minutes' then raise exception 'INVALID_LEAGUE_RECEIPT';end if;
-  select lb.username,lb.league into name_text,league_text from public.leaderboard lb where lb.user_id=p_owner
-    order by (lb.week=receipt.week) desc,lb.week desc,lb.updated_at desc,lb.id asc limit 1;
-  if name_text is null then
-    if p_historical then return;else raise exception 'PROFILE_REQUIRED';end if;
+-- Tek mevcut hesap tablosunda tercih alanı; ilk açılışta NULL tamamlanmamış demektir.
+alter table lessogro_private.account_state add column if not exists guide_completed_at timestamptz;
+do $$ begin
+  if not exists(select 1 from information_schema.columns
+    where table_schema='lessogro_private' and table_name='account_state'
+      and column_name='guide_completed_at' and data_type='timestamp with time zone') then
+    raise exception 'ACCOUNT_GUIDE_SCHEMA_REVIEW_REQUIRED';
   end if;
-  month_key:=lessogro_private.league_ensure_period_v46('monthly',receipt.created_at);
-  week_key:=lessogro_private.league_ensure_period_v46('weekly',receipt.created_at);
-  -- İki dönemi her çağrıda aynı sırada kilitle. Kapanış yalnız tek dönemi kilitler.
-  for period_row in select * from lessogro_private.league_periods_v46
-    where period_id in (week_key,month_key) order by period_id for share loop
-    if period_row.finalized_at is not null then
-      if p_historical then return;end if;
-      raise exception 'LEAGUE_PERIOD_CLOSED';
-    end if;
-  end loop;
-  insert into lessogro_private.league_events_v46(owner_id,client_id,points,at,weekly_period,monthly_period)
-    values(p_owner,p_client,receipt.points,receipt.created_at,week_key,month_key) on conflict do nothing;
-  if not found then return;end if;
-  foreach target_key in array array[week_key,month_key] loop
-    insert into lessogro_private.league_scores_v46 as s(period_id,owner_id,username,league,score,reached_at)
-      values(target_key,p_owner,name_text,coalesce(league_text,'Tahta'),receipt.points,
-        case when receipt.points>0 then receipt.created_at else null end)
-      on conflict(period_id,owner_id) do update set
-        score=s.score+excluded.score,username=excluded.username,league=excluded.league,
-        reached_at=case when excluded.score>0 then greatest(s.reached_at,excluded.reached_at) else s.reached_at end;
-  end loop;
 end $$;
+comment on column lessogro_private.account_state.guide_completed_at
+  is 'Lessogro v47 guide completion preference; immutable first server completion timestamp';
 
--- Cron, hiç skor/ekran açılışı olmayan ay ve haftaları da sunucuda oluşturur.
--- Takvim başlangıcı ilk kurulumda sabitlenir; tekrar çalıştırma geçmişi çoğaltmaz.
-create or replace function lessogro_private.league_materialize_periods_v46()
-returns void language plpgsql security definer set search_path='' as $$
-declare config_row lessogro_private.league_config_v46%rowtype;cursor_day date;today_day date;
-begin
-  select * into config_row from lessogro_private.league_config_v46 where version='v46';
-  today_day:=(clock_timestamp() at time zone 'Europe/Istanbul')::date;
-  cursor_day:=config_row.awards_from_month;
-  while cursor_day<=today_day loop
-    perform lessogro_private.league_ensure_period_v46('monthly',cursor_day::timestamp at time zone 'Europe/Istanbul');
-    cursor_day:=(cursor_day+interval '1 month')::date;
-  end loop;
-  cursor_day:=date_trunc('week',config_row.installed_at at time zone 'Europe/Istanbul')::date;
-  while cursor_day<=today_day loop
-    perform lessogro_private.league_ensure_period_v46('weekly',cursor_day::timestamp at time zone 'Europe/Istanbul');
-    cursor_day:=cursor_day+7;
-  end loop;
-end $$;
-
-create or replace function lessogro_private.league_round_insert_v46()
-returns trigger language plpgsql security definer set search_path='' as $$ begin
-  perform lessogro_private.league_record_round_v46(new.owner_id,new.client_id,false);return new;
-end $$;
-drop trigger if exists lessogro_league_round_v46 on public.leaderboard_rounds;
-create trigger lessogro_league_round_v46 after insert on public.leaderboard_rounds
-  for each row execute function lessogro_private.league_round_insert_v46();
-
--- Sahte/kimliksiz aggregate satırlar kopyalanmaz. Yalnız var olan server makbuzları.
--- Rerun aynı owner/client event'i atlar; eski puanları yeniden hesaplamaz.
-do $$ declare receipt_row record;begin
-  for receipt_row in select r.owner_id,r.client_id from public.leaderboard_rounds r
-    join auth.users u on u.id=r.owner_id where r.created_at<=now() and r.points between 0 and 100
-    order by r.created_at,r.owner_id,r.client_id loop
-    perform lessogro_private.league_record_round_v46(receipt_row.owner_id,receipt_row.client_id,true);
-  end loop;
-end $$;
-
--- Sıralama katılımcıları: bu dönemin puanı + mevcut claimed profillerin sıfır puanı.
-create or replace function lessogro_private.league_participants_v46(p_period text)
-returns table(owner_id uuid,username text,league text,score bigint,reached_at timestamptz)
-language sql stable security definer set search_path='' as $$
-  with profiles as (
-    select distinct on(lb.user_id) lb.user_id as owner_id,lb.username,lb.league
-    from public.leaderboard lb join auth.users u on u.id=lb.user_id
-      join lessogro_private.league_members_v46 m on m.owner_id=lb.user_id
-      join lessogro_private.league_periods_v46 p on p.period_id=p_period
-    where lb.user_id is not null and m.joined_at<p.end_at
-    order by lb.user_id,lb.week desc,lb.updated_at desc,lb.id asc
-  )
-  select s.owner_id,s.username,s.league,s.score,s.reached_at from lessogro_private.league_scores_v46 s where s.period_id=p_period
-  union all
-  select p.owner_id,p.username,coalesce(p.league,'Tahta'),0::bigint,null::timestamptz from profiles p
-    where not exists(select 1 from lessogro_private.league_scores_v46 s where s.period_id=p_period and s.owner_id=p.owner_id);
-$$;
-
--- PHASE A: tek kapanmış dönemi dondurur; cüzdan/UID kilidine hiç girmez.
--- Cron her dakika çağırır; geçen bütün dönemler en eski sırayla tamamlanır.
-create or replace function public.lessogro_finalize_league_period()
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare period_row lessogro_private.league_periods_v46%rowtype;finalized_time timestamptz:=clock_timestamp();count_n integer;
-begin
-  perform lessogro_private.league_materialize_periods_v46();
-  select * into period_row from lessogro_private.league_periods_v46
-    where finalized_at is null and end_at<=finalized_time order by end_at,period_id
-    limit 1 for update skip locked;
-  if not found then return jsonb_build_object('closed',false,'reason','nothing_due');end if;
-  insert into lessogro_private.league_rankings_v46(period_id,owner_id,username,league,rank_no,score,reached_at)
-  select period_row.period_id,q.owner_id,q.username,q.league,
-    row_number() over(partition by case when period_row.kind='weekly' then q.league else '' end
-      order by q.score desc,q.reached_at asc nulls last,q.owner_id asc),q.score,q.reached_at
-  from lessogro_private.league_participants_v46(period_row.period_id) q on conflict do nothing;
-  if period_row.kind='monthly' and period_row.awards_enabled then
-    insert into lessogro_private.league_rewards_v46(period_id,owner_id,rank_no,coins,frame_id,operation_id)
-    select r.period_id,r.owner_id,r.rank_no::smallint,
-      case r.rank_no when 1 then 500 when 2 then 400 else 300 end,
-      'monthly:'||to_char(period_row.start_day,'YYYY-MM')||':rank:'||r.rank_no,
-      'league-award:'||r.period_id||':rank:'||r.rank_no||':'||r.owner_id
-    from lessogro_private.league_rankings_v46 r join auth.users u on u.id=r.owner_id
-      where r.period_id=period_row.period_id and r.rank_no<=3 on conflict do nothing;
-  end if;
-  update lessogro_private.league_periods_v46 set finalized_at=finalized_time where period_id=period_row.period_id;
-  select count(*) into count_n from lessogro_private.league_rewards_v46 where period_id=period_row.period_id;
-  return jsonb_build_object('closed',true,'periodId',period_row.period_id,'pendingAwards',count_n);
-end $$;
-
--- PHASE B: kapatılmış dönemin kuyruğunu ayrı transaction içinde işler.
--- Ledger + mevcut cüzdan + frame + awarded işareti tek atomik transaction.
-create or replace function public.lessogro_distribute_league_rewards(p_limit integer default 100)
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare award_row lessogro_private.league_rewards_v46%rowtype;account_row lessogro_private.account_state%rowtype;
-  operation_row lessogro_private.account_operations%rowtype;paid_n integer:=0;waiting_n integer:=0;earned_time timestamptz;
-begin
-  for award_row in select r.* from lessogro_private.league_rewards_v46 r
-    join lessogro_private.league_periods_v46 p on p.period_id=r.period_id
-    where r.status='pending' and p.finalized_at is not null
-    order by r.created_at,r.period_id,r.rank_no limit greatest(1,least(coalesce(p_limit,100),1000))
-    for update of r skip locked loop
-    -- Başka schedulerlar farklı UID sıralarında kilitlenmesin: UID advisory TRY lock.
-    if not pg_try_advisory_xact_lock(hashtextextended(award_row.owner_id::text,0)) then waiting_n:=waiting_n+1;continue;end if;
-    select * into account_row from lessogro_private.account_state where owner_id=award_row.owner_id for update;
-    if not found then waiting_n:=waiting_n+1;continue;end if;
-    select * into operation_row from lessogro_private.account_operations
-      where owner_id=award_row.owner_id and (operation_id=award_row.operation_id
-        or (kind='monthly_league_reward' and natural_key=award_row.period_id)) limit 1;
-    earned_time:=clock_timestamp();
-    if found then
-      if operation_row.kind<>'monthly_league_reward' or operation_row.natural_key<>award_row.period_id
-        or operation_row.payload->>'rank' is distinct from award_row.rank_no::text
-        or operation_row.outcome->>'delta' is distinct from award_row.coins::text then raise exception 'LEAGUE_REWARD_CONFLICT';end if;
-      earned_time:=operation_row.created_at;
-    else
-      if account_row.wallet_balance+award_row.coins>9007199254740991 then waiting_n:=waiting_n+1;continue;end if;
-      insert into lessogro_private.account_operations(owner_id,operation_id,kind,natural_key,payload,outcome,created_at)
-      values(award_row.owner_id,award_row.operation_id,'monthly_league_reward',award_row.period_id,
-        jsonb_build_object('periodId',award_row.period_id,'rank',award_row.rank_no,'frameId',award_row.frame_id),
-        jsonb_build_object('ok',true,'reason','earned','persistent',true,'delta',award_row.coins,
-          'result',jsonb_build_object('kind','monthly_league_reward','coins',award_row.coins,'rank',award_row.rank_no,
-            'periodId',award_row.period_id,'frameId',award_row.frame_id)),earned_time);
-      update lessogro_private.account_state set wallet_balance=wallet_balance+award_row.coins where owner_id=award_row.owner_id;
-    end if;
-    insert into lessogro_private.profile_frames_v46(owner_id,frame_id,period_id,rank_no,coins,earned_at)
-      values(award_row.owner_id,award_row.frame_id,award_row.period_id,award_row.rank_no,award_row.coins,earned_time)
-      on conflict(owner_id,frame_id) do nothing;
-    update lessogro_private.league_rewards_v46 set status='awarded',awarded_at=earned_time
-      where period_id=award_row.period_id and owner_id=award_row.owner_id;
-    perform lessogro_private.account_touch(award_row.owner_id);paid_n:=paid_n+1;
-  end loop;
-  return jsonb_build_object('awarded',paid_n,'waiting',waiting_n);
-end $$;
-
-create or replace function lessogro_private.profile_frame_json_v46(p_owner uuid,p_frame text)
+-- Sezon 1, v46 ilk ödül ayıdır. Bu satırın ayı/kurulum tarihi asla güncellenmez.
+-- Takvimde geçen ay sayısı sunucuda hesaplanır; client tarihi/saati kullanılmaz.
+create or replace function lessogro_private.league_season_json_v47(p_period text)
 returns jsonb language sql stable security definer set search_path='' as $$
-  select jsonb_build_object('id',f.frame_id,'periodId',f.period_id,'month',to_char(p.start_day,'YYYY-MM'),
-    'rank',f.rank_no,'coins',f.coins,'earnedAt',f.earned_at)
-  from lessogro_private.profile_frames_v46 f join lessogro_private.league_periods_v46 p on p.period_id=f.period_id
-  where f.owner_id=p_owner and f.frame_id=p_frame;
+  with season_data as (
+    select p.kind,p.start_day,
+      ((extract(year from p.start_day)::integer-extract(year from c.awards_from_month)::integer)*12
+        +extract(month from p.start_day)::integer-extract(month from c.awards_from_month)::integer+1) as number_n
+    from lessogro_private.league_periods_v46 p
+      join lessogro_private.league_config_v46 c on c.version='v46'
+    where p.period_id=p_period
+  )
+  select jsonb_build_object(
+    'seasonNumber',case when d.kind='monthly' and d.number_n>=1 then d.number_n else null end,
+    'seasonName',case when d.kind='weekly' then 'Haftalık lig'
+      when d.number_n>=1 then 'Sezon '||d.number_n else 'Eski dönem arşivi '||(1-d.number_n) end,
+    'legacySeason',d.kind='monthly' and d.number_n<1)
+  from season_data d;
 $$;
-create or replace function public.lessogro_profile_frames()
-returns jsonb language plpgsql stable security definer set search_path='' as $$
-declare uid uuid:=auth.uid();equipped_id text;frames_json jsonb;
-begin
-  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
-  select s.frame_id into equipped_id from lessogro_private.profile_frame_selection_v46 s where s.owner_id=uid;
-  select coalesce(jsonb_agg(lessogro_private.profile_frame_json_v46(uid,f.frame_id) order by p.start_day desc,f.rank_no),'[]'::jsonb)
-    into frames_json from lessogro_private.profile_frames_v46 f
-    join lessogro_private.league_periods_v46 p on p.period_id=f.period_id where f.owner_id=uid;
-  return jsonb_build_object('schemaVersion',46,'ownerId',uid,'frames',frames_json,'equippedFrameId',equipped_id,
-    'equippedFrame',lessogro_private.profile_frame_json_v46(uid,equipped_id));
-end $$;
-create or replace function public.lessogro_equip_profile_frame(p_frame_id text default null)
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare uid uuid:=auth.uid();begin
-  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
-  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
-  if p_frame_id is not null and not exists(select 1 from lessogro_private.profile_frames_v46
-    where owner_id=uid and frame_id=p_frame_id) then raise exception 'FRAME_NOT_OWNED' using errcode='42501';end if;
-  insert into lessogro_private.profile_frame_selection_v46(owner_id,frame_id) values(uid,p_frame_id)
-    on conflict(owner_id) do update set frame_id=excluded.frame_id,updated_at=now();
-  perform lessogro_private.account_touch(uid);return public.lessogro_profile_frames();
-end $$;
 
 create or replace function lessogro_private.league_period_json_v46(p_period text)
 returns jsonb language sql stable security definer set search_path='' as $$
@@ -6909,9 +6126,18 @@ returns jsonb language sql stable security definer set search_path='' as $$
     'status',case when p.finalized_at is null and p.end_at>now() then 'open'
       when p.finalized_at is null or exists(select 1 from lessogro_private.league_rewards_v46 r
         where r.period_id=p.period_id and r.status='pending') then 'finalizing' else 'closed' end,
-    'finalizedAt',p.finalized_at)
+    'finalizedAt',p.finalized_at)||lessogro_private.league_season_json_v47(p.period_id)
   from lessogro_private.league_periods_v46 p where p.period_id=p_period;
 $$;
+
+create or replace function lessogro_private.profile_frame_json_v46(p_owner uuid,p_frame text)
+returns jsonb language sql stable security definer set search_path='' as $$
+  select jsonb_build_object('id',f.frame_id,'periodId',f.period_id,'month',to_char(p.start_day,'YYYY-MM'),
+    'rank',f.rank_no,'coins',f.coins,'earnedAt',f.earned_at)||lessogro_private.league_season_json_v47(f.period_id)
+  from lessogro_private.profile_frames_v46 f join lessogro_private.league_periods_v46 p on p.period_id=f.period_id
+  where f.owner_id=p_owner and f.frame_id=p_frame;
+$$;
+
 create or replace function lessogro_private.league_player_json_v46(p_period text,p_owner uuid,p_username text,p_league text,
   p_rank bigint,p_score bigint,p_reached timestamptz)
 returns jsonb language plpgsql stable security definer set search_path='' as $$
@@ -6929,9 +6155,11 @@ begin
     if coins_n is not null then frame_json:=jsonb_build_object('id','monthly:'||to_char(period_row.start_day,'YYYY-MM')||':rank:'||p_rank,
       'month',to_char(period_row.start_day,'YYYY-MM'),'rank',p_rank,'periodId',period_row.period_id);end if;
   end if;
+  if frame_json is not null then frame_json:=frame_json||lessogro_private.league_season_json_v47(p_period);end if;
   return jsonb_build_object('ownerId',p_owner,'username',p_username,'league',p_league,'rank',p_rank,'score',p_score,
     'reachedAt',p_reached,'rewardCoins',coins_n,'rewardStatus',reward_status,'frame',frame_json);
 end $$;
+
 create or replace function public.lessogro_league_view(p_scope text default 'league',p_username text default '',p_period_id text default null)
 returns jsonb language plpgsql security definer set search_path='' as $$
 declare uid uuid:=auth.uid();scope_text text:=coalesce(p_scope,'league');period_key text;
@@ -6980,589 +6208,102 @@ begin
   return jsonb_build_object('schemaVersion',46,'scope',scope_text,'source','supabase','serverNow',clock_timestamp(),
     'period',lessogro_private.league_period_json_v46(period_key),'league',league_text,'players',players_n,
     'rows',rows_json,'me',me_json,'cutoffScore',cutoff_n,'pointsToTopThree',points_needed,
-    'scoreLabel',case when scope_text='global' then 'Bu ayın genel puanı' else 'Bu haftanın lig puanı' end,
+    'scoreLabel',case when scope_text='global' then (lessogro_private.league_season_json_v47(period_key)->>'seasonName')||' puanı' else 'Bu haftanın lig puanı' end,
     'tieRule','Eşit puanda bu puana önce ulaşan öndedir; zaman da eşitse hesap kimliği sırası kullanılır.',
-    'archives',archives_json);
+    'archives',archives_json)||lessogro_private.league_season_json_v47(period_key);
 end $$;
 
--- Göç tarihinden önce bitmiş dönemler arşivlenir; eski aylara retroaktif ödül yok.
--- Yukarıdaki SHARE ROW EXCLUSIVE tablo kilidi yeni profil/round'ları göç sonuna kadar bekletir.
-do $$ declare result_json jsonb;begin
-  loop result_json:=public.lessogro_finalize_league_period();exit when result_json->>'closed'='false';end loop;
-end $$;
-
--- Puan formülü / global test-best tavanı v41 kaynağından aynen korunur.
-
-create or replace function lessogro_private.test_score_response(p_uid uuid,p_client_id text,p_duplicate boolean)
-returns jsonb language plpgsql volatile security definer set search_path='' as $$
-declare receipt public.leaderboard_rounds%rowtype; r public.leaderboard%rowtype;
-  period_key text;tier_text text;period_closed boolean;position bigint; current_best integer; floor_points integer; real_best integer;
-begin
-  select * into receipt from public.leaderboard_rounds where owner_id=p_uid and client_id=p_client_id;
-  if not found then raise exception 'TEST_ID_REQUIRED'; end if;
-  select * into r from public.leaderboard where user_id=p_uid and week=receipt.week;
-  if not found then raise exception 'PROFILE_REQUIRED'; end if;
-  if receipt.test_id is not null then
-    select b.best_points,b.legacy_floor,b.best_attempt into current_best,floor_points,real_best
-      from public.lessogro_test_best b where b.owner_id=p_uid and b.test_id=receipt.test_id;
-    current_best:=greatest(coalesce(current_best,0),coalesce(receipt.best_points,receipt.attempt_points,0));
-  end if;
-  select count(*)+1 into position from (select distinct on (username) * from public.leaderboard
-    where week=receipt.week order by username,score desc nulls last,updated_at desc,id asc) lb
-    where lb.league=r.league and (coalesce(lb.score,0)>r.score or (coalesce(lb.score,0)=r.score and lb.username<r.username));
-  -- Lig ekranı ve sonuç ekranı aynı sunucu sıralama/eşitlik kuralını kullanır.
-  select e.weekly_period into period_key from lessogro_private.league_events_v46 e
-    where e.owner_id=p_uid and e.client_id=p_client_id;
-  if period_key is not null then
-    select p.finalized_at is not null into period_closed from lessogro_private.league_periods_v46 p where p.period_id=period_key;
-    tier_text:=coalesce((select s.league from lessogro_private.league_scores_v46 s where s.period_id=period_key and s.owner_id=p_uid),r.league);
-    with participants as (
-      select q.owner_id,q.league,q.score,q.reached_at from lessogro_private.league_participants_v46(period_key) q where not period_closed
-      union all select q.owner_id,q.league,q.score,q.reached_at from lessogro_private.league_rankings_v46 q
-        where q.period_id=period_key and period_closed
-    ),ranked as (
-      select q.owner_id,row_number() over(order by q.score desc,q.reached_at asc nulls last,q.owner_id asc) as position_n
-        from participants q where q.league=tier_text
-    ) select q.position_n into position from ranked q where q.owner_id=p_uid;
-    position:=coalesce(position,1);
-  end if;
-  return jsonb_build_object('username',r.username,'ownerId',p_uid,'clientId',receipt.client_id,
-    'testId',receipt.test_id,'attemptPoints',receipt.attempt_points,'previousBest',receipt.previous_best,
-    'bestPoints',current_best,'bestAttemptPoints',real_best,'legacyFloor',floor_points,
-    'points',receipt.points,'delta',receipt.points,'appliedPoints',case when p_duplicate then 0 else receipt.points end,
-    'score',r.score,'totalPoints',r.score,'league',r.league,'week',receipt.week,
-    'rank',position,'duplicate',p_duplicate,'legacy',receipt.test_id is null);
-end $$;
-
-alter function lessogro_private.test_score_response(uuid,text,boolean) owner to postgres;
-
-revoke all on function lessogro_private.test_score_response(uuid,text,boolean) from public,anon,authenticated;
-
-create or replace function lessogro_private.league_claim_profile_v46(p_username text,p_server_week date)
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare uid uuid:=auth.uid(); name text:=lower(trim(p_username)); w date:=p_server_week;
-  r public.leaderboard%rowtype; previous public.leaderboard%rowtype;
-begin
-  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501'; end if;
-  if name is null or name !~ '^[a-z0-9_]{3,20}$' then raise exception 'INVALID_USERNAME'; end if;
-  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
-  select * into previous from public.leaderboard where user_id=uid order by week desc,updated_at desc limit 1;
-  if found and previous.username<>name then raise exception 'USERNAME_LOCKED'; end if;
-  if not public.lessogro_name_available(name) then raise exception 'USERNAME_TAKEN' using errcode='23505'; end if;
-  select * into r from public.leaderboard where user_id=uid and week=w;
-  if found then
-    return jsonb_build_object('id',r.id,'user_id',r.user_id,'username',r.username,'score',r.score,'league',r.league,'week',r.week,'updated_at',r.updated_at);
-  end if;
-  insert into public.leaderboard as lb(user_id,username,score,league,week,updated_at)
-    values(uid,name,0,coalesce(previous.league,'Tahta'),w,now())
-    on conflict(user_id,week) do update set updated_at=lb.updated_at returning * into r;
-  return jsonb_build_object('id',r.id,'user_id',r.user_id,'username',r.username,'score',r.score,'league',r.league,'week',r.week,'updated_at',r.updated_at);
-end $$;
-
-create or replace function lessogro_private.league_submit_test_v46(
-  p_username text,p_test_id text,p_client_id text,p_points integer,p_week date default null,
-  p_first integer default null,p_retry integer default null,p_total integer default null,
-  p_legacy_client_ids text[] default '{}'
-)
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare
-  uid uuid:=auth.uid(); name text:=lower(trim(p_username)); w date:=public.lessogro_current_week();
-  catalog public.lessogro_test_catalog%rowtype; receipt public.leaderboard_rounds%rowtype;
-  best public.lessogro_test_best%rowtype; profile public.leaderboard%rowtype;
-  server_at timestamptz;attempt integer; prior integer; next_best integer; delta integer; floor_points integer:=0; cutoff timestamptz;
-begin
-  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501'; end if;
-  if name is null or name !~ '^[a-z0-9_]{3,20}$' or p_client_id is null
-    or length(p_client_id) not between 6 and 128 then raise exception 'INVALID_SCORE'; end if;
-  if p_test_id is null then raise exception 'TEST_ID_REQUIRED'; end if;
-  select * into catalog from public.lessogro_test_catalog where test_id=p_test_id;
-  if not found then raise exception 'INVALID_TEST_ID'; end if;
-  if p_points is null or p_points not between 0 and catalog.max_points then raise exception 'INVALID_SCORE'; end if;
-  if catalog.kind='lesson' then
-    if p_total is distinct from catalog.total or p_first is null or p_retry is null
-      or p_first<0 or p_retry<0 or p_first+p_retry>p_total then raise exception 'INVALID_ROUND'; end if;
-    attempt:=least(100,round((100.0/p_total)*(p_first+p_retry*0.48))::integer);
-    if p_points<>attempt then raise exception 'SCORE_MISMATCH'; end if;
-  else
-    if p_first is not null or p_retry is not null or p_total is not null or p_points not in (0,10) then
-      raise exception 'INVALID_ROUND';
-    end if;
-    attempt:=p_points;
-  end if;
-  if cardinality(coalesce(p_legacy_client_ids,'{}'::text[]))>256
-    or coalesce(array_ndims(p_legacy_client_ids),0)>1
-    or exists(select 1 from unnest(coalesce(p_legacy_client_ids,'{}'::text[])) as old_ids(old_id)
-      where old_id is null or length(old_id) not between 6 and 128 or old_id=p_client_id) then
-    raise exception 'INVALID_LEGACY_IDS';
-  end if;
-  -- Profil claim ve eski server RPC'leriyle aynı UID kilidi: iki cihaz yarışamaz.
-  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
-  select * into receipt from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id;
-  if found then
-    if receipt.test_id is not null then
-      if receipt.test_id<>p_test_id then raise exception 'REQUEST_CONFLICT'; end if;
-      if receipt.attempt_points is not null and (receipt.attempt_points is distinct from attempt
-        or receipt.score_mode is distinct from catalog.kind
-        or receipt."first" is distinct from p_first or receipt."retry" is distinct from p_retry
-        or receipt."total" is distinct from p_total) then raise exception 'REQUEST_CONFLICT'; end if;
-      -- Daha önce sunucuda etiketlenmiş eski tam-puan makbuzunda ayrıntılar olmayabilir.
-      if receipt.attempt_points is null and receipt.points is distinct from attempt then
-        raise exception 'REQUEST_CONFLICT';
-      end if;
-    end if;
-    -- NULL test_id eski makbuzdur: yeni testle yeniden etiketlenmez ve tekrar puan vermez.
-    return lessogro_private.test_score_response(uid,p_client_id,true);
-  end if;
-  -- p_week is an immutable legacy hint; server time chooses both periods.
-  -- UID kilidi alındıktan sonra tek sunucu anına bağlanır. Telefon saati yoktur.
-  server_at:=clock_timestamp();w:=date_trunc('week',server_at at time zone 'Europe/Istanbul')::date;
-  perform lessogro_private.league_claim_profile_v46(name,w);
-  select * into profile from public.leaderboard where user_id=uid and week=w for update;
-  if not found or profile.username<>name then raise exception 'PROFILE_REQUIRED'; end if;
-  select m.cutoff into cutoff from lessogro_private.score_migrations m where m.version='v41';
-  if cutoff is null then raise exception 'SCORE_MIGRATION_REQUIRED'; end if;
-  -- Yerel ders makbuz listesi ancak aynı UID'nin gerçekten kayıtlı eski makbuzlarıyla
-  -- muhafazakâr bir taban kurabilir. Toplam/sum veya yerel puan değeri kabul edilmez.
-  -- Bu taban yalnız gelecekteki ödülü azaltır; cevap/öğrenme ilerlemesi üretmez.
-  select coalesce(max(r.points),0) into floor_points from public.leaderboard_rounds r
-    where r.owner_id=uid and r.test_id is null and r.created_at<cutoff
-      and r.client_id=any(coalesce(p_legacy_client_ids,'{}'::text[]))
-      and r.points between 0 and catalog.max_points;
-  insert into public.lessogro_test_best(owner_id,test_id) values(uid,p_test_id)
-    on conflict(owner_id,test_id) do nothing;
-  select * into best from public.lessogro_test_best where owner_id=uid and test_id=p_test_id for update;
-  prior:=greatest(best.best_points,floor_points); next_best:=greatest(prior,attempt);
-  delta:=greatest(0,attempt-prior);
-  update public.lessogro_test_best b set best_points=next_best,
-    best_attempt=greatest(b.best_attempt,attempt),legacy_floor=greatest(b.legacy_floor,floor_points),updated_at=now()
-    where b.owner_id=uid and b.test_id=p_test_id;
-  insert into public.leaderboard_rounds(owner_id,client_id,points,week,test_id,attempt_points,
-    previous_best,best_points,"first","retry","total",score_mode,created_at)
-    values(uid,p_client_id,delta,w,p_test_id,attempt,prior,next_best,p_first,p_retry,p_total,catalog.kind,server_at);
-  if delta>0 then
-    update public.leaderboard lb set score=least(2147483647,coalesce(lb.score,0)::bigint+delta),updated_at=now()
-      where lb.user_id=uid and lb.week=w;
-  end if;
-  return lessogro_private.test_score_response(uid,p_client_id,false);
-end $$;
-
--- Hızlı Doğru/Yanlış: gösterilen aday katalog cevabıyla karşılaştırılır;
--- istemcinin correct/puan/derece beyanı otorite değildir.
-create or replace function lessogro_private.league_validate_quick_v46(p_test text,p_validation jsonb)
-returns boolean language plpgsql stable security definer set search_path='' as $$
-declare question_row lessogro_private.account_questions%rowtype;truth_value boolean;
-begin
-  if jsonb_typeof(p_validation) is distinct from 'object' or p_validation->>'kind' is distinct from 'quick'
-    or jsonb_typeof(p_validation->'candidate') is distinct from 'string'
-    or length(p_validation->>'candidate') not between 1 and 1000
-    or jsonb_typeof(p_validation->'choice') is distinct from 'boolean'
-    or p_test is distinct from 'quick:'||(p_validation->>'key') then raise exception 'UNVERIFIED_SCORE';end if;
-  select * into question_row from lessogro_private.account_questions where question_key=p_validation->>'key';
-  if not found or jsonb_array_length(question_row.accepted_answers)=0 then raise exception 'ANSWER_CATALOG_REQUIRED';end if;
-  truth_value:=lessogro_private.account_answer_accepts_v45(p_validation->>'candidate',question_row.accepted_answers,
-    question_row.answer_language,question_row.answer_policy);
-  return (p_validation->>'choice')::boolean=truth_value;
-end $$;
-
-create or replace function lessogro_private.league_validate_lesson_v46(p_test text,p_validation jsonb)
+create or replace function public.lessogro_profile_frames()
 returns jsonb language plpgsql stable security definer set search_path='' as $$
-declare lesson_row lessogro_private.account_lessons%rowtype;question_item jsonb;keys_json jsonb:='[]';
-  first_n integer:=0;retry_n integer:=0;status_text text;uid uuid:=auth.uid();
-begin
-  if jsonb_typeof(p_validation) is distinct from 'object'
-    or p_validation->>'answerPolicyVersion' is distinct from 'v45'
-    or jsonb_typeof(p_validation->'questions') is distinct from 'array'
-    or jsonb_array_length(p_validation->'questions')<>5 then raise exception 'UNVERIFIED_SCORE';end if;
-  select * into lesson_row from lessogro_private.account_lessons
-    where test_id=p_test and lesson_id=p_validation->>'lessonId';
-  if not found then raise exception 'INVALID_TEST_ID';end if;
-  -- Bulut hesabında mevcut sıralı ders kilidi aynen kullanılır.
-  if exists(select 1 from lessogro_private.account_state where owner_id=uid)
-    and not exists(select 1 from lessogro_private.account_state s where s.owner_id=uid
-      and coalesce((s.progress->'lessons'->lesson_row.lesson_id->>'completed')::boolean,false))
-    and exists(select 1 from lessogro_private.account_lessons prev
-      join lessogro_private.account_state s on s.owner_id=uid
-      where prev.course=lesson_row.course and prev.ordinal<lesson_row.ordinal
-        and not coalesce((s.progress->'lessons'->prev.lesson_id->>'completed')::boolean,false)) then raise exception 'LESSON_LOCKED';end if;
-  for question_item in select value from jsonb_array_elements(p_validation->'questions') loop
-    if jsonb_typeof(question_item) is distinct from 'object'
-      or question_item->>'key' is null
-      or not lesson_row.fact_keys @> jsonb_build_array(question_item->>'key')
-      or keys_json @> jsonb_build_array(question_item->>'key')
-      or question_item->>'kind' is null or question_item->>'kind' not in ('mc','cloze') then raise exception 'INVALID_ANSWERS';end if;
-    keys_json:=keys_json||jsonb_build_array(question_item->>'key');
-    status_text:=lessogro_private.account_answer_status_v45(question_item);
-    first_n:=first_n+case when status_text='first' then 1 else 0 end;
-    retry_n:=retry_n+case when status_text='retry' then 1 else 0 end;
-  end loop;
-  return jsonb_build_object('first',first_n,'retry',retry_n,'total',5,
-    'points',least(100,round(20*(first_n+retry_n*0.48))::integer));
-end $$;
-
--- Eski RPC yalnız var olan UID/clientId makbuzunu okur. Yeni ham puan ekleyemez.
-create or replace function public.lessogro_submit_test(
-  p_username text,p_test_id text,p_client_id text,p_points integer,p_week date default null,
-  p_first integer default null,p_retry integer default null,p_total integer default null,
-  p_legacy_client_ids text[] default '{}'
-)
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare uid uuid:=auth.uid();begin
-  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
-  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
-  if not exists(select 1 from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id) then
-    raise exception 'UNVERIFIED_SCORE';end if;
-  return lessogro_private.league_submit_test_v46(p_username,p_test_id,p_client_id,p_points,p_week,p_first,p_retry,p_total,p_legacy_client_ids);
-end $$;
-alter function public.lessogro_submit_test(text,text,text,integer,date,integer,integer,integer,text[]) owner to postgres;
-revoke all on function public.lessogro_submit_test(text,text,text,integer,date,integer,integer,integer,text[]) from public,anon,authenticated;
-grant execute on function public.lessogro_submit_test(text,text,text,integer,date,integer,integer,integer,text[]) to authenticated;
-
-create or replace function public.lessogro_submit_validated_test(
-  p_username text,p_test_id text,p_points integer,p_client_id text,
-  p_first integer default null,p_retry integer default null,p_total integer default null,
-  p_legacy_client_ids text[] default '{}',p_validation jsonb default '{}'
-)
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare uid uuid:=auth.uid();catalog_row public.lessogro_test_catalog%rowtype;validation_result jsonb;quick_correct boolean;
+declare uid uuid:=auth.uid();equipped_id text;frames_json jsonb;
 begin
   if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
-  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
-  -- Önceden kaydedilmiş değişmez eski makbuz için yeni cevap verisi zorunlu değildir.
-  if exists(select 1 from public.leaderboard_rounds where owner_id=uid and client_id=p_client_id) then
-    return lessogro_private.league_submit_test_v46(p_username,p_test_id,p_client_id,p_points,null,p_first,p_retry,p_total,p_legacy_client_ids);
-  end if;
-  select * into catalog_row from public.lessogro_test_catalog where test_id=p_test_id;
-  if not found then raise exception 'INVALID_TEST_ID';end if;
-  if jsonb_typeof(p_validation) is distinct from 'object' or octet_length(p_validation::text)>65536 then
-    raise exception 'UNVERIFIED_SCORE';end if;
-  if catalog_row.kind='lesson' then
-    validation_result:=lessogro_private.league_validate_lesson_v46(p_test_id,p_validation);
-    if p_first is distinct from (validation_result->>'first')::integer
-      or p_retry is distinct from (validation_result->>'retry')::integer
-      or p_total is distinct from 5 or p_points is distinct from (validation_result->>'points')::integer then
-      raise exception 'ANSWER_COUNT_MISMATCH';end if;
-  else
-    quick_correct:=lessogro_private.league_validate_quick_v46(p_test_id,p_validation);
-    if p_points is distinct from case when quick_correct then 10 else 0 end then raise exception 'SCORE_MISMATCH';end if;
-  end if;
-  return lessogro_private.league_submit_test_v46(p_username,p_test_id,p_client_id,p_points,null,p_first,p_retry,p_total,p_legacy_client_ids);
+  select s.frame_id into equipped_id from lessogro_private.profile_frame_selection_v46 s where s.owner_id=uid;
+  select coalesce(jsonb_agg(lessogro_private.profile_frame_json_v46(uid,f.frame_id) order by p.start_day desc,f.rank_no),'[]'::jsonb)
+    into frames_json from lessogro_private.profile_frames_v46 f
+    join lessogro_private.league_periods_v46 p on p.period_id=f.period_id where f.owner_id=uid;
+  -- Her envanter/equipped öğesi profile_frame_json_v46 ile sunucu sezonunu taşır.
+  return jsonb_build_object('schemaVersion',46,'ownerId',uid,'frames',frames_json,'equippedFrameId',equipped_id,
+    'equippedFrame',lessogro_private.profile_frame_json_v46(uid,equipped_id));
 end $$;
-alter function public.lessogro_submit_validated_test(text,text,integer,text,integer,integer,integer,text[],jsonb) owner to postgres;
-revoke all on function public.lessogro_submit_validated_test(text,text,integer,text,integer,integer,integer,text[],jsonb) from public,anon,authenticated;
-grant execute on function public.lessogro_submit_validated_test(text,text,integer,text,integer,integer,integer,text[],jsonb) to authenticated;
 
-
-create or replace function public.lessogro_account_operation(p_kind text,p_operation_id text,p_payload jsonb default '{}')
-returns jsonb language plpgsql security definer set search_path='' as $$
-declare uid uuid:=auth.uid();s lessogro_private.account_state%rowtype;op lessogro_private.account_operations%rowtype;
-  operation_key text;round_id text;qkey text;ad_id text;start_op lessogro_private.account_operations%rowtype;
-  outcome jsonb;result jsonb;payload jsonb:=coalesce(p_payload,'{}');delta bigint:=0;ok boolean:=true;reason text:='ok';
-  today date;coins integer:=0;requested integer:=0;remaining integer;receipt public.leaderboard_rounds%rowtype;
-  l lessogro_private.account_lessons%rowtype;score jsonb;cutoff timestamptz;first_n integer;retry_n integer;points_n integer;
-  quick_key text;correct boolean;seen integer;event_at timestamptz;millis bigint;event_day date;
-  arr jsonb;positions jsonb;v jsonb;item jsonb;details jsonb;legacy_ids text[]:='{}';
+create or replace function lessogro_private.account_snapshot(p_uid uuid)
+returns jsonb language plpgsql stable security definer set search_path='' as $$
+declare s lessogro_private.account_state%rowtype;ink jsonb;daily jsonb;history_page jsonb;consumed jsonb;purchases jsonb;rewarded jsonb;
 begin
-  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
-  if p_operation_id is null or length(p_operation_id) not between 6 and 256
-    or jsonb_typeof(payload)<>'object' or octet_length(payload::text)>65536 then raise exception 'INVALID_OPERATION';end if;
-  if p_kind is null or p_kind not in ('login','hint','ad_start','ad_claim','ink_consume','ink_purchase','test_complete','quick_history','activity') then
-    raise exception 'INVALID_OPERATION_KIND';end if;
-  -- Aylık ödül ledger kimliği yalnız sunucu scheduler'ına ayrılmıştır.
-  if p_operation_id like 'league-award:%' then raise exception 'INVALID_OPERATION';end if;
-  -- Mevcut v41 skor/profil RPC ile aynı kilit sırası: UID advisory -> hesap satırı -> skor satırı.
-  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
-  select * into s from lessogro_private.account_state where owner_id=uid for update;
+  select * into s from lessogro_private.account_state where owner_id=p_uid;
   if not found then raise exception 'ACCOUNT_REQUIRED';end if;
-  perform lessogro_private.account_refresh(uid);perform lessogro_private.account_backfill(uid);
-  select * into s from lessogro_private.account_state where owner_id=uid for update;
-  today:=(now() at time zone s.timezone)::date;
-
-  if p_kind in ('hint','ink_consume') then
-    round_id:=payload->>'roundId';qkey:=payload->>'questionKey';
-    if round_id is null or length(round_id) not between 6 and 128 or not exists(select 1 from lessogro_private.account_questions where question_key=qkey) then
-      raise exception 'INVALID_QUESTION_OPERATION';end if;
-    operation_key:=jsonb_build_array(round_id,qkey)::text;
-  elsif p_kind='ink_purchase' then
-    operation_key:=coalesce(payload->>'transactionId',p_operation_id);
-    if length(operation_key) not between 1 and 256 then raise exception 'INVALID_OPERATION';end if;
-  elsif p_kind in ('ad_start','ad_claim') then
-    ad_id:=coalesce(payload->>'adId',p_operation_id);
-    if length(ad_id) not between 6 and 256 then raise exception 'INVALID_AD';end if;operation_key:=ad_id;
-  elsif p_kind='test_complete' then
-    operation_key:=payload->>'clientId';if operation_key is null or length(operation_key) not between 6 and 128 then raise exception 'INVALID_ROUND';end if;
-  elsif p_kind='quick_history' then
-    operation_key:=coalesce(payload->>'clientId',p_operation_id);if length(operation_key) not between 6 and 128 then raise exception 'INVALID_QUICK';end if;
-  elsif p_kind='login' then
-    event_day:=coalesce(lessogro_private.account_date(payload->>'day'),today);
-    if event_day>today then raise exception 'INVALID_OPERATION';end if;
-    operation_key:=event_day::text;
-  else
-    qkey:=payload->>'key';
-    select question_key into qkey from lessogro_private.account_questions where question_key=qkey or note_id::text=qkey limit 1;
-    if not found then raise exception 'INVALID_ACTIVITY';end if;
-    millis:=lessogro_private.account_int(payload->'at',1,round(extract(epoch from now())*1000)::bigint+300000);
-    event_at:=case when millis is null then now() else to_timestamp(millis/1000.0) end;
-    if event_at<now()-interval '7 days' then raise exception 'EXPIRED_ACTIVITY';end if;
-    event_day:=(least(event_at,now()) at time zone s.timezone)::date;
-    operation_key:=jsonb_build_array(event_day,qkey)::text;
-  end if;
-  select * into op from lessogro_private.account_operations
-    where owner_id=uid and (operation_id=p_operation_id or (kind=p_kind and natural_key=operation_key)) order by operation_id=p_operation_id desc limit 1;
-  if found then
-    if op.kind<>p_kind or op.natural_key is distinct from operation_key or (p_kind<>'activity' and op.payload is not null and op.payload<>payload) then
-      raise exception 'REQUEST_CONFLICT';end if;
-    outcome:=op.outcome;result:=coalesce(outcome->'result','{}');
-    if coalesce((outcome->>'ok')::boolean,false) then
-      result:=result||jsonb_build_object('reason',case when p_kind='test_complete' or p_kind='login' then 'claimed' else 'duplicate' end);
-      if p_kind in ('test_complete','ad_claim','login') then result:=result||jsonb_build_object('coins',0);end if;
-    end if;
-    return outcome||jsonb_build_object('delta',0,'balance',s.wallet_balance,'persistent',true,'duplicate',true,
-      'result',result,'snapshot',lessogro_private.account_snapshot(uid));
-  end if;
-
-  if p_kind='login' then
-    if event_day<today or s.last_login_day>=today then coins:=0;reason:='claimed';else
-      delta:=3;coins:=3;update lessogro_private.account_state set last_login_day=today where owner_id=uid;
-    end if;
-    result:=jsonb_build_object('kind','login','coins',coins,'reason',reason);
-  elsif p_kind='ink_consume' then
-    if s.ink_level=0 then reason:='empty';ok:=false;else
-      update lessogro_private.account_state set ink_level=ink_level-1,
-        ink_next_at=case when ink_level=5 then now()+interval '30 minutes' else ink_next_at end where owner_id=uid;
-      reason:='consumed';
-    end if;
-    result:=jsonb_build_object('kind','ink','action','consume','reason',reason,'consumed',ok,'receipt',operation_key);
-  elsif p_kind='ink_purchase' then
-    if s.ink_level=5 then reason:='full';ok:=false;
-    elsif s.wallet_balance<30 then reason:='insufficient';ok:=false;
-    else
-      delta:=-30;reason:='purchased';
-      update lessogro_private.account_state set ink_level=ink_level+1,
-        ink_next_at=case when ink_level+1=5 then null else ink_next_at end where owner_id=uid;
-    end if;
-    result:=jsonb_build_object('kind','ink','action','purchase','reason',reason,'purchased',ok,'transactionId',operation_key,
-      'cost',case when ok then 30 else 0 end,'added',case when ok then 1 else 0 end);
-  elsif p_kind='hint' then
-    if payload->>'kind' is null or payload->>'kind' not in ('mc','cloze') or jsonb_typeof(payload->'positions') is distinct from 'array'
-      or jsonb_array_length(payload->'positions') not between 1 and 2 then raise exception 'INVALID_HINT';end if;
-    positions:='[]';
-    for v in select value from jsonb_array_elements(payload->'positions') loop
-      if lessogro_private.account_int(v,0,63) is null or positions @> jsonb_build_array(v) then raise exception 'INVALID_HINT';end if;
-      positions:=positions||jsonb_build_array(v);
-    end loop;
-    if payload->>'kind'='mc' and (jsonb_array_length(positions)<>2 or exists(select 1 from jsonb_array_elements(positions) x where x::text::integer>3)) then
-      raise exception 'INVALID_HINT';end if;
-    if s.wallet_balance<10 then reason:='insufficient';ok:=false;else delta:=-10;reason:='used';end if;
-    result:=jsonb_build_object('kind','hint','reason',reason,'positions',positions,'cost',case when ok then 10 else 0 end);
-  elsif p_kind='ad_start' then
-    reason:='started';result:=jsonb_build_object('kind','ad','reason',reason,'adId',ad_id,
-      'startedAt',round(extract(epoch from now())*1000)::bigint,'claimAfterMs',2500);
-  elsif p_kind='ad_claim' then
-    select * into start_op from lessogro_private.account_operations where owner_id=uid and kind='ad_start' and natural_key=ad_id;
-    if not found then raise exception 'AD_NOT_STARTED';end if;
-    if now()<start_op.created_at+interval '2.5 seconds' then
-      return jsonb_build_object('ok',false,'reason','waiting','balance',s.wallet_balance,'persistent',true,'delta',0,
-        'result',jsonb_build_object('kind','ad','reason','waiting','retryAfterMs',ceil(extract(epoch from(start_op.created_at+interval '2.5 seconds'-now()))*1000)::integer),
-        'snapshot',lessogro_private.account_snapshot(uid));
-    end if;
-    delta:=10;coins:=10;reason:='earned';result:=jsonb_build_object('kind','ad','reason',reason,'coins',10,'adId',ad_id);
-  elsif p_kind='test_complete' then
-    select * into l from lessogro_private.account_lessons where test_id=payload->>'testId' and lesson_id=payload->>'lessonId';
-    if not found then raise exception 'INVALID_TEST_ID';end if;
-    first_n:=lessogro_private.account_int(payload->'first',0,5)::integer;
-    retry_n:=lessogro_private.account_int(payload->'retry',0,5)::integer;
-    points_n:=lessogro_private.account_int(payload->'points',0,100)::integer;
-    if first_n is null or retry_n is null or first_n+retry_n>5 or payload->>'total' is distinct from '5'
-      or points_n is distinct from least(100,round(20*(first_n+retry_n*0.48))::integer) then raise exception 'INVALID_ROUND';end if;
-    if not coalesce((s.progress->'lessons'->l.lesson_id->>'completed')::boolean,false)
-      and exists(select 1 from lessogro_private.account_lessons prev where prev.course=l.course and prev.ordinal<l.ordinal
-        and not coalesce((s.progress->'lessons'->prev.lesson_id->>'completed')::boolean,false)) then raise exception 'LESSON_LOCKED';end if;
-    -- V46: yeni puanlar cevapları doğrulanmış v45 turlarından gelebilir.
-    -- Eski mevcut makbuzlar/işlem sonuçları yeniden puanlandırılmadan okunur.
-    if payload->>'answerPolicyVersion' is distinct from 'v45'
-      and not exists(select 1 from public.leaderboard_rounds where owner_id=uid and client_id=operation_key) then
-      raise exception 'UNVERIFIED_SCORE';end if;
-    if payload ? 'answerPolicyVersion' and coalesce(payload->>'answerPolicyVersion','') not in ('v44','v45') then
-      raise exception 'UNSUPPORTED_ANSWER_POLICY';end if;
-    if payload->>'answerPolicyVersion'='v45' then
-      if jsonb_typeof(payload->'questions') is distinct from 'array'
-        or jsonb_array_length(payload->'questions')<>5 then raise exception 'INVALID_ANSWERS';end if;
-      positions:='[]';seen:=0;remaining:=0;
-      for item in select value from jsonb_array_elements(payload->'questions') loop
-        qkey:=item->>'key';
-        if jsonb_typeof(item) is distinct from 'object' or qkey is null
-          or not l.fact_keys @> jsonb_build_array(qkey) or positions @> jsonb_build_array(qkey)
-          or item->>'kind' is null or item->>'kind' not in ('mc','cloze') then raise exception 'INVALID_ANSWERS';end if;
-        positions:=positions||jsonb_build_array(qkey);
-        perform lessogro_private.account_answer_status_v45(item);
-        seen:=seen+case when item->>'status'='first' then 1 else 0 end;
-        remaining:=remaining+case when item->>'status'='retry' then 1 else 0 end;
-      end loop;
-      if seen<>first_n or remaining<>retry_n then raise exception 'ANSWER_COUNT_MISMATCH';end if;
-    end if;
-    if payload ? 'legacyClientIds' then
-      if jsonb_typeof(payload->'legacyClientIds')<>'array' or jsonb_array_length(payload->'legacyClientIds')>256 then raise exception 'INVALID_LEGACY_IDS';end if;
-      for v in select value from jsonb_array_elements(payload->'legacyClientIds') loop
-        if jsonb_typeof(v)<>'string' or length(v#>>'{}') not between 6 and 128 then raise exception 'INVALID_LEGACY_IDS';end if;
-        legacy_ids:=array_append(legacy_ids,v#>>'{}');
-      end loop;
-    end if;
-    -- Aynı clientId/backend kuyruğu v41 makbuzunu tekrar kullanır; 100 puan tavanı değişmez.
-    begin
-      score:=lessogro_private.league_submit_test_v46(payload->>'username',l.test_id,operation_key,points_n,
-        lessogro_private.account_date(payload->>'week'),first_n,retry_n,5,legacy_ids);
-    exception when others then
-      if sqlerrm<>'EXPIRED_SCORE' then raise;end if;
-      score:=jsonb_build_object('saved',false,'code','EXPIRED_SCORE','delta',0,'testId',l.test_id,'clientId',operation_key);
-    end;
-    select * into receipt from public.leaderboard_rounds where owner_id=uid and client_id=operation_key;
-    if not found and score->>'code'='EXPIRED_SCORE' then
-      receipt.test_id:=l.test_id;receipt.attempt_points:=points_n;receipt."first":=first_n;receipt."retry":=retry_n;receipt."total":=5;receipt.points:=0;
-      millis:=lessogro_private.account_int(payload->'completedAt',1,round(extract(epoch from now())*1000)::bigint+300000);
-      receipt.created_at:=case when millis is null then now() else least(to_timestamp(millis/1000.0),now()) end;
-    end if;
-    if receipt.test_id is distinct from l.test_id or receipt.attempt_points is distinct from points_n
-      or receipt."first" is distinct from first_n or receipt."retry" is distinct from retry_n or receipt."total" is distinct from 5 then
-      raise exception 'UNVERIFIED_TEST_RECEIPT';end if;
-    details:=jsonb_build_object('course',l.course,'unitId',l.unit_id,'title',l.title,'score',score);
-    if payload ? 'answerPolicyVersion' then
-      details:=details||jsonb_build_object('answerPolicyVersion',payload->>'answerPolicyVersion');end if;
-    if payload ? 'questions' then
-      if jsonb_typeof(payload->'questions')<>'array' or jsonb_array_length(payload->'questions')<>5 then raise exception 'INVALID_ANSWERS';end if;
-      arr:='[]';positions:='[]';seen:=0;remaining:=0;
-      for item in select value from jsonb_array_elements(payload->'questions') loop
-        qkey:=item->>'key';
-        if qkey is null or not l.fact_keys @> jsonb_build_array(qkey) or positions @> jsonb_build_array(qkey)
-          or item->>'kind' is null or item->>'status' is null or item->>'kind' not in ('mc','cloze') or item->>'status' not in ('first','retry','wrong') then raise exception 'INVALID_ANSWERS';end if;
-        positions:=positions||jsonb_build_array(qkey);
-        seen:=seen+case when item->>'status'='first' then 1 else 0 end;
-        remaining:=remaining+case when item->>'status'='retry' then 1 else 0 end;
-        if jsonb_typeof(item->'attempts')='array' and jsonb_array_length(item->'attempts')<=2 then
-          for v in select value from jsonb_array_elements(item->'attempts') loop
-            if length(coalesce(v->>'answer',''))>1000 then raise exception 'INVALID_ANSWERS';end if;
-          end loop;
-        elsif item ? 'attempts' then raise exception 'INVALID_ANSWERS';end if;
-        arr:=arr||jsonb_build_array(jsonb_build_object('key',qkey,'kind',item->>'kind','status',item->>'status','attempts',coalesce(item->'attempts','[]')));
-      end loop;
-      if seen<>first_n or remaining<>retry_n then raise exception 'ANSWER_COUNT_MISMATCH';end if;
-      details:=details||jsonb_build_object('questions',arr);
-    end if;
-    insert into lessogro_private.account_history(owner_id,client_id,kind,test_id,lesson_id,attempt_points,delta,first_correct,retry_correct,total,at,details,source)
-    values(uid,operation_key,'lesson',l.test_id,l.lesson_id,points_n,receipt.points,first_n,retry_n,5,receipt.created_at,details,'v44')
-    on conflict(owner_id,client_id) do update set details=excluded.details,
-      source=case when lessogro_private.account_history.source='legacy' then 'legacy' else 'v44' end;
-    perform lessogro_private.account_apply_test(uid,operation_key);
-    select m.cutoff into cutoff from lessogro_private.account_migrations m where version='v44';
-    if score->>'code'='EXPIRED_SCORE' then reason:='date';coins:=0;
-    elsif exists(select 1 from lessogro_private.account_test_rewards where owner_id=uid and client_id=operation_key) or receipt.created_at<cutoff then
-      reason:='claimed';coins:=0;
-    elsif (receipt.created_at at time zone s.timezone)<today::timestamp then reason:='date';coins:=0;
-    else
-      requested:=case when points_n>=80 then 2 when points_n>=50 then 1 else 0 end;
-      remaining:=10-s.daily_test_coins;coins:=least(requested,remaining);
-      reason:=case when remaining<=0 then 'cap' when requested=0 then 'score' else 'earned' end;
-    end if;
-    insert into lessogro_private.account_test_rewards(owner_id,client_id,coins,day,source)
-      values(uid,operation_key,coins,today,case when receipt.created_at<cutoff then 'legacy' else 'v44' end) on conflict do nothing;
-    if coins>0 then delta:=coins;update lessogro_private.account_state set daily_test_coins=daily_test_coins+coins where owner_id=uid;end if;
-    result:=jsonb_build_object('kind','test','reason',reason,'coins',coins,'dailyEarned',s.daily_test_coins+coins,
-      'capped',s.daily_test_coins+coins=10,'score',score,'testId',l.test_id,'clientId',operation_key);
-  elsif p_kind='quick_history' then
-    quick_key:=coalesce(payload->>'key',payload->>'questionKey');
-    if quick_key is null and payload->>'testId' like 'quick:%' then quick_key:=substring(payload->>'testId' from 7);end if;
-    if not exists(select 1 from lessogro_private.account_questions where question_key=quick_key)
-      or jsonb_typeof(payload->'correct') is distinct from 'boolean' then raise exception 'INVALID_QUICK';end if;
-    correct:=(payload->>'correct')::boolean;
-    if payload ? 'validation' then
-      correct:=lessogro_private.league_validate_quick_v46('quick:'||quick_key,payload->'validation');
-      if correct is distinct from (payload->>'correct')::boolean then raise exception 'ANSWER_POLICY_MISMATCH';end if;
-    end if;
-    -- Hızlı testte eski +10 / best farkı backend score kuyruğunda kalır; burada ikinci puan yok.
-    insert into lessogro_private.account_applied_quick(owner_id,client_id) values(uid,operation_key) on conflict do nothing;
-    if found then
-      update lessogro_private.account_state set quiz_correct=quiz_correct+case when correct then 1 else 0 end,
-        quiz_wrong=quiz_wrong+case when correct then 0 else 1 end where owner_id=uid;
-    end if;
-    insert into lessogro_private.account_history(owner_id,client_id,kind,test_id,attempt_points,total,at,details,source)
-    values(uid,operation_key,'quick','quick:'||quick_key,case when correct then 10 else 0 end,1,now(),
-      jsonb_build_object('key',quick_key,'correct',correct,'answer',left(coalesce(payload->>'answer',''),1000)),'v44')
-      on conflict(owner_id,client_id) do update set details=lessogro_private.account_history.details||excluded.details;
-    result:=jsonb_build_object('kind','quick','reason','recorded','correct',correct);
-  else
-    insert into lessogro_private.account_views(owner_id,day,question_key,observed_at) values(uid,event_day,qkey,least(event_at,now())) on conflict do nothing;
-    select count(*) into seen from lessogro_private.account_views where owner_id=uid and day=event_day;
-    insert into lessogro_private.account_activity_days(owner_id,day,qualified) values(uid,event_day,seen>=5)
-      on conflict(owner_id,day) do update set qualified=lessogro_private.account_activity_days.qualified or excluded.qualified;
-    result:=jsonb_build_object('kind','activity','reason','recorded','day',event_day,'viewed',seen,'qualified',seen>=5);
-  end if;
-  -- Başarısız bakiye/kapasite denemesi ücret kesmez ve doğal soru kimliğini tüketmez.
-  -- Kullanıcı aynı ipucunu veya bekleyen mürekkep kaydını bakiye/yenilenme sonrası deneyebilir.
-  if not ok then
-    return jsonb_build_object('ok',false,'reason',reason,'persistent',true,'delta',0,'balance',s.wallet_balance,
-      'result',result,'snapshot',lessogro_private.account_snapshot(uid));
-  end if;
-  if s.wallet_balance+delta not between 0 and 9007199254740991 then raise exception 'BALANCE_LIMIT';end if;
-  update lessogro_private.account_state set wallet_balance=wallet_balance+delta where owner_id=uid;
-  outcome:=jsonb_build_object('ok',ok,'reason',reason,'persistent',true,'delta',delta,'result',result);
-  insert into lessogro_private.account_operations(owner_id,operation_id,kind,natural_key,payload,outcome)
-    values(uid,p_operation_id,p_kind,operation_key,payload,outcome);
-  perform lessogro_private.account_touch(uid);
-  select wallet_balance into s.wallet_balance from lessogro_private.account_state where owner_id=uid;
-  return outcome||jsonb_build_object('balance',s.wallet_balance,'snapshot',lessogro_private.account_snapshot(uid));
+  select coalesce(jsonb_agg(natural_key),'[]') into consumed from (select natural_key from lessogro_private.account_operations
+    where owner_id=p_uid and kind='ink_consume' order by created_at desc limit 512) q;
+  select coalesce(jsonb_agg(natural_key),'[]') into purchases from (select natural_key from lessogro_private.account_operations
+    where owner_id=p_uid and kind='ink_purchase' order by created_at desc limit 512) q;
+  select coalesce(jsonb_agg(client_id),'[]') into rewarded from (select client_id from lessogro_private.account_test_rewards
+    where owner_id=p_uid order by day desc,client_id limit 64) q;
+  ink:=jsonb_build_object('version',1,'level',s.ink_level,
+    'nextAt',case when s.ink_next_at is null then 0 else round(extract(epoch from s.ink_next_at)*1000)::bigint end,
+    'lastObservedAt',round(extract(epoch from now())*1000)::bigint,'consumed',consumed,'purchases',purchases);
+  daily:=jsonb_build_object('economyVersion',1,'walletBalance',s.wallet_balance,'rewardDay',s.reward_day,
+    'dailyTestCoinsEarned',s.daily_test_coins,'lastLoginDate',coalesce(s.last_login_day::text,''),
+    'rewardedTestRounds',rewarded,'ink',ink);
+  history_page:=lessogro_private.account_history_page(p_uid,null,100);
+  return jsonb_build_object('ownerId',p_uid,'revision',s.revision,'serverTime',round(extract(epoch from now())*1000)::bigint,
+    'timezone',s.timezone,'walletBalance',s.wallet_balance,'ink',ink,'daily',daily,'progress',s.progress,
+    'streak',lessogro_private.account_streak(p_uid),'quiz',jsonb_build_object('correct',s.quiz_correct,'wrong',s.quiz_wrong,'answered',s.quiz_answered),
+    'history',history_page->'history','historyCursor',history_page->'cursor','historyHasMore',history_page->'hasMore',
+    'imported',s.imported_at is not null,
+    'preferences',jsonb_build_object('guide',jsonb_build_object('version',1,'completedAt',s.guide_completed_at)));
 end $$;
 
-alter function public.lessogro_account_operation(text,text,jsonb) owner to postgres;
+-- Önceki v47 argümansız RPC, JWT bağlam değişimi koruması için kaldırılır.
+-- CASCADE kullanılmaz; hesap verisi veya tamamlanma zamanı silinmez.
+drop function if exists public.lessogro_complete_guide();
 
-revoke all on function public.lessogro_account_operation(text,text,jsonb) from public,anon,authenticated;
-
-grant execute on function public.lessogro_account_operation(text,text,jsonb) to authenticated;
-
--- Tüm yeni yardımcılar kapalı; scheduler işlemlerine istemci EXECUTE izni verilmez.
-do $$ declare helper record;begin
-  for helper in select p.oid::regprocedure signature from pg_proc p join pg_namespace n on n.oid=p.pronamespace
-    where n.nspname='lessogro_private' and (p.proname like 'league_%_v46' or p.proname like 'profile_%_v46') loop
-    execute format('alter function %s owner to postgres',helper.signature);
-    execute format('revoke all on function %s from public,anon,authenticated',helper.signature);
-  end loop;
+-- Aynı hesap ve bütün cihazlarda ilk tamamlanma anı kalır; sıfırlama API'si yoktur.
+-- Beklenen owner yetki vermez; gerçek JWT kimliğiyle eşleşen çağrı bağlamıdır.
+create or replace function public.lessogro_complete_guide(p_expected_owner uuid)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare uid uuid:=auth.uid();completion_time timestamptz;
+begin
+  if uid is null then raise exception 'AUTH_REQUIRED' using errcode='42501';end if;
+  if p_expected_owner is null or p_expected_owner<>uid then
+    raise exception 'AUTH_CONTEXT_CHANGED' using errcode='42501';
+  end if;
+  perform pg_advisory_xact_lock(hashtextextended(uid::text,0));
+  select s.guide_completed_at into completion_time from lessogro_private.account_state s
+    where s.owner_id=uid for update;
+  if not found then raise exception 'ACCOUNT_REQUIRED';end if;
+  if completion_time is null then
+    completion_time:=clock_timestamp();
+    update lessogro_private.account_state set guide_completed_at=completion_time where owner_id=uid;
+    perform lessogro_private.account_touch(uid);
+  end if;
+  return jsonb_build_object('schemaVersion',47,'ownerId',uid,'completedAt',completion_time,
+    'preferences',jsonb_build_object('guide',jsonb_build_object('version',1,'completedAt',completion_time)),
+    'snapshot',lessogro_private.account_snapshot(uid));
 end $$;
-alter function public.lessogro_finalize_league_period() owner to postgres;
-alter function public.lessogro_distribute_league_rewards(integer) owner to postgres;
-revoke all on function public.lessogro_finalize_league_period(),public.lessogro_distribute_league_rewards(integer)
-  from public,anon,authenticated;
-grant execute on function public.lessogro_finalize_league_period(),public.lessogro_distribute_league_rewards(integer) to service_role;
-alter function public.lessogro_profile_frames() owner to postgres;
-alter function public.lessogro_equip_profile_frame(text) owner to postgres;
-revoke all on function public.lessogro_profile_frames(),public.lessogro_equip_profile_frame(text) from public,anon,authenticated;
-grant execute on function public.lessogro_profile_frames(),public.lessogro_equip_profile_frame(text) to authenticated;
+
+alter function lessogro_private.league_season_json_v47(text) owner to postgres;
+revoke all on function lessogro_private.league_season_json_v47(text) from public,anon,authenticated;
+alter function lessogro_private.league_period_json_v46(text) owner to postgres;
+alter function lessogro_private.profile_frame_json_v46(uuid,text) owner to postgres;
+alter function lessogro_private.league_player_json_v46(text,uuid,text,text,bigint,bigint,timestamptz) owner to postgres;
+alter function lessogro_private.account_snapshot(uuid) owner to postgres;
+revoke all on function lessogro_private.league_period_json_v46(text),
+  lessogro_private.profile_frame_json_v46(uuid,text),
+  lessogro_private.league_player_json_v46(text,uuid,text,text,bigint,bigint,timestamptz),
+  lessogro_private.account_snapshot(uuid) from public,anon,authenticated;
 alter function public.lessogro_league_view(text,text,text) owner to postgres;
 revoke all on function public.lessogro_league_view(text,text,text) from public,anon,authenticated;
 grant execute on function public.lessogro_league_view(text,text,text) to anon,authenticated;
+alter function public.lessogro_profile_frames() owner to postgres;
+revoke all on function public.lessogro_profile_frames() from public,anon,authenticated;
+grant execute on function public.lessogro_profile_frames() to authenticated;
+alter function public.lessogro_complete_guide(uuid) owner to postgres;
+revoke all on function public.lessogro_complete_guide(uuid) from public,anon,authenticated;
+grant execute on function public.lessogro_complete_guide(uuid) to authenticated;
+-- Eski equip RPC mevcut owner kontrolüyle yeni profile_frames JSON'unu döndürür.
+-- account_state ve diğer private tablolar zaten RLS + kapalı DML izinleriyle korunur.
 revoke all on schema lessogro_private from public,anon,authenticated;
 notify pgrst,'reload schema';
 commit;
-```
-
-## LIG-CRON-KURULUM.sql
-
-```sql
--- LIG-DONEM-ODUL-GOCU.sql tamamlandıktan sonra Supabase SQL Editor'da çalıştırın.
--- Dashboard > Integrations > Cron etkin olmalı. pg_cron burada yoksa sorgu açıklayıcı hata verir.
--- Bu iki ayrı job AYRI transaction'lardır: dönem dondurma, sonra cüzdan/çerçeve ödülü.
--- İki işlemi tek transaction'a birleştirmeyin; kilit sırası bu ayrımı kullanır.
-begin;
-do $$ begin
-  if to_regprocedure('cron.schedule(text,text,text)') is null then
-    raise exception 'SUPABASE_CRON_REQUIRED: Dashboard > Integrations > Cron etkinleştirip bu dosyayı yeniden çalıştırın.';
-  end if;
-  if to_regprocedure('public.lessogro_finalize_league_period()') is null
-    or to_regprocedure('public.lessogro_distribute_league_rewards(integer)') is null then
-    raise exception 'V46_LEAGUE_MIGRATION_REQUIRED';
-  end if;
-end $$;
--- İsimli schedule aynı adı günceller; tekrar çalıştırma yeni kopya job üretmez.
-select cron.schedule('lessogro-v46-period-close','* * * * *','select public.lessogro_finalize_league_period();');
-select cron.schedule('lessogro-v46-month-rewards','* * * * *','select public.lessogro_distribute_league_rewards(100);');
-commit;
--- Dashboard > Cron > Jobs / Job runs üzerinden son çalışma ve hata durumunu izleyin.
--- Cron kapalıysa veya hata alırsa kapatma/ödül kuyruğu kaybolmaz; tekrar çalışınca tamamlanır.
 ```

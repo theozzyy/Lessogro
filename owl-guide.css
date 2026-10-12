@@ -1,0 +1,58 @@
+/* v47 · Sadece rehber açıkken ayrılan kısa satır; sayfalar ve alt gezinme örtülmez. */
+.app-container.owl-guide-active { grid-template-rows: minmax(0, 1fr) auto auto; }
+.app-container.owl-guide-active > .bottom-nav { grid-row: 3; }
+.app-container > .owl-guide {
+    grid-column: 1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+    align-items: end;
+    gap: 8px;
+    min-width: 0;
+    max-height: min(250px, max(160px, 40dvh));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 9px 10px 10px;
+    background: var(--ui-canvas, #090b0c);
+    border-top: 1px solid var(--ui-edge, #2b3036);
+    z-index: 510;
+}
+.app-container > .owl-guide[hidden] { display: none; }
+.owl-guide-mascot { width: 58px; align-self: end; padding-bottom: 7px; pointer-events: none; }
+.owl-guide-mascot img { display: block; width: 58px; height: 70px; object-fit: contain; }
+.owl-guide-balloon {
+    position: relative;
+    min-width: 0;
+    border: 1px solid var(--app-accent-border, #8a642c);
+    border-radius: 17px 17px 17px 5px;
+    padding: 10px 11px;
+    background: var(--ui-surface, #171a1e);
+    color: var(--app-text, #fafafa);
+}
+.owl-guide-heading { display: flex; align-items: center; gap: 6px; min-width: 0; margin-bottom: 4px; }
+.owl-guide-heading h2 { flex: 1; min-width: 0; margin: 0; color: var(--app-text, #fafafa); font-size: 14px; font-weight: 750; line-height: 1.45; overflow-wrap: normal; word-break: normal; }
+.owl-guide-counter { color: var(--app-accent-text, #fbbf24); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.owl-guide-counter[hidden] { display: none; }
+.owl-guide-close { flex: 0 0 44px; width: 44px; height: 44px; margin: -6px -5px -4px 0; border: 0; border-radius: 50%; background: transparent; color: var(--text-muted, #a1a1aa); font-size: 24px; line-height: 1; cursor: pointer; touch-action: manipulation; }
+#owl-guide-text { margin: 0 0 9px; color: var(--app-secondary, #d4d4d8); font-size: 13px; line-height: 1.5; overflow-wrap: normal; word-break: normal; }
+.owl-guide-actions { display: flex; justify-content: flex-end; align-items: stretch; gap: 8px; flex-wrap: wrap; }
+.owl-guide-actions button { min-height: 44px; padding: 9px 12px; border-radius: 11px; font: inherit; font-size: 13px; font-weight: 700; line-height: 1.25; cursor: pointer; touch-action: manipulation; }
+.owl-guide-secondary { border: 1px solid var(--app-border-strong, #3f3f46); background: transparent; color: var(--app-secondary, #d4d4d8); }
+.owl-guide-primary { border: 1px solid var(--app-accent-border, #8a642c); background: var(--app-accent-bg, #271d0e); color: var(--app-accent-text, #fbbf24); }
+.owl-guide-actions button:disabled { opacity: .45; cursor: default; }
+.owl-guide button:focus-visible { outline: 2px solid var(--app-focus, #fbbf24); outline-offset: 2px; }
+.owl-guide-target { outline: 2px solid var(--app-focus, #fbbf24); outline-offset: -2px; }
+.owl-guide-enter .owl-guide-balloon { animation: owlGuideAppear .22s ease-out; }
+@keyframes owlGuideAppear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 330px) {
+    .app-container > .owl-guide { grid-template-columns: 43px minmax(0, 1fr); gap: 6px; padding: 8px; }
+    .owl-guide-mascot,.owl-guide-mascot img { width: 43px; }
+    .owl-guide-mascot img { height: 52px; }
+    .owl-guide-balloon { padding: 9px; }
+    .owl-guide-actions { gap: 6px; }
+    .owl-guide-actions button { padding-inline: 10px; }
+}
+/* Bu tercih yalnız yeni rehberin belirme geçişini etkiler. */
+@media (prefers-reduced-motion: reduce) {
+    .owl-guide-enter .owl-guide-balloon { animation: none; }
+}

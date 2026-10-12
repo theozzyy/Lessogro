@@ -70,3 +70,24 @@
 .auth-guest{width:100%;min-height:44px;margin-top:12px;padding:10px;border:1px solid #444;border-radius:12px;background:transparent;color:#e3eaf1;cursor:pointer;font:inherit}
 .auth-guest:disabled{opacity:.55}
 
+/* Genel: büyük tanıtım/kaynak kartları yerine sezon başlığı ve doğrudan liste. */
+#cz-board[data-lg-scope="global"] .lg-season-head{padding:0 0 14px;margin:0 0 6px;border:none;border-radius:0;background:none;gap:5px}
+#cz-board[data-lg-scope="global"] .lg-season-head>div{justify-content:flex-start;align-items:baseline;gap:7px}
+#cz-board .lg-season-head h2{margin:0;color:var(--app-text,#f4f4f4);font-size:19px;font-weight:700;line-height:1.4}
+#cz-board .lg-season-phase{font-size:12px;color:var(--app-muted,#a4a6ac);line-height:1.5}
+#cz-board[data-lg-scope="global"] .lg-season-head .lg-cd{color:var(--app-muted,#a4a6ac);font-size:12px;min-height:18px}
+#cz-board .lg-season-cache{color:var(--app-accent-text,#e6c58a);font-size:11px;line-height:1.5}
+#cz-board .lg-season-details{margin:0;padding:0;border-top:1px solid var(--app-border,#2d3033);color:var(--app-muted,#b1b4bc);font-size:12px}
+#cz-board .lg-season-details summary{min-height:44px;box-sizing:border-box;padding:12px 0;cursor:pointer;line-height:1.55}
+#cz-board .lg-season-details summary:focus-visible{outline:2px solid #e9bd52;outline-offset:3px}
+#cz-board .lg-season-details .lg-archive-select{padding:6px 0 12px;margin:0}
+#cz-board[data-lg-scope="global"] .lg-own-disclosure .lg-own{border:0;background:none;border-radius:0;padding:0 0 14px;margin:0}
+#cz-board[data-lg-scope="global"] .lg-own-disclosure .lg-own-score strong{font-size:17px}
+#cz-board[data-lg-scope="global"] .lg-own-disclosure .lg-own-note{margin:0 0 14px}
+#cz-board[data-lg-scope="global"] .lg-season-foot{margin:13px 0 0}
+#cz-board[data-lg-scope="global"] .lg-tie-rule{margin-top:12px}
+@media(min-width:560px){
+    #cz-board[data-lg-scope="global"] .lg-rank-row>.cz-sc{flex-direction:row;align-items:baseline;justify-content:flex-end}
+    #cz-board[data-lg-scope="global"] .lg-reward::before{content:"·";margin-right:8px}
+}
+

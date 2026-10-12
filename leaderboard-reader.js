@@ -1,4 +1,4 @@
-/* Lessogro v46: dönem ve sıralama kararı sunucudan gelir.
+/* Lessogro v47: dönem, sezon adı ve sıralama kararı sunucudan gelir.
  * Eski haftalık/toplam tablo aylık sıralama yerine kullanılmaz. Yerel kayıtlar
  * yalnız sunucunun verdiği sıralamanın bağlantı kesintisi önbelleğidir. */
 (() => {
@@ -12,14 +12,17 @@
     const epoch=value=>typeof value==='string'?Date.parse(value):NaN;
     const isScore=value=>Number.isSafeInteger(value) && value>=0;
     const isRank=value=>Number.isSafeInteger(value) && value>=1;
+    const validSeason=value=>typeof value?.seasonName==='string' && value.seasonName.trim().length>0 &&
+        (value.seasonNumber===null || Number.isSafeInteger(value.seasonNumber) && value.seasonNumber>=1);
     function problem(e) {
         const code=String(e?.code || ''),message=String(e?.message || '');
+        if(code==='SEASON_SCHEMA')return 'Sezon bilgileri için Supabase’de REHBER-SEZON-GOCU.sql güncellemesini çalıştırıp yeniden dene.';
         if(['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA'].includes(code) || /LEAGUE_MIGRATION_REQUIRED/.test(message))
-            return 'Haftalık ve aylık lig kurulumu gerekiyor. Supabase’de LIG-DONEM-ODUL-GOCU.sql dosyasını çalıştırıp yeniden dene.';
+            return 'Lig kurulumu gerekiyor. Supabase’de LIG-DONEM-ODUL-GOCU.sql ve ardından REHBER-SEZON-GOCU.sql dosyalarını çalıştırıp yeniden dene.';
         if(['CONFIG_REQUIRED','PUBLIC_CONFIG','UNSAFE_KEY'].includes(code))return 'Bulut bağlantı ayarları geçerli değil. Derslerine devam edebilirsin.';
         if(code==='42501' || Number(e?.status)===403)return 'Dönem sıralaması okuma izni açılmamış. Veritabanı kurulumunu kontrol edip yeniden dene.';
         if(code==='AUTH_REQUIRED' || Number(e?.status)===401)return 'Oturum doğrulanamadı. Yeniden giriş yapıp sıralamayı yenile.';
-        if(code==='PERIOD_NOT_FOUND' || /PERIOD_NOT_FOUND|INVALID_LEAGUE_PERIOD/.test(message))return 'Bu dönemin arşivi bulunamadı. Bu aya dönüp yeniden dene.';
+        if(code==='PERIOD_NOT_FOUND' || /PERIOD_NOT_FOUND|INVALID_LEAGUE_PERIOD/.test(message))return 'Bu dönemin arşivi bulunamadı. Güncel sezona dönüp yeniden dene.';
         return 'Sıralamaya şu an ulaşılamıyor. Bağlantını kontrol edip yeniden dene.';
     }
     function validate(data,scope,periodId,ownerId) {
@@ -29,11 +32,13 @@
             !['open','finalizing','closed'].includes(p.status) || !Number.isFinite(epoch(p.startAt)) ||
             !Number.isFinite(epoch(p.endAt)) || epoch(p.startAt)>=epoch(p.endAt) || !Number.isFinite(epoch(data.serverNow)))throw issue('BOARD_SCHEMA');
         try{new Intl.DateTimeFormat('tr-TR',{timeZone:p.timezone}).format(new Date(p.startAt));}catch{throw issue('BOARD_SCHEMA');}
+        if(scope==='global' && !validSeason(p))throw issue('SEASON_SCHEMA');
         const owners=new Set();let previousRank=0;
         const checkRow=r=>{
             if(!r || typeof r.ownerId!=='string' || typeof r.username!=='string' || !isRank(r.rank) || !isScore(r.score))throw issue('BOARD_SCHEMA');
             if(r.rewardCoins!=null && (scope!=='global' || r.rank>3 || r.rewardCoins!==[500,400,300][r.rank-1]))throw issue('BOARD_SCHEMA');
             if(r.frame!=null && (!isRank(r.frame.rank) || r.frame.rank>3 || typeof r.frame.month!=='string'))throw issue('BOARD_SCHEMA');
+            if(r.frame!=null && !validSeason(r.frame))throw issue('SEASON_SCHEMA');
         };
         for(const r of data.rows) {
             checkRow(r);
@@ -44,8 +49,9 @@
         const archives=Array.isArray(data.archives)?data.archives.filter(a=>a && typeof a.id==='string' &&
             a.id.startsWith('month:') && Number.isFinite(epoch(a.startAt)) && Number.isFinite(epoch(a.endAt)) &&
             ['finalizing','closed'].includes(a.status)):[];
+        if(scope==='global' && archives.some(a=>!validSeason(a)))throw issue('SEASON_SCHEMA');
         return {...data,archives,source:'supabase',legacy:false,week:scope==='league'?p.id.slice(5):null,
-            scoreLabel:scope==='global'?'Bu ayın genel puanı':'Bu haftanın lig puanı',syncedAt:Date.now()};
+            scoreLabel:scope==='global'?p.seasonName+' puanı':'Bu haftanın lig puanı',syncedAt:Date.now()};
     }
     // Dönem bitişi ve sayaç telefonun tarihinden türetilmez. performance.now()
     // yalnız son sunucu yanıtından beri geçen süreyi ölçer; sıralama üretmez.
@@ -75,7 +81,7 @@
             // "me" satırını geri getirme. JWT değişimi eski okumayı geçersiz kılar.
             if(authEpoch!==requestEpoch)e=issue('AUTH_REQUIRED');
             // Şema/izin/kimlik hatası eski kurulumu güncelmiş gibi göstermez.
-            const setup=['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA','42501','AUTH_REQUIRED'].includes(String(e?.code || ''));
+            const setup=['PGRST202','PGRST204','PGRST205','42883','42P01','42703','BOARD_SCHEMA','SEASON_SCHEMA','42501','AUTH_REQUIRED'].includes(String(e?.code || ''));
             let cached=!setup && key?latest.get(key):null;
             // Kapalı arşiv değişmez; açık dönemin disk önbelleğini yeni bir
             // açılışta yerel telefon saatinden "güncel" olarak tahmin etmeyiz.
