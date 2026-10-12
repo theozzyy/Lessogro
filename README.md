@@ -1,70 +1,54 @@
-# Lessogro v47 — Baykuş Rehberi ve sade Genel Lig
+# Lessogro v48 — Güvenli test görseli açıklaması ve sade Haftalık Lig
 
-Bu klasör uygulamanın web köküdür. SQL dosyaları, kurulum açıklamaları ve kontrol raporları tam paketin bir üst klasöründedir. Bu sürüm mevcut v46 üzerine hazırlanmıştır. Baykuş görseli, testler, içerikler, puan farkı hesabı, haftalık lig, cüzdan, mürekkep ve mevcut ekranlar korunur.
+Bu klasör uygulamanın web köküdür. Tam paketin üst klasöründe kurulum ön koşulları ve kontrol raporları bulunur. Bu sürüm mevcut v47 üzerine hazırlanmıştır. Yalnız test görselinin bilgi sunumu ve Haftalık Lig'in yerleşimi güncellenmiştir.
 
-## Mevcut v46 için kurulum
+## Mevcut v47 için kurulum
 
-1. Supabase SQL Editor'da **REHBER-SEZON-GOCU.sql** dosyasının tamamını çalıştır. Yeni rehber tercihi ve sunucunun sezon adları bu dosyayla eklenir. Tek transaction kullanır; tekrar çalıştırıldığında puan, ödül veya tercih çoğaltmaz.
-2. Web kökünü paketteki **dersreels** dosyalarıyla güncelle. Güncelleme ZIP'i yalnız v46'ya göre değişen dosyaları içerir. Service Worker önbelleği v47'ye yükseltilmiştir.
-3. v46 Cron işleri zaten kuruluysa değiştirme veya yeniden oluşturma. Kurulu değilse Cron'u etkinleştirip aşağıdaki sırayı uygula.
+1. `Lessogro-v48-guncelleme.zip` içindeki `dersreels` dosyalarını, GitHub'da uygulamanın aynı dosyalarının üzerine koy. Güncelleme paketi yalnız v47'ye göre değişen dosyaları içerir. Tam paket, uygulamanın bütün dosyalarını içerir.
+2. Yeni **test-image-policy.js** dosyasını da yükle. `index.html` bu dosyayı yükler; `sw.js` önbelleği v48'e geçirir. Eski dosyanın altına ikinci fonksiyon kopyası ekleme; dosyaları bütünüyle değiştir.
+3. **Bu güncelleme için Supabase SQL Editor'da yeni SQL çalıştırma. SQL, RLS, RPC ve Cron değişmedi.** v47 rehber/sezon geçişin zaten çalışıyorsa yeniden çalıştırman gerekmez.
 
-**v47 için yalnız yeni SQL gerekir.** Önceki geçişlerin tamamını yeniden çalıştırma. Eski hesap/Lig fonksiyonları daha sonra yeniden kurulursa v47 SQL'ini en son tekrar uygula.
+`kontroller` klasörü ve kökteki raporlar çalışma kanıtıdır; uygulamanın çalışması için GitHub'a yüklenmeleri gerekmez. `dersreels/KOPYALA-YAPISTIR.md` değişen arayüz dosyalarının eksiksiz kodunu içerir.
 
-## İlk kez Supabase kuranlar için SQL sırası
+Tam paketteki eski SQL dosyaları yalnız mevcut altyapının ön koşullarıdır; **v48 migration'ı değildir**. Supabase'i ilk kez kuruyorsan önceki kurulum sırası şöyledir: `dersreels/supabase-online.sql` → `TEST-PUAN-GOCU.sql` → `HESAP-ESITLEME.sql` → `CEVAP-ICERIK-GOCU.sql` → `LIG-DONEM-ODUL-GOCU.sql` → `REHBER-SEZON-GOCU.sql`. Cron kurulmamışsa önce Supabase Cron özelliğini etkinleştir, sonra mevcut `LIG-CRON-KURULUM.sql` dosyasını çalıştır. Kurulu bir projede bu adımları bu sürüm nedeniyle yeniden uygulama.
 
-1. `dersreels/supabase-online.sql` — mevcut temel şema.
-2. `TEST-PUAN-GOCU.sql` — kararlı test kimliği ve en iyi puan farkı.
-3. `HESAP-ESITLEME.sql` — mevcut hesap kalıcılığı ve cüzdan.
-4. `CEVAP-ICERIK-GOCU.sql` — mevcut cevap politikası ve içerik kataloğu.
-5. `LIG-DONEM-ODUL-GOCU.sql` — mevcut haftalık/aylık dönem, arşiv ve ödül altyapısı.
-6. **`REHBER-SEZON-GOCU.sql`** — bu sürümün yeni geçişi.
-7. Supabase Dashboard → **Integrations → Cron** etkinleştir; ardından `LIG-CRON-KURULUM.sql` dosyasını çalıştır. Cron etkin değilken bu dosya kurulum hatası verir. [Resmî Cron kurulumu](https://supabase.com/docs/guides/cron/quickstart).
+## Test görseli koruması
 
-Mevcut kurulumda yalnız eksik aşamaları uygula. Eski şema/geçiş dosyaları tam pakette ön koşul olarak bulunur; bunlar v47'nin yeni değişiklikleri değildir. Önceki SQL'deki `natural` değişken adı düzeltmesi korunur.
+- Boşluk doldurma ve çoktan seçmeli sorular aynı sunum korumasını kullanır. Puanlı test ve ücretsiz alıştırma bu kurala dahildir.
+- Sıradan konu/ünite adı güvenli bir test açıklaması sayılmaz. Cevap öncesinde yalnız test için özellikle hazırlanmış `testImageCaption` / `quizImageCaption` alanları adaydır; kanonik cevap veya kabul edilen alternatiflerle çakışanlar gizlenir. Güvenli açıklama yoksa `figcaption` hiç görünmez. Soru cümlesinden açıklama üretilmez.
+- Alternatif metin cevap öncesinde genel **“Soruya ait görsel”** olur. Kaynak, sanatçı, lisans açıklaması ve kaynak bağlantıları değerlendirmeye kadar bilgi panelinin DOM içeriğine eklenmez; bilgi simgesi de gizlidir. Yanıtı ele verebilen üretilmiş konu şeması aynı süre boyunca gösterilmez. Fotoğraf indirmesi devam eder.
+- Gerçek doğru/yanlış kontrolünden sonra mevcut açıklama görünür; bilgi simgesinden kaynak ayrıntıları açılabilir. Yalnız seçenek seçmek veya cezasız yazım uyarısı almak kilidi açmaz. “Tekrar Dene” eski açıklamayı ve açık bilgi panelini kapatır. Kaydedilmiş soruya dönüldüğünde mevcut değerlendirme durumu kullanılır.
+- Geç gelen fotoğraf/kaynak yanıtı aynı kapıdan geçer. Önceki soruya ait yanıt yeni sorunun bilgilerini açamaz. Görsel cevap sırasında yeniden indirilmez.
+- Karma alıştırmada görselin üstündeki aynı konu başlığı da cevapla çakışıyorsa değerlendirmeye kadar güvenli ders/bağlam bilgisine döner.
+- Soru havuzundaki **935 soru / 18 ders** tarandı. Önceki görsel açıklamasında cevap sözcüğüyle çakışan **463 kayıt** bulundu. Örnekler: Kadeş (`legacy-10010`), Kaime (`legacy-10000`), Platon (`legacy-10009`), Mariana (`legacy-10011`), Uranüs (`legacy-10015`), Cervantes (`legacy-10017`). Bu mevcut havuzda önceden yazılmış test için güvenli açıklama alanı bulunmadığından açıklama cevap öncesinde gizlidir; mevcut açıklamalar sonrasında erişilebilir kalır.
 
-## Baykuş Rehberi
+Karşılaştırmanın normalizasyonu yalnız açıklamanın gizlenmesi içindir; cevap kabul kurallarını veya puanlamayı değiştirmez. Soru, doğru cevap ve medya kataloğu kayıtları değiştirilmedi.
 
-- İlk kullanılabilir açılışta kısa davet gösterilir: **“Merhaba! Lessogro’yu birlikte keşfedelim mi?”** Başlayalım veya Şimdi değil seçilebilir.
-- Ana sayfa, Ekle, Öğren, Lig ve Profil mevcut yönlendirmeyle tanıtılır. Beş adım, Geri/Devam/Bitir, kapatma ve Escape desteği vardır.
-- Küçük mevcut `mascot-owl.png`, konuşma alanında kullanılır. Rehber için ayrı kısa satır ayrılır; ana içerik ve alt gezinmenin üstünü örtmez. Kaynak ve üretici açıklamaları mevcut özelliklere bağlıdır.
-- Otomatik gösterim tamamlanma/kapatma sonrasında yeniden açılmaz. **Profil → Ayarlar → Rehberi Başlat** manuel olarak sınırsız yeniden başlatır; tamamlanma tercihini sıfırlamaz.
-- Hesaplarda mevcut `account_state.guide_completed_at` ve hesap snapshot'ı kullanılır. Sunucu beklenen UID'yi oturumun `auth.uid()` değeriyle karşılaştırıp yalnız eşleşen hesabın ilk tamamlanma zamanını yazar. İstek gönderimi sırasında hesap değişirse yazmadan reddeder. Misafirlerde mevcut `StudyStorage` kullanılır. Çevrimdışı kapanan rehber tercihi bağlantı gelince aynı UID için gönderilir.
-- Başlangıç verisi yüklenirken, giriş/şifre kurtarma ekranında veya başka bir modal açıkken otomatik rehber açılmaz. Sunucuda rehber alanı yoksa tamamlanmamış sayılmaz; SQL kurulumu gerekir.
-- Kullanıcı başka ekranı seçerse rehber kapanır ve seçilen ekranda kalır. Eksik hedef/bölüm genel açıklamayla geçilir. Hesap değişiminde eski rehber kapatılır; geç gelen yanıt yeni hesabı değiştirmez.
-- Hareket azaltma tercihi yalnız yeni rehberin hafif belirme/kayma geçişini etkiler. Mevcut animasyon ve ses ayarları değiştirilmez.
+## Haftalık Lig
 
-## Genel Lig ve sezonlar
+- Lig adı, sunucudan gelen hafta aralığı ve yenilenme sayacı kompakt başlıkta yer alır; hemen ardından oyuncu sıralaması gelir.
+- Büyük kişisel puan kartı yerine listenin altında, başlangıçta kapalı **Puan durumum** alanı vardır. Kendi puanı/sırası buradan açılır.
+- İlk üç madalya/taç işaretleri ve kullanıcının kendi satırının vurgusu korunur. Bağlantı durumu ve oyuncu sayısı listenin altındadır.
+- Genel Lig'in mevcut sezon tasarımı, yenileme, dönemler, puan hesabı, eşitlik kuralı, ödüller, arşiv ve sunucu saati değişmedi.
 
-- Genel ekranında kompakt sezon başlığı ve sayaçtan hemen sonra sıralama gelir. İlk üç satırda sunucudan gelen **500/400/300 sikke** ödülü küçük biçimde puanın yanında görünür.
-- **Puan durumum** ve **Önceki sezonlar** listenin altında açılır alanlardır. Diğer oyuncu satırları sade tutulur. Yenileme, haftalık Ligim, hata/yükleme ve arşiv davranışları korunur.
-- Arayüzde Genel dönemleri **Sezon 1, Sezon 2…** olarak gösterilir. Sezon numarası sunucunun mevcut v46 ilk ödül ayından (`awards_from_month`) hesaplanır; cihaz saatinden hesaplanmaz.
-- Sezon süresi mevcut takvim ayı altyapısıdır: sunucunun `Europe/Istanbul` saat diliminde ayın ilk günü 00.00'dan sonraki ayın ilk günü 00.00'a kadar. Yeni dönem ayrı kimlikle açılır. Haftalık Ligim pazartesi 00.00 sınırındaki yedi günlük düzeninde kalır.
-- Makine kimlikleri (`month:YYYY-MM`), kapanış, puan, ödül ve çerçeve kayıtları korunur. Önceki ödül politikasından eski kayıtlar **Eski dönem arşivi** olarak adlandırılır; geriye dönük yeni ödül oluşmaz.
-- Profil çerçevesi envanteri ve sıralamadaki derece açıklaması da sunucu sezon adını gösterir. Çerçeve sahipliği/seçimi değiştirilmez.
-- Mevcut Cron işleri `lessogro-v46-period-close` ve `lessogro-v46-month-rewards` aynı kalır. İlki sıralamayı kesinleştirir, ikincisi mevcut tekil ödül/cüzdan işlemini yürütür. v47 yeni Cron işi eklemez. Sezon kapanmadan ödül tahminidir; ödül kaydı sunucuda kesinleşip işlendiğinde verildi görünür.
+## Değişen uygulama dosyaları
 
-## Değişen dosyalar
-
-| Dosyalar | Değişiklik |
+| Dosya | Değişiklik |
 | --- | --- |
-| `owl-guide.js`, `owl-guide.css` | Yeni rehber, erişilebilir kontroller, hesap/misafir tercihleri ve yalnız rehbere ait animasyon |
-| `index.html`, `app.js` | Rehberi yükleme ve Ayarlar'dan başlatma |
-| `cloze.js` | Mevcut öğrenme görünümü değiştiğinde rehberin yanlış ekranda kalmasını önleyen iki olay bildirimi |
-| `league.js`, `league.css` | Sıralamayı öne alan Genel görünümü ve küçük açılır özetler |
-| `leaderboard-reader.js`, `profile-frames.js` | Sunucudan sezon alanlarını okuma; çerçevelerde sezon adı |
-| `sw.js` | v47 önbelleği ve yeni rehber dosyaları |
-| `REHBER-SEZON-GOCU.sql` | Mevcut hesap tablosuna tercih, tekil UID tamamlanma RPC'si ve mevcut lig RPC'lerine sezon metadata'sı |
+| `test-image-policy.js` | Yalnız sunuma ait güvenli açıklama/cevap çakışması kontrolü |
+| `cloze.js` | Açıklama ve alt metin kilidi; mevcut değerlendirme sonrası açılma; karma alıştırma başlığı koruması |
+| `media-engine.js` | Teste özel bilgi paneli/şema kilidi ve asenkron medya koruması |
+| `league.js`, `league.css` | Haftalık sıralamanın öne alınması ve küçük açılır kişisel özet |
+| `index.html`, `sw.js` | Yeni modülü yükleme ve v48 uygulama önbelleği |
 
-Tam kodlar `dersreels/KOPYALA-YAPISTIR.md` dosyasında da bulunur. Aynı fonksiyonu eski kodun altına ikinci kez ekleme; belirtilen dosyayı bütünüyle değiştir.
+İçerik, cevap politikası, puan, cüzdan, mürekkep, backend, diğer ekran stilleri, maskot ve animasyon/ses dosyaları korunmuştur.
 
-## Yapılan kontroller ve sınırı
+## Yapılan kontroller
 
-JavaScript sözdizimi, HTML içindeki scriptler, yerel varlık bağlantıları, başlangıç CSS eşleşmesi ve korunacak dosya özetleri kontrol edildi. Yerel gerçek web dosyaları Chrome'da, dış ağ bağlantıları kapalı ve Supabase yanıtları test fixture'larıyla kontrol edildi:
+- Tüm JavaScript dosyalarının ve HTML içindeki scriptlerin sözdizimi; yerel varlık bağlantıları ve açılış CSS eşleşmesi.
+- 935 gerçek soru üzerinde açıklama politikası; güvenli özel açıklama ve cevap/alternatif/özel ad/tarih/noktalama çakışmaları.
+- Gerçek soru ve arayüzle cevap öncesi, fotoğraf yüklenmesi sonrası, yazım uyarısı, doğru/yanlış kontrolü, bilgi simgesi, tekrar deneme, çoktan seçmeli sonraki soru ve geç kalan medya yanıtı.
+- 320/390/768 px Haftalık Lig yerleşimi, ilk sıraların görünürlüğü, madalyalar, kapalı kişisel özet, yenileme ve Genel Lig'e geçişte mevcut sezon/ödül gösterimi.
+- İçerik/puan/backend/mürekkep dosyalarının v47 ile SHA-256 eşitliği; `cloze.js` değişikliklerinin yalnız sunumla sınırlı olması.
 
-- Beş gerçek bölümde ileri/geri gezinme, kapatma, dış gezinme, misafir tercihi ve yeniden yükleme.
-- 320/390/768 px Genel ekranında yatay taşma, sıralamanın önde olması, ilk üç ödülü, sezon arşivi ve haftalık görünüm.
-- Hesap tercihi, manuel yeniden başlatma, eksik tercih/bölüm, hareket azaltma ve hesap değişiminden sonra geç yanıtın ayrılması.
-
-Raporlar `kontroller` klasöründedir. **Canlı Supabase'e erişilmedi; migration/Cron veritabanında çalıştırılmadı.** Bu kontroller gerçek cihazlar arası sunucu eşitlemesinin veya ödül dağıtımının yapılmış olduğu anlamına gelmez. SQL kaynak yapısı, mevcut alanların korunması, kilit/UID/izin düzeni ve tekrar çağrı davranışı incelendi. Sunucu kurulumu sonrası Jobs/Job runs hata durumu ve aynı hesapla ikinci cihaz tercihi ayrıca doğrulanmalıdır.
-
-Ayrıntılı yeni SQL açıklaması `REHBER-SEZON-KURULUM.md`; önceki ödül altyapısının açıklaması `LIG-KURULUM-NOTLARI.md` dosyasındadır.
+Raporlar `kontroller` ve `KAYNAK-DENETIMI.json` dosyasındadır. Tarayıcı kontrolleri gerçek yerel uygulama dosyalarıyla, kontrollü oturum/lig/medya yanıtlarıyla yapıldı. **Canlı Supabase veya dış fotoğraf servisleri üzerinde işlem yapılmadı.** Harici görsellerin piksel içeriği OCR ile taranmadı; koruma bu istekteki başlık, açıklama, alt metin, bilgi/kaynak etiketi ve üretilmiş şema sunumunu kapsar.

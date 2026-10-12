@@ -1,4 +1,4 @@
-/* Lessogro v47: haftalık Ligim, sade Genel ve sunucunun sezon adları. */
+/* Lessogro v48: haftalık ve Genel ligde sıralama öncelikli yerleşim. */
 (() => {
 'use strict';
 const TIERS = [
@@ -140,8 +140,6 @@ async function render(box,user,api,options={}) {
     const global=scope==='global',p=data.period;
     const tier=TIERS.find(t=>t.n===data.league) || {n:data.league || 'Ligim',i:'trophy',c:'#9aa3ad',d:'Bu haftanın lig sıralaması'};
     let html=toolbar(scope);
-    if(!global)html+='<div class="lg-hero" style="--c:'+tier.c+'"><div class="lg-badge">'+Ico.html(tier.i,30)+'</div><div><h2>'+
-        esc(tier.n+' Ligi')+'</h2><p>'+esc(tier.d)+'</p></div></div>';
     if(p) {
         const state=p.status==='closed'?'Dönem sonucu kesinleşti':p.status==='finalizing'?'Sonuçlar ve ödüller kesinleştiriliyor':null;
         if(global) {
@@ -161,14 +159,17 @@ async function render(box,user,api,options={}) {
             html+='<div class="lg-cloud-line lg-season-foot"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
                 (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
         } else {
-            html+='<section class="lg-period" aria-label="Sunucudaki sıralama dönemi"><div><strong>Bu hafta</strong><span>'+
-                esc(range(p))+'</span></div><span class="lg-cd" data-period-countdown>'+esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></section>';
-            if(data.source==='cache')html+='<p class="lg-status" role="status">Bağlantı kesildi. Son alınan liste gösteriliyor; sıra ve ödüller yenilenince doğrulanacak.</p>';
-            else html+='<div class="lg-cloud-line"><span data-live-status></span><span>'+number(data.players)+' oyuncu'+
-                (data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
-            html+=ownSummary(data);
-            if(data.rows.length && !data.rows.some(r=>r.score>0))html+='<p class="lg-own-note">Bu hafta henüz puan kazanılmadı.</p>';
+            html+='<header class="lg-period lg-week-head" aria-label="Haftalık lig dönemi"><div class="lg-week-title" style="--c:'+tier.c+'">'+
+                '<span class="lg-week-icon" aria-hidden="true">'+Ico.html(tier.i,18)+'</span><h2>'+esc(tier.n+' Ligi')+
+                '</h2><span>Bu hafta</span></div><span class="lg-week-range">'+esc(range(p))+'</span>'+
+                '<span class="lg-cd" data-period-countdown>'+esc(state || 'Yenilenme süresi hesaplanıyor')+'</span></header>';
+            // Haftanın gerçek oyuncu sıraları, kişisel özetten önce gelir.
             html+=rankList(data);
+            if(data.rows.length && !data.rows.some(r=>r.score>0))html+='<p class="lg-own-note lg-week-note">Bu hafta henüz puan kazanılmadı.</p>';
+            html+='<details class="lg-season-details lg-own-disclosure" data-lg-disclosure="own"'+(opened.has('own')?' open':'')+'><summary>Puan durumum</summary>'+
+                ownSummary(data)+'</details>';
+            html+='<div class="lg-cloud-line lg-week-foot"><span data-live-status'+(data.source==='cache'?' role="status"':'')+'></span><span>'+
+                number(data.players)+' oyuncu'+(data.players>data.rows.length?' · ilk '+number(data.rows.length):'')+'</span></div>';
         }
         html+='<details class="lg-tie-rule" data-lg-disclosure="ties"'+(opened.has('ties')?' open':'')+'><summary>Eşit puanda sıralama nasıl belirlenir?</summary><p>'+
             esc(data.tieRule || 'Aynı puana daha önce ulaşan kullanıcı önde yer alır. Bu zaman da eşitse kalıcı hesap kimliğinin sırası kullanılır. Kararı sunucu verir.')+'</p></details>';

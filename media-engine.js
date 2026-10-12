@@ -81,11 +81,14 @@
         const badge=document.createElement('div');badge.className='media-attribution';
         const button=document.createElement('button');button.type='button';button.className='media-info';
         button.setAttribute('aria-label','Görselin kaynağı ve lisansı');button.setAttribute('aria-expanded','false');
+        // Testte kaynak URL'si, sanatçı ve açıklama da cevabı ele verebilir.
+        badge.hidden=s.assessment && !s.answerRevealed;button.disabled=badge.hidden;
         const mark=document.createElement('span');mark.className='media-info-mark';mark.textContent='ⓘ';mark.setAttribute('aria-hidden','true');
         button.append(mark);
         const panel=document.createElement('div');panel.className='media-tooltip';panel.id='media-credit-'+(++badgeId);
         button.setAttribute('aria-controls',panel.id);panel.setAttribute('aria-label','Görsel bilgisi');
         button.addEventListener('click',e=>{
+            if(s.assessment && !s.answerRevealed)return;
             e.stopPropagation();const open=!badge.classList.contains('is-open');closeBadges(badge);
             badge.classList.toggle('is-open',open);button.setAttribute('aria-expanded',String(open));
         });
@@ -96,7 +99,13 @@
     }
     function credit(s,meta,context='') {
         if(!alive(s))return;
-        s.meta=meta;
+        s.meta=meta;s.creditContext=context;
+        const withheld=s.assessment && !s.answerRevealed;
+        s.badge.hidden=withheld;s.button.disabled=withheld;
+        if(withheld) {
+            s.badge.classList.remove('is-open');s.button.setAttribute('aria-expanded','false');
+            s.panel.replaceChildren();return;
+        }
         const author=cleanArtist(meta?.author), provider=plain(meta?.provider || 'Lessogro',45);
         const license=cleanLicense(meta?.license), line=document.createElement('div');line.className='media-credit-line';
         const label=author && author!==provider?author+' · '+provider:provider;
@@ -119,13 +128,13 @@
         if(!alive(s))return;
         s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
         s.img.classList.add('media-fallback');s.root.dataset.mediaState='theme';
-        if(!s.schematic && !s.quiz && window.StudyFallback &&
+        if(!s.schematic && !s.quiz && (!s.assessment || s.answerRevealed) && window.StudyFallback &&
             (s.root.matches('.reel-item') || s.started || s.landscape)) {
             s.schematic=document.createElement('div');s.schematic.className='media-schematic';
             StudyFallback.mount(s.schematic,s.note,{landscape:s.landscape});
             s.root.insertBefore(s.schematic,s.img);
         }
-        if(s.schematic)s.schematic.hidden=s.quiz;
+        if(s.schematic)s.schematic.hidden=s.quiz || s.assessment && !s.answerRevealed;
         if(!s.video?.classList.contains('media-ready') && !s.photo?.classList.contains('media-ready'))
             credit(s,s.schematic?localCredit:{provider:'Lessogro',license:'CSS ders teması'},
                 s.schematic?(s.entry?.topic || s.note.topic || s.note.course)+' için konu çizimi':s.note.course+' için renk teması');
@@ -350,12 +359,15 @@
         const root=img.closest('.reel-item,.grid-note,figure') || img.parentElement;
         const key=keyOf(note), entry=catalog[key];
         const s={img,note,key,entry,root,credit:options.credit,quiz:!!options.quiz,landscape:root.matches('figure'),
+            assessment:options.assessment===true,answerRevealed:options.answerRevealed===true,
             started:false,disposed:false,phase:'theme',wasActive:false,version:0,playVersion:0,videoStarted:false,videoFailed:false};
         states.set(img,s);targets.set(root,s);tracked.add(s);
         root.classList.add('media-surface');root.style.background=entry?.gradient || note.gradient ||
             'radial-gradient(ellipse at 35% 20%,#30506e,transparent 70%),linear-gradient(140deg,#243848,#142332)';
         img.loading=options.lazy===false?'eager':'lazy';img.decoding='async';
-        img.alt=s.quiz?note.course+' için ders teması':(entry?.topic || note.topic || note.course)+' ile ilgili görsel';
+        img.alt=s.assessment && !s.answerRevealed?'Soruya ait görsel':
+            s.quiz?note.course+' için ders teması':(entry?.topic || note.topic || note.course)+' ile ilgili görsel';
+        if(s.assessment) {img.removeAttribute('title');img.removeAttribute('aria-label');}
         makeBadge(s);local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
@@ -376,6 +388,15 @@
         const s=states.get(img);if(!s)return;
         s.quiz=false;releasePhoto(s);if(s.started)showPhoto(s);schedule();
     }
+    // Görseli yeniden indirmeden, yalnız bu test sorusunun metadata kilidini açar.
+    function setAssessmentRevealed(img,revealed) {
+        const s=states.get(img);if(!s || !alive(s) || !s.assessment)return;
+        s.answerRevealed=revealed===true;
+        img.alt=s.answerRevealed?(s.entry?.topic || s.note.topic || s.note.course)+' ile ilgili görsel':'Soruya ait görsel';
+        s.badge.classList.remove('is-open');s.button.setAttribute('aria-expanded','false');
+        if(!s.photo?.classList.contains('media-ready'))local(s);
+        credit(s,s.meta || localCredit,s.creditContext || '');
+    }
     document.addEventListener('pointerdown',e=>{if(!e.target.closest('.media-attribution'))closeBadges();});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBadges();});
     document.addEventListener('visibilitychange',schedule);
@@ -394,6 +415,6 @@
         }
         schedule();
     });
-    window.StudyMedia={mount,warm,reveal,prefetchNext,preview:n=>n.originalUrl || catalog[keyOf(n)]?.originalUrl || catalog[keyOf(n)]?.bg || n.bg || n.img || '',
+    window.StudyMedia={mount,warm,reveal,setAssessmentRevealed,prefetchNext,preview:n=>n.originalUrl || catalog[keyOf(n)]?.originalUrl || catalog[keyOf(n)]?.bg || n.bg || n.img || '',
         get:n=>catalog[keyOf(n)] || null};
 })();

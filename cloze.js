@@ -1619,6 +1619,23 @@ function next(restoring = false) {
     if (!S.queue.length) return finish();
     S.q = S.queue.shift(); drawQuestion(S.q, restoring);
 }
+function syncTestVisual(q) {
+    const image=g('cz-art'),caption=g('cz-artcap'),revealed=q.feedback===true;
+    const text=StudyTestImages.caption(q,StudyPhotos.get(q.f),{revealed});
+    caption.textContent=text;caption.hidden=!text;caption.closest('figcaption').hidden=!text;
+    image.alt=revealed?(q.f.topic || q.f.course)+' ile ilgili görsel':StudyTestImages.genericAlt;
+    // Ayrıntılar yalnız gerçek doğru/yanlış değerlendirmesinden sonra açılır.
+    // Yazım uyarısı ve yalnız seçenek seçmek metadata kilidini açmaz.
+    StudyPhotos.setAssessmentRevealed(image,revealed);
+    // Karma alıştırmada aynı görsel başlığı üst konu satırında da kullanılıyordu.
+    // Kadeş gibi cevap adları oradan yeniden sızmasın; gerçek ders bilgisi kalır.
+    if(S.practice) {
+        const safe=value=>typeof value==='string' && value.trim() && (revealed || !StudyTestImages.containsAnswer(value,q));
+        g('cz-lesson-title').textContent=[q.f.topic,q.f.unitTitle,q.f.course].find(safe) || 'Karma alıştırma';
+        g('cz-poolmeta').textContent=[q.f.unitTitle,q.f.level].filter(safe)
+            .concat('Karma havuz',TOTAL + ' soru','Puan ve ödül yok').join(' · ');
+    }
+}
 function drawQuestion(q, restoring = false) {
     const n = [...q.word].length, cloze = q.kind === 'cloze';
     S.locked = false; S.chars = []; S.boxes = []; S.optBtns = []; S.answerText = '';
@@ -1633,8 +1650,6 @@ function drawQuestion(q, restoring = false) {
     g('cz-course').textContent = q.f.course;
     if (S.practice) {
         StudyPractice.remember(q.f,me());
-        g('cz-lesson-title').textContent = q.f.topic || q.f.unitTitle || q.f.course;
-        g('cz-poolmeta').textContent = [q.f.unitTitle,q.f.level,'Karma havuz',TOTAL + ' soru','Puan ve ödül yok'].filter(Boolean).join(' · ');
     }
     g('cz-input').lang = g('cz-answer-text').lang = g('cz-bank').lang = g('cz-mc').lang = lang(q.f);
     const answerInput = g('cz-answer-text'); answerInput.value = ''; answerInput.disabled = false;
@@ -1643,8 +1658,9 @@ function drawQuestion(q, restoring = false) {
     const direct = [q.f.originalUrl,q.f.bg,q.f.img,media?.originalUrl,media?.bg].some(value => typeof value === 'string' && /^(?:https?:|data:image\/|blob:|[^:]+\.(?:png|jpe?g|webp|gif)(?:[?#]|$))/i.test(value));
     const available = direct || (!!media && !media.localOnly && !!(media.file || media.sourceWiki?.title || media.wikiTitles?.length || media.englishTitle || media.urls?.length || media.candidates?.length));
     visual.hidden = !available;
-    StudyPhotos.mount(g('cz-art'), q.f, {lazy:false,quiz:!available,credit:g('cz-artcredit')});
-    g('cz-artcap').textContent = q.f.unitTitle || q.f.topic || 'Konu görseli';
+    StudyPhotos.mount(g('cz-art'), q.f, {lazy:false,quiz:!available,credit:g('cz-artcredit'),
+        assessment:true,answerRevealed:q.feedback===true});
+    syncTestVisual(q);
     g('cz-prompt').textContent = cloze ? 'Boşluğu doldur' : 'Doğru seçeneği işaretle';
     g('cz-cloze').hidden = !cloze; g('cz-mc').hidden = cloze;
     const el = g('cz-sentence'); el.textContent = ''; el.lang = 'tr';
@@ -1837,8 +1853,7 @@ async function result(ok, count = true) {
     }
     updateHint();
     // Soru görseli zaten yükleniyor/görünür; cevap anında tekrar bağlanıp yanıp sönmez.
-    g('cz-art').alt = q.f.topic + ' ile ilgili görsel';
-    g('cz-artcap').textContent = q.f.topic;
+    syncTestVisual(q);
     if (count && ok) {
         if (!q.retried) { S.first++; S.courseStats[q.f.course].first++; }
         else { S.retryOk++; S.courseStats[q.f.course].retry++; }
