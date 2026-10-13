@@ -786,7 +786,17 @@ function selectVisibleReel() {
         }
     }
     if (!winner) { stopFlowAudio(); return; }
-    for (const element of reelsContainer.children) element.classList.toggle('active-reel', element === winner);
+    for (const element of reelsContainer.children) {
+        element.classList.toggle('active-reel', element === winner && element.classList.contains('reel-item'));
+        element.classList.toggle('active-feed-ad', element === winner && element.dataset.feedAd === 'true');
+    }
+    // Sponsorlu kart içerik/test kimliği taşımaz; sesi ve sosyal sayacı devralmaz.
+    if (winner.dataset.feedAd === 'true') {
+        activeUid = null;
+        stopFlowAudio();
+        ensureUpcomingReels(winner);
+        return;
+    }
     const uid = winner.dataset.id, changed = uid !== lastSelectedReelUid;
     lastSelectedReelUid = uid;
     activeUid = uid;
@@ -810,6 +820,11 @@ const reelObserver = new IntersectionObserver(() => selectVisibleReel(), { thres
 const reelsContainer = $('reels-container');
 reelsContainer.style.overflowAnchor = 'none';
 let removedFeedReels = 0; // Sanal pencere daraltmaları yukarı kaydırma sayılmaz.
+let removedFeedDistance = 0; // Reklamın gerçek yüksekliği de kaydırma yönü hesabına katılır.
+window.StudyFeedAds?.attach(reelsContainer, {onLayoutChange:() => {
+    selectVisibleReel();
+    window.dispatchEvent(new Event('lessogro:feed-layout'));
+}});
 
 const svgHeart = filled => `<svg viewBox="0 0 24 24" width="28" height="28" fill="${filled ? '#E1306C' : 'none'}" stroke="${filled ? '#E1306C' : 'white'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`;
 const svgBookmark = filled => `<svg viewBox="0 0 24 24" width="28" height="28" fill="${filled ? 'white' : 'none'}" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
@@ -820,8 +835,11 @@ function preloadNextImage(el) {
     if(!el || document.hidden || navigator.connection?.saveData)return;
     if(window.StudyMedia?.prefetchNext) { window.StudyMedia.prefetchNext(el); return; }
     // Gelecek beş kartın hem kaynak adresi hem gerçek resmi önceden hazırlanır.
-    let next=el.nextElementSibling;
-    for(let count=0;next && count<5;count++,next=next.nextElementSibling)StudyPhotos.warm(next);
+    let next=el.nextElementSibling, count=0;
+    for(;next && count<5;next=next.nextElementSibling) {
+        if (!next.classList.contains('reel-item')) continue;
+        StudyPhotos.warm(next); count++;
+    }
 }
 
 function createReelElement(note, targetContainer = reelsContainer, isModal = false) {
@@ -939,6 +957,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
 
     targetContainer.appendChild(reel);
     if (!isModal) reelObserver.observe(reel);
+    if (!isModal && targetContainer === reelsContainer) window.StudyFeedAds?.afterOrganic(reel, note);
 }
 
 // Videoya dokununca duraklat / devam et (müzik + hareket animasyonu)
@@ -1084,18 +1103,25 @@ async function shareNote(id) {
 function ensureUpcomingReels(element) {
     if (!element || element.parentNode !== reelsContainer || renderedNotes[element.dataset.id]?.isEmpty) return;
     let upcoming = 0;
-    for (let next = element.nextElementSibling; next; next = next.nextElementSibling) upcoming++;
+    for (let next = element.nextElementSibling; next; next = next.nextElementSibling) {
+        if (next.classList.contains('reel-item')) upcoming++;
+    }
     while (upcoming < 5) { addNextReel(); upcoming++; }
 }
 function addNextReel() {
     createReelElement(getNextNote());
-    while (reelsContainer.children.length > MAX_REELS) {
+    const organicCount = () => Array.from(reelsContainer.children).filter(el => el.classList.contains('reel-item')).length;
+    while (organicCount() > MAX_REELS || reelsContainer.children.length > MAX_REELS + 3) {
         const first = reelsContainer.firstElementChild;
-        const h = first.offsetHeight;
+        const h = first.nextElementSibling
+            ? first.nextElementSibling.getBoundingClientRect().top - first.getBoundingClientRect().top
+            : first.getBoundingClientRect().height;
         reelObserver.unobserve(first);
+        window.StudyFeedAds?.dispose(first);
         delete renderedNotes[first.dataset.id];
         first.remove();
-        removedFeedReels++;
+        if (first.classList.contains('reel-item')) removedFeedReels++;
+        removedFeedDistance += h;
         reelsContainer.style.scrollBehavior = 'auto';
         reelsContainer.scrollTop -= h;
         reelsContainer.style.scrollBehavior = '';
@@ -1104,6 +1130,7 @@ function addNextReel() {
 
 function loadInitialReels(reshuffle = false) {
     stopFlowAudio();
+    window.StudyFeedAds?.reset(reelsContainer);
     Array.from(reelsContainer.children).forEach(el => reelObserver.unobserve(el));
     Object.keys(renderedNotes).forEach(k => { if (k.startsWith('id_')) delete renderedNotes[k]; });
     reelsContainer.innerHTML = '';
@@ -1111,6 +1138,7 @@ function loadInitialReels(reshuffle = false) {
     reelsContainer.scrollTop = 0;
     reelsContainer.style.scrollBehavior = '';
     removedFeedReels = 0;
+    removedFeedDistance = 0;
     window.dispatchEvent(new Event('lessogro:feed-reset'));
     cardCounter = 0;
     quizQueue = []; lastQuizAns = null; lastQuizCourse = null; quizTruthRun = 0;
@@ -1137,6 +1165,18 @@ document.addEventListener('keydown', e => {
     if (!document.getElementById('reels-page').classList.contains('active')) return;
     if (document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
     const h = reelsContainer.clientHeight;
+    // Değişken yüksekliğe sahip reklamda bir sonraki gerçek karta geç; reklamı kırpma.
+    if (reelsContainer.querySelector('.feed-ad') && ['ArrowDown','PageDown','ArrowUp','PageUp'].includes(e.key)) {
+        const items = Array.from(reelsContainer.children).filter(el => el.getBoundingClientRect().height > 0);
+        const index = items.findIndex(el => el.classList.contains('active-reel') || el.classList.contains('active-feed-ad'));
+        const step = e.key === 'ArrowDown' || e.key === 'PageDown' ? 1 : -1;
+        const target = items[index + step];
+        if (index >= 0 && target) reelsContainer.scrollTo({
+            top:reelsContainer.scrollTop + target.getBoundingClientRect().top - reelsContainer.getBoundingClientRect().top,
+            behavior:'smooth'
+        });
+        e.preventDefault(); return;
+    }
     if (e.key === 'ArrowDown' || e.key === 'PageDown') { reelsContainer.scrollBy({ top: h, behavior: 'smooth' }); e.preventDefault(); }
     if (e.key === 'ArrowUp' || e.key === 'PageUp') { reelsContainer.scrollBy({ top: -h, behavior: 'smooth' }); e.preventDefault(); }
 });
@@ -1154,7 +1194,7 @@ function switchTab(tabName) {
     if (tabName !== 'reels') pauseAudio();
 
     // DÜZELTME: zaten reels'teyse akışı baştan yükleme
-    if (tabName === 'reels' && targetPage.classList.contains('active')) { syncVisibleAudio(); return; }
+    if (tabName === 'reels' && targetPage.classList.contains('active')) { window.StudyFeedAds?.refresh(); syncVisibleAudio(); return; }
 
     document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
     targetPage.classList.add('active');
@@ -1164,7 +1204,7 @@ function switchTab(tabName) {
     if (tabName === 'add') applyStudioAccess();
     if (tabName === 'profile') syncStudioPosts();
     syncVisibleAudio();
-    if (tabName === 'reels') playActive();
+    if (tabName === 'reels') { window.StudyFeedAds?.refresh(); playActive(); }
 }
 
 // Ana sayfa simgesi: başka sekmedeysen akışa döner, zaten akıştaysan animasyonlu YENİLER
@@ -1224,6 +1264,8 @@ window.StudyFeed = Object.freeze({
     getSelected:() => currentCategory,
     select:setCategory,
     getRemovedCount:() => removedFeedReels,
+    getRemovedDistance:() => removedFeedDistance,
+    getPoolSize:() => getFilteredPool().length,
     getCourses:() => {
         const names = new Map();
         [...StudyBank.facts, ...notesDatabase].forEach(note => {

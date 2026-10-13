@@ -229,12 +229,21 @@
         if(!alive(s) || !s.started)return;
         subscribePhoto(s).then(()=>{if(alive(s)){renderPhoto(s,queue?.peek(s.key));queue?.refresh();}});
     }
+    // Sponsor kartları organik beşli pencereyi daraltmaz; diğer UI kardeşleri de sayılmaz.
+    function nextContentRoots(container) {
+        const roots=[];
+        for(let next=container.nextElementSibling;next && roots.length<5;next=next.nextElementSibling) {
+            if(next.matches('.feed-ad,[data-feed-ad]'))continue;
+            if(next.matches('.reel-item') || targets.has(next))roots.push(next);
+        }
+        return roots;
+    }
     function prefetchNext(container) {
         if(!container || document.hidden)return;
         const active=targets.get(container);if(!active || !alive(active))return;
-        const next=[];let sibling=container.nextElementSibling;
+        const next=[];
         // Beş içerik sayılır; görseli olmayan boş kart gereksiz iş oluşturmaz.
-        for(let count=0;sibling && count<5;count++,sibling=sibling.nextElementSibling) {
+        for(const sibling of nextContentRoots(container)) {
             const state=targets.get(sibling);if(state && alive(state)){next.push(state);subscribePhoto(state);}
         }
         subscribePhoto(active);
@@ -321,8 +330,7 @@
         }
         const upcoming=new Set();
         if(photoWinner) {
-            let next=photoWinner.root.nextElementSibling;
-            for(let count=0;next && count<5;count++,next=next.nextElementSibling) {
+            for(const next of nextContentRoots(photoWinner.root)) {
                 const state=targets.get(next);if(state)upcoming.add(state);
             }
         }

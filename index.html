@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
     <title>Lessogro</title>
+    <!-- Tek ortak head: sahiplik doğrulaması; reklam SDK'sı yalnız tam üretim adresinde yüklenir. -->
+    <meta name="google-adsense-account" content="ca-pub-2289264236304057">
+    <script defer src="ads-config.js" data-optional="true"></script>
+    <script defer src="ads-site.js" data-optional="true"></script>
     <meta name="color-scheme" content="dark">
     <style id="boot-critical">html[data-boot="loading"],html[data-boot="loading"] body{background:#090c0e!important;color:#f5f3ec}html[data-boot="loading"] body>*:not(#study-boot):not(script):not(style){visibility:hidden}
 /* v44 — Sadece başlangıç ekranı. Test/akış animasyonlarına veya ses ayarına dokunmaz. */
@@ -98,6 +102,8 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script>
     window.__lessogroBootFailure=false;
     window.addEventListener('error',function(event){
+        // Reklam engelleyicisi/SDK arızası uygulamanın açılışını engellemez.
+        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-site|feed-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
         const resource=event.target?.tagName==='SCRIPT' && event.target.src && !event.target.src.includes('supabase-js');
         const runtime=event.filename?.startsWith(location.origin) && document.documentElement.dataset.boot==='loading';
         if(!resource && !runtime)return;
@@ -149,6 +155,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <link rel="stylesheet" href="account-sync.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="profile-frames.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <link rel="stylesheet" href="owl-guide.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+    <link id="lessogro-feed-ad-style" rel="stylesheet" href="feed-ads.css" media="print" onload="this.media='all';this.dataset.ready='1';window.dispatchEvent(new Event('lessogro:feed-ads-style'))" onerror="this.dataset.failed='1'">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
@@ -499,6 +506,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="media-engine.js"></script>
     <script defer src="photos.js"></script>
     <script defer src="audio-dna.js"></script>
+    <script defer src="feed-ads.js" data-optional="true"></script>
     <script defer src="app.js"></script>
     <script defer src="league.js"></script>
     <script defer src="cloze.js"></script>

@@ -1,0 +1,19 @@
+/* Google yaratıcı öğeleri kendi oranlarında kalır. Üzerlerine özel kontrol konmaz. */
+#reels-container > .feed-ad {
+    flex:0 0 auto; width:100%; min-height:100%; height:auto; box-sizing:border-box;
+    display:flex; align-items:center; justify-content:center; padding:28px 10px;
+    scroll-snap-align:start; background:var(--ui-canvas,#090b0c); color:var(--app-text,#f4f4f4);
+    overflow:visible; position:relative;
+}
+.feed-ad-shell {
+    box-sizing:border-box; width:100%; min-width:0; padding:14px 12px;
+    background:var(--ui-surface,#171a1e); border:1px solid var(--ui-edge,#2b3036); border-radius:16px;
+}
+.feed-ad-label {
+    display:block; margin:0 0 14px; color:var(--ui-gold,#f5cf46);
+    font-family:inherit; font-weight:600; font-size:13px; line-height:1.5; letter-spacing:.02em;
+}
+.feed-ad-slot {width:100%; min-width:0; height:auto;}
+.feed-ad-slot > ins.adsbygoogle {display:block; width:100%;}
+.feed-ad-wait {margin:12px 0 0;color:var(--ui-secondary,#b2b7c1);font-size:13px;line-height:1.5;}
+.feed-ad[data-ad-state="filled"] .feed-ad-wait {display:none;}

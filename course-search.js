@@ -168,7 +168,9 @@
         const max = Math.max(0, scroller.scrollHeight - height);
         const offset = Math.max(0, Math.min(scroller.scrollTop, max));
         // Eski kartların bellekten kaldırılması sahte bir yukarı hareket yaratmasın.
-        return offset + feed.getRemovedCount() * height;
+        const removed = typeof feed.getRemovedDistance === 'function'
+            ? feed.getRemovedDistance() : feed.getRemovedCount() * height;
+        return offset + removed;
     }
     function resetScrollBaseline() {
         lastPosition = position();
@@ -198,6 +200,8 @@
     }, {passive:true});
     window.addEventListener('lessogro:feed-category', () => { syncSelection(); setBubbleHidden(false); });
     window.addEventListener('lessogro:feed-reset', () => { setBubbleHidden(false); resetScrollBaseline(); });
+    // Dolu/boş reklamın kaldırılması kullanıcı tarafından yukarı kaydırma sayılmaz.
+    window.addEventListener('lessogro:feed-layout', resetScrollBaseline);
     window.addEventListener('lessogro:page-changed', event => {
         if (event.detail?.page !== 'reels') close({restoreFocus:false});
         else { syncSelection(); setBubbleHidden(false); measureChip(); resetScrollBaseline(); }
