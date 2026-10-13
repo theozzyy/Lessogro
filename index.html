@@ -237,6 +237,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <button type="button" id="auth-forgot" class="pw-forgot text-sm text-amber-500 hover:text-amber-400" aria-haspopup="dialog" aria-controls="forgot-password-modal" hidden>Şifremi Unuttum?</button>
             <button type="button" id="auth-guest" class="auth-guest" onclick="continueAsGuest()">Misafir olarak devam et</button>
             <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
+            <a href="/gizlilik-politikasi" style="display:inline-flex;align-items:center;min-height:44px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Gizlilik Politikası</a>
         </div>
     </div>
 
@@ -450,6 +451,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     <span data-ico="book" data-size="20" aria-hidden="true"></span>
                     Rehberi Başlat
                 </button>
+                <a class="settings-option" href="/gizlilik-politikasi" style="text-decoration:none">
+                    <span data-ico="lock" data-size="20" aria-hidden="true"></span>
+                    Gizlilik Politikası
+                </a>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
                     Ana Ekrana Ekle (Uygulamayı Yükle)

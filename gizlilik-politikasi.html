@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090c0e">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Lessogro gizlilik politikası: hesap ve öğrenme verileri, yerel depolama, hizmet sağlayıcıları, Google AdSense ve gizlilik talepleri.">
+  <link rel="canonical" href="https://lessogro.vercel.app/gizlilik-politikasi">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <title>Gizlilik Politikası · Lessogro</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090c0e;--surface:#14181b;--text:#f5f3ec;--muted:#b7bdc6;--gold:#f6d36c;--line:#30363c}
+    *{box-sizing:border-box}
+    html{background:var(--bg);scroll-padding-top:1rem}
+    body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--gold);text-underline-offset:.22em;overflow-wrap:anywhere}
+    a:hover{text-decoration-thickness:2px}
+    a:focus-visible{outline:2px solid var(--gold);outline-offset:5px;border-radius:3px}
+    .skip{position:absolute;left:1rem;top:1rem;transform:translateY(-180%);padding:.5rem 1rem;background:var(--surface);z-index:2}
+    .skip:focus{transform:none}
+    .page{width:min(100%,800px);margin:auto;padding:max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(36px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+    header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+    .brand{color:var(--text);font-size:1.35rem;font-weight:750;text-decoration:none;letter-spacing:-.04em}
+    .brand span{color:var(--gold)}
+    .back{font-size:.95rem;min-height:44px;display:inline-flex;align-items:center}
+    h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.2;letter-spacing:-.035em;margin:32px 0 12px}
+    h2{font-size:1.23rem;line-height:1.4;margin:0 0 12px}
+    p,ul{margin:0 0 16px}
+    li+li{margin-top:9px}
+    ul{padding-left:1.3rem}
+    .date,.intro,footer{color:var(--muted)}
+    .contact{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin:24px 0}
+    .contact p:last-child{margin-bottom:0}
+    nav{padding:8px 0 24px}
+    nav ul{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0;margin:0}
+    nav li+li{margin:0}
+    section{padding:26px 0 10px;border-top:1px solid var(--line)}
+    section p,section li{color:var(--muted)}
+    strong{color:var(--text)}
+    footer{margin-top:20px;padding-top:22px;border-top:1px solid var(--line);font-size:.9rem}
+    @media(max-width:360px){.page{padding-left:16px;padding-right:16px}nav ul{display:block}nav li+li{margin-top:10px}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <div class="page">
+    <header>
+      <a class="brand" href="/" aria-label="Lessogro ana sayfa">Lesso<span>gro</span></a>
+      <a class="back" href="/">← Uygulamaya dön</a>
+    </header>
+    <main id="icerik">
+      <h1>Gizlilik Politikası</h1>
+      <p class="date">Son güncelleme: <time datetime="2026-10-13">13 Ekim 2026</time></p>
+      <p class="intro">Bu politika, <a href="https://lessogro.vercel.app/">lessogro.vercel.app</a> adresindeki Lessogro web uygulamasını ve ana ekrana eklenmiş PWA sürümünü kullanırken hangi bilgilerin işlendiğini, bunların kullanım amaçlarını ve tercihlerinizi açıklar.</p>
+      <div class="contact">
+        <p><strong>Hizmetten ve veri işleme faaliyetlerinden sorumlu kişi:</strong> Oğuzhan Sart</p>
+        <p><strong>Gizlilik iletişimi:</strong> <a href="mailto:lessogro@gmail.com">lessogro@gmail.com</a></p>
+      </div>
+      <nav aria-label="Gizlilik politikası bölümleri">
+        <ul>
+          <li><a href="#veriler">İşlenen bilgiler</a></li>
+          <li><a href="#amaclar">Kullanım amaçları</a></li>
+          <li><a href="#depolama">Yerel depolama</a></li>
+          <li><a href="#reklamlar">Reklamlar ve tercihler</a></li>
+          <li><a href="#haklar">Haklarınız ve iletişim</a></li>
+        </ul>
+      </nav>
+      <section id="veriler" aria-labelledby="veriler-baslik">
+        <h2 id="veriler-baslik">1. Hangi bilgiler işlenir?</h2>
+        <ul>
+          <li><strong>Hesap bilgileri:</strong> kayıt ve giriş için verdiğiniz e-posta adresi, kullanıcı adı, sabit kullanıcı kimliği ve kimlik doğrulama kayıtları. Parola işlemleri Supabase Auth tarafından yönetilir; parola profilinizde yayımlanmaz.</li>
+          <li><strong>Profil ve paylaşımlar:</strong> eklediğiniz avatar, kullanıcı adı, paylaşım metni ve yüklediğiniz görsel/ses dosyaları. Yayımladığınız içerikler ve sıralama bilgileri ilgili uygulama alanlarında diğer kullanıcılar tarafından görülebilir. Hesap e-postanız herkese açık profil alanı olarak kullanılmaz.</li>
+          <li><strong>Öğrenme ve kaynak verileri:</strong> test cevapları ve sonuçları, testin en iyi puanı, tamamlanan dersler, devam eden test, lig/sezon puanları, görüntülenen içerik kimlikleri, günlük etkinlik tarihleri, saat dilimi ve seri, sikke işlemleri, mürekkep seviyesi ve yenilenme zamanları, kazanılmış profil çerçeveleri.</li>
+          <li><strong>Kullanım ve tercihler:</strong> beğeni, kaydetme ve yorum gibi etkileşimler; seçili ders, tema, müzik/ses tercihleri ve rehberin gösterim durumu. Bu bilgilerin bir kısmı yalnızca kullandığınız tarayıcıda tutulur.</li>
+          <li><strong>Teknik bilgiler:</strong> siteye veya bağlı hizmetlere gönderilen isteklerde IP adresi, tarayıcı/cihaz bilgileri, istek zamanı ve hata/güvenlik günlükleri hizmet sağlayıcıları tarafından işlenebilir.</li>
+        </ul>
+        <p>Misafir kullanımında yerel veriler tutulabilir; çevrimiçi işlemler için anonim bir kullanıcı kimliği kullanılabilir. Misafir geçmişi, doğrulanmış bir hesaba ait cihazlar arası kalıcı kayıtla aynı değildir.</p>
+      </section>
+      <section id="amaclar" aria-labelledby="amaclar-baslik">
+        <h2 id="amaclar-baslik">2. Amaçlar, toplama yöntemi ve işleme dayanakları</h2>
+        <p>Bilgiler kayıt/giriş formları, profil ve içerik işlemleri, test cevapları, uygulama tercihleri ve uygulamanın hizmetlere gönderdiği teknik istekler aracılığıyla elektronik olarak alınır.</p>
+        <ul>
+          <li><strong>Hesap ve öğrenme hizmeti:</strong> girişinizi doğrulamak, ders/test ilerlemesini saklamak, aynı hesabın cihazlar arasında eşitlenmesini sağlamak ve sikke/mürekkep işlemlerini yürütmek için kullanılır. Bu işlemler, talep ettiğiniz hizmetin sunulması için gerekli bilgileri kapsar.</li>
+          <li><strong>Lig ve içerik deneyimi:</strong> puanları doğru döneme kaydetmek, sıralamayı ve kazanılan çerçeveleri göstermek, seçtiğiniz içerikleri sunmak ve gönderdiğiniz paylaşımları yönetmek için kullanılır.</li>
+          <li><strong>Güvenlik ve destek:</strong> aynı işlemin veya ödülün tekrar uygulanmasını önlemek, yetkisiz erişimi ve kötüye kullanımı engellemek, hataları gidermek ve ilettiğiniz talepleri yanıtlamak için gerekli kayıtlar işlenir.</li>
+        </ul>
+        <p>Hesap ve öğrenme işlemleri, sözleşmenin kurulması veya ifasıyla doğrudan ilgili gerekli işleme şartına; güvenlik ve hizmetin korunmasına ilişkin gerekli işlemler, temel haklarınıza zarar vermemek kaydıyla meşru menfaat şartına dayanır. Kanunen zorunlu kayıtlar hukuki yükümlülük kapsamında tutulabilir. Açık rıza gerektiren reklam teknolojileri ve reklam kişiselleştirmesi için ayrıca ilgili izin alınır; bu metni okumak tek başına reklam izni anlamına gelmez.</p>
+      </section>
+      <section id="depolama" aria-labelledby="depolama-baslik">
+        <h2 id="depolama-baslik">3. Çerezler, yerel depolama ve çevrimdışı kullanım</h2>
+        <p>Uygulama; oturumun korunması, tercihlerin hatırlanması, devam eden test ve hesap önbelleği için tarayıcının yerel depolamasını kullanır. Uygulama dosyaları ve bazı görseller, daha hızlı açılış ve çevrimdışı kullanım için tarayıcı önbelleği/Service Worker ve görsel önbelleğinde saklanabilir. Çevrimdışı bekleyen hesap işlemleri bağlantı geldiğinde aynı işlem kimliğiyle gönderilebilir.</p>
+        <p>Yerel veriler yalnızca tarayıcıya/cihaza ait olabilir; her beğeni, yorum, avatar veya misafir ilerlemesinin başka cihaza taşınacağı anlamına gelmez. Tarayıcı site verilerini temizlemek yerel tercihleri ve henüz eşitlenmemiş işlemleri silebilir, fakat tek başına sunucudaki hesap kayıtlarını silmez. Çıkış yapmak da hesabı silme talebi değildir.</p>
+        <p>Tarayıcı ayarlarınızdan çerezleri ve site depolamasını yönetebilirsiniz. Gerekli depolamayı engellemek oturum açma, tercihlerin korunması veya çevrimdışı kullanım gibi özellikleri etkileyebilir. Reklam amaçlı teknolojiler uygulamanın gerekli yerel depolamasından ayrı değerlendirilir.</p>
+      </section>
+      <section id="saglayicilar" aria-labelledby="saglayicilar-baslik">
+        <h2 id="saglayicilar-baslik">4. Hizmet sağlayıcıları ve veri paylaşımı</h2>
+        <ul>
+          <li><strong>Supabase:</strong> kimlik doğrulama, hesapla ilişkili öğrenme/kaynak verilerinin saklanması ve çevrimiçi lig işlemleri için kullanılır. <a href="https://supabase.com/privacy" rel="noopener noreferrer">Supabase gizlilik bilgileri</a>.</li>
+          <li><strong>Vercel:</strong> web sitesinin barındırılması ve dosyaların sunulması için kullanılır. Bu sırada teknik istek ve güvenlik kayıtları işlenebilir. <a href="https://vercel.com/legal/privacy-notice" rel="noopener noreferrer">Vercel gizlilik bildirimi</a>.</li>
+          <li><strong>Google AdSense ve izin hizmeti:</strong> reklam sunumu ve gerekli reklam tercihlerini yönetmek için kullanılabilir. Ayrıntılar aşağıdaki reklam bölümündedir.</li>
+          <li><strong>Medya ve dosya sağlayıcıları:</strong> Wikimedia/Wikipedia ve Unsplash görselleri ile jsDelivr üzerinden uygulama kitaplığı dosyaları yüklenebilir. Bu sağlayıcılara yapılan istekler teknik bağlantı bilgilerini iletebilir. <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener noreferrer">Wikimedia</a>, <a href="https://unsplash.com/privacy" rel="noopener noreferrer">Unsplash</a> ve <a href="https://www.jsdelivr.com/terms/privacy-policy" rel="noopener noreferrer">jsDelivr</a> gizlilik bilgileri.</li>
+        </ul>
+        <p>Bu hizmetlerin altyapısı, verilerin bulunduğunuz ülke dışındaki sunucularda işlenmesini gerektirebilir. Yurt dışı aktarımları ve sağlayıcıların kendi işleme faaliyetleri ilgili hizmet koşulları ve uygulanabilir veri koruma kuralları kapsamında değerlendirilir. Profil, test, sikke veya hesap kayıtlarını reklam içeriği olarak yayımlamayız. Kanuni yükümlülük veya yetkili makam talebi bulunan durumlarda gerekli bilgiler ilgili makamlara iletilebilir.</p>
+      </section>
+      <section id="reklamlar" aria-labelledby="reklamlar-baslik">
+        <h2 id="reklamlar-baslik">5. Google AdSense ve reklam tercihleri</h2>
+        <p>Lessogro akışında, açıkça “Sponsorlu” veya “Reklam” olarak belirtilen Google AdSense reklamları gösterilebilir. Google ve diğer üçüncü taraf reklam sağlayıcıları, sitelerimize ve diğer sitelere yaptığınız önceki ziyaretlere dayalı reklamlar sunmak için çerez veya benzer teknolojiler kullanabilir. Google'ın reklam çerezleri, Google ve iş ortaklarının Lessogro'daki ve/veya diğer sitelerdeki ziyaretlerinize göre reklam sunmasına olanak tanıyabilir.</p>
+        <p>Reklam hizmetleri IP adresi, sayfa adresi, tarayıcı/cihaz bilgileri, çerezler ve reklam etkileşimleri gibi bilgileri işleyebilir. İzin gerektiğinde kişiselleştirilmiş reklamlar için ilgili tercih alınır. Kişiselleştirilmemiş reklamlar da güvenlik, ölçüm veya reklam sunumu için belirli veriler ve teknolojiler kullanabilir; “kişiselleştirilmemiş” ifadesi veri işlenmediği anlamına gelmez.</p>
+        <p>Akış reklamlarının gösterilmesi site onayı, reklam doluluğu ve gerekli izin bilgilerine bağlıdır. Uygulamadaki akış reklamı istekleri gerekli izin bilgileri alınmadığında açılmaz. Reklam izlemek veya tıklamak karşılığında bu akış reklamından sikke ya da test puanı verilmez.</p>
+        <p>Üretim sitesindeki AdSense site betiği, reklam birimi açılmadan önce yüklenebilir; bu yükleme sırasında Google'a teknik bağlantı bilgileri iletilebilir. Bu gizlilik politikası sayfası reklam betiği veya reklam birimi yüklemez.</p>
+        <ul>
+          <li>Google'ın sunduğu izin mesajı gösterildiğinde tercihlerinizi bu mesajdan belirleyebilirsiniz. İzninizi değiştirme veya geri çekme talebinizi <a href="mailto:lessogro@gmail.com">lessogro@gmail.com</a> adresine de iletebilirsiniz.</li>
+          <li><a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google Reklam Merkezim</a> üzerinden Google reklam kişiselleştirme tercihlerinizi yönetebilirsiniz. Bu tercihler, sitedeki izin kararından ayrı bir kontroldür.</li>
+          <li><a href="https://youradchoices.com/control" rel="noopener noreferrer">YourAdChoices</a> üzerinden katılımcı üçüncü taraf sağlayıcıların reklam tercihlerini inceleyebilirsiniz.</li>
+          <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr" rel="noopener noreferrer">Google'ın iş ortağı sitelerindeki verileri nasıl kullandığı</a> ve <a href="https://policies.google.com/privacy?hl=tr" rel="noopener noreferrer">Google Gizlilik Politikası</a> reklam sağlayıcısının uygulamalarını açıklar.</li>
+        </ul>
+      </section>
+      <section id="saklama" aria-labelledby="saklama-baslik">
+        <h2 id="saklama-baslik">6. Saklama, güvenlik ve silme</h2>
+        <p>Hesapla ilişkili kayıtlar, hesabınızın ve öğrenme deneyiminizin devamı için gerektiği sürece saklanır. İşlem tekilleştirme, kötüye kullanımın önlenmesi ve kanuni yükümlülüklerle ilgili kayıtlar amaçları için gerekli süre boyunca korunabilir. Tüm veri türleri için tek bir sabit otomatik silme süresi uygulanmaz.</p>
+        <p>Bağlantılar HTTPS üzerinden kurulur; hesap verilerine erişimde kimlik doğrulama ve sunucu tarafı erişim kuralları kullanılır. Hiçbir çevrimiçi hizmet mutlak güvenlik garantisi veremez. Hesap silme veya belirli kayıtların kaldırılması talebini aşağıdaki iletişim adresinden gönderebilirsiniz. Talep, hesabın size ait olduğu doğrulanarak ve uygulanabilir saklama yükümlülükleri dikkate alınarak değerlendirilir; tarayıcıdaki çıkış düğmesi bu işlemin yerine geçmez.</p>
+      </section>
+      <section id="haklar" aria-labelledby="haklar-baslik">
+        <h2 id="haklar-baslik">7. Haklarınız ve iletişim</h2>
+        <p>Uygulanabilir veri koruma mevzuatı kapsamında; verilerinizin işlenip işlenmediğini öğrenme, işleniyorsa bilgi isteme, işleme amacını ve aktarılan tarafları öğrenme, yanlış veya eksik verilerin düzeltilmesini isteme, şartları oluştuğunda silme/yok etme talep etme ve bu işlemlerin aktarılan taraflara bildirilmesini isteme haklarınız bulunabilir. Ayrıca yalnızca otomatik analiz sonucunda aleyhinize bir sonuca itiraz edebilir ve hukuka aykırı işleme nedeniyle zarara uğramanız halinde giderilmesini talep edebilirsiniz.</p>
+        <p>Başvurularınızı <strong>Oğuzhan Sart</strong>'a, <a href="mailto:lessogro@gmail.com">lessogro@gmail.com</a> adresinden “Lessogro gizlilik talebi” konusu ile iletebilirsiniz. Talebin türünü ve hesabınıza ait kullanıcı adını belirtmeniz yeterlidir; parolanızı, oturum belirtecinizi veya gereksiz kimlik belgelerini göndermeyin. Talebinizi güvenle değerlendirmek için gerekli hesap doğrulaması ayrıca istenebilir.</p>
+        <p>İzin gerektiren bir işlem için verdiğiniz izni geri çekmeniz, geri çekmeden önce yapılan işlemleri kendiliğinden geçersiz kılmaz. Talebiniz ilgili mevzuatın öngördüğü usul ve süreler çerçevesinde değerlendirilir.</p>
+      </section>
+      <section id="degisiklikler" aria-labelledby="degisiklikler-baslik">
+        <h2 id="degisiklikler-baslik">8. Politika değişiklikleri</h2>
+        <p>Uygulamanın veri işleme faaliyetleri değiştiğinde bu sayfa güncellenir ve üstteki tarih yenilenir. Yeni bir işleme amacı için gerekli izin veya bilgilendirme ayrıca sağlanır. Gizlilik politikası herkese açıktır; okumak için hesap oluşturmanız veya oturum açmanız gerekmez.</p>
+      </section>
+    </main>
+    <footer>Lessogro · <a href="mailto:lessogro@gmail.com">lessogro@gmail.com</a> · <a href="/">Uygulamaya dön</a></footer>
+  </div>
+</body>
+</html>
