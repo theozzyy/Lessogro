@@ -62,7 +62,7 @@ Tam dosya kodları ayrıca **KOPYALA-YAPISTIR.md** içindedir. Mevcut proje klas
 ## Beş soruluk test deneyimi
 
 1. Açık ders düğmesine dokunulduğunda o dersin testi başlar.
-2. Üst bölümde çıkış kontrolü, 1/5–5/5 adım göstergesi, mevcut Sikke bakiyesi ve reklam simülasyonu bulunur. Başlık, soru ve mevcut konu görseli aynı Test bileşenlerinde gösterilir.
+2. Üst bölümde çıkış kontrolü, 1/5–5/5 adım göstergesi ve mevcut Sikke bakiyesi bulunur. Kaynak panelindeki +5 ödüllü reklam hazırlığı v52'de kapalıdır; yalnız açıklama gösterir, reklam/ödül üretmez. Başlık, soru ve mevcut konu görseli aynı Test bileşenlerinde gösterilir.
 3. Her turda iki soru tipi de vardır: 2 veya 3 çoktan seçmeli, kalan sorular boşluk doldurma. Dört seçenek A–D olarak gösterilir.
 4. Boşluk doldurmanın görünür metin alanı vardır. Kısa cevapların mevcut harf kutuları ve tuşları korunur; çok sözcüklü ve noktalama içeren cevaplar da metin alanından yazılabilir.
 5. Baş ve son boşluklar yok sayılır; içteki tekrar eden boşluklar normalize edilir. Türkçe cevapta Türkçe, İngilizce cevapta İngilizce büyük/küçük harf kuralları kullanılır. Boş cevap gönderilemez.
@@ -97,7 +97,7 @@ Beş soruluk turda ilk denemede doğru cevap 20 puanlık ağırlıktadır. Tekra
 
 - Başlangıç bakiyesi: **50 Sikke**.
 - İpucu: **10 Sikke**, soru başına bir kez. MC'de iki yanlış şık elenir; boşluk doldurmada en fazla iki açılmamış doğru harf gösterilir. Aynı sorunun tekrar denemesi ikinci bir ipucu hakkı oluşturmaz.
-- Reklam: mevcut 2,5 saniyelik simülasyon ve **+10 Sikke**. Gerçek reklam SDK'sı eklenmedi.
+- Ödüllü reklam: **+5 Sikke** için ayrı Ad Manager hazırlığı; v52'de kapalıdır. Simülasyon, reklam çağrısı ve Sikke üretimi yoktur. AdSense In-feed ödül vermez.
 - Günlük giriş: mevcut yerel gün takibiyle **+3 Sikke**, günde bir kez.
 - Test ödülü: puan %80 ve üzeri **+2**, %50–79 **+1**, altında **0**; testlerden günlük toplam en fazla **10 Sikke**.
 - Tüm cüzdan işlemleri mevcut `changeWallet` ve Web Locks düzenini kullanır. Günlük sınır, ipucu ve makbuz algoritmaları korunur.

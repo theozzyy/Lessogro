@@ -1,4 +1,12 @@
-# Lessogro v50 — Gerçek AdSense In-feed birimi
+# Lessogro v52 — Ayrı reklam akışları ve yasal sayfalar
+
+Güncel `main` kaynağı (`99e234c`) korunarak hazırlanan kaynak güncellemesidir. Akıştaki mevcut AdSense In-feed birimi değişmedi. Ayrı Ad Manager ödüllü reklam hazırlığı kapalıdır: +5 etiketi yalnız `rewarded-ad-config.js` kaynağından gelir; düğme açıklama açar, reklam veya Sikke üretmez. Eski simülasyon kaldırıldı.
+
+Giriş ve Ayarlar'dan herkese açık Gizlilik Politikası, Kullanım Koşulları ve Telif / İçerik Bildirimi sayfalarına erişilir. Kullanıcı içeriği mülkiyeti devredilmez. Wikimedia lisans doğrulaması ve bilgi alanları korunur/güçlendirilir.
+
+Deployment, Ad Manager bağlantısı ve Supabase değişikliği yapılmadı. V52 için SQL adımı yoktur. Eski sunucu reklam RPC'si doğrudan çağrı riski taşımaya devam edebilir; istemci engeli sunucu doğrulaması yerine geçmez. Ayrıntı ve gelecekteki gerçek entegrasyon ön koşulları: [V52 ödüllü reklam incelemesi](V52-ODULLU-REKLAM.md). Üst teslim klasöründeki `INCELEME-VE-DEGISIKLIKLER.md` doğrulanamayan hizmet ayarlarını ve veri akışını içerir.
+
+## Korunan v50 In-feed entegrasyon bilgileri
 
 Bu klasör uygulamanın web köküdür. Tam paketin üst klasöründe önceki kurulum ön koşulları ve kontrol raporları bulunur. Bu sürüm v49 üzerine hazırlanmıştır. Mevcut akış ve reklam bileşeni kullanılır; framework veya yeni backend eklenmez.
 

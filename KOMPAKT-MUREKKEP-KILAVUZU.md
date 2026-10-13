@@ -23,7 +23,7 @@ Yeni bir uygulama motoru veya görsel dosyası eklenmedi. Mevcut hokka PNG'si ve
 
 ## Aynı kalan davranışlar
 
-Gerçek cüzdan ve mürekkep kayıtları, 30 Sikke karşılığı onayla yalnız +1 kademe, 30 dakikalık yenilenme, puanlama, ipucu, reklam, lig, ders ilerlemesi ve beş soruluk karma ücretsiz alıştırma aynı kodları kullanır. Animasyon ve ses ayarları değişmez.
+Gerçek cüzdan ve mürekkep kayıtları, 30 Sikke karşılığı onayla yalnız +1 kademe, 30 dakikalık yenilenme, puanlama, ipucu, lig, ders ilerlemesi ve beş soruluk karma ücretsiz alıştırma aynı kodları kullanır. +5 ödüllü reklam hazırlığı v52'de kapalıdır ve reklam/ödül üretmez. Animasyon ve ses ayarları değişmez.
 
 ## Kurulum
 

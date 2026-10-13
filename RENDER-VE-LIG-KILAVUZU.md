@@ -30,7 +30,7 @@ Testlerden günlük toplam kazanç **10 Sikke'yi geçmez**. Son ödül kalan hak
 - Kullanıcı “Yeniden Oyna” veya “Ligi Gör” seçse de tamamlanan turun ödülü arka planda işlenebilir. Yeni hesabın bakiyesine başka hesabın ödülü aktarılmaz.
 - Bulut lig skor gönderimi ayrı devam eder; Sikke ödülü lig puanı değildir.
 
-Günlük 10 sınırı yalnız **test ödüllerine** uygulanır. Giriş bonusu bu sayaca eklenmez; mevcut reklam simülasyonunun ödülü de bu test sayacına dahil değildir.
+Günlük 10 sınırı yalnız **test ödüllerine** uygulanır. Giriş bonusu bu sayaca eklenmez. Ödüllü reklamın +5 hazırlığı v52'de kapalıdır; simülasyon veya reklam ödülü üretilmez. AdSense In-feed ödülsüzdür.
 
 ## 2. Günlük giriş bonusu
 
@@ -81,7 +81,7 @@ changeWallet(owner, (_balance, record) => ({
 }));
 ```
 
-Ödül kararı kilit alındıktan sonra güncel bakiye ve günlük kayıttan hesaplanır. Aynı kullanıcıya ait ipucu, reklam, test ve giriş işlemleri aynı **exclusive Web Lock** adını kullanır. Web Locks aynı origin'deki sekmeleri aynı isimli kilitte sıraya koyar ve HTTPS üzerinde sunulur. [MDN — Web Locks API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Locks_API).
+Ödül kararı kilit alındıktan sonra güncel bakiye ve günlük kayıttan hesaplanır. Aynı kullanıcıya ait ipucu, test ve giriş işlemleri aynı **exclusive Web Lock** adını kullanır; v52'de kapalı ödüllü reklam cüzdan işlemi yapmaz. Web Locks aynı origin'deki sekmeleri aynı isimli kilitte sıraya koyar ve HTTPS üzerinde sunulur. [MDN — Web Locks API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Locks_API).
 
 Bakiye, günlük test sayacı ve giriş/tur makbuzları **tek JSON kaydına birlikte yazılır**. Böylece sayfa kapanması ayrı bir “bakiye arttı ama günlük makbuz yazılmadı” aralığı oluşturmaz. Eski sayısal bakiye anahtarı yalnız uyum aynasıdır.
 
@@ -105,7 +105,7 @@ Bakiye, günlük test sayacı ve giriş/tur makbuzları **tek JSON kaydına birl
 | Hesap/görünürlük olayları | Tek giriş bonusu kontrolü, gece yarısı takibi, güncel cüzdan. |
 | `storage` olayı | Diğer sekmenin birleşik kayıt değişimi cüzdana yansır. |
 
-Başlangıç **50 Sikke**, ipucu maliyeti **10 Sikke**, mevcut tek kullanımlık ipucu ve reklam simülasyonu mekanikleri devam eder. V27'nin yalnız ana akış müziği, içerik havuzu, görselleri, quiz ve bulut lig motoru aynı dosyalardan taşındı.
+Başlangıç **50 Sikke**, ipucu maliyeti **10 Sikke** ve mevcut tek kullanımlık ipucu korunur. Reklam simülasyonu v52'de kaldırılmıştır; +5 Sikke düğmesi kapalı Ad Manager hazırlığıdır ve yalnız açıklama gösterir. V27'nin yalnız ana akış müziği, içerik havuzu, görselleri, quiz ve bulut lig motoru aynı dosyalardan taşındı.
 
 ## İnceleme kapsamı
 

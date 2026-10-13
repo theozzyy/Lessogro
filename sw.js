@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v51)
+/* Lessogro — Service Worker (v52)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v51';
+const CACHE = 'lessogro-v52';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -22,7 +22,8 @@ SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');
 SHELL.push('test-image-policy.js');
 SHELL.push('ads-config.js', 'ads-consent.js', 'ads-site.js', 'feed-ads.js', 'feed-ads.css');
-SHELL.push('gizlilik-politikasi.html');
+SHELL.push('gizlilik-politikasi.html', 'kullanim-kosullari.html', 'telif-icerik-bildirimi.html');
+SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
 self.addEventListener('install', event => {
@@ -51,9 +52,15 @@ self.addEventListener('fetch', event => {
 
     if (url.origin !== self.location.origin) return;
     if(req.mode==='navigate') {
-        // Politika sayfası uygulamanın index.html önbelleğini değiştirmemeli.
-        const isPrivacy=/^\/gizlilik-politikasi(?:\.html|\/(?:index\.html)?)?$/.test(url.pathname);
-        const pageKey=isPrivacy?'gizlilik-politikasi.html':'index.html';
+        // Her yasal sayfanın kendi cache anahtarı var; uygulama index'ini kirletmez.
+        const legalPages = {
+            'gizlilik-politikasi':'Gizlilik Politikası',
+            'kullanim-kosullari':'Kullanım Koşulları',
+            'telif-icerik-bildirimi':'Telif / İçerik Bildirimi'
+        };
+        const legalMatch = url.pathname.match(/^\/(gizlilik-politikasi|kullanim-kosullari|telif-icerik-bildirimi)(?:\.html|\/(?:index\.html)?)?$/);
+        const legalSlug = legalMatch?.[1] || null;
+        const pageKey = legalSlug ? legalSlug+'.html' : 'index.html';
         // Navigasyon ağı sonsuza dek beklerse HTML bile boyanamaz. Kısa
         // zaman aşımından sonra mevcut aynı uygulama kabuğunu aç.
         event.respondWith((async()=>{
@@ -65,7 +72,8 @@ self.addEventListener('fetch', event => {
                 return response;
             } catch {
                 const cached=await caches.match(pageKey);if(cached)return cached;
-                if(isPrivacy)return new Response('<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>Gizlilik Politikası · Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style><main><h1>Gizlilik Politikası</h1><p>Sayfa henüz bu cihazda kayıtlı değil. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/gizlilik-politikasi">Yeniden dene</a> · <a href="/">Uygulamaya dön</a></p></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+                if(legalSlug)return new Response(`<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>${legalPages[legalSlug]} · Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style><main><h1>${legalPages[legalSlug]}</h1><p>Sayfa henüz bu cihazda kayıtlı değil. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/${legalSlug}">Yeniden dene</a> · <a href="/">Uygulamaya dön</a></p></main></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+
                 return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>Lessogro</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
             } finally {clearTimeout(timer);}
         })());

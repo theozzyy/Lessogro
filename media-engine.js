@@ -30,6 +30,12 @@
         } catch {return '';}
     };
     const external=value=>/^https?:/.test(value) && new URL(value).origin!==location.origin;
+    const licensed=(value,meta)=>{
+        if(window.StudyMediaSources?.allow)return StudyMediaSources.allow(value,meta);
+        // Kaynak doğrulayıcısı yüklenmediyse Wikimedia URL'sini hazır URL yolundan da açma.
+        try{return !/wikimedia|wikipedia/i.test(String(meta?.provider || '')) &&
+            !/(^|\.)(wikimedia|wikipedia)\.org$/i.test(new URL(value,document.baseURI).hostname);}catch{return false;}
+    };
     function identity(value) {
         try {
             const u=new URL(value,document.baseURI), p=u.pathname.split('/').filter(Boolean);
@@ -59,10 +65,10 @@
         return (doc.body.textContent || '').replace(/[\u0000-\u001f]/g,' ').replace(/\s+/g,' ').trim().slice(0,max);
     }
     function cleanArtist(value) {
-        const text=plain(value,220);
+        const text=plain(value,Number.MAX_SAFE_INTEGER);
         if(/\.mw-parser|font-size|box-sizing/i.test(text))return '';
-        return text.replace(/\bUser:/gi,'').split(/no machine-readable|author provided|assumed|see below/i)[0]
-            .replace(/\b(own work|unknown|not provided|anonymous)\b/gi,'').replace(/[\s,;:.]+$/,'').trim();
+        // Hak sahibinin sağladığı yazar/attribution metnini kısaltma veya isim parçalarını silme.
+        return text;
     }
     function cleanLicense(value) {
         const raw=plain(value,90);
@@ -111,6 +117,14 @@
         const label=author && author!==provider?author+' · '+provider:provider;
         line.textContent='Görsel: '+label+' ('+license+')';
         const children=[line];
+        if(provider==='Wikimedia Commons') {
+            const title=plain(meta?.title || window.StudyMediaSources?.commonsFile?.(meta?.source,true,true),Number.MAX_SAFE_INTEGER);
+            if(title){const name=document.createElement('small');name.textContent='Dosya: '+title;children.push(name);}
+            for(const value of [meta?.credit,meta?.copyright,meta?.usageTerms]) {
+                const text=plain(value,Number.MAX_SAFE_INTEGER);
+                if(text){const notice=document.createElement('small');notice.textContent=text;children.push(notice);}
+            }
+        }
         if(context){const note=document.createElement('small');note.textContent=plain(context,130);children.push(note);}
         const links=document.createElement('div');links.className='media-credit-links';
         for(const [label,url] of [['Kaynak',meta?.source],['Lisans',meta?.licenseUrl]]) {
@@ -119,7 +133,18 @@
         }
         if(links.children.length)children.push(links);
         if(provider==='Wikimedia Commons' || provider==='Unsplash') {
-            const changes=document.createElement('small');changes.textContent='Ekrana göre ölçeklendi; kapak modunda kırpılabilir.';children.push(changes);
+            const fit=s.video?.classList.contains('media-ready')?'cover':s.photo?.style.objectFit || s.entry?.fit || 'cover';
+            const changes=document.createElement('small');changes.textContent=fit==='contain'?
+                'Ekrana uyması için ölçeklendi; bu görünümde kırpma uygulanmaz.':
+                'Ekrana uyması için ölçeklendi; kapak görünümünde kenarlar ekran oranına göre kırpılabilir.';
+            children.push(changes);
+            if(window.StudyMediaSources?.licenseFor?.(meta)?.shareAlike) {
+                const shareAlike=document.createElement('small');
+                shareAlike.textContent='ShareAlike: Bu görselin Lessogro tarafından yapılan uyarlamaları aynı lisansla paylaşılır; lisans bağlantısı yukarıdadır.';
+                children.push(shareAlike);
+            }
+            const previous=plain(meta?.changes,Number.MAX_SAFE_INTEGER);
+            if(previous){const notice=document.createElement('small');notice.textContent='Kaynakta belirtilen önceki değişiklikler: '+previous;children.push(notice);}
         }
         s.panel.replaceChildren(...children);
     }
@@ -143,7 +168,7 @@
         const avoid=task.avoidUrls || new Set();
         const candidate=(value,meta,fit)=>{
             const url=safeUrl(value);
-            if(!url || avoid.has(url) || /\/assets\/media\//i.test(url) || !own(url,s.key))return null;
+            if(!url || avoid.has(url) || /\/assets\/media\//i.test(url) || !licensed(url,meta) || !own(url,s.key))return null;
             return {url,originalUrl:url,meta,fit:fit || 'cover'};
         };
         const meta=s.note.mediaAttribution || s.entry?.attribution || {provider:'Paylaşan kullanıcı',license:'Paylaşım görseli'};
@@ -172,7 +197,7 @@
     }
     function renderPhoto(s,snapshot) {
         if(!alive(s) || s.quiz || !s.started || !visible(s) || snapshot?.status!=='ready')return;
-        const photo=snapshot.photo,url=safeUrl(photo?.originalUrl || photo?.url);if(!url)return;
+        const photo=snapshot.photo,url=safeUrl(photo?.originalUrl || photo?.url);if(!url || !licensed(url,photo?.meta))return;
         if(s.photo?.getAttribute('src')===url)return;
         releasePhoto(s);const generation=++s.version;
         const image=new Image();s.photo=image;s.phase='loading';s.root.dataset.mediaState='loading';
@@ -289,7 +314,8 @@
     function startVideo(s) {
         if(s.videoFailed || !wantsVideo(s))return;
         const url=safeUrl(s.entry?.videoUrl || s.note.videoUrl || s.note.video);
-        if(!url || !own(url,s.key))return;
+        const meta=s.entry?.videoAttribution || s.note.videoAttribution;
+        if(!url || !licensed(url,meta) || !own(url,s.key))return;
         if(!s.video) {
             const video=document.createElement('video');video.className='media-video';
             video.muted=true;video.defaultMuted=true;video.loop=true;video.playsInline=true;video.preload='none';
@@ -423,6 +449,9 @@
         }
         schedule();
     });
-    window.StudyMedia={mount,warm,reveal,setAssessmentRevealed,prefetchNext,preview:n=>n.originalUrl || catalog[keyOf(n)]?.originalUrl || catalog[keyOf(n)]?.bg || n.bg || n.img || '',
+    window.StudyMedia={mount,warm,reveal,setAssessmentRevealed,prefetchNext,preview:n=>{
+        const entry=catalog[keyOf(n)],meta=n.mediaAttribution || entry?.attribution;
+        return [n.originalUrl,entry?.originalUrl,entry?.bg,n.bg,n.img].find(value=>value && licensed(value,meta)) || '';
+    },
         get:n=>catalog[keyOf(n)] || null};
 })();

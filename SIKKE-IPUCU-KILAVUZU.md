@@ -1,6 +1,6 @@
 > **Önceki sürümün referans belgesi.** V28 kurulumu ve güncel Sikke kayıtları için `GUNLUK-SIKKE-KILAVUZU.md` dosyasını okuyun.
 
-# Lessogro v23 — Sikke, ipucu ve reklam simülasyonu
+# Lessogro v23 — Sikke ve ipucu · v52 ödüllü reklam düzeltmesi
 
 ## Kurulum
 
@@ -27,24 +27,24 @@ Test ekranındaki **İpucu Kullan · 10 Sikke** düğmesi iki soru türünde de 
 - **Boşluk doldurma:** Henüz boş olan kutulardan en fazla ikisine doğru harf yazılır. Hem `S.chars` hem `S.boxes` güncellenir. Bu harfler altın renkle işaretlenir ve Sil düğmesi/Backspace ile silinmez. Uzun kelimelerdeki mevcut ücretsiz ilk harf korunur.
 - Yalnız bir boş kutu kaldıysa bir harf açılır ve ipucunun sabit 10 Sikke maliyeti uygulanır. Hiç boş kutu kalmadıysa düğme pasiftir ve ücret kesilmez. Yanlış yazılmış harflerin üzerine otomatik yazılmaz.
 - Her soru **bir kez** ipucu kullanır. Yanlış cevaplanan soru turun sonunda tekrar geldiğinde aynı ipucu geri uygulanır; ikinci ücret kesilmez. Yeni turda yeni soru için yeniden ipucu kullanılabilir.
-- Bakiye 10'dan azsa ipucu pasif olur ve reklamla Sikke kazanma bilgisi gösterilir. Cevap kontrol edilirken ve sonuç gösterilirken ipucu kullanılamaz.
+- Bakiye 10'dan azsa ipucu pasif olur; normal derslere ve ücretsiz alıştırmaya devam edilebilir. Kapalı reklam özelliği Sikke kazanma yolu olarak sunulmaz. Cevap kontrol edilirken ve sonuç gösterilirken ipucu kullanılamaz.
 - Çift dokunma, hesap/soru değişimi ve bekleyen işlem için koruma vardır; koşullar ödeme anında tekrar kontrol edilir.
 
-## Reklam simülasyonu — +10 Sikke
+## Ödüllü reklam hazırlığı — +5 Sikke, şu anda kapalı
 
-Sayaç yanındaki **🎬 Reklam İzle · +10 Sikke** düğmesi, **Reklam simülasyonu** etiketli pencereyi açar ve 2,5 saniyelik demoyu doğrudan başlatır. Gerçek reklam isteği veya SDK çağrısı yoktur.
+Sayaç yanındaki **🎬 Reklam İzle · +5 Sikke** düğmesi pasif görünür; dokunulduğunda yalnız “Ödüllü reklamlar Ad Manager yapılandırması tamamlandığında açılacak.” açıklaması açılır. Ödül miktarı `rewarded-ad-config.js` içindeki tek `rewardCoins` değerinden gelir.
 
-- Sayaç ve ilerleme çubuğu gösterilir. Tamamlandığında cüzdana bir kez **10 Sikke** eklenir: “Reklam izlendi! +10 Sikke kazanıldı.”
-- Kapatma, Escape, pencere dışına dokunma, başka sekmeye/sayfaya geçme, uygulamayı arka plana alma veya farklı hesaba geçme simülasyonu iptal eder; ödül verilmez.
-- Ödül başlangıçtaki rumuza bağlıdır; başka hesaba geçişte aktarılmaz. Çift tıklama aynı reklamı iki kez başlatmaz veya ödüllendirmez.
+- Önceki zamanlayıcı/simülasyon kaldırıldı. Bu sürüm reklam isteği, reklam tamamlanma makbuzu veya Sikke ödülü üretmez.
+- Kapatma, Escape, pencere dışına dokunma, başka bölüme geçme ve uygulamayı arka plana alma yalnız bilgilendirmeyi kapatır; bakiye değişmez.
+- Akıştaki AdSense In-feed birimi ayrı çalışır; yükleme, görüntüleme veya tıklama karşılığında Sikke ya da puan vermez.
 - Modal odağı kendi içinde tutar; arka plandaki Test ve alt gezinme düğmeleri geçici olarak etkileşime kapatılır. Kapanınca önceki odak geri verilir.
-- Bu taslakta tekrar izleme limiti/cooldown yoktur. Gerçek reklam eklendiğinde ödül, SDK'nın tamamlanma olayı ve sunucu doğrulamasıyla bağlanmalıdır.
+- Gerçek Ad Manager birimi, desteklenen ödüllü format ve güvenilir sunucu doğrulaması hazır olmadan özellik açılmamalı. Eski backend simülasyon RPC'sinin sınırı ve gereken adımlar `V52-ODULLU-REKLAM.md` içindedir.
 
 ## Dosya değişiklikleri
 
 | Dosya | Değişiklik |
 | --- | --- |
-| `cloze.js` | Kullanıcıya ait Sikke cüzdanı, sayaç, soru bazlı ipucu durumu, MC eleme, Cloze harf açma, reklam simülasyonu ve yaşam döngüsü korumaları. |
+| `cloze.js` | Kullanıcıya ait Sikke cüzdanı, sayaç, soru bazlı ipucu durumu, MC eleme, Cloze harf açma ve yalnız kapalı ödüllü reklam açıklaması. |
 | `cloze.css` | Altın Sikke sayacı, ipucu düğmesi, açılan harfler, elenen şıklar, küçük ekran ve azaltılmış hareket desteği olan modal. |
 | `lydia-coin.svg` | Paylaşılan referanstaki karşılıklı aslan/boğa figürlerini temsil eden özgün vektör ikon. |
 | `sw.js` | Yalnız kabuk sürümü v22 → v23. Mevcut ağ/önbellek davranışı korunur. |

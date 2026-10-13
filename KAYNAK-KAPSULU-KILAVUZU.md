@@ -19,7 +19,7 @@ Tam ZIP içindeki **dersreels** klasörünün içeriğini projenizin köküne ak
 ## Ekran düzeni
 
 - Test/Lig sekmeleri ve gerçek Sikke/Mürekkep değerleri aynı üst alandadır. Dar ekranda veya uzun bakiye nedeniyle gerekirse satır sarılır; kontroller kırpılmaz.
-- Kaynak kapsülü dokunulabilir. Mevcut Sikke bakiyesi, reklam simülasyonu, beş damla, yenilenme sayacı, +1 Mürekkep satın alma ve ücretsiz alıştırma küçük bir alt panelden erişilir.
+- Kaynak kapsülü dokunulabilir. Mevcut Sikke bakiyesi, beş damla, yenilenme sayacı, +1 Mürekkep satın alma ve ücretsiz alıştırma küçük bir alt panelden erişilir. +5 ödüllü reklam hazırlığı v52'de kapalıdır; düğme yalnız Ad Manager yapılandırması açıklamasını gösterir.
 - Ders seçicisinin kapalı görünümü yalnız gerçek ders adını gösterir. Açıldığında mevcut ders, ünite, konu ve İngilizce düzey filtrelerinin tamamı kullanılabilir.
 - Baykuş ile ders başlığı aynı alandadır. Maskot mevcut şeffaf görseli kullanır; object-fit: contain ile ayrıntıları korunur.
 - Tamamlanan/gerçek toplam ders sayısı ve ince ilerleme çubuğu ayrı büyük kart olmadan gösterilir.
@@ -40,11 +40,11 @@ Tam ZIP içindeki **dersreels** klasörünün içeriğini projenizin köküne ak
 
 **Mürekkep zamanı:** ink-engine.js değiştirilmemiştir. Mevcut **30 dakikada +1** yenilenme, kalıcı zaman damgası ve uygulama kapalıyken geçen süre aynı yöntemle hesaplanır.
 
-**Reklam ve alıştırma:** Panelden mevcut openAd() ve startPractice() çağrılır. Reklam ödülü, ipucu maliyeti, ücretsiz karma beş soruluk alıştırmanın puan/ödül üretmeme kuralları aynıdır. Kaynak paneli diğer modalı açmadan kapanır; odak kapsüle döner, üst üste odak tuzakları oluşmaz.
+**Reklam ve alıştırma:** Panelden openAd() yalnız kapalı +5 Ad Manager hazırlığının açıklamasını açar; reklam veya ödül üretmez. startPractice(), ipucu maliyeti ve ücretsiz karma beş soruluk alıştırmanın puan/ödül üretmeme kuralları korunur. AdSense In-feed ayrı ve ödülsüzdür. Kaynak paneli diğer modalı açmadan kapanır; odak kapsüle döner, üst üste odak tuzakları oluşmaz.
 
 **İlerleme ve test devamı:** prog() ve doğrulanmış readDraft() sonucu StudyLessons.render() içine aktarılır. Karttaki devam düğmesi resumeDraft() çağırır; yeni tur açıp mevcut cevapları silmez. Yeni ders düğmeleri mevcut start(lesson) fonksiyonunu kullanır. Geçerli bir kayıt varsa ilk ders seçimi bu kaydın dersini gösterebilir.
 
-**Korunan kurallar:** Soru havuzları, ders/ünite oluşturma, kilit hesaplama, StudyLessons.complete, her derste beş soru ve iki soru türü, cevap değerlendirme, finish, puan/lig gönderimi, Sikke ödülleri, reklam, ipucu ve pratik/puanlı ayrımı değiştirilmemiştir. Ana akış, arama, müzik, medya ve içerik etkileşimleri v37 ile aynıdır.
+**Korunan kurallar:** Soru havuzları, ders/ünite oluşturma, kilit hesaplama, StudyLessons.complete, her derste beş soru ve iki soru türü, cevap değerlendirme, finish, puan/lig gönderimi, test/giriş Sikke ödülleri, ipucu ve pratik/puanlı ayrımı değiştirilmemiştir. Ödüllü reklamın v52 +5 hazırlığı kapalıdır ve simülasyon kaldırılmıştır. Ana akış, arama, müzik, medya ve içerik etkileşimleri v37 ile aynıdır.
 
 ## Mobil ve erişilebilirlik
 

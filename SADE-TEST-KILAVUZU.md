@@ -24,7 +24,7 @@ Mevcut klasik script/IIFE mimarisi sürer. `app.js`, `facts.js`, bütün ek içe
 ## Ekranın gerçek veri bağları
 
 - **Test / Lig:** Mevcut klavye ve dokunma davranışı ile aktif sekme görünümü korunur.
-- **Sikke ve reklam:** Mevcut cüzdan okunur. Reklam aynı 2,5 saniyelik simülasyon ve +10 Sikke kuralını kullanır.
+- **Sikke ve reklam:** Mevcut cüzdan okunur. Ayrı +5 Sikke ödüllü reklam hazırlığı v52'de kapalıdır; düğme yalnız açıklama açar. Zamanlayıcı, reklam isteği veya ödül üretimi yoktur. AdSense In-feed ayrı ve ödülsüzdür.
 - **Mürekkep:** Gerçek N/5, beş damla, özgün hokka/tüy kalem ve yenilenme süresi. Doluyken satın alma pasif; ücretsiz alıştırma erişilebilir.
 - **Konu seçimi:** Mevcut ders/ünite/konu/seviye seçicileri korunur. Kapalı başlık uzun seçimleri kırpmadan sarar; açıldığında bütün seçiciler ve havuz bilgisi görünür.
 - **Devam alanı:** `Lessogro_LessonDraft_v1::[owner]` altında geçerli bir puanlı taslak varsa görünür. Adım, kaydedilmiş `done + 1` değerinden hesaplanır. Bekleyen bitiş kaydı varsa sonuç kurtarma eylemi gösterilir.
@@ -68,7 +68,7 @@ Seçim geçmişi `Lessogro_MixedPracticePool_v1::[username]` altında saklanır.
 - Test girişleri ücretsiz; seçilen derse ait puanlı test yine tam beş sorudur.
 - Mürekkep maksimum 5 kademe; ilk yanlış bir kademe tüketir, aynı sorunun tekrar denemesi ikinci kez tüketmez. Her 30 dakikada +1; kapalıyken geçen süre korunur.
 - Onaylanan satın alma yalnız **30 Sikke → +1 Mürekkep** yapar. Mevcut Web Lock, tek cüzdan/mürekkep kaydı ve işlem makbuzu değişmedi. Devam eden sayaç, tam dolana kadar korunur.
-- İpucu 10 Sikke; başlangıç bakiyesi 50; reklam +10; günlük giriş +3; mevcut test ödülü 2/1/0 ve günlük 10 tavanı korunur.
+- İpucu 10 Sikke; başlangıç bakiyesi 50; günlük giriş +3; mevcut test ödülü 2/1/0 ve günlük 10 tavanı korunur. +5 ödüllü reklam düğmesi v52'de kapalı hazırlıktır; bakiye artırmaz.
 - Puanlı bitiş, mevcut puan formülü, ders tamamlama, ödül makbuzları ve Supabase skor köprüsünü kullanır.
 - Karma pratik `practice:true`, `lessonId:null` ile ayrı kalır. Mürekkep, lig/puan, Sikke/test ödülü ve puanlı ders kilidi açma işlemlerini çalıştırmaz. Önceden kayıtlı puanlı test korunur.
 - Genel günlük giriş ödülü mevcut bağımsız kuralıyla sürer; pratik bitirmek yeni giriş veya test ödülü oluşturmaz.

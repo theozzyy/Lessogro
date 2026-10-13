@@ -9,6 +9,9 @@
         progress:'Lessogro_ClozeProg_v1::',streak:'Lessogro_Streak_v3::',quiz:'Lessogro_Quiz_v3::'});
     const KINDS = new Set(['hint','ad_start','ad_claim','ink_consume','ink_purchase','login',
         'test_complete','quick_history','activity']);
+    // Eski reklam simülasyonu makbuzları hiçbir koşulda tekrar gönderilmez.
+    // Sunucu RPC'si için ayrıca ayrı güvenilir doğrulama gereklidir (raporda belirtilir).
+    const DISABLED_KINDS = new Set(['ad_start','ad_claim']);
     const DEFERRED = new Set(['test_complete','quick_history','activity']);
     const STOPPED = new Set(['REQUEST_CONFLICT','INVALID_OPERATION','INVALID_PAYLOAD','INVALID_TEST',
         'INVALID_TEST_ID','INVALID_ROUND','INVALID_SCORE','AUTH_REQUIRED','TEST_NOT_FOUND',
@@ -105,7 +108,7 @@
     function pending(owner) {
         if(!uid(owner)) return [];
         const list = read(QUEUE + owner,[]);
-        return Array.isArray(list) ? list.filter(item => item && item.ownerId === owner && KINDS.has(item.kind)
+        return Array.isArray(list) ? list.filter(item => item && item.ownerId === owner && KINDS.has(item.kind) && !DISABLED_KINDS.has(item.kind)
             && typeof item.id === 'string' && object(item.payload)) : [];
     }
     function stable(value) {
@@ -361,6 +364,7 @@
         flushJob=job;return job;
     }
     async function operation(kind,id,payload={}) {
+        if(DISABLED_KINDS.has(kind)) return failure('REWARDED_ADS_DISABLED');
         if(!KINDS.has(kind) || typeof id !== 'string' || id.length < 6 || id.length > 256 || !object(payload))
             return failure('INVALID_OPERATION');
         const owner=accountOwner,token=epoch;
@@ -375,8 +379,8 @@
         if(known) {
             if(known.signature!==signature)return failure('REQUEST_CONFLICT');
             const replay=clone(known.result);replay.balance=data?.walletBalance ?? replay.balance;replay.delta=0;replay.duplicate=true;
-            replay.result={...replay.result,reason:['login','ad_claim','test_complete'].includes(kind)?'claimed':'duplicate'};
-            if(['login','ad_claim','test_complete'].includes(kind))replay.result.coins=0;
+            replay.result={...replay.result,reason:['login','test_complete'].includes(kind)?'claimed':'duplicate'};
+            if(['login','test_complete'].includes(kind))replay.result.coins=0;
             return replay;
         }
         const queued=await updateQueue(owner,list => {

@@ -221,9 +221,10 @@
 }
 .cz-ad-btn .ico { color:#e5c678; }
 .cz-ad-btn small { display:block; color:#e8c96e; font-size:10px; font-weight:700; line-height:1.25; }
-.cz-ad-btn:not(:disabled):hover { background:#30281c; border-color:#8f733a; }
-.cz-ad-btn:not(:disabled):active { transform:translateY(1px); }
+.cz-ad-btn:not(:disabled):not([aria-disabled="true"]):hover { background:#30281c; border-color:#8f733a; }
+.cz-ad-btn:not(:disabled):not([aria-disabled="true"]):active { transform:translateY(1px); }
 .cz-ad-btn:disabled { opacity:.55; cursor:wait; }
+.cz-ad-btn[aria-disabled="true"] { opacity:.65; cursor:help; }
 .cz-economy-status {
     flex:1 1 100%; min-width:0; margin:0; padding:7px 10px; border-radius:10px;
     color:#e8d5a5; background:rgba(214,168,70,.08); font-size:12px; line-height:1.4;

@@ -109,6 +109,6 @@ const current = window.LessogroAudio?.currentDNA();
 | `index.html` | `audio-dna.js` yükleme sırası. |
 | `sw.js` | Kabuk v25 ve yeni modülün çevrimdışı listesi. |
 
-`facts.js`, medya motoru ve görsel fallback'ler, ders filtreleri, Sikke/ipucu/reklam simülasyonu, zengin efektler, lig/Supabase ve mevcut PWA ağ davranışı korunur. Önceki sürüm açıklamaları `SES-ATMOSFER-KILAVUZU.md`, `SIKKE-IPUCU-KILAVUZU.md` ve `SKOR-KOPRUSU-KILAVUZU.md` içinde referans olarak kalır.
+`facts.js`, medya motoru ve görsel fallback'ler, ders filtreleri, Sikke/ipucu, zengin efektler, lig/Supabase ve mevcut PWA ağ davranışı korunur. Reklam simülasyonu v52'de kaldırıldı; +5 ödüllü reklam hazırlığı kapalıdır ve ödül vermez. Önceki sürüm açıklamaları `SES-ATMOSFER-KILAVUZU.md`, `SIKKE-IPUCU-KILAVUZU.md` ve `SKOR-KOPRUSU-KILAVUZU.md` içinde referans olarak kalır.
 
 Kaynak kod statik olarak incelendi. Bu teslimde ses dinleme, otomatik uygulama veya telefon/tarayıcı testi çalıştırılmadı; Vercel'e yayın ya da Supabase'e yazma yapılmadı.

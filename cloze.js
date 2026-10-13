@@ -49,7 +49,13 @@ function saveSelection() {
     try { StudyStorage.setItem(SELECTION_KEY + selectionOwner,JSON.stringify(selection)); } catch (_) {}
 }
 
-const SIKKE = Object.freeze({ prefix:'Lessogro_Sikke_v1::', initial:50, hint:10, reward:10, adMs:2500 });
+const SIKKE = Object.freeze({ prefix:'Lessogro_Sikke_v1::', initial:50, hint:10 });
+// Ödüllü reklam etiketi tek yapılandırmadan gelir; AdSense birimiyle ilişkisi yoktur.
+const adRewardLabel = () => window.StudyRewardedAdConfig
+    ? '+' + window.StudyRewardedAdConfig.rewardCoins + ' Sikke' : 'Ödül bilgisi yüklenemedi';
+const adUnavailableMessage = () => window.StudyRewardedAds?.status?.().message
+    || 'Ödüllü reklamlar şu anda kullanılamıyor.';
+const LOW_BALANCE_NOTICE = 'İpucu için Sikke yetersiz. Normal derslere ve ücretsiz alıştırmaya devam edebilirsin.';
 const DAILY_COINS = Object.freeze({ prefix:'Lessogro_Streak_v1::', testCap:10, login:3, receipts:64 });
 let walletOwner = '', walletBalance = 0, walletQueue = Promise.resolve(), hintBusy = false;
 const walletInitialising = new Set();
@@ -83,7 +89,7 @@ const MARKUP = `<div class="cz-wrap">
 <div id="cz-quizview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-quiz">
 <div id="cz-test-top" class="cz-top" hidden><button type="button" id="cz-close" class="cz-close" aria-label="Ders yoluna geri dön">${SVG('<path d="m15 5-7 7 7 7"/>')}</button><h2 class="cz-test-heading">Test</h2><button type="button" id="cz-quiz-resources" class="cz-quiz-resources" aria-label="Test kaynaklarını aç" aria-haspopup="dialog" aria-controls="cz-resource-dialog" aria-expanded="false"><span class="cz-quiz-coin cz-resource-coins"><span aria-hidden="true">${coinIcon('quiz-capsule')}</span><strong id="cz-quiz-coins">—</strong></span><span class="cz-resource-divider" aria-hidden="true"></span><span class="cz-quiz-ink cz-resource-ink"><span class="cz-inkwell" aria-hidden="true"></span><strong id="cz-quiz-ink">—</strong></span></button></div>
 <div id="cz-question-progress" class="cz-question-progress" hidden><div class="cz-bar" role="progressbar" aria-label="Test sorusu ilerlemesi" aria-valuemin="0" aria-valuemax="5"><div id="cz-fill" class="cz-fill"></div></div><span id="cz-step" aria-live="polite">—</span></div><div hidden>${inkPanel('cz-ink-header',true)}</div>
-<div id="cz-economy-home" hidden></div><div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>+10 Sikke</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
+<div id="cz-economy-home" hidden></div><div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-disabled="true" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>${adRewardLabel()}</small><small>Şimdilik kapalı</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
 <p id="cz-path-notice" class="cz-path-notice" role="status" aria-live="polite" hidden></p><details id="cz-selection" class="cz-selection"><summary aria-label="Ders ve konu seçimi"><span class="cz-selection-caption">Ders</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden><div id="cz-question-context" class="cz-question-context">${MASCOT}<div class="cz-question-context-copy"><div id="cz-course" class="cz-course"></div><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-poolmeta" class="cz-poolmeta"></div></div></div>
 <div id="cz-play"><p id="cz-practice-badge" class="cz-practice-badge" hidden>ÜCRETSİZ ALIŞTIRMA · Puan ve ödül yok</p><figure class="cz-visual" hidden><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><p id="cz-sentence" class="cz-sentence"></p><div id="cz-prompt" class="cz-prompt"></div>
 <div id="cz-cloze"><div id="cz-answer-boxes" class="cz-answer-boxes" role="group" aria-label="Cevap kutuları" hidden></div><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
@@ -94,7 +100,7 @@ const MARKUP = `<div class="cz-wrap">
 <section id="cz-ink-pause" class="cz-ink-pause" role="region" aria-labelledby="cz-ink-pause-title" hidden><h2 id="cz-ink-pause-title" class="cz-ink-pause-title" tabindex="-1">Mürekkep bitti</h2><div class="cz-ink-pause-art"><span class="cz-inkwell is-empty" aria-hidden="true"></span></div><p id="cz-ink-pause-description" class="cz-ink-pause-description"></p><p id="cz-ink-pause-timer" class="cz-ink-timer" aria-live="off"></p><p id="cz-ink-checkpoint" class="cz-ink-pause-description" hidden></p><div id="cz-ink-answerfeedback" class="cz-ink-answerfeedback" hidden></div><div class="cz-ink-pause-actions"><button type="button" id="cz-ink-resume" class="cz-ghost2" disabled>Teste Devam Et</button><button type="button" id="cz-ink-buy" class="cz-ink-buy">+1 Mürekkep · 30 Sikke</button><button type="button" id="cz-ink-practice" class="cz-practice-btn">Ücretsiz Alıştırma</button><button type="button" id="cz-ink-path-btn" class="cz-ghost2">Ders Yoluna Dön</button><button type="button" id="cz-ink-league" class="cz-ghost2">Ligi Gör</button></div></section><div id="cz-drawer" class="cz-drawer" aria-live="polite"></div></div>
 <div id="cz-boardview" class="cz-view" role="tabpanel" aria-labelledby="cz-tab-board" hidden><div id="cz-board" class="cz-board"></div></div></div>
 <div id="cz-resource-overlay" class="cz-resource-overlay" hidden><section id="cz-resource-dialog" class="cz-resource-sheet" role="dialog" aria-modal="true" aria-labelledby="cz-resource-title" aria-describedby="cz-resource-description" tabindex="-1"><div class="cz-resource-heading"><h2 id="cz-resource-title">Kaynaklar</h2><button type="button" id="cz-resource-close" aria-label="Kaynak panelini kapat">${SVG('<path d="m6 6 12 12M18 6 6 18"/>')}</button></div><p id="cz-resource-description">Test girişleri ücretsiz. Mürekkebini bekleyerek veya isteğe bağlı bir kademe satın alarak yenileyebilirsin.</p><div id="cz-resource-wallet-slot"></div>${inkPanel('cz-ink-path')}</section></div>
-<div id="cz-ad-modal" class="cz-ad-modal" role="dialog" aria-modal="true" aria-labelledby="cz-ad-title" aria-describedby="cz-ad-description" hidden><div class="cz-ad-dialog" tabindex="-1"><div class="cz-ad-heading">${coinIcon('ad')}<h2 id="cz-ad-title">Reklam simülasyonu</h2><button type="button" id="cz-ad-close" class="cz-ad-close" aria-label="Simülasyonu kapat">✕</button></div><p id="cz-ad-description">Bu bir reklam demosudur. 2,5 saniyelik simülasyonu tamamlayarak 10 Sikke kazanabilirsin. Kapatırsan veya uygulamadan ayrılırsan ödül verilmez.</p><div id="cz-ad-stage" class="cz-ad-stage"><div class="cz-ad-loader" aria-hidden="true"></div><strong id="cz-ad-countdown" role="status">+10 Sikke</strong><progress id="cz-ad-progress" max="100" value="0" aria-label="Reklam simülasyonu ilerlemesi"></progress></div><button type="button" id="cz-ad-start" class="cz-ad-start">Simülasyonu Başlat (+10 Sikke)</button></div></div>`;
+<div id="cz-ad-modal" class="cz-ad-modal" role="dialog" aria-modal="true" aria-labelledby="cz-ad-title" aria-describedby="cz-ad-description" hidden><div class="cz-ad-dialog" tabindex="-1"><div class="cz-ad-heading">${coinIcon('ad')}<h2 id="cz-ad-title">Ödüllü reklamlar</h2><button type="button" id="cz-ad-close" class="cz-ad-close" aria-label="Bilgilendirmeyi kapat">✕</button></div><p id="cz-ad-description"></p><p>Şu anda reklam açılmaz ve Sikke eklenmez. Normal derslere ve ücretsiz alıştırmaya devam edebilirsin.</p></div></div>`;
 
 // ---------- Yerel Sikke cüzdanı: lig puanından bağımsız ----------
 const cloudMode = () => !!window.StudyAccount?.isCloud();
@@ -165,7 +171,7 @@ function syncQuestionNotice() {
     const line = g('cz-question-notice'); if (!line) return;
     const text = (!S?.locked && S?.q?.spellingNotice) || g('cz-economy-status')?.textContent || '';
     line.textContent = text;
-    line.hidden = !text || text === 'Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.'
+    line.hidden = !text || text === LOW_BALANCE_NOTICE
         || viewMode !== 'quiz' || g('cz-quizview').hidden || !!resourcePanel;
 }
 function refreshWallet() {
@@ -178,7 +184,13 @@ function refreshWallet() {
     if (g('cz-balance')) g('cz-balance').textContent = walletBalance === null ? '—' : String(walletBalance);
     if (g('cz-resource-coins')) g('cz-resource-coins').textContent = walletBalance === null ? '—' : String(walletBalance);
     if (g('cz-quiz-coins')) g('cz-quiz-coins').textContent = walletBalance === null ? '—' : String(walletBalance);
-    if (g('cz-watch-ad')) g('cz-watch-ad').disabled = !!adJob;
+    if (g('cz-watch-ad')) {
+        // Açıklamaya erişmek için odaklanabilir; ödüllü reklam eylemi daima kapalıdır.
+        g('cz-watch-ad').disabled = !!adJob;
+        g('cz-watch-ad').setAttribute('aria-disabled','true');
+        g('cz-watch-ad').title = adUnavailableMessage();
+        g('cz-watch-ad').querySelector('small').textContent = adRewardLabel();
+    }
     updateHint(); refreshInk();
 }
 
@@ -662,10 +674,10 @@ function updateHint() {
     g('cz-low-balance').disabled = !!adJob || hintBusy;
     g('cz-hint-label').textContent = q?.hintUsed ? 'İpucu Kullanıldı' : 'İpucu Kullan';
     btn.title = q?.hintUsed ? 'Bu soruda ipucu bir kez kullanıldı.' : walletBalance < SIKKE.hint
-        ? 'Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.'
+        ? LOW_BALANCE_NOTICE
         : !enoughSlots ? 'İpucu için boş bir harf kutusu bırak.'
         : q?.kind === 'mc' ? 'İki yanlış seçenek elenir.' : 'En fazla iki boş kutuya doğru harf yerleştirilir.';
-    const lowBalance = 'Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.';
+    const lowBalance = LOW_BALANCE_NOTICE;
     if (walletBalance >= SIKKE.hint && g('cz-economy-status').textContent === lowBalance) economyNotice();
     if (playable && walletBalance < SIKKE.hint && !g('cz-economy-status').textContent) economyNotice(lowBalance);
 }
@@ -710,7 +722,7 @@ async function useHint() {
             economyNotice((q.kind === 'mc' ? 'İki yanlış seçenek elendi.' : q.hintPositions.length + ' doğru harf yerleştirildi.')
                 + ' −10 Sikke.' + (outcome.persistent ? '' : ' Bakiye bu oturumda korunuyor; kalıcı depolama kullanılamıyor.'), 6000);
         }
-        else if (lack) economyNotice('Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.');
+        else if (lack) economyNotice(LOW_BALANCE_NOTICE);
         else if (outcome.reason === 'storage') economyNotice('İpucu şu anda uygulanamadı; tekrar deneyebilirsin.', 5000);
     } finally { hintBusy = false; refreshWallet(); }
 }
@@ -730,68 +742,30 @@ async function useCloudHint() {
             if(q.kind==='mc')q.eliminatedIndices=positions;else q.hintPositions=positions;
             restoreHint(q);if(q.kind==='cloze')paint();persistDraft();sfx('coin');sfx('hint');
             economyNotice('İpucu uygulandı. −' + SIKKE.hint + ' Sikke.',5000);
-        } else economyNotice(outcome.reason==='insufficient' ? 'Yetersiz Sikke! Reklam izleyerek sikke kazanabilirsin.' : 'İpucu kaydı bekliyor. Aynı soruda tekrar deneyebilirsin.',5000);
+        } else economyNotice(outcome.reason==='insufficient' ? LOW_BALANCE_NOTICE : 'İpucu kaydı bekliyor. Aynı soruda tekrar deneyebilirsin.',5000);
     } finally {hintBusy=false;refreshWallet();}
 }
 
-// ---------- Mock ödüllü reklam: gerçek reklam SDK'sı çağrılmaz ----------
+// ---------- Kapalı ödüllü reklam: yalnız açıklama, ağ/ödül/geri sayım yok ----------
 function closeAd(restoreFocus = true) {
     const job = adJob; if (!job) return;
-    adJob = null; clearInterval(job.tick); clearTimeout(job.timer);
+    adJob = null;
     job.inert.forEach(([node, previous]) => { node.inert = previous; });
-    g('cz-ad-modal').hidden = true; g('cz-ad-modal').classList.remove('is-running');
+    g('cz-ad-modal').hidden = true;
     refreshWallet();
     if (restoreFocus && job.focus?.isConnected && !job.focus.disabled) job.focus.focus({ preventScroll:true });
 }
 function openAd() {
-    if (S?.practice || adJob || !g('cloze-page').classList.contains('active') || document.hidden) return;
+    if (adJob || !g('cloze-page').classList.contains('active') || document.hidden) return;
     g('cz-input').blur();
-    adJob = { owner:economyOwner(), adId:crypto.randomUUID?.() || 'ad-' + Date.now() + '-' + Math.random().toString(36).slice(2), running:false, credited:false, focus:document.activeElement, inert:[] };
+    // Bu yalnız bilgilendirme penceresinin odağıdır; reklam oturumu oluşturulmaz.
+    adJob = { owner:economyOwner(), focus:document.activeElement, inert:[] };
     [g('cloze-page').querySelector('.cz-wrap'), document.querySelector('.bottom-nav')].filter(Boolean).forEach(node => {
         adJob.inert.push([node, node.inert]); node.inert = true;
     });
-    g('cz-ad-modal').hidden = false; g('cz-ad-modal').classList.remove('is-running');
-    g('cz-ad-start').disabled = false; g('cz-ad-start').textContent = 'Simülasyonu Başlat (+10 Sikke)';
-    g('cz-ad-countdown').textContent = '+10 Sikke'; g('cz-ad-progress').value = 0;
-    refreshWallet(); startAd(); g('cz-ad-close').focus({ preventScroll:true });
-}
-async function startAd() {
-    const job = adJob;
-    if (S?.practice || !job || job.running || job.owner !== economyOwner() || document.hidden) return;
-    job.running = true;
-    if (cloudMode()) {
-        g('cz-ad-start').disabled=true;g('cz-ad-start').textContent='Simülasyon hazırlanıyor…';
-        const reservation=await cloudOperation('ad_start','ad-start:' + job.adId,{adId:job.adId});
-        if(adJob!==job)return;
-        if(!reservation.ok){closeAd();economyNotice('Reklam ödülü için bağlantı gerekiyor. Ücretsiz alıştırma yapabilirsin.',5000);return;}
-    }
-    job.started = performance.now();
-    g('cz-ad-start').disabled = true; g('cz-ad-start').textContent = 'Simülasyon oynatılıyor…';
-    g('cz-ad-modal').classList.add('is-running');
-    const tick = () => {
-        if (adJob !== job) return;
-        const elapsed = performance.now() - job.started;
-        g('cz-ad-progress').value = Math.min(100, elapsed / SIKKE.adMs * 100);
-        g('cz-ad-countdown').textContent = Math.max(1, Math.ceil((SIKKE.adMs - elapsed) / 1000)) + ' saniye';
-    };
-    tick(); job.tick = setInterval(tick, 150);
-    job.timer = setTimeout(async () => {
-        if (adJob !== job || job.credited || document.hidden) return;
-        clearInterval(job.tick); g('cz-ad-progress').value = 100;
-        g('cz-ad-countdown').textContent = 'Tamamlandı';
-        const outcome = cloudMode() ? await cloudOperation('ad_claim','ad-claim:' + job.adId,{adId:job.adId}) : await changeWallet(job.owner, () => {
-            if (adJob !== job || job.credited || document.hidden || !g('cloze-page').classList.contains('active')) return null;
-            return { delta:SIKKE.reward, apply:() => { job.credited = true; } };
-        });
-        if (adJob !== job) return;
-        closeAd();
-        if (outcome.ok) {
-            sfx('coin');
-            economyNotice('Reklam izlendi! +10 Sikke kazanıldı.'
-                + (outcome.persistent ? '' : ' Bakiye bu oturumda korunuyor; kalıcı depolama kullanılamıyor.'), 6000);
-        }
-        else economyNotice('Simülasyon tamamlanamadı; tekrar deneyebilirsin.', 5000);
-    }, SIKKE.adMs);
+    g('cz-ad-description').textContent = adUnavailableMessage();
+    g('cz-ad-modal').hidden = false;
+    refreshWallet(); g('cz-ad-close').focus({ preventScroll:true });
 }
 function adKeyboard(event) {
     if (!adJob) return;
@@ -2365,7 +2339,6 @@ function init() {
     g('cz-practice-path').onclick = () => {closeResources();startPractice();}; g('cz-ink-practice').onclick = () => startPractice();
     g('cz-ink-resume').onclick = resumeScored; g('cz-ink-path-btn').onclick = showPath;
     g('cz-ink-league').onclick = () => showTab('board');
-    g('cz-ad-start').onclick = startAd;
     g('cz-ad-close').onclick = () => closeAd();
     g('cz-ad-modal').onclick = event => { if (event.target === g('cz-ad-modal')) closeAd(); };
     document.addEventListener('keydown', adKeyboard, true);

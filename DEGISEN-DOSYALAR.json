@@ -1,0 +1,203 @@
+{
+  "version": 52,
+  "sourceRepository": "theozzyy/Lessogro",
+  "sourceCommit": "99e234c5f70dc4284a5d4e1007db85eda953a244",
+  "sourceFileCount": 519,
+  "currentFileCount": 524,
+  "deploymentPerformed": false,
+  "supabaseChanged": false,
+  "changes": [
+    {
+      "path": "account-sync.js",
+      "status": "modified",
+      "sha": "68f25ba868bfcd5a9416515d8f44ee126b6a06e5",
+      "oldSha": "854c41cae23087f87b69fe0ca38c3cb73ef2466d"
+    },
+    {
+      "path": "ACILIS-HESAP-KILAVUZU.md",
+      "status": "modified",
+      "sha": "d4bfe3198e37f4a1f64f85a7bc940d50469cc254",
+      "oldSha": "5b36886ec0af935755925f6f934b7274f12dda35"
+    },
+    {
+      "path": "CEVAP-ICERIK-KILAVUZU.md",
+      "status": "modified",
+      "sha": "81c2677c0abf3168c018e955218434bcfb24faf0",
+      "oldSha": "6591e0de036dbc24f763e4055b380880f055c37f"
+    },
+    {
+      "path": "cloze.css",
+      "status": "modified",
+      "sha": "fbfc8480682839b61156694a218544597e3f6a42",
+      "oldSha": "97ac94a92b7d04ba871aee4546e7df9c5d4ff9d9"
+    },
+    {
+      "path": "cloze.js",
+      "status": "modified",
+      "sha": "d9142dee86597ff86f95bb31251721291616630d",
+      "oldSha": "c7304b1f45d627e7b04882b0ac5ced143d6b1238"
+    },
+    {
+      "path": "DERS-FILTRE-MOBIL-KILAVUZU.md",
+      "status": "modified",
+      "sha": "2a4fbbb2ba8ba5579184facb02ed1ae903c6b9d1",
+      "oldSha": "e1c3e4b9d4359374ad86a4ca69d903546ecbabc8"
+    },
+    {
+      "path": "DERS-YOLU-KILAVUZU.md",
+      "status": "modified",
+      "sha": "3a36c213b7260c700974fb779a721b71f15e8e29",
+      "oldSha": "647c343c9dc89a67425da9c7c4b29d5f157d5814"
+    },
+    {
+      "path": "gizlilik-politikasi.html",
+      "status": "modified",
+      "sha": "e1ca9119230ca1524fbd300b02895b1547a06f22",
+      "oldSha": "ab7133396f9479bd59339d3722ac38d5b7fc4a2e"
+    },
+    {
+      "path": "GUNCELLEME-KILAVUZU.md",
+      "status": "modified",
+      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
+      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
+    },
+    {
+      "path": "GUNLUK-SIKKE-KILAVUZU.md",
+      "status": "modified",
+      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
+      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
+    },
+    {
+      "path": "index.html",
+      "status": "modified",
+      "sha": "b503cf8e71912b524cfdd50a3f016324d5433c97",
+      "oldSha": "82cd9f11534379e4c78d15214245670be15ad5b1"
+    },
+    {
+      "path": "KAYNAK-KAPSULU-KILAVUZU.md",
+      "status": "modified",
+      "sha": "7e5b260b6f5806240b540ed7cfc8599b1f9fedec",
+      "oldSha": "c8acbd2f778e4e8096f1045d5eb5f7f9ccebaa05"
+    },
+    {
+      "path": "KOMPAKT-MUREKKEP-KILAVUZU.md",
+      "status": "modified",
+      "sha": "fbf8ac9dd9cdd8f366d56f07cc94a0fd2d566dc0",
+      "oldSha": "12bc9d45ff582e1b82aac621d313d2f6e76d056b"
+    },
+    {
+      "path": "kullanim-kosullari.html",
+      "status": "added",
+      "sha": "dda0073f1a8e8be77ee5351e0db443a22d30d21d",
+      "oldSha": null
+    },
+    {
+      "path": "KURULUM-VE-DOSYALAR.md",
+      "status": "modified",
+      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
+      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
+    },
+    {
+      "path": "media-engine.js",
+      "status": "modified",
+      "sha": "6ec692f860b758f36240e1dfc834b72126f77028",
+      "oldSha": "42b601e73624590e63b097843b951feae460be29"
+    },
+    {
+      "path": "media-sources.js",
+      "status": "modified",
+      "sha": "9c2ed059f2035cb40f37aed34765c14c714c1310",
+      "oldSha": "48511582b21d7f407e09a807a2742feece024c7b"
+    },
+    {
+      "path": "MUREKKEP-KILAVUZU.md",
+      "status": "modified",
+      "sha": "a258df346e27be7e9b5a392dcaa8ccc00e6c5b69",
+      "oldSha": "03c6300743020fa6a0c8984e005468e0ce4b0266"
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "sha": "7d82f85bc3c4979cfc34354b142d002e17659604",
+      "oldSha": "7ce997c3b7f5a6fc296ec30d09df49273ebfd685"
+    },
+    {
+      "path": "RENDER-VE-LIG-KILAVUZU.md",
+      "status": "modified",
+      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
+      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
+    },
+    {
+      "path": "rewarded-ad-config.js",
+      "status": "added",
+      "sha": "039fac01e4d1abce9def2ba6a18dae328ef0fc54",
+      "oldSha": null
+    },
+    {
+      "path": "rewarded-ads.js",
+      "status": "added",
+      "sha": "57fd68ab364549e2aefedc0463f89227f603c771",
+      "oldSha": null
+    },
+    {
+      "path": "SADE-TEST-KILAVUZU.md",
+      "status": "modified",
+      "sha": "b6721fa8789a883b0d15603314bc3fa8837249af",
+      "oldSha": "44e51c8346c78af6e48eb6caf682344d93411aed"
+    },
+    {
+      "path": "SES-ATMOSFER-KILAVUZU.md",
+      "status": "modified",
+      "sha": "e8cf799e185ba42d21dcd6a5d2e6ca1eaebf40d6",
+      "oldSha": "24dea956477a6daba46938900e05f007a0188f52"
+    },
+    {
+      "path": "SES-DNA-KILAVUZU.md",
+      "status": "modified",
+      "sha": "fc5e457d6d54a4bcc695c12710742863114ae264",
+      "oldSha": "6dcf2f0c0e999929a54e6f6a7b60f18a2b83a63e"
+    },
+    {
+      "path": "SICAK-AKUSTIK-KILAVUZU.md",
+      "status": "modified",
+      "sha": "3dae57930ee1ce152e6e347f45224491123b7461",
+      "oldSha": "fbad07e9c8ce7bfb40ddbae0be67c021c2dd6443"
+    },
+    {
+      "path": "SIKKE-IPUCU-KILAVUZU.md",
+      "status": "modified",
+      "sha": "93325f981f48404801dc654b5e7b101e012de4b7",
+      "oldSha": "d96f44ab006ccf05b8d61cde06b498ae021f08bc"
+    },
+    {
+      "path": "sw.js",
+      "status": "modified",
+      "sha": "4e1555a7a4f96c3a251f94bb763bee87b9567760",
+      "oldSha": "7247bb7d2bb227eb9152b84787b3a2fc15e107c7"
+    },
+    {
+      "path": "telif-icerik-bildirimi.html",
+      "status": "added",
+      "sha": "7e785ca6b166d9f34e22680a5b2d74df2339c242",
+      "oldSha": null
+    },
+    {
+      "path": "TEST-EKRANI-SIMGE-KILAVUZU.md",
+      "status": "modified",
+      "sha": "6068980e4dd31ef770040fe2e5ad329ca50f20e0",
+      "oldSha": "dbde3cb1ce91e12458b97e627b1592f947a633d4"
+    },
+    {
+      "path": "V52-ODULLU-REKLAM.md",
+      "status": "added",
+      "sha": "10955a307c5eb585b30aebff282091456518d2a6",
+      "oldSha": null
+    },
+    {
+      "path": "vercel.json",
+      "status": "modified",
+      "sha": "4a759abe2b05b9b289b94b4110a1bf6362ba4a14",
+      "oldSha": "2d7e544594962f01822accfc8550f01c3f47987a"
+    }
+  ]
+}

@@ -54,7 +54,7 @@ Pratik, seçilen/erişilebilir dersin mevcut havuzundan tam beş farklı soru ve
 - Puanlı taslağı silmez veya aynı tur kimliğine yeni cevaplar eklemez.
 - Kendi taslağını ve ayrı pratik tamamlanma bilgisini tutar; puanlı ilerleme olarak göstermez. Bu kayıtlar Lessogro_PracticeDraft_v1::[owner] ve Lessogro_PracticeHistory_v1::[owner] anahtarlarını kullanır; puanlı taslak Lessogro_LessonDraft_v1::[owner] altında korunur.
 
-Pratik sırasında ücretli ipucu ve reklam ödülü düğmeleri gösterilmez. Mevcut ipucu/reklam davranışı puanlı test ve normal ders yolunda korunur. Uygulamanın genel günlük giriş ödülü mevcut bağımsız kuralıyla sürer; pratik bitirme bir giriş ödülü oluşturmaz.
+Pratik sırasında ücretli ipucu ve reklam ödülü düğmeleri gösterilmez. İpucu puanlı testte mevcut kuralıyla sürer. +5 ödüllü reklam hazırlığı v52'de kapalıdır ve yalnız açıklama gösterir; reklam/ödül üretmez. Uygulamanın genel günlük giriş ödülü mevcut bağımsız kuralıyla sürer; pratik bitirme bir giriş ödülü oluşturmaz.
 
 ## Otuz dakikalık yenilenme
 
@@ -119,7 +119,7 @@ Puan formülü aynı kalır:
 Math.min(100, Math.round(100 / total * (first + retry * 0.48)))
 ```
 
-Toplam beş soru, ilk doğru tam ağırlık, tekrar doğru %48 ağırlık ve tur sonunda yuvarlama korunur. Başlangıç 50 Sikke, ipucu 10, reklam simülasyonu +10, günlük giriş +3, test ödülü 2/1/0 ve günlük test ödülü tavanı 10 değişmez.
+Toplam beş soru, ilk doğru tam ağırlık, tekrar doğru %48 ağırlık ve tur sonunda yuvarlama korunur. Başlangıç 50 Sikke, ipucu 10, günlük giriş +3, test ödülü 2/1/0 ve günlük test ödülü tavanı 10 değişmez. Ödüllü reklamın +5 hazırlığı v52'de kapalıdır; eski simülasyon kaldırıldı, reklam isteği ve ödül verilmez. AdSense In-feed ödülsüzdür.
 
 Ders yolu hâlâ mevcut 865 karttan 18 ders alanı ve 151 düğüm içerir. İngilizce 12 ünite/24 ders olarak kalır. Puanlı tamamlamada mevcut ders kilitleri açılır; pratik bu kayıtlara eklenmez.
 

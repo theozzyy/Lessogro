@@ -21,7 +21,7 @@ Mevcut HTML içindeki cloze-page hâlâ cloze.js tarafından üretilir; ikinci b
 
 Test/Lig seçimi ders yolu ekranında korunur. Soru çözülürken üstte geri düğmesi / Test başlığı yer alır. Geri dönmek mevcut taslağı kaydeder; puan ve Mürekkep tüketmez. Alt gezinme aynı dört sekmeyi ve Öğren aktif durumunu kullanır.
 
-Kaynak sayacına dokunmak mevcut kaynak panelini açar. Aynı reklam/alıştırma/satın alma düğmeleri bu panele taşınır; işlem mantığı kopyalanmaz. Panel açıkken test klavye girişleri engellenir; kapanınca odak tetikleyen kontrole döner. Tam dolu hokkada satın alma pasiftir. 30 Sikke işlemi mevcut onay, Web Lock ve işlem makbuzuyla yalnız bir kademe ekler.
+Kaynak sayacına dokunmak mevcut kaynak panelini açar. Aynı reklam/alıştırma/satın alma düğmeleri bu panele taşınır; işlem mantığı kopyalanmaz. +5 ödüllü reklam hazırlığı v52'de kapalıdır; düğme yalnız açıklama açar, reklam/ödül üretmez. Panel açıkken test klavye girişleri engellenir; kapanınca odak tetikleyen kontrole döner. Tam dolu hokkada satın alma pasiftir. 30 Sikke işlemi mevcut onay, Web Lock ve işlem makbuzuyla yalnız bir kademe ekler.
 
 ## Cevap ve kayıt akışı
 

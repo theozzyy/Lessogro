@@ -42,7 +42,7 @@ Baykuş, koyu tema, kaynak kapsülü, Test/Lig ve alt gezinme korunur. Mevcut an
 
 ## Korunan kurallar
 
-Beş soruluk test, çoktan seçmeli/boşluk doldurma türleri, puan hesabı, lig kuyruğu, günlük ödüller, reklam, ipucu maliyeti, cüzdan kilidi, mürekkep tüketimi/yenilenmesi ve satın alma hesapları aynıdır. Ücretsiz karma pratik ayrı kalır. İçerik, soru veya açıklama çıkarılmadı.
+Beş soruluk test, çoktan seçmeli/boşluk doldurma türleri, puan hesabı, lig kuyruğu, günlük ödüller, ipucu maliyeti, cüzdan kilidi, mürekkep tüketimi/yenilenmesi ve satın alma hesapları aynıdır. Ödüllü reklam v52'de +5 kapalı hazırlıktır; reklam/simülasyon/ödül üretmez. Ücretsiz karma pratik ayrı kalır. İçerik, soru veya açıklama çıkarılmadı.
 
 ## Kontroller
 

@@ -104,7 +104,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     window.__lessogroBootFailure=false;
     window.addEventListener('error',function(event){
         // Reklam engelleyicisi/SDK arızası uygulamanın açılışını engellemez.
-        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-consent|ads-site|feed-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
+        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-consent|ads-site|feed-ads|rewarded-ad-config|rewarded-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
         const resource=event.target?.tagName==='SCRIPT' && event.target.src && !event.target.src.includes('supabase-js');
         const runtime=event.filename?.startsWith(location.origin) && document.documentElement.dataset.boot==='loading';
         if(!resource && !runtime)return;
@@ -238,6 +238,8 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <button type="button" id="auth-guest" class="auth-guest" onclick="continueAsGuest()">Misafir olarak devam et</button>
             <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
             <a href="/gizlilik-politikasi" style="display:inline-flex;align-items:center;min-height:44px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Gizlilik Politikası</a>
+            <a href="/kullanim-kosullari" style="display:inline-flex;align-items:center;min-height:44px;margin-left:12px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Kullanım Koşulları</a>
+            <a href="/telif-icerik-bildirimi" style="display:inline-flex;align-items:center;min-height:44px;margin-left:12px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Telif / İçerik Bildirimi</a>
         </div>
     </div>
 
@@ -455,6 +457,8 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     <span data-ico="lock" data-size="20" aria-hidden="true"></span>
                     Gizlilik Politikası
                 </a>
+                <a class="settings-option" href="/kullanim-kosullari" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Kullanım Koşulları</span></a>
+                <a class="settings-option" href="/telif-icerik-bildirimi" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Telif / İçerik Bildirimi</span></a>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
                     Ana Ekrana Ekle (Uygulamayı Yükle)
@@ -489,6 +493,8 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="supabase.js"></script>
     <script defer src="studio-service.js"></script>
     <script defer src="backend-league.js"></script>
+    <script defer src="rewarded-ad-config.js" data-optional="true"></script>
+    <script defer src="rewarded-ads.js" data-optional="true"></script>
     <script defer src="account-sync.js"></script>
     <script defer src="profile-frames.js"></script>
     <script defer src="facts.js"></script>

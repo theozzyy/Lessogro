@@ -35,7 +35,7 @@ Yeni testler `answerPolicyVersion:'v45'` ile beş sorunun deneme metinlerini gö
 
 Hesaba bağlı v45 ders testleri ayrı lig kuyruğu oluşturmaz. Mevcut `test_complete` işlemi doğrulamanın ardından mevcut en iyi puan farkı RPC'sini çağırır; tarihçe, ilerleme ve mevcut günlük Sikke ödülü aynı işlemde kaydedilir. `clientId` ve doğal işlem makbuzu korunur. Çevrimdışı kuyruk aynı isteği tekrar gönderir; geç eşitleme sonuç/lig görünümünü yeniler. Aynı makbuz puan/ödül çoğaltmaz.
 
-Mevcut 100 puan formülü, ilk doğru ve normal tekrar katsayısı, en iyi puanı aşan fark kuralı, günlük Sikke tavanı, giriş/reklam ödülü, ipucu bedeli ve Mürekkep mekanizması korunur. Kabul edilen cevap yanlış geri bildirimi veya Mürekkep düşümü başlatmaz. Pratik puanlı oturuma dönüşmez.
+Mevcut 100 puan formülü, ilk doğru ve normal tekrar katsayısı, en iyi puanı aşan fark kuralı, günlük Sikke tavanı, giriş ödülü, ipucu bedeli ve Mürekkep mekanizması korunur. Ödüllü reklam v52'de +5 kapalı hazırlıktır; simülasyon, reklam çağrısı veya ödül üretmez. Kabul edilen cevap yanlış geri bildirimi veya Mürekkep düşümü başlatmaz. Pratik puanlı oturuma dönüşmez.
 
 ### Eski kayıtların sınırı
 

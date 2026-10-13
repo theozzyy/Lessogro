@@ -88,7 +88,7 @@ V26 bu kimlikten kök, mod, akor yürüyüşü, seyrek melodi, piyano/yaylı ren
 
 ## Korunan uygulama parçaları ve inceleme kapsamı
 
-Sikke/İpucu, reklam simülasyonu, quiz/boşluk doldurma, skor köprüsü, Supabase/lig, içerik havuzu, görseller ve sonraki beş görselin ön yüklemesi aynı sürümden taşındı. PWA'nın kabuk politikası aynı; önbellek adı güncellendi.
+Sikke/İpucu, quiz/boşluk doldurma, skor köprüsü, Supabase/lig, içerik havuzu, görseller ve sonraki beş görselin ön yüklemesi aynı sürümden taşındı. Reklam simülasyonu v52'de kaldırıldı; +5 ödüllü reklam hazırlığı kapalıdır ve ödül vermez. PWA'nın kabuk politikası aynı; önbellek adı güncellendi.
 
 Bu teslimde **statik kaynak incelemesi** yapıldı. Tarayıcı/telefon çalıştırması, ses dinleme ve otomatik test çalıştırılmadı. Akustik tını algısı ve gerçek cihaz ses seviyesi dinlenerek değerlendirilmedi.
 

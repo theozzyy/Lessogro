@@ -4,6 +4,14 @@
     {
       "source": "/gizlilik-politikasi",
       "destination": "/gizlilik-politikasi.html"
+    },
+    {
+      "source": "/kullanim-kosullari",
+      "destination": "/kullanim-kosullari.html"
+    },
+    {
+      "source": "/telif-icerik-bildirimi",
+      "destination": "/telif-icerik-bildirimi.html"
     }
   ]
 }

@@ -68,7 +68,7 @@ window.LessogroAudio?.sfx('tap');
 window.LessogroAudio?.toggleMusic();
 ```
 
-Sikke/hint ücretleri, bir soruda tek kullanım ve reklam ödülü miktarları değişmez. Başarısız işlem para sesi üretmez. Efektler kapalıysa veya uygulama arka plandaysa efekt çalmaz.
+Sikke/hint ücretleri ve bir soruda tek kullanım korunur. Reklam ödülü v52'de +5 kapalı Ad Manager hazırlığıdır; reklam veya Sikke üretmez. Başarısız işlem para sesi üretmez. Efektler kapalıysa veya uygulama arka plandaysa efekt çalmaz.
 
 ## Autoplay ve yaşam döngüsü
 
