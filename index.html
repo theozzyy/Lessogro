@@ -7,6 +7,7 @@
     <!-- Tek ortak head: sahiplik doğrulaması; reklam SDK'sı yalnız tam üretim adresinde yüklenir. -->
     <meta name="google-adsense-account" content="ca-pub-2289264236304057">
     <script defer src="ads-config.js" data-optional="true"></script>
+    <script defer src="ads-consent.js" data-optional="true"></script>
     <script defer src="ads-site.js" data-optional="true"></script>
     <meta name="color-scheme" content="dark">
     <style id="boot-critical">html[data-boot="loading"],html[data-boot="loading"] body{background:#090c0e!important;color:#f5f3ec}html[data-boot="loading"] body>*:not(#study-boot):not(script):not(style){visibility:hidden}
@@ -103,7 +104,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     window.__lessogroBootFailure=false;
     window.addEventListener('error',function(event){
         // Reklam engelleyicisi/SDK arızası uygulamanın açılışını engellemez.
-        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-site|feed-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
+        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-consent|ads-site|feed-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
         const resource=event.target?.tagName==='SCRIPT' && event.target.src && !event.target.src.includes('supabase-js');
         const runtime=event.filename?.startsWith(location.origin) && document.documentElement.dataset.boot==='loading';
         if(!resource && !runtime)return;

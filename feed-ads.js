@@ -1,15 +1,15 @@
-/* v49 — Web AdSense In-feed. Gerçek slot ve izin yoksa DOM/reklam isteği yok.
+/* v50 — Web AdSense In-feed. Gerçek slot ve izin yoksa DOM/reklam isteği yok.
  * Google'ın sağladığı ins içeriği değiştirilmez; tıklamalar/ödüller yakalanmaz. */
 (() => {
     'use strict';
     if(window.StudyFeedAds)return;
     const visited=new Set(),records=new Map(),candidates=new Map();
     let container=null,options={},observer=null,count=0,lastBoundary=0,reservations=0,requests=0;
-    let layoutFrame=0,snapFrame=0,oldSnap='',oldBehavior='',mutating=false;
+    let layoutFrame=0,snapFrame=0,refreshFrame=0,oldSnap='',oldBehavior='',mutating=false;
     const config=()=>window.LessogroAds?.settings?.inFeed || window.LessogroAdConfig?.inFeed || {};
     const integer=(value,fallback,min,max)=>Number.isSafeInteger(value)?Math.max(min,Math.min(max,value)):fallback;
     const interval=()=>Math.max(integer(config().everyOrganic,6,3,100),integer(config().minOrganicGap,3,3,100));
-    const limit=()=>integer(config().maxUnitsPerPage,3,1,10);
+    const limit=()=>integer(config().maxActiveUnits ?? config().maxUnitsPerPage,3,1,10);
     const configured=()=>config().enabled===true && /^\d{1,20}$/.test(String(config().slot || ''))
         && typeof config().layoutKey==='string' && !!config().layoutKey.trim();
     const home=()=>!document.hidden && document.documentElement.dataset.boot!=='loading'
@@ -46,6 +46,8 @@
         const record=records.get(element);if(!record)return;
         record.disposed=true;clearTimeout(record.timer);record.watcher?.disconnect();
         observer?.unobserve(element);records.delete(element);
+        // Sanal pencereden çıkan reklamın yeri yeni içerik sınırlarına açılır.
+        if(!refreshFrame)refreshFrame=requestAnimationFrame(()=>{refreshFrame=0;refresh();});
     }
     function remove(record) {
         if(record.disposed)return;
@@ -82,7 +84,7 @@
         return rect.bottom>bounds.top-200 && rect.top<bounds.bottom+200;
     }
     function create(after,key) {
-        if(!after.isConnected || after.parentElement!==container || visited.has(key) || reservations>=limit())return;
+        if(!after.isConnected || after.parentElement!==container || visited.has(key) || records.size>=limit())return;
         // Aynı içerik sınırı filtre/sonsuz kaydırmada yeniden istek oluşturmaz.
         visited.add(key);reservations++;
         const card=document.createElement('section');card.className='feed-ad';card.dataset.feedAd='true';card.dataset.adKey=key;
@@ -111,6 +113,8 @@
         if((window.StudyFeed?.getPoolSize?.() || 0)<interval()+1)return;
         for(const [key,after] of candidates) {
             if(!after.isConnected || after.parentElement!==container){candidates.delete(key);continue;}
+            if(visited.has(key)){candidates.delete(key);continue;}
+            if(records.size>=limit())break;
             create(after,key);candidates.delete(key);
         }
         for(const record of records.values())if(near(record.card))request(record);
@@ -128,9 +132,10 @@
         if(target && target!==container)return;
         for(const record of [...records.values()])dispose(record.card);
         observer?.disconnect();observer=null;candidates.clear();count=0;lastBoundary=0;
+        cancelAnimationFrame(refreshFrame);refreshFrame=0;
         cancelAnimationFrame(snapFrame);snapFrame=0;
         if(mutating && container){container.style.scrollSnapType=oldSnap;container.style.scrollBehavior=oldBehavior;mutating=false;}
-        // visited/reservations/requests bütün sayfa ömrü boyunca korunur.
+        // visited ve tekil istek sayıları korunur; sınır yalnız eşzamanlı kartlara uygulanır.
     }
     function attach(target,callbacks={}) {
         if(!target || target===container)return;

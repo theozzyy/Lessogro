@@ -1,112 +1,90 @@
-# Lessogro v49 — AdSense site kodu ve hazır In-feed entegrasyonu
+# Lessogro v50 — Gerçek AdSense In-feed birimi
 
-Bu klasör uygulamanın web köküdür. Tam paketin üst klasöründe kontrol raporları ve önceki kurulum ön koşulları bulunur. Bu sürüm v48 üzerine hazırlanmıştır. Test, lig, hesap eşitleme, sikke, mürekkep, rehber, içerik ve animasyon dosyaları korunmuştur.
+Bu klasör uygulamanın web köküdür. Tam paketin üst klasöründe önceki kurulum ön koşulları ve kontrol raporları bulunur. Bu sürüm v49 üzerine hazırlanmıştır. Mevcut akış ve reklam bileşeni kullanılır; framework veya yeni backend eklenmez.
 
-**Üretim adresi:** `https://lessogro.vercel.app`
+## Gerçek yapılandırma
 
-**Şu an In-feed reklam gösterilmez.** Gerçek reklam birimi kodu henüz paylaşılmadığı için `inFeed.enabled: false`, `slot: ''` ve `layoutKey: ''` bırakılmıştır. Sponsorlu kart, reklam birimi isteği veya geliştirme yer tutucusu uygulamaya eklenmez. Publisher kimliği kullanıcının verdiği `ca-pub-2289264236304057` değeridir.
+Kullanıcının verdiği değerler `ads-config.js` dosyasına aynen bağlanmıştır:
 
-## 1. Dosyaları projeye aktar
-
-- v48 kullanıyorsan güncelleme ZIP'indeki `dersreels` dosyalarını web kökündeki karşılıklarının üzerine yaz. Yeni dosyaları da ekle; eski işlevlerin altına ikinci kopya yapıştırma.
-- Tam paket kullanıyorsan `dersreels` klasörünün içi web köküdür. Mevcut GitHub/Vercel klasör yapını koru.
-- GitHub üretim dalına gönderildikten sonra Vercel dağıtımının tamamlanmasını bekle. Kodun yerel dosyada bulunması canlı siteye gönderildiği anlamına gelmez.
-- `kontroller` klasörü yalnız rapor ve ekran görüntüsüdür; uygulamanın çalışması için GitHub'a veya web köküne koyman gerekmez.
-- **Bu reklam güncellemesi için yeni SQL, Cron veya Supabase anahtarı gerekmez.** Tam paketteki mevcut SQL dosyaları önceki sürümlerin değiştirilmemiş ön koşullarıdır; reklam eklemek için yeniden çalıştırma. Güncelleme ZIP'inde SQL yoktur.
-
-Yalnız Supabase'i ilk kez kuranlar için önceki kurulum sırası korunmuştur: `dersreels/supabase-online.sql` → `TEST-PUAN-GOCU.sql` → `HESAP-ESITLEME.sql` → `CEVAP-ICERIK-GOCU.sql` → `LIG-DONEM-ODUL-GOCU.sql` → `REHBER-SEZON-GOCU.sql`. Cron henüz kurulmamışsa önce Supabase Cron'u etkinleştir, ardından mevcut `LIG-CRON-KURULUM.sql` dosyasını çalıştır. Çalışan projede bu sırayı reklam güncellemesi nedeniyle yeniden uygulama.
-
-## 2. Ortak head ve üretim sınırlaması
-
-`index.html` içindeki ortak `<head>`, `ads-config.js` ve `ads-site.js` dosyalarını bir kez yükler. `ads-site.js` yalnız tam üretim origin'i eşleştiğinde aşağıdaki site kodunu aynı `<head>` içine bir kez ekler:
-
-```html
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2289264236304057"
-        crossorigin="anonymous"></script>
+```javascript
+client: 'ca-pub-2289264236304057'
+productionOrigins: ['https://lessogro.vercel.app']
+inFeed: {
+    enabled: true,
+    slot: '5621596912',
+    layoutKey: '-6t+ed+2i-1n-4w',
+    everyOrganic: 6,
+    minOrganicGap: 3,
+    maxActiveUnits: 3,
+    fillTimeoutMs: 20000
+}
 ```
 
-SDK, bileşenlere veya `<body>` içine eklenmez. Aynı publisher kodu varsa yeniden oluşturulmaz; çakışan publisher veya birden fazla site kodu varsa yükleme durur. Ortak head ayrıca AdSense'in desteklediği sahiplik meta etiketini içerir:
+Bu özet bir yapılandırma alıntısıdır; çalıştırılacak eksiksiz dosya `dersreels/ads-config.js` içindedir. Reklam birimi her oluşturulduğunda bu değerler `ins.adsbygoogle` üzerindeki `data-ad-client`, `data-ad-slot`, `data-ad-layout-key` alanlarına aktarılır; `data-ad-format` değeri `fluid` olarak kalır.
 
-```html
-<meta name="google-adsense-account" content="ca-pub-2289264236304057">
-```
+## Aktarma
 
-`localhost`, HTTP, başka alan adları ve Vercel Preview adresleri üretim listesinde değildir. Bu ortamlarda Google SDK'sı bile yüklenmez. `productionOrigins` listesine wildcard, Preview alanı veya yerel adres ekleme. Kod web PWA içindir; native bir hedef ortaya çıkarsa AdSense bu hedefte açılmaz.
+1. v49 kuruluysa **Lessogro-v50-guncelleme.zip** içindeki `dersreels` dosyalarını uygulamanın web kökündeki karşılıklarının üzerine koy. Yeni `ads-consent.js` dosyasını da ekle.
+2. Daha eski sürüm kullanıyorsan tam v50 paketinin `dersreels` içeriğini kullan; güncelleme ZIP'i yalnız v49'dan farkları içerir.
+3. GitHub üretim dalına gönder ve Vercel dağıtımının tamamlanmasını bekle. Bu teslim canlı siteye kendiliğinden dağıtım yapmaz.
+4. `sw.js` önbelleği v50'ye geçirir. Yeni dosyaların tamamını birlikte yükle.
 
-Üretimde site kodu doğrulama için yüklenebilir; gerçek In-feed birimi ve izin kararı hazır değilken `pauseAdRequests = 1` uygulanır. Reklam engelleyici, Google SDK hatası veya reklam stilinin yüklenememesi uygulamanın açılışını durdurmaz. Reklam stili başlangıç çizimini bekletmeden yüklenir; stil hazır değilse sponsorlu kart oluşturulmaz.
+**Yeni SQL veya Supabase ayarı gerekmez.** Kullanıcı, soru, test, sikke, mürekkep, lig ve hesap eşitleme verileri değişmedi. `kontroller` klasörü çalışma raporudur; uygulamaya yüklenmesi gerekmez.
 
-**Otomatik reklam biçimleri bu kodla açılmadı.** AdSense panelinde Auto ads'ı kapalı tut. Tam ekran, sabit kenar veya uygulamayı örten reklam eklenmedi. Site kodu tek başına bir akış gönderisine In-feed birimi yerleştirmez.
+Tam paketteki SQL dosyaları önceki kurulumun değiştirilmemiş ön koşullarıdır. Çalışan projede bu reklam güncellemesi nedeniyle yeniden çalıştırma. İlk kurulum için mevcut sıra: `dersreels/supabase-online.sql` → `TEST-PUAN-GOCU.sql` → `HESAP-ESITLEME.sql` → `CEVAP-ICERIK-GOCU.sql` → `LIG-DONEM-ODUL-GOCU.sql` → `REHBER-SEZON-GOCU.sql`. Cron ilk kez kurulacaksa özelliği etkinleştirip mevcut `LIG-CRON-KURULUM.sql` dosyasını çalıştır.
 
-## 3. Gerçek In-feed kodunu alınca
+## İzin mesajı için kalan AdSense adımı
 
-AdSense → **Reklamlar → Reklam birimine göre → In-feed** ekranını aç. Otomatik tarama akışı bulamadığı için manuel stil oluşturabilir, panelde mobil genişlik önizlemesini kullanabilirsin. Kaydedip **Kodu al** seçeneğindeki kodun tamamını paylaş.
+Kullanıcı Google'ın izin mesajını henüz yayımlamadığını belirtti. v50 gerçek reklam birimini etkin yapılandırır, fakat izin varmış gibi yerel bir değer üretmez.
 
-Gereken değerler, Google'ın gerçek kodundaki `data-ad-slot`, `data-ad-layout-key` ve publisher bilgisidir. `data-ad-format="fluid"` olan In-feed birimini kullan. Başka bir reklam türünün slotunu bu alana koyma. Kod gelmeden değer üretme veya `enabled` değerini açma.
+AdSense → **Gizlilik ve mesajlaşma → Avrupa yönetmelikleri → Mesaj oluştur** bölümünde `lessogro.vercel.app` sitesini seç, sitenin gerçek gizlilik politikası adresini ve mesaj seçeneklerini tamamla, ardından **Yayımla** seçeneğini kullan. Taslak kaydetmek yayımlamak değildir. Google, yayımlanmış mesajı mevcut AdSense site etiketi üzerinden dağıtabilir; ikinci bir AdSense SDK etiketi ekleme.
 
-Tek yapılandırma noktası `ads-config.js` dosyasıdır. Gerçek kod ve izin entegrasyonu tamamlanınca bu dosyadaki `inFeed` alanları güncellenir. Sıklık da buradadır:
+Yeni `ads-consent.js`, yayımlanan Google mesajının gerçek TCF API'sine bağlanır. `CONSENT_API_READY` yalnız API'nin hazır olduğunu bildirir; izin sayılmaz. Gerçek kullanıcı kararı geldikten sonra:
 
-- `everyOrganic: 6`: yaklaşık altı normal gönderiden sonra bir yerleşim.
-- `minOrganicGap: 3`: iki yerleşim arasında en az üç normal içerik. Daha küçük ayar koruma tarafından üçe yükseltilir.
-- `maxUnitsPerPage: 3`: sayfa ömründe en fazla üç yerleşim; otomatik reklam yenileme yoktur.
-- `fillTimeoutMs: 20000`: cevap gelmeyen reklam kartı kaldırılır.
+- İzin belirsiz, reddedilmiş veya sağlayıcı hatalıysa yeni reklam isteği gönderilmez. Normal akış kullanılır.
+- TCF kapsamında Google için gerekli cihaz erişimi ve temel reklam amaçları sağlanıyorsa kişiselleştirilmemiş reklam isteği açılabilir.
+- Kişiselleştirme için ayrıca gerekli amaç izinleri aranır. İzin değişince aynı sağlayıcıdan güncel karar okunur; yerel tercih reklam izni sayılmaz.
+- Bölgenin TCF kapsamı dışında olduğu ancak gerçek CMP'nin açık yanıtından anlaşılır; cihaz dili, telefon saati veya URL'den tahmin edilmez. Bu durumda adaptör kişiselleştirilmemiş reklamla sınırlıdır.
+- Mevcut bir `LessogroAdConsent` sağlayıcısı varsa yeni adaptör onu değiştirmez. TCF dizgesi üretilmez veya değiştirilmez; son doğrulama Google SDK'sında kalır.
 
-## 4. İzin/çerez durumu
+**CMP/izin bilgisi alınamıyorsa reklamlar görünmez.** Mesajı AdSense panelinde yayımlama ve site onayı bu kod tesliminde yapılmış sayılmaz. Site onayı, izin ve reklam doluluğu Google tarafındaki koşullardır.
 
-Mevcut projede bir reklam CMP'si veya çerez izin sağlayıcısı bulunmadı. Bu sürüm böyle bir sağlayıcı kurulmuş gibi davranmaz. `LessogroAdConsent` köprüsü yoksa veya hata verirse reklam birimi istekleri kapalı kalır. Yerel uygulama tercihi reklam izni sayılmaz.
+[Google'ın izin mesajı yayımlama yönergesi](https://support.google.com/adsense/answer/10960768?hl=en) · [Resmî Privacy & Messaging API](https://developers.google.com/funding-choices/fc-api-docs?hl=en) · [Google TCF reklam koşulları](https://support.google.com/adsense/answer/9804260?hl=en)
 
-Mevcut veya daha sonra kurulacak gerçek izin sağlayıcısının adaptörü şu sözleşmeyi sağlamalıdır:
+## Akıştaki sıklık ve güvenli başlatma
 
-- `window.LessogroAdConsent.getState()`: güncel karar olarak iki boolean döndürür: `adRequestsAllowed` ve `personalizedAdsAllowed`.
-- `window.LessogroAdConsent.subscribe(callback)`: karar değiştiğinde callback'i çağırır; varsa abonelikten çıkma işlevi döndürür.
-- Köprü sonradan eklenirse `lessogro:ad-consent-ready` olayı yayınlanır. Olayın içeriği izin sayılmaz; modül gerçek sağlayıcının `getState()` sonucunu tekrar okur.
+- Yaklaşık her **6 normal organik gönderiden sonra 1** reklam yerleşimi oluşturulur. Hızlı soru kartı, boş durum ve tek içerik modalı sayılmaz.
+- İki reklam arasında en az **3 normal gönderi** gerekir. Sıklık `ads-config.js` içindeki `everyOrganic` ve `minOrganicGap` ile değiştirilir; üçten küçük aralık korunur ve üçe yükseltilir.
+- Aynı anda en fazla **3 reklam kartı** tutulur. Bu sınır toplam üç reklamdan sonra akışı durdurmaz: eski kart sanal pencereden çıktıkça yeni, farklı içerik sınırları için yerleşim devam eder.
+- Aynı organik içerik sınırı sayfa ömründe tekilleştirilir. Filtre sıfırlama, tekrar çizim veya sekmeye geri dönme aynı birimi yeniden başlatmaz. Her kart için en fazla bir `push({})` vardır; otomatik yenileme yoktur.
+- Ekrana yaklaşık 200 piksel yaklaşınca yüklenir. Gizli sekmede, başka uygulama bölümünde, izin beklerken veya reklam stili hazır değilken istek oluşturulmaz.
+- `Sponsorlu` etiketi açıktır. Google'ın reklam öğeleri, doğal oranları ve hedefi korunur. Sahte sosyal sayaç, özel tıklama yakalayıcı veya reklamı örten katman yoktur.
+- `unfilled`, `unfill-optimized`, hata veya 20 saniyelik zaman aşımında tüm reklam kartı kaldırılır. 250 pikselden dar kullanılabilir alan da istek olmadan kaldırılır.
+- Akış reklamı izlemek veya tıklamak sikke kazandırmaz. Mevcut isteğe bağlı **reklam izle, sikke kazan** kontrolü ayrı kalır.
 
-Bu köprü bir CMP değildir ve tek başına izin şartlarını karşılamaz. Google'ın gerekli bölgeler için sertifikalı CMP şartını sağlayan gerçek sağlayıcıyla bağlanmalıdır. İzin olmadan reklam açmak için sabit `true` döndüren bir adaptör ekleme. İzin geri alındığında yeni istekler durur ve akıştaki reklam kartları kaldırılır.
+## Ana script ve ortam sınırlaması
 
-## 5. Akışın çalışma biçimi
+Ortak `index.html` head alanındaki mevcut `ads-site.js` yükleyicisi korunur. Yalnız `https://lessogro.vercel.app` origin'inde, kullanıcının verdiği SDK URL'si `async` ve `crossorigin="anonymous"` ile head içine bir kez eklenir. Aynı publisher SDK'sı zaten varsa tekrar eklenmez. Kartlar SDK yüklemez.
 
-- Yalnız ana akışın normal gönderileri sayılır. Hızlı sorular, boş durumlar ve tek içerik modalı reklam sıklığını artırmaz.
-- Yeterli normal içerik yoksa reklam eklenmez. Ders filtresi, sıralama ve kullanıcı içerik kayıtları değişmez.
-- Yerleşim organik karttan sonra ayrı `.feed-ad` bileşeni olarak oluşturulur. `Sponsorlu` etiketi görünürdür; beğeni, yorum, kaydetme, paylaşım veya uydurma sosyal sayaçları yoktur.
-- Ekrana yaklaşık 200 piksel yaklaşınca gerçek Google birimine yalnız bir kez `push({})` yapılır. Organik içerik sınırı sayfa ömründe tekilleştirilir; filtre sıfırlaması aynı yerleşimi tekrar istemez.
-- Google kendi iframe/creative öğelerini ve hedefini yönetir. Uygulama reklam öğelerini taklit etmez, tıklamaları yakalamaz veya bir yönlendirme katmanı oluşturmaz.
-- Reklamın doğal yüksekliği korunur; görsel/video 9:16'ya zorlanmaz. In-feed için kullanılabilir genişlik 250 pikselden azsa kart istek göndermeden kaldırılır.
-- `unfilled`, `unfill-optimized`, yükleme hatası veya zaman aşımında kart tamamen kaldırılır. Görünen normal içerik konumu korunur; tıklanabilir sahte kart kalmaz.
-- Medya ön yüklemesi reklamı atlayıp sonraki beş içerikle devam eder. Kaydırma yönü hesabı ve klavyeyle kart geçişi değişken reklam yüksekliğini dikkate alır.
-- Akış reklamı sikke veya başka ödül kazandırmaz. Mevcut isteğe bağlı ödül kontrolü bu entegrasyondan ayrıdır; mevcut projedeki demo davranışı olduğu gibi korunmuştur. Bu değişiklik gerçek ödüllü reklam SDK'sı kurmaz.
+Yerel HTTP/localhost, farklı alan adı ve Vercel Preview adreslerinde gerçek SDK ve reklam isteği yoktur. Auto ads, tam ekran veya sabit kenar reklamı bu sürüm tarafından açılmaz; panelde de bu biçimleri kendiliğinden etkinleştirme.
 
-## 6. AdSense panelinde son adımlar
-
-Vercel üretim dağıtımı tamamlandıktan sonra AdSense → **Siteler → lessogro.vercel.app** üzerinden kod/sahiplik doğrulamasını yap ve site incelemesini iste. Gerekirse eklenen meta etiketiyle doğrulama yöntemini seç.
-
-**Site onayı ve gerçek In-feed reklam biriminin hazır olması ayrı gerekliliklerdir.** AdSense onayı gelmeden reklamların görünmesi garanti değildir. Onay ve birim hazır olsa da izin, reklam engelleyici veya doluluk koşulları nedeniyle her yerleşimde reklam gelmeyebilir.
-
-Resmî Google kaynakları:
-
-- [Siteyi bağlama ve incelemeye gönderme](https://support.google.com/adsense/answer/7584263?hl=en)
-- [In-feed reklam birimini manuel oluşturma ve önizleme](https://support.google.com/adsense/answer/9274643?hl=en)
-- [In-feed yerleşimi ve minimum boyut/aralık](https://support.google.com/adsense/answer/9189037?hl=en)
-- [Dolmayan reklamları yönetme](https://support.google.com/adsense/answer/10762946?hl=en)
-- [Reklam isteklerini duraklatma](https://support.google.com/adsense/answer/7670312?hl=en)
-- [Google'ın CMP gereksinimleri](https://support.google.com/adsense/answer/13554116?hl=en)
-
-## 7. Değişen uygulama dosyaları
+## v49'a göre değişen uygulama dosyaları
 
 | Dosya | Değişiklik |
 | --- | --- |
-| `index.html` | Ortak head yükleyicileri, doğrulama meta etiketi, opsiyonel reklam stili ve modülü; reklam hataları açılışı engellemez. |
-| `ads-config.js` | Üretim origin'i, gerçek publisher ve boş/kapalı In-feed ayarları. |
-| `ads-site.js` | Tekil SDK yükleme, üretim/izin kontrolü ve güvenli hata durumu. |
-| `feed-ads.js` | Seyrek yerleşim, yakınlık yüklemesi, tekilleştirme ve dolmayan kartın kaldırılması. |
-| `feed-ads.css` | Koyu temaya uygun sponsorlu kart; doğal reklam boyutlarını korur. |
-| `app.js` | Normal gönderi ekleme, aktif kart, kaydırma ve sanal pencere bağlantıları. |
-| `course-search.js` | Değişken reklam yüksekliğiyle seçili ders baloncuğunun kaydırma hesabı. |
-| `media-engine.js` | Reklamı atlayıp sonraki beş gerçek görseli ön yükler. |
-| `sw.js` | Yeni yerel dosyaların v49 önbelleği; Google reklam trafiği önbelleğe alınmaz. |
+| `ads-config.js` | Gerçek slot/stil anahtarı, etkin birim ve tek merkezden sıklık ayarı. |
+| `ads-consent.js` | Yayımlanmış Google/TCF kararını mevcut izin sözleşmesine bağlayan opsiyonel modül. |
+| `ads-site.js` | Eşzamanlı reklam kartı sınırının yapılandırmaya aktarılması; tekil head SDK ve üretim kontrolü korunur. |
+| `feed-ads.js` | Sonsuz akışta altılı aralık sürer; toplam sayfa sınırı yerine eşzamanlı kart sınırı ve güvenli bekleyen yerleşimler. |
+| `index.html` | Yeni opsiyonel izin modülünün ortak head'e eklenmesi; hata açılışı engellemez. |
+| `sw.js` | v50 önbelleği ve yeni yerel modül. |
 
-## 8. Yapılan kontroller ve sınırlar
+`app.js`, `course-search.js`, `media-engine.js`, reklam stili, test ve ekonomi kaynakları v49 ile aynıdır.
 
-Gerçek reklam ağı ve uzak veri tabanı trafiği engellenerek tarayıcı kontrolleri yapıldı. Reklam senaryolarında yalnız izole, tıklamasız **Test reklamı** taklidi kullanıldı; bu taklit uygulama dosyalarında değildir. Gerçek reklam tıklaması yapılmadı.
+## Kontroller
 
-Kontroller: yerel/Preview engeli, üretim ve boş slot, tek head SDK'sı, izin yok/izin geri alma, seyrek yerleşim, yaklaşınca tek istek, dolmama/zaman aşımı, dar ekran, doğal yüksek reklam, filtre tekilleştirmesi ve engellenmiş SDK ile uygulama açılışı. Mevcut 935 sorunun cevap öncesi görsel koruması ve Haftalık Lig davranışı da yeniden kontrol edildi.
+Kontrollerde gerçek uygulama dosyaları ve verilen gerçek yapılandırma okunur; Google SDK'sı tıklamasız **Test reklamı** taklidiyle karşılanır. Bütün gerçek uzak trafik engellenir. Canlı reklam tıklaması, canlı gösterim veya Supabase yazımı yapılmaz. Test taklidi uygulama koduna dahil değildir.
 
-`kontroller` raporları sonuçları ve ağ kısıtlamasını açıkça belirtir. Gerçek Google creative'i, doluluk, site onayı, canlı Vercel dağıtımı ve canlı Supabase bu yerel kontrollerde doğrulanmış sayılmaz. AdSense'in manuel birim önizlemesini kullan; canlı reklamı tıklayarak test etme.
+Head SDK tekilliği, gerçek `ins` alanlarının tam eşleşmesi, yerel/Preview engeli, izin yok/izin değişimi, altılı sıklık, minimum aralık, sonraki yerleşimlerin devamı, filtre/yeniden çizim tekilleştirmesi, boş reklam kaldırması ve küçük ekranlar raporlanır. CMP adaptörü ayrıca ağsız karar örnekleriyle kontrol edilir.
+
+Gerçek Google reklamının dolacağı, sitenin onaylandığı veya paneldeki izin mesajının yayımlandığı bu kontrollerle varsayılmaz. Canlı reklama tıklayarak test etme.

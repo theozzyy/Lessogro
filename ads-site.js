@@ -21,7 +21,7 @@
             layoutKey:typeof unit.layoutKey==='string'?unit.layoutKey.trim():'',
             everyOrganic:integer(unit.everyOrganic,6,3,100),
             minOrganicGap:integer(unit.minOrganicGap,3,3,100),
-            maxUnitsPerPage:integer(unit.maxUnitsPerPage,3,1,10),
+            maxActiveUnits:integer(unit.maxActiveUnits ?? unit.maxUnitsPerPage,3,1,10),
             fillTimeoutMs:integer(unit.fillTimeoutMs,20000,5000,60000)
         })
     });

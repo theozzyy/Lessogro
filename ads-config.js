@@ -1,5 +1,5 @@
-/* AdSense site kodu ve In-feed birimi ayrı ayarlardır.
- * Gerçek In-feed kodu gelene kadar reklam kartı ve reklam isteği kapalıdır. */
+/* v50 — Kullanıcının verdiği gerçek AdSense In-feed birimi.
+ * Yerel/Preview ortamında ve gerçek izin kararı gelmeden istek gönderilmez. */
 (() => {
     'use strict';
     window.LessogroAdConfig = Object.freeze({
@@ -7,12 +7,12 @@
         productionOrigins:Object.freeze(['https://lessogro.vercel.app']),
         siteCodeEnabled:true,
         inFeed:Object.freeze({
-            enabled:false,
-            slot:'',
-            layoutKey:'',
+            enabled:true,
+            slot:'5621596912',
+            layoutKey:'-6t+ed+2i-1n-4w',
             everyOrganic:6,
             minOrganicGap:3,
-            maxUnitsPerPage:3,
+            maxActiveUnits:3,
             fillTimeoutMs:20000
         })
     });
