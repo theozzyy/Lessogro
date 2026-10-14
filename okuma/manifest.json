@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "origin": "https://lessogro.vercel.app",
+  "routes": [
+    {
+      "url": "/dersler",
+      "file": "okuma/index.html",
+      "title": "Ders anlatımları"
+    },
+    {
+      "url": "/dersler/matematik",
+      "file": "okuma/matematik/index.html",
+      "title": "Matematik ders anlatımları"
+    },
+    {
+      "url": "/dersler/matematik/kosullu-olasilik-tablosu",
+      "file": "okuma/matematik/kosullu-olasilik-tablosu.html",
+      "title": "Koşul değişince örnek uzay da değişir"
+    },
+    {
+      "url": "/dersler/matematik/diziler-modelleme",
+      "file": "okuma/matematik/diziler-modelleme.html",
+      "title": "Sabit artış ile sabit oranı ayırt et"
+    },
+    {
+      "url": "/dersler/matematik/rasyonel-esitsizlik-sinir",
+      "file": "okuma/matematik/rasyonel-esitsizlik-sinir.html",
+      "title": "İşaret tablosunda yasak değerleri unutma"
+    },
+    {
+      "url": "/dersler/matematik/agirlikli-karisim",
+      "file": "okuma/matematik/agirlikli-karisim.html",
+      "title": "Karışım oranında miktarların ağırlığı"
+    },
+    {
+      "url": "/dersler/matematik/parabol-kisitli-minimum",
+      "file": "okuma/matematik/parabol-kisitli-minimum.html",
+      "title": "Tepe noktası her zaman kullanılabilir mi?"
+    },
+    {
+      "url": "/dersler/psikoloji",
+      "file": "okuma/psikoloji/index.html",
+      "title": "Psikoloji ders anlatımları"
+    },
+    {
+      "url": "/dersler/psikoloji/ornekleme-yanliligi",
+      "file": "okuma/psikoloji/ornekleme-yanliligi.html",
+      "title": "Çok katılımcı, doğru örneklem demek değildir"
+    },
+    {
+      "url": "/dersler/psikoloji/cift-kor-beklenti",
+      "file": "okuma/psikoloji/cift-kor-beklenti.html",
+      "title": "Beklenti etkisini araştırma tasarımından ayır"
+    },
+    {
+      "url": "/dersler/psikoloji/pekistirme-tarifeleri",
+      "file": "okuma/psikoloji/pekistirme-tarifeleri.html",
+      "title": "Pekiştirmede sayı mı zaman mı belirleyici?"
+    },
+    {
+      "url": "/dersler/psikoloji/sinyal-karar-olcutu",
+      "file": "okuma/psikoloji/sinyal-karar-olcutu.html",
+      "title": "Duyarlılık ile karar eğilimini ayır"
+    },
+    {
+      "url": "/dersler/kimya",
+      "file": "okuma/kimya/index.html",
+      "title": "Kimya ders anlatımları"
+    },
+    {
+      "url": "/dersler/kimya/sinirlayici-bilesen-verim",
+      "file": "okuma/kimya/sinirlayici-bilesen-verim.html",
+      "title": "Ürünü en az sağlayan bileşen sınırı belirler"
+    },
+    {
+      "url": "/dersler/kimya/seyreltme-hacim-ayrimi",
+      "file": "okuma/kimya/seyreltme-hacim-ayrimi.html",
+      "title": "Eklenen su ile son çözelti hacmini karıştırma"
+    },
+    {
+      "url": "/dersler/kimya/deneysel-hiz-yasasi",
+      "file": "okuma/kimya/deneysel-hiz-yasasi.html",
+      "title": "Hız üssü denklem katsayısından okunmaz"
+    },
+    {
+      "url": "/dersler/kimya/geometri-molekul-polaritesi",
+      "file": "okuma/kimya/geometri-molekul-polaritesi.html",
+      "title": "Polar bağ, mutlaka polar molekül değildir"
+    },
+    {
+      "url": "/dersler/fizik",
+      "file": "okuma/fizik/index.html",
+      "title": "Fizik ders anlatımları"
+    },
+    {
+      "url": "/dersler/fizik/hareket-grafigi-alan-egim",
+      "file": "okuma/fizik/hareket-grafigi-alan-egim.html",
+      "title": "Alınan yol ile yer değiştirmeyi ayır"
+    },
+    {
+      "url": "/dersler/fizik/guc-devre-kosullari",
+      "file": "okuma/fizik/guc-devre-kosullari.html",
+      "title": "Güç karşılaştırmasında sabit kalan büyüklük"
+    },
+    {
+      "url": "/dersler/fizik/esnek-olmayan-carpisma",
+      "file": "okuma/fizik/esnek-olmayan-carpisma.html",
+      "title": "Momentum korunur, kinetik enerji azalabilir"
+    },
+    {
+      "url": "/dersler/fizik/tam-yansima-kritik-aci",
+      "file": "okuma/fizik/tam-yansima-kritik-aci.html",
+      "title": "Her sınırda tam yansıma oluşmaz"
+    },
+    {
+      "url": "/dersler/tip",
+      "file": "okuma/tip/index.html",
+      "title": "Tıp ders anlatımları"
+    },
+    {
+      "url": "/dersler/tip/tani-olcutleri-yayginlik",
+      "file": "okuma/tip/tani-olcutleri-yayginlik.html",
+      "title": "Pozitif sonuç ile kesin tanı aynı değildir"
+    },
+    {
+      "url": "/dersler/tip/bagisiklik-bellek-aktif-pasif",
+      "file": "okuma/tip/bagisiklik-bellek-aktif-pasif.html",
+      "title": "Hazır antikor ile bağışıklık belleği farklıdır"
+    },
+    {
+      "url": "/dersler/astronomi",
+      "file": "okuma/astronomi/index.html",
+      "title": "Astronomi ders anlatımları"
+    },
+    {
+      "url": "/dersler/astronomi/parlaklik-uzaklik",
+      "file": "okuma/astronomi/parlaklik-uzaklik.html",
+      "title": "Parlak görünmek, daha güçlü ışımak demek değildir"
+    },
+    {
+      "url": "/dersler/astronomi/gecis-derinligi-yaricap",
+      "file": "okuma/astronomi/gecis-derinligi-yaricap.html",
+      "title": "Parlaklık düşüşü alan oranını ölçer"
+    },
+    {
+      "url": "/dersler/cografya",
+      "file": "okuma/cografya/index.html",
+      "title": "Coğrafya ders anlatımları"
+    },
+    {
+      "url": "/dersler/cografya/yogunluk-payda-secimi",
+      "file": "okuma/cografya/yogunluk-payda-secimi.html",
+      "title": "Aynı nüfus, farklı paydalar"
+    },
+    {
+      "url": "/dersler/cografya/olcek-uzunluk-alan",
+      "file": "okuma/cografya/olcek-uzunluk-alan.html",
+      "title": "Ölçek değişince alan karesel değişir"
+    },
+    {
+      "url": "/dersler/tarih",
+      "file": "okuma/tarih/index.html",
+      "title": "Tarih ders anlatımları"
+    },
+    {
+      "url": "/dersler/tarih/radyokarbon-kanit-siniri",
+      "file": "okuma/tarih/radyokarbon-kanit-siniri.html",
+      "title": "Bir örneğin yaşı, olayın tarihi değildir"
+    },
+    {
+      "url": "/dersler/tarih/kongre-kararlari-karsilastirma",
+      "file": "okuma/tarih/kongre-kararlari-karsilastirma.html",
+      "title": "Toplanış kapsamı ile kararların kapsamı"
+    },
+    {
+      "url": "/dersler/mimari",
+      "file": "okuma/mimari/index.html",
+      "title": "Mimari ders anlatımları"
+    },
+    {
+      "url": "/dersler/mimari/isi-koprusu-sureklilik",
+      "file": "okuma/mimari/isi-koprusu-sureklilik.html",
+      "title": "Yalıtımda en zayıf bağlantıyı bulmak"
+    },
+    {
+      "url": "/dersler/mimari/miras-mudahale-kaniti",
+      "file": "okuma/mimari/miras-mudahale-kaniti.html",
+      "title": "Restorasyon neden geçmişi taklit etmez?"
+    },
+    {
+      "url": "/dersler/mimari/rampa-egim-hesabi",
+      "file": "okuma/mimari/rampa-egim-hesabi.html",
+      "title": "Rampa çiziminde kot ile uzunluğu ayırmak"
+    },
+    {
+      "url": "/dersler/muzik",
+      "file": "okuma/muzik/index.html",
+      "title": "Müzik ders anlatımları"
+    },
+    {
+      "url": "/dersler/muzik/bilesik-olcu-yorumlama",
+      "file": "okuma/muzik/bilesik-olcu-yorumlama.html",
+      "title": "6/8 ile 3/4 neden aynı hissedilmez?"
+    },
+    {
+      "url": "/dersler/muzik/kadans-baglami",
+      "file": "okuma/muzik/kadans-baglami.html",
+      "title": "Akor dizisini cümle sonuyla birlikte okumak"
+    },
+    {
+      "url": "/dersler/muzik/armonik-spektrum",
+      "file": "okuma/muzik/armonik-spektrum.html",
+      "title": "Aynı nota, farklı çalgı sesi"
+    },
+    {
+      "url": "/dersler/vatandaslik",
+      "file": "okuma/vatandaslik/index.html",
+      "title": "Vatandaşlık ders anlatımları"
+    },
+    {
+      "url": "/dersler/vatandaslik/cbk-kanun-siniri",
+      "file": "okuma/vatandaslik/cbk-kanun-siniri.html",
+      "title": "Kanun ile kararnameyi aynı düzlemde okumamak"
+    },
+    {
+      "url": "/dersler/vatandaslik/meclis-yeter-sayisi",
+      "file": "okuma/vatandaslik/meclis-yeter-sayisi.html",
+      "title": "Salt çoğunluk her zaman aynı sayı değildir"
+    },
+    {
+      "url": "/dersler/vatandaslik/bireysel-basvuru-sinirlari",
+      "file": "okuma/vatandaslik/bireysel-basvuru-sinirlari.html",
+      "title": "Hak ihlali denetimi ile temyizi ayırmak"
+    },
+    {
+      "url": "/dersler/muzecilik",
+      "file": "okuma/muzecilik/index.html",
+      "title": "Müzecilik ders anlatımları"
+    },
+    {
+      "url": "/dersler/muzecilik/provenans-karar",
+      "file": "okuma/muzecilik/provenans-karar.html",
+      "title": "Bir fatura, eserin bütün geçmişi değildir"
+    },
+    {
+      "url": "/dersler/muzecilik/isik-butcesi",
+      "file": "okuma/muzecilik/isik-butcesi.html",
+      "title": "Aydınlık düzeyi kadar sergi süresini okumak"
+    },
+    {
+      "url": "/dersler/muzecilik/zararli-verisi",
+      "file": "okuma/muzecilik/zararli-verisi.html",
+      "title": "Tuzak sayısını değil, yer ve zamanı karşılaştırmak"
+    },
+    {
+      "url": "/dersler/biyoloji",
+      "file": "okuma/biyoloji/index.html",
+      "title": "Biyoloji ders anlatımları"
+    },
+    {
+      "url": "/dersler/biyoloji/enzim-veri-yorumlama",
+      "file": "okuma/biyoloji/enzim-veri-yorumlama.html",
+      "title": "Tepkime hızındaki değişimin nedenini ayırmak"
+    },
+    {
+      "url": "/dersler/biyoloji/mayoz-n-c-tablosu",
+      "file": "okuma/biyoloji/mayoz-n-c-tablosu.html",
+      "title": "Kromozom sayısı ile DNA miktarı aynı değildir"
+    },
+    {
+      "url": "/dersler/biyoloji/bagli-genler-test-caprazlama",
+      "file": "okuma/biyoloji/bagli-genler-test-caprazlama.html",
+      "title": "Dört eşit gamet varsayımı ne zaman bozulur?"
+    },
+    {
+      "url": "/dersler/teknoloji",
+      "file": "okuma/teknoloji/index.html",
+      "title": "Teknoloji ders anlatımları"
+    },
+    {
+      "url": "/dersler/teknoloji/model-genelleme",
+      "file": "okuma/teknoloji/model-genelleme.html",
+      "title": "Yüksek başarı ölçümü her zaman genelleme değildir"
+    },
+    {
+      "url": "/dersler/teknoloji/islem-butunlugu",
+      "file": "okuma/teknoloji/islem-butunlugu.html",
+      "title": "İki güncelleme tek bir işi tamamlamalı"
+    },
+    {
+      "url": "/dersler/teknoloji/imza-gizlilik",
+      "file": "okuma/teknoloji/imza-gizlilik.html",
+      "title": "İmzalı belge neden herkese okunabilir olabilir?"
+    },
+    {
+      "url": "/dersler/felsefe",
+      "file": "okuma/felsefe/index.html",
+      "title": "Felsefe ders anlatımları"
+    },
+    {
+      "url": "/dersler/felsefe/yanlislanabilirlik-uygulama",
+      "file": "okuma/felsefe/yanlislanabilirlik-uygulama.html",
+      "title": "Bir iddiayı hangi gözlem çürütebilir?"
+    },
+    {
+      "url": "/dersler/felsefe/kant-niyet-evrensellik",
+      "file": "okuma/felsefe/kant-niyet-evrensellik.html",
+      "title": "Ödeve uygun davranmak ile ödevden davranmak"
+    },
+    {
+      "url": "/dersler/felsefe/ozgurluk-nedensellik",
+      "file": "okuma/felsefe/ozgurluk-nedensellik.html",
+      "title": "Nedeni olan her seçim zorlanmış mıdır?"
+    },
+    {
+      "url": "/dersler/sanat",
+      "file": "okuma/sanat/index.html",
+      "title": "Sanat ders anlatımları"
+    },
+    {
+      "url": "/dersler/sanat/goruntu-anlam-katmanlari",
+      "file": "okuma/sanat/goruntu-anlam-katmanlari.html",
+      "title": "Gördüğümüz biçim ile yüklediğimiz anlamı ayırmak"
+    },
+    {
+      "url": "/dersler/sanat/baski-edisyon-kanit",
+      "file": "okuma/sanat/baski-edisyon-kanit.html",
+      "title": "7/30 neyi gösterir, neyi göstermez?"
+    },
+    {
+      "url": "/dersler/edebiyat",
+      "file": "okuma/edebiyat/index.html",
+      "title": "Edebiyat ders anlatımları"
+    },
+    {
+      "url": "/dersler/edebiyat/anlatim-mesafesi",
+      "file": "okuma/edebiyat/anlatim-mesafesi.html",
+      "title": "Anlatıcı zamanı ve karakteri nasıl sunuyor?"
+    },
+    {
+      "url": "/dersler/edebiyat/metinlerarasi-yontem",
+      "file": "okuma/edebiyat/metinlerarasi-yontem.html",
+      "title": "Öykünme ile dönüştürmeyi ayırt etmek"
+    },
+    {
+      "url": "/dersler/ingilizce",
+      "file": "okuma/ingilizce/index.html",
+      "title": "İngilizce ders anlatımları"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-1",
+      "file": "okuma/ingilizce/unite-1.html",
+      "title": "Selamlaşma ve zamirler"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-2",
+      "file": "okuma/ingilizce/unite-2.html",
+      "title": "To be ve iyelik"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-3",
+      "file": "okuma/ingilizce/unite-3.html",
+      "title": "Artikeller ve çoğullar"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-4",
+      "file": "okuma/ingilizce/unite-4.html",
+      "title": "Present simple"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-5",
+      "file": "okuma/ingilizce/unite-5.html",
+      "title": "Present continuous"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-6",
+      "file": "okuma/ingilizce/unite-6.html",
+      "title": "Past simple"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-7",
+      "file": "okuma/ingilizce/unite-7.html",
+      "title": "Gelecek planları"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-8",
+      "file": "okuma/ingilizce/unite-8.html",
+      "title": "Modal fiiller"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-9",
+      "file": "okuma/ingilizce/unite-9.html",
+      "title": "Yer ve zaman edatları"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-10",
+      "file": "okuma/ingilizce/unite-10.html",
+      "title": "Karşılaştırmalar"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-11",
+      "file": "okuma/ingilizce/unite-11.html",
+      "title": "Günlük kelimeler"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-12",
+      "file": "okuma/ingilizce/unite-12.html",
+      "title": "B1 cümle bağlantıları"
+    },
+    {
+      "url": "/dersler/ingilizce/unite-13",
+      "file": "okuma/ingilizce/unite-13.html",
+      "title": "Mesajları oku, bağlama göre yaz"
+    }
+  ],
+  "lessons": [
+    {
+      "key": "v53-matematik-kosullu-olasilik-tablosu",
+      "course": "Matematik",
+      "url": "/dersler/matematik/kosullu-olasilik-tablosu",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-matematik-kosullu-olasilik-tablosu-q1",
+        "v53-matematik-kosullu-olasilik-tablosu-q2",
+        "v53-matematik-kosullu-olasilik-tablosu-q3"
+      ]
+    },
+    {
+      "key": "v53-matematik-diziler-modelleme",
+      "course": "Matematik",
+      "url": "/dersler/matematik/diziler-modelleme",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-matematik-diziler-modelleme-q1",
+        "v53-matematik-diziler-modelleme-q2",
+        "v53-matematik-diziler-modelleme-q3"
+      ]
+    },
+    {
+      "key": "v53-matematik-rasyonel-esitsizlik-sinir",
+      "course": "Matematik",
+      "url": "/dersler/matematik/rasyonel-esitsizlik-sinir",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-matematik-rasyonel-esitsizlik-sinir-q1",
+        "v53-matematik-rasyonel-esitsizlik-sinir-q2",
+        "v53-matematik-rasyonel-esitsizlik-sinir-q3"
+      ]
+    },
+    {
+      "key": "v53-matematik-agirlikli-karisim",
+      "course": "Matematik",
+      "url": "/dersler/matematik/agirlikli-karisim",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-matematik-agirlikli-karisim-q1",
+        "v53-matematik-agirlikli-karisim-q2",
+        "v53-matematik-agirlikli-karisim-q3"
+      ]
+    },
+    {
+      "key": "v53-matematik-parabol-kisitli-minimum",
+      "course": "Matematik",
+      "url": "/dersler/matematik/parabol-kisitli-minimum",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-matematik-parabol-kisitli-minimum-q1",
+        "v53-matematik-parabol-kisitli-minimum-q2",
+        "v53-matematik-parabol-kisitli-minimum-q3"
+      ]
+    },
+    {
+      "key": "v53-psikoloji-ornekleme-yanliligi",
+      "course": "Psikoloji",
+      "url": "/dersler/psikoloji/ornekleme-yanliligi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-psikoloji-ornekleme-yanliligi-q1",
+        "v53-psikoloji-ornekleme-yanliligi-q2",
+        "v53-psikoloji-ornekleme-yanliligi-q3"
+      ]
+    },
+    {
+      "key": "v53-psikoloji-cift-kor-beklenti",
+      "course": "Psikoloji",
+      "url": "/dersler/psikoloji/cift-kor-beklenti",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-psikoloji-cift-kor-beklenti-q1",
+        "v53-psikoloji-cift-kor-beklenti-q2",
+        "v53-psikoloji-cift-kor-beklenti-q3"
+      ]
+    },
+    {
+      "key": "v53-psikoloji-pekistirme-tarifeleri",
+      "course": "Psikoloji",
+      "url": "/dersler/psikoloji/pekistirme-tarifeleri",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-psikoloji-pekistirme-tarifeleri-q1",
+        "v53-psikoloji-pekistirme-tarifeleri-q2",
+        "v53-psikoloji-pekistirme-tarifeleri-q3"
+      ]
+    },
+    {
+      "key": "v53-psikoloji-sinyal-karar-olcutu",
+      "course": "Psikoloji",
+      "url": "/dersler/psikoloji/sinyal-karar-olcutu",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-psikoloji-sinyal-karar-olcutu-q1",
+        "v53-psikoloji-sinyal-karar-olcutu-q2",
+        "v53-psikoloji-sinyal-karar-olcutu-q3"
+      ]
+    },
+    {
+      "key": "v53-kimya-sinirlayici-bilesen-verim",
+      "course": "Kimya",
+      "url": "/dersler/kimya/sinirlayici-bilesen-verim",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-kimya-sinirlayici-bilesen-verim-q1",
+        "v53-kimya-sinirlayici-bilesen-verim-q2",
+        "v53-kimya-sinirlayici-bilesen-verim-q3"
+      ]
+    },
+    {
+      "key": "v53-kimya-seyreltme-hacim-ayrimi",
+      "course": "Kimya",
+      "url": "/dersler/kimya/seyreltme-hacim-ayrimi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-kimya-seyreltme-hacim-ayrimi-q1",
+        "v53-kimya-seyreltme-hacim-ayrimi-q2",
+        "v53-kimya-seyreltme-hacim-ayrimi-q3"
+      ]
+    },
+    {
+      "key": "v53-kimya-deneysel-hiz-yasasi",
+      "course": "Kimya",
+      "url": "/dersler/kimya/deneysel-hiz-yasasi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-kimya-deneysel-hiz-yasasi-q1",
+        "v53-kimya-deneysel-hiz-yasasi-q2",
+        "v53-kimya-deneysel-hiz-yasasi-q3"
+      ]
+    },
+    {
+      "key": "v53-kimya-geometri-molekul-polaritesi",
+      "course": "Kimya",
+      "url": "/dersler/kimya/geometri-molekul-polaritesi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-kimya-geometri-molekul-polaritesi-q1",
+        "v53-kimya-geometri-molekul-polaritesi-q2",
+        "v53-kimya-geometri-molekul-polaritesi-q3"
+      ]
+    },
+    {
+      "key": "v53-fizik-hareket-grafigi-alan-egim",
+      "course": "Fizik",
+      "url": "/dersler/fizik/hareket-grafigi-alan-egim",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-fizik-hareket-grafigi-alan-egim-q1",
+        "v53-fizik-hareket-grafigi-alan-egim-q2",
+        "v53-fizik-hareket-grafigi-alan-egim-q3"
+      ]
+    },
+    {
+      "key": "v53-fizik-guc-devre-kosullari",
+      "course": "Fizik",
+      "url": "/dersler/fizik/guc-devre-kosullari",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-fizik-guc-devre-kosullari-q1",
+        "v53-fizik-guc-devre-kosullari-q2",
+        "v53-fizik-guc-devre-kosullari-q3"
+      ]
+    },
+    {
+      "key": "v53-fizik-esnek-olmayan-carpisma",
+      "course": "Fizik",
+      "url": "/dersler/fizik/esnek-olmayan-carpisma",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-fizik-esnek-olmayan-carpisma-q1",
+        "v53-fizik-esnek-olmayan-carpisma-q2",
+        "v53-fizik-esnek-olmayan-carpisma-q3"
+      ]
+    },
+    {
+      "key": "v53-fizik-tam-yansima-kritik-aci",
+      "course": "Fizik",
+      "url": "/dersler/fizik/tam-yansima-kritik-aci",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-fizik-tam-yansima-kritik-aci-q1",
+        "v53-fizik-tam-yansima-kritik-aci-q2",
+        "v53-fizik-tam-yansima-kritik-aci-q3"
+      ]
+    },
+    {
+      "key": "v53-tip-tani-olcutleri-yayginlik",
+      "course": "Tıp",
+      "url": "/dersler/tip/tani-olcutleri-yayginlik",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-tip-tani-olcutleri-yayginlik-q1",
+        "v53-tip-tani-olcutleri-yayginlik-q2",
+        "v53-tip-tani-olcutleri-yayginlik-q3"
+      ]
+    },
+    {
+      "key": "v53-tip-bagisiklik-bellek-aktif-pasif",
+      "course": "Tıp",
+      "url": "/dersler/tip/bagisiklik-bellek-aktif-pasif",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-tip-bagisiklik-bellek-aktif-pasif-q1",
+        "v53-tip-bagisiklik-bellek-aktif-pasif-q2",
+        "v53-tip-bagisiklik-bellek-aktif-pasif-q3"
+      ]
+    },
+    {
+      "key": "v53-astronomi-parlaklik-uzaklik",
+      "course": "Astronomi",
+      "url": "/dersler/astronomi/parlaklik-uzaklik",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-astronomi-parlaklik-uzaklik-q1",
+        "v53-astronomi-parlaklik-uzaklik-q2",
+        "v53-astronomi-parlaklik-uzaklik-q3"
+      ]
+    },
+    {
+      "key": "v53-astronomi-gecis-derinligi-yaricap",
+      "course": "Astronomi",
+      "url": "/dersler/astronomi/gecis-derinligi-yaricap",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-astronomi-gecis-derinligi-yaricap-q1",
+        "v53-astronomi-gecis-derinligi-yaricap-q2",
+        "v53-astronomi-gecis-derinligi-yaricap-q3"
+      ]
+    },
+    {
+      "key": "v53-cografya-yogunluk-payda-secimi",
+      "course": "Coğrafya",
+      "url": "/dersler/cografya/yogunluk-payda-secimi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-cografya-yogunluk-payda-secimi-q1",
+        "v53-cografya-yogunluk-payda-secimi-q2",
+        "v53-cografya-yogunluk-payda-secimi-q3"
+      ]
+    },
+    {
+      "key": "v53-cografya-olcek-uzunluk-alan",
+      "course": "Coğrafya",
+      "url": "/dersler/cografya/olcek-uzunluk-alan",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-cografya-olcek-uzunluk-alan-q1",
+        "v53-cografya-olcek-uzunluk-alan-q2",
+        "v53-cografya-olcek-uzunluk-alan-q3"
+      ]
+    },
+    {
+      "key": "v53-tarih-radyokarbon-kanit-siniri",
+      "course": "Tarih",
+      "url": "/dersler/tarih/radyokarbon-kanit-siniri",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-tarih-radyokarbon-kanit-siniri-q1",
+        "v53-tarih-radyokarbon-kanit-siniri-q2",
+        "v53-tarih-radyokarbon-kanit-siniri-q3"
+      ]
+    },
+    {
+      "key": "v53-tarih-kongre-kararlari-karsilastirma",
+      "course": "Tarih",
+      "url": "/dersler/tarih/kongre-kararlari-karsilastirma",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-tarih-kongre-kararlari-karsilastirma-q1",
+        "v53-tarih-kongre-kararlari-karsilastirma-q2",
+        "v53-tarih-kongre-kararlari-karsilastirma-q3"
+      ]
+    },
+    {
+      "key": "v53-mimari-isi-koprusu-sureklilik",
+      "course": "Mimari",
+      "url": "/dersler/mimari/isi-koprusu-sureklilik",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-mimari-isi-koprusu-sureklilik-q1",
+        "v53-mimari-isi-koprusu-sureklilik-q2",
+        "v53-mimari-isi-koprusu-sureklilik-q3"
+      ]
+    },
+    {
+      "key": "v53-mimari-miras-mudahale-kaniti",
+      "course": "Mimari",
+      "url": "/dersler/mimari/miras-mudahale-kaniti",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-mimari-miras-mudahale-kaniti-q1",
+        "v53-mimari-miras-mudahale-kaniti-q2",
+        "v53-mimari-miras-mudahale-kaniti-q3"
+      ]
+    },
+    {
+      "key": "v53-mimari-rampa-egim-hesabi",
+      "course": "Mimari",
+      "url": "/dersler/mimari/rampa-egim-hesabi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-mimari-rampa-egim-hesabi-q1",
+        "v53-mimari-rampa-egim-hesabi-q2",
+        "v53-mimari-rampa-egim-hesabi-q3"
+      ]
+    },
+    {
+      "key": "v53-muzik-bilesik-olcu-yorumlama",
+      "course": "Müzik",
+      "url": "/dersler/muzik/bilesik-olcu-yorumlama",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-muzik-bilesik-olcu-yorumlama-q1",
+        "v53-muzik-bilesik-olcu-yorumlama-q2",
+        "v53-muzik-bilesik-olcu-yorumlama-q3"
+      ]
+    },
+    {
+      "key": "v53-muzik-kadans-baglami",
+      "course": "Müzik",
+      "url": "/dersler/muzik/kadans-baglami",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-muzik-kadans-baglami-q1",
+        "v53-muzik-kadans-baglami-q2",
+        "v53-muzik-kadans-baglami-q3"
+      ]
+    },
+    {
+      "key": "v53-muzik-armonik-spektrum",
+      "course": "Müzik",
+      "url": "/dersler/muzik/armonik-spektrum",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-muzik-armonik-spektrum-q1",
+        "v53-muzik-armonik-spektrum-q2",
+        "v53-muzik-armonik-spektrum-q3"
+      ]
+    },
+    {
+      "key": "v53-vatandaslik-cbk-kanun-siniri",
+      "course": "Vatandaşlık",
+      "url": "/dersler/vatandaslik/cbk-kanun-siniri",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-vatandaslik-cbk-kanun-siniri-q1",
+        "v53-vatandaslik-cbk-kanun-siniri-q2",
+        "v53-vatandaslik-cbk-kanun-siniri-q3"
+      ]
+    },
+    {
+      "key": "v53-vatandaslik-meclis-yeter-sayisi",
+      "course": "Vatandaşlık",
+      "url": "/dersler/vatandaslik/meclis-yeter-sayisi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-vatandaslik-meclis-yeter-sayisi-q1",
+        "v53-vatandaslik-meclis-yeter-sayisi-q2",
+        "v53-vatandaslik-meclis-yeter-sayisi-q3"
+      ]
+    },
+    {
+      "key": "v53-vatandaslik-bireysel-basvuru-sinirlari",
+      "course": "Vatandaşlık",
+      "url": "/dersler/vatandaslik/bireysel-basvuru-sinirlari",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-vatandaslik-bireysel-basvuru-sinirlari-q1",
+        "v53-vatandaslik-bireysel-basvuru-sinirlari-q2",
+        "v53-vatandaslik-bireysel-basvuru-sinirlari-q3"
+      ]
+    },
+    {
+      "key": "v53-muzecilik-provenans-karar",
+      "course": "Müzecilik",
+      "url": "/dersler/muzecilik/provenans-karar",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-muzecilik-provenans-karar-q1",
+        "v53-muzecilik-provenans-karar-q2",
+        "v53-muzecilik-provenans-karar-q3"
+      ]
+    },
+    {
+      "key": "v53-muzecilik-isik-butcesi",
+      "course": "Müzecilik",
+      "url": "/dersler/muzecilik/isik-butcesi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-muzecilik-isik-butcesi-q1",
+        "v53-muzecilik-isik-butcesi-q2",
+        "v53-muzecilik-isik-butcesi-q3"
+      ]
+    },
+    {
+      "key": "v53-muzecilik-zararli-verisi",
+      "course": "Müzecilik",
+      "url": "/dersler/muzecilik/zararli-verisi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-muzecilik-zararli-verisi-q1",
+        "v53-muzecilik-zararli-verisi-q2",
+        "v53-muzecilik-zararli-verisi-q3"
+      ]
+    },
+    {
+      "key": "v53-biyoloji-enzim-veri-yorumlama",
+      "course": "Biyoloji",
+      "url": "/dersler/biyoloji/enzim-veri-yorumlama",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-biyoloji-enzim-veri-yorumlama-q1",
+        "v53-biyoloji-enzim-veri-yorumlama-q2",
+        "v53-biyoloji-enzim-veri-yorumlama-q3"
+      ]
+    },
+    {
+      "key": "v53-biyoloji-mayoz-n-c-tablosu",
+      "course": "Biyoloji",
+      "url": "/dersler/biyoloji/mayoz-n-c-tablosu",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-biyoloji-mayoz-n-c-tablosu-q1",
+        "v53-biyoloji-mayoz-n-c-tablosu-q2",
+        "v53-biyoloji-mayoz-n-c-tablosu-q3"
+      ]
+    },
+    {
+      "key": "v53-biyoloji-bagli-genler-test-caprazlama",
+      "course": "Biyoloji",
+      "url": "/dersler/biyoloji/bagli-genler-test-caprazlama",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-biyoloji-bagli-genler-test-caprazlama-q1",
+        "v53-biyoloji-bagli-genler-test-caprazlama-q2",
+        "v53-biyoloji-bagli-genler-test-caprazlama-q3"
+      ]
+    },
+    {
+      "key": "v53-teknoloji-model-genelleme",
+      "course": "Teknoloji",
+      "url": "/dersler/teknoloji/model-genelleme",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-teknoloji-model-genelleme-q1",
+        "v53-teknoloji-model-genelleme-q2",
+        "v53-teknoloji-model-genelleme-q3"
+      ]
+    },
+    {
+      "key": "v53-teknoloji-islem-butunlugu",
+      "course": "Teknoloji",
+      "url": "/dersler/teknoloji/islem-butunlugu",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-teknoloji-islem-butunlugu-q1",
+        "v53-teknoloji-islem-butunlugu-q2",
+        "v53-teknoloji-islem-butunlugu-q3"
+      ]
+    },
+    {
+      "key": "v53-teknoloji-imza-gizlilik",
+      "course": "Teknoloji",
+      "url": "/dersler/teknoloji/imza-gizlilik",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-teknoloji-imza-gizlilik-q1",
+        "v53-teknoloji-imza-gizlilik-q2",
+        "v53-teknoloji-imza-gizlilik-q3"
+      ]
+    },
+    {
+      "key": "v53-felsefe-yanlislanabilirlik-uygulama",
+      "course": "Felsefe",
+      "url": "/dersler/felsefe/yanlislanabilirlik-uygulama",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-felsefe-yanlislanabilirlik-uygulama-q1",
+        "v53-felsefe-yanlislanabilirlik-uygulama-q2",
+        "v53-felsefe-yanlislanabilirlik-uygulama-q3"
+      ]
+    },
+    {
+      "key": "v53-felsefe-kant-niyet-evrensellik",
+      "course": "Felsefe",
+      "url": "/dersler/felsefe/kant-niyet-evrensellik",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-felsefe-kant-niyet-evrensellik-q1",
+        "v53-felsefe-kant-niyet-evrensellik-q2",
+        "v53-felsefe-kant-niyet-evrensellik-q3"
+      ]
+    },
+    {
+      "key": "v53-felsefe-ozgurluk-nedensellik",
+      "course": "Felsefe",
+      "url": "/dersler/felsefe/ozgurluk-nedensellik",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-felsefe-ozgurluk-nedensellik-q1",
+        "v53-felsefe-ozgurluk-nedensellik-q2",
+        "v53-felsefe-ozgurluk-nedensellik-q3"
+      ]
+    },
+    {
+      "key": "v53-sanat-goruntu-anlam-katmanlari",
+      "course": "Sanat",
+      "url": "/dersler/sanat/goruntu-anlam-katmanlari",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-sanat-goruntu-anlam-katmanlari-q1",
+        "v53-sanat-goruntu-anlam-katmanlari-q2",
+        "v53-sanat-goruntu-anlam-katmanlari-q3"
+      ]
+    },
+    {
+      "key": "v53-sanat-baski-edisyon-kanit",
+      "course": "Sanat",
+      "url": "/dersler/sanat/baski-edisyon-kanit",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-sanat-baski-edisyon-kanit-q1",
+        "v53-sanat-baski-edisyon-kanit-q2",
+        "v53-sanat-baski-edisyon-kanit-q3"
+      ]
+    },
+    {
+      "key": "v53-edebiyat-anlatim-mesafesi",
+      "course": "Edebiyat",
+      "url": "/dersler/edebiyat/anlatim-mesafesi",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-edebiyat-anlatim-mesafesi-q1",
+        "v53-edebiyat-anlatim-mesafesi-q2",
+        "v53-edebiyat-anlatim-mesafesi-q3"
+      ]
+    },
+    {
+      "key": "v53-edebiyat-metinlerarasi-yontem",
+      "course": "Edebiyat",
+      "url": "/dersler/edebiyat/metinlerarasi-yontem",
+      "sourceFiles": [
+        "extra-facts-v53.js"
+      ],
+      "sourceKeys": [
+        "v53-edebiyat-metinlerarasi-yontem-q1",
+        "v53-edebiyat-metinlerarasi-yontem-q2",
+        "v53-edebiyat-metinlerarasi-yontem-q3"
+      ]
+    },
+    {
+      "key": "english-unit-1",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-1",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-hello",
+        "english-good-morning",
+        "english-good-night",
+        "english-thank-you",
+        "english-please",
+        "english-subject-i",
+        "english-subject-she",
+        "english-subject-they",
+        "english-subject-we",
+        "english-subject-you"
+      ]
+    },
+    {
+      "key": "english-unit-2",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-2",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-be-am",
+        "english-be-is",
+        "english-be-are",
+        "english-be-negative",
+        "english-be-question",
+        "english-possessive-my",
+        "english-possessive-your",
+        "english-possessive-his",
+        "english-possessive-our",
+        "english-possessive-its"
+      ]
+    },
+    {
+      "key": "english-unit-3",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-3",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-article-a",
+        "english-article-an",
+        "english-article-hour",
+        "english-article-the",
+        "english-plural-books",
+        "english-plural-boxes",
+        "english-plural-children",
+        "english-plural-women",
+        "english-quantity-many",
+        "english-quantity-much"
+      ]
+    },
+    {
+      "key": "english-unit-4",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-4",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-simple-drinks",
+        "english-simple-goes",
+        "english-simple-studies",
+        "english-simple-do-question",
+        "english-simple-does-question",
+        "english-simple-dont",
+        "english-simple-doesnt",
+        "english-simple-usually",
+        "english-simple-never",
+        "english-simple-has"
+      ]
+    },
+    {
+      "key": "english-unit-5",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-5",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-continuous-am",
+        "english-continuous-is",
+        "english-continuous-are",
+        "english-continuous-running",
+        "english-continuous-making",
+        "english-continuous-lying",
+        "english-continuous-question",
+        "english-continuous-negative",
+        "english-continuous-now",
+        "english-continuous-habit-contrast"
+      ]
+    },
+    {
+      "key": "english-unit-6",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-6",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-past-walked",
+        "english-past-watched",
+        "english-past-went",
+        "english-past-bought",
+        "english-past-had",
+        "english-past-was",
+        "english-past-were",
+        "english-past-did-question",
+        "english-past-didnt",
+        "english-past-yesterday"
+      ]
+    },
+    {
+      "key": "english-unit-7",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-7",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-future-going-to",
+        "english-future-will-offer",
+        "english-future-will-promise",
+        "english-future-wont",
+        "english-future-will-question",
+        "english-future-arrangement",
+        "english-future-schedule",
+        "english-future-evidence",
+        "english-future-tomorrow",
+        "english-future-time-clause"
+      ]
+    },
+    {
+      "key": "english-unit-8",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-8",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-modal-can",
+        "english-modal-cant",
+        "english-modal-could-past",
+        "english-modal-should",
+        "english-modal-shouldnt",
+        "english-modal-must",
+        "english-modal-mustnt",
+        "english-modal-no-obligation",
+        "english-modal-may",
+        "english-modal-might"
+      ]
+    },
+    {
+      "key": "english-unit-9",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-9",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-preposition-in",
+        "english-preposition-on",
+        "english-preposition-at-place",
+        "english-preposition-under",
+        "english-preposition-between",
+        "english-preposition-next-to",
+        "english-preposition-front",
+        "english-preposition-at-time",
+        "english-preposition-on-day",
+        "english-preposition-in-month"
+      ]
+    },
+    {
+      "key": "english-unit-10",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-10",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-comparative-taller",
+        "english-comparative-bigger",
+        "english-comparative-cheaper",
+        "english-comparative-more-interesting",
+        "english-comparative-better",
+        "english-comparative-worse",
+        "english-comparative-than",
+        "english-superlative-tallest",
+        "english-superlative-most",
+        "english-equal-as"
+      ]
+    },
+    {
+      "key": "english-unit-11",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-11",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-vocab-receipt",
+        "english-vocab-recipe",
+        "english-vocab-borrow",
+        "english-vocab-lend",
+        "english-vocab-appointment",
+        "english-vocab-ingredients",
+        "english-vocab-platform",
+        "english-vocab-luggage",
+        "english-vocab-turn-left",
+        "english-vocab-excuse-me"
+      ]
+    },
+    {
+      "key": "english-unit-12",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-12",
+      "sourceFiles": [
+        "extra-facts-english.js"
+      ],
+      "sourceKeys": [
+        "english-perfect-have",
+        "english-perfect-has",
+        "english-perfect-since",
+        "english-perfect-for",
+        "english-conditional-first",
+        "english-conditional-zero",
+        "english-link-because",
+        "english-link-although",
+        "english-link-unless",
+        "english-link-who"
+      ]
+    },
+    {
+      "key": "english-unit-13",
+      "course": "İngilizce",
+      "url": "/dersler/ingilizce/unite-13",
+      "sourceFiles": [
+        "extra-facts-v45.js"
+      ],
+      "sourceKeys": [
+        "v45-english-message-dont",
+        "v45-english-message-were",
+        "v45-english-message-its",
+        "v45-english-possessive-its",
+        "v45-english-invitation-writing",
+        "v45-english-has-in-context",
+        "v45-english-would-in-context",
+        "v45-english-had-in-context",
+        "v45-english-contrast-writing",
+        "v45-english-purpose-reading"
+      ]
+    }
+  ]
+}
