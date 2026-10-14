@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090c0e">
+  <meta name="color-scheme" content="dark">
+  <title>İki güncelleme tek bir işi tamamlamalı · Lessogro</title>
+  <meta name="description" content="Bir para aktarımında bir hesaptan düşme ve diğerine ekleme aynı işlem bütünlüğünde ele alınır. Atomiklik, işin parçalarının ya birlikte kalıcılaşmasını ya da…">
+  <link rel="canonical" href="https://lessogro.vercel.app/dersler/teknoloji/islem-butunlugu">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/okuma/okuma.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+  <header class="site-header"><a class="brand" href="/dersler">Lesso<span>gro</span></a><nav aria-label="Ana bağlantılar"><a href="/dersler">Dersler</a><a href="/">Uygulamayı aç</a></nav></header>
+  <main id="icerik"><nav class="breadcrumbs" aria-label="Konum"><a href="/dersler">Dersler</a><span aria-hidden="true">›</span><a href="/dersler/teknoloji">Teknoloji</a></nav><article><header class="page-heading"><p class="eyebrow">Teknoloji · Veritabanında işlem bütünlüğü · Orta</p><h1>İki güncelleme tek bir işi tamamlamalı</h1></header><section class="concept"><h2>Konu anlatımı</h2><p>Bir para aktarımında bir hesaptan düşme ve diğerine ekleme aynı işlem bütünlüğünde ele alınır. Atomiklik, işin parçalarının ya birlikte kalıcılaşmasını ya da geri alınmasını sağlar. COMMIT işlemi onaylar, ROLLBACK geri alır. Atomiklik ile aynı isteğin ikinci kez gönderilmesini engelleme ayrı sorunlardır: başarılı bir işlem tekrar başlatılırsa ayrıca kararlı işlem kimliğiyle tekilleştirme gerekir.</p></section><section class="examples" aria-labelledby="ornek-baslik"><h2 id="ornek-baslik">Açıklamalı örnekler</h2><section class="example" id="v53-teknoloji-islem-butunlugu-q1"><h3>Veritabanında işlem bütünlüğü</h3><p>Bir aktarımda A hesabından tutar düşülüyor; B hesabına ekleme sırasında hata oluşuyor. İki adımı aynı işlemde geri alarak yarım aktarımı önleyen özellik atomiklik olarak adlandırılır.</p><p class="explanation">İşlem ya bütünüyle tamamlanır ya da etkileri geri alınır. Yalnız ilk adımın kalması veri bütünlüğünü bozar.</p></section><section class="example" id="v53-teknoloji-islem-butunlugu-q2"><h3>Veritabanında işlem bütünlüğü</h3><p>Bir işlemde yapılan değişiklikler henüz onaylanmadan hatalı oldukları fark ediliyor. PostgreSQL&#39;de bu işlemin değişikliklerini geri almak için ROLLBACK komutu kullanılır.</p><p class="explanation">COMMIT kalıcılaştırma talebidir; ROLLBACK işlemi geri alır. Okuma veya sıralama komutları bu işi yapmaz.</p></section><section class="example" id="v53-teknoloji-islem-butunlugu-q3"><h3>Veritabanında işlem bütünlüğü</h3><p>Sunucu bir aktarımı başarıyla tamamlıyor, fakat cevap kaybolunca istemci aynı aktarımı yeniden gönderiyor. İşlem ikinci kez yürütülmesin diye aynı aktarım için kararlı işlem kimliği kullanılması gerekir.</p><p class="explanation">Sunucu aynı işin tekrarını bu kimlikle tanıyabilir. Atomik bir işlemin iki ayrı başarılı çalışması, tek başına atomiklikle önlenmez.</p></section></section><section class="sources" aria-labelledby="kaynak-baslik"><h2 id="kaynak-baslik">Bilgi kaynakları</h2><ul><li><a href="https://www.postgresql.org/docs/current/tutorial-transactions.html" rel="noopener noreferrer">www.postgresql.org · /docs/current/tutorial-transactions.html</a></li><li><a href="https://docs.stripe.com/api/idempotent_requests" rel="noopener noreferrer">docs.stripe.com · /api/idempotent_requests</a></li></ul></section><nav class="article-end" aria-label="Ders bağlantıları"><a href="/dersler/teknoloji">Teknoloji konularına dön</a><a href="/">Uygulamada çalış</a></nav></article></main>
+  <footer><nav aria-label="Yasal sayfalar"><a href="/gizlilik-politikasi">Gizlilik Politikası</a><a href="/kullanim-kosullari">Kullanım Koşulları</a><a href="/telif-icerik-bildirimi">Telif / İçerik Bildirimi</a><a href="mailto:lessogro@gmail.com">İletişim</a></nav><p>Lessogro · Ders anlatımları</p></footer>
+</body>
+</html>

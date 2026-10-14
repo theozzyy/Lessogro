@@ -341,5 +341,10 @@
       "source": "/dersler/ingilizce/unite-13",
       "destination": "/okuma/ingilizce/unite-13.html"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "codex/v55-public-reading": false
+    }
+  }
 }
