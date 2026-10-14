@@ -116,12 +116,12 @@
         if(loadJob)return loadJob;
         refreshConsent();
         if(!isProduction() || !settings.siteCodeEnabled || !validUnit()
-            || window.LessogroAdScreen?.eligible()!==true)return Promise.resolve(false);
+            || window.LessogroAdScreen?.eligible()!==true || !consent.adRequestsAllowed)return Promise.resolve(false);
         if(!settings.client){problem='client-not-configured';emit();return loadJob=Promise.resolve(false);}
         const existing=findScript();
         if(existing.error){problem=existing.error;emit();return loadJob=Promise.resolve(false);}
-        // İlk SDK yüklemesi yalnız hazır ders akışında gerçekleşir. Gerçek CMP
-        // kararı gelene kadar birim push'u kapalıdır; izin varsayılmaz.
+        // v55: SDK bağlantısı da gerçek olumlu CMP kararını bekler. CMP reklam
+        // SDK'sıyla başlatılmaz; gerçek sağlayıcı bağımsız olarak hazır olmalıdır.
         // Auto ads hesap ayarı ayrıca kapatılmalıdır: SPA ekran istisnası değildir.
         if(!setRequestGate()){emit();return loadJob=Promise.resolve(false);}
         loadJob=new Promise(resolve=>{
@@ -150,13 +150,14 @@
         return loadJob;
     }
     window.LessogroAds=Object.freeze({load,isProduction,canRequest,getState,settings});
-    window.addEventListener('lessogro:ad-consent-ready',refreshConsent);
-    window.addEventListener('lessogro:ad-screen',()=>{
+    function activate() {
         refreshConsent();
-        if(window.LessogroAdScreen?.eligible()===true)load().catch(()=>{
+        if(window.LessogroAdScreen?.eligible()===true && consent.adRequestsAllowed)load().catch(()=>{
             loaded=false;problem='site-script-unavailable';setRequestGate();emit();
         });
-    });
+    }
+    window.addEventListener('lessogro:ad-consent-ready',activate);
+    window.addEventListener('lessogro:ad-screen',activate);
     refreshConsent();
     // Başlangıç/giriş ekranında SDK yüklenmez. Yüklü SDK SPA geçişinde yeniden
     // başlatılmaz; istek kapısı kapanır ve In-feed düğümleri kaldırılır.

@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
     <title>Lessogro</title>
-    <!-- Sahiplik meta etiketi reklam çağırmaz. SDK yalnız yüklü yayıncı ders akışında, tek kez head'e eklenir. -->
+    <meta name="description" content="Lessogro ile ders anlatımlarını oku ve testlerle öğrenmeni pekiştir. Herkese açık ders anlatımları için /dersler okuma alanını ziyaret et.">
+    <link rel="canonical" href="https://lessogro.vercel.app/">
+    <!-- Sahiplik meta etiketi reklam çağırmaz. SDK yalnız uygun ders akışında gerçek izinle, tek kez head'e eklenir. -->
     <meta name="google-adsense-account" content="ca-pub-2289264236304057">
     <script defer src="ads-config.js" data-optional="true"></script>
     <script defer src="ads-screen.js" data-optional="true"></script>
@@ -238,6 +240,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <button type="button" id="auth-forgot" class="pw-forgot text-sm text-amber-500 hover:text-amber-400" aria-haspopup="dialog" aria-controls="forgot-password-modal" hidden>Şifremi Unuttum?</button>
             <button type="button" id="auth-guest" class="auth-guest" onclick="continueAsGuest()">Misafir olarak devam et</button>
             <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
+            <p><a href="/dersler" style="display:inline-flex;align-items:center;min-height:44px;color:var(--accent-color,#f6d36c);text-underline-offset:3px">Dersleri giriş yapmadan oku</a></p>
             <a href="/gizlilik-politikasi" style="display:inline-flex;align-items:center;min-height:44px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Gizlilik Politikası</a>
             <a href="/kullanim-kosullari" style="display:inline-flex;align-items:center;min-height:44px;margin-left:12px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Kullanım Koşulları</a>
             <a href="/telif-icerik-bildirimi" style="display:inline-flex;align-items:center;min-height:44px;margin-left:12px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Telif / İçerik Bildirimi</a>
@@ -458,6 +461,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     <span data-ico="lock" data-size="20" aria-hidden="true"></span>
                     Gizlilik Politikası
                 </a>
+                <a class="settings-option" href="/dersler" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Ders anlatımlarını oku</span></a>
                 <a class="settings-option" href="/kullanim-kosullari" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Kullanım Koşulları</span></a>
                 <a class="settings-option" href="/telif-icerik-bildirimi" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Telif / İçerik Bildirimi</span></a>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">

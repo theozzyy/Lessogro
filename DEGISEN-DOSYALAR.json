@@ -1,203 +1,612 @@
 {
-  "version": 52,
+  "version": 55,
   "sourceRepository": "theozzyy/Lessogro",
-  "sourceCommit": "99e234c5f70dc4284a5d4e1007db85eda953a244",
-  "sourceFileCount": 519,
-  "currentFileCount": 524,
+  "sourceCommit": "f56350acd917330bb639b9511b4741015b160431",
+  "sourceFileCount": 529,
+  "currentFileCount": 617,
   "deploymentPerformed": false,
+  "accountSettingsChanged": false,
   "supabaseChanged": false,
+  "testsAdded": false,
+  "testsRun": false,
+  "comparisonOnly": true,
+  "publicReading": {
+    "courses": 18,
+    "lessons": 63,
+    "htmlPages": 82,
+    "existingExampleRecords": 280,
+    "ads": false,
+    "auth": false
+  },
   "changes": [
     {
-      "path": "account-sync.js",
+      "path": "README.md",
       "status": "modified",
-      "sha": "68f25ba868bfcd5a9416515d8f44ee126b6a06e5",
-      "oldSha": "854c41cae23087f87b69fe0ca38c3cb73ef2466d"
+      "sha": "d95f251da2fcab7571f98a09c186830a2b919903",
+      "oldSha": "30ae3fcb7bd6fe5c20b438b6ca38c8ecbfb62f1e"
     },
     {
-      "path": "ACILIS-HESAP-KILAVUZU.md",
-      "status": "modified",
-      "sha": "d4bfe3198e37f4a1f64f85a7bc940d50469cc254",
-      "oldSha": "5b36886ec0af935755925f6f934b7274f12dda35"
+      "path": "V55-ACIK-DERS-REKLAM-KILAVUZU.md",
+      "status": "added",
+      "sha": "1abe3914c2b9d01978b06ecc0ec56a4b68aaa6b1",
+      "oldSha": null
     },
     {
-      "path": "CEVAP-ICERIK-KILAVUZU.md",
+      "path": "ads-consent.js",
       "status": "modified",
-      "sha": "81c2677c0abf3168c018e955218434bcfb24faf0",
-      "oldSha": "6591e0de036dbc24f763e4055b380880f055c37f"
+      "sha": "df71226819a0cb6ab7c91da954d297d0fe8e3156",
+      "oldSha": "e1cdcbe43c3c223ce9173e9d10104d2065fbfa50"
     },
     {
-      "path": "cloze.css",
+      "path": "ads-screen.js",
       "status": "modified",
-      "sha": "fbfc8480682839b61156694a218544597e3f6a42",
-      "oldSha": "97ac94a92b7d04ba871aee4546e7df9c5d4ff9d9"
+      "sha": "1594d49ae8dcdf7b544b59db7d69b40909cbb1d5",
+      "oldSha": "85e9cbfe46929a7567b2defdf7b718b76d840222"
     },
     {
-      "path": "cloze.js",
+      "path": "ads-site.js",
       "status": "modified",
-      "sha": "d9142dee86597ff86f95bb31251721291616630d",
-      "oldSha": "c7304b1f45d627e7b04882b0ac5ced143d6b1238"
+      "sha": "bc420a6cf6a278dc2a7f3d559e66b62a52cdb8c4",
+      "oldSha": "ec56512bd5688b04c66f300306413a5e3390ee76"
     },
     {
-      "path": "DERS-FILTRE-MOBIL-KILAVUZU.md",
+      "path": "feed-ads.js",
       "status": "modified",
-      "sha": "2a4fbbb2ba8ba5579184facb02ed1ae903c6b9d1",
-      "oldSha": "e1c3e4b9d4359374ad86a4ca69d903546ecbabc8"
-    },
-    {
-      "path": "DERS-YOLU-KILAVUZU.md",
-      "status": "modified",
-      "sha": "3a36c213b7260c700974fb779a721b71f15e8e29",
-      "oldSha": "647c343c9dc89a67425da9c7c4b29d5f157d5814"
+      "sha": "5ce69e425a2564bb40e2f114ff9ade4f1d63da6a",
+      "oldSha": "ecf29a3285f09317cec1e15def1131978da6c7ad"
     },
     {
       "path": "gizlilik-politikasi.html",
       "status": "modified",
-      "sha": "e1ca9119230ca1524fbd300b02895b1547a06f22",
-      "oldSha": "ab7133396f9479bd59339d3722ac38d5b7fc4a2e"
-    },
-    {
-      "path": "GUNCELLEME-KILAVUZU.md",
-      "status": "modified",
-      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
-      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
-    },
-    {
-      "path": "GUNLUK-SIKKE-KILAVUZU.md",
-      "status": "modified",
-      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
-      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
+      "sha": "39ac63e7993259681be398a1360e4ff1b0c71749",
+      "oldSha": "f11a40d2ae56b6631cb206fd8c1804d59fbb1f0d"
     },
     {
       "path": "index.html",
       "status": "modified",
-      "sha": "b503cf8e71912b524cfdd50a3f016324d5433c97",
-      "oldSha": "82cd9f11534379e4c78d15214245670be15ad5b1"
+      "sha": "0eb4c646b0cf5bc33906136d40e0c4ee5f544a9c",
+      "oldSha": "c0d1e5cfb18d54e92c0df5696fdbbae30698866a"
     },
     {
-      "path": "KAYNAK-KAPSULU-KILAVUZU.md",
-      "status": "modified",
-      "sha": "7e5b260b6f5806240b540ed7cfc8599b1f9fedec",
-      "oldSha": "c8acbd2f778e4e8096f1045d5eb5f7f9ccebaa05"
-    },
-    {
-      "path": "KOMPAKT-MUREKKEP-KILAVUZU.md",
-      "status": "modified",
-      "sha": "fbf8ac9dd9cdd8f366d56f07cc94a0fd2d566dc0",
-      "oldSha": "12bc9d45ff582e1b82aac621d313d2f6e76d056b"
-    },
-    {
-      "path": "kullanim-kosullari.html",
+      "path": "okuma/astronomi/gecis-derinligi-yaricap.html",
       "status": "added",
-      "sha": "dda0073f1a8e8be77ee5351e0db443a22d30d21d",
+      "sha": "4f9dd5cde007913fe73f3b6089405427f94882e0",
       "oldSha": null
     },
     {
-      "path": "KURULUM-VE-DOSYALAR.md",
-      "status": "modified",
-      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
-      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
-    },
-    {
-      "path": "media-engine.js",
-      "status": "modified",
-      "sha": "6ec692f860b758f36240e1dfc834b72126f77028",
-      "oldSha": "42b601e73624590e63b097843b951feae460be29"
-    },
-    {
-      "path": "media-sources.js",
-      "status": "modified",
-      "sha": "9c2ed059f2035cb40f37aed34765c14c714c1310",
-      "oldSha": "48511582b21d7f407e09a807a2742feece024c7b"
-    },
-    {
-      "path": "MUREKKEP-KILAVUZU.md",
-      "status": "modified",
-      "sha": "a258df346e27be7e9b5a392dcaa8ccc00e6c5b69",
-      "oldSha": "03c6300743020fa6a0c8984e005468e0ce4b0266"
-    },
-    {
-      "path": "README.md",
-      "status": "modified",
-      "sha": "7d82f85bc3c4979cfc34354b142d002e17659604",
-      "oldSha": "7ce997c3b7f5a6fc296ec30d09df49273ebfd685"
-    },
-    {
-      "path": "RENDER-VE-LIG-KILAVUZU.md",
-      "status": "modified",
-      "sha": "5fbd1567037d301640dab4be7be153f418e33008",
-      "oldSha": "194266dc9aaf56b4725f2e24c432b9da776d19ef"
-    },
-    {
-      "path": "rewarded-ad-config.js",
+      "path": "okuma/astronomi/index.html",
       "status": "added",
-      "sha": "039fac01e4d1abce9def2ba6a18dae328ef0fc54",
+      "sha": "acaa173e7042b0f838e9195b15825d04170e65fb",
       "oldSha": null
     },
     {
-      "path": "rewarded-ads.js",
+      "path": "okuma/astronomi/parlaklik-uzaklik.html",
       "status": "added",
-      "sha": "57fd68ab364549e2aefedc0463f89227f603c771",
+      "sha": "96002d3543bb8b635a1451698d4d86fa1c394fda",
       "oldSha": null
     },
     {
-      "path": "SADE-TEST-KILAVUZU.md",
-      "status": "modified",
-      "sha": "b6721fa8789a883b0d15603314bc3fa8837249af",
-      "oldSha": "44e51c8346c78af6e48eb6caf682344d93411aed"
+      "path": "okuma/biyoloji/bagli-genler-test-caprazlama.html",
+      "status": "added",
+      "sha": "99b46464d923be40717ff6f64d49ea5c238e356b",
+      "oldSha": null
     },
     {
-      "path": "SES-ATMOSFER-KILAVUZU.md",
-      "status": "modified",
-      "sha": "e8cf799e185ba42d21dcd6a5d2e6ca1eaebf40d6",
-      "oldSha": "24dea956477a6daba46938900e05f007a0188f52"
+      "path": "okuma/biyoloji/enzim-veri-yorumlama.html",
+      "status": "added",
+      "sha": "ac56502852fe0ec8efa14dc3ed99e5f768506f4c",
+      "oldSha": null
     },
     {
-      "path": "SES-DNA-KILAVUZU.md",
-      "status": "modified",
-      "sha": "fc5e457d6d54a4bcc695c12710742863114ae264",
-      "oldSha": "6dcf2f0c0e999929a54e6f6a7b60f18a2b83a63e"
+      "path": "okuma/biyoloji/index.html",
+      "status": "added",
+      "sha": "6ab978d3e5fbd77bd07e46cbf6987b554937be22",
+      "oldSha": null
     },
     {
-      "path": "SICAK-AKUSTIK-KILAVUZU.md",
-      "status": "modified",
-      "sha": "3dae57930ee1ce152e6e347f45224491123b7461",
-      "oldSha": "fbad07e9c8ce7bfb40ddbae0be67c021c2dd6443"
+      "path": "okuma/biyoloji/mayoz-n-c-tablosu.html",
+      "status": "added",
+      "sha": "7ceb812f86c734160804fbb9a42a4b7ef4a52c67",
+      "oldSha": null
     },
     {
-      "path": "SIKKE-IPUCU-KILAVUZU.md",
-      "status": "modified",
-      "sha": "93325f981f48404801dc654b5e7b101e012de4b7",
-      "oldSha": "d96f44ab006ccf05b8d61cde06b498ae021f08bc"
+      "path": "okuma/cografya/index.html",
+      "status": "added",
+      "sha": "331d6ed40ce39f0ffcdd1ecd584b5f81114e27bc",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/cografya/olcek-uzunluk-alan.html",
+      "status": "added",
+      "sha": "070897dced4ea05051486c2b46702b2300995e5f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/cografya/yogunluk-payda-secimi.html",
+      "status": "added",
+      "sha": "68039a975522b5b2b33d677ea20443571e1f0366",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/edebiyat/anlatim-mesafesi.html",
+      "status": "added",
+      "sha": "4cf0cf49960bb438820963f61030344ae3cd1b4c",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/edebiyat/index.html",
+      "status": "added",
+      "sha": "e253bfc3858d304060a16495de8fa6c49e0643e9",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/edebiyat/metinlerarasi-yontem.html",
+      "status": "added",
+      "sha": "5c1ab00d4e409f9cbaf880bde289e73bf5d112cc",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/felsefe/index.html",
+      "status": "added",
+      "sha": "5c51ee3e0eea9b76d2e3a8c886f26671642c3dca",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/felsefe/kant-niyet-evrensellik.html",
+      "status": "added",
+      "sha": "70eebd955ab0a316e8972fc697a9b366c9bb3dda",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/felsefe/ozgurluk-nedensellik.html",
+      "status": "added",
+      "sha": "845ad5b67b5163ac1f6a628e31fe71d66cf6a0b6",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/felsefe/yanlislanabilirlik-uygulama.html",
+      "status": "added",
+      "sha": "260ddecf0fc0f16d0fd6f23522976c1ba98af720",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/fizik/esnek-olmayan-carpisma.html",
+      "status": "added",
+      "sha": "97045c90ce8250468a1a97b35f407b1065d620b8",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/fizik/guc-devre-kosullari.html",
+      "status": "added",
+      "sha": "3ccb4cad3f9fd280ea8aa0cb5d8317e23db4f275",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/fizik/hareket-grafigi-alan-egim.html",
+      "status": "added",
+      "sha": "3dadd882b779fe52bf495f2919d58e8043f60228",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/fizik/index.html",
+      "status": "added",
+      "sha": "53cd9c4a7eeffae228b10b32fafcf144615034c9",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/fizik/tam-yansima-kritik-aci.html",
+      "status": "added",
+      "sha": "ddfc6afec41ae63125731c8abff65fa5067828d6",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/index.html",
+      "status": "added",
+      "sha": "615ed21b1995004e63cea51a496a1b33818fb31a",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/index.html",
+      "status": "added",
+      "sha": "9b053070edb08e99d0041febd7f77047c53aa0ca",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-1.html",
+      "status": "added",
+      "sha": "86776485e88a709154329a36b436279e48ff51f6",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-10.html",
+      "status": "added",
+      "sha": "4f471627542c2eb65f52248975026d4b3b8b8759",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-11.html",
+      "status": "added",
+      "sha": "32ae893d18ef04d4795ae5f4a32d39553491be3f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-12.html",
+      "status": "added",
+      "sha": "2d57c727731f6e9f0346334b45cdd50f0dde1ef8",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-13.html",
+      "status": "added",
+      "sha": "912b6381589ce1b063bd530b37ff1f1b15cd54a0",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-2.html",
+      "status": "added",
+      "sha": "dac60f1ba45fd21664edb9c293d6db3e3d2daf15",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-3.html",
+      "status": "added",
+      "sha": "93e9f8041b56e8ed1a2867562abc752d8c3d8c98",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-4.html",
+      "status": "added",
+      "sha": "fa999ab57e7d16d8773db9a188b35f7001800cfd",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-5.html",
+      "status": "added",
+      "sha": "c66dac1b6823ce3fdc92bedb55e956195f7f3231",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-6.html",
+      "status": "added",
+      "sha": "2a0d9033354bceac974d71f02b7ea0ea7e995a0c",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-7.html",
+      "status": "added",
+      "sha": "f46d30252d4036841b412ed620fabd24fe0613ee",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-8.html",
+      "status": "added",
+      "sha": "478bc6db225cead5001a3d7e44adfc74b09d86d5",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/ingilizce/unite-9.html",
+      "status": "added",
+      "sha": "43f1bd6fabad90f7ffdd15f427c9380437f61583",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/kimya/deneysel-hiz-yasasi.html",
+      "status": "added",
+      "sha": "6d887d919f797881937099cf9c47aed17e276143",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/kimya/geometri-molekul-polaritesi.html",
+      "status": "added",
+      "sha": "e0b839d11c9665e9a6077b6dac5edeae4d0da230",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/kimya/index.html",
+      "status": "added",
+      "sha": "0397305b5b59501d96db284ed7c406ca0b46fc8f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/kimya/seyreltme-hacim-ayrimi.html",
+      "status": "added",
+      "sha": "806f2ba6207a45c802a26ae4b1bf527d62349f6d",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/kimya/sinirlayici-bilesen-verim.html",
+      "status": "added",
+      "sha": "d7f982ea5feebd319c3fc2b5fe278b9738337a43",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/manifest.json",
+      "status": "added",
+      "sha": "6102e0a426421297791b217eee23ca3163f13b0f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/matematik/agirlikli-karisim.html",
+      "status": "added",
+      "sha": "95655e36fded491b7d3b9ad0166d1c4452778b52",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/matematik/diziler-modelleme.html",
+      "status": "added",
+      "sha": "d59f6ce1ed8934cc2ab3c28ee48b37c9da77540a",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/matematik/index.html",
+      "status": "added",
+      "sha": "fb0563d8e4e6c246299a466b94796887266a8a49",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/matematik/kosullu-olasilik-tablosu.html",
+      "status": "added",
+      "sha": "5248817ad862add5f801a0e4fdbedd63f1e46332",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/matematik/parabol-kisitli-minimum.html",
+      "status": "added",
+      "sha": "54b0bb51802cb7f102e239465d107da45e0af793",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/matematik/rasyonel-esitsizlik-sinir.html",
+      "status": "added",
+      "sha": "3eec9b6fb15fb6b96311c37264c7def3d89ad7bb",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/mimari/index.html",
+      "status": "added",
+      "sha": "5353adad1f4223b8db63d8614b0877953bfddd0c",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/mimari/isi-koprusu-sureklilik.html",
+      "status": "added",
+      "sha": "c932f2eb96ed124520ac36ac3f9b65d1ce5c9ef4",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/mimari/miras-mudahale-kaniti.html",
+      "status": "added",
+      "sha": "c90180a6aaca8b70ad6eabd3df5fc2c02614aa00",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/mimari/rampa-egim-hesabi.html",
+      "status": "added",
+      "sha": "b89048416b7a169b233d9559e2b045b8c62f79e0",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzecilik/index.html",
+      "status": "added",
+      "sha": "8b58312289255314307e53ae1f8593cc287b20e1",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzecilik/isik-butcesi.html",
+      "status": "added",
+      "sha": "b61ac1f70acb8a92f251f65d151fd65b347ae72f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzecilik/provenans-karar.html",
+      "status": "added",
+      "sha": "14b405a86912b51a249ce26d95a9e04e75bd913f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzecilik/zararli-verisi.html",
+      "status": "added",
+      "sha": "514181fad6c79ce076034478ea4b168784435fb9",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzik/armonik-spektrum.html",
+      "status": "added",
+      "sha": "782843cb31ec04feb065495faa61d2ab93c8f370",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzik/bilesik-olcu-yorumlama.html",
+      "status": "added",
+      "sha": "2e3a377fb25eec37153e1fef739d4d9811132f59",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzik/index.html",
+      "status": "added",
+      "sha": "761eabe642ad57e83ba95413a6bc961c36ef9987",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/muzik/kadans-baglami.html",
+      "status": "added",
+      "sha": "c1d07c2d72f6c334138fe95f59a72298029f06b3",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/okuma.css",
+      "status": "added",
+      "sha": "4046cc14b003f7c28b40aa8f6163d1af2e512f0f",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/psikoloji/cift-kor-beklenti.html",
+      "status": "added",
+      "sha": "b72e61825e3cc57847664dd66b7b3400bb3cfeed",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/psikoloji/index.html",
+      "status": "added",
+      "sha": "15c7305da923b40a36954725e35ac395d39a3b1d",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/psikoloji/ornekleme-yanliligi.html",
+      "status": "added",
+      "sha": "887bdc66fafd7c9c46733400e002e20972e339de",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/psikoloji/pekistirme-tarifeleri.html",
+      "status": "added",
+      "sha": "3dacc6b3e36e5a32ea61d3e69955b651bc183fe9",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/psikoloji/sinyal-karar-olcutu.html",
+      "status": "added",
+      "sha": "f551bdfb125d4e37cfb29d8b83871791b7b9011e",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/sanat/baski-edisyon-kanit.html",
+      "status": "added",
+      "sha": "c6f7c071083318c628d59dfe9c75115f03457191",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/sanat/goruntu-anlam-katmanlari.html",
+      "status": "added",
+      "sha": "e2ad835b11f1528f1ff06237c94aa39a2c30a3dd",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/sanat/index.html",
+      "status": "added",
+      "sha": "5ccaa460282c92fb067f2cda932c1ac1c89c75df",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/tarih/index.html",
+      "status": "added",
+      "sha": "e915241a3bcf209e04cd6e1b3751f22a1f8ae8c8",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/tarih/kongre-kararlari-karsilastirma.html",
+      "status": "added",
+      "sha": "9c62245a5fbb374180bd03ccc665eebd74ba0485",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/tarih/radyokarbon-kanit-siniri.html",
+      "status": "added",
+      "sha": "17d53541b365b4af33557bf4e9ebc837ed7825bd",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/teknoloji/imza-gizlilik.html",
+      "status": "added",
+      "sha": "e911a0bb1a13284e4f945ed7f47ce3d2e0dba112",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/teknoloji/index.html",
+      "status": "added",
+      "sha": "5a6b0a3c7843f86fb90cb779ac98e1c06b1660c0",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/teknoloji/islem-butunlugu.html",
+      "status": "added",
+      "sha": "2cc3bf8876830346d00af95f72f49b35824edc41",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/teknoloji/model-genelleme.html",
+      "status": "added",
+      "sha": "fb0e3c6ed2244ac0ec457b4cda951ccce8411637",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/tip/bagisiklik-bellek-aktif-pasif.html",
+      "status": "added",
+      "sha": "25898b532906b196be90c423b4850bf872590480",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/tip/index.html",
+      "status": "added",
+      "sha": "716278ebc4d2937da4eb554b9ec35174a492d1dd",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/tip/tani-olcutleri-yayginlik.html",
+      "status": "added",
+      "sha": "7bc8b6368ec17f093e53120232dda0e600905b3b",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/vatandaslik/bireysel-basvuru-sinirlari.html",
+      "status": "added",
+      "sha": "90fa79d66d05b79cb31b83821ba922a9d58fceb5",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/vatandaslik/cbk-kanun-siniri.html",
+      "status": "added",
+      "sha": "e526cb65e1fae55ec57c650ff00ea8096e5fe924",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/vatandaslik/index.html",
+      "status": "added",
+      "sha": "b32c84bf65ff657b25a18ad303bec33d756bfbbc",
+      "oldSha": null
+    },
+    {
+      "path": "okuma/vatandaslik/meclis-yeter-sayisi.html",
+      "status": "added",
+      "sha": "872b21ef9297a1c9f8b54697af8106bc63d374ca",
+      "oldSha": null
+    },
+    {
+      "path": "robots.txt",
+      "status": "added",
+      "sha": "31a31ff7c8404372966e950e6a7738e0499f4275",
+      "oldSha": null
+    },
+    {
+      "path": "sitemap.xml",
+      "status": "added",
+      "sha": "dd9cd9af219a34f4e01a7b19988bb8d464421f68",
+      "oldSha": null
     },
     {
       "path": "sw.js",
       "status": "modified",
-      "sha": "4e1555a7a4f96c3a251f94bb763bee87b9567760",
-      "oldSha": "7247bb7d2bb227eb9152b84787b3a2fc15e107c7"
+      "sha": "40cbb13e30866f5398b0ff01fb755ebba143fdb5",
+      "oldSha": "add9f912ceed9bd0c9de04b5a36aecc585d0543a"
     },
     {
-      "path": "telif-icerik-bildirimi.html",
+      "path": "tools/build-public-lessons.cjs",
       "status": "added",
-      "sha": "7e785ca6b166d9f34e22680a5b2d74df2339c242",
-      "oldSha": null
-    },
-    {
-      "path": "TEST-EKRANI-SIMGE-KILAVUZU.md",
-      "status": "modified",
-      "sha": "6068980e4dd31ef770040fe2e5ad329ca50f20e0",
-      "oldSha": "dbde3cb1ce91e12458b97e627b1592f947a633d4"
-    },
-    {
-      "path": "V52-ODULLU-REKLAM.md",
-      "status": "added",
-      "sha": "10955a307c5eb585b30aebff282091456518d2a6",
+      "sha": "9740211ed0a59f3437bdbc3bbe82447c17e2d5b4",
       "oldSha": null
     },
     {
       "path": "vercel.json",
       "status": "modified",
-      "sha": "4a759abe2b05b9b289b94b4110a1bf6362ba4a14",
-      "oldSha": "2d7e544594962f01822accfc8550f01c3f47987a"
+      "sha": "543bcc4ffc324b391c3eeed641b370084e0028c6",
+      "oldSha": "4a759abe2b05b9b289b94b4110a1bf6362ba4a14"
+    },
+    {
+      "path": "DEGISEN-DOSYALAR.json",
+      "status": "modified",
+      "oldSha": "8ec2ae968f83cc6b766430b7ae6c2cbcbc85b7f6",
+      "sha": null,
+      "note": "Manifest kendi özetini içerdiğinden kendi yeni blob hash alanı boş bırakılmıştır."
     }
   ]
 }

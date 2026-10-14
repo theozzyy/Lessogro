@@ -1,4 +1,4 @@
-/* v54 — Web AdSense In-feed. Hazır yayıncı ders akışı dışında DOM/istek yok.
+/* v55 — Web AdSense In-feed. Hazır yayıncı ders akışı dışında DOM/istek yok.
  * Google'ın sağladığı ins içeriği değiştirilmez; tıklamalar/ödüller yakalanmaz. */
 (() => {
     'use strict';
@@ -103,6 +103,9 @@
         const wait=document.createElement('p');wait.className='feed-ad-wait';wait.textContent='Reklam yükleniyor';wait.setAttribute('role','status');
         shell.append(label,slot,wait);card.append(shell);
         const record={card,slot,wait,after,ins:null,state:'reserved',disposed:false,timer:0,watcher:null};records.set(card,record);
+        if(!window.LessogroAdScreen?.registerAd(card,after,after.nextElementSibling)){
+            dispose(card);return;
+        }
         changeLayout(()=>after.insertAdjacentElement('afterend',card));
         // Yalnız yakındaki kart Google'a gönderilir; site kodu burada tekrar yüklenmez.
         if(!observer)observer=new IntersectionObserver(entries=>{
@@ -123,8 +126,8 @@
         }
         if(!allowed()) {
             for(const record of [...records.values()])remove(record);
-            // SDK hazır içerikte tek kez ortak head'e eklenir. İzin kararının
-            // alınmasına yardımcı olabilir; canRequest gerçek CMP'yi bekler.
+            // SDK da gerçek CMP kararını bekler; izin hizmeti reklam SDK'sı
+            // üzerinden veya varsayımsal bir onayla başlatılmaz.
             if(configured() && styled())window.LessogroAds?.load()?.catch(()=>{});
             return;
         }

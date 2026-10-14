@@ -1,4 +1,33 @@
-# Lessogro v54 — Reklam ekranı ve yayıncı içerik kontrolü
+# Lessogro v55 — Reklam koruması ve herkese açık ders anlatımları
+
+Kaynak: `theozzyy/Lessogro/main`, `f56350acd917330bb639b9511b4741015b160431`.
+V54 güncelleme ZIP'indeki dokuz uygulama dosyası bu kaynakla birebir eşleşti.
+
+- Manuel In-feed yalnız gerçek ve okunabilir yayıncı ders akışında, olumlu gerçek CMP kararıyla çalışır. SDK'nın ilk bağlantısı da izin bekler. Giriş, arama/seçim, profil/ayar, test/sonuç, yükleme/hata/boş akış ve açık pencerelerde kartlar kaldırılır; yeni istek yoktur.
+- Yayıncı, slot, layout anahtarı ve `fluid` biçimi aynıdır. Varsayılan sıklık altı özgün ders kartında bir aday, reklamlar arasında en az üç ders kartıdır. In-feed Sikke vermez; ayrı +5 ödül özelliği kapalıdır.
+- `/dersler` altında mevcut veriden **63 ders/ünite anlatımı**, **18 ders grubu** ve ana dizin bulunur. Sayfalar statik HTML'dir; giriş, reklam, Supabase, özel hesap verisi veya JavaScript gerektirmez. Yeni ders/soru kaydı eklenmedi.
+- Vercel'de yalnız gerçek sayfalara rewrite; her sayfada başlık, açıklama ve canonical vardır. `sitemap.xml` ve `robots.txt` eklendi. Service Worker gerçek 404/5xx yanıtını korur; bilinmeyen URL'yi uygulama index'iyle yanıtlamaz.
+
+**Bu teslimde test eklenmedi/çalıştırılmadı; dağıtım, hesap ayarı veya SQL işlemi yapılmadı.** Kaynak incelemesi ve v54/güncel repo dosya karşılaştırması yapıldı. Canlı yönlendirme, gerçek CMP ve Google'ın değerlendirmesi doğrulanmadı.
+
+## Aktarma ve manuel adımlar
+
+1. V55 güncelleme paketindeki `dersreels` içeriğini mevcut web köküne aynı yollarla ekle/üzerine koy. `okuma` klasörünün bütün dosyalarını, `vercel.json`, `sw.js`, `sitemap.xml` ve `robots.txt` dosyalarını birlikte aktar. Ek Node bağımlılığı veya build komutu gerekmez; HTML hazırdır. Bu sürüm için SQL yoktur.
+2. **AdSense panelinde Otomatik reklamlar'ı ayrıca kapat.** Reklamlar → Siteye göre listesinde site görünüyorsa Düzenle → Otomatik reklamlar: Kapalı → Siteye uygula/kaydet. Site görünmüyorsa Düzenle düğmesi varmış gibi ilerleme; Siteler bölümünde aynı hesap/alan adı kaydını kontrol et. Kod hesap ayarını değiştirmez. Uygulama sekmeleri aynı `/` URL'sini kullandığından yalnız URL istisnalarına güvenme.
+3. **CMP eksikse reklam kapalı kalır.** Mevcut köprü yalnız gerçek TCF/izin API'sini okur; SDK'yı izin mesajını başlatmak için önceden yüklemez. Sadece SDK ile açılan bir mesaj bu sürümde bağımsız izin sağlayıcısı yerine geçmez. Sertifikalı sağlayıcının gerçek entegrasyonunu/mesajını ayrıca kur ve yayımla; URL veya izin değeri uydurma. Bu teslim yeni CMP kurmaz.
+4. Kaynakları daha sonra sen yayımladığında doğrudan `/dersler` ve bir konu URL'sinin girişsiz HTML verdiğini, bilinmeyen URL'nin 404 olduğunu ve engellenen ekranlarda manuel reklam bulunmadığını kontrol et. Ardından sitemap'i Search Console'a gönderip AdSense'te yeniden inceleme isteyebilirsin. Canlı reklama tıklayarak kontrol yapma.
+
+Politika uyarısının giderildiği veya onay alınacağı garanti edilmez. Ayrıntılı dosya ve ekran listesi: [V55 kılavuzu](V55-ACIK-DERS-REKLAM-KILAVUZU.md).
+
+## Ders anlatımlarının bakımını yapmak
+
+`tools/build-public-lessons.cjs` yalnız `extra-facts-v53.js`, `extra-facts-english.js`, `extra-facts-v45.js` editoryal verilerini okuyup statik dosyaları derler. `node tools/build-public-lessons.cjs` HTML, rota manifesti, Vercel rewrite, sitemap ve SW okuma haritasını aynı listeden üretir. Bu komut uygulama veya reklam çalıştırmaz, ağa/veritabanına bağlanmaz, soru dosyalarına yazmaz. Hazır dosyalar pakete dahildir.
+
+## Önceki sürüm notları (arşiv)
+
+Aşağıdaki notlar eski teslimlerin kaydıdır. V55 için yukarıdaki davranış ve aktarım adımları geçerlidir; eski SQL veya reklam kurulumu bu güncelleme nedeniyle yeniden yapılmaz.
+
+### v54 — Reklam ekranı ve yayıncı içerik kontrolü
 
 Güncel GitHub `main` kaynağı `41fb427b` korunmuştur. Mevcut In-feed yayıncı/slot/layout/biçim ve altı organik ders sıklığı değişmez. `ads-screen.js` tek bir uygunluk kapısıdır: yüklü, okunabilir yayıncı ders akışı dışında SDK ilk yüklemesi ve In-feed başlatma yapılmaz. Sekme/popup/yükleme/boş/hata durumunda manuel reklam alanları kaldırılır; aynı içerik sınırı yeniden başlatılmaz. Gerçek CMP kararı olmadan birim isteği yapılmaz. Ödüllü +5 seçeneği kapalı ve ayrı kalır.
 
@@ -70,7 +99,7 @@ Yeni `ads-consent.js`, yayımlanan Google mesajının gerçek TCF API'sine bağl
 - İzin belirsiz, reddedilmiş veya sağlayıcı hatalıysa yeni reklam isteği gönderilmez. Normal akış kullanılır.
 - TCF kapsamında Google için gerekli cihaz erişimi ve temel reklam amaçları sağlanıyorsa kişiselleştirilmemiş reklam isteği açılabilir.
 - Kişiselleştirme için ayrıca gerekli amaç izinleri aranır. İzin değişince aynı sağlayıcıdan güncel karar okunur; yerel tercih reklam izni sayılmaz.
-- Bölgenin TCF kapsamı dışında olduğu ancak gerçek CMP'nin açık yanıtından anlaşılır; cihaz dili, telefon saati veya URL'den tahmin edilmez. Bu durumda adaptör kişiselleştirilmemiş reklamla sınırlıdır.
+- V55 düzeltmesi: CMP'nin `gdprApplies:false` cevabı tek başına reklam izni sayılmaz. Aynı gerçek olumlu Google/amaç izin kanıtları yoksa istekler kapalı kalır.
 - Mevcut bir `LessogroAdConsent` sağlayıcısı varsa yeni adaptör onu değiştirmez. TCF dizgesi üretilmez veya değiştirilmez; son doğrulama Google SDK'sında kalır.
 
 **CMP/izin bilgisi alınamıyorsa reklamlar görünmez.** Mesajı AdSense panelinde yayımlama ve site onayı bu kod tesliminde yapılmış sayılmaz. Site onayı, izin ve reklam doluluğu Google tarafındaki koşullardır.

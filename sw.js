@@ -1,8 +1,177 @@
-/* Lessogro — Service Worker (v54)
+/* Lessogro — Service Worker (v55)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v54';
+const CACHE = 'lessogro-v55';
+// Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
+// PUBLIC_READING_ROUTES_BEGIN
+const READING_PAGES = Object.freeze({
+  "/dersler": "okuma/index.html",
+  "/okuma/index.html": "okuma/index.html",
+  "/dersler/matematik": "okuma/matematik/index.html",
+  "/okuma/matematik/index.html": "okuma/matematik/index.html",
+  "/dersler/matematik/kosullu-olasilik-tablosu": "okuma/matematik/kosullu-olasilik-tablosu.html",
+  "/okuma/matematik/kosullu-olasilik-tablosu.html": "okuma/matematik/kosullu-olasilik-tablosu.html",
+  "/dersler/matematik/diziler-modelleme": "okuma/matematik/diziler-modelleme.html",
+  "/okuma/matematik/diziler-modelleme.html": "okuma/matematik/diziler-modelleme.html",
+  "/dersler/matematik/rasyonel-esitsizlik-sinir": "okuma/matematik/rasyonel-esitsizlik-sinir.html",
+  "/okuma/matematik/rasyonel-esitsizlik-sinir.html": "okuma/matematik/rasyonel-esitsizlik-sinir.html",
+  "/dersler/matematik/agirlikli-karisim": "okuma/matematik/agirlikli-karisim.html",
+  "/okuma/matematik/agirlikli-karisim.html": "okuma/matematik/agirlikli-karisim.html",
+  "/dersler/matematik/parabol-kisitli-minimum": "okuma/matematik/parabol-kisitli-minimum.html",
+  "/okuma/matematik/parabol-kisitli-minimum.html": "okuma/matematik/parabol-kisitli-minimum.html",
+  "/dersler/psikoloji": "okuma/psikoloji/index.html",
+  "/okuma/psikoloji/index.html": "okuma/psikoloji/index.html",
+  "/dersler/psikoloji/ornekleme-yanliligi": "okuma/psikoloji/ornekleme-yanliligi.html",
+  "/okuma/psikoloji/ornekleme-yanliligi.html": "okuma/psikoloji/ornekleme-yanliligi.html",
+  "/dersler/psikoloji/cift-kor-beklenti": "okuma/psikoloji/cift-kor-beklenti.html",
+  "/okuma/psikoloji/cift-kor-beklenti.html": "okuma/psikoloji/cift-kor-beklenti.html",
+  "/dersler/psikoloji/pekistirme-tarifeleri": "okuma/psikoloji/pekistirme-tarifeleri.html",
+  "/okuma/psikoloji/pekistirme-tarifeleri.html": "okuma/psikoloji/pekistirme-tarifeleri.html",
+  "/dersler/psikoloji/sinyal-karar-olcutu": "okuma/psikoloji/sinyal-karar-olcutu.html",
+  "/okuma/psikoloji/sinyal-karar-olcutu.html": "okuma/psikoloji/sinyal-karar-olcutu.html",
+  "/dersler/kimya": "okuma/kimya/index.html",
+  "/okuma/kimya/index.html": "okuma/kimya/index.html",
+  "/dersler/kimya/sinirlayici-bilesen-verim": "okuma/kimya/sinirlayici-bilesen-verim.html",
+  "/okuma/kimya/sinirlayici-bilesen-verim.html": "okuma/kimya/sinirlayici-bilesen-verim.html",
+  "/dersler/kimya/seyreltme-hacim-ayrimi": "okuma/kimya/seyreltme-hacim-ayrimi.html",
+  "/okuma/kimya/seyreltme-hacim-ayrimi.html": "okuma/kimya/seyreltme-hacim-ayrimi.html",
+  "/dersler/kimya/deneysel-hiz-yasasi": "okuma/kimya/deneysel-hiz-yasasi.html",
+  "/okuma/kimya/deneysel-hiz-yasasi.html": "okuma/kimya/deneysel-hiz-yasasi.html",
+  "/dersler/kimya/geometri-molekul-polaritesi": "okuma/kimya/geometri-molekul-polaritesi.html",
+  "/okuma/kimya/geometri-molekul-polaritesi.html": "okuma/kimya/geometri-molekul-polaritesi.html",
+  "/dersler/fizik": "okuma/fizik/index.html",
+  "/okuma/fizik/index.html": "okuma/fizik/index.html",
+  "/dersler/fizik/hareket-grafigi-alan-egim": "okuma/fizik/hareket-grafigi-alan-egim.html",
+  "/okuma/fizik/hareket-grafigi-alan-egim.html": "okuma/fizik/hareket-grafigi-alan-egim.html",
+  "/dersler/fizik/guc-devre-kosullari": "okuma/fizik/guc-devre-kosullari.html",
+  "/okuma/fizik/guc-devre-kosullari.html": "okuma/fizik/guc-devre-kosullari.html",
+  "/dersler/fizik/esnek-olmayan-carpisma": "okuma/fizik/esnek-olmayan-carpisma.html",
+  "/okuma/fizik/esnek-olmayan-carpisma.html": "okuma/fizik/esnek-olmayan-carpisma.html",
+  "/dersler/fizik/tam-yansima-kritik-aci": "okuma/fizik/tam-yansima-kritik-aci.html",
+  "/okuma/fizik/tam-yansima-kritik-aci.html": "okuma/fizik/tam-yansima-kritik-aci.html",
+  "/dersler/tip": "okuma/tip/index.html",
+  "/okuma/tip/index.html": "okuma/tip/index.html",
+  "/dersler/tip/tani-olcutleri-yayginlik": "okuma/tip/tani-olcutleri-yayginlik.html",
+  "/okuma/tip/tani-olcutleri-yayginlik.html": "okuma/tip/tani-olcutleri-yayginlik.html",
+  "/dersler/tip/bagisiklik-bellek-aktif-pasif": "okuma/tip/bagisiklik-bellek-aktif-pasif.html",
+  "/okuma/tip/bagisiklik-bellek-aktif-pasif.html": "okuma/tip/bagisiklik-bellek-aktif-pasif.html",
+  "/dersler/astronomi": "okuma/astronomi/index.html",
+  "/okuma/astronomi/index.html": "okuma/astronomi/index.html",
+  "/dersler/astronomi/parlaklik-uzaklik": "okuma/astronomi/parlaklik-uzaklik.html",
+  "/okuma/astronomi/parlaklik-uzaklik.html": "okuma/astronomi/parlaklik-uzaklik.html",
+  "/dersler/astronomi/gecis-derinligi-yaricap": "okuma/astronomi/gecis-derinligi-yaricap.html",
+  "/okuma/astronomi/gecis-derinligi-yaricap.html": "okuma/astronomi/gecis-derinligi-yaricap.html",
+  "/dersler/cografya": "okuma/cografya/index.html",
+  "/okuma/cografya/index.html": "okuma/cografya/index.html",
+  "/dersler/cografya/yogunluk-payda-secimi": "okuma/cografya/yogunluk-payda-secimi.html",
+  "/okuma/cografya/yogunluk-payda-secimi.html": "okuma/cografya/yogunluk-payda-secimi.html",
+  "/dersler/cografya/olcek-uzunluk-alan": "okuma/cografya/olcek-uzunluk-alan.html",
+  "/okuma/cografya/olcek-uzunluk-alan.html": "okuma/cografya/olcek-uzunluk-alan.html",
+  "/dersler/tarih": "okuma/tarih/index.html",
+  "/okuma/tarih/index.html": "okuma/tarih/index.html",
+  "/dersler/tarih/radyokarbon-kanit-siniri": "okuma/tarih/radyokarbon-kanit-siniri.html",
+  "/okuma/tarih/radyokarbon-kanit-siniri.html": "okuma/tarih/radyokarbon-kanit-siniri.html",
+  "/dersler/tarih/kongre-kararlari-karsilastirma": "okuma/tarih/kongre-kararlari-karsilastirma.html",
+  "/okuma/tarih/kongre-kararlari-karsilastirma.html": "okuma/tarih/kongre-kararlari-karsilastirma.html",
+  "/dersler/mimari": "okuma/mimari/index.html",
+  "/okuma/mimari/index.html": "okuma/mimari/index.html",
+  "/dersler/mimari/isi-koprusu-sureklilik": "okuma/mimari/isi-koprusu-sureklilik.html",
+  "/okuma/mimari/isi-koprusu-sureklilik.html": "okuma/mimari/isi-koprusu-sureklilik.html",
+  "/dersler/mimari/miras-mudahale-kaniti": "okuma/mimari/miras-mudahale-kaniti.html",
+  "/okuma/mimari/miras-mudahale-kaniti.html": "okuma/mimari/miras-mudahale-kaniti.html",
+  "/dersler/mimari/rampa-egim-hesabi": "okuma/mimari/rampa-egim-hesabi.html",
+  "/okuma/mimari/rampa-egim-hesabi.html": "okuma/mimari/rampa-egim-hesabi.html",
+  "/dersler/muzik": "okuma/muzik/index.html",
+  "/okuma/muzik/index.html": "okuma/muzik/index.html",
+  "/dersler/muzik/bilesik-olcu-yorumlama": "okuma/muzik/bilesik-olcu-yorumlama.html",
+  "/okuma/muzik/bilesik-olcu-yorumlama.html": "okuma/muzik/bilesik-olcu-yorumlama.html",
+  "/dersler/muzik/kadans-baglami": "okuma/muzik/kadans-baglami.html",
+  "/okuma/muzik/kadans-baglami.html": "okuma/muzik/kadans-baglami.html",
+  "/dersler/muzik/armonik-spektrum": "okuma/muzik/armonik-spektrum.html",
+  "/okuma/muzik/armonik-spektrum.html": "okuma/muzik/armonik-spektrum.html",
+  "/dersler/vatandaslik": "okuma/vatandaslik/index.html",
+  "/okuma/vatandaslik/index.html": "okuma/vatandaslik/index.html",
+  "/dersler/vatandaslik/cbk-kanun-siniri": "okuma/vatandaslik/cbk-kanun-siniri.html",
+  "/okuma/vatandaslik/cbk-kanun-siniri.html": "okuma/vatandaslik/cbk-kanun-siniri.html",
+  "/dersler/vatandaslik/meclis-yeter-sayisi": "okuma/vatandaslik/meclis-yeter-sayisi.html",
+  "/okuma/vatandaslik/meclis-yeter-sayisi.html": "okuma/vatandaslik/meclis-yeter-sayisi.html",
+  "/dersler/vatandaslik/bireysel-basvuru-sinirlari": "okuma/vatandaslik/bireysel-basvuru-sinirlari.html",
+  "/okuma/vatandaslik/bireysel-basvuru-sinirlari.html": "okuma/vatandaslik/bireysel-basvuru-sinirlari.html",
+  "/dersler/muzecilik": "okuma/muzecilik/index.html",
+  "/okuma/muzecilik/index.html": "okuma/muzecilik/index.html",
+  "/dersler/muzecilik/provenans-karar": "okuma/muzecilik/provenans-karar.html",
+  "/okuma/muzecilik/provenans-karar.html": "okuma/muzecilik/provenans-karar.html",
+  "/dersler/muzecilik/isik-butcesi": "okuma/muzecilik/isik-butcesi.html",
+  "/okuma/muzecilik/isik-butcesi.html": "okuma/muzecilik/isik-butcesi.html",
+  "/dersler/muzecilik/zararli-verisi": "okuma/muzecilik/zararli-verisi.html",
+  "/okuma/muzecilik/zararli-verisi.html": "okuma/muzecilik/zararli-verisi.html",
+  "/dersler/biyoloji": "okuma/biyoloji/index.html",
+  "/okuma/biyoloji/index.html": "okuma/biyoloji/index.html",
+  "/dersler/biyoloji/enzim-veri-yorumlama": "okuma/biyoloji/enzim-veri-yorumlama.html",
+  "/okuma/biyoloji/enzim-veri-yorumlama.html": "okuma/biyoloji/enzim-veri-yorumlama.html",
+  "/dersler/biyoloji/mayoz-n-c-tablosu": "okuma/biyoloji/mayoz-n-c-tablosu.html",
+  "/okuma/biyoloji/mayoz-n-c-tablosu.html": "okuma/biyoloji/mayoz-n-c-tablosu.html",
+  "/dersler/biyoloji/bagli-genler-test-caprazlama": "okuma/biyoloji/bagli-genler-test-caprazlama.html",
+  "/okuma/biyoloji/bagli-genler-test-caprazlama.html": "okuma/biyoloji/bagli-genler-test-caprazlama.html",
+  "/dersler/teknoloji": "okuma/teknoloji/index.html",
+  "/okuma/teknoloji/index.html": "okuma/teknoloji/index.html",
+  "/dersler/teknoloji/model-genelleme": "okuma/teknoloji/model-genelleme.html",
+  "/okuma/teknoloji/model-genelleme.html": "okuma/teknoloji/model-genelleme.html",
+  "/dersler/teknoloji/islem-butunlugu": "okuma/teknoloji/islem-butunlugu.html",
+  "/okuma/teknoloji/islem-butunlugu.html": "okuma/teknoloji/islem-butunlugu.html",
+  "/dersler/teknoloji/imza-gizlilik": "okuma/teknoloji/imza-gizlilik.html",
+  "/okuma/teknoloji/imza-gizlilik.html": "okuma/teknoloji/imza-gizlilik.html",
+  "/dersler/felsefe": "okuma/felsefe/index.html",
+  "/okuma/felsefe/index.html": "okuma/felsefe/index.html",
+  "/dersler/felsefe/yanlislanabilirlik-uygulama": "okuma/felsefe/yanlislanabilirlik-uygulama.html",
+  "/okuma/felsefe/yanlislanabilirlik-uygulama.html": "okuma/felsefe/yanlislanabilirlik-uygulama.html",
+  "/dersler/felsefe/kant-niyet-evrensellik": "okuma/felsefe/kant-niyet-evrensellik.html",
+  "/okuma/felsefe/kant-niyet-evrensellik.html": "okuma/felsefe/kant-niyet-evrensellik.html",
+  "/dersler/felsefe/ozgurluk-nedensellik": "okuma/felsefe/ozgurluk-nedensellik.html",
+  "/okuma/felsefe/ozgurluk-nedensellik.html": "okuma/felsefe/ozgurluk-nedensellik.html",
+  "/dersler/sanat": "okuma/sanat/index.html",
+  "/okuma/sanat/index.html": "okuma/sanat/index.html",
+  "/dersler/sanat/goruntu-anlam-katmanlari": "okuma/sanat/goruntu-anlam-katmanlari.html",
+  "/okuma/sanat/goruntu-anlam-katmanlari.html": "okuma/sanat/goruntu-anlam-katmanlari.html",
+  "/dersler/sanat/baski-edisyon-kanit": "okuma/sanat/baski-edisyon-kanit.html",
+  "/okuma/sanat/baski-edisyon-kanit.html": "okuma/sanat/baski-edisyon-kanit.html",
+  "/dersler/edebiyat": "okuma/edebiyat/index.html",
+  "/okuma/edebiyat/index.html": "okuma/edebiyat/index.html",
+  "/dersler/edebiyat/anlatim-mesafesi": "okuma/edebiyat/anlatim-mesafesi.html",
+  "/okuma/edebiyat/anlatim-mesafesi.html": "okuma/edebiyat/anlatim-mesafesi.html",
+  "/dersler/edebiyat/metinlerarasi-yontem": "okuma/edebiyat/metinlerarasi-yontem.html",
+  "/okuma/edebiyat/metinlerarasi-yontem.html": "okuma/edebiyat/metinlerarasi-yontem.html",
+  "/dersler/ingilizce": "okuma/ingilizce/index.html",
+  "/okuma/ingilizce/index.html": "okuma/ingilizce/index.html",
+  "/dersler/ingilizce/unite-1": "okuma/ingilizce/unite-1.html",
+  "/okuma/ingilizce/unite-1.html": "okuma/ingilizce/unite-1.html",
+  "/dersler/ingilizce/unite-2": "okuma/ingilizce/unite-2.html",
+  "/okuma/ingilizce/unite-2.html": "okuma/ingilizce/unite-2.html",
+  "/dersler/ingilizce/unite-3": "okuma/ingilizce/unite-3.html",
+  "/okuma/ingilizce/unite-3.html": "okuma/ingilizce/unite-3.html",
+  "/dersler/ingilizce/unite-4": "okuma/ingilizce/unite-4.html",
+  "/okuma/ingilizce/unite-4.html": "okuma/ingilizce/unite-4.html",
+  "/dersler/ingilizce/unite-5": "okuma/ingilizce/unite-5.html",
+  "/okuma/ingilizce/unite-5.html": "okuma/ingilizce/unite-5.html",
+  "/dersler/ingilizce/unite-6": "okuma/ingilizce/unite-6.html",
+  "/okuma/ingilizce/unite-6.html": "okuma/ingilizce/unite-6.html",
+  "/dersler/ingilizce/unite-7": "okuma/ingilizce/unite-7.html",
+  "/okuma/ingilizce/unite-7.html": "okuma/ingilizce/unite-7.html",
+  "/dersler/ingilizce/unite-8": "okuma/ingilizce/unite-8.html",
+  "/okuma/ingilizce/unite-8.html": "okuma/ingilizce/unite-8.html",
+  "/dersler/ingilizce/unite-9": "okuma/ingilizce/unite-9.html",
+  "/okuma/ingilizce/unite-9.html": "okuma/ingilizce/unite-9.html",
+  "/dersler/ingilizce/unite-10": "okuma/ingilizce/unite-10.html",
+  "/okuma/ingilizce/unite-10.html": "okuma/ingilizce/unite-10.html",
+  "/dersler/ingilizce/unite-11": "okuma/ingilizce/unite-11.html",
+  "/okuma/ingilizce/unite-11.html": "okuma/ingilizce/unite-11.html",
+  "/dersler/ingilizce/unite-12": "okuma/ingilizce/unite-12.html",
+  "/okuma/ingilizce/unite-12.html": "okuma/ingilizce/unite-12.html",
+  "/dersler/ingilizce/unite-13": "okuma/ingilizce/unite-13.html",
+  "/okuma/ingilizce/unite-13.html": "okuma/ingilizce/unite-13.html"
+});
+// PUBLIC_READING_ROUTES_END
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -25,6 +194,7 @@ SHELL.push('test-image-policy.js');
 SHELL.push('ads-config.js', 'ads-screen.js', 'ads-consent.js', 'ads-site.js', 'feed-ads.js', 'feed-ads.css');
 SHELL.push('gizlilik-politikasi.html', 'kullanim-kosullari.html', 'telif-icerik-bildirimi.html');
 SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
+SHELL.push('okuma/index.html', 'okuma/okuma.css');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
 self.addEventListener('install', event => {
@@ -53,7 +223,8 @@ self.addEventListener('fetch', event => {
 
     if (url.origin !== self.location.origin) return;
     if(req.mode==='navigate') {
-        // Her yasal sayfanın kendi cache anahtarı var; uygulama index'ini kirletmez.
+        // Bilinen her sayfanın ayrı anahtarı var. Okuma, hata ve bilinmeyen URL
+        // hiçbir zaman uygulama index'iyle yanıtlanmaz (soft-404 önlenir).
         const legalPages = {
             'gizlilik-politikasi':'Gizlilik Politikası',
             'kullanim-kosullari':'Kullanım Koşulları',
@@ -61,19 +232,27 @@ self.addEventListener('fetch', event => {
         };
         const legalMatch = url.pathname.match(/^\/(gizlilik-politikasi|kullanim-kosullari|telif-icerik-bildirimi)(?:\.html|\/(?:index\.html)?)?$/);
         const legalSlug = legalMatch?.[1] || null;
-        const pageKey = legalSlug ? legalSlug+'.html' : 'index.html';
+        const appPage = url.pathname==='/' || url.pathname==='/index.html';
+        const readingKey = READING_PAGES[url.pathname] || null;
+        const pageKey = legalSlug ? legalSlug+'.html' : readingKey || (appPage ? 'index.html' : null);
         // Navigasyon ağı sonsuza dek beklerse HTML bile boyanamaz. Kısa
         // zaman aşımından sonra mevcut aynı uygulama kabuğunu aç.
         event.respondWith((async()=>{
             const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4500);
             try {
                 const response=await fetch(req,{signal:controller.signal});
-                if(!response.ok)throw new Error('NAVIGATION_FAILED');
-                const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(pageKey,copy)).catch(()=>{}));
+                // Gerçek 404/5xx yanıtını koru; var olmayan sayfaya önbellekteki
+                // geçerli ders metni veya uygulama kabuğu vermeyiz.
+                if(response.ok && pageKey && response.headers.get('Content-Type')?.includes('text/html')) {
+                    const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(pageKey,copy)).catch(()=>{}));
+                }
                 return response;
             } catch {
-                const cached=await caches.match(pageKey);if(cached)return cached;
-                if(legalSlug)return new Response(`<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>${legalPages[legalSlug]} · Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style><main><h1>${legalPages[legalSlug]}</h1><p>Sayfa henüz bu cihazda kayıtlı değil. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/${legalSlug}">Yeniden dene</a> · <a href="/">Uygulamaya dön</a></p></main></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+                const cached=pageKey ? await (await caches.open(CACHE)).match(pageKey) : null;if(cached)return cached;
+                if(!appPage) {
+                    const title=legalSlug ? legalPages[legalSlug] : 'Sayfa yüklenemedi';
+                    return new Response(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><meta name="robots" content="noindex"><title>${title} · Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style></head><body><main><h1>${title}</h1><p>Bu sayfa çevrimdışı kullanılamıyor. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/dersler">Ders anlatımları</a> · <a href="/">Uygulamaya dön</a></p></main></body></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','X-Robots-Tag':'noindex'}});
+                }
 
                 return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>Lessogro</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
             } finally {clearTimeout(timer);}
@@ -90,6 +269,6 @@ self.addEventListener('fetch', event => {
                 caches.open(CACHE).then(c => c.put(req, copy)).catch(() => { });
             }
             return res;
-        }).catch(() => caches.match(req).then(r => r || (req.mode === 'navigate' ? caches.match('index.html') : undefined)))
+        }).catch(() => caches.open(CACHE).then(cache => cache.match(req)))
     );
 });

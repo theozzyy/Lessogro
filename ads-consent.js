@@ -1,6 +1,7 @@
 /* Gerçek CMP'nin TCF kararını mevcut reklam izin kapısına bağlar.
  * CMP veya TC string üretmez, sağlayıcı URL'si yüklemez, yerel izin varsaymaz.
- * Google Privacy & messaging mesajı AdSense panelinde ayrıca yayımlanmalıdır. */
+ * Gerçek izin sağlayıcısı bağımsız hazır olmalıdır: izin almak için reklam
+ * SDK'sı yüklenmez. Sağlayıcı/mesaj yayımlama bu kaynak değişikliğinin dışındadır. */
 (() => {
     'use strict';
     if(window.LessogroAdConsent)return;
@@ -40,13 +41,15 @@
         function accept(data,success) {
             if(success!==true || !data || data.cmpStatus!=='loaded')return publish(false,false,'cmp-not-ready');
             if(!['tcloaded','useractioncomplete'].includes(data.eventStatus))return publish(false,false,'consent-pending');
-            if(data.gdprApplies===false)return publish(true,false,'cmp-gdpr-not-applicable',false);
-            if(data.gdprApplies!==true)return publish(false,false,'jurisdiction-unknown');
-            if(typeof data.tcString!=='string' || !data.tcString.trim())return publish(false,false,'tc-string-missing',true);
-            if(!consentFor(data,1))return publish(false,false,'google-device-consent-missing',true);
-            if(![2,7,9,10].every(purpose=>flexibleFor(data,purpose)))return publish(false,false,'google-purpose-permission-missing',true);
+            // v55: GDPR uygulanmıyor bilgisi, kullanıcı izni yerine geçmez.
+            // Mevcut gerçek TCF sağlayıcısından olumlu izin kanıtı yoksa kapalı kal.
+            if(data.gdprApplies!==true && data.gdprApplies!==false)return publish(false,false,'jurisdiction-unknown');
+            const applies=data.gdprApplies;
+            if(typeof data.tcString!=='string' || !data.tcString.trim())return publish(false,false,'tc-string-missing',applies);
+            if(!consentFor(data,1))return publish(false,false,'google-device-consent-missing',applies);
+            if(![2,7,9,10].every(purpose=>flexibleFor(data,purpose)))return publish(false,false,'google-purpose-permission-missing',applies);
             const personalized=consentFor(data,3) && consentFor(data,4);
-            publish(true,personalized,personalized?'personalized-consent-ready':'non-personalized-consent-ready',true);
+            publish(true,personalized,personalized?'personalized-consent-ready':'non-personalized-consent-ready',applies);
         }
         function currentProvider() {
             try {return typeof window.__tcfapi==='function'?window.__tcfapi:null;}catch {return null;}

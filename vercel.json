@@ -12,6 +12,334 @@
     {
       "source": "/telif-icerik-bildirimi",
       "destination": "/telif-icerik-bildirimi.html"
+    },
+    {
+      "source": "/dersler",
+      "destination": "/okuma/index.html"
+    },
+    {
+      "source": "/dersler/matematik",
+      "destination": "/okuma/matematik/index.html"
+    },
+    {
+      "source": "/dersler/matematik/kosullu-olasilik-tablosu",
+      "destination": "/okuma/matematik/kosullu-olasilik-tablosu.html"
+    },
+    {
+      "source": "/dersler/matematik/diziler-modelleme",
+      "destination": "/okuma/matematik/diziler-modelleme.html"
+    },
+    {
+      "source": "/dersler/matematik/rasyonel-esitsizlik-sinir",
+      "destination": "/okuma/matematik/rasyonel-esitsizlik-sinir.html"
+    },
+    {
+      "source": "/dersler/matematik/agirlikli-karisim",
+      "destination": "/okuma/matematik/agirlikli-karisim.html"
+    },
+    {
+      "source": "/dersler/matematik/parabol-kisitli-minimum",
+      "destination": "/okuma/matematik/parabol-kisitli-minimum.html"
+    },
+    {
+      "source": "/dersler/psikoloji",
+      "destination": "/okuma/psikoloji/index.html"
+    },
+    {
+      "source": "/dersler/psikoloji/ornekleme-yanliligi",
+      "destination": "/okuma/psikoloji/ornekleme-yanliligi.html"
+    },
+    {
+      "source": "/dersler/psikoloji/cift-kor-beklenti",
+      "destination": "/okuma/psikoloji/cift-kor-beklenti.html"
+    },
+    {
+      "source": "/dersler/psikoloji/pekistirme-tarifeleri",
+      "destination": "/okuma/psikoloji/pekistirme-tarifeleri.html"
+    },
+    {
+      "source": "/dersler/psikoloji/sinyal-karar-olcutu",
+      "destination": "/okuma/psikoloji/sinyal-karar-olcutu.html"
+    },
+    {
+      "source": "/dersler/kimya",
+      "destination": "/okuma/kimya/index.html"
+    },
+    {
+      "source": "/dersler/kimya/sinirlayici-bilesen-verim",
+      "destination": "/okuma/kimya/sinirlayici-bilesen-verim.html"
+    },
+    {
+      "source": "/dersler/kimya/seyreltme-hacim-ayrimi",
+      "destination": "/okuma/kimya/seyreltme-hacim-ayrimi.html"
+    },
+    {
+      "source": "/dersler/kimya/deneysel-hiz-yasasi",
+      "destination": "/okuma/kimya/deneysel-hiz-yasasi.html"
+    },
+    {
+      "source": "/dersler/kimya/geometri-molekul-polaritesi",
+      "destination": "/okuma/kimya/geometri-molekul-polaritesi.html"
+    },
+    {
+      "source": "/dersler/fizik",
+      "destination": "/okuma/fizik/index.html"
+    },
+    {
+      "source": "/dersler/fizik/hareket-grafigi-alan-egim",
+      "destination": "/okuma/fizik/hareket-grafigi-alan-egim.html"
+    },
+    {
+      "source": "/dersler/fizik/guc-devre-kosullari",
+      "destination": "/okuma/fizik/guc-devre-kosullari.html"
+    },
+    {
+      "source": "/dersler/fizik/esnek-olmayan-carpisma",
+      "destination": "/okuma/fizik/esnek-olmayan-carpisma.html"
+    },
+    {
+      "source": "/dersler/fizik/tam-yansima-kritik-aci",
+      "destination": "/okuma/fizik/tam-yansima-kritik-aci.html"
+    },
+    {
+      "source": "/dersler/tip",
+      "destination": "/okuma/tip/index.html"
+    },
+    {
+      "source": "/dersler/tip/tani-olcutleri-yayginlik",
+      "destination": "/okuma/tip/tani-olcutleri-yayginlik.html"
+    },
+    {
+      "source": "/dersler/tip/bagisiklik-bellek-aktif-pasif",
+      "destination": "/okuma/tip/bagisiklik-bellek-aktif-pasif.html"
+    },
+    {
+      "source": "/dersler/astronomi",
+      "destination": "/okuma/astronomi/index.html"
+    },
+    {
+      "source": "/dersler/astronomi/parlaklik-uzaklik",
+      "destination": "/okuma/astronomi/parlaklik-uzaklik.html"
+    },
+    {
+      "source": "/dersler/astronomi/gecis-derinligi-yaricap",
+      "destination": "/okuma/astronomi/gecis-derinligi-yaricap.html"
+    },
+    {
+      "source": "/dersler/cografya",
+      "destination": "/okuma/cografya/index.html"
+    },
+    {
+      "source": "/dersler/cografya/yogunluk-payda-secimi",
+      "destination": "/okuma/cografya/yogunluk-payda-secimi.html"
+    },
+    {
+      "source": "/dersler/cografya/olcek-uzunluk-alan",
+      "destination": "/okuma/cografya/olcek-uzunluk-alan.html"
+    },
+    {
+      "source": "/dersler/tarih",
+      "destination": "/okuma/tarih/index.html"
+    },
+    {
+      "source": "/dersler/tarih/radyokarbon-kanit-siniri",
+      "destination": "/okuma/tarih/radyokarbon-kanit-siniri.html"
+    },
+    {
+      "source": "/dersler/tarih/kongre-kararlari-karsilastirma",
+      "destination": "/okuma/tarih/kongre-kararlari-karsilastirma.html"
+    },
+    {
+      "source": "/dersler/mimari",
+      "destination": "/okuma/mimari/index.html"
+    },
+    {
+      "source": "/dersler/mimari/isi-koprusu-sureklilik",
+      "destination": "/okuma/mimari/isi-koprusu-sureklilik.html"
+    },
+    {
+      "source": "/dersler/mimari/miras-mudahale-kaniti",
+      "destination": "/okuma/mimari/miras-mudahale-kaniti.html"
+    },
+    {
+      "source": "/dersler/mimari/rampa-egim-hesabi",
+      "destination": "/okuma/mimari/rampa-egim-hesabi.html"
+    },
+    {
+      "source": "/dersler/muzik",
+      "destination": "/okuma/muzik/index.html"
+    },
+    {
+      "source": "/dersler/muzik/bilesik-olcu-yorumlama",
+      "destination": "/okuma/muzik/bilesik-olcu-yorumlama.html"
+    },
+    {
+      "source": "/dersler/muzik/kadans-baglami",
+      "destination": "/okuma/muzik/kadans-baglami.html"
+    },
+    {
+      "source": "/dersler/muzik/armonik-spektrum",
+      "destination": "/okuma/muzik/armonik-spektrum.html"
+    },
+    {
+      "source": "/dersler/vatandaslik",
+      "destination": "/okuma/vatandaslik/index.html"
+    },
+    {
+      "source": "/dersler/vatandaslik/cbk-kanun-siniri",
+      "destination": "/okuma/vatandaslik/cbk-kanun-siniri.html"
+    },
+    {
+      "source": "/dersler/vatandaslik/meclis-yeter-sayisi",
+      "destination": "/okuma/vatandaslik/meclis-yeter-sayisi.html"
+    },
+    {
+      "source": "/dersler/vatandaslik/bireysel-basvuru-sinirlari",
+      "destination": "/okuma/vatandaslik/bireysel-basvuru-sinirlari.html"
+    },
+    {
+      "source": "/dersler/muzecilik",
+      "destination": "/okuma/muzecilik/index.html"
+    },
+    {
+      "source": "/dersler/muzecilik/provenans-karar",
+      "destination": "/okuma/muzecilik/provenans-karar.html"
+    },
+    {
+      "source": "/dersler/muzecilik/isik-butcesi",
+      "destination": "/okuma/muzecilik/isik-butcesi.html"
+    },
+    {
+      "source": "/dersler/muzecilik/zararli-verisi",
+      "destination": "/okuma/muzecilik/zararli-verisi.html"
+    },
+    {
+      "source": "/dersler/biyoloji",
+      "destination": "/okuma/biyoloji/index.html"
+    },
+    {
+      "source": "/dersler/biyoloji/enzim-veri-yorumlama",
+      "destination": "/okuma/biyoloji/enzim-veri-yorumlama.html"
+    },
+    {
+      "source": "/dersler/biyoloji/mayoz-n-c-tablosu",
+      "destination": "/okuma/biyoloji/mayoz-n-c-tablosu.html"
+    },
+    {
+      "source": "/dersler/biyoloji/bagli-genler-test-caprazlama",
+      "destination": "/okuma/biyoloji/bagli-genler-test-caprazlama.html"
+    },
+    {
+      "source": "/dersler/teknoloji",
+      "destination": "/okuma/teknoloji/index.html"
+    },
+    {
+      "source": "/dersler/teknoloji/model-genelleme",
+      "destination": "/okuma/teknoloji/model-genelleme.html"
+    },
+    {
+      "source": "/dersler/teknoloji/islem-butunlugu",
+      "destination": "/okuma/teknoloji/islem-butunlugu.html"
+    },
+    {
+      "source": "/dersler/teknoloji/imza-gizlilik",
+      "destination": "/okuma/teknoloji/imza-gizlilik.html"
+    },
+    {
+      "source": "/dersler/felsefe",
+      "destination": "/okuma/felsefe/index.html"
+    },
+    {
+      "source": "/dersler/felsefe/yanlislanabilirlik-uygulama",
+      "destination": "/okuma/felsefe/yanlislanabilirlik-uygulama.html"
+    },
+    {
+      "source": "/dersler/felsefe/kant-niyet-evrensellik",
+      "destination": "/okuma/felsefe/kant-niyet-evrensellik.html"
+    },
+    {
+      "source": "/dersler/felsefe/ozgurluk-nedensellik",
+      "destination": "/okuma/felsefe/ozgurluk-nedensellik.html"
+    },
+    {
+      "source": "/dersler/sanat",
+      "destination": "/okuma/sanat/index.html"
+    },
+    {
+      "source": "/dersler/sanat/goruntu-anlam-katmanlari",
+      "destination": "/okuma/sanat/goruntu-anlam-katmanlari.html"
+    },
+    {
+      "source": "/dersler/sanat/baski-edisyon-kanit",
+      "destination": "/okuma/sanat/baski-edisyon-kanit.html"
+    },
+    {
+      "source": "/dersler/edebiyat",
+      "destination": "/okuma/edebiyat/index.html"
+    },
+    {
+      "source": "/dersler/edebiyat/anlatim-mesafesi",
+      "destination": "/okuma/edebiyat/anlatim-mesafesi.html"
+    },
+    {
+      "source": "/dersler/edebiyat/metinlerarasi-yontem",
+      "destination": "/okuma/edebiyat/metinlerarasi-yontem.html"
+    },
+    {
+      "source": "/dersler/ingilizce",
+      "destination": "/okuma/ingilizce/index.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-1",
+      "destination": "/okuma/ingilizce/unite-1.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-2",
+      "destination": "/okuma/ingilizce/unite-2.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-3",
+      "destination": "/okuma/ingilizce/unite-3.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-4",
+      "destination": "/okuma/ingilizce/unite-4.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-5",
+      "destination": "/okuma/ingilizce/unite-5.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-6",
+      "destination": "/okuma/ingilizce/unite-6.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-7",
+      "destination": "/okuma/ingilizce/unite-7.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-8",
+      "destination": "/okuma/ingilizce/unite-8.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-9",
+      "destination": "/okuma/ingilizce/unite-9.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-10",
+      "destination": "/okuma/ingilizce/unite-10.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-11",
+      "destination": "/okuma/ingilizce/unite-11.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-12",
+      "destination": "/okuma/ingilizce/unite-12.html"
+    },
+    {
+      "source": "/dersler/ingilizce/unite-13",
+      "destination": "/okuma/ingilizce/unite-13.html"
     }
   ]
 }
