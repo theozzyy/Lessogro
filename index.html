@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
     <title>Lessogro</title>
-    <!-- Tek ortak head: sahiplik doğrulaması; reklam SDK'sı yalnız tam üretim adresinde yüklenir. -->
+    <!-- Sahiplik meta etiketi reklam çağırmaz. SDK yalnız yüklü yayıncı ders akışında, tek kez head'e eklenir. -->
     <meta name="google-adsense-account" content="ca-pub-2289264236304057">
     <script defer src="ads-config.js" data-optional="true"></script>
+    <script defer src="ads-screen.js" data-optional="true"></script>
     <script defer src="ads-consent.js" data-optional="true"></script>
     <script defer src="ads-site.js" data-optional="true"></script>
     <meta name="color-scheme" content="dark">
@@ -104,7 +105,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     window.__lessogroBootFailure=false;
     window.addEventListener('error',function(event){
         // Reklam engelleyicisi/SDK arızası uygulamanın açılışını engellemez.
-        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-consent|ads-site|feed-ads|rewarded-ad-config|rewarded-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
+        if(event.target?.dataset?.optional==='true' || /\/(?:ads-config|ads-screen|ads-consent|ads-site|feed-ads|rewarded-ad-config|rewarded-ads)\.js(?:[?#]|$)/.test(event.filename || ''))return;
         const resource=event.target?.tagName==='SCRIPT' && event.target.src && !event.target.src.includes('supabase-js');
         const runtime=event.filename?.startsWith(location.origin) && document.documentElement.dataset.boot==='loading';
         if(!resource && !runtime)return;

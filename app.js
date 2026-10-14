@@ -1269,6 +1269,8 @@ window.StudyFeed = Object.freeze({
     getRemovedCount:() => removedFeedReels,
     getRemovedDistance:() => removedFeedDistance,
     getPoolSize:() => getFilteredPool().length,
+    // Reklam sıklığına kullanıcı yüklemeleri değil, mevcut özgün ders havuzu temel olur.
+    getPublisherPoolSize:() => getFilteredPool().filter(note => window.LessogroAdScreen?.isPublisherNote(note)).length,
     getCourses:() => {
         const names = new Map();
         [...StudyBank.facts, ...notesDatabase].forEach(note => {

@@ -1,4 +1,4 @@
-/* v50 — Web AdSense In-feed. Gerçek slot ve izin yoksa DOM/reklam isteği yok.
+/* v54 — Web AdSense In-feed. Hazır yayıncı ders akışı dışında DOM/istek yok.
  * Google'ın sağladığı ins içeriği değiştirilmez; tıklamalar/ödüller yakalanmaz. */
 (() => {
     'use strict';
@@ -12,11 +12,8 @@
     const limit=()=>integer(config().maxActiveUnits ?? config().maxUnitsPerPage,3,1,10);
     const configured=()=>config().enabled===true && /^\d{1,20}$/.test(String(config().slot || ''))
         && typeof config().layoutKey==='string' && !!config().layoutKey.trim();
-    const home=()=>!document.hidden && document.documentElement.dataset.boot!=='loading'
-        && document.documentElement.dataset.accountPending!=='true'
-        && !!document.getElementById('reels-page')?.classList.contains('active')
-        && (!document.getElementById('setup-page') || document.getElementById('setup-page').style.display==='none')
-        && !document.querySelector('#single-note-modal.active,.course-search-overlay:not([hidden]),#owl-guide:not([hidden])');
+    const home=()=>window.LessogroAdScreen?.eligible()===true;
+    const lesson=node=>window.LessogroAdScreen?.isPublisherElement(node)===true;
     const styled=()=>!document.getElementById('lessogro-feed-ad-style') ||
         document.getElementById('lessogro-feed-ad-style').dataset.ready==='1';
     const allowed=()=>configured() && styled() && window.LessogroAds?.canRequest()===true;
@@ -64,6 +61,9 @@
     }
     function request(record) {
         if(record.disposed || record.state!=='reserved' || !record.card.isConnected || !home() || !allowed())return;
+        if(!lesson(record.after) || record.after.parentElement!==container || !lesson(record.card.nextElementSibling)){
+            remove(record);return;
+        }
         // In-feed genişliği en az 250px olmalı. Dar/gizli karttan istek gönderme.
         if(record.slot.getBoundingClientRect().width<250){remove(record);return;}
         record.state='requested';requests++;observer?.unobserve(record.card);
@@ -84,7 +84,15 @@
         return rect.bottom>bounds.top-200 && rect.top<bounds.bottom+200;
     }
     function create(after,key) {
-        if(!after.isConnected || after.parentElement!==container || visited.has(key) || records.size>=limit())return;
+        if(!home() || !allowed() || !lesson(after) || !lesson(after.nextElementSibling)
+            || after.parentElement!==container || visited.has(key) || records.size>=limit())return;
+        // DOM'da da en az üç yayıncı ders kartı bırak. Hızlı test ve kullanıcı
+        // gönderisi reklam aralığının organik ders sayısına dahil edilmez.
+        let normal=0;
+        for(let node=after;node;node=node.previousElementSibling){
+            if(node.dataset.feedAd==='true'){if(normal<3)return;break;}
+            if(lesson(node))normal++;
+        }
         // Aynı içerik sınırı filtre/sonsuz kaydırmada yeniden istek oluşturmaz.
         visited.add(key);reservations++;
         const card=document.createElement('section');card.className='feed-ad';card.dataset.feedAd='true';card.dataset.adKey=key;
@@ -94,7 +102,7 @@
         const slot=document.createElement('div');slot.className='feed-ad-slot';
         const wait=document.createElement('p');wait.className='feed-ad-wait';wait.textContent='Reklam yükleniyor';wait.setAttribute('role','status');
         shell.append(label,slot,wait);card.append(shell);
-        const record={card,slot,wait,ins:null,state:'reserved',disposed:false,timer:0,watcher:null};records.set(card,record);
+        const record={card,slot,wait,after,ins:null,state:'reserved',disposed:false,timer:0,watcher:null};records.set(card,record);
         changeLayout(()=>after.insertAdjacentElement('afterend',card));
         // Yalnız yakındaki kart Google'a gönderilir; site kodu burada tekrar yüklenmez.
         if(!observer)observer=new IntersectionObserver(entries=>{
@@ -104,25 +112,41 @@
     }
     function refresh() {
         if(!container)return;
-        if(!allowed()) {
+        // Sekme/popup/boş/yükleme/hata durumunda reklam DOM'u bırakılmaz.
+        // visited korunur; dönüş aynı birimi tekrar push etmez.
+        if(!home()) {
             for(const record of [...records.values()])remove(record);
             return;
         }
-        if(!home())return;
+        for(const record of [...records.values()]) {
+            if(!lesson(record.after) || record.after.parentElement!==container || !lesson(record.card.nextElementSibling))remove(record);
+        }
+        if(!allowed()) {
+            for(const record of [...records.values()])remove(record);
+            // SDK hazır içerikte tek kez ortak head'e eklenir. İzin kararının
+            // alınmasına yardımcı olabilir; canRequest gerçek CMP'yi bekler.
+            if(configured() && styled())window.LessogroAds?.load()?.catch(()=>{});
+            return;
+        }
         // Küçük bir içerik havuzunu reklamlarla doldurma.
-        if((window.StudyFeed?.getPoolSize?.() || 0)<interval()+1)return;
+        if((window.StudyFeed?.getPublisherPoolSize?.() || 0)<interval()+1)return;
         for(const [key,after] of candidates) {
             if(!after.isConnected || after.parentElement!==container){candidates.delete(key);continue;}
             if(visited.has(key)){candidates.delete(key);continue;}
+            // Son organik kartın arkasında henüz içerik yoksa bekle. Hızlı
+            // soru/boş/kullanıcı kartının hemen önüne reklam koyma.
+            if(!after.nextElementSibling)continue;
+            if(!lesson(after) || !lesson(after.nextElementSibling)){candidates.delete(key);continue;}
             if(records.size>=limit())break;
             create(after,key);candidates.delete(key);
         }
         for(const record of records.values())if(near(record.card))request(record);
     }
     function afterOrganic(element,note) {
-        if(!container || element.parentElement!==container || note?.isQuiz || note?.isEmpty || !configured())return;
+        if(!container || element.parentElement!==container || !window.LessogroAdScreen?.register(element,note))return;
+        if(!configured())return;
         count++;
-        if(count-lastBoundary<interval())return;
+        if(count-lastBoundary<interval()){if(candidates.size)refresh();return;}
         lastBoundary=count;
         const key=String(note.contentKey || note.key || note.id || '');
         if(!key || visited.has(key))return;
@@ -130,7 +154,7 @@
     }
     function reset(target) {
         if(target && target!==container)return;
-        for(const record of [...records.values()])dispose(record.card);
+        for(const record of [...records.values()]){dispose(record.card);record.card.remove();}
         observer?.disconnect();observer=null;candidates.clear();count=0;lastBoundary=0;
         cancelAnimationFrame(refreshFrame);refreshFrame=0;
         cancelAnimationFrame(snapFrame);snapFrame=0;
@@ -140,11 +164,14 @@
     function attach(target,callbacks={}) {
         if(!target || target===container)return;
         if(container)reset(container);container=target;options=callbacks;
-        target.addEventListener('scroll',()=>{if(home())for(const record of records.values())if(near(record.card))request(record);},{passive:true});
+        target.addEventListener('scroll',()=>{
+            if(!home()){refresh();return;}
+            for(const record of records.values())if(near(record.card))request(record);
+        },{passive:true});
     }
-    for(const event of ['lessogro:ads-state','lessogro:feed-ads-style','lessogro:boot-finished','lessogro:page-changed','lessogro:account-ready','online'])
+    for(const event of ['lessogro:ads-state','lessogro:ad-screen','lessogro:feed-ads-style','lessogro:boot-finished','lessogro:page-changed','lessogro:account-ready','online'])
         window.addEventListener(event,refresh);
     document.addEventListener('visibilitychange',refresh);
     window.StudyFeedAds=Object.freeze({attach,afterOrganic,reset,dispose,refresh,
-        getState:()=>({configured:configured(),organicCount:count,reserved:reservations,requests,active:records.size})});
+        getState:()=>({configured:configured(),screenEligible:home(),organicCount:count,reserved:reservations,requests,active:records.size})});
 })();

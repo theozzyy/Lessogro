@@ -1,4 +1,12 @@
-# Lessogro v53 — 50 kart, 150 soru ve 3/5 başarı eşiği
+# Lessogro v54 — Reklam ekranı ve yayıncı içerik kontrolü
+
+Güncel GitHub `main` kaynağı `41fb427b` korunmuştur. Mevcut In-feed yayıncı/slot/layout/biçim ve altı organik ders sıklığı değişmez. `ads-screen.js` tek bir uygunluk kapısıdır: yüklü, okunabilir yayıncı ders akışı dışında SDK ilk yüklemesi ve In-feed başlatma yapılmaz. Sekme/popup/yükleme/boş/hata durumunda manuel reklam alanları kaldırılır; aynı içerik sınırı yeniden başlatılmaz. Gerçek CMP kararı olmadan birim isteği yapılmaz. Ödüllü +5 seçeneği kapalı ve ayrı kalır.
+
+**AdSense panelinde Otomatik reklamlar ayrıca kapatılmalıdır.** SPA sekmelerinin URL'si aynı olduğundan sayfa hariç tutması bu sekmeleri tek tek ayıramaz. Daha önce çalışmış SDK'nın diğer ekranlarda otomatik yerleşim yapmasını uygulama koduyla garanti ederek durduramayız. Bu teslim hesap ayarını değiştirmez veya dağıtım yapmaz. Yasal sayfalar reklamsız kalır. Ayrıntılı denetim ve elle yapılacak adımlar teslimdeki `V54-REKLAM-RAPORU.md` içindedir.
+
+Bu güncelleme **SQL veya Supabase şema değişikliği gerektirmez**; önceki migration'ları yeniden çalıştırmayın. Ders/soru kayıtları, ilerleme, puan/ödül kuralları ve diğer ekran tasarımları aynıdır.
+
+## Korunan v53 içerik ve başarı kuralı bilgileri
 
 Güncel `main` (`fe18c916`) üzerine eklenen kaynak güncellemesi. Eski 935 soru ve derslerin kalıcı kimlik/soru kümeleri korunur. `extra-facts-v53.js` 50 konunun üçer soru varyantını sona ekler; ana akış konu başına yalnız bir kart gösterir. Test ve ücretsiz karma havuz 150 yeni sorunun tamamını kullanabilir. Konular lise düzeyinde, uygun olanlar TYT/AYT/KPSS etiketiyle hazırlanmıştır.
 

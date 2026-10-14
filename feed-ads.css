@@ -1,10 +1,13 @@
 /* Google yaratıcı öğeleri kendi oranlarında kalır. Üzerlerine özel kontrol konmaz. */
 #reels-container > .feed-ad {
-    flex:0 0 auto; width:100%; min-height:100%; height:auto; box-sizing:border-box;
+    flex:0 0 auto; width:100%; min-height:0; height:auto; box-sizing:border-box;
     display:flex; align-items:center; justify-content:center; padding:28px 10px;
     scroll-snap-align:start; background:var(--ui-canvas,#090b0c); color:var(--app-text,#f4f4f4);
     overflow:visible; position:relative;
 }
+/* Ekran kapısı kapanınca aynı karede gizlenir, ardından tüm kart DOM'dan kaldırılır.
+ * Google'ın ins/iframe içeriği veya tıklama alanı değiştirilmez. */
+html[data-feed-ads-eligible="false"] #reels-container > .feed-ad {display:none}
 .feed-ad-shell {
     box-sizing:border-box; width:100%; min-width:0; padding:14px 12px;
     background:var(--ui-surface,#171a1e); border:1px solid var(--ui-edge,#2b3036); border-radius:16px;

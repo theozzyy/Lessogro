@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v53)
+/* Lessogro — Service Worker (v54)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v53';
+const CACHE = 'lessogro-v54';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -22,7 +22,7 @@ SHELL.push('extra-facts-v53.js');
 SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');
 SHELL.push('test-image-policy.js');
-SHELL.push('ads-config.js', 'ads-consent.js', 'ads-site.js', 'feed-ads.js', 'feed-ads.css');
+SHELL.push('ads-config.js', 'ads-screen.js', 'ads-consent.js', 'ads-site.js', 'feed-ads.js', 'feed-ads.css');
 SHELL.push('gizlilik-politikasi.html', 'kullanim-kosullari.html', 'telif-icerik-bildirimi.html');
 SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');

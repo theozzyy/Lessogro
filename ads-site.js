@@ -40,7 +40,8 @@
         return settings.inFeed.enabled && !!settings.inFeed.slot && !!settings.inFeed.layoutKey;
     }
     function allowed() {
-        return isProduction() && settings.siteCodeEnabled && !!settings.client && loaded && validUnit() && consent.adRequestsAllowed;
+        return isProduction() && settings.siteCodeEnabled && !!settings.client && loaded && validUnit()
+            && window.LessogroAdScreen?.eligible()===true && consent.adRequestsAllowed;
     }
     function setRequestGate() {
         // SDK yüklenmeden duraklatılır; gerçek birim ve izin yoksa bu kilit açılmaz.
@@ -55,6 +56,7 @@
     function snapshot() {
         return Object.freeze({
             production:isProduction(),loaded,problem,
+            screen:window.LessogroAdScreen?.getState() || {eligible:false,reason:'screen-gate-unavailable'},
             consent:Object.freeze({...consent}),canRequest:allowed(),
             unitReady:validUnit(),consentBridgeReady:!!bridge && !bridgeFailed
         });
@@ -113,11 +115,14 @@
     function load() {
         if(loadJob)return loadJob;
         refreshConsent();
-        if(!isProduction() || !settings.siteCodeEnabled)return Promise.resolve(false);
+        if(!isProduction() || !settings.siteCodeEnabled || !validUnit()
+            || window.LessogroAdScreen?.eligible()!==true)return Promise.resolve(false);
         if(!settings.client){problem='client-not-configured';emit();return loadJob=Promise.resolve(false);}
         const existing=findScript();
         if(existing.error){problem=existing.error;emit();return loadJob=Promise.resolve(false);}
-        // Site sahipliği kodu üretimde yüklenir; boş In-feed birimi reklam isteği açmaz.
+        // İlk SDK yüklemesi yalnız hazır ders akışında gerçekleşir. Gerçek CMP
+        // kararı gelene kadar birim push'u kapalıdır; izin varsayılmaz.
+        // Auto ads hesap ayarı ayrıca kapatılmalıdır: SPA ekran istisnası değildir.
         if(!setRequestGate()){emit();return loadJob=Promise.resolve(false);}
         loadJob=new Promise(resolve=>{
             const script=existing.script || document.createElement('script');
@@ -146,7 +151,13 @@
     }
     window.LessogroAds=Object.freeze({load,isProduction,canRequest,getState,settings});
     window.addEventListener('lessogro:ad-consent-ready',refreshConsent);
+    window.addEventListener('lessogro:ad-screen',()=>{
+        refreshConsent();
+        if(window.LessogroAdScreen?.eligible()===true)load().catch(()=>{
+            loaded=false;problem='site-script-unavailable';setRequestGate();emit();
+        });
+    });
     refreshConsent();
-    // SDK yükleme hatası yakalanır; ders/test açılışına hata fırlatılmaz.
-    load().catch(()=>{loaded=false;problem='site-script-unavailable';setRequestGate();emit();});
+    // Başlangıç/giriş ekranında SDK yüklenmez. Yüklü SDK SPA geçişinde yeniden
+    // başlatılmaz; istek kapısı kapanır ve In-feed düğümleri kaldırılır.
 })();
