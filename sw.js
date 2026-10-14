@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v52)
+/* Lessogro — Service Worker (v53)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v52';
+const CACHE = 'lessogro-v53';
 const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
@@ -18,6 +18,7 @@ SHELL.push('mobile-ui-v42.css', 'learning-screen-v42.css');
 SHELL.push('quiz-screen-v43.css', 'maskable-192.png', 'maskable-512.png', 'favicon-16.png', 'favicon-32.png', 'favicon.ico');
 SHELL.push('boot-screen.js', 'boot-screen.css', 'account-sync.js', 'account-sync.css', 'account-history.js');
 SHELL.push('extra-facts-v45.js', 'answer-metadata-v45.js', 'answer-policy.js');
+SHELL.push('extra-facts-v53.js');
 SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');
 SHELL.push('test-image-policy.js');

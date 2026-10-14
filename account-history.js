@@ -25,6 +25,8 @@
         const course=lesson?.course || item.details?.course || question?.course,at=Number(item.at);
         const date=Number.isFinite(at)?new Intl.DateTimeFormat('tr-TR',{dateStyle:'medium',timeStyle:'short',timeZone:StudyAccount.snapshot()?.timezone || 'Europe/Istanbul'}).format(new Date(at)):'';
         article.append(text('p',[course,date].filter(Boolean).join(' · ')));
+        if (item.kind === 'lesson' && item.details?.progressionPolicyVersion === 'v53')
+            article.append(text('p',item.details.passed ? 'Başarılı · Ders ilerlemesine işlendi' : 'Başarısız · Ders tamamlanmadı; tekrar dene'));
         if(item.points!=null && Number.isFinite(Number(item.points)))article.append(text('p','Sonuç: '+item.points+'/'+(item.kind==='quick'?10:100)+(item.kind==='lesson'?' · Lig katkısı: +'+(Number(item.delta)||0):'')));
         if(Number.isInteger(item.first) && Number.isInteger(item.total))article.append(text('p',item.first+'/'+item.total+' ilk denemede doğru'+(Number.isInteger(item.retry)?' · '+item.retry+' tekrar denemede doğru':'')));
         const answers=item.details?.questions;

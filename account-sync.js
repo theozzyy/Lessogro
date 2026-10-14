@@ -18,7 +18,8 @@
         'INVALID_OPERATION_KIND','INVALID_QUESTION_OPERATION','INVALID_QUICK','INVALID_HINT',
         'INVALID_ACTIVITY','EXPIRED_ACTIVITY','LESSON_LOCKED','INVALID_ANSWERS',
         'ANSWER_COUNT_MISMATCH','ANSWER_POLICY_MISMATCH','UNSUPPORTED_ANSWER_POLICY',
-        'UNVERIFIED_TEST_RECEIPT','UNVERIFIED_SCORE','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED']);
+        'UNVERIFIED_TEST_RECEIPT','UNVERIFIED_SCORE','INVALID_LEGACY_IDS','EXPIRED_SCORE','INVALID_AD','AD_NOT_STARTED',
+        'FAILED_TEST_REQUIRED','FAILED_QUESTION_SET_REQUIRED','PROGRESSION_MIGRATION_REQUIRED']);
     const MAX_PENDING = 512;
     const object = value => value && typeof value === 'object' && !Array.isArray(value);
     const uid = value => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
@@ -70,18 +71,27 @@
             && Number.isSafeInteger(Number(value.serverTime)) && Number(value.serverTime) > 0
             && typeof value.timezone === 'string';
     }
-    function hydrate(snapshot) {
+    function hydrate(snapshot,acknowledgedOperation=null) {
         // Ana uygulamanın mevcut okuyucuları aynı anahtarları UID kapsamında kullanır.
         // Bu yazımlar hiçbir sunucu güncellemesini başlatmaz.
         const owner = snapshot.ownerId;
         write(PREFIX.daily + owner,{...snapshot.daily,economyVersion:1,
             walletBalance:snapshot.walletBalance,ink:snapshot.ink});
         StudyStorage.setItem(PREFIX.wallet + owner,String(snapshot.walletBalance));
-        write(PREFIX.progress + owner,snapshot.progress);
+        const localFailure = read(PREFIX.progress + owner)?.pendingFailure;
+        // A queued failure is a conservative progression lock, not a local
+        // reward. Unrelated snapshots may not erase it before its server ack.
+        const failureAcknowledged = acknowledgedOperation?.kind === 'test_complete'
+            && (acknowledgedOperation.payload?.clientId === localFailure?.clientId
+                || acknowledgedOperation.id === 'test:' + localFailure?.clientId);
+        const preserveFailure = localFailure?.policyVersion === 'v53' && localFailure.awaitingAccount
+            && !failureAcknowledged
+            && pending(owner).some(entry => entry.kind === 'test_complete' && entry.payload?.clientId === localFailure.clientId);
+        write(PREFIX.progress + owner,preserveFailure ? {...snapshot.progress,pendingFailure:localFailure} : snapshot.progress);
         write(PREFIX.streak + owner,snapshot.streak);
         write(PREFIX.quiz + owner,snapshot.quiz);
     }
-    function apply(snapshot,token,{cached=false,cachedAt=0}={}) {
+    function apply(snapshot,token,{cached=false,cachedAt=0,acknowledgedOperation=null}={}) {
         if(token !== epoch || !validSnapshot(snapshot,accountOwner)) throw new Error('INVALID_ACCOUNT_RESPONSE');
         if(data && Number(snapshot.revision) < Number(data.revision)) return data;
         data = clone(snapshot);
@@ -89,7 +99,7 @@
         // Satın alma / ödül kararı her zaman sunucunun kendi saatini kullanır.
         clockServer = Number(data.serverTime) + (cached && cachedAt ? Math.max(0,Date.now() - cachedAt) : 0);
         clockMonotonic = performance.now();
-        hydrate(data);
+        hydrate(data,acknowledgedOperation);
         if(!cached) write(CACHE + accountOwner,{version:1,ownerId:accountOwner,snapshot:data,cachedAt:Date.now()});
         emit('account-data',{ownerId:accountOwner,snapshot:clone(data),cached,readonly:cached});
         return data;
@@ -311,7 +321,7 @@
     function normalizeResult(response,entry,token) {
         if(!object(response) || typeof response.ok !== 'boolean' || !validSnapshot(response.snapshot,entry.ownerId))
             throw new Error('INVALID_ACCOUNT_RESPONSE');
-        apply(response.snapshot,token);
+        apply(response.snapshot,token,{acknowledgedOperation:entry});
         return {...response,balance:response.snapshot.walletBalance,persistent:true,pending:false,
             delta:Number(response.delta) || 0,result:object(response.result) ? response.result : {reason:response.reason},
             operationId:entry.id};

@@ -209,6 +209,20 @@
     const unitsFor = course => byCourse.get(course) || [];
     const getLesson = id => byId.get(String(id)) || null;
     const lessonsFor = course => unitsFor(course).flatMap(unit => unit.lessons);
+    // A question corrected on its existing second attempt still counts as one
+    // correct question. The score formula keeps its existing retry discount.
+    const passes = round => round?.total === 5 && round?.done === 5
+        && Number.isInteger(round.first) && Number.isInteger(round.retryOk)
+        && round.first >= 0 && round.retryOk >= 0 && round.first + round.retryOk <= 5
+        && round.first + round.retryOk >= 3;
+    function pendingFailure(progress) {
+        const failure = progress?.pendingFailure, lesson = getLesson(failure?.lessonId);
+        if (!lesson || failure?.policyVersion !== 'v53' || failure.testId !== 'lesson:' + lesson.id
+            || !Array.isArray(failure.questions) || failure.questions.length !== 5
+            || new Set(failure.questions.map(q => q.key)).size !== 5
+            || failure.questions.some(q => !lesson.factKeys.includes(q.key) || !['mc','cloze'].includes(q.kind))) return null;
+        return failure;
+    }
     const completed = (lesson,progress) => {
         const record = progress?.lessons?.[lesson.id];
         return !!record && record.completed === true && record.total === 5 && record.done === 5;
@@ -216,6 +230,8 @@
     function state(lesson,progress) {
         if (!lesson || !byId.has(lesson.id)) return 'locked';
         if (completed(lesson,progress)) return 'completed';
+        const failure = pendingFailure(progress);
+        if (failure && failure.lessonId !== lesson.id) return 'locked';
         const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
         return index >= 0 && lessons.slice(0,index).every(l => completed(l,progress)) ? 'next' : 'locked';
     }
@@ -228,6 +244,7 @@
         if (!progress || !lesson || !byId.has(lesson.id) || round?.ended !== true
             || round.total !== 5 || round.done !== 5 || round.lessonId !== lesson.id
             || typeof round.clientId !== 'string' || !round.clientId) return false;
+        if (!passes(round)) return false;
         if (state(lesson,progress) === 'locked') return false;
         if (!progress.lessons || typeof progress.lessons !== 'object' || Array.isArray(progress.lessons)) progress.lessons = {};
         const previous = progress.lessons[lesson.id];
@@ -236,6 +253,7 @@
         const pts = Math.max(0,Number(round.pts) || 0);
         progress.lessons[lesson.id] = {
             completed:true,total:5,done:5,course:lesson.course,unitId:lesson.unitId,
+            passed:true,correct:round.first + round.retryOk,progressionPolicyVersion:'v53',
             completedAt:previous?.completedAt || new Date().toISOString(),
             lastCompletedAt:new Date().toISOString(), clientId:round.clientId,
             first,bestFirst:Math.max(Number(previous?.bestFirst) || 0,first),
@@ -318,10 +336,13 @@
         const all = lessonsFor(course);
         const visibleLessons = all.filter(matchesLesson);
         const draftLesson = getLesson(draft?.lessonId);
+        const failure = pendingFailure(progress);
+        const failedLesson = visibleLessons.find(lesson => lesson.id === failure?.lessonId);
         const sameSelectionDraft = selectionMatchesDraft(selection,draft)
+            && (!failure || draftLesson?.id === failure.lessonId)
             && visibleLessons.some(lesson => lesson.id === draftLesson?.id);
         const current = sameSelectionDraft ? draftLesson
-            : visibleLessons.find(lesson => state(lesson,progress) === 'next')
+            : failedLesson || visibleLessons.find(lesson => state(lesson,progress) === 'next')
                 || visibleLessons.find(lesson => state(lesson,progress) !== 'locked')
                 || visibleLessons[0];
         const done = visibleLessons.filter(lesson => completed(lesson,progress)).length;
@@ -358,6 +379,8 @@
                 + ' · ' + lesson.unitTitle;
         }
         function requirement(lesson) {
+            const failure = pendingFailure(progress);
+            if (failure && failure.lessonId !== lesson.id) return 'Önce başarısız testi yeniden çöz: ' + getLesson(failure.lessonId).title;
             const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
             return previous ? 'Ön koşul: ' + previous.title : 'Önce önceki dersleri tamamla.';
         }
@@ -384,10 +407,12 @@
 
         if (current) {
             const status = state(current,progress);
+            const failure = pendingFailure(progress), failedCurrent = failure?.lessonId === current.id;
+            const failedDraft = failedCurrent && sameSelectionDraft && draft.clientId === failure.clientId && draft.completionPending;
             const activeSection = element('section','lp-current-section');
             activeSection.setAttribute('aria-label',sameSelectionDraft ? 'Kaldığın yer' : 'Sıradaki test');
             const heading = element('div','lp-current-heading');
-            heading.append(element('h3','lp-section-title',sameSelectionDraft ? 'Kaldığın yer'
+            heading.append(element('h3','lp-section-title',failedDraft || (failedCurrent && !sameSelectionDraft) ? 'Yeniden denemen gereken test' : sameSelectionDraft ? 'Kaldığın yer'
                 : status === 'completed' ? 'Bilgini tazele' : 'Sıradaki test'));
             const owl = element('img','lp-current-owl');
             owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1117; owl.height = 1368;
@@ -400,13 +425,13 @@
             card.append(lessonCopy(current,true));
             if (sameSelectionDraft) {
                 const step = Math.max(1,Math.min(5,(Number(draft.done) || 0) + 1));
-                card.append(element('p','lp-test-session',draft.completionPending
+                card.append(element('p','lp-test-session',failedDraft ? 'Başarısız · ' + failure.correct + '/5 doğru · Sonuç kaydı bekliyor' : draft.completionPending
                     ? 'Test tamamlandı · Sonuç bekliyor · 5/5'
                     : (draft.paused ? 'Mürekkep bekleniyor · ' : 'Soru ') + step + '/5'));
             }
             if (status === 'locked') card.append(element('p','lp-test-requirement',requirement(current)));
             else {
-                const actionText = sameSelectionDraft ? 'Teste devam et'
+                const actionText = failedDraft || (failedCurrent && !sameSelectionDraft) ? 'Tekrar Dene' : sameSelectionDraft ? 'Teste devam et'
                     : status === 'completed' ? 'Testi tekrar çöz' : 'Teste başla';
                 const action = element('button','lp-test-action',actionText); action.type = 'button';
                 action.dataset.lessonOpen = current.id;
@@ -465,5 +490,5 @@
                 + '. Bu ders seçili filtrelerin dışında; kilit açmak için önce onu tamamla. Filtreleri değiştirerek görebilirsin.'));
         }
     }
-    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,render,selectionMatchesDraft};
+    window.StudyLessons = {courses,unitsFor,getLesson,state,nextLesson,complete,passes,pendingFailure,render,selectionMatchesDraft};
 })();

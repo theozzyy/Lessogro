@@ -69,11 +69,12 @@
     const topic=override.topic || f.mediaTopic || hint?.[1] || f.topic;
     const seed=StudyBank.hash(f.key),hue=hues[f.course] || 210;
     // İngilizce kurallarının anlamı örnek cümle ve kalıptadır; rastgele makale fotoğrafı arama.
-    if(f.language==='en' || f.course==='İngilizce') {
+    const authoredSchematic=f.feedGroupKey?.startsWith('v53-') && f.mediaMode==='schematic';
+    if(authoredSchematic || f.language==='en' || f.course==='İngilizce') {
       const gradient=`radial-gradient(ellipse at ${25+seed%51}% 25%,hsla(${hue},55%,42%,.34),transparent 70%),linear-gradient(145deg,#193c39,#102226)`;
       catalog[f.key]={id:f.id,topic,bg:'',originalUrl:'',file:'',sourceWiki:null,wikiTitles:[],englishTitle:null,
         gradient,fit:'contain',videoUrl:null,localOnly:true,
-        attribution:{provider:'Lessogro',license:'Özgün İngilizce ders şeması'},context:f.unitTitle+' · '+f.level};
+        attribution:{provider:'Lessogro',license:authoredSchematic?'Özgün konu şeması':'Özgün İngilizce ders şeması'},context:(f.unitTitle || f.expansionUnit?.title || '')+' · '+f.level};
       Object.assign(f,{bg:'',originalUrl:'',videoUrl:null,mediaTopic:topic,gradient});
       continue;
     }

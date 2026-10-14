@@ -412,3 +412,8 @@
     #cloze-page .cz-brand-row { padding-left: 12px; padding-right: 12px; gap: 8px; }
     #cloze-page .cz-heading[data-path-header] { padding-left: 12px; padding-right: 12px; }
 }
+/* V53: yalnız yeni konu kartlarının başlık ve seviye bilgisi.
+   Uzun açıklama mevcut iç kaydırma alanında bütünüyle okunabilir. */
+.note-lesson-title { margin:0 0 .4em; font:inherit; font-weight:750; line-height:1.25; }
+.note-lesson-level { margin:0 0 .65em; font-size:.7em; line-height:1.45; font-weight:500; color:var(--ui-secondary, #d0d4da); }
+.note-lesson-copy { margin:0; font:inherit; }

@@ -204,7 +204,9 @@ let activeUid = null;
 // ---------- Veritabanı: sürümleme + kalıcı kimlikler ----------
 let defaultComments = new Map();
 function buildDatabase() {
-    const source = StudyBank.facts;
+    // Yeni konunun üç soru varyantından yalnız bir ders kartı akışa girer.
+    // Mevcut kayıtlar aynı sıra ve kimliklerle korunur; test havuzu daraltılmaz.
+    const source = StudyBank.facts.filter(fact => fact.feedHidden !== true);
     const compliments = [
         "Sınavda kesin çıkar, kaydettim.", "Gerçekten harika bir bilgi.", "Bunu bilmiyordum, aydınlandım!",
         "Daha fazla içerik gelsin lütfen.", "Kpss için çok iyi not.", "Efsane bir detaymış.",
@@ -212,13 +214,14 @@ function buildDatabase() {
     ];
     return source.map((base, i) => ({
         id: base.id,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
-        contentKey: base.key, topic: base.topic, visual: base.visual, source: base.source || null,
+        contentKey: base.key, topic: base.topic, visual: base.visual, source: base.feedCard?.source || base.source || null,
+        ...(base.feedCard ? {cardTitle:base.feedCard.title, level:base.feedCard.level, exams:base.feedCard.exams} : {}),
         ...(base.language === 'en' ? { language:base.language, level:base.level, unit:base.unit,
             unitTitle:base.unitTitle, example:base.example, translation:base.translation,
             explanation:base.explanation } : {}),
         bg: base.bg, originalUrl: base.originalUrl || null, videoUrl: base.videoUrl || null,
         course: base.course,
-        text: base.text,
+        text: base.feedCard?.text || base.text,
         author: base.author,
         img: base.img || null,
         gradient: gradientFor(base.course),
@@ -924,7 +927,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
         <div class="reel-overlay"></div>
         <div class="content-area">
             <div class="course-tag">${esc(note.course)}</div>
-            <div class="note-content">${esc(note.text)}</div>
+            <div class="note-content">${note.cardTitle ? `<h3 class="note-lesson-title">${esc(note.cardTitle)}</h3><p class="note-lesson-level">${esc([note.level,...(note.exams || [])].filter(Boolean).join(' · '))}</p><p class="note-lesson-copy">${esc(note.text)}</p>` : esc(note.text)}</div>
             <div class="music-info">${window.LessogroAudio?.managesMusic ? `${Ico.html('music', 13, 'ico-inline')} Lessogro Stüdyo – Piyano &amp; Yaylılar <span class="lic">ÖZGÜN</span>` : track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
             <div class="img-credit"><span class="photo-credit"></span>${note.source ? ` · <a href="${esc(note.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}</div>
         </div>

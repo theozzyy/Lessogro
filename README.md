@@ -1,4 +1,14 @@
-# Lessogro v52 — Ayrı reklam akışları ve yasal sayfalar
+# Lessogro v53 — 50 kart, 150 soru ve 3/5 başarı eşiği
+
+Güncel `main` (`fe18c916`) üzerine eklenen kaynak güncellemesi. Eski 935 soru ve derslerin kalıcı kimlik/soru kümeleri korunur. `extra-facts-v53.js` 50 konunun üçer soru varyantını sona ekler; ana akış konu başına yalnız bir kart gösterir. Test ve ücretsiz karma havuz 150 yeni sorunun tamamını kullanabilir. Konular lise düzeyinde, uygun olanlar TYT/AYT/KPSS etiketiyle hazırlanmıştır.
+
+Beş soruda en az üç doğru başarılıdır. Mevcut soru içi tekrarında doğru cevaplanan soru da toplam doğruya bir kez sayılır; mevcut puan indirim formülü değişmez. Başarısız sonuç kırmızı ve “Başarısız” metniyle gösterilir. “Tekrar Dene” aynı beş soru kimliğini/sırasını baştan başlatır; farklı puanlı teste geçiş kalıcı başarısızlık kaydıyla engellenir. Eski tamamlanmış dersler silinmez.
+
+**Sunucu kurulumu:** üst teslim klasöründeki `ICERIK-KATALOG-GOCU.sql`, sonra `TEST-BASARI-GOCU.sql` mevcut v44/v45/v46 altyapısına uygulanmalıdır. Bunlar canlıda çalıştırılmadı. İlk dosya yalnız yeni katalog kayıtlarını ekler, ikincisi mevcut fonksiyonlara dar başarı/ilerleme kontrolleri bağlar; yeni tablo/sütun yoktur. Beklenen altyapı veya fonksiyon metni farklıysa işlem geri alınır. Bu SQL'ler uygulanmadan çevrimiçi puanlı test başlatma engellenir; eski hesap verileri korunur ve ücretsiz alıştırma kullanılabilir.
+
+Kaynaklar, dağılım, kurulum sırası ve kapsam sınırı üst klasördeki `V53-RAPOR.md` ile `KAYNAKLAR.md` içindedir. Deployment veya uzak veri işlemi yapılmadı.
+
+## Korunan v52 reklam ve yasal sayfa bilgileri
 
 Güncel `main` kaynağı (`99e234c`) korunarak hazırlanan kaynak güncellemesidir. Akıştaki mevcut AdSense In-feed birimi değişmedi. Ayrı Ad Manager ödüllü reklam hazırlığı kapalıdır: +5 etiketi yalnız `rewarded-ad-config.js` kaynağından gelir; düğme açıklama açar, reklam veya Sikke üretmez. Eski simülasyon kaldırıldı.
 

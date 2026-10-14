@@ -343,7 +343,7 @@ function refreshInk(allowSync = true) {
     const resume = g('cz-ink-resume'); resume.disabled = view.level < 1 || !!S?.q?.inkBusy;
     resume.textContent = S && !S.practice && !S.ended ? 'Aynı Teste Devam Et' : 'Teste Başla';
     g('cz-ink-pause').querySelector('.cz-inkwell').classList.toggle('is-empty',view.level === 0);
-    if (view.level === 0 && S && S.economyOwner === owner && S.user === me() && !S.practice && !S.ended && viewMode === 'quiz') pauseScored('empty',S);
+    if (view.level === 0 && S && S.economyOwner === owner && S.user === me() && !S.practice && !S.ended && viewMode === 'quiz' && !allAnswersWritten(S)) pauseScored('empty',S);
     if (allowSync && view.needsCommit && !inkSyncJob && cloudReady() && (cloudMode() || navigator.locks?.request)) syncInk();
 }
 function syncInk() {
@@ -360,10 +360,19 @@ function startInkClock() {
         if (g('cloze-page')?.classList.contains('active')) refreshInk();
     },1000);
 }
-function scoreReady() {
+function allAnswersWritten(round = S) {
+    return !!round && round.total === TOTAL && Array.isArray(round.questions) && round.questions.length === TOTAL
+        && (round.done === TOTAL || (round.done === TOTAL - 1 && round.q?.feedback === true))
+        && round.questions.every(q => ['first','retry','wrong'].includes(q.status)
+            && Array.isArray(q.attempts) && q.attempts.length > 0);
+}
+function allAnswersRecorded(round = S) {
+    return allAnswersWritten(round) && round.questions.every(q => !q.inkPending && !q.inkBusy);
+}
+function scoreReady(allowResult = false) {
     if (!S || S.practice) return !!S;
     if (!cloudReady()) {economyNotice('Hesap eşitleniyor. Bağlantı gelene kadar ücretsiz alıştırma yapabilirsin.',5000);return false;}
-    if (S.paused || S.q?.inkPending || inkState().level < 1) {
+    if (S.paused || S.q?.inkPending || (inkState().level < 1 && !(allowResult && allAnswersRecorded(S)))) {
         pauseScored(S.q?.inkPending ? 'pending' : 'empty',S); return false;
     }
     return true;
@@ -410,7 +419,7 @@ async function consumeWrongInk(round,q) {
         q.inkCharged = true; q.inkPending = false;
     }
     const failed = q.inkPending;
-    if (failed || inkState().level === 0) { round.paused = true; round.pauseReason = failed ? (outcome.ok ? 'pending' : outcome.reason || 'storage') : 'empty'; }
+    if (failed || (inkState().level === 0 && !allAnswersRecorded(round))) { round.paused = true; round.pauseReason = failed ? (outcome.ok ? 'pending' : outcome.reason || 'storage') : 'empty'; }
     persistDraft(false,round); refreshInk(false);
     if (S === round && !round.ended) {
         if (round.paused) pauseScored(round.pauseReason,round);
@@ -418,8 +427,11 @@ async function consumeWrongInk(round,q) {
     }
 }
 function updateFeedbackControls() {
-    const blocked = !!S && !S.practice && (!!S.q?.inkPending || !!S.q?.inkBusy || S.paused || inkState().level < 1);
-    ['cz-next','cz-retry'].forEach(id => { const button = g(id); if (button) button.disabled = blocked; });
+    const blocked = !!S && !S.practice && (!!S.q?.inkPending || !!S.q?.inkBusy || S.paused);
+    const empty = !!S && !S.practice && inkState().level < 1;
+    const nextButton = g('cz-next'), retryButton = g('cz-retry');
+    if (nextButton) {nextButton.disabled = blocked || (empty && !allAnswersRecorded(S));if (allAnswersRecorded(S)) nextButton.textContent = 'Sonucu Gör';}
+    if (retryButton) retryButton.disabled = blocked || empty;
 }
 async function resumeScored() {
     if (inkState().level < 1) return refreshInk();
@@ -603,7 +615,7 @@ function awardTestCoins(round, points) {
     if (cloudMode() && !round.practice) {
         if (round.coinRewardJob) return round.coinRewardJob;
         round.coinRewardJob = cloudOperation('test_complete','test:' + round.clientId,{
-            username:round.user,clientId:round.clientId,testId:round.testId,points,answerPolicyVersion:round.answerPolicyVersion,
+            username:round.user,clientId:round.clientId,testId:round.testId,points,answerPolicyVersion:round.answerPolicyVersion,progressionPolicyVersion:'v53',
             first:round.first,retry:round.retryOk,total:round.total,week:round.scoreWeek || null,completedAt:round.completedAt,
             legacyClientIds:round.legacyClientIds || [],lessonId:round.lessonId,course:round.category,
             questions:round.questions.map(q=>({key:q.f.key,kind:q.kind,status:q.status,attempts:q.attempts,lastAnswer:q.lastAnswer || '',spellingWarningUsed:!!q.spellingWarningUsed}))
@@ -611,6 +623,7 @@ function awardTestCoins(round, points) {
         return round.coinRewardJob;
     }
     if (round.practice) return Promise.resolve({ok:false,reason:'practice'});
+    if (!StudyLessons.passes(round)) return Promise.resolve({ok:true,delta:0,result:{kind:'test',reason:'failed',coins:0}});
     if (round.coinRewardJob) return round.coinRewardJob;
     const owner = round.economyOwner;
     const requested = points >= 80 ? 2 : points >= 50 ? 1 : 0;
@@ -647,7 +660,8 @@ function renderCoinReward(round, outcome, line) {
         line.textContent = '+' + reward.coins + ' Sikke kazandın! · Günlük test ödülü: '
             + reward.dailyEarned + '/' + DAILY_COINS.testCap;
         sfx('coin');
-    } else if (reward?.reason === 'score') line.textContent = 'Bu testten Sikke kazanılmadı. Ödül için en az %50 puan gerekir.';
+    } else if (reward?.reason === 'failed') line.textContent = 'Başarısız: en az 3 doğru cevap gerekir. Ders tamamlanmadı; Sikke ödülü verilmedi.';
+    else if (reward?.reason === 'score') line.textContent = 'Bu testten Sikke kazanılmadı. Ödül için en az %50 puan gerekir.';
     else if (reward?.reason === 'claimed') line.textContent = 'Bu testin Sikke ödülü daha önce işlendi.';
     else if (reward?.reason === 'date') line.textContent = 'Test ödülünün gün kaydı değişti; yeni bir test çözebilirsin.';
     else line.textContent = '';
@@ -1498,7 +1512,12 @@ function buildRound(lesson, questions, base = {}) {
 }
 function start(lesson) {
     if (cloudMode() && !cloudReady()) return economyNotice('Hesap eşitlenemedi. Kaynak panelinden ücretsiz alıştırma yapabilir veya bağlantıyı yeniden deneyebilirsin.',5000);
+    if (cloudMode() && StudyAccount.snapshot()?.progress?.progressionPolicyVersion !== 'v53')
+        return economyNotice('Başarı kuralının sunucu güncellemesi gerekli. Hesabın ve eski ilerlemen korunuyor; ücretsiz alıştırmayı kullanabilirsin.',6500);
     if (!lesson?.id) lesson = S?.lessonId ? StudyLessons.getLesson(S.lessonId) : null;
+    const failure = StudyLessons.pendingFailure(prog());
+    if (failure && failure.lessonId !== lesson?.id)
+        return economyNotice('Önce başarısız olduğun testi yeniden çözmelisin: ' + StudyLessons.getLesson(failure.lessonId).title,6500);
     if (!lesson || StudyLessons.state(lesson, prog()) === 'locked') return;
     const draft = readDraft();
     // İlerleme ve cüzdan kaydı tamamlanmadan tur nesnesi değiştirilmez.
@@ -1536,12 +1555,23 @@ function start(lesson) {
             inkStartIntent = {lessonId:lesson.id,owner,user}; persistDraft(); return pauseScored('empty',null);
         }
         const pool = lesson.facts.filter(f => StudyBank.valid(f));
-        const pick = StudyBank.take('lesson::' + lesson.id, pool, TOTAL, me());
-        if (pick.length !== TOTAL) { economyNotice('Bu dersin beş soruluk havuzu hazır değil.', 5000); return showPath(); }
+        // A failed attempt is retried with its exact five question identities,
+        // in the same order and with the same existing question types.
+        const pending = StudyLessons.pendingFailure(prog());
+        const pick = pending?.lessonId === lesson.id
+            ? pending.questions.map(saved => pool.find(f => f.key === saved.key))
+            : StudyBank.take('lesson::' + lesson.id, pool, TOTAL, me());
+        if (pick.length !== TOTAL || pick.some(f => !f)) { economyNotice('Bu dersin beş soruluk havuzu hazır değil.', 5000); return showPath(); }
         closeAd(false); economyNotice(); refreshWallet(); clearDraft({economyOwner:owner});
         selectionChosen = true; inkStartIntent = null;
         const flip = Math.random() < .5;
-        const questions = pick.map((f,k) => makeQ({f,i:f.key}, ((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
+        const questions = pick.map((f,k) => {
+            const saved = pending?.lessonId === lesson.id ? pending.questions[k] : null;
+            const q = makeQ({f,i:f.key},saved?.kind || (((k % 2 === 0) === flip) ? 'cloze' : 'mc'));
+            if (q.kind === 'mc' && Array.isArray(saved?.opts) && saved.opts.length === 4
+                && saved.opts.every(value => typeof value === 'string') && saved.opts.some(value => correctAnswer(value,q))) q.opts = saved.opts.slice();
+            return q;
+        });
         S = buildRound(lesson, questions); scoredRound = S;
         g('cz-lesson-title').textContent = lesson.title;
         g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
@@ -1554,6 +1584,11 @@ function start(lesson) {
 function resumeDraft(expectedId) {
     const draft = readDraft(); if (!draft) return showPath();
     if (typeof expectedId === 'string' && expectedId !== draft.lessonId) return;
+    if (cloudMode() && StudyAccount.snapshot()?.progress?.progressionPolicyVersion !== 'v53')
+        return economyNotice('Testi sürdürmek için başarı kuralının sunucu güncellemesi gerekli. Kayıtlı cevapların korunuyor.',6500);
+    const failure = StudyLessons.pendingFailure(prog());
+    if (failure && failure.lessonId !== draft.lessonId)
+        return economyNotice('Önce başarısız olduğun aynı testi yeniden çözmelisin.',5500);
     selectionChosen = true; inkStartIntent = null; inkOfferLessonId = draft.lessonId;
     if (S?.practice) persistDraft();
     if (S?.ended && S.clientId === draft.clientId && S.economyOwner === economyOwner() && S.user === me()) {
@@ -1589,7 +1624,7 @@ function hideOtherAnswers(text, word, fact) {
 // ---------- Soru çizimi: her adım yalnızca bir konu sorusudur ----------
 function next(restoring = false) {
     closeDrawer(); mood(null); economyNotice();
-    g('cz-fill').style.width = (Math.min(S.done + 1,TOTAL) / TOTAL * 100) + '%'; g('cz-fill').classList.remove('full');
+    g('cz-fill').style.width = (Math.min(S.done + 1,TOTAL) / TOTAL * 100) + '%'; g('cz-fill').classList.remove('full','failed');
     if (!S.queue.length) return finish();
     S.q = S.queue.shift(); drawQuestion(S.q, restoring);
 }
@@ -1619,7 +1654,7 @@ function drawQuestion(q, restoring = false) {
     g('cz-check').disabled = true; g('cz-del').hidden = true;
     g('cz-step').textContent = (S.done + 1) + ' / ' + TOTAL;
     // Aynı oturum doğrudan geri yüklendiğinde de çubuk gerçek soruyla eşleşir.
-    g('cz-fill').style.width = (Math.min(S.done + 1,TOTAL) / TOTAL * 100) + '%'; g('cz-fill').classList.remove('full');
+    g('cz-fill').style.width = (Math.min(S.done + 1,TOTAL) / TOTAL * 100) + '%'; g('cz-fill').classList.remove('full','failed');
     g('cz-question-progress').querySelector('[role=progressbar]').setAttribute('aria-valuenow',String(S.done + 1));
     g('cz-course').textContent = q.f.course;
     if (S.practice) {
@@ -1679,7 +1714,7 @@ function drawQuestion(q, restoring = false) {
         result(q.status !== 'wrong', false);
     }
     updateCheckButton(); syncQuestionNotice(); persistDraft();
-    if (!S.practice && (inkState().level < 1 || S.q.inkPending)) pauseScored(S.q.inkPending ? 'pending' : 'empty',S);
+    if (!S.practice && ((inkState().level < 1 && !allAnswersRecorded(S)) || S.q.inkPending)) pauseScored(S.q.inkPending ? 'pending' : 'empty',S);
 }
 
 // ---------- Boşluk doldurma: metin alanı + mevcut kısa kelime kutuları ----------
@@ -1847,7 +1882,7 @@ async function result(ok, count = true) {
     persistDraft(); updateFeedbackControls();
     requestAnimationFrame(() => {if (S === round && round.q === q && viewMode === 'quiz') d.classList.add('show');});
     if (!round.practice && q.inkPending) await consumeWrongInk(round,q);
-    else if (!round.practice && inkState().level < 1) pauseScored('empty',round);
+    else if (!round.practice && inkState().level < 1 && !allAnswersRecorded(round)) pauseScored('empty',round);
 }
 function closeDrawer() { g('cz-drawer').classList.remove('show'); }
 function retryQuestion() {
@@ -1856,7 +1891,7 @@ function retryQuestion() {
     closeDrawer(); mood(null); drawQuestion(q); // Aynı adım, aynı ipucu makbuzu; kuyruk uzamaz.
 }
 function onNext() {
-    if (!active() || !scoreReady() || !S.locked || !g('cz-drawer').classList.contains('show')) return;
+    if (!active() || !scoreReady(true) || !S.locked || !g('cz-drawer').classList.contains('show')) return;
     S.q.feedback = false; S.done++; persistDraft(); next();
 }
 // ---------- Puan sistemi ----------
@@ -1984,7 +2019,7 @@ function sendCompletedScore(round,line=g('cz-rank')) {
         return completedAccountScore(round,outcome);
     }) : backendLeague.saveScore(round.pts,{username:round.user,clientId:round.clientId,testId:round.testId,
         legacyClientIds:round.legacyClientIds,ownerId:round.scoreOwnerId || undefined,week:round.scoreWeek,
-        validation:{kind:'lesson',lessonId:round.lessonId,answerPolicyVersion:round.answerPolicyVersion,
+        validation:{kind:'lesson',lessonId:round.lessonId,answerPolicyVersion:round.answerPolicyVersion,progressionPolicyVersion:'v53',
             questions:round.questions.map(q=>({key:q.f.key,kind:q.kind,status:q.status,attempts:q.attempts,lastAnswer:q.lastAnswer || '',spellingWarningUsed:!!q.spellingWarningUsed}))},
         round:{first:round.first,retry:round.retryOk,total:TOTAL},onQueued:outcome=>markScoreDurable(round,outcome)
     });
@@ -2056,8 +2091,8 @@ function reviewAnswers(round) {
 }
 function finishPractice() {
     if (!S?.practice || S.ended || S.done !== TOTAL) return;
-    const round = S; round.ended = true; clearDraft(round); setView('result');
-    g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full'); g('cz-step').textContent = '5 / 5';
+    const round = S; round.ended = true; clearDraft(round); setView('result'); g('cz-end').classList.remove('is-failed');
+    g('cz-fill').style.width = '100%'; g('cz-fill').classList.remove('failed'); g('cz-fill').classList.add('full'); g('cz-step').textContent = '5 / 5';
     const correct = round.first + round.retryOk;
     try {
         const key = PRACTICE_HISTORY_KEY + round.economyOwner, raw = JSON.parse(StudyStorage.getItem(key) || '[]');
@@ -2074,35 +2109,44 @@ function finishPractice() {
 async function finish() {
     if (!S || S.ended || S.done !== TOTAL || S.total !== TOTAL || S.economyOwner !== economyOwner() || S.user !== me()) return;
     if (S.practice) return finishPractice();
-    if (inkState().level < 1 || S.q?.inkPending) return pauseScored(S.q?.inkPending ? 'pending' : 'empty',S);
+    if ((inkState().level < 1 && !allAnswersRecorded(S)) || S.q?.inkPending) return pauseScored(S.q?.inkPending ? 'pending' : 'empty',S);
     const completedRound = S, lesson = StudyLessons.getLesson(S.lessonId);
     if (!lesson || S.testId !== StudyTestScores.forLesson(lesson)) return;
+    const passed = StudyLessons.passes(S);
     // İsteğin yardımcı eski makbuz listesi, yeniden açılan aynı taslakta değişmez.
     if (!Array.isArray(S.legacyClientIds)) S.legacyClientIds = StudyTestScores.legacyReceipts(lesson.id,S.user,S.clientId);
     // Lig ve hesap işlemi aynı değişmez haftayı/makbuzu kullanır.
     S.scoreWeek ||= (()=>{const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(cloudMode()?StudyAccount.now():Date.now()));const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));const d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10);})();
     S.completedAt ||= cloudMode()?StudyAccount.now():Date.now();
     S.ended = true; S.finalizing = true; persistDraft(true); updateHint(); setView('result');
-    g('cz-fill').style.width = '100%'; g('cz-fill').classList.add('full'); g('cz-step').textContent = '5 / 5';
+    g('cz-fill').style.width = '100%'; g('cz-fill').classList.toggle('full',passed); g('cz-fill').classList.toggle('failed',!passed); g('cz-step').textContent = '5 / 5';
     const e = g('cz-end'); e.innerHTML = '<p>Test sonucun kaydediliyor…</p>';
-    const pts = calcPoints(S.first,S.retryOk,S.total), [label,icon] = gradeOf(pts); S.pts = pts;
+    const pts = calcPoints(S.first,S.retryOk,S.total), [label,icon] = passed ? gradeOf(pts) : ['Başarısız','xc']; S.pts = pts;
     // Yerel en iyi sonuç bulut ödülünün kanıtı değildir. Yalnız eski makbuz kimlikleri
     // gönderilir; sunucu aynı kullanıcının gerçek eski makbuzlarını doğrular.
     let inkStopped = false;
     const commit = () => {
         if (S !== completedRound || S.economyOwner !== economyOwner() || S.user !== me()) return null;
         // İlerleme kilidi beklenirken başka sekme son mürekkebi tüketmiş olabilir.
-        if (inkState().level < 1 || S.q?.inkPending) { inkStopped = true; return null; }
+        if ((inkState().level < 1 && !allAnswersRecorded(S)) || S.q?.inkPending) { inkStopped = true; return null; }
         const P = prog(), receipts = Array.isArray(P.roundReceipts) ? P.roundReceipts : [];
         if (!receipts.includes(S.clientId)) {
-            P.best = Math.max(P.best || 0,S.first); P.bestPts = Math.max(P.bestPts || 0,pts); P.played = (P.played || 0)+1;
+            P.best = Math.max(P.best || 0,S.first); P.bestPts = Math.max(P.bestPts || 0,pts); P.played = (P.played || 0)+(passed ? 1 : 0);
             P.courses = P.courses && typeof P.courses === 'object' ? P.courses : {};
             Object.entries(S.courseStats).forEach(([course,stats]) => {
                 const old = P.courses[course] || {}, coursePts = calcPoints(stats.first,stats.retry,stats.total);
-                P.courses[course] = { ...old, played:(old.played || 0)+1, bestPts:Math.max(old.bestPts || 0,coursePts),
+                P.courses[course] = { ...old, played:(old.played || 0)+(passed ? 1 : 0), bestPts:Math.max(old.bestPts || 0,coursePts),
                     answered:(old.answered || 0)+stats.total, first:(old.first || 0)+stats.first, retry:(old.retry || 0)+stats.retry };
             });
-            StudyLessons.complete(P,lesson,S); P.roundReceipts = [...receipts,S.clientId].slice(-256); saveProg(P);
+            if (passed) {
+                if (P.pendingFailure?.lessonId === lesson.id) delete P.pendingFailure;
+                StudyLessons.complete(P,lesson,S);
+            } else {
+                P.pendingFailure = {policyVersion:'v53',lessonId:lesson.id,testId:S.testId,clientId:S.clientId,
+                    awaitingAccount:cloudMode(),at:S.completedAt,correct:S.first + S.retryOk,
+                    questions:S.questions.map(q => ({key:q.f.key,kind:q.kind,opts:q.kind === 'mc' ? q.opts.slice() : null}))};
+            }
+            P.roundReceipts = [...receipts,S.clientId].slice(-256); saveProg(P);
         }
         return P;
     };
@@ -2117,22 +2161,23 @@ async function finish() {
         return;
     }
     updateSelectionSummary();
-    const stars = pts >= 85 ? 3 : pts >= 55 ? 2 : 1, correct = S.first + S.retryOk;
-    const following = StudyLessons.nextLesson(lesson,P);
-    e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon,24)} ${label}</h2><p>${esc(lesson.title)}</p>
+    const stars = passed ? (pts >= 85 ? 3 : pts >= 55 ? 2 : 1) : 0, correct = S.first + S.retryOk;
+    const following = passed ? StudyLessons.nextLesson(lesson,P) : null;
+    e.classList.toggle('is-failed',!passed);
+    e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon,24)} ${label}</h2><p>${esc(lesson.title)}</p>${passed ? '' : '<p class="cz-failure-note">Başarmak için 5 sorudan en az 3 doğru gerekir. Aynı beş soruyu baştan çöz; bu deneme dersi tamamlamaz ve sonraki testi açmaz.</p>'}
 ${ring(pts)}<div class="cz-stars" aria-label="${stars} yıldız">${[1,2,3].map(n => `<span class="${n <= stars ? 'on' : ''}">${Ico.html('star',30)}</span>`).join('')}</div>
 <p class="cz-sum">${correct}/5 doğru · ${5-correct}/5 yanlış<br>${S.first}/5 ilk denemede doğru · ${S.retryOk} tekrar denemede doğru<br><span id="cz-test-best">Bu testin cihazdaki en iyi sonucu: ${Number(P.lessons?.[lesson.id]?.bestPts) || pts}/100</span></p>
 <p id="cz-score-award" class="cz-rankline" role="status" aria-live="polite">Yeni lig kazanımı: sunucu onayı bekleniyor.</p>
 <p id="cz-coin-reward" class="cz-rankline" role="status" aria-live="polite">Test ödülü hesaplanıyor…</p>
 <div id="cz-rank" class="cz-rankline"><span class="cz-dots"><i></i><i></i><i></i></span> Sıralaman hesaplanıyor</div>
 ${reviewAnswers(S)}<div class="cz-result-actions">${following ? '<button type="button" class="cz-again" id="cz-nextlesson">Sıradaki Derse Geç</button>' : ''}
-<button type="button" class="cz-again" id="cz-again">Bu Dersi Yeniden Çöz</button><button type="button" class="cz-ghost2" id="cz-backpath">Ders Yoluna Dön</button>
+<button type="button" class="cz-again" id="cz-again">${passed ? 'Bu Dersi Yeniden Çöz' : 'Tekrar Dene'}</button><button type="button" class="cz-ghost2" id="cz-backpath">Ders Yoluna Dön</button>
 <button type="button" class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Ligi Gör</button><button type="button" class="cz-ghost" id="cz-home">Ana Sayfa</button></div>`;
     Ico.fill(e); animateRing(e,pts);
     g('cz-again').onclick = () => start(lesson);
-    if (g('cz-nextlesson')) g('cz-nextlesson').onclick = () => start(following);
+    if (g('cz-nextlesson')) g('cz-nextlesson').onclick = () => {if (StudyLessons.passes(completedRound)) start(following);};
     g('cz-backpath').onclick = showPath; g('cz-showboard').onclick = () => showTab('board'); g('cz-home').onclick = () => switchTab('reels');
-    mood('happy'); sfx('win');
+    mood(passed ? 'happy' : 'sad'); sfx(passed ? 'win' : 'bad');
     const coinLine = g('cz-coin-reward');
     const coinJob = awardTestCoins(completedRound,pts).then(outcome => {renderCoinReward(completedRound,outcome,coinLine);return outcome;})
         .catch(() => renderCoinReward(completedRound,{ok:false,reason:'storage'},coinLine));
