@@ -1,0 +1,3456 @@
+[
+  {
+    "key": "v56-matematik-t01-q1",
+    "course": "Matematik",
+    "topic": "Bileşkede tanım kümesini izlemek",
+    "text": "f(x)=3x−2 ve g(x)=x² olduğunda f(g(−2)) işleminin sonucu 10 olur.",
+    "blank": "10",
+    "wrong": [
+      "34",
+      "−14",
+      "16"
+    ],
+    "explanation": "İçteki g(−2)=4 bulunur; ardından f(4)=12−2=10 hesaplanır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-01",
+      "title": "Fonksiyonlarda işlem sırası ve ters görüntü"
+    },
+    "lessonTitle": "Fonksiyonlarda işlem sırası ve ters görüntü",
+    "feedGroupKey": "v56-matematik-t01-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bileşkede tanım kümesini izlemek",
+      "text": "Bileşke, iki fonksiyonu çarpmak değil, birinin sonucunu diğerinin girdisi yapmaktır. Bu yüzden işlem sırası genellikle sonucu değiştirir. Önce içteki fonksiyonun tanımlı olduğu değerleri seç; sonra elde edilen çıktının dıştaki fonksiyonun tanım kümesine uyduğunu denetle. Örneğin f(x)=√x ve g(x)=x−5 için f(g(x)) ancak x≥5 olduğunda gerçektir. Buna karşılık g(f(x)) için x≥0 yeterlidir. Bir makine önce indirim, sonra sabit taşıma bedeli uyguluyorsa bu işlemlerin sırası da önem taşır. Sorularda yalnız cebirsel ifadeyi bulmakla yetinme: sadeleştirme sırasında kaybolan başlangıç kısıtlarını ayrıca koru. Bir bileşkenin aynı noktadaki iki farklı sıralamasını hesaplamak, değişme özelliğinin bulunmadığını göstermek için yeterlidir.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t01-q2",
+    "course": "Matematik",
+    "topic": "Bileşkede tanım kümesini izlemek",
+    "text": "f(x)=√x ve g(x)=x−7 için f(g(x)) bileşkesinin gerçek sayılarda tanımlı olması x≥7 koşulunu gerektirir.",
+    "blank": "x≥7",
+    "wrong": [
+      "x≥0",
+      "x≤7",
+      "x≠7"
+    ],
+    "explanation": "Kök içindeki x−7 negatif olmamalıdır; dolayısıyla x−7≥0.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-01",
+      "title": "Fonksiyonlarda işlem sırası ve ters görüntü"
+    },
+    "lessonTitle": "Fonksiyonlarda işlem sırası ve ters görüntü",
+    "feedGroupKey": "v56-matematik-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t01-q3",
+    "course": "Matematik",
+    "topic": "Bileşkede tanım kümesini izlemek",
+    "text": "f(x)=x+4 ve g(x)=2x için f(g(x))−g(f(x)) farkı, tanımlı her x için −4 değerindedir.",
+    "blank": "−4",
+    "wrong": [
+      "4",
+      "0",
+      "2x"
+    ],
+    "explanation": "f(g(x))=2x+4, g(f(x))=2x+8 olur; ikinci ifade birinciden çıkarılır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-01",
+      "title": "Fonksiyonlarda işlem sırası ve ters görüntü"
+    },
+    "lessonTitle": "Fonksiyonlarda işlem sırası ve ters görüntü",
+    "feedGroupKey": "v56-matematik-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t01-q4",
+    "course": "Matematik",
+    "topic": "Ters fonksiyonda aralıkları değiştirmek",
+    "text": "f(x)=5x+6 fonksiyonunda çıktı 41 olduğunda bu çıktının ters görüntüsü 7 olur.",
+    "blank": "7",
+    "wrong": [
+      "35",
+      "9",
+      "235"
+    ],
+    "explanation": "41=5x+6 eşitliğinden 5x=35 ve x=7 bulunur.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-7-inverse-functions",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-01",
+      "title": "Fonksiyonlarda işlem sırası ve ters görüntü"
+    },
+    "lessonTitle": "Fonksiyonlarda işlem sırası ve ters görüntü",
+    "feedGroupKey": "v56-matematik-t01-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Ters fonksiyonda aralıkları değiştirmek",
+      "text": "Bir fonksiyonun tersi, girdiyi çıktıdan geri bulur; bu işlem sayının çarpmaya göre tersiyle karıştırılmamalıdır. f⁻¹(x), 1/f(x) demek değildir. Tersin fonksiyon olabilmesi için her çıktı yalnız bir girdiye karşılık gelmelidir. Örneğin x² bütün gerçek sayılarda bire bir değildir; tanım kümesini x≥0 ile sınırlayınca tersi √x olur. Tanım ve görüntü kümeleri ters alınırken yer değiştirir. Ücretin kilogram başına bedel ve sabit ücretten oluştuğu doğrusal bir modelde, ters fonksiyon toplam ücretten miktara ulaşır. Ters ifadeyi yazdıktan sonra hem f(f⁻¹(x)) hem f⁻¹(f(x)) bileşkelerini ilgili aralıklarda denetlemek, yanlış işaret veya eksik küme kısıtını ortaya çıkarır.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/1-7-inverse-functions",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t01-q5",
+    "course": "Matematik",
+    "topic": "Ters fonksiyonda aralıkları değiştirmek",
+    "text": "f(x)=(x−2)² fonksiyonu x≥2 aralığına kısıtlanırsa f⁻¹(25) değeri 7 olur.",
+    "blank": "7",
+    "wrong": [
+      "−3",
+      "23",
+      "27"
+    ],
+    "explanation": "Ters fonksiyon √x+2 biçimindedir; pozitif kök dalı tanım kısıtından gelir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-7-inverse-functions",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-01",
+      "title": "Fonksiyonlarda işlem sırası ve ters görüntü"
+    },
+    "lessonTitle": "Fonksiyonlarda işlem sırası ve ters görüntü",
+    "feedGroupKey": "v56-matematik-t01-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t02-q1",
+    "course": "Matematik",
+    "topic": "Logaritmada argüman koşullarını korumak",
+    "text": "log₂(x−2)+log₂(x−5) ifadesinin gerçek sayılarda tanımlı olduğu aralık x>5 biçimindedir.",
+    "blank": "x>5",
+    "wrong": [
+      "x>2",
+      "x<2",
+      "x≠5"
+    ],
+    "explanation": "İki argüman da pozitif olmalıdır; x>2 ve x>5 koşullarının kesişimi alınır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-02",
+      "title": "Logaritmada kısıt ve denklem çözümü"
+    },
+    "lessonTitle": "Logaritmada kısıt ve denklem çözümü",
+    "feedGroupKey": "v56-matematik-t02-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Logaritmada argüman koşullarını korumak",
+      "text": "Gerçek sayılarda logaritmanın içi pozitif, tabanı pozitif ve birden farklı olmalıdır. Bu şartlar cebirsel işlemlerin sonunda kontrol edilecek bir ayrıntı değil, çözümün başlangıç parçasıdır. log₂(x−1)+log₂(x−3) ifadesinde ortak koşul x>3 olur. Çarpım kuralı uygulandığında (x−1)(x−3) pozitif görünse bile x<1 aralığı ilk ifadeye geri getirilemez. Çünkü iki negatif sayının çarpımının pozitif olması, ayrı ayrı logaritmalarını gerçek yapmaz. Bir eşitliğin karesini almak veya paydaları kaldırmak da aday kök üretebilir; adayları başlangıç koşullarından geçirmek gerekir. Bu yaklaşım, sınavda doğru cebir işlemi yapıp geçersiz kökü cevap olarak seçme hatasını önler ve çözüm kümesini açık tutar.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t02-q2",
+    "course": "Matematik",
+    "topic": "Logaritmada argüman koşullarını korumak",
+    "text": "log₂(x−1)+log₂(x−4)=2 denkleminde başlangıç koşulları uygulandığında tek çözüm 5 olur.",
+    "blank": "5",
+    "wrong": [
+      "0",
+      "4",
+      "−1"
+    ],
+    "explanation": "Çarpım 4 olur: x²−5x+4=4, yani x(x−5)=0. x>4 koşulu yalnız 5’i bırakır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-02",
+      "title": "Logaritmada kısıt ve denklem çözümü"
+    },
+    "lessonTitle": "Logaritmada kısıt ve denklem çözümü",
+    "feedGroupKey": "v56-matematik-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t02-q3",
+    "course": "Matematik",
+    "topic": "Logaritmada argüman koşullarını korumak",
+    "text": "logₓ(16)=2 denkleminde gerçek logaritma koşullarını sağlayan taban 4 olur.",
+    "blank": "4",
+    "wrong": [
+      "−4",
+      "1",
+      "8"
+    ],
+    "explanation": "x²=16 iki cebirsel aday üretir; taban pozitif olduğundan −4 elenir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-02",
+      "title": "Logaritmada kısıt ve denklem çözümü"
+    },
+    "lessonTitle": "Logaritmada kısıt ve denklem çözümü",
+    "feedGroupKey": "v56-matematik-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t02-q4",
+    "course": "Matematik",
+    "topic": "Logaritmanın çarpım ve kuvvet ilişkisi",
+    "text": "log₅a=2 ve log₅b=3 ise log₅(a²/b) ifadesinin değeri 1 olur.",
+    "blank": "1",
+    "wrong": [
+      "7",
+      "−1",
+      "4/3"
+    ],
+    "explanation": "Kuvvet ve bölüm kurallarıyla 2·log₅a−log₅b=4−3=1 elde edilir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-5-logarithmic-properties",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-02",
+      "title": "Logaritmada kısıt ve denklem çözümü"
+    },
+    "lessonTitle": "Logaritmada kısıt ve denklem çözümü",
+    "feedGroupKey": "v56-matematik-t02-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Logaritmanın çarpım ve kuvvet ilişkisi",
+      "text": "Logaritma, çarpımı toplama ve pozitif niceliklerin kuvvetini katsayıya dönüştürür. Fakat toplama işlemini terimlere ayıran benzer bir kural yoktur: log(a+b), log a+log b değildir. Örneğin log₂(8·4), 3+2=5 değerini verir; aynı gerekçe log₂(8+4) için kullanılamaz. Birim değişiminde de taban değiştirme ilişkisi kullanılabilir; logₐb ile log_ba birbirinin çarpmaya göre tersidir. Bu ifadelerde taban ve argüman şartları korunmalıdır. Bilinmeyen değerleri tek tek yaklaşık hesaplamak yerine uygun çarpım veya oranı oluşturmak çoğu kez daha etkilidir. Örneğin log₃u=2 ve log₃v=4 bilgileri, log₃(u²/v) değerini sayıları büyütmeden 2·2−4=0 olarak verir.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/4-5-logarithmic-properties",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t02-q5",
+    "course": "Matematik",
+    "topic": "Logaritmanın çarpım ve kuvvet ilişkisi",
+    "text": "log₂3·log₃8 çarpımı, taban değiştirme ilişkisiyle 3 değerine eşittir.",
+    "blank": "3",
+    "wrong": [
+      "8",
+      "6",
+      "log₂24"
+    ],
+    "explanation": "Aradaki tabanlar sadeleşir; çarpım log₂8=3 olur.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-5-logarithmic-properties",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-02",
+      "title": "Logaritmada kısıt ve denklem çözümü"
+    },
+    "lessonTitle": "Logaritmada kısıt ve denklem çözümü",
+    "feedGroupKey": "v56-matematik-t02-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t03-q1",
+    "course": "Matematik",
+    "topic": "Açı toplamında bileşenleri birlikte kullanmak",
+    "text": "a dar açı ve sin a=5/13 olduğunda sin(2a) değeri 120/169 olur.",
+    "blank": "120/169",
+    "wrong": [
+      "25/169",
+      "144/169",
+      "60/169"
+    ],
+    "explanation": "cos a=12/13 bulunur; sin(2a)=2·sin a·cos a uygulanır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-03",
+      "title": "Trigonometrik bağıntı ve üçgen yorumu"
+    },
+    "lessonTitle": "Trigonometrik bağıntı ve üçgen yorumu",
+    "feedGroupKey": "v56-matematik-t03-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Açı toplamında bileşenleri birlikte kullanmak",
+      "text": "Bir açının sinüsü veya kosinüsü, toplam açının aynı fonksiyonuna tek başına dönüşmez. sin(a+b)=sin a·cos b+cos a·sin b bağıntısı iki bileşeni birlikte kullanır. cos(a+b) içinse çarpımlar arasında eksi işareti vardır. Dar açılarda bilinen bir sinüs değerinden kosinüs pozitif kökle bulunabilir; geniş veya diğer bölgelerde işareti ayrıca belirlemek gerekir. Örneğin sin a=3/5 ve a dar açıysa cos a=4/5 olur. Bu bilgi, sin(a+30°) değerini 3√3/10+2/5 olarak verir. Çift açı sorularında da aynı toplam formülünü a=b seçerek türetmek, ezberlenen ifadeleri karıştırmayı azaltır. Önce açının bölgesini, sonra işaretleri, en son sayısal işlemi belirle.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t03-q2",
+    "course": "Matematik",
+    "topic": "Açı toplamında bileşenleri birlikte kullanmak",
+    "text": "a dar açı ve cos a=4/5 ise cos(2a) değeri 7/25 olur.",
+    "blank": "7/25",
+    "wrong": [
+      "−7/25",
+      "16/25",
+      "24/25"
+    ],
+    "explanation": "cos(2a)=2cos²a−1=32/25−25/25=7/25.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-03",
+      "title": "Trigonometrik bağıntı ve üçgen yorumu"
+    },
+    "lessonTitle": "Trigonometrik bağıntı ve üçgen yorumu",
+    "feedGroupKey": "v56-matematik-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t03-q3",
+    "course": "Matematik",
+    "topic": "Açı toplamında bileşenleri birlikte kullanmak",
+    "text": "sin(75°)−sin(15°) farkı, toplam ve fark bağıntılarıyla √2/2 değerini verir.",
+    "blank": "√2/2",
+    "wrong": [
+      "√6/2",
+      "√3/2",
+      "1/2"
+    ],
+    "explanation": "75°=45°+30° ve 15°=45°−30° yazılınca ortak terimler sadeleşir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-03",
+      "title": "Trigonometrik bağıntı ve üçgen yorumu"
+    },
+    "lessonTitle": "Trigonometrik bağıntı ve üçgen yorumu",
+    "feedGroupKey": "v56-matematik-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t03-q4",
+    "course": "Matematik",
+    "topic": "Sinüs teoreminde karşılıklı eşleşme",
+    "text": "Bir üçgende 30° karşısındaki kenar 9 ve 90° karşısındaki kenar b ise b değeri 18 olur.",
+    "blank": "18",
+    "wrong": [
+      "9/2",
+      "9√3",
+      "27"
+    ],
+    "explanation": "a/sin30°=b/sin90° eşitliğinde 9/(1/2)=b/1 elde edilir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-03",
+      "title": "Trigonometrik bağıntı ve üçgen yorumu"
+    },
+    "lessonTitle": "Trigonometrik bağıntı ve üçgen yorumu",
+    "feedGroupKey": "v56-matematik-t03-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Sinüs teoreminde karşılıklı eşleşme",
+      "text": "Sinüs teoreminde her kenar, karşısındaki açının sinüsüyle eşleştirilir; çizimde yan yana duran kenar ve açıyı eşlemek hatalıdır. a/sin A=b/sin B=2R ilişkisi, çevrel çemberin yarıçapını da verir. Örneğin 30° karşısındaki kenar 6 ise ortak oran 12, çevrel yarıçap 6 olur. Sinüsün dar ve geniş iki açıda aynı değeri alabilmesi, iki kenar ve karşı açı verilen bazı problemlerde iki farklı üçgen olasılığı doğurur. Bu nedenle yalnız ters sinüs hesabına bakarak tek çözüm bulunduğu varsayılmaz. Üçgenin açı toplamı ve kenar sıralaması da kontrol edilmelidir. Büyük açının karşısındaki kenarın büyük olması, sonuçların tutarlılığını hızla sınayan ek bir ölçüttür.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t03-q5",
+    "course": "Matematik",
+    "topic": "Sinüs teoreminde karşılıklı eşleşme",
+    "text": "60° karşısındaki kenarı √300 olan bir üçgenin çevrel çember yarıçapı 10 olur.",
+    "blank": "10",
+    "wrong": [
+      "20",
+      "5",
+      "10√3"
+    ],
+    "explanation": "√300=10√3 yazılır. a/sin A=2R bağıntısında 10√3/(√3/2)=20=2R bulunur.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-03",
+      "title": "Trigonometrik bağıntı ve üçgen yorumu"
+    },
+    "lessonTitle": "Trigonometrik bağıntı ve üçgen yorumu",
+    "feedGroupKey": "v56-matematik-t03-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t04-q1",
+    "course": "Matematik",
+    "topic": "Sayma problemlerinde yasak durumu çıkarmak",
+    "text": "Altı farklı kitap rafa dizilirken belirli iki kitabın yan yana olmadığı düzen sayısı 480 olur.",
+    "blank": "480",
+    "wrong": [
+      "240",
+      "600",
+      "120"
+    ],
+    "explanation": "6!−2·5!=720−240=480; yan yana iki kitabın kendi sırası iki türlüdür.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-04",
+      "title": "Saymada kısıt ve binom katsayıları"
+    },
+    "lessonTitle": "Saymada kısıt ve binom katsayıları",
+    "feedGroupKey": "v56-matematik-t04-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Sayma problemlerinde yasak durumu çıkarmak",
+      "text": "Bir sayma sorusunda her koşulu doğrudan sağlayan düzenleri kurmak yerine bütün durumları sayıp istenmeyenleri çıkarmak daha kısa olabilir. Beş farklı kişi sıralanırken iki belirli kişinin yan yana olmaması isteniyorsa tüm 5! düzenlerden bu ikiliyi bir blok sayan 2·4! düzen çıkarılır. Sonuç 72 olur. Burada blok içindeki iki sırayı unutmak eksik saymaya yol açar. Seçim sorularında ise sıra önem taşımıyorsa permütasyon yerine kombinasyon gerekir. Bir kurulda en az bir belirli grup üyesi bulunması koşulu, hiç bulunmaması durumunun tüm seçimlerden çıkarılmasıyla çözülebilir. Birden fazla yasak koşul varsa ortak yasakların iki kez çıkarılmamasına dikkat ederek kümeler mantığını uygula.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t04-q2",
+    "course": "Matematik",
+    "topic": "Sayma problemlerinde yasak durumu çıkarmak",
+    "text": "Dört kadın ve üç erkek arasından seçilen üç kişilik kurulun en az bir kadın içermesini sağlayan seçim sayısı 34 olur.",
+    "blank": "34",
+    "wrong": [
+      "35",
+      "31",
+      "18"
+    ],
+    "explanation": "Tüm seçimler C(7,3)=35, yalnız erkeklerden oluşan seçim C(3,3)=1; fark 34.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-04",
+      "title": "Saymada kısıt ve binom katsayıları"
+    },
+    "lessonTitle": "Saymada kısıt ve binom katsayıları",
+    "feedGroupKey": "v56-matematik-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t04-q3",
+    "course": "Matematik",
+    "topic": "Sayma problemlerinde yasak durumu çıkarmak",
+    "text": "A, B, C, D, E harfleri birer kez kullanılarak oluşturulan ve A harfi B harfinden önce gelen dizilişlerin sayısı 60 olur.",
+    "blank": "60",
+    "wrong": [
+      "24",
+      "120",
+      "48"
+    ],
+    "explanation": "Her sıralama A ve B yer değiştirilerek bir eşle eşlenir; 5! düzenin yarısında A önce gelir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-04",
+      "title": "Saymada kısıt ve binom katsayıları"
+    },
+    "lessonTitle": "Saymada kısıt ve binom katsayıları",
+    "feedGroupKey": "v56-matematik-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-matematik-t04-q4",
+    "course": "Matematik",
+    "topic": "Binomda terim ile katsayıyı ayırmak",
+    "text": "(2x−1)⁵ açılımında x³ teriminin katsayısı 80 olur.",
+    "blank": "80",
+    "wrong": [
+      "−80",
+      "40",
+      "10"
+    ],
+    "explanation": "x³ için C(5,3)·2³·(−1)²=10·8=80 hesaplanır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-04",
+      "title": "Saymada kısıt ve binom katsayıları"
+    },
+    "lessonTitle": "Saymada kısıt ve binom katsayıları",
+    "feedGroupKey": "v56-matematik-t04-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Binomda terim ile katsayıyı ayırmak",
+      "text": "(a+b)ⁿ açılımında katsayıların kaynağı, n çarpandan hangilerinden b seçildiğidir. Bu nedenle aⁿ⁻ᵏbᵏ teriminin katsayısı C(n,k) olur. Ancak parantez içinde 2x veya −y bulunuyorsa bu niceliklerin kuvvetleri de katsayıya katılır. Örneğin (2+x)⁴ içinde x² katsayısı C(4,2)·2²=24 olur; yalnız C(4,2)=6 yazmak eksiktir. Tüm katsayıların toplamı için x=1, işaretli katsayı farkı için x=−1 yerine koymak kullanılabilir. Terim sayısı ile katsayı toplamı aynı büyüklük değildir. Üs negatif olmayan bir tam sayı olduğunda standart sonlu binom açılımı uygulanır; başka üslerde aynı terim sayısı varsayılmaz.",
+      "source": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-matematik-t04-q5",
+    "course": "Matematik",
+    "topic": "Binomda terim ile katsayıyı ayırmak",
+    "text": "(1+x)⁸ açılımındaki çift kuvvetli terimlerin katsayıları toplamı 128 olur.",
+    "blank": "128",
+    "wrong": [
+      "256",
+      "64",
+      "8"
+    ],
+    "explanation": "P(1)=256 ve P(−1)=0; çift katsayılar toplamı [P(1)+P(−1)]/2=128.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-matematik-04",
+      "title": "Saymada kısıt ve binom katsayıları"
+    },
+    "lessonTitle": "Saymada kısıt ve binom katsayıları",
+    "feedGroupKey": "v56-matematik-t04-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t01-q1",
+    "course": "Fizik",
+    "topic": "Dengede kuvvet toplamı ve moment",
+    "text": "Ağırlıksız, 5 m uzunluğunda yatay kiriş uçlarından desteklenmiştir. Soldan 2 m uzaktaki 100 N yük nedeniyle sağ destek kuvveti 40 N olur.",
+    "blank": "40 N",
+    "wrong": [
+      "20 N",
+      "60 N",
+      "100 N"
+    ],
+    "explanation": "Sol uç etrafında tork dengesi: sağ kuvvet·5=100·2; sağ destek 40 N taşır.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-01",
+      "title": "Denge ve sıvı içinde kuvvet yorumu"
+    },
+    "lessonTitle": "Denge ve sıvı içinde kuvvet yorumu",
+    "feedGroupKey": "v56-fizik-t01-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Dengede kuvvet toplamı ve moment",
+      "text": "Bir çubuğun durması, yalnız aşağı ve yukarı kuvvetlerin birbirini dengelemesiyle açıklanamaz; dönmeye neden olan toplam tork da sıfır olmalıdır. İki desteğe oturan bir kirişte toplam destek kuvveti toplam ağırlığı verir, yükün konumu ise bu kuvvetlerin nasıl paylaşılacağını belirler. Örneğin ağırlıksız dört metrelik bir kirişin sol ucundan bir metre uzağa 80 N yük konursa sağ destek 20 N, sol destek 60 N taşır. Tork hesabında uzaklık, kuvvetin doğrultusuna olan dik uzaklıktır. Kuvvet uygulama noktası ile eksen arasındaki her uzunluk doğrudan kuvvet kolu değildir. Uygun eksen seçmek bilinmeyen bir destek kuvvetinin torkunu sıfırlayarak işlemi azaltır.",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t01-q2",
+    "course": "Fizik",
+    "topic": "Dengede kuvvet toplamı ve moment",
+    "text": "Bir eksene 0,8 m uzaklıktan, bu uzaklık doğrultusuyla 30° açı yapan 50 N kuvvetin tork büyüklüğü 20 N·m olur.",
+    "blank": "20 N·m",
+    "wrong": [
+      "40 N·m",
+      "25 N·m",
+      "80 N·m"
+    ],
+    "explanation": "Tork=rFsinθ=0,8·50·sin30°=20 N·m; dik kuvvet bileşeni kullanılır.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-01",
+      "title": "Denge ve sıvı içinde kuvvet yorumu"
+    },
+    "lessonTitle": "Denge ve sıvı içinde kuvvet yorumu",
+    "feedGroupKey": "v56-fizik-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t01-q3",
+    "course": "Fizik",
+    "topic": "Dengede kuvvet toplamı ve moment",
+    "text": "Ağırlıksız bir çubukta dayanağın soluna 0,4 m uzakta 90 N yük asılıdır. Sağda 0,6 m uzaktaki dengeleyici yükün ağırlığı 60 N olmalıdır.",
+    "blank": "60 N",
+    "wrong": [
+      "135 N",
+      "36 N",
+      "150 N"
+    ],
+    "explanation": "Zıt torklar eşitlenir: 90·0,4=F·0,6; buradan F=60 N.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-01",
+      "title": "Denge ve sıvı içinde kuvvet yorumu"
+    },
+    "lessonTitle": "Denge ve sıvı içinde kuvvet yorumu",
+    "feedGroupKey": "v56-fizik-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t01-q4",
+    "course": "Fizik",
+    "topic": "Kaldırma kuvvetinden batma oranına",
+    "text": "Yoğunluğu 750 kg/m³ olan homojen bir cisim, yoğunluğu 1000 kg/m³ olan sıvıda serbestçe yüzerken hacminin %75 kadarı batar.",
+    "blank": "%75",
+    "wrong": [
+      "%25",
+      "%50",
+      "%100"
+    ],
+    "explanation": "Yüzmede ρcisim·V=ρsıvı·Vbatan; oran 750/1000=0,75 olur.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-01",
+      "title": "Denge ve sıvı içinde kuvvet yorumu"
+    },
+    "lessonTitle": "Denge ve sıvı içinde kuvvet yorumu",
+    "feedGroupKey": "v56-fizik-t01-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kaldırma kuvvetinden batma oranına",
+      "text": "Serbestçe yüzen bir cisim için kaldırma kuvveti ağırlığa eşittir; cismin tüm hacmi değil yalnız batan hacim sıvı yer değiştirir. Homojen bir cismin batan hacim oranı, cisim yoğunluğunun sıvı yoğunluğuna oranıdır. Örneğin yoğunluğu suyun yoğunluğunun 0,7 katı olan cisim, hacminin yüzde 70’i batmış olarak yüzer. Tam batırılıp bir dinamometreyle tutulduğunda ise görünür ağırlık, gerçek ağırlık ile kaldırma kuvvetinin farkıdır. Cismin derinliği arttıkça sıvı basıncı artsa da sıkıştırılamaz sıvıda tamamen batmış, hacmi değişmeyen cisme etkiyen kaldırma kuvveti sırf bu yüzden artmaz. Yüzme problemlerinde ip gerilmesi veya taban teması varsa serbest yüzme eşitliğini doğrudan kullanma.",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t01-q5",
+    "course": "Fizik",
+    "topic": "Kaldırma kuvvetinden batma oranına",
+    "text": "Havadaki ağırlığı 36 N olan cisim tamamen sıvıya batırıldığında dinamometre 24 N gösteriyorsa kaldırma kuvveti 12 N olur.",
+    "blank": "12 N",
+    "wrong": [
+      "24 N",
+      "36 N",
+      "60 N"
+    ],
+    "explanation": "Dengede gerilme+kaldırma=ağırlık; Fk=36−24=12 N.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-01",
+      "title": "Denge ve sıvı içinde kuvvet yorumu"
+    },
+    "lessonTitle": "Denge ve sıvı içinde kuvvet yorumu",
+    "feedGroupKey": "v56-fizik-t01-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t02-q1",
+    "course": "Fizik",
+    "topic": "Isıl dengede enerji paylaşımı",
+    "text": "Isı kaybı ve kap ısısı ihmal edildiğinde 100 g, 80 °C su ile 300 g, 20 °C suyun denge sıcaklığı 35 °C olur.",
+    "blank": "35 °C",
+    "wrong": [
+      "50 °C",
+      "40 °C",
+      "60 °C"
+    ],
+    "explanation": "Aynı öz ısılar sadeleşir: (100·80+300·20)/400=35 °C.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-02",
+      "title": "Isıl denge ve gaz durumları"
+    },
+    "lessonTitle": "Isıl denge ve gaz durumları",
+    "feedGroupKey": "v56-fizik-t02-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Isıl dengede enerji paylaşımı",
+      "text": "Isı alışverişinde sıcaklık ortalaması alınmadan önce kütle ve öz ısılar dikkate alınır. Dışarıya ısı kaçırmayan, kap ısısı ihmal edilen iki sıvı karışımında sıcak cismin verdiği enerji soğuğun aldığı enerjiye eşittir. Aynı maddeden 200 g su 70 °C, 300 g su 20 °C ise denge sıcaklığı 40 °C bulunur. Farklı maddelerde yalnız kütlelerin ağırlıklı ortalaması yeterli değildir; ısı sığası mc kullanılmalıdır. Ayrıca hâl değişimi varsa alınan enerji sıcaklık yerine faz değişimine harcanabilir. Buzlu su problemlerinde önce buzun tamamen eriyip erimediğini kontrol etmek bu yüzden önemlidir. Enerji denklemini yazarken başlangıç sıcaklığı, son sıcaklık ve birimleri açıkça ayırmak işaret hatalarını azaltır.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t02-q2",
+    "course": "Fizik",
+    "topic": "Isıl dengede enerji paylaşımı",
+    "text": "Öz ısısı 400 J/(kg·°C) olan 0,5 kg metalin sıcaklığını 30 °C artırmak için gereken enerji 6000 J olur.",
+    "blank": "6000 J",
+    "wrong": [
+      "600 J",
+      "12000 J",
+      "24000 J"
+    ],
+    "explanation": "Hâl değişimi yoksa Q=mcΔT=0,5·400·30=6000 J.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-02",
+      "title": "Isıl denge ve gaz durumları"
+    },
+    "lessonTitle": "Isıl denge ve gaz durumları",
+    "feedGroupKey": "v56-fizik-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t02-q3",
+    "course": "Fizik",
+    "topic": "Isıl dengede enerji paylaşımı",
+    "text": "Isıca yalıtılmış kapta ısı sığaları 2C ve C olan iki cisim sırasıyla 90 °C ve 30 °C’dedir. Hâl değişimi yoksa son sıcaklık 70 °C olur.",
+    "blank": "70 °C",
+    "wrong": [
+      "60 °C",
+      "50 °C",
+      "80 °C"
+    ],
+    "explanation": "2C(90−T)=C(T−30); 180−2T=T−30 ve T=70 °C.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-02",
+      "title": "Isıl denge ve gaz durumları"
+    },
+    "lessonTitle": "Isıl denge ve gaz durumları",
+    "feedGroupKey": "v56-fizik-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t02-q4",
+    "course": "Fizik",
+    "topic": "İdeal gazda sıcaklığı Kelvin ile okumak",
+    "text": "Mol sayısı ve hacmi sabit ideal gaz 300 K’den 450 K’ye çıkarılırsa basıncı başlangıcının 1,5 katı olur.",
+    "blank": "1,5",
+    "wrong": [
+      "0,5",
+      "2",
+      "3"
+    ],
+    "explanation": "P/T sabittir; P₂/P₁=450/300=1,5.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-02",
+      "title": "Isıl denge ve gaz durumları"
+    },
+    "lessonTitle": "Isıl denge ve gaz durumları",
+    "feedGroupKey": "v56-fizik-t02-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "İdeal gazda sıcaklığı Kelvin ile okumak",
+      "text": "İdeal gaz bağıntısı basıncı, hacmi, madde miktarını ve mutlak sıcaklığı ilişkilendirir. Aynı gaz örneğinde iki durumu karşılaştırırken PV/T sabittir; ancak sıcaklık mutlaka Kelvin cinsinden kullanılmalıdır. 27 °C’den 327 °C’ye ısıtmak, 300 K’den 600 K’ye çıkmak demektir. Sabit hacimde basınç iki katına yükselir; 327/27 oranı kullanılmaz. Sabit basınçta ise hacim mutlak sıcaklıkla orantılıdır. Kap açılıyor veya gaz ekleniyorsa mol sayısı sabit kabul edilemez. Ayrıca ideal yaklaşım, gazların her koşulda kusursuz davrandığı anlamına gelmez; yüksek basınç ve yoğunlaşmaya yakın koşullarda tanecik hacmi ile etkileşimler önem kazanabilir. Sorunun sabit tuttuğu büyüklükleri önceden işaretlemek yanlış orantıyı önler.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t02-q5",
+    "course": "Fizik",
+    "topic": "İdeal gazda sıcaklığı Kelvin ile okumak",
+    "text": "Aynı miktar ideal gazın basıncı iki katına, Kelvin sıcaklığı üç katına çıkarılırsa son hacmi ilk hacmin 3/2 katı olur.",
+    "blank": "3/2",
+    "wrong": [
+      "2/3",
+      "6",
+      "1/6"
+    ],
+    "explanation": "P₁V₁/T₁=P₂V₂/T₂; hacim oranı sıcaklık oranının basınç oranına bölünmesidir.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-02",
+      "title": "Isıl denge ve gaz durumları"
+    },
+    "lessonTitle": "Isıl denge ve gaz durumları",
+    "feedGroupKey": "v56-fizik-t02-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t03-q1",
+    "course": "Fizik",
+    "topic": "Duran dalgada düğüm sayısından frekansa",
+    "text": "İki ucu sabit 1,5 m telde dalga hızı 180 m/s ise temel frekans 60 Hz olur.",
+    "blank": "60 Hz",
+    "wrong": [
+      "120 Hz",
+      "180 Hz",
+      "270 Hz"
+    ],
+    "explanation": "Temel modda λ=2L=3 m; f=v/λ=180/3=60 Hz.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-03",
+      "title": "Dalgalarda sınır koşulu ve gözlenen frekans"
+    },
+    "lessonTitle": "Dalgalarda sınır koşulu ve gözlenen frekans",
+    "feedGroupKey": "v56-fizik-t03-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Duran dalgada düğüm sayısından frekansa",
+      "text": "İki ucu sabit bir telde uçlar düğüm noktasıdır. Tel boyuna yarım dalga boylarının tam sayısı sığar; n’inci harmonikte L=nλ/2 ve f=nv/(2L) olur. Temel frekans en küçük frekanstır; ikinci harmonik iki kat frekansta iki karın taşır. Titreşim frekansı artınca aynı tel üzerindeki dalga hızı kendiliğinden artmış sayılmaz: hız, gerilme ve birim uzunluk başına kütleyle belirlenir. Örneğin L=1 m ve v=120 m/s olan telin temel frekansı 60 Hz’dir. Borularda ise açık ve kapalı uçların sınır koşulları farklıdır; iki ucu sabit telin bütün harmonik dizisini tek ucu kapalı boruya taşımak yanlıştır. Önce ortamı ve uçların hareket koşullarını belirle.",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t03-q2",
+    "course": "Fizik",
+    "topic": "Duran dalgada düğüm sayısından frekansa",
+    "text": "İki ucu sabit telin üçüncü harmoniğinde uçlar dahil toplam düğüm sayısı 4 olur.",
+    "blank": "4",
+    "wrong": [
+      "2",
+      "3",
+      "6"
+    ],
+    "explanation": "Üç yarım dalga, üç karın ve uçlarla birlikte dört düğüm oluşturur.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-03",
+      "title": "Dalgalarda sınır koşulu ve gözlenen frekans"
+    },
+    "lessonTitle": "Dalgalarda sınır koşulu ve gözlenen frekans",
+    "feedGroupKey": "v56-fizik-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t03-q3",
+    "course": "Fizik",
+    "topic": "Duran dalgada düğüm sayısından frekansa",
+    "text": "Uzunluğu ve birim uzunluk kütlesi değişmeyen ideal telin gerilmesi dokuz katına çıkarılırsa temel frekansı 3 katına çıkar.",
+    "blank": "3",
+    "wrong": [
+      "9",
+      "81",
+      "1/3"
+    ],
+    "explanation": "v=√(F/μ), dolayısıyla frekans gerilmenin kareköküyle değişir.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-03",
+      "title": "Dalgalarda sınır koşulu ve gözlenen frekans"
+    },
+    "lessonTitle": "Dalgalarda sınır koşulu ve gözlenen frekans",
+    "feedGroupKey": "v56-fizik-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t03-q4",
+    "course": "Fizik",
+    "topic": "Doppler hesabında kaynak ile gözlemciyi ayırmak",
+    "text": "Durgun 600 Hz ses kaynağına 34 m/s hızla yaklaşan gözlemci, ses hızı 340 m/s ise 660 Hz frekans duyar.",
+    "blank": "660 Hz",
+    "wrong": [
+      "540 Hz",
+      "600 Hz",
+      "720 Hz"
+    ],
+    "explanation": "Durgun kaynakta f′=600·(340+34)/340=660 Hz.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-03",
+      "title": "Dalgalarda sınır koşulu ve gözlenen frekans"
+    },
+    "lessonTitle": "Dalgalarda sınır koşulu ve gözlenen frekans",
+    "feedGroupKey": "v56-fizik-t03-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Doppler hesabında kaynak ile gözlemciyi ayırmak",
+      "text": "Sesin Doppler etkisi, gözlenen frekansın kaynak ve gözlemcinin ortama göre hareketine bağlı değişmesidir. Durgun kaynak için ona yaklaşan gözlemci, bir saniyede daha çok dalga cephesiyle karşılaşır. Kaynağın frekansı f ve ses hızı v ise doğrudan yaklaşan gözlemcide f′=f(v+vg)/v olur. Kaynak hareketliyse dalga cephelerinin aralığı da değişir; bu kez aynı formüle gözlemci hızı yerine kaynak hızı yazılamaz. Örneğin v=340 m/s ve gözlemci yaklaşma hızı 34 m/s olduğunda frekans yüzde 10 artar. Sesin ortamdaki hızı, yalnız gözlemci hızlandı diye değişmez. İşaretleri ezberlemek yerine yaklaşma ve uzaklaşmanın alınan cephe sayısını nasıl etkilediğini düşünmek daha güvenlidir.",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t03-q5",
+    "course": "Fizik",
+    "topic": "Doppler hesabında kaynak ile gözlemciyi ayırmak",
+    "text": "Durgun gözlemciden 34 m/s hızla uzaklaşan 550 Hz kaynak için ses hızı 340 m/s alınırsa gözlenen frekans 500 Hz olur.",
+    "blank": "500 Hz",
+    "wrong": [
+      "605 Hz",
+      "495 Hz",
+      "550 Hz"
+    ],
+    "explanation": "Uzaklaşan kaynak dalga boyunu artırır; f′=550·340/(340+34)=500 Hz.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-03",
+      "title": "Dalgalarda sınır koşulu ve gözlenen frekans"
+    },
+    "lessonTitle": "Dalgalarda sınır koşulu ve gözlenen frekans",
+    "feedGroupKey": "v56-fizik-t03-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t04-q1",
+    "course": "Fizik",
+    "topic": "Fotoelektrikte enerji ile elektron sayısı",
+    "text": "İş fonksiyonu 2,5 eV olan metale 6 eV enerjili fotonlar gönderildiğinde en büyük elektron kinetik enerjisi 3,5 eV olur.",
+    "blank": "3,5 eV",
+    "wrong": [
+      "8,5 eV",
+      "2,4 eV",
+      "6 eV"
+    ],
+    "explanation": "Kmax=Efoton−W=6−2,5=3,5 eV.",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-04",
+      "title": "Modern fizik ve manyetik yörünge"
+    },
+    "lessonTitle": "Modern fizik ve manyetik yörünge",
+    "feedGroupKey": "v56-fizik-t04-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Fotoelektrikte enerji ile elektron sayısı",
+      "text": "Fotoelektrik olayda tek fotonun enerjisi hf, metalden elektron koparmak için gereken iş fonksiyonuyla karşılaştırılır. Eşik frekansın altındaki ışığı daha şiddetli yapmak, ideal tek foton modelinde elektron koparmaya yetmez. Eşik aşılırsa en büyük kinetik enerji hf−W olur. Aynı frekansta şiddeti artırmak ise genellikle kopan elektron sayısını ve akımı artırır; en hızlı elektronun enerjisini artırmaz. Örneğin 5 eV foton ve 2 eV iş fonksiyonu için en büyük kinetik enerji 3 eV, durdurma gerilimi 3 V olur. Bu iki sayının birimleri farklıdır. Bir elektronun enerji bilançosu ile bir saniyede kopan toplam elektron sayısını ayrı düşünmek, grafiklerde frekans ve şiddet etkilerinin karıştırılmasını önler.",
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t04-q2",
+    "course": "Fizik",
+    "topic": "Fotoelektrikte enerji ile elektron sayısı",
+    "text": "Eşik frekansın üstündeki ışığın frekansı sabitken şiddeti artırıldığında, ideal fotoelektrik deneyde en büyük kinetik enerji değişmez.",
+    "blank": "değişmez",
+    "wrong": [
+      "iki katına çıkar",
+      "sıfıra iner",
+      "şiddetle doğrusal artar"
+    ],
+    "explanation": "Her fotonun enerjisi sabittir; şiddet artışı foton sayısını, dolayısıyla elektron sayısını etkiler.",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-04",
+      "title": "Modern fizik ve manyetik yörünge"
+    },
+    "lessonTitle": "Modern fizik ve manyetik yörünge",
+    "feedGroupKey": "v56-fizik-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t04-q3",
+    "course": "Fizik",
+    "topic": "Fotoelektrikte enerji ile elektron sayısı",
+    "text": "Fotoelektronları durdurmak için 1,8 V ters gerilim gerekiyorsa elektronların en büyük kinetik enerjisi 1,8 eV olur.",
+    "blank": "1,8 eV",
+    "wrong": [
+      "0,9 eV",
+      "3,6 eV",
+      "1,8 J"
+    ],
+    "explanation": "Elektron için Kmax=eVdur; elektronvolt cinsinde enerji, volt cinsindeki gerilimle aynı sayısal değerdedir.",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-04",
+      "title": "Modern fizik ve manyetik yörünge"
+    },
+    "lessonTitle": "Modern fizik ve manyetik yörünge",
+    "feedGroupKey": "v56-fizik-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-fizik-t04-q4",
+    "course": "Fizik",
+    "topic": "Manyetik kuvvetin iş yapmadığı yörünge",
+    "text": "Aynı yük ve kütleli parçacıkların düzgün manyetik alana dik hızları v ve 3v ise yörünge yarıçaplarının oranı r₂/r₁=3 olur.",
+    "blank": "3",
+    "wrong": [
+      "9",
+      "1/3",
+      "1"
+    ],
+    "explanation": "r=mv/(|q|B) bağıntısında diğer büyüklükler sabitken yarıçap hızla doğru orantılıdır.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-04",
+      "title": "Modern fizik ve manyetik yörünge"
+    },
+    "lessonTitle": "Modern fizik ve manyetik yörünge",
+    "feedGroupKey": "v56-fizik-t04-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Manyetik kuvvetin iş yapmadığı yörünge",
+      "text": "Düzgün manyetik alana dik hızla giren yüklü parçacıkta manyetik kuvvet hıza diktir. Bu kuvvet sürati değil, hızın yönünü değiştirir; parçacık çembersel hareket yapar. Manyetik kuvvet merkezcil kuvvete eşitlenince r=mv/(|q|B) bulunur. Aynı kütle ve yükte hız iki katına çıkarsa yarıçap da iki katına çıkar, fakat dolanım periyodu T=2πm/(|q|B) değişmez. Hızın alana paralel bileşeni varsa helis hareketi oluşabilir; bütün hızı dik bileşenmiş gibi kullanmak yanlıştır. Ayrıca elektrik alanı yokken manyetik alanın parçacığa sürekli enerji kazandırdığı söylenemez. İş için kuvvetin yer değiştirme doğrultusundaki bileşeni gerekir; anlık manyetik kuvvette bu bileşen sıfırdır.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-fizik-t04-q5",
+    "course": "Fizik",
+    "topic": "Manyetik kuvvetin iş yapmadığı yörünge",
+    "text": "Yalnız düzgün manyetik alan etkisinde, alana dik giren yüklü parçacığın kinetik enerjisi sabit kalır.",
+    "blank": "sabit",
+    "wrong": [
+      "doğrusal artan",
+      "doğrusal azalan",
+      "periyodik sıfırlanan"
+    ],
+    "explanation": "Manyetik kuvvet hıza diktir; iş yapmadığından kinetik enerji değişmez.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-fizik-04",
+      "title": "Modern fizik ve manyetik yörünge"
+    },
+    "lessonTitle": "Modern fizik ve manyetik yörünge",
+    "feedGroupKey": "v56-fizik-t04-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t01-q1",
+    "course": "Kimya",
+    "topic": "Tepkime bölümünden denge yönünü bulmak",
+    "text": "A(g)⇌2B(g) dengesi için Kc=8 iken [A]=0,5 M ve [B]=1 M anlık değerleri Qc=2 sonucunu verir; net yön ürünler yönüdür.",
+    "blank": "ürünler",
+    "wrong": [
+      "girenler",
+      "tepkimesizlik",
+      "yalnız katalizör"
+    ],
+    "explanation": "Qc=[B]²/[A]=1/0,5=2<8 olduğundan ileri yönde ilerleme gerekir.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-01",
+      "title": "Dengeyi nicel ve nitel yorumlamak"
+    },
+    "lessonTitle": "Dengeyi nicel ve nitel yorumlamak",
+    "feedGroupKey": "v56-kimya-t01-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Tepkime bölümünden denge yönünü bulmak",
+      "text": "Denge sabiti K, belirli sıcaklıkta dengedeki bileşimi tanımlar; tepkime bölümü Q ise karışımın o andaki bileşiminden hesaplanır. Q<K ise ürünler göreli olarak yetersizdir ve net tepkime ürün yönünde ilerler. Q>K olduğunda ters yön baskındır. Q=K, ileri ve geri tepkimelerin durduğunu değil hızlarının eşit olduğunu gösterir. Örneğin A⇌B için K=4, başlangıçta [B]/[A]=1 ise B oluşumu artar. Katı ve saf sıvılar uygun heterojen denge ifadesine derişim çarpanı olarak yazılmaz; gaz ve çözünmüş türlerin stokiyometrik katsayıları ise üs olur. Bir denklemi ters çevirmek K’yı da ters çevirir; bütün katsayıları ikiyle çarpmak yeni denge sabitini K² yapar.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t01-q2",
+    "course": "Kimya",
+    "topic": "Tepkime bölümünden denge yönünü bulmak",
+    "text": "A⇌B tepkimesinin belirli sıcaklıktaki denge sabiti 5 ise B⇌A tepkimesinin aynı sıcaklıktaki sabiti 1/5 olur.",
+    "blank": "1/5",
+    "wrong": [
+      "5",
+      "25",
+      "−5"
+    ],
+    "explanation": "Denklem ters çevrildiğinde denge ifadesi de ters döner; Kters=1/K.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-01",
+      "title": "Dengeyi nicel ve nitel yorumlamak"
+    },
+    "lessonTitle": "Dengeyi nicel ve nitel yorumlamak",
+    "feedGroupKey": "v56-kimya-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t01-q3",
+    "course": "Kimya",
+    "topic": "Tepkime bölümünden denge yönünü bulmak",
+    "text": "A⇌B için denge sabiti 3 verildiğinde 2A⇌2B tepkimesinin aynı sıcaklıktaki denge sabiti 9 olur.",
+    "blank": "9",
+    "wrong": [
+      "6",
+      "3/2",
+      "1/9"
+    ],
+    "explanation": "Tüm katsayılar iki katına çıkınca denge ifadesi karesine yükselir; yeni K=3².",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-01",
+      "title": "Dengeyi nicel ve nitel yorumlamak"
+    },
+    "lessonTitle": "Dengeyi nicel ve nitel yorumlamak",
+    "feedGroupKey": "v56-kimya-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t01-q4",
+    "course": "Kimya",
+    "topic": "Basınç ve sıcaklık aynı tür etki değildir",
+    "text": "N₂(g)+3H₂(g)⇌2NH₃(g) dengesinde sıcaklık sabitken hacim azaltılırsa denge NH₃ yönüne kayar.",
+    "blank": "NH₃",
+    "wrong": [
+      "N₂",
+      "H₂",
+      "değişmeme"
+    ],
+    "explanation": "Gaz mol katsayıları girenlerde 4, ürünlerde 2’dir; sıkıştırma daha az gaz molü bulunan tarafı destekler.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-01",
+      "title": "Dengeyi nicel ve nitel yorumlamak"
+    },
+    "lessonTitle": "Dengeyi nicel ve nitel yorumlamak",
+    "feedGroupKey": "v56-kimya-t01-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Basınç ve sıcaklık aynı tür etki değildir",
+      "text": "Dengedeki gaz karışımının hacmini azaltmak bütün kısmi basınçları artırır. Mol sayısı az olan gaz tarafı genellikle desteklenir; ancak iki taraftaki toplam gaz katsayıları eşitse hacim değişimi denge yönünü değiştirmeyebilir. Sabit sıcaklıktaki bu işlem K’yı değiştirmez. Sıcaklık değişimi ise denge sabitini etkiler: ileri yön ekzotermikse ısıtmak ters yönü destekler. Katalizör ileri ve geri süreçleri hızlandırarak dengeye ulaşma süresini azaltır, denge bileşimini ve K’yı değiştirmez. Örneğin N₂+3H₂⇌2NH₃ için sıkıştırma amonyak oluşumunu destekler; aynı gerekçe H₂+I₂⇌2HI için kullanılamaz. Soruda basıncın hacim azaltılarak mı yoksa başka gaz eklenerek mi değiştirildiğini ayrıca okumak gerekir.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t01-q5",
+    "course": "Kimya",
+    "topic": "Basınç ve sıcaklık aynı tür etki değildir",
+    "text": "İleri yönü ekzotermik olan bir dengede sıcaklık artırılırsa ileri tepkimenin denge sabiti azalır.",
+    "blank": "azalır",
+    "wrong": [
+      "artar",
+      "aynı kalır",
+      "sıfıra zorlanır"
+    ],
+    "explanation": "Isı ürün gibi düşünülebilir; sıcaklık artışı girenleri destekler ve ürün/giren denge oranını azaltır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-01",
+      "title": "Dengeyi nicel ve nitel yorumlamak"
+    },
+    "lessonTitle": "Dengeyi nicel ve nitel yorumlamak",
+    "feedGroupKey": "v56-kimya-t01-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t02-q1",
+    "course": "Kimya",
+    "topic": "Tampon kapasitesi ile pH aynı değildir",
+    "text": "pKa değeri 4 olan tamponda eşlenik bazın zayıf aside oranı 10 ise yaklaşık pH değeri 5 olur.",
+    "blank": "5",
+    "wrong": [
+      "3",
+      "4",
+      "14"
+    ],
+    "explanation": "pH=pKa+log10=4+1=5; oran boyutsuzdur.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-02",
+      "title": "Asit-baz sistemlerinde miktar hesabı"
+    },
+    "lessonTitle": "Asit-baz sistemlerinde miktar hesabı",
+    "feedGroupKey": "v56-kimya-t02-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Tampon kapasitesi ile pH aynı değildir",
+      "text": "Zayıf asit ile eşlenik bazını birlikte içeren tampon, eklenen küçük miktardaki asit veya bazı tüketerek pH değişimini sınırlar. Henderson–Hasselbalch yaklaşımında pH=pKa+log([baz]/[asit]) olur. Oran bire eşitse pH yaklaşık pKa’dır; bu değer çözeltinin mutlaka nötr olduğunu göstermez. İki tamponun oranı aynıysa pH’ları yakın olabilir, ancak toplam madde miktarı fazla olanın tampon kapasitesi daha yüksektir. Örneğin eşit hacimde asit ve bazın her birinden 0,1 mol bulunan sistem, her birinden 0,01 mol bulunan sisteme göre daha çok ek asit karşılayabilir. Kuvvetli asit eklendiğinde önce eşlenik bazın azalıp zayıf asidin arttığı mol hesabını yap; başlangıç oranını doğrudan yeniden kullanma.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t02-q2",
+    "course": "Kimya",
+    "topic": "Tampon kapasitesi ile pH aynı değildir",
+    "text": "0,20 mol zayıf asit ve 0,20 mol eşlenik baz içeren tampona 0,05 mol H⁺ eklendiğinde, tepkime sonrası baz/asit mol oranı 3/5 olur.",
+    "blank": "3/5",
+    "wrong": [
+      "1",
+      "5/3",
+      "1/4"
+    ],
+    "explanation": "Baz 0,15 mole iner, asit 0,25 mole çıkar; oran 0,15/0,25=3/5.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-02",
+      "title": "Asit-baz sistemlerinde miktar hesabı"
+    },
+    "lessonTitle": "Asit-baz sistemlerinde miktar hesabı",
+    "feedGroupKey": "v56-kimya-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t02-q3",
+    "course": "Kimya",
+    "topic": "Tampon kapasitesi ile pH aynı değildir",
+    "text": "Eşit hacimde ve aynı baz/asit oranındaki iki tampondan toplam derişimi daha yüksek olanın tampon kapasitesi daha büyüktür.",
+    "blank": "büyüktür",
+    "wrong": [
+      "küçüktür",
+      "sıfırdır",
+      "oran nedeniyle aynıdır"
+    ],
+    "explanation": "Eklenen asit veya bazı tüketebilecek daha fazla mol bulunduğundan kapasite artar; pH aynı kalabilir.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-02",
+      "title": "Asit-baz sistemlerinde miktar hesabı"
+    },
+    "lessonTitle": "Asit-baz sistemlerinde miktar hesabı",
+    "feedGroupKey": "v56-kimya-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t02-q4",
+    "course": "Kimya",
+    "topic": "Titrasyonda eşdeğerlik ile nötrlük ayrımı",
+    "text": "25 mL, 0,20 M tek protonlu kuvvetli asidi 0,10 M NaOH ile eşdeğerliğe getirmek için 50 mL baz gerekir.",
+    "blank": "50 mL",
+    "wrong": [
+      "12,5 mL",
+      "25 mL",
+      "100 mL"
+    ],
+    "explanation": "Asit 5 mmol içerir; 1:1 tepkimede Vbaz=5 mmol/(0,10 mmol/mL)=50 mL.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-02",
+      "title": "Asit-baz sistemlerinde miktar hesabı"
+    },
+    "lessonTitle": "Asit-baz sistemlerinde miktar hesabı",
+    "feedGroupKey": "v56-kimya-t02-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Titrasyonda eşdeğerlik ile nötrlük ayrımı",
+      "text": "Titrasyonda eşdeğerlik noktası, tepkime denklemine uygun asit ve baz miktarlarının karşılandığı noktadır. Bu tanım her zaman pH=7 anlamına gelmez. Kuvvetli asit-kuvvetli baz titrasyonunda 25 °C’de yaklaşık nötr çözelti oluşurken zayıf asit-kuvvetli baz titrasyonunda eşlenik bazın hidrolizi pH’ı yükseltebilir. Eşdeğerlik öncesinde ve sonrasında hangi türün fazla kaldığını mol hesabıyla belirlemek gerekir. Örneğin 20 mL, 0,10 M tek protonlu kuvvetli asit 2 mmol asit içerir; 0,20 M bazla eşdeğerlik 10 mL’de oluşur. İndikatörün renk değiştirdiği son nokta ile teorik eşdeğerlik aynı kavram değildir. Uygun indikatör seçimi, dik pH değişimi bölgesiyle uyumlu bir geçiş aralığı gerektirir.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t02-q5",
+    "course": "Kimya",
+    "topic": "Titrasyonda eşdeğerlik ile nötrlük ayrımı",
+    "text": "25 °C’de zayıf asidin kuvvetli bazla titrasyonunda eşdeğerlik çözeltisinin pH değeri genellikle 7’den büyüktür.",
+    "blank": "7’den büyüktür",
+    "wrong": [
+      "7’ye eşittir",
+      "7’den küçüktür",
+      "daima 14’tür"
+    ],
+    "explanation": "Eşlenik bazın suyla tepkimesi OH⁻ oluşturur; eşdeğerlik yalnız stokiyometrik eşleşmedir.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-02",
+      "title": "Asit-baz sistemlerinde miktar hesabı"
+    },
+    "lessonTitle": "Asit-baz sistemlerinde miktar hesabı",
+    "feedGroupKey": "v56-kimya-t02-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t03-q1",
+    "course": "Kimya",
+    "topic": "Çözünürlük çarpımında iyon oranı",
+    "text": "AB₂(s)⇌A²⁺+2B⁻ tuzunun saf sudaki molar çözünürlüğü s ise Ksp ifadesi 4s³ olur.",
+    "blank": "4s³",
+    "wrong": [
+      "s²",
+      "2s²",
+      "s³"
+    ],
+    "explanation": "A²⁺ derişimi s, B⁻ derişimi 2s olduğundan Ksp=s(2s)²=4s³.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-03",
+      "title": "Çözünürlük ve çökelme kararları"
+    },
+    "lessonTitle": "Çözünürlük ve çökelme kararları",
+    "feedGroupKey": "v56-kimya-t03-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Çözünürlük çarpımında iyon oranı",
+      "text": "Az çözünen bir tuzun molar çözünürlüğü s, çözünürlük çarpımı Ksp ile aynı büyüklük değildir. AB katısı A⁺ ve B⁻ veriyorsa Ksp=s² olabilir; AB₂ biçiminde bir tuzda ise iyon oranı değişir ve Ksp=s·(2s)²=4s³ olur. Bu nedenle sayısal Ksp değerlerini yalnız büyüklüklerine bakarak farklı stokiyometrili tuzların çözünürlüğü gibi sıralamak güvenilir değildir. Çökelme kararı için de çözeltinin o andaki iyon çarpımı Qsp, Ksp ile karşılaştırılır. Qsp>Ksp olduğunda çökelme eğilimi bulunur. İki çözelti karıştırılıyorsa önce toplam hacimden yeni iyon derişimleri hesaplanmalıdır; başlangıç şişelerindeki derişimleri doğrudan çarpmak sonucu değiştirebilir. Çöken miktar arttıkça iyon derişimleri dengeye yaklaşır.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t03-q2",
+    "course": "Kimya",
+    "topic": "Çözünürlük çarpımında iyon oranı",
+    "text": "AB(s)⇌A⁺+B⁻ için Ksp=9×10⁻¹⁰ verildiğinde saf sudaki molar çözünürlük 3×10⁻⁵ M olur.",
+    "blank": "3×10⁻⁵ M",
+    "wrong": [
+      "9×10⁻⁵ M",
+      "3×10⁻¹⁰ M",
+      "9×10⁻¹⁰ M"
+    ],
+    "explanation": "1:1 tuz için Ksp=s²; s=√(9×10⁻¹⁰)=3×10⁻⁵ M.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-03",
+      "title": "Çözünürlük ve çökelme kararları"
+    },
+    "lessonTitle": "Çözünürlük ve çökelme kararları",
+    "feedGroupKey": "v56-kimya-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t03-q3",
+    "course": "Kimya",
+    "topic": "Çözünürlük çarpımında iyon oranı",
+    "text": "Bir iyon karışımında Qsp değeri Ksp değerinden büyükse yeni dengeye ulaşırken çökelme beklenir.",
+    "blank": "çökelme",
+    "wrong": [
+      "yalnız buharlaşma",
+      "tuzun sınırsız çözünmesi",
+      "iyonlaşmanın tamamen durması"
+    ],
+    "explanation": "Aşırı doymuş durumdaki iyonlar katıya geçerek iyon çarpımını azaltır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-03",
+      "title": "Çözünürlük ve çökelme kararları"
+    },
+    "lessonTitle": "Çözünürlük ve çökelme kararları",
+    "feedGroupKey": "v56-kimya-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t03-q4",
+    "course": "Kimya",
+    "topic": "Ortak iyonun çözünürlüğe etkisi",
+    "text": "AB tuzunda Ksp=2×10⁻¹⁰ ve dışarıdan sağlanan [B⁻]=0,020 M iken ortak iyon yaklaşımıyla [A⁺]=1×10⁻⁸ M bulunur.",
+    "blank": "1×10⁻⁸ M",
+    "wrong": [
+      "4×10⁻¹² M",
+      "1×10⁻¹⁰ M",
+      "2×10⁻⁸ M"
+    ],
+    "explanation": "[A⁺]=Ksp/[B⁻]=(2×10⁻¹⁰)/(2×10⁻²)=10⁻⁸ M.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-03",
+      "title": "Çözünürlük ve çökelme kararları"
+    },
+    "lessonTitle": "Çözünürlük ve çökelme kararları",
+    "feedGroupKey": "v56-kimya-t03-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Ortak iyonun çözünürlüğe etkisi",
+      "text": "Az çözünen bir tuza, çözünme denklemindeki iyonlardan birini sağlayan başka madde eklemek ortak iyon etkisi oluşturabilir. Sabit sıcaklıkta Ksp değişmez; ortak iyonun derişimi yükseldiği için tuzun ek çözünmesi azalır. Örneğin AB tuzu için Ksp=[A⁺][B⁻] ise B⁻ sağlayan çözeltide A⁺ denge derişimi yaklaşık Ksp/[B⁻] ile bulunabilir. Yaklaşımın geçerli olması, tuzun kendi çözünmesinin ortak iyon derişimine küçük katkı yapmasına bağlıdır. Buna karşılık bir iyonun asit-baz tepkimesiyle tüketilmesi çözünmeyi artırabilir. Dolayısıyla her eklenen maddeyi yalnız ortak iyon saymak doğru değildir; kompleks oluşumu ve pH gibi ek dengeler soruda verilmişse hesaba katılmalıdır. Miktar hesabına geçmeden etkiyi hangi türün oluşturduğunu belirle.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t03-q5",
+    "course": "Kimya",
+    "topic": "Ortak iyonun çözünürlüğe etkisi",
+    "text": "Sıcaklık sabit ve ek yan tepkime yokken, az çözünen tuzun ortak iyonunu eklemek molar çözünürlüğünü azaltır.",
+    "blank": "azaltır",
+    "wrong": [
+      "artırır",
+      "daima iki kat yapar",
+      "Ksp ile birlikte sıfırlar"
+    ],
+    "explanation": "Ksp sabittir; ortak iyon artışı çözünme dengesini katı yönünde kaydırır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-03",
+      "title": "Çözünürlük ve çökelme kararları"
+    },
+    "lessonTitle": "Çözünürlük ve çökelme kararları",
+    "feedGroupKey": "v56-kimya-t03-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t04-q1",
+    "course": "Kimya",
+    "topic": "Pil potansiyelinde katsayı tuzağı",
+    "text": "Standart indirgenme potansiyelleri +0,65 V ve −0,25 V olan iki yarı hücrenin kendiliğinden pil yönündeki standart gerilimi 0,90 V olur.",
+    "blank": "0,90 V",
+    "wrong": [
+      "0,40 V",
+      "−0,90 V",
+      "1,55 V"
+    ],
+    "explanation": "Katot daha büyük indirgenme potansiyeline sahiptir; E°=0,65−(−0,25)=0,90 V.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-04",
+      "title": "Elektrokimyada yön ve yük hesabı"
+    },
+    "lessonTitle": "Elektrokimyada yön ve yük hesabı",
+    "feedGroupKey": "v56-kimya-t04-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Pil potansiyelinde katsayı tuzağı",
+      "text": "Galvanik hücrede kendiliğinden gerçekleşen tepkime elektrik enerjisi sağlar. Katotta indirgenme, anotta yükseltgenme olur; elektronlar dış devrede anottan katoda gider. Standart indirgenme potansiyelleri kullanıldığında E°pil=E°katot−E°anot yazılır. Elektron sayılarını eşitlemek için yarı tepkimeler katsayıyla çarpılsa bile potansiyel aynı katsayıyla çarpılmaz; potansiyel madde miktarına bağlı bir toplam enerji değildir. Örneğin indirgenme potansiyelleri +0,40 V ve −0,30 V olan iki yarı hücre uygun galvanik yönde 0,70 V verir. Tuz köprüsü iyon hareketiyle yük dengesini korur; elektronların köprüden aktığı söylenmez. Standart olmayan derişimlerde ise yalnız standart potansiyellerden kesin çalışma gerilimi çıkarılamaz.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t04-q2",
+    "course": "Kimya",
+    "topic": "Pil potansiyelinde katsayı tuzağı",
+    "text": "Galvanik hücrenin dış devresinde elektronlar anottan katoda doğru hareket eder.",
+    "blank": "anottan katoda",
+    "wrong": [
+      "katottan anoda",
+      "tuz köprüsünden çözeltiye",
+      "katottan tuz köprüsüne"
+    ],
+    "explanation": "Yükseltgenme anotta elektron üretir; indirgenme katotta elektron tüketir.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-04",
+      "title": "Elektrokimyada yön ve yük hesabı"
+    },
+    "lessonTitle": "Elektrokimyada yön ve yük hesabı",
+    "feedGroupKey": "v56-kimya-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t04-q3",
+    "course": "Kimya",
+    "topic": "Pil potansiyelinde katsayı tuzağı",
+    "text": "Bir indirgenme yarı tepkimesi elektron sayısını eşitlemek için üçle çarpıldığında standart elektrot potansiyeli değişmez.",
+    "blank": "değişmez",
+    "wrong": [
+      "üç katına çıkar",
+      "üçe bölünür",
+      "işaret değiştirir"
+    ],
+    "explanation": "Potansiyel şiddet özelliğidir; tepkime miktarıyla ölçeklenen serbest enerjiden farklıdır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-04",
+      "title": "Elektrokimyada yön ve yük hesabı"
+    },
+    "lessonTitle": "Elektrokimyada yön ve yük hesabı",
+    "feedGroupKey": "v56-kimya-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-kimya-t04-q4",
+    "course": "Kimya",
+    "topic": "Elektrolizde yükten ürün miktarına",
+    "text": "Cu²⁺+2e⁻→Cu yarı tepkimesinde 0,60 mol elektron geçirilirse yüzde yüz akım veriminde 0,30 mol Cu oluşur.",
+    "blank": "0,30 mol",
+    "wrong": [
+      "0,60 mol",
+      "1,20 mol",
+      "0,15 mol"
+    ],
+    "explanation": "Bir mol bakır için iki mol elektron gerekir; 0,60/2=0,30 mol.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-04",
+      "title": "Elektrokimyada yön ve yük hesabı"
+    },
+    "lessonTitle": "Elektrokimyada yön ve yük hesabı",
+    "feedGroupKey": "v56-kimya-t04-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Elektrolizde yükten ürün miktarına",
+      "text": "Elektrolizde ürün miktarı, geçen toplam yük ve yarı tepkimedeki elektron sayısıyla bulunur. Q=It bağıntısından sonra elektron molü Q/F olarak hesaplanır. Bir mol Cu²⁺ iyonunu Cu metaline dönüştürmek için iki mol elektron gerekir; aynı yük tek değerlikli iyonun iki kat molünü indirger. Örneğin 0,20 mol elektron, yüzde yüz akım veriminde 0,10 mol bakır oluşturur. Akım ile süreyi tek tek karşılaştırmak yerine çarpımlarını kullanmak gerekir. Sulu çözeltide hangi türün elektrotlarda tepkimeye girdiği ayrıca değerlendirilmelidir; çözeltideki her katyonun mutlaka metal olarak birikeceği söylenemez. Ürün hesabı verilen yarı tepkimeye dayanmalı, oluşacak ürün belirsizse yalnız iyon yükünden kesin sonuç çıkarılmamalıdır.",
+      "source": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-kimya-t04-q5",
+    "course": "Kimya",
+    "topic": "Elektrolizde yükten ürün miktarına",
+    "text": "Aynı iyonun elektrolizinde akım iki katına, süre üç katına çıkarılırsa yüzde yüz verimde biriken metal miktarı 6 katına çıkar.",
+    "blank": "6",
+    "wrong": [
+      "2/3",
+      "3/2",
+      "5"
+    ],
+    "explanation": "Biriken miktar Q=It ile orantılıdır; çarpanlar 2·3=6 olarak birleşir.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-kimya-04",
+      "title": "Elektrokimyada yön ve yük hesabı"
+    },
+    "lessonTitle": "Elektrokimyada yön ve yük hesabı",
+    "feedGroupKey": "v56-kimya-t04-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t01-q1",
+    "course": "Biyoloji",
+    "topic": "Bağlı genlerde çaprazlama verisini okumak",
+    "text": "Bir kontrol çaprazlamasında AB=320, ab=320, Ab=80 ve aB=80 yavru sayılırsa rekombinasyon oranı %20 olur.",
+    "blank": "%20",
+    "wrong": [
+      "%10",
+      "%25",
+      "%40"
+    ],
+    "explanation": "Rekombinantlar 160, toplam 800 bireydir; 160/800=0,20.",
+    "source": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-01",
+      "title": "Kalıtımda oran ve koşullu olasılık"
+    },
+    "lessonTitle": "Kalıtımda oran ve koşullu olasılık",
+    "feedGroupKey": "v56-biyoloji-t01-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bağlı genlerde çaprazlama verisini okumak",
+      "text": "Bağlı genler aynı kromozom üzerinde bulunur; fakat birlikte taşınmaları hiçbir zaman ayrılamayacakları anlamına gelmez. Kontrol çaprazlamasında en sık görülen iki yavru sınıfı çoğunlukla ana-baba dizilişini, daha az görülen sınıflar rekombinantları gösterir. Örneğin AB ve ab sınıfları 360’ar, Ab ve aB sınıfları 40’ar birey içeriyorsa rekombinasyon oranı 80/800=%10 olur. Yakın genlerde bu oran yaklaşık harita uzaklığına karşılık gelir. Uzak genlerde çoklu krossing over olayları gözlenen oranı gerçek uzaklıktan düşük gösterebilir. Yüzde 50 oranı bağımsız dağılımla uyumludur; tek başına genlerin kesinlikle farklı kromozomlarda olduğunu kanıtlamaz. Önce toplam yavruyu ve ebeveyn sınıflarını belirlemek, yanlış payda seçimini önler.",
+      "source": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t01-q2",
+    "course": "Biyoloji",
+    "topic": "Bağlı genlerde çaprazlama verisini okumak",
+    "text": "AB/ab düzenindeki bireyde iki gen arasında rekombinasyon oranı %12 ve iki rekombinant sınıf eşit ise Ab gametinin oranı %6 olur.",
+    "blank": "%6",
+    "wrong": [
+      "%12",
+      "%44",
+      "%24"
+    ],
+    "explanation": "Toplam rekombinant oranı %12, Ab ve aB arasında eşit bölünür.",
+    "source": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-01",
+      "title": "Kalıtımda oran ve koşullu olasılık"
+    },
+    "lessonTitle": "Kalıtımda oran ve koşullu olasılık",
+    "feedGroupKey": "v56-biyoloji-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t01-q3",
+    "course": "Biyoloji",
+    "topic": "Bağlı genlerde çaprazlama verisini okumak",
+    "text": "İki gen için kontrol çaprazlamasında %50 rekombinant gözlenmesi, genlerin farklı kromozomlarda olduğunu tek başına kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "kesin kanıtlar",
+      "aynı lokusta olduklarını kanıtlar",
+      "krossing over olmadığını kanıtlar"
+    ],
+    "explanation": "Aynı kromozomda birbirinden uzak genler de yaklaşık %50 rekombinasyon gösterebilir.",
+    "source": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-01",
+      "title": "Kalıtımda oran ve koşullu olasılık"
+    },
+    "lessonTitle": "Kalıtımda oran ve koşullu olasılık",
+    "feedGroupKey": "v56-biyoloji-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t01-q4",
+    "course": "Biyoloji",
+    "topic": "Çekinik kalıtımda sağlıklı bireyi koşullamak",
+    "text": "Aa×Aa anne-babanın çocuğunun sağlıklı olduğu biliniyorsa, tam baskın otozomal çekinik modelde çocuğun Aa olma olasılığı 2/3 olur.",
+    "blank": "2/3",
+    "wrong": [
+      "1/2",
+      "1/4",
+      "3/4"
+    ],
+    "explanation": "Sağlıklı seçenekler AA, Aa, Aa’dır; bunların ikisi taşıyıcıdır.",
+    "source": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-01",
+      "title": "Kalıtımda oran ve koşullu olasılık"
+    },
+    "lessonTitle": "Kalıtımda oran ve koşullu olasılık",
+    "feedGroupKey": "v56-biyoloji-t01-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Çekinik kalıtımda sağlıklı bireyi koşullamak",
+      "text": "Tam baskınlık ve otozomal çekinik bir özellikte sağlıklı görünüm, taşıyıcı olmamayı garanti etmez. Aa×Aa çaprazlamasında yavruların dörtte biri AA, yarısı Aa, dörtte biri aa beklenir. Çocuğun sağlıklı olduğu ayrıca biliniyorsa aa olasılığı örnek uzaydan çıkarılır; sağlıklı üç olasılığın ikisi Aa olduğundan taşıyıcılık olasılığı 2/3 olur. Bu sonuç bütün sağlıklı insanlara değil, belirtilen aile ve kalıtım modeline aittir. İki ebeveynin bağımsız taşıyıcılık olasılıkları verilirse hasta çocuk olasılığı bunlarla 1/4’ün çarpımıyla hesaplanır. Her gebeliğin sonucu, modelde diğerinden bağımsızdır. Önceki çocuğun etkilenmiş olması sonraki gebeliğe bir telafi zorunluluğu getirmez; olasılık borç biriktirmez.",
+      "source": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t01-q5",
+    "course": "Biyoloji",
+    "topic": "Çekinik kalıtımda sağlıklı bireyi koşullamak",
+    "text": "Bir çiftin her birinin taşıyıcı olma olasılığı bağımsız olarak 2/3 ise, otozomal çekinik modelde hasta çocuk olasılığı 1/9 olur.",
+    "blank": "1/9",
+    "wrong": [
+      "4/9",
+      "1/4",
+      "2/9"
+    ],
+    "explanation": "Her iki ebeveynin taşıyıcı olması ve aa çocuk oluşması gerekir: (2/3)(2/3)(1/4)=1/9.",
+    "source": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-01",
+      "title": "Kalıtımda oran ve koşullu olasılık"
+    },
+    "lessonTitle": "Kalıtımda oran ve koşullu olasılık",
+    "feedGroupKey": "v56-biyoloji-t01-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t02-q1",
+    "course": "Biyoloji",
+    "topic": "Fotosentez deneyinde plato neyi söyler?",
+    "text": "Sıcaklık sabitken ışık artışına rağmen plato yapan fotosentez, CO₂ eklenince yeniden hızlanıyorsa ilk platoda sınırlayıcı etken olarak CO₂ desteklenir.",
+    "blank": "CO₂",
+    "wrong": [
+      "ışık artışı",
+      "su buharlaşması",
+      "klorofilin tamamen yokluğu"
+    ],
+    "explanation": "CO₂ değişimi tek başına hız artışı sağladığından bu koşullarda karbon kaynağı sınırlaması vardır.",
+    "source": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-02",
+      "title": "Fotosentez ve solunumda sınırlayıcı basamaklar"
+    },
+    "lessonTitle": "Fotosentez ve solunumda sınırlayıcı basamaklar",
+    "feedGroupKey": "v56-biyoloji-t02-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Fotosentez deneyinde plato neyi söyler?",
+      "text": "Fotosentez hızı ışık, karbondioksit, sıcaklık ve hücresel kapasite gibi etkenlerin birlikte etkisine bağlıdır. Işık artırılırken hızın plato yapması, ışığın o koşulda artık tek sınırlayıcı etken olmadığını gösterir; fotosentezin durduğunu göstermez. Sıcaklık ve diğer koşullar sabit tutulup karbondioksit artırıldığında hız yeniden yükseliyorsa ilk platoda karbondioksit sınırlaması desteklenir. Calvin döngüsü doğrudan ışık soğurmaz, fakat ışığa bağlı tepkimelerin ATP ve NADPH ürünlerini kullanır. Üç CO₂’den net bir G3P oluşturulması için döngü dokuz ATP ve altı NADPH tüketir. Glikoz üretimiyle tek bir G3P’nin net kazanımını karıştırmamak gerekir. Deney grafiğini yorumlarken hangi değişkenin değiştirildiğini ve hangilerinin kontrol altında tutulduğunu açıkça ayır.",
+      "source": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t02-q2",
+    "course": "Biyoloji",
+    "topic": "Fotosentez deneyinde plato neyi söyler?",
+    "text": "Calvin döngüsünde üç CO₂’den net bir G3P elde etmek için tüketilen ATP sayısı 9 olur.",
+    "blank": "9",
+    "wrong": [
+      "3",
+      "6",
+      "18"
+    ],
+    "explanation": "Karbon indirgenmesinde altı, RuBP yenilenmesinde üç ATP harcanır; toplam dokuzdur.",
+    "source": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-02",
+      "title": "Fotosentez ve solunumda sınırlayıcı basamaklar"
+    },
+    "lessonTitle": "Fotosentez ve solunumda sınırlayıcı basamaklar",
+    "feedGroupKey": "v56-biyoloji-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t02-q3",
+    "course": "Biyoloji",
+    "topic": "Fotosentez deneyinde plato neyi söyler?",
+    "text": "Calvin döngüsünün net iki G3P üretimi için gereken NADPH sayısı 12 olur.",
+    "blank": "12",
+    "wrong": [
+      "6",
+      "9",
+      "18"
+    ],
+    "explanation": "Net bir G3P için altı NADPH tüketilir; iki G3P için bu miktar iki katına çıkar.",
+    "source": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-02",
+      "title": "Fotosentez ve solunumda sınırlayıcı basamaklar"
+    },
+    "lessonTitle": "Fotosentez ve solunumda sınırlayıcı basamaklar",
+    "feedGroupKey": "v56-biyoloji-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t02-q4",
+    "course": "Biyoloji",
+    "topic": "Elektron aktarımı ile ATP sentezini ayırmak",
+    "text": "Mitokondrinin iç zarında protonları ATP sentazı kullanmadan geçiren ayırıcı uygulanırsa oksidatif fosforilasyondan ATP üretimi azalır.",
+    "blank": "azalır",
+    "wrong": [
+      "artar",
+      "zorunlu olarak değişmez",
+      "iki katına çıkar"
+    ],
+    "explanation": "Proton gradyanı ATP sentaz dışından tüketilir; elektron akışı enerjiyle ATP üretimine daha az bağlanır.",
+    "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-02",
+      "title": "Fotosentez ve solunumda sınırlayıcı basamaklar"
+    },
+    "lessonTitle": "Fotosentez ve solunumda sınırlayıcı basamaklar",
+    "feedGroupKey": "v56-biyoloji-t02-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Elektron aktarımı ile ATP sentezini ayırmak",
+      "text": "Mitokondride elektron taşıma zinciri, iç zar boyunca proton gradyanı kurulmasına katkıda bulunur. ATP sentaz bu elektrokimyasal farkı ATP üretimine bağlar. Oksijen, aerobik zincirin son elektron alıcısıdır; oksijen kesildiğinde zincirin normal elektron akışı sürdürülemez. Ancak hücrenin bütün ATP üretiminin her durumda anında sıfırlandığı söylenmez; uygun koşullarda glikoliz sürer. Protonları ATP sentazdan bağımsız geçiren bir ayırıcı, elektron aktarımıyla ATP sentezinin eşleşmesini bozar. Böyle bir deneyde gradyan azalırken oksijen tüketimi sürebilir; enerjinin bir bölümü ısıya dağılır. ATP sentazın engellenmesi ile iç zarın protonlara geçirgen yapılması aynı deneysel sonuç değildir. Mekanizmayı izlemek, yalnız sonuç ezberlemekten daha güvenilir bir yorum sağlar.",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t02-q5",
+    "course": "Biyoloji",
+    "topic": "Elektron aktarımı ile ATP sentezini ayırmak",
+    "text": "Aerobik elektron taşıma zincirinde oksijenin doğrudan görevi son elektron alıcısı olmaktır.",
+    "blank": "son elektron alıcısı",
+    "wrong": [
+      "ATP’nin fosfat kaynağı",
+      "glikozun karbon kaynağı",
+      "ATP sentazın enzimi"
+    ],
+    "explanation": "Elektronlar sonunda oksijene aktarılır ve su oluşumu gerçekleşir; oksijen doğrudan ATP’ye fosfat vermez.",
+    "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-02",
+      "title": "Fotosentez ve solunumda sınırlayıcı basamaklar"
+    },
+    "lessonTitle": "Fotosentez ve solunumda sınırlayıcı basamaklar",
+    "feedGroupKey": "v56-biyoloji-t02-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t03-q1",
+    "course": "Biyoloji",
+    "topic": "Besin zincirinde enerji bütçesi",
+    "text": "Üreticilerin net üretimi 40.000 kJ ve her trofik geçiş verimi %10 kabul edilirse ikinci tüketiciye aktarılan enerji 400 kJ olur.",
+    "blank": "400 kJ",
+    "wrong": [
+      "4000 kJ",
+      "40 kJ",
+      "40000 kJ"
+    ],
+    "explanation": "Üreticiden birinci tüketiciye 4000, oradan ikinci tüketiciye 400 kJ aktarılır.",
+    "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-03",
+      "title": "Ekolojik verilerde miktar ve örneklem"
+    },
+    "lessonTitle": "Ekolojik verilerde miktar ve örneklem",
+    "feedGroupKey": "v56-biyoloji-t03-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Besin zincirinde enerji bütçesi",
+      "text": "Ekosistemde enerji, üreticilerden tüketicilere aktarılırken her basamakta solunum ve atıklarla daha azı sonraki basamağa geçer. Yüzde 10 verim bazı sorularda kullanılan yaklaşık bir modeldir; bütün ekosistemler için değişmez bir doğa sabiti değildir. Örneğin üretici net üretimi 30.000 kJ ve her geçiş verimi yüzde 10 alınırsa ikinci tüketiciye 300 kJ ulaşır. Brüt üretimden üretici solunumu çıkarıldığında net birincil üretim elde edilir; tüketicilere temel oluşturan büyüklük budur. Enerji piramidi belirli alan ve zaman başına enerji akışını anlatır. Anlık biyokütle piramidi özellikle sucul sistemlerde farklı biçimde görünebilir; bu, enerji korunumu veya enerji akışındaki kayıpların ortadan kalktığı anlamına gelmez.",
+      "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t03-q2",
+    "course": "Biyoloji",
+    "topic": "Besin zincirinde enerji bütçesi",
+    "text": "Bir ekosistemde brüt birincil üretim 1800 ve üretici solunumu 700 kJ/(m²·yıl) ise net birincil üretim 1100 kJ/(m²·yıl) olur.",
+    "blank": "1100",
+    "wrong": [
+      "2500",
+      "700",
+      "1800"
+    ],
+    "explanation": "Net birincil üretim=brüt üretim−üretici solunumu; 1800−700=1100.",
+    "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-03",
+      "title": "Ekolojik verilerde miktar ve örneklem"
+    },
+    "lessonTitle": "Ekolojik verilerde miktar ve örneklem",
+    "feedGroupKey": "v56-biyoloji-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t03-q3",
+    "course": "Biyoloji",
+    "topic": "Besin zincirinde enerji bütçesi",
+    "text": "İlk iki trofik geçişin verimleri sırasıyla %20 ve %5 ise üretici enerjisinin ikinci tüketiciye ulaşan toplam oranı %1 olur.",
+    "blank": "%1",
+    "wrong": [
+      "%25",
+      "%4",
+      "%10"
+    ],
+    "explanation": "Ardışık verimler toplanmaz; 0,20·0,05=0,01 yani yüzde 1 olarak çarpılır.",
+    "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-03",
+      "title": "Ekolojik verilerde miktar ve örneklem"
+    },
+    "lessonTitle": "Ekolojik verilerde miktar ve örneklem",
+    "feedGroupKey": "v56-biyoloji-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t03-q4",
+    "course": "Biyoloji",
+    "topic": "İşaretleme-yeniden yakalamada varsayım",
+    "text": "İlk yakalamada 90 birey işaretlenir; ikinci yakalamadaki 120 bireyin 30’u işaretlidir. Basit kapalı popülasyon tahmini 360 olur.",
+    "blank": "360",
+    "wrong": [
+      "270",
+      "240",
+      "1080"
+    ],
+    "explanation": "N≈90·120/30=360; işaretlilerin karışmış olduğu varsayılır.",
+    "source": "https://openstax.org/books/biology-2e/pages/45-1-population-demography",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-03",
+      "title": "Ekolojik verilerde miktar ve örneklem"
+    },
+    "lessonTitle": "Ekolojik verilerde miktar ve örneklem",
+    "feedGroupKey": "v56-biyoloji-t03-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "İşaretleme-yeniden yakalamada varsayım",
+      "text": "Hareketli bir popülasyonu saymak için ilk örneklem işaretlenip bırakılabilir; ikinci yakalamadaki işaretli oranından toplam sayı tahmin edilir. Basit modelde N≈M·C/R kullanılır: M ilk işaretlenen, C ikinci yakalanan, R ikinci örneklemde işaretli olan birey sayısıdır. Örneğin 80 birey işaretlenip bırakıldıktan sonra yakalanan 100 bireyin 20’si işaretliyse tahmin 400 olur. Yöntem, işaretlerin kaybolmadığı, bireylerin yeterince karıştığı ve işaretin yakalanma olasılığını değiştirmediği varsayımlarına dayanır. Göç, doğum ve ölüm fazlaysa kapalı popülasyon yaklaşımı zayıflar. İşaretli bireylerin tuzaktan kaçınması R’yi düşürüp tahmini yukarı çekebilir. Tahmini sayı, belirsizlik taşımayan kesin nüfus kaydı gibi sunulmamalıdır.",
+      "source": "https://openstax.org/books/biology-2e/pages/45-1-population-demography",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t03-q5",
+    "course": "Biyoloji",
+    "topic": "İşaretleme-yeniden yakalamada varsayım",
+    "text": "İşaretli bireyler ikinci yakalamada tuzaktan kaçındığı için R azalırsa, diğer sayılar sabitken basit nüfus tahmini olduğundan yüksek çıkar.",
+    "blank": "yüksek",
+    "wrong": [
+      "düşük",
+      "mutlaka sıfır",
+      "işaretten bağımsız"
+    ],
+    "explanation": "R paydada olduğundan azalması tahmini büyütür; eşit yakalanma varsayımı bozulmuştur.",
+    "source": "https://openstax.org/books/biology-2e/pages/45-1-population-demography",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-03",
+      "title": "Ekolojik verilerde miktar ve örneklem"
+    },
+    "lessonTitle": "Ekolojik verilerde miktar ve örneklem",
+    "feedGroupKey": "v56-biyoloji-t03-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t04-q1",
+    "course": "Biyoloji",
+    "topic": "Lac operonunda iki farklı kontrol",
+    "text": "Standart lac operonu modelinde güçlü gen ifadesi, laktoz varken glikozun düşük olduğu koşulda beklenir.",
+    "blank": "düşük",
+    "wrong": [
+      "yüksek",
+      "laktozla eşit",
+      "zorunlu olarak sıfırın altında"
+    ],
+    "explanation": "Laktoz baskıyı kaldırır; düşük glikoz cAMP–CAP aktivasyonunu destekler.",
+    "source": "https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-04",
+      "title": "Gen ifadesi ve DNA deneyleri"
+    },
+    "lessonTitle": "Gen ifadesi ve DNA deneyleri",
+    "feedGroupKey": "v56-biyoloji-t04-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Lac operonunda iki farklı kontrol",
+      "text": "Lac operonu, bakterinin laktozu kullanmak için gerekli genleri koşullara göre düzenlemesini sağlar. Baskılayıcı proteinin operatöre bağlanması transkripsiyonu engeller; laktozdan oluşan allolaktoz baskılayıcının etkisini kaldırabilir. Ancak baskının kalkması her koşulda en yüksek ifade demek değildir. Glikoz düşükken cAMP–CAP sistemi transkripsiyonu artırıcı etki gösterir. Bu yüzden standart modelde laktoz var ve glikoz düşük olduğunda güçlü ifade beklenir. Laktoz yokken yalnız glikozun azalması, baskılayıcı engeli kendiliğinden kaldırmaz. Soruda baskılayıcı, operatör veya CAP bölgesinde mutasyon verilmişse normal kontrol şeması ayrıca değişebilir. Bir düzenleyici proteinin bulunması ile DNA’ya bağlanabilecek durumda olması aynı durum değildir; her iki kontrolün koşullarını ayrı izle.",
+      "source": "https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t04-q2",
+    "course": "Biyoloji",
+    "topic": "Lac operonunda iki farklı kontrol",
+    "text": "Laktoz bulunmayan standart bakteride glikozun azalması, lac baskılayıcısının operatörden ayrılması için tek başına yeterli değildir.",
+    "blank": "yeterli değildir",
+    "wrong": [
+      "her zaman yeterlidir",
+      "DNA’yı çoğaltır",
+      "laktoz üretir"
+    ],
+    "explanation": "Pozitif kontrol güçlense bile allolaktoz yokluğunda baskılayıcı engeli sürer.",
+    "source": "https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-04",
+      "title": "Gen ifadesi ve DNA deneyleri"
+    },
+    "lessonTitle": "Gen ifadesi ve DNA deneyleri",
+    "feedGroupKey": "v56-biyoloji-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t04-q3",
+    "course": "Biyoloji",
+    "topic": "Lac operonunda iki farklı kontrol",
+    "text": "Lac operonunda operatöre bağlanarak transkripsiyonu doğrudan engelleyen düzenleyici, baskılayıcı protein olarak adlandırılır.",
+    "blank": "baskılayıcı protein",
+    "wrong": [
+      "DNA ligaz",
+      "ribozom",
+      "RNA primeri"
+    ],
+    "explanation": "Operatör baskılayıcının bağlanma bölgesidir; CAP ise farklı bir bölgede pozitif kontrol yapar.",
+    "source": "https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-04",
+      "title": "Gen ifadesi ve DNA deneyleri"
+    },
+    "lessonTitle": "Gen ifadesi ve DNA deneyleri",
+    "feedGroupKey": "v56-biyoloji-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-biyoloji-t04-q4",
+    "course": "Biyoloji",
+    "topic": "Yarı korunumlu eşlenmede izotop izi",
+    "text": "Ağır azotlu DNA hafif azot ortamında yarı korunumlu olarak iki kez eşlenirse melez DNA moleküllerinin oranı 1/2 olur.",
+    "blank": "1/2",
+    "wrong": [
+      "1",
+      "1/4",
+      "0"
+    ],
+    "explanation": "İlk nesilde iki melez, ikinci nesilde iki melez ve iki hafif molekül bulunur.",
+    "source": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-04",
+      "title": "Gen ifadesi ve DNA deneyleri"
+    },
+    "lessonTitle": "Gen ifadesi ve DNA deneyleri",
+    "feedGroupKey": "v56-biyoloji-t04-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yarı korunumlu eşlenmede izotop izi",
+      "text": "DNA’nın yarı korunumlu eşlenmesinde her yeni çift sarmal, önceki molekülden gelen bir zincir ve yeni sentezlenen bir zincir içerir. Ağır azotla işaretli DNA taşıyan hücreler hafif azot ortamına aktarılırsa ilk eşlenmeden sonra moleküllerin hepsi melez yoğunluktadır. İkinci eşlenmede melez ve hafif moleküller eşit sayıda olur; başlangıçtaki ağır zincirler korunurken toplam molekül sayısı ikiye katlanır. Üçüncü eşlenmede melez oranı dörtte bire iner. Bu yorum, yeni ortamda bütün yeni zincirlerin hafif olduğu ve DNA’nın parçalanmadan çoğaldığı deney modeline dayanır. Yoğunluk bandının yeri, DNA miktarıyla aynı bilgi değildir; bant şiddeti ve molekül oranı birlikte değerlendirilir. Birinci nesil sonucu tek başına bütün alternatif eşlenme modellerini ayıramaz.",
+      "source": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-biyoloji-t04-q5",
+    "course": "Biyoloji",
+    "topic": "Yarı korunumlu eşlenmede izotop izi",
+    "text": "Ağır azotlu DNA hafif ortamda üç kez yarı korunumlu eşlenirse tamamen hafif DNA moleküllerinin oranı 3/4 olur.",
+    "blank": "3/4",
+    "wrong": [
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Üçüncü nesilde sekiz molekülün ikisi melez, altısı tamamen hafiftir; oran 6/8=3/4.",
+    "source": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-biyoloji-04",
+      "title": "Gen ifadesi ve DNA deneyleri"
+    },
+    "lessonTitle": "Gen ifadesi ve DNA deneyleri",
+    "feedGroupKey": "v56-biyoloji-t04-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t01-q1",
+    "course": "Astronomi",
+    "topic": "Paralakstan uzaklığa ve belirsizliğe",
+    "text": "Yıllık paralaksı 0,025 yay saniyesi olan yıldızın uzaklığı 40 parsek olur.",
+    "blank": "40 parsek",
+    "wrong": [
+      "25 parsek",
+      "4 parsek",
+      "400 parsek"
+    ],
+    "explanation": "d=1/p=1/0,025=40 parsek; açı yay saniyesiyle verilmiştir.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-01",
+      "title": "Gökyüzü ölçümlerinde uzaklık ve açı"
+    },
+    "lessonTitle": "Gökyüzü ölçümlerinde uzaklık ve açı",
+    "feedGroupKey": "v56-astronomi-t01-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Paralakstan uzaklığa ve belirsizliğe",
+      "text": "Yıllık paralaks açısı, yakın yıldızın Dünya yörüngesinin karşı noktalarından gözlenen toplam konum farkının yarısıdır. Açı yay saniyesi cinsindeyse uzaklık parsek olarak d=1/p bağıntısıyla bulunur. Örneğin p=0,05 yay saniyesi uzaklığı 20 parsek yapar. Açıyı iki kat büyük almak uzaklığı iki kat küçük verir; bu nedenle toplam kayma ile paralaksı karıştırmamak gerekir. Küçük paralaksların ölçümünde aynı mutlak açı hatası daha büyük göreli uzaklık belirsizliği oluşturur. Bu yöntem yıldızın fiziksel olarak bir yılda yan tarafa sıçradığını göstermez; gözlem noktasının değişimine bağlı görünür kaymadır. Yıldızın öz hareketi ve paralaksı uzun süreli ölçümlerde ayrı bileşenler olarak ele alınır.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t01-q2",
+    "course": "Astronomi",
+    "topic": "Paralakstan uzaklığa ve belirsizliğe",
+    "text": "Dünya yörüngesinin karşı noktalarından ölçülen toplam paralaktik kayma 0,10 yay saniyesi ise yıldızın uzaklığı 20 parsek olur.",
+    "blank": "20 parsek",
+    "wrong": [
+      "10 parsek",
+      "5 parsek",
+      "100 parsek"
+    ],
+    "explanation": "Paralaks toplam kaymanın yarısı, yani 0,05 yay saniyesidir; uzaklık 1/0,05=20 parsek.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-01",
+      "title": "Gökyüzü ölçümlerinde uzaklık ve açı"
+    },
+    "lessonTitle": "Gökyüzü ölçümlerinde uzaklık ve açı",
+    "feedGroupKey": "v56-astronomi-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t01-q3",
+    "course": "Astronomi",
+    "topic": "Paralakstan uzaklığa ve belirsizliğe",
+    "text": "Aynı mutlak açı belirsizliğinde paralaks küçüldükçe, uzaklık hesabının göreli belirsizliği artar.",
+    "blank": "artar",
+    "wrong": [
+      "azalır",
+      "sıfır olur",
+      "hep aynı kalır"
+    ],
+    "explanation": "d=1/p ilişkisinde küçük hata için |Δd|/d≈|Δp|/p; payda küçülürken oran büyür.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-01",
+      "title": "Gökyüzü ölçümlerinde uzaklık ve açı"
+    },
+    "lessonTitle": "Gökyüzü ölçümlerinde uzaklık ve açı",
+    "feedGroupKey": "v56-astronomi-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t01-q4",
+    "course": "Astronomi",
+    "topic": "Açısal çap gerçek çapı tek başına vermez",
+    "text": "Küçük açı yaklaşımında aynı uzaklıktaki iki cismin gerçek çapları D ve 3D ise açısal çaplarının oranı 3 olur.",
+    "blank": "3",
+    "wrong": [
+      "9",
+      "1/3",
+      "1"
+    ],
+    "explanation": "θ≈D/d bağıntısında uzaklık sabitken açısal çap gerçek çapla doğru orantılıdır.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-01",
+      "title": "Gökyüzü ölçümlerinde uzaklık ve açı"
+    },
+    "lessonTitle": "Gökyüzü ölçümlerinde uzaklık ve açı",
+    "feedGroupKey": "v56-astronomi-t01-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Açısal çap gerçek çapı tek başına vermez",
+      "text": "Gökyüzünde büyük görünen bir cisim, fiziksel olarak mutlaka daha büyük değildir. Açısal çap hem gerçek çapa hem uzaklığa bağlıdır. Küçük açılarda radyan cinsinden θ≈D/d ilişkisi kullanılabilir; iki kat uzağa taşınan aynı cismin açısal çapı yaklaşık yarıya iner. İki farklı cisim aynı açısal çapa sahipse gerçek çaplarının oranı uzaklıklarının oranına eşittir. Tam Güneş tutulmasında Ay ve Güneş’in görünür büyüklüklerinin yakın olması, fiziksel çaplarının yakın olduğunu göstermez. Derece, yay dakikası, yay saniyesi ve radyan birimleri birbirinin yerine doğrudan konmamalıdır. Açı birimi verilmemiş bir sayıyla fiziksel uzunluk hesaplamak güvenilir değildir. Küçük açı yaklaşımı da her büyüklükte açı için aynen uygulanamaz.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t01-q5",
+    "course": "Astronomi",
+    "topic": "Açısal çap gerçek çapı tek başına vermez",
+    "text": "Küçük açı yaklaşımında açısal çapları eşit iki cisimden ikincisi dört kat uzaktaysa ikinci cismin fiziksel çapı da birincinin 4 katıdır.",
+    "blank": "4",
+    "wrong": [
+      "2",
+      "16",
+      "1/4"
+    ],
+    "explanation": "D≈θd olduğundan eşit θ için gerçek çaplar uzaklık oranıyla değişir.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-01",
+      "title": "Gökyüzü ölçümlerinde uzaklık ve açı"
+    },
+    "lessonTitle": "Gökyüzü ölçümlerinde uzaklık ve açı",
+    "feedGroupKey": "v56-astronomi-t01-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t02-q1",
+    "course": "Astronomi",
+    "topic": "Kepler oranlarında merkezi kütleyi korumak",
+    "text": "Aynı yıldızın iki gezegeninde yarı büyük eksenler oranı a₂/a₁=4 ise periyotlar oranı P₂/P₁=8 olur.",
+    "blank": "8",
+    "wrong": [
+      "2",
+      "4",
+      "16"
+    ],
+    "explanation": "P oranı a oranının 3/2 kuvvetidir; 4^(3/2)=8.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-02",
+      "title": "Yörünge periyodu ve enerji"
+    },
+    "lessonTitle": "Yörünge periyodu ve enerji",
+    "feedGroupKey": "v56-astronomi-t02-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kepler oranlarında merkezi kütleyi korumak",
+      "text": "Aynı merkezi yıldız çevresinde dolanan, kütleleri yıldızın yanında ihmal edilen gezegenler için P²/a³ oranı ortaktır. Yarı büyük ekseni dört katına çıkarmak periyodu sekiz katına çıkarır; periyot uzaklıkla doğrusal artmaz. Dünya yılı ve astronomik birimle P²=a³ biçimi yalnız Güneş kütlesiyle uygun karşılaştırma için doğrudan kullanılabilir. Merkezi yıldızın kütlesi farklıysa genelleştirilmiş çekim bağıntısı gerekir. Aynı yarı büyük eksende daha büyük merkezi kütle daha kısa periyot oluşturur. Eliptik yörüngede a yarı büyük eksendir; anlık yıldız-gezegen uzaklığı değildir. Gezegenin yakın geçişte hızlanması, yörüngesinin ortalama periyodunu anlık uzaklığın küpünden hesaplayabileceğimiz anlamına gelmez. Önce karşılaştırmanın aynı merkez için yapıldığını kontrol et.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t02-q2",
+    "course": "Astronomi",
+    "topic": "Kepler oranlarında merkezi kütleyi korumak",
+    "text": "Güneş çevresinde yarı büyük ekseni 9 astronomik birim olan küçük cismin periyodu yaklaşık 27 Dünya yılı olur.",
+    "blank": "27",
+    "wrong": [
+      "9",
+      "81",
+      "3"
+    ],
+    "explanation": "P²=a³=729; pozitif periyot P=27 yıldır.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-02",
+      "title": "Yörünge periyodu ve enerji"
+    },
+    "lessonTitle": "Yörünge periyodu ve enerji",
+    "feedGroupKey": "v56-astronomi-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t02-q3",
+    "course": "Astronomi",
+    "topic": "Kepler oranlarında merkezi kütleyi korumak",
+    "text": "Aynı merkezi yıldız çevresinde periyodu sekiz kat büyük gezegenin yarı büyük ekseni 4 kat büyüktür.",
+    "blank": "4",
+    "wrong": [
+      "2",
+      "8",
+      "16"
+    ],
+    "explanation": "a oranı P oranının 2/3 kuvvetidir: 8^(2/3)=4.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-02",
+      "title": "Yörünge periyodu ve enerji"
+    },
+    "lessonTitle": "Yörünge periyodu ve enerji",
+    "feedGroupKey": "v56-astronomi-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t02-q4",
+    "course": "Astronomi",
+    "topic": "Bağlı yörüngede toplam enerjinin işareti",
+    "text": "Aynı uydunun dairesel yörünge yarıçapı r’den 2r’ye çıkarılırsa son toplam mekanik enerjisinin mutlak değeri yarıya iner.",
+    "blank": "yarıya iner",
+    "wrong": [
+      "iki katına çıkar",
+      "değişmez",
+      "dörtte bire iner"
+    ],
+    "explanation": "|E|=GMm/(2r) olduğundan yarıçapla ters orantılıdır; enerji daha az negatif olur.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-02",
+      "title": "Yörünge periyodu ve enerji"
+    },
+    "lessonTitle": "Yörünge periyodu ve enerji",
+    "feedGroupKey": "v56-astronomi-t02-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bağlı yörüngede toplam enerjinin işareti",
+      "text": "İdeal iki cisim modelinde dairesel yörüngedeki uydunun kinetik enerjisi pozitiftir; çekim potansiyel enerjisi sıfır düzeyi sonsuzda seçildiğinde negatiftir. Toplam enerji E=−GMm/(2r) olur. Negatif işaret bağlı sistemi anlatır. Daha yüksek dairesel yörüngeye çıkarılan uydunun son sürati azalabilir; buna rağmen toplam enerjisi yükselir, yani daha az negatif olur. Dolayısıyla yüksek yörüngeye ulaşmak için enerji gerekmemesi sonucu çıkarılamaz. Örneğin yarıçap iki katına çıktığında toplam enerjinin mutlak değeri yarıya iner. Kaçış sınırında ideal toplam enerji sıfıra ulaşır. Bu karşılaştırmalar aynı merkez ve uydu kütlesi içindir; atmosfer sürtünmesi, itki sırasında izlenen geçiş yörüngesi ve başka cisimlerin etkileri ayrıca değerlendirilir.",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t02-q5",
+    "course": "Astronomi",
+    "topic": "Bağlı yörüngede toplam enerjinin işareti",
+    "text": "Potansiyel enerjinin sonsuzda sıfır seçildiği ideal iki cisim modelinde bağlı bir yörüngenin toplam mekanik enerjisi negatiftir.",
+    "blank": "negatiftir",
+    "wrong": [
+      "pozitiftir",
+      "daima sıfırdır",
+      "yalnız kinetik enerjiye eşittir"
+    ],
+    "explanation": "Bağlı sistemi ayırıp sonsuza götürmek için enerji eklemek gerekir; E<0 olur.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-02",
+      "title": "Yörünge periyodu ve enerji"
+    },
+    "lessonTitle": "Yörünge periyodu ve enerji",
+    "feedGroupKey": "v56-astronomi-t02-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t03-q1",
+    "course": "Astronomi",
+    "topic": "Doppler kaymasında göreli dalga boyu",
+    "text": "Laboratuvar dalga boyu 600 nm olan çizgi 600,2 nm’de gözlenirse, küçük hız yaklaşımında c=300.000 km/s için uzaklaşma hızı 100 km/s olur.",
+    "blank": "100 km/s",
+    "wrong": [
+      "1000 km/s",
+      "10 km/s",
+      "60 km/s"
+    ],
+    "explanation": "Δλ/λ₀=0,2/600=1/3000; c ile çarpılınca 100 km/s bulunur.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-03",
+      "title": "Tayftan hareket ve madde bilgisi"
+    },
+    "lessonTitle": "Tayftan hareket ve madde bilgisi",
+    "feedGroupKey": "v56-astronomi-t03-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Doppler kaymasında göreli dalga boyu",
+      "text": "Bir yıldızın bilinen tayf çizgisinin gözlenen dalga boyu, laboratuvar değerinden farklıysa görüş doğrultusundaki hareket hakkında bilgi çıkarılabilir. Hız ışık hızından çok küçükken v/c≈Δλ/λ₀ yaklaşımı kullanılır. Çizgi daha uzun dalga boyuna kaymışsa uzaklaşma, daha kısaya kaymışsa yaklaşma yorumlanır. Örneğin 500 nm çizginin 500,1 nm’de görülmesi, bu basit modelde yaklaşık 60 km/s uzaklaşma hızıdır. Bu ölçüm gökyüzü düzlemindeki yan hareketi tek başına vermez. Kozmolojik veya kütleçekimsel kaymaları da her durumda klasik Doppler hızı gibi yorumlamak doğru değildir. Birden fazla çizginin aynı oransal kaymayı göstermesi tanımlamayı güçlendirir; yalnız tek çizginin mutlak farkını başka dalga boylarıyla karşılaştırmak yanıltabilir.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t03-q2",
+    "course": "Astronomi",
+    "topic": "Doppler kaymasında göreli dalga boyu",
+    "text": "Bilinen yıldız çizgilerinin tamamının daha kısa dalga boyuna kayması, klasik Doppler yorumunda yıldızın bize yaklaştığını gösterir.",
+    "blank": "yaklaştığını",
+    "wrong": [
+      "uzaklaştığını",
+      "kütlesinin sıfırlandığını",
+      "hiç hareket etmediğini"
+    ],
+    "explanation": "Görüş doğrultusundaki yaklaşma maviye kayma oluşturur; diğer kayma etkileri bu soruda dışlanmıştır.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-03",
+      "title": "Tayftan hareket ve madde bilgisi"
+    },
+    "lessonTitle": "Tayftan hareket ve madde bilgisi",
+    "feedGroupKey": "v56-astronomi-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t03-q3",
+    "course": "Astronomi",
+    "topic": "Doppler kaymasında göreli dalga boyu",
+    "text": "Aynı oransal Doppler kaymasında 400 nm çizginin kayması 0,08 nm ise 700 nm çizginin kayması 0,14 nm olur.",
+    "blank": "0,14 nm",
+    "wrong": [
+      "0,08 nm",
+      "0,28 nm",
+      "0,04 nm"
+    ],
+    "explanation": "Δλ/λ oranı aynıdır; 700·(0,08/400)=0,14 nm.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-03",
+      "title": "Tayftan hareket ve madde bilgisi"
+    },
+    "lessonTitle": "Tayftan hareket ve madde bilgisi",
+    "feedGroupKey": "v56-astronomi-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t03-q4",
+    "course": "Astronomi",
+    "topic": "Soğurma çizgisi element yokluğu değildir",
+    "text": "Sürekli bir ışık kaynağının önündeki daha serin seyrek gaz, belirli dalga boylarında karanlık çizgili soğurma tayfı oluşturur.",
+    "blank": "soğurma",
+    "wrong": [
+      "yalnız sürekli",
+      "yalnız radyo",
+      "tamamen çizgisiz"
+    ],
+    "explanation": "Gaz belirli fotonları soğurduğundan arka planın sürekli tayfında karanlık çizgiler görülür.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-03",
+      "title": "Tayftan hareket ve madde bilgisi"
+    },
+    "lessonTitle": "Tayftan hareket ve madde bilgisi",
+    "feedGroupKey": "v56-astronomi-t03-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Soğurma çizgisi element yokluğu değildir",
+      "text": "Sürekli ışık daha serin ve seyrek bir gazdan geçerken bazı dalga boyları soğurulabilir; tayfta karanlık çizgiler oluşur. Aynı atomun belirli enerji düzeyleri, soğurma ve salma çizgilerini karakteristik dalga boylarına bağlar. Bir yıldızdaki çizginin güçlü olması yalnız element miktarına bağlı değildir; sıcaklık ve iyonlaşma durumu da hangi geçişlerin görülebileceğini değiştirir. Örneğin hidrojen çizgilerinin her sıcaklıkta aynı şiddette olması beklenmez. Bu nedenle tek zayıf çizgiden elementin kesin yok olduğu sonucu çıkarılamaz. Çizgi örüntüsü, birden fazla geçiş ve fiziksel koşullar birlikte değerlendirilir. Tayf, teleskop görüntüsündeki renkli bir yüzey fotoğrafı değildir; ışığın dalga boylarına ayrılmış nicel kaydıdır ve farklı ölçümlere kaynaklık eder.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t03-q5",
+    "course": "Astronomi",
+    "topic": "Soğurma çizgisi element yokluğu değildir",
+    "text": "Yıldız tayfında bir elementin çizgilerinin zayıflığı, sıcaklık ve iyonlaşma etkileri nedeniyle elementin yokluğunu tek başına kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "kesin kanıtlar",
+      "bütün atomları sayar",
+      "kütleyi doğrudan verir"
+    ],
+    "explanation": "Çizgi şiddeti bolluk dışında atomların enerji ve iyonlaşma durumuna da bağlıdır.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-03",
+      "title": "Tayftan hareket ve madde bilgisi"
+    },
+    "lessonTitle": "Tayftan hareket ve madde bilgisi",
+    "feedGroupKey": "v56-astronomi-t03-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t04-q1",
+    "course": "Astronomi",
+    "topic": "H–R diyagramında sıcaklık ile yarıçapı birleştirmek",
+    "text": "Yüzey sıcaklıkları aynı iki yıldızdan ikincisinin ışınım gücü 16 kat ise yarıçapı birincinin 4 katıdır.",
+    "blank": "4",
+    "wrong": [
+      "16",
+      "2",
+      "8"
+    ],
+    "explanation": "T sabitken L∝R²; yarıçap oranı √16=4 olur.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-04",
+      "title": "Yıldız özellikleri ve teleskop sınırları"
+    },
+    "lessonTitle": "Yıldız özellikleri ve teleskop sınırları",
+    "feedGroupKey": "v56-astronomi-t04-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "H–R diyagramında sıcaklık ile yarıçapı birleştirmek",
+      "text": "Hertzsprung–Russell diyagramı yıldızların ışınım gücünü yüzey sıcaklığıyla birlikte karşılaştırır. Sıcaklık ekseni çoğunlukla sağa doğru azalır; alışılmış sayı ekseni gibi okumamak gerekir. Aynı sıcaklıkta daha büyük ışınım gücü, daha büyük yüzey alanı ve yarıçap anlamına gelir. L=4πR²σT⁴ bağıntısında sıcaklık eşitse ışınım gücü oranı yarıçap oranının karesidir. Örneğin aynı sıcaklıkta 25 kat güçlü yıldızın yarıçapı beş kat büyüktür. Buna karşılık sıcaklığı iki katına çıkan aynı yarıçaplı yıldız 16 kat fazla ışır. Kırmızı bir devin mavi küçük bir yıldızdan daha güçlü ışıyabilmesi bu iki değişkenin birlikte etkisindendir. Görünür parlaklık ayrıca uzaklığa bağlı olduğundan diyagramın düşey ekseniyle doğrudan aynı değildir.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t04-q2",
+    "course": "Astronomi",
+    "topic": "H–R diyagramında sıcaklık ile yarıçapı birleştirmek",
+    "text": "Yarıçapı değişmeden yüzey sıcaklığı Kelvin cinsinden iki katına çıkan ideal yıldızın ışınım gücü 16 katına çıkar.",
+    "blank": "16",
+    "wrong": [
+      "2",
+      "4",
+      "8"
+    ],
+    "explanation": "L∝T⁴ olduğundan çarpan 2⁴=16’dır.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-04",
+      "title": "Yıldız özellikleri ve teleskop sınırları"
+    },
+    "lessonTitle": "Yıldız özellikleri ve teleskop sınırları",
+    "feedGroupKey": "v56-astronomi-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t04-q3",
+    "course": "Astronomi",
+    "topic": "H–R diyagramında sıcaklık ile yarıçapı birleştirmek",
+    "text": "Yarıçapı iki katına, Kelvin sıcaklığı yarıya değişen iki yıldız karşılaştırmasında ikinci ışınım gücü ilkinin 1/4 kadarıdır.",
+    "blank": "1/4",
+    "wrong": [
+      "1",
+      "4",
+      "1/16"
+    ],
+    "explanation": "L₂/L₁=(2)²·(1/2)⁴=4/16=1/4.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-04",
+      "title": "Yıldız özellikleri ve teleskop sınırları"
+    },
+    "lessonTitle": "Yıldız özellikleri ve teleskop sınırları",
+    "feedGroupKey": "v56-astronomi-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-astronomi-t04-q4",
+    "course": "Astronomi",
+    "topic": "Teleskopta büyütme ve ayırma gücü",
+    "text": "Aynı dalga boyunda kırınımla sınırlı teleskobun açıklık çapı üç katına çıkarsa ayırt edilebilen en küçük açısal ayrım üçte bire iner.",
+    "blank": "üçte bire iner",
+    "wrong": [
+      "üç katına çıkar",
+      "dokuz katına çıkar",
+      "değişmez"
+    ],
+    "explanation": "Kırınım sınırı λ/D ile orantılıdır; D üç kat olunca sınır açı üçte bir olur.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-04",
+      "title": "Yıldız özellikleri ve teleskop sınırları"
+    },
+    "lessonTitle": "Yıldız özellikleri ve teleskop sınırları",
+    "feedGroupKey": "v56-astronomi-t04-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Teleskopta büyütme ve ayırma gücü",
+      "text": "Bir teleskobun daha fazla büyütmesi, yakın iki kaynağı mutlaka ayıracağı anlamına gelmez. Işık toplama gücü açıklık alanıyla artar; aynı optik kayıplarda çap iki kat olursa toplanan ışık yaklaşık dört kat olur. Kırınım sınırındaki açısal çözünürlük ise yaklaşık λ/D ile değişir; aynı dalga boyunda büyük çap daha küçük açısal ayrımları seçebilir. Atmosferin bulanıklaştırması yerdeki gözlemleri ayrıca sınırlar; teorik çözünürlüğe her gece ulaşılamaz. Aynı teleskopa gereğinden güçlü mercek takmak yeni ayrıntı üretmek yerine bulanık görüntüyü büyütebilir. Görüntü kalitesini karşılaştırırken açıklık, gözlenen dalga boyu, atmosfer ve algılayıcı birlikte değerlendirilmelidir. Bir ölçütün iyileşmesi diğer bütün ölçütlerin de aynı oranda iyileştiği anlamına gelmez.",
+      "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-astronomi-t04-q5",
+    "course": "Astronomi",
+    "topic": "Teleskopta büyütme ve ayırma gücü",
+    "text": "Optik kayıpları eşit iki teleskoptan birinin açıklık çapı diğerinin iki katıysa ışık toplama alanı 4 kat büyüktür.",
+    "blank": "4",
+    "wrong": [
+      "2",
+      "8",
+      "16"
+    ],
+    "explanation": "Dairesel alan çapın karesiyle orantılıdır; 2²=4.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-astronomi-04",
+      "title": "Yıldız özellikleri ve teleskop sınırları"
+    },
+    "lessonTitle": "Yıldız özellikleri ve teleskop sınırları",
+    "feedGroupKey": "v56-astronomi-t04-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t01-q1",
+    "course": "Tıp",
+    "topic": "Klirens hesabında hacim ile madde miktarı",
+    "text": "Bir belirteçte idrar/plazma derişim oranı 80 ve idrar akımı 1,5 mL/dakika ise klirens 120 mL/dakika olur.",
+    "blank": "120 mL/dakika",
+    "wrong": [
+      "80 mL/dakika",
+      "53,3 mL/dakika",
+      "1,5 mL/dakika"
+    ],
+    "explanation": "C=(U/P)·V=80·1,5=120 mL/dakika; klirens idrar akımıyla aynı kavram değildir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-01",
+      "title": "Böbrekte süzülme ve madde dengesi"
+    },
+    "lessonTitle": "Böbrekte süzülme ve madde dengesi",
+    "feedGroupKey": "v56-tip-t01-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Klirens hesabında hacim ile madde miktarı",
+      "text": "Böbrek klirensi, bir maddenin idrarla atılma hızının plazma derişimine bölünmesiyle hesaplanan kuramsal plazma hacmidir. C=U·V/P bağıntısında U idrar derişimi, V dakikadaki idrar hacmi, P plazma derişimidir. Örneğin U/P oranı 60 ve V=2 mL/dakika ise klirens 120 mL/dakikadır. Bu sayı, dakikada 120 mL idrar üretildiğini göstermez. Serbest süzülen, geri emilmeyen ve salgılanmayan bir belirtecin klirensi glomerüler süzülmeyi yansıtır. İnülin bu amaçla kullanılan örneklerden biridir; kreatinin ölçümü de değerlendirmede kullanılır ancak tam aynı ideal koşulları sağlamaz. Bu kart eğitim amaçlı bir modeldir; tek bir sayıdan kişisel böbrek tanısı veya ilaç dozu çıkarılamaz. Birimleri eşleştirmek özellikle derişim oranlarında önemlidir.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t01-q2",
+    "course": "Tıp",
+    "topic": "Klirens hesabında hacim ile madde miktarı",
+    "text": "Serbest süzülen ve tübülde geri emilmeyen ya da salgılanmayan belirtecin klirensi, glomerüler süzülme hızını yansıtır.",
+    "blank": "glomerüler süzülme hızını",
+    "wrong": [
+      "günlük idrar hacmini",
+      "kalp atım hızını",
+      "plazma protein miktarını"
+    ],
+    "explanation": "Belirtecin idrarla çıkışı yalnız süzülen yükten gelir; klirens GFR’ye eşittir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-01",
+      "title": "Böbrekte süzülme ve madde dengesi"
+    },
+    "lessonTitle": "Böbrekte süzülme ve madde dengesi",
+    "feedGroupKey": "v56-tip-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t01-q3",
+    "course": "Tıp",
+    "topic": "Klirens hesabında hacim ile madde miktarı",
+    "text": "İdrar akımı ve plazma derişimi sabitken bir belirtecin idrar derişimi iki katına çıkarsa hesaplanan klirensi 2 katına çıkar.",
+    "blank": "2",
+    "wrong": [
+      "1/2",
+      "4",
+      "1"
+    ],
+    "explanation": "C=UV/P bağıntısında yalnız U iki katına çıktığından C de iki katına çıkar.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-01",
+      "title": "Böbrekte süzülme ve madde dengesi"
+    },
+    "lessonTitle": "Böbrekte süzülme ve madde dengesi",
+    "feedGroupKey": "v56-tip-t01-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t01-q4",
+    "course": "Tıp",
+    "topic": "Filtrasyon bariyeri ve geri emilim",
+    "text": "Bir madde dakikada 50 mg süzülüyor, 35 mg geri emiliyor ve 5 mg tübüle salgılanıyorsa idrarla atılım hızı 20 mg/dakika olur.",
+    "blank": "20 mg/dakika",
+    "wrong": [
+      "10 mg/dakika",
+      "40 mg/dakika",
+      "90 mg/dakika"
+    ],
+    "explanation": "Atılan=süzülen−geri emilen+salgılanan=50−35+5=20 mg/dakika.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-01",
+      "title": "Böbrekte süzülme ve madde dengesi"
+    },
+    "lessonTitle": "Böbrekte süzülme ve madde dengesi",
+    "feedGroupKey": "v56-tip-t01-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Filtrasyon bariyeri ve geri emilim",
+      "text": "Glomerül filtrasyonu, kanın bütün bileşenlerini aynı oranda Bowman boşluğuna aktaran bir elek değildir. Sağlıklı bariyer kan hücrelerinin ve büyük proteinlerin geçişini büyük ölçüde sınırlar; küçük çözünmüş maddeler ve su daha kolay süzülür. Daha sonra tübüller bu ilk filtratı seçici geri emilim ve salgılamayla değiştirir. Bu yüzden idrarda bir maddenin az bulunması, glomerülden hiç süzülmediğini kanıtlamaz. Örneğin glikoz süzülüp normal koşullarda büyük ölçüde geri emilebilir. Süzülen miktar ile atılan miktar arasındaki fark, tübüler işlemleri değerlendirmek için kullanılır. Protein veya hücre geçişine ilişkin klinik değerlendirme ise tek bir eğitim şemasına indirgenemez. Karttaki hesaplar fizyoloji ilkelerini açıklayan varsayımsal örneklerdir; kişisel sağlık kararı için kullanılmamalıdır.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t01-q5",
+    "course": "Tıp",
+    "topic": "Filtrasyon bariyeri ve geri emilim",
+    "text": "Normal glomerüler bariyerden küçük glikoz molekülleri geçebilirken alyuvarların önemli ölçüde tutulması, bariyerin seçiciliği ile açıklanır.",
+    "blank": "seçiciliği",
+    "wrong": [
+      "bütün maddeleri eşit geçirmesi",
+      "yalnız idrar hacmi",
+      "alyuvarların tübülde üretilmesi"
+    ],
+    "explanation": "Filtrasyon bariyeri büyük yapıları ve kan hücrelerini büyük ölçüde dolaşımda tutar.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-01",
+      "title": "Böbrekte süzülme ve madde dengesi"
+    },
+    "lessonTitle": "Böbrekte süzülme ve madde dengesi",
+    "feedGroupKey": "v56-tip-t01-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t02-q1",
+    "course": "Tıp",
+    "topic": "Dakika ventilasyonu ile alveoler ventilasyon",
+    "text": "Soluk hacmi 600 mL, ölü boşluğu 150 mL ve sıklığı 10/dakika olan modelde alveoler ventilasyon 4500 mL/dakika olur.",
+    "blank": "4500 mL/dakika",
+    "wrong": [
+      "6000 mL/dakika",
+      "1500 mL/dakika",
+      "7500 mL/dakika"
+    ],
+    "explanation": "(600−150)·10=4500 mL/dakika; ölü boşluk hacmi her solukta çıkarılır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-02",
+      "title": "Solunumda etkili hacim ve gaz taşıma"
+    },
+    "lessonTitle": "Solunumda etkili hacim ve gaz taşıma",
+    "feedGroupKey": "v56-tip-t02-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Dakika ventilasyonu ile alveoler ventilasyon",
+      "text": "Bir dakikada solunuma katılan toplam hacim, gaz değişimine ulaşan taze hava hacmiyle aynı değildir. Anatomik ölü boşlukta kalan hava bu farkı oluşturur. Basit modelde dakika ventilasyonu soluk hacmiyle sıklığın çarpımı, alveoler ventilasyon ise (soluk hacmi−ölü boşluk)×sıklık olarak hesaplanır. Örneğin 500 mL soluk hacmi, 150 mL ölü boşluk ve dakikada 12 soluk için alveoler hacim 4200 mL/dakikadır. Aynı toplam dakika hacmini daha sık ve yüzeysel solumayla sağlamak alveollere ulaşan taze havayı azaltabilir. Bu hesaplar sabit ölü boşluk ve düzenli solunum varsayar; gerçek gaz değişiminde kanlanma ve zar özellikleri de önemlidir. Örnek değerler eğitim amaçlıdır, kişisel solunum yeterliliğini tek başına değerlendirmez.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t02-q2",
+    "course": "Tıp",
+    "topic": "Dakika ventilasyonu ile alveoler ventilasyon",
+    "text": "Aynı 6000 mL/dakika toplam ventilasyonda, ölü boşluk 150 mL iken 500 mL×12 düzeni 300 mL×20 düzeninden daha yüksek alveoler ventilasyon sağlar.",
+    "blank": "yüksek",
+    "wrong": [
+      "düşük",
+      "daima eşit",
+      "sıfır"
+    ],
+    "explanation": "İlk düzen (500−150)·12=4200, ikinci düzen (300−150)·20=3000 mL/dakika sağlar.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-02",
+      "title": "Solunumda etkili hacim ve gaz taşıma"
+    },
+    "lessonTitle": "Solunumda etkili hacim ve gaz taşıma",
+    "feedGroupKey": "v56-tip-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t02-q3",
+    "course": "Tıp",
+    "topic": "Dakika ventilasyonu ile alveoler ventilasyon",
+    "text": "Ölü boşluk 200 mL ve sıklık 15/dakika iken alveoler ventilasyonun 6000 mL/dakika olması için soluk hacmi 600 mL olmalıdır.",
+    "blank": "600 mL",
+    "wrong": [
+      "400 mL",
+      "800 mL",
+      "200 mL"
+    ],
+    "explanation": "6000/15=400 mL alveole ulaşır; 200 mL ölü boşluk eklenince toplam soluk hacmi 600 mL olur.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-02",
+      "title": "Solunumda etkili hacim ve gaz taşıma"
+    },
+    "lessonTitle": "Solunumda etkili hacim ve gaz taşıma",
+    "feedGroupKey": "v56-tip-t02-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t02-q4",
+    "course": "Tıp",
+    "topic": "Hemoglobin bağlanması ve dokuya bırakma",
+    "text": "Oksijen ayrışma eğrisinin sağa kayması, aynı oksijen kısmi basıncında hemoglobinin oksijene ilgisinin azaldığını gösterir.",
+    "blank": "azaldığını",
+    "wrong": [
+      "arttığını",
+      "sınırsız olduğunu",
+      "hiç değişmediğini"
+    ],
+    "explanation": "Daha düşük ilgi dokuda bırakmayı kolaylaştırır; aynı basınçta doygunluk daha düşüktür.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-02",
+      "title": "Solunumda etkili hacim ve gaz taşıma"
+    },
+    "lessonTitle": "Solunumda etkili hacim ve gaz taşıma",
+    "feedGroupKey": "v56-tip-t02-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Hemoglobin bağlanması ve dokuya bırakma",
+      "text": "Oksijenin büyük bölümü kanda hemoglobine bağlı taşınır; çözünmüş oksijen küçük bir pay oluşturur. Hemoglobinin oksijene ilgisi ortam koşullarına bağlıdır. Karbondioksitin arttığı ve pH’ın düştüğü etkin dokularda oksijenin bırakılması kolaylaşabilir; bu ilişki Bohr etkisiyle açıklanır. Aynı oksijen kısmi basıncında sağa kayan eğri daha düşük hemoglobin doygunluğuna karşılık gelir. Bu, akciğerde her koşulda bağlanmanın tamamen durduğu anlamına gelmez. Karbondioksitin taşınmasında ise bikarbonat önemli bir yoldur; bütün CO₂’nin yalnız hemoglobine bağlandığı söylenemez. Kısmi basınç, toplam oksijen içeriği ve doygunluk farklı büyüklüklerdir. Bu ayrımlar eğitim amaçlıdır; tek bir eğri veya değerden kişisel tanı çıkarmak uygun değildir.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t02-q5",
+    "course": "Tıp",
+    "topic": "Hemoglobin bağlanması ve dokuya bırakma",
+    "text": "Kandaki karbondioksitin önemli ve en büyük bölümü, taşınma sırasında bikarbonat biçimine dönüştürülür.",
+    "blank": "bikarbonat",
+    "wrong": [
+      "glikoz",
+      "moleküler azot",
+      "oksihemoglobin"
+    ],
+    "explanation": "CO₂’nin büyük kısmı karbonik anhidrazla bağlantılı süreçte HCO₃⁻ olarak taşınır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-02",
+      "title": "Solunumda etkili hacim ve gaz taşıma"
+    },
+    "lessonTitle": "Solunumda etkili hacim ve gaz taşıma",
+    "feedGroupKey": "v56-tip-t02-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t03-q1",
+    "course": "Tıp",
+    "topic": "Kalp debisinde iki çarpanı birlikte izlemek",
+    "text": "Atım hacmi 75 mL ve kalp hızı 80/dakika ise tek karıncığın kalp debisi 6 L/dakika olur.",
+    "blank": "6 L/dakika",
+    "wrong": [
+      "12 L/dakika",
+      "0,6 L/dakika",
+      "1,07 L/dakika"
+    ],
+    "explanation": "75·80=6000 mL/dakika; litreye çevrilince 6 L/dakika bulunur.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-03",
+      "title": "Dolaşımda debi ve basınç ilişkileri"
+    },
+    "lessonTitle": "Dolaşımda debi ve basınç ilişkileri",
+    "feedGroupKey": "v56-tip-t03-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kalp debisinde iki çarpanı birlikte izlemek",
+      "text": "Kalp debisi, tek karıncığın bir dakikada dolaşıma gönderdiği kan hacmidir. Atım hacmi ile kalp hızının çarpımıdır. Örneğin 70 mL atım hacmi ve dakikada 80 atım, 5600 mL/dakika debi verir. Kalp hızı artarken atım hacmi düşerse son debi yalnız hıza bakılarak belirlenemez; iki etki birlikte hesaplanmalıdır. Çok hızlı ritimlerde dolum süresinin kısalması atım hacmini etkileyebilir. Sağ ve sol kalbin uzun dönem ortalama debileri kapalı dolaşımda birbirine uyumludur; iki karıncığın debisini toplayıp sistemik debi diye vermek doğru değildir. Bu basitleştirilmiş sayısal örnekler kardiyovasküler fizyolojiyi öğretir; bireysel sağlık durumunu veya güvenli egzersiz sınırını tek başına belirlemez.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t03-q2",
+    "course": "Tıp",
+    "topic": "Kalp debisinde iki çarpanı birlikte izlemek",
+    "text": "Kalp hızı %25 artarken atım hacmi %20 azalırsa, çarpım modeliyle kalp debisi değişmez.",
+    "blank": "değişmez",
+    "wrong": [
+      "%5 artar",
+      "%5 azalır",
+      "%45 azalır"
+    ],
+    "explanation": "Oranlar 1,25 ve 0,80’dir; çarpımları 1 olduğu için debi aynı kalır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-03",
+      "title": "Dolaşımda debi ve basınç ilişkileri"
+    },
+    "lessonTitle": "Dolaşımda debi ve basınç ilişkileri",
+    "feedGroupKey": "v56-tip-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t03-q3",
+    "course": "Tıp",
+    "topic": "Kalp debisinde iki çarpanı birlikte izlemek",
+    "text": "Debisi 7,2 L/dakika ve hızı 120/dakika olan kalbin atım hacmi 60 mL olur.",
+    "blank": "60 mL",
+    "wrong": [
+      "600 mL",
+      "100 mL",
+      "86,4 mL"
+    ],
+    "explanation": "7200 mL/dakika, 120 atım/dakikaya bölünür; bir atımda 60 mL elde edilir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-03",
+      "title": "Dolaşımda debi ve basınç ilişkileri"
+    },
+    "lessonTitle": "Dolaşımda debi ve basınç ilişkileri",
+    "feedGroupKey": "v56-tip-t03-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t03-q4",
+    "course": "Tıp",
+    "topic": "Kan akımında basınç farkı ve direnç",
+    "text": "İdeal laminer akış modelinde damar uzunluğu ve viskozite sabitken yarıçap yarıya düşerse direnç 16 katına çıkar.",
+    "blank": "16",
+    "wrong": [
+      "2",
+      "4",
+      "8"
+    ],
+    "explanation": "Poiseuille ilişkisinde R∝1/r⁴; (1/(1/2))⁴=16.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-03",
+      "title": "Dolaşımda debi ve basınç ilişkileri"
+    },
+    "lessonTitle": "Dolaşımda debi ve basınç ilişkileri",
+    "feedGroupKey": "v56-tip-t03-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kan akımında basınç farkı ve direnç",
+      "text": "Bir damar yatağından geçen akım, basınç farkıyla artıp dirençle azalır; basit model Q=ΔP/R biçimindedir. Mutlak basınç yerine giriş ve çıkış arasındaki fark kullanılmalıdır. Damar yarıçapı direnci güçlü biçimde etkiler; ideal laminer akışta direnç yarıçapın dördüncü kuvvetiyle ters orantılıdır. Bu sonuç, yaşayan damarın her durumda katı ve değişmez bir boru gibi davrandığı anlamına gelmez. Ortalama arter basıncı da sistolik ve diyastolik basıncın sıradan aritmetik ortalaması değildir; normal hızdaki yaklaşık hesapta diyastolik basınca nabız basıncının üçte biri eklenir. Çok farklı ritim ve koşullarda bu yaklaşım sınırlanır. Eğitim hesaplarında hangi varsayımın kullanıldığını belirtmek, basınç ile akımı birbirinin aynısı saymayı önler.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t03-q5",
+    "course": "Tıp",
+    "topic": "Kan akımında basınç farkı ve direnç",
+    "text": "Normal hız için yaklaşık formülle 120/75 mmHg basıncın ortalama arter basıncı 90 mmHg bulunur.",
+    "blank": "90 mmHg",
+    "wrong": [
+      "97,5 mmHg",
+      "45 mmHg",
+      "120 mmHg"
+    ],
+    "explanation": "75+(120−75)/3=75+15=90 mmHg; basit iki sayı ortalaması kullanılmaz.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-03",
+      "title": "Dolaşımda debi ve basınç ilişkileri"
+    },
+    "lessonTitle": "Dolaşımda debi ve basınç ilişkileri",
+    "feedGroupKey": "v56-tip-t03-b",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t04-q1",
+    "course": "Tıp",
+    "topic": "Tiroid ekseninde kaynak ile yanıtı ayırmak",
+    "text": "Hipofiz ve hipotalamusun sağlam olduğu primer tiroid yetersizliği modelinde, tiroid hormonu azalırken TSH yükselir.",
+    "blank": "yükselir",
+    "wrong": [
+      "azalır",
+      "zorunlu olarak sıfır olur",
+      "tiroid hormonu haline dönüşür"
+    ],
+    "explanation": "Azalan tiroid hormonu negatif geri bildirimi azaltır; hipofizin uyarıcı TSH yanıtı artar.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-04",
+      "title": "Hormonal geri bildirim ve asit-baz"
+    },
+    "lessonTitle": "Hormonal geri bildirim ve asit-baz",
+    "feedGroupKey": "v56-tip-t04-a",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Tiroid ekseninde kaynak ile yanıtı ayırmak",
+      "text": "Hipotalamus ve hipofiz, tiroid bezinin hormon üretimini düzenleyen eksenin parçalarıdır. Hipofizden salınan TSH tiroidi uyarır; tiroid hormonları ise hipofiz ve hipotalamusa negatif geri bildirim yapar. Basit primer bozukluk modelinde tiroidin hormon üretimi azalırsa serbest T4 düşerken TSH yükselmesi beklenir. Ancak hipofizin kendisi yeterli TSH sağlayamıyorsa aynı karşıt yön kuralı her durumda uygulanamaz. Bu nedenle bir hormonun azlığını tek bir bezin hastalığı diye yorumlamak hatalıdır. İyot, tiroid hormonlarının yapısında yer alır fakat her hormon sorunu yalnız iyot yetersizliğine indirgenemez. Buradaki örnekler düzenleyici mekanizmayı öğretir; laboratuvar sonuçlarının kişisel tanısı için klinik değerlendirme, referans aralığı ve diğer bilgiler gerekir.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t04-q2",
+    "course": "Tıp",
+    "topic": "Tiroid ekseninde kaynak ile yanıtı ayırmak",
+    "text": "Normal tiroid geri bildiriminde dolaşımdaki tiroid hormonunun artması, hipofizden TSH salınmasını baskılar.",
+    "blank": "baskılar",
+    "wrong": [
+      "artırır",
+      "her zaman iki kat yapar",
+      "TSH’yi glikoza çevirir"
+    ],
+    "explanation": "Negatif geri bildirim, eksenin üst basamaklarındaki uyarıyı azaltır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-04",
+      "title": "Hormonal geri bildirim ve asit-baz"
+    },
+    "lessonTitle": "Hormonal geri bildirim ve asit-baz",
+    "feedGroupKey": "v56-tip-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t04-q3",
+    "course": "Tıp",
+    "topic": "Tiroid ekseninde kaynak ile yanıtı ayırmak",
+    "text": "TSH’nin temel kaynağı ön hipofiz olarak adlandırılan dokudur; tiroid bezi bu hormonun hedefidir.",
+    "blank": "ön hipofiz",
+    "wrong": [
+      "tiroid follikülü",
+      "böbrek korteksi",
+      "arka hipofiz"
+    ],
+    "explanation": "TSH hipofiz ön lobundan salınır; tiroidi T3/T4 üretimi için uyarır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-04",
+      "title": "Hormonal geri bildirim ve asit-baz"
+    },
+    "lessonTitle": "Hormonal geri bildirim ve asit-baz",
+    "feedGroupKey": "v56-tip-t04-a",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tip-t04-q4",
+    "course": "Tıp",
+    "topic": "Solunumun asit-baz dengesine katkısı",
+    "text": "Bikarbonat ve diğer koşullar sabitken alveoler ventilasyon artışıyla CO₂’nin azalması, kan pH’ını yükseltici yönde etkiler.",
+    "blank": "yükseltici",
+    "wrong": [
+      "düşürücü",
+      "her zaman nötrleştirici",
+      "etkisiz"
+    ],
+    "explanation": "CO₂ azalması karbonik asit sistemini H⁺ tüketimi yönüne kaydırır; pH yükselme eğilimi gösterir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-04",
+      "title": "Hormonal geri bildirim ve asit-baz"
+    },
+    "lessonTitle": "Hormonal geri bildirim ve asit-baz",
+    "feedGroupKey": "v56-tip-t04-b",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Solunumun asit-baz dengesine katkısı",
+      "text": "Karbondioksit, su ve bikarbonat sistemi kandaki asit-baz düzeninin önemli parçalarındandır. CO₂ uzaklaştırılmasının artması, diğer koşullar sabitken hidrojen iyonu yükünü azaltıcı ve pH’ı yükseltici yönde etki yapar. Ventilasyon azalınca CO₂ tutulması ters yönde etkileyebilir. Kimyasal tamponlar hızlı yanıt verirken akciğer ve böbrek düzenlemesi farklı zaman ölçeklerinde katkıda bulunur. Metabolik asit yüküne karşı ventilasyon artışı bir telafi mekanizması olabilir; ancak telafi, başlangıç nedenini ortadan kaldırmakla aynı değildir. Bikarbonat değişimi ile CO₂ değişimini birlikte okumadan yalnız pH değerinden sorunun kaynağı kesinleştirilemez. Bu ders tedavi önerisi içermez; fizyolojik yön ilişkilerini açıklar. Kişisel solunum veya ilaç değişikliği yapılması sonucuna varılmamalıdır.",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-tip-t04-q5",
+    "course": "Tıp",
+    "topic": "Solunumun asit-baz dengesine katkısı",
+    "text": "Asit-baz düzenlemesinde böbreğin hidrojen iyonu atılımını artırıp bikarbonatı koruması, asit yüküne karşı telafi sağlar.",
+    "blank": "telafi",
+    "wrong": [
+      "oksijen üretimi",
+      "glikozun DNA’ya dönüşümü",
+      "yalnız mekanik filtrasyon"
+    ],
+    "explanation": "Böbrekler asit atılımı ve bikarbonat düzenlemesiyle katkı sağlar; bu başlangıç nedeninin giderildiğini tek başına göstermez.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-tip-04",
+      "title": "Hormonal geri bildirim ve asit-baz"
+    },
+    "lessonTitle": "Hormonal geri bildirim ve asit-baz",
+    "feedGroupKey": "v56-tip-t04-b",
+    "feedHidden": true
+  }
+]

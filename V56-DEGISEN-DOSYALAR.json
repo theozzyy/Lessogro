@@ -1,0 +1,230 @@
+{
+  "baseCommit": "3f39b26dcd0a5e832ab3f4accbb39d3ee5911522",
+  "branch": "codex/v56-kesfet-icerik",
+  "date": "2026-10-16",
+  "files": [
+    {
+      "path": "app.js",
+      "status": "modified"
+    },
+    {
+      "path": "assets/licensed-v56/animal-cell.svg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/blue-marble.jpg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/chloroplast.svg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/chromatography.jpg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/dna-structure.svg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/ganymede-galileo.jpg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/gobekli-tepe.png",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/hagia-sophia.jpg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/mitochondrion.svg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/piano.jpg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/titan-saturn.jpg",
+      "status": "added"
+    },
+    {
+      "path": "assets/licensed-v56/venus-mariner.jpg",
+      "status": "added"
+    },
+    {
+      "path": "content-sources-v56/culture.md",
+      "status": "added"
+    },
+    {
+      "path": "content-sources-v56/humanities.md",
+      "status": "added"
+    },
+    {
+      "path": "content-sources-v56/science.md",
+      "status": "added"
+    },
+    {
+      "path": "content-v56-culture.json",
+      "status": "added"
+    },
+    {
+      "path": "content-v56-humanities.json",
+      "status": "added"
+    },
+    {
+      "path": "content-v56-manifest.json",
+      "status": "added"
+    },
+    {
+      "path": "content-v56-science.json",
+      "status": "added"
+    },
+    {
+      "path": "extra-facts-v56.js",
+      "status": "added"
+    },
+    {
+      "path": "gorsel-lisanslari.html",
+      "status": "added"
+    },
+    {
+      "path": "index.html",
+      "status": "modified"
+    },
+    {
+      "path": "KESFET-V56-KILAVUZU.md",
+      "status": "added"
+    },
+    {
+      "path": "licensed-media-v56.js",
+      "status": "added"
+    },
+    {
+      "path": "media-engine.js",
+      "status": "modified"
+    },
+    {
+      "path": "media-evidence-v56/animal-cell.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/blue-marble.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/chloroplast.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/chromatography.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/dna-cc0-choice.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/dna-structure.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/ganymede-galileo.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/gobekli-tepe.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/hagia-sophia.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/mitochondrion.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/piano.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/titan-saturn.json",
+      "status": "added"
+    },
+    {
+      "path": "media-evidence-v56/venus-mariner.json",
+      "status": "added"
+    },
+    {
+      "path": "media-license-inventory-v56.json",
+      "status": "added"
+    },
+    {
+      "path": "MEDIA-LICENSES-V56.md",
+      "status": "added"
+    },
+    {
+      "path": "media.css",
+      "status": "modified"
+    },
+    {
+      "path": "README.md",
+      "status": "modified"
+    },
+    {
+      "path": "responsive.css",
+      "status": "modified"
+    },
+    {
+      "path": "sw.js",
+      "status": "modified"
+    },
+    {
+      "path": "tools/build-content-v56.cjs",
+      "status": "added"
+    },
+    {
+      "path": "V56-DEGISEN-DOSYALAR.json",
+      "status": "added"
+    },
+    {
+      "path": "V56-ICERIK-KATALOG.sql",
+      "status": "added"
+    },
+    {
+      "path": "vercel.json",
+      "status": "modified"
+    },
+    {
+      "path": "V56-DEGISEN-DOSYALAR.json",
+      "status": "added"
+    }
+  ],
+  "protectedUnchanged": [
+    "facts.js",
+    "extra-facts-science.js",
+    "extra-facts-social.js",
+    "extra-facts-humanities.js",
+    "extra-facts-english.js",
+    "extra-facts-v45.js",
+    "extra-facts-v53.js",
+    "answer-metadata-v45.js",
+    "answer-policy.js",
+    "content-engine.js",
+    "practice-engine.js",
+    "learning-path.js",
+    "cloze.js",
+    "test-scores.js",
+    "ink-engine.js",
+    "account-sync.js",
+    "league.js",
+    "feed-ads.js",
+    "config.js",
+    "supabase.js"
+  ],
+  "deleted": []
+}

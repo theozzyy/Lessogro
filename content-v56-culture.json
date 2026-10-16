@@ -1,0 +1,3352 @@
+[
+  {
+    "key": "v56-psikoloji-t01-q1",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Fark eşiğinde mutlak miktar yerine oran",
+    "text": "Aynı deney koşullarında fark eşiği 200 gramlık yükte 8 gramsa Weber oranı 0,04 olarak hesaplanır.",
+    "blank": "0,04",
+    "wrong": [
+      "0,4",
+      "4",
+      "25"
+    ],
+    "explanation": "Fark eşiği başlangıç şiddetine bölünür: 8/200=0,04.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-01",
+      "title": "Duyusal veriden algısal yoruma"
+    },
+    "lessonTitle": "Duyusal veriden algısal yoruma",
+    "feedGroupKey": "v56-psikoloji-weber-orani",
+    "feedHidden": false,
+    "acceptedAnswers": [
+      "0.04",
+      "%4"
+    ],
+    "feedCard": {
+      "title": "Fark eşiğinde mutlak miktar yerine oran",
+      "text": "İki uyaranın farklı algılanması yalnız aradaki mutlak artışa bağlı değildir. Weber yaklaşımında fark eşiğinin başlangıç şiddetine oranı, belirli koşullarda yaklaşık sabittir. Bu nedenle hafif bir yüke eklenen küçük ağırlık fark edilirken aynı artış ağır bir yükte fark edilmeyebilir. Oran bir modeldir; bütün duyular ve şiddet aralıkları için değişmez yasa gibi kullanılmaz. Mutlak eşik ise bir uyaranı fark etme sınırını araştırır. Soruda önce aynı kişinin, aynı duyu alanının ve karşılaştırılabilir koşulların verilip verilmediğini kontrol et.",
+      "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t01-q2",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Fark eşiğinde mutlak miktar yerine oran",
+    "text": "Weber oranı sabit kabul edilen bir deneyde başlangıç yükü 500 gramdan 1000 grama çıktığında gerekli fark miktarı iki katına çıkar.",
+    "blank": "iki katına",
+    "wrong": [
+      "yarısına",
+      "dört katına",
+      "dörtte birine"
+    ],
+    "explanation": "ΔI/I sabitse I iki katına çıkınca ΔI da iki katına çıkar.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-01",
+      "title": "Duyusal veriden algısal yoruma"
+    },
+    "lessonTitle": "Duyusal veriden algısal yoruma",
+    "feedGroupKey": "v56-psikoloji-weber-orani",
+    "feedHidden": true,
+    "acceptedAnswers": [
+      "2 katına"
+    ]
+  },
+  {
+    "key": "v56-psikoloji-t01-q3",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Fark eşiğinde mutlak miktar yerine oran",
+    "text": "Bir araştırmacının aynı 2 gram artışın her başlangıç ağırlığında aynı kolaylıkta fark edileceğini savunması, fark eşiğinin göreli yapısını göz ardı eder.",
+    "blank": "göreli",
+    "wrong": [
+      "mutlak",
+      "sabit miktarlı",
+      "başlangıç yoğunluğundan bağımsız"
+    ],
+    "explanation": "Sabit fiziksel artışın başlangıç uyaranına oranı, başlangıç büyüdükçe azalır.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-01",
+      "title": "Duyusal veriden algısal yoruma"
+    },
+    "lessonTitle": "Duyusal veriden algısal yoruma",
+    "feedGroupKey": "v56-psikoloji-weber-orani",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t01-q4",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Belirsiz uyaranı bağlam içinde yorumlamak",
+    "text": "Aynı belirsiz şekil sözcükler arasında harf, sayı dizisinde rakam okunuyorsa değişen etken bağlamdır.",
+    "blank": "bağlamdır",
+    "wrong": [
+      "uyaranın fiziksel biçimidir",
+      "uyaranın şiddetidir",
+      "şeklin retina üzerindeki boyutudur"
+    ],
+    "explanation": "Fiziksel şekil sabitken çevresindeki anlam örgüsü yorumlamayı değiştirmiştir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-01",
+      "title": "Duyusal veriden algısal yoruma"
+    },
+    "lessonTitle": "Duyusal veriden algısal yoruma",
+    "feedGroupKey": "v56-psikoloji-algisal-beklenti",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Belirsiz uyaranı bağlam içinde yorumlamak",
+      "text": "Algı, duyusal parçaların pasif toplamı değildir; bağlam ve beklenti de yorumlamaya katılır. Harflere benzeyen belirsiz bir işaretin sözcük içinde harf, sayılar arasında rakam gibi okunması yukarıdan aşağıya işlemlemeye örnektir. Buna karşılık ani ve güçlü bir sesin dikkati çekmesinde uyaranın fiziksel özellikleri öne çıkar. Beklentinin etkili olması dış dünyada hiç uyaran olmadığı anlamına gelmez. Deneylerde uyaranı sabit tutup bağlamı değiştirmek, yorum farkını fiziksel farktan ayırmaya yardım eder.",
+      "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t01-q5",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Belirsiz uyaranı bağlam içinde yorumlamak",
+    "text": "Bir şeklin fiziksel özellikleri değiştirilmeden yalnız önceki bilgiyle farklı yorumlanması, yukarıdan aşağıya işlemlemeyi destekler.",
+    "blank": "yukarıdan aşağıya",
+    "wrong": [
+      "aşağıdan yukarıya",
+      "yalnız uyaran kaynaklı",
+      "yalnız duyusal veriye dayalı"
+    ],
+    "explanation": "Önceki bilgi ve beklenti duyusal bilginin yorumlanmasına yön vermektedir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-01",
+      "title": "Duyusal veriden algısal yoruma"
+    },
+    "lessonTitle": "Duyusal veriden algısal yoruma",
+    "feedGroupKey": "v56-psikoloji-algisal-beklenti",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t02-q1",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Seyirci etkisi neden her görevde aynı değildir?",
+    "text": "Seyirci önünde iyi öğrenilmiş işin kolaylaşması, yeni ve güç işin zorlaşabilmesi, sosyal kolaylaştırmanın koşula bağlı olduğunu gösterir.",
+    "blank": "koşula bağlı",
+    "wrong": [
+      "her görevde yararlı",
+      "yalnız grup kaytarmasına bağlı",
+      "görev ustalığından bağımsız"
+    ],
+    "explanation": "Sosyal kolaylaştırmada baskın tepkinin uygunluğu, görevin öğrenilmişliğine bağlıdır.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-02",
+      "title": "Sosyal ortam ve bireysel çaba"
+    },
+    "lessonTitle": "Sosyal ortam ve bireysel çaba",
+    "feedGroupKey": "v56-psikoloji-sosyal-kolaylastirma",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Seyirci etkisi neden her görevde aynı değildir?",
+      "text": "Başkalarının bulunması performansı her zaman yükseltmez. İyi öğrenilmiş ve basit görevlerde baskın tepkinin kolaylaşması başarıyı artırabilir; yeni veya karmaşık görevlerde aynı uyarılmışlık hatayı çoğaltabilir. Bu ayrım, seyirci karşısında başarılı olunan bir işten bütün işlere genelleme yapmayı engeller. Sosyal kolaylaştırmayı açıklarken görevin güçlüğünü ve kişinin hazırlığını birlikte değerlendir. Grup içinde sorumluluğun dağılmasıyla çabanın azalması ise farklı bir süreçtir; salt birlikte bulunma ile ortak ürün çıkarma aynı deney düzeni değildir.",
+      "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t02-q2",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Seyirci etkisi neden her görevde aynı değildir?",
+    "text": "Seyircinin yalnız varlığını araştıran deneyde solo ve seyircili koşullarda parça güçlüğünün aynı tutulması, görev güçlüğünün karıştırıcı etkisini azaltır.",
+    "blank": "karıştırıcı",
+    "wrong": [
+      "bağımlı değişken",
+      "aracı değişken",
+      "rastgele ölçüm hatası"
+    ],
+    "explanation": "Parça da değişirse performans farkı seyirciyle güçlüğe ayrı ayrı bağlanamaz.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-02",
+      "title": "Sosyal ortam ve bireysel çaba"
+    },
+    "lessonTitle": "Sosyal ortam ve bireysel çaba",
+    "feedGroupKey": "v56-psikoloji-sosyal-kolaylastirma",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t02-q3",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Seyirci etkisi neden her görevde aynı değildir?",
+    "text": "İyi öğrenilmiş işteki seyirci avantajından yola çıkarak yeni ve karmaşık işlerde de kesin artış beklemek, koşula bağlı bir etkiyi genellemektir.",
+    "blank": "genellemektir",
+    "wrong": [
+      "koşullarını daraltmaktır",
+      "karşı örnekle çürütmektir",
+      "bağımsız değişkeni sabitlemektir"
+    ],
+    "explanation": "Etki görev türüne göre değişebilir; tek koşuldaki bulgu bütün koşulları garanti etmez.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-02",
+      "title": "Sosyal ortam ve bireysel çaba"
+    },
+    "lessonTitle": "Sosyal ortam ve bireysel çaba",
+    "feedGroupKey": "v56-psikoloji-sosyal-kolaylastirma",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t02-q4",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Ortak üründe bireysel katkının görünürlüğü",
+    "text": "Kişisel katkının ölçülemediği grup görevinde bazı üyelerin solo koşula göre daha az çaba göstermesi sosyal kaytarma örneğidir.",
+    "blank": "sosyal kaytarma",
+    "wrong": [
+      "grup kutuplaşması",
+      "sosyal kolaylaştırma",
+      "bilgisel uyma"
+    ],
+    "explanation": "Burada ortak çalışmada bireysel çabanın azalması söz konusudur.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-02",
+      "title": "Sosyal ortam ve bireysel çaba"
+    },
+    "lessonTitle": "Sosyal ortam ve bireysel çaba",
+    "feedGroupKey": "v56-psikoloji-sosyal-kaytarma",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Ortak üründe bireysel katkının görünürlüğü",
+      "text": "Bir grubun toplam çıktısı yüksek olsa bile her üye tek başına çalıştığı kadar çaba harcamıyor olabilir. Bireysel katkının ayırt edilmediği ortak işlerde görülen çaba azalması sosyal kaytarma olarak incelenir. Bu olgu bütün grupların verimsiz olduğunu söylemez. Katkının görünür olması, görevin anlamlı bulunması ve ortak amacın benimsenmesi koşulları değiştirebilir. Toplam puanı kişi sayısına bölmek tek başına hangi üyenin ne yaptığını göstermez; bireysel ölçüm ve karşılaştırma koşulları gerekir.",
+      "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t02-q5",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Ortak üründe bireysel katkının görünürlüğü",
+    "text": "Bir grup projesinde her üyenin katkısını görünür kılan kayıtlar eklemek, sosyal kaytarmayı azaltmak için bireysel sorumluluğu artırır.",
+    "blank": "bireysel sorumluluğu",
+    "wrong": [
+      "katkıların anonimleşmesini",
+      "sorumluluğun dağılmasını",
+      "kişisel çabanın belirsizliğini"
+    ],
+    "explanation": "Katkının ayırt edilebilmesi, çabanın grup çıktısı içinde anonim kalmasını azaltır.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-02",
+      "title": "Sosyal ortam ve bireysel çaba"
+    },
+    "lessonTitle": "Sosyal ortam ve bireysel çaba",
+    "feedGroupKey": "v56-psikoloji-sosyal-kaytarma",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t03-q1",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Gruba uyarken amaç kabul görmek mi, doğruyu bulmak mı?",
+    "text": "Cevabından emin bir öğrencinin alay edilmemek için grubun yanlış cevabını açıkça söylemesi normatif etkiyle açıklanır.",
+    "blank": "normatif",
+    "wrong": [
+      "bilgisel",
+      "azınlık",
+      "kanıt temelli"
+    ],
+    "explanation": "Kişi doğruluk değerlendirmesini değil grubun kabulünü gözetmektedir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-03",
+      "title": "Tutum, grup ve sosyal bilgi"
+    },
+    "lessonTitle": "Tutum, grup ve sosyal bilgi",
+    "feedGroupKey": "v56-psikoloji-normatif-bilgisel",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Gruba uyarken amaç kabul görmek mi, doğruyu bulmak mı?",
+      "text": "Uyma davranışının ardında farklı nedenler bulunabilir. Kişi dışlanmamak için açıkça katılıyor ama özel görüşünü koruyorsa normatif etki öne çıkar. Belirsiz bir durumda grubun daha bilgili olduğunu düşünerek yargısını değiştirmesinde bilgisel etki ağır basar. Aynı görünen davranıştan tek başına hangi sürecin işlediği çıkarılamaz; gerekçe ve özel tutum da incelenir. Grup görüşünün yaygın olması doğruluğunu kanıtlamaz. Sınav senaryolarında kişinin bilmediğini mi düşündüğüne, yoksa kabul görmeyi mi istediğine bak.",
+      "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t03-q2",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Gruba uyarken amaç kabul görmek mi, doğruyu bulmak mı?",
+    "text": "Belirsiz bir rotada deneyimli yürüyüşçülerin işaretini doğru bilgi sayarak yön değiştirmek bilgisel etkiye örnektir.",
+    "blank": "bilgisel",
+    "wrong": [
+      "normatif",
+      "itaate dayalı",
+      "klasik koşullanmaya dayalı"
+    ],
+    "explanation": "Başkalarının yargısı bilgi kaynağı olarak kullanılmaktadır.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-03",
+      "title": "Tutum, grup ve sosyal bilgi"
+    },
+    "lessonTitle": "Tutum, grup ve sosyal bilgi",
+    "feedGroupKey": "v56-psikoloji-normatif-bilgisel",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t03-q3",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Gruba uyarken amaç kabul görmek mi, doğruyu bulmak mı?",
+    "text": "Normatif ve bilgisel etkiyi ayırmak isteyen araştırmacı, yalnız açık cevabı değil kişinin gerekçesini ve özel yargısını da incelemelidir.",
+    "blank": "özel yargısını",
+    "wrong": [
+      "algısal fark eşiğini",
+      "motor tepki süresini",
+      "duyusal uyum düzeyini"
+    ],
+    "explanation": "Aynı açık uyma, farklı güdüler ve farklı içsel kabulle ortaya çıkabilir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-03",
+      "title": "Tutum, grup ve sosyal bilgi"
+    },
+    "lessonTitle": "Tutum, grup ve sosyal bilgi",
+    "feedGroupKey": "v56-psikoloji-normatif-bilgisel",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t03-q4",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Tutum ile davranış çatışınca",
+    "text": "İsrafı eleştiren kişinin gereksiz alışverişini savunmak için tutumunu esnetmesi bilişsel çelişkiyi azaltma girişimidir.",
+    "blank": "bilişsel çelişkiyi",
+    "wrong": [
+      "grup kutuplaşmasını",
+      "koşullu uyaran tepkisini",
+      "duyusal uyumu"
+    ],
+    "explanation": "Tutum ve seçilmiş davranış arasındaki uyumsuzluk yeniden gerekçelendirilmektedir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-03",
+      "title": "Tutum, grup ve sosyal bilgi"
+    },
+    "lessonTitle": "Tutum, grup ve sosyal bilgi",
+    "feedGroupKey": "v56-psikoloji-bilissel-celiski",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Tutum ile davranış çatışınca",
+      "text": "Kişinin önem verdiği tutumuyla kendi seçtiği davranışın uyuşmaması rahatsızlık yaratabilir. Bilişsel çelişki yaklaşımı, bu tutarsızlığı azaltmak için tutumun, davranışın veya gerekçelerin değiştirilebildiğini açıklar. Her fikir değişikliği bu süreçten kaynaklanmaz; yeni kanıtla öğrenme de mümkündür. Güçlü dış baskı ya da açık ödül, davranış için dışsal gerekçe sağlayabilir. Senaryoyu değerlendirirken kişinin özgür seçimini, tutumun önemini ve hangi gerekçenin değiştiğini birlikte incelemek gerekir.",
+      "source": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t03-q5",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Tutum ile davranış çatışınca",
+    "text": "Birinin yeni ve güvenilir kanıt üzerine görüş değiştirmesini tek başına çelişki azaltma saymak için kanıt yetersizdir.",
+    "blank": "yetersizdir",
+    "wrong": [
+      "yeterlidir",
+      "kesindir",
+      "gereksizdir"
+    ],
+    "explanation": "Görüş değişimi öğrenme de olabilir; önceki tutum-davranış çatışması gösterilmemiştir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-03",
+      "title": "Tutum, grup ve sosyal bilgi"
+    },
+    "lessonTitle": "Tutum, grup ve sosyal bilgi",
+    "feedGroupKey": "v56-psikoloji-bilissel-celiski",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t04-q1",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Yaş farkı ile kuşak farkını ayırmak",
+    "text": "Aynı kişilerin beş yıl boyunca yılda bir ölçüldüğü çalışma boylamsal tasarımdır.",
+    "blank": "boylamsal",
+    "wrong": [
+      "kesitsel",
+      "bağımsız gruplu tek ölçümlü",
+      "tek zamanlı karşılaştırmalı"
+    ],
+    "explanation": "Aynı bireylerdeki zaman içi değişim izlenmektedir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-04",
+      "title": "Zaman içinde insan araştırmaları"
+    },
+    "lessonTitle": "Zaman içinde insan araştırmaları",
+    "feedGroupKey": "v56-psikoloji-boylamsal-kesitsel",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yaş farkı ile kuşak farkını ayırmak",
+      "text": "Kesitsel araştırma farklı yaş gruplarını aynı zamanda karşılaştırır; yaşla birlikte kuşakların farklı eğitim ve deneyimleri de karşılaştırmaya karışabilir. Boylamsal araştırma aynı kişileri zaman içinde izler; bireysel değişimi gösterirken katılımcı kaybı ve tekrar ölçüm etkileriyle karşılaşabilir. Bu tasarımların biri her koşulda üstün değildir. Araştırma sorusu, süre ve örneklem kaybı birlikte değerlendirilir. Aynı yıl ölçülen iki yaş grubunun farkı, tek bir kişinin yıllar içinde ne kadar değişeceğini doğrudan kanıtlamaz.",
+      "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t04-q2",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Yaş farkı ile kuşak farkını ayırmak",
+    "text": "Aynı yıl ölçülen genç ve yaşlı grupların eğitim geçmişleri de farklıysa, yaş etkisiyle kuşak etkisi karışabilir.",
+    "blank": "kuşak etkisi",
+    "wrong": [
+      "sabit ölçüm hatası",
+      "duyusal alışma",
+      "rastgele atama"
+    ],
+    "explanation": "Gruplar yalnız yaş bakımından değil yetiştikleri tarihsel koşullar bakımından da ayrılır.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-04",
+      "title": "Zaman içinde insan araştırmaları"
+    },
+    "lessonTitle": "Zaman içinde insan araştırmaları",
+    "feedGroupKey": "v56-psikoloji-boylamsal-kesitsel",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t04-q3",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Yaş farkı ile kuşak farkını ayırmak",
+    "text": "Boylamsal çalışmadan düşük puanlı katılımcılar daha çok ayrılırsa kalan grubun ortalaması, gerçek bireysel gelişim olmadan da yükselebilir.",
+    "blank": "yükselebilir",
+    "wrong": [
+      "zorunlu olarak düşer",
+      "zorunlu olarak sabit kalır",
+      "yalnız gerçek bireysel gelişimle artar"
+    ],
+    "explanation": "Seçici katılımcı kaybı grubun bileşimini değiştirip gelişim görünümü oluşturabilir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-04",
+      "title": "Zaman içinde insan araştırmaları"
+    },
+    "lessonTitle": "Zaman içinde insan araştırmaları",
+    "feedGroupKey": "v56-psikoloji-boylamsal-kesitsel",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-psikoloji-t04-q4",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Gözlem yapılan ortam davranışı değiştirebilir",
+    "text": "Öğrenciler araştırmacı sınıfa girdiğinde olağandan sessizleşiyorsa ölçülen davranışta gözleniyor olmanın etkisi bulunabilir.",
+    "blank": "gözleniyor olmanın",
+    "wrong": [
+      "bağımsız örneklemenin",
+      "bellekler arası aktarımın",
+      "algısal değişmezliğin"
+    ],
+    "explanation": "Araştırma koşulunun kendisi davranışı gündelik örüntüden uzaklaştırabilir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-04",
+      "title": "Zaman içinde insan araştırmaları"
+    },
+    "lessonTitle": "Zaman içinde insan araştırmaları",
+    "feedGroupKey": "v56-psikoloji-gozlemci-etkisi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Gözlem yapılan ortam davranışı değiştirebilir",
+      "text": "Doğal gözlem gerçek yaşam bağlamına yaklaşır; yine de kişilerin izlendiklerini bilmesi davranışlarını değiştirebilir. Kontrollü ortam ölçümü kolaylaştırırken gündelik koşulları temsil etme gücünü sınırlayabilir. İki yaklaşımın bulguları araştırma sorusuna göre birlikte değerlendirilebilir. Gözlemci etkisini azaltmak, katılımcının haklarını yok saymayı haklı çıkarmaz; etik onay ve uygun bilgilendirme gereklidir. Yalnız bir sınıf ya da tek bir gün gözlenmişse sonuçların bütün öğrencilere ve zamanlara genellenmesi ayrıca gerekçelendirilmelidir.",
+      "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-psikoloji-t04-q5",
+    "course": "Psikoloji",
+    "author": "lessogro",
+    "topic": "Gözlem yapılan ortam davranışı değiştirebilir",
+    "text": "Gözlemci etkisini azaltma amacı, katılımcıların etik haklarını ortadan kaldırmaz.",
+    "blank": "ortadan kaldırmaz",
+    "wrong": [
+      "araştırmacının tercihine bırakır",
+      "kendiliğinden askıya alır",
+      "yalnız yazılı ankette geçerli kılar"
+    ],
+    "explanation": "Araştırma tasarımı mahremiyet, bilgilendirme ve etik değerlendirmeyle uyumlu olmalıdır.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-psikoloji-04",
+      "title": "Zaman içinde insan araştırmaları"
+    },
+    "lessonTitle": "Zaman içinde insan araştırmaları",
+    "feedGroupKey": "v56-psikoloji-gozlemci-etkisi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t01-q1",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Bağıl nemi sıcaklıktan ayrı okumamak",
+    "text": "Su buharı miktarı değişmeyen kapalı bir hacimde sıcaklığın yükselmesi bağıl nemi düşürebilir.",
+    "blank": "düşürebilir",
+    "wrong": [
+      "zorunlu olarak sabit tutar",
+      "zorunlu olarak artırır",
+      "anında yüzde yüze çıkarır"
+    ],
+    "explanation": "Doygunluk kapasitesi sıcaklıkla değişir; aynı su miktarının göreli oranı azalabilir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-01",
+      "title": "Koleksiyon ikliminin veriye dayalı okunması"
+    },
+    "lessonTitle": "Koleksiyon ikliminin veriye dayalı okunması",
+    "feedGroupKey": "v56-muzecilik-bagil-nem-sicaklik",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bağıl nemi sıcaklıktan ayrı okumamak",
+      "text": "Bağıl nem, havadaki su buharının belirli sıcaklıkta doygunluğa göre durumunu ifade eder. Kapalı bir hacimde su miktarı değişmeden sıcaklık yükselirse bağıl nem düşebilir; sıcaklık düştüğünde ise artabilir. Dolayısıyla tek bir yüzdeyi sıcaklık ve süre bilgisi olmadan güvenli ilan etmek doğru değildir. Malzemenin duyarlılığı ve önceki iklimi de önem taşır. Müzede farklı raf ve duvar yakınlarında mikroiklimler oluşabileceği için tek sensörün bütün depoyu temsil ettiği varsayılmamalıdır.",
+      "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t01-q2",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Bağıl nemi sıcaklıktan ayrı okumamak",
+    "text": "Depo ortasında güvenli görünen nem değerine rağmen soğuk dış duvar yakınında farklı koşullar ölçülmesi, mekân içindeki mikroiklimi ayrıca izlemek gerektiğini gösterir.",
+    "blank": "mikroiklimi",
+    "wrong": [
+      "değişmez tek bir nem düzeyini",
+      "nemden bağımsız sıcaklığı",
+      "her eser için aynı güvenli aralığı"
+    ],
+    "explanation": "Tek bir orta nokta ölçümü duvar yakınındaki yerel koşulları açıklamaz; konuma göre değişen sıcaklık ve bağıl nem ayrıca izlenir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-01",
+      "title": "Koleksiyon ikliminin veriye dayalı okunması"
+    },
+    "lessonTitle": "Koleksiyon ikliminin veriye dayalı okunması",
+    "feedGroupKey": "v56-muzecilik-bagil-nem-sicaklik",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t01-q3",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Bağıl nemi sıcaklıktan ayrı okumamak",
+    "text": "Aynı bağıl nem yüzdesinde farklı malzemelerin farklı hasar riski taşıyabilmesi, koruma kararında malzeme duyarlılığını dikkate almayı gerektirir.",
+    "blank": "malzeme duyarlılığını",
+    "wrong": [
+      "bütün malzemelerin eşit tepki verdiğini",
+      "bağıl nemin mutlak su miktarıyla aynı olduğunu",
+      "her eserin tek bir evrensel aralık istediğini"
+    ],
+    "explanation": "İklim riski malzeme, maruz kalma süresi ve geçmiş koşullarla birlikte değerlendirilir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-01",
+      "title": "Koleksiyon ikliminin veriye dayalı okunması"
+    },
+    "lessonTitle": "Koleksiyon ikliminin veriye dayalı okunması",
+    "feedGroupKey": "v56-muzecilik-bagil-nem-sicaklik",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t01-q4",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Soğuk depodan çıkarılan nesnede yoğuşma riski",
+    "text": "Soğuk depodan çıkan kapalı film paketini sıcak ve nemli odada hemen açmak yoğuşma riskini artırabilir.",
+    "blank": "yoğuşma",
+    "wrong": [
+      "ışık kaynaklı solma",
+      "kalıcı mekanik titreşim",
+      "böcek etkinliğinin zorunlu artışı"
+    ],
+    "explanation": "Soğuk yüzey, odadaki su buharının sıvılaşmasına uygun koşul oluşturabilir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/care-plastic-negative.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-01",
+      "title": "Koleksiyon ikliminin veriye dayalı okunması"
+    },
+    "lessonTitle": "Koleksiyon ikliminin veriye dayalı okunması",
+    "feedGroupKey": "v56-muzecilik-soguk-depo-gecis",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Soğuk depodan çıkarılan nesnede yoğuşma riski",
+      "text": "Soğuk bir nesnenin sıcak ve nemli havayla hızla temas etmesi, yüzeyinde yoğuşmaya yol açabilir. Fotoğraf ve film gibi duyarlı malzemelerde koruyucu ambalajın açılma zamanı, yalnız odanın sıcaklığına bakılarak seçilmez; nesnenin de uyum sağlaması gerekir. Aklimatizasyon planı malzeme, paket ve sıcaklık farkına göre hazırlanır. Her koleksiyona uygulanacak tek bir bekleme süresi yoktur. Bu yüzden eğitim senaryolarında doğru karar bir saat ezberlemek değil, nemli hava temasını ve yüzey sıcaklığını birlikte yönetmektir.",
+      "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/care-plastic-negative.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t01-q5",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Soğuk depodan çıkarılan nesnede yoğuşma riski",
+    "text": "Bütün eserler için malzeme ve paket farkını gözetmeden aynı bekleme süresini zorunlu saymak doğru değildir.",
+    "blank": "doğru değildir",
+    "wrong": [
+      "her durumda doğrudur",
+      "paket geçirgenliğini kendiliğinden eşitler",
+      "ısıl denge süresini değişmez kılar"
+    ],
+    "explanation": "Uyum süreci malzeme, ambalaj ve sıcaklık farkına göre değişir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/care-plastic-negative.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-01",
+      "title": "Koleksiyon ikliminin veriye dayalı okunması"
+    },
+    "lessonTitle": "Koleksiyon ikliminin veriye dayalı okunması",
+    "feedGroupKey": "v56-muzecilik-soguk-depo-gecis",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t02-q1",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Tekrarlanabilir ölçüm her zaman doğru ölçüm değildir",
+    "text": "Bir nem sensörü referans yüzde 50 iken her seferinde yüzde 56 gösteriyorsa sistematik sapma vardır.",
+    "blank": "sistematik sapma",
+    "wrong": [
+      "yalnız rastgele saçılma",
+      "sıfır ölçüm belirsizliği",
+      "referansla tam uyum"
+    ],
+    "explanation": "Tekrarlanan aynı yönlü fark, ölçümün tutarlı ama yanlış olabileceğini gösterir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity/video-monitoring-your-environment.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-02",
+      "title": "Ölçüm ve sayısal koruma"
+    },
+    "lessonTitle": "Ölçüm ve sayısal koruma",
+    "feedGroupKey": "v56-muzecilik-sensorde-kalibrasyon",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Tekrarlanabilir ölçüm her zaman doğru ölçüm değildir",
+      "text": "Bir sensörün her ölçümde aynı değeri göstermesi, gerçek değere yakın olduğunu kanıtlamaz. Kalibrasyon bilinen referansla sapmayı belirler; düzenli kayıt ise zaman içindeki dalgalanmayı görünür kılar. Bu iki işlev birbirinin yerine geçmez. Sensörün konumu, ölçüm aralığı ve bakım kaydı rapora eklenmelidir. Uzun süre yanlış yerde çalışan bir cihazın çok sayıdaki ölçümü, temsil sorununu çözmez. Müzecilikte veriye dayalı karar, sayı üretmek kadar bu sayıların hangi koşulda üretildiğini anlamayı da gerektirir.",
+      "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity/video-monitoring-your-environment.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t02-q2",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Tekrarlanabilir ölçüm her zaman doğru ölçüm değildir",
+    "text": "Her gün yalnız öğlen ölçüm almak, gece oluşan kısa nem sıçramalarını kaçırabilir.",
+    "blank": "kaçırabilir",
+    "wrong": [
+      "mutlaka ortadan kaldırır",
+      "gece değerlerini kendiliğinden düzeltir",
+      "kesintisiz kayda eşdeğer gösterir"
+    ],
+    "explanation": "Örnekleme aralığı, izlenmek istenen değişimin zaman ölçeğine uygun olmalıdır.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity/video-monitoring-your-environment.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-02",
+      "title": "Ölçüm ve sayısal koruma"
+    },
+    "lessonTitle": "Ölçüm ve sayısal koruma",
+    "feedGroupKey": "v56-muzecilik-sensorde-kalibrasyon",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t02-q3",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Tekrarlanabilir ölçüm her zaman doğru ölçüm değildir",
+    "text": "Sensör sayısını artırıp hepsini aynı uygunsuz noktaya yerleştirmek, mekânsal temsil sorununu çözmez.",
+    "blank": "mekânsal temsil",
+    "wrong": [
+      "yalnız zaman çözünürlüğü",
+      "yalnız kayıt dosyası biçimi",
+      "yalnız cihaz sayısı yetersizliği"
+    ],
+    "explanation": "Daha fazla aynı yer ölçümü, farklı bölümlerdeki mikroiklimler hakkında yeni bilgi sağlamaz.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity/video-monitoring-your-environment.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-02",
+      "title": "Ölçüm ve sayısal koruma"
+    },
+    "lessonTitle": "Ölçüm ve sayısal koruma",
+    "feedGroupKey": "v56-muzecilik-sensorde-kalibrasyon",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t02-q4",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Dijital koleksiyonda dosyanın değiştiğini fark etmek",
+    "text": "Güvenilir önceki kayıtla karşılaştırılan dosya özeti farklıysa bit düzeyinde değişiklik araştırılmalıdır.",
+    "blank": "bit düzeyinde",
+    "wrong": [
+      "yalnız eser adlandırmasında",
+      "yalnız lisans sahibinin kimliğinde",
+      "yalnız katalogdaki yorumda"
+    ],
+    "explanation": "Checksum karşılaştırması dosyanın sayısal içeriğindeki değişimi belirlemeye yardımcı olur.",
+    "source": "https://dpo.si.edu/blog/dpo-mass-digitization-smithsonian-imaging-workflow-part-2",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-02",
+      "title": "Ölçüm ve sayısal koruma"
+    },
+    "lessonTitle": "Ölçüm ve sayısal koruma",
+    "feedGroupKey": "v56-muzecilik-sayisal-butunluk",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Dijital koleksiyonda dosyanın değiştiğini fark etmek",
+      "text": "Dijital korumada dosyanın açılması tek başına bütünlüğün korunduğunu kanıtlamaz. İlk alınan güvenilir özet değeriyle sonraki hesaplamanın karşılaştırılması, bit düzeyindeki değişimleri fark etmeye yardım eder. Ancak özetin eşleşmesi içeriğin tarihsel olarak doğru tanımlandığını veya telif izninin bulunduğunu göstermez. Özgün dosya, türetilmiş görüntü ve üstveri arasındaki ilişki ayrıca tutulmalıdır. Bir düzenlemenin yeni sürümünü kaydetmek ile önceki ana dosyanın üzerine sessizce yazmak farklı koruma kararlarıdır.",
+      "source": "https://dpo.si.edu/blog/dpo-mass-digitization-smithsonian-imaging-workflow-part-2",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t02-q5",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Dijital koleksiyonda dosyanın değiştiğini fark etmek",
+    "text": "Dosya özetinin eşleşmesi, görseli ticari kullanma izninin de bulunduğunu kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "zorunlu olarak kanıtlar",
+      "kullanım iznini kendiliğinden devreder",
+      "atıf şartını yerine getirir"
+    ],
+    "explanation": "Bütünlük denetimi telif veya eser sahipliği doğrulaması değildir.",
+    "source": "https://dpo.si.edu/blog/dpo-mass-digitization-smithsonian-imaging-workflow-part-2",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-02",
+      "title": "Ölçüm ve sayısal koruma"
+    },
+    "lessonTitle": "Ölçüm ve sayısal koruma",
+    "feedGroupKey": "v56-muzecilik-sayisal-butunluk",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t03-q1",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Üç boyutlu modelin görmediği yüzeyler",
+    "text": "Bir heykelin fotoğraflanmayan tabanının üç boyutlu modelde eksik olması, öncelikle veri kapsamı sınırlılığıdır.",
+    "blank": "veri kapsamı",
+    "wrong": [
+      "özgün malzeme kaybı",
+      "nesnenin fiziksel küçülmesi",
+      "ölçeğin zorunlu değişmesi"
+    ],
+    "explanation": "Model, hiç gözlenmemiş yüzeyi kendiliğinden kanıtlayamaz.",
+    "source": "https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Diagram%20v0.6.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-03",
+      "title": "Belgelemenin gücü ve sınırları"
+    },
+    "lessonTitle": "Belgelemenin gücü ve sınırları",
+    "feedGroupKey": "v56-muzecilik-fotogrametri-kor-nokta",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Üç boyutlu modelin görmediği yüzeyler",
+      "text": "Fotogrametri, farklı açılardan çekilmiş örtüşen görüntülerden üç boyutlu geometri hesaplanmasına dayanır. Fotoğraflanmayan bir yüzeyin modelde boş kalması, nesnede o bölümün bulunmadığını göstermez. Parlak, saydam veya tekdüze yüzeyler de eşleştirmeyi zorlaştırabilir. Ölçek bilgisi, çekim koşulları ve sonradan yapılan doldurma işlemleri belgelenmelidir. Görüntüden hesaplanan model ile ölçülmüş özgün yüzeyi ayırmak, sayısal kopyanın bilimsel kullanımını güçlendirir. Daha fazla poligon, tek başına daha yüksek tarihsel doğruluk anlamına gelmez.",
+      "source": "https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Diagram%20v0.6.pdf",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t03-q2",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Üç boyutlu modelin görmediği yüzeyler",
+    "text": "Yazılımla doldurulan model boşluklarının ayrıca işaretlenmesi, ölçüm ile yorumun ayrılmasını sağlar.",
+    "blank": "ölçüm ile yorumun",
+    "wrong": [
+      "mülkiyet ile telifin",
+      "nesne adı ile envanter kodunun",
+      "biçim ile fiziksel boyutun"
+    ],
+    "explanation": "Gözlenen yüzeyle sonradan eklenen geometri farklı kanıt düzeyindedir.",
+    "source": "https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Diagram%20v0.6.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-03",
+      "title": "Belgelemenin gücü ve sınırları"
+    },
+    "lessonTitle": "Belgelemenin gücü ve sınırları",
+    "feedGroupKey": "v56-muzecilik-fotogrametri-kor-nokta",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t03-q3",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Üç boyutlu modelin görmediği yüzeyler",
+    "text": "Ölçek çubuğu ya da eşdeğer ölçü kaydı olmayan bir modelin yalnız biçimine bakarak gerçek santimetre ölçülerini kesin çıkarmak güvenilir değildir.",
+    "blank": "güvenilir değildir",
+    "wrong": [
+      "her zaman güvenilirdir",
+      "yalnız model ayrıntısı arttıkça kesinleşir",
+      "ölçü birimi seçilince kendiliğinden mümkün olur"
+    ],
+    "explanation": "Göreli geometri tek başına gerçek dünya uzunluk birimini belirlemez.",
+    "source": "https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Diagram%20v0.6.pdf",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-03",
+      "title": "Belgelemenin gücü ve sınırları"
+    },
+    "lessonTitle": "Belgelemenin gücü ve sınırları",
+    "feedGroupKey": "v56-muzecilik-fotogrametri-kor-nokta",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t03-q4",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Araştırma için örnek almanın bedeli",
+    "text": "Bir analiz için nesneden kalıcı malzeme uzaklaştırılması tahribatlı örnekleme olarak değerlendirilir.",
+    "blank": "tahribatlı örnekleme",
+    "wrong": [
+      "tahribatsız yüzey gözlemi",
+      "yalnız dijital belgeleme",
+      "temassız görüntüleme"
+    ],
+    "explanation": "Örnek alma nesnenin maddi bütünlüğünde geri dönüşsüz değişim yaratabilir.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-03",
+      "title": "Belgelemenin gücü ve sınırları"
+    },
+    "lessonTitle": "Belgelemenin gücü ve sınırları",
+    "feedGroupKey": "v56-muzecilik-tahribatli-ornekleme",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Araştırma için örnek almanın bedeli",
+      "text": "Koleksiyon araştırmasında bir analiz çok bilgi verebilir; fakat örnek alma nesneden geri getirilemeyen bir parçayı uzaklaştırabilir. Bu nedenle araştırma sorusu, beklenen katkı, gerekli örnek miktarı ve daha az müdahaleli seçenekler birlikte tartılır. Örnek alınan yerin belgelenmesi, analiz sonuçlarının nesne kaydına bağlanması ve yetkili onay süreci önemlidir. Bilimsel amaç, sınırsız müdahale izni değildir. Tek küçük örnekten bütün nesnenin malzemesine genelleme yapmak da heterojen yapı nedeniyle dikkat gerektirir.",
+      "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t03-q5",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Araştırma için örnek almanın bedeli",
+    "text": "Çok katmanlı bir eserde yalnız sonradan eklenen onarım parçasından örnek almak, özgün malzemeyi temsil etmeyebilir.",
+    "blank": "temsil etmeyebilir",
+    "wrong": [
+      "her durumda bütünüyle temsil eder",
+      "örnek miktarından bağımsız kesin tarihler",
+      "özgün ve ek malzemeyi kendiliğinden ayırır"
+    ],
+    "explanation": "Örneğin hangi bölümü temsil ettiği analiz sonucunun kapsamını sınırlar.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-03",
+      "title": "Belgelemenin gücü ve sınırları"
+    },
+    "lessonTitle": "Belgelemenin gücü ve sınırları",
+    "feedGroupKey": "v56-muzecilik-tahribatli-ornekleme",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t04-q1",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Dijital erişimde her bilgi aynı açıklıkta değildir",
+    "text": "Hassas bir arkeolojik alanın ayrıntılı koordinatlarını açık katalogda sınırlamak, kültürel mirası koruma gerekçesine dayanabilir.",
+    "blank": "kültürel mirası koruma",
+    "wrong": [
+      "fotoğraf çözünürlüğünü artırma",
+      "buluntunun mülkiyetini otomatik değiştirme",
+      "görseli ticari kullanıma açma"
+    ],
+    "explanation": "Konum verisinin açıklanması bazı durumlarda yağma riskini artırabilir.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-04",
+      "title": "Sorumlu erişim ve sergi değerlendirmesi"
+    },
+    "lessonTitle": "Sorumlu erişim ve sergi değerlendirmesi",
+    "feedGroupKey": "v56-muzecilik-hassas-koleksiyon-verisi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Dijital erişimde her bilgi aynı açıklıkta değildir",
+      "text": "Bir müze kaydını sayısallaştırmak, bütün alanlarını herkese açmayı gerektirmez. Kültürel açıdan hassas bilgiler, özel kişi verileri veya korunmasız arkeolojik alanların ayrıntılı konumları farklı erişim kararları gerektirebilir. Erişim düzeyi ve gerekçesi kayda geçirilmeli; ilgili topluluklarla uygun iletişim kurulmalıdır. Kamuya açık görselin bulunması da yeniden kullanım izni anlamına gelmez. Katalog açıklığı, mahremiyet, kültürel sorumluluk ve telif hakları birbirinden ayrı değerlendirme başlıklarıdır.",
+      "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t04-q2",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Dijital erişimde her bilgi aynı açıklıkta değildir",
+    "text": "Bir nesnenin fotoğrafının çevrimiçi görünmesi, yeniden dağıtım iznini tek başına sağlamaz.",
+    "blank": "sağlamaz",
+    "wrong": [
+      "zorunlu olarak sağlar",
+      "fotoğrafın telifini herkese devreder",
+      "lisans koşullarını kendiliğinden kaldırır"
+    ],
+    "explanation": "Erişim hakkı ile görseli yeniden kullanma hakkı ayrı konulardır.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-04",
+      "title": "Sorumlu erişim ve sergi değerlendirmesi"
+    },
+    "lessonTitle": "Sorumlu erişim ve sergi değerlendirmesi",
+    "feedGroupKey": "v56-muzecilik-hassas-koleksiyon-verisi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t04-q3",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Dijital erişimde her bilgi aynı açıklıkta değildir",
+    "text": "Kültürel açıdan hassas koleksiyonların erişimini belirlerken ilgili toplulukların görüşünü almak etik değerlendirmeye katkı sağlar.",
+    "blank": "etik değerlendirmeye",
+    "wrong": [
+      "maddi bileşimin ölçülmesine",
+      "nesnenin yaşının otomatik belirlenmesine",
+      "lisansın kendiliğinden devredilmesine"
+    ],
+    "explanation": "Erişim yalnız teknik depolama değil temsil ve sorumluluk meselesidir.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-04",
+      "title": "Sorumlu erişim ve sergi değerlendirmesi"
+    },
+    "lessonTitle": "Sorumlu erişim ve sergi değerlendirmesi",
+    "feedGroupKey": "v56-muzecilik-hassas-koleksiyon-verisi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzecilik-t04-q4",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Sergiyi açmadan önce küçük ölçekte değerlendirmek",
+    "text": "Son biçimi henüz basılmamış sergi etiketlerinin prototipini ziyaretçilerle deneyip düzenlemek formatif değerlendirmedir.",
+    "blank": "formatif",
+    "wrong": [
+      "yalnız sonuç odaklı",
+      "yalnız muhasebesel",
+      "tahribatlı"
+    ],
+    "explanation": "Amaç tasarım sürerken sorunları belirleyip geliştirmektir.",
+    "source": "https://repository.si.edu/bitstreams/8aebb937-edd4-4f8f-90be-d1f484a1c0b5/download",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-04",
+      "title": "Sorumlu erişim ve sergi değerlendirmesi"
+    },
+    "lessonTitle": "Sorumlu erişim ve sergi değerlendirmesi",
+    "feedGroupKey": "v56-muzecilik-sergi-formatif",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Sergiyi açmadan önce küçük ölçekte değerlendirmek",
+      "text": "Sergi prototipini gerçek ziyaretçilerle değerlendirmek, üretim tamamlanmadan anlaşılmayan etiketleri veya kullanım sorunlarını fark etmeye yardım eder. Formatif değerlendirme tasarım sürerken geliştirme amacı taşır. Açılıştan sonraki sonuç değerlendirmesi ise hedeflere ne ölçüde ulaşıldığını araştırır. Ziyaretçi sayısı tek başına öğrenmeyi kanıtlamaz; gözlem, görüşme ve uygun öğrenme göstergeleri birlikte kullanılabilir. Küçük bir prototip çalışmasının sonuçları, katılımcı özellikleri ve bağlam sınırlarıyla raporlanmalıdır.",
+      "source": "https://repository.si.edu/bitstreams/8aebb937-edd4-4f8f-90be-d1f484a1c0b5/download",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzecilik-t04-q5",
+    "course": "Müzecilik",
+    "author": "lessogro",
+    "topic": "Sergiyi açmadan önce küçük ölçekte değerlendirmek",
+    "text": "Sergiye çok kişi gelmesi, hedef kavramın öğrenildiğini tek başına göstermez.",
+    "blank": "göstermez",
+    "wrong": [
+      "zorunlu olarak gösterir",
+      "öğrenme ölçümünü gereksiz kılar",
+      "bütün ziyaretçilerin ön bilgisini eşitler"
+    ],
+    "explanation": "Katılım ve öğrenme farklı göstergelerle incelenir.",
+    "source": "https://repository.si.edu/bitstreams/8aebb937-edd4-4f8f-90be-d1f484a1c0b5/download",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzecilik-04",
+      "title": "Sorumlu erişim ve sergi değerlendirmesi"
+    },
+    "lessonTitle": "Sorumlu erişim ve sergi değerlendirmesi",
+    "feedGroupKey": "v56-muzecilik-sergi-formatif",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t01-q1",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Denge için iki tarafın aynı olması gerekmez",
+    "text": "Bir resimde büyük soluk alanın küçük koyu alanla dengelenmesi, dengenin yalnız yüzölçümüne indirgenemeyeceğini gösterir.",
+    "blank": "yüzölçümüne",
+    "wrong": [
+      "görsel ağırlığa",
+      "konumsal ilişkilere",
+      "ton karşıtlığına"
+    ],
+    "explanation": "Karşıtlık ve konum da algılanan görsel ağırlığı etkiler.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/early-modernism-tp.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-01",
+      "title": "Kompozisyonda görsel ilişkiler"
+    },
+    "lessonTitle": "Kompozisyonda görsel ilişkiler",
+    "feedGroupKey": "v56-sanat-asimetrik-denge",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Denge için iki tarafın aynı olması gerekmez",
+      "text": "Görsel denge, resmin iki yarısına eşit sayıda nesne yerleştirmek değildir. Küçük ama güçlü karşıtlık taşıyan bir alan, daha büyük ve soluk bir alanla dengelenebilir. Asimetrik düzende biçimler aynı olmaz; yine de bütünün ağırlığı dağıtılabilir. Konum, renk, yön ve boşluk ilişkileri birlikte değerlendirilir. Bu nedenle yalnız yüzölçümü ölçerek kompozisyon hakkında kesin hüküm vermek eksik kalır. Analizde önce öğeleri betimlemek, ardından hangi ilişkilerin vurgu veya hareket oluşturduğunu kanıtla açıklamak gerekir.",
+      "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/early-modernism-tp.pdf",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t01-q2",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Denge için iki tarafın aynı olması gerekmez",
+    "text": "İki tarafta farklı biçimler bulunduğu halde bütün dengeli görünüyorsa asimetrik denge söz konusu olabilir.",
+    "blank": "asimetrik",
+    "wrong": [
+      "aynalanmış simetrik",
+      "zorunlu dairesel",
+      "yalnız merkezî"
+    ],
+    "explanation": "Asimetrik dengede iki tarafın aynı şekilleri taşıması gerekmez.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/early-modernism-tp.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-01",
+      "title": "Kompozisyonda görsel ilişkiler"
+    },
+    "lessonTitle": "Kompozisyonda görsel ilişkiler",
+    "feedGroupKey": "v56-sanat-asimetrik-denge",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t01-q3",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Denge için iki tarafın aynı olması gerekmez",
+    "text": "Yalnız nesnelerin sayısını eşitleyen bir çözümün renk ve konum etkilerini yok sayması, görsel ağırlığı eksik değerlendirmesidir.",
+    "blank": "görsel ağırlığı",
+    "wrong": [
+      "nesnelerin yalnız sayısal eşitliğini",
+      "yalnız yüzeydeki fiziksel simetriyi",
+      "yalnız merkezden geometrik uzaklığı"
+    ],
+    "explanation": "Görsel denge nicelik kadar ilişkiler ve karşıtlıklarla kurulur.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/early-modernism-tp.pdf",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-01",
+      "title": "Kompozisyonda görsel ilişkiler"
+    },
+    "lessonTitle": "Kompozisyonda görsel ilişkiler",
+    "feedGroupKey": "v56-sanat-asimetrik-denge",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t01-q4",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Eserin boyutu ile izleyicinin konumu",
+    "text": "Bir heykelin ekranda büyük görünmesi, gerçek boyutunun büyük olduğunu tek başına kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "kesin olarak kanıtlar",
+      "ölçeği değişmez kılar",
+      "görüntüyü gerçek boyutla özdeşleştirir"
+    ],
+    "explanation": "Ekran görüntüsünün büyüklüğü fiziksel eser boyutundan bağımsız ayarlanabilir.",
+    "source": "https://smarthistory.org/visual-analysis/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-01",
+      "title": "Kompozisyonda görsel ilişkiler"
+    },
+    "lessonTitle": "Kompozisyonda görsel ilişkiler",
+    "feedGroupKey": "v56-sanat-olcek-ve-izleyici",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Eserin boyutu ile izleyicinin konumu",
+      "text": "Aynı biçim küçük bir modelde ve insanı aşan ölçekte farklı bedensel ilişkiler kurar. Ölçek değerlendirmesi yalnız santimetre bilgisini değil izleyicinin esere göre konumunu da içerir. Fotoğrafta insan, kapı veya bilinen nesne bulunması boyut için ipucu sağlayabilir; fakat perspektif bu karşılaştırmayı etkiler. Eserin dijital görüntüsünü büyütmek, gerçek sergileme deneyimini bütünüyle yeniden üretmez. Analizde fiziksel boyut, görüntüde kaplanan alan ve sanatçının kurduğu mekânsal ilişkiyi ayrı tutmak gerekir.",
+      "source": "https://smarthistory.org/visual-analysis/",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t01-q5",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Eserin boyutu ile izleyicinin konumu",
+    "text": "İnsan boyunu aşan bir yapıtın izleyiciyle kurduğu bedensel ilişkiyi tartışmak, ölçek analizine girer.",
+    "blank": "ölçek",
+    "wrong": [
+      "yalnız yüzey dokusu",
+      "yalnız renk doygunluğu",
+      "yalnız çizgi yönü"
+    ],
+    "explanation": "Ölçek, boyutun izleyici ve çevreyle karşılaştırmalı okunmasını içerir.",
+    "source": "https://smarthistory.org/visual-analysis/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-01",
+      "title": "Kompozisyonda görsel ilişkiler"
+    },
+    "lessonTitle": "Kompozisyonda görsel ilişkiler",
+    "feedGroupKey": "v56-sanat-olcek-ve-izleyici",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t02-q1",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Bakış doğrultusunda kısalan biçimler",
+    "text": "İzleyiciye doğru uzanan el ve kolun resimde kısalmış görünmesi rakurs etkisine örnektir.",
+    "blank": "rakurs",
+    "wrong": [
+      "düzlemsel simetri",
+      "yüzey tekrarı",
+      "renk doygunluğu"
+    ],
+    "explanation": "Bakış doğrultusundaki uzanım iki boyutlu yüzeyde kısalmış görünür.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/european-renaissance-art-tp2.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-02",
+      "title": "Resimde derinlik ve renk algısı"
+    },
+    "lessonTitle": "Resimde derinlik ve renk algısı",
+    "feedGroupKey": "v56-sanat-rakurs",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bakış doğrultusunda kısalan biçimler",
+      "text": "İzleyiciye doğru uzanan bir kolun yüzey üzerindeki görüntüsü, gerçek kol uzunluğuna göre kısa görünebilir. Rakurs, biçimin bakış doğrultusuna göre kısalarak temsil edilmesidir. Bu etki sanatçının anatomiyi bilmediğini kendiliğinden göstermez; mekânsal ilişkinin bilinçli sonucu olabilir. Tek bir uzvun resimdeki uzunluğundan gerçek beden oranı çıkarılmadan önce bakış açısı değerlendirilmelidir. Perspektifin amacı her parçayı alışılmış görünüşüyle göstermek değil, belirli bir bakış noktasından tutarlı uzamsal ilişki kurmak olabilir.",
+      "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/european-renaissance-art-tp2.pdf",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t02-q2",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Bakış doğrultusunda kısalan biçimler",
+    "text": "Aynı kolun yandan ve uçtan görünüşte farklı uzunlukta çizilmesi, gerçek kolun değiştiğini göstermez.",
+    "blank": "göstermez",
+    "wrong": [
+      "zorunlu olarak gösterir",
+      "her bakışta aynı izdüşümü gerektirir",
+      "perspektif etkisini ortadan kaldırır"
+    ],
+    "explanation": "Projeksiyon bakış açısına bağlı değişir; nesnenin fiziksel uzunluğu aynı kalabilir.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/european-renaissance-art-tp2.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-02",
+      "title": "Resimde derinlik ve renk algısı"
+    },
+    "lessonTitle": "Resimde derinlik ve renk algısı",
+    "feedGroupKey": "v56-sanat-rakurs",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t02-q3",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Bakış doğrultusunda kısalan biçimler",
+    "text": "Bir figürün oranını eleştirirken bakış açısını yok saymak, perspektif etkisiyle anatomik hatayı karıştırabilir.",
+    "blank": "perspektif etkisiyle",
+    "wrong": [
+      "yalnız figürün fiziksel kısalığıyla",
+      "yalnız kullanılan pigmentle",
+      "yalnız eserin yüzey dokusuyla"
+    ],
+    "explanation": "Yüzeyde ölçülen kısalık, derinlik yönündeki uzanımın sonucu olabilir.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/european-renaissance-art-tp2.pdf",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-02",
+      "title": "Resimde derinlik ve renk algısı"
+    },
+    "lessonTitle": "Resimde derinlik ve renk algısı",
+    "feedGroupKey": "v56-sanat-rakurs",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t02-q4",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Aynı renk farklı çevrede farklı okunabilir",
+    "text": "Aynı gri parçanın farklı zeminlerde farklı açık görünmesi, renk algısının bağlamdan etkilendiğini gösterir.",
+    "blank": "bağlamdan",
+    "wrong": [
+      "yalnız pigmentin kimyasal değişiminden",
+      "yalnız gri parçanın fiziksel boyundan",
+      "yalnız grinin ışık yaymasından"
+    ],
+    "explanation": "Çevreleyen tonlar aynı fiziksel rengin görünüşünü değiştirebilir.",
+    "source": "https://www.nga.gov/educational-resources/elements-art/elements-art-color",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-02",
+      "title": "Resimde derinlik ve renk algısı"
+    },
+    "lessonTitle": "Resimde derinlik ve renk algısı",
+    "feedGroupKey": "v56-sanat-renkte-baglam",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Aynı renk farklı çevrede farklı okunabilir",
+      "text": "Bir rengin algılanması çevresindeki tonlar ve ışık ilişkilerinden etkilenir. Aynı gri örnek, açık ve koyu zemin üzerinde farklı parlaklıkta görünebilir. Bu durum pigmentlerin kimyasal olarak değiştiğini göstermez; görsel bağlamın etkisidir. Eserler incelenirken aydınlatma ve komşu renkler hesaba katılır. Ekrandaki renk de cihaz ve görüntüleme koşullarına bağlıdır. Bu yüzden fotoğrafa bakarak kesin boya reçetesi vermek yerine gözlenen renk ilişkilerini, karşılaştırma koşullarıyla açıklamak daha güvenilirdir.",
+      "source": "https://www.nga.gov/educational-resources/elements-art/elements-art-color",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t02-q5",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Aynı renk farklı çevrede farklı okunabilir",
+    "text": "Ekran fotoğrafındaki renkten özgün pigmentin kesin kimyasal bileşimini çıkarmak güvenilir değildir.",
+    "blank": "güvenilir değildir",
+    "wrong": [
+      "her zaman güvenilirdir",
+      "ekran rengiyle maddeyi özdeşleştirir ve kesinleştirir",
+      "aydınlatma farkları bilinmeden de kesindir"
+    ],
+    "explanation": "Görüntüleme koşulları ve benzer renk verebilen farklı malzemeler sonucu sınırlar.",
+    "source": "https://www.nga.gov/educational-resources/elements-art/elements-art-color",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-02",
+      "title": "Resimde derinlik ve renk algısı"
+    },
+    "lessonTitle": "Resimde derinlik ve renk algısı",
+    "feedGroupKey": "v56-sanat-renkte-baglam",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t03-q1",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Kayıp alanı tamamlama ile özgün boyayı örtmek",
+    "text": "Kayıp boya alanıyla sınırlı renk tamamlama, sağlam özgün tabakayı genişçe örtmekle aynı işlem değildir.",
+    "blank": "aynı işlem değildir",
+    "wrong": [
+      "tamamen aynı işlemdir",
+      "özgün yüzeye müdahaleyi zorunlu artırır",
+      "her koşulda yeniden boyamayla özdeştir"
+    ],
+    "explanation": "Inpainting kayıp alanın görsel bütünleştirilmesiyle sınırlıdır; overpainting özgün alanı örtebilir.",
+    "source": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300053723",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-03",
+      "title": "Yapıtın maddi geçmişini okumak"
+    },
+    "lessonTitle": "Yapıtın maddi geçmişini okumak",
+    "feedGroupKey": "v56-sanat-inpainting-siniri",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kayıp alanı tamamlama ile özgün boyayı örtmek",
+      "text": "Koruma bağlamında kayıp boya alanlarının sınırlı biçimde tamamlanması ile sağlam özgün tabakanın yeniden boyanması aynı işlem değildir. Müdahalenin kapsamı ve kullanılan malzemeler belgelenmelidir. Görsel bütünlük sağlanması, sanatçının bütün ayrıntılarının kesin bilindiği anlamına gelmez. Koruma uzmanları eserin maddi durumu, geçmiş müdahaleler ve yeniden işlem yapılabilmesi gibi konuları birlikte değerlendirir. İzleyici açısından önemli olan, görünen yüzeyin hangi bölümünün özgün, hangisinin sonraki müdahale olduğunu araştırılabilir tutmaktır.",
+      "source": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300053723",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t03-q2",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Kayıp alanı tamamlama ile özgün boyayı örtmek",
+    "text": "Bir resimde sonraki renk tamamlamalarını belgelemek, yüzeyin müdahale geçmişini okunabilir kılar.",
+    "blank": "müdahale geçmişini",
+    "wrong": [
+      "kesin özgünlük tarihini",
+      "değişmez piyasa değerini",
+      "sanatçının bütün niyetini"
+    ],
+    "explanation": "Belgeleme özgün yüzeyle sonraki eklemelerin ayrılmasına yardım eder.",
+    "source": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300053723",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-03",
+      "title": "Yapıtın maddi geçmişini okumak"
+    },
+    "lessonTitle": "Yapıtın maddi geçmişini okumak",
+    "feedGroupKey": "v56-sanat-inpainting-siniri",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t03-q3",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Kayıp alanı tamamlama ile özgün boyayı örtmek",
+    "text": "Bir resmin bugünkü yüzeyindeki bütün renkleri belgesiz biçimde sanatçının ilk katmanına bağlamak, sonraki müdahaleleri gözden kaçırma riski taşır.",
+    "blank": "sonraki müdahaleleri",
+    "wrong": [
+      "ilk katmanın varlığını",
+      "yüzeyde renk bulunmasını",
+      "eserin maddi taşıyıcısını"
+    ],
+    "explanation": "Bugünkü görünüm; özgün boya, eski tamamlama ve başka müdahaleler içerebilir. Yüzey görünüşü tek başına bütün renklerin ilk katmana ait olduğunu kanıtlamaz.",
+    "source": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300053723",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-03",
+      "title": "Yapıtın maddi geçmişini okumak"
+    },
+    "lessonTitle": "Yapıtın maddi geçmişini okumak",
+    "feedGroupKey": "v56-sanat-inpainting-siniri",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t03-q4",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Bir eserin bugünkü görünüşü tarihinin tamamı değildir",
+    "text": "Temizlik öncesi ve sonrası fotoğrafların farklı görünmesi, tek başına yeni bir sanatçıya atıf yapılmasını gerektirmez.",
+    "blank": "gerektirmez",
+    "wrong": [
+      "zorunlu olarak gerektirir",
+      "sanatçı kimliğini tek başına değiştirir",
+      "yapım tarihini kesinleştirir"
+    ],
+    "explanation": "Görünüş farkı koruma müdahalesinin sonucu da olabilir.",
+    "source": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/15/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-03",
+      "title": "Yapıtın maddi geçmişini okumak"
+    },
+    "lessonTitle": "Yapıtın maddi geçmişini okumak",
+    "feedGroupKey": "v56-sanat-koruma-kaydi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bir eserin bugünkü görünüşü tarihinin tamamı değildir",
+      "text": "Vernik temizliği, taşıyıcı onarımı veya eski bir eklemenin kaldırılması yapıtın görünüşünü değiştirebilir. İşlem öncesi, sırası ve sonrası kayıtları bu değişimin nedenlerini açıklar. Sanat tarihçisi yalnız güncel fotoğrafı kullanırsa önceki müdahaleleri özgün kompozisyon sanabilir. Buna karşılık eski fotoğraf da tek başına tarafsız renk ölçümü değildir. Malzeme incelemesi, yazılı rapor ve farklı tarihli görüntüler birbirini tamamlar. İncelenen nesnenin hangi hâline ilişkin yorum yapıldığı açıkça belirtilmelidir.",
+      "source": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/15/",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t03-q5",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Bir eserin bugünkü görünüşü tarihinin tamamı değildir",
+    "text": "Bir resmin eski tamamlamasının özgün sanılmasını önlemek için koruma raporları sanat tarihi yorumuna katkı sağlar.",
+    "blank": "koruma raporları",
+    "wrong": [
+      "yalnız eserin güncel satış kaydı",
+      "yalnız çerçevenin süsleme üslubu",
+      "yalnız fotoğrafın keskinliği"
+    ],
+    "explanation": "Raporda yüzeyin hangi alanlarının ne zaman değiştirildiği bulunabilir.",
+    "source": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/15/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-03",
+      "title": "Yapıtın maddi geçmişini okumak"
+    },
+    "lessonTitle": "Yapıtın maddi geçmişini okumak",
+    "feedGroupKey": "v56-sanat-koruma-kaydi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t04-q1",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Kısa pozlama hareketi nasıl kaydeder?",
+    "text": "Diğer koşullar uygunken 1/1000 saniye, 1/125 saniyeye göre daha kısa pozlama süresidir.",
+    "blank": "daha kısa",
+    "wrong": [
+      "daha uzun",
+      "aynı",
+      "diyafram değeriyle özdeş"
+    ],
+    "explanation": "Payı aynı kesirde payda büyüdükçe süre küçülür.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-04",
+      "title": "Fotoğrafta hareket ve netlik"
+    },
+    "lessonTitle": "Fotoğrafta hareket ve netlik",
+    "feedGroupKey": "v56-sanat-pozlama-hareket",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kısa pozlama hareketi nasıl kaydeder?",
+      "text": "Fotoğraf bir zaman aralığında toplanan ışığı kaydeder. Aynı hareket, uzun pozlamada iz bırakabilirken daha kısa pozlamada daha az hareket bulanıklığı gösterebilir. Bu sonuç, aydınlatma, diyafram ve duyarlılık gibi diğer değişkenlerden ayrı düşünülmez. Kamera sarsıntısı ile konunun hareketi de farklı bulanıklık nedenleridir. Hareketi dondurmak sanatsal olarak her zaman daha iyi değildir; izler hareket duygusu yaratmak için bilinçli seçilebilir. Soruda önce hangi değişkenin sabit tutulduğu ve hangi görsel sonucun istendiği belirlenmelidir.",
+      "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t04-q2",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Kısa pozlama hareketi nasıl kaydeder?",
+    "text": "Aynı hızdaki konu 1/30 saniyede iz bırakıp 1/500 saniyede daha az bulanık görünüyorsa değişen temel etken pozlama süresidir.",
+    "blank": "pozlama süresidir",
+    "wrong": [
+      "renk sıcaklığıdır",
+      "baskının fiziksel boyutudur",
+      "kadrajın en-boy oranıdır"
+    ],
+    "explanation": "Sensör hareketi daha kısa zaman aralığında kaydetmiştir.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-04",
+      "title": "Fotoğrafta hareket ve netlik"
+    },
+    "lessonTitle": "Fotoğrafta hareket ve netlik",
+    "feedGroupKey": "v56-sanat-pozlama-hareket",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t04-q3",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Kısa pozlama hareketi nasıl kaydeder?",
+    "text": "Bir fotoğraftaki hareket izinin bilinçli anlatım seçimi olabileceği, teknik netliği tek estetik ölçüt saymayı sınırlar.",
+    "blank": "tek estetik ölçüt",
+    "wrong": [
+      "anlatımın olası bir aracı",
+      "teknik bir özellik",
+      "gözlenebilir bir nitelik"
+    ],
+    "explanation": "Teknik özelliklerin değeri, amaçlanan görsel anlatımla birlikte tartışılır.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-04",
+      "title": "Fotoğrafta hareket ve netlik"
+    },
+    "lessonTitle": "Fotoğrafta hareket ve netlik",
+    "feedGroupKey": "v56-sanat-pozlama-hareket",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-sanat-t04-q4",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Netlik alanı ile odak uzaklığı ayrı değişkenlerdir",
+    "text": "Diğer koşullar aynıyken f/8, f/2 değerine göre daha kısık diyaframdır.",
+    "blank": "daha kısık",
+    "wrong": [
+      "daha açık",
+      "aynı açıklıkta",
+      "enstantaneyle aynı kavramdaki"
+    ],
+    "explanation": "F sayısı büyüdükçe göreli açıklık küçülür.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-use-aperture-and-nd-filters-to-control-the-depth-of-field-in-movies",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-04",
+      "title": "Fotoğrafta hareket ve netlik"
+    },
+    "lessonTitle": "Fotoğrafta hareket ve netlik",
+    "feedGroupKey": "v56-sanat-alan-derinligi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Netlik alanı ile odak uzaklığı ayrı değişkenlerdir",
+      "text": "Alan derinliği, seçilen odak düzleminin önünde ve arkasında kabul edilebilir netlikte görülen uzaklık aralığıdır. Diğer koşullar aynıyken daha kısık diyafram bu aralığı genellikle artırır; fakat ışık miktarını da azaltır. Açıklık değeri olan f sayısı büyüdüğünde fiziksel açıklık küçülür. Tek değişkenli karşılaştırmalarda odak uzaklığı, konu mesafesi ve kadraj koşulları belirtilmelidir. Arka planı flu bırakmak, konuyu vurgulayan kompozisyon tercihi olabilir; bütün fotoğraf türleri için zorunlu bir hedef değildir.",
+      "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-use-aperture-and-nd-filters-to-control-the-depth-of-field-in-movies",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-sanat-t04-q5",
+    "course": "Sanat",
+    "author": "lessogro",
+    "topic": "Netlik alanı ile odak uzaklığı ayrı değişkenlerdir",
+    "text": "Aynı lens, odak mesafesi ve konu uzaklığında diyaframı kısmak, kabul edilebilir netlik aralığını genellikle artırır.",
+    "blank": "artırır",
+    "wrong": [
+      "genellikle azaltır",
+      "her koşulda değiştirmez",
+      "yalnız konu hızına eşitler"
+    ],
+    "explanation": "Alan derinliği diğer koşullar sabitken daha kısık açıklıkla genellikle artar.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-use-aperture-and-nd-filters-to-control-the-depth-of-field-in-movies",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-sanat-04",
+      "title": "Fotoğrafta hareket ve netlik"
+    },
+    "lessonTitle": "Fotoğrafta hareket ve netlik",
+    "feedGroupKey": "v56-sanat-alan-derinligi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t01-q1",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Geçici merkez ile ana ton değişimini ayırmak",
+    "text": "Do majörde Re-Fa diyez-La akorunun Sol majöre yönelmesi, dominantın dominantı işlevi gösterebilir.",
+    "blank": "dominantın dominantı",
+    "wrong": [
+      "tonik",
+      "alt çeken",
+      "ilgili minör tonik"
+    ],
+    "explanation": "Re majör, Sol akorunu geçici hedef yapar; V/V işlevindedir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Tonicization.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-01",
+      "title": "Tonal beklenti ve kromatik renk"
+    },
+    "lessonTitle": "Tonal beklenti ve kromatik renk",
+    "feedGroupKey": "v56-muzik-ikincil-dominant",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Geçici merkez ile ana ton değişimini ayırmak",
+      "text": "Tonal bir parçada ana tonun dışındaki bir akor, kendi dominantıyla hazırlanarak kısa süre merkez gibi duyurulabilir. Do majörde Re majörün Sol majöre yönelmesi buna örnektir: Re akoru ana tona göre ikinci derecede bulunsa da işlevi dominantın dominantı olabilir. Tek bir kromatik ses kalıcı modülasyonu kanıtlamaz. Yöneldiği akor, devamındaki kadans ve tonal kararlılık birlikte incelenir. Akorun kökünü saymakla müzik içindeki yönelme işlevini açıklamak aynı analiz değildir.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/Tonicization.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t01-q2",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Geçici merkez ile ana ton değişimini ayırmak",
+    "text": "Tek bir ikincil dominantın duyulması, ana tonun kalıcı olarak değiştiğini zorunlu kılmaz.",
+    "blank": "zorunlu kılmaz",
+    "wrong": [
+      "kesin olarak kanıtlar",
+      "tonikleşme ile modülasyonu özdeş kılar",
+      "uzun dönemli tonal merkezi zorunlu değiştirir"
+    ],
+    "explanation": "Kısa tonikleştirme ile daha yerleşik modülasyon farklı kapsamlardır.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Tonicization.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-01",
+      "title": "Tonal beklenti ve kromatik renk"
+    },
+    "lessonTitle": "Tonal beklenti ve kromatik renk",
+    "feedGroupKey": "v56-muzik-ikincil-dominant",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t01-q3",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Geçici merkez ile ana ton değişimini ayırmak",
+    "text": "Bir akorun ikincil dominant olup olmadığını değerlendirirken yalnız kök derecesi değil sonraki yönelmesi de incelenir.",
+    "blank": "sonraki yönelmesi",
+    "wrong": [
+      "yalnız gürlük düzeyi",
+      "yalnız ölçü sayısı",
+      "yalnız nota sürelerinin oranı"
+    ],
+    "explanation": "Kromatik akorun işlevini hedef akor ve ilerleyiş açıklar.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Tonicization.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-01",
+      "title": "Tonal beklenti ve kromatik renk"
+    },
+    "lessonTitle": "Tonal beklenti ve kromatik renk",
+    "feedGroupKey": "v56-muzik-ikincil-dominant",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t01-q4",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Paralel minörden ödünç alınan akor",
+    "text": "Do majör pasajda kullanılan Fa-La bemol-Do, paralel minörden ödünç alınmış iv akoru olarak yorumlanabilir.",
+    "blank": "iv",
+    "wrong": [
+      "V/V",
+      "I",
+      "V"
+    ],
+    "explanation": "Fa minör, paralel Do minörün dördüncü derece akorudur.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ModeMixtureSection.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-01",
+      "title": "Tonal beklenti ve kromatik renk"
+    },
+    "lessonTitle": "Tonal beklenti ve kromatik renk",
+    "feedGroupKey": "v56-muzik-mod-karisimi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Paralel minörden ödünç alınan akor",
+      "text": "Majör bir pasaj, aynı tonik üzerine kurulu minör diziden bir akor ödünç alabilir. Do majörde Fa-La bemol-Do akorunun kullanılması, paralel Do minörün dördüncü derece akoruyla ilişkilendirilebilir. Bu, ilgili minör olan La minöre geçmekle aynı değildir. Ödünç akorun varlığı bütün parçanın minör olduğu anlamına da gelmez. Tonik ortaklığı, değişen derece ve akorun çevresindeki bağlam birlikte okunmalıdır. Kromatik sesleri tek başına hata saymak, armonik renk olanaklarını gözden kaçırır.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/ModeMixtureSection.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t01-q5",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Paralel minörden ödünç alınan akor",
+    "text": "Do majörün paralel minörü Do minör, ilgili minörü ise La minördür.",
+    "blank": "La minördür",
+    "wrong": [
+      "Re minördür",
+      "Sol minördür",
+      "Fa minördür"
+    ],
+    "explanation": "Paralel ilişki aynı toniği; ilgili ilişki aynı donanımı paylaşır.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ModeMixtureSection.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-01",
+      "title": "Tonal beklenti ve kromatik renk"
+    },
+    "lessonTitle": "Tonal beklenti ve kromatik renk",
+    "feedGroupKey": "v56-muzik-mod-karisimi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t02-q1",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Aynı fikrin nota sürelerini büyütmek",
+    "text": "Çeyrek-sekizlik-sekizlik motifinin bütün süreleri ikiyle çarpıldığında yarım-çeyrek-çeyrek elde edilir.",
+    "blank": "yarım-çeyrek-çeyrek",
+    "wrong": [
+      "çeyrek-çeyrek-yarım",
+      "sekizlik-onaltılık-onaltılık",
+      "birlik-yarım-yarım"
+    ],
+    "explanation": "Her nota kendi süresinin iki katına çıkar; sıralama korunur.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-02",
+      "title": "Melodik fikri dönüştürmek"
+    },
+    "lessonTitle": "Melodik fikri dönüştürmek",
+    "feedGroupKey": "v56-muzik-ritmik-buyutme",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Aynı fikrin nota sürelerini büyütmek",
+      "text": "Bir motifin bütün nota sürelerini aynı katsayıyla uzatmak ritmik büyütmedir. Çeyrek-sekizlik-sekizlik düzeni iki kat süreyle yarım-çeyrek-çeyrek olur; sürelerin kendi aralarındaki oran korunur. Bu işlem, tempo işaretini zorunlu olarak değiştirmez. Aynı motif farklı zaman ölçeğinde duyulabilir. Yalnız bir notayı uzatmak ise aynı düzenli büyütme değildir; ritmik oranı da değiştirir. Analizde toplam süreyi, oranları ve tempo vuruşunun neyi temsil ettiğini ayrı ayrı kontrol etmek gerekir.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t02-q2",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Aynı fikrin nota sürelerini büyütmek",
+    "text": "Bir motifin süreleri aynı katsayıyla uzatıldığında notalar arasındaki süre oranları korunur.",
+    "blank": "korunur",
+    "wrong": [
+      "zorunlu olarak tersine döner",
+      "zorunlu olarak eşitlenir",
+      "ölçü sayısıyla özdeşleşir"
+    ],
+    "explanation": "Eş oranlı ölçekleme, göreli süre ilişkisini değiştirmez.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-02",
+      "title": "Melodik fikri dönüştürmek"
+    },
+    "lessonTitle": "Melodik fikri dönüştürmek",
+    "feedGroupKey": "v56-muzik-ritmik-buyutme",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t02-q3",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Aynı fikrin nota sürelerini büyütmek",
+    "text": "Tempo sabitken her notanın süresini iki katına çıkaran düzenleme, motifin toplam süresini de iki katına çıkarır.",
+    "blank": "iki katına",
+    "wrong": [
+      "yarısına",
+      "dörtte birine",
+      "dört katına"
+    ],
+    "explanation": "Toplam, aynı katsayıyla çarpılan terimlerin toplamıdır.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-02",
+      "title": "Melodik fikri dönüştürmek"
+    },
+    "lessonTitle": "Melodik fikri dönüştürmek",
+    "feedGroupKey": "v56-muzik-ritmik-buyutme",
+    "feedHidden": true,
+    "acceptedAnswers": [
+      "2 katına"
+    ]
+  },
+  {
+    "key": "v56-muzik-t02-q4",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Yönü çevirmek ile notaları sondan okumak",
+    "text": "Yukarı ikili ardından aşağı üçlü giden motifin yönlerini aynalamak, aşağı ikili ardından yukarı üçlü hareket verir.",
+    "blank": "aşağı ikili ardından yukarı üçlü",
+    "wrong": [
+      "yukarı ikili ardından aşağı üçlü",
+      "aşağı üçlü ardından yukarı ikili",
+      "yukarı üçlü ardından aşağı ikili"
+    ],
+    "explanation": "Terslemede her aralığın yönü çevrilir; olay sırası korunur.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-02",
+      "title": "Melodik fikri dönüştürmek"
+    },
+    "lessonTitle": "Melodik fikri dönüştürmek",
+    "feedGroupKey": "v56-muzik-melodik-tersleme",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yönü çevirmek ile notaları sondan okumak",
+      "text": "Melodik terslemede yukarı yönelen aralıklar aşağı, aşağı yönelenler yukarı çevrilir. Geriye çalma ise nota sırasını sondan başa alır; iki işlem aynı değildir. Tonal terslemede dizinin sesleri korunurken aralık niteliği uyarlanabilir; gerçek terslemede aralık niteliği de aynalanır. Bu nedenle yalnız ilk ve son notayı karşılaştırarak dönüşümün türü belirlenmez. Motifin aralık yönlerini ve sırasını ayrı çizelgeler halinde incelemek, benzer duyulan dönüşümleri ayırmayı kolaylaştırır.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t02-q5",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Yönü çevirmek ile notaları sondan okumak",
+    "text": "Bir motifte yalnız nota sırasını sondan başa çevirmek geriye çalma işlemidir.",
+    "blank": "geriye çalma",
+    "wrong": [
+      "ritmik büyütme",
+      "aralık yönlerini aynalama",
+      "aynı aralıklarla başka perdeye taşıma"
+    ],
+    "explanation": "Bu dönüşüm aralık yönlerini tek tek aynalamakla aynı işlem değildir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-02",
+      "title": "Melodik fikri dönüştürmek"
+    },
+    "lessonTitle": "Melodik fikri dönüştürmek",
+    "feedGroupKey": "v56-muzik-melodik-tersleme",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t03-q1",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "A-B-A dönüşü nasıl okunur?",
+    "text": "Başlangıç, karşıt bölüm ve başlangıç malzemesinin dönüşünden oluşan temel üç bölmeli düzen A-B-A olarak gösterilir.",
+    "blank": "A-B-A",
+    "wrong": [
+      "A-A-A",
+      "A-B-C",
+      "A-B"
+    ],
+    "explanation": "Üç bölmeli yapıda ilk bölüm karşıt orta bölümden sonra geri gelir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/TernaryForm.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-03",
+      "title": "Biçim ve armonik gerilim"
+    },
+    "lessonTitle": "Biçim ve armonik gerilim",
+    "feedGroupKey": "v56-muzik-uclu-bicim",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "A-B-A dönüşü nasıl okunur?",
+      "text": "Üç bölmeli biçimde ilk düşüncenin ardından karşıt bir bölüm gelir ve ilk malzeme geri döner. Bu dönüş A-B-A olarak özetlenebilir; her notanın birebir aynı olması gerekmez. Bölüm sayısı ile tekrar işaretlerinin sayısı da aynı değildir. Biçim analizinde tema, tonal kapanış ve bölümün bağımsızlığı birlikte incelenir. İki bölmeli yuvarlanmış biçimde ilk malzemenin geri dönmesi de mümkündür; yalnız geri dönüşü görmek yeterli olmaz. Bölümlerin kapsamı ve kapanışı yorumu belirler.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/TernaryForm.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t03-q2",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "A-B-A dönüşü nasıl okunur?",
+    "text": "Bir temanın geri dönmesi tek başına üç bölmeli biçimi kesin kanıtlamaz; bölüm yapısı da incelenir.",
+    "blank": "bölüm yapısı",
+    "wrong": [
+      "yalnız çalgıların ses rengi",
+      "yalnız eserin başlangıç temposu",
+      "yalnız ilk temanın ses genişliği"
+    ],
+    "explanation": "Yuvarlanmış ikili biçimde de başlangıç malzemesinin dönüşü bulunabilir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/TernaryForm.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-03",
+      "title": "Biçim ve armonik gerilim"
+    },
+    "lessonTitle": "Biçim ve armonik gerilim",
+    "feedGroupKey": "v56-muzik-uclu-bicim",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t03-q3",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "A-B-A dönüşü nasıl okunur?",
+    "text": "İlk bölümün küçük süslemelerle geri gelmesi, bütün ilişkiler korunuyorsa aynı biçimsel işleve engel değildir.",
+    "blank": "engel değildir",
+    "wrong": [
+      "kesin engeldir",
+      "bütün malzemeyi tanınmaz kılar",
+      "yapıyı zorunlu olarak dört bölmeli yapar"
+    ],
+    "explanation": "Biçimsel dönüş, her sesin değişmeden kopyalanması şartına indirgenmez.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/TernaryForm.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-03",
+      "title": "Biçim ve armonik gerilim"
+    },
+    "lessonTitle": "Biçim ve armonik gerilim",
+    "feedGroupKey": "v56-muzik-uclu-bicim",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t03-q4",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Hazırlık, gecikme ve çözülme",
+    "text": "Hazırlanan sesin akor değişiminde tutulup ardından aşağı basamakla çözülmesi askıda ses örüntüsüne uygundur.",
+    "blank": "askıda ses",
+    "wrong": [
+      "geçiş sesi",
+      "komşu ses",
+      "kaçış sesi"
+    ],
+    "explanation": "Hazırlık, gecikmiş uyumsuzluk ve çözülme birlikte değerlendirilir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Suspension.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-03",
+      "title": "Biçim ve armonik gerilim"
+    },
+    "lessonTitle": "Biçim ve armonik gerilim",
+    "feedGroupKey": "v56-muzik-askida-ses",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Hazırlık, gecikme ve çözülme",
+      "text": "Askıda ses, önceki armoniden hazırlanan bir sesin akor değişiminde tutulmasıyla yeni armoni üzerinde geçici uyumsuzluk oluşturabilir. Ardından çoğunlukla basamakla aşağı çözülür. Dört-üç gibi adlandırmalar, basla oluşan aralığın çözülmesini anlatır. Her uyumsuz ses askıda ses değildir; önceki hazırlık ve çözülme süreci aranır. Sesi yalnız tek anda duyup etiketlemek yerine önceki ve sonraki hareketi izlemek, armoni analizinde bağlamın neden gerekli olduğunu gösterir.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/Suspension.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t03-q5",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Hazırlık, gecikme ve çözülme",
+    "text": "Dört-üç askıda sesinde rakamlar, ilgili sesin basla oluşturduğu aralığın değişimini belirtir.",
+    "blank": "aralığın değişimini",
+    "wrong": [
+      "tempo değişimini",
+      "ölçüdeki vuruş sayısını",
+      "notanın ses yüksekliği adını"
+    ],
+    "explanation": "Numaralar basla oluşan aralık ve onun çözülmesiyle ilişkilidir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Suspension.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-03",
+      "title": "Biçim ve armonik gerilim"
+    },
+    "lessonTitle": "Biçim ve armonik gerilim",
+    "feedGroupKey": "v56-muzik-askida-ses",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t04-q1",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Bir üslup kuralını evrensel yasaya çevirmemek",
+    "text": "Do-Sol aralığından iki ses de yukarı giderek Re-La aralığına geçiyorsa paralel tam beşli oluşur.",
+    "blank": "paralel tam beşli",
+    "wrong": [
+      "ters hareket",
+      "paralel üçlü",
+      "eğik hareket"
+    ],
+    "explanation": "Her iki anda tam beşli vardır ve sesler aynı yönde ilerlemiştir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ObjectionableParallels.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-04",
+      "title": "Çokseslilikte çizgilerin bağımsızlığı"
+    },
+    "lessonTitle": "Çokseslilikte çizgilerin bağımsızlığı",
+    "feedGroupKey": "v56-muzik-paralel-besli",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bir üslup kuralını evrensel yasaya çevirmemek",
+      "text": "Klasik armoninin belirli çok ses yazımı çalışmalarında paralel tam beşli ve oktavlardan kaçınılır; amaç ses çizgilerinin bağımsızlığını desteklemektir. İki sesin aynı yönde hareket etmesi tek başına yasak paralel beşli oluşturmaz; her iki anda oluşan aralık incelenmelidir. Üçlü aralıkların paralel ilerlemesi farklıdır. Bu kurallar belirli üslup ve alıştırma bağlamlarına aittir; bütün müzik geleneklerinin değişmez yasası gibi sunulmamalıdır. Analiz, hem aralık hesabını hem kullanılan yazım dilini içerir.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/ObjectionableParallels.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t04-q2",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Bir üslup kuralını evrensel yasaya çevirmemek",
+    "text": "İki ses aynı yönde ilerlerken her anda üçlü aralık taşıyorsa bunu otomatik paralel beşli saymak yanlıştır.",
+    "blank": "yanlıştır",
+    "wrong": [
+      "zorunludur",
+      "her tonal örnekte doğrudur",
+      "üçlü ile beşliyi özdeşleştirir ve doğrudur"
+    ],
+    "explanation": "Hareket yönü kadar oluşan aralıkların niteliği de belirleyicidir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ObjectionableParallels.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-04",
+      "title": "Çokseslilikte çizgilerin bağımsızlığı"
+    },
+    "lessonTitle": "Çokseslilikte çizgilerin bağımsızlığı",
+    "feedGroupKey": "v56-muzik-paralel-besli",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t04-q3",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Bir üslup kuralını evrensel yasaya çevirmemek",
+    "text": "Belirli klasik yazımda paralel oktavdan kaçınmayı bütün müzikler için zorunlu saymak, üslup bağlamını göz ardı eder.",
+    "blank": "üslup bağlamını",
+    "wrong": [
+      "yalnız nota yazı sistemini",
+      "yalnız çalgıların akordunu",
+      "yalnız ölçü işaretini"
+    ],
+    "explanation": "Yazım kuralları tarihsel ve üslupsal amaçları içinde değerlendirilir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ObjectionableParallels.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-04",
+      "title": "Çokseslilikte çizgilerin bağımsızlığı"
+    },
+    "lessonTitle": "Çokseslilikte çizgilerin bağımsızlığı",
+    "feedGroupKey": "v56-muzik-paralel-besli",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-muzik-t04-q4",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Bölümün görevi yalnız temasının adı değildir",
+    "text": "Bir bölümün temel görevi iki kararlı bölüm arasında yönelme hazırlamaksa geçiş işlevi öne çıkar.",
+    "blank": "geçiş",
+    "wrong": [
+      "yeniden serim",
+      "tam kapanış",
+      "ana tema sunumu"
+    ],
+    "explanation": "Yapısal işlev, malzemenin bütün içindeki görevini açıklar.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/FourStructuralFunctions.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-04",
+      "title": "Çokseslilikte çizgilerin bağımsızlığı"
+    },
+    "lessonTitle": "Çokseslilikte çizgilerin bağımsızlığı",
+    "feedGroupKey": "v56-muzik-yapisal-islev",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bölümün görevi yalnız temasının adı değildir",
+      "text": "Bir bölüm yeni bir düşünce sunabilir, başka bölüme geçişi hazırlayabilir, önceki malzemeyi geliştirebilir veya kapanış işlevi görebilir. Bu yapısal roller, yalnız A ve B harfleriyle bölüm saymaktan farklı bir okuma sağlar. Aynı motif farklı bağlamlarda farklı görev üstlenebilir. Kararlılık, kadans, tekrar ve dönüşüm süreçleri birlikte dinlenir. Geçişte kullanılan birkaç ölçünün kendi başına bağımsız ana tema olduğunu varsaymak, malzemenin ne olduğuyla yapıda ne yaptığı arasındaki ayrımı kaybettirir.",
+      "source": "https://musictheory.pugetsound.edu/mt21c/FourStructuralFunctions.html",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-muzik-t04-q5",
+    "course": "Müzik",
+    "author": "lessogro",
+    "topic": "Bölümün görevi yalnız temasının adı değildir",
+    "text": "Aynı motifin hem ana sunumda hem geçişte kullanılması, melodik kimlik korunurken yapısal işlevin değişebileceğini gösterir.",
+    "blank": "yapısal işlevin",
+    "wrong": [
+      "motifi tanıtan aralık dizisinin",
+      "motifin göreli ritmik oranlarının",
+      "melodik kimliğin zorunlu olarak"
+    ],
+    "explanation": "Bir malzemenin tanınabilir kalması, her bağlamda aynı yapısal işi üstlendiği anlamına gelmez. Sunum ve geçiş farklı işlevlerdir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/FourStructuralFunctions.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-muzik-04",
+      "title": "Çokseslilikte çizgilerin bağımsızlığı"
+    },
+    "lessonTitle": "Çokseslilikte çizgilerin bağımsızlığı",
+    "feedGroupKey": "v56-muzik-yapisal-islev",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t01-q1",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Hava sızdırmazlığı ile buhar direnci aynı değildir",
+    "text": "Bir membran buhar difüzyonuna dirençli olsa da ekleri açıksa hava sızdırmazlığı sağladığı kesin değildir.",
+    "blank": "kesin değildir",
+    "wrong": [
+      "her durumda kesindir",
+      "yalnız düşük sıcaklıkta belirsizdir",
+      "yalnız yüksek nemde belirsizdir"
+    ],
+    "explanation": "Buhar direnci ile hava bariyerinin sürekliliği ayrı özelliklerdir.",
+    "source": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-01",
+      "title": "Yapı kabuğunda hava ve nem"
+    },
+    "lessonTitle": "Yapı kabuğunda hava ve nem",
+    "feedGroupKey": "v56-mimari-hava-buhar-ayrimi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Hava sızdırmazlığı ile buhar direnci aynı değildir",
+      "text": "Hava bariyeri, basınç farkıyla çatlaklardan ilerleyen hava akımını sınırlar. Buhar geciktirici ise malzeme içinden su buharı difüzyonunu azaltır. Aynı katman iki görevi üstlenebilir; fakat birindeki başarısı diğerini kanıtlamaz. Ek yerlerinin sürekliliği hava kontrolünde belirleyicidir. Çok buhar dirençli bir malzemenin yanlış yerde kullanılması kuruma yolunu da daraltabilir. Katman sırası iklim, iç koşullar ve tüm kesitin davranışıyla değerlendirilir; tek bir duvar tarifini bütün iklimlere taşımak doğru değildir.",
+      "source": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t01-q2",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Hava sızdırmazlığı ile buhar direnci aynı değildir",
+    "text": "Çatlaklardan basınç farkıyla taşınan nemi sınırlamada öncelikle hava bariyerinin sürekliliği incelenir.",
+    "blank": "hava bariyerinin sürekliliği",
+    "wrong": [
+      "yalnız malzemenin buhar difüzyon direnci",
+      "yalnız yalıtımın ısıl iletkenliği",
+      "yalnız kaplamanın su emme katsayısı"
+    ],
+    "explanation": "Hava akımının kesilmesi süreklilik ve birleşim ayrıntılarına bağlıdır.",
+    "source": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-01",
+      "title": "Yapı kabuğunda hava ve nem"
+    },
+    "lessonTitle": "Yapı kabuğunda hava ve nem",
+    "feedGroupKey": "v56-mimari-hava-buhar-ayrimi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t01-q3",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Hava sızdırmazlığı ile buhar direnci aynı değildir",
+    "text": "Aynı kesitte hem hava akımı hem buhar difüzyonu değerlendiriliyorsa iki farklı taşıma mekanizması ele alınır.",
+    "blank": "iki farklı taşıma mekanizması",
+    "wrong": [
+      "tek bir difüzyon mekanizması",
+      "aynı hava akımının iki farklı adı",
+      "yalnız ısı iletiminin iki türü"
+    ],
+    "explanation": "Hava ile nem taşınımı ve malzeme içinden difüzyon birbirine indirgenmez.",
+    "source": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-01",
+      "title": "Yapı kabuğunda hava ve nem"
+    },
+    "lessonTitle": "Yapı kabuğunda hava ve nem",
+    "feedGroupKey": "v56-mimari-hava-buhar-ayrimi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t01-q4",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Yoğuşmayı yalnız oda sıcaklığıyla açıklamamak",
+    "text": "Çiy noktası 12 °C olan hava 9 °C yüzeye temas ediyorsa yüzeyde yoğuşma riski vardır.",
+    "blank": "yoğuşma riski vardır",
+    "wrong": [
+      "yoğuşma ancak yüzey 12 °C üstüne çıkınca başlar",
+      "yoğuşma yalnız odanın tamamında bağıl nem %100 ise başlar",
+      "yoğuşma için yüzeyin mutlaka 0 °C altına düşmesi gerekir"
+    ],
+    "explanation": "9 °C, verilen 12 °C çiy noktasının altındadır.",
+    "source": "https://www.energy.gov/eere/buildings/articles/building-america-best-practices-series-volume-12-energy-renovations",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-01",
+      "title": "Yapı kabuğunda hava ve nem"
+    },
+    "lessonTitle": "Yapı kabuğunda hava ve nem",
+    "feedGroupKey": "v56-mimari-yuzey-yogusmasi",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yoğuşmayı yalnız oda sıcaklığıyla açıklamamak",
+      "text": "Havadaki su buharı miktarı ile yüzey sıcaklığı birlikte önemlidir. Bir yüzeyin sıcaklığı çevresindeki havanın çiy noktasının altına düştüğünde yoğuşma riski oluşur. Aynı odada soğuk bir köşe ıslanırken daha sıcak duvar kuru kalabilir. Bu gözlem bütün odanın aynı sıcaklıkta olduğu varsayımıyla açıklanamaz. Nem kaynağı, hava hareketi ve yüzey sıcaklıkları birlikte araştırılır. Verilen çiy noktasıyla yüzey sıcaklığını karşılaştırmak, yalnız termostat değerine bakmaktan daha anlamlıdır.",
+      "source": "https://www.energy.gov/eere/buildings/articles/building-america-best-practices-series-volume-12-energy-renovations",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t01-q5",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Yoğuşmayı yalnız oda sıcaklığıyla açıklamamak",
+    "text": "Aynı odada yalnız soğuk köşede damlacık görülmesi, yerel yüzey sıcaklığının da incelenmesini gerektirir.",
+    "blank": "yerel yüzey sıcaklığının",
+    "wrong": [
+      "yalnız odanın ortalama hava sıcaklığının",
+      "yalnız duvarın toplam kalınlığının",
+      "yalnız camın ışık geçirgenliğinin"
+    ],
+    "explanation": "Oda hava sıcaklığı bütün yüzeylerin sıcaklığına eşit olmak zorunda değildir.",
+    "source": "https://www.energy.gov/eere/buildings/articles/building-america-best-practices-series-volume-12-energy-renovations",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-01",
+      "title": "Yapı kabuğunda hava ve nem"
+    },
+    "lessonTitle": "Yapı kabuğunda hava ve nem",
+    "feedGroupKey": "v56-mimari-yuzey-yogusmasi",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t02-q1",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Binanın yapımı ile kullanımı farklı emisyon kaynaklarıdır",
+    "text": "Çimento üretiminden kaynaklanan emisyon, bina değerlendirmesinde gömülü karbon kapsamındadır.",
+    "blank": "gömülü karbon",
+    "wrong": [
+      "işletmede enerjiye bağlı karbon",
+      "yalnız kullanım sonu bertaraf karbonu",
+      "binanın kullanımdaki doğrudan yakıt karbonu"
+    ],
+    "explanation": "Malzemenin üretim aşaması gömülü etkiye dahildir.",
+    "source": "https://www.energy.gov/sites/default/files/2024-02/bto-abc-embodied-carbon-reduction-022824.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-02",
+      "title": "Yaşam döngüsüyle çevresel karşılaştırma"
+    },
+    "lessonTitle": "Yaşam döngüsüyle çevresel karşılaştırma",
+    "feedGroupKey": "v56-mimari-gomulu-isletme",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Binanın yapımı ile kullanımı farklı emisyon kaynaklarıdır",
+      "text": "Malzemenin üretilmesi, taşınması, kurulması ve ömrü boyunca yenilenmesi gömülü karbon değerlendirmesine girer. Kullanım sırasında ısıtma, soğutma ve elektrikten kaynaklanan emisyonlar işletme tarafındadır. Enerji verimli bir bina için gömülü emisyonların da kendiliğinden düşük olduğu söylenemez. Hesapta yaşam süresi, enerji sistemi ve hangi aşamaların dahil edildiği belirtilmelidir. İki projenin yalnız bir yıllık elektrik tüketimini karşılaştırmak, bütün yaşam döngüsündeki toplam etkiyi belirlemeye yetmez.",
+      "source": "https://www.energy.gov/sites/default/files/2024-02/bto-abc-embodied-carbon-reduction-022824.pdf",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t02-q2",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Binanın yapımı ile kullanımı farklı emisyon kaynaklarıdır",
+    "text": "Binanın kullanımı sırasında ısıtma enerjisinin yol açtığı emisyon işletme karbonu kapsamında değerlendirilir.",
+    "blank": "işletme karbonu",
+    "wrong": [
+      "malzeme üretim karbonu",
+      "yapım aşaması karbonu",
+      "kullanım sonu karbonu"
+    ],
+    "explanation": "Enerji tüketiminin kullanım aşaması işletme etkisidir.",
+    "source": "https://www.energy.gov/sites/default/files/2024-02/bto-abc-embodied-carbon-reduction-022824.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-02",
+      "title": "Yaşam döngüsüyle çevresel karşılaştırma"
+    },
+    "lessonTitle": "Yaşam döngüsüyle çevresel karşılaştırma",
+    "feedGroupKey": "v56-mimari-gomulu-isletme",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t02-q3",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Binanın yapımı ile kullanımı farklı emisyon kaynaklarıdır",
+    "text": "Bir projede yapım 80, kullanım 120; diğerinde yapım 110, kullanım 70 birimse bu iki aşamanın toplamı ikinci projede daha düşüktür.",
+    "blank": "ikinci projede",
+    "wrong": [
+      "ilk projede",
+      "ikisinde de eşit",
+      "aynı birimler verilse de hesaplanamaz"
+    ],
+    "explanation": "Aynı sınır ve birimde toplamlar 200 ve 180 olur; bu karşılaştırma diğer aşamaları kapsadığı iddiasını taşımaz.",
+    "source": "https://www.energy.gov/sites/default/files/2024-02/bto-abc-embodied-carbon-reduction-022824.pdf",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-02",
+      "title": "Yaşam döngüsüyle çevresel karşılaştırma"
+    },
+    "lessonTitle": "Yaşam döngüsüyle çevresel karşılaştırma",
+    "feedGroupKey": "v56-mimari-gomulu-isletme",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t02-q4",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Eşdeğer hizmeti karşılaştırmak",
+    "text": "Aynı alanı 20 yıl koruma hedefinde A kaplaması 10 yılda yenileniyorsa ilk uygulama dahil iki uygulama gerekir.",
+    "blank": "iki uygulama",
+    "wrong": [
+      "bir uygulama",
+      "üç uygulama",
+      "dört uygulama"
+    ],
+    "explanation": "İlk kaplama ilk on yılı, onuncu yıldaki yenileme ikinci on yılı kapsar.",
+    "source": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2032.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-02",
+      "title": "Yaşam döngüsüyle çevresel karşılaştırma"
+    },
+    "lessonTitle": "Yaşam döngüsüyle çevresel karşılaştırma",
+    "feedGroupKey": "v56-mimari-islevsel-birim",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Eşdeğer hizmeti karşılaştırmak",
+      "text": "Yaşam döngüsü karşılaştırmasında iki seçenek aynı işlevi ne kadar süreyle sağlıyor sorusu sorulur. Bir kilogram malzemenin etkisi düşük diye aynı alanı örten ve aynı ömrü sağlayan sistemin etkisi de düşük sayılamaz. Kaplama kalınlığı, yenileme sayısı ve kullanım süresi sonucu değiştirebilir. İşlevsel birim, örneğin belirli süre boyunca belirli alanın kaplanması gibi eşdeğer hizmeti tarif eder. Böylece ürün miktarıyla hizmet miktarı karıştırılmaz; sistem sınırları da karşılaştırılabilir tutulur.",
+      "source": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2032.pdf",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t02-q5",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Eşdeğer hizmeti karşılaştırmak",
+    "text": "Farklı kalınlıkta ürünleri yalnız kilogram başına etkiyle sıralamak, sağlanan eşdeğer hizmeti gözden kaçırabilir.",
+    "blank": "eşdeğer hizmeti",
+    "wrong": [
+      "yalnız taşınan ürün kütlesini",
+      "yalnız ilk uygulamanın emisyonunu",
+      "yalnız ilk tedarik miktarını"
+    ],
+    "explanation": "Hizmet alanı, performans ve süre eşitlenmeden ürün yoğunluğu yeterli ölçüt değildir.",
+    "source": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2032.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-02",
+      "title": "Yaşam döngüsüyle çevresel karşılaştırma"
+    },
+    "lessonTitle": "Yaşam döngüsüyle çevresel karşılaştırma",
+    "feedGroupKey": "v56-mimari-islevsel-birim",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t03-q1",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Oda içindeki yankılanma, komşuya geçen ses değildir",
+    "text": "Kaynak sustuktan sonra sesin oda içinde uzun sürmesi çınlama süresi ile ilişkilidir.",
+    "blank": "çınlama süresi",
+    "wrong": [
+      "yapı elemanının ses geçiş kaybı",
+      "açık havadaki geometrik yayılım kaybı",
+      "tek yansımanın gecikme süresi"
+    ],
+    "explanation": "Oda içindeki yansımaların sönümü çınlama davranışını belirler.",
+    "source": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/indoor-environmental-quality",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-03",
+      "title": "Mekanda ses ve ışık konforu"
+    },
+    "lessonTitle": "Mekanda ses ve ışık konforu",
+    "feedGroupKey": "v56-mimari-cinlama-yalitim",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Oda içindeki yankılanma, komşuya geçen ses değildir",
+      "text": "Çınlama, kaynak sustuktan sonra ses enerjisinin oda içinde sürmesidir. Yutucu yüzeyler bu süreyi azaltabilir. Ses yalıtımı ise sesin bölmelerden başka mekana geçişini sınırlar. Duvara yutucu kaplama eklemek, bölmenin tüm ses geçiş yollarını çözdüğü anlamına gelmez. Kapı aralığı ve yan iletim gibi yollar ayrı incelenir. Bir sınıfta konuşmanın anlaşılabilirliği için oda akustiği, bitişik sınıftan gelen ses için ayırıcı sistem değerlendirilir; aynı kelimeyle iki farklı sorunu gizlememek gerekir.",
+      "source": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/indoor-environmental-quality",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t03-q2",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Oda içindeki yankılanma, komşuya geçen ses değildir",
+    "text": "Tavana yutucu eklemek oda çınlamasını azaltabilir; komşu odaya ses geçişini tek başına çözdüğünü kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "yutucu kalınlığı yeterliyse kesin kanıtlar",
+      "orta frekanslarda her zaman kanıtlar",
+      "kaynak sesi değişmediyse kesin kanıtlar"
+    ],
+    "explanation": "Yutuculuk ve mekanlar arası ses yalıtımı farklı performanslardır.",
+    "source": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/indoor-environmental-quality",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-03",
+      "title": "Mekanda ses ve ışık konforu"
+    },
+    "lessonTitle": "Mekanda ses ve ışık konforu",
+    "feedGroupKey": "v56-mimari-cinlama-yalitim",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t03-q3",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Oda içindeki yankılanma, komşuya geçen ses değildir",
+    "text": "Kapısı açık iki oda arasında duvar malzemesini güçlendirmek, açık kapıdaki iletim yolunu ortadan kaldırmaz.",
+    "blank": "ortadan kaldırmaz",
+    "wrong": [
+      "duvarın kütlesi artınca ortadan kaldırır",
+      "düşük frekanslar için kesin kaldırır",
+      "duvar yutucuysa mutlaka ortadan kaldırır"
+    ],
+    "explanation": "Ses kontrolünde en zayıf geçiş yolları ve sistemin bütünü dikkate alınır.",
+    "source": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/indoor-environmental-quality",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-03",
+      "title": "Mekanda ses ve ışık konforu"
+    },
+    "lessonTitle": "Mekanda ses ve ışık konforu",
+    "feedGroupKey": "v56-mimari-cinlama-yalitim",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t03-q4",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Daha çok ışık her zaman daha iyi görme değildir",
+    "text": "Çalışma yüzeyi yeterince aydınlıkken görüşteki çok parlak pencere rahatsızlık oluşturuyorsa kamaşma kontrolü incelenmelidir.",
+    "blank": "kamaşma kontrolü",
+    "wrong": [
+      "yalnız yatay aydınlık düzeyini artırma",
+      "yalnız lambaların renk sıcaklığını değiştirme",
+      "yalnız ortalama aydınlığı iki katına çıkarma"
+    ],
+    "explanation": "Aydınlığın varlığı dağılım ve parlaklık farklarının uygun olduğunu garanti etmez.",
+    "source": "https://www.energy.gov/articles/energy-101-daylighting",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-03",
+      "title": "Mekanda ses ve ışık konforu"
+    },
+    "lessonTitle": "Mekanda ses ve ışık konforu",
+    "feedGroupKey": "v56-mimari-gunisigi-kamasma",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Daha çok ışık her zaman daha iyi görme değildir",
+      "text": "Gün ışığı tasarımında yalnız pencere alanı değil, ışığın dağılımı ve doğrudan güneşin görüş alanına gelişi değerlendirilir. Parlak pencereyle ekran arasındaki büyük aydınlık farkı kamaşma yaratabilir. Gölgeleme ve kontrollü ışık dağılımı, çalışma yüzeyini aydınlatırken görsel konforu korumayı hedefler. Her cephede aynı pencereyi büyütmek yön, iklim ve kullanım farklarını yok sayar. Aydınlık miktarıyla kamaşma kontrolünün ayrı hedefler olduğunu bilmek, bir tasarımın artılarını ve eksilerini birlikte okumayı sağlar.",
+      "source": "https://www.energy.gov/articles/energy-101-daylighting",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t03-q5",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Daha çok ışık her zaman daha iyi görme değildir",
+    "text": "Cam özellikleri, yalıtım ve oda ölçüleri aynı olan doğu ve kuzey cephelerinde pencereyi aynı oranda büyütmek, yön ve güneş koşullarındaki farkları göz ardı edebilir.",
+    "blank": "yön ve güneş koşullarındaki",
+    "wrong": [
+      "camın ısı geçirgenliği değerindeki",
+      "camın görünür ışık geçirgenliği değerindeki",
+      "duvarın ısıl direncindeki"
+    ],
+    "explanation": "Gün ışığı tasarımı cephe yönü ve kullanım bağlamına göre değerlendirilir.",
+    "source": "https://www.energy.gov/articles/energy-101-daylighting",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-03",
+      "title": "Mekanda ses ve ışık konforu"
+    },
+    "lessonTitle": "Mekanda ses ve ışık konforu",
+    "feedGroupKey": "v56-mimari-gunisigi-kamasma",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t04-q1",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Taşıyıcı güvenliği ile eşya riskini ayırmak",
+    "text": "Taşıyıcı hasarı bulunmayan bir odada sabitlenmemiş yüksek dolap devrilmesi yapısal olmayan tehlikedir.",
+    "blank": "yapısal olmayan",
+    "wrong": [
+      "taşıyıcı sistem kaynaklı yapısal",
+      "zemin taşıma gücü kaynaklı jeoteknik",
+      "zemin sıvılaşmasına bağlı"
+    ],
+    "explanation": "Eşya ve donatı kaynaklı tehlikeler taşıyıcı sistemden ayrı değerlendirilir.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3495/xfiles/sozluk.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-04",
+      "title": "Mekansal riskleri birlikte okumak"
+    },
+    "lessonTitle": "Mekansal riskleri birlikte okumak",
+    "feedGroupKey": "v56-mimari-yapisal-olmayan",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Taşıyıcı güvenliği ile eşya riskini ayırmak",
+      "text": "Kolon ve kirişlerin hasar görmesi taşıyıcı sistemle ilgilidir. Buna karşılık dolap devrilmesi, asılı donatı düşmesi veya cam kırılması yapısal olmayan tehlikelerdendir. Taşıyıcının yeterli olması bu ikinci grubun kendiliğinden güvenli olduğu anlamına gelmez. Risk envanterinde hangi elemanın nasıl zarar verebileceği ve hangi dolaşım alanını etkilediği kaydedilir. Sabitlemenin ayrıntıları uzmanlık gerektirebilir; taşıyıcıya veya tesisata zarar veren gelişigüzel müdahale güvenlik önlemi sayılamaz. Bu kart bir uygulama projesi değil, risk türlerini ayırma alıştırmasıdır.",
+      "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3495/xfiles/sozluk.pdf",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t04-q2",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Taşıyıcı güvenliği ile eşya riskini ayırmak",
+    "text": "Bir kolonun taşıma kapasitesindeki yetersizlik ile rafın devrilmesini aynı risk türü saymak doğru değildir.",
+    "blank": "doğru değildir",
+    "wrong": [
+      "aynı depremde oluştukları için doğrudur",
+      "aynı odada bulundukları için doğrudur",
+      "ikisi de yaralanma doğuruyorsa doğrudur"
+    ],
+    "explanation": "İlki yapısal kapasite, ikincisi yapısal olmayan eleman davranışıyla ilgilidir.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3495/xfiles/sozluk.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-04",
+      "title": "Mekansal riskleri birlikte okumak"
+    },
+    "lessonTitle": "Mekansal riskleri birlikte okumak",
+    "feedGroupKey": "v56-mimari-yapisal-olmayan",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t04-q3",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Taşıyıcı güvenliği ile eşya riskini ayırmak",
+    "text": "Taşıyıcı sistemin güvenli bulunması, bütün iç donatının da güvenli olduğunu göstermez.",
+    "blank": "göstermez",
+    "wrong": [
+      "bina az katlıysa kesin gösterir",
+      "deprem yükü hesaplandıysa gösterir",
+      "taşıyıcı hasar yoksa kesin gösterir"
+    ],
+    "explanation": "İki risk grubunun değerlendirmesi birbirinin yerine geçmez.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3495/xfiles/sozluk.pdf",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-04",
+      "title": "Mekansal riskleri birlikte okumak"
+    },
+    "lessonTitle": "Mekansal riskleri birlikte okumak",
+    "feedGroupKey": "v56-mimari-yapisal-olmayan",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-mimari-t04-q4",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Yerleşimde yalnız tehlikeyi değil etkilediği yolu da görmek",
+    "text": "Devrildiğinde tek çıkış kapısını kapatacak dolap için değerlendirme yalnız eşyanın kendisini değil tahliye yolunu da kapsamalıdır.",
+    "blank": "tahliye yolunu",
+    "wrong": [
+      "yalnız dolabın düşey taşıma kapasitesini",
+      "yalnız odadaki toplam eşya ağırlığını",
+      "yalnız yapının taşıyıcı güvenliğini"
+    ],
+    "explanation": "Eşyanın konumu tehlikenin dolaşım ve çıkış üzerindeki etkisini değiştirir.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3478/xfiles/yapisalolmayanriskler.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-04",
+      "title": "Mekansal riskleri birlikte okumak"
+    },
+    "lessonTitle": "Mekansal riskleri birlikte okumak",
+    "feedGroupKey": "v56-mimari-tahliye-yolu",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yerleşimde yalnız tehlikeyi değil etkilediği yolu da görmek",
+      "text": "Aynı eşyanın tehlikesi bulunduğu konuma göre farklı sonuçlar yaratabilir. Dolaşım yoluna devrilebilen bir dolap hem doğrudan yaralanmaya hem çıkışın engellenmesine yol açabilir. Yerleşim incelemesinde olası hareket, düşme alanı ve kaçış yoluyla ilişki birlikte düşünülür. Yalnız oda ortasındaki boş alanı ölçmek, kapı önündeki engeli görünmez kılmamalıdır. Risk azaltma; uygun konumlandırma, doğru sabitleme ve yolun açık tutulmasını birlikte ele alır. Burada belirli bir yönetmelik ölçüsü veya kişiye özel güvenlik onayı verilmez.",
+      "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3478/xfiles/yapisalolmayanriskler.pdf",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-mimari-t04-q5",
+    "course": "Mimari",
+    "author": "lessogro",
+    "topic": "Yerleşimde yalnız tehlikeyi değil etkilediği yolu da görmek",
+    "text": "Oda ortası boş olsa da kapı önünün kapanabilmesi, yalnız toplam boş alanın güvenli tahliyeyi kanıtlamadığını gösterir.",
+    "blank": "kanıtlamadığını",
+    "wrong": [
+      "mobilya hafifse kanıtladığını",
+      "taşıyıcı hasarsızsa kanıtladığını",
+      "oda alanı büyükse kanıtladığını"
+    ],
+    "explanation": "Boş alanın miktarı yanında sürekliliği ve çıkışa bağlantısı da gerekir.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3478/xfiles/yapisalolmayanriskler.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-mimari-04",
+      "title": "Mekansal riskleri birlikte okumak"
+    },
+    "lessonTitle": "Mekansal riskleri birlikte okumak",
+    "feedGroupKey": "v56-mimari-tahliye-yolu",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t01-q1",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "İkili arama hangi ön koşula dayanır?",
+    "text": "Sıralı 1024 öğelik aralığı her adımda yarıya indirmek, boyutu bire düşürmek için 10 yarılama gerektirir.",
+    "blank": "10",
+    "wrong": [
+      "9",
+      "11",
+      "1023"
+    ],
+    "explanation": "1024=2 üzeri 10; soru karşılaştırma uygulamasından bağımsız olarak aralık yarılama sayısını soruyor.",
+    "source": "https://cs50.harvard.edu/x/shorts/binary_search/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-01",
+      "title": "Algoritmalarda büyüme oranı"
+    },
+    "lessonTitle": "Algoritmalarda büyüme oranı",
+    "feedGroupKey": "v56-teknoloji-ikili-arama",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "İkili arama hangi ön koşula dayanır?",
+      "text": "İkili arama, sıralı bir aralıkta orta değere bakıp aranan değerin bulunamayacağı yarıyı eler. Bu eleme için sıralılık ön koşuldur. Her adımda yaklaşık yarıya inen aralık, eleman sayısı büyüdüğünde karşılaştırma sayısının logaritmik artmasını sağlar. Bir milyon öğe, bir milyon karşılaştırma anlamına gelmez. Ancak veriyi önce sıralamanın maliyeti ayrı düşünülmelidir. Sırasız tek bir listede aramayı hızlandırmak adına ortadaki öğeye bakıp yarısını atmak, doğru sonucu koruyan bir yöntem değildir.",
+      "source": "https://cs50.harvard.edu/x/shorts/binary_search/",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t01-q2",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "İkili arama hangi ön koşula dayanır?",
+    "text": "İkili aramada orta değerden küçük olan hedef için üst yarıyı elemenin dayanağı listenin sıralı olmasıdır.",
+    "blank": "sıralı olmasıdır",
+    "wrong": [
+      "öğe sayısının ikinin kuvveti olmasıdır",
+      "bütün değerlerin birbirinden farklı olmasıdır",
+      "öğelerin kesintisiz bellekte tutulmasıdır"
+    ],
+    "explanation": "Sıralı olmayan listede elenen yarıda hedef bulunabilir.",
+    "source": "https://cs50.harvard.edu/x/shorts/binary_search/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-01",
+      "title": "Algoritmalarda büyüme oranı"
+    },
+    "lessonTitle": "Algoritmalarda büyüme oranı",
+    "feedGroupKey": "v56-teknoloji-ikili-arama",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t01-q3",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "İkili arama hangi ön koşula dayanır?",
+    "text": "Eleman sayısı 2 üzeri 12 iken 2 üzeri 13 olduğunda aralığı bire düşürmek için yarılama sayısı bir artar.",
+    "blank": "bir artar",
+    "wrong": [
+      "iki katına çıkar",
+      "on iki artar",
+      "değişmez"
+    ],
+    "explanation": "Logaritmik büyümede öğe sayısının iki katı bir ek yarılama demektir.",
+    "source": "https://cs50.harvard.edu/x/shorts/binary_search/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-01",
+      "title": "Algoritmalarda büyüme oranı"
+    },
+    "lessonTitle": "Algoritmalarda büyüme oranı",
+    "feedGroupKey": "v56-teknoloji-ikili-arama",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t01-q4",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Kodun iki döngü içermesi tek başına yeterli bilgi değildir",
+    "text": "Dış döngü n, her dış adımda iç döngü n kez çalışıyorsa gövde toplam n² kez yürütülür.",
+    "blank": "n²",
+    "wrong": [
+      "2n",
+      "n(n−1)/2",
+      "n·log₂n"
+    ],
+    "explanation": "Her n dış adım için n iç adım bulunduğundan çarpım alınır.",
+    "source": "https://cs50.harvard.edu/x/2025/notes/3/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-01",
+      "title": "Algoritmalarda büyüme oranı"
+    },
+    "lessonTitle": "Algoritmalarda büyüme oranı",
+    "feedGroupKey": "v56-teknoloji-ic-ice-dongu",
+    "feedHidden": false,
+    "acceptedAnswers": [
+      "n^2",
+      "n*n"
+    ],
+    "feedCard": {
+      "title": "Kodun iki döngü içermesi tek başına yeterli bilgi değildir",
+      "text": "Her biri n kez çalışan iç içe iki döngü, gövdeyi n çarpı n kez yürütür. Ardışık iki n döngüsü ise toplam 2n yürütmedir. Bu ayrım büyük-O analizinde karesel ve doğrusal büyümeyi ayırır. Sabit katsayılar asimptotik sınıfı değiştirmese de gerçek çalışma süresinde etkili olabilir. Döngünün sınırı, erken çıkış ve yapılan işlem incelenmeden yalnız girinti sayarak karmaşıklık belirlenmez. Analiz, algoritmanın neden o kadar işlem yaptığını açıklamalıdır.",
+      "source": "https://cs50.harvard.edu/x/2025/notes/3/",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t01-q5",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Kodun iki döngü içermesi tek başına yeterli bilgi değildir",
+    "text": "Ardışık iki döngünün her biri n kez çalışıyorsa toplam 2n yürütme doğrusal büyüme sınıfındadır.",
+    "blank": "doğrusal",
+    "wrong": [
+      "sabit",
+      "karesel",
+      "logaritmik"
+    ],
+    "explanation": "2n ile n aynı büyük-O sınıfındadır; iç içe olma durumu yoktur.",
+    "source": "https://cs50.harvard.edu/x/2025/notes/3/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-01",
+      "title": "Algoritmalarda büyüme oranı"
+    },
+    "lessonTitle": "Algoritmalarda büyüme oranı",
+    "feedGroupKey": "v56-teknoloji-ic-ice-dongu",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t02-q1",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Ya da sözcüğünün iki farklı mantığı",
+    "text": "İki Boole girdinin ikisi de doğruysa XOR sonucu yanlıştır.",
+    "blank": "yanlıştır",
+    "wrong": [
+      "doğrudur",
+      "girdi sırasına göre değişir",
+      "iki eşit girdide tanımsızdır"
+    ],
+    "explanation": "XOR yalnız tek doğru girdi bulunduğunda doğru olur.",
+    "source": "https://docs.python.org/3/library/operator.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-02",
+      "title": "Mantık ve metnin bilgisayardaki temsili"
+    },
+    "lessonTitle": "Mantık ve metnin bilgisayardaki temsili",
+    "feedGroupKey": "v56-teknoloji-xor-veya",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Ya da sözcüğünün iki farklı mantığı",
+      "text": "Mantıksal VEYA, girdilerden en az biri doğruysa doğrudur; ikisinin doğru olması da yeterlidir. Özel veya, yani XOR, iki doğruluk değerinden yalnız biri doğruysa doğrudur. Bu nedenle iki koşulun aynı anda gerçekleşebildiği bir kuralda bu işlemler aynı sonucu vermez. Gündelik ya da sözcüğünün belirsizliğini gidermek için tüm durumlar yazılır. Bit işlemleriyle doğruluk değerleri üzerinden kurulan modelin de karıştırılmaması gerekir; bu kart yalnız iki Boole girdiyi değerlendirir.",
+      "source": "https://docs.python.org/3/library/operator.html",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t02-q2",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Ya da sözcüğünün iki farklı mantığı",
+    "text": "İki girdi de doğruyken kapsayıcı VEYA doğru, XOR yanlış sonuç verir.",
+    "blank": "XOR",
+    "wrong": [
+      "VEYA",
+      "VE",
+      "XNOR"
+    ],
+    "explanation": "İki işlem bu satırda ayrılır: kapsayıcı VEYA her iki doğrunun birlikte bulunmasına izin verir.",
+    "source": "https://docs.python.org/3/library/operator.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-02",
+      "title": "Mantık ve metnin bilgisayardaki temsili"
+    },
+    "lessonTitle": "Mantık ve metnin bilgisayardaki temsili",
+    "feedGroupKey": "v56-teknoloji-xor-veya",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t02-q3",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Ya da sözcüğünün iki farklı mantığı",
+    "text": "A ve B ikilisinde yalnız biri doğru olduğunda çalışan alarm kuralı, iki Boole girdi için XOR ile modellenebilir.",
+    "blank": "XOR",
+    "wrong": [
+      "VE",
+      "kapsayıcı VEYA",
+      "XNOR"
+    ],
+    "explanation": "Kural 01 ve 10 durumlarını kabul eder, 00 ile 11 durumlarını etmez.",
+    "source": "https://docs.python.org/3/library/operator.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-02",
+      "title": "Mantık ve metnin bilgisayardaki temsili"
+    },
+    "lessonTitle": "Mantık ve metnin bilgisayardaki temsili",
+    "feedGroupKey": "v56-teknoloji-xor-veya",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t02-q4",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Karakter sayısı dosya boyutu değildir",
+    "text": "UTF-8 ile kodlanmış bir metinde bütün karakterlerin bir bayt tuttuğunu varsaymak yanlıştır.",
+    "blank": "yanlıştır",
+    "wrong": [
+      "ASCII karakterleri için geçerli olduğundan bütün metinlerde doğrudur",
+      "UTF-8 değişken uzunluklu olsa da doğrudur",
+      "dosya sıkıştırılmadığında her zaman doğrudur"
+    ],
+    "explanation": "UTF-8 değişken uzunlukludur; ASCII dışındaki kod noktaları birden fazla bayt kullanabilir.",
+    "source": "https://www.unicode.org/faq/utf_bom.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-02",
+      "title": "Mantık ve metnin bilgisayardaki temsili"
+    },
+    "lessonTitle": "Mantık ve metnin bilgisayardaki temsili",
+    "feedGroupKey": "v56-teknoloji-unicode-utf8",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Karakter sayısı dosya boyutu değildir",
+      "text": "Unicode kod noktalarıyla UTF-8 kodlamasının baytları aynı ölçü değildir. UTF-8, ilgili kod noktasını bir ile dört bayt arasında kodlayabilir; ASCII aralığı tek bayttır. Bu nedenle ekranda aynı sayıda işaret içeren metinler aynı bayt uzunluğunda olmayabilir. Ayrıca görünen bir işaret, birleşen karakterler yüzünden birden fazla kod noktasından oluşabilir. Metni bayt sınırından gelişigüzel kesmek bir UTF-8 dizisini ortadan bölebilir. Uzunluk denetlenirken amaç depolama mı, kod noktası mı, görünen işaret mi açıkça seçilir.",
+      "source": "https://www.unicode.org/faq/utf_bom.html",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t02-q5",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Karakter sayısı dosya boyutu değildir",
+    "text": "Çok baytlı bir UTF-8 dizisini ortasından kesmek, son parçanın geçerli kodlama olmamasına yol açabilir.",
+    "blank": "geçerli kodlama olmamasına",
+    "wrong": [
+      "başlangıç baytı olmadan aynı kod noktasının çözülebilmesine",
+      "kesilen dizinin aynı karakteri eksiksiz korumasına",
+      "kalan her devam baytının bağımsız ASCII karakter sayılmasına"
+    ],
+    "explanation": "Bayt sınırı her zaman kod noktası sınırı değildir.",
+    "source": "https://www.unicode.org/faq/utf_bom.html",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-02",
+      "title": "Mantık ve metnin bilgisayardaki temsili"
+    },
+    "lessonTitle": "Mantık ve metnin bilgisayardaki temsili",
+    "feedGroupKey": "v56-teknoloji-unicode-utf8",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t03-q1",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Aynı istek tekrarlanınca ne sabit kalır?",
+    "text": "Aynı kaynağı silen DELETE isteği ikinci kez farklı yanıt kodu verse de hedeflenen son durum aynıysa idempotent semantik korunabilir.",
+    "blank": "korunabilir",
+    "wrong": [
+      "farklı durum kodu döndüyse korunamaz",
+      "ikinci yanıt 404 ise doğrudan bozulur",
+      "ikinci yanıt ilkinden farklıysa korunamaz"
+    ],
+    "explanation": "İdempotentlik yanıtların birebir eşitliği değil, hedeflenen etkiyle ilgilidir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-03",
+      "title": "Ağda işlem ve teslim garantileri"
+    },
+    "lessonTitle": "Ağda işlem ve teslim garantileri",
+    "feedGroupKey": "v56-teknoloji-http-idempotent",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Aynı istek tekrarlanınca ne sabit kalır?",
+      "text": "HTTP anlamında idempotent bir yöntemin aynı isteğini yinelemek, hedeflenen sunucu etkisi bakımından bir kez uygulamakla aynı sonucu taşır. Yanıt kodunun veya teknik günlüğün her tekrarda aynı olması gerekmez. PUT ve DELETE bu semantik sınıftadır; POST için genel bir tekrar güvenliği garantisi yoktur. Ödeme gibi işlemlerde uygulamanın ayrıca tekilleştirme tasarımı gerekebilir. Yöntem adıyla gerçek sunucu uygulamasının davranışı da denetlenmelidir; etiketteki özellik yanlış yazılmış bir işlemi kendiliğinden güvenli yapmaz.",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t03-q2",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Aynı istek tekrarlanınca ne sabit kalır?",
+    "text": "Aynı POST isteğini ağ hatası sonrası yinelemenin genel olarak etkisiz tekrar olduğunu varsaymak güvenli değildir.",
+    "blank": "güvenli değildir",
+    "wrong": [
+      "ilk istek zaman aşımına uğradıysa güvenlidir",
+      "aynı URL kullanılıyorsa güvenlidir",
+      "JSON gövdesi değişmediyse güvenlidir"
+    ],
+    "explanation": "POST semantiği kendiliğinden idempotentlik garantilemez; işlem bazında tekilleştirme gerekebilir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-03",
+      "title": "Ağda işlem ve teslim garantileri"
+    },
+    "lessonTitle": "Ağda işlem ve teslim garantileri",
+    "feedGroupKey": "v56-teknoloji-http-idempotent",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t03-q3",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Aynı istek tekrarlanınca ne sabit kalır?",
+    "text": "Bir isteğin idempotent olması, sunucunun her tekrarda aynı durum kodunu döndürmesini zorunlu kılmaz.",
+    "blank": "zorunlu kılmaz",
+    "wrong": [
+      "yalnız istemci aynıysa zorunlu kılar",
+      "başarılı ilk yanıttan sonra zorunlu kılar",
+      "aynı kaynak hedefleniyorsa zorunlu kılar"
+    ],
+    "explanation": "Kaynak ilk istekte silinip ikincide bulunamadığında kodlar farklı olabilir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-03",
+      "title": "Ağda işlem ve teslim garantileri"
+    },
+    "lessonTitle": "Ağda işlem ve teslim garantileri",
+    "feedGroupKey": "v56-teknoloji-http-idempotent",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t03-q4",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Taşıma protokolünün sağlamadığı garantiyi varsaymamak",
+    "text": "UDP tek başına paketlerin gönderildikleri sırada teslimini garanti etmez.",
+    "blank": "garanti etmez",
+    "wrong": [
+      "kayıp yoksa her zaman garanti eder",
+      "aynı bağlantı noktası kullanılıyorsa garanti eder",
+      "datagramlar aynı boydaysa garanti eder"
+    ],
+    "explanation": "Teslim ve sıralama güvencesi UDP hizmetinin parçası değildir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/UDP",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-03",
+      "title": "Ağda işlem ve teslim garantileri"
+    },
+    "lessonTitle": "Ağda işlem ve teslim garantileri",
+    "feedGroupKey": "v56-teknoloji-tcp-udp",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Taşıma protokolünün sağlamadığı garantiyi varsaymamak",
+      "text": "TCP, uygulamaya sıralı ve güvenilir bayt akışı sunmayı hedefler; UDP kendi başına teslim ve sıralama garantisi vermez. Bu ayrım UDP kullanan her uygulamanın güvenilmez sonuç ürettiği anlamına gelmez: üst katman gerektiğinde yeniden iletim ve sıra kontrolü tasarlayabilir. QUIC buna örnektir. Gecikme ve verim de ağ, kayıp ve uygulama tasarımına bağlıdır; UDP her koşulda daha hızlıdır gibi mutlak yargılar doğru değildir. Protokolün garantisi ile uygulamanın toplam davranışı ayrı incelenir.",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/UDP",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t03-q5",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Taşıma protokolünün sağlamadığı garantiyi varsaymamak",
+    "text": "UDP üstünde çalışan bir uygulamanın sıra ve kayıp denetimi eklemesi mümkündür.",
+    "blank": "mümkündür",
+    "wrong": [
+      "yalnız TCP’ye geçilirse mümkündür",
+      "yalnız şifreleme kaldırılırsa mümkündür",
+      "yalnız bütün datagramlar aynı boydaysa mümkündür"
+    ],
+    "explanation": "Üst katman gerekli güvenilirlik mekanizmalarını kendisi uygulayabilir; QUIC bir örnektir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/UDP",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-03",
+      "title": "Ağda işlem ve teslim garantileri"
+    },
+    "lessonTitle": "Ağda işlem ve teslim garantileri",
+    "feedGroupKey": "v56-teknoloji-tcp-udp",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t04-q1",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Şifreli bağlantı içerik doğruluğu belgesi değildir",
+    "text": "Geçerli HTTPS bağlantısı, sitenin bütün içerik iddialarının doğru olduğunu kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "yalnız sertifika güncelken kanıtlar",
+      "yalnız sertifika otoritesi tanınıyorsa kanıtlar",
+      "yalnız güçlü şifreleme kullanılıyorsa kanıtlar"
+    ],
+    "explanation": "TLS iletişim güvenliği ve alan adı kimliğiyle ilgilidir; yayın doğruluğu ayrı konudur.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-04",
+      "title": "Güven sınırları ve veri işlemleri"
+    },
+    "lessonTitle": "Güven sınırları ve veri işlemleri",
+    "feedGroupKey": "v56-teknoloji-tls-kimlik",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Şifreli bağlantı içerik doğruluğu belgesi değildir",
+      "text": "TLS, istemciyle sunucu arasındaki iletimin gizliliğini ve bütünlüğünü korumaya, sertifikayla sunucunun alan adı kimliğini doğrulamaya yardım eder. Bu, sitenin her iddiasının doğru veya her işletmesinin güvenilir olduğunu kanıtlamaz. Bir saldırgan da kendi alan adı için geçerli sertifika alabilir. Bu nedenle doğru alan adına gidildiği, hizmetin kimliği ve yapılan işlem ayrıca değerlendirilir. Tarayıcıdaki bağlantı güvencesini içerik onayı gibi okumak farklı güven katmanlarını birbirine karıştırır.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t04-q2",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Şifreli bağlantı içerik doğruluğu belgesi değildir",
+    "text": "Benzer yazılmış yanlış bir alan adına güvenli bağlantı kurulması, kullanıcının doğru kuruma gittiğini tek başına göstermez.",
+    "blank": "göstermez",
+    "wrong": [
+      "sertifika geçerliyse kesin gösterir",
+      "tarayıcı kilit simgesi gösteriyorsa gösterir",
+      "TLS sürümü güncelse kesin gösterir"
+    ],
+    "explanation": "Sertifika bağlı olunan alan adına ait olabilir; alan adının amaçlanan hizmetle eşleşmesi ayrıca kontrol edilir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-04",
+      "title": "Güven sınırları ve veri işlemleri"
+    },
+    "lessonTitle": "Güven sınırları ve veri işlemleri",
+    "feedGroupKey": "v56-teknoloji-tls-kimlik",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t04-q3",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Şifreli bağlantı içerik doğruluğu belgesi değildir",
+    "text": "İletişimde gizlilik ve bütünlük ile yayımlanan bilginin doğruluğu farklı güven hedefleridir.",
+    "blank": "farklı güven hedefleridir",
+    "wrong": [
+      "aynı güvenlik garantisinin eş anlamlarıdır",
+      "sertifika zinciri geçerliyse eşdeğer hedeflerdir",
+      "yalnız şifreleme zayıfsa farklı hedeflerdir"
+    ],
+    "explanation": "Şifreli taşıma, içeriğin doğruluğunu inceleyen bir mekanizma değildir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-04",
+      "title": "Güven sınırları ve veri işlemleri"
+    },
+    "lessonTitle": "Güven sınırları ve veri işlemleri",
+    "feedGroupKey": "v56-teknoloji-tls-kimlik",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-teknoloji-t04-q4",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Kullanıcı girdisini komutla birleştirmemek",
+    "text": "Kullanıcı değerini sorgu komutuna metin olarak eklemek yerine parametre olarak bağlamak veri ve komut ayrımını korumaya yardım eder.",
+    "blank": "veri ve komut ayrımını",
+    "wrong": [
+      "verinin gizli anahtarla şifrelenmesini",
+      "aynı sorgunun ikinci kez çalışmamasını",
+      "kullanıcının tabloya yazma yetkisinin denetlenmesini"
+    ],
+    "explanation": "Parametreli sorgu, girdinin sorgu yapısı olarak yorumlanmasını önlemeye yönelik temel yöntemdir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Input_validation",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-04",
+      "title": "Güven sınırları ve veri işlemleri"
+    },
+    "lessonTitle": "Güven sınırları ve veri işlemleri",
+    "feedGroupKey": "v56-teknoloji-parametreli-sorgu",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kullanıcı girdisini komutla birleştirmemek",
+      "text": "Veritabanı sorgusunu kullanıcı metnini komut dizgesine ekleyerek kurmak, veriyle komut arasındaki sınırı bozabilir. Parametreli sorguda sorgu yapısı ayrı tutulur; kullanıcının değeri veri olarak bağlanır. Girdinin biçimini denetlemek yararlı olsa da tek başına bütün sorgu güvenliğini sağlamaz. Aynı şekilde yalnız arayüzde kontrol yapmak sunucuya gelen farklı isteği engellemez. Parametreleme, uygun yetki sınırı ve sunucu doğrulaması birbirini tamamlar. Buradaki amaç saldırı yöntemi öğretmek değil, güvenli tasarımın neden veri-komut ayrımına dayandığını açıklamaktır.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Input_validation",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-teknoloji-t04-q5",
+    "course": "Teknoloji",
+    "author": "lessogro",
+    "topic": "Kullanıcı girdisini komutla birleştirmemek",
+    "text": "Yalnız tarayıcıda girdi kontrolü yapmak, doğrudan sunucuya gönderilen farklı isteği güvenilir biçimde engellemez.",
+    "blank": "engellemez",
+    "wrong": [
+      "yalnız JavaScript açıksa engeller",
+      "TLS üzerinden gelen isteklerde engeller",
+      "aynı alan adı kullanılıyorsa engeller"
+    ],
+    "explanation": "Güvenlik denetimi istemci arayüzüne bırakılmaz; sunucuda da uygulanır.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Input_validation",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-teknoloji-04",
+      "title": "Güven sınırları ve veri işlemleri"
+    },
+    "lessonTitle": "Güven sınırları ve veri işlemleri",
+    "feedGroupKey": "v56-teknoloji-parametreli-sorgu",
+    "feedHidden": true
+  }
+]

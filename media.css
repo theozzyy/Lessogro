@@ -54,6 +54,10 @@
 .media-tooltip small { display:block; margin-top:5px; font-size:10px; color:#afc1d3; }
 .media-credit-links { display:flex; gap:12px; margin-top:5px; }
 .media-credit-links a { color:#a9d6ff; text-decoration:underline; text-underline-offset:2px; padding:6px 0; }
+.media-inventory-link { display:inline-block; color:#a9d6ff; text-decoration:underline; padding:10px 0; }
+/* Kaynağı doğrulanmış bilimsel SVG'lerin siyah çizgi/etiketleri okunur kalır.
+   Fotoğraflar ve mevcut hareket animasyonu bu kuraldan etkilenmez. */
+.reel-item.licensed-discover .media-photo[src$=".svg"] { background:#fff; }
 .cz-visual.media-surface {
     --media-height:150px; display:grid; grid-template-columns:minmax(0,1fr);
     grid-template-rows:var(--media-height) auto;

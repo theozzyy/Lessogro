@@ -40,7 +40,7 @@ function askConfirm(title, msg, onYes) {
 }
 
 // ---------- GÖRSEL MOTORU ----------
-// Konuya özel Wikimedia/Unsplash kaynakları; kullanıcı fotoğrafları da korunur.
+// Keşfet yalnız dosya bazında doğrulanmış lisans envanterini kullanır.
 const POOL_ALIAS = { "Uzay": "Astronomi" };
 const GRADIENTS = {
     "Tarih":      "linear-gradient(135deg, #2a1b14 0%, #0a0503 100%)",
@@ -66,6 +66,12 @@ const GRADIENTS = {
 };
 const gradientFor = course => GRADIENTS[course] || GRADIENTS[POOL_ALIAS[course]] || GRADIENTS["Genel"];
 function attachImageFallback(imgEl, note) {
+    // Medya modülü yüklenemezse eski uzak URL veya üretilmiş görsele dönme.
+    if (!window.StudyPhotos?.mount) {
+        imgEl.hidden = true;
+        imgEl.removeAttribute('src');
+        return;
+    }
     StudyPhotos.mount(imgEl,note,{
         lazy:imgEl.loading!=='eager',quiz:!!note.isQuiz,
         credit:imgEl.closest('.reel-item').querySelector('.photo-credit')
@@ -852,7 +858,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
     if (isModal) modalUid = uid;
 
     const reel = document.createElement('div');
-    reel.className = 'reel-item' + (note.isQuiz ? ' quiz-reel' : '') + (note.isEmpty ? ' empty-reel' : '');
+    reel.className = 'reel-item' + (note.isQuiz ? ' quiz-reel' : '') + (note.isEmpty ? ' empty-reel' : '') + (note.cardTitle ? ' lesson-reel' : '');
     reel.dataset.id = uid;
     reel.dataset.dbId = note.id;
     reel.style.background = note.gradient || gradientFor(note.course);

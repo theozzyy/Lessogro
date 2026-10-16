@@ -1,6 +1,6 @@
 /* Lessogro Medya Motoru
-   Katalog -> konuya ait CDN fotoğrafı -> sessiz video. Yerel medya dosyası yok.
-   CSS ders teması + konu şeması harici isteği beklemez; fotoğraf hazır olunca öne geçer. */
+   Keşfet: yalnız yerel, dosya bazında incelenmiş v56 lisans manifesti.
+   Diğer mevcut ekranlar: eski katalog/fotoğraf/test gösterim akışı korunur. */
 (() => {
     'use strict';
     const catalog=window.StudyMediaCatalog || {}, states=new WeakMap(), targets=new WeakMap();
@@ -105,6 +105,10 @@
     }
     function credit(s,meta,context='') {
         if(!alive(s))return;
+        // Keşfet'te görsel yoksa lisanslı bir varlık varmış gibi bilgi düğmesi üretme.
+        if(s.discover && !meta?.source) {
+            s.badge.hidden=true;s.button.disabled=true;s.panel.replaceChildren();return;
+        }
         s.meta=meta;s.creditContext=context;
         const withheld=s.assessment && !s.answerRevealed;
         s.badge.hidden=withheld;s.button.disabled=withheld;
@@ -132,9 +136,14 @@
             const a=document.createElement('a');a.textContent=label;a.href=href;a.target='_blank';a.rel='noopener noreferrer';links.append(a);
         }
         if(links.children.length)children.push(links);
+        if(s.discover && meta?.inventoryUrl) {
+            const a=document.createElement('a');a.href=meta.inventoryUrl;a.textContent='Görsel lisans envanteri';
+            a.className='media-inventory-link';children.push(a);
+        }
         if(provider==='Wikimedia Commons' || provider==='Unsplash') {
             const fit=s.video?.classList.contains('media-ready')?'cover':s.photo?.style.objectFit || s.entry?.fit || 'cover';
-            const changes=document.createElement('small');changes.textContent=fit==='contain'?
+            const changes=document.createElement('small');changes.textContent=s.discover?
+                'Görsel orantısı korunur; mevcut kart hareketi sırasında çerçeve kenarı sınırlanabilir.':fit==='contain'?
                 'Ekrana uyması için ölçeklendi; bu görünümde kırpma uygulanmaz.':
                 'Ekrana uyması için ölçeklendi; kapak görünümünde kenarlar ekran oranına göre kırpılabilir.';
             children.push(changes);
@@ -144,7 +153,7 @@
                 children.push(shareAlike);
             }
             const previous=plain(meta?.changes,Number.MAX_SAFE_INTEGER);
-            if(previous){const notice=document.createElement('small');notice.textContent='Kaynakta belirtilen önceki değişiklikler: '+previous;children.push(notice);}
+            if(previous){const notice=document.createElement('small');notice.textContent=(s.discover?'Kullanılan dosya ve gösterim: ':'Kaynakta belirtilen önceki değişiklikler: ')+previous;children.push(notice);}
         }
         s.panel.replaceChildren(...children);
     }
@@ -153,6 +162,15 @@
         if(!alive(s))return;
         s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
         s.img.classList.add('media-fallback');s.root.dataset.mediaState='theme';
+        // Bu kapsam yalnız Keşfet kartlarıdır. Eski ders/test verisi ve diğer
+        // ekranların medya akışı korunur. Belirsiz görsel yerine metin kartı kalır.
+        if(s.discover) {
+            s.root.dataset.mediaState=s.entry?'licensed-pending':'text';
+            if(s.schematic){s.schematic.remove();s.schematic=null;}
+            if(s.entry)credit(s,s.entry.attribution,s.entry.context);
+            else {s.badge.hidden=true;s.button.disabled=true;s.panel.replaceChildren();}
+            return;
+        }
         if(!s.schematic && !s.quiz && (!s.assessment || s.answerRevealed) && window.StudyFallback &&
             (s.root.matches('.reel-item') || s.started || s.landscape)) {
             s.schematic=document.createElement('div');s.schematic.className='media-schematic';
@@ -165,6 +183,9 @@
                 s.schematic?(s.entry?.topic || s.note.topic || s.note.course)+' için konu çizimi':s.note.course+' için renk teması');
     }
     async function photoFor(s,task={}) {
+        // Dinamik Commons araması, eski uzak URL/önbellek, kullanıcı yüklemesi
+        // veya SVG fallback Keşfet için bu sınırdan geçemez.
+        if(s.discover)return window.LessogroLicensedMedia?.photo(s.note) || null;
         const avoid=task.avoidUrls || new Set();
         const candidate=(value,meta,fit)=>{
             const url=safeUrl(value);
@@ -197,11 +218,19 @@
     }
     function renderPhoto(s,snapshot) {
         if(!alive(s) || s.quiz || !s.started || !visible(s) || snapshot?.status!=='ready')return;
-        const photo=snapshot.photo,url=safeUrl(photo?.originalUrl || photo?.url);if(!url || !licensed(url,photo?.meta))return;
+        const photo=snapshot.photo,url=safeUrl(photo?.originalUrl || photo?.url);if(!url)return;
+        if(s.discover) {
+            // Eski Commons doğrulayıcısı uzak dosya adı bekler. Yerel kopyalar
+            // yalnız kendi manifest URL'si VE donmuş atıf kaydıyla eşleşebilir;
+            // profil/test için eski doğrulama gevşetilmez.
+            const approved=window.LessogroLicensedMedia?.photo(s.note);
+            if(!approved || url!==approved.url || photo.meta!==approved.meta)return;
+        } else if(!licensed(url,photo?.meta))return;
         if(s.photo?.getAttribute('src')===url)return;
         releasePhoto(s);const generation=++s.version;
         const image=new Image();s.photo=image;s.phase='loading';s.root.dataset.mediaState='loading';
-        image.className='media-photo opacity-0';image.alt='';image.setAttribute('aria-hidden','true');
+        image.className='media-photo opacity-0';image.alt=s.discover?s.entry.topic:'';
+        if(!s.discover)image.setAttribute('aria-hidden','true');
         image.loading='eager';image.decoding='async';
         image.setAttribute('fetchpriority',s.root.classList.contains('active-reel')?'high':'low');
         image.style.objectFit=photo.fit || 'cover';image.style.filter='none';
@@ -227,6 +256,7 @@
         s.subscription?.();s.subscription=null;s.subscriptionJob=null;s.snapshot=null;
     }
     async function subscribePhoto(s) {
+        if(s.discover && !s.entry)return;
         if(s.entry?.localOnly)return;
         if(!alive(s) || s.subscription || s.subscriptionJob)return s.subscriptionJob;
         const token=s.subscribeVersion=(s.subscribeVersion || 0)+1;
@@ -283,6 +313,9 @@
         return rect.width>0 && rect.height>0 && rect.bottom>0 && rect.right>0 && rect.top<innerHeight && rect.left<innerWidth;
     }
     function wantsVideo(s) {
+        // Gerçek, izinli anlatım dosyaları ayrıca eklenmeden eski katalogdaki
+        // sessiz klip veya uzak video alanları Keşfet'te kendiliğinden oynatılmaz.
+        if(s.discover)return false;
         return alive(s) && !s.quiz && !s.landscape && s.root.matches('.reel-item') &&
             !!(s.entry?.videoUrl || s.note.videoUrl || s.note.video) &&
             !document.hidden && visible(s) &&
@@ -391,12 +424,17 @@
         if(!img || !note)return;
         states.get(img)?.dispose();
         const root=img.closest('.reel-item,.grid-note,figure') || img.parentElement;
-        const key=keyOf(note), entry=catalog[key];
-        const s={img,note,key,entry,root,credit:options.credit,quiz:!!options.quiz,landscape:root.matches('figure'),
+        const contentKey=keyOf(note), discover=root.matches('.reel-item') && options.assessment!==true;
+        // Profil/test aynı içerik anahtarını kullansa bile Keşfet'e eski medya
+        // kuyruğundan doğrulanmamış bir bitmap taşınamaz.
+        const key=discover?'licensed-feed:'+contentKey:contentKey;
+        const entry=discover?window.LessogroLicensedMedia?.get(note) || null:catalog[contentKey];
+        const s={img,note,key,entry,root,discover,credit:options.credit,quiz:!!options.quiz,landscape:root.matches('figure'),
             assessment:options.assessment===true,answerRevealed:options.answerRevealed===true,
             started:false,disposed:false,phase:'theme',wasActive:false,version:0,playVersion:0,videoStarted:false,videoFailed:false};
         states.set(img,s);targets.set(root,s);tracked.add(s);
-        root.classList.add('media-surface');root.style.background=entry?.gradient || note.gradient ||
+        root.classList.add('media-surface');root.classList.toggle('licensed-discover',discover);
+        root.style.background=discover?'linear-gradient(160deg,#121a1b,#0b0e0f)':entry?.gradient || note.gradient ||
             'radial-gradient(ellipse at 35% 20%,#30506e,transparent 70%),linear-gradient(140deg,#243848,#142332)';
         img.loading=options.lazy===false?'eager':'lazy';img.decoding='async';
         img.alt=s.assessment && !s.answerRevealed?'Soruya ait görsel':

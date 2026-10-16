@@ -344,7 +344,8 @@
   ],
   "git": {
     "deploymentEnabled": {
-      "codex/v55-public-reading": false
+      "codex/v55-public-reading": false,
+      "codex/v56-kesfet-icerik": false
     }
   }
 }

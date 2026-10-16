@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v55)
+/* Lessogro — Service Worker (v56)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v55';
+const CACHE = 'lessogro-v56';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -188,6 +188,7 @@ SHELL.push('quiz-screen-v43.css', 'maskable-192.png', 'maskable-512.png', 'favic
 SHELL.push('boot-screen.js', 'boot-screen.css', 'account-sync.js', 'account-sync.css', 'account-history.js');
 SHELL.push('extra-facts-v45.js', 'answer-metadata-v45.js', 'answer-policy.js');
 SHELL.push('extra-facts-v53.js');
+SHELL.push('extra-facts-v56.js', 'licensed-media-v56.js', 'gorsel-lisanslari.html', 'media-license-inventory-v56.json');
 SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');
 SHELL.push('test-image-policy.js');
@@ -234,7 +235,8 @@ self.addEventListener('fetch', event => {
         const legalSlug = legalMatch?.[1] || null;
         const appPage = url.pathname==='/' || url.pathname==='/index.html';
         const readingKey = READING_PAGES[url.pathname] || null;
-        const pageKey = legalSlug ? legalSlug+'.html' : readingKey || (appPage ? 'index.html' : null);
+        const licensePage = url.pathname==='/gorsel-lisanslari.html' ? 'gorsel-lisanslari.html' : null;
+        const pageKey = legalSlug ? legalSlug+'.html' : readingKey || licensePage || (appPage ? 'index.html' : null);
         // Navigasyon ağı sonsuza dek beklerse HTML bile boyanamaz. Kısa
         // zaman aşımından sonra mevcut aynı uygulama kabuğunu aç.
         event.respondWith((async()=>{
