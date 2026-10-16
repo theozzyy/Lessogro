@@ -40,6 +40,12 @@ body {
     padding-left:clamp(12px,4vw,20px); padding-right:12px;
 }
 .note-content { font-size:clamp(17px,4.8vw,21px); }
+/* Konu anlatımı kartı mevcut kaydırılabilir içerik alanını kullanır.
+   Metin kırpılmaz; başlık ve kısa açıklama farklı ağırlıklarla okunur. */
+.lesson-reel .note-content { overflow-wrap:break-word; word-break:normal; }
+.note-lesson-title { margin:0 0 8px; font-size:clamp(21px,5.3vw,26px); line-height:1.25; }
+.note-lesson-level { margin:0 0 10px; color:#d1d4d6; font-size:13px; font-weight:500; }
+.note-lesson-copy { margin:0; font-size:clamp(16px,4.2vw,18px); line-height:1.55; font-weight:500; }
 .actions { right:10px; bottom:16px; gap:clamp(8px,2vh,18px); }
 .action-btn { width:44px; height:44px; }
 .course-tag,.music-info,.img-credit { overflow-wrap:anywhere; }

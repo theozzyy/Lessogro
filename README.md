@@ -1,4 +1,10 @@
-# Lessogro v55 — Reklam koruması ve herkese açık ders anlatımları
+# Lessogro v56 — Keşfet içeriği ve görsel envanteri
+
+18 dersin her birine 8 kart ve 4 beş soruluk test: **144 kart, 72 test, 360 soru**. Eski sorular ve kimlikler korunur. Keşfet yalnız dosya bazında doğrulanmış 12 görsel varlığını kullanır; kaynak ve lisanslar Ayarlar'dan erişilir. Gerçek anlatımlı video üretilemedi; sahte video eklenmedi.
+
+Kurulum, değişen dosyalar, veri aktarımı ve tamamlanmayan işler: **[KESFET-V56-KILAVUZU.md](KESFET-V56-KILAVUZU.md)**. Yeni sunucu test kimlikleri için `V56-ICERIK-KATALOG.sql` veri aktarımı gereklidir; şema değişikliği veya canlı SQL işlemi yapılmadı. Bu dalda Vercel otomatik dağıtımı kapalıdır.
+
+## Önceki v55 teslim kaydı
 
 Kaynak: `theozzyy/Lessogro/main`, `f56350acd917330bb639b9511b4741015b160431`.
 V54 güncelleme ZIP'indeki dokuz uygulama dosyası bu kaynakla birebir eşleşti.

@@ -1,0 +1,3638 @@
+[
+  {
+    "key": "v56-tarih-t01-q1",
+    "course": "Tarih",
+    "topic": "Belgede amaç ve hedef kitle",
+    "text": "Bir vali, merkeze gönderdiği raporda vergi artışının sorunsuz karşılandığını yazar. Bu rapordan doğrudan çıkarılabilecek sonuç, yönetimin merkeze sunduğu değerlendirmenin bu yönde olduğudur.",
+    "blank": "yönetimin merkeze sunduğu değerlendirmenin",
+    "wrong": [
+      "halkın tamamının gerçek düşüncesinin",
+      "ülkedeki bütün grupların ortak kanaatinin",
+      "verginin nihai ekonomik etkisinin"
+    ],
+    "explanation": "Yazar ve muhatap, kaynağın hangi bakış açısını doğrudan belgelediğini belirler; toplumsal kabul için bağımsız kanıt gerekir.",
+    "source": "https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-01",
+      "title": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama"
+    },
+    "lessonTitle": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama",
+    "feedGroupKey": "v56-tarih-konu-01",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Aynı olay, farklı muhatap",
+      "text": "Bir belgenin olayla çağdaş olması, içindeki bütün yargıları kendiliğinden doğru yapmaz. Önce yazarı, hazırlanma zamanı, muhatabı ve amacı belirlenir; ardından belgenin neyi doğrudan gösterdiği ayrılır. Örneğin vergi artışını savunan bir yönetici raporu, yönetimin gerekçelerini anlamak için değerlidir. Fakat halkın tamamının bu artışı desteklediğini tek başına kanıtlayamaz. Resmî belgeyi kusursuz, kişisel mektubu bütünüyle değersiz saymak da hatadır. Her kaynak farklı bir araştırma sorusunda işe yarayabilir. Tarih sorularında belgenin güvenilirliği hakkında genel etiket vermek yerine, belli bir iddiayı hangi ayrıntının desteklediğini göstermek gerekir. Kaynak eleştirisi, belgeyi çöpe atmak değil, kanıtın sınırını doğru kurmaktır.",
+      "source": "https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t01-q2",
+    "course": "Tarih",
+    "topic": "Belgede amaç ve hedef kitle",
+    "text": "Bir savaş sırasında halka moral vermek amacıyla hazırlanan bildirinin kayıpları az göstermesi mümkündür. Araştırmacının öncelikle incelemesi gereken unsur belgenin hazırlanma amacıdır.",
+    "blank": "hazırlanma amacıdır",
+    "wrong": [
+      "yalnız yazılı olma özelliğidir",
+      "resmî üslubunun kusursuzluğudur",
+      "haberin başka metinlerdeki tekrar sayısıdır"
+    ],
+    "explanation": "Muhatap ve amaç, hangi ayrıntıların seçilmiş veya dışarıda bırakılmış olabileceğini değerlendirmeyi sağlar.",
+    "source": "https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-01",
+      "title": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama"
+    },
+    "lessonTitle": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama",
+    "feedGroupKey": "v56-tarih-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t01-q3",
+    "course": "Tarih",
+    "topic": "Belgede amaç ve hedef kitle",
+    "text": "Bir tüccarın günlüğü fiyatları, bir resmî kayıt da vergi tahsilatını gösteriyorsa bu kaynakların değeri araştırma sorusuna göre değişir.",
+    "blank": "araştırma sorusuna göre değişir",
+    "wrong": [
+      "yalnız resmî kayıt lehine sabittir",
+      "belgeyi yazanın unvanıyla bütünüyle belirlenir",
+      "kişisel belgeler için her zaman sıfırdır"
+    ],
+    "explanation": "Kaynağın işe yararlılığı, hangi iddianın araştırıldığına bağlıdır; tek bir mutlak kaynak sıralaması yoktur.",
+    "source": "https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-01",
+      "title": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama"
+    },
+    "lessonTitle": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama",
+    "feedGroupKey": "v56-tarih-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t01-q4",
+    "course": "Tarih",
+    "topic": "Bağımsız tanıklık ve doğrulama",
+    "text": "Üç hatıratın aynı gazete haberini kaynak göstererek bir olayı aktarması, üç bağımsız tanıklık değil ortak bir bilgi zinciri oluşturur.",
+    "blank": "ortak bir bilgi zinciri",
+    "wrong": [
+      "üç ayrı görgü tanıklığı",
+      "üç bağımsız doğrulama",
+      "birbirinden habersiz kayıtlar"
+    ],
+    "explanation": "Aynı ilk habere dayanan aktarımlar, birbirini bağımsız biçimde doğrulamış sayılmaz.",
+    "source": "https://www.archives.gov/education/research/history-in-the-raw.html",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-01",
+      "title": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama"
+    },
+    "lessonTitle": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama",
+    "feedGroupKey": "v56-tarih-konu-02",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "İki belge her zaman iki kanıt değildir",
+      "text": "Bir iddiayı iki ayrı yerde görmek, iki bağımsız tanık bulmakla aynı şey değildir. İkinci yazar birincinin haberini aktarmışsa, aslında aynı bilgi zinciri tekrar edilmiş olabilir. Tarihçi kaynakların birbirinden habersiz oluşup oluşmadığını ve aynı ayrıntıya nasıl ulaştığını araştırır. Örneğin bir gazete haberini aynen kullanan iki hatırat, olaya üç ayrı tanıklık oluşturmaz. Buna karşılık bağımsız bir sevkiyat listesiyle kişisel bir mektubun aynı hareketi farklı yönlerden doğrulaması iddiayı güçlendirir. Kaynaklar çeliştiğinde çoğunluk oylaması yapılmaz; tarih, erişim, amaç ve içerik ayrıntıları karşılaştırılır. Uyuşmazlık da araştırmanın konusudur. Kesinlik derecesi, belge sayısından çok kanıt zincirinin niteliğiyle ilişkilidir.",
+      "source": "https://www.archives.gov/education/research/history-in-the-raw.html",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t01-q5",
+    "course": "Tarih",
+    "topic": "Bağımsız tanıklık ve doğrulama",
+    "text": "Bir olay için iki kaynak çeliştiğinde tarihçinin uygun yaklaşımı yazarların bilgiye erişimini karşılaştırmaktır.",
+    "blank": "yazarların bilgiye erişimini karşılaştırmaktır",
+    "wrong": [
+      "yalnız daha geç yazılanı doğru saymaktır",
+      "aynı ilk kaynağı tekrarlayan metinleri bağımsız tanık saymaktır",
+      "resmî olmayan kaynağı koşulsuz elemektir"
+    ],
+    "explanation": "Çelişki, kaynağın tarihi, konumu, amacı ve bağımsız kanıtlarla ilişkisi incelenerek ele alınır.",
+    "source": "https://www.archives.gov/education/research/history-in-the-raw.html",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-01",
+      "title": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama"
+    },
+    "lessonTitle": "Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama",
+    "feedGroupKey": "v56-tarih-konu-02",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t02-q1",
+    "course": "Tarih",
+    "topic": "Tarihî fotoğrafı kanıt olarak okuma",
+    "text": "Bir miting fotoğrafında meydanın dolu olduğu görülür. Bu görüntüden bütün ülkenin aynı görüşte olduğunu söylemek temsil sınırını aşan bir genellemedir.",
+    "blank": "temsil sınırını aşan bir genellemedir",
+    "wrong": [
+      "fotoğrafın doğrudan gösterdiği bir olgudur",
+      "bütün katılımcıların görüşünü ölçen bir sayımdır",
+      "ülkenin tamamına ilişkin kesin kanıttır"
+    ],
+    "explanation": "Kadraj içindeki kalabalık, bütün toplumun düşüncelerini temsil ettiğini kanıtlamaz.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-02",
+      "title": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil"
+    },
+    "lessonTitle": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil",
+    "feedGroupKey": "v56-tarih-konu-03",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kadrajın dışını da düşün",
+      "text": "Tarihî bir fotoğraf, belirli bir anda objektifin önünde bulunanları kaydeder; toplumun tamamını otomatik olarak temsil etmez. Fotoğrafçı kadrajı, çekim anını ve bazen kişilerin konumunu seçer. Bu nedenle gözlenen ayrıntıyla yorum ayrı tutulmalıdır. Meydanda kalabalık bulunması doğrudan gözlemdir; herkesin aynı düşünceyi paylaştığı iddiası ek kanıt ister. Tarih, yer, fotoğrafçının amacı ve görüntünün yayımlandığı bağlam anlamı değiştirebilir. Sonradan eklenen başlık da görüntünün kendisi değildir. Bir fabrika fotoğrafından işçi sayısını veya ülkenin bütün çalışma koşullarını çıkarmak aşırı genellemedir. Farklı belgelerle karşılaştırılan fotoğraf ise çalışma ortamı, kıyafet ve mekân gibi ayrıntılar için güçlü bir kaynak olabilir.",
+      "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t02-q2",
+    "course": "Tarih",
+    "topic": "Tarihî fotoğrafı kanıt olarak okuma",
+    "text": "Eski bir fotoğrafın altında sonradan eklenmiş bir olay adı bulunuyorsa bu başlık görüntüden ayrı bir kaynak bilgisi olarak değerlendirilmelidir.",
+    "blank": "ayrı bir kaynak bilgisi",
+    "wrong": [
+      "fotoğrafın değişmez içeriği",
+      "olayın görgü tanıklığıyla aynı düzeyde veri",
+      "fotoğrafçının zorunlu ve çağdaş ifadesi"
+    ],
+    "explanation": "Başlığın kim tarafından, ne zaman ve hangi kanıtla eklendiği ayrıca araştırılır.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-02",
+      "title": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil"
+    },
+    "lessonTitle": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil",
+    "feedGroupKey": "v56-tarih-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t02-q3",
+    "course": "Tarih",
+    "topic": "Tarihî fotoğrafı kanıt olarak okuma",
+    "text": "Bir fabrika görüntüsüyle ücret bordrosu birlikte incelendiğinde çalışma mekânı ve ücretler farklı kanıt türleriyle araştırılabilir.",
+    "blank": "farklı kanıt türleriyle",
+    "wrong": [
+      "aynı tür kanıtın gereksiz tekrarlarıyla",
+      "yalnız görsel ayrıntılara dayanılarak",
+      "ücretlerin bütün ülke için aynı olduğu varsayılarak"
+    ],
+    "explanation": "Görüntü mekânsal ayrıntı; bordro kayıtlı ücret bilgisi sağlar. İki kaynak aynı şeyi ölçmek zorunda değildir.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-02",
+      "title": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil"
+    },
+    "lessonTitle": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil",
+    "feedGroupKey": "v56-tarih-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t02-q4",
+    "course": "Tarih",
+    "topic": "Gazete haberi ve tarihî temsil",
+    "text": "Bir grev haberinde yalnız işverenin sözlerine yer verilmesi, çalışanların görüşünün bulunmadığını değil haberde temsil edilmediğini gösterir.",
+    "blank": "haberde temsil edilmediğini",
+    "wrong": [
+      "çalışanların grevde hiçbir rol oynamadığını",
+      "bütün çalışanların işvereni desteklediğini",
+      "işverenin anlattığının bütünüyle doğrulandığını"
+    ],
+    "explanation": "Bir kaynaktaki sessizlik, araştırılan grubun veya görüşün gerçekte yokluğuyla özdeş değildir.",
+    "source": "https://blogs.loc.gov/teachers/2015/10/read-all-about-it-a-new-teachers-guide-to-analyzing-newspapers/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-02",
+      "title": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil"
+    },
+    "lessonTitle": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil",
+    "feedGroupKey": "v56-tarih-konu-04",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Manşet olayın tamamı değildir",
+      "text": "Bir tarihî gazete yalnız olay haberleri değil, seçme ve sunma kararları da içerir. Manşetin büyüklüğü editörün verdiği önemi gösterir; olayın nesnel olarak en önemli gelişme olduğunu kanıtlamaz. Haber, yorum, reklam ve okuyucu mektubu farklı türlerdir. Aynı sayfadaki bu metinleri tek bir yazarın görüşü gibi okumamak gerekir. Bir olaya ilişkin iki gazete karşılaştırılırken yayın tarihleri, bilgi kaynakları, hedef okur ve kullanılan ifadeler incelenir. Haberde bir grubun sesine yer verilmemesi, o grubun bulunmadığını göstermez. Tarih sorularında dikkat edilmesi gereken ayrım, gazetede ne yazdığı ile gerçekte ne yaşandığıdır. İlki doğrudan belgelenebilir; ikincisi çoğu zaman başka kaynaklarla desteklenir.",
+      "source": "https://blogs.loc.gov/teachers/2015/10/read-all-about-it-a-new-teachers-guide-to-analyzing-newspapers/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t02-q5",
+    "course": "Tarih",
+    "topic": "Gazete haberi ve tarihî temsil",
+    "text": "Aynı tarihli gazetede haber ile köşe yazısını ayırmak, olaya ilişkin bilgi aktarımıyla yorumu karşılaştırmayı sağlar.",
+    "blank": "bilgi aktarımıyla yorumu karşılaştırmayı",
+    "wrong": [
+      "bütün sayfayı tek bir kişinin doğrudan tanıklığı saymayı",
+      "gazetenin içindeki tür farkını önemsizleştirmeyi",
+      "yorumların dönemin düşüncesi hakkında hiç kanıt vermediğini kabul etmeyi"
+    ],
+    "explanation": "Metnin türü, içerdiği iddianın nasıl değerlendirilmesi gerektiğini etkiler.",
+    "source": "https://blogs.loc.gov/teachers/2015/10/read-all-about-it-a-new-teachers-guide-to-analyzing-newspapers/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-02",
+      "title": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil"
+    },
+    "lessonTitle": "Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil",
+    "feedGroupKey": "v56-tarih-konu-04",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t03-q1",
+    "course": "Tarih",
+    "topic": "Savaş sonrası ekonomik yeniden yapılanma",
+    "text": "Savaş sonrası Avrupa’da fabrikaların yeniden işlemesi ve ticaretin canlanması için destek sağlanması, Marshall Planı’nın ekonomik toparlanma işlevine örnektir.",
+    "blank": "ekonomik toparlanma",
+    "wrong": [
+      "ortak askerî komuta kurma",
+      "Avrupa sınırlarını ilhakla değiştirme",
+      "tek bir devlet altında birleşme"
+    ],
+    "explanation": "Üretim ve ticaretin yeniden kurulması ekonomik yeniden yapılanmayla ilgilidir; program bir askerî ittifak değildir.",
+    "source": "https://www.archives.gov/milestone-documents/marshall-plan",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-03",
+      "title": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik"
+    },
+    "lessonTitle": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik",
+    "feedGroupKey": "v56-tarih-konu-05",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Marshall Planı: yardımın işlevini ayır",
+      "text": "İkinci Dünya Savaşı sonrasında üretim, ulaşım ve ticaret bağlantılarının yeniden kurulması Avrupa için önemli bir sorun hâline geldi. Marshall Planı bu bağlamda ekonomik toparlanmayı destekleyen bir programdı. Programı yalnız askerî ittifak veya tek seferlik yiyecek yardımı olarak tanımlamak kapsamı daraltır. Ekonomik yardımın siyasal sonuçları da olabilir; bu, ekonomik araç ile askerî örgütün aynı şey olduğu anlamına gelmez. Bir tarih sorusunda verilen fabrikanın yeniden çalışması, hammadde temini ve ticaretin canlanması gibi göstergeler programın ekonomik yönüne işaret eder. Önce metindeki araç ve amaç belirlenmeli, ardından dönem bağlamıyla ilişki kurulmalıdır. Tarih adı ezberlemek, bu işlev ayrımının yerini tutmaz.",
+      "source": "https://www.archives.gov/milestone-documents/marshall-plan",
+      "level": "Orta-zor",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t03-q2",
+    "course": "Tarih",
+    "topic": "Savaş sonrası ekonomik yeniden yapılanma",
+    "text": "Marshall Planı kapsamında hammadde ve üretim desteği anlatılan bir metinde kullanılan temel araç ekonomik yardımdır.",
+    "blank": "ekonomik yardımdır",
+    "wrong": [
+      "doğrudan toprak ilhakıdır",
+      "ortak savunma komutanlığıdır",
+      "zorunlu tek para düzenidir"
+    ],
+    "explanation": "Siyasal etkiler doğurabilen bir yardım programının temel aracı yine ekonomik destek olabilir.",
+    "source": "https://www.archives.gov/milestone-documents/marshall-plan",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-03",
+      "title": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik"
+    },
+    "lessonTitle": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik",
+    "feedGroupKey": "v56-tarih-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t03-q3",
+    "course": "Tarih",
+    "topic": "Savaş sonrası ekonomik yeniden yapılanma",
+    "text": "Bir yardım programının hem üretimi artırması hem de ülkeler arası yakınlaşmayı güçlendirmesi, ekonomik ve siyasal etkilerin birlikte görülebileceğini gösterir.",
+    "blank": "birlikte görülebileceğini",
+    "wrong": [
+      "birbirini zorunlu dışladıklarını",
+      "aynı kavram olduklarını",
+      "yalnız askerî işgalle oluşabileceklerini"
+    ],
+    "explanation": "Bir politikanın birden çok sonucu olabilir; araç, amaç ve sonuç birbirine karıştırılmamalıdır.",
+    "source": "https://www.archives.gov/milestone-documents/marshall-plan",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-03",
+      "title": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik"
+    },
+    "lessonTitle": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik",
+    "feedGroupKey": "v56-tarih-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t03-q4",
+    "course": "Tarih",
+    "topic": "Soğuk Savaşta yardım ve güvenlik",
+    "text": "ABD Kongresinden Türkiye ve Yunanistan’a askerî ve ekonomik destek talep edilmesini anlatan bir belge, Truman Doktrini bağlamında değerlendirilir.",
+    "blank": "Truman Doktrini",
+    "wrong": [
+      "Marshall Planı",
+      "Montrö Sözleşmesi",
+      "Balkan Antantı"
+    ],
+    "explanation": "Belgede belirtilen iki ülke ve yardımın güvenlik bağlamı Truman Doktrini’nin kapsamıyla örtüşür.",
+    "source": "https://www.archives.gov/milestone-documents/truman-doctrine",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-03",
+      "title": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik"
+    },
+    "lessonTitle": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik",
+    "feedGroupKey": "v56-tarih-konu-06",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Truman Doktrini ile planı karıştırma",
+      "text": "Truman Doktrini ile Marshall Planı aynı savaş sonrası ortamda ortaya çıksa da kapsam ve vurgu bakımından özdeş değildir. Truman’ın Kongre konuşması, Türkiye ve Yunanistan’a askerî ve ekonomik yardım talebini güvenlik ve siyasal baskı bağlamında sundu. Marshall Planı ise daha geniş Avrupa ekonomik toparlanma programıyla ilişkilidir. İki gelişmeyi yalnız tarih sırasına bakarak ayırmak yeterli değildir; hedef bölge, yardımın türü ve açıklanan amaç birlikte okunmalıdır. Bir metinde Türkiye ve Yunanistan için yardım istenmesi Truman Doktrini’ne ilişkin güçlü bir ipucudur. Buna karşılık Avrupa üretiminin yeniden canlandırılması başka bir ağırlık merkezini gösterir. Yardımın varlığından doğrudan toprak katılması veya devlet egemenliğinin sona erdiği sonucu çıkarılamaz.",
+      "source": "https://www.archives.gov/milestone-documents/truman-doctrine",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t03-q5",
+    "course": "Tarih",
+    "topic": "Soğuk Savaşta yardım ve güvenlik",
+    "text": "Truman Doktrini ile Marshall Planı’nı karşılaştırırken en ayırt edici yaklaşım hedef ve kapsamı incelemektir.",
+    "blank": "hedef ve kapsamı incelemektir",
+    "wrong": [
+      "yalnız aynı devletin öncülüğünden hareketle özdeş saymaktır",
+      "yakın tarihlerde ortaya çıktıkları için tek politika saymaktır",
+      "iki politikayı yalnız yardım sözcüğünden hareketle ayırmaktır"
+    ],
+    "explanation": "Yakın tarihlerde ortaya çıkan politikalar, amaç ve uygulama alanları bakımından farklılaşabilir.",
+    "source": "https://www.archives.gov/milestone-documents/truman-doctrine",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-03",
+      "title": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik"
+    },
+    "lessonTitle": "Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik",
+    "feedGroupKey": "v56-tarih-konu-06",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t04-q1",
+    "course": "Tarih",
+    "topic": "Tarihî hak belgelerinin bağlamı",
+    "text": "Magna Carta’dan hareketle 1215 İngiltere’sinde bütün yetişkinlerin eşit oy hakkı bulunduğunu söylemek, bugünkü kavramı geçmişe taşıyan bir anakronizmdir.",
+    "blank": "anakronizmdir",
+    "wrong": [
+      "bağımsız kaynak doğrulamasıdır",
+      "çağdaş belgeden zorunlu çıkarımdır",
+      "hak sahipliğinin eksiksiz tespitidir"
+    ],
+    "explanation": "Kralın yetkilerinin belirli koşullarda sınırlandırılması, çağdaş genel oy ve eşit yurttaşlıkla özdeş değildir.",
+    "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-04",
+      "title": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil"
+    },
+    "lessonTitle": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil",
+    "feedGroupKey": "v56-tarih-konu-07",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bugünün haklarını geçmişe taşımamak",
+      "text": "Magna Carta tarihsel olarak krallık yetkisinin sınırlandırılması tartışmalarında önemlidir; fakat günümüzdeki eşit yurttaşlık ve genel oy anlayışının bütün unsurlarını doğrudan içermez. Belgenin başlangıç koşulları kral ile baronlar arasındaki güç ve yükümlülük anlaşmazlıklarıyla bağlantılıdır. Sonraki yüzyıllarda belgeye yüklenen anlamlar, ilk ortaya çıkış bağlamından daha geniş olabilir. Bu yüzden tarihçi ilk metin, daha sonraki yeniden yayımlar ve sonradan oluşan simgesel değer arasında ayrım yapar. Bir hak belgesinin ileride etkili olması, doğduğu anda herkese aynı hakları sağladığını kanıtlamaz. Sınavlarda bugünkü kavramları değişmeden geçmişe uygulamak yerine kimlerin hak sahibi sayıldığını ve kime karşı hangi sınırın konduğunu sormak gerekir.",
+      "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+      "level": "Orta-zor",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t04-q2",
+    "course": "Tarih",
+    "topic": "Tarihî hak belgelerinin bağlamı",
+    "text": "Bir belgenin ilk kapsamı ile sonraki yüzyıllardaki simgesel anlamının farklılaşması, tarihî anlamların zamanla dönüşebileceğini gösterir.",
+    "blank": "zamanla dönüşebileceğini",
+    "wrong": [
+      "ilk ortaya çıktıkları andan beri aynı kaldığını",
+      "sonraki bütün yorumların yanlış olduğunu",
+      "ilk metnin araştırılamayacağını"
+    ],
+    "explanation": "Belgenin ilk işlevi ile sonraki yorum ve etkileri ayrı tarihsel araştırma konularıdır.",
+    "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-04",
+      "title": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil"
+    },
+    "lessonTitle": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil",
+    "feedGroupKey": "v56-tarih-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t04-q3",
+    "course": "Tarih",
+    "topic": "Tarihî hak belgelerinin bağlamı",
+    "text": "Bir tarihî hak metnini değerlendirirken öncelikle hakkın kimlere tanındığını sormak kapsamı doğru belirlemeyi sağlar.",
+    "blank": "kimlere tanındığını",
+    "wrong": [
+      "herkes için aynı sonuç doğurduğunu",
+      "sonraki etkisiyle ilk kapsamının aynı olduğunu",
+      "bugünkü genel oyla özdeş olduğunu"
+    ],
+    "explanation": "Hak sahibinin ve yükümlünün kim olduğu belirlenmeden çağdaş eşitlik anlayışı metne yüklenemez.",
+    "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-04",
+      "title": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil"
+    },
+    "lessonTitle": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil",
+    "feedGroupKey": "v56-tarih-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-tarih-t04-q4",
+    "course": "Tarih",
+    "topic": "Arşivde yokluk ve temsil",
+    "text": "Bir kasabanın korunmuş vergi defterlerinde kadın adlarının az olması, kadınların kasabada bulunmadığını tek başına kanıtlamaz; önce kaydın kapsamı incelenmelidir.",
+    "blank": "kaydın kapsamı",
+    "wrong": [
+      "yalnız bugünkü nüfus miktarı",
+      "yalnız defterin resmî makamca tutulması",
+      "yalnız defterin korunmuş olması"
+    ],
+    "explanation": "Kimin hangi ölçütle kayda alındığı bilinmeden nüfusun tamamı hakkında sonuç kurulamaz.",
+    "source": "https://www.nationalarchives.gov.uk/help-with-your-research/start-here/what-are-archives/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-04",
+      "title": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil"
+    },
+    "lessonTitle": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil",
+    "feedGroupKey": "v56-tarih-konu-08",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kayıt bulunmaması yokluk kanıtı mı?",
+      "text": "Arşivler geçmişte üretilen her şeyi eksiksiz koruyan depolar değildir. Bazı belgeler hiç üretilmemiş, bazıları saklanmamış veya kaybolmuş olabilir. Bir topluluğa ait az kayıt bulunması, o topluluğun tarihte etkisiz veya yok olduğunu kendiliğinden kanıtlamaz. Kurumların neyi kayıt altına aldığı da eşit dağılmaz. Tarihçi bu nedenle arşivin oluşumunu, erişilebilirliğini ve kapsadığı dönemi araştırır; farklı arşiv ve kaynak türlerini karşılaştırır. Olumsuz kanıt bazen anlamlıdır: Düzenli ve eksiksiz tutulduğu gösterilen bir listede adın bulunmaması, beklenmedik bir eksiklik olabilir. Ancak listenin kapsamı bilinmeden kesin hüküm kurulmaz. Yokluk iddiası da olumlu iddia kadar dikkatli bir kanıt değerlendirmesi gerektirir.",
+      "source": "https://www.nationalarchives.gov.uk/help-with-your-research/start-here/what-are-archives/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-tarih-t04-q5",
+    "course": "Tarih",
+    "topic": "Arşivde yokluk ve temsil",
+    "text": "Bir olayın kayıtta bulunmamasını güçlü bir kanıt sayabilmek için o kaydın ilgili olayı düzenli biçimde kapsaması beklenir.",
+    "blank": "düzenli biçimde kapsaması",
+    "wrong": [
+      "başka kayıtlardan hiçbir iz taşımaması",
+      "yalnız resmî mühür içermesi",
+      "yalnız çok eski olması"
+    ],
+    "explanation": "Eksiklik, ancak kayıt sisteminin normalde neyi içermesi gerektiği biliniyorsa anlamlı değerlendirilebilir.",
+    "source": "https://www.nationalarchives.gov.uk/help-with-your-research/start-here/what-are-archives/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-tarih-04",
+      "title": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil"
+    },
+    "lessonTitle": "Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil",
+    "feedGroupKey": "v56-tarih-konu-08",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t01-q1",
+    "course": "İngilizce",
+    "topic": "Geçmiş olayların zaman ilişkisi",
+    "text": "Use the past perfect to mark the earlier event: When the editor opened the file at noon, the team had already corrected the figures.",
+    "blank": "had already corrected",
+    "wrong": [
+      "already corrected",
+      "have already corrected",
+      "would already correct"
+    ],
+    "explanation": "Öğleyin dosyanın açılması geçmiş referans noktasıdır; düzeltme daha önce yapılmıştır. İstenen yapı had + past participle’dır.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect",
+    "language": "en",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-01",
+      "title": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç"
+    },
+    "lessonTitle": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç",
+    "feedGroupKey": "v56-ingilizce-konu-01",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Önce olanı yalnız sıraya bakarak seçme",
+      "text": "Past perfect, geçmişteki bir referans noktasından daha önce gerçekleşen veya o noktaya kadar sürmüş bir durumu ilişkilendirmeye yarar. Yapısı “had + past participle” biçimindedir. Bir metinde cümle sırasının olay sırasıyla aynı olması gerekmez: Anlatıcı önce sonucu, sonra bu sonucu hazırlayan önceki olayı verebilir. “The room was empty because the group had left” cümlesinde ayrılış, odanın boş görüldüğü andan öncedir. Buna karşılık geçmişte gerçekleşmiş her olay için otomatik olarak past perfect kullanılmaz. Tek bir tarihî olayın eski olması bu zamanı zorunlu kılmaz. Bağlam, referans zamanı ve olaylar arasındaki bağlantı birlikte okunmalıdır. Sorularda yalnız “before” kelimesi aramak yerine hangi eylemin önce tamamlandığı belirlenir.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t01-q2",
+    "course": "İngilizce",
+    "topic": "Geçmiş olayların zaman ilişkisi",
+    "text": "The archive was closed when I arrived. The staff had left an hour earlier. In this sequence, the staff left before I arrived.",
+    "blank": "before",
+    "wrong": [
+      "only after",
+      "at exactly the same moment as",
+      "at an unknown future time after"
+    ],
+    "explanation": "Had left ve an hour earlier, çalışanların ayrılışını varıştan önceye yerleştirir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-01",
+      "title": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç"
+    },
+    "lessonTitle": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç",
+    "feedGroupKey": "v56-ingilizce-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t01-q3",
+    "course": "İngilizce",
+    "topic": "Geçmiş olayların zaman ilişkisi",
+    "text": "Choose the negative past perfect: The researcher could not compare the samples because she had not labelled them before the power failure.",
+    "blank": "had not labelled",
+    "wrong": [
+      "did not label",
+      "has not labelled",
+      "would not label"
+    ],
+    "explanation": "Geçmişteki elektrik kesintisinden önce etiketleme tamamlanmamıştır. Olumsuz past perfect had not + past participle yapısındadır.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-01",
+      "title": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç"
+    },
+    "lessonTitle": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç",
+    "feedGroupKey": "v56-ingilizce-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t01-q4",
+    "course": "İngilizce",
+    "topic": "Karma koşulda geçmiş neden şimdiki sonuç",
+    "text": "Ada did not accept the overseas post and still lives here. If she had accepted it, she would live abroad now.",
+    "blank": "would live",
+    "wrong": [
+      "will live",
+      "had lived",
+      "has lived"
+    ],
+    "explanation": "Geçmişte gerçekleşmeyen kabulün şimdiki sonucu anlatılır: if + past perfect, would + yalın fiil.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+    "language": "en",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-01",
+      "title": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç"
+    },
+    "lessonTitle": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç",
+    "feedGroupKey": "v56-ingilizce-konu-02",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Geçmiş değişseydi şimdi ne olurdu?",
+      "text": "Koşul cümlelerinde iki bölümün aynı zaman diliminde olması gerekmez. Geçmişte gerçekleşmemiş bir koşulun bugünkü sonucu düşünülüyorsa geçmiş-şimdi karma koşulu kurulabilir: “If she had accepted the post, she would live abroad now.” Koşul geçmişe, varsayımsal sonuç şimdiye aittir. Buna karşılık hem koşul hem sonuç geçmişte kaldıysa üçüncü koşul yapısında “would have + past participle” kullanılır. Soruda “now” ve “yesterday” gibi zaman işaretleri, iki bölümün ilişkisini çözmeye yardım eder; yalnız bir anahtar sözcük bütün soruyu çözmez. Gerçekleşmiş olayla varsayımı ayırmak gerekir. Örnek cümle, kişinin görevi kabul ettiğini değil, kabul etseydi doğabilecek durumu anlatır; bu anlam ayrımı çeldiricileri elemede belirleyicidir.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t01-q5",
+    "course": "İngilizce",
+    "topic": "Karma koşulda geçmiş neden şimdiki sonuç",
+    "text": "The team missed the deadline yesterday because it did not start early enough. If it had started earlier, it would have finished on time yesterday.",
+    "blank": "would have finished",
+    "wrong": [
+      "would finish",
+      "had finished",
+      "has finished"
+    ],
+    "explanation": "Hem varsayılan koşul hem sonuç geçmiştedir; sonuç bölümünde would have + past participle gerekir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+    "language": "en",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-01",
+      "title": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç"
+    },
+    "lessonTitle": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç",
+    "feedGroupKey": "v56-ingilizce-konu-02",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t02-q1",
+    "course": "İngilizce",
+    "topic": "Şimdiki zamana ilişkin çıkarım",
+    "text": "The notice says the laboratory is closed every Sunday. Today is Sunday. Choose the strong negative deduction: It can’t be open today.",
+    "blank": "can’t",
+    "wrong": [
+      "mustn’t",
+      "doesn’t have to",
+      "might"
+    ],
+    "explanation": "Can’t burada yasak değil, verilen kanıta dayalı güçlü olumsuz çıkarım bildirir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present",
+    "language": "en",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-02",
+      "title": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım"
+    },
+    "lessonTitle": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım",
+    "feedGroupKey": "v56-ingilizce-konu-03",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Must her zaman zorunluluk değildir",
+      "text": "Modal fiiller bağlama göre yükümlülük veya çıkarım bildirebilir. “You must submit the form” bir zorunlulukken “The office must be empty; all the lights are off” güçlü bir çıkarım sunar. “Might” ve “may” daha düşük kesinlikte olasılık anlatabilir; “can’t” ise kanıta dayalı olarak mümkün görülmeyen bir durumu ifade edebilir. Bu kullanımdaki “must” mutlak bilgi değil konuşanın güçlü kanaatidir. Kanıt zayıfsa kesinlik ifadesini abartmamak gerekir. Sorularda yalnız modal sözcüğünü Türkçeye tek karşılıkla çevirmek yerine konuşmanın işlevi belirlenir. Yasak anlamındaki “mustn’t” ile çıkarım anlamındaki “can’t” aynı değildir. Seçenekler değerlendirilirken hem verilen kanıt hem sorunun istediği kesinlik düzeyi korunmalıdır.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t02-q2",
+    "course": "İngilizce",
+    "topic": "Şimdiki zamana ilişkin çıkarım",
+    "text": "“The director must be in a meeting; her assistant has asked us to wait.” Here, must expresses a strong deduction rather than an instruction.",
+    "blank": "a strong deduction",
+    "wrong": [
+      "a direct command",
+      "a completed past action",
+      "a lack of obligation"
+    ],
+    "explanation": "Cümle müdüre emir vermiyor; konuşanın mevcut duruma ilişkin güçlü çıkarımını aktarıyor.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-02",
+      "title": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım"
+    },
+    "lessonTitle": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım",
+    "feedGroupKey": "v56-ingilizce-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t02-q3",
+    "course": "İngilizce",
+    "topic": "Şimdiki zamana ilişkin çıkarım",
+    "text": "The timetable is unclear, so we are not certain. Choose the possibility rather than certainty: The final session might start at four.",
+    "blank": "might",
+    "wrong": [
+      "must definitely",
+      "cannot possibly",
+      "is required to"
+    ],
+    "explanation": "Bağlam kesin olmadığını açıkça söyler. Might, mümkün fakat kesin olmayan bir durumu uygun biçimde sunar.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-02",
+      "title": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım"
+    },
+    "lessonTitle": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım",
+    "feedGroupKey": "v56-ingilizce-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t02-q4",
+    "course": "İngilizce",
+    "topic": "Geçmişe ilişkin modal çıkarım",
+    "text": "The security record places Leo in Ankara all evening. Choose a strong negative deduction about yesterday: He can’t have attended the meeting in İzmir.",
+    "blank": "can’t have attended",
+    "wrong": [
+      "must have attended",
+      "may have attended",
+      "should have attended"
+    ],
+    "explanation": "Geçmişe ilişkin güçlü olumsuz çıkarım can’t have + past participle ile kurulur.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+    "language": "en",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-02",
+      "title": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım"
+    },
+    "lessonTitle": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım",
+    "feedGroupKey": "v56-ingilizce-konu-04",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Olanı tahmin et, kural koyma",
+      "text": "Geçmiş bir olay hakkında çıkarım yapılırken modal fiilden sonra “have + past participle” kullanılabilir. “The file must have disappeared during the transfer” güçlü bir tahmini; “may have disappeared” olasılığı; “can’t have disappeared” ise güçlü olumsuz çıkarımı ifade edebilir. Bu yapı, geçmişte yapılması gereken bir işi anlatan “had to” ile aynı işlevde değildir. Kanıt ile çıkarımın kesinlik derecesi eşleştirilmelidir. Bir eylemin geçmişte gerçekleştiği kesin olarak biliniyorsa sırf modal kullanmak için bilgi belirsizleştirilmez. Soru çözerken zaman ifadesi, konuşanın elindeki kanıt ve seçeneklerin anlamı birlikte değerlendirilir. Modal sonrası fiilin biçimi de önemlidir; geçmiş çıkarımda yalın geçmiş yerine have ve üçüncü hâl gerekir.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t02-q5",
+    "course": "İngilizce",
+    "topic": "Geçmişe ilişkin modal çıkarım",
+    "text": "The office door is locked and the lights went out an hour ago. We make a strong deduction: The staff must have left already.",
+    "blank": "must have left",
+    "wrong": [
+      "might have left",
+      "can’t have left",
+      "should have left"
+    ],
+    "explanation": "Geçmişte ayrılmış olma çıkarımı için must have + üçüncü hâl kullanılır; bu bir emir değildir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+    "language": "en",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-02",
+      "title": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım"
+    },
+    "lessonTitle": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım",
+    "feedGroupKey": "v56-ingilizce-konu-04",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t03-q1",
+    "course": "İngilizce",
+    "topic": "İlgi cümlesinde ayırt etme",
+    "text": "“The researchers who checked both datasets found the error.” This statement identifies the researchers by what they did; it does not say all researchers checked both datasets.",
+    "blank": "all researchers",
+    "wrong": [
+      "some relevant researchers",
+      "the identified researchers",
+      "the researchers described by the clause"
+    ],
+    "explanation": "Tanımlayan ilgi cümlesi belirli bir grubu ayırır; bütün araştırmacılara ilişkin genelleme yapılmaz.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-03",
+      "title": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı"
+    },
+    "lessonTitle": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı",
+    "feedGroupKey": "v56-ingilizce-konu-05",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Hangi araştırmacıdan söz ediliyor?",
+      "text": "Tanımlayan ilgi cümlesi, söz edilen kişi veya nesneyi belirleyen gerekli bilgiyi verir. “The students who submitted early received feedback” ifadesinde geri bildirim alan grup, erken gönderen öğrencilerle sınırlandırılır. Bütün öğrencilerin erken gönderdiği sonucu çıkmaz. İnsanlar için “who”, nesneler için “which” kullanılabilir; bazı tanımlayan yapılarda “that” da mümkündür. İlgi zamiri nesne görevindeyse kimi yapılarda düşebilir, fakat özne görevindeyken aynı işlem yapılamaz. Virgülle ayrılan ek bilgi cümleleri farklı işlev taşır. Sorularda yalnız doğru zamiri seçmek değil, cümlenin hangi grubu kapsadığını anlamak gerekir. Örneği okurken kapsamı genişleterek “hepsi” sonucu çıkarmak, dil bilgisi doğru olsa bile anlam hatasına yol açar.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t03-q2",
+    "course": "İngilizce",
+    "topic": "İlgi cümlesinde ayırt etme",
+    "text": "Choose a relative pronoun referring to a person: The analyst who prepared the report will answer the questions.",
+    "blank": "who",
+    "wrong": [
+      "which",
+      "where",
+      "when"
+    ],
+    "explanation": "Prepared fiilinin öznesi insan olan analyst’tir; seçenekler içinde who uygun zamirdir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-03",
+      "title": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı"
+    },
+    "lessonTitle": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı",
+    "feedGroupKey": "v56-ingilizce-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t03-q3",
+    "course": "İngilizce",
+    "topic": "İlgi cümlesinde ayırt etme",
+    "text": "Compare “The document which you requested is ready” and “The document you requested is ready.” The relative pronoun can be omitted here because it is the object of requested.",
+    "blank": "the object",
+    "wrong": [
+      "the subject",
+      "the main verb",
+      "the time expression"
+    ],
+    "explanation": "You özne, which ise requested fiilinin nesnesidir; tanımlayan bu yapıda nesne zamiri düşebilir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-03",
+      "title": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı"
+    },
+    "lessonTitle": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı",
+    "feedGroupKey": "v56-ingilizce-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t03-q4",
+    "course": "İngilizce",
+    "topic": "Edilgen yapıda bilgi odağı",
+    "text": "Keep the past simple and focus on the report: “The committee revised the report” becomes “The report was revised by the committee.”",
+    "blank": "was revised",
+    "wrong": [
+      "is revised",
+      "has been revised",
+      "was revising"
+    ],
+    "explanation": "Tekil report özne konumuna gelir; geçmiş zaman edilgen was + revised ile kurulur.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+    "language": "en",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-03",
+      "title": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı"
+    },
+    "lessonTitle": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı",
+    "feedGroupKey": "v56-ingilizce-konu-06",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kim yaptı değil, ne oldu?",
+      "text": "Edilgen yapı, eylemden etkilenen kişi veya nesneyi cümlenin odağına taşıyabilir. “The report was revised” ifadesi raporda yapılan değişikliği öne çıkarır; işi yapan kişi bilinmiyor, önemsiz görülüyor veya bağlamdan anlaşılıyor olabilir. Bu nedenle edilgen cümlede yapanın söylenmemesi, dünyada hiç yapan olmadığı anlamına gelmez. Yapı, uygun zamanda “be + past participle” ile kurulur; zaman bilgisi yardımcı fiilde korunur. Gerekliyse yapan “by” ile eklenebilir. Bilimsel veya resmî metinlerde süreç ve sonuçların öne çıkarılmasında kullanışlıdır, fakat her cümleyi edilgene çevirmek anlatımı kendiliğinden daha iyi yapmaz. Sorularda eylemin zamanı, etkileneni ve bilgi odağı ayrı kontrol edilmelidir.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t03-q5",
+    "course": "İngilizce",
+    "topic": "Edilgen yapıda bilgi odağı",
+    "text": "“The samples were stored at a low temperature” does not name the person responsible; it focuses on the treatment of the samples.",
+    "blank": "the treatment of the samples",
+    "wrong": [
+      "the person who carried out the storage",
+      "a future instruction to store the samples",
+      "the writer’s uncertainty about whether storage occurred"
+    ],
+    "explanation": "Edilgen yapı süreci ve etkilenen nesneyi öne çıkarır; yapanın yazılmaması yapanın yokluğu demek değildir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+    "language": "en",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-03",
+      "title": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı"
+    },
+    "lessonTitle": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı",
+    "feedGroupKey": "v56-ingilizce-konu-06",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t04-q1",
+    "course": "İngilizce",
+    "topic": "Karşıtlıkta isim ve cümle yapısı",
+    "text": "Choose the form that can be followed directly by this noun phrase: Despite the shortage of time, the team checked every reference.",
+    "blank": "Despite",
+    "wrong": [
+      "Although",
+      "Because",
+      "Even though"
+    ],
+    "explanation": "Boşluktan sonra özne-yüklemli cümle değil, the shortage of time isim grubu vardır; despite doğrudan bu grubu alır.",
+    "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/in-spite-of-and-despite",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-04",
+      "title": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma"
+    },
+    "lessonTitle": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma",
+    "feedGroupKey": "v56-ingilizce-konu-07",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Despite sonrası neden değişiyor?",
+      "text": "İngilizcede karşıt beklenti ilişkisi farklı yapılarla kurulabilir. “Although” çoğunlukla bir özne ve yüklem içeren yan cümle başlatırken “despite” ardından isim, isim grubu veya -ing biçimi alır. Bu yüzden “despite the delay” ile “although the train was delayed” aynı ilişkiyi farklı dil bilgisel yapılarla anlatır. “Despite of” standart yapı değildir; “in spite of” ise ayrı ve doğru bir öbektir. “Despite the fact that” kullanıldığında cümle, fact ismine bağlı olarak gelebilir. Sorularda yalnız Türkçedeki “rağmen” karşılığından hareket etmek yeterli olmaz. Boşluktan sonraki öğenin isim mi yoksa çekimli cümle mi olduğu incelenmeli; zıtlık ilişkisi korunurken biçim de doğru kurulmalıdır.",
+      "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/in-spite-of-and-despite",
+      "level": "Orta-zor",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t04-q2",
+    "course": "İngilizce",
+    "topic": "Karşıtlıkta isim ve cümle yapısı",
+    "text": "Choose the standard contrast phrase: The team completed the catalogue despite the delay.",
+    "blank": "despite",
+    "wrong": [
+      "despite of",
+      "although",
+      "even though"
+    ],
+    "explanation": "Ardından the delay isim grubu geldiği için despite uygundur. Despite of standart değildir; although ve even though burada çekimli bir cümle gerektirir.",
+    "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/in-spite-of-and-despite",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-04",
+      "title": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma"
+    },
+    "lessonTitle": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma",
+    "feedGroupKey": "v56-ingilizce-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t04-q3",
+    "course": "İngilizce",
+    "topic": "Karşıtlıkta isim ve cümle yapısı",
+    "text": "“Despite the limited budget, the archive remained open” expresses a result that contrasts with an expected difficulty.",
+    "blank": "contrasts with",
+    "wrong": [
+      "is always caused by",
+      "is identical in grammar to",
+      "denies the existence of"
+    ],
+    "explanation": "Sınırlı bütçe kapanma beklentisi doğurabilir; açık kalma bu beklentiye karşıt bir sonuçtur.",
+    "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/in-spite-of-and-despite",
+    "language": "en",
+    "level": "Orta-zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-04",
+      "title": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma"
+    },
+    "lessonTitle": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma",
+    "feedGroupKey": "v56-ingilizce-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-ingilizce-t04-q4",
+    "course": "İngilizce",
+    "topic": "Alışkanlık ve alışmış olma",
+    "text": "I no longer work in the archive, but I did so regularly in the past. I used to catalogue documents there.",
+    "blank": "used to catalogue",
+    "wrong": [
+      "am used to catalogue",
+      "get used to catalogue",
+      "use to catalogued"
+    ],
+    "explanation": "Artık sürmeyen geçmiş alışkanlık used to + yalın fiille ifade edilir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to",
+    "language": "en",
+    "level": "Orta",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-04",
+      "title": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma"
+    },
+    "lessonTitle": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma",
+    "feedGroupKey": "v56-ingilizce-konu-08",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Used to aynı biçimde tek anlam taşımaz",
+      "text": "“Used to + yalın fiil” geçmişteki alışkanlık veya artık değişmiş bir durumu anlatabilir. “Be used to” ise bir duruma alışkın olmayı belirtir; ardından isim veya -ing biçimi gelir. “Get used to” alışma sürecine odaklanır. Bu nedenle “I used to work at night” ile “I am used to working at night” aynı zaman ve anlamı taşımaz. Birincisi eski düzeni, ikincisi şimdiki aşinalığı anlatır. Benzer görünen “to” her yapıda mastar işareti değildir; alışkınlık yapısında edat gibi işlev görür. Sorularda yardımcı fiil, devamındaki fiil biçimi ve bağlam birlikte okunmalıdır. Kişinin bir işi yapabilmesiyle o düzene alışmış olması da aynı anlam değildir; yeterlik ile aşinalık karıştırılmamalıdır.",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to",
+      "level": "Orta",
+      "exams": []
+    }
+  },
+  {
+    "key": "v56-ingilizce-t04-q5",
+    "course": "İngilizce",
+    "topic": "Alışkanlık ve alışmış olma",
+    "text": "Night work is familiar to me now. I am used to working late.",
+    "blank": "am used to working",
+    "wrong": [
+      "used to working",
+      "am used to work",
+      "get used work"
+    ],
+    "explanation": "Be used to yapısından sonra fiilin -ing biçimi gelir; anlam şimdiki alışkınlıktır.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to",
+    "language": "en",
+    "level": "Zor",
+    "exams": [],
+    "expansionUnit": {
+      "id": "v56-ingilizce-04",
+      "title": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma"
+    },
+    "lessonTitle": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma",
+    "feedGroupKey": "v56-ingilizce-konu-08",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t01-q1",
+    "course": "Felsefe",
+    "topic": "Koşullu önermede yön ve karşı örnek",
+    "text": "“Bu kuruma kabul edilen herkes yabancı dil belgesi sunmuştur” kuralında dil belgesi sunmak, kabul edilmek için gerekli koşuldur.",
+    "blank": "gerekli koşuldur",
+    "wrong": [
+      "tek başına yeterli koşuldur",
+      "kabul için ilgisiz koşuldur",
+      "kabulün imkânsızlık koşuludur"
+    ],
+    "explanation": "Kabul edilenlerin tümünde belge bulunur; ancak belgesi bulunan herkesin kabul edildiği söylenmemiştir.",
+    "source": "https://plato.stanford.edu/entries/necessary-sufficient/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-01",
+      "title": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu"
+    },
+    "lessonTitle": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu",
+    "feedGroupKey": "v56-felsefe-konu-01",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Koşulun tersini kurarken dikkat",
+      "text": "“P ise Q” biçimindeki bir kural, P gerçekleştiğinde Q’nun da gerçekleşmesini gerektirir; Q’nun gerçekleşmesi ise tek başına P’yi kanıtlamaz. Bu nedenle bir belgenin uzman incelemesinden geçmesinin onay için gerekli olmasıyla onayı tek başına sağlaması aynı şey değildir. Klasik mantıkta koşullu önermeyi çürüten durum, ön bileşenin doğru, art bileşenin yanlış olmasıdır. Ön bileşenin gerçekleşmediği bir örnek, kuralı tek başına yanlışlamaz. Gerekli ve yeterli koşullar gündelik dilde zaman ve nedensellikle karışabilir; biçimsel soruda verilen ilişkiye sadık kalınmalıdır. “Yalnızca” gibi sözcüklerin koşulun yönünü etkilediği unutulmamalıdır. Karşı örnek aramak, doğru görünen bir çıkarımın mantıksal boşluğunu görünür kılar.",
+      "source": "https://plato.stanford.edu/entries/necessary-sufficient/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t01-q2",
+    "course": "Felsefe",
+    "topic": "Koşullu önermede yön ve karşı örnek",
+    "text": "“Bütün A’lar B’dir” iddiasını yanlışlayan örnek, A olup B olmayan bir varlıktır.",
+    "blank": "A olup B olmayan",
+    "wrong": [
+      "B olup A olmayan",
+      "hem A hem B olan",
+      "ne A ne B olan"
+    ],
+    "explanation": "Kuralın ihlali, A koşulu gerçekleştiği hâlde B sonucunun gerçekleşmemesidir.",
+    "source": "https://plato.stanford.edu/entries/necessary-sufficient/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-01",
+      "title": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu"
+    },
+    "lessonTitle": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu",
+    "feedGroupKey": "v56-felsefe-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t01-q3",
+    "course": "Felsefe",
+    "topic": "Koşullu önermede yön ve karşı örnek",
+    "text": "“Proje destek aldıysa kurul onayı vardır” kuralından kurul onayı olan her projenin destek aldığı sonucu çıkmaz.",
+    "blank": "çıkmaz",
+    "wrong": [
+      "zorunlu çıkar",
+      "tanım gereği doğrudur",
+      "öncülde açıkça verilmiştir"
+    ],
+    "explanation": "Gerekli koşulu yeterli koşul gibi kullanmak koşullunun tersini gerekçesiz kabul etmektir.",
+    "source": "https://plato.stanford.edu/entries/necessary-sufficient/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-01",
+      "title": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu"
+    },
+    "lessonTitle": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu",
+    "feedGroupKey": "v56-felsefe-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t01-q4",
+    "course": "Felsefe",
+    "topic": "Geçerlilik ve öncül doğruluğu",
+    "text": "Bir argümanda öncüller doğruyken sonucun yanlış olabildiği tek bir durum bulunması, çıkarımın geçersiz olduğunu gösterir.",
+    "blank": "geçersiz",
+    "wrong": [
+      "zorunlu sağlam",
+      "geçerli",
+      "öncüllerden bağımsız kesin"
+    ],
+    "explanation": "Geçerlilik, böyle bir karşı durumun mümkün olmamasını gerektirir.",
+    "source": "https://plato.stanford.edu/entries/logic-classical/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-01",
+      "title": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu"
+    },
+    "lessonTitle": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu",
+    "feedGroupKey": "v56-felsefe-konu-02",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Doğru sonuç geçerli çıkarım demek değildir",
+      "text": "Bir argümanın sonucu gerçekte doğru olabilir, fakat sonuç öncüllerden zorunlu olarak çıkmayabilir. Mantıksal geçerlilik, öncüllerin hepsinin doğru ve sonucun yanlış olduğu bir durumun bulunmamasıyla ilgilidir. Bu nedenle geçerlilik ile öncüllerin fiilen doğru olması ayrı sorulardır. Geçerli bir çıkarımın öncülleri de doğruysa sağlam bir argümandan söz edilir. Örneğin “Bütün A’lar B’dir; x B’dir; öyleyse x A’dır” biçimi, x’in A olmayan bir B olması mümkün olduğu için geçerli değildir. Sonucun tesadüfen doğru çıkması biçimsel boşluğu kapatmaz. Sınavlarda önce çıkarım şeması belirlenmeli, sonra mümkün karşı durum aranmalıdır. Kişinin otoritesi veya sonuca duyulan sempati mantıksal zorunluluk sağlamaz.",
+      "source": "https://plato.stanford.edu/entries/logic-classical/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t01-q5",
+    "course": "Felsefe",
+    "topic": "Geçerlilik ve öncül doğruluğu",
+    "text": "Bütün A’ların B olduğu ve x’in B olduğu biliniyorsa x’in A olduğu zorunlu değildir.",
+    "blank": "zorunlu değildir",
+    "wrong": [
+      "mantıken zorunludur",
+      "ilk öncülde açıkça verilmiştir",
+      "karşı örneği imkânsızdır"
+    ],
+    "explanation": "B sınıfı A dışındaki üyeleri de içerebilir; sonucun doğruluğu öncüllerden garanti edilmez.",
+    "source": "https://plato.stanford.edu/entries/logic-classical/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-01",
+      "title": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu"
+    },
+    "lessonTitle": "Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu",
+    "feedGroupKey": "v56-felsefe-konu-02",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t02-q1",
+    "course": "Felsefe",
+    "topic": "Tümevarımda destek ve kesinlik",
+    "text": "Bir işletmede görülen çalışma düzeninden bütün işletmeler için değişmez bir kural çıkarmak, gözlemin kapsamını aşan bir genellemedir.",
+    "blank": "kapsamını aşan bir genellemedir",
+    "wrong": [
+      "mantıksal zorunluluktur",
+      "bütün olasılıkları tüketen kanıttır",
+      "yalnız kavram çözümlemesidir"
+    ],
+    "explanation": "Gözlenen dar örneklem, bütün işletmelerin aynı olduğunu zorunlu kılmaz.",
+    "source": "https://plato.stanford.edu/entries/induction-problem/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-02",
+      "title": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı"
+    },
+    "lessonTitle": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı",
+    "feedGroupKey": "v56-felsefe-konu-03",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Çok örnek neden kesinlik sağlamaz?",
+      "text": "Tümevarımsal bir genelleme, gözlenen örneklerden daha geniş bir iddiaya geçer. Gözlemlerin sayısı ve çeşitliliği desteği artırabilir; fakat gözlenmemiş bütün durumlar hakkında mantıksal zorunluluk üretmez. Tek bir fabrikada yapılan incelemeyi bütün sektör için yeterli saymak, örneklemin kapsamını aşar. Buna karşılık iyi seçilmiş çok sayıda bağımsız gözlem de anlamsız değildir; sonuç daha güçlü biçimde desteklenebilir. Burada “kesin değil” ile “hiç gerekçesi yok” ayrılmalıdır. Geçmişte görülen düzenin gelecekte de süreceği varsayımının nasıl temellendirileceği, tümevarım problemidir. Sınavlarda bir iddianın kesinlik derecesi ile kanıtın gücü karıştırılmamalı; örneklem, koşullar ve olası karşı örnekler birlikte değerlendirilmelidir.",
+      "source": "https://plato.stanford.edu/entries/induction-problem/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t02-q2",
+    "course": "Felsefe",
+    "topic": "Tümevarımda destek ve kesinlik",
+    "text": "İyi seçilmiş yeni gözlemlerin bir genellemeyi desteklemesi, sonucun mantıksal kesinlik kazandığı anlamına gelmez.",
+    "blank": "mantıksal kesinlik",
+    "wrong": [
+      "daha fazla gözlemsel destek",
+      "gözlemlerle ilişki",
+      "olasılıklı destek"
+    ],
+    "explanation": "Tümevarımsal destek artabilir; fakat sonuç, öncüllerden zorunlu olarak çıkmak zorunda değildir.",
+    "source": "https://plato.stanford.edu/entries/induction-problem/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-02",
+      "title": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı"
+    },
+    "lessonTitle": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı",
+    "feedGroupKey": "v56-felsefe-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t02-q3",
+    "course": "Felsefe",
+    "topic": "Tümevarımda destek ve kesinlik",
+    "text": "Geçmişte düzenli görülen bir olayın gelecekte aynı biçimde süreceği varsayımını yalnız geçmiş düzenliliğe dayanarak gerekçelendirmek, tümevarım problemini yeniden gündeme getirir.",
+    "blank": "tümevarım problemini",
+    "wrong": [
+      "analitik tanımı",
+      "her gözlemin anlamsızlığını",
+      "çelişmezlik ilkesinin yanlışlığını"
+    ],
+    "explanation": "Tartışma, gözlenmiş düzenlilikten gözlenmemiş duruma geçişin hangi temele dayandığı üzerinedir.",
+    "source": "https://plato.stanford.edu/entries/induction-problem/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-02",
+      "title": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı"
+    },
+    "lessonTitle": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı",
+    "feedGroupKey": "v56-felsefe-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t02-q4",
+    "course": "Felsefe",
+    "topic": "Bilgi, gerekçe ve rastlantı",
+    "text": "Durmuş bir saate tam gösterdiği anda bakarak saati doğru söyleyen kişinin örneği, doğru inancın rastlantıyla oluşabileceğini gösterir.",
+    "blank": "rastlantıyla oluşabileceğini",
+    "wrong": [
+      "her zaman yanlış olduğunu",
+      "gerekçeyi daima gereksiz kıldığını",
+      "kişisel kanaatin gerçeği değiştirdiğini"
+    ],
+    "explanation": "Sonuç doğrudur; fakat doğrulukla kullanılan dayanak arasındaki bağ şans nedeniyle sorunludur.",
+    "source": "https://plato.stanford.edu/entries/knowledge-analysis/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-02",
+      "title": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı"
+    },
+    "lessonTitle": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı",
+    "feedGroupKey": "v56-felsefe-konu-04",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Doğru inanmak her zaman bilmek mi?",
+      "text": "Bilgiyi yalnız doğru inançla açıklamak yetersiz görünür: Bir kişi bütünüyle rastgele tahminde bulunup doğru sonuca ulaşabilir. Geleneksel yaklaşım doğru inanca gerekçe de ekler; Gettier türü örnekler ise gerekçelendirilmiş doğru inancın bile bazı durumlarda bilgi sayılmasının tartışmalı olduğunu gösterir. Sorun, inancın doğruluğuna rastlantısal biçimde ulaşılmasıdır. Örneğin güvenilir sandığı, fakat durmuş bir saate tam doğru zamanda bakan kişinin doğru inancı şansla örtüşür. Bu düşünce deneyleri, bilginin imkânsızlığını otomatik olarak kanıtlamaz; bilgi tanımının hangi koşulları içermesi gerektiğini sorgular. Sınavlarda doğruluk, inanma ve gerekçelendirme ayrı unsurlar olarak izlenmeli; “sonuç doğru çıktı” ifadesi bütün epistemik sorunu çözmüş sayılmamalıdır.",
+      "source": "https://plato.stanford.edu/entries/knowledge-analysis/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t02-q5",
+    "course": "Felsefe",
+    "topic": "Bilgi, gerekçe ve rastlantı",
+    "text": "Gettier türü örnekler, gerekçelendirilmiş doğru inancın her durumda bilgi sayılıp sayılamayacağını sorgular. Tartışma, geleneksel bilgi tanımının yeterliliğine yöneliktir.",
+    "blank": "geleneksel bilgi tanımının yeterliliğine",
+    "wrong": [
+      "her doğru inancın zorunlu olarak yanlış olduğuna",
+      "bütün gerekçelerin gereksiz olduğuna",
+      "gözlemden hiçbir sonuç çıkarılamayacağına"
+    ],
+    "explanation": "Gettier örneklerinde inanma, doğruluk ve gerekçe birlikte bulunabilse de rastlantı nedeniyle bilgi atfı tartışılır; hedef geleneksel analizin yeterliliğidir.",
+    "source": "https://plato.stanford.edu/entries/knowledge-analysis/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-02",
+      "title": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı"
+    },
+    "lessonTitle": "Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı",
+    "feedGroupKey": "v56-felsefe-konu-04",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t03-q1",
+    "course": "Felsefe",
+    "topic": "Kişisel özdeşlikte bellek ve süreklilik",
+    "text": "Birbirine çok benzeyen iki ayrı insanın bütün zevklerinin aynı olması, onların sayısal olarak tek kişi olduğunu göstermez.",
+    "blank": "göstermez",
+    "wrong": [
+      "kesin kanıtlar",
+      "mantıksal olarak zorunlu kılar",
+      "iki bedeni özdeş kılar"
+    ],
+    "explanation": "Nitelikçe benzerlik, sayısal özdeşlikle aynı ilişki değildir.",
+    "source": "https://plato.stanford.edu/entries/identity-personal/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-03",
+      "title": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım"
+    },
+    "lessonTitle": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım",
+    "feedGroupKey": "v56-felsefe-konu-05",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Değişen kişi hangi anlamda aynı?",
+      "text": "Kişisel özdeşlik tartışması, zaman içinde değişen bir insanın hangi anlamda aynı kişi sayıldığını sorar. Aynı özelliklere sahip olmakla sayısal olarak aynı varlık olmak farklıdır; iki ayrı kişi çok benzer olabilir. Bellek ve psikolojik süreklilik, bazı yaklaşımlarda özdeşliği açıklamak için kullanılır. Buna karşılık yalnız bir olayı hatırlamamak, bu yaklaşımların hepsinde kişinin bütünüyle değiştiği sonucunu zorunlu kılmaz; bellek ilişkileri zincir ve süreklilik açısından ele alınabilir. Bedensel sürekliliği öne çıkaran görüşler de vardır. Bunlar tartışmalı felsefi ölçütlerdir, tıbbi kimlik tespiti kuralları değildir. Sınavlarda bir düşünce deneyinin hangi özelliği koruyup hangisini değiştirdiği belirlenmeli; benzerlik ile aynı kişi olma birbirine karıştırılmamalıdır.",
+      "source": "https://plato.stanford.edu/entries/identity-personal/",
+      "level": "Orta-zor",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t03-q2",
+    "course": "Felsefe",
+    "topic": "Kişisel özdeşlikte bellek ve süreklilik",
+    "text": "Bir düşünce deneyinde kişinin bedeni korunurken anı ve niyetleri bütünüyle değiştiriliyorsa tartışma özellikle bedensel ve psikolojik süreklilik ayrımını görünür kılar.",
+    "blank": "bedensel ve psikolojik süreklilik",
+    "wrong": [
+      "özdeşlik ve özdeşsizlik yasalarının kalkması",
+      "yalnız özelliklerin benzerliği",
+      "bir nesnenin iki farklı adı olması"
+    ],
+    "explanation": "Kişisel özdeşlik ölçütleri, bedensel ve psikolojik bağlara farklı ağırlık verebilir.",
+    "source": "https://plato.stanford.edu/entries/identity-personal/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-03",
+      "title": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım"
+    },
+    "lessonTitle": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım",
+    "feedGroupKey": "v56-felsefe-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t03-q3",
+    "course": "Felsefe",
+    "topic": "Kişisel özdeşlikte bellek ve süreklilik",
+    "text": "Kişisel özdeşliği psikolojik süreklilikle açıklayan bir görüşü değerlendirmek için yalnız dış görünüşün benzerliğine bakmak yeterli değildir.",
+    "blank": "yeterli değildir",
+    "wrong": [
+      "tanım gereği yeterlidir",
+      "psikolojik bağları gereksiz kılar",
+      "sayı bakımından özdeşliği kanıtlar"
+    ],
+    "explanation": "Görüşün temel ölçütü görünüş değil bellek, niyet ve benzeri psikolojik bağlardır.",
+    "source": "https://plato.stanford.edu/entries/identity-personal/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-03",
+      "title": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım"
+    },
+    "lessonTitle": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım",
+    "feedGroupKey": "v56-felsefe-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t03-q4",
+    "course": "Felsefe",
+    "topic": "Sonuççulukta toplam ve dağılım",
+    "text": "Bir karar modeli yalnız verilen toplam yarar puanını en yükseğe çıkarmayı amaçlıyorsa A seçeneği 90, B seçeneği 75 puan getirdiğinde model yüksek toplamlı seçeneği tercih eder.",
+    "blank": "yüksek toplamlı seçeneği",
+    "wrong": [
+      "düşük toplamlı seçeneği",
+      "iki seçeneği zorunlu eşit",
+      "toplam puanı bütünüyle dışlayan seçeneği"
+    ],
+    "explanation": "Soru, sınırlı modelin açıkça belirtilen toplam yarar ölçütünü uygulamayı ister; diğer etik ölçütler ayrıca tartışılabilir.",
+    "source": "https://plato.stanford.edu/entries/consequentialism/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-03",
+      "title": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım"
+    },
+    "lessonTitle": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım",
+    "feedGroupKey": "v56-felsefe-konu-06",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Toplam fayda her soruyu çözmez",
+      "text": "Sonuççu yaklaşımlar, eylemlerin ahlaki değerlendirmesinde sonuçlara merkezi bir rol verir. Fakat bütün sonuççular yalnız para kazancını veya kişinin kendi çıkarını en yüksek sayan görüşü savunmaz. Klasik faydacı değerlendirmede etkilenenlerin iyiliği hesaba katılır; hangi iyilik ölçüsünün kullanılacağı ayrıca tartışılır. Bir seçeneğin toplam yararı daha yüksek olsa bile yararın ve yükün kimlere dağıldığı ahlaki bir itiraz konusu olabilir. Bu itirazı tanımak, sonuççuluğu yanlış aktarmak değildir; farklı ahlak ölçütlerini karşılaştırmayı sağlar. Varsayımsal sayılarla kurulan sorularda modelin hangi sonuçları hesaba kattığı açık olmalıdır. Sınırlı bir tabloda en yüksek toplamı bulmak, gerçek hayattaki bütün etik belirsizliklerin çözüldüğü anlamına gelmez.",
+      "source": "https://plato.stanford.edu/entries/consequentialism/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t03-q5",
+    "course": "Felsefe",
+    "topic": "Sonuççulukta toplam ve dağılım",
+    "text": "Toplam yararı yüksek bir politikanın yükünün sürekli aynı azınlığa düşmesi eleştirisi, toplam ile dağılım arasındaki gerilime dikkat çeker.",
+    "blank": "toplam ile dağılım",
+    "wrong": [
+      "niyet ile alışkanlık",
+      "betimleme ile kronoloji",
+      "mantıksal biçim ile doğruluk"
+    ],
+    "explanation": "Toplam sonucu değerlendirmek ile yarar ve yükün kişiler arasında nasıl paylaşıldığını değerlendirmek ayrı sorulardır.",
+    "source": "https://plato.stanford.edu/entries/consequentialism/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-03",
+      "title": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım"
+    },
+    "lessonTitle": "Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım",
+    "feedGroupKey": "v56-felsefe-konu-06",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t04-q1",
+    "course": "Felsefe",
+    "topic": "Siyasal sözleşmede gerekçelendirme",
+    "text": "Bir filozofun adil kuralları varsayımsal bir anlaşmayla gerekçelendirmesi, tarihte gerçekten imzalanmış bir belgeyi zorunlu olarak varsaymaz.",
+    "blank": "zorunlu olarak varsaymaz",
+    "wrong": [
+      "kesin kanıtlar",
+      "her bireyin fiilen imza attığını söyler",
+      "belgesiz hiçbir gerekçe kurulamayacağını gösterir"
+    ],
+    "explanation": "Sözleşme düşüncesi normatif gerekçelendirme modeli olarak da kullanılabilir.",
+    "source": "https://plato.stanford.edu/entries/contractarianism/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-04",
+      "title": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe"
+    },
+    "lessonTitle": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe",
+    "feedGroupKey": "v56-felsefe-konu-07",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Sözleşme mutlaka tarihî imza değildir",
+      "text": "Toplum sözleşmesi düşünceleri, siyasal otoritenin ve ortak kuralların hangi gerekçeyle kabul edilebileceğini araştırır. Her sözleşme kuramı, insanların tarihte bir gün toplanıp gerçekten belge imzaladığını iddia etmek zorunda değildir. Varsayımsal bir anlaşma modeli, otoritenin meşruiyetini veya iş birliği kurallarının gerekçesini açıklamak için kullanılabilir. Ayrıca bütün sözleşme yaklaşımları aynı insan doğası, çıkar veya hak anlayışını paylaşmaz. Bir soruda düzenin güvenlik, karşılıklı çıkar veya adil kabul edilebilirlik üzerinden mi savunulduğuna bakılmalıdır. Devletin fiilen güçlü olmasıyla meşru olması aynı iddia değildir. Güç, bir düzenin nasıl sürdüğünü açıklayabilir; meşruiyet ise neden haklı veya kabul edilebilir sayılması gerektiğini tartışır.",
+      "source": "https://plato.stanford.edu/entries/contractarianism/",
+      "level": "Orta-zor",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t04-q2",
+    "course": "Felsefe",
+    "topic": "Siyasal sözleşmede gerekçelendirme",
+    "text": "Bir yönetimin zor kullanarak ayakta kalabildiğini söylemek ile yönetimin haklı bir yetkiye sahip olduğunu söylemek, güç ile meşruiyet ayrımına karşılık gelir.",
+    "blank": "güç ile meşruiyet",
+    "wrong": [
+      "itaat ile aynı yerde yaşama",
+      "hukuk ile takvim",
+      "nedensellik ile tekrar"
+    ],
+    "explanation": "Fiilî etkinlik veya güç, otoritenin neden haklı kabul edilmesi gerektiğini tek başına cevaplamaz.",
+    "source": "https://plato.stanford.edu/entries/contractarianism/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-04",
+      "title": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe"
+    },
+    "lessonTitle": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe",
+    "feedGroupKey": "v56-felsefe-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t04-q3",
+    "course": "Felsefe",
+    "topic": "Siyasal sözleşmede gerekçelendirme",
+    "text": "İki toplum sözleşmesi görüşünü yalnız “ikisi de anlaşmadan söz ediyor” diye özdeş saymak yetersizdir; anlaşmanın gerekçesi ve varsayımları karşılaştırılmalıdır.",
+    "blank": "gerekçesi ve varsayımları",
+    "wrong": [
+      "yalnız tarihsel imza sayısı",
+      "yalnız devletlerin büyüklüğü",
+      "yalnız filozofların yaşam süreleri"
+    ],
+    "explanation": "Ortak bir model adı, insan doğası, haklar ve otorite anlayışındaki farkları ortadan kaldırmaz.",
+    "source": "https://plato.stanford.edu/entries/contractarianism/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-04",
+      "title": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe"
+    },
+    "lessonTitle": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe",
+    "feedGroupKey": "v56-felsefe-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-felsefe-t04-q4",
+    "course": "Felsefe",
+    "topic": "Estetik yargıda beğeni ve gerekçe",
+    "text": "Bir resmin çok pahalı satılmasını tek başına estetik başarısının kesin kanıtı saymak, ekonomik değer ile estetik değerlendirmeyi özdeşleştirir.",
+    "blank": "ekonomik değer ile estetik değerlendirmeyi",
+    "wrong": [
+      "tarihsel önem ile piyasa fiyatını",
+      "biçimsel özellik ile eserin konusunu",
+      "sanatçının niyeti ile yapım tekniğini"
+    ],
+    "explanation": "Fiyatın oluşumunda birçok etken vardır; ekonomik değer estetik niteliğin tanımı değildir.",
+    "source": "https://plato.stanford.edu/entries/aesthetic-judgment/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-04",
+      "title": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe"
+    },
+    "lessonTitle": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe",
+    "feedGroupKey": "v56-felsefe-konu-08",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Beğenmedim demek ile değerlendirmek",
+      "text": "Estetik değerlendirmeler, bir eserin biçimi, ifadesi veya algılanan niteliği üzerine tartışma açabilir. Bir kişinin eserden hoşlanmaması ile eserde belirli bir biçimsel ilişkinin bulunmadığını söylemesi aynı iddia değildir. Beğeni kişisel bir deneyim içerse de eleştirel tartışmada ritim, denge, anlatım ve bütünlük gibi gerekçeler ileri sürülebilir. Bu gerekçeler herkesin zorunlu olarak aynı duyguyu yaşamasını sağlamaz. Ayrıca pahalı, eski veya ünlü olmak estetik başarının tanımı değildir. Sınavlarda değer yargısının neye dayandığı ve verilen gerekçenin yargıyla ilişkisi aranmalıdır. Bir eserin tarihsel önemi, ekonomik değeri ve estetik niteliği bağlantılı olabilir; fakat bunları tek bir ölçüye indirgemek tartışmayı daraltır.",
+      "source": "https://plato.stanford.edu/entries/aesthetic-judgment/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-felsefe-t04-q5",
+    "course": "Felsefe",
+    "topic": "Estetik yargıda beğeni ve gerekçe",
+    "text": "“Bu şiiri sevmedim” ile “Şiirin ses düzeni anlamdaki gerilimi destekliyor” ifadelerinden ikincisi gerekçeli bir estetik çözümleme iddiası içerir.",
+    "blank": "gerekçeli bir estetik çözümleme",
+    "wrong": [
+      "yalnız kişisel hoşlanma ifadesi",
+      "eserin piyasa fiyatı hesabı",
+      "yazarın yaşamını doğrulama"
+    ],
+    "explanation": "İkinci ifade, metindeki ses ve anlam ilişkisine dayanan tartışılabilir bir değerlendirme sunar.",
+    "source": "https://plato.stanford.edu/entries/aesthetic-judgment/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-felsefe-04",
+      "title": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe"
+    },
+    "lessonTitle": "Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe",
+    "feedGroupKey": "v56-felsefe-konu-08",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t01-q1",
+    "course": "Edebiyat",
+    "topic": "Anlatıcının güvenilirliğini değerlendirme",
+    "text": "Kendisini herkese yardım eden biri olarak tanıtan anlatıcının bütün yardım isteklerini reddettiği gösteriliyorsa okur anlatıcının öz değerlendirmesini sorgulamalıdır.",
+    "blank": "öz değerlendirmesini",
+    "wrong": [
+      "bütün olayların kurmaca olamayacağını",
+      "yazarın kişisel dürüstlüğünü",
+      "metnin yayın tarihinin doğruluğunu"
+    ],
+    "explanation": "Söz ve davranış arasındaki çelişki, anlatıcının kendisini sunuş biçiminin güvenilirliğini tartışmaya açar.",
+    "source": "https://www.open.edu/openlearn/history-the-arts/literature/approaching-prose-fiction/content-section-2.3",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-01",
+      "title": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses"
+    },
+    "lessonTitle": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses",
+    "feedGroupKey": "v56-edebiyat-konu-01",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Anlatıcının sözü son söz olmayabilir",
+      "text": "Kurmacada anlatıcı, metni yazan gerçek kişiyle otomatik olarak özdeş değildir. Anlatıcının kendisi hakkında söyledikleri ile metinde gösterilen davranışlar arasında tutarsızlık bulunabilir. Böyle bir durumda okur, anlatıcının iddialarını metindeki ayrıntılarla sınar. Örneğin kendini son derece cömert ilan eden bir anlatıcının her yardım isteğini küçümsemesi, söz ile eylem arasında gerilim yaratır. Güvenilmezlik, mutlaka açık bir yalan veya birinci kişi anlatımı gerektirmez; sınırlı bilgi, önyargı ve yanlış yorumlama da rol oynayabilir. Buna karşılık her sınırlı anlatıcı güvenilmez sayılmaz. Soru çözümünde dışarıdan yazara kişilik atfetmek yerine metnin verdiği kanıtlar kullanılmalı; anlatıcının yorumu olayın kesin gerçeği gibi alınmamalıdır.",
+      "source": "https://www.open.edu/openlearn/history-the-arts/literature/approaching-prose-fiction/content-section-2.3",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t01-q2",
+    "course": "Edebiyat",
+    "topic": "Anlatıcının güvenilirliğini değerlendirme",
+    "text": "Bir romandaki anlatıcının önyargılı düşüncelerini doğrudan gerçek yazarın düşünceleri saymak, yazar ile anlatıcıyı özdeşleştirme hatasıdır.",
+    "blank": "yazar ile anlatıcıyı özdeşleştirme",
+    "wrong": [
+      "olay ile zamanın yerini belirleme",
+      "karakter ile mekânı ilişkilendirme",
+      "bakış açısını metinden çıkarma"
+    ],
+    "explanation": "Kurmacanın konuşan sesi, tarihsel yazarın kendisi olmak zorunda değildir.",
+    "source": "https://www.open.edu/openlearn/history-the-arts/literature/approaching-prose-fiction/content-section-2.3",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-01",
+      "title": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses"
+    },
+    "lessonTitle": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses",
+    "feedGroupKey": "v56-edebiyat-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t01-q3",
+    "course": "Edebiyat",
+    "topic": "Anlatıcının güvenilirliğini değerlendirme",
+    "text": "Anlatıcı yalnız gördüklerini biliyor, fakat bunları tutarlı aktarıyorsa sınırlı bilgi tek başına güvenilmezlik kanıtı değildir.",
+    "blank": "güvenilmezlik kanıtı değildir",
+    "wrong": [
+      "kesin yalan kanıtıdır",
+      "tanrısal bilgi göstergesidir",
+      "yazarın sahnede olduğunun kanıtıdır"
+    ],
+    "explanation": "Bilginin kapsamı ile verilen bilginin güvenilirliği farklı değerlendirme boyutlarıdır.",
+    "source": "https://www.open.edu/openlearn/history-the-arts/literature/approaching-prose-fiction/content-section-2.3",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-01",
+      "title": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses"
+    },
+    "lessonTitle": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses",
+    "feedGroupKey": "v56-edebiyat-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t01-q4",
+    "course": "Edebiyat",
+    "topic": "Serbest dolaylı anlatımda ses",
+    "text": "“Kapıya yöneldi. Ne uzun gündü bu! Daha kaç saat bekleyecekti?” bölümünde açık bir “diye düşündü” kalıbı olmadan karakterin sesi anlatıya karışır; bu serbest dolaylı anlatıma örnektir.",
+    "blank": "serbest dolaylı anlatıma",
+    "wrong": [
+      "doğrudan tırnaklı konuşmaya",
+      "yalnız dış gözlemci betimlemesine",
+      "aktarma kalıbıyla kurulan dolaylı söze"
+    ],
+    "explanation": "Üçüncü kişi anlatımı içinde karakterin değerlendirmesi, açık aktarma çerçevesi olmadan hissedilir.",
+    "source": "https://www.open.edu/openlearn/education-development/approaching-language-literature-and-childhood/content-section-3.2",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-01",
+      "title": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses"
+    },
+    "lessonTitle": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses",
+    "feedGroupKey": "v56-edebiyat-konu-02",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Üçüncü kişi anlatısında karakterin sesi",
+      "text": "Bir anlatıda üçüncü kişi kullanılması, bütün cümlelerin yalnız anlatıcının tarafsız sesiyle kurulacağı anlamına gelmez. Serbest dolaylı anlatımda karakterin duygu, sözcük ve değerlendirmeleri, açık bir aktarma kalıbı bulunmadan anlatı diline karışabilir. Örneğin “Kapıya baktı. Yine mi o uzun bekleyiş! Hiç gelmeyecekti demek.” gibi bir bölümde dil bilgisel kişi korunurken karakterin bakışı hissedilir. Bu teknik doğrudan konuşmanın tırnaklı aktarımıyla veya “diye düşündü” kalıbıyla yapılan açık aktarımla aynı değildir. Seslerin sınırı bazen bilinçli biçimde bulanıklaştırılır. Sınavlarda yalnız zamire bakmak yetmez; duygulu ünlemlerin, değerlendirme sözlerinin ve zaman algısının kime ait olduğu da incelenmelidir. Örnek cümleler bu ders için özgün yazılmıştır.",
+      "source": "https://www.open.edu/openlearn/education-development/approaching-language-literature-and-childhood/content-section-3.2",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t01-q5",
+    "course": "Edebiyat",
+    "topic": "Serbest dolaylı anlatımda ses",
+    "text": "Serbest dolaylı anlatımı belirlerken yalnız üçüncü kişi zamirini görmek yeterli değildir; değerlendirme sözlerinin kime ait olduğu da araştırılmalıdır.",
+    "blank": "kime ait olduğu",
+    "wrong": [
+      "kaç sözcükle kurulduğu",
+      "yalnız hangi zamanda çekimlendiği",
+      "metnin kaçıncı sayfasında olduğu"
+    ],
+    "explanation": "Tekniğin ayırt edici yönü, anlatıcı ile karakterin ses ve bakışının iç içe geçmesidir.",
+    "source": "https://www.open.edu/openlearn/education-development/approaching-language-literature-and-childhood/content-section-3.2",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-01",
+      "title": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses"
+    },
+    "lessonTitle": "Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses",
+    "feedGroupKey": "v56-edebiyat-konu-02",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t02-q1",
+    "course": "Edebiyat",
+    "topic": "Dramatik ironide bilgi farkı",
+    "text": "Seyirci bir mektubun sahte olduğunu bilir; karakter ise onu gerçek sayıp sevinir. Sahnedeki etkiyi kuran temel unsur bilgi farkıdır.",
+    "blank": "bilgi farkıdır",
+    "wrong": [
+      "bütün kişilerin aynı şeyi bilmesidir",
+      "yalnız olayların kronolojik sırasıdır",
+      "yalnız kullanılan diyalekt farkıdır"
+    ],
+    "explanation": "Dramatik ironide okur veya seyirci ile karakterin bilgisi arasındaki fark sözlere ek anlam yükler.",
+    "source": "https://www.poetryfoundation.org/education/glossary/irony",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-02",
+      "title": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona"
+    },
+    "lessonTitle": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona",
+    "feedGroupKey": "v56-edebiyat-konu-03",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Seyirci bilir, karakter bilmez",
+      "text": "Dramatik ironi, seyirci veya okurun bildiği önemli bir gerçeğin karakter tarafından bilinmemesiyle kurulabilir. Karakterin güvenle söylediği söz, bu bilgi farkı yüzünden başka bir anlam kazanır. Örneğin seyircinin bir mektubun sahte olduğunu önceden görmesi, mektuba dayanarak sevinen kişinin sözlerini gerilimli hâle getirir. Bu etki, yalnız söylenenin tersini kastetmekten veya olay sonunda beklenmedik bir gelişme yaşanmasından ayrılmalıdır. Bilgi dağılımı, sahnenin nasıl yorumlanacağını belirler. Sorularda “kim neyi, ne zaman biliyor?” sorusu kullanışlıdır. Karakterin her yanılgısı komik olmak zorunda değildir; dramatik ironi trajik bir sonuç beklentisini de güçlendirebilir. Etkinin kaynağı yazarın biyografisi değil, metindeki bilgi düzenidir.",
+      "source": "https://www.poetryfoundation.org/education/glossary/irony",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t02-q2",
+    "course": "Edebiyat",
+    "topic": "Dramatik ironide bilgi farkı",
+    "text": "Seyircinin tehlikeyi önceden bildiği bir sahnede karakterin “Artık güvendeyiz” demesi dramatik ironi oluşturabilir.",
+    "blank": "dramatik ironi",
+    "wrong": [
+      "geriye dönüş",
+      "dolaysız alıntı",
+      "yansız betimleme"
+    ],
+    "explanation": "Sözün görünen anlamı, seyircinin bildiği tehlike nedeniyle farklı bir etki kazanır.",
+    "source": "https://www.poetryfoundation.org/education/glossary/irony",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-02",
+      "title": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona"
+    },
+    "lessonTitle": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona",
+    "feedGroupKey": "v56-edebiyat-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t02-q3",
+    "course": "Edebiyat",
+    "topic": "Dramatik ironide bilgi farkı",
+    "text": "Dramatik ironinin mutlaka güldürmesi gerektiği iddiası yanlıştır; bilgi farkı trajik gerilimi de artırabilir.",
+    "blank": "trajik gerilimi",
+    "wrong": [
+      "yalnız komik etkiyi",
+      "yalnız söz sanatlarının sayısını",
+      "olayların gerçekliğini kesin olarak"
+    ],
+    "explanation": "İronik bilgi düzeni, komik olduğu kadar trajik veya kaygı verici bir etki de doğurabilir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/irony",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-02",
+      "title": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona"
+    },
+    "lessonTitle": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona",
+    "feedGroupKey": "v56-edebiyat-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t02-q4",
+    "course": "Edebiyat",
+    "topic": "Şiirde konuşan özne ve persona",
+    "text": "Bir şiirin yaşlı bir deniz feneri bekçisinin ağzından yazılması, şiirde konuşan kişinin şairle aynı olmak zorunda olmadığını gösterir.",
+    "blank": "aynı olmak zorunda olmadığını",
+    "wrong": [
+      "mutlaka aynı meslekte olduğunu",
+      "şiirin eksiksiz biyografi olduğunu",
+      "anlatılan her olayın yaşandığını"
+    ],
+    "explanation": "Persona, şairin kendisinden farklı bir konuşma kimliği kurmasına olanak tanır.",
+    "source": "https://www.poetryfoundation.org/articles/70117/teaching-the-persona-poem",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-02",
+      "title": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona"
+    },
+    "lessonTitle": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona",
+    "feedGroupKey": "v56-edebiyat-konu-04",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Şiirdeki ben her zaman şair değildir",
+      "text": "Şiirde birinci kişiyle konuşan sesin, şairin gerçek yaşamını eksiksiz anlattığını varsaymak doğru değildir. Şair kendinden farklı bir kişinin, tarihî bir karakterin veya kurmaca bir öznenin sesini kurabilir. Persona, bu tür benimsenen konuşma kimliğini anlamak için kullanılan bir kavramdır. Örneğin terk edilmiş bir istasyon görevlisinin ağzından yazılan şiirdeki “ben”, şairin mesleğini kanıtlamaz. Söyleyenin duygu ve değerleri metin içinden çözümlenir; biyografik bilgi varsa bile tek açıklama hâline getirilmez. Konuşma sesi ile muhatap da ayrılmalıdır: Şiirde seslenilen kişi, şiirin gerçek okuruyla aynı olmayabilir. Sınavlarda zamirlerden doğrudan yaşam öyküsü üretmek yerine söyleyiş, bağlam ve kurulan karakter birlikte değerlendirilir.",
+      "source": "https://www.poetryfoundation.org/articles/70117/teaching-the-persona-poem",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t02-q5",
+    "course": "Edebiyat",
+    "topic": "Şiirde konuşan özne ve persona",
+    "text": "Bir şiirde “sen” diye seslenilen kurmaca kişi ile kitabı okuyan gerçek insanın aynı sayılması, metin içi muhatap ile gerçek okuru karıştırır.",
+    "blank": "metin içi muhatap ile gerçek okuru",
+    "wrong": [
+      "konuşan özne ile nazım birimini",
+      "anlatma zamanı ile olay zamanını",
+      "ses ile anlam ilişkisini"
+    ],
+    "explanation": "Şiirin içindeki seslenme ilişkisi, gerçek okuma durumuyla özdeş olmak zorunda değildir.",
+    "source": "https://www.poetryfoundation.org/articles/70117/teaching-the-persona-poem",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-02",
+      "title": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona"
+    },
+    "lessonTitle": "Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona",
+    "feedGroupKey": "v56-edebiyat-konu-04",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t03-q1",
+    "course": "Edebiyat",
+    "topic": "Ad aktarmasında ilişki türü",
+    "text": "“Salon konuşmacıyı uzun süre alkışladı” cümlesinde yer adı oradaki insanları temsil eder; aktarımın temeli mekân-insan ilişkisidir.",
+    "blank": "mekân-insan",
+    "wrong": [
+      "benzerlik",
+      "karşıtlık",
+      "abartı"
+    ],
+    "explanation": "Alkışlayan salonun kendisi değil içindeki kişilerdir; ilişki benzetmeye dayanmaz.",
+    "source": "https://www.poetryfoundation.org/education/glossary/metonymy",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-03",
+      "title": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı"
+    },
+    "lessonTitle": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı",
+    "feedGroupKey": "v56-edebiyat-konu-05",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Benzetme yoksa hangi bağ var?",
+      "text": "Bir sözcük, benzerlik dışında bir ilişki yoluyla başka bir kavramın yerine kullanılabilir. “Yönetim bugün kararını açıkladı” denirken karar veren kişilerin kurum adıyla anılması, bu tür ilişkiye örnek olabilir. Ad aktarmasında mekân ile kurum, eser ile sanatçı, araç ile kullanıcı gibi bağlantılar önemlidir. Benzetmeye dayanan aktarmayla karıştırmamak gerekir. “Salon uzun süre alkışladı” cümlesinde alkışlayan yapı değil salondaki insanlardır. Buradaki ilişki, salonun insanlara benzemesi değildir. Anlam sorularında sözcüğün gerçek karşılığının bağlamda mümkün olup olmadığı kontrol edilir. Parça-bütün ilişkisi de yakın bir aktarım türüdür; kullanılan terminolojiye göre alt ayrımlar değişebildiği için soru hangi ilişkiyi istediğini açıkça belirtmelidir.",
+      "source": "https://www.poetryfoundation.org/education/glossary/metonymy",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t03-q2",
+    "course": "Edebiyat",
+    "topic": "Ad aktarmasında ilişki türü",
+    "text": "“Bugün iki sayfa değil, iki yazar okudum” sözünde yazar adı eserlerinin yerine kullanılmışsa bu ad aktarmasıdır.",
+    "blank": "ad aktarmasıdır",
+    "wrong": [
+      "yalnız gerçek anlamdır",
+      "biçim benzerliğine dayalı teşbihtir",
+      "karşıt durumları yan yana getirmedir"
+    ],
+    "explanation": "Sanatçı-eser bağlantısı üzerinden bir ad başka bir varlığın yerine geçmiştir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/metonymy",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-03",
+      "title": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı"
+    },
+    "lessonTitle": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı",
+    "feedGroupKey": "v56-edebiyat-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t03-q3",
+    "course": "Edebiyat",
+    "topic": "Ad aktarmasında ilişki türü",
+    "text": "Bir aktarımda benzeyen ile benzetilen bulunmadığı, bunun yerine kurum ve çalışanları arasında ilişki kurulduğu belirtilirse öncelikle ilişkiye dayalı aktarım düşünülmelidir.",
+    "blank": "ilişkiye dayalı aktarım",
+    "wrong": [
+      "benzetmeye dayalı aktarım",
+      "zorunlu kişileştirme",
+      "duyular arası aktarma"
+    ],
+    "explanation": "Ad aktarması ile benzetmeye dayalı mecazı ayırmada ilişkinin türü belirleyicidir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/metonymy",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-03",
+      "title": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı"
+    },
+    "lessonTitle": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı",
+    "feedGroupKey": "v56-edebiyat-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t03-q4",
+    "course": "Edebiyat",
+    "topic": "İmge ve duyusal ayrıntı",
+    "text": "“Kapının aralığından keskin bir reçine kokusu sızdı” cümlesindeki duyusal imge, öncelikle koku duyusuna seslenir.",
+    "blank": "koku",
+    "wrong": [
+      "görme",
+      "tatma",
+      "dokunma"
+    ],
+    "explanation": "Reçine kokusunun betimlenmesi, görünür bir görüntü olmasa da duyusal imge oluşturur.",
+    "source": "https://www.poetryfoundation.org/articles/70212/learning-image-and-description",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-03",
+      "title": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı"
+    },
+    "lessonTitle": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı",
+    "feedGroupKey": "v56-edebiyat-konu-06",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "İmge yalnız görülen şey değildir",
+      "text": "Edebî imge yalnız gözle görülen bir manzara demek değildir; ses, koku, tat ve dokunma duyularını çağrıştıran dil de imge kurabilir. Somut ayrıntı, okurun bir duygu veya durumu doğrudan adlandırılmadan hissetmesini sağlayabilir. “Koridorda ıslak yün kokusu kaldı” cümlesi bir ortamı duyusal yolla canlandırır. Bu, cümlede mutlaka benzetme sözcüğü bulunacağı anlamına gelmez. İmge ile genel bilgi aktarımı arasındaki ayrım, dilin okurda nasıl bir deneyim oluşturduğuyla ilgilidir. Öte yandan her duyusal ayrıntıya tek ve değişmez bir simgesel anlam yüklemek de doğru değildir. Sorularda hangi duyunun harekete geçirildiği, ayrıntının bağlamdaki işlevi ve tekrarların oluşturduğu ilişki birlikte değerlendirilmelidir.",
+      "source": "https://www.poetryfoundation.org/articles/70212/learning-image-and-description",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t03-q5",
+    "course": "Edebiyat",
+    "topic": "İmge ve duyusal ayrıntı",
+    "text": "Bir metindeki “avuçta kalan buz serinliği” ayrıntısının imge sayılması için mutlaka “gibi” sözcüğü kullanılması gerekmez.",
+    "blank": "gerekmez",
+    "wrong": [
+      "zorunludur",
+      "tek başına yeterli ve zorunludur",
+      "yalnız kafiye bulunursa mümkündür"
+    ],
+    "explanation": "Duyusal çağrışım benzetme kalıbı olmadan da kurulabilir; örnek dokunma duyusunu canlandırır.",
+    "source": "https://www.poetryfoundation.org/articles/70212/learning-image-and-description",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-03",
+      "title": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı"
+    },
+    "lessonTitle": "Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı",
+    "feedGroupKey": "v56-edebiyat-konu-06",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t04-q1",
+    "course": "Edebiyat",
+    "topic": "Dize sonu ve cümle akışı",
+    "text": "“Uzakta sakladığın / sesi bu akşam duydum” dizelerinde söz grubu sonraki dizeye taştığından dize ile cümle sınırı örtüşmez.",
+    "blank": "örtüşmez",
+    "wrong": [
+      "her durumda aynıdır",
+      "yalnız uyakla belirlenir",
+      "nazım birimiyle zorunlu eşittir"
+    ],
+    "explanation": "Birinci dizede tamamlanmayan söz ve anlam yapısı sonraki dizeye taşınmıştır.",
+    "source": "https://www.poetryfoundation.org/education/glossary/Enjambment",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-04",
+      "title": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü"
+    },
+    "lessonTitle": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü",
+    "feedGroupKey": "v56-edebiyat-konu-07",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Dize biter, anlam sürer",
+      "text": "Şiirde dize sınırı ile cümle sınırı aynı yerde bulunmak zorunda değildir. Bir söz grubu veya cümlenin anlam ve dil bilgisi bakımından sonraki dizeye taşması, anjambman olarak adlandırılır. Bu düzen okurun bekleyişini, vurguyu ve okuma hızını etkileyebilir. Örneğin “Pencereye bıraktığın / ışık sabaha dek sürdü” dizelerinde ilk satır tek başına tamamlanmış bir yargı değildir. Buna karşılık her dizenin sonunda tamamlanan cümleler farklı bir akış oluşturur. Dize taşması ölçü veya uyakla özdeş değildir; serbest şiirde de ölçülü şiirde de görülebilir. Sınavda yalnız satır saymak yerine yüklemin, tamlamanın ve anlam biriminin nerede tamamlandığını izlemek gerekir; dizenin görsel sınırı tek başına cümle sınırı sayılmaz.",
+      "source": "https://www.poetryfoundation.org/education/glossary/Enjambment",
+      "level": "Orta-zor",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t04-q2",
+    "course": "Edebiyat",
+    "topic": "Dize sonu ve cümle akışı",
+    "text": "Anjambmanı belirlemek için dizelerin yalnız uzunluğunu değil sözdizimsel devamını incelemek gerekir.",
+    "blank": "sözdizimsel devamını",
+    "wrong": [
+      "yalnız uyak sayısını",
+      "nazım biriminin adını",
+      "yalnız dizelerin hece sayısını"
+    ],
+    "explanation": "Teknik, cümle veya söz grubunun dize sınırını aşmasıyla ilgilidir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/Enjambment",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-04",
+      "title": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü"
+    },
+    "lessonTitle": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü",
+    "feedGroupKey": "v56-edebiyat-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t04-q3",
+    "course": "Edebiyat",
+    "topic": "Dize sonu ve cümle akışı",
+    "text": "Bir şiirde uyak bulunmaması, dize taşmasının da bulunmadığını kanıtlamaz.",
+    "blank": "kanıtlamaz",
+    "wrong": [
+      "kesin kanıtlar",
+      "ölçülü şiiri zorunlu kılar",
+      "her dizenin tek cümle olduğunu gösterir"
+    ],
+    "explanation": "Uyak ses ilişkisi, dize taşması ise cümle ile satır düzeni ilişkisidir; bağımsız değerlendirilir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/Enjambment",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-04",
+      "title": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü"
+    },
+    "lessonTitle": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü",
+    "feedGroupKey": "v56-edebiyat-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-edebiyat-t04-q4",
+    "course": "Edebiyat",
+    "topic": "Şiirde düşünce dönüşü",
+    "text": "İlk bölümde zamanın yıkıcılığını anlatan, son bölümde hatıranın sanatla korunabileceğini savunan şiirde son bölüm düşünce dönüşü oluşturur.",
+    "blank": "düşünce dönüşü",
+    "wrong": [
+      "yalnız ahenk tekrarı",
+      "yalnız kronolojik sıralama",
+      "yalnız özne değişikliği"
+    ],
+    "explanation": "Önceki savın başka bir açıdan yeniden kurulması veya yön değiştirmesi volta işlevi görebilir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/volta",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-04",
+      "title": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü"
+    },
+    "lessonTitle": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü",
+    "feedGroupKey": "v56-edebiyat-konu-08",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Karşıtlık nerede yön değiştiriyor?",
+      "text": "Bir şiir yalnız duyguların sıralanmasından oluşmayabilir; düşünce veya tutum belirli bir noktada yön değiştirebilir. Volta, özellikle sone geleneğinde düşüncenin ya da savın dönüşünü anlatır. Önce zamanın her şeyi yıprattığını söyleyen bir şiirin son bölümde sanatın hatırayı koruduğunu savunması, böyle bir dönüş kurabilir. Dönüşün belirlenmesi yalnız “ama” sözcüğünü aramak değildir; önceki ve sonraki bölümlerin işlevi karşılaştırılır. Geleneksel sone türlerinde dönüşün beklendiği yerler değişebilir, fakat her şiire tek bir mekanik sıra dayatılmaz. Sınavlarda bir bölümün önceki düşünceyi sürdürmesi, gerekçelendirmesi, tersine çevirmesi veya yeniden yorumlaması ayrılmalıdır. Dize sayısı ile düşünsel işlev birlikte okunursa yapı-anlam ilişkisi daha açık görülür.",
+      "source": "https://www.poetryfoundation.org/education/glossary/volta",
+      "level": "Orta",
+      "exams": [
+        "AYT"
+      ]
+    }
+  },
+  {
+    "key": "v56-edebiyat-t04-q5",
+    "course": "Edebiyat",
+    "topic": "Şiirde düşünce dönüşü",
+    "text": "Bir şiirde dönüş noktasını saptarken yalnız bağlaç saymak yerine bölümlerin anlam ilişkisini incelemek gerekir.",
+    "blank": "bölümlerin anlam ilişkisini",
+    "wrong": [
+      "yalnız dizelerin hece sayısını",
+      "şairin yaşam öyküsünü",
+      "yalnız son sözcüklerin sesini"
+    ],
+    "explanation": "Volta düşünce ve tutumdaki değişimle ilgilidir; belirli bir bağlacın varlığı tek başına yeterli değildir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/volta",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "AYT"
+    ],
+    "expansionUnit": {
+      "id": "v56-edebiyat-04",
+      "title": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü"
+    },
+    "lessonTitle": "Dize sonu ve cümle akışı / Şiirde düşünce dönüşü",
+    "feedGroupKey": "v56-edebiyat-konu-08",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t01-q1",
+    "course": "Vatandaşlık",
+    "topic": "Hak sınırlamasında ölçülülük",
+    "text": "Bir hak sınırlamasının kanunda yer alması, ölçülülük incelemesini gereksiz kılmaz.",
+    "blank": "gereksiz kılmaz",
+    "wrong": [
+      "kendiliğinden ortadan kaldırır",
+      "hakkın özünü koruma şartını siler",
+      "bütün anayasal denetimi kapatır"
+    ],
+    "explanation": "Anayasa’nın 13. maddesindeki güvenceler birlikte uygulanır; kanunilik tek başına yeterli değildir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-01",
+      "title": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar"
+    },
+    "lessonTitle": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar",
+    "feedGroupKey": "v56-vatandaslik-konu-01",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Amaç ile araç arasında denge",
+      "text": "Temel hakların olağan dönemde sınırlanması, yalnız idarenin uygun görmesine bırakılamaz. Anayasa’nın 13. maddesi kanunilik, ilgili anayasal sebep, hakkın özü, demokratik toplum düzeni ve ölçülülük gibi güvenceleri birlikte öngörür. Bir sınırlamanın kanunda yazılı olması, diğer güvenceleri gereksiz kılmaz. Örneğin belirli bir tehlikeyi önlemek için daha hafif bir araç yeterliyken herkesi süresiz etkileyen bir yasak getirilmesi, ölçülülük bakımından ayrıca sorgulanır. Haklar sınırsız değildir; fakat sınırlama yetkisi de sınırsız değildir. Sorularda meşru amaç ile kullanılan aracın ağırlığı ayrı incelenmelidir. Bu anlatım anayasal kavram öğretimidir; somut bir uyuşmazlığın hukuki sonucunu belirlemek için olay ve ilgili mevzuat ayrıca değerlendirilir.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t01-q2",
+    "course": "Vatandaşlık",
+    "topic": "Hak sınırlamasında ölçülülük",
+    "text": "Aynı meşru amaca daha hafif bir araçla ulaşılabildiği hâlde çok ağır bir sınırlama seçilmesi, ölçülülük yönünden sorgulanır.",
+    "blank": "ölçülülük",
+    "wrong": [
+      "yerinden yönetim",
+      "bütçenin yıllığı",
+      "seçimlerin genelliği"
+    ],
+    "explanation": "Amaç ile araç arasındaki ilişki ve müdahalenin gerekliliği ölçülülük değerlendirmesiyle ilgilidir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-01",
+      "title": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar"
+    },
+    "lessonTitle": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar",
+    "feedGroupKey": "v56-vatandaslik-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t01-q3",
+    "course": "Vatandaşlık",
+    "topic": "Hak sınırlamasında ölçülülük",
+    "text": "Olağan dönemde temel hakların yalnız bir idari duyuruyla sınırlanabileceğini ileri sürmek, Anayasa’nın kanunilik güvencesiyle bağdaşmaz.",
+    "blank": "kanunilik",
+    "wrong": [
+      "yerindelik",
+      "idari vesayet",
+      "bütçe dengesi"
+    ],
+    "explanation": "Anayasa’nın 13. maddesi sınırlamanın ancak kanunla ve diğer anayasal şartlarla yapılabileceğini belirtir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-01",
+      "title": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar"
+    },
+    "lessonTitle": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar",
+    "feedGroupKey": "v56-vatandaslik-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t01-q4",
+    "course": "Vatandaşlık",
+    "topic": "Eşitlik ve farklı durumlar",
+    "text": "Engelli bireylerin erişimini sağlamak için ek düzenleme yapılmasını sırf herkese aynı uygulanmadığı için eşitliğe aykırı saymak doğru değildir.",
+    "blank": "doğru değildir",
+    "wrong": [
+      "her durumda zorunludur",
+      "koruyucu tedbirleri tümüyle yasaklayan kuraldır",
+      "herkesin aynı ihtiyacı olduğunu kanıtlar"
+    ],
+    "explanation": "Anayasa’nın 10. maddesi koruyucu tedbirlerin eşitlik ilkesine aykırı yorumlanamayacağı durumları düzenler.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-01",
+      "title": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar"
+    },
+    "lessonTitle": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar",
+    "feedGroupKey": "v56-vatandaslik-konu-02",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Eşitlik her durumda aynılık değildir",
+      "text": "Kanun önünde eşitlik, herkese her koşulda aynı işlemin yapılması şeklinde mekanik bir kural değildir. Anayasa’nın 10. maddesi ayrımcılığı yasaklarken kadınlar ve erkekler arasında eşitliğin yaşama geçmesini sağlayan tedbirleri ve belirli gruplara yönelik koruyucu düzenlemeleri de ele alır. Bu nedenle erişilebilirlik amacıyla engelli bireylere sağlanan düzenlemeyi, sırf herkes için aynı olmadığı gerekçesiyle ayrıcalık saymak yanlıştır. Öte yandan farklı işlem yapılması her durumda meşru da değildir; dayanak ve amaç incelenir. Sınavlarda eşitlik ile keyfî ayrıcalık arasındaki ayrım önemlidir. Devlet organlarının işlemlerinde eşitlik ilkesine uygun davranma yükümlülüğü bulunur; bir kişinin güçlü veya tanınmış olması kendiliğinden hukuki üstünlük sağlamaz.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t01-q5",
+    "course": "Vatandaşlık",
+    "topic": "Eşitlik ve farklı durumlar",
+    "text": "Aynı hukuki durumdaki kişiler arasında yalnız nüfuz veya tanışıklığa dayalı üstünlük sağlanması, kanun önünde eşitlik ilkesiyle bağdaşmaz.",
+    "blank": "kanun önünde eşitlik",
+    "wrong": [
+      "idarenin takdir serbestisi",
+      "hizmette yerellik",
+      "kazanılmış hakların mutlaklığı"
+    ],
+    "explanation": "Eşitlik, kamu makamlarının keyfî ve dayanıksız ayrıcalık tanımasını engelleyen anayasal güvencedir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-01",
+      "title": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar"
+    },
+    "lessonTitle": "Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar",
+    "feedGroupKey": "v56-vatandaslik-konu-02",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t02-q1",
+    "course": "Vatandaşlık",
+    "topic": "Suçta ve cezada kanunilik",
+    "text": "Bir fiil işlendikten sonra çıkarılan kanunla aynı fiilin cezası artırılmışsa bu daha ağır cezanın önceki fiile uygulanması, Anayasa’nın 38. maddesindeki güvenceye aykırıdır.",
+    "blank": "aykırıdır",
+    "wrong": [
+      "her durumda zorunludur",
+      "yalnız idarenin tercihine bırakılmıştır",
+      "fiilin işlendiği tarihten bağımsızdır"
+    ],
+    "explanation": "Kimseye fiili işlediği sırada kanunda bulunandan daha ağır ceza verilemez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-02",
+      "title": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı"
+    },
+    "lessonTitle": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı",
+    "feedGroupKey": "v56-vatandaslik-konu-03",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Sonradan gelen ağır cezayı ayır",
+      "text": "Suç ve cezaya ilişkin anayasal güvenceler, bir davranışın hangi zamanda ve hangi kanuna göre değerlendirileceği sorusunu önemser. Anayasa’nın 38. maddesine göre kişi, işlendiği sırada kanunun suç saymadığı fiilden dolayı cezalandırılamaz; fiil için o sırada öngörülenden daha ağır bir ceza da verilemez. Bu, sonradan getirilen daha ağır düzenlemeyi geçmişe yürüterek uygulamanın önünü keser. İdarenin uygun gördüğü her davranışı duyuruyla suç sayabileceği düşüncesi de kanunilikle uyuşmaz. Sorularda suç oluşturma, cezayı ağırlaştırma ve yargılama süreci ayrı değerlendirilmelidir. Hukukta daha lehe kanun gibi ayrıntılar ayrıca düzenlenir; buradaki temel ilke, belirsiz ve sonradan ağırlaştırılan cezaya karşı kişinin hukuki güvenliğidir.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t02-q2",
+    "course": "Vatandaşlık",
+    "topic": "Suçta ve cezada kanunilik",
+    "text": "Bir belediyenin yalnız duyuruyla yeni bir suç ve hapis cezası oluşturduğunu söylemesi, suçta ve cezada kanunilik ilkesiyle bağdaşmaz.",
+    "blank": "suçta ve cezada kanunilik",
+    "wrong": [
+      "idarenin bütünlüğü",
+      "mahallî müşterek ihtiyaç",
+      "bütçe birliği"
+    ],
+    "explanation": "Suç ve ceza için kanuni dayanak gerekir; idarenin duyurusu kendi başına suç ve hapis cezası ihdas edemez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-02",
+      "title": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı"
+    },
+    "lessonTitle": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı",
+    "feedGroupKey": "v56-vatandaslik-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t02-q3",
+    "course": "Vatandaşlık",
+    "topic": "Suçta ve cezada kanunilik",
+    "text": "Bir eylem işlendiği anda kanunda suç olarak tanımlanmamışsa sonradan suç sayılması önceki eylemi geriye dönük cezalandırmaya tek başına dayanak olamaz.",
+    "blank": "dayanak olamaz",
+    "wrong": [
+      "kesin dayanak olur",
+      "yargılama gereğini kaldırır",
+      "bütün eski fiilleri kendiliğinden suç yapar"
+    ],
+    "explanation": "Anayasa’nın 38. maddesi, işlendiği zaman kanunun suç saymadığı fiil nedeniyle cezalandırmayı yasaklar.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-02",
+      "title": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı"
+    },
+    "lessonTitle": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı",
+    "feedGroupKey": "v56-vatandaslik-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t02-q4",
+    "course": "Vatandaşlık",
+    "topic": "İsnat ve mahkûmiyet ayrımı",
+    "text": "Bir kişi hakkında yalnız iddianame düzenlenmiş olmasını kesin mahkûmiyet gibi sunmak, masumiyet karinesiyle bağdaşmaz.",
+    "blank": "masumiyet karinesiyle",
+    "wrong": [
+      "cezaların caydırıcılığıyla",
+      "idarenin bütünlüğüyle",
+      "vergilerin genelliğiyle"
+    ],
+    "explanation": "İsnat ve yargılama aşaması, suçluluğun hükmen sabit olmasıyla aynı değildir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-02",
+      "title": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı"
+    },
+    "lessonTitle": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı",
+    "feedGroupKey": "v56-vatandaslik-konu-04",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Soruşturma kesin suçluluk değildir",
+      "text": "Masumiyet karinesi, bir kişi hakkında suçlama veya soruşturma bulunmasıyla suçluluğun kesinleşmesini birbirinden ayırır. Anayasa’nın 38. maddesi, suçluluğu hükmen sabit oluncaya kadar kimsenin suçlu sayılamayacağını belirtir. Bu güvence, olayların araştırılmasını veya kanunun şartlarına uygun usul işlemlerini bütünüyle yasaklayan bir kural değildir. Ancak soruşturmanın varlığını mahkûmiyet hükmü yerine geçirmek yanlıştır. Bir haber veya resmî açıklama okunurken şüpheli, sanık ve hükümlü gibi aşamaları belirten ifadeler birbirine karıştırılmamalıdır. Karine, bir kişinin hiçbir koşulda sorumlu tutulamayacağını da söylemez. Önce iddia, ardından usulüne uygun yargılama ve hüküm ayrımı yapılır; kamuoyundaki yaygın kanaat mahkeme hükmünün yerine geçmez.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t02-q5",
+    "course": "Vatandaşlık",
+    "topic": "İsnat ve mahkûmiyet ayrımı",
+    "text": "Masumiyet karinesinin bulunması, kanuna uygun soruşturma yapılmasını kendiliğinden engellemez.",
+    "blank": "kendiliğinden engellemez",
+    "wrong": [
+      "her durumda yasaklar",
+      "mahkeme kurulmasını gereksiz kılar",
+      "hiçbir delilin incelenemeyeceğini gösterir"
+    ],
+    "explanation": "Karine suçluluk varsayımına karşı güvencedir; hukuka uygun araştırma ve yargılama faaliyetini ortadan kaldırmaz.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-02",
+      "title": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı"
+    },
+    "lessonTitle": "Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı",
+    "feedGroupKey": "v56-vatandaslik-konu-04",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t03-q1",
+    "course": "Vatandaşlık",
+    "topic": "Vergilendirmede güç ve kanunilik",
+    "text": "Vergi yükünün kişilerin ekonomik imkânları dikkate alınarak dağıtılması, mali güce göre vergilendirme ilkesiyle ilgilidir.",
+    "blank": "mali güce göre vergilendirme",
+    "wrong": [
+      "vergi koyma yetkisinin sınırsızlığı",
+      "yargı yetkisinin devri",
+      "idari vesayet"
+    ],
+    "explanation": "Anayasa’nın 73. maddesi vergi ödeme yükümlülüğünü mali güçle ilişkilendirir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-03",
+      "title": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme"
+    },
+    "lessonTitle": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme",
+    "feedGroupKey": "v56-vatandaslik-konu-05",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Verginin amacı ile dayanağını ayır",
+      "text": "Anayasa’nın 73. maddesi, kamu giderlerini karşılamak üzere mali güce göre vergi ödeme yükümlülüğünü düzenler. Vergi yükünün adaletli ve dengeli dağılımı maliye politikasının sosyal amacıdır. Aynı madde vergi, resim, harç ve benzeri mali yükümlülüklerin kanunla konulup değiştirilmesini veya kaldırılmasını da esas alır. Mali güce göre vergilendirme ile vergilerin kanuniliği farklı sorulara cevap verir: İlki yükün dağılımıyla, ikincisi hukuki dayanak ve yetkiyle ilgilidir. Bir idarenin gelir ihtiyacı, kendi başına yeni bir vergi yaratma yetkisi vermez. Kanunda belirlenen sınırlar içinde tanınan düzenleme yetkileri ise kanuni dayanak gereğini ortadan kaldırmaz. Sayısal oran ezberinden önce bu iki ilkeyi ayırmak gerekir.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta-zor",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t03-q2",
+    "course": "Vatandaşlık",
+    "topic": "Vergilendirmede güç ve kanunilik",
+    "text": "Bir kamu kurumunun gelir ihtiyacını gerekçe gösterip kanuni dayanak olmadan yeni vergi oluşturması, vergilerin kanuniliği ilkesiyle bağdaşmaz.",
+    "blank": "vergilerin kanuniliği",
+    "wrong": [
+      "idarenin takdir yetkisinin sınırsızlığı",
+      "vergide yerindelik",
+      "bütçe gelirlerinin yeterliliği"
+    ],
+    "explanation": "Gelir ihtiyacı, verginin kanunla konulması şartının yerine geçmez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-03",
+      "title": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme"
+    },
+    "lessonTitle": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme",
+    "feedGroupKey": "v56-vatandaslik-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t03-q3",
+    "course": "Vatandaşlık",
+    "topic": "Vergilendirmede güç ve kanunilik",
+    "text": "Verginin kimden ne ölçüde alınacağı ile hangi hukuki dayanakla konulacağı farklı sorulardır; bunlar sırasıyla mali güç ve kanunilik ilkeleriyle ilişkilidir.",
+    "blank": "mali güç ve kanunilik",
+    "wrong": [
+      "genellik ve merkeziyetçilik",
+      "yerindelik ve takdir",
+      "yasama ve yargı ayrılığı"
+    ],
+    "explanation": "Dağılımın adaleti ile vergi koyma yetkisinin hukuki kaynağı birbirine karıştırılmamalıdır.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-03",
+      "title": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme"
+    },
+    "lessonTitle": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme",
+    "feedGroupKey": "v56-vatandaslik-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t03-q4",
+    "course": "Vatandaşlık",
+    "topic": "Dilekçe ve bilgi edinme",
+    "text": "Bir vatandaşın belediyeden mevcut bir harcama belgesine erişim istemesi, esas olarak bilgi edinme talebidir.",
+    "blank": "bilgi edinme",
+    "wrong": [
+      "bir idari işlemi yargısal iptal",
+      "doğrudan hizmet sunma",
+      "kendiliğinden yönetmelik çıkarma"
+    ],
+    "explanation": "Mevcut bilgi ve belgeye erişim talebi, bir sorunun giderilmesi talebinden işlev bakımından ayrılır.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-03",
+      "title": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme"
+    },
+    "lessonTitle": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme",
+    "feedGroupKey": "v56-vatandaslik-konu-06",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Her başvuru aynı talep değildir",
+      "text": "Dilekçe hakkı ile bilgi edinme hakkı yakın ilişkili olsa da aynı talebi anlatmaz. Bir kişi bir kamusal sorunun giderilmesini veya şikâyetinin incelenmesini isteyebilir; başka bir başvuruda mevcut belge ve bilgiye erişim talep edebilir. Anayasa’nın 74. maddesi dilekçe, bilgi edinme ve kamu denetçisine başvurma haklarını düzenler. Bu hakların kullanılması, her talebin mutlaka kabul edileceği veya bütün belgelerin istisnasız açıklanacağı anlamına gelmez; usul ve istisnalar ilgili mevzuatta ele alınır. Başvuru hakkı ile başvurunun haklı bulunması farklı aşamalardır. Sorularda işlemin düzeltilmesi talebi, bilgi talebi ve yargısal iptal kararı birbirinden ayrılmalıdır. Yetkili makama başvuru, kişiye doğrudan karar verme yetkisi kazandırmaz.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t03-q5",
+    "course": "Vatandaşlık",
+    "topic": "Dilekçe ve bilgi edinme",
+    "text": "Dilekçe hakkının bulunması, başvurudaki bütün taleplerin mutlaka kabul edilmesini garanti etmez.",
+    "blank": "garanti etmez",
+    "wrong": [
+      "zorunlu kılar",
+      "yargı kararını hükümsüz kılar",
+      "başvurucuya karar yetkisi verir"
+    ],
+    "explanation": "Başvuru yapabilmek ile başvurunun esas yönünden haklı bulunması ayrı konulardır.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-03",
+      "title": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme"
+    },
+    "lessonTitle": "Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme",
+    "feedGroupKey": "v56-vatandaslik-konu-06",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t04-q1",
+    "course": "Vatandaşlık",
+    "topic": "Merkezden ve yerinden yönetim",
+    "text": "Bir kurumun yalnız il sınırları içinde hizmet vermesi, onun mutlaka mahallî idare olduğunu göstermez.",
+    "blank": "göstermez",
+    "wrong": [
+      "kesin kanıtlar",
+      "ayrı kamu tüzelkişiliğini zorunlu kılar",
+      "merkezî idareyle bağını keser"
+    ],
+    "explanation": "Merkezî idarenin taşra birimleri de yerel ölçekte faaliyet gösterebilir; hukuki yapı incelenmelidir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-04",
+      "title": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim"
+    },
+    "lessonTitle": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim",
+    "feedGroupKey": "v56-vatandaslik-konu-07",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yerel ihtiyaç, ayrı kamu tüzelkişiliği",
+      "text": "Anayasa’nın 123. maddesi idarenin bütünlüğünü ve kuruluşunun merkezden yönetim ile yerinden yönetim esaslarına dayanmasını düzenler. Mahallî idareler ise 127. maddede il, belediye veya köy halkının mahallî müşterek ihtiyaçlarını karşılayan kamu tüzelkişileri olarak tanımlanır. Bir hizmetin belirli bir yerde görülmesi, o birimin otomatik olarak yerel yönetim olduğu anlamına gelmez; merkezî idarenin taşra birimleri de belirli yerlerde çalışır. Ayırt edici olan hukuki yapı, görev ve organların oluşumudur. Yerinden yönetim devlet bütünlüğünden kopma veya ayrı egemenlik anlamına gelmez. Sorularda valilik ile belediye aynı şehirde bulunduğu için aynı idari tür sayılmamalıdır. Coğrafi konum ile örgütlenmenin hukuki niteliği ayrı değerlendirilir.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta-zor",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t04-q2",
+    "course": "Vatandaşlık",
+    "topic": "Merkezden ve yerinden yönetim",
+    "text": "Belediye ile aynı şehirdeki merkezî idare taşra birimini ayırırken yalnız adres değil örgütlenmenin hukuki niteliği esas alınır.",
+    "blank": "örgütlenmenin hukuki niteliği",
+    "wrong": [
+      "hizmet binasının mülkiyeti",
+      "aynı şehirde bulunma",
+      "personel sayısı"
+    ],
+    "explanation": "Anayasa’nın merkezden ve yerinden yönetim ayrımı, fiziksel konumdan ibaret değildir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-04",
+      "title": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim"
+    },
+    "lessonTitle": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim",
+    "feedGroupKey": "v56-vatandaslik-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t04-q3",
+    "course": "Vatandaşlık",
+    "topic": "Merkezden ve yerinden yönetim",
+    "text": "Yerinden yönetim ilkesinden ayrı devlet egemenliği sonucu çıkarmak, idarenin bütünlüğü ilkesiyle bağdaşmaz.",
+    "blank": "idarenin bütünlüğü",
+    "wrong": [
+      "hizmetin sürekliliği",
+      "kanun önünde eşitlik",
+      "bütçenin yıllığı"
+    ],
+    "explanation": "Yerinden yönetim, anayasal idari yapı içinde özerk hizmet örgütlenmesidir; ayrı egemenlik değildir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-04",
+      "title": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim"
+    },
+    "lessonTitle": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim",
+    "feedGroupKey": "v56-vatandaslik-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-vatandaslik-t04-q4",
+    "course": "Vatandaşlık",
+    "topic": "İdari takdir ve yargısal denetim",
+    "text": "Mahkemenin bir idari işlemi hukuka aykırı bulmasıyla idarenin yerine geçip en uygun politikayı seçmesi farklıdır; ikincisi yerindelik denetimi sorununu doğurur.",
+    "blank": "yerindelik denetimi",
+    "wrong": [
+      "yetki genişliği",
+      "hukukilik denetimiyle özdeşlik",
+      "yerinden yönetim zorunluluğu"
+    ],
+    "explanation": "Anayasa’nın 125. maddesi idari yargı yetkisini hukuka uygunluk denetimiyle sınırlar.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-04",
+      "title": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim"
+    },
+    "lessonTitle": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim",
+    "feedGroupKey": "v56-vatandaslik-konu-08",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Denetim, idarenin yerine geçmek değildir",
+      "text": "İdari işlemlerin yargısal denetimi, hukuka uygunluk denetimidir. Anayasa’nın 125. maddesi yargının idari eylem ve işlemlerin hukuka uygunluğuyla sınırlı olduğunu; yerindelik denetimi biçiminde kullanılamayacağını belirtir. Bu ayrım, idarenin takdir yetkisinin sınırsız olduğu anlamına gelmez. Yetki, usul, amaç ve diğer hukuki koşullar yine denetlenebilir. Mahkemenin hukuka aykırı işlemi iptal etmesi ile idarenin yerine geçerek farklı bir hizmet politikasını doğrudan seçmesi aynı şey değildir. Sorularda daha iyi olabileceği düşünülen tercihle hukuk ihlali ayrılmalıdır. Somut işlemin yargısal yol ve istisnaları ayrıca mevzuata bağlıdır; genel kavram öğretimi bütün uyuşmazlıklar için otomatik bir dava sonucu vaat etmez.",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "level": "Orta",
+      "exams": [
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-vatandaslik-t04-q5",
+    "course": "Vatandaşlık",
+    "topic": "İdari takdir ve yargısal denetim",
+    "text": "İdareye takdir yetkisi tanınması, yetkinin hukuk kurallarından bağımsız olduğu anlamına gelmez.",
+    "blank": "hukuk kurallarından bağımsız",
+    "wrong": [
+      "belirli sınırlar içinde tercih alanı içerdiği",
+      "idareye birden çok karar seçeneği sunabildiği",
+      "hukuki ölçütlere bağlı olduğu"
+    ],
+    "explanation": "Takdir alanı bulunabilir; fakat yetki, amaç ve diğer hukuki sınırlar ortadan kalkmaz.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-vatandaslik-04",
+      "title": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim"
+    },
+    "lessonTitle": "Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim",
+    "feedGroupKey": "v56-vatandaslik-konu-08",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t01-q1",
+    "course": "Coğrafya",
+    "topic": "Eş yükselti eğrilerinde eğim",
+    "text": "Yatay uzaklığı 2.000 metre, yükselti farkı 100 metre olan bir yamacın yüzde eğimi %5 olur.",
+    "blank": "%5",
+    "wrong": [
+      "%2",
+      "%10",
+      "%20"
+    ],
+    "explanation": "Yüzde eğim=(100/2000)×100=5; yatay uzaklık ile düşey fark aynı birimde olmalıdır.",
+    "source": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-01",
+      "title": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi"
+    },
+    "lessonTitle": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi",
+    "feedGroupKey": "v56-cografya-konu-01",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Aynı yükseklik farkı, farklı yamaç",
+      "text": "Eş yükselti eğrileri aynı yükseltideki noktaları birleştirir. Haritadaki iki yer arasında yükselti farkı aynı olsa bile yatay uzaklık farklıysa eğim de değişir. Eğim, yükselti farkının yatay uzaklığa oranıdır; birimler eşitlenmeden yapılan işlem yanıltır. Örneğin 200 metre yükselen iki güzergâhtan yatayda daha kısa olanı daha diktir. Aynı haritada eğrilerin sıklaştığı yamaçların daha dik olması bu ilişkiye dayanır. Eğri aralığı ise harita lejandından okunmalıdır; iki farklı haritadaki çizgi sıklıkları doğrudan karşılaştırılamaz. Yükselti, eğim ve bakı farklı kavramlardır. Deniz seviyesinden yüksek olmak tek başına dik yamaç veya belirli bir bakı yönü anlamına gelmez.",
+      "source": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t01-q2",
+    "course": "Coğrafya",
+    "topic": "Eş yükselti eğrilerinde eğim",
+    "text": "Aynı haritada aynı yükselti aralığını geçen iki yoldan yatay mesafesi daha kısa olanın eğimi daha büyüktür.",
+    "blank": "daha büyüktür",
+    "wrong": [
+      "her durumda aynıdır",
+      "daha küçüktür",
+      "yükselti farkından bağımsızdır"
+    ],
+    "explanation": "Aynı yükselti farkı daha kısa yatay uzaklığa bölündüğünde eğim artar.",
+    "source": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-01",
+      "title": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi"
+    },
+    "lessonTitle": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi",
+    "feedGroupKey": "v56-cografya-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t01-q3",
+    "course": "Coğrafya",
+    "topic": "Eş yükselti eğrilerinde eğim",
+    "text": "Eş yükselti aralıkları farklı iki haritadaki çizgi sıklığını doğrudan karşılaştırmak doğru değildir; önce ölçek ve yükselti aralığı birlikte değerlendirilmelidir.",
+    "blank": "ölçek ve yükselti aralığı",
+    "wrong": [
+      "yalnız çizgi sayısı",
+      "yalnız en yüksek nokta",
+      "yalnız çizgilerin rengi"
+    ],
+    "explanation": "Çizgiler arasındaki gerçek düşey ve yatay uzaklık bilinmeden eğim karşılaştırılamaz.",
+    "source": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-01",
+      "title": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi"
+    },
+    "lessonTitle": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi",
+    "feedGroupKey": "v56-cografya-konu-01",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t01-q4",
+    "course": "Coğrafya",
+    "topic": "Yağış ve su bütçesi",
+    "text": "Bir havzada yıllık su girdisi 900 birim, toplam su çıkışı 760 birimse ve başka girdi yoksa depolama 140 birim artar.",
+    "blank": "140 birim artar",
+    "wrong": [
+      "140 birim azalır",
+      "760 birim artar",
+      "900 birim azalır"
+    ],
+    "explanation": "Depolama değişimi girdi eksi çıktıdır: 900−760=140; pozitif fark depoda artıştır.",
+    "source": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-01",
+      "title": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi"
+    },
+    "lessonTitle": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi",
+    "feedGroupKey": "v56-cografya-konu-02",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Yağışın tamamı akarsuya gitmez",
+      "text": "Bir havzaya düşen yağışın tümü aynı anda akarsuya ulaşmaz. Suyun bir kısmı buharlaşır veya bitkilerden atmosfere döner; bir kısmı yüzeyden akar, bir kısmı toprağa sızar ve depolanır. Basitleştirilmiş bir su bütçesi, girdiler ile çıktılar arasındaki farkın depolama değişimini verdiğini gösterir. Bir havzada yağışın artması tek başına yer altı suyunun mutlaka arttığını kanıtlamaz; çekim, buharlaşma ve akış da bilinmelidir. Sorularda verilen zaman aralığı önemlidir. Kar birikmesi suyun anında akışa dönüşmesini geciktirebilir. Bu nedenle aynı yağış miktarına sahip iki havzanın akım düzeni aynı olmak zorunda değildir; zemin, bitki örtüsü ve insan kullanımı birlikte değerlendirilir.",
+      "source": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t01-q5",
+    "course": "Coğrafya",
+    "topic": "Yağış ve su bütçesi",
+    "text": "Yağış artarken yer altı suyu çekimi daha da fazla artmışsa yalnız yağışa bakılarak yer altı deposunun büyüdüğü sonucu çıkarılamaz.",
+    "blank": "çıkarılamaz",
+    "wrong": [
+      "kesin çıkarılır",
+      "çekim dikkate alınmadan kanıtlanır",
+      "her havzada zorunlu kabul edilir"
+    ],
+    "explanation": "Depolama, bütün girdiler ve çıktılarla ilişkilidir; tek değişken yeterli değildir.",
+    "source": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-01",
+      "title": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi"
+    },
+    "lessonTitle": "Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi",
+    "feedGroupKey": "v56-cografya-konu-02",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t02-q1",
+    "course": "Coğrafya",
+    "topic": "Kentleşme ve yüzey akışı",
+    "text": "Diğer koşulları aynı iki havzadan asfalt oranı daha yüksek olanda yağış sonrası akım tepesine ulaşma süresinin kısalması beklenir.",
+    "blank": "kısalması",
+    "wrong": [
+      "uzaması",
+      "her durumda değişmemesi",
+      "yağış süresinden bağımsız olması"
+    ],
+    "explanation": "Geçirimsiz yüzey, sızmayı azaltıp suyun hızla akarsuya ulaşmasını kolaylaştırabilir.",
+    "source": "https://www.usgs.gov/water-science-school/science/impervious-surfaces-and-flooding?items_per_page=6&page=1&qt-science_center_objects=0",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-02",
+      "title": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı"
+    },
+    "lessonTitle": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı",
+    "feedGroupKey": "v56-cografya-konu-03",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Betonlaşma yağmuru hızlandırır",
+      "text": "Geçirimsiz yüzeyler arttığında yağmur suyunun toprağa sızabileceği alan genellikle azalır. Aynı yağış altında su daha hızlı drenaj kanallarına ve akarsulara ulaşabilir; akımın tepe değeri büyüyebilir ve tepeye ulaşma süresi kısalabilir. Bu sonuç, her selin tek nedeninin kentleşme olduğu anlamına gelmez. Yağış şiddeti, toprağın önceki nemi, havza eğimi ve drenaj kapasitesi de etkilidir. Geçirgen kaplama, yağmur bahçesi ve bitkilendirme, uygun tasarlandığında suyu tutup sızmayı destekleyebilir. Bir coğrafya sorusunda iki havza karşılaştırılırken diğer koşulların eşit verilip verilmediği kontrol edilmelidir. Yalnız toplam yağışa bakmak, insanın yüzey akışı üzerindeki etkisini gözden kaçırabilir; yağışın zamana dağılımı da belirleyicidir.",
+      "source": "https://www.usgs.gov/water-science-school/science/impervious-surfaces-and-flooding?items_per_page=6&page=1&qt-science_center_objects=0",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t02-q2",
+    "course": "Coğrafya",
+    "topic": "Kentleşme ve yüzey akışı",
+    "text": "Bir kentte geçirgen kaplama oranını artırmak için önerilen temel hidrolojik gerekçe toprağa sızmayı desteklemektir.",
+    "blank": "toprağa sızmayı desteklemektir",
+    "wrong": [
+      "bütün yağışı buharlaştırmaktır",
+      "suyu en kısa sürede kanala aktarmaktır",
+      "akifer beslenmesini kesmektir"
+    ],
+    "explanation": "Geçirgen yüzey, uygun zemin ve tasarım koşullarında yüzey akışını geciktirip sızmayı artırabilir.",
+    "source": "https://www.usgs.gov/water-science-school/science/impervious-surfaces-and-flooding?items_per_page=6&page=1&qt-science_center_objects=0",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-02",
+      "title": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı"
+    },
+    "lessonTitle": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı",
+    "feedGroupKey": "v56-cografya-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t02-q3",
+    "course": "Coğrafya",
+    "topic": "Kentleşme ve yüzey akışı",
+    "text": "Bir sel olayını yalnız kent nüfusuyla açıklamak eksiktir; yağış şiddeti ve havza özellikleri de değerlendirilmelidir.",
+    "blank": "yağış şiddeti ve havza özellikleri",
+    "wrong": [
+      "yalnız yıllık nüfus artışı",
+      "yalnız kentin yüz ölçümü",
+      "yalnız kırsal göç miktarı"
+    ],
+    "explanation": "Risk ve akış, çok sayıda fiziksel ve beşerî etkenin birlikte etkisine bağlıdır.",
+    "source": "https://www.usgs.gov/water-science-school/science/impervious-surfaces-and-flooding?items_per_page=6&page=1&qt-science_center_objects=0",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-02",
+      "title": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı"
+    },
+    "lessonTitle": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı",
+    "feedGroupKey": "v56-cografya-konu-03",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t02-q4",
+    "course": "Coğrafya",
+    "topic": "Okyanus akıntısı ve ısı taşınımı",
+    "text": "Aynı enlemdeki iki kıyıdan birinin sıcak akıntıdan etkilenmesi, aralarındaki sıcaklık farkının yalnız enlemle açıklanamayacağını gösterir.",
+    "blank": "yalnız enlemle açıklanamayacağını",
+    "wrong": [
+      "enlemin hiç etkili olmadığını",
+      "akıntının yeni ısı ürettiğini",
+      "iki kıyının mutlak konumunun aynı olduğunu"
+    ],
+    "explanation": "Akıntılar enerji taşır; enlem dışında dolaşım ve kıyı koşulları da iklimi etkiler.",
+    "source": "https://oceanexplorer.noaa.gov/ocean-fact/climate/",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-02",
+      "title": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı"
+    },
+    "lessonTitle": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı",
+    "feedGroupKey": "v56-cografya-konu-04",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Akıntı sıcaklığı yeniden dağıtır",
+      "text": "Okyanuslar ısı depolar ve akıntılar aracılığıyla farklı enlemler arasında taşır. Sıcak bir akıntının kıyı iklimini etkilemesi, o kıyının ekvatora taşındığı anlamına gelmez; enerji taşınımı enlem etkisine eklenir. Buna karşılık denizden gelen havanın karaya ulaşma yönü, yükselti ve kıyı biçimi sonucu değiştirebilir. Aynı enlemdeki iki kıyının sıcaklığının farklı olması bu yüzden şaşırtıcı değildir. Bir iklim karşılaştırmasında yalnız akıntının adına bakmak yerine sıcaklık özelliği, yönü ve hava dolaşımı değerlendirilir. Akıntılar dünyanın enerji dengesinde dağıtıcı rol oynar; yeni enerji üretmez. Sıcak akıntı ifadesi de mutlak sıcaklıktan çok çevresindeki sulara ve taşıdığı suyun kökenine ilişkin bir nitelemedir.",
+      "source": "https://oceanexplorer.noaa.gov/ocean-fact/climate/",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t02-q5",
+    "course": "Coğrafya",
+    "topic": "Okyanus akıntısı ve ısı taşınımı",
+    "text": "Okyanus akıntılarının kutuplara doğru ısı taşıması, mevcut enerjinin mekânsal olarak yeniden dağıtılmasıdır.",
+    "blank": "yeniden dağıtılmasıdır",
+    "wrong": [
+      "yerel olarak yoktan oluşturulmasıdır",
+      "bütün kıyılara eşit verilmesidir",
+      "yalnız deniz tabanında depolanmasıdır"
+    ],
+    "explanation": "Akıntılar, Güneş’ten eşit olmayan biçimde alınan ısının dağıtımına katkı sağlar.",
+    "source": "https://oceanexplorer.noaa.gov/ocean-fact/climate/",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-02",
+      "title": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı"
+    },
+    "lessonTitle": "Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı",
+    "feedGroupKey": "v56-cografya-konu-04",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t03-q1",
+    "course": "Coğrafya",
+    "topic": "İklim normali ve tekil hava olayı",
+    "text": "Bir kentte tek bir haftanın uzun dönem ortalamasından soğuk geçmesi, uzun dönemli sıcaklık eğilimini tek başına çürütmez.",
+    "blank": "tek başına çürütmez",
+    "wrong": [
+      "kesin olarak tersine çevirir",
+      "otuz yıllık ölçümleri geçersiz kılar",
+      "iklimin her yıl aynı olduğunu kanıtlar"
+    ],
+    "explanation": "Tekil hava olayları, uzun dönemli iklim dağılımı içinde görülebilir.",
+    "source": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-03",
+      "title": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama"
+    },
+    "lessonTitle": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama",
+    "feedGroupKey": "v56-cografya-konu-05",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bir gün iklimin tamamı değildir",
+      "text": "Hava durumu belirli bir yer ve zamandaki atmosfer koşullarını anlatır; iklim değerlendirmesi uzun dönemli dağılımları ve ortalamaları inceler. Otuz yıllık iklim normalleri, bir günün sıcaklığını karşılaştırmak için referans sağlayabilir. Ancak normal değer her gün gerçekleşmesi gereken bir hedef değildir. Normalden soğuk bir hafta, uzun dönemli ısınma eğilimini tek başına çürütmez; sıcak bir gün de tek başına iklim değişikliğini ispatlamaz. İki dönemi karşılaştırırken aynı istasyonlar, değişken tanımları ve ölçüm koşulları önemlidir. Yağışın yıllık ortalaması aynı kalsa bile mevsimlere dağılımı değişebilir. Sınavlarda ortalama, değişkenlik ve tekil uç olay farklı bilgi türleri olarak okunmalıdır; birini diğerinin yerine kullanmak hatalı genelleme üretir.",
+      "source": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "level": "Orta-zor",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t03-q2",
+    "course": "Coğrafya",
+    "topic": "İklim normali ve tekil hava olayı",
+    "text": "Yıllık yağış toplamı aynı kalan iki dönemde yağışın kışa yığılması, yıllık ortalama değişmeden mevsimsel dağılımın değişebileceğini gösterir.",
+    "blank": "mevsimsel dağılımın",
+    "wrong": [
+      "yıllık toplamın zorunlu olarak",
+      "coğrafi enlemin",
+      "aynı yılın ay sayısının"
+    ],
+    "explanation": "Aynı toplam farklı aylara farklı biçimde dağılabilir; toplam ve zamanlama ayrı göstergelerdir.",
+    "source": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-03",
+      "title": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama"
+    },
+    "lessonTitle": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama",
+    "feedGroupKey": "v56-cografya-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t03-q3",
+    "course": "Coğrafya",
+    "topic": "İklim normali ve tekil hava olayı",
+    "text": "İki iklim normali karşılaştırılırken bir dönemde şehir içi, diğerinde yüksek dağ istasyonu kullanılması, karşılaştırmanın ölçüm koşulları bakımından sorunlu olmasına yol açar.",
+    "blank": "ölçüm koşulları",
+    "wrong": [
+      "yalnız dönem adları",
+      "ülke büyüklüğü",
+      "aynı kıtada bulunma"
+    ],
+    "explanation": "Konum ve ölçüm koşulu farkları iklim değişikliğiyle karıştırılmamalıdır.",
+    "source": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-03",
+      "title": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama"
+    },
+    "lessonTitle": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama",
+    "feedGroupKey": "v56-cografya-konu-05",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t03-q4",
+    "course": "Coğrafya",
+    "topic": "Nüfusun yaş yapısını yorumlama",
+    "text": "0–14 yaş nüfusu 18 bin, 65 yaş ve üzeri nüfusu 6 bin ve 15–64 yaş nüfusu 48 bin olan bir yerde toplam yaş bağımlılık oranı %50 olur.",
+    "blank": "%50",
+    "wrong": [
+      "%25",
+      "%33,3",
+      "%75"
+    ],
+    "explanation": "(18+6)/48×100=50. Payda toplam nüfus değil, tanımlanan çalışma çağındaki nüfustur.",
+    "source": "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/final_mvi_report_1.pdf",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-03",
+      "title": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama"
+    },
+    "lessonTitle": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama",
+    "feedGroupKey": "v56-cografya-konu-06",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Bağımlılık oranı işsizlik değildir",
+      "text": "Yaşa dayalı toplam bağımlılık oranı, genellikle 0–14 ve 65 yaş ve üzeri nüfusun 15–64 yaş nüfusuna oranlanmasıyla hesaplanır. Bu, ekonomik olarak fiilen çalışanlarla çalışmayanların doğrudan sayımı değildir. On beş yaş üstündeki herkes çalışmayabilir; altmış beş yaşını aşan biri ise çalışıyor olabilir. Bu nedenle düşük yaş bağımlılık oranı tek başına yüksek gelir garantisi vermez. Eğitim, istihdam ve üretkenlik, elverişli yaş yapısının fırsata dönüşmesini etkiler. Bir tabloda yaş grupları verildiğinde pay ve paydayı doğru kurmak gerekir; bağımlı kabul edilen yaş gruplarını toplam nüfusa bölmek başka bir yüzde üretir. Oranın yorumunda kullanılan yaş sınırları ve göstergenin tanımı açıkça kontrol edilmelidir.",
+      "source": "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/final_mvi_report_1.pdf",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t03-q5",
+    "course": "Coğrafya",
+    "topic": "Nüfusun yaş yapısını yorumlama",
+    "text": "Yaşa dayalı bağımlılık oranının düşük olması, istihdam ve eğitim koşulları bilinmeden yüksek geliri garanti etmez.",
+    "blank": "garanti etmez",
+    "wrong": [
+      "kesin kanıtlar",
+      "işsizliği tanım gereği sıfırlar",
+      "bütün çalışma çağındakilerin çalıştığını gösterir"
+    ],
+    "explanation": "Yaş yapısı ekonomik fırsat sunabilir; fiilî çalışma ve üretkenlik başka etkenlere de bağlıdır.",
+    "source": "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/final_mvi_report_1.pdf",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-03",
+      "title": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama"
+    },
+    "lessonTitle": "İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama",
+    "feedGroupKey": "v56-cografya-konu-06",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t04-q1",
+    "course": "Coğrafya",
+    "topic": "Kent nüfusunda sayı ve pay",
+    "text": "Bir ülkede kent nüfusu 40 milyondan 36 milyona, toplam nüfus 80 milyondan 60 milyona düşerse kentleşme oranı %60 olur.",
+    "blank": "%60",
+    "wrong": [
+      "%45",
+      "%50",
+      "%66,7"
+    ],
+    "explanation": "Yeni oran 36/60×100=60’tır. Kent nüfusu azalırken payı %50’den %60’a yükselmiştir.",
+    "source": "https://www.worldbank.org/en/topic/urbandevelopment/publication/demographic-trends-and-urbanization",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-04",
+      "title": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi"
+    },
+    "lessonTitle": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi",
+    "feedGroupKey": "v56-cografya-konu-07",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Oran yükselirken kent küçülebilir",
+      "text": "Kentleşme oranı, kent nüfusunun toplam nüfus içindeki payıdır; kentte yaşayan kişi sayısıyla aynı gösterge değildir. Varsayımsal bir ülkede toplam nüfus daha hızlı azalırken kent nüfusu da azalabilir, fakat kentsel pay yükselebilir. Tersi durumda kent nüfusu artmasına rağmen kır nüfusu daha hızlı artıyorsa oran düşebilir. Ayrıca kentin idari sınırının genişletilmesi, fiziksel göç gerçekleşmeden istatistikte kent nüfusunu artırabilir. Ülkeler arasında karşılaştırma yapılırken kent tanımlarının aynı olmadığı unutulmamalıdır. Sorulardaki tabloyu yorumlarken önce mutlak miktar, ardından pay ve değişim hızı ayrı hesaplanır. Nüfusun mekânsal dağılımı hakkında tek bir yüzde, göçün yönünü ve büyüklüğünü her zaman tek başına belirlemez.",
+      "source": "https://www.worldbank.org/en/topic/urbandevelopment/publication/demographic-trends-and-urbanization",
+      "level": "Orta-zor",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t04-q2",
+    "course": "Coğrafya",
+    "topic": "Kent nüfusunda sayı ve pay",
+    "text": "Bir yerleşmenin idari olarak kent sınırına katılmasıyla kentsel nüfus artmışsa bu artışın tamamı göç olarak yorumlanamaz.",
+    "blank": "göç olarak yorumlanamaz",
+    "wrong": [
+      "kesin olarak iç göçtür",
+      "yalnız doğumların artışıdır",
+      "zorunlu dış göç sonucudur"
+    ],
+    "explanation": "Sınıflandırma değişimi, kişiler yer değiştirmeden istatistikte kentsel nüfusu artırabilir.",
+    "source": "https://www.worldbank.org/en/topic/urbandevelopment/publication/demographic-trends-and-urbanization",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-04",
+      "title": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi"
+    },
+    "lessonTitle": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi",
+    "feedGroupKey": "v56-cografya-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t04-q3",
+    "course": "Coğrafya",
+    "topic": "Kent nüfusunda sayı ve pay",
+    "text": "İki ülkenin kentleşme oranını karşılaştırmadan önce kentsel alan tanımlarını incelemek gerekir.",
+    "blank": "kentsel alan tanımlarını",
+    "wrong": [
+      "yalnız başkent nüfuslarını",
+      "yalnız kent sayısını",
+      "yalnız toplam yüz ölçümünü"
+    ],
+    "explanation": "Ülkelerin kent sayma ölçütleri farklıysa aynı oran farklı yerleşme yapılarını temsil edebilir.",
+    "source": "https://www.worldbank.org/en/topic/urbandevelopment/publication/demographic-trends-and-urbanization",
+    "language": "tr",
+    "level": "Orta-zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-04",
+      "title": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi"
+    },
+    "lessonTitle": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi",
+    "feedGroupKey": "v56-cografya-konu-07",
+    "feedHidden": true
+  },
+  {
+    "key": "v56-cografya-t04-q4",
+    "course": "Coğrafya",
+    "topic": "Yer altı suyu ve akarsu etkileşimi",
+    "text": "Akarsuya su sağlayan bir akiferde yoğun kuyu çekimi yapılırsa akarsuya yer altı suyu katkısının azalması mümkündür.",
+    "blank": "azalması mümkündür",
+    "wrong": [
+      "her koşulda aynı kalması zorunludur",
+      "mutlaka artması beklenir",
+      "çekim miktarından bağımsız olması gerekir"
+    ],
+    "explanation": "Yer altı suyu ve akarsu bağlantılıysa çekim taban akımını etkileyebilir.",
+    "source": "https://www.usgs.gov/publications/understanding-and-managing-effects-groundwater-pumping-streamflow",
+    "language": "tr",
+    "level": "Orta",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-04",
+      "title": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi"
+    },
+    "lessonTitle": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi",
+    "feedGroupKey": "v56-cografya-konu-08",
+    "feedHidden": false,
+    "feedCard": {
+      "title": "Kuyu çekimi yalnız kuyuyu etkilemez",
+      "text": "Yer altı suyu ile yüzey suyu çoğu havzada birbirinden bütünüyle kopuk değildir. Yer altından akarsuya doğru akış, yağışsız dönemlerde akarsuyun taban akımını besleyebilir. Akarsuya bağlı bir akiferden yoğun su çekimi, bu katkıyı azaltabilir; bazı koşullarda akarsudan akifere doğru sızmayı da artırabilir. Bu nedenle kuyunun kıyıdan uzakta olması, etkisinin kesin olarak sıfır olduğu anlamına gelmez. Etkinin büyüklüğü ve ortaya çıkma süresi geçirgenlik, uzaklık, bağlantı ve çekim miktarına bağlıdır. Bir soruda neden-sonuç kurulurken akiferin akarsuyla bağlantılı olduğu koşulu önemlidir. Yağış aynı kalırken debinin azalmasını değerlendirirken insanın yer altı suyu kullanımını da hesaba katmak gerekir.",
+      "source": "https://www.usgs.gov/publications/understanding-and-managing-effects-groundwater-pumping-streamflow",
+      "level": "Orta",
+      "exams": [
+        "TYT",
+        "AYT",
+        "KPSS"
+      ]
+    }
+  },
+  {
+    "key": "v56-cografya-t04-q5",
+    "course": "Coğrafya",
+    "topic": "Yer altı suyu ve akarsu etkileşimi",
+    "text": "Bir kuyunun akarsu üzerindeki etkisini değerlendirirken hidrolik ilişkinin niteliğini belirlemek için akiferin bağlantısı ve geçirgenliğine bakılmalıdır.",
+    "blank": "akiferin bağlantısı ve geçirgenliğine",
+    "wrong": [
+      "yalnız yüzeydeki akarsu uzunluğuna",
+      "yalnız haritadaki kuyu-akarsu mesafesine",
+      "yalnız o gün ölçülen yağış miktarına"
+    ],
+    "explanation": "Etkinin büyüklüğü ve gecikmesi hidrojeolojik bağlantıya, özelliklere ve çekim koşullarına bağlıdır.",
+    "source": "https://www.usgs.gov/publications/understanding-and-managing-effects-groundwater-pumping-streamflow",
+    "language": "tr",
+    "level": "Zor",
+    "exams": [
+      "TYT",
+      "AYT",
+      "KPSS"
+    ],
+    "expansionUnit": {
+      "id": "v56-cografya-04",
+      "title": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi"
+    },
+    "lessonTitle": "Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi",
+    "feedGroupKey": "v56-cografya-konu-08",
+    "feedHidden": true
+  }
+]
