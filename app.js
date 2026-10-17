@@ -205,6 +205,7 @@ let renderedNotes = {};
 let uidCounter = 0;
 let modalUid = null;
 let cardCounter = 0;
+let feedVisualStep = 0;
 let activeUid = null;
 
 // ---------- Veritabanı: sürümleme + kalıcı kimlikler ----------
@@ -344,7 +345,9 @@ function getFilteredPool() {
 }
 
 function nextOrderedNote(pool) {
-    return StudyBank.take('feed', pool, 1, currentUser)[0];
+    const photoTurn=(feedVisualStep++ % 3)===0;
+    const isExternal=note=>{const entry=window.LessogroLicensedMedia?.get(note);return entry?.attribution?.provider==='Wikimedia Commons' && !/\.svg(?:[?#]|$)/i.test(entry.url);};
+    return StudyBank.take('feed', pool, 1, currentUser,{prefer:note=>isExternal(note)===photoTurn})[0];
 }
 
 function getNextNote() {
@@ -899,6 +902,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             </div>`;
         attachImageFallback(reel.querySelector('.bg-media'), note);
         targetContainer.appendChild(reel);
+        window.LessogroFeedReading?.watchQuiz(reel);
         if (!isModal) reelObserver.observe(reel);
         return;
     }
@@ -963,7 +967,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             </div>
         </div>`;
 
-    // Medya ayrı alanda kalır; uzun metin yalnız dış akışta açılır.
+    // Eski tam ekran medya + sağ dikey etkileşimler. Açık metni dış akış taşır.
     reel.classList.add('reading-reel');
     const frame = document.createElement('div');frame.className='reel-media-frame';
     reel.prepend(frame);
@@ -1276,6 +1280,7 @@ function setCategory(course, chipElement) {
     if (window.StudyPreferences?.get().feedCourse !== course) StudyPreferences.setFeedCourse(course);
     window.dispatchEvent(new CustomEvent('lessogro:feed-category', {detail:{course}}));
     cardCounter = 0;
+    feedVisualStep = 0;
     loadInitialReels(true);
 }
 

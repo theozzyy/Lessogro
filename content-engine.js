@@ -63,7 +63,7 @@
         }
         return [key, memory.get(key)];
     }
-    function take(track, input, n = 1, user = '') {
+    function take(track, input, n = 1, user = '', options = {}) {
         const pool = [...new Map(input.map(f => [keyOf(f),f])).values()];
         if (!pool.length || n <= 0) return [];
         const [storageKey,state] = stateFor(track,user), seen = new Set(state.seen);
@@ -90,6 +90,11 @@
             if (fresh.length) available = fresh;
             const differentCourse = available.filter(f => f.course !== state.lastCourse);
             if (differentCourse.length) available = differentCourse;
+            // Yalnız ana akış isterse görsel türünü tercih eder. Tercih, henüz
+            // görülmemiş adayların içinde uygulanır; havuz daraltılmaz/sıfırlanmaz.
+            if(track==='feed' && typeof options?.prefer==='function'){
+                const preferred=available.filter(options.prefer);if(preferred.length)available=preferred;
+            }
             const f = available[Math.floor(Math.random() * available.length)], key = keyOf(f);
             chosen.push(f); picked.add(key); seen.add(key); shared.add(key); recentSet.add(key); state.lastCourse=f.course;
         }

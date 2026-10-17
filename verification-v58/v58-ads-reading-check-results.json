@@ -1,0 +1,208 @@
+{
+  "checkedAt": "2026-10-17T15:23:00.197Z",
+  "registration": {
+    "total": 1273,
+    "feedCards": 338,
+    "olderCards": 935,
+    "expanded": 1273,
+    "failures": []
+  },
+  "security": {
+    "changedCollapsed": true,
+    "changedExpanded": true,
+    "changedId": true,
+    "changedCourse": true,
+    "changedTitle": true,
+    "changedNoteRejected": true,
+    "changedIntroRejected": true,
+    "unknownContentRejected": true,
+    "hiddenFactRejected": true,
+    "quizRejected": true,
+    "emptyRejected": true
+  },
+  "videos": [
+    {
+      "key": "legacy-10137",
+      "videoMounted": true,
+      "collapsed": true,
+      "expanded": true
+    },
+    {
+      "key": "science-fizik-ohm",
+      "videoMounted": true,
+      "collapsed": true,
+      "expanded": true
+    },
+    {
+      "key": "science-biyoloji-transkripsiyon",
+      "videoMounted": true,
+      "collapsed": true,
+      "expanded": true
+    }
+  ],
+  "screens": [
+    {
+      "label": "Genuine home lesson",
+      "eligible": true,
+      "reason": ""
+    },
+    {
+      "label": "Profile/test/result page",
+      "eligible": false,
+      "reason": "not-home-feed"
+    },
+    {
+      "label": "#test",
+      "eligible": false,
+      "reason": "not-main-document"
+    },
+    {
+      "label": "#profil",
+      "eligible": false,
+      "reason": "not-main-document"
+    },
+    {
+      "label": "/profil",
+      "eligible": false,
+      "reason": "not-main-document"
+    },
+    {
+      "label": "/gizlilik-politikasi",
+      "eligible": false,
+      "reason": "not-main-document"
+    },
+    {
+      "label": "/dersler",
+      "eligible": false,
+      "reason": "not-main-document"
+    },
+    {
+      "label": "/test",
+      "eligible": false,
+      "reason": "not-main-document"
+    },
+    {
+      "label": "Startup loading",
+      "eligible": false,
+      "reason": "startup"
+    },
+    {
+      "label": "Account loading/error",
+      "eligible": false,
+      "reason": "account-loading-or-error"
+    },
+    {
+      "label": "Feed loading",
+      "eligible": false,
+      "reason": "feed-loading"
+    },
+    {
+      "label": "Feed refresh",
+      "eligible": false,
+      "reason": "feed-loading"
+    },
+    {
+      "label": "Login/register",
+      "eligible": false,
+      "reason": "authentication"
+    },
+    {
+      "label": "comments-modal",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "single-note-modal",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "settings-modal",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "cz-resource-overlay",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "cz-ad-modal",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "test-dialog",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "error-alert",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "Source/license popup",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "Course/search overlay",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "Guide popup",
+      "eligible": false,
+      "reason": "overlay"
+    },
+    {
+      "label": "Empty displayed copy",
+      "eligible": false,
+      "reason": "no-publisher-lessons"
+    },
+    {
+      "label": "Empty feed",
+      "eligible": false,
+      "reason": "no-publisher-lessons"
+    }
+  ],
+  "manualRemoval": {
+    "before": {
+      "cards": 1,
+      "configured": true,
+      "screenEligible": true,
+      "organicCount": 7,
+      "reserved": 1,
+      "requests": 0,
+      "active": 1
+    },
+    "during": {
+      "cards": 0,
+      "configured": true,
+      "screenEligible": false,
+      "organicCount": 7,
+      "reserved": 1,
+      "requests": 0,
+      "active": 0
+    },
+    "after": {
+      "cards": 0,
+      "configured": true,
+      "screenEligible": true,
+      "organicCount": 7,
+      "reserved": 1,
+      "requests": 0,
+      "active": 0
+    },
+    "stubPushes": 0,
+    "realSDKLoaded": false
+  },
+  "pageErrors": [],
+  "externalRequests": [],
+  "limits": [
+    "Actual local gate, feed-ads, feed-videos and reading modules + actual publisher StudyBank source loaded; SDK and account APIs were not loaded.",
+    "Offscreen reserved manual unit used to verify popup removal; no ins request or Google push occurred.",
+    "No production CMP/Google account settings, actual ad delivery or real-device check."
+  ]
+}

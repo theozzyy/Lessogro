@@ -44,13 +44,17 @@
         for(const [label,url] of [['Metin dökümü',base+'-transcript.txt'],['Ses ve görüntü kaynakları','/gorsel-lisanslari.html#videolar-v57']]){
             const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a);
         }
-        frame.prepend(video);frame.after(notice,links);mounted.set(root,video);
+        frame.prepend(video);root.querySelector('.content-area')?.append(notice,links);mounted.set(root,video);
         const music=root.querySelector('.music-info');if(music)music.textContent='Yapay sesli Türkçe anlatım · Müzik içermez · @lessogro';
         video.addEventListener('play',()=>{
             if(document.hidden || !root.classList.contains('active-reel')){video.pause();return;}
             active=root;stopOthers(root);window.LessogroAudio?.setFlowActive(false);
+            root.classList.add('is-video-playing');
         });
+        video.addEventListener('pause',()=>root.classList.remove('is-video-playing'));
+        video.addEventListener('ended',()=>root.classList.remove('is-video-playing'));
         video.addEventListener('error',()=>{
+            root.classList.remove('is-video-playing');
             video.hidden=true;notice.textContent='Ders videosu yüklenemedi. Metni okuyabilir veya yeniden deneyebilirsin.';
             if(!links.querySelector('button')){const retry=document.createElement('button');retry.type='button';retry.textContent='Videoyu yeniden yükle';retry.onclick=()=>{video.hidden=false;video.load();};links.append(retry);}
         });

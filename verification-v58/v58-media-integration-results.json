@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "kind": "lac",
+      "key": "v56-biyoloji-t04-q1",
+      "rendered": "http://127.0.0.1:49672/assets/licensed-v58/ecoli.jpg",
+      "expected": "http://127.0.0.1:49672/assets/licensed-v58/ecoli.jpg",
+      "naturalWidth": 1280,
+      "naturalHeight": 931,
+      "fit": "cover",
+      "expectedFit": "cover",
+      "alt": "E. coli bakterilerinin elektron mikroskop görüntüsü",
+      "metadataIdentity": true,
+      "queueStatus": "ready",
+      "badgeInFrame": true,
+      "author": "Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU.",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File%3AE_coli_at_10000x%2C_original.jpg",
+      "inventory": "/gorsel-lisanslari-v58.html#ecoli",
+      "credit": "Görsel: Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU. · Wikimedia Commons (Kamu malı)\nDosya: E coli at 10000x, original.jpg\nE. coli bakterilerinin elektron mikroskop görüntüsü — Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU. — Public domain\nDosya sayfasındaki kamu malı gerekçesi incelendi; üçüncü taraf onayı/ortaklığı ima edilmez. PDM bir lisans hibesi değildir; kaynak dosyanın durumunu işaretler.\nKaynak\nLisans\nGörsel lisans envanteri\nGörsel orantısı korunur; mevcut kart hareketi sırasında çerçeve kenarı sınırlanabilir.\nKullanılan dosya ve gösterim: Kaynak sayfası ve dosya kaydı kontrol edildi; indirilen tam dosya/önizleme ve doğrulama türü ayrıca kayıtlıdır. Yön bilgisi uygulandı, oran korunarak görüntü envanterindeki boyuta küçültüldü ve JPEG kodlandı. Akışta fotoğraf görünümü cover ise yalnız gösterim alanı orantılı kırpılır; tam dosya kaynak bağlantısından açılabilir.",
+      "checks": "PASS"
+    },
+    {
+      "kind": "newDiagram",
+      "key": "v57-matematik-t01-q1",
+      "rendered": "http://127.0.0.1:49672/assets/diagrams-v57/card-2159039408.svg",
+      "expected": "http://127.0.0.1:49672/assets/diagrams-v57/card-2159039408.svg",
+      "naturalWidth": 237,
+      "naturalHeight": 150,
+      "fit": "contain",
+      "expectedFit": "contain",
+      "alt": "Kalanı kısa yoldan bul",
+      "metadataIdentity": true,
+      "queueStatus": "ready",
+      "badgeInFrame": true,
+      "author": "Yapay zekâ destekli özgün SVG",
+      "license": "Özgün proje şeması",
+      "source": "http://127.0.0.1:49672/assets/diagrams-v57/card-2159039408.svg",
+      "inventory": "http://127.0.0.1:49672/gorsel-lisanslari.html#diagram-2159039408",
+      "credit": "Görsel: Yapay zekâ destekli özgün SVG · Lessogro (Özgün proje şeması)\nKaynak\nLisans\nGörsel lisans envanteri",
+      "checks": "PASS"
+    },
+    {
+      "kind": "licensed",
+      "key": "legacy-10036",
+      "rendered": "http://127.0.0.1:49672/assets/licensed-v56/gobekli-tepe.png",
+      "expected": "http://127.0.0.1:49672/assets/licensed-v56/gobekli-tepe.png",
+      "naturalWidth": 960,
+      "naturalHeight": 1265,
+      "fit": "contain",
+      "expectedFit": "contain",
+      "alt": "Göbekli Tepe kazı alanı",
+      "metadataIdentity": true,
+      "queueStatus": "ready",
+      "badgeInFrame": true,
+      "author": "German Archaeological Institute / E. Kücük",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png",
+      "inventory": "/gorsel-lisanslari.html#gobekli-tepe",
+      "credit": "Görsel: German Archaeological Institute / E. Kücük · Wikimedia Commons (CC BY 4.0)\nDosya: Göbekli Tepe kazı alanı\nGöbekli Tepe kazı alanı — German Archaeological Institute / E. Kücük / Wikimedia Commons — CC BY 4.0\nTicari uygulamada ve videoda çoğaltma/dağıtım/uyarlama serbesttir. Eser/yazar, kaynak ve lisans bağlantısı korunmalı; değişiklik açıklanmalı; onay izlenimi verilmemeli; ek hukuki/teknolojik kısıtlama konmamalıdır.\nKaynak\nLisans\nGörsel lisans envanteri\nGörsel orantısı korunur; mevcut kart hareketi sırasında çerçeve kenarı sınırlanabilir.\nKullanılan dosya ve gösterim: Wikimedia tarafından oluşturulan 960 piksel genişlikte orantılı önizleme yerel olarak saklandı; Lessogro dosyada başka düzenleme yapmadı. Arayüzde görsel oranı korunarak ölçeklenir; bu eklemede kaynağın içeriğini değiştiren düzenleme yapılmadı.",
+      "checks": "PASS"
+    },
+    {
+      "unknownUpload": "PASS: no image, fallback, queue entry or outgoing request"
+    },
+    {
+      "assessment": {
+        "before": {
+          "caption": "",
+          "captionHidden": true,
+          "alt": "Soruya ait görsel",
+          "title": "Tarih",
+          "pool": "Karma havuz · 5 soru · Puan ve ödül yok",
+          "panel": "",
+          "badgeHidden": true
+        },
+        "after": {
+          "caption": "Kadeş",
+          "captionHidden": false,
+          "alt": "Kadeş Antlaşması ile ilgili görsel",
+          "title": "Kadeş"
+        },
+        "policy": {
+          "questions": 1805,
+          "leakingPreAnswerCaptions": []
+        }
+      },
+      "checks": "PASS"
+    }
+  ],
+  "remoteRequests": 0,
+  "pageErrors": 0,
+  "limits": [
+    "Headless local component integration, not a signed-in real-device session.",
+    "Real createReelElement/buildDatabase/attachImageFallback/syncTestVisual are extracted unchanged; authentication, social action handlers and audio are isolated.",
+    "Assessment metadata isolation uses offline legacy Kadeş question; actual image decoding is verified for three editorial media cases."
+  ]
+}

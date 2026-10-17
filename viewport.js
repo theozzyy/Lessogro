@@ -2,7 +2,17 @@
 (() => {
     const root = document.documentElement, viewport = window.visualViewport;
     const topControls = document.getElementById('top-controls');
-    let pending = 0, previousHeight = 0;
+    let pending = 0, previousHeight = 0, savedAnchor=null, correcting=false, anchorFrame=0;
+    const feedElement=document.getElementById('reels-container');
+    function captureAnchor(feed){
+        if(!feed || !feed.clientHeight)return null;
+        const bounds=feed.getBoundingClientRect(),node=[...feed.children].find(n=>n.getBoundingClientRect().bottom>bounds.top+1);
+        return node?{node,offset:node.getBoundingClientRect().top-bounds.top}:null;
+    }
+    feedElement?.addEventListener('scroll',()=>{
+        if(anchorFrame || pending || correcting)return;
+        anchorFrame=requestAnimationFrame(()=>{anchorFrame=0;if(!pending && !correcting)savedAnchor=captureAnchor(feedElement);});
+    },{passive:true});
     const editable = () => {
         const el = document.activeElement;
         return !!el && (el.matches('textarea,select,[contenteditable="true"]') ||
@@ -18,8 +28,13 @@
         const offset = viewport ? Math.max(0,viewport.offsetTop) : 0;
         const feed = document.getElementById('reels-container');
         const oldFeedHeight = feed ? feed.clientHeight : 0;
-        const index = oldFeedHeight > 0 ? Math.round(feed.scrollTop / oldFeedHeight) : 0;
+        // Kartlar açık açıklama/reklam nedeniyle eşit yükseklikte olmayabilir.
+        // scrollTop / ekran yüksekliği hesabı bu durumda yanlış karta atlar.
         const changed = height !== previousHeight;
+        // svh/media query yüksekliği resize olayından önce değişebilir; son
+        // sakin kaydırma karesindeki gerçek kart/ofset bu farkı da korur.
+        const remembered=changed && savedAnchor?.node?.isConnected && savedAnchor.node.parentElement===feed ? savedAnchor:captureAnchor(feed);
+        const anchor=remembered?.node,anchorOffset=remembered?.offset || 0;
         if (changed) root.style.setProperty('--app-height',height + 'px');
         root.style.setProperty('--viewport-top',offset + 'px');
         root.classList.toggle('keyboard-open',editable() && window.innerHeight - height > 120);
@@ -29,15 +44,19 @@
         }
         previousHeight = height;
         if (changed && oldFeedHeight > 0 && feed.children.length > 0) {
+            correcting=true;
             requestAnimationFrame(() => {
                 if (feed.clientHeight > 0 && feed.clientHeight !== oldFeedHeight) {
                     const behavior = feed.style.scrollBehavior;
                     feed.style.scrollBehavior = 'auto';
-                    feed.scrollTop = Math.min(index,feed.children.length - 1) * feed.clientHeight;
+                    if(anchor?.isConnected && anchor.parentElement===feed){
+                        feed.scrollTop+=anchor.getBoundingClientRect().top-feed.getBoundingClientRect().top-anchorOffset;
+                    }
                     feed.style.scrollBehavior = behavior;
                 }
+                correcting=false;savedAnchor=captureAnchor(feed);
             });
-        }
+        }else if(!correcting)savedAnchor=captureAnchor(feed);
     }
     function schedule() { if (!pending) pending = requestAnimationFrame(update); }
     window.addEventListener('resize',schedule,{passive:true});
