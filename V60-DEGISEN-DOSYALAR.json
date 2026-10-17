@@ -1,0 +1,794 @@
+{
+  "version": 60,
+  "baseVersion": 59,
+  "date": "2026-10-17",
+  "noFilesDeleted": true,
+  "files": [
+    {
+      "file": "ORIGINAL-DIAGRAMS-V60.html",
+      "bytes": 1455,
+      "sha256": "9f1667f9c95305a50800bdf08c2b0cad77ceb9c35278e14c82fc81c13a9688e6",
+      "change": "new"
+    },
+    {
+      "file": "README.md",
+      "bytes": 17601,
+      "sha256": "a2ca2b73f0baaa44a7af139951f2d93d9b13002920fd1d5058d37775e70ba5e8",
+      "change": "modified"
+    },
+    {
+      "file": "V60-GUNCELLEME-RAPORU.md",
+      "bytes": 11240,
+      "sha256": "ddc608d43d1672963ac7996d50428594228f3b1a144101b42c17e3c9384c4624",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/humanities-kubbe.svg",
+      "bytes": 2920,
+      "sha256": "4a5c030e2e5f964c3143796d3cbdf964b953f0db6e5788b0a9d19a70ec5e4343",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/humanities-mozaik.svg",
+      "bytes": 1914,
+      "sha256": "41591ed8ddcc8c1b6f01981dd5adab90c6f48a3044f338ad0ae6680eb817b090",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/humanities-suluboya.svg",
+      "bytes": 1794,
+      "sha256": "5d62ee969d924740e3e386ae30c15785fbe6a9207f738f937880756a970a9539",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/legacy-10033.svg",
+      "bytes": 3351,
+      "sha256": "da1eac9f3dda668346d71fa8b4e810e6ed92eaf158f9ef4d4594d0bc59f492a9",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/legacy-10136.svg",
+      "bytes": 3264,
+      "sha256": "454628133cbb48e5a49a68c6971766a727306bb0b09e3e7e59ff0058e69ca53c",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/legacy-10161.svg",
+      "bytes": 2483,
+      "sha256": "ff663b9aa51a026c296d4269a6da8011a6d8e94e1b4b7a6ab643a53517aa67fe",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/legacy-10164.svg",
+      "bytes": 2970,
+      "sha256": "18693375ed9b72c46ebdceea84a2112432773d5336679f9faa1bab357d0a08f2",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-astronomi-kuyrukluyildiz.svg",
+      "bytes": 1999,
+      "sha256": "2de184573180d1b20d36d655cb2d7dc00a38cba0049a0bf27f04f0917d7bed99",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-bernoulli.svg",
+      "bytes": 1736,
+      "sha256": "f873bca8417ba955ab9ed095ca23d396a61d22fd25ed019a584e8b1f4371cfd9",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-doppler.svg",
+      "bytes": 2088,
+      "sha256": "43efa85ebe9c58f3e9a18f7acda699a86288eaaaa27d27e339b8acefec000121",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-hooke.svg",
+      "bytes": 1933,
+      "sha256": "ba26da9d0fbc584bc239194b9e675e74593561ecd4d6e7d1d5df3e75e71754cd",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-ince-kenarli-mercek.svg",
+      "bytes": 1999,
+      "sha256": "3c9f1857be615c43901bfa0b0f1c7fb320da0bc9e914e40614528d469c4a80b9",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-is.svg",
+      "bytes": 1796,
+      "sha256": "3f8602e069d7c601e86b2a17042a05b14821fc56e9bd569d7405a0acc141725f",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-isi-tasinimi.svg",
+      "bytes": 1591,
+      "sha256": "244df3e5b8e77ea724b5ed52f4398164ad9b3f1e216c8e3b685fa1f13d55e321",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-kirinim.svg",
+      "bytes": 2209,
+      "sha256": "30759a9331d78332f5d9557654cb1878e436130600aa8dc40677d95cd44b4cda",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-manyetik-kuvvet.svg",
+      "bytes": 5481,
+      "sha256": "dcaa5e383e0eb0011e8b919fffdf0134ff3fea094f4d6b4e62389fee567b1aeb",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-paralel-devre.svg",
+      "bytes": 1854,
+      "sha256": "0f499594edd1f256ed2f1ae538996e3379c0e578b101e98b8657edb07386de42",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-pascal.svg",
+      "bytes": 1953,
+      "sha256": "bf829577f8a86da67421ef2cf2e42c6a40e65a00e440c459c66e6f54c6bac29e",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-fizik-tork.svg",
+      "bytes": 1787,
+      "sha256": "eb73aac2921747f470da55f5a6fd8a69d7d6a89989e132cad389efe7f91483b8",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-kimya-iyonik-bag.svg",
+      "bytes": 2618,
+      "sha256": "d38fd68444ac48f76ce91ddd1b5974b53637f7c67dd309098c1ddde6d8b211e6",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-kimya-izomer.svg",
+      "bytes": 1796,
+      "sha256": "50c6ccb5612d479d2a61ffbe960a0f8151f5f01df894ab77b7a89c3827cb53ab",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-kimya-kovalent-bag.svg",
+      "bytes": 1789,
+      "sha256": "886cee3f962c49ac970b0eeab33d314d9eba49f4c531430b5e9df68995615785",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-bagimsiz-olay.svg",
+      "bytes": 2488,
+      "sha256": "4de793603eb1dd872018a45296f3d33ba4c9a37ac500c0df2549fe1804c4c587",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-diskriminant.svg",
+      "bytes": 2012,
+      "sha256": "15b7588d48da6a6c89a77526a57bbdac2184562b1a0d40509fae1a09b238ff43",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-egim.svg",
+      "bytes": 1838,
+      "sha256": "8a7aac2ec42c25b6f7198012927c5f242d6b72b11bf39d2b003db607d0a2c6ab",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-fonksiyon.svg",
+      "bytes": 2575,
+      "sha256": "8eafe4a620470f104ceaa2c447fe3e735ed8be8c16047b32ce0529702b79c874",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-graf-derece.svg",
+      "bytes": 2537,
+      "sha256": "d934112497b44cf0ca8aa3fd4e92401876b6feb307d1cabf757c47923821ea71",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-integral.svg",
+      "bytes": 1766,
+      "sha256": "02908faf80501f762e11d2fdbfccf62cf8a32d8ee1c6b49973c548924c6fc68c",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-kume-kesisim.svg",
+      "bytes": 1738,
+      "sha256": "0122bf5e9f0b852c86676fead6210b22b161e466f905d9a91a885e9e80895553",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-medyan.svg",
+      "bytes": 2271,
+      "sha256": "e0ab07db5008356f334b797438b46fb460d1ccc3982f6b8636f40897043bcf43",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-moduler-aritmetik.svg",
+      "bytes": 2900,
+      "sha256": "48cd41cc274c74f3a42bb41450375e9985a97b241bce1881bfa9964c4e789330",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-mutlak-deger.svg",
+      "bytes": 2828,
+      "sha256": "f9e483b08e6c21fa521aac3f0b79b8d04dd779fd245521b1ad3adcec346d7b36",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-rasyonel.svg",
+      "bytes": 1710,
+      "sha256": "72869c2d2f6a5023873a7476eaab741c710fba1a32adbe746c9a0195d075283d",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-sanal-birim.svg",
+      "bytes": 2053,
+      "sha256": "4a6a237ae0c06753895a0910745a76b2592173dae6b624ae4f7d22aa4243d0b2",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-ters-oranti.svg",
+      "bytes": 5785,
+      "sha256": "637877c6b7a87edbe7d2992d1365092bd955852b0a9bb334eb4e9e9f28277e90",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-ucgen-alani.svg",
+      "bytes": 1562,
+      "sha256": "601466ba540341f5b318006574d8670215b4464fa0a64306fad60239cd7120c9",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-yay-radyan.svg",
+      "bytes": 1762,
+      "sha256": "eced9c982751a773bca39ba9472479a71068a1691b39de6fba4d8ade8ee3e89b",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/science-matematik-yuzde.svg",
+      "bytes": 11284,
+      "sha256": "23378db51fa5379de102635947f9798b6aa11d5cfb696aa135ae36928ea4d225",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/social-kervansaray.svg",
+      "bytes": 4056,
+      "sha256": "5c2cd6b66b3e1b91910c97f1c3013c9b5fbfd318a158e1f1ea9a033b88d35c03",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/social-mantik-ve.svg",
+      "bytes": 2180,
+      "sha256": "0fb59d6b9420c1ab173849401dd01795c839d5a37eb0d8335a81a8ca08fae015",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/social-moren.svg",
+      "bytes": 2220,
+      "sha256": "11df27fb574c725323692c0fcf201bf5cae97bb2515515765736ae92bda4c044",
+      "change": "new"
+    },
+    {
+      "file": "assets/diagrams-v60/social-troposfer.svg",
+      "bytes": 2070,
+      "sha256": "9e16f4f7b26424c7877fa06ec253e722418b2d86a27ea55380c29ebb285c6857",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/atacama.jpg",
+      "bytes": 59953,
+      "sha256": "3299c496e56f6d6a9da3a557f4238a9be1c1cef0fce1f421e47816cbbf39e028",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/brain-pet.jpg",
+      "bytes": 67276,
+      "sha256": "c9ee791e949c3cfc8b7b935202a251ae3be8f3ae208d8ab22768465a5257526a",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/ceres.jpg",
+      "bytes": 83448,
+      "sha256": "0f3507c4f481bb1aeb439f7d4821015e3d52174b8464227caa8cc8a6ecd938bf",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/crab.jpg",
+      "bytes": 482269,
+      "sha256": "3cef9c40b8d4e0b3929ec14a04bd51f3d7f5155928cbda55efe7c5ebcd3978dc",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/darwin.jpg",
+      "bytes": 316584,
+      "sha256": "db5fd2824c157a534163c1e4ef426397ac4bdb2f71f570f1f82f3b9752ba3cae",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/europa.jpg",
+      "bytes": 167431,
+      "sha256": "e92ffcd3ca212f8ddfcf61e7a932ae24f26a457ce87dd1fa8b77e3594909242a",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/great-wall.jpg",
+      "bytes": 271128,
+      "sha256": "54766c54b1283d499abe2ee6a4fd22c9d6ec10263ea4bd0e673a322e3aa1fbe6",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/great-wave.jpg",
+      "bytes": 412809,
+      "sha256": "eedb0a52ef9ecac9cc7b95fff2e905436716b1388df7a351978a4e7b7f03d80a",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/impression.jpg",
+      "bytes": 328870,
+      "sha256": "fa2e232c646c8c14493b7ec1297a2828bae4fe13848332afde33b8471eebca20",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/jupiter.jpg",
+      "bytes": 106335,
+      "sha256": "778742ed1539018126b34c0e979d8875317047b8f4f700c56ab98394ddb3dc7a",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/kidney.jpg",
+      "bytes": 174201,
+      "sha256": "d4b9d7dcd4640dd3fe40bcf4bf8aa24b347ba3666303f9a7b6ed68d67cad9910",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/mars.jpg",
+      "bytes": 135778,
+      "sha256": "98a9451d2aa222533547d98a2c7e5637eb0a49f0fe5542e5948fc76dc28dcbf3",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/mendel.jpg",
+      "bytes": 359657,
+      "sha256": "9e8cc414ce499861373f65530109fd3a97cb25837181ff3daa98020ff1a70657",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/mona-lisa.jpg",
+      "bytes": 470397,
+      "sha256": "ff51573f5d48581f86d0fdb4478f0d1d16c3d26f4486ba76721d09269bd12f6f",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/moon.jpg",
+      "bytes": 282529,
+      "sha256": "921a64313c29563279d3cc799063a6f834b9a588de2d2ba2c4a9073cff45cdc2",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/nil-full.jpg",
+      "bytes": 88529,
+      "sha256": "2e7919c472dae4a7cbdd288ef0d30037ffa078c39dc98300eef9b3adb74e2557",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/orion.jpg",
+      "bytes": 216069,
+      "sha256": "1d0d6a968e08d85e8311bb3b0df686683015f61c0e284aa933a7759a48f594b6",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/pisa.jpg",
+      "bytes": 291660,
+      "sha256": "c3dbd257815df0810928ab651ab0ee95f78e24d297181a7f1ccb52bcee8fad28",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/pisum.jpg",
+      "bytes": 99574,
+      "sha256": "de5054f710dceb95b1b2d9ad981d55828451985e0995b42def1d877097c2e101",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/saturn.jpg",
+      "bytes": 32078,
+      "sha256": "e53c3263299cd9f5bf17b973512c839c0f5e553e0e143a60eadfe6f3a4dff7b3",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/school-athens.jpg",
+      "bytes": 376794,
+      "sha256": "c505c540e4bcee096a67d30fa0dec5f18f7ce6b302e9238fdbbf75f34d0efe57",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/scream.jpg",
+      "bytes": 606055,
+      "sha256": "94da1c16b6f2ffc15ca15a50aed85fe7f350d7aacacd90f9963e04fe49d69bb2",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/solar-corona.jpg",
+      "bytes": 114718,
+      "sha256": "1396ec99a65894537733d45e7ab559fd63b706f1b4160897852461fa02e0fb9d",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/starry-night.jpg",
+      "bytes": 603224,
+      "sha256": "63b9fe90296374d2ab1c55216a9d40b55caf8941f095a05e1125669a593a71ec",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/uranus.jpg",
+      "bytes": 53937,
+      "sha256": "46be9ad24abccc401f170935a972656bf90a4b685476da9a052fda2c5cc7a130",
+      "change": "new"
+    },
+    {
+      "file": "assets/licensed-v60/water-lilies.jpg",
+      "bytes": 540615,
+      "sha256": "5a03950759630f1c7b3ba56d2e432c8eaac8579210f8899c6dd97c747f779a9b",
+      "change": "new"
+    },
+    {
+      "file": "feed-reading.css",
+      "bytes": 7678,
+      "sha256": "d43800480dd8b3c0829f24eb93f4b5f22bc8d46a46dfa881a3629bc01224e840",
+      "change": "modified"
+    },
+    {
+      "file": "feed-videos.js",
+      "bytes": 6083,
+      "sha256": "06426217c054dad87e1e5ac52aa841d102ae306b2fb9fc54ea82cb4361940e80",
+      "change": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v60.html",
+      "bytes": 1195807,
+      "sha256": "64f5f1431c501b795eef152444e1ae68655d4509ffa5745dce48fc356ecabb02",
+      "change": "new"
+    },
+    {
+      "file": "index.html",
+      "bytes": 45806,
+      "sha256": "b5c32be0e5257685a5904a0ed694728c9eebc97b13276198bfe63ae50c8858c8",
+      "change": "modified"
+    },
+    {
+      "file": "media-audit-v60.json",
+      "bytes": 691243,
+      "sha256": "eaddc1f880f6b017509de4f228d3181c874b669850347fde3a53e2463a820c93",
+      "change": "new"
+    },
+    {
+      "file": "media-engine.js",
+      "bytes": 31076,
+      "sha256": "cc4b553a566bc2761a62793b46c75f4f0ca7dbeedf82d57f5cd1f70876d6b61f",
+      "change": "modified"
+    },
+    {
+      "file": "media-evidence-v60/atacama.json",
+      "bytes": 2381,
+      "sha256": "748dfd0fc17cebc8c25ca76417b8c1b4e9dca77ce8080156076c196d79caccfe",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/brain-pet.json",
+      "bytes": 4862,
+      "sha256": "3fa4d9e0a68eb52ac42bbb58dae5d49e76a0566cfda40e58ae10f9033b944232",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/ceres.json",
+      "bytes": 2935,
+      "sha256": "1deeadf94ad47ee64c0d1cdf9e094d5cf9584a68eb7a948d880803ed13c512e5",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/crab.json",
+      "bytes": 5217,
+      "sha256": "55baf03233874af8d2874b9a32fe0849f7f0ca7e6a3af02e37ab32eeeb431a0b",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/darwin.json",
+      "bytes": 2806,
+      "sha256": "94a78724b9eca439448389b7a7ec398d85b2c45d1e5b8d6160137402c547c1c7",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/europa.json",
+      "bytes": 3094,
+      "sha256": "3c59ea524a7f8a46c255b51b41da3c1992d73e1a929e1d0cb1354ed73664943b",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/great-wall.json",
+      "bytes": 2356,
+      "sha256": "dfabd0254b296cdb5bf07f54788400c8bb435c7a375aab8af3de060c4a2b5292",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/great-wave.json",
+      "bytes": 8181,
+      "sha256": "1efe2fc7e6565f79054d903f28557067a99686b22754a7dab35104573794680a",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/impression.json",
+      "bytes": 3567,
+      "sha256": "acc429ea3729c9c50689142716dc3d4e27ce59f4610abf393b056707f10023dd",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/jupiter.json",
+      "bytes": 8689,
+      "sha256": "28282f8b8f493ccafdee612e5b8278d0db62e771015827f22bbad20c1cb97b3e",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/kidney.json",
+      "bytes": 14643,
+      "sha256": "1327e6af381ea3dd6589936bdef12b740a7794b43fe4be1d2a10a9659ebd5f87",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/mars.json",
+      "bytes": 3693,
+      "sha256": "5e2d7c132d913a452299d505b9a97699c5208847a88bce83adda77a002d57946",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/mendel.json",
+      "bytes": 2132,
+      "sha256": "6e1a48d47a9b04d23269f64002b5aab90b72ddaab1bf7062ab24abf41c8de1f4",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/mona-lisa.json",
+      "bytes": 2735,
+      "sha256": "bc3fcb5fe8df9c7d46265fd90f0af6ca445d9450cb181dd75d4d83a8cb892ccc",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/moon.json",
+      "bytes": 2876,
+      "sha256": "079dbdebe464870ff50d2632f00dbf645ebce18d975c46c3f3e5f480ad2d8ded",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/nil-full.json",
+      "bytes": 3640,
+      "sha256": "c88a1de1114ac9389c8344614dbcb45ec5a7f2c94163704bc6f5f20ee1aecce9",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/orion.json",
+      "bytes": 5459,
+      "sha256": "826be3f8947adfd8dfcee1aa783b38e5de8ac525032dfb0f11f2f37224133ea7",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/pisa.json",
+      "bytes": 2189,
+      "sha256": "a0d7a1292902b5c48c8aa57393eb13c8afbaf1a2dc99dc30b70a31849ae445d9",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/pisum.json",
+      "bytes": 2159,
+      "sha256": "63135170b03fde94a2b7092d9442dd13761876e087485033db1880a5d66bdcc2",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/saturn.json",
+      "bytes": 3551,
+      "sha256": "b40fbf53dd285891cbab890ab27b623201f3ef924a65c77062fcd0b66906f0ab",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/school-athens.json",
+      "bytes": 12061,
+      "sha256": "ddf3dd518d28e557a6bfd65b4a815671eea25c65abc3ae215548c102f0eee6aa",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/scream.json",
+      "bytes": 3051,
+      "sha256": "d2b83e13b8a1297271c06611b7f37e3f62f86e420051338f7ce5e00dc6fac39f",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/solar-corona.json",
+      "bytes": 6310,
+      "sha256": "70da9c20de621575f91b65da83adc5e42b9da38920cb9f9a44f04e165baef76d",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/starry-night.json",
+      "bytes": 9522,
+      "sha256": "0861d9536f95edc7a91c7eee2f8d414ef2d2fdc1dc429a5abac2ee392cf013a6",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/uranus.json",
+      "bytes": 3467,
+      "sha256": "69e5f2be7f9ae670b14ca2c33821abb54e3c4ba982eabaed8f8ec251b83b726d",
+      "change": "new"
+    },
+    {
+      "file": "media-evidence-v60/water-lilies.json",
+      "bytes": 2265,
+      "sha256": "f37e61289225437ef9133869ea7beb2cf36ae3853ed13a056ada127535bb7ba3",
+      "change": "new"
+    },
+    {
+      "file": "media-license-inventory-v60-new.json",
+      "bytes": 60520,
+      "sha256": "82b351400a0c542615c64ed49d4e08a5d9f959c0407c18e6a6e8569628bc68c1",
+      "change": "new"
+    },
+    {
+      "file": "media-unique-v60.json",
+      "bytes": 1391111,
+      "sha256": "9388895d9a6bcd696ac00dfe1103245a6855e2fc002dfb96fa400a4e8771e2b9",
+      "change": "new"
+    },
+    {
+      "file": "original-diagrams-v60.json",
+      "bytes": 52092,
+      "sha256": "2f5ce50f9e2d4c2748db5110c116261b25a739a401d14a1dab628d988d14c2e8",
+      "change": "new"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 21032,
+      "sha256": "fc86cfdfd7f41f976e32eefb48dfee1b8f3d32a5d5057d04ddbe48d096b20d51",
+      "change": "modified"
+    },
+    {
+      "file": "tools/V60-ARACLAR.md",
+      "bytes": 1885,
+      "sha256": "56528b7c13cea111fe2d0976354c0f3c86b799eaa45bb12efa1c3969643b6fff",
+      "change": "new"
+    },
+    {
+      "file": "tools/build-unique-diagrams-v60.cjs",
+      "bytes": 26405,
+      "sha256": "d0f4161c04328668a1bda57113b585686c8769496b508adbed9ff82f56c1598f",
+      "change": "new"
+    },
+    {
+      "file": "tools/check-unique-media-v60.cjs",
+      "bytes": 7050,
+      "sha256": "7f995e70a183c0b726bedfd2d6555b10fcfa5a81446d5d6477d30b7ec943ed1f",
+      "change": "new"
+    },
+    {
+      "file": "tools/tests/feed-fixture-v60.cjs",
+      "bytes": 6246,
+      "sha256": "cd3f868054f56ecdb50ef06216e89437ebd814663ddabbf25e8bc31711f2c52b",
+      "change": "new"
+    },
+    {
+      "file": "tools/tests/verify-v60.cjs",
+      "bytes": 15235,
+      "sha256": "965214d6b9386cc8e5da147111872bad90cf80d5d3d772def18f5fa95a72534d",
+      "change": "new"
+    },
+    {
+      "file": "unique-media-v60.js",
+      "bytes": 201683,
+      "sha256": "c422a1d5523b155e07866b233556ab1c5a6803c6d3bd938d762deaf83baecbb0",
+      "change": "new"
+    },
+    {
+      "file": "vercel.json",
+      "bytes": 10766,
+      "sha256": "68f92e61accac56ca1576de4b18754a85440ee86f64d621b89bf870afb35b16d",
+      "change": "modified"
+    },
+    {
+      "file": "verification-v60/data-results.json",
+      "bytes": 685,
+      "sha256": "6c508b8069525432ae15fa6ceed852bdcf764cee4a863ba236f417f00152267d",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/final-checks.json",
+      "bytes": 499,
+      "sha256": "666631d7cd5f1ca36f0f991f544284ca16606ed67f2a277dbaf65ee11858ff62",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/test-results.json",
+      "bytes": 41926,
+      "sha256": "88db41c65f85c74e97c8a293b5149b55c5b6f1ea952308bc684b6f488befc4c9",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-320-expanded.png",
+      "bytes": 87378,
+      "sha256": "687fdaebb08e5945f3b61bb84f89b97f8fdca66f94deec14363bfb5fe82762a7",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-320-video-paused.png",
+      "bytes": 45143,
+      "sha256": "83dd4f479302e17a30334a021f229145f59449250b1ce9dd2e74aa69c6c0406f",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-320-video-playing.png",
+      "bytes": 45422,
+      "sha256": "846c793a1188343c419b4d54314524e710ab7293872de1de22f7f7d03d8f7ea5",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-390-expanded.png",
+      "bytes": 98225,
+      "sha256": "85c75e5421ff1bc1646181a99ccab43e0a835560b7a2f6a07a105e7e564c0ac4",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-390-video-paused.png",
+      "bytes": 74444,
+      "sha256": "51e59517b386acfc04bf5c4ebe28b9ca09ca143d8e30008f417fbe627c4a07a7",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-390-video-playing.png",
+      "bytes": 73822,
+      "sha256": "d8cdfc0a5b84cf34f0aa54a42151d3d48212aa0eaa6b96f0ad2f4d443ae0727b",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-508-expanded.png",
+      "bytes": 107931,
+      "sha256": "debb383721c1f8bb04aed905abff1c69d33fca6f6be79697cc960390fe0ef4c8",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-844-expanded.png",
+      "bytes": 71754,
+      "sha256": "f3051f842bcf4fbe6406c72e648b75932133332f0588a93283893f50d58aa26a",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-credit.png",
+      "bytes": 365591,
+      "sha256": "913121ee7e638b5d87baad1dcc08fd6270edb4ce274be9d1d0e7eb58a8a80c62",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-missing-card.png",
+      "bytes": 68772,
+      "sha256": "7016c90ff1518f700a67032116706110f207e74fc3a6c666f453f781bfc39861",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-new-photo.png",
+      "bytes": 180057,
+      "sha256": "6d08da139694f863558030fecfb10296d689c1899fd16e766a008685c984e22f",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-original-diagram.png",
+      "bytes": 62357,
+      "sha256": "1328e5496c52114c20b8a42aa2084b71bd01e981a965f120672e166243835f0c",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-real-photo.png",
+      "bytes": 365591,
+      "sha256": "913121ee7e638b5d87baad1dcc08fd6270edb4ce274be9d1d0e7eb58a8a80c62",
+      "change": "new"
+    },
+    {
+      "file": "verification-v60/v60-report-mobile.png",
+      "bytes": 41074,
+      "sha256": "67ff25ab74042c2ea529bb64accc66cbfba320a068ced8b4d65e8447d3c159fd",
+      "change": "new"
+    }
+  ]
+}

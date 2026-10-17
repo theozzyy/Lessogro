@@ -1,5 +1,5 @@
 /* Lessogro Medya Motoru
-   Keşfet: yalnız yerel, dosya bazında incelenmiş v56 lisans manifesti.
+   Keşfet: yalnız V60 tek sahipli, dosya bazında onaylı görseller.
    Diğer mevcut ekranlar: eski katalog/fotoğraf/test gösterim akışı korunur. */
 (() => {
     'use strict';
@@ -99,7 +99,8 @@
             badge.classList.toggle('is-open',open);button.setAttribute('aria-expanded',String(open));
         });
         badge.addEventListener('pointerup',e=>e.stopPropagation());
-        badge.append(button,panel);(s.discover?s.root.querySelector('.reel-media-frame') || s.root:s.root).append(badge);
+        // Atıf paneli görsel katmanının içinde kalırsa ders metni panelin üstüne çizilir.
+        badge.append(button,panel);s.root.append(badge);
         if(s.credit){s.credit.textContent='';s.credit.hidden=true;}
         Object.assign(s,{badge,button,panel});
     }
@@ -185,7 +186,7 @@
     async function photoFor(s,task={}) {
         // Dinamik Commons araması, eski uzak URL/önbellek, kullanıcı yüklemesi
         // veya SVG fallback Keşfet için bu sınırdan geçemez.
-        if(s.discover)return window.LessogroLicensedMedia?.photo(s.note) || null;
+        if(s.discover)return window.LessogroLicensedMedia?.version===60?window.LessogroLicensedMedia.photo(s.note):null;
         const avoid=task.avoidUrls || new Set();
         const candidate=(value,meta,fit)=>{
             const url=safeUrl(value);
@@ -223,7 +224,7 @@
             // Eski Commons doğrulayıcısı uzak dosya adı bekler. Yerel kopyalar
             // yalnız kendi manifest URL'si VE donmuş atıf kaydıyla eşleşebilir;
             // profil/test için eski doğrulama gevşetilmez.
-            const approved=window.LessogroLicensedMedia?.photo(s.note);
+            const approved=window.LessogroLicensedMedia?.version===60?window.LessogroLicensedMedia.photo(s.note):null;
             if(!approved || url!==approved.url || photo.meta!==approved.meta)return;
         } else if(!licensed(url,photo?.meta))return;
         if(s.photo?.getAttribute('src')===url)return;
@@ -243,7 +244,7 @@
             // Offscreen bitmap browser HTTP cache üzerinden tekrar kullanılabilir.
             s.phase='ready';image.classList.remove('opacity-0');image.classList.add('media-ready','opacity-100');
             s.root.dataset.mediaState='ready';s.primaryMeta=photo.meta || localCredit;
-            if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta);
+            if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta,s.discover?s.entry?.context || '':'');
         };
         image.onload=ready;image.onerror=()=>{
             if(!valid())return;releasePhoto(s);queue?.rejectReady(s.key,url);
@@ -428,7 +429,8 @@
         // Profil/test aynı içerik anahtarını kullansa bile Keşfet'e eski medya
         // kuyruğundan doğrulanmamış bir bitmap taşınamaz.
         const key=discover?'licensed-feed:'+contentKey:contentKey;
-        const entry=discover?window.LessogroLicensedMedia?.get(note) || null:catalog[contentKey];
+        const approved=window.LessogroLicensedMedia?.version===60?window.LessogroLicensedMedia:null;
+        const entry=discover?approved?.get(note) || null:catalog[contentKey];
         const s={img,note,key,entry,root,discover,credit:options.credit,quiz:!!options.quiz,landscape:root.matches('figure'),
             assessment:options.assessment===true,answerRevealed:options.answerRevealed===true,
             started:false,disposed:false,phase:'theme',wasActive:false,version:0,playVersion:0,videoStarted:false,videoFailed:false};
@@ -440,10 +442,16 @@
         img.alt=s.assessment && !s.answerRevealed?'Soruya ait görsel':
             s.quiz?note.course+' için ders teması':(entry?.topic || note.topic || note.course)+' ile ilgili görsel';
         if(s.assessment) {img.removeAttribute('title');img.removeAttribute('aria-label');}
-        makeBadge(s);local(s);
+        makeBadge(s);
+        if(discover && !entry){
+            s.missing=document.createElement('p');s.missing.className='lesson-visual-missing';
+            s.missing.textContent='Bu dersin görseli hazırlanıyor.';
+            (root.querySelector('.reel-media-frame') || root).append(s.missing);
+        }
+        local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
-            unsubscribePhoto(s);stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();s.schematic?.remove();
+            unsubscribePhoto(s);stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();s.schematic?.remove();s.missing?.remove();
             img.onload=null;img.onerror=null;lazyObserver?.unobserve(root);playbackObserver?.unobserve(root);
             tracked.delete(s);states.delete(img);if(targets.get(root)===s)targets.delete(root);
         };

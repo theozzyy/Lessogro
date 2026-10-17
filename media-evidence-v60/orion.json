@@ -1,0 +1,81 @@
+{
+  "accessedAt": "2026-10-17",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+  "sourceSha1": "b4d829576efbbbfb39c722c177c4abc79a77442a",
+  "metadata": {
+    "DateTime": {
+      "value": "2016-07-13 10:14:40",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Orion Nebula - Hubble 2006 mosaic 18000",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Orion Nebula|Featured pictures from NASA|Featured pictures on Wikipedia, English|Hubble images of nebulae|Large images|Picture of week on the Czech Wikipedia|Featured pictures on Wikipedia, German|Featured pictures of astronomy|Featured pictures on Wikipedia, Persian|Featured pictures on Wikipedia, Turkish|Featured photographs in the public domain|Featured pictures on Wikipedia, Arabic",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "featured|potd|poty",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "In one of the most detailed astronomical images ever produced, NASA/ESA's Hubble Space Telescope captured an unprecedented look at the <a href=\"https://en.wikipedia.org/wiki/Orion_Nebula\" class=\"extiw\" title=\"w:Orion Nebula\">Orion Nebula</a>. ... This extensive study took 105 Hubble orbits to complete. All imaging instruments aboard the telescope were used simultaneously to study Orion. The Advanced Camera mosaic covers approximately the apparent angular size of the full moon.\n<pre>Coordinates\nPosition (RA):\t5 35 9.73\nPosition (Dec):\t-5° 24' 50.32\"\nField of view:\t30.03 x 30.03 arcminutes\nOrientation:\tNorth is 0.0° left of vertical\n</pre>\n<pre>Colours &amp; filter Band\tWavelength\tTelescope\nOptical B\t435 nm\tHubble Space Telescope ACS\nOptical V\t555 nm\tHubble Space Telescope ACS\nOptical H-alpha\t658 nm\tHubble Space Telescope ACS\nInfrared I\t775 nm\tHubble Space Telescope ACS\nInfrared Z\t850 nm\tHubble Space Telescope ACS\n</pre>\n Notes: Additional observational data from the WFI instrument on the ESO.MPG 2.2-metre telescope.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2006-01-11",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"http://hubblesite.org/newscenter/newsdesk/archive/releases/2006/01/\">http://hubblesite.org/newscenter/newsdesk/archive/releases/2006/01/</a>\n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://www.spacetelescope.org/news/heic0601/\">https://www.spacetelescope.org/news/heic0601/</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "source": "commons-desc-page"
+    },
+    "Permission": {
+      "value": "<i>This file is in the <b><a href=\"//commons.wikimedia.org/wiki/Public_domain\" class=\"mw-redirect\" title=\"Public domain\">public domain</a></b> because it was created by <a href=\"//commons.wikimedia.org/wiki/NASA\" title=\"NASA\">NASA</a> and <a href=\"//commons.wikimedia.org/wiki/European_Space_Agency\" title=\"European Space Agency\">ESA</a>. NASA Hubble material (and ESA Hubble material prior to 2009) is copyright-free and may be freely used as in the public domain without fee, on the condition that only NASA, STScI, and/or ESA is credited as the source of the material. <b>This license does not apply if ESA material created after 2008 or source material from other organizations is in use.</b></i>\n<p><i>The material was created for NASA by Space Telescope Science Institute under Contract NAS5-26555, or for ESA by the Hubble European Space Agency Information Centre. <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20221027005859/https://hubblesite.org/copyright/\">Copyright statement at hubblesite.org</a> or <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20081218213821/http://www.spacetelescope.org/copyright.html\">2008 copyright statement at spacetelescope.org</a>.</i> \n</p>\n<small>For material created by the <a href=\"//commons.wikimedia.org/wiki/European_Space_Agency\" title=\"European Space Agency\">European Space Agency</a> on the spacetelescope.org site since 2009, use the <a href=\"//commons.wikimedia.org/wiki/Template:ESA-Hubble\" title=\"Template:ESA-Hubble\"><span style=\"font-family:monospace,monospace;\">{{ESA-Hubble}}</span></a> tag.</small>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

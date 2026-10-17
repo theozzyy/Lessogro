@@ -32,10 +32,11 @@
     function activate(root){active=root?.classList.contains('video-lesson-reel')?root:null;stopOthers(active);}
     function mount(root,note){
         const entry=byKey.get(note?.contentKey),frame=root?.querySelector('.reel-media-frame');
-        if(!entry || !note.lessonVideo || !frame)return false;
+        const owned=window.LessogroLicensedMedia?.version===60?window.LessogroLicensedMedia.get(note):null;
+        const base=entry?.base||'assets/video-v57/'+entry?.id;
+        if(!entry || !note.lessonVideo || !frame || owned?.video!==base+'.mp4' || owned?.url!==base+'-poster.jpg')return false;
         root.classList.add('video-lesson-reel');root.dataset.mediaState='video';
         frame.querySelector('.bg-media')?.remove();frame.querySelector('.play-indicator')?.remove();
-        const base=entry.base||'assets/video-v57/'+entry.id;
         const video=document.createElement('video');video.className='lesson-video';video.controls=true;
         video.playsInline=true;video.preload='none';video.muted=true;video.defaultMuted=true;
         video.poster=base+'-poster.jpg';video.src=base+'.mp4';video.setAttribute('aria-label',entry.title+' · Türkçe yapay sesli ders');

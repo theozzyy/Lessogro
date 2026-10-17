@@ -1,0 +1,819 @@
+{
+  "status": "PASS",
+  "date": "2026-10-17",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "expanded": {
+        "height": 502,
+        "feedHeight": 502,
+        "top": 0,
+        "areaTop": 156.703125,
+        "areaBottom": 474,
+        "bottom": 502,
+        "buttons": [
+          {
+            "top": 393,
+            "bottom": 437,
+            "left": 14,
+            "right": 95.21875
+          },
+          {
+            "top": 393,
+            "bottom": 437,
+            "left": 105.21875,
+            "right": 181.078125
+          }
+        ],
+        "font": "15px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "PASS (four consecutive swipes)",
+      "touchPositions": [
+        502,
+        1004,
+        1506,
+        2008
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "expanded": {
+        "height": 778,
+        "feedHeight": 778,
+        "top": 0,
+        "areaTop": 482.0625,
+        "areaBottom": 750,
+        "bottom": 778,
+        "buttons": [
+          {
+            "top": 669,
+            "bottom": 713,
+            "left": 14,
+            "right": 101.984375
+          },
+          {
+            "top": 669,
+            "bottom": 713,
+            "left": 113.984375,
+            "right": 189.84375
+          }
+        ],
+        "font": "16px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "PASS (four consecutive swipes)",
+      "touchPositions": [
+        778,
+        1556,
+        2334,
+        3112
+      ]
+    },
+    {
+      "viewport": [
+        508,
+        905
+      ],
+      "expanded": {
+        "height": 839,
+        "feedHeight": 839,
+        "top": 0,
+        "areaTop": 543.0625,
+        "areaBottom": 811,
+        "bottom": 839,
+        "buttons": [
+          {
+            "top": 730,
+            "bottom": 774,
+            "left": 54,
+            "right": 141.984375
+          },
+          {
+            "top": 730,
+            "bottom": 774,
+            "left": 153.984375,
+            "right": 229.84375
+          }
+        ],
+        "font": "16px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "PASS (four consecutive swipes)",
+      "touchPositions": [
+        839,
+        1678,
+        2517,
+        3356
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "expanded": {
+        "height": 324,
+        "feedHeight": 324,
+        "top": 0,
+        "areaTop": 101.046875,
+        "areaBottom": 296,
+        "bottom": 324,
+        "buttons": [
+          {
+            "top": 215,
+            "bottom": 259,
+            "left": 222,
+            "right": 303.21875
+          },
+          {
+            "top": 215,
+            "bottom": 259,
+            "left": 313.21875,
+            "right": 389.078125
+          }
+        ],
+        "font": "15px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "not run in landscape",
+      "touchPositions": []
+    },
+    {
+      "interactions": "like, save, open comments, share PASS",
+      "scope": "Real app handlers with local memory/account/share stubs. No user backend data written."
+    },
+    {
+      "newMediaCards": 112,
+      "decodedAll": true,
+      "media": [
+        {
+          "key": "legacy-10006",
+          "file": "assets/diagrams-v57/card-10006.svg",
+          "credit": "Delik — Yapay zekâ destekli özgün SVG — LicenseRef-Lessogro-Original — assets/diagrams-v57/card-10006.svg"
+        },
+        {
+          "key": "legacy-10007",
+          "file": "assets/licensed-v58/hela.jpg",
+          "credit": "HeLa-III.jpg — National Institutes of Health (NIH) — Public domain — https://commons.wikimedia.org/wiki/File%3AHeLa-III.jpg"
+        },
+        {
+          "key": "legacy-10008",
+          "file": "assets/licensed-v60/mona-lisa.jpg",
+          "credit": "File:Leonardo da Vinci - Mona Lisa (Louvre, Paris).jpg — Leonardo da Vinci — Public domain — https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Mona_Lisa_(Louvre,_Paris).jpg"
+        },
+        {
+          "key": "legacy-10010",
+          "file": "assets/licensed-v58/kadesh.jpg",
+          "credit": "Treaty of Kadesh.jpg — Iocanus ( talk ) — CC BY 3.0 — https://commons.wikimedia.org/wiki/File%3ATreaty_of_Kadesh.jpg"
+        },
+        {
+          "key": "legacy-10015",
+          "file": "assets/licensed-v60/uranus.jpg",
+          "credit": "File:Uranus2.jpg — NASA/JPL-Caltech — Public domain — https://commons.wikimedia.org/wiki/File:Uranus2.jpg"
+        },
+        {
+          "key": "legacy-10022",
+          "file": "assets/licensed-v58/eiffel.jpg",
+          "credit": "Eiffel tower in the morning.jpg — Phivospharconides — CC0 — https://commons.wikimedia.org/wiki/File%3AEiffel_tower_in_the_morning.jpg"
+        },
+        {
+          "key": "legacy-10028",
+          "file": "assets/licensed-v60/starry-night.jpg",
+          "credit": "File:Van Gogh - Starry Night - Google Art Project.jpg — Vincent van Gogh — Public domain — https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+        },
+        {
+          "key": "legacy-10031",
+          "file": "assets/licensed-v60/moon.jpg",
+          "credit": "File:FullMoon2010.jpg — Gregory H. Revera — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+        },
+        {
+          "key": "legacy-10032",
+          "file": "assets/licensed-v60/brain-pet.jpg",
+          "credit": "File:PET Normal brain.jpg — US National Institute on Aging, Alzheimer's Disease Education and Referral Center — Public domain — https://commons.wikimedia.org/wiki/File:PET_Normal_brain.jpg"
+        },
+        {
+          "key": "legacy-10033",
+          "file": "assets/diagrams-v60/legacy-10033.svg",
+          "credit": "Karbonun iki farklı düzeni — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#legacy-10033"
+        },
+        {
+          "key": "legacy-10034",
+          "file": "assets/licensed-v59/amazon.jpg",
+          "credit": "Amazon-river-NASA.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Amazon-river-NASA.jpg"
+        },
+        {
+          "key": "legacy-10036",
+          "file": "assets/licensed-v56/gobekli-tepe.png",
+          "credit": "Göbekli Tepe kazı alanı — German Archaeological Institute / E. Kücük — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png"
+        },
+        {
+          "key": "legacy-10042",
+          "file": "assets/licensed-v58/magna.jpg",
+          "credit": "Magna Carta (1215) - BL Cotton MS Augustus II 106.jpg — 1215 belgesi; dijital kaynak: British Library — CC0 — https://commons.wikimedia.org/wiki/File%3AMagna_Carta_(1215)_-_BL_Cotton_MS_Augustus_II_106.jpg"
+        },
+        {
+          "key": "legacy-10045",
+          "file": "assets/licensed-v60/atacama.jpg",
+          "credit": "File:Atacama Desert.jpg — Leon Petrosyan — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Atacama_Desert.jpg"
+        },
+        {
+          "key": "legacy-10046",
+          "file": "assets/licensed-v58/folio.jpg",
+          "credit": "Title Page - Shakespeare First Folio (1623), title page - BL.jpg — Creator:Droeshout — CC0 — https://commons.wikimedia.org/wiki/File%3ATitle_Page_-_Shakespeare_First_Folio_(1623)%2C_title_page_-_BL.jpg"
+        },
+        {
+          "key": "legacy-10048",
+          "file": "assets/licensed-v60/jupiter.jpg",
+          "credit": "File:Jupiter by voyager 1.jpg — Voyager 1 — Public domain — https://commons.wikimedia.org/wiki/File:Jupiter_by_voyager_1.jpg"
+        },
+        {
+          "key": "legacy-10050",
+          "file": "assets/licensed-v60/nil-full.jpg",
+          "credit": "File:Nile River and delta from orbit.jpg — Jacques Descloitres, MODIS Rapid Response Team, NASA/sh — Public domain — https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg"
+        },
+        {
+          "key": "legacy-10055",
+          "file": "assets/licensed-v59/olympus.jpg",
+          "credit": "PIA00300 Olympus Mons.jpg — NASA/JPL/USGS — Public domain — https://commons.wikimedia.org/wiki/File:PIA00300_Olympus_Mons.jpg"
+        },
+        {
+          "key": "legacy-10058",
+          "file": "assets/licensed-v60/scream.jpg",
+          "credit": "File:Edvard Munch - The Scream - Google Art Project.jpg — Edvard Munch — Public domain — https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_Google_Art_Project.jpg"
+        },
+        {
+          "key": "legacy-10060",
+          "file": "assets/diagrams-v57/card-10060.svg",
+          "credit": "milyar — Yapay zekâ destekli özgün SVG — LicenseRef-Lessogro-Original — assets/diagrams-v57/card-10060.svg"
+        },
+        {
+          "key": "legacy-10072",
+          "file": "assets/licensed-v58/lausanne.jpg",
+          "credit": "Treaty of Lausanne 1923 (Greek).jpg — Ministry of Foreign Affairs of Greece // Υπουργείο Εξωτερικών της Ελλάδας — Public domain — https://commons.wikimedia.org/wiki/File%3ATreaty_of_Lausanne_1923_(Greek).jpg"
+        },
+        {
+          "key": "legacy-10104",
+          "file": "assets/licensed-v56/venus-mariner.jpg",
+          "credit": "Mariner 10'dan Venüs — NASA; Commons kaynak sürümündeki kontrast/yön düzenlemeleri: PlanetUser / SteinsplitterBot — Public domain — https://commons.wikimedia.org/wiki/File:Venus_as_captured_by_Mariner_10.jpg"
+        },
+        {
+          "key": "legacy-10105",
+          "file": "assets/diagrams-v57/card-10105.svg",
+          "credit": "sarmal — Yapay zekâ destekli özgün SVG — LicenseRef-Lessogro-Original — assets/diagrams-v57/card-10105.svg"
+        },
+        {
+          "key": "legacy-10107",
+          "file": "assets/licensed-v60/mars.jpg",
+          "credit": "File:OSIRIS Mars true color.jpg — ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 IGO — CC BY-SA 3.0 igo — https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg"
+        },
+        {
+          "key": "legacy-10108",
+          "file": "assets/licensed-v60/saturn.jpg",
+          "credit": "File:Saturn during Equinox.jpg — NASA / JPL / Space Science Institute — Public domain — https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+        },
+        {
+          "key": "legacy-10109",
+          "file": "assets/licensed-v56/chloroplast.svg",
+          "credit": "Kloroplast yapısı — Kelvinsong — CC0 — https://commons.wikimedia.org/wiki/File:Chloroplast_(standalone_version)-en.svg"
+        },
+        {
+          "key": "legacy-10110",
+          "file": "assets/licensed-v56/mitochondrion.svg",
+          "credit": "Mitokondri yapısı — Kelvinsong — CC0 — https://commons.wikimedia.org/wiki/File:Mitochondrion_structure_drawing.svg"
+        },
+        {
+          "key": "legacy-10111",
+          "file": "assets/licensed-v56/dna-structure.svg",
+          "credit": "DNA'nın kimyasal yapısı — Madeleine Price Ball (Madprime) — CC0 — https://commons.wikimedia.org/wiki/File:DNA_chemical_structure.svg"
+        },
+        {
+          "key": "legacy-10113",
+          "file": "assets/licensed-v60/darwin.jpg",
+          "credit": "File:Charles Darwin by Julia Margaret Cameron 2.jpg — Julia Margaret Cameron — Public domain — https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron_2.jpg"
+        },
+        {
+          "key": "legacy-10114",
+          "file": "assets/licensed-v60/mendel.jpg",
+          "credit": "File:Gregor Mendel 2.jpg — Unknown author Unknown author — Public domain — https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg"
+        },
+        {
+          "key": "legacy-10117",
+          "file": "assets/licensed-v60/impression.jpg",
+          "credit": "File:Claude Monet, Impression, soleil levant.jpg — Claude Monet — Public domain — https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg"
+        },
+        {
+          "key": "legacy-10118",
+          "file": "assets/licensed-v60/school-athens.jpg",
+          "credit": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg — Raphael — Public domain — https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+        },
+        {
+          "key": "legacy-10126",
+          "file": "assets/diagrams-v57/card-10126.svg",
+          "credit": "amperdir — Yapay zekâ destekli özgün SVG — LicenseRef-Lessogro-Original — assets/diagrams-v57/card-10126.svg"
+        },
+        {
+          "key": "legacy-10130",
+          "file": "assets/diagrams-v57/card-10130.svg",
+          "credit": "kırılma — Yapay zekâ destekli özgün SVG — LicenseRef-Lessogro-Original — assets/diagrams-v57/card-10130.svg"
+        },
+        {
+          "key": "legacy-10136",
+          "file": "assets/diagrams-v60/legacy-10136.svg",
+          "credit": "Süblimleşme: doğrudan katıdan gaza — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#legacy-10136"
+        },
+        {
+          "key": "legacy-10137",
+          "file": "assets/video-v57/pisagor-poster.jpg",
+          "credit": "Pisagor — Lessogro için kodla oluşturulmuş özgün hareketli şema — LicenseRef-Lessogro-Original — assets/video-v57/pisagor.mp4"
+        },
+        {
+          "key": "legacy-10155",
+          "file": "assets/licensed-v56/hagia-sophia.jpg",
+          "credit": "Ayasofya iç mekânı — Laurens R. Krol — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2017-09-01_Turkey,_Istanbul_DSC_3511_DxO.jpg"
+        },
+        {
+          "key": "legacy-10156",
+          "file": "assets/licensed-v60/pisa.jpg",
+          "credit": "File:Leaning Tower of Pisa (April 2012).jpg — NotFromUtrecht — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Leaning_Tower_of_Pisa_(April_2012).jpg"
+        },
+        {
+          "key": "legacy-10157",
+          "file": "assets/licensed-v60/great-wall.jpg",
+          "credit": "File:The Great Wall of China at Jinshanling-edit.jpg — Severin.stalder — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+        },
+        {
+          "key": "legacy-10161",
+          "file": "assets/diagrams-v60/legacy-10161.svg",
+          "credit": "İletişimde mesaj paketlere ayrılır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#legacy-10161"
+        },
+        {
+          "key": "legacy-10164",
+          "file": "assets/diagrams-v60/legacy-10164.svg",
+          "credit": "Bir bayt sekiz bit içerir — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#legacy-10164"
+        },
+        {
+          "key": "science-astronomi-gunes-tutulmasi",
+          "file": "assets/licensed-v60/solar-corona.jpg",
+          "credit": "File:Solar eclipse 1999 4.jpg — Luc Viatour — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg"
+        },
+        {
+          "key": "science-astronomi-ay-tutulmasi",
+          "file": "assets/licensed-v59/eclipse.jpg",
+          "credit": "Lunar eclipse March 2007.jpg — U.S. Navy photos by Mass Communication Specialist Seaman Joshua Valcarcel — Public domain — https://commons.wikimedia.org/wiki/File:Lunar_eclipse_March_2007.jpg"
+        },
+        {
+          "key": "science-astronomi-kuyrukluyildiz",
+          "file": "assets/diagrams-v60/science-astronomi-kuyrukluyildiz.svg",
+          "credit": "İyon ve toz kuyrukları farklı davranır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-astronomi-kuyrukluyildiz"
+        },
+        {
+          "key": "science-astronomi-ceres",
+          "file": "assets/licensed-v60/ceres.jpg",
+          "credit": "File:Ceres - RC3 - Haulani Crater (22381131691) (cropped).jpg — Justin Cowart — Public domain — https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg"
+        },
+        {
+          "key": "science-astronomi-ganymede",
+          "file": "assets/licensed-v56/ganymede-galileo.jpg",
+          "credit": "Galileo'dan Ganymede — NASA/JPL; Commons kaynak sürümündeki kırpma: Jcpag2012 — Public domain — https://commons.wikimedia.org/wiki/File:Ganymede_g1_true.jpg"
+        },
+        {
+          "key": "science-astronomi-titan-atmosfer",
+          "file": "assets/licensed-v56/titan-saturn.jpg",
+          "credit": "Cassini'den Titan ve Satürn — NASA/JPL-Caltech/Space Science Institute — Cassini Imaging Team — Public domain — https://commons.wikimedia.org/wiki/File:Titan_in_front_of_the_ring_and_Saturn.jpg"
+        },
+        {
+          "key": "science-astronomi-europa-okyanusu",
+          "file": "assets/licensed-v60/europa.jpg",
+          "credit": "File:Europa-moon.jpg — NASA/JPL/DLR — Public domain — https://commons.wikimedia.org/wiki/File:Europa-moon.jpg"
+        },
+        {
+          "key": "science-astronomi-io-volkanlari",
+          "file": "assets/licensed-v59/io.jpg",
+          "credit": "Io highest resolution true color.jpg — NASA / JPL / University of Arizona — Public domain — https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg"
+        },
+        {
+          "key": "science-astronomi-supernova",
+          "file": "assets/licensed-v60/crab.jpg",
+          "credit": "File:Crab Nebula.jpg — NASA , ESA , J. Hester and A. Loll (Arizona State University) — Public domain — https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+        },
+        {
+          "key": "science-astronomi-bulutsu",
+          "file": "assets/licensed-v60/orion.jpg",
+          "credit": "File:Orion Nebula - Hubble 2006 mosaic 18000.jpg — NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team — Public domain — https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg"
+        },
+        {
+          "key": "science-biyoloji-golgi",
+          "file": "assets/licensed-v56/animal-cell.svg",
+          "credit": "Hayvan hücresinin yapısı — LadyofHats (Mariana Ruiz); Türkçe çeviri: infoCan — Public domain — https://commons.wikimedia.org/wiki/File:Animal_cell_structure_tr.svg"
+        },
+        {
+          "key": "science-biyoloji-prokaryot",
+          "file": "assets/licensed-v58/ecoli.jpg",
+          "credit": "E coli at 10000x, original.jpg — Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU. — Public domain — https://commons.wikimedia.org/wiki/File%3AE_coli_at_10000x%2C_original.jpg"
+        },
+        {
+          "key": "science-biyoloji-alel",
+          "file": "assets/licensed-v60/pisum.jpg",
+          "credit": "File:Pisum sativum flower.jpg — Dyorkey — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Pisum_sativum_flower.jpg"
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "file": "assets/video-v57/transkripsiyon-poster.jpg",
+          "credit": "Transkripsiyon — Lessogro için kodla oluşturulmuş özgün hareketli şema — LicenseRef-Lessogro-Original — assets/video-v57/transkripsiyon.mp4"
+        },
+        {
+          "key": "science-biyoloji-mutualizm",
+          "file": "assets/licensed-v59/bee.jpg",
+          "credit": "Bee Collecting Pollen 2004-08-14.jpg — Jon Sullivan — Public domain — https://commons.wikimedia.org/wiki/File:Bee_Collecting_Pollen_2004-08-14.jpg"
+        },
+        {
+          "key": "science-biyoloji-stoma",
+          "file": "assets/licensed-v58/stomata.jpg",
+          "credit": "SEM Furcraea foetida leave 05.jpg — Andel — CC0 — https://commons.wikimedia.org/wiki/File%3ASEM_Furcraea_foetida_leave_05.jpg"
+        },
+        {
+          "key": "science-fizik-is",
+          "file": "assets/diagrams-v60/science-fizik-is.svg",
+          "credit": "Kuvvet harekete dikse mekanik iş sıfır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-is"
+        },
+        {
+          "key": "science-fizik-hooke",
+          "file": "assets/diagrams-v60/science-fizik-hooke.svg",
+          "credit": "Yayın geri çağırıcı kuvveti — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-hooke"
+        },
+        {
+          "key": "science-fizik-tork",
+          "file": "assets/diagrams-v60/science-fizik-tork.svg",
+          "credit": "Kapıyı menteşeden uzakta itmek — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-tork"
+        },
+        {
+          "key": "science-fizik-pascal",
+          "file": "assets/diagrams-v60/science-fizik-pascal.svg",
+          "credit": "Hidrolik sistemde aynı basınç değişimi — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-pascal"
+        },
+        {
+          "key": "science-fizik-bernoulli",
+          "file": "assets/diagrams-v60/science-fizik-bernoulli.svg",
+          "credit": "Dar kesitte hız ve basınç — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-bernoulli"
+        },
+        {
+          "key": "science-fizik-isi-tasinimi",
+          "file": "assets/diagrams-v60/science-fizik-isi-tasinimi.svg",
+          "credit": "Taşınımda madde de yer değiştirir — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-isi-tasinimi"
+        },
+        {
+          "key": "science-fizik-doppler",
+          "file": "assets/diagrams-v60/science-fizik-doppler.svg",
+          "credit": "Hareketli kaynağın dalga cepheleri — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-doppler"
+        },
+        {
+          "key": "science-fizik-kirinim",
+          "file": "assets/diagrams-v60/science-fizik-kirinim.svg",
+          "credit": "Dar aralıktan geçen dalga açılır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-kirinim"
+        },
+        {
+          "key": "science-fizik-ince-kenarli-mercek",
+          "file": "assets/diagrams-v60/science-fizik-ince-kenarli-mercek.svg",
+          "credit": "Mercekte paralel ışınların odağı — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-ince-kenarli-mercek"
+        },
+        {
+          "key": "science-fizik-ohm",
+          "file": "assets/video-v57/ohm-poster.jpg",
+          "credit": "Ohm yasası — Lessogro için kodla oluşturulmuş özgün hareketli şema — LicenseRef-Lessogro-Original — assets/video-v57/ohm.mp4"
+        },
+        {
+          "key": "science-fizik-paralel-devre",
+          "file": "assets/diagrams-v60/science-fizik-paralel-devre.svg",
+          "credit": "Paralel dirençler aynı uçları paylaşır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-paralel-devre"
+        },
+        {
+          "key": "science-fizik-manyetik-kuvvet",
+          "file": "assets/diagrams-v60/science-fizik-manyetik-kuvvet.svg",
+          "credit": "Manyetik kuvvet hızın yönünü değiştirir — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-fizik-manyetik-kuvvet"
+        },
+        {
+          "key": "science-kimya-iyonik-bag",
+          "file": "assets/diagrams-v60/science-kimya-iyonik-bag.svg",
+          "credit": "İyonik bağda elektron aktarımı — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-kimya-iyonik-bag"
+        },
+        {
+          "key": "science-kimya-kovalent-bag",
+          "file": "assets/diagrams-v60/science-kimya-kovalent-bag.svg",
+          "credit": "Kovalent bağda ortak elektron çifti — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-kimya-kovalent-bag"
+        },
+        {
+          "key": "science-kimya-kromatografi",
+          "file": "assets/licensed-v56/chromatography.jpg",
+          "credit": "Kolon kromatografisinde örnekleme — Ikramul Hasan Imran — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sampling_in_Column_Chromatography.jpg"
+        },
+        {
+          "key": "science-kimya-izomer",
+          "file": "assets/diagrams-v60/science-kimya-izomer.svg",
+          "credit": "Bağlanış değişirse yapı da değişir — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-kimya-izomer"
+        },
+        {
+          "key": "science-matematik-rasyonel",
+          "file": "assets/diagrams-v60/science-matematik-rasyonel.svg",
+          "credit": "Rasyonel sayı bir oranı anlatır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-rasyonel"
+        },
+        {
+          "key": "science-matematik-moduler-aritmetik",
+          "file": "assets/diagrams-v60/science-matematik-moduler-aritmetik.svg",
+          "credit": "Kalan, saat kadranında aynı yere döner — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-moduler-aritmetik"
+        },
+        {
+          "key": "science-matematik-mutlak-deger",
+          "file": "assets/diagrams-v60/science-matematik-mutlak-deger.svg",
+          "credit": "Mutlak değer: sıfıra uzaklık — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-mutlak-deger"
+        },
+        {
+          "key": "science-matematik-yuzde",
+          "file": "assets/diagrams-v60/science-matematik-yuzde.svg",
+          "credit": "Yüzde: yüz eşit parçalık bütün — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-yuzde"
+        },
+        {
+          "key": "science-matematik-ters-oranti",
+          "file": "assets/diagrams-v60/science-matematik-ters-oranti.svg",
+          "credit": "Ters orantıda çarpım sabit — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-ters-oranti"
+        },
+        {
+          "key": "science-matematik-kume-kesisim",
+          "file": "assets/diagrams-v60/science-matematik-kume-kesisim.svg",
+          "credit": "Kesişim: ortak bölge — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-kume-kesisim"
+        },
+        {
+          "key": "science-matematik-fonksiyon",
+          "file": "assets/diagrams-v60/science-matematik-fonksiyon.svg",
+          "credit": "Fonksiyon: her girdinin tek çıktısı — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-fonksiyon"
+        },
+        {
+          "key": "science-matematik-diskriminant",
+          "file": "assets/diagrams-v60/science-matematik-diskriminant.svg",
+          "credit": "Diskriminant ve x ekseniyle kesişim — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-diskriminant"
+        },
+        {
+          "key": "science-matematik-egim",
+          "file": "assets/diagrams-v60/science-matematik-egim.svg",
+          "credit": "Eğim: düşey değişim / yatay değişim — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-egim"
+        },
+        {
+          "key": "science-matematik-ucgen-alani",
+          "file": "assets/diagrams-v60/science-matematik-ucgen-alani.svg",
+          "credit": "Üçgende yüksekliği tabana dik ölç — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-ucgen-alani"
+        },
+        {
+          "key": "science-matematik-yay-radyan",
+          "file": "assets/diagrams-v60/science-matematik-yay-radyan.svg",
+          "credit": "Bir radyan: yay uzunluğu yarıçap kadar — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-yay-radyan"
+        },
+        {
+          "key": "science-matematik-bagimsiz-olay",
+          "file": "assets/diagrams-v60/science-matematik-bagimsiz-olay.svg",
+          "credit": "Bağımsız iki para atışının sonuç ağacı — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-bagimsiz-olay"
+        },
+        {
+          "key": "science-matematik-medyan",
+          "file": "assets/diagrams-v60/science-matematik-medyan.svg",
+          "credit": "Medyan: sıralı verinin ortası — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-medyan"
+        },
+        {
+          "key": "science-matematik-sanal-birim",
+          "file": "assets/diagrams-v60/science-matematik-sanal-birim.svg",
+          "credit": "Karmaşık sayı düzlemde iki bileşen taşır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-sanal-birim"
+        },
+        {
+          "key": "science-matematik-integral",
+          "file": "assets/diagrams-v60/science-matematik-integral.svg",
+          "credit": "Belirli integral işaretli alanı toplar — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-integral"
+        },
+        {
+          "key": "science-matematik-graf-derece",
+          "file": "assets/diagrams-v60/science-matematik-graf-derece.svg",
+          "credit": "Her kenarın iki ucu vardır — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#science-matematik-graf-derece"
+        },
+        {
+          "key": "science-tip-nefron",
+          "file": "assets/licensed-v60/kidney.jpg",
+          "credit": "File:Blausen 0592 KidneyAnatomy 01.png — BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 . — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png"
+        },
+        {
+          "key": "social-rosetta",
+          "file": "assets/licensed-v58/rosetta.jpg",
+          "credit": "Rosetta Stone, British Museum.jpg — APK — CC BY 4.0 — https://commons.wikimedia.org/wiki/File%3ARosetta_Stone%2C_British_Museum.jpg"
+        },
+        {
+          "key": "social-roma-su-kemeri",
+          "file": "assets/licensed-v58/aqueduct.jpg",
+          "credit": "Ancient Roman aqueduct (Alba Fucens).jpg — PaestumPaestum — CC BY 4.0 — https://commons.wikimedia.org/wiki/File%3AAncient_Roman_aqueduct_(Alba_Fucens).jpg"
+        },
+        {
+          "key": "social-kervansaray",
+          "file": "assets/diagrams-v60/social-kervansaray.svg",
+          "credit": "Kervansarayda avlu ve çevre birimler — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#social-kervansaray"
+        },
+        {
+          "key": "social-kanuniesasi",
+          "file": "assets/licensed-v58/constitution.jpg",
+          "credit": "Kanun-i Esasi.jpg — Published by Ahmed Kamil Printing House, Istanbul ( Ottoman Turkish : Matbaa-ı Ahmed Kamil) ( Turkish : Ahmed Kamil Matbaası) — Public domain — https://commons.wikimedia.org/wiki/File%3AKanun-i_Esasi.jpg"
+        },
+        {
+          "key": "social-sivas-kongresi",
+          "file": "assets/licensed-v58/sivas.jpg",
+          "credit": "Sivas Congress September 1919.jpg — Unknown author Unknown author — Public domain — https://commons.wikimedia.org/wiki/File%3ASivas_Congress_September_1919.jpg"
+        },
+        {
+          "key": "social-harf-devrimi",
+          "file": "assets/licensed-v58/alphabet.jpg",
+          "credit": "Ataturk-September 20, 1928.jpg — Presidency of the Republic of Turkey — Public domain — https://commons.wikimedia.org/wiki/File%3AAtaturk-September_20%2C_1928.jpg"
+        },
+        {
+          "key": "social-gutenberg",
+          "file": "assets/licensed-v58/gutenberg.jpg",
+          "credit": "Gutenberg Bible scan.jpg — Jerome (* ca 347, † 420) (script), Johannes Gutenberg (* ca. 1400, † 1468) (printing), various employees (decorations) — Public domain — https://commons.wikimedia.org/wiki/File%3AGutenberg_Bible_scan.jpg"
+        },
+        {
+          "key": "social-projeksiyon",
+          "file": "assets/licensed-v56/blue-marble.jpg",
+          "credit": "Apollo 17'nin Dünya fotoğrafı — NASA / Apollo 17 mürettebatı — Public domain — https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+        },
+        {
+          "key": "social-erozyon",
+          "file": "assets/licensed-v58/canyon.jpg",
+          "credit": "Grand Canyon South Rim at Sunset.jpg — Mgimelfarb — CC0 — https://commons.wikimedia.org/wiki/File%3AGrand_Canyon_South_Rim_at_Sunset.jpg"
+        },
+        {
+          "key": "social-delta",
+          "file": "assets/licensed-v59/nile.jpg",
+          "credit": "NileDelta-EO.JPG — NASA / MISR (kişi adı makine metaverisinde yok; kurum dosya açıklamasından doğrulandı) — Public domain — https://commons.wikimedia.org/wiki/File:NileDelta-EO.JPG"
+        },
+        {
+          "key": "social-moren",
+          "file": "assets/diagrams-v60/social-moren.svg",
+          "credit": "Moren: buzulun taşıdığı malzeme — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#social-moren"
+        },
+        {
+          "key": "social-troposfer",
+          "file": "assets/diagrams-v60/social-troposfer.svg",
+          "credit": "Hava olaylarının katmanı — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#social-troposfer"
+        },
+        {
+          "key": "social-mantik-ve",
+          "file": "assets/diagrams-v60/social-mantik-ve.svg",
+          "credit": "Mantıksal VE: iki koşul birlikte — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#social-mantik-ve"
+        },
+        {
+          "key": "humanities-mozaik",
+          "file": "assets/diagrams-v60/humanities-mozaik.svg",
+          "credit": "Mozaikte bütün, ayrı parçalardan oluşur — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#humanities-mozaik"
+        },
+        {
+          "key": "humanities-suluboya",
+          "file": "assets/diagrams-v60/humanities-suluboya.svg",
+          "credit": "Suluboyada saydam katmanlar — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#humanities-suluboya"
+        },
+        {
+          "key": "humanities-impasto",
+          "file": "assets/licensed-v60/water-lilies.jpg",
+          "credit": "File:Claude Monet - Water Lilies - 1906, Ryerson.jpg — Claude Monet — Public domain — https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg"
+        },
+        {
+          "key": "humanities-chiaroscuro",
+          "file": "assets/licensed-v58/vermeer.jpg",
+          "credit": "Girl with a Pearl Earring.jpg — Johannes Vermeer — Public domain — https://commons.wikimedia.org/wiki/File%3AGirl_with_a_Pearl_Earring.jpg"
+        },
+        {
+          "key": "humanities-ahsap-baski",
+          "file": "assets/licensed-v60/great-wave.jpg",
+          "credit": "File:Great Wave off Kanagawa2.jpg — After Katsushika Hokusai — Public domain — https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg"
+        },
+        {
+          "key": "humanities-oktav",
+          "file": "assets/licensed-v56/piano.jpg",
+          "credit": "Piyanonun yandan görünümü — X490 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Side_view_of_a_Piano.jpg"
+        },
+        {
+          "key": "humanities-kubbe",
+          "file": "assets/diagrams-v60/humanities-kubbe.svg",
+          "credit": "Kubbe: eğrisel örtünün kesiti — Lessogro için yapay zekâ desteğiyle yazılmış özgün SVG — LicenseRef-Lessogro-Original — tools/build-unique-diagrams-v60.cjs#humanities-kubbe"
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "file": "assets/video-v59/kaldirma-poster.jpg",
+          "credit": "Kaldırma kuvvetinden batma oranına — Lessogro için kodla oluşturulmuş özgün hareketli şema — LicenseRef-Lessogro-Original — assets/video-v59/kaldirma.mp4"
+        },
+        {
+          "key": "v57-tarih-t03-q1",
+          "file": "assets/licensed-v58/wilson.jpg",
+          "credit": "01-08a.gif — Woodrow Wilson — Public domain — https://commons.wikimedia.org/wiki/File%3A01-08a.gif"
+        }
+      ],
+      "missingCardNoFallback": "legacy-10000",
+      "attributionAndLicenseLinks": "PASS",
+      "svgTextWithinCanvas": 42
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "newVideo": {
+        "width": 540,
+        "height": 960,
+        "duration": 49.623991,
+        "muted": true,
+        "paused": true,
+        "controls": true,
+        "autoPlay": false,
+        "track": "tr"
+      },
+      "playPause": "PASS (native pause button clicked)",
+      "muteProperty": "PASS",
+      "captionsLoadedAndToggled": "PASS",
+      "hiddenSearchDoesNotBlockPlay": "PASS",
+      "visibleSearchPauses": "PASS",
+      "scrollAwayPause": "PASS",
+      "nativeControlAreaUncovered": true,
+      "scheduler": [
+        {
+          "index": 12,
+          "key": "legacy-10137"
+        },
+        {
+          "index": 25,
+          "key": "science-biyoloji-transkripsiyon"
+        },
+        {
+          "index": 38,
+          "key": "science-fizik-ohm"
+        },
+        {
+          "index": 51,
+          "key": "v56-fizik-t01-q4"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "newVideo": {
+        "width": 540,
+        "height": 960,
+        "duration": 49.623991,
+        "muted": true,
+        "paused": true,
+        "controls": true,
+        "autoPlay": false,
+        "track": "tr"
+      },
+      "playPause": "PASS (native pause button clicked)",
+      "muteProperty": "PASS",
+      "captionsLoadedAndToggled": "PASS",
+      "hiddenSearchDoesNotBlockPlay": "PASS",
+      "visibleSearchPauses": "PASS",
+      "scrollAwayPause": "PASS",
+      "nativeControlAreaUncovered": true,
+      "scheduler": [
+        {
+          "index": 12,
+          "key": "legacy-10137"
+        },
+        {
+          "index": 25,
+          "key": "science-biyoloji-transkripsiyon"
+        },
+        {
+          "index": 38,
+          "key": "science-fizik-ohm"
+        },
+        {
+          "index": 51,
+          "key": "v56-fizik-t01-q4"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "scope": "Headless Chrome mobile component integration with actual CSS/JS, extracted createReelElement and social handlers. Real MP4 decoding. Not a live-account/real-device or backend test."
+}

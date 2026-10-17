@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "facts": 1805,
+  "courses": 18,
+  "ready": 112,
+  "missing": 1161,
+  "shaOwnershipAndSourceUnique": true,
+  "svgGeometryUnique": true,
+  "perceptualPairs": [
+    {
+      "a": "assets/licensed-v60/ceres.jpg",
+      "b": "assets/licensed-v60/uranus.jpg",
+      "fullDistance": 22,
+      "centerDistance": 12,
+      "decision": "distinct"
+    }
+  ],
+  "adversarial": [
+    {
+      "name": "brightness",
+      "distance": 0,
+      "flagged": true
+    },
+    {
+      "name": "2-percent-crop",
+      "distance": 4,
+      "flagged": true
+    }
+  ],
+  "scope": "Active assets; exact & structural & perceptual candidate review. Does not certify all historical assets."
+}

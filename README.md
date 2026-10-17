@@ -1,3 +1,7 @@
+# V60: benzersiz ders görselleri
+
+Güncel sürüm: [V60-GUNCELLEME-RAPORU.md](V60-GUNCELLEME-RAPORU.md). **1.273 kartın 112’sinde onaylı ayrı görsel var; 1.161 kart görsel bekliyor.** Eksik kartlar başka ders görseli kullanmaz. [Ders–görsel–lisans listesi](gorsel-lisanslari-v60.html) ve [JSON eşleme](media-unique-v60.json). Önceki kılavuzlardaki görsel kapsama sayıları tarihsel kayıttır.
+
 # V59 güncellemesi
 
 Güncel kurulum, değişiklik ve doğrulama raporu: [V59-GUNCELLEME-RAPORU.md](V59-GUNCELLEME-RAPORU.md). Eski sürüm kılavuzları tarihsel kayıt olarak korunur.

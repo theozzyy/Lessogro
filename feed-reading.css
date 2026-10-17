@@ -8,7 +8,7 @@
 :is(#reels-page,#single-note-container) .reading-reel .reel-media-frame {position:absolute;inset:0;z-index:0;height:100%;width:100%;margin:0;border:0;border-radius:0;overflow:hidden;background:transparent;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-media-frame > :is(.bg-media,.media-photo,.media-video) {width:100%;height:100%;object-position:center;max-height:none;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-overlay {background:linear-gradient(180deg,#03090d50 0%,transparent 28%,#03090d30 45%,#03090dc4 68%,#03090df5 100%);pointer-events:none;z-index:3;}
-:is(#reels-page,#single-note-container) .reading-reel .reel-media-frame .media-photo[src*="/diagrams-v57/"] {background:#101921;object-position:center 25%;}
+:is(#reels-page,#single-note-container) .reading-reel .reel-media-frame :is(.media-photo[src*="/diagrams-v57/"],.media-photo[src*="/diagrams-v60/"]) {background:#101921;object-position:center 25%;}
 :is(#reels-page,#single-note-container) .reel-item.reading-reel > .actions {position:absolute;inset:auto 6px 18px auto;z-index:12;width:52px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:clamp(6px,1.8svh,13px);margin:0;}
 :is(#reels-page,#single-note-container) .reading-reel .actions .action-group {width:52px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;}
 :is(#reels-page,#single-note-container) .reading-reel .actions .action-btn {width:44px;height:44px;min-height:44px;flex:none;touch-action:manipulation;}
@@ -47,3 +47,8 @@
 @media(max-height:620px){:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .note-content{font-size:15px;line-height:1.36;}.feed-copy-controls{gap:0 10px;}.feed-read-more{font-size:12px;}}
 @media(max-height:450px) and (min-width:600px){:is(#reels-page,#single-note-container) .reel-item.reading-reel>.actions{gap:4px;}:is(#reels-page,#single-note-container) .reading-reel .actions .action-label{display:none;}}
 @media(prefers-reduced-motion:reduce){.feed-read-chevron{transition:none;}}
+
+/* V60: düz metin durumu, ders görseli veya paylaşılan görsel şablonu değildir. */
+.lesson-visual-missing{position:absolute;inset:calc(var(--feed-top,110px) + 28px) 72px auto 18px;margin:0;color:#b9c4c0;font:13px/1.5 system-ui;z-index:4;pointer-events:none;}
+.is-copy-expanded .lesson-visual-missing{display:none;}
+@media(max-height:450px){.lesson-visual-missing{display:none;}}

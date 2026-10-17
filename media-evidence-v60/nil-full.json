@@ -1,0 +1,76 @@
+{
+  "accessedAt": "2026-10-17",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg",
+  "sourceSha1": "770cb4720dbd887a6e7888a523804efc446bafd8",
+  "metadata": {
+    "DateTime": {
+      "value": "2004-11-29 22:47:27",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Nile River and delta from orbit",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD NASA|Satellite pictures of Egypt|Satellite pictures of the Suez Canal|Satellite pictures of the Red Sea|Satellite pictures of the Sinai Peninsula|February 2003 in Egypt|Photographs taken on 2003-02-05|2003 satellite pictures|Suez Canal in 2003|Coastal sediment transport in Egypt|Fluvial sediment transport in Egypt|NASA MODIS images of Africa|Satellite pictures of the Nile Delta|Environmental degradation",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<a href=\"https://uk.wikipedia.org/wiki/%D0%94%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D0%B5_%D0%B7%D0%BE%D0%BD%D0%B4%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%97%D0%B5%D0%BC%D0%BB%D1%96\" class=\"extiw\" title=\"uk:Дистанційне зондування Землі\">Супутниковий знімок</a> <a href=\"https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D0%BB%D1%8C%D1%82%D0%B0_%D0%9D%D1%96%D0%BB%D1%83\" class=\"extiw\" title=\"uk:Дельта Нілу\">дельти Нілу</a> і <a href=\"https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D1%96%D0%B2%D0%BE%D1%81%D1%82%D1%80%D1%96%D0%B2\" class=\"extiw\" title=\"uk:Синайський півострів\">Синайського півострова</a>, <a href=\"https://uk.wikipedia.org/wiki/%D0%84%D0%B3%D0%B8%D0%BF%D0%B5%D1%82\" class=\"extiw\" title=\"uk:Єгипет\">Єгипет</a>, 5 лютого 2003 року.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2003-02-05",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://visibleearth.nasa.gov/view_rec.php?id=4927\" href=\"https://visibleearth.nasa.gov/view_rec.php?id=4927\">http://visibleearth.nasa.gov/view_rec.php?id=4927</a> <a rel=\"nofollow\" class=\"external autonumber\" data-mw-original-href=\"http://visibleearth.nasa.gov/data/ev245/ev24588_Egypt.A2003036.0840.1km.jpg\" href=\"https://visibleearth.nasa.gov/data/ev245/ev24588_Egypt.A2003036.0840.1km.jpg\">[1]</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Jacques Descloitres, MODIS Rapid Response Team, NASA/sh",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

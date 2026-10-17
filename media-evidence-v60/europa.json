@@ -1,0 +1,76 @@
+{
+  "accessedAt": "2026-10-17",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Europa-moon.jpg",
+  "sourceSha1": "2370f42e7d6da2bd3fd03d448e25ef3192e6109a",
+  "metadata": {
+    "DateTime": {
+      "value": "2006-07-29 06:19:58",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Europa-moon",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD NASA|Files from NASA with known IDs|Photos of Europa by Galileo",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "This image shows a view of the trailing hemisphere of Jupiter's ice-covered satellite, Europa, in approximate natural color. Long, dark lines are fractures in the crust, some of which are more than 3,000 kilometers (1,850 miles) long. The bright feature containing a central dark spot in the lower third of the image is a young impact crater some 50 kilometers (31 miles) in diameter. This crater has been provisionally named \"Pwyll\" for the Celtic god of the underworld.\nEuropa is about 3,160 kilometers (1,950 miles) in diameter, or about the size of Earth's moon. This image was taken on September 7, 1996, at a range of 677,000 kilometers (417,900 miles) by the solid state imaging television camera onboard the Galileo spacecraft during its second orbit around Jupiter. The image was processed by Deutsche Forschungsanstalt fuer Luftund Raumfahrt e.V., Berlin, Germany.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1996-09-07",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA00502\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA00502\">http://photojournal.jpl.nasa.gov/catalog/PIA00502</a> (<a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/tiff/PIA00502.tif\" href=\"https://photojournal.jpl.nasa.gov/tiff/PIA00502.tif\">TIFF image link</a>)",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "NASA/JPL/DLR",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

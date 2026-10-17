@@ -1,0 +1,76 @@
+{
+  "accessedAt": "2026-10-17",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+  "sourceSha1": "e127051c0b9b2b464cb5a427e7249c54f84e3dff",
+  "metadata": {
+    "DateTime": {
+      "value": "2022-05-20 02:01:37",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Saturn during Equinox",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Saturn (planet)|PD NASA|Space Science Institute|Featured pictures from NASA|Featured pictures on Wikipedia, English|Images with extracted images|Featured pictures on Wikipedia, Japanese|Featured pictures on Wikipedia, Turkish|Featured pictures of Saturn|Featured photographs in the public domain|Files from NASA with known IDs|Featured pictures on Wikipedia, Arabic|Files with Assessments template missing SDC Commons valued image assessment|Photos of Saturn by Cassini (spacecraft)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "featured|valued|potd",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "This natural color view of the planet Saturn was created from images collected shortly after Cassini began its extended Equinox Mission in July 2008. (Saturn actually reached equinox on August 11, 2009.)",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2008-07-23",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.ciclops.org/view/5155/Saturn-Four-Years-On\">http://www.ciclops.org/view/5155/Saturn-Four-Years-On</a> <a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://www.nasa.gov/images/content/365640main_PIA11141_full.jpg\" href=\"https://www.nasa.gov/images/content/365640main_PIA11141_full.jpg\">http://www.nasa.gov/images/content/365640main_PIA11141_full.jpg</a> <a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA11141\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA11141\">http://photojournal.jpl.nasa.gov/catalog/PIA11141</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"https://en.wikipedia.org/wiki/National_Aeronautics_and_Space_Administration\" class=\"extiw\" title=\"w:National Aeronautics and Space Administration\">NASA</a> / <a href=\"https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory\" class=\"extiw\" title=\"w:Jet Propulsion Laboratory\">JPL</a> / <a href=\"https://en.wikipedia.org/wiki/Space_Science_Institute\" class=\"extiw\" title=\"w:Space Science Institute\">Space Science Institute</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}
