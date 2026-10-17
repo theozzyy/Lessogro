@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Rain_gauge_Hellmann.jpg",
+  "sourceTitle": "File:Rain gauge Hellmann.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2012-05-28 10:31:04",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Rain gauge Hellmann",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Taken with Canon EOS 1000D|Rain gauges|Self-published work|PD-self",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Rain gauge according to Hellmann (standard instrument for precipitation measuring in Germany)",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2009-06",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bocholter\" title=\"User:Bocholter\">Bocholter</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1145368882,
+    "timestamp": "2026-01-10T10:36:17Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description= Rain gauge according to Hellmann (standard instrument for precipitation measuring in Germany)\n|Source={{Own}}\n|Date= 2009-06\n|Author= [[User:Bocholter|Bocholter]]\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{PD-self}}\n\n[[Category:Rain gauges]]\n[[Category:Taken with Canon EOS 1000D]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1145368882",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.769Z"
+}

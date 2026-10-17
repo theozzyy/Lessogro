@@ -1,0 +1,92 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Keys-piano-sh.jpg",
+  "sourceTitle": "File:Keys-piano-sh.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2016-08-20 22:15:36",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Keys-piano-sh",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "CC-Zero|Files from external sources with reviewed licenses|Piano keyboards|Black and white photographs of musical instruments",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Piano keys",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "13 November 2015, 21:41:41",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://stocksnap.io/photo/8QCSDQK2IX\">https://stocksnap.io/photo/8QCSDQK2IX</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://stocksnap.io/author/10216\">Maciej Korsan</a>",
+      "source": "commons-desc-page"
+    },
+    "Permission": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://stocksnap.io/license\">License page</a>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseShortName": {
+      "value": "CC0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Zero, Public Domain Dedication",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1089132517,
+    "timestamp": "2025-09-21T22:23:53Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Piano keys}}\n|date={{ISOdate|2015-11-13 21:41:41}}\n|source=https://stocksnap.io/photo/8QCSDQK2IX\n|author=[https://stocksnap.io/author/10216 Maciej Korsan]\n|permission=[https://stocksnap.io/license License page]\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{Cc-zero}}\n{{LicenseReview|site=https://stocksnap.io/photo/8QCSDQK2IX|user=Leoboudv|date=2018-08-19}}\n\n[[Category:Piano keyboards]]\n[[Category:Black and white photographs of musical instruments]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1089132517",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.771Z"
+}

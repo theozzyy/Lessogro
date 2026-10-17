@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Mitosis_in_Onion_Root_various_stages_(Metaphase).jpg",
+  "sourceTitle": "File:Mitosis in Onion Root various stages (Metaphase).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2023-08-30 21:47:55",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Mitosis in Onion Root various stages (Metaphase)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Self-published work|Mitosis in plant cells",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Mitosis in Onion Root - various stages",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2023-08-30",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Natalierussell77&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Natalierussell77 (page does not exist)\">Natalierussell77</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 801253780,
+    "timestamp": "2023-09-13T10:59:27Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Mitosis in Onion Root - various stages}}\n|date=2023-08-30\n|source={{own}}\n|author=[[User:Natalierussell77|Natalierussell77]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Mitosis in plant cells]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=801253780",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.943Z"
+}

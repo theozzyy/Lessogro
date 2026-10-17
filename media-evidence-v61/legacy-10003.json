@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Oxford_-_Ashmolean_Museum_-_facade.jpg",
+  "sourceTitle": "File:Oxford - Ashmolean Museum - facade.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2011-10-15 13:56:48",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Oxford - Ashmolean Museum - facade",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Exterior of the Ashmolean Museum|Taken with Panasonic Lumix DMC-FZ30|Self-published work|Columns in Oxford",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Oxford - Ashmolean Museum",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2011-09-28",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Remi_Mathis\" title=\"User:Remi Mathis\">Remi Mathis</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1275108857,
+    "timestamp": "2026-09-11T13:58:16Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{fr|1=Oxford - Ashmolean Museum}}\n|date=2011-09-28\n|source={{own}}\n|author=[[User:Remi Mathis|Remi Mathis]]\n|permission=\n|other_versions=\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-3.0}}\n\n[[Category:Exterior of the Ashmolean Museum]]\n[[Category:Columns in Oxford]]\n[[Category:Taken with Panasonic Lumix DMC-FZ30]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1275108857",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.722Z"
+}

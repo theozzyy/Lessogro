@@ -1,0 +1,100 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:The_SDS_Sigma-7_The_First_Computer_to_be_Connected_to_the_Internet_(6294434636).jpg",
+  "sourceTitle": "File:The SDS Sigma-7 The First Computer to be Connected to the Internet (6294434636).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2013-02-18 08:39:29",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "The SDS Sigma-7 The First Computer to be Connected to the Internet (6294434636)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "ARPANET|Taken with Nikon D3000|Internet history|University of California, Los Angeles|SDS Sigma 7|Flickr images reviewed by File Upload Bot (Magnus Manske)|Flickr images missing SDC creator|Files with coordinates missing SDC location of creation",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "34.068791",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "-118.442616",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "This is the very first computer to ever be connected to the Internet.  Of course, back in 1969 it wasn't called the Internet, but the ARPANET, and really there was no ARPANET to connect to - this computer and its accompanying <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/fastlizard4/6294436826/\">Interface Message Processor</a> formed the first node on the ARPANET, and the connection from UCLA to the Stanford Research Institute (SRI) was the first backbone link on the ARPANET.\n<p>This computer sent, with the aid of the IMP (which is essentially a router), <a rel=\"nofollow\" class=\"external text\" href=\"http://www.lk.cs.ucla.edu/internet_first_words.html\">the very first message ever sent on the Internet</a>, which promptly crashed the computer on SRI's end.\n</p>\nI took this photo at the grand re-opening of the original Boelter 3420 lab at UCLA, the birthplace of the Internet, as the Kleinrock Internet Heritage Site and Archive, which will soon open to the public.  If you'd like to learn more about the museum, click <a rel=\"nofollow\" class=\"external text\" href=\"http://internethistory.ucla.edu/\">here</a>..",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2011-10-29 14:35",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/fastlizard4/6294434636/\">The SDS Sigma-7: The First Computer to be Connected to the Internet</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Rybec\" class=\"mw-redirect\" title=\"User:Rybec\">Rybec</a></li></ul>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25649741@N04\">Andrew \"FastLizard4\" Adams</a> from United States",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 2.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 2.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-2.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1156478530,
+    "timestamp": "2026-01-30T16:57:07Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description=\n{{en|1=This is the very first computer to ever be connected to the Internet.  Of course, back in 1969 it wasn't called the Internet, but the ARPANET, and really there was no ARPANET to connect to - this computer and its accompanying [https://www.flickr.com/photos/fastlizard4/6294436826/ Interface Message Processor] formed the first node on the ARPANET, and the connection from UCLA to the Stanford Research Institute (SRI) was the first backbone link on the ARPANET.\n\nThis computer sent, with the aid of the IMP (which is essentially a router), [http://www.lk.cs.ucla.edu/internet_first_words.html the very first message ever sent on the Internet], which promptly crashed the computer on SRI's end.\n\nI took this photo at the grand re-opening of the original Boelter 3420 lab at UCLA, the birthplace of the Internet, as the Kleinrock Internet Heritage Site and Archive, which will soon open to the public.  If you'd like to learn more about the museum, click [http://internethistory.ucla.edu/ here]..}}\n{{ar|1=صورة لأول جهاز حاسب اتصل بشبكة الإنترنت، في عام 1969 كانت تسمى الاربانت،  كان الاتصال بين جامعة كاليفورنيا في لوس أنجلوس ومعهد ستانفورد للأبحاث، وشكّلت الوصلة بينهما أول جزء من العمود الفقري للشبكة.\n\nأخذت هذه الصورة في إعادة الافتتاح الكبير لمخبر بويلتير 3420 (Boelter 3420) في جامعة كاليفورنيا في لوس انجلوس، وهو مكان ميلاد شبكة الإنترنت. \n}}\n\n|Source=[https://www.flickr.com/photos/fastlizard4/6294434636/ The SDS Sigma-7: The First Computer to be Connected to the Internet]\n* Uploaded by [[User:Rybec|Rybec]]\n|Date=2011-10-29 14:35\n|Author=[https://www.flickr.com/people/25649741@N04 Andrew \"FastLizard4\" Adams] from United States\n|Permission=\n|other_versions=\n}}\n{{Location dec|34.068791|-118.442616|source:Flickr}}\n\n== {{int:license-header}} ==\n{{cc-by-sa-2.0}}\n{{flickrreview|File Upload Bot (Magnus Manske)|2013-02-18}}\n\n[[Category:University of California, Los Angeles]]\n[[Category:Internet history]]\n[[Category:SDS Sigma 7]]\n[[Category:ARPANET]]\n[[Category:Taken with Nikon D3000]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1156478530",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.724Z"
+}

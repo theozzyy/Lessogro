@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Glacial_iceberg_in_Argentina.jpg",
+  "sourceTitle": "File:Glacial iceberg in Argentina.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2013-08-03 07:47:39",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Glacial iceberg in Argentina",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Perito Moreno Glacier|Featured pictures of Argentina|Self-published work|Commons featured desktop backgrounds|Featured pictures of ice|Featured pictures on Wikipedia, Vietnamese|Icebergs in Argentino Lake|Icebergs in the Southern Ocean",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "featured|potd|poty",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Iceberg floating in Lago Argentino broken off from the <a href=\"https://en.wikipedia.org/wiki/Perito_Moreno_Glacier\" class=\"extiw\" title=\"w:Perito Moreno Glacier\">Perito Moreno Glacier</a>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:IlyaHaykinson\" title=\"User:IlyaHaykinson\">IlyaHaykinson</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 2.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 2.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/2.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-2.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1151651837,
+    "timestamp": "2026-01-23T07:08:16Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|description=\n {{en|Iceberg floating in Lago Argentino broken off from the [[w:Perito Moreno Glacier|Perito Moreno Glacier]]}}\n {{es|Iceberg flotando en el Lago Argentino, después de desprenderse del [[w:es:Glaciar Perito Moreno|Glaciar Perito Moreno]].}}\n {{fr|Iceberg flottant sur le Lac Argentino, détaché du glacier Perito Moreno en Argentine. }}\n {{vi|Tảng băng trôi nổi trên hồ Argentino, tách ra từ sông băng Perito Moreno ở Argentina.}}\n|source={{own}}\n|author=[[User:IlyaHaykinson|IlyaHaykinson]]\n}}\n\n{{Assessments|POTY=5|POTYyear=2006|featured=1|wallpaper=1}}\n{{Picture of the day|year=2006|month=06|day=23}}\n{{POTD viwiki}}\n\n== {{int:license-header}} ==\n{{self|cc-by-2.0}}\n\n[[Category:Icebergs in the Southern Ocean]]\n[[Category:Icebergs in Argentino Lake]]\n[[Category:Perito Moreno Glacier]]\n[[Category:Featured pictures of Argentina]]\n[[Category:Featured pictures of ice]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1151651837",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.715Z"
+}

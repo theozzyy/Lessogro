@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg",
+  "sourceTitle": "File:Prise de la Bastille.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2025-02-02 23:51:54",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Prise de la Bastille",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "1789 paintings|Jean-Pierre Houël|PD-old-100-expired|PD-Art (PD-old-100-expired)|Originals|CC-PD-Mark|Files from Gallica|Images of Paris from Bibliothèque nationale de France|Paintings of the Storming of the Bastille|Arrestation de Monsieur de Launay, gouverneur de la Bastille",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<i>Prise de la Bastille</i> by Jean-Pierre-Louis-Laurent Houel. Watercolour, 37.8 x 50.5 cm.  Visible in the center is the arrest of Bernard René Jourdan, marquis  de Launay (1740-1789). \n<b>Note:</b> This is a different painting than <a href=\"https://www.wikidata.org/wiki/Q99848320\" class=\"extiw\" title=\"wikidata:Q99848320\">wikidata:Q99848320</a>, despite being by the same artist on the same subject.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1789",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "This file comes from <a rel=\"nofollow\" class=\"external text\" href=\"https://gallica.bnf.fr/\">Gallica Digital Library</a> and is available under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://gallica.bnf.fr/ark:/12148/btv1b103025148\">btv1b103025148</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jean-Pierre_Hou%C3%ABl\" class=\"extiw\" title=\"w:en:Jean-Pierre Houël\"><span title=\"French engraver and painter (1735-1813)\">Jean-Pierre Houël</span></a></bdi>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1250883267,
+    "timestamp": "2026-07-23T11:11:45Z",
+    "wikitext": "{{Original}}\n== {{int:filedesc}} ==\n{{Information\n |description      =\n{{be|Бернар Журдан,акварэль}}\n{{ca|Al centre es veu l'arrest del marquès de Launay.}}\n{{de|in der Mitte die Verhaftung von Bernard René Jourdan, Marquis de Launay (1740-1789).}}\n{{en|''Prise de la Bastille'' by Jean-Pierre-Louis-Laurent Houel. Watercolour, 37.8 x 50.5 cm.  Visible in the center is the arrest of Bernard René Jourdan, marquis  de Launay (1740-1789). \n\n'''Note:''' This is a different painting than [[:wikidata:Q99848320]], despite being by the same artist on the same subject. }}\n{{es|En el centro se apreciaba el arresto del marqués de Launay.}}\n{{fr|Au centre, on peut voir l'arrestation du gouverneur de la Bastille, Bernard René Jourdan, marquis de Launay (1740-1789).}}\n{{pt|no centro se vê a prisão de Jourdan de René de Bernard, marquês de Launay (1740-1789).}}\n |date             = 1789 \n |author =  {{Creator:Jean-Pierre-Louis-Laurent Houel}}\n\n|source           = {{Gallica|btv1b103025148}} <!-- Bibliothèque nationale de France, département Estampes et photographie, RESERVE FOL-VE-53 (C) -->\n |permission       =\n |other_versions   = [[File:Prise de la Bastille clean.jpg|150px|Corrected color balance, light]]\n }}\n\n== {{int:license-header}} ==\n{{PD-Art|PD-old-100-1923}}\n\n[[Category:Images of Paris from Bibliothèque nationale de France|Houel, Prise de la Bastille]]\n[[Category:Jean-Pierre Houël|Prise de la Bastille]]\n[[Category:1789 paintings|Houel, Prise de la Bastille]]\n[[Category:Arrestation de Monsieur de Launay, gouverneur de la Bastille]]\n[[Category:Paintings of the Storming of the Bastille]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1250883267",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.567Z"
+}

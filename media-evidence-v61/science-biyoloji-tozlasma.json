@@ -1,0 +1,100 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Insect_pollinating_purple_flower,_Prvi%C4%87.jpg",
+  "sourceTitle": "File:Insect pollinating purple flower, Prvić.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2023-07-27 17:49:53",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Insect pollinating purple flower, Prvić",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Self-published work|Unidentified Angiosperms|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Croatia photographs taken on 2023-07-17|Unidentified Anthophila|Nature of Prvić (near Šibenik)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "43.730480",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "15.802406",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "insect pollinating purple flower, Prvić <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Insect_pollinating_purple_flower,_Prvi%C4%87.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "17 July 2023 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mnalis\" title=\"User:Mnalis\">Mnalis</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1260030014,
+    "timestamp": "2026-08-12T04:14:44Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|description=\n\n|source={{own}}\n|author=[[User:Mnalis|Mnalis]]\n|date={{According to Exif data|2023-07-17|location=Croatia}}\n}}\n{{Location|43.730480193888894|15.802406310833334}}\n== {{int:license-header}} ==\n{{self|cc-by-4.0}}\n\n{{Uploaded from Mobile|platform=Android|version=4.1.0~1649d1e2c}}\n\n[[Category:Unidentified Angiosperms]]\n[[Category:Unidentified Anthophila]]\n[[Category:Nature of Prvić (near Šibenik)]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1260030014",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.942Z"
+}

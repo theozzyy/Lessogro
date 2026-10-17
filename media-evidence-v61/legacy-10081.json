@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Van_Lake_View_From_Akdamar_Island.jpg",
+  "sourceTitle": "File:Van Lake View From Akdamar Island.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2021-06-23 16:42:59",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Van Lake View From Akdamar Island",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Lake Van|Akdamar Island|Turkey photographs taken on 2020-01-16|Images from Wiki Loves Earth 2021 in Turkey|Snow in Turkey in January|Self-published work|Images from Wiki Loves Earth 2021|Uploaded via Campaign:wle-tr|Images from Wiki Loves Earth missing SDC location of creation",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "This photograph was taken from the Akdamar island in Van Lake. The path visible goes to the Armenian Cathedral of the Holy Cross situated at the heart of the island.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2020-01-16 15:08:53",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Airtag&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Airtag (page does not exist)\">Airtag</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1096300204,
+    "timestamp": "2025-10-07T14:41:07Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=This photograph was taken from the Akdamar island in Van Lake. The path visible goes to the Armenian Cathedral of the Holy Cross situated at the heart of the island.}}\n|date=2020-01-16 15:08:53\n|source={{own}}\n|author=[[User:Airtag|Airtag]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n{{Wiki Loves Earth 2021|tr}}\n\n[[Category:Akdamar Island]]\n[[Category:Uploaded via Campaign:wle-tr]]\n[[Category:Lake Van]]\n[[Category:Snow in Turkey in January]]\n[[Category:Turkey photographs taken on 2020-01-16]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1096300204",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.581Z"
+}

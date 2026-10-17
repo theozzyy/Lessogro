@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Candidate_Kuiper_Belt_object_(opo9526b).jpg",
+  "sourceTitle": "File:Candidate Kuiper Belt object (opo9526b).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2024-06-20 07:03:17",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Candidate Kuiper Belt object (opo9526b)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Kuiper belt objects|Hubble files uploaded by OptimusPrimeBot",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "This is sample data from the Hubble Space Telescope that illustrates the detection of comets in the Kuiper Belt, a region of space beyond the orbit of the planet Neptune.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "14 June 1995 (upload date)",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://esahubble.org/images/opo9526b\">Candidate Kuiper Belt object</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "A. Cochran (University of Texas) and <a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://www.nasa.gov\" href=\"https://www.nasa.gov\">NASA</a>/<a rel=\"nofollow\" class=\"external text\" href=\"http://www.esa.int\">ESA</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1038470356,
+    "timestamp": "2025-05-31T13:00:14Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n| description = {{en|1=This is sample data from the Hubble Space Telescope that illustrates the detection of comets in the Kuiper Belt, a region of space beyond the orbit of the planet Neptune.}}\n| date = {{Upload date|1995-06-14}}\n| source = [https://esahubble.org/images/opo9526b Candidate Kuiper Belt object]\n| author = A. Cochran (University of Texas) and [http://www.nasa.gov NASA]/[http://www.esa.int ESA]\n| other versions = <gallery>\nLocation_of_Kuiper_Belt_Comets_(1995-26-309).tiff|TIFF version\n</gallery>\n}}\n=={{int:license-header}}==\n{{PD-Hubble}}\n[[Category:Kuiper belt objects]]\n[[Category:Hubble files uploaded by OptimusPrimeBot]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1038470356",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.039Z"
+}

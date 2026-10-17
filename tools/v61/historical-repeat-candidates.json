@@ -1,0 +1,23 @@
+{
+  "newCompared": 219,
+  "existingCompared": 1765,
+  "exact": [],
+  "structure": [],
+  "candidateCount": 2,
+  "candidates": [
+    {
+      "a": "assets/licensed-v61/legacy-10011.jpg",
+      "b": "assets/diagrams-v57/card-10035.svg",
+      "oldActive": false,
+      "full": 24,
+      "center": 12
+    },
+    {
+      "a": "assets/diagrams-v61/v61-tip-t02-q4.svg",
+      "b": "assets/diagrams-v60/social-troposfer.svg",
+      "oldActive": true,
+      "full": 20,
+      "center": 12
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Milgram_Experiment_advertising.gif",
+  "sourceTitle": "File:Milgram Experiment advertising.gif",
+  "metadata": {
+    "DateTime": {
+      "value": "2007-08-10 10:37:13",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Milgram Experiment advertising",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD-user|PD ineligible|Milgram experiment|Files with derivative versions",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Advertisement for the recruiting of the <a href=\"https://en.wikipedia.org/wiki/Milgram_experiment\" class=\"extiw\" title=\"en:Milgram experiment\">Milgram experiment</a> subjects",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2007-08-10",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>; appears to be derived from <a rel=\"nofollow\" class=\"external text\" href=\"https://s.hdnux.com/photos/72/77/55/15465314/6/920x920.jpg\">an advertisement</a> that ran in the <i><a href=\"https://en.wikipedia.org/wiki/New_Haven_Register\" class=\"extiw\" title=\"en:New Haven Register\">New Haven Register</a></i> on 18 June 1961",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Olivier_Hammam\" title=\"User:Olivier Hammam\">Olivier Hammam</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1185700926,
+    "timestamp": "2026-03-23T15:22:43Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|description=\n{{en|Advertisement for the recruiting of the [[:en:Milgram experiment|Milgram experiment]] subjects}}\n{{fr|[[:fr:Expérience de Milgram|Expérience de Milgram]] : Fac-similé de l'annonce}}\n|date=2007-08-10\n|source={{own}}; appears to be derived from [https://s.hdnux.com/photos/72/77/55/15465314/6/920x920.jpg an advertisement] that ran in the ''[[:en:New Haven Register|New Haven Register]]'' on {{date|1961|06|18}}\n|author={{u|Olivier Hammam}}\n|other versions={{Derivative versions |Milgram Experiment advertising.png |by={{u|Poolisfun||en}}}}\n}}\n\n== {{int:license-header}} ==\nFor the content : {{PD-ineligible}}For the file itself : {{PD-user|Olivier Hammam}}\n\n[[Category:Milgram experiment]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1185700926",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.933Z"
+}

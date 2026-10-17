@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Stoma.tif",
+  "sourceTitle": "File:Stoma.tif",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-11-09 00:48:00",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Stoma",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "CC-Zero|Self-published work|Microscopy images from Wiki Science Competition 2017|Images from Wiki Science Competition 2017 in the United States|Uploaded via Campaign:wsc-us|Scanning electron microscopic images of plants|Microscopic images of leaves - epidermis with stomata|Microscopic images of unidentified plants|Microscopy images from Wiki Science Competition 2017 in the United States",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "A stoma, or transpiration hole, in a leaf (scanning electron micrograph)",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2012-10-18",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Arlo_Barnes\" title=\"User:Arlo Barnes\">Arlo James Barnes</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Zero, Public Domain Dedication",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1215582031,
+    "timestamp": "2026-05-17T12:04:40Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=A stoma, or transpiration hole, in a leaf (scanning electron micrograph)}}{{en|A stoma, or transpiration hole, in a leaf (scanning electron micrograph)}}\n\n|date=2012-10-18\n|source={{own}}\n|author=[[User:Arlo Barnes|Arlo James Barnes]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-zero}}\n\n{{Wiki Science Competition 2017|us}}\n\n[[Category:Microscopy images from Wiki Science Competition 2017]]\n[[Category:Microscopic images of leaves - epidermis with stomata]]\n[[Category:Scanning electron microscopic images of plants]]\n[[Category:Microscopic images of unidentified plants]]\n[[Category:Uploaded via Campaign:wsc-us]]\n[[Category:Microscopy images from Wiki Science Competition 2017 in the United States]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1215582031",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.773Z"
+}

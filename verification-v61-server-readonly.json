@@ -1,0 +1,18 @@
+{
+  "project": "Lessogro",
+  "checkedAt": "2026-10-18",
+  "operation": "SELECT only; local catalog identities compared with existing catalogs",
+  "userExplicitlyApproved": true,
+  "questions": 360,
+  "lessons": 72,
+  "lessonTests": 72,
+  "quickCatalogEntries": 360,
+  "questionKeyConflicts": 0,
+  "noteIdConflicts": 0,
+  "lessonOrderConflicts": 0,
+  "testConflicts": 0,
+  "alreadyInstalledQuestions": 0,
+  "installedMigrations": ["v44", "v44-history-stat-contract", "v45", "v53-content", "v53-success", "v56-content", "v57-content"],
+  "productionInstallationPerformed": false,
+  "limitation": "Identity/order/type comparison passed. The INSERT migration was not executed, and this result does not claim a live installation or live-account progression test."
+}

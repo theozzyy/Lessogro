@@ -1,0 +1,92 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Gemini_Confirms_the_Most_Distant_Radio_Galaxy_(geminiann18007a).tiff",
+  "sourceTitle": "File:Gemini Confirms the Most Distant Radio Galaxy (geminiann18007a).tiff",
+  "metadata": {
+    "DateTime": {
+      "value": "2023-10-20 20:35:31",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Gemini Confirms the Most Distant Radio Galaxy (geminiann18007a)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Radio galaxies|Illustrations|NOIRLab Images|Spectra of galaxies|NOIRLab files uploaded by OptimusPrimeBot",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Top: Two-dimensional GMOS spectrum of the strong emission line observed in the radio galaxy TGSS J1530+1049. The size of the emission region is a bit less than one arcsec. Bottom: One-dimensional profile of the observed emission line. The asymmetry indicates that the line is Lyman-α at redshift of z = 5.72, making TGSS J1530+1049 the most distant radio galaxy known to date.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "27 August 2018, 14:32:00 (upload date)",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://noirlab.edu/public/images/geminiann18007a\">Gemini Confirms the Most Distant Radio Galaxy</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "International Gemini Observatory/NOIRLab/<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nsf.gov/\">NSF</a>/AURA",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Attribution": {
+      "value": "NOIRLab",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1032347666,
+    "timestamp": "2025-05-16T23:12:22Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n| description = {{en|1=Top: Two-dimensional GMOS spectrum of the strong emission line observed in the radio galaxy TGSS J1530+1049. The size of the emission region is a bit less than one arcsec. Bottom: One-dimensional profile of the observed emission line. The asymmetry indicates that the line is Lyman-α at redshift of z = 5.72, making TGSS J1530+1049 the most distant radio galaxy known to date.}}\n| date = {{Upload date|2018-08-27T14:32:00Z}}\n| source = [https://noirlab.edu/public/images/geminiann18007a Gemini Confirms the Most Distant Radio Galaxy]\n| author = International Gemini Observatory/NOIRLab/[https://www.nsf.gov/ NSF]/AURA\n| other versions = <gallery>\nGemini Confirms the Most Distant Radio Galaxy (geminiann18007a).jpg|JPG version\n</gallery>\n}}\n=={{int:license-header}}==\n{{NOIRLab}}\n[[Category:Illustrations]]\n[[Category:Radio galaxies]]\n[[Category:NOIRLab files uploaded by OptimusPrimeBot]]\n[[Category:Spectra of galaxies]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1032347666",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.774Z"
+}

@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Transverse_section_of_phloem.jpg",
+  "sourceTitle": "File:Transverse section of phloem.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-12-13 16:32:18",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Transverse section of phloem",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Phloem|Self-published work|Microscopy images from Wiki Science Competition 2017|Images from Wiki Science Competition 2017 in India|Microscopic images of unidentified plants|Uploaded via Campaign:wsc-in",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Phloem",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2017-12-13",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nbnidhi&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nbnidhi (page does not exist)\">Nbnidhi</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1280166482,
+    "timestamp": "2026-09-24T21:06:40Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|Phloem}}\n|date=2017-12-13\n|source={{own}}\n|author=[[User:Nbnidhi|Nbnidhi]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-4.0}}\n\n{{Wiki Science Competition 2017|in}}\n\n[[Category:Microscopy images from Wiki Science Competition 2017]]\n[[Category:Uploaded via Campaign:wsc-in]]\n[[Category:Microscopic images of unidentified plants]]\n[[Category:Phloem]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1280166482",
+  "evidenceAccessedAt": "2026-10-17T21:24:17.194Z"
+}

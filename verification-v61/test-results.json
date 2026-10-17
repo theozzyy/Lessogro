@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "newActiveImagesDecoded": 219,
+  "registryEntries": 331,
+  "attributionChecks": [
+    {
+      "key": "legacy-10123",
+      "sourceAndLicenseShown": true
+    },
+    {
+      "key": "v61-mimari-t04-q4",
+      "sourceAndLicenseShown": true
+    },
+    {
+      "key": "v61-matematik-t01-q1",
+      "sourceAndLicenseShown": true
+    }
+  ],
+  "missingCardsStillUnfilled": true,
+  "mobileSamples": [
+    {
+      "key": "v61-matematik-t01-q1",
+      "width": 320,
+      "height": 568,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-tip-t01-q1",
+      "width": 320,
+      "height": 568,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-vatandaslik-t01-q4",
+      "width": 320,
+      "height": 568,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-matematik-t01-q1",
+      "width": 390,
+      "height": 844,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-tip-t01-q1",
+      "width": 390,
+      "height": 844,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-vatandaslik-t01-q4",
+      "width": 390,
+      "height": 844,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-matematik-t01-q1",
+      "width": 844,
+      "height": 390,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-tip-t01-q1",
+      "width": 844,
+      "height": 390,
+      "imageDecoded": true
+    },
+    {
+      "key": "v61-vatandaslik-t01-q4",
+      "width": 844,
+      "height": 390,
+      "imageDecoded": true
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "scope": "Actual createReelElement, CSS and media-engine in a local Headless Chrome component fixture. No backend writes, no changes to theme/scroll/video/ads."
+}

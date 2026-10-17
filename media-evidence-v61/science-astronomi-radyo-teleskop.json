@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg",
+  "sourceTitle": "File:Radio telescope The Dish.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2007-08-25 21:11:31",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Radio telescope The Dish",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Taken with Canon EOS 5D|Flickr images reviewed by FlickreviewR|Photographs by Steve Jurvetson|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in|Stanford Dish (Stanford Radio Telescope)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Radio telescope The Dish at Stanford University. It weighs 300,000 pounds and rotates on a circular railway track.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2006-03-11 17:19",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/44124348109@N01/112077266/\">Iconography</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44124348109@N01\">Steve Jurvetson</a> from Menlo Park, USA",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 2.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 2.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/2.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-2.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1151568669,
+    "timestamp": "2026-01-23T03:22:13Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description= Radio telescope The Dish at Stanford University. It weighs 300,000 pounds and rotates on a circular railway track.\n|Source=[https://www.flickr.com/photos/44124348109@N01/112077266/ Iconography]\n|Date=2006-03-11 17:19\n|Author=[https://www.flickr.com/people/44124348109@N01 Steve Jurvetson] from Menlo Park, USA\n|Permission=\n|other_versions=\n}}\n== {{int:license-header}} ==\n{{cc-by-2.0}}\n{{User:FlickreviewR/reviewed-pass|jurvetson|https://www.flickr.com/photos/44124348109@N01/112077266|09:48, 26 August 2007 (UTC)|cc-by-2.0}}\n[[Category:Stanford Dish (Stanford Radio Telescope)]]\n[[Category:Photographs by Steve Jurvetson]]\n[[Category:Taken with Canon EOS 5D]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1151568669",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.933Z"
+}

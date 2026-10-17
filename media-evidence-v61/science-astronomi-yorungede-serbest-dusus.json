@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Expedition_66_astronauts_sample_chile_peppers_grown_on_the_International_Space_Station_(iss066e023165).jpg",
+  "sourceTitle": "File:Expedition 66 astronauts sample chile peppers grown on the International Space Station (iss066e023165).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2023-08-19 01:01:49",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Expedition 66 astronauts sample chile peppers grown on the International Space Station (iss066e023165)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD NASA|Mark Vande Hei|ISS Expedition 66|Files from NASA with known IDs|NASA Library files uploaded by OptimusPrimeBot|Plant Habitat-04 experiment on the International Space Station|ISS photographs taken on 2021-10-29|Chili peppers grown on the International Space Station",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "iss066e023165 (October 29, 2021) -- A red chile pepper is seen floating above a cutting board during the tasting of peppers grown as part of the Plant Habitat-04 investigation aboard the International Space Station. The chile peppers started growing on July 12, 2021, and represent one of the longest and most challenging plant experiments attempted aboard the orbiting laboratory. NASA astronaut and Expedition 66 flight engineer Mark Vande Hei conducted the first harvest of the pepper crop on October 29, 2021. Crew members sanitized the peppers and completed a scientific survey after their taste test. The Crew-3 astronauts will take over the crop when they arrive at the orbiting laboratory, and will conduct a final harvest of the peppers in late November. They will also sanitize and sample the crop, and complete surveys. Some peppers and their leaves from the final harvest will return to Earth for further analysis. What we learn will inform future crop growth and food supplementation activities for deep space exploration.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "Taken on 29 October 2021",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">National Aeronautics and Space Administration</a> (NASA) under <b>Photo ID:</b> <a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/search?q=iss066e023165&amp;page=1&amp;media=image,video,audio&amp;yearStart=1920&amp;yearEnd=2026\">iss066e023165</a>.",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://www.nasa.gov/centers/johnson/\" href=\"https://www.nasa.gov/centers/johnson/\">NASA Johnson Space Center</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1260102892,
+    "timestamp": "2026-08-12T08:39:03Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n| description = {{en|1=iss066e023165 (October 29, 2021) -- A red chile pepper is seen floating above a cutting board during the tasting of peppers grown as part of the Plant Habitat-04 investigation aboard the International Space Station. The chile peppers started growing on July 12, 2021, and represent one of the longest and most challenging plant experiments attempted aboard the orbiting laboratory. NASA astronaut and Expedition 66 flight engineer Mark Vande Hei conducted the first harvest of the pepper crop on October 29, 2021. Crew members sanitized the peppers and completed a scientific survey after their taste test. The Crew-3 astronauts will take over the crop when they arrive at the orbiting laboratory, and will conduct a final harvest of the peppers in late November. They will also sanitize and sample the crop, and complete surveys. Some peppers and their leaves from the final harvest will return to Earth for further analysis. What we learn will inform future crop growth and food supplementation activities for deep space exploration.}}\n| date = {{Taken on|2021-10-29|location=ISS}}\n| source = {{NASA-image|id=iss066e023165|center=JSC}}\n| author = [http://www.nasa.gov/centers/johnson/ NASA Johnson Space Center]\n}}\n=={{int:license-header}}==\n{{PD-USGov-NASA}}\n[[Category:ISS Expedition 66]]\n[[Category:Mark Vande Hei]]\n[[Category:Plant Habitat-04 experiment on the International Space Station|20211029]]\n[[Category:Chili peppers grown on the International Space Station]]\n[[Category:NASA Library files uploaded by OptimusPrimeBot]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1260102892",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.038Z"
+}

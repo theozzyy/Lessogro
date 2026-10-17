@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Muslim_refugee_by_the_compulsory_population_exchange.jpg",
+  "sourceTitle": "File:Muslim refugee by the compulsory population exchange.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2012-04-20 09:00:48",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Muslim refugee by the compulsory population exchange",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "1923 in Turkey|Population exchange between Greece and Turkey|Muhacir|PD Tr|Template Unknown (author)|Refugees from Greece",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Muslim refugee by the compulsory population exchange.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1923",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://medya.zaman.com.tr/2010/12/19/muze01.jpg\">Image</a>, Ayhan Hülagü, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.zaman.com.tr/haber.do?haberno=1067008\">Türkiye'nin ilk mübadele müzesi açılıyor</a>, <i>Zaman</i>, December 19. 2010.",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 752552150,
+    "timestamp": "2023-04-20T15:04:53Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Muslim refugee by the compulsory population exchange.}}\n|date=1923\n|source=[http://medya.zaman.com.tr/2010/12/19/muze01.jpg Image], Ayhan Hülagü, [http://www.zaman.com.tr/haber.do?haberno=1067008 Türkiye'nin ilk mübadele müzesi açılıyor], ''Zaman'', December 19. 2010.\n|author={{unknown|author}}\n|permission=\n|other_versions=\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{PD-TR}}\n\n[[Category:1923 in Turkey]]\n[[Category:Muhacir]]\n[[Category:Population exchange between Greece and Turkey]]\n[[Category:Refugees from Greece]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=752552150",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.770Z"
+}

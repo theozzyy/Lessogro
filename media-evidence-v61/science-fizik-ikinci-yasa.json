@@ -1,0 +1,67 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Newtons_laws_in_latin.jpg",
+  "sourceTitle": "File:Newtons laws in latin.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2006-01-26 09:59:22",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Newtons laws in latin",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Latin language|Files with no machine-readable author|Files with no machine-readable source|Media missing infobox template|PD Old|CC-PD-Mark|PD-old missing SDC copyright status|Philosophiae Naturalis Principia Mathematica (1687 edition)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 939018543,
+    "timestamp": "2024-10-11T21:00:49Z",
+    "wikitext": "== {{int:filedesc}} ==\nNewton's first and second laws, in the original Latin, from a 1687 edition.\n\nsource: https://www.loc.gov/exhibits/world/images/s123.jpg\n\n== {{int:license-header}} ==\n{{PD-old}}\n[[Category:Philosophiae Naturalis Principia Mathematica (1687 edition)]]\n[[Category:Latin language]]\n[[Category:Media missing infobox template]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=939018543",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.021Z"
+}

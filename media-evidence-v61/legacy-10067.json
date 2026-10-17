@@ -1,0 +1,92 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Drone_25a.jpg",
+  "sourceTitle": "File:Drone 25a.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2007-05-17 15:03:15",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Drone 25a",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "GFDL|Taken with Canon EOS 30D|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work|Apis mellifera drones",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Drone (male honeybee)",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2007-05-10",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Waugsberg\" title=\"User:Waugsberg\">Waugsberg</a>",
+      "source": "commons-desc-page"
+    },
+    "Permission": {
+      "value": "You may select the license of your choice.",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1213524255,
+    "timestamp": "2026-05-13T22:16:58Z",
+    "wikitext": "{{Information\n|Description={{en|Drone (male honeybee)}}{{de|Drohn (männliche Honigbiene)}}\n|Source={{own}}\n|Date= 2007-05-10\n|Author=[[User:Waugsberg|Waugsberg]]\n|Permission={{self|GFDL|Cc-by-sa-3.0-migrated|Cc-by-sa-2.5,2.0,1.0}}\n|other_versions=\n}}\n[[Category:Apis mellifera drones]]\n[[Category:Taken with Canon EOS 30D]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1213524255",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.569Z"
+}

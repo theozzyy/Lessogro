@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Malazkirt_Manzikert_battle_campaign_map_1071.png",
+  "sourceTitle": "File:Malazkirt Manzikert battle campaign map 1071.png",
+  "metadata": {
+    "DateTime": {
+      "value": "2013-11-15 20:50:17",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Malazkirt Manzikert battle campaign map 1071",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Battle of Manzikert|Self-published work|Historical map images that should use vector graphics|Maps showing 11th-century history|PNG that should use vector graphics|Campaign maps of the Byzantine Empire",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Map of the campaign of Malazkirt/Manzikert between Seljuks and Byzantines in 1071. Based on <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.princeton.edu/~humcomp/kemal/malazcam.jpg\">[1]</a>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2013-11-15 21:45:24",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bakayna\" title=\"User:Bakayna\">Bakayna</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 526458202,
+    "timestamp": "2021-01-17T19:10:17Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Map of the campaign of Malazkirt/Manzikert between Seljuks and Byzantines in 1071. Based on [http://www.princeton.edu/~humcomp/kemal/malazcam.jpg]}}\n|date=2013-11-15 21:45:24\n|source={{own}}\n|author=[[User:Bakayna|Bakayna]]\n|permission=\n|other_versions={{svg|historical map}}\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-3.0}}\n\n[[Category:Maps showing 11th-century history]]\n[[Category:Battle of Manzikert]]\n[[Category:Campaign maps of the Byzantine Empire]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=526458202",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.574Z"
+}

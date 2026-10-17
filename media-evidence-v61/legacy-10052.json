@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg",
+  "sourceTitle": "File:Mendeleev's periodic table (1869 year).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2009-11-28 14:57:45",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Mendeleev's periodic table (1869 year)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD-old-100-expired|CC-PD-Mark|PD-old missing SDC copyright status|Periodic table - historical images|Literary works by Dmitri Mendeleev",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Mendeleev's рeriodic table (1869 year, the first edition)",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1869",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "Общественное достояние",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Dmitri_Mendeleev\" class=\"extiw\" title=\"w:en:Dmitri Mendeleev\"><span title=\"Russian chemist (1834–1907)\">Dmitri Mendeleev</span></a></bdi>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1174070415,
+    "timestamp": "2026-03-01T14:52:50Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Mendeleev's рeriodic table (1869 year, the first edition)}}\n{{ru|1=Первая версия периодической системы химических элементов, созданная Д.И.Менделеевым в 1869 году.}}\n|Source=Общественное достояние\n|Author={{Creator:Dmitri Mendeleev}}\n|Date=1869\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{PD-old-100-1923}}\n\n[[Category:Literary works by Dmitri Mendeleev]]\n[[Category:Periodic table - historical images]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1174070415",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.721Z"
+}

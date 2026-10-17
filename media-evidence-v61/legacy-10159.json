@@ -1,0 +1,92 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+  "sourceTitle": "File:First Web Server.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2022-11-10 12:01:25",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "First Web Server",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "World's first web server at CERN|License migration completed|Self-published work|GFDL-en|CERN in 2005|Information Management: A Proposal",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "* This <a href=\"https://en.wikipedia.org/wiki/NeXT\" class=\"extiw\" title=\"en:NeXT\">NeXT</a> workstation (a <a href=\"https://en.wikipedia.org/wiki/NeXTcube\" class=\"extiw\" title=\"en:NeXTcube\">NeXTcube</a>, monitor Cern 57503) was used by <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" class=\"extiw\" title=\"en:Tim Berners-Lee\">Tim Berners-Lee</a> as the first <a href=\"https://en.wikipedia.org/wiki/Web_server\" class=\"extiw\" title=\"en:Web server\">Web server</a> on the <a href=\"https://en.wikipedia.org/wiki/World_Wide_Web\" class=\"extiw\" title=\"en:World Wide Web\">World Wide Web</a>.  It is shown here as displayed in 2005 at Microcosm, the public science museum at <a href=\"https://en.wikipedia.org/wiki/CERN\" class=\"extiw\" title=\"en:CERN\">CERN</a> where Berners-Lee was working in 1991 when he invented the Web.\n<ul><li>The document resting on the <a href=\"https://en.wikipedia.org/wiki/Computer_keyboard\" class=\"extiw\" title=\"en:Computer keyboard\">keyboard</a> is a copy of \"CERN DD/OC March 1989 Information Management: A Proposal. Abstract\" which was Berners-Lee's original proposal for the World Wide Web. (Further text visible: \"...distributed hypertext systems, Hypertext, computer conferencing, document retrieval, information management. Project, IBM Group talk, VAX/Notes, CERNDOC, UUCP News, Hierarchical systems\".)</li></ul>\n<ul><li>The partly peeled off label on the cube itself has the following text: \"This machine is a server. DO NOT POWER IT DOWN!!\" The labels on top of the server and on the keyboard read \"PROPRIETE CERN\" (French for \"Cern property\").</li></ul>\n<ul><li>Just below the keyboard (not shown) is a label which reads: \"At the end of the 80s, Tim Berners-Lee (TBL) invented the World Wide Web using this Next computer as the first Web server.\"</li></ul>\n<ul><li>The book is the enyclopedia in many parts of Robert Kemp Philp, ed.: \"<a href=\"https://en.wikipedia.org/wiki/Enquire_Within_upon_Everything\" class=\"extiw\" title=\"en:Enquire Within upon Everything\">Enquire Within upon Everything</a>\", London 1856 and later editions, which TBL describes <a rel=\"nofollow\" class=\"external text\" href=\"https://www.amazon.com/gp/reader/006251587X?p=S00C\">on page one</a> of his book <a href=\"https://en.wikipedia.org/wiki/en:Special:Booksources/006251587X\" class=\"extiw\" title=\"w:en:Special:Booksources/006251587X\">\"Weaving the Web. The Original Design and Ultimate Destiny of the World Wide Web</a> as \"a musty old book of Victorian advice I noticed as a child in my parents' house outside London\". (Text that is almost legible in the high resolution picture: 750. Diuretics, 756. Diaphoretics, 761. Expectorants, 765. Ginger).</li></ul>\n<dl><dd>Text at the beginning of Tim Berners-Lee: Weaving the Web, Chapter 1 Enquire Within upon Everything:<br></dd>\n<dd>\"When I first began tinkering with a software program that eventually gave rise to the idea of the World Wide Web, I named it Enquire, short for Enquire Within upon Everything, a musty old book of Victorian advice I noticed as a child in my parents' house outside London. With its title suggestive of magic, the book served as a portal to a world of information, everything from how to remove clothing stains to tips on investing money. Not a perfect analogy for the Web, but a primitive starting point.<br></dd>\n<dd>What that first bit of Enquire code led me to was something much larger, a vision encompassing the decentralized, organic growth of ideas, technology and society. The vision I have for the Web is about anything being potentially connected with anything...\"</dd></dl>\nThis is a new upload by Coolcaesar of the original JPEG file on <a href=\"https://en.wikipedia.org/wiki/September_22\" class=\"extiw\" title=\"en:September 22\">en:September 22</a>, <a href=\"https://en.wikipedia.org/wiki/2008\" class=\"extiw\" title=\"en:2008\">en:2008</a> directly to Commons in response to continued vandalism of the original.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2005-08-10",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"https://en.wikipedia.org/wiki/User:Coolcaesar\" class=\"extiw\" title=\"en:User:Coolcaesar\">User:Coolcaesar at en.wikipedia</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Attribution": {
+      "value": "<a href=\"https://en.wikipedia.org/wiki/User:Coolcaesar\" class=\"extiw\" title=\"en:User:Coolcaesar\">Coolcaesar</a> at the <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"w:\">English-language Wikipedia</a>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1248319429,
+    "timestamp": "2026-07-16T11:40:07Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description=\n{{en|1=\n* This [[:en:NeXT|NeXT]] workstation (a [[:en:NeXTcube|NeXTcube]], monitor Cern 57503) was used by [[:en:Tim Berners-Lee|Tim Berners-Lee]] as the first [[:en:Web server|Web server]] on the [[:en:World Wide Web|World Wide Web]].  It is shown here as displayed in 2005 at Microcosm, the public science museum at [[:en:CERN|CERN]] where Berners-Lee was working in 1991 when he invented the Web.\n\n* The document resting on the [[:en:Computer keyboard|keyboard]] is a copy of \"CERN DD/OC March 1989 Information Management: A Proposal. Abstract\" which was Berners-Lee's original proposal for the World Wide Web. (Further text visible: \"...distributed hypertext systems, Hypertext, computer conferencing, document retrieval, information management. Project, IBM Group talk, VAX/Notes, CERNDOC, UUCP News, Hierarchical systems\".) \n\n* The partly peeled off label on the cube itself has the following text: \"This machine is a server. DO NOT POWER IT DOWN!!\" The labels on top of the server and on the keyboard read \"PROPRIETE CERN\" (French for \"Cern property\").\n\n* Just below the keyboard (not shown) is a label which reads: \"At the end of the 80s, Tim Berners-Lee (TBL) invented the World Wide Web using this Next computer as the first Web server.\"\n\n* The book is the enyclopedia in many parts of Robert Kemp Philp, ed.: \"[[:en:Enquire Within upon Everything|Enquire Within upon Everything]]\", London 1856 and later editions, which TBL describes [https://www.amazon.com/gp/reader/006251587X?p=S00C on page one] of his book [[w:en:Special:Booksources/006251587X|\"Weaving the Web. The Original Design and Ultimate Destiny of the World Wide Web]] as \"a musty old book of Victorian advice I noticed as a child in my parents' house outside London\". (Text that is almost legible in the high resolution picture: 750. Diuretics, 756. Diaphoretics, 761. Expectorants, 765. Ginger).\n:Text at the beginning of Tim Berners-Lee: Weaving the Web, Chapter 1 Enquire Within upon Everything:<br>\n:\"When I first began tinkering with a software program that eventually gave rise to the idea of the World Wide Web, I named it Enquire, short for Enquire Within upon Everything, a musty old book of Victorian advice I noticed as a child in my parents' house outside London. With its title suggestive of magic, the book served as a portal to a world of information, everything from how to remove clothing stains to tips on investing money. Not a perfect analogy for the Web, but a primitive starting point.<br>\n:What that first bit of Enquire code led me to was something much larger, a vision encompassing the decentralized, organic growth of ideas, technology and society. The vision I have for the Web is about anything being potentially connected with anything...\"\n\nThis is a new upload by Coolcaesar of the original JPEG file on [[:en:September 22]], [[:en:2008]] directly to Commons in response to continued vandalism of the original.}}\n|Source={{own}}\n|Date=2005-08-10\n|Author=[[:en:User:Coolcaesar|User:Coolcaesar at en.wikipedia]]\n|Permission=\n|other_versions=<gallery>File:Tim Berners-Lee's computer at CERN.jpg</gallery>\n}}\n\n== {{Original upload log}} ==\n* 22:06, 14 August 2005 . . [[:en:user:Coolcaesar|Coolcaesar]] ([[:en:user talk:Coolcaesar|Talk]]) . . 1000x750 (281253 bytes) (''This NeXT workstation (a NeXTcube) was used by Tim Berners-Lee as the first Web server on the World Wide Web. Today, it is kept in Microcosm, the public museum at the Meyrin site of CERN, in the Canton of Geneva, Switzerland.'') this is the first web server computer which was presented by the USA in London.\n\n== {{int:license-header}} ==\n{{GFDL-user-en-with-disclaimers|Coolcaesar|migration=relicense}}\n\n[[Category:World's first web server at CERN|20050810]]\n[[Category:Information Management: A Proposal]]\n[[Category:CERN in 2005]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1248319429",
+  "evidenceAccessedAt": "2026-10-17T21:24:17.184Z"
+}

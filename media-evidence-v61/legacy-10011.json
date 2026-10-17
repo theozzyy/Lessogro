@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg",
+  "sourceTitle": "File:GEBCO 2019 bathymetry Challenger Deep and Sirena Deep.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2021-05-18 12:24:09",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "GEBCO 2019 bathymetry Challenger Deep and Sirena Deep",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Challenger Deep|Sirena Deep|Bathymetric maps of the Pacific Ocean",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep.<br>\n<p>(a) Mariana Trench multibeam bathymetry data gridded at 75 m acquired on‐board the DSSV Pressure Drop overtop the GEBCO 2019 source grid (as shown in Figure 1) and the complete GEBCO 2019 grid with hillshade. EM 124 black contours at 500 m intervals, GEBCO 2019 grey contours at 1,000 m intervals. The white circle indicates the deepest point and submersible dive location, the white triangle indicates the submersible dive location from Sirena Deep, the red spot was the deepest point derived by van Haren et al., (2017).<br>\n(b) Challenger Deep.<br>\n(c) Sirena Deep.<br></p>\nBathymetric cross sections A’–A” and B’–B” over Challenger Deep and Sirena Deep displayed in (d) and (e), respectively.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2021-05-18",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"mw:ExtLink nofollow\" href=\"https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.122\" class=\"external free\">https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.122</a> High-resolution multibeam sonar bathymetry of the deepest place in each ocean Cassandra Bongiovanni, Heather A. Stewart, Alan J. Jamieson First published: 05 May 2021 <a rel=\"mw:ExtLink nofollow\" href=\"https://doi.org/10.1002/gdj3.122\" class=\"external free\">https://doi.org/10.1002/gdj3.122</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1038459735,
+    "timestamp": "2025-05-31T12:35:25Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep.<br>\n(a) Mariana Trench multibeam bathymetry data gridded at 75 m acquired on‐board the DSSV Pressure Drop overtop the GEBCO 2019 source grid (as shown in Figure 1) and the complete GEBCO 2019 grid with hillshade. EM 124 black contours at 500 m intervals, GEBCO 2019 grey contours at 1,000 m intervals. The white circle indicates the deepest point and submersible dive location, the white triangle indicates the submersible dive location from Sirena Deep, the red spot was the deepest point derived by van Haren et al., (2017).<br>\n(b) Challenger Deep.<br>\n(c) Sirena Deep.<br>\nBathymetric cross sections A’–A” and B’–B” over Challenger Deep and Sirena Deep displayed in (d) and (e), respectively.}}\n|date=2021-05-18\n|source=https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.122 High-resolution multibeam sonar bathymetry of the deepest place in each ocean Cassandra Bongiovanni, Heather A. Stewart, Alan J. Jamieson First published: 05 May 2021 https://doi.org/10.1002/gdj3.122\n|author=Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-4.0}}\n\n[[Category:Challenger Deep]]\n[[Category:Bathymetric maps of the Pacific Ocean]]\n[[Category:Sirena Deep]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1038459735",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.733Z"
+}

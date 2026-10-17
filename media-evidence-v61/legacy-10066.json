@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg",
+  "sourceTitle": "File:Cuneiform Akkadian clay tablet 1.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2025-06-08 09:46:11",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Cuneiform Akkadian clay tablet 1",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Mesopotamia|PD Old|CC-PD-Mark|Uploads by User:ReneeWrites|Akkadian language clay tablets|Cuneiform inscriptions",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Small clay tablet with cuneiform writing on both sides (in Akkadian language), from Early Old Babylonian period. It displays an account of labor, specifically referring to numbers of bricks carried by workers.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "ca. 2000 <a href=\"https://en.wikipedia.org/wiki/en:Ante_Christum_Natum\" class=\"extiw\" title=\"w:en:Ante Christum Natum\">BC</a><div style=\"display: none;\">date QS:P,-2000-00-00T00:00:00Z/9</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://oa.letterformarchive.org/item?workID=lfa_antiquarianleaves_0010\">The Letterform Archive</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Original author unknown. Translation help provided by Manuel Molina.",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1200434599,
+    "timestamp": "2026-04-20T01:52:03Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Small clay tablet with cuneiform writing on both sides (in Akkadian language), from Early Old Babylonian period. It displays an account of labor, specifically referring to numbers of bricks carried by workers.}}\n|date=ca. {{other date|BCE|2000}}\n|source=[https://oa.letterformarchive.org/item?workID=lfa_antiquarianleaves_0010 The Letterform Archive]\n|author=Original author unknown. Translation help provided by Manuel Molina.\n|permission=\n|other versions=<gallery>Cuneiform Akkadian clay tablet 2.jpg|{{center|Other side of the tablet}}</gallery>\n}}\n\n=={{int:license-header}}==\n{{PD-old}}\n\n[[Category:Akkadian language clay tablets]]\n[[Category:Cuneiform inscriptions]]\n[[Category:Mesopotamia]]\n[[Category:Uploads by User:ReneeWrites]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1200434599",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.582Z"
+}

@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Historic_steps_in_Savannah,_Georgia.jpg",
+  "sourceTitle": "File:Historic steps in Savannah, Georgia.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2025-06-17 03:15:07",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Historic steps in Savannah, Georgia",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "CC-Zero|Self-published work|Outside stairs in Savannah, Georgia",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "These are some stone stairs in Savannah, Georgia, marked with a sign not visible in the photo saying \"Historic Steps.\"",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2025-03-12 13:08:16",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:RandomKatze&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:RandomKatze (page does not exist)\">RandomKatze</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Zero, Public Domain Dedication",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1122628277,
+    "timestamp": "2025-11-29T02:31:03Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=These are some stone stairs in Savannah, Georgia, marked with a sign not visible in the photo saying \"Historic Steps.\"}}\n|date=2025-03-12 13:08:16\n|source={{own}}\n|author=[[User:RandomKatze|RandomKatze]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-zero}}\n\n[[Category:Outside stairs in Savannah, Georgia]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1122628277",
+  "evidenceAccessedAt": "2026-10-17T21:24:17.198Z"
+}

@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:2017_Turkish_referendum_ballot_paper_1.jpg",
+  "sourceTitle": "File:2017 Turkish referendum ballot paper 1.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-04-17 14:13:55",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "2017 Turkish referendum ballot paper 1",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Turkish constitutional referendum, 2017|PD VOA|CC-PD-Mark",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Ballot paper used in 2017 Turkish constitutional referendum. White represents 'Yes' and light brown represents 'No'.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2017-04-13",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.amerikaninsesi.com/a/akp-ve-chp-hemfikir-oldu-secim-sonucuna-guvenecegiz/3807709.html\">AKP ve CHP Hemfikir Oldu: ‘Seçim Sonucuna Güveneceğiz’</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Yıldız Yazıcıoğlu (VOA)",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 911781672,
+    "timestamp": "2024-08-18T10:59:32Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Ballot paper used in 2017 Turkish constitutional referendum. White represents 'Yes' and light brown represents 'No'.}}\n{{tr|1=2017 Türkiye anayasa değişikliği referandumunda kullanılan oy pusulası. Beyaz kısım 'Evet'i, açık kahverengi kısım 'Hayır'ı temsil eder.}}\n|date=2017-04-13\n|source=[http://www.amerikaninsesi.com/a/akp-ve-chp-hemfikir-oldu-secim-sonucuna-guvenecegiz/3807709.html AKP ve CHP Hemfikir Oldu: ‘Seçim Sonucuna Güveneceğiz’]\n|author=Yıldız Yazıcıoğlu (VOA)\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{VOA}}\n\n[[Category:Turkish constitutional referendum, 2017]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=911781672",
+  "evidenceAccessedAt": "2026-10-17T21:24:17.194Z"
+}

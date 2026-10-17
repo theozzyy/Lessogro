@@ -1,0 +1,79 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:I.P._Pavlov_showing_an_experiment_on_a_dog_in_the_Wellcome_L0022522.jpg",
+  "sourceTitle": "File:I.P. Pavlov showing an experiment on a dog in the Wellcome L0022522.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2014-10-09 03:09:02",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "<div class=\"fn\">\nI.P. Pavlov showing an experiment on a dog in the</div>",
+      "source": "commons-desc-page"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Ivan Pavlov|Files with no machine-readable author|Images uploaded by Fæ|Artworks without Wikidata item|Files from Wellcome Images|Imperial Military Medical Academy St. Petersburg",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<div class=\"description\">\n<p>I. P. Pavlov showing an experiment on a dog in the amphitheatre of the Physiological Laboratory, Imperial Military Medical Academy, St Petersburg.\n</p>\n<p>Iconographic Collections</p>\nKeywords: Ivan Petrovich Pavlov</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomeimages.org/indexplus/obf_images/12/78/af6b941fa026f00030d1a31fcaea.jpg\">https://wellcomeimages.org/indexplus/obf_images/12/78/af6b941fa026f00030d1a31fcaea.jpg</a>\n</p>\n<ul><li>Gallery: <a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomeimages.org/indexplus/image/L0022522.html\">https://wellcomeimages.org/indexplus/image/L0022522.html</a></li>\n<li>Wellcome Collection gallery (2018-03-30): <a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomecollection.org/works/fv63tfya\">https://wellcomecollection.org/works/fv63tfya</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/4.0/\">CC-BY-4.0</a></li></ul>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1131650134,
+    "timestamp": "2025-12-15T18:40:17Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Artwork\n|artist             =\n|author             =\n|title              = I.P. Pavlov showing an experiment on a dog in the\n|description        = I. P. Pavlov showing an experiment on a dog in the amphitheatre of the Physiological Laboratory, Imperial Military Medical Academy, St Petersburg.\n<p>Iconographic Collections</p>\nKeywords: Ivan Petrovich Pavlov\n|date               =\n|medium             =\n|dimensions         =\n|institution        =\n|department         =\n|references         = \n* Library reference: ICV No 51428\n* Photo number: L0022522\n|object history     =\n|exhibition history =\n|credit line        = {{Wellcome Images}}\n|other_versions     =\n|source             = https://wellcomeimages.org/indexplus/obf_images/12/78/af6b941fa026f00030d1a31fcaea.jpg\n* Gallery: https://wellcomeimages.org/indexplus/image/L0022522.html\n* Wellcome Collection gallery (2018-03-30): https://wellcomecollection.org/works/fv63tfya [https://creativecommons.org/licenses/by/4.0/ CC-BY-4.0]\n|inscriptions       =\n|notes              =\n|permission         =\n|accession number   =\n}}\n\n=={{int:license-header}}==\n{{cc-by-4.0}}\n\n[[Category:Images uploaded by Fæ|Wellcome L0022522.jpg]]\n[[Category:Ivan Pavlov]]\n[[Category:Imperial Military Medical Academy St. Petersburg]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1131650134",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.727Z"
+}

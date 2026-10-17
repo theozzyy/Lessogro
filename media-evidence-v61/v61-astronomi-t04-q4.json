@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:FASTT_Transit_Circle.jpg",
+  "sourceTitle": "File:FASTT Transit Circle.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2007-09-26 20:57:40",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "FASTT Transit Circle",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD US Military|United States Naval Observatory Flagstaff Station|Meridian instruments|Modern astronomical instruments",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "The <b>F</b>lagstaff <b>A</b>strometric <b>S</b>canning <b>T</b>ransit <b>T</b>elescope (FASTT) is a completely automated transit telescope utilizing scan-mode CCD cameras to measure the positions of hundreds of thousands of stars to fainter than 17th magnitude. It has been used in studies of the relationship between optical and radio reference frames, since it can detect and accurately measure positions of both the bright stars used to define the optical reference frame and faint quasars and radio galaxies that define the radio frame.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "circa 1999<div style=\"display: none;\">date QS:P,+1999-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://ftp.nofs.navy.mil/about_NOFS/telescopes/fastt.html\">http://ftp.nofs.navy.mil/about_NOFS/telescopes/fastt.html</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "US Naval Observatory",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1238612425,
+    "timestamp": "2026-06-26T06:38:58Z",
+    "wikitext": "{{Information\n|Description = The '''F'''lagstaff '''A'''strometric '''S'''canning '''T'''ransit '''T'''elescope (FASTT) is a completely automated transit telescope utilizing scan-mode CCD cameras to measure the positions of hundreds of thousands of stars to fainter than 17th magnitude. It has been used in studies of the relationship between optical and radio reference frames, since it can detect and accurately measure positions of both the bright stars used to define the optical reference frame and faint quasars and radio galaxies that define the radio frame.\n|Source = http://ftp.nofs.navy.mil/about_NOFS/telescopes/fastt.html\n|Date={{other date|ca|1999}}\n|Author = US Naval Observatory\n}}\n\n{{PD-USGov-Military}}\n\n[[Category:Modern astronomical instruments]]\n[[Category:United States Naval Observatory Flagstaff Station]]\n[[Category:Meridian instruments]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1238612425",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.767Z"
+}

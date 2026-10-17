@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Leonardo_Fibonacci.png",
+  "sourceTitle": "File:Leonardo Fibonacci.png",
+  "metadata": {
+    "DateTime": {
+      "value": "2016-06-07 11:20:11",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Leonardo Fibonacci",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Fibonacci|PD-old-100-expired|Template Unknown (author)|CC-PD-Mark|PD-old missing SDC copyright status|Retrospective portraits",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "19th-century engraved portrait by unknown engraver",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1850",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "IPad screenshot of engraving from p.334 of Google Books copy of <i>I benefattori dell'umanita, ossia Vite e ritratti degli uomini d'ogni paese e d'ogni condizione</i>,  a cura di Luigi Ducci, Florence, 1850, Volume 6, taken by uploader.",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 911480086,
+    "timestamp": "2024-08-18T03:17:20Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description    ={{en|1=19th-century engraved portrait by unknown engraver}}\n|Source         =IPad screenshot of engraving from p.334 of Google Books copy of ''I benefattori dell'umanita, ossia Vite e ritratti degli uomini d'ogni paese e d'ogni condizione'',  a cura di Luigi Ducci, Florence, 1850, Volume 6, taken by uploader.\n|Author         ={{unknown|author}}\n|Date           =1850\n|Permission     =\n|other_versions =<gallery>\nFibonacci.jpeg|268 × 326, jpg\nFibonacci.jpg|356 × 480, jpg\nFibonacci2.jpg|787 × 900, jpg\nFibonacci5.jpg|2,067 × 2,061, jpg\n</gallery>\n}}\n\n== {{int:license-header}} ==\n{{PD-old-100-1923}}\n\n[[Category:Fibonacci]]\n[[Category:Retrospective portraits]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=911480086",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.938Z"
+}

@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud_LIFE.jpg",
+  "sourceTitle": "File:Sigmund Freud LIFE.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2014-11-01 06:28:57",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Sigmund Freud LIFE",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Images from the Library of Congress|Max Halberstadt|PD-old-80-expired|Featured pictures on Wikipedia, Hebrew|CC-PD-Mark|Portraits of Sigmund Freud|PD-old missing SDC copyright status|Files with Assessments template missing SDC Commons no value quality assessment|Men smoking cigars",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<a href=\"https://en.wikipedia.org/wiki/en:Sigmund_Freud\" class=\"extiw\" title=\"w:en:Sigmund Freud\">Sigmund Freud</a>, founder of psychoanalysis, holding a cigar. Photographed by his son-in-law, Max Halberstadt, c. 1921",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "circa 1921<div style=\"display: none;\">date QS:P,+1921-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "This image  is available from the United States <a href=\"//commons.wikimedia.org/wiki/Library_of_Congress\" title=\"Library of Congress\">Library of Congress</a>'s <a rel=\"nofollow\" class=\"external text\" href=\"//www.loc.gov/rr/print/\">Prints and Photographs division</a><br> under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://hdl.loc.gov/loc.pnp/cph.3g04946\">cph.3g04946</a>.<br><small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q1375770\" class=\"extiw\" title=\"d:Q1375770\"><span title=\"German photographer (1882-1940)\">Max Halberstadt</span></a></bdi>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1089743356,
+    "timestamp": "2025-09-23T02:35:05Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description={{de|1=[[:w:de:Sigmund Freud|Sigmund Freud]], Begründer der Psychoanalyse, raucht eine Zigarre.}}\n{{en|1=[[:w:en:Sigmund Freud|Sigmund Freud]], founder of psychoanalysis, holding a cigar. Photographed by his son-in-law, Max Halberstadt, c. 1921}}\n{{es|1=[[:w:es:Sigmund Freud|Sigmund Freud]], fundador del psicoanálisis, fumando.}}\n{{cs|Zakladatel psychoanalýzy [[:w:cs:Sigmund Freud|Sigmund Freud]] kouří doutník.}}\n|Source={{LOC-image |id=cph.3g04946 |division=pnp }}\n|Author={{Creator:Max Halberstadt}}\n|Date={{other date|~|1921}}\n|Permission=\n|other_versions=\n}}\n\n\n\n=={{int:license-header}}==\n{{PD-old-auto-1923|deathyear=1940}}\n{{Assessments|hewiki=1|hewiki-nom=ארכיון 92 # זיגמונד פרויד}}\n\n==References==\n<references/>\n\n[[Category:Portraits of Sigmund Freud| 1922]]\n[[Category:Max Halberstadt]]\n[[Category:Men smoking cigars]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1089743356",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.571Z"
+}

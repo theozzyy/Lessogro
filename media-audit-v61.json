@@ -1,0 +1,2407 @@
+{
+  "active": {
+    "count": 331,
+    "exact": [],
+    "structural": [],
+    "pairs": [
+      {
+        "a": "assets/licensed-v60/ceres.jpg",
+        "b": "assets/licensed-v60/uranus.jpg",
+        "keyA": "science-astronomi-ceres",
+        "keyB": "legacy-10015",
+        "titleA": "Dawn uzay aracından Ceres",
+        "titleB": "Uranüs — Voyager 2 kamera görüntüsü",
+        "fullDistance": 22,
+        "centerDistance": 12
+      },
+      {
+        "a": "assets/diagrams-v61/v61-mimari-t02-q1.svg",
+        "b": "assets/licensed-v61/v61-mimari-t03-q1.jpg",
+        "keyA": "v61-mimari-t02-q1",
+        "keyB": "v61-mimari-t03-q1",
+        "titleA": "Kemer basınç kuvvetlerini mesnetlere aktarır",
+        "titleB": "Historic steps in Savannah, Georgia.jpg",
+        "fullDistance": 12,
+        "centerDistance": 24
+      },
+      {
+        "a": "assets/diagrams-v61/v61-tip-t02-q4.svg",
+        "b": "assets/diagrams-v60/social-troposfer.svg",
+        "keyA": "v61-tip-t02-q4",
+        "keyB": "social-troposfer",
+        "titleA": "Açlıkta karaciğerden glukoz desteği",
+        "titleB": "Hava olaylarının katmanı",
+        "fullDistance": 20,
+        "centerDistance": 12
+      }
+    ],
+    "metrics": [
+      {
+        "file": "assets/licensed-v56/blue-marble.jpg",
+        "key": "social-projeksiyon",
+        "title": "Apollo 17'nin Dünya fotoğrafı",
+        "fullHash": "4563119d0fc33e9c",
+        "centerHash": "4b66b48d0964af99"
+      },
+      {
+        "file": "assets/licensed-v56/venus-mariner.jpg",
+        "key": "legacy-10104",
+        "title": "Mariner 10'dan Venüs",
+        "fullHash": "04975bc02b3f7469",
+        "centerHash": "47a219be789127cc"
+      },
+      {
+        "file": "assets/licensed-v56/ganymede-galileo.jpg",
+        "key": "science-astronomi-ganymede",
+        "title": "Galileo'dan Ganymede",
+        "fullHash": "016f55b05fdc4a91",
+        "centerHash": "2841f2701bdd473e"
+      },
+      {
+        "file": "assets/licensed-v56/titan-saturn.jpg",
+        "key": "science-astronomi-titan-atmosfer",
+        "title": "Cassini'den Titan ve Satürn",
+        "fullHash": "40933f7e70c3306e",
+        "centerHash": "57f500174fc03c67"
+      },
+      {
+        "file": "assets/licensed-v56/gobekli-tepe.png",
+        "key": "legacy-10036",
+        "title": "Göbekli Tepe kazı alanı",
+        "fullHash": "5c19491e323767b1",
+        "centerHash": "1d3858dabb0ec8d8"
+      },
+      {
+        "file": "assets/licensed-v56/hagia-sophia.jpg",
+        "key": "legacy-10155",
+        "title": "Ayasofya iç mekânı",
+        "fullHash": "308f4279557a96a5",
+        "centerHash": "3c83f9a9e85bd120"
+      },
+      {
+        "file": "assets/licensed-v56/piano.jpg",
+        "key": "humanities-oktav",
+        "title": "Piyanonun yandan görünümü",
+        "fullHash": "2a5495af32b46d26",
+        "centerHash": "0a75ffc225954a25"
+      },
+      {
+        "file": "assets/licensed-v56/chromatography.jpg",
+        "key": "science-kimya-kromatografi",
+        "title": "Kolon kromatografisinde örnekleme",
+        "fullHash": "2ad594760d6e3b42",
+        "centerHash": "74db9492c6aa9364"
+      },
+      {
+        "file": "assets/licensed-v56/dna-structure.svg",
+        "key": "legacy-10111",
+        "title": "DNA'nın kimyasal yapısı",
+        "fullHash": "66ac85d0936f9943",
+        "centerHash": "7d885c9a838e386d"
+      },
+      {
+        "file": "assets/licensed-v56/chloroplast.svg",
+        "key": "legacy-10109",
+        "title": "Kloroplast yapısı",
+        "fullHash": "2b62d1046f5b26ec",
+        "centerHash": "3869d22ece92ab94"
+      },
+      {
+        "file": "assets/licensed-v56/mitochondrion.svg",
+        "key": "legacy-10110",
+        "title": "Mitokondri yapısı",
+        "fullHash": "64d2ed9a804d9db2",
+        "centerHash": "2a55ca9c364d19f2"
+      },
+      {
+        "file": "assets/licensed-v56/animal-cell.svg",
+        "key": "science-biyoloji-golgi",
+        "title": "Hayvan hücresinin yapısı",
+        "fullHash": "4bb6a859d4263aca",
+        "centerHash": "50a44d5bde69dac0"
+      },
+      {
+        "file": "assets/licensed-v58/rosetta.jpg",
+        "key": "social-rosetta",
+        "title": "Rosetta Stone, British Museum.jpg",
+        "fullHash": "150b77a8552bd4aa",
+        "centerHash": "0543057f380cfeb5"
+      },
+      {
+        "file": "assets/licensed-v58/ecoli.jpg",
+        "key": "science-biyoloji-prokaryot",
+        "title": "E coli at 10000x, original.jpg",
+        "fullHash": "52502f1face08f95",
+        "centerHash": "55fdf2031c14c347"
+      },
+      {
+        "file": "assets/licensed-v58/hela.jpg",
+        "key": "legacy-10007",
+        "title": "HeLa-III.jpg",
+        "fullHash": "1de8d8615acfc08e",
+        "centerHash": "09ef8e7500c078fd"
+      },
+      {
+        "file": "assets/licensed-v58/stomata.jpg",
+        "key": "science-biyoloji-stoma",
+        "title": "SEM Furcraea foetida leave 05.jpg",
+        "fullHash": "57a909dc66a137a4",
+        "centerHash": "2272db89cc999966"
+      },
+      {
+        "file": "assets/licensed-v58/canyon.jpg",
+        "key": "social-erozyon",
+        "title": "Grand Canyon South Rim at Sunset.jpg",
+        "fullHash": "70f4b6262cc48f93",
+        "centerHash": "5dd594b230745d91"
+      },
+      {
+        "file": "assets/licensed-v58/kadesh.jpg",
+        "key": "legacy-10010",
+        "title": "Treaty of Kadesh.jpg",
+        "fullHash": "562dd629715429d6",
+        "centerHash": "05419522b572fdda"
+      },
+      {
+        "file": "assets/licensed-v58/folio.jpg",
+        "key": "legacy-10046",
+        "title": "Title Page - Shakespeare First Folio (1623), title page - BL.jpg",
+        "fullHash": "0e8df132c54f0ed2",
+        "centerHash": "44c897b7b43898b3"
+      },
+      {
+        "file": "assets/licensed-v58/vermeer.jpg",
+        "key": "humanities-chiaroscuro",
+        "title": "Girl with a Pearl Earring.jpg",
+        "fullHash": "0f747438636c69c6",
+        "centerHash": "40e0871ba75e98b7"
+      },
+      {
+        "file": "assets/licensed-v58/aqueduct.jpg",
+        "key": "social-roma-su-kemeri",
+        "title": "Ancient Roman aqueduct (Alba Fucens).jpg",
+        "fullHash": "06dbd9668619f826",
+        "centerHash": "24921bfca41b8b4f"
+      },
+      {
+        "file": "assets/licensed-v58/magna.jpg",
+        "key": "legacy-10042",
+        "title": "Magna Carta (1215) - BL Cotton MS Augustus II 106.jpg",
+        "fullHash": "27b2ab5d9065c155",
+        "centerHash": "60b961df9172a616"
+      },
+      {
+        "file": "assets/licensed-v58/sivas.jpg",
+        "key": "social-sivas-kongresi",
+        "title": "Sivas Congress September 1919.jpg",
+        "fullHash": "2aecd5162e68f017",
+        "centerHash": "34ead8b102cfe6a2"
+      },
+      {
+        "file": "assets/licensed-v58/constitution.jpg",
+        "key": "social-kanuniesasi",
+        "title": "Kanun-i Esasi.jpg",
+        "fullHash": "217d748607cb5f0a",
+        "centerHash": "732a7e0282a1b7e9"
+      },
+      {
+        "file": "assets/licensed-v58/lausanne.jpg",
+        "key": "legacy-10072",
+        "title": "Treaty of Lausanne 1923 (Greek).jpg",
+        "fullHash": "012c6ed34f4c3376",
+        "centerHash": "312f2e33af8c3131"
+      },
+      {
+        "file": "assets/licensed-v58/alphabet.jpg",
+        "key": "social-harf-devrimi",
+        "title": "Ataturk-September 20, 1928.jpg",
+        "fullHash": "4e4fc07a287cb515",
+        "centerHash": "4d8beb33a362c44c"
+      },
+      {
+        "file": "assets/licensed-v58/gutenberg.jpg",
+        "key": "social-gutenberg",
+        "title": "Gutenberg Bible scan.jpg",
+        "fullHash": "7f80c0c08cbf7b31",
+        "centerHash": "1313b1f8eccc86c6"
+      },
+      {
+        "file": "assets/licensed-v58/wilson.jpg",
+        "key": "v57-tarih-t03-q1",
+        "title": "01-08a.gif",
+        "fullHash": "6cecb219b386b348",
+        "centerHash": "4ce6e5194a51eee0"
+      },
+      {
+        "file": "assets/licensed-v58/eiffel.jpg",
+        "key": "legacy-10022",
+        "title": "Eiffel tower in the morning.jpg",
+        "fullHash": "62e61879a61ae996",
+        "centerHash": "72e61679a106ee89"
+      },
+      {
+        "file": "assets/licensed-v59/olympus.jpg",
+        "key": "legacy-10055",
+        "title": "PIA00300 Olympus Mons.jpg",
+        "fullHash": "21d6ca2165c636db",
+        "centerHash": "2885c73a5a896bd9"
+      },
+      {
+        "file": "assets/licensed-v59/io.jpg",
+        "key": "science-astronomi-io-volkanlari",
+        "title": "Io highest resolution true color.jpg",
+        "fullHash": "14d552086b7a6b6b",
+        "centerHash": "0fab276849cc25f8"
+      },
+      {
+        "file": "assets/licensed-v59/eclipse.jpg",
+        "key": "science-astronomi-ay-tutulmasi",
+        "title": "Lunar eclipse March 2007.jpg",
+        "fullHash": "15d5d41425ae753a",
+        "centerHash": "2979d47952d3c382"
+      },
+      {
+        "file": "assets/licensed-v59/nile.jpg",
+        "key": "social-delta",
+        "title": "NileDelta-EO.JPG",
+        "fullHash": "3b4c53b12f613866",
+        "centerHash": "3b4cd1bc67f81340"
+      },
+      {
+        "file": "assets/licensed-v59/amazon.jpg",
+        "key": "legacy-10034",
+        "title": "Amazon-river-NASA.jpg",
+        "fullHash": "504f7c9f033269c9",
+        "centerHash": "50606f9c90877eb6"
+      },
+      {
+        "file": "assets/licensed-v59/bee.jpg",
+        "key": "science-biyoloji-mutualizm",
+        "title": "Bee Collecting Pollen 2004-08-14.jpg",
+        "fullHash": "3991066ce911d3cf",
+        "centerHash": "3b919584ce2d2c3d"
+      },
+      {
+        "file": "assets/licensed-v60/moon.jpg",
+        "key": "legacy-10031",
+        "title": "Ay'ın Dünya'dan gözlenen yüzü",
+        "fullHash": "123a45d47aca6bb1",
+        "centerHash": "1533eabd34863529"
+      },
+      {
+        "file": "assets/licensed-v60/mars.jpg",
+        "key": "legacy-10107",
+        "title": "Mars'ın gözlenen yüzeyi",
+        "fullHash": "008c5f737bf16a90",
+        "centerHash": "05ce056f956a157a"
+      },
+      {
+        "file": "assets/licensed-v60/jupiter.jpg",
+        "key": "legacy-10048",
+        "title": "Jüpiter atmosferi ve Büyük Kırmızı Leke",
+        "fullHash": "15806a4ad699bb37",
+        "centerHash": "06832b6961cacf1f"
+      },
+      {
+        "file": "assets/licensed-v60/saturn.jpg",
+        "key": "legacy-10108",
+        "title": "Cassini'den Satürn ve halkaları",
+        "fullHash": "1a61659ee661129f",
+        "centerHash": "17967a9629da6868"
+      },
+      {
+        "file": "assets/licensed-v60/uranus.jpg",
+        "key": "legacy-10015",
+        "title": "Uranüs — Voyager 2 kamera görüntüsü",
+        "fullHash": "15d05f0a6a2f293d",
+        "centerHash": "01fb45fa15e857a0"
+      },
+      {
+        "file": "assets/licensed-v60/solar-corona.jpg",
+        "key": "science-astronomi-gunes-tutulmasi",
+        "title": "Tam Güneş tutulmasında taçküre",
+        "fullHash": "709b07787cae6486",
+        "centerHash": "7fba80f591905a83"
+      },
+      {
+        "file": "assets/licensed-v60/ceres.jpg",
+        "key": "science-astronomi-ceres",
+        "title": "Dawn uzay aracından Ceres",
+        "fullHash": "158b5ed46a5a2a2b",
+        "centerHash": "01eb15ae15aa55ae"
+      },
+      {
+        "file": "assets/licensed-v60/europa.jpg",
+        "key": "science-astronomi-europa-okyanusu",
+        "title": "Galileo'dan Europa'nın buzlu yüzeyi",
+        "fullHash": "5168099747fa1e65",
+        "centerHash": "314e4ba44a971eda"
+      },
+      {
+        "file": "assets/licensed-v60/crab.jpg",
+        "key": "science-astronomi-supernova",
+        "title": "Yengeç Bulutsusu — süpernova kalıntısı",
+        "fullHash": "1427687d6fc0d88e",
+        "centerHash": "17a06b9e03bc723a"
+      },
+      {
+        "file": "assets/licensed-v60/orion.jpg",
+        "key": "science-astronomi-bulutsu",
+        "title": "Orion Bulutsusu — Hubble gözlem mozaiği",
+        "fullHash": "45c333724e8c3f31",
+        "centerHash": "4ccc383173d8e4f4"
+      },
+      {
+        "file": "assets/licensed-v60/mona-lisa.jpg",
+        "key": "legacy-10008",
+        "title": "Leonardo da Vinci — Mona Lisa",
+        "fullHash": "4caca2f71bc3314c",
+        "centerHash": "4b8bee21c1c31e74"
+      },
+      {
+        "file": "assets/licensed-v60/starry-night.jpg",
+        "key": "legacy-10028",
+        "title": "Van Gogh — Yıldızlı Gece",
+        "fullHash": "03e27807877e5dc1",
+        "centerHash": "00ea1fd8f82d4b87"
+      },
+      {
+        "file": "assets/licensed-v60/scream.jpg",
+        "key": "legacy-10058",
+        "title": "Edvard Munch — Çığlık",
+        "fullHash": "5886b3a54c77d20d",
+        "centerHash": "4fc4b28c893ebce0"
+      },
+      {
+        "file": "assets/licensed-v60/impression.jpg",
+        "key": "legacy-10117",
+        "title": "Monet — İzlenim, Gün Doğumu",
+        "fullHash": "3edcb3b24c70838c",
+        "centerHash": "27ccb383cc73cc30"
+      },
+      {
+        "file": "assets/licensed-v60/school-athens.jpg",
+        "key": "legacy-10118",
+        "title": "Raffaello — Atina Okulu",
+        "fullHash": "41ef6116348bd366",
+        "centerHash": "58ea72b566179ac0"
+      },
+      {
+        "file": "assets/licensed-v60/great-wave.jpg",
+        "key": "humanities-ahsap-baski",
+        "title": "Hokusai — Kanagawa Açıklarında Büyük Dalga",
+        "fullHash": "3cbc61c301fc4e1b",
+        "centerHash": "0c9e3fc4118ee7b0"
+      },
+      {
+        "file": "assets/licensed-v60/water-lilies.jpg",
+        "key": "humanities-impasto",
+        "title": "Monet — Nilüferler",
+        "fullHash": "15970e8cf3e0db09",
+        "centerHash": "3ab07a8b4981bf8c"
+      },
+      {
+        "file": "assets/licensed-v60/darwin.jpg",
+        "key": "legacy-10113",
+        "title": "Charles Darwin — tarihî portre fotoğrafı",
+        "fullHash": "49c93f3620f03a3e",
+        "centerHash": "5cd892072cece9d1"
+      },
+      {
+        "file": "assets/licensed-v60/mendel.jpg",
+        "key": "legacy-10114",
+        "title": "Gregor Mendel — tarihî fotoğraf",
+        "fullHash": "0b8b656c7c34744b",
+        "centerHash": "1692f07353722ccb"
+      },
+      {
+        "file": "assets/licensed-v60/brain-pet.jpg",
+        "key": "legacy-10032",
+        "title": "Beynin PET görüntüsü",
+        "fullHash": "04191ffc7a143d53",
+        "centerHash": "67982058f4ad9ace"
+      },
+      {
+        "file": "assets/licensed-v60/kidney.jpg",
+        "key": "science-tip-nefron",
+        "title": "Böbrek ve iç yapısı — bilimsel çizim",
+        "fullHash": "6824b5d995da1c93",
+        "centerHash": "4e66b86db242a45b"
+      },
+      {
+        "file": "assets/licensed-v60/pisum.jpg",
+        "key": "science-biyoloji-alel",
+        "title": "Bezelye çiçeği — kalıtım örneği",
+        "fullHash": "58972d6196712b87",
+        "centerHash": "5c851b78a27f5095"
+      },
+      {
+        "file": "assets/licensed-v60/nil-full.jpg",
+        "key": "legacy-10050",
+        "title": "Nil Nehri ve deltasının uzay gözlemi",
+        "fullHash": "7c22534f444af93c",
+        "centerHash": "5f3c141a2f24ead1"
+      },
+      {
+        "file": "assets/licensed-v60/pisa.jpg",
+        "key": "legacy-10156",
+        "title": "Pisa Kulesi'nin gerçek görünümü",
+        "fullHash": "71a71ebc1e1469d0",
+        "centerHash": "7861e5f8856e03e2"
+      },
+      {
+        "file": "assets/licensed-v60/great-wall.jpg",
+        "key": "legacy-10157",
+        "title": "Çin Seddi — Jinshanling bölümü",
+        "fullHash": "59f5eaa85d420c55",
+        "centerHash": "18b1e7aeb8f0069c"
+      },
+      {
+        "file": "assets/licensed-v60/atacama.jpg",
+        "key": "legacy-10045",
+        "title": "Atacama Çölü'nde gerçek arazi",
+        "fullHash": "007fc03d91df007f",
+        "centerHash": "0576472f6ce5930a"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-moduler-aritmetik.svg",
+        "key": "science-matematik-moduler-aritmetik",
+        "title": "Kalan, saat kadranında aynı yere döner",
+        "fullHash": "6e0933461b396cb3",
+        "centerHash": "6fc93864a3d045d3"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-mutlak-deger.svg",
+        "key": "science-matematik-mutlak-deger",
+        "title": "Mutlak değer: sıfıra uzaklık",
+        "fullHash": "3339b9911332bc74",
+        "centerHash": "342eaccc72e39389"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-rasyonel.svg",
+        "key": "science-matematik-rasyonel",
+        "title": "Rasyonel sayı bir oranı anlatır",
+        "fullHash": "39c8e61f21f01f26",
+        "centerHash": "1bd6ec8062c778d2"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-yuzde.svg",
+        "key": "science-matematik-yuzde",
+        "title": "Yüzde: yüz eşit parçalık bütün",
+        "fullHash": "3c3cc3c3cb3c3c24",
+        "centerHash": "29296263d6d7d690"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-ters-oranti.svg",
+        "key": "science-matematik-ters-oranti",
+        "title": "Ters orantıda çarpım sabit",
+        "fullHash": "69b16c35a440f98f",
+        "centerHash": "559b473986aabc0a"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-kume-kesisim.svg",
+        "key": "science-matematik-kume-kesisim",
+        "title": "Kesişim: ortak bölge",
+        "fullHash": "66909966663c5e2d",
+        "centerHash": "66669998a959a2ba"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-fonksiyon.svg",
+        "key": "science-matematik-fonksiyon",
+        "title": "Fonksiyon: her girdinin tek çıktısı",
+        "fullHash": "6d96b26a341a4b35",
+        "centerHash": "5a80b743bd954ae4"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-diskriminant.svg",
+        "key": "science-matematik-diskriminant",
+        "title": "Diskriminant ve x ekseniyle kesişim",
+        "fullHash": "27da7a06795d0aa4",
+        "centerHash": "219bdee621d93a24"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-egim.svg",
+        "key": "science-matematik-egim",
+        "title": "Eğim: düşey değişim / yatay değişim",
+        "fullHash": "6bca363f29430eb0",
+        "centerHash": "72dae1873d74e00a"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-ucgen-alani.svg",
+        "key": "science-matematik-ucgen-alani",
+        "title": "Üçgende yüksekliği tabana dik ölç",
+        "fullHash": "3bdcc60e3c321b85",
+        "centerHash": "31bcf348cb0dc646"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-yay-radyan.svg",
+        "key": "science-matematik-yay-radyan",
+        "title": "Bir radyan: yay uzunluğu yarıçap kadar",
+        "fullHash": "274b788e67334e30",
+        "centerHash": "21621686b931fd9d"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-bagimsiz-olay.svg",
+        "key": "science-matematik-bagimsiz-olay",
+        "title": "Bağımsız iki para atışının sonuç ağacı",
+        "fullHash": "6a2afb0e07783cc1",
+        "centerHash": "6860794cf37187c3"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-medyan.svg",
+        "key": "science-matematik-medyan",
+        "title": "Medyan: sıralı verinin ortası",
+        "fullHash": "338cb93c76308c73",
+        "centerHash": "33c6b98c332e988e"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-graf-derece.svg",
+        "key": "science-matematik-graf-derece",
+        "title": "Her kenarın iki ucu vardır",
+        "fullHash": "29eff95086bb0d01",
+        "centerHash": "1842786aeb39c5b5"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-sanal-birim.svg",
+        "key": "science-matematik-sanal-birim",
+        "title": "Karmaşık sayı düzlemde iki bileşen taşır",
+        "fullHash": "623b1d2deb522495",
+        "centerHash": "66b6bc2a9b1215a9"
+      },
+      {
+        "file": "assets/diagrams-v60/science-matematik-integral.svg",
+        "key": "science-matematik-integral",
+        "title": "Belirli integral işaretli alanı toplar",
+        "fullHash": "2f94e1633fac6211",
+        "centerHash": "0f95e872b98e4629"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-is.svg",
+        "key": "science-fizik-is",
+        "title": "Kuvvet harekete dikse mekanik iş sıfır",
+        "fullHash": "73930c7c348b35f0",
+        "centerHash": "73b3c13cce048cce"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-hooke.svg",
+        "key": "science-fizik-hooke",
+        "title": "Yayın geri çağırıcı kuvveti",
+        "fullHash": "00b6ff4931b60a3d",
+        "centerHash": "4626a55b99f97830"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-tork.svg",
+        "key": "science-fizik-tork",
+        "title": "Kapıyı menteşeden uzakta itmek",
+        "fullHash": "3f83c8646bb61e48",
+        "centerHash": "2d92d2c0d9b1ce65"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-pascal.svg",
+        "key": "science-fizik-pascal",
+        "title": "Hidrolik sistemde aynı basınç değişimi",
+        "fullHash": "0bc9f43a4d8934b5",
+        "centerHash": "40d0b637d6585a57"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-bernoulli.svg",
+        "key": "science-fizik-bernoulli",
+        "title": "Dar kesitte hız ve basınç",
+        "fullHash": "2f849af16d505a87",
+        "centerHash": "69209692e9817e7e"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-isi-tasinimi.svg",
+        "key": "science-fizik-isi-tasinimi",
+        "title": "Taşınımda madde de yer değiştirir",
+        "fullHash": "3ac1e13a8b1790e7",
+        "centerHash": "2fa0ab7c63283f14"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-doppler.svg",
+        "key": "science-fizik-doppler",
+        "title": "Hareketli kaynağın dalga cepheleri",
+        "fullHash": "2edb1a26699ce452",
+        "centerHash": "6bd0946752906f63"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-kirinim.svg",
+        "key": "science-fizik-kirinim",
+        "title": "Dar aralıktan geçen dalga açılır",
+        "fullHash": "2366fc1b4c9919cc",
+        "centerHash": "3110b931cececd71"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-ince-kenarli-mercek.svg",
+        "key": "science-fizik-ince-kenarli-mercek",
+        "title": "Mercekte paralel ışınların odağı",
+        "fullHash": "3386ecf26a95330a",
+        "centerHash": "31008da1cedeaeae"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-paralel-devre.svg",
+        "key": "science-fizik-paralel-devre",
+        "title": "Paralel dirençler aynı uçları paylaşır",
+        "fullHash": "2bd47e80fb0b813a",
+        "centerHash": "51712e0d26778e59"
+      },
+      {
+        "file": "assets/diagrams-v60/science-fizik-manyetik-kuvvet.svg",
+        "key": "science-fizik-manyetik-kuvvet",
+        "title": "Manyetik kuvvet hızın yönünü değiştirir",
+        "fullHash": "6d4f121e6d6130e3",
+        "centerHash": "6a4ab4b4c3229d9d"
+      },
+      {
+        "file": "assets/diagrams-v60/legacy-10136.svg",
+        "key": "legacy-10136",
+        "title": "Süblimleşme: doğrudan katıdan gaza",
+        "fullHash": "0edbf10a1ecc09f1",
+        "centerHash": "0320f974b4fd960b"
+      },
+      {
+        "file": "assets/diagrams-v60/legacy-10033.svg",
+        "key": "legacy-10033",
+        "title": "Karbonun iki farklı düzeni",
+        "fullHash": "5d84a4f17a1a45e5",
+        "centerHash": "0a05a9eaf515f64a"
+      },
+      {
+        "file": "assets/diagrams-v60/science-kimya-iyonik-bag.svg",
+        "key": "science-kimya-iyonik-bag",
+        "title": "İyonik bağda elektron aktarımı",
+        "fullHash": "6b0fb0d04d0aea37",
+        "centerHash": "414335b533a7b1b2"
+      },
+      {
+        "file": "assets/diagrams-v60/science-kimya-kovalent-bag.svg",
+        "key": "science-kimya-kovalent-bag",
+        "title": "Kovalent bağda ortak elektron çifti",
+        "fullHash": "2b9a693a6f31c864",
+        "centerHash": "32c6b8ccb34a87f0"
+      },
+      {
+        "file": "assets/diagrams-v60/science-kimya-izomer.svg",
+        "key": "science-kimya-izomer",
+        "title": "Bağlanış değişirse yapı da değişir",
+        "fullHash": "7aa22f8c291bd6e0",
+        "centerHash": "17b063e76e1611e1"
+      },
+      {
+        "file": "assets/diagrams-v60/legacy-10164.svg",
+        "key": "legacy-10164",
+        "title": "Bir bayt sekiz bit içerir",
+        "fullHash": "65b2fc1c19a49a66",
+        "centerHash": "6812ad976832cf9c"
+      },
+      {
+        "file": "assets/diagrams-v60/social-mantik-ve.svg",
+        "key": "social-mantik-ve",
+        "title": "Mantıksal VE: iki koşul birlikte",
+        "fullHash": "2e95f1686a1d0dd2",
+        "centerHash": "0c04b39ef1b76465"
+      },
+      {
+        "file": "assets/diagrams-v60/legacy-10161.svg",
+        "key": "legacy-10161",
+        "title": "İletişimde mesaj paketlere ayrılır",
+        "fullHash": "73b4ae0454ebb30c",
+        "centerHash": "3032c8708f6bc5cf"
+      },
+      {
+        "file": "assets/diagrams-v60/humanities-kubbe.svg",
+        "key": "humanities-kubbe",
+        "title": "Kubbe: eğrisel örtünün kesiti",
+        "fullHash": "2bfce417394c2523",
+        "centerHash": "112feef19186ce09"
+      },
+      {
+        "file": "assets/diagrams-v60/humanities-mozaik.svg",
+        "key": "humanities-mozaik",
+        "title": "Mozaikte bütün, ayrı parçalardan oluşur",
+        "fullHash": "02b6fd08d8f6223b",
+        "centerHash": "7727ab59d8d0a0a2"
+      },
+      {
+        "file": "assets/diagrams-v60/humanities-suluboya.svg",
+        "key": "humanities-suluboya",
+        "title": "Suluboyada saydam katmanlar",
+        "fullHash": "6dd292ad2938ca6a",
+        "centerHash": "6b1597c67ab82a22"
+      },
+      {
+        "file": "assets/diagrams-v60/social-kervansaray.svg",
+        "key": "social-kervansaray",
+        "title": "Kervansarayda avlu ve çevre birimler",
+        "fullHash": "5338b89692135de3",
+        "centerHash": "005d2a48f779d5cc"
+      },
+      {
+        "file": "assets/diagrams-v60/social-troposfer.svg",
+        "key": "social-troposfer",
+        "title": "Hava olaylarının katmanı",
+        "fullHash": "63e19c1563c13ea6",
+        "centerHash": "60f08f07f0f88a8f"
+      },
+      {
+        "file": "assets/diagrams-v60/social-moren.svg",
+        "key": "social-moren",
+        "title": "Moren: buzulun taşıdığı malzeme",
+        "fullHash": "2ccedb302a2f45b1",
+        "centerHash": "6fc1c038b3379730"
+      },
+      {
+        "file": "assets/diagrams-v60/science-astronomi-kuyrukluyildiz.svg",
+        "key": "science-astronomi-kuyrukluyildiz",
+        "title": "İyon ve toz kuyrukları farklı davranır",
+        "fullHash": "403eff23205ee8a5",
+        "centerHash": "52a49ca926965be9"
+      },
+      {
+        "file": "assets/diagrams-v57/card-10006.svg",
+        "key": "legacy-10006",
+        "title": "Delik",
+        "fullHash": "133869c3b669c336",
+        "centerHash": "143f48e027ceda35"
+      },
+      {
+        "file": "assets/diagrams-v57/card-10060.svg",
+        "key": "legacy-10060",
+        "title": "milyar",
+        "fullHash": "1c3261cd96987367",
+        "centerHash": "1c3778626187979c"
+      },
+      {
+        "file": "assets/diagrams-v57/card-10105.svg",
+        "key": "legacy-10105",
+        "title": "sarmal",
+        "fullHash": "19306fcc932e6639",
+        "centerHash": "1c3762cc99b26699"
+      },
+      {
+        "file": "assets/diagrams-v57/card-10126.svg",
+        "key": "legacy-10126",
+        "title": "amperdir",
+        "fullHash": "4d3c1863679c6363",
+        "centerHash": "48371f62629d76c8"
+      },
+      {
+        "file": "assets/diagrams-v57/card-10130.svg",
+        "key": "legacy-10130",
+        "title": "kırılma",
+        "fullHash": "1865669ae16cb3c3",
+        "centerHash": "19686693d92c33d9"
+      },
+      {
+        "file": "assets/video-v57/pisagor-poster.jpg",
+        "key": "legacy-10137",
+        "title": "Pisagor",
+        "fullHash": "507fbf9ce02316c0",
+        "centerHash": "507f2204fb42ac3f"
+      },
+      {
+        "file": "assets/video-v57/ohm-poster.jpg",
+        "key": "science-fizik-ohm",
+        "title": "Ohm yasası",
+        "fullHash": "5a78d533299d0ce4",
+        "centerHash": "564eec6469699b21"
+      },
+      {
+        "file": "assets/video-v57/transkripsiyon-poster.jpg",
+        "key": "science-biyoloji-transkripsiyon",
+        "title": "Transkripsiyon",
+        "fullHash": "046ccbd3be955918",
+        "centerHash": "2d2dda5b84a5a25a"
+      },
+      {
+        "file": "assets/video-v59/kaldirma-poster.jpg",
+        "key": "v56-fizik-t01-q4",
+        "title": "Kaldırma kuvvetinden batma oranına",
+        "fullHash": "5acb72f698c96124",
+        "centerHash": "4eda70652d879ac2"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10003.jpg",
+        "key": "legacy-10003",
+        "title": "Oxford - Ashmolean Museum - facade.jpg",
+        "fullHash": "5b8669da26c91275",
+        "centerHash": "54a749962ecb3724"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10009.jpg",
+        "key": "legacy-10009",
+        "title": "Bustes van Plato en Socrates, RP-P-OB-23.336.jpg",
+        "fullHash": "656692999c4dc996",
+        "centerHash": "6a66b432b534b625"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10005.jpg",
+        "key": "legacy-10005",
+        "title": "I.P. Pavlov showing an experiment on a dog in the Wellcome L0022522.jpg",
+        "fullHash": "43d39634ac21e73a",
+        "centerHash": "63d3f087969c94d0"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10011.jpg",
+        "key": "legacy-10011",
+        "title": "GEBCO 2019 bathymetry Challenger Deep and Sirena Deep.jpg",
+        "fullHash": "5958e609e7e61c34",
+        "centerHash": "1966a619fbe611a8"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10014.jpg",
+        "key": "legacy-10014",
+        "title": "Pulpo común (Octopus vulgaris), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 33.jpg",
+        "fullHash": "6e13142d6a6bd2c6",
+        "centerHash": "6097a784cc4f5e2c"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10013.jpg",
+        "key": "legacy-10013",
+        "title": "Glacial iceberg in Argentina.jpg",
+        "fullHash": "423d3da255df2a21",
+        "centerHash": "77880e77789a87c0"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10017.jpg",
+        "key": "legacy-10017",
+        "title": "Miguel de Cervantes (1605) El ingenioso hidalgo Don Quixote de la Mancha.png",
+        "fullHash": "3bc0c53b5064da5b",
+        "centerHash": "36eae1149269abb2"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10019.jpg",
+        "key": "legacy-10019",
+        "title": "1108 Muscle that Move the Lower Jaw.jpg",
+        "fullHash": "1881a772f0b0ee8f",
+        "centerHash": "1cd30242d0f83ebf"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10020.jpg",
+        "key": "legacy-10020",
+        "title": "Beethoven.jpg",
+        "fullHash": "5c9c627a30a53579",
+        "centerHash": "4c8ef05858c18faf"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10023.jpg",
+        "key": "legacy-10023",
+        "title": "Frans Hals - Portret van René Descartes.jpg",
+        "fullHash": "0ccd7333a6cccd30",
+        "centerHash": "4ecf5b30349cc961"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10024.jpg",
+        "key": "legacy-10024",
+        "title": "Human skeleton front numbered.png",
+        "fullHash": "43cc273b38cf2c38",
+        "centerHash": "63cee0661fe3e00c"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10025.jpg",
+        "key": "legacy-10025",
+        "title": "Dead Sea salt incrusted stones.jpg",
+        "fullHash": "425d62c33f7c9506",
+        "centerHash": "701b6dd20519fce1"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10030.jpg",
+        "key": "legacy-10030",
+        "title": "Atatürk Sakarya Muharebesi öncesinde cepheye hareket ederken, Ankara, 12 Ağustos 1921.png",
+        "fullHash": "1318935bdc97d494",
+        "centerHash": "323cba3ac4d25656"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10038.jpg",
+        "key": "legacy-10038",
+        "title": "Ada Lovelace Chalon portrait.jpg",
+        "fullHash": "4ec9326a4b3b8da4",
+        "centerHash": "41cb35ec3c373232"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10040.jpg",
+        "key": "legacy-10040",
+        "title": "Four Placebos.jpg",
+        "fullHash": "4c0f32f06907fc4d",
+        "centerHash": "494a26bf7a34b849"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10043.jpg",
+        "key": "legacy-10043",
+        "title": "Oustalet's chameleon (Furcifer oustaleti) male feeding Anja Community Reserve 3e.jpg",
+        "fullHash": "46e0e53dd0e4e932",
+        "centerHash": "46dbe01835c74799"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10052.jpg",
+        "key": "legacy-10052",
+        "title": "Mendeleev's periodic table (1869 year).jpg",
+        "fullHash": "7243dd3809374b33",
+        "centerHash": "76c2a1da8f0e49b2"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10063.jpg",
+        "key": "legacy-10063",
+        "title": "Istanbularcheology.jpg",
+        "fullHash": "72f5848f2d6a0837",
+        "centerHash": "75faf290b0745294"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10064.jpg",
+        "key": "legacy-10064",
+        "title": "The SDS Sigma-7 The First Computer to be Connected to the Internet (6294434636).jpg",
+        "fullHash": "46b7499199d992a9",
+        "centerHash": "66a649b64b4ba649"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10065.jpg",
+        "key": "legacy-10065",
+        "title": "Fig 44 Flying Buttress of the Nave of Amiens.jpg",
+        "fullHash": "1b87a538b079d269",
+        "centerHash": "10c2ca95aa95b56f"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10066.jpg",
+        "key": "legacy-10066",
+        "title": "Cuneiform Akkadian clay tablet 1.jpg",
+        "fullHash": "7e04aa1aa8f383f2",
+        "centerHash": "5564b0c4ae5ea31d"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10067.jpg",
+        "key": "legacy-10067",
+        "title": "Drone 25a.jpg",
+        "fullHash": "5b24a05f98f22d95",
+        "centerHash": "512cf7489d5468d6"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10070.jpg",
+        "key": "legacy-10070",
+        "title": "Bellini, Gentile - Sultan Mehmet II.jpg",
+        "fullHash": "0bcbb0344e4acbcb",
+        "centerHash": "41c0d23e3b2b2b2f"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10059.jpg",
+        "key": "legacy-10059",
+        "title": "Phong Nha-Ke Bang cave3.jpg",
+        "fullHash": "41a53fd44f0f8c58",
+        "centerHash": "40cd329f3fe0039e"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10069.jpg",
+        "key": "legacy-10069",
+        "title": "Malazkirt Manzikert battle campaign map 1071.png",
+        "fullHash": "01e728236e391edb",
+        "centerHash": "1ce31c74f3083f83"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10071.jpg",
+        "key": "legacy-10071",
+        "title": "Prise de la Bastille.jpg",
+        "fullHash": "5ccecee1e070d819",
+        "centerHash": "1d8746da03e52579"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10075.jpg",
+        "key": "legacy-10075",
+        "title": "Interior of George Denniston's dug-out, Gallipoli, Turkey, 1915.jpg",
+        "fullHash": "597560e3d5c0a45b",
+        "centerHash": "5e0e691951a1b53e"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10076.jpg",
+        "key": "legacy-10076",
+        "title": "Khor Virap Monastery and Mount Ararat, Armenia.jpg",
+        "fullHash": "23e5585e1ab23935",
+        "centerHash": "20e8f84a4ccccede"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10077.jpg",
+        "key": "legacy-10077",
+        "title": "Kızılırmak River in Avanos.jpg",
+        "fullHash": "40ff67000ff0d32e",
+        "centerHash": "59aee2510dead223"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10080.jpg",
+        "key": "legacy-10080",
+        "title": "Andes mountains chile.jpg",
+        "fullHash": "14f1460d7a56e95a",
+        "centerHash": "16f9c2cc062fc399"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10081.jpg",
+        "key": "legacy-10081",
+        "title": "Van Lake View From Akdamar Island.jpg",
+        "fullHash": "0abe465a9bc9854b",
+        "centerHash": "42ac4a645aeb9d6a"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10089.jpg",
+        "key": "legacy-10089",
+        "title": "Cour Carrée du Louvre in 2019.jpg",
+        "fullHash": "57aa8457aad4398a",
+        "centerHash": "74a983788472a79d"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10094.jpg",
+        "key": "legacy-10094",
+        "title": "Kultigin Monument of Orkhon Inscriptions.jpeg",
+        "fullHash": "4240612f2f3776ba",
+        "centerHash": "17d556d5521a2a6a"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10095.jpg",
+        "key": "legacy-10095",
+        "title": "Namik kemal2.jpg",
+        "fullHash": "4b4be024b5159bcb",
+        "centerHash": "52d2d2d262272dec"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10096.jpg",
+        "key": "legacy-10096",
+        "title": "Victor Hugo by Étienne Carjat 1876 - full.jpg",
+        "fullHash": "1ac9376462754337",
+        "centerHash": "14da9b5725689cc9"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10098.jpg",
+        "key": "legacy-10098",
+        "title": "Sigmund Freud LIFE.jpg",
+        "fullHash": "5cd8d7e264498b13",
+        "centerHash": "1e9e90b6a6662c39"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10102.jpg",
+        "key": "legacy-10102",
+        "title": "Stroop effect example.png",
+        "fullHash": "521aea18ace73563",
+        "centerHash": "76e16219c4fa8c56"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10103.jpg",
+        "key": "legacy-10103",
+        "title": "Milgram Experiment advertising.gif",
+        "fullHash": "3a7aaf2efa8a2104",
+        "centerHash": "1416cb2b8276f63c"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10121.jpg",
+        "key": "legacy-10121",
+        "title": "Immanuel Kant - Gemaelde 1.jpg",
+        "fullHash": "49cf2132362d56b3",
+        "centerHash": "4bc1c8f43a3b0dc6"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10123.jpg",
+        "key": "legacy-10123",
+        "title": "Socrate du Louvre.jpg",
+        "fullHash": "11ca4f556aaa6ab1",
+        "centerHash": "16d550da9acce60b"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10124.jpg",
+        "key": "legacy-10124",
+        "title": "Nietzsche1882.jpg",
+        "fullHash": "788cec27a3b093d2",
+        "centerHash": "5d94dc40694b7e0e"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10132.jpg",
+        "key": "legacy-10132",
+        "title": "PH indicator paper roll.jpg",
+        "fullHash": "7043cd3c9e717066",
+        "centerHash": "3b53e86cc4198f54"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10141.jpg",
+        "key": "legacy-10141",
+        "title": "Leonardo Fibonacci.png",
+        "fullHash": "3dbc9253c1e04c9e",
+        "centerHash": "2baf8505b470ca1f"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10143.jpg",
+        "key": "legacy-10143",
+        "title": "Femur front.png",
+        "fullHash": "3e130fc84c98e5d6",
+        "centerHash": "37a111f4477c0376"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10144.jpg",
+        "key": "legacy-10144",
+        "title": "WBC (neutrophil) at centre, numerous erythrocytes and platelets (dot like bodies) in Wright's stained peripheral blood smear (PBS) microscopy.jpg",
+        "fullHash": "3b7f8e845f704308",
+        "centerHash": "3a1285c9ca9ee51e"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10145.jpg",
+        "key": "legacy-10145",
+        "title": "Heart anterior ventricles valves.jpg",
+        "fullHash": "41492fe73495325e",
+        "centerHash": "56df4856566ee880"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10150.jpg",
+        "key": "legacy-10150",
+        "title": "Antonio Vivaldi portrait.jpg",
+        "fullHash": "4840e31d3d6237eb",
+        "centerHash": "4b42f49acbc430dd"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10154.jpg",
+        "key": "legacy-10154",
+        "title": "Edirne Selimiye Mosque Interior in 2017 3288.jpg",
+        "fullHash": "651f38e00b5ce68d",
+        "centerHash": "61032df41a3557e5"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10158.jpg",
+        "key": "legacy-10158",
+        "title": "Chapel ceiling of Brežice castle (Slovenia).jpg",
+        "fullHash": "184a6958e05f98fd",
+        "centerHash": "14c36a9f68643765"
+      },
+      {
+        "file": "assets/licensed-v61/science-astronomi-radyo-teleskop.jpg",
+        "key": "science-astronomi-radyo-teleskop",
+        "title": "Radio telescope The Dish.jpg",
+        "fullHash": "7e61817e01a2f857",
+        "centerHash": "5679f07b80449b72"
+      },
+      {
+        "file": "assets/licensed-v61/science-astronomi-pulsar.jpg",
+        "key": "science-astronomi-pulsar",
+        "title": "PSR J0002+6216 (Cannonball Pulsar).jpg",
+        "fullHash": "14946b6adb8d2527",
+        "centerHash": "2baa2a6575958566"
+      },
+      {
+        "file": "assets/licensed-v61/science-biyoloji-mitoz.jpg",
+        "key": "science-biyoloji-mitoz",
+        "title": "Mitosis in Onion Root various stages (Metaphase).jpg",
+        "fullHash": "2fa5f62188f812e5",
+        "centerHash": "0a8ba174e9976a72"
+      },
+      {
+        "file": "assets/licensed-v61/science-biyoloji-liken.jpg",
+        "key": "science-biyoloji-liken",
+        "title": "Flavoparmelia caperata - lichen - Caperatflechte.jpg",
+        "fullHash": "43d96e857082798f",
+        "centerHash": "40fc424a2acf62ef"
+      },
+      {
+        "file": "assets/licensed-v61/science-biyoloji-tozlasma.jpg",
+        "key": "science-biyoloji-tozlasma",
+        "title": "Insect pollinating purple flower, Prvić.jpg",
+        "fullHash": "76840c7d61989bd9",
+        "centerHash": "74e6862179a734d8"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10122.jpg",
+        "key": "legacy-10122",
+        "title": "Thales in Thomas Stanley History of Philosophy.jpg",
+        "fullHash": "3cf3c2e4833d870c",
+        "centerHash": "0e104ce7999c7379"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10128.jpg",
+        "key": "legacy-10128",
+        "title": "Einstein 1921 by F Schmutzer - restoration.jpg",
+        "fullHash": "59c91626733668d9",
+        "centerHash": "59d88f6c90019ff2"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10148.jpg",
+        "key": "legacy-10148",
+        "title": "Portrait of Edward Jenner M.D (4672926).jpg",
+        "fullHash": "2e3bd091660b4e3d",
+        "centerHash": "2e0ec1b92b68f4b4"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10149.jpg",
+        "key": "legacy-10149",
+        "title": "Barbara Krafft - Porträt Wolfgang Amadeus Mozart (1819).jpg",
+        "fullHash": "4c8d7e323f3f3020",
+        "centerHash": "43c2db744cc8959e"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10159.jpg",
+        "key": "legacy-10159",
+        "title": "First Web Server.jpg",
+        "fullHash": "7dc0f61031b65a39",
+        "centerHash": "2ad5a5133aaa5555"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10160.jpg",
+        "key": "legacy-10160",
+        "title": "HP-HP9000-PARISC-PA7000-CPU-Chip-Closeup-Project-Mustang.jpg",
+        "fullHash": "34f2e625d8192766",
+        "centerHash": "3a9f65608d8892b7"
+      },
+      {
+        "file": "assets/licensed-v61/science-astronomi-kozmik-mikrodalga.jpg",
+        "key": "science-astronomi-kozmik-mikrodalga",
+        "title": "WMAP 2006 94 GHz temperature map.png",
+        "fullHash": "44cb51664b935e66",
+        "centerHash": "64d397446930b4e7"
+      },
+      {
+        "file": "assets/licensed-v61/science-biyoloji-floem.jpg",
+        "key": "science-biyoloji-floem",
+        "title": "Transverse section of phloem.jpg",
+        "fullHash": "441e5a7beee080d3",
+        "centerHash": "63869511561f5a2f"
+      },
+      {
+        "file": "assets/licensed-v61/v61-mimari-t01-q4.jpg",
+        "key": "v61-mimari-t01-q4",
+        "title": "Dreikantmaßstab.JPG",
+        "fullHash": "00aad56a3f1f4aa5",
+        "centerHash": "07aa95c06ab51f0f"
+      },
+      {
+        "file": "assets/licensed-v61/v61-mimari-t03-q1.jpg",
+        "key": "v61-mimari-t03-q1",
+        "title": "Historic steps in Savannah, Georgia.jpg",
+        "fullHash": "1b8d49cbc9496c35",
+        "centerHash": "392e2c2daac8f4c3"
+      },
+      {
+        "file": "assets/licensed-v61/v61-mimari-t04-q4.jpg",
+        "key": "v61-mimari-t04-q4",
+        "title": "Jaipur, India, Jantar Mantar, Shadow.jpg",
+        "fullHash": "1890c5e1aada5e67",
+        "centerHash": "159589e860b2dcee"
+      },
+      {
+        "file": "assets/licensed-v61/v61-vatandaslik-t01-q4.jpg",
+        "key": "v61-vatandaslik-t01-q4",
+        "title": "2017 Turkish referendum ballot paper 1.jpg",
+        "fullHash": "59c5a792ea9a6419",
+        "centerHash": "1eca29f5d2a17681"
+      },
+      {
+        "file": "assets/licensed-v61/v61-cografya-t01-q4.jpg",
+        "key": "v61-cografya-t01-q4",
+        "title": "Srbsko Berounka povodnove znacky 0350.JPG",
+        "fullHash": "22d335284eccdc9e",
+        "centerHash": "75f2bab232313071"
+      },
+      {
+        "file": "assets/licensed-v61/v61-cografya-t02-q4.jpg",
+        "key": "v61-cografya-t02-q4",
+        "title": "Kluft-photo-Carrizo-Plain-Nov-2007-Img 0327.jpg",
+        "fullHash": "43f459266c8ecd2a",
+        "centerHash": "05bed9e22630f50b"
+      },
+      {
+        "file": "assets/licensed-v61/v61-cografya-t03-q1.jpg",
+        "key": "v61-cografya-t03-q1",
+        "title": "ARCSIX Analyzes Arctic Sea Ice Loss (153113 - photo lrg).jpg",
+        "fullHash": "007fe087bf60cf90",
+        "centerHash": "007eec81bf70415f"
+      },
+      {
+        "file": "assets/licensed-v61/v61-cografya-t04-q1.jpg",
+        "key": "v61-cografya-t04-q1",
+        "title": "Rain gauge Hellmann.jpg",
+        "fullHash": "52f3e4e5a58d0c89",
+        "centerHash": "169616ecf9a660c3"
+      },
+      {
+        "file": "assets/licensed-v61/v61-biyoloji-t02-q4.jpg",
+        "key": "v61-biyoloji-t02-q4",
+        "title": "Stoma.tif",
+        "fullHash": "0a15f42bed56aa4c",
+        "centerHash": "0696bd29c8d99173"
+      },
+      {
+        "file": "assets/licensed-v61/v61-muzik-t04-q1.jpg",
+        "key": "v61-muzik-t04-q1",
+        "title": "Keys-piano-sh.jpg",
+        "fullHash": "3d3516d34a6a8369",
+        "centerHash": "5a28a4a27aae8773"
+      },
+      {
+        "file": "assets/licensed-v61/v61-astronomi-t04-q4.jpg",
+        "key": "v61-astronomi-t04-q4",
+        "title": "FASTT Transit Circle.jpg",
+        "fullHash": "3fa03245cebc81ea",
+        "centerHash": "02ec3e726c2da36c"
+      },
+      {
+        "file": "assets/licensed-v61/v61-astronomi-t03-q1.jpg",
+        "key": "v61-astronomi-t03-q1",
+        "title": "Gemini Confirms the Most Distant Radio Galaxy (geminiann18007a).tiff",
+        "fullHash": "5659131aec96ec07",
+        "centerHash": "6d69165a231f6817"
+      },
+      {
+        "file": "assets/licensed-v61/legacy-10085.jpg",
+        "key": "legacy-10085",
+        "title": "Council of State (Turkey).jpg",
+        "fullHash": "219fc82fa76091c7",
+        "centerHash": "2abadd84e20dce61"
+      },
+      {
+        "file": "assets/licensed-v61/science-astronomi-yorungede-serbest-dusus.jpg",
+        "key": "science-astronomi-yorungede-serbest-dusus",
+        "title": "Expedition 66 astronauts sample chile peppers grown on the International Space Station (iss066e023165).jpg",
+        "fullHash": "702d8150ccf5ce6b",
+        "centerHash": "3741b834783f1c1e"
+      },
+      {
+        "file": "assets/licensed-v61/science-fizik-transformator.jpg",
+        "key": "science-fizik-transformator",
+        "title": "Philips N4422 - power supply transformer-2098.jpg",
+        "fullHash": "2ad9f5848497ca2d",
+        "centerHash": "6353f8532b466916"
+      },
+      {
+        "file": "assets/licensed-v61/science-fizik-kondansator.jpg",
+        "key": "science-fizik-kondansator",
+        "title": "JVC MX-J950R - power module-1112 (cropped) - Elna Silmic electrolytic capacitors.jpg",
+        "fullHash": "5de29e19e3544c1c",
+        "centerHash": "49e5861aa4f2b1b3"
+      },
+      {
+        "file": "assets/licensed-v61/science-kimya-suzme.jpg",
+        "key": "science-kimya-suzme",
+        "title": "Büchnertrichter frontal 02.jpg",
+        "fullHash": "6c13936c68b266d9",
+        "centerHash": "6c3c9343d86f6498"
+      },
+      {
+        "file": "assets/licensed-v61/science-kimya-alasim.jpg",
+        "key": "science-kimya-alasim",
+        "title": "AbsperrVentilBruch.JPG",
+        "fullHash": "31e1e3169e06ccf8",
+        "centerHash": "3bfa7ababf002480"
+      },
+      {
+        "file": "assets/licensed-v61/science-kimya-le-chatelier.jpg",
+        "key": "science-kimya-le-chatelier",
+        "title": "NO2-N2O4.jpg",
+        "fullHash": "1bcece4bce12f030",
+        "centerHash": "1cce8bc3cec8c1c3"
+      },
+      {
+        "file": "assets/licensed-v61/science-kimya-polimer.jpg",
+        "key": "science-kimya-polimer",
+        "title": "Biodegradable polymer material during hydrolysis.tiff",
+        "fullHash": "42f6ed411323b729",
+        "centerHash": "76846bcc9dd98512"
+      },
+      {
+        "file": "assets/licensed-v61/science-biyoloji-ksilem.jpg",
+        "key": "science-biyoloji-ksilem",
+        "title": "Cross section of lycopodium.jpg",
+        "fullHash": "00631f8c7f93e057",
+        "centerHash": "04ff03eb17807f81"
+      },
+      {
+        "file": "assets/licensed-v61/science-fizik-polarizasyon.jpg",
+        "key": "science-fizik-polarizasyon",
+        "title": "Birefringence.jpg",
+        "fullHash": "22095b6e3d7b20f1",
+        "centerHash": "6499d266bd620f92"
+      },
+      {
+        "file": "assets/licensed-v61/science-matematik-logaritma.jpg",
+        "key": "science-matematik-logaritma",
+        "title": "Napier log table 45 degrees.agr.jpg",
+        "fullHash": "4c15b304a3e3a7ab",
+        "centerHash": "4e3ed12e910eb30e"
+      },
+      {
+        "file": "assets/licensed-v61/science-fizik-fotoelektrik.jpg",
+        "key": "science-fizik-fotoelektrik",
+        "title": "Thomson photoelectric experiment 1899.jpg",
+        "fullHash": "38b9c0c6ed1237d8",
+        "centerHash": "3d9add22dc20d6e0"
+      },
+      {
+        "file": "assets/licensed-v61/science-fizik-ikinci-yasa.jpg",
+        "key": "science-fizik-ikinci-yasa",
+        "title": "Newtons laws in latin.jpg",
+        "fullHash": "57e7063203ca956d",
+        "centerHash": "54e869a87855a373"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-mimari-t01-q1.svg",
+        "key": "v61-mimari-t01-q1",
+        "title": "Planda tanımlı net alanın dış sınıra oranı",
+        "fullHash": "6c9fbb4ab894c4c0",
+        "centerHash": "6d0fb6433a1eb442"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-mimari-t02-q1.svg",
+        "key": "v61-mimari-t02-q1",
+        "title": "Kemer basınç kuvvetlerini mesnetlere aktarır",
+        "fullHash": "0be56143e94969b5",
+        "centerHash": "513a39f5aa05ea85"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-mimari-t02-q4.svg",
+        "key": "v61-mimari-t02-q4",
+        "title": "Kemer mesnedinde yanal itki bileşeni",
+        "fullHash": "037fa1567b20f483",
+        "centerHash": "546afcc0c4566a7c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-mimari-t03-q4.svg",
+        "key": "v61-mimari-t03-q4",
+        "title": "Verilmiş 2r+t bağıntısında iki boyutu ayırmak",
+        "fullHash": "78c20f957b630cd4",
+        "centerHash": "38e1c38cfa1472d3"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-mimari-t04-q1.svg",
+        "key": "v61-mimari-t04-q1",
+        "title": "Güneş yüksekliği 45° iken gölge boyu",
+        "fullHash": "3fcc60331c5e6781",
+        "centerHash": "00c9ff73dd069341"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t01-q1.svg",
+        "key": "v61-ingilizce-t01-q1",
+        "title": "Negative opener → auxiliary before subject",
+        "fullHash": "3b10cec639316ec6",
+        "centerHash": "3839c7c6c57a1938"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t01-q4.svg",
+        "key": "v61-ingilizce-t01-q4",
+        "title": "Only after: inversion belongs to the main clause",
+        "fullHash": "6f12cd95b2ce380c",
+        "centerHash": "46364d1ca3b3b8c9"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t02-q1.svg",
+        "key": "v61-ingilizce-t02-q1",
+        "title": "Participle clause: keep the agent consistent",
+        "fullHash": "3b44fa83cab06e68",
+        "centerHash": "3649ba41dcb1cc95"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t02-q4.svg",
+        "key": "v61-ingilizce-t02-q4",
+        "title": "Having completed: completion before the main event",
+        "fullHash": "0a9471433f1ed83d",
+        "centerHash": "0507aada7074faaa"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t03-q1.svg",
+        "key": "v61-ingilizce-t03-q1",
+        "title": "It-cleft: focus without changing the underlying event",
+        "fullHash": "3bc2ec191be4c638",
+        "centerHash": "3352ef18194d407f"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t03-q4.svg",
+        "key": "v61-ingilizce-t03-q4",
+        "title": "What-clause sets a frame; the complement carries focus",
+        "fullHash": "5b03accc5b128ee5",
+        "centerHash": "1632a9cde11d0de9"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t04-q1.svg",
+        "key": "v61-ingilizce-t04-q1",
+        "title": "Auxiliary ellipsis: recover the earlier verb phrase",
+        "fullHash": "69879ef0cb0d6270",
+        "centerHash": "7e01837cb583ca6a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-ingilizce-t04-q4.svg",
+        "key": "v61-ingilizce-t04-q4",
+        "title": "Ones substitutes for a plural countable noun",
+        "fullHash": "5959a6a65e6a160d",
+        "centerHash": "585970a78b78e626"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t01-q1.svg",
+        "key": "v61-vatandaslik-t01-q1",
+        "title": "Anayasa değişikliği: teklif ile kabul eşiği",
+        "fullHash": "2c16f3f30f1c12e1",
+        "centerHash": "0d057cf8f86c2d0d"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t02-q1.svg",
+        "key": "v61-vatandaslik-t02-q1",
+        "title": "Kanunun yayımlanması ve geri gönderme",
+        "fullHash": "4e0ab3b54a4a6dd4",
+        "centerHash": "4b46b4b9b43632b2"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t02-q4.svg",
+        "key": "v61-vatandaslik-t02-q4",
+        "title": "Geri gönderilen kanunu aynen kabul: 301",
+        "fullHash": "3c1ee3c738361e48",
+        "centerHash": "0e1ee1c358f0a1fc"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t03-q1.svg",
+        "key": "v61-vatandaslik-t03-q1",
+        "title": "Norm denetimi ile kanun koymayı ayırmak",
+        "fullHash": "2b747887b849175a",
+        "centerHash": "423f5800dd5aabda"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t03-q4.svg",
+        "key": "v61-vatandaslik-t03-q4",
+        "title": "İptal hükmünde yürürlüğün ertelenmesi",
+        "fullHash": "3a862f724e2c9ed0",
+        "centerHash": "1f80aad0f06ad0bf"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t04-q1.svg",
+        "key": "v61-vatandaslik-t04-q1",
+        "title": "Temel hak sınırlamasında koşullar birlikte aranır",
+        "fullHash": "7bc88b87a8875949",
+        "centerHash": "027fd440ff20fe82"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-vatandaslik-t04-q4.svg",
+        "key": "v61-vatandaslik-t04-q4",
+        "title": "Gereklilik: aynı amaca ulaşan daha hafif araç",
+        "fullHash": "3887ce78b5c24e85",
+        "centerHash": "3bc0c457a93b546a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t01-q1.svg",
+        "key": "v61-muzecilik-t01-q1",
+        "title": "Kırılgan kitap için açıyı koruyan beşik",
+        "fullHash": "2bc8b12fcab03c8d",
+        "centerHash": "53ccb34e4453742d"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t01-q4.svg",
+        "key": "v61-muzecilik-t01-q4",
+        "title": "Temas ve kavrama riski eldiven kararını etkiler",
+        "fullHash": "3b86ee4413b91e4c",
+        "centerHash": "3994c64646fbe033"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t02-q1.svg",
+        "key": "v61-muzecilik-t02-q1",
+        "title": "Beklenen kayıp: olasılık ve etki birlikte",
+        "fullHash": "7bb56ac260059a1f",
+        "centerHash": "11a802d52a3dddee"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t02-q4.svg",
+        "key": "v61-muzecilik-t02-q4",
+        "title": "Kaçak sensörü: tespit, ardından yanıt",
+        "fullHash": "2be3741efb200b61",
+        "centerHash": "1ef02b03fc81add4"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t03-q1.svg",
+        "key": "v61-muzecilik-t03-q1",
+        "title": "Ana görüntüyü koru, erişim türevi üret",
+        "fullHash": "19c2e61e7ce7811c",
+        "centerHash": "1c3ce1900e6ffa92"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t03-q4.svg",
+        "key": "v61-muzecilik-t03-q4",
+        "title": "Nesne kimliği, özet ve işlem geçmişi farklıdır",
+        "fullHash": "0e04f3f1bb460e9c",
+        "centerHash": "4707e447b9c82379"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t04-q1.svg",
+        "key": "v61-muzecilik-t04-q1",
+        "title": "Uzun ziyaret süresinin birden çok açıklaması vardır",
+        "fullHash": "722da9d34aa97056",
+        "centerHash": "666e6c64c68c98b3"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzecilik-t04-q4.svg",
+        "key": "v61-muzecilik-t04-q4",
+        "title": "Eşdeğer erişim için farklı anlatım yolları",
+        "fullHash": "72ad28528fda75a0",
+        "centerHash": "770a7d28c780d78a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-cografya-t01-q1.svg",
+        "key": "v61-cografya-t01-q1",
+        "title": "Debi: kesit alanı ile ortalama hızın çarpımı",
+        "fullHash": "2ed8fc2f42d41b28",
+        "centerHash": "6e9aa91a6e264d1a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-cografya-t02-q1.svg",
+        "key": "v61-cografya-t02-q1",
+        "title": "P ve S varış farkı uzaklığa bağlıdır",
+        "fullHash": "2da86a0fba508fd4",
+        "centerHash": "2932524a2f3b9a7a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-cografya-t03-q4.svg",
+        "key": "v61-cografya-t03-q4",
+        "title": "Dünya enerji bütçesinde dalga boyları ayrılır",
+        "fullHash": "6598de653e8689c1",
+        "centerHash": "68968778dc251667"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-cografya-t04-q4.svg",
+        "key": "v61-cografya-t04-q4",
+        "title": "Havzada su depolama bilançosu",
+        "fullHash": "7a92ac7ca3a16a8c",
+        "centerHash": "73b38d0dab232a4c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t01-q1.svg",
+        "key": "v61-tarih-t01-q1",
+        "title": "Normatif belge ile uygulama kanıtını karşılaştırmak",
+        "fullHash": "1c93e3416b4c1da7",
+        "centerHash": "0c16a3bce2f4d9c1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t01-q4.svg",
+        "key": "v61-tarih-t01-q4",
+        "title": "Kayıt kapsamı ile bütün nüfus ayrılır",
+        "fullHash": "3be4e61b1b05b06c",
+        "centerHash": "1b6eec394e13a194"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t02-q1.svg",
+        "key": "v61-tarih-t02-q1",
+        "title": "Lozan ve Montrö: aynı bölge, farklı rejim",
+        "fullHash": "775c99464ca321b3",
+        "centerHash": "3266b9338c33cc33"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t02-q4.svg",
+        "key": "v61-tarih-t02-q4",
+        "title": "Diplomatik değişimin kapsamını sınırla",
+        "fullHash": "68b3b74aea152368",
+        "centerHash": "4f7aba605f41e091"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t03-q1.svg",
+        "key": "v61-tarih-t03-q1",
+        "title": "Mübadele kapsamı: ölçüt ve istisna birlikte okunur",
+        "fullHash": "6b949ec19734614b",
+        "centerHash": "723c0dd3c70de072"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t03-q4.svg",
+        "key": "v61-tarih-t03-q4",
+        "title": "Göç deneyimi ile toplam ölçeğin kanıtı ayrılır",
+        "fullHash": "0c97f3602e491ef2",
+        "centerHash": "0c86f23cf3c9f860"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t04-q1.svg",
+        "key": "v61-tarih-t04-q1",
+        "title": "Fermanlardan ilk Osmanlı anayasasına",
+        "fullHash": "33e12e566115e38e",
+        "centerHash": "31f88ee64c06f1b1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tarih-t04-q4.svg",
+        "key": "v61-tarih-t04-q4",
+        "title": "Meşrutiyetin ilanı ve parlamentonun fiilî işleyişi",
+        "fullHash": "0aafef12780f25d0",
+        "centerHash": "1428c2bdfe237c2c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t01-q1.svg",
+        "key": "v61-tip-t01-q1",
+        "title": "EKG: elektriksel olayların sırası",
+        "fullHash": "3cbe630836d98b34",
+        "centerHash": "0fafd05824de1a0f"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t01-q4.svg",
+        "key": "v61-tip-t01-q4",
+        "title": "İzovolümetrik kasılma: hacim aynı, basınç artar",
+        "fullHash": "3f4acc0dc2362f91",
+        "centerHash": "2b48b529d6b1c6ca"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t02-q1.svg",
+        "key": "v61-tip-t02-q1",
+        "title": "İnsülin, kas hücresinde GLUT4 yerleşimini etkiler",
+        "fullHash": "6cc792386f1e92e0",
+        "centerHash": "7fe09497e048b0f4"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t02-q4.svg",
+        "key": "v61-tip-t02-q4",
+        "title": "Açlıkta karaciğerden glukoz desteği",
+        "fullHash": "6ae29d9f68621ce0",
+        "centerHash": "6e788587f07082cf"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t03-q1.svg",
+        "key": "v61-tip-t03-q1",
+        "title": "Kokleada tonotopi: tabandan apekse",
+        "fullHash": "61bf8e401d6f7085",
+        "centerHash": "6a27c1fc8ed18946"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t03-q4.svg",
+        "key": "v61-tip-t03-q4",
+        "title": "Fotoreseptör: ışıkta katyon girişi azalır",
+        "fullHash": "4a0ef3f02c5ba8d8",
+        "centerHash": "4c0df0abbfa0f441"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t04-q1.svg",
+        "key": "v61-tip-t04-q1",
+        "title": "ADH ve toplayıcı kanalda su geri emilimi",
+        "fullHash": "3c47e31aea383ca1",
+        "centerHash": "0f0ff10ff00ee10e"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-tip-t04-q4.svg",
+        "key": "v61-tip-t04-q4",
+        "title": "Renin sisteminde enzim ve ürün ayrımı",
+        "fullHash": "39366643763cd2c1",
+        "centerHash": "1b37cec2e0f23119"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-astronomi-t01-q1.svg",
+        "key": "v61-astronomi-t01-q1",
+        "title": "Beş kadir farkı: yüz kat gözlenen akı",
+        "fullHash": "0f0ef0c80e26dbf1",
+        "centerHash": "0103fcdea90d7da2"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-astronomi-t01-q4.svg",
+        "key": "v61-astronomi-t01-q4",
+        "title": "Uzaklık modülü: 10 pc ortak başvuru",
+        "fullHash": "7c2b2b5e0a83fa21",
+        "centerHash": "0f6af02e6a1ee8a8"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-astronomi-t02-q1.svg",
+        "key": "v61-astronomi-t02-q1",
+        "title": "Kaçış eşiğinde enerji hesabı",
+        "fullHash": "1ef1e10e1cef30e0",
+        "centerHash": "07f8f81ede0343d0"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-astronomi-t02-q4.svg",
+        "key": "v61-astronomi-t02-q4",
+        "title": "Aynı yoğunlukta yarıçap ve kaçış hızı",
+        "fullHash": "4f34b00f07cae897",
+        "centerHash": "4848b7bba4a06dad"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-astronomi-t03-q4.svg",
+        "key": "v61-astronomi-t03-q4",
+        "title": "Yakın evrende Hubble bağıntısı",
+        "fullHash": "28ee7f3179449a11",
+        "centerHash": "31ce469531e6ce58"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-astronomi-t04-q1.svg",
+        "key": "v61-astronomi-t04-q1",
+        "title": "Kuzey gök kutbu yüksekliği enleme eşittir",
+        "fullHash": "6a9e3667895248b5",
+        "centerHash": "729c266aa936cda1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t01-q1.svg",
+        "key": "v61-muzik-t01-q1",
+        "title": "Do majörün birinci çevrimi: mi bası",
+        "fullHash": "3ac069bc3e6bc194",
+        "centerHash": "06f6f88d27275258"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t01-q4.svg",
+        "key": "v61-muzik-t01-q4",
+        "title": "İkinci çevrim: basa göre 6 ve 4 aralıkları",
+        "fullHash": "3ac32a94637f49c1",
+        "centerHash": "1672d89df027a58c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t02-q1.svg",
+        "key": "v61-muzik-t02-q1",
+        "title": "Beşliler yönünde diyezli donanımlar",
+        "fullHash": "6cc327b51e58d0c3",
+        "centerHash": "4b5278e9f24a525a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t02-q4.svg",
+        "key": "v61-muzik-t02-q4",
+        "title": "İlgili minör majörün altıncı derecesinden başlar",
+        "fullHash": "6b92384b3e6b803e",
+        "centerHash": "5aadd1c82f5aa581"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t03-q1.svg",
+        "key": "v61-muzik-t03-q1",
+        "title": "Üçleme: aynı zaman aralığında üç eş bölüm",
+        "fullHash": "66a54a844e1b79e6",
+        "centerHash": "6c399938e4261be6"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t03-q4.svg",
+        "key": "v61-muzik-t03-q4",
+        "title": "İkiye karşı üç: altı ortak alt bölüm",
+        "fullHash": "2fc22f482b8f48a7",
+        "centerHash": "22f680dc22f62af6"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-muzik-t04-q4.svg",
+        "key": "v61-muzik-t04-q4",
+        "title": "Aynı yarım ses sayısı, farklı aralık adı",
+        "fullHash": "4ed5b3814e2e4c4e",
+        "centerHash": "4d48b6b836b274b2"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t01-q1.svg",
+        "key": "v61-sanat-t01-q1",
+        "title": "Modelin pozitif biçimi, kalıbın negatif boşluğu",
+        "fullHash": "4dc2f21935124adf",
+        "centerHash": "4940d0dda77e3c0b"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t01-q4.svg",
+        "key": "v61-sanat-t01-q4",
+        "title": "Kayıp mum: mum uzaklaşır, boşluğu metal doldurur",
+        "fullHash": "1d85e240275f19b7",
+        "centerHash": "0800d1dde7f7f580"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t02-q1.svg",
+        "key": "v61-sanat-t02-q1",
+        "title": "Kurutma ve pişirim aynı dönüşüm değildir",
+        "fullHash": "4a97b54a0a85e55b",
+        "centerHash": "4707a9f85617a507"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t02-q4.svg",
+        "key": "v61-sanat-t02-q4",
+        "title": "Sır ve bünye: yüzey tabakası ile ısıl uyum",
+        "fullHash": "36a4ca4a1b9fe4e0",
+        "centerHash": "3daec96c59161392"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t03-q1.svg",
+        "key": "v61-sanat-t03-q1",
+        "title": "Işık eklenmesi ve mürekkep soğurması ayrılır",
+        "fullHash": "19e6e610584f3fe0",
+        "centerHash": "1e03e1b8fcf60863"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t03-q4.svg",
+        "key": "v61-sanat-t03-q4",
+        "title": "Kaynak rengin hedef gamın dışında kalması",
+        "fullHash": "7ada84055a723da5",
+        "centerHash": "75d5a82aa87595a1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t04-q1.svg",
+        "key": "v61-sanat-t04-q1",
+        "title": "Aynı histogram farklı uzamsal düzenleri gizler",
+        "fullHash": "4042ffbd82405bd7",
+        "centerHash": "5e565ca9a1aba1a1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-sanat-t04-q4.svg",
+        "key": "v61-sanat-t04-q4",
+        "title": "Kırpılma farklı girişleri aynı üst değere eşler",
+        "fullHash": "6bd56a923a00addc",
+        "centerHash": "4aea4a8a1bb9a327"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t01-q1.svg",
+        "key": "v61-felsefe-t01-q1",
+        "title": "“Hepsi değil” en az bir karşı örnek ister",
+        "fullHash": "6c93934c593934d3",
+        "centerHash": "6c16b6e4d3c93c90"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t01-q4.svg",
+        "key": "v61-felsefe-t01-q4",
+        "title": "Her öğrenciye bir kitap: tek ortak kitap gerekmeyebilir",
+        "fullHash": "69d279855694a53a",
+        "centerHash": "4ad55a4a554a69e9"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t02-q1.svg",
+        "key": "v61-felsefe-t02-q1",
+        "title": "Simetri ve geçişlilik aynı özellik değildir",
+        "fullHash": "71c32aab5130eb8e",
+        "centerHash": "36f28dcd8df03a10"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t02-q4.svg",
+        "key": "v61-felsefe-t02-q4",
+        "title": "Geçişliliğe karşı örnek: tanıma zinciri",
+        "fullHash": "7236aeb8521bac86",
+        "centerHash": "7664892a747c3ba2"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t03-q1.svg",
+        "key": "v61-felsefe-t03-q1",
+        "title": "Bilgi verici sınama aykırı sonucu da tanımlar",
+        "fullHash": "4f15bbe126364949",
+        "centerHash": "4e0c37d95fa622e0"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t03-q4.svg",
+        "key": "v61-felsefe-t03-q4",
+        "title": "Beklenmeyen sonuçta yardımcı koşulları da denetle",
+        "fullHash": "73528da58f5870c6",
+        "centerHash": "7755dd3e828a80a3"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t04-q1.svg",
+        "key": "v61-felsefe-t04-q1",
+        "title": "Müdahale yokluğu ile yapabilme gücünü ayırmak",
+        "fullHash": "3985e7213275c93a",
+        "centerHash": "1c86e1db25a948f5"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-felsefe-t04-q4.svg",
+        "key": "v61-felsefe-t04-q4",
+        "title": "Bir düzenlemede kimin seçenekleri değişiyor?",
+        "fullHash": "48b4b6494b9e49e5",
+        "centerHash": "58aeae486d7d60a4"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t01-q1.svg",
+        "key": "v61-edebiyat-t01-q1",
+        "title": "“Ancak” ilk yargıya sınırlama getirir",
+        "fullHash": "78938f6888937636",
+        "centerHash": "7f20807f89dfc281"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t01-q4.svg",
+        "key": "v61-edebiyat-t01-q4",
+        "title": "Gönderim zinciri: önce tanıtım, sonra işaret",
+        "fullHash": "6e129bce83326c39",
+        "centerHash": "6f34186b9496c297"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t02-q1.svg",
+        "key": "v61-edebiyat-t02-q1",
+        "title": "Eleştirel yargıyı metin içi örnekle gerekçelendirmek",
+        "fullHash": "6f46b994466b8646",
+        "centerHash": "434398b664bcbc1b"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t02-q4.svg",
+        "key": "v61-edebiyat-t02-q4",
+        "title": "Tanıtma ve değerlendirme farklı işlevler taşır",
+        "fullHash": "5986a64b3e4959a6",
+        "centerHash": "59aea6c0a4e9c61e"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t03-q1.svg",
+        "key": "v61-edebiyat-t03-q1",
+        "title": "Akım yorumunda özellikler birlikte değerlendirilir",
+        "fullHash": "6b9495e36a1c6d41",
+        "centerHash": "4a4e88e8f39f04b6"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t03-q4.svg",
+        "key": "v61-edebiyat-t03-q4",
+        "title": "Kurmaca açıklama ile bilimsel doğrulama ayrılır",
+        "fullHash": "180de7e23ae51d1a",
+        "centerHash": "1c1ce30de6e2a8e5"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t04-q1.svg",
+        "key": "v61-edebiyat-t04-q1",
+        "title": "Eksiltide ortak yüklem bağlamdan tamamlanır",
+        "fullHash": "6c95b34248a7b36c",
+        "centerHash": "4d2ba2b34dd1489e"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-edebiyat-t04-q4.svg",
+        "key": "v61-edebiyat-t04-q4",
+        "title": "Karşıt anlamların sıkı birleşmesi: oksimoron",
+        "fullHash": "2eda7885a574df00",
+        "centerHash": "07d67c861e870f52"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t01-q1.svg",
+        "key": "v61-matematik-t01-q1",
+        "title": "Merkez ve yarıçap ayrı büyüklüklerdir",
+        "fullHash": "390b6bab6f0c1863",
+        "centerHash": "381cbc9662ccdb92"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t01-q4.svg",
+        "key": "v61-matematik-t01-q4",
+        "title": "Kuvvet: merkez uzaklığı ile teğetin bağı",
+        "fullHash": "3b4be8464f3831d4",
+        "centerHash": "3b90ed81ced46bc0"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t02-q1.svg",
+        "key": "v61-matematik-t02-q1",
+        "title": "Boşluk ve dolu nokta: limitin ayrı rolü",
+        "fullHash": "2fb27a056c5a30a7",
+        "centerHash": "28b637b0e08197cf"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t02-q4.svg",
+        "key": "v61-matematik-t02-q4",
+        "title": "Süreklilik köşeyi ortadan kaldırmaz",
+        "fullHash": "6b9e342b3c1643ac",
+        "centerHash": "7287af708b07708d"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t03-q1.svg",
+        "key": "v61-matematik-t03-q1",
+        "title": "Eksenin iki yanındaki üçgensel bölgeler",
+        "fullHash": "2f64d89b3260ee8c",
+        "centerHash": "6969ed98183bf282"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t03-q4.svg",
+        "key": "v61-matematik-t03-q4",
+        "title": "İki eğri arasında kapalı bölge",
+        "fullHash": "28cadb37e50d09f0",
+        "centerHash": "3ec5c094b5a5a927"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t04-q1.svg",
+        "key": "v61-matematik-t04-q1",
+        "title": "Olasılıkların ağırlığı eşit değildir",
+        "fullHash": "03fdf8028d73788a",
+        "centerHash": "208f7f548340f7d1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-matematik-t04-q4.svg",
+        "key": "v61-matematik-t04-q4",
+        "title": "Doğrusal ölçekte uzaklıklar ve kareleri",
+        "fullHash": "6ab43d1e4a4d3632",
+        "centerHash": "72702d2dd4daca83"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t01-q1.svg",
+        "key": "v61-fizik-t01-q1",
+        "title": "Dielektrikte sabit tutulan büyüklük",
+        "fullHash": "0f68f0397f0e2e84",
+        "centerHash": "0745f0babab0b2e8"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t01-q4.svg",
+        "key": "v61-fizik-t01-q4",
+        "title": "Yük ve enerji aynı korunum iddiası değildir",
+        "fullHash": "2ff2f209f0700df0",
+        "centerHash": "0ab5f442f5f002f5"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t02-q1.svg",
+        "key": "v61-fizik-t02-q1",
+        "title": "Akıda açı yüzey normaliyle ölçülür",
+        "fullHash": "6e6dd09a3a3724c4",
+        "centerHash": "6c68e9fdc19036c2"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t02-q4.svg",
+        "key": "v61-fizik-t02-q4",
+        "title": "Lenz yönü başlangıca değil değişime bağlıdır",
+        "fullHash": "2f0570d08f0fda78",
+        "centerHash": "27f620e0a1fca366"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t03-q1.svg",
+        "key": "v61-fizik-t03-q1",
+        "title": "Aktivitenin yarı ömür adımları",
+        "fullHash": "28a07f7c9f41b09c",
+        "centerHash": "62e16a3d8260be4f"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t03-q4.svg",
+        "key": "v61-fizik-t03-q4",
+        "title": "Kalan ile bozunan birbirinin tümleyenidir",
+        "fullHash": "0e63ff0a2a56629c",
+        "centerHash": "0171feba8aaa09f4"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t04-q1.svg",
+        "key": "v61-fizik-t04-q1",
+        "title": "Yuvarlanmada iki enerji bileşeni",
+        "fullHash": "3299c94c6c3631f3",
+        "centerHash": "363dd298c3cb8c8c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-fizik-t04-q4.svg",
+        "key": "v61-fizik-t04-q4",
+        "title": "Temas noktasının hızları birbirini götürür",
+        "fullHash": "68ce324e4b28bcb3",
+        "centerHash": "4bcb3cad7074b302"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t01-q1.svg",
+        "key": "v61-kimya-t01-q1",
+        "title": "Mol kesri kısmi basıncı paylaşır",
+        "fullHash": "3b87ecd8b1270e18",
+        "centerHash": "1021025e9e737f5d"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t01-q4.svg",
+        "key": "v61-kimya-t01-q4",
+        "title": "Su üstünde toplanan gazın iki katkısı",
+        "fullHash": "086bf3be654c1893",
+        "centerHash": "1c5df2bab34e810c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t02-q1.svg",
+        "key": "v61-kimya-t02-q1",
+        "title": "Kısmi iyonlaşmada denge miktarları",
+        "fullHash": "29d7fa0b24161bc9",
+        "centerHash": "082fc11a6b65acdb"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t02-q4.svg",
+        "key": "v61-kimya-t02-q4",
+        "title": "Seyreltmede derişim ile yüzde ayrılır",
+        "fullHash": "0ee5fb0c22c20dcf",
+        "centerHash": "0fe8d08b7064f29b"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t03-q1.svg",
+        "key": "v61-kimya-t03-q1",
+        "title": "Sıcaklık engeli değil enerji dağılımını değiştirir",
+        "fullHash": "2dbb7842261399bc",
+        "centerHash": "4bba9ac86e76e101"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t03-q4.svg",
+        "key": "v61-kimya-t03-q4",
+        "title": "Katalizör farklı enerji yolu sağlar",
+        "fullHash": "2ffa78034f7ca084",
+        "centerHash": "002f3fbd9455f230"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t04-q1.svg",
+        "key": "v61-kimya-t04-q1",
+        "title": "Formül aynı, bağlanma sırası farklı",
+        "fullHash": "6b1a6ee438b0a4e5",
+        "centerHash": "5990f6ef4a9415c1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-kimya-t04-q4.svg",
+        "key": "v61-kimya-t04-q4",
+        "title": "Dört farklı grubun ayna ilişkisi",
+        "fullHash": "2f91e1393fe4c016",
+        "centerHash": "02a0ffff0000caff"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t01-q1.svg",
+        "key": "v61-biyoloji-t01-q1",
+        "title": "Dur kodonu amino asit değildir",
+        "fullHash": "6a0ba9fd2a28d385",
+        "centerHash": "6d50ab82ab3c54ab"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t01-q4.svg",
+        "key": "v61-biyoloji-t01-q4",
+        "title": "Silinme okuma çerçevesini kaydırabilir",
+        "fullHash": "6b03bc8ceae81333",
+        "centerHash": "72720d31cece478c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t02-q1.svg",
+        "key": "v61-biyoloji-t02-q1",
+        "title": "Su potansiyelinde negatif değerleri karşılaştırmak",
+        "fullHash": "4c5ebb24661919e6",
+        "centerHash": "0c87999166e6b999"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t03-q1.svg",
+        "key": "v61-biyoloji-t03-q1",
+        "title": "Lojistik modelde büyüklük ile artış hızı ayrılır",
+        "fullHash": "6ec63933e60c4963",
+        "centerHash": "66e41919e6a4e94b"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t03-q4.svg",
+        "key": "v61-biyoloji-t03-q4",
+        "title": "Yoğunluk geri beslemesi ile dış olay ayrımı",
+        "fullHash": "1ac3e5b44a5903be",
+        "centerHash": "1052e9a1cdff80e3"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t04-q1.svg",
+        "key": "v61-biyoloji-t04-q1",
+        "title": "Humoral yanıtın salgılanan araçları",
+        "fullHash": "3e46e39b20164fb4",
+        "centerHash": "0e65e38ab8b1d0bc"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-biyoloji-t04-q4.svg",
+        "key": "v61-biyoloji-t04-q4",
+        "title": "Bellek hücresi yanıtın zamanını değiştirir",
+        "fullHash": "6eea2b15de00ad45",
+        "centerHash": "66cd5b4e4270e645"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t01-q1.svg",
+        "key": "v61-teknoloji-t01-q1",
+        "title": "IPv4 /26: ağ öneki ve altı adres biti",
+        "fullHash": "719aaea95a566984",
+        "centerHash": "3a15e968c1353a37"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t01-q4.svg",
+        "key": "v61-teknoloji-t01-q4",
+        "title": "Son oktette /26 sınırları",
+        "fullHash": "6eccb1312665da13",
+        "centerHash": "62ceb991314eec8c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t02-q1.svg",
+        "key": "v61-teknoloji-t02-q1",
+        "title": "Dijital imzada üretme ve doğrulama",
+        "fullHash": "2687f9fb4452898c",
+        "centerHash": "25a09a9aa875fc65"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t02-q4.svg",
+        "key": "v61-teknoloji-t02-q4",
+        "title": "Sertifika zinciri ve ad eşleşmesi ayrı kontrollerdir",
+        "fullHash": "0eb1b94e6b96f108",
+        "centerHash": "47b8b9444b077cb1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t03-q1.svg",
+        "key": "v61-teknoloji-t03-q1",
+        "title": "Dengesiz veride doğruluk yanıltabilir",
+        "fullHash": "2003ffff403083e7",
+        "centerHash": "6e80b5cae817b9c4"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t03-q4.svg",
+        "key": "v61-teknoloji-t03-q4",
+        "title": "Değerlendirme bilgisinin eğitime sızması",
+        "fullHash": "0f4bb4a5c916c7c1",
+        "centerHash": "06d223ecf935e41a"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t04-q1.svg",
+        "key": "v61-teknoloji-t04-q1",
+        "title": "Kayıp güncelleme: iki okuma, aynı eski değer",
+        "fullHash": "3a17304278cc3fb5",
+        "centerHash": "6213a433b3e46e33"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-teknoloji-t04-q4.svg",
+        "key": "v61-teknoloji-t04-q4",
+        "title": "İşlem yeniden denenirken dış yan etki",
+        "fullHash": "5b50a7e07a0f48b5",
+        "centerHash": "5e5ea3f8a1875805"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t01-q1.svg",
+        "key": "v61-psikoloji-t01-q1",
+        "title": "Girişimde engelleyen bilginin yönü",
+        "fullHash": "4a4dbcb4594c62b6",
+        "centerHash": "525763b6a88332dc"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t01-q4.svg",
+        "key": "v61-psikoloji-t01-q4",
+        "title": "Kaynak izleme: içerik ile köken ayrılabilir",
+        "fullHash": "724accb7a23c4b46",
+        "centerHash": "34544fd366b06d8c"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t02-q1.svg",
+        "key": "v61-psikoloji-t02-q1",
+        "title": "Tavan etkisi yüksek düzeyleri sıkıştırır",
+        "fullHash": "4a95356a9a24ed95",
+        "centerHash": "55952a4b9566d934"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t02-q4.svg",
+        "key": "v61-psikoloji-t02-q4",
+        "title": "Kararlılık ile yapı geçerliğini ayırmak",
+        "fullHash": "4dcfb2a24f4d5848",
+        "centerHash": "4949b6bca6a2b256"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t03-q1.svg",
+        "key": "v61-psikoloji-t03-q1",
+        "title": "Ortak neden doğrudan ilişki izlenimi verebilir",
+        "fullHash": "3af33a18f92402e7",
+        "centerHash": "37e22417ca9d1cc3"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t03-q4.svg",
+        "key": "v61-psikoloji-t03-q4",
+        "title": "Aracı değişken öne sürülen etki yolundadır",
+        "fullHash": "7256ad0c52588fad",
+        "centerHash": "7475aaa8607772a1"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t04-q1.svg",
+        "key": "v61-psikoloji-t04-q1",
+        "title": "Uyaran genellemesi ve ayırt etme",
+        "fullHash": "7ada290dab7058e2",
+        "centerHash": "7dd67788a002ab0f"
+      },
+      {
+        "file": "assets/diagrams-v61/v61-psikoloji-t04-q4.svg",
+        "key": "v61-psikoloji-t04-q4",
+        "title": "Transfer: farklı dilde aynı biriktirme mantığı",
+        "fullHash": "233d9d40f0872d75",
+        "centerHash": "630a0a497d827fb6"
+      }
+    ]
+  },
+  "historical": {
+    "newCompared": 219,
+    "existingCompared": 1765,
+    "exact": [],
+    "structure": [],
+    "candidateCount": 2,
+    "candidates": [
+      {
+        "a": "assets/licensed-v61/legacy-10011.jpg",
+        "b": "assets/diagrams-v57/card-10035.svg",
+        "oldActive": false,
+        "full": 24,
+        "center": 12
+      },
+      {
+        "a": "assets/diagrams-v61/v61-tip-t02-q4.svg",
+        "b": "assets/diagrams-v60/social-troposfer.svg",
+        "oldActive": true,
+        "full": 20,
+        "center": 12
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "a": "assets/licensed-v60/ceres.jpg",
+      "b": "assets/licensed-v60/uranus.jpg",
+      "decision": "distinct",
+      "reason": "V60 incelemesinden korunan çift: farklı gökcisimleri, farklı uzay araçları ve ayrı kaynak dosyaları; merkezde yuvarlak nesne benzerliği tekrar değildir."
+    },
+    {
+      "a": "assets/diagrams-v61/v61-tip-t02-q4.svg",
+      "b": "assets/diagrams-v60/social-troposfer.svg",
+      "decision": "distinct",
+      "reason": "Yeni çizimde karaciğer biçimi, pankreas alfa hücresi ve kana glukoz akışı bulunur; eski çizim atmosfer katmanı ve hava olaylarını gösterir. Kaynak kodları, nesneler ve bağlantı yapısı farklıdır; renk/metin varyasyonu veya eski çizimin dönüşümü değildir."
+    },
+    {
+      "a": "assets/licensed-v61/legacy-10011.jpg",
+      "b": "assets/diagrams-v57/card-10035.svg",
+      "decision": "distinct",
+      "reason": "GEBCO dosyası ölçüm verisinden türetilmiş coğrafi batimetri haritasıdır; eski V57 dosyası kodla çizilmiş genel ders şemasıdır. Dosya ve SVG gövde özetleri ayrı; ortak kaynak veya kırpma ilişkisi yoktur. Eski şema etkin değildir."
+    },
+    {
+      "a": "assets/diagrams-v61/v61-mimari-t02-q1.svg",
+      "b": "assets/licensed-v61/v61-mimari-t03-q1.jpg",
+      "decision": "distinct",
+      "reason": "İlki taş kemerde basınç yolunu gösteren sıfırdan kodlanmış kesit çizimi; ikincisi Savannah’da çekilmiş gerçek merdiven fotoğrafıdır. Nesne, ortam, kaynak ve içerik farklıdır; fotoğraftan çizim çıkarılmadı, kırpma/renk/yazı varyasyonu değildir."
+    }
+  ]
+}

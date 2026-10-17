@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Biodegradable_polymer_material_during_hydrolysis.tiff",
+  "sourceTitle": "File:Biodegradable polymer material during hydrolysis.tiff",
+  "metadata": {
+    "DateTime": {
+      "value": "2019-12-02 19:33:22",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Biodegradable polymer material during hydrolysis",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Biodegradable polymers|Self-published work|Microscopy images from Wiki Science Competition 2019|Images from Wiki Science Competition 2019 in Poland|Scanning electron microscopic images of materials|Uploaded via Campaign:wsc-pl",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "biopolymers",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2016-05-12",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:HiguchiJu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:HiguchiJu (page does not exist)\">Julia Higuchi, Jan Mizeracki</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 824408107,
+    "timestamp": "2023-11-23T08:53:24Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n| description = {{en|1=Dissolving biodegradable implant material.The biodegradable polymer material during hydrolysis/Field Emission Scanning Electron Microscopy Image (Ultra Plus GEMINI, Carl Zeiss) }}{{en|biopolymers}}\n| date = 2016-05-12\n| source = {{own}}\n| author = [[User:HiguchiJu|Julia Higuchi, Jan Mizeracki]]\n| permission = \n| other versions = \n}}\n\n=={{int:license-header}}==\n{{self|cc-by-4.0}}\n\n{{Wiki Science Competition 2019|pl}}\n\n[[Category:Microscopy images from Wiki Science Competition 2019]]\n[[Category:Scanning electron microscopic images of materials]]\n[[Category:Biodegradable polymers]]\n[[Category:Uploaded via Campaign:wsc-pl]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=824408107",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.028Z"
+}
