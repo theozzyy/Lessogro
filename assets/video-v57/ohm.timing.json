@@ -1,0 +1,64 @@
+{
+  "id": "ohm",
+  "contentKey": "science-fizik-ohm",
+  "title": "Ohm yasası: ne sabit?",
+  "course": "Fizik",
+  "source": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+  "segments": [
+    {
+      "heading": "Gerilim artarsa akım?",
+      "caption": "Bir devrede gerilim arttığında akım ne olur? Önce hangi büyüklüğün sabit tutulduğunu belirlemeliyiz.",
+      "start": 0.4,
+      "end": 6.619229024943311,
+      "sceneEnd": 6.999229024943311
+    },
+    {
+      "heading": "V = I × R",
+      "caption": "Sıcaklığı sabit, ohmik bir direnç için gerilim, akım ile direncin çarpımına eşittir. Bu ilişki Ohm yasasıdır.",
+      "start": 6.999229024943311,
+      "end": 13.996553287981861,
+      "sceneEnd": 14.376553287981862
+    },
+    {
+      "heading": "6 V / 3 Ω = 2 A",
+      "caption": "Direncimiz üç ohm, gerilimimiz altı volt olsun. Akımı bulmak için gerilimi dirence böleriz. Sonuç iki amperdir.",
+      "start": 14.37655328798186,
+      "end": 21.87827664399093,
+      "sceneEnd": 22.25827664399093
+    },
+    {
+      "heading": "12 V / 3 Ω = 4 A",
+      "caption": "Aynı dirence on iki volt uygularsak akım dört amper olur. Direnç sabitken gerilim iki katına çıkınca akım da iki katına çıkar.",
+      "start": 22.258276643990932,
+      "end": 30.192879818594108,
+      "sceneEnd": 30.572879818594107
+    },
+    {
+      "heading": "6 V / 6 Ω = 1 A",
+      "caption": "Şimdi gerilimi altı voltta tutalım. Direnci altı ohma çıkarırsak akım bir ampere düşer. Sabit gerilimde direnç arttıkça akım azalır.",
+      "start": 30.572879818594107,
+      "end": 39.341315192743764,
+      "sceneEnd": 39.721315192743766
+    },
+    {
+      "heading": "Sıcaklık sabit • ohmik direnç",
+      "caption": "Bu sonuçları her elemana doğrudan genelleyemeyiz. Örneğin bir diyot, aynı koşullarda sabit dirençli bir eleman gibi davranmaz.",
+      "start": 39.721315192743766,
+      "end": 47.3758276643991,
+      "sceneEnd": 47.7558276643991
+    },
+    {
+      "heading": "Önce sabiti seç, sonra hesapla",
+      "caption": "Soruyu çözerken önce sabit tutulan büyüklüğü seç. Sonra gerilim, akım ve direnç arasındaki ilişkiyi kullan.",
+      "start": 47.75582766439909,
+      "end": 54.49818594104308,
+      "sceneEnd": 54.878185941043085
+    }
+  ],
+  "duration": 55.47818594104309,
+  "sampleRate": 22050,
+  "tempo": 1.203009768009768,
+  "voiceLabel": "Türkçe yapay ses • Coqui GlowTTS",
+  "narrationEmbeddedInMP4": true,
+  "localAudioMasterFileName": "ohm.wav"
+}

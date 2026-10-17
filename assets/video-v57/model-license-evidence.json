@@ -1,0 +1,30 @@
+{
+  "reviewDate": "2026-10-17",
+  "modelListURL": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
+  "modelListSHA256": "622e77830b5d0447beacd9359ae069b79dc70777414da55619e9f9c4e4c32d31",
+  "tts": {
+    "github_rls_url": "https://coqui.gateway.scarf.sh/v0.6.1_models/tts_models--tr--common-voice--glow-tts.zip",
+    "default_vocoder": "vocoder_models/tr/common-voice/hifigan",
+    "license": "MIT",
+    "description": "Turkish GlowTTS model using an unknown speaker from the Common-Voice dataset.",
+    "author": "Fatih Akademi",
+    "commit": null
+  },
+  "vocoder": {
+    "github_rls_url": "https://coqui.gateway.scarf.sh/v0.6.1_models/vocoder_models--tr--common-voice--hifigan.zip",
+    "description": "HifiGAN model using an unknown speaker from the Common-Voice dataset.",
+    "author": "Fatih Akademi",
+    "license": "MIT",
+    "commit": null
+  },
+  "MITTermsURL": "https://opensource.org/license/mit",
+  "trainingTermsURL": "https://commonvoice.mozilla.org/dav/terms",
+  "trainingLicenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "runtimeLicense": "MPL-2.0; only used locally, runtime and model weights are not distributed in the app",
+  "voiceUse": "Generic synthetic Turkish narration; no target person, voice reference, voice cloning or identity claim.",
+  "fonts": "Windows Arial raster output only; font files are not distributed.",
+  "fontTermsURL": "https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+  "thirdPartyVisuals": false,
+  "thirdPartyMusic": false,
+  "realisticAIVisuals": false
+}

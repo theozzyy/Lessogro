@@ -99,7 +99,7 @@
             badge.classList.toggle('is-open',open);button.setAttribute('aria-expanded',String(open));
         });
         badge.addEventListener('pointerup',e=>e.stopPropagation());
-        badge.append(button,panel);s.root.append(badge);
+        badge.append(button,panel);(s.discover?s.root.querySelector('.reel-media-frame') || s.root:s.root).append(badge);
         if(s.credit){s.credit.textContent='';s.credit.hidden=true;}
         Object.assign(s,{badge,button,panel});
     }

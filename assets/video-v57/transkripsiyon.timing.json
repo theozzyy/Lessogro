@@ -1,0 +1,64 @@
+{
+  "id": "transkripsiyon",
+  "contentKey": "science-biyoloji-transkripsiyon",
+  "title": "DNA'dan RNA'ya: transkripsiyon",
+  "course": "Biyoloji",
+  "source": "https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription",
+  "segments": [
+    {
+      "heading": "DNA → RNA",
+      "caption": "Hücre, DNA üzerindeki bilgiyi nasıl kullanır? İlk adımlardan biri, bu bilgiden bir RNA molekülü üretmektir.",
+      "start": 0.4,
+      "end": 6.100680272108844,
+      "sceneEnd": 6.4806802721088435
+    },
+    {
+      "heading": "İşlemin adı: transkripsiyon",
+      "caption": "DNA'daki bilginin RNA'ya aktarılmasına transkripsiyon denir. Burada DNA'nın tamamı yeniden yapılmaz; belirli bir bölgesi kalıp olarak kullanılır.",
+      "start": 6.4806802721088435,
+      "end": 14.189705215419501,
+      "sceneEnd": 14.569705215419502
+    },
+    {
+      "heading": "RNA polimeraz ilerler",
+      "caption": "RNA polimeraz enzimi, DNA'nın bir zincirini kalıp olarak okur. Uygun RNA nükleotitlerini birbirine ekleyerek yeni zinciri oluşturur.",
+      "start": 14.569705215419502,
+      "end": 21.889115646258503,
+      "sceneEnd": 22.269115646258502
+    },
+    {
+      "heading": "Kalıp DNA: T A C G",
+      "caption": "Örnekte kalıp DNA üzerinde timin, adenin, sitozin ve guanin olsun. Karşılarına RNA'da sırasıyla adenin, urasil, guanin ve sitozin gelir.",
+      "start": 22.269115646258506,
+      "end": 29.801179138322,
+      "sceneEnd": 30.181179138321998
+    },
+    {
+      "heading": "RNA: A U G C",
+      "caption": "RNA'da timin yerine urasil bulunur. Oluşan RNA, kalıp zincire tamamlayıcıdır. Şemadaki harfler bazları gösterir; bu görüntü bir molekül fotoğrafı değildir.",
+      "start": 30.181179138321998,
+      "end": 38.98226757369615,
+      "sceneEnd": 39.36226757369615
+    },
+    {
+      "heading": "Transkripsiyon ≠ translasyon",
+      "caption": "Transkripsiyonun ürünü RNA'dır. Protein sentezinde ise ribozom, haberci RNA'daki bilgiyi okur. Bu sonraki işleme translasyon denir.",
+      "start": 39.362267573696144,
+      "end": 47.16113378684807,
+      "sceneEnd": 47.54113378684807
+    },
+    {
+      "heading": "Kalıp DNA → yeni RNA",
+      "caption": "Hatırlamak için iki ürünü ayır: Transkripsiyonda RNA oluşur; translasyonda amino asitler bir araya getirilerek protein zinciri kurulur.",
+      "start": 47.54113378684807,
+      "end": 54.546077097505666,
+      "sceneEnd": 54.92607709750567
+    }
+  ],
+  "duration": 55.52607709750567,
+  "sampleRate": 22050,
+  "tempo": 1.4016657945229374,
+  "voiceLabel": "Türkçe yapay ses • Coqui GlowTTS",
+  "narrationEmbeddedInMP4": true,
+  "localAudioMasterFileName": "transkripsiyon.wav"
+}

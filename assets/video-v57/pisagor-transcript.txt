@@ -1,0 +1,19 @@
+Pisagor: önce hipotenüsü bul
+Türkçe yapay ses: Coqui GlowTTS. Ses, bu ders metninden otomatik üretilmiştir.
+Özgün hareketli şema; ölçekli bilimsel görüntü değildir.
+
+Dik üçgen sorularında en sık yapılan hata, hipotenüsü yanlış seçmektir. Önce dik açıya bakalım.
+
+Dik açının karşısındaki kenara hipotenüs denir. Bu kenar, dik üçgenin en uzun kenarıdır.
+
+Dik kenarlar üç ve dört birim olsun. Pisagor bağıntısında dik kenarların karelerini toplarız.
+
+Üçün karesi dokuz, dördün karesi on altıdır. Toplam yirmi beş, hipotenüsün karesini verir.
+
+Hipotenüsün kendisini bulmak için pozitif karekökü alırız. Yirmi beşin karekökü beştir. Sonuç beş birimdir.
+
+Dokuz ile on altı, kenar uzunlukları değil, bu kenarlara çizilen karelerin alanlarıdır.
+
+Unutma: Bu bağıntıyı uygularken üçgenin dik olduğunu doğrula ve hipotenüsü dik açının karşısında ara.
+
+Bilgi kaynağı: https://openstax.org/books/elementary-algebra-2e/pages/3-4-solve-geometry-applications-triangles-rectangles-and-the-pythagorean-theorem

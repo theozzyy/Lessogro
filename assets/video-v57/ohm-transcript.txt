@@ -1,0 +1,19 @@
+Ohm yasası: ne sabit?
+Türkçe yapay ses: Coqui GlowTTS. Ses, bu ders metninden otomatik üretilmiştir.
+Özgün hareketli şema; ölçekli bilimsel görüntü değildir.
+
+Bir devrede gerilim arttığında akım ne olur? Önce hangi büyüklüğün sabit tutulduğunu belirlemeliyiz.
+
+Sıcaklığı sabit, ohmik bir direnç için gerilim, akım ile direncin çarpımına eşittir. Bu ilişki Ohm yasasıdır.
+
+Direncimiz üç ohm, gerilimimiz altı volt olsun. Akımı bulmak için gerilimi dirence böleriz. Sonuç iki amperdir.
+
+Aynı dirence on iki volt uygularsak akım dört amper olur. Direnç sabitken gerilim iki katına çıkınca akım da iki katına çıkar.
+
+Şimdi gerilimi altı voltta tutalım. Direnci altı ohma çıkarırsak akım bir ampere düşer. Sabit gerilimde direnç arttıkça akım azalır.
+
+Bu sonuçları her elemana doğrudan genelleyemeyiz. Örneğin bir diyot, aynı koşullarda sabit dirençli bir eleman gibi davranmaz.
+
+Soruyu çözerken önce sabit tutulan büyüklüğü seç. Sonra gerilim, akım ve direnç arasındaki ilişkiyi kullan.
+
+Bilgi kaynağı: https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits
