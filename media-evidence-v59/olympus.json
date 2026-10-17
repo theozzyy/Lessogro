@@ -1,0 +1,76 @@
+{
+  "accessedAt": "2026-10-17",
+  "source": "https://commons.wikimedia.org/wiki/File:PIA00300_Olympus_Mons.jpg",
+  "sha1": "9c6564a416d52b8f8687598bd67883306ce161bf",
+  "metadata": {
+    "DateTime": {
+      "value": "2024-03-13 09:02:55",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "PIA00300 Olympus Mons",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD NASA|Photos by Viking 1 Orbiter",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Shown here is a digital mosaic of Olympus Mons, the largest known volcano in the Solar System. It is 27 kilometers high, over 600 kilometers at the base, and is surrounded by a well-defined scarp that is up to 6 km high. Lava flows drape over the scarp in places. Much of the plains surrounding the volcano are covered by the ridged and grooved 'aureole' of Olympus Mons. The origin of the aureole is controversial, but may be related to gravity sliding off of the flanks of an ancestral volcano. The summit caldera (central depression) is almost 3 km deep and 25 km across. It probably formed from recurrent collapse following drainage of magma resulting from flank eruptions.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1998-06-04",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA00300\">https://photojournal.jpl.nasa.gov/catalog/PIA00300</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "NASA/JPL/USGS",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

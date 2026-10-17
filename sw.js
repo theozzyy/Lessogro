@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v58)
+/* Lessogro — Service Worker (v59)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v58';
+const CACHE = 'lessogro-v59';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -201,6 +201,8 @@ SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
 SHELL.push('okuma/index.html', 'okuma/okuma.css');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
+SHELL.push('licensed-media-v59.js','gorsel-lisanslari-v59.html','media-license-inventory-v59.json','assets/video-v59/inventory.json');
+
 self.addEventListener('install', event => {
     self.skipWaiting();
     event.waitUntil(
@@ -238,7 +240,7 @@ self.addEventListener('fetch', event => {
         const legalSlug = legalMatch?.[1] || null;
         const appPage = url.pathname==='/' || url.pathname==='/index.html';
         const readingKey = READING_PAGES[url.pathname] || null;
-        const licensePage = url.pathname==='/gorsel-lisanslari.html' ? 'gorsel-lisanslari.html' : null;
+        const licensePage = /^\/gorsel-lisanslari(?:-v(?:58|59))?\.html$/.test(url.pathname) ? url.pathname.slice(1) : null;
         const pageKey = legalSlug ? legalSlug+'.html' : readingKey || licensePage || (appPage ? 'index.html' : null);
         // Navigasyon ağı sonsuza dek beklerse HTML bile boyanamaz. Kısa
         // zaman aşımından sonra mevcut aynı uygulama kabuğunu aç.

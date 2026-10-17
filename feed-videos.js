@@ -3,6 +3,7 @@
     'use strict';
     const settings=Object.freeze({everyOrganic:12});
     const entries=[
+        {id:'kaldirma',key:'v56-fizik-t01-q4',title:'Kaldırma kuvveti: neden yüzeriz?',base:'assets/video-v59/kaldirma'},
         {id:'pisagor',key:'legacy-10137',title:'Pisagor: önce hipotenüsü bul'},
         {id:'ohm',key:'science-fizik-ohm',title:'Ohm yasası: ne sabit?'},
         {id:'transkripsiyon',key:'science-biyoloji-transkripsiyon',title:'DNA’dan RNA’ya bilgi aktarımı'}
@@ -34,14 +35,14 @@
         if(!entry || !note.lessonVideo || !frame)return false;
         root.classList.add('video-lesson-reel');root.dataset.mediaState='video';
         frame.querySelector('.bg-media')?.remove();frame.querySelector('.play-indicator')?.remove();
-        const base='assets/video-v57/'+entry.id;
+        const base=entry.base||'assets/video-v57/'+entry.id;
         const video=document.createElement('video');video.className='lesson-video';video.controls=true;
         video.playsInline=true;video.preload='none';video.muted=true;video.defaultMuted=true;
         video.poster=base+'-poster.jpg';video.src=base+'.mp4';video.setAttribute('aria-label',entry.title+' · Türkçe yapay sesli ders');
         const track=document.createElement('track');track.kind='captions';track.srclang='tr';track.label='Türkçe';track.src=base+'.tr.vtt';video.append(track);
         const notice=document.createElement('p');notice.className='video-lesson-notice';notice.textContent='Türkçe yapay ses · Özgün hareketli şema';
         const links=document.createElement('div');links.className='video-lesson-links';
-        for(const [label,url] of [['Metin dökümü',base+'-transcript.txt'],['Ses ve görüntü kaynakları','/gorsel-lisanslari.html#videolar-v57']]){
+        for(const [label,url] of [['Metin dökümü',base+'-transcript.txt'],['Ses ve görüntü kaynakları',entry.base?'gorsel-lisanslari-v59.html#video-kaldirma':'gorsel-lisanslari.html#videolar-v57']]){
             const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a);
         }
         frame.prepend(video);root.querySelector('.content-area')?.append(notice,links);mounted.set(root,video);
@@ -66,7 +67,9 @@
             pending=false;
             const blocked=document.hidden || !document.getElementById('reels-page')?.classList.contains('active')
                 || document.documentElement.dataset.boot==='loading'
-                || [...document.querySelectorAll('.modal.active,[role="dialog"]:not([hidden]),dialog[open],.ask-overlay')].some(node=>getComputedStyle(node).display!=='none');
+                // Gizli arama katmanının içindeki dialog kendi display:block
+                // değerini korur. Gerçekte çizilmeyen pencere videoyu durdurmaz.
+                || [...document.querySelectorAll('.modal.active,[role="dialog"]:not([hidden]),dialog[open],.ask-overlay')].some(node=>node.getClientRects().length>0 && getComputedStyle(node).visibility!=='hidden' && !node.closest('[hidden],[aria-hidden="true"]'));
             if(blocked || !active?.classList.contains('active-reel'))activate(null);else stopOthers(active);
         });
     }

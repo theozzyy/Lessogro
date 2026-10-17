@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "mp4FullyDecoded": true,
+  "ffmpegErrors": "",
+  "wavDuration": 49.623990929705215,
+  "sampleRate": 22050,
+  "rms": 0.12730010096376743,
+  "scope": "Codec decode and non-silent signal validation. No independent human listening test claimed."
+}

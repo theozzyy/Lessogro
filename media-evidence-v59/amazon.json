@@ -1,0 +1,89 @@
+{
+  "accessedAt": "2026-10-17",
+  "source": "https://commons.wikimedia.org/wiki/File:Amazon-river-NASA.jpg",
+  "sha1": "fd80163bfb5400d2d8d8e954c12bde02342b746b",
+  "metadata": {
+    "DateTime": {
+      "value": "2022-12-08 17:13:22",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Amazon-river-NASA",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Rio Trombetas|PD NASA|1996 in Brazil|Images with annotations|Satellite pictures of Brazil|Confluences in Brazil|Photographs taken on 1996-06-29|Files with coordinates missing SDC location of creation|Files from NASA with known IDs|Earth photography during STS-78|Aerial photographs of the Amazon Rainforest|Satellite pictures of the Amazon River|Rainforest flooding",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "-1.881111",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "-55.636389",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<b>Original caption:</b> [altered to reflect rotation]\n<dl><dd><i>STS078-751-094 Amazon River, Western Pará Province, Brazil June 1996</i></dd>\n<dd><i>This image shows the flooded condition of a small section of the Amazon River, including the jungle towns of Óbidos and Oriximiná. The sun’s reflection off of the muddy looking river water, called sun glint or sunglitter, helps to identify land-water boundaries in this section of the Amazon River which is roughly midway between Manaus and the Amazon River Delta. By comparing this image to a detailed map of the area it is obvious that the river is flooding in the low lying areas that are adjacent to the floodplain of the main channel of the river. Large areas south of the main channel of the Amazon River are [also] covered by [(unsilted)] standing water. Patches of cleared land can be identified within the densely vegetated terrain along the [northern] side of the Amazon River. The main channel of the Rio Trombetas can be traced southeastward [direction of flow] from the [left] edge of the picture until the river merges with the Amazon just west of the small jungle town of Óbidos.</i></dd></dl>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1996-06-29",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://earth.jsc.nasa.gov/sseop/EFS/photoinfo.pl?PHOTO=STS078-751-94\" href=\"https://earth.jsc.nasa.gov/sseop/EFS/photoinfo.pl?PHOTO=STS078-751-94\">http://earth.jsc.nasa.gov/sseop/EFS/photoinfo.pl?PHOTO=STS078-751-94</a> (<a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://earth.jsc.nasa.gov/sseop/EFS/lores.pl?PHOTO=STS078-751-94\" href=\"https://earth.jsc.nasa.gov/sseop/EFS/lores.pl?PHOTO=STS078-751-94\">file</a>)",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "NASA",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  }
+}

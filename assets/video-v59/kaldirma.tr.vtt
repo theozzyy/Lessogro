@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:04.308
+Suda serbestçe yüzen bir cisim düşün. Dengedeyken yukarı yönlü kaldırma
+
+00:00:04.308 --> 00:00:08.265
+kuvveti, aşağı yönlü ağırlığa eşittir.
+
+00:00:08.715 --> 00:00:13.392
+Arşimet ilkesine göre kaldırma kuvveti, yer değiştiren sıvının ağırlığı kadardır.
+
+00:00:13.392 --> 00:00:18.070
+Hesapta cismin yalnızca sıvı içinde kalan hacmini kullanırız.
+
+00:00:18.520 --> 00:00:21.898
+Homojen cismin batan hacim oranı, cismin yoğunluğunun sıvı yoğunluğuna oranıdır.
+
+00:00:21.898 --> 00:00:25.276
+Cismin yoğunluğu suyun yoğunluğunun onda yedisi ise hacminin yüzde yetmişi
+
+00:00:25.276 --> 00:00:28.655
+batar.
+
+00:00:29.105 --> 00:00:34.422
+Cismin tamamı batmışsa, aynı sıvıda derine indirmek tek başına kaldırma
+
+00:00:34.422 --> 00:00:39.739
+kuvvetini artırmaz. Burada hacmin değişmediğini ve sıvının sıkıştırılamaz olduğunu varsayıyoruz.
+
+00:00:40.189 --> 00:00:43.184
+Son kontrol: ip gerilmesi veya taban teması var mı? Varsa
+
+00:00:43.184 --> 00:00:46.179
+yalnız ağırlık ve kaldırma kuvvetini eşitleme; diğer kuvvetleri de dengeye
+
+00:00:46.179 --> 00:00:49.174
+kat.
