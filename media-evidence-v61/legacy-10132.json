@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:PH_indicator_paper_roll.jpg",
+  "sourceTitle": "File:PH indicator paper roll.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2008-06-07 12:07:33",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "PH indicator paper roll",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "GFDL|License migration completed|Universal indicator paper",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "pH indicator paper reel",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2008-05-30",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "本人撮影 (Self-made)",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kiyok\" title=\"User:Kiyok\">Kiyok</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1011011430,
+    "timestamp": "2025-03-17T23:29:50Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description={{ja|1=ロールタイプのpH試験紙}}\n{{en|1=pH indicator paper reel}}\n|Source=本人撮影 (Self-made)\n|Author=[[User:Kiyok|Kiyok]]\n|Date=2008-05-30\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{GFDL|migration=relicense}}\n\n[[Category:Universal indicator paper]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1011011430",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.935Z"
+}

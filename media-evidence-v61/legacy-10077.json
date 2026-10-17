@@ -1,0 +1,100 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1l%C4%B1rmak_River_in_Avanos.jpg",
+  "sourceTitle": "File:Kızılırmak River in Avanos.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2015-01-29 15:55:07",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Kızılırmak River in Avanos",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "GFDL|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work|Files with coordinates missing SDC location of creation|Kızılırmak River in Avanos",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "quality",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "38.717664",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "34.848039",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Kızılırmak River in Avanos, Turkey",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2014-05-21",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 902749475,
+    "timestamp": "2024-07-24T10:32:42Z",
+    "wikitext": "== {{int:filedesc}} ==\n\n{{Information\n|Description    ={{en|1=Kızılırmak River in Avanos, Turkey}}\n{{fr|1=Fleuve Kızılırmak à Avanos, Turquie}}\n|Source         ={{own}}\n|Author         =[[User:Bgag|Bernard Gagnon]]\n|Date           =2014-05-21\n|Permission     =\n|other_versions =\n}}\n{{Location|38|43|3.59|N|34|50|52.94|E|heading:W}}\n\n== {{int:license-header}} ==\n{{self|GFDL|cc-by-sa-3.0,2.5,2.0,1.0}}\n\n{{QualityImage}}\n\n[[Category:Kızılırmak River in Avanos]]\n[[Category:Quality images of Cappadocia]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=902749475",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.575Z"
+}

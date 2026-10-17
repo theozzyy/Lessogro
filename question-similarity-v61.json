@@ -1,0 +1,3242 @@
+[
+  {
+    "key": "v61-matematik-t03-q1",
+    "score": 0.6352941176470588,
+    "question": "y=x−1 doğrusu ile x ekseni arasında 0≤x≤3 aralığındaki toplam alan 5/2 birimkaredir.",
+    "answer": "5/2",
+    "nearestKey": "v61-matematik-t03-q3",
+    "nearestQuestion": "y=x³ ile x ekseni arasında −2≤x≤2 aralığındaki toplam alan 8 birimkaredir.",
+    "nearestAnswer": "8"
+  },
+  {
+    "key": "v61-matematik-t03-q3",
+    "score": 0.6352941176470588,
+    "question": "y=x³ ile x ekseni arasında −2≤x≤2 aralığındaki toplam alan 8 birimkaredir.",
+    "answer": "8",
+    "nearestKey": "v61-matematik-t03-q1",
+    "nearestQuestion": "y=x−1 doğrusu ile x ekseni arasında 0≤x≤3 aralığındaki toplam alan 5/2 birimkaredir.",
+    "nearestAnswer": "5/2"
+  },
+  {
+    "key": "v61-teknoloji-t03-q2",
+    "score": 0.4788732394366197,
+    "question": "TP=30, FP=10 verilen sınıflandırmada kesinlik 0,75 olur.",
+    "answer": "0,75",
+    "nearestKey": "v61-teknoloji-t03-q3",
+    "nearestQuestion": "TP=30, FN=20 verilen sınıflandırmada duyarlılık 0,6 olur.",
+    "nearestAnswer": "0,6"
+  },
+  {
+    "key": "v61-teknoloji-t03-q3",
+    "score": 0.4788732394366197,
+    "question": "TP=30, FN=20 verilen sınıflandırmada duyarlılık 0,6 olur.",
+    "answer": "0,6",
+    "nearestKey": "v61-teknoloji-t03-q2",
+    "nearestQuestion": "TP=30, FP=10 verilen sınıflandırmada kesinlik 0,75 olur.",
+    "nearestAnswer": "0,75"
+  },
+  {
+    "key": "v61-vatandaslik-t01-q4",
+    "score": 0.4057142857142857,
+    "question": "380 oyla kabul edilen anayasa değişikliği Cumhurbaşkanınca geri gönderilmezse halkoyuna sunulur.",
+    "answer": "halkoyuna",
+    "nearestKey": "v61-vatandaslik-t01-q5",
+    "nearestQuestion": "Anayasa değişikliği 410 oyla kabul edilmiştir. Cumhurbaşkanının geri gönderme veya halkoyuna sunma seçenekleri saklıyken bu sayı üçte iki eşiğinin aşıldığını gösterir.",
+    "nearestAnswer": "üçte iki"
+  },
+  {
+    "key": "v61-vatandaslik-t01-q5",
+    "score": 0.4057142857142857,
+    "question": "Anayasa değişikliği 410 oyla kabul edilmiştir. Cumhurbaşkanının geri gönderme veya halkoyuna sunma seçenekleri saklıyken bu sayı üçte iki eşiğinin aşıldığını gösterir.",
+    "answer": "üçte iki",
+    "nearestKey": "v61-vatandaslik-t01-q4",
+    "nearestQuestion": "380 oyla kabul edilen anayasa değişikliği Cumhurbaşkanınca geri gönderilmezse halkoyuna sunulur.",
+    "nearestAnswer": "halkoyuna"
+  },
+  {
+    "key": "v61-vatandaslik-t01-q1",
+    "score": 0.40310077519379844,
+    "question": "600 üyeli TBMM’de anayasa değişikliği teklifini yazılı olarak sunmak için en az 200 milletvekili gerekir.",
+    "answer": "200",
+    "nearestKey": "v61-vatandaslik-t01-q2",
+    "nearestQuestion": "600 üyeli Mecliste anayasa değişikliği teklifinin kabulü için en az 360 gizli kabul oyu gerekir.",
+    "nearestAnswer": "360"
+  },
+  {
+    "key": "v61-vatandaslik-t01-q2",
+    "score": 0.40310077519379844,
+    "question": "600 üyeli Mecliste anayasa değişikliği teklifinin kabulü için en az 360 gizli kabul oyu gerekir.",
+    "answer": "360",
+    "nearestKey": "v61-vatandaslik-t01-q1",
+    "nearestQuestion": "600 üyeli TBMM’de anayasa değişikliği teklifini yazılı olarak sunmak için en az 200 milletvekili gerekir.",
+    "nearestAnswer": "200"
+  },
+  {
+    "key": "v61-matematik-t04-q1",
+    "score": 0.38461538461538464,
+    "question": "X, 0 değerini 1/2, 4 değerini 1/4 ve 8 değerini 1/4 olasılıkla alıyor. E(X)=3 olur.",
+    "answer": "3",
+    "nearestKey": "v61-matematik-t04-q3",
+    "nearestQuestion": "X, −1 ve 1 değerlerini eşit olasılıkla alıyorsa Var(X)=bir olur.",
+    "nearestAnswer": "bir"
+  },
+  {
+    "key": "v61-matematik-t04-q3",
+    "score": 0.38461538461538464,
+    "question": "X, −1 ve 1 değerlerini eşit olasılıkla alıyorsa Var(X)=bir olur.",
+    "answer": "bir",
+    "nearestKey": "v61-matematik-t04-q1",
+    "nearestQuestion": "X, 0 değerini 1/2, 4 değerini 1/4 ve 8 değerini 1/4 olasılıkla alıyor. E(X)=3 olur.",
+    "nearestAnswer": "3"
+  },
+  {
+    "key": "v61-mimari-t04-q1",
+    "score": 0.36666666666666664,
+    "question": "Düz zemindeki 2 m düşey çubuk için Güneş yüksekliği 45° olduğunda ideal gölge boyu iki m olur.",
+    "answer": "iki",
+    "nearestKey": "v61-mimari-t04-q2",
+    "nearestQuestion": "Düşey eleman yüksekliği sabitken Güneş yüksekliği artarsa düz zemindeki gölge boyu kısalır.",
+    "nearestAnswer": "kısalır"
+  },
+  {
+    "key": "v61-mimari-t04-q2",
+    "score": 0.36666666666666664,
+    "question": "Düşey eleman yüksekliği sabitken Güneş yüksekliği artarsa düz zemindeki gölge boyu kısalır.",
+    "answer": "kısalır",
+    "nearestKey": "v61-mimari-t04-q1",
+    "nearestQuestion": "Düz zemindeki 2 m düşey çubuk için Güneş yüksekliği 45° olduğunda ideal gölge boyu iki m olur.",
+    "nearestAnswer": "iki"
+  },
+  {
+    "key": "v61-muzik-t02-q2",
+    "score": 0.3617021276595745,
+    "question": "İki diyezli majör tonalite re majördür.",
+    "answer": "re",
+    "nearestKey": "v61-muzik-t02-q3",
+    "nearestQuestion": "Bir bemollü majör tonalite fa majördür.",
+    "nearestAnswer": "fa"
+  },
+  {
+    "key": "v61-muzik-t02-q3",
+    "score": 0.3617021276595745,
+    "question": "Bir bemollü majör tonalite fa majördür.",
+    "answer": "fa",
+    "nearestKey": "v61-muzik-t02-q2",
+    "nearestQuestion": "İki diyezli majör tonalite re majördür.",
+    "nearestAnswer": "re"
+  },
+  {
+    "key": "v61-astronomi-t02-q2",
+    "score": 0.34959349593495936,
+    "question": "Gezegen kütlesi 4 katına çıkıp yarıçapı sabit kalırsa kaçış hızı ilk değerin 2 katı olur.",
+    "answer": "2",
+    "nearestKey": "v61-astronomi-t02-q3",
+    "nearestQuestion": "Kütlesi değişmeyen gezegenin yarıçapı iki kat olsa ideal yüzey kaçış hızı ilk hızın 1/√2 katıdır.",
+    "nearestAnswer": "1/√2"
+  },
+  {
+    "key": "v61-astronomi-t02-q3",
+    "score": 0.34959349593495936,
+    "question": "Kütlesi değişmeyen gezegenin yarıçapı iki kat olsa ideal yüzey kaçış hızı ilk hızın 1/√2 katıdır.",
+    "answer": "1/√2",
+    "nearestKey": "v61-astronomi-t02-q2",
+    "nearestQuestion": "Gezegen kütlesi 4 katına çıkıp yarıçapı sabit kalırsa kaçış hızı ilk değerin 2 katı olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-muzik-t01-q4",
+    "score": 0.3333333333333333,
+    "question": "Üçlü akorun ikinci çevriminin yaygın rakamlı bas göstergesi 6/4 olur.",
+    "answer": "6/4",
+    "nearestKey": "v61-muzik-t01-q5",
+    "nearestQuestion": "Bir yedili akorun yedilisi basta bulunuyorsa yaygın çevrim göstergesi 4/2 olur.",
+    "nearestAnswer": "4/2"
+  },
+  {
+    "key": "v61-muzik-t01-q5",
+    "score": 0.3333333333333333,
+    "question": "Bir yedili akorun yedilisi basta bulunuyorsa yaygın çevrim göstergesi 4/2 olur.",
+    "answer": "4/2",
+    "nearestKey": "v61-muzik-t01-q4",
+    "nearestQuestion": "Üçlü akorun ikinci çevriminin yaygın rakamlı bas göstergesi 6/4 olur.",
+    "nearestAnswer": "6/4"
+  },
+  {
+    "key": "v61-tip-t04-q2",
+    "score": 0.3208955223880597,
+    "question": "Diğer koşullar sabitken ADH’nin su geri emilimini artırması idrar hacmini azaltıp yoğunluğunu artırabilir.",
+    "answer": "artırabilir",
+    "nearestKey": "v61-tip-t04-q3",
+    "nearestQuestion": "GFR değişmeden idrar hacminin azalması, tübüllerde net su geri emiliminin artması ile açıklanabilir.",
+    "nearestAnswer": "artması"
+  },
+  {
+    "key": "v61-tip-t04-q3",
+    "score": 0.3208955223880597,
+    "question": "GFR değişmeden idrar hacminin azalması, tübüllerde net su geri emiliminin artması ile açıklanabilir.",
+    "answer": "artması",
+    "nearestKey": "v61-tip-t04-q2",
+    "nearestQuestion": "Diğer koşullar sabitken ADH’nin su geri emilimini artırması idrar hacmini azaltıp yoğunluğunu artırabilir.",
+    "nearestAnswer": "artırabilir"
+  },
+  {
+    "key": "v61-kimya-t03-q4",
+    "score": 0.3181818181818182,
+    "question": "Aynı sıcaklıkta katalizör eklenen tersinir tepkimenin denge sabiti K değişmez.",
+    "answer": "değişmez",
+    "nearestKey": "v56-kimya-t01-q2",
+    "nearestQuestion": "A⇌B tepkimesinin belirli sıcaklıktaki denge sabiti 5 ise B⇌A tepkimesinin aynı sıcaklıktaki sabiti 1/5 olur.",
+    "nearestAnswer": "1/5"
+  },
+  {
+    "key": "v61-vatandaslik-t01-q3",
+    "score": 0.3018867924528302,
+    "question": "Anayasa değişikliğine 450 üye katılıyor; 350 kabul oyu çıkıyor. Katılanların çoğunluğu sağlansa da anayasal kabul eşiğine ulaşmak için 10 ek kabul oyu gerekir.",
+    "answer": "10",
+    "nearestKey": "v53-vatandaslik-meclis-yeter-sayisi-q2",
+    "nearestQuestion": "600 üyeli TBMM'de genel kurala tabi oylamaya 240 kişi katılıyor. Katılanların salt çoğunluğu 121 olsa da anayasal karar tabanı nedeniyle kabul için en az 151 olumlu oy gerekir.",
+    "nearestAnswer": "151"
+  },
+  {
+    "key": "v61-tip-t01-q1",
+    "score": 0.2956521739130435,
+    "question": "Standart öğretici EKG’de ventriküllerin depolarizasyonu esas olarak QRS kompleksiyle ilişkilidir.",
+    "answer": "QRS",
+    "nearestKey": "v61-tip-t01-q2",
+    "nearestQuestion": "P dalgası esas olarak atriyumların depolarizasyonuyla ilişkilidir.",
+    "nearestAnswer": "atriyumların"
+  },
+  {
+    "key": "v61-tip-t01-q2",
+    "score": 0.2956521739130435,
+    "question": "P dalgası esas olarak atriyumların depolarizasyonuyla ilişkilidir.",
+    "answer": "atriyumların",
+    "nearestKey": "v61-tip-t01-q1",
+    "nearestQuestion": "Standart öğretici EKG’de ventriküllerin depolarizasyonu esas olarak QRS kompleksiyle ilişkilidir.",
+    "nearestAnswer": "QRS"
+  },
+  {
+    "key": "v61-fizik-t03-q3",
+    "score": 0.294478527607362,
+    "question": "Başlangıçtaki ana çekirdeklerin 7/8’i bozunmuşsa geçen süre yarı ömrün 3 katıdır.",
+    "answer": "3",
+    "nearestKey": "science-fizik-yari-omur",
+    "nearestQuestion": "Radyoaktif bir örnekte başlangıçtaki kararsız çekirdeklerin yarısının bozunması için geçen süreye yarı ömür denir. Bu süre aynı izotop için karakteristiktir.",
+    "nearestAnswer": "yarı ömür"
+  },
+  {
+    "key": "v61-teknoloji-t01-q4",
+    "score": 0.29347826086956524,
+    "question": "192.0.2.130/26 adresinin ağ adresi 192.0.2.128 olur.",
+    "answer": "128",
+    "nearestKey": "v61-teknoloji-t01-q5",
+    "nearestQuestion": "192.0.2.65 ve 192.0.2.126 adresleri /26 alt ağındadır. Bu bloğun yayın adresinin son okteti 127 olur.",
+    "nearestAnswer": "127"
+  },
+  {
+    "key": "v61-teknoloji-t01-q5",
+    "score": 0.29347826086956524,
+    "question": "192.0.2.65 ve 192.0.2.126 adresleri /26 alt ağındadır. Bu bloğun yayın adresinin son okteti 127 olur.",
+    "answer": "127",
+    "nearestKey": "v61-teknoloji-t01-q4",
+    "nearestQuestion": "192.0.2.130/26 adresinin ağ adresi 192.0.2.128 olur.",
+    "nearestAnswer": "128"
+  },
+  {
+    "key": "v61-biyoloji-t03-q1",
+    "score": 0.2814814814814815,
+    "question": "Lojistik modelde N=K olduğunda r pozitif olsa da net büyüme hızı 0 olur.",
+    "answer": "0",
+    "nearestKey": "v61-biyoloji-t03-q5",
+    "nearestQuestion": "K değeri 1000’den 600’e düşen habitatta N=800 ve r>0 olsun. Lojistik modelin net büyüme hızının işareti negatif olur.",
+    "nearestAnswer": "negatif"
+  },
+  {
+    "key": "v61-biyoloji-t03-q5",
+    "score": 0.2814814814814815,
+    "question": "K değeri 1000’den 600’e düşen habitatta N=800 ve r>0 olsun. Lojistik modelin net büyüme hızının işareti negatif olur.",
+    "answer": "negatif",
+    "nearestKey": "v61-biyoloji-t03-q1",
+    "nearestQuestion": "Lojistik modelde N=K olduğunda r pozitif olsa da net büyüme hızı 0 olur.",
+    "nearestAnswer": "0"
+  },
+  {
+    "key": "v61-muzik-t03-q1",
+    "score": 0.27972027972027974,
+    "question": "Dörtlük vuruş dakikada 120 ise bir vuruş 1/2 saniyedir. Bu süreye eşit yayılan sekizlik üçlemenin her notası 1/6 saniye sürer.",
+    "answer": "1/6",
+    "nearestKey": "v61-muzik-t03-q2",
+    "nearestQuestion": "Dörtlük=60 temposunda bir dörtlük süresine yayılan üç eş notanın her biri 1/3 saniye sürer.",
+    "nearestAnswer": "1/3"
+  },
+  {
+    "key": "v61-muzik-t03-q2",
+    "score": 0.27972027972027974,
+    "question": "Dörtlük=60 temposunda bir dörtlük süresine yayılan üç eş notanın her biri 1/3 saniye sürer.",
+    "answer": "1/3",
+    "nearestKey": "v61-muzik-t03-q1",
+    "nearestQuestion": "Dörtlük vuruş dakikada 120 ise bir vuruş 1/2 saniyedir. Bu süreye eşit yayılan sekizlik üçlemenin her notası 1/6 saniye sürer.",
+    "nearestAnswer": "1/6"
+  },
+  {
+    "key": "v61-muzik-t02-q4",
+    "score": 0.27564102564102566,
+    "question": "Bir diyezli donanımı paylaşan iki parçada karar sesleri sırasıyla sol ve mi’dir. İkinci parçanın tonal merkezi mi minör olur.",
+    "answer": "mi minör",
+    "nearestKey": "v45-music-relative-minor",
+    "nearestQuestion": "Do majörün ilgili minörü la minördür. Bu iki tonalite aynı donanımı paylaşır, fakat karar sesleri farklıdır.",
+    "nearestAnswer": "la minördür"
+  },
+  {
+    "key": "v61-psikoloji-t04-q3",
+    "score": 0.27564102564102566,
+    "question": "Koşullanmış uyaranın koşulsuz uyaran olmadan tekrarlanmasıyla tepkinin azalması sönme olarak adlandırılır.",
+    "answer": "sönme",
+    "nearestKey": "humanities-habituasyon",
+    "nearestQuestion": "Tekrarlanan bir uyaranın zamanla daha zayıf tepki oluşturması habituasyon olarak adlandırılır. Bu, basit bir öğrenme biçimidir.",
+    "nearestAnswer": "habituasyon"
+  },
+  {
+    "key": "v61-teknoloji-t01-q1",
+    "score": 0.2727272727272727,
+    "question": "Klasik IPv4 /26 alt ağında toplam adres sayısı 64 olur.",
+    "answer": "64",
+    "nearestKey": "v61-teknoloji-t01-q2",
+    "nearestQuestion": "Klasik yayın adresli /27 alt ağında ağa ve yayına ayrılan iki adres dışında kullanılabilir uç adres sayısı 30 olur.",
+    "nearestAnswer": "30"
+  },
+  {
+    "key": "v61-teknoloji-t01-q2",
+    "score": 0.2727272727272727,
+    "question": "Klasik yayın adresli /27 alt ağında ağa ve yayına ayrılan iki adres dışında kullanılabilir uç adres sayısı 30 olur.",
+    "answer": "30",
+    "nearestKey": "v61-teknoloji-t01-q1",
+    "nearestQuestion": "Klasik IPv4 /26 alt ağında toplam adres sayısı 64 olur.",
+    "nearestAnswer": "64"
+  },
+  {
+    "key": "v61-astronomi-t02-q5",
+    "score": 0.2677165354330709,
+    "question": "Aynı M ve R için ideal yüzey kaçış hızı, yüzeye yakın dairesel yörünge hızının √2 katıdır.",
+    "answer": "√2",
+    "nearestKey": "v61-astronomi-t02-q3",
+    "nearestQuestion": "Kütlesi değişmeyen gezegenin yarıçapı iki kat olsa ideal yüzey kaçış hızı ilk hızın 1/√2 katıdır.",
+    "nearestAnswer": "1/√2"
+  },
+  {
+    "key": "v61-muzik-t02-q5",
+    "score": 0.26666666666666666,
+    "question": "La majör ile ilgili minörü aynı üç diyezli donanımı paylaşır. Aynı toniğe sahip la doğal minöre geçildiğinde donanımdaki diyez sayısı 0 olur.",
+    "answer": "0",
+    "nearestKey": "v45-music-relative-minor",
+    "nearestQuestion": "Do majörün ilgili minörü la minördür. Bu iki tonalite aynı donanımı paylaşır, fakat karar sesleri farklıdır.",
+    "nearestAnswer": "la minördür"
+  },
+  {
+    "key": "v61-biyoloji-t03-q2",
+    "score": 0.26548672566371684,
+    "question": "Sabit r ve K’li lojistik modelde toplam artış hızı en büyükken N/K oranı 1/2 olur.",
+    "answer": "1/2",
+    "nearestKey": "v61-biyoloji-t03-q1",
+    "nearestQuestion": "Lojistik modelde N=K olduğunda r pozitif olsa da net büyüme hızı 0 olur.",
+    "nearestAnswer": "0"
+  },
+  {
+    "key": "v61-fizik-t04-q1",
+    "score": 0.26490066225165565,
+    "question": "I=mR²/2 olan düzgün silindir v hızıyla kaymadan yuvarlanıyor. Toplam kinetik enerjisi mv²’nin 3/4 katıdır.",
+    "answer": "3/4",
+    "nearestKey": "v61-fizik-t04-q2",
+    "nearestQuestion": "İnce halka için I=mR² verilirse kaymadan yuvarlanmada dönme enerjisinin toplam enerjiye oranı 1/2 olur.",
+    "nearestAnswer": "1/2"
+  },
+  {
+    "key": "v61-fizik-t04-q2",
+    "score": 0.26490066225165565,
+    "question": "İnce halka için I=mR² verilirse kaymadan yuvarlanmada dönme enerjisinin toplam enerjiye oranı 1/2 olur.",
+    "answer": "1/2",
+    "nearestKey": "v61-fizik-t04-q1",
+    "nearestQuestion": "I=mR²/2 olan düzgün silindir v hızıyla kaymadan yuvarlanıyor. Toplam kinetik enerjisi mv²’nin 3/4 katıdır.",
+    "nearestAnswer": "3/4"
+  },
+  {
+    "key": "v61-vatandaslik-t02-q2",
+    "score": 0.2647058823529412,
+    "question": "Cumhurbaşkanının yeniden görüşülmek üzere geri gönderme yetkisinin dışında tutulan kanun türü bütçe kanunudur.",
+    "answer": "bütçe",
+    "nearestKey": "v61-vatandaslik-t02-q5",
+    "nearestQuestion": "TBMM, geri gönderilen kanunu değiştirerek kabul ediyor. Bu durum aynen kabulden farklıdır; Cumhurbaşkanı için yeniden geri gönderme yolu mümkündür.",
+    "nearestAnswer": "geri gönderme"
+  },
+  {
+    "key": "v61-vatandaslik-t02-q5",
+    "score": 0.2647058823529412,
+    "question": "TBMM, geri gönderilen kanunu değiştirerek kabul ediyor. Bu durum aynen kabulden farklıdır; Cumhurbaşkanı için yeniden geri gönderme yolu mümkündür.",
+    "answer": "geri gönderme",
+    "nearestKey": "v61-vatandaslik-t02-q2",
+    "nearestQuestion": "Cumhurbaşkanının yeniden görüşülmek üzere geri gönderme yetkisinin dışında tutulan kanun türü bütçe kanunudur.",
+    "nearestAnswer": "bütçe"
+  },
+  {
+    "key": "v61-matematik-t01-q2",
+    "score": 0.2642857142857143,
+    "question": "Merkezi (−2,3), yarıçapı 5 olan çemberin x²+y²+4x−6y+c=0 biçimindeki denkleminde c=−12 olur.",
+    "answer": "−12",
+    "nearestKey": "v61-matematik-t01-q4",
+    "nearestQuestion": "Merkezi (1,2), yarıçapı 3 olan çembere 3x+4y+c=0 doğrusunun teğet olabilmesi için c değerleri toplamı −22 olur.",
+    "nearestAnswer": "−22"
+  },
+  {
+    "key": "v61-matematik-t01-q4",
+    "score": 0.2642857142857143,
+    "question": "Merkezi (1,2), yarıçapı 3 olan çembere 3x+4y+c=0 doğrusunun teğet olabilmesi için c değerleri toplamı −22 olur.",
+    "answer": "−22",
+    "nearestKey": "v61-matematik-t01-q2",
+    "nearestQuestion": "Merkezi (−2,3), yarıçapı 5 olan çemberin x²+y²+4x−6y+c=0 biçimindeki denkleminde c=−12 olur.",
+    "nearestAnswer": "−12"
+  },
+  {
+    "key": "v61-muzik-t04-q4",
+    "score": 0.2621359223300971,
+    "question": "Do-mi bemol aralığı eşit aralıklı düzende 3 yarım sestir.",
+    "answer": "3",
+    "nearestKey": "humanities-yarim-ses",
+    "nearestQuestion": "On iki eşit aralıklı düzenle akort edilmiş bir sistemde oktav, on iki eşit yarım sese bölünür.",
+    "nearestAnswer": "on iki"
+  },
+  {
+    "key": "v61-biyoloji-t02-q1",
+    "score": 0.2589928057553957,
+    "question": "A hücresinin su potansiyeli −0,3 MPa, B’ninki −0,8 MPa’dır. Geçirgen bağlantıda suyun net yönü A’dan B’ye olur.",
+    "answer": "A’dan B’ye",
+    "nearestKey": "v61-biyoloji-t02-q2",
+    "nearestQuestion": "Bir bitki hücresinde ozmotik potansiyel −0,7 MPa, basınç potansiyeli +0,4 MPa ise toplam su potansiyeli −0,3 MPa’dır.",
+    "nearestAnswer": "−0,3"
+  },
+  {
+    "key": "v61-biyoloji-t02-q2",
+    "score": 0.2589928057553957,
+    "question": "Bir bitki hücresinde ozmotik potansiyel −0,7 MPa, basınç potansiyeli +0,4 MPa ise toplam su potansiyeli −0,3 MPa’dır.",
+    "answer": "−0,3",
+    "nearestKey": "v61-biyoloji-t02-q1",
+    "nearestQuestion": "A hücresinin su potansiyeli −0,3 MPa, B’ninki −0,8 MPa’dır. Geçirgen bağlantıda suyun net yönü A’dan B’ye olur.",
+    "nearestAnswer": "A’dan B’ye"
+  },
+  {
+    "key": "v61-muzecilik-t02-q1",
+    "score": 0.2582781456953642,
+    "question": "Olay olasılığı 0,02 ve gerçekleşirse varsayılan kayıp 100 birim ise basit beklenen kayıp 2 birim olur.",
+    "answer": "2",
+    "nearestKey": "v61-muzecilik-t02-q2",
+    "nearestQuestion": "A olayının olasılığı 0,01, kaybı 400; B’nin olasılığı 0,05, kaybı 50 birimdir. Basit beklenen kayıp modelinde daha yüksek öncelik ilk olayındadır.",
+    "nearestAnswer": "ilk"
+  },
+  {
+    "key": "v61-muzecilik-t02-q2",
+    "score": 0.2582781456953642,
+    "question": "A olayının olasılığı 0,01, kaybı 400; B’nin olasılığı 0,05, kaybı 50 birimdir. Basit beklenen kayıp modelinde daha yüksek öncelik ilk olayındadır.",
+    "answer": "ilk",
+    "nearestKey": "v61-muzecilik-t02-q1",
+    "nearestQuestion": "Olay olasılığı 0,02 ve gerçekleşirse varsayılan kayıp 100 birim ise basit beklenen kayıp 2 birim olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-vatandaslik-t02-q4",
+    "score": 0.25821596244131456,
+    "question": "600 üyeli TBMM’nin geri gönderilen kanunu aynen kabul etmesi için üye tamsayısının salt çoğunluğu, yani en az 301 oy gerekir.",
+    "answer": "301",
+    "nearestKey": "v53-vatandaslik-meclis-yeter-sayisi-q2",
+    "nearestQuestion": "600 üyeli TBMM'de genel kurala tabi oylamaya 240 kişi katılıyor. Katılanların salt çoğunluğu 121 olsa da anayasal karar tabanı nedeniyle kabul için en az 151 olumlu oy gerekir.",
+    "nearestAnswer": "151"
+  },
+  {
+    "key": "v61-muzik-t04-q2",
+    "score": 0.25757575757575757,
+    "question": "Do ile fa diyez arasındaki aralık, nota harfleri ve nitelik birlikte düşünüldüğünde artmış dörtlü olur.",
+    "answer": "artmış dörtlü",
+    "nearestKey": "v57-muzik-t03-q2",
+    "nearestQuestion": "La armonik minörde doğal fa ile sol diyez arasında artmış ikili aralık bulunur.",
+    "nearestAnswer": "artmış ikili"
+  },
+  {
+    "key": "v61-vatandaslik-t04-q4",
+    "score": 0.2556818181818182,
+    "question": "Elverişli daha hafif bir araç varken çok ağır müdahale seçilmesi, ölçülülüğün gereklilik boyutuyla özellikle ilişkilidir.",
+    "answer": "gereklilik",
+    "nearestKey": "v56-vatandaslik-t01-q2",
+    "nearestQuestion": "Aynı meşru amaca daha hafif bir araçla ulaşılabildiği hâlde çok ağır bir sınırlama seçilmesi, ölçülülük yönünden sorgulanır.",
+    "nearestAnswer": "ölçülülük"
+  },
+  {
+    "key": "v61-fizik-t03-q1",
+    "score": 0.2540983606557377,
+    "question": "Başlangıç aktivitesi 640 Bq olan örnek dört yarı ömür sonra 40 Bq aktivite gösterir.",
+    "answer": "40",
+    "nearestKey": "v61-fizik-t03-q5",
+    "nearestQuestion": "Yarı ömrü 4 saat olan X ile 8 saat olan Y’nin başlangıç aktiviteleri eşittir. 8 saat sonra A_X/A_Y=1/2 olur.",
+    "nearestAnswer": "1/2"
+  },
+  {
+    "key": "v61-fizik-t03-q5",
+    "score": 0.2540983606557377,
+    "question": "Yarı ömrü 4 saat olan X ile 8 saat olan Y’nin başlangıç aktiviteleri eşittir. 8 saat sonra A_X/A_Y=1/2 olur.",
+    "answer": "1/2",
+    "nearestKey": "v61-fizik-t03-q1",
+    "nearestQuestion": "Başlangıç aktivitesi 640 Bq olan örnek dört yarı ömür sonra 40 Bq aktivite gösterir.",
+    "nearestAnswer": "40"
+  },
+  {
+    "key": "v61-astronomi-t04-q1",
+    "score": 0.25384615384615383,
+    "question": "40° kuzey enleminde kuzey gök kutbunun ideal ufuk üstü yüksekliği kırk derecedir.",
+    "answer": "kırk",
+    "nearestKey": "v61-astronomi-t04-q5",
+    "nearestQuestion": "40° kuzey enleminde deklinasyonu +60° olan yıldız için ideal ufuk modelinde doğru sonuç yıldız batmaz biçimindedir.",
+    "nearestAnswer": "yıldız batmaz"
+  },
+  {
+    "key": "v61-astronomi-t04-q5",
+    "score": 0.25384615384615383,
+    "question": "40° kuzey enleminde deklinasyonu +60° olan yıldız için ideal ufuk modelinde doğru sonuç yıldız batmaz biçimindedir.",
+    "answer": "yıldız batmaz",
+    "nearestKey": "v61-astronomi-t04-q1",
+    "nearestQuestion": "40° kuzey enleminde kuzey gök kutbunun ideal ufuk üstü yüksekliği kırk derecedir.",
+    "nearestAnswer": "kırk"
+  },
+  {
+    "key": "v61-fizik-t04-q3",
+    "score": 0.25,
+    "question": "Düzgün silindir durgunluktan h=0,75 m yükseklikten ideal kaymadan yuvarlanıyor. g=10 m/s² için son hızı √on m/s’dir.",
+    "answer": "on",
+    "nearestKey": "v61-fizik-t04-q1",
+    "nearestQuestion": "I=mR²/2 olan düzgün silindir v hızıyla kaymadan yuvarlanıyor. Toplam kinetik enerjisi mv²’nin 3/4 katıdır.",
+    "nearestAnswer": "3/4"
+  },
+  {
+    "key": "v61-edebiyat-t04-q1",
+    "score": 0.24489795918367346,
+    "question": "Ben kıyıya, o istasyona ifadesinde ortak yüklemin bağlamdan tamamlanması mümkünse eksilti kullanımı söz konusu olabilir.",
+    "answer": "eksilti",
+    "nearestKey": "v61-edebiyat-t04-q2",
+    "nearestQuestion": "“Ben eski defteri seçtim, o yeni olanı.” cümlesinde ikinci bölümün söylenmeyen yüklemi bağlamdan “seçti” olarak tamamlanıyor. Bu kullanım eksilti örneğidir.",
+    "nearestAnswer": "eksilti"
+  },
+  {
+    "key": "v61-edebiyat-t04-q2",
+    "score": 0.24489795918367346,
+    "question": "“Ben eski defteri seçtim, o yeni olanı.” cümlesinde ikinci bölümün söylenmeyen yüklemi bağlamdan “seçti” olarak tamamlanıyor. Bu kullanım eksilti örneğidir.",
+    "answer": "eksilti",
+    "nearestKey": "v61-edebiyat-t04-q1",
+    "nearestQuestion": "Ben kıyıya, o istasyona ifadesinde ortak yüklemin bağlamdan tamamlanması mümkünse eksilti kullanımı söz konusu olabilir.",
+    "nearestAnswer": "eksilti"
+  },
+  {
+    "key": "v61-matematik-t01-q5",
+    "score": 0.24166666666666667,
+    "question": "Merkezi orijin, yarıçapı 4 olan çembere göre (6,0) noktasının kuvveti 20 olur.",
+    "answer": "20",
+    "nearestKey": "v61-matematik-t01-q2",
+    "nearestQuestion": "Merkezi (−2,3), yarıçapı 5 olan çemberin x²+y²+4x−6y+c=0 biçimindeki denkleminde c=−12 olur.",
+    "nearestAnswer": "−12"
+  },
+  {
+    "key": "v61-astronomi-t03-q2",
+    "score": 0.24060150375939848,
+    "question": "Işığın yayıldığı dönemde ölçek faktörü bugünkünün 1/4’ü ise kozmolojik kırmızıya kayma z=3 olur.",
+    "answer": "3",
+    "nearestKey": "v61-astronomi-t03-q3",
+    "nearestQuestion": "z=2 olan bir kaynağın yayım anındaki ölçek faktörü, bugün a₀=1 alınırsa 1/3 olur.",
+    "nearestAnswer": "1/3"
+  },
+  {
+    "key": "v61-astronomi-t03-q3",
+    "score": 0.24060150375939848,
+    "question": "z=2 olan bir kaynağın yayım anındaki ölçek faktörü, bugün a₀=1 alınırsa 1/3 olur.",
+    "answer": "1/3",
+    "nearestKey": "v61-astronomi-t03-q2",
+    "nearestQuestion": "Işığın yayıldığı dönemde ölçek faktörü bugünkünün 1/4’ü ise kozmolojik kırmızıya kayma z=3 olur.",
+    "nearestAnswer": "3"
+  },
+  {
+    "key": "v61-astronomi-t02-q4",
+    "score": 0.23776223776223776,
+    "question": "Aynı ortalama yoğunluktaki iki küresel gezegenden yarıçapı üç kat büyük olanın kaçış hızı 3 kat büyüktür.",
+    "answer": "3",
+    "nearestKey": "v61-astronomi-t02-q3",
+    "nearestQuestion": "Kütlesi değişmeyen gezegenin yarıçapı iki kat olsa ideal yüzey kaçış hızı ilk hızın 1/√2 katıdır.",
+    "nearestAnswer": "1/√2"
+  },
+  {
+    "key": "v61-fizik-t02-q2",
+    "score": 0.23333333333333334,
+    "question": "0,5 T alanda alanı 0,04 m² olan düz çerçevenin normali alanla 60° yapıyor. Manyetik akı 0,01 Wb’dir.",
+    "answer": "0,01",
+    "nearestKey": "v61-fizik-t02-q3",
+    "nearestQuestion": "Sabit B alanında yüzeyi alana dik olan bir çerçevenin normali 90° döndürülürse son akı, ilk akının 0 katına iner.",
+    "nearestAnswer": "0"
+  },
+  {
+    "key": "v61-fizik-t02-q3",
+    "score": 0.23333333333333334,
+    "question": "Sabit B alanında yüzeyi alana dik olan bir çerçevenin normali 90° döndürülürse son akı, ilk akının 0 katına iner.",
+    "answer": "0",
+    "nearestKey": "v61-fizik-t02-q2",
+    "nearestQuestion": "0,5 T alanda alanı 0,04 m² olan düz çerçevenin normali alanla 60° yapıyor. Manyetik akı 0,01 Wb’dir.",
+    "nearestAnswer": "0,01"
+  },
+  {
+    "key": "v61-astronomi-t01-q4",
+    "score": 0.23214285714285715,
+    "question": "Sönümleme yokken M=2 olan yıldız d=100 pc’de gözleniyor. Görünür kadiri 7 olur.",
+    "answer": "7",
+    "nearestKey": "v61-astronomi-t01-q5",
+    "nearestQuestion": "Sönümleme ihmal edilerek m−M=10 ölçülen yıldızın uzaklığı 1000 pc olur.",
+    "nearestAnswer": "1000"
+  },
+  {
+    "key": "v61-astronomi-t01-q5",
+    "score": 0.23214285714285715,
+    "question": "Sönümleme ihmal edilerek m−M=10 ölçülen yıldızın uzaklığı 1000 pc olur.",
+    "answer": "1000",
+    "nearestKey": "v61-astronomi-t01-q4",
+    "nearestQuestion": "Sönümleme yokken M=2 olan yıldız d=100 pc’de gözleniyor. Görünür kadiri 7 olur.",
+    "nearestAnswer": "7"
+  },
+  {
+    "key": "v61-vatandaslik-t03-q4",
+    "score": 0.23076923076923078,
+    "question": "AYM’nin iptal hükmünün yürürlüğünü yayımından itibaren erteleyebileceği anayasal üst süre 1 yıldır.",
+    "answer": "1",
+    "nearestKey": "v61-vatandaslik-t03-q5",
+    "nearestQuestion": "İptal hükmü için yayım tarihinden iki yıl sonraya yürürlük tarihi konulması, anayasal bir yıllık üst sınırını aşar.",
+    "nearestAnswer": "bir yıllık"
+  },
+  {
+    "key": "v61-vatandaslik-t03-q5",
+    "score": 0.23076923076923078,
+    "question": "İptal hükmü için yayım tarihinden iki yıl sonraya yürürlük tarihi konulması, anayasal bir yıllık üst sınırını aşar.",
+    "answer": "bir yıllık",
+    "nearestKey": "v61-vatandaslik-t03-q4",
+    "nearestQuestion": "AYM’nin iptal hükmünün yürürlüğünü yayımından itibaren erteleyebileceği anayasal üst süre 1 yıldır.",
+    "nearestAnswer": "1"
+  },
+  {
+    "key": "v61-astronomi-t03-q1",
+    "score": 0.23015873015873015,
+    "question": "Bir tayf çizgisinde λ_göz/λ_yayım=1,5 ise kırmızıya kayma z=0,5 olur.",
+    "answer": "0,5",
+    "nearestKey": "v61-astronomi-t03-q2",
+    "nearestQuestion": "Işığın yayıldığı dönemde ölçek faktörü bugünkünün 1/4’ü ise kozmolojik kırmızıya kayma z=3 olur.",
+    "nearestAnswer": "3"
+  },
+  {
+    "key": "v61-mimari-t03-q3",
+    "score": 0.2288135593220339,
+    "question": "Toplam kot sabitken eş rıht sayısı artırılırsa her rıhtın yüksekliği azalır.",
+    "answer": "azalır",
+    "nearestKey": "v61-mimari-t04-q2",
+    "nearestQuestion": "Düşey eleman yüksekliği sabitken Güneş yüksekliği artarsa düz zemindeki gölge boyu kısalır.",
+    "nearestAnswer": "kısalır"
+  },
+  {
+    "key": "v61-tarih-t03-q1",
+    "score": 0.22842639593908629,
+    "question": "1923 Türk-Yunan nüfus mübadelesinin kapsamındaki temel kategorileştirme dil yerine dinî aidiyet üzerinden kurulmuştur.",
+    "answer": "dinî",
+    "nearestKey": "v61-tarih-t03-q3",
+    "nearestQuestion": "Türkçe konuşan bir topluluğun mübadele kapsamını yalnız dilinden çıkarmak, anlaşmanın din temelli hukukî ölçütü yerine güncel dil kategorisi koyar.",
+    "nearestAnswer": "hukukî ölçütü"
+  },
+  {
+    "key": "v61-tarih-t03-q3",
+    "score": 0.22842639593908629,
+    "question": "Türkçe konuşan bir topluluğun mübadele kapsamını yalnız dilinden çıkarmak, anlaşmanın din temelli hukukî ölçütü yerine güncel dil kategorisi koyar.",
+    "answer": "hukukî ölçütü",
+    "nearestKey": "v61-tarih-t03-q1",
+    "nearestQuestion": "1923 Türk-Yunan nüfus mübadelesinin kapsamındaki temel kategorileştirme dil yerine dinî aidiyet üzerinden kurulmuştur.",
+    "nearestAnswer": "dinî"
+  },
+  {
+    "key": "v61-biyoloji-t04-q4",
+    "score": 0.22767857142857142,
+    "question": "Aynı antijenle ikinci karşılaşmadaki daha hızlı yanıtın önemli nedeni bellek hücrelerinin bulunmasıdır.",
+    "answer": "bellek",
+    "nearestKey": "v61-biyoloji-t04-q5",
+    "nearestQuestion": "A antijenine yanıt veren bellek hücreleri bulunan kişide B antijenine karşı aynı koruma varsayılıyor. Bu çıkarımda denetlenmesi gereken, reseptörlerin B’yi de tanımasını sağlayabilecek çapraz tanıma olasılığıdır.",
+    "nearestAnswer": "çapraz tanıma"
+  },
+  {
+    "key": "v61-biyoloji-t04-q5",
+    "score": 0.22767857142857142,
+    "question": "A antijenine yanıt veren bellek hücreleri bulunan kişide B antijenine karşı aynı koruma varsayılıyor. Bu çıkarımda denetlenmesi gereken, reseptörlerin B’yi de tanımasını sağlayabilecek çapraz tanıma olasılığıdır.",
+    "answer": "çapraz tanıma",
+    "nearestKey": "v61-biyoloji-t04-q4",
+    "nearestQuestion": "Aynı antijenle ikinci karşılaşmadaki daha hızlı yanıtın önemli nedeni bellek hücrelerinin bulunmasıdır.",
+    "nearestAnswer": "bellek"
+  },
+  {
+    "key": "v61-cografya-t01-q1",
+    "score": 0.22764227642276422,
+    "question": "Ortalama akım hızı 2,5 m/s ve ıslak kesit alanı 12 m² olan akarsuyun debisi 30 m³/s olur.",
+    "answer": "30",
+    "nearestKey": "v61-cografya-t01-q2",
+    "nearestQuestion": "Kesit alanı iki katına, ortalama hız 1,5 katına çıkarsa debi başlangıcın 3 katı olur.",
+    "nearestAnswer": "3"
+  },
+  {
+    "key": "v61-cografya-t01-q2",
+    "score": 0.22764227642276422,
+    "question": "Kesit alanı iki katına, ortalama hız 1,5 katına çıkarsa debi başlangıcın 3 katı olur.",
+    "answer": "3",
+    "nearestKey": "v61-cografya-t01-q1",
+    "nearestQuestion": "Ortalama akım hızı 2,5 m/s ve ıslak kesit alanı 12 m² olan akarsuyun debisi 30 m³/s olur.",
+    "nearestAnswer": "30"
+  },
+  {
+    "key": "v61-fizik-t04-q5",
+    "score": 0.2275132275132275,
+    "question": "Aynı h yüksekliğinden ideal kaymadan yuvarlanan eş kütleli ince halka ve dolu disk arasında tabanda daha büyük merkez hızına silindir ulaşır.",
+    "answer": "silindir",
+    "nearestKey": "v61-fizik-t04-q3",
+    "nearestQuestion": "Düzgün silindir durgunluktan h=0,75 m yükseklikten ideal kaymadan yuvarlanıyor. g=10 m/s² için son hızı √on m/s’dir.",
+    "nearestAnswer": "on"
+  },
+  {
+    "key": "v61-kimya-t01-q1",
+    "score": 0.22627737226277372,
+    "question": "2 mol He ve 3 mol Ne içeren ideal karışımın toplam basıncı 10 atm’dir. Ne’nin kısmi basıncı 6 atm olur.",
+    "answer": "6",
+    "nearestKey": "v61-kimya-t01-q5",
+    "nearestQuestion": "Aynı sıcaklıkta 2 L kapta 3 atm He ile 4 L kapta 1 atm Ne, toplam 6 L kapta karıştırılıyor. Toplam basınç 5/3 atm olur.",
+    "nearestAnswer": "5/3"
+  },
+  {
+    "key": "v61-kimya-t01-q5",
+    "score": 0.22627737226277372,
+    "question": "Aynı sıcaklıkta 2 L kapta 3 atm He ile 4 L kapta 1 atm Ne, toplam 6 L kapta karıştırılıyor. Toplam basınç 5/3 atm olur.",
+    "answer": "5/3",
+    "nearestKey": "v61-kimya-t01-q1",
+    "nearestQuestion": "2 mol He ve 3 mol Ne içeren ideal karışımın toplam basıncı 10 atm’dir. Ne’nin kısmi basıncı 6 atm olur.",
+    "nearestAnswer": "6"
+  },
+  {
+    "key": "v61-tarih-t04-q1",
+    "score": 0.2247191011235955,
+    "question": "1839 ve 1856 fermanları ile 1876 anayasal düzeni karşılaştırılıyor. Son metnin meclisli yönetim boyutunu araştırmak için yalnız hak ifadeleri değil parlamento kurumunun yetkileri de incelenir.",
+    "answer": "parlamento",
+    "nearestKey": "v61-tarih-t04-q2",
+    "nearestQuestion": "Bir arşivci yalnız 1856 tarihli bir belgeye dayanarak 1876 anayasal kurumunun o gün zaten kurulduğunu ileri sürüyor. Buradaki dönemleri karıştırma hatası anakronizm olarak adlandırılır.",
+    "nearestAnswer": "anakronizm"
+  },
+  {
+    "key": "v61-tarih-t04-q2",
+    "score": 0.2247191011235955,
+    "question": "Bir arşivci yalnız 1856 tarihli bir belgeye dayanarak 1876 anayasal kurumunun o gün zaten kurulduğunu ileri sürüyor. Buradaki dönemleri karıştırma hatası anakronizm olarak adlandırılır.",
+    "answer": "anakronizm",
+    "nearestKey": "v61-tarih-t04-q1",
+    "nearestQuestion": "1839 ve 1856 fermanları ile 1876 anayasal düzeni karşılaştırılıyor. Son metnin meclisli yönetim boyutunu araştırmak için yalnız hak ifadeleri değil parlamento kurumunun yetkileri de incelenir.",
+    "nearestAnswer": "parlamento"
+  },
+  {
+    "key": "v61-muzik-t04-q1",
+    "score": 0.22325581395348837,
+    "question": "Eşit aralıklı klavyede aynı tuşa denk gelen do♯ ve re♭ ayrı sesler gibi yazılmıştır. Bu durum aynı akustik yüksekliğe rağmen tonal işlevin farklı olabileceğini gösterir.",
+    "answer": "tonal işlevin",
+    "nearestKey": "v45-music-enharmonic",
+    "nearestQuestion": "Eşit aralıklı akortta do diyez ile re bemol aynı tuşta duyulur; farklı yazılan bu seslerin ilişkisi enharmonik eşitliktir.",
+    "nearestAnswer": "enharmonik eşitliktir"
+  },
+  {
+    "key": "v61-astronomi-t01-q1",
+    "score": 0.22297297297297297,
+    "question": "A yıldızı B’den 5 kadir daha küçük görünür kadire sahiptir. Aynı bantta A’nın gözlenen akısı B’nin 100 katıdır.",
+    "answer": "100",
+    "nearestKey": "v61-astronomi-t01-q2",
+    "nearestQuestion": "Aynı bantta iki kaynağın akıları oranı 100 ise görünür kadir farklarının mutlak değeri 5 olur.",
+    "nearestAnswer": "5"
+  },
+  {
+    "key": "v61-astronomi-t01-q2",
+    "score": 0.22297297297297297,
+    "question": "Aynı bantta iki kaynağın akıları oranı 100 ise görünür kadir farklarının mutlak değeri 5 olur.",
+    "answer": "5",
+    "nearestKey": "v61-astronomi-t01-q1",
+    "nearestQuestion": "A yıldızı B’den 5 kadir daha küçük görünür kadire sahiptir. Aynı bantta A’nın gözlenen akısı B’nin 100 katıdır.",
+    "nearestAnswer": "100"
+  },
+  {
+    "key": "v61-vatandaslik-t03-q1",
+    "score": 0.22123893805309736,
+    "question": "Anayasa Mahkemesinin kararları anayasal düzende kesin niteliktedir.",
+    "answer": "kesin",
+    "nearestKey": "v57-vatandaslik-t04-q2",
+    "nearestQuestion": "KDK’nın idareye verdiği tavsiye kararı, mahkemenin verdiği iptal kararıyla aynı nitelikte değildir.",
+    "nearestAnswer": "mahkemenin verdiği iptal kararıyla"
+  },
+  {
+    "key": "v61-kimya-t03-q5",
+    "score": 0.22058823529411764,
+    "question": "Katalizörün ileri ve geri etkinleşme enerjilerini düşürmesi, tepkimenin standart entalpi değişimini değiştirmez.",
+    "answer": "değiştirmez",
+    "nearestKey": "v57-kimya-t01-q2",
+    "nearestQuestion": "Bir tepkimenin ΔH değeri −80 kJ ise ters tepkimenin iki katı için entalpi değişimi +160 kJ olur.",
+    "nearestAnswer": "+160 kJ"
+  },
+  {
+    "key": "v61-felsefe-t01-q3",
+    "score": 0.21978021978021978,
+    "question": "Boş olmayan bir S kümesinde “Bazı S’ler P’dir” doğruyken “Bütün S’ler P’dir” yanlış olabilir. Bu iki durumu sağlayan en küçük S kümesinde 2 eleman bulunur.",
+    "answer": "2",
+    "nearestKey": "v56-felsefe-t01-q4",
+    "nearestQuestion": "Bir argümanda öncüller doğruyken sonucun yanlış olabildiği tek bir durum bulunması, çıkarımın geçersiz olduğunu gösterir.",
+    "nearestAnswer": "geçersiz"
+  },
+  {
+    "key": "v61-vatandaslik-t02-q3",
+    "score": 0.21965317919075145,
+    "question": "Geri gönderilmiş kanun 600 üyeli Mecliste 300 oyla aynen kabul edilmek isteniyor. Anayasa md. 89’a göre eksik olan sayı bir kabul oyudur.",
+    "answer": "bir",
+    "nearestKey": "v61-vatandaslik-t01-q4",
+    "nearestQuestion": "380 oyla kabul edilen anayasa değişikliği Cumhurbaşkanınca geri gönderilmezse halkoyuna sunulur.",
+    "nearestAnswer": "halkoyuna"
+  },
+  {
+    "key": "v61-biyoloji-t04-q3",
+    "score": 0.21951219512195122,
+    "question": "Virüsle enfekte hedef hücrenin ortadan kaldırılmasında doğrudan etkili özgül hücre grubu sitotoksik T hücreleridir.",
+    "answer": "sitotoksik",
+    "nearestKey": "v57-biyoloji-t03-q4",
+    "nearestQuestion": "Gelişim sırasında seçilmiş hücrelerin düzenli biçimde ortadan kaldırılması apoptoz ile gerçekleşebilir.",
+    "nearestAnswer": "apoptoz"
+  },
+  {
+    "key": "v61-astronomi-t01-q3",
+    "score": 0.21830985915492956,
+    "question": "Aynı yıldızın aynı banttaki kadiri −1’den +1’e çıkıyor. Son akısının ilk akısına oranı yaklaşık 0,158 olur.",
+    "answer": "0,158",
+    "nearestKey": "v61-astronomi-t01-q2",
+    "nearestQuestion": "Aynı bantta iki kaynağın akıları oranı 100 ise görünür kadir farklarının mutlak değeri 5 olur.",
+    "nearestAnswer": "5"
+  },
+  {
+    "key": "v61-astronomi-t02-q1",
+    "score": 0.21768707482993196,
+    "question": "İdeal kaçış hızı bağıntısında yüzeyden fırlatılan deneme cisminin kendi kütlesi sonuca etki etmez.",
+    "answer": "etki etmez",
+    "nearestKey": "v61-astronomi-t02-q3",
+    "nearestQuestion": "Kütlesi değişmeyen gezegenin yarıçapı iki kat olsa ideal yüzey kaçış hızı ilk hızın 1/√2 katıdır.",
+    "nearestAnswer": "1/√2"
+  },
+  {
+    "key": "v61-matematik-t01-q1",
+    "score": 0.21568627450980393,
+    "question": "x²+y²−6x+8y−11=0 çemberinin yarıçapı 6 birimdir.",
+    "answer": "6",
+    "nearestKey": "v61-matematik-t01-q2",
+    "nearestQuestion": "Merkezi (−2,3), yarıçapı 5 olan çemberin x²+y²+4x−6y+c=0 biçimindeki denkleminde c=−12 olur.",
+    "nearestAnswer": "−12"
+  },
+  {
+    "key": "v61-fizik-t01-q3",
+    "score": 0.215,
+    "question": "Gerilimi ideal pille sabit tutulan kondansatörün sığası iki kat olursa depolanan enerjinin ilk enerjiye oranı 2 olur.",
+    "answer": "2",
+    "nearestKey": "v61-fizik-t01-q5",
+    "nearestQuestion": "Özdeş iki kondansatörden biri V ile yüklü, diğeri yüksüzdür. Pil olmadan paralel bağlanıp dengeye geldiklerinde toplam son enerji ilk enerjinin 1/2 katıdır.",
+    "nearestAnswer": "1/2"
+  },
+  {
+    "key": "v61-fizik-t01-q5",
+    "score": 0.215,
+    "question": "Özdeş iki kondansatörden biri V ile yüklü, diğeri yüksüzdür. Pil olmadan paralel bağlanıp dengeye geldiklerinde toplam son enerji ilk enerjinin 1/2 katıdır.",
+    "answer": "1/2",
+    "nearestKey": "v61-fizik-t01-q3",
+    "nearestQuestion": "Gerilimi ideal pille sabit tutulan kondansatörün sığası iki kat olursa depolanan enerjinin ilk enerjiye oranı 2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-ingilizce-t03-q2",
+    "score": 0.2127659574468085,
+    "question": "It was in the basement that the researchers found the original model.",
+    "answer": "that",
+    "nearestKey": "v56-ingilizce-t03-q1",
+    "nearestQuestion": "“The researchers who checked both datasets found the error.” This statement identifies the researchers by what they did; it does not say all researchers checked both datasets.",
+    "nearestAnswer": "all researchers"
+  },
+  {
+    "key": "v61-matematik-t01-q3",
+    "score": 0.21212121212121213,
+    "question": "x²+y²−4x+2y+k=0 denkleminin tek bir noktayı göstermesi için k=5 olmalıdır.",
+    "answer": "5",
+    "nearestKey": "v57-matematik-t02-q3",
+    "nearestQuestion": "3x²−5x−2=0 denkleminin kökleri r ve s için 1/r+1/s=−5/2 olur.",
+    "nearestAnswer": "−5/2"
+  },
+  {
+    "key": "v61-vatandaslik-t02-q1",
+    "score": 0.2119205298013245,
+    "question": "Anayasa madde 89’a göre Cumhurbaşkanı TBMM’ce kabul edilen kanunları kural olarak 15 gün içinde yayımlar.",
+    "answer": "15",
+    "nearestKey": "v57-vatandaslik-t01-q1",
+    "nearestQuestion": "Anayasa’nın 98. maddesindeki yazılı sorunun muhatapları Cumhurbaşkanı yardımcıları ve bakanlardır.",
+    "nearestAnswer": "Cumhurbaşkanı yardımcıları ve bakanlardır"
+  },
+  {
+    "key": "v61-vatandaslik-t03-q3",
+    "score": 0.21014492753623187,
+    "question": "AYM kararlarının yasama ve yürütme organlarını bağlamadığı iddiası anayasanın bağlayıcılık hükmüyle bağdaşmaz.",
+    "answer": "bağlayıcılık",
+    "nearestKey": "social-anayasa-ustunlugu",
+    "nearestQuestion": "Türkiye Anayasası devlet organlarını ve kişileri bağlar; kanunlar Anayasaya aykırı olamaz.",
+    "nearestAnswer": "Anayasaya"
+  },
+  {
+    "key": "v61-teknoloji-t02-q1",
+    "score": 0.20915032679738563,
+    "question": "Açık anahtarlı dijital imzada imzayı üretmek için kullanılan gizli anahtar özel anahtardır.",
+    "answer": "özel",
+    "nearestKey": "v53-teknoloji-imza-gizlilik-q2",
+    "nearestQuestion": "Bir kullanıcı belgesini kendi özel anahtarıyla imzalıyor. Bu imzayı doğrulayan alıcı, güvenilir biçimde kullanıcıya bağlanmış açık anahtar kullanır.",
+    "nearestAnswer": "açık anahtar"
+  },
+  {
+    "key": "v61-muzik-t01-q1",
+    "score": 0.208955223880597,
+    "question": "Mi-sol-do sesleriyle ve mi basıyla duyulan do majör akoru birinci çevrimdedir.",
+    "answer": "birinci",
+    "nearestKey": "v45-music-chord-inversion",
+    "nearestQuestion": "Bir akorun en alttaki sesi kökü yerine başka bir akor sesi olduğunda akor çevrimi oluşur. Do–mi–sol akorunda mi en altta olabilir.",
+    "nearestAnswer": "akor çevrimi"
+  },
+  {
+    "key": "v61-muzecilik-t03-q5",
+    "score": 0.2087912087912088,
+    "question": "Renk düzeltmesi yapılan türevin neden ve nasıl üretildiğini korumak için bir işlem geçmişi kaydı gerekir.",
+    "answer": "işlem geçmişi",
+    "nearestKey": "v57-muzecilik-t01-q3",
+    "nearestQuestion": "Seramikte beyaz birikintinin niteliğini kazımadan önce belirlemek, özgün yüzeyi koruyan ve nedeni dikkate alan işlem seçmek için gereklidir.",
+    "nearestAnswer": "özgün yüzeyi koruyan ve nedeni dikkate alan işlem seçmek"
+  },
+  {
+    "key": "v61-cografya-t02-q1",
+    "score": 0.20809248554913296,
+    "question": "İdeal homojen modelde vP=6 km/s, vS=3 km/s ve S−P farkı 10 s ise kaynağa yol uzaklığı 60 km olur.",
+    "answer": "60",
+    "nearestKey": "v61-cografya-t02-q3",
+    "nearestQuestion": "Bir deprem odağı yüzeyin 12 km altında, istasyon ise odağın düşey izdüşümünden yatay 5 km uzaktadır. Düz ve homojen modelde istasyon-odak uzaklığı 13 km olur.",
+    "nearestAnswer": "13"
+  },
+  {
+    "key": "v61-cografya-t02-q3",
+    "score": 0.20809248554913296,
+    "question": "Bir deprem odağı yüzeyin 12 km altında, istasyon ise odağın düşey izdüşümünden yatay 5 km uzaktadır. Düz ve homojen modelde istasyon-odak uzaklığı 13 km olur.",
+    "answer": "13",
+    "nearestKey": "v61-cografya-t02-q1",
+    "nearestQuestion": "İdeal homojen modelde vP=6 km/s, vS=3 km/s ve S−P farkı 10 s ise kaynağa yol uzaklığı 60 km olur.",
+    "nearestAnswer": "60"
+  },
+  {
+    "key": "v61-tarih-t03-q2",
+    "score": 0.20689655172413793,
+    "question": "Mübadele kapsamındaki istisnalardan biri Batı Trakya’daki Müslüman nüfustur.",
+    "answer": "Müslüman",
+    "nearestKey": "v61-tarih-t03-q1",
+    "nearestQuestion": "1923 Türk-Yunan nüfus mübadelesinin kapsamındaki temel kategorileştirme dil yerine dinî aidiyet üzerinden kurulmuştur.",
+    "nearestAnswer": "dinî"
+  },
+  {
+    "key": "v61-muzik-t02-q1",
+    "score": 0.2066115702479339,
+    "question": "Do majörden beşli yukarı gidilen sol majörün donanımında 1 diyez bulunur.",
+    "answer": "1",
+    "nearestKey": "v56-muzik-t01-q1",
+    "nearestQuestion": "Do majörde Re-Fa diyez-La akorunun Sol majöre yönelmesi, dominantın dominantı işlevi gösterebilir.",
+    "nearestAnswer": "dominantın dominantı"
+  },
+  {
+    "key": "v61-edebiyat-t03-q1",
+    "score": 0.20634920634920634,
+    "question": "Davranışı özellikle kalıtım ve çevre koşullarıyla açıklayan anlatım natüralist eğilime yakındır.",
+    "answer": "natüralist",
+    "nearestKey": "v61-edebiyat-t03-q4",
+    "nearestQuestion": "Bir romanda karakterin davranışı kalıtıma bağlanıyor. Bu anlatım natüralist eğilimi destekleyebilir; bilimsel iddia içinse ayrıca ampirik sınama gerekir.",
+    "nearestAnswer": "ampirik sınama"
+  },
+  {
+    "key": "v61-edebiyat-t03-q4",
+    "score": 0.20634920634920634,
+    "question": "Bir romanda karakterin davranışı kalıtıma bağlanıyor. Bu anlatım natüralist eğilimi destekleyebilir; bilimsel iddia içinse ayrıca ampirik sınama gerekir.",
+    "answer": "ampirik sınama",
+    "nearestKey": "v61-edebiyat-t03-q1",
+    "nearestQuestion": "Davranışı özellikle kalıtım ve çevre koşullarıyla açıklayan anlatım natüralist eğilime yakındır.",
+    "nearestAnswer": "natüralist"
+  },
+  {
+    "key": "v61-kimya-t01-q3",
+    "score": 0.20606060606060606,
+    "question": "Aynı T ve V’de ideal gaz karışımına diğer gazlar kaçmadan 1 mol inert gaz ekleniyor. İlk bileşenlerin kısmi basınçları değişmez.",
+    "answer": "değişmez",
+    "nearestKey": "v61-kimya-t01-q1",
+    "nearestQuestion": "2 mol He ve 3 mol Ne içeren ideal karışımın toplam basıncı 10 atm’dir. Ne’nin kısmi basıncı 6 atm olur.",
+    "nearestAnswer": "6"
+  },
+  {
+    "key": "v61-cografya-t01-q4",
+    "score": 0.2047244094488189,
+    "question": "Tekrarlanma aralığı 50 yıl kabul edilen büyüklüğün yıllık aşılma olasılığı yüzde 2 olur.",
+    "answer": "2",
+    "nearestKey": "v61-cografya-t01-q5",
+    "nearestQuestion": "Yıllık aşılma olasılığı %10 olan bağımsız ve durağan modelde iki yılda hiç aşılmama olasılığı 0,81 olur.",
+    "nearestAnswer": "0,81"
+  },
+  {
+    "key": "v61-cografya-t01-q5",
+    "score": 0.2047244094488189,
+    "question": "Yıllık aşılma olasılığı %10 olan bağımsız ve durağan modelde iki yılda hiç aşılmama olasılığı 0,81 olur.",
+    "answer": "0,81",
+    "nearestKey": "v61-cografya-t01-q4",
+    "nearestQuestion": "Tekrarlanma aralığı 50 yıl kabul edilen büyüklüğün yıllık aşılma olasılığı yüzde 2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-matematik-t02-q2",
+    "score": 0.20408163265306123,
+    "question": "f(x), x<1 için 2x+a, x≥1 için x²+3 olsun. x=1’de sürekli olması için a=2 olur.",
+    "answer": "2",
+    "nearestKey": "v61-matematik-t02-q5",
+    "nearestQuestion": "x≠0 için h(x)=sin(3x)/x ve h(0)=k olsun. Radyan ölçüsünde süreklilik için k=3 gerekir.",
+    "nearestAnswer": "3"
+  },
+  {
+    "key": "v61-matematik-t02-q5",
+    "score": 0.20408163265306123,
+    "question": "x≠0 için h(x)=sin(3x)/x ve h(0)=k olsun. Radyan ölçüsünde süreklilik için k=3 gerekir.",
+    "answer": "3",
+    "nearestKey": "v61-matematik-t02-q2",
+    "nearestQuestion": "f(x), x<1 için 2x+a, x≥1 için x²+3 olsun. x=1’de sürekli olması için a=2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-vatandaslik-t04-q1",
+    "score": 0.20270270270270271,
+    "question": "Anayasa madde 13 kapsamında temel hak sınırlamasının dayanağı kural olarak kanun olmalıdır.",
+    "answer": "kanun",
+    "nearestKey": "v61-vatandaslik-t02-q1",
+    "nearestQuestion": "Anayasa madde 89’a göre Cumhurbaşkanı TBMM’ce kabul edilen kanunları kural olarak 15 gün içinde yayımlar.",
+    "nearestAnswer": "15"
+  },
+  {
+    "key": "v61-matematik-t02-q1",
+    "score": 0.20224719101123595,
+    "question": "x≠2 için f(x)=(x²−4)/(x−2) ve f(2)=a veriliyor. Süreklilik için a=dört seçilir.",
+    "answer": "dört",
+    "nearestKey": "v61-matematik-t02-q2",
+    "nearestQuestion": "f(x), x<1 için 2x+a, x≥1 için x²+3 olsun. x=1’de sürekli olması için a=2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-felsefe-t02-q4",
+    "score": 0.20149253731343283,
+    "question": "A’nın B’yi, B’nin C’yi tanıdığı fakat A’nın C’yi tanımadığı örnek, tanıma ilişkisinin daima geçişli olduğu iddiasını yanlışlar.",
+    "answer": "geçişli",
+    "nearestKey": "v56-felsefe-t01-q2",
+    "nearestQuestion": "“Bütün A’lar B’dir” iddiasını yanlışlayan örnek, A olup B olmayan bir varlıktır.",
+    "nearestAnswer": "A olup B olmayan"
+  },
+  {
+    "key": "v61-felsefe-t01-q1",
+    "score": 0.2,
+    "question": "Bütün araştırmacılar bu görüşü savunur önermesinin değili, bazı araştırmacıların görüşü savunmamasıdır biçimindedir.",
+    "answer": "savunmamasıdır",
+    "nearestKey": "v61-felsefe-t01-q2",
+    "nearestQuestion": "Hiçbir belge eksik değildir önermesinin değili: En az bir belge eksik durumdadır.",
+    "nearestAnswer": "eksik durumdadır"
+  },
+  {
+    "key": "v61-felsefe-t01-q2",
+    "score": 0.2,
+    "question": "Hiçbir belge eksik değildir önermesinin değili: En az bir belge eksik durumdadır.",
+    "answer": "eksik durumdadır",
+    "nearestKey": "v61-felsefe-t01-q1",
+    "nearestQuestion": "Bütün araştırmacılar bu görüşü savunur önermesinin değili, bazı araştırmacıların görüşü savunmamasıdır biçimindedir.",
+    "nearestAnswer": "savunmamasıdır"
+  },
+  {
+    "key": "v61-tarih-t02-q1",
+    "score": 0.1987179487179487,
+    "question": "1936’da Boğazlar rejimini yeniden düzenleyen sözleşme Montrö Sözleşmesi’dir.",
+    "answer": "Montrö",
+    "nearestKey": "v61-tarih-t02-q2",
+    "nearestQuestion": "Montrö düzenlemesinin askerî güvenlik bakımından önemli sonucu, Boğazlar bölgesinin Türkiye tarafından yeniden silahlandırılması olanağıdır.",
+    "nearestAnswer": "silahlandırılması"
+  },
+  {
+    "key": "v61-tarih-t02-q2",
+    "score": 0.1987179487179487,
+    "question": "Montrö düzenlemesinin askerî güvenlik bakımından önemli sonucu, Boğazlar bölgesinin Türkiye tarafından yeniden silahlandırılması olanağıdır.",
+    "answer": "silahlandırılması",
+    "nearestKey": "v61-tarih-t02-q1",
+    "nearestQuestion": "1936’da Boğazlar rejimini yeniden düzenleyen sözleşme Montrö Sözleşmesi’dir.",
+    "nearestAnswer": "Montrö"
+  },
+  {
+    "key": "v61-vatandaslik-t04-q2",
+    "score": 0.19858156028368795,
+    "question": "Bir müdahalenin ilan edilen meşru amaca hiçbir katkı sağlayamadığı somut verilerle gösteriliyor. Kanuni dayanak bulunsa bile ölçülülüğün öncelikle elverişlilik aşaması karşılanmaz.",
+    "answer": "elverişlilik",
+    "nearestKey": "v61-vatandaslik-t04-q5",
+    "nearestQuestion": "Bir müdahale amaca katkı sağlıyor ve aynı derecede etkili daha hafif araç bulunamıyor. Buna rağmen sağlanan sınırlı yarara karşı bireye yüklenen çok ağır külfet ayrıca dar anlamda orantılılık bakımından incelenir.",
+    "nearestAnswer": "dar anlamda orantılılık"
+  },
+  {
+    "key": "v61-vatandaslik-t04-q5",
+    "score": 0.19858156028368795,
+    "question": "Bir müdahale amaca katkı sağlıyor ve aynı derecede etkili daha hafif araç bulunamıyor. Buna rağmen sağlanan sınırlı yarara karşı bireye yüklenen çok ağır külfet ayrıca dar anlamda orantılılık bakımından incelenir.",
+    "answer": "dar anlamda orantılılık",
+    "nearestKey": "v61-vatandaslik-t04-q2",
+    "nearestQuestion": "Bir müdahalenin ilan edilen meşru amaca hiçbir katkı sağlayamadığı somut verilerle gösteriliyor. Kanuni dayanak bulunsa bile ölçülülüğün öncelikle elverişlilik aşaması karşılanmaz.",
+    "nearestAnswer": "elverişlilik"
+  },
+  {
+    "key": "v61-muzecilik-t03-q4",
+    "score": 0.1984732824427481,
+    "question": "SHA-256 özetinin eşleşmesi öncelikle dosyanın bayt düzeyinde aynı kaldığını destekler.",
+    "answer": "bayt",
+    "nearestKey": "v56-muzecilik-t02-q5",
+    "nearestQuestion": "Dosya özetinin eşleşmesi, görseli ticari kullanma izninin de bulunduğunu kanıtlamaz.",
+    "nearestAnswer": "kanıtlamaz"
+  },
+  {
+    "key": "v61-teknoloji-t02-q2",
+    "score": 0.19672131147540983,
+    "question": "Bir araştırma raporu açık metin ve geçerli imzayla yayımlanmıştır. İmzanın sağladığı temel güvence, gizlilik yerine mesaj bütünlüğü denetimidir.",
+    "answer": "bütünlüğü",
+    "nearestKey": "v56-teknoloji-t04-q3",
+    "nearestQuestion": "İletişimde gizlilik ve bütünlük ile yayımlanan bilginin doğruluğu farklı güven hedefleridir.",
+    "nearestAnswer": "farklı güven hedefleridir"
+  },
+  {
+    "key": "v61-astronomi-t03-q5",
+    "score": 0.19626168224299065,
+    "question": "Hubble bağıntısının çok yakın bir galakside hatalı uzaklık vermesinin olası nedeni, kozmik genişlemeye göre özel hızın önemli olmasıdır.",
+    "answer": "özel",
+    "nearestKey": "science-astronomi-kozmolojik-kirmizi",
+    "nearestQuestion": "Evren genişlerken çok uzak gökadalardan gelen ışığın dalga boyu uzar. Bu kozmolojik kırmızıya kayma, evrenin genişlemesine ilişkin önemli gözlemlerden biridir.",
+    "nearestAnswer": "dalga boyu"
+  },
+  {
+    "key": "v61-kimya-t01-q2",
+    "score": 0.1953125,
+    "question": "8 g He ve 16 g O₂ karışımında He’nin mol kesri 0,8 olur. M_He=4, M_O₂=32 g/mol alınır.",
+    "answer": "0,8",
+    "nearestKey": "v61-kimya-t01-q1",
+    "nearestQuestion": "2 mol He ve 3 mol Ne içeren ideal karışımın toplam basıncı 10 atm’dir. Ne’nin kısmi basıncı 6 atm olur.",
+    "nearestAnswer": "6"
+  },
+  {
+    "key": "v61-ingilizce-t02-q4",
+    "score": 0.19387755102040816,
+    "question": "Having completed the measurements, the team compared the results.",
+    "answer": "Having completed",
+    "nearestKey": "v56-ingilizce-t04-q2",
+    "nearestQuestion": "Choose the standard contrast phrase: The team completed the catalogue despite the delay.",
+    "nearestAnswer": "despite"
+  },
+  {
+    "key": "v61-mimari-t01-q4",
+    "score": 0.19337016574585636,
+    "question": "1/100 çizimde 3 cm ile gösterilen uzunluk gerçekte üç metredir.",
+    "answer": "üç",
+    "nearestKey": "v53-mimari-rampa-egim-hesabi-q3",
+    "nearestQuestion": "Bir çizimde 40 cm yükselen rampanın yatay uzunluğu 8 m gösterilmiştir. Eğim hesabında santimetre ile metreyi doğrudan bölmek yerine aynı uzunluk birimi kullanılması gerekir.",
+    "nearestAnswer": "aynı uzunluk birimi"
+  },
+  {
+    "key": "v61-sanat-t03-q4",
+    "score": 0.192,
+    "question": "Bir aygıtın üretebildiği renkler kümesi renk gamı olarak adlandırılır.",
+    "answer": "gamı",
+    "nearestKey": "v45-art-photomontage",
+    "nearestQuestion": "Farklı fotoğraf parçalarının yeni bir görüntüde birleştirilmesi fotomontaj olarak adlandırılır.",
+    "nearestAnswer": "fotomontaj"
+  },
+  {
+    "key": "v61-astronomi-t04-q4",
+    "score": 0.19130434782608696,
+    "question": "φ=35° K gözlemci için δ=+15° yıldızın üst geçiş yüksekliği 70 derecedir.",
+    "answer": "70",
+    "nearestKey": "v61-astronomi-t04-q1",
+    "nearestQuestion": "40° kuzey enleminde kuzey gök kutbunun ideal ufuk üstü yüksekliği kırk derecedir.",
+    "nearestAnswer": "kırk"
+  },
+  {
+    "key": "v61-fizik-t01-q1",
+    "score": 0.19117647058823528,
+    "question": "4 μF kondansatör 10 V’a bağlanıyor. Depolanan enerji 200 μJ’dür.",
+    "answer": "200",
+    "nearestKey": "v61-fizik-t01-q3",
+    "nearestQuestion": "Gerilimi ideal pille sabit tutulan kondansatörün sığası iki kat olursa depolanan enerjinin ilk enerjiye oranı 2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-cografya-t04-q5",
+    "score": 0.19090909090909092,
+    "question": "Bir gölün yüzey havzası tamamen haritalanmışken yağış, buharlaşma ve yüzey akışı ile kurulan bilanço gözlenen depo artışını açıklayamıyor. Bağımsız bir olası su girişi olarak sınanması gereken yeraltı suyu akışı yüzey havzası sınırını aşabilir.",
+    "answer": "yeraltı suyu",
+    "nearestKey": "social-deniz-tuzlulugu",
+    "nearestQuestion": "Deniz yüzeyinde buharlaşma tuzluluğu artırabilir; yağış ve tatlı su girişi ise tuzluluğu azaltabilir.",
+    "nearestAnswer": "buharlaşma"
+  },
+  {
+    "key": "v61-felsefe-t04-q1",
+    "score": 0.19090909090909092,
+    "question": "Bir kişinin eylemine dışarıdan karışılmamasını merkeze alan yaklaşım negatif özgürlük kavramıyla ilişkilidir.",
+    "answer": "negatif",
+    "nearestKey": "v53-felsefe-ozgurluk-nedensellik-q1",
+    "nearestQuestion": "Bir düşünür, eylemlerin önceki nedenleri olmasını kabul ederken kişinin kendi gerekçeleriyle, zorlanmadan karar vermesini özgürlükle bağdaştırıyor. Bu yaklaşım bağdaşırcılık olarak adlandırılır.",
+    "nearestAnswer": "bağdaşırcılık"
+  },
+  {
+    "key": "v61-muzik-t01-q2",
+    "score": 0.19014084507042253,
+    "question": "Sol-do-mi düzenindeki do majör üçlüsünde bas, köke göre akorun beşlisi olarak tanımlanır.",
+    "answer": "akorun beşlisi",
+    "nearestKey": "v45-music-chord-inversion",
+    "nearestQuestion": "Bir akorun en alttaki sesi kökü yerine başka bir akor sesi olduğunda akor çevrimi oluşur. Do–mi–sol akorunda mi en altta olabilir.",
+    "nearestAnswer": "akor çevrimi"
+  },
+  {
+    "key": "v61-fizik-t03-q2",
+    "score": 0.19008264462809918,
+    "question": "Bir örneğin aktivitesi 900 Bq’den 112,5 Bq’ye 18 saatte düşüyor. Yarı ömrü 6 saattir.",
+    "answer": "6",
+    "nearestKey": "v61-fizik-t03-q1",
+    "nearestQuestion": "Başlangıç aktivitesi 640 Bq olan örnek dört yarı ömür sonra 40 Bq aktivite gösterir.",
+    "nearestAnswer": "40"
+  },
+  {
+    "key": "v61-biyoloji-t02-q5",
+    "score": 0.18781725888324874,
+    "question": "Bekçi hücrelerine iyon alınıp su girişi ve turgor arttığında, uygun anatomik koşullarda stoma açıklığı artar.",
+    "answer": "artar",
+    "nearestKey": "science-biyoloji-stoma",
+    "nearestQuestion": "Yaprak yüzeyindeki stoma açıklıkları gaz alışverişini ve su buharı kaybını düzenler. İki bekçi hücresinin biçim değiştirmesi, açıklığın büyüyüp küçülmesini sağlar.",
+    "nearestAnswer": "stoma"
+  },
+  {
+    "key": "v61-matematik-t04-q4",
+    "score": 0.1875,
+    "question": "Var(X)=4 iken Y=3X−7 için Var(Y)=36 olur.",
+    "answer": "36",
+    "nearestKey": "v61-matematik-t04-q5",
+    "nearestQuestion": "Bağımsız X ve Y için Var(X)=9, Var(Y)=16 ise X−Y’nin standart sapması 5 olur.",
+    "nearestAnswer": "5"
+  },
+  {
+    "key": "v61-matematik-t04-q5",
+    "score": 0.1875,
+    "question": "Bağımsız X ve Y için Var(X)=9, Var(Y)=16 ise X−Y’nin standart sapması 5 olur.",
+    "answer": "5",
+    "nearestKey": "v61-matematik-t04-q4",
+    "nearestQuestion": "Var(X)=4 iken Y=3X−7 için Var(Y)=36 olur.",
+    "nearestAnswer": "36"
+  },
+  {
+    "key": "v61-kimya-t03-q1",
+    "score": 0.1870967741935484,
+    "question": "Bir tepkimede sıcaklık artışıyla hız sabiti yükselirken, aynı mekanizmanın etkinleşme enerjisi yaklaşık sabit kabul edilir.",
+    "answer": "sabit",
+    "nearestKey": "v61-kimya-t03-q4",
+    "nearestQuestion": "Aynı sıcaklıkta katalizör eklenen tersinir tepkimenin denge sabiti K değişmez.",
+    "nearestAnswer": "değişmez"
+  },
+  {
+    "key": "v61-mimari-t01-q1",
+    "score": 0.18705035971223022,
+    "question": "Dış sınır alanı 120 m², tanımlı net kullanım alanı 90 m² olan planda net/dış sınır alanı oranı yüzde 75 olur.",
+    "answer": "75",
+    "nearestKey": "v61-mimari-t01-q3",
+    "nearestQuestion": "Aynı dış sınır içinde duvarlar kalınlaşırken başka geometri değişmezse net kullanım alanı azalabilir.",
+    "nearestAnswer": "azalabilir"
+  },
+  {
+    "key": "v61-mimari-t01-q3",
+    "score": 0.18705035971223022,
+    "question": "Aynı dış sınır içinde duvarlar kalınlaşırken başka geometri değişmezse net kullanım alanı azalabilir.",
+    "answer": "azalabilir",
+    "nearestKey": "v61-mimari-t01-q1",
+    "nearestQuestion": "Dış sınır alanı 120 m², tanımlı net kullanım alanı 90 m² olan planda net/dış sınır alanı oranı yüzde 75 olur.",
+    "nearestAnswer": "75"
+  },
+  {
+    "key": "v61-mimari-t03-q1",
+    "score": 0.18627450980392157,
+    "question": "280 cm kot farkı 16 eş rıhtla aşılıyorsa her rıht 17,5 cm’dir.",
+    "answer": "17,5",
+    "nearestKey": "v61-mimari-t03-q3",
+    "nearestQuestion": "Toplam kot sabitken eş rıht sayısı artırılırsa her rıhtın yüksekliği azalır.",
+    "nearestAnswer": "azalır"
+  },
+  {
+    "key": "v61-muzik-t01-q3",
+    "score": 0.18620689655172415,
+    "question": "Üçlü akorda çevrim değişmesi, aynı ses sınıfları korunduğunda akorun kökünü zorunlu olarak değiştirmez.",
+    "answer": "değiştirmez",
+    "nearestKey": "v45-music-chord-inversion",
+    "nearestQuestion": "Bir akorun en alttaki sesi kökü yerine başka bir akor sesi olduğunda akor çevrimi oluşur. Do–mi–sol akorunda mi en altta olabilir.",
+    "nearestAnswer": "akor çevrimi"
+  },
+  {
+    "key": "v61-felsefe-t03-q1",
+    "score": 0.18592964824120603,
+    "question": "Bir açıklama her olası gözlemle bağdaşacak biçimde kurulmuşsa ampirik sınanma gücü sınırlıdır.",
+    "answer": "sınanma",
+    "nearestKey": "v53-felsefe-yanlislanabilirlik-uygulama-q2",
+    "nearestQuestion": "Bir açıklama, sonuç olumluysa da olumsuzsa da hiçbir ek sınama gerektirmeden aynı biçimde doğru sayılıyor. Popper açısından temel sorun açıklamanın gözlemle çürütülememesi durumudur.",
+    "nearestAnswer": "gözlemle çürütülememesi"
+  },
+  {
+    "key": "v61-tip-t01-q4",
+    "score": 0.18548387096774194,
+    "question": "İzovolümetrik ventrikül kasılmasında kapaklar kapalıyken ventrikül hacmi değişmez.",
+    "answer": "değişmez",
+    "nearestKey": "v61-tip-t01-q5",
+    "nearestQuestion": "Sol ventrikül ejeksiyonu aort kapağı açıldığında başlar; bu açılma için ventrikül basıncı aort basıncını aşmalıdır.",
+    "nearestAnswer": "aşmalıdır"
+  },
+  {
+    "key": "v61-tip-t01-q5",
+    "score": 0.18548387096774194,
+    "question": "Sol ventrikül ejeksiyonu aort kapağı açıldığında başlar; bu açılma için ventrikül basıncı aort basıncını aşmalıdır.",
+    "answer": "aşmalıdır",
+    "nearestKey": "v61-tip-t01-q4",
+    "nearestQuestion": "İzovolümetrik ventrikül kasılmasında kapaklar kapalıyken ventrikül hacmi değişmez.",
+    "nearestAnswer": "değişmez"
+  },
+  {
+    "key": "v61-muzecilik-t03-q3",
+    "score": 0.1853932584269663,
+    "question": "LG-042 nesnesinin iki görüntüsüne aynı dosya adı verilmiş, SHA-256 değerleri farklı çıkmıştır. Bu durum dosyaların farklı baytlar içerdiğini destekler.",
+    "answer": "farklı baytlar",
+    "nearestKey": "v61-muzecilik-t03-q4",
+    "nearestQuestion": "SHA-256 özetinin eşleşmesi öncelikle dosyanın bayt düzeyinde aynı kaldığını destekler.",
+    "nearestAnswer": "bayt"
+  },
+  {
+    "key": "v61-muzik-t04-q3",
+    "score": 0.18518518518518517,
+    "question": "Do ile sol bemol arasındaki aralık eksilmiş beşli olarak yazılır.",
+    "answer": "eksilmiş beşli",
+    "nearestKey": "v57-muzik-t03-q2",
+    "nearestQuestion": "La armonik minörde doğal fa ile sol diyez arasında artmış ikili aralık bulunur.",
+    "nearestAnswer": "artmış ikili"
+  },
+  {
+    "key": "v61-fizik-t01-q2",
+    "score": 0.18518518518518517,
+    "question": "Pilinden ayrılmış yüklü kondansatöre bağıl geçirgenliği 3 olan dielektrik tam yerleştirilirse gerilimin ilk değerine oranı 1/3 olur.",
+    "answer": "1/3",
+    "nearestKey": "v61-fizik-t01-q3",
+    "nearestQuestion": "Gerilimi ideal pille sabit tutulan kondansatörün sığası iki kat olursa depolanan enerjinin ilk enerjiye oranı 2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-tip-t02-q1",
+    "score": 0.18478260869565216,
+    "question": "İnsülin salgılayan pankreas adacık hücreleri beta hücreleridir.",
+    "answer": "beta",
+    "nearestKey": "legacy-10147",
+    "nearestQuestion": "İnsülin hormonu pankreasta üretilir ve kan şekerini düşürür.",
+    "nearestAnswer": "pankreasta"
+  },
+  {
+    "key": "v61-tip-t02-q3",
+    "score": 0.18452380952380953,
+    "question": "İnsülinin kas ve yağ hücrelerinde hücre yüzeyine taşınmasını artırdığı başlıca glukoz taşıyıcısı GLUT4 olarak adlandırılır.",
+    "answer": "GLUT4",
+    "nearestKey": "v57-tip-t02-q2",
+    "nearestQuestion": "Daha fazla motor birimin etkinleşerek bütün kasın kuvvetini artırması katılım olarak adlandırılır.",
+    "nearestAnswer": "katılım"
+  },
+  {
+    "key": "v61-felsefe-t01-q4",
+    "score": 0.18404907975460122,
+    "question": "Her öğrencinin okuduğu bir kitap olması, hepsinin aynı kitabı okuduğu sonucunu garanti etmez.",
+    "answer": "garanti etmez",
+    "nearestKey": "v57-felsefe-t02-q2",
+    "nearestQuestion": "Bir sunuma hazırlanıp herkesin beğenisini garanti edememek, çaba ile dış sonucun aynı denetim düzeyinde olmadığını gösterir.",
+    "nearestAnswer": "aynı denetim düzeyinde olmadığını"
+  },
+  {
+    "key": "v61-edebiyat-t02-q3",
+    "score": 0.18357487922705315,
+    "question": "Bir eleştiride aynı olay iki anlatıcının çelişen tanıklıklarıyla sunuluyor; yargı bu metin içi çelişkilere dayandırılıyor. Burada ölçüt yazarın yaşamı değil anlatıdaki güvenilirlik olur.",
+    "answer": "güvenilirlik",
+    "nearestKey": "humanities-ani-turu",
+    "nearestQuestion": "Bir yazarın geçmişte yaşadığı ya da tanık olduğu olayları sonradan anlattığı metin türü anıdır.",
+    "nearestAnswer": "anıdır"
+  },
+  {
+    "key": "v61-psikoloji-t02-q4",
+    "score": 0.18324607329842932,
+    "question": "Bir araç aynı kişiye iki yakın zamanda benzer sonuçlar veriyorsa bu bulgu doğrudan test-tekrar test güvenirliğini destekler.",
+    "answer": "test-tekrar test",
+    "nearestKey": "humanities-guvenirlik",
+    "nearestQuestion": "Bir ölçümün tutarlı sonuçlar verme derecesine güvenirlik denir. Tutarlılık, ölçümün istenen özelliği doğru ölçtüğünü tek başına kanıtlamaz.",
+    "nearestAnswer": "güvenirlik"
+  },
+  {
+    "key": "v61-psikoloji-t03-q3",
+    "score": 0.183206106870229,
+    "question": "Küçük bir deneyde rastgele atanmış iki grubun ön test ortalamaları farklı çıkmıştır. Bu durum rastgeleleştirmenin başarısızlığını tek başına kanıtlamaz; denge güvencesi beklenti düzeyindedir.",
+    "answer": "beklenti",
+    "nearestKey": "humanities-rastgele-atama",
+    "nearestQuestion": "Katılımcıların deney koşullarına şansa dayalı bir süreçle yerleştirilmesine rastgele atama denir. Bu, gruplar arasındaki başlangıç farklarını azaltmaya yardımcı olur.",
+    "nearestAnswer": "rastgele atama"
+  },
+  {
+    "key": "v61-teknoloji-t04-q5",
+    "score": 0.18222222222222223,
+    "question": "Veritabanı işlemi yeniden denenirken işlem dışı bir ödeme isteğini de tekrarlamak, dış hizmette ayrıca idempotentlik gerektirebilir.",
+    "answer": "idempotentlik",
+    "nearestKey": "v53-teknoloji-imza-gizlilik-q3",
+    "nearestQuestion": "Saldırgan değiştirmediği eski ve geçerli bir imzalı isteği yeniden yolluyor. İmza kontrolü geçebileceği için ayrıca önlenmesi gereken risk tekrar saldırısı olarak adlandırılır.",
+    "nearestAnswer": "tekrar saldırısı"
+  },
+  {
+    "key": "v61-ingilizce-t01-q3",
+    "score": 0.18181818181818182,
+    "question": "Not until the lights went out did the audience notice the installation.",
+    "answer": "did",
+    "nearestKey": "v56-ingilizce-t02-q5",
+    "nearestQuestion": "The office door is locked and the lights went out an hour ago. We make a strong deduction: The staff must have left already.",
+    "nearestAnswer": "must have left"
+  },
+  {
+    "key": "v61-muzecilik-t04-q2",
+    "score": 0.18181818181818182,
+    "question": "Sergi değerlendirmesinde gözlem ve görüşme gibi farklı veri türlerini birlikte kullanmak çoklu kanıt sağlar.",
+    "answer": "çoklu kanıt",
+    "nearestKey": "v56-muzecilik-t04-q3",
+    "nearestQuestion": "Kültürel açıdan hassas koleksiyonların erişimini belirlerken ilgili toplulukların görüşünü almak etik değerlendirmeye katkı sağlar.",
+    "nearestAnswer": "etik değerlendirmeye"
+  },
+  {
+    "key": "v61-tip-t04-q1",
+    "score": 0.18125,
+    "question": "ADH etkisiyle toplayıcı kanalda apikal zar yerleşimi artabilen su kanalı akuaporin-2 olarak adlandırılır.",
+    "answer": "akuaporin-2",
+    "nearestKey": "v57-tip-t02-q2",
+    "nearestQuestion": "Daha fazla motor birimin etkinleşerek bütün kasın kuvvetini artırması katılım olarak adlandırılır.",
+    "nearestAnswer": "katılım"
+  },
+  {
+    "key": "v61-cografya-t03-q1",
+    "score": 0.18115942028985507,
+    "question": "500 W/m² kısa dalga ışınım alan, albedosu 0,2 olan ideal yüzeyin soğurduğu kısa dalga akısı 400 W/m² olur.",
+    "answer": "400",
+    "nearestKey": "v61-cografya-t03-q2",
+    "nearestQuestion": "Gelen kısa dalga akısı sabitken albedonun 0,1’den 0,4’e yükselmesi yansıtılan payı artırır.",
+    "nearestAnswer": "artırır"
+  },
+  {
+    "key": "v61-cografya-t03-q2",
+    "score": 0.18115942028985507,
+    "question": "Gelen kısa dalga akısı sabitken albedonun 0,1’den 0,4’e yükselmesi yansıtılan payı artırır.",
+    "answer": "artırır",
+    "nearestKey": "v61-cografya-t03-q1",
+    "nearestQuestion": "500 W/m² kısa dalga ışınım alan, albedosu 0,2 olan ideal yüzeyin soğurduğu kısa dalga akısı 400 W/m² olur.",
+    "nearestAnswer": "400"
+  },
+  {
+    "key": "v61-fizik-t01-q4",
+    "score": 0.18,
+    "question": "6 μF ve 3 μF kondansatörler seri bağlandığında eşdeğer sığa 2 μF olur.",
+    "answer": "2",
+    "nearestKey": "v61-fizik-t01-q1",
+    "nearestQuestion": "4 μF kondansatör 10 V’a bağlanıyor. Depolanan enerji 200 μJ’dür.",
+    "nearestAnswer": "200"
+  },
+  {
+    "key": "v61-kimya-t04-q1",
+    "score": 0.17972350230414746,
+    "question": "CH₃CH₂OH ile CH₃OCH₃ aynı formüle sahip fakat farklı atom bağlantılıdır. Aralarındaki ilişki yapı izomerliğidir.",
+    "answer": "yapı",
+    "nearestKey": "science-kimya-izomer",
+    "nearestQuestion": "Molekül formülü aynı olduğu halde atomların bağlanışı veya uzaydaki düzeni farklı olan bileşiklere izomer denir. Aynı atom sayıları, her zaman aynı kimyasal özellikler anlamına gelmez.",
+    "nearestAnswer": "izomer"
+  },
+  {
+    "key": "v61-psikoloji-t04-q1",
+    "score": 0.17880794701986755,
+    "question": "Bir tona koşullanmış tepkinin ona yakın başka frekanstaki tona da verilmesi uyaran genellemesi örneğidir.",
+    "answer": "genellemesi",
+    "nearestKey": "v61-psikoloji-t04-q3",
+    "nearestQuestion": "Koşullanmış uyaranın koşulsuz uyaran olmadan tekrarlanmasıyla tepkinin azalması sönme olarak adlandırılır.",
+    "nearestAnswer": "sönme"
+  },
+  {
+    "key": "v61-edebiyat-t04-q3",
+    "score": 0.17857142857142858,
+    "question": "Eksiltilen öğenin okur tarafından bağlamdan çıkarılamaması, öncelikle anlam belirsizliği sorunu yaratabilir.",
+    "answer": "anlam belirsizliği",
+    "nearestKey": "humanities-ironi",
+    "nearestQuestion": "Bir ifadenin görünen anlamıyla bağlamda kastedilen anlamı arasında karşıtlık kurulmasına ironi denir. Bağlam, ironinin anlaşılmasında belirleyicidir.",
+    "nearestAnswer": "ironi"
+  },
+  {
+    "key": "v61-edebiyat-t02-q1",
+    "score": 0.1783783783783784,
+    "question": "Romanın bakış açısı kararsızdır yargısını birbiriyle çelişen anlatıcı bölümleriyle açıklamak gerekçeli eleştiriye örnektir.",
+    "answer": "gerekçeli",
+    "nearestKey": "v56-edebiyat-t01-q2",
+    "nearestQuestion": "Bir romandaki anlatıcının önyargılı düşüncelerini doğrudan gerçek yazarın düşünceleri saymak, yazar ile anlatıcıyı özdeşleştirme hatasıdır.",
+    "nearestAnswer": "yazar ile anlatıcıyı özdeşleştirme"
+  },
+  {
+    "key": "v61-mimari-t04-q4",
+    "score": 0.17829457364341086,
+    "question": "Güneşin yatay düzlemdeki doğrultusunu tanımlayan açı azimut olarak adlandırılır.",
+    "answer": "azimut",
+    "nearestKey": "humanities-capraz-tonoz",
+    "nearestQuestion": "İki beşik tonozun dik açıyla kesişmesiyle oluşan örtü çapraz tonoz olarak adlandırılır.",
+    "nearestAnswer": "çapraz tonoz"
+  },
+  {
+    "key": "v61-psikoloji-t01-q5",
+    "score": 0.17829457364341086,
+    "question": "Bir tanığa olay sonrası yanlış ayrıntılar sunuluyor; daha sonra bunları olayda gördüğünü söylüyor. Bu bulgu geri getirmeyi değişmez kayıt saymak yerine belleğin yeniden yapılandırıcı niteliğini destekler.",
+    "answer": "yeniden yapılandırıcı",
+    "nearestKey": "humanities-bilissel-yuk",
+    "nearestQuestion": "Bir görevin çalışma belleği üzerinde oluşturduğu işleme talebi bilişsel yük olarak adlandırılır. Gereksiz sunum ayrıntıları bu talebi artırabilir.",
+    "nearestAnswer": "bilişsel yük"
+  },
+  {
+    "key": "v61-muzecilik-t02-q3",
+    "score": 0.17757009345794392,
+    "question": "Aynı nokta tahminine sahip iki riskten birinin aralığı 1–3, diğerinin 0–20’dir. Bu aralıklar farklı belirsizlik düzeylerini raporlamayı gerektirir.",
+    "answer": "belirsizlik",
+    "nearestKey": "v56-muzecilik-t01-q3",
+    "nearestQuestion": "Aynı bağıl nem yüzdesinde farklı malzemelerin farklı hasar riski taşıyabilmesi, koruma kararında malzeme duyarlılığını dikkate almayı gerektirir.",
+    "nearestAnswer": "malzeme duyarlılığını"
+  },
+  {
+    "key": "v61-felsefe-t04-q3",
+    "score": 0.17708333333333334,
+    "question": "Bir eğitim hakkının tanınmış olmasına rağmen erişim maliyeti yüzünden kullanılamaması, hukukî izin ile fiilî olanak ayrımını gösterir.",
+    "answer": "olanak",
+    "nearestKey": "v57-felsefe-t01-q4",
+    "nearestQuestion": "Aristoteles’te bir yetiye sahip olmakla onu fiilen kullanmak arasındaki ayrım, olanak ve edim kavramlarıyla açıklanır.",
+    "nearestAnswer": "olanak ve edim"
+  },
+  {
+    "key": "v61-mimari-t02-q1",
+    "score": 0.17647058823529413,
+    "question": "İdeal yığma kemerin taşları arasında aktarılması beklenen baskın iç kuvvet basınç olur.",
+    "answer": "basınç",
+    "nearestKey": "humanities-kilit-tasi",
+    "nearestQuestion": "Bir kemerin tepesindeki, iki yandaki taşların arasında yer alan kama biçimli taş kilit taşıdır.",
+    "nearestAnswer": "kilit taşıdır"
+  },
+  {
+    "key": "v61-ingilizce-t01-q1",
+    "score": 0.17647058823529413,
+    "question": "Never before had the archivist encountered such a complete set of maps.",
+    "answer": "had",
+    "nearestKey": "v56-ingilizce-t01-q2",
+    "nearestQuestion": "The archive was closed when I arrived. The staff had left an hour earlier. In this sequence, the staff left before I arrived.",
+    "nearestAnswer": "before"
+  },
+  {
+    "key": "v61-cografya-t04-q1",
+    "score": 0.17647058823529413,
+    "question": "2 km² alana düzgün düşen 10 mm yağışın toplam hacmi 20000 m³ olur.",
+    "answer": "20000",
+    "nearestKey": "v61-cografya-t04-q2",
+    "nearestQuestion": "100.000 m³ yağış hacminin %30’u doğrudan akışa geçiyorsa akış hacmi 30000 m³ olur.",
+    "nearestAnswer": "30000"
+  },
+  {
+    "key": "v61-cografya-t04-q2",
+    "score": 0.17647058823529413,
+    "question": "100.000 m³ yağış hacminin %30’u doğrudan akışa geçiyorsa akış hacmi 30000 m³ olur.",
+    "answer": "30000",
+    "nearestKey": "v61-cografya-t04-q1",
+    "nearestQuestion": "2 km² alana düzgün düşen 10 mm yağışın toplam hacmi 20000 m³ olur.",
+    "nearestAnswer": "20000"
+  },
+  {
+    "key": "v61-edebiyat-t01-q4",
+    "score": 0.1761904761904762,
+    "question": "Bu yaklaşım ifadesiyle başlayan cümlede yaklaşımın daha önce tanıtılmış olması gönderim bağı kurar.",
+    "answer": "gönderim",
+    "nearestKey": "v61-edebiyat-t01-q5",
+    "nearestQuestion": "“Bu yöntem maliyeti azalttı.” cümlesi, yöntemin henüz tanıtılmadığı bağımsız bir paragrafın başına konuluyor. En doğrudan sorun, işaret ifadesinin gönderim karşılığı eksikliğidir.",
+    "nearestAnswer": "gönderim karşılığı"
+  },
+  {
+    "key": "v61-edebiyat-t01-q5",
+    "score": 0.1761904761904762,
+    "question": "“Bu yöntem maliyeti azalttı.” cümlesi, yöntemin henüz tanıtılmadığı bağımsız bir paragrafın başına konuluyor. En doğrudan sorun, işaret ifadesinin gönderim karşılığı eksikliğidir.",
+    "answer": "gönderim karşılığı",
+    "nearestKey": "v61-edebiyat-t01-q4",
+    "nearestQuestion": "Bu yaklaşım ifadesiyle başlayan cümlede yaklaşımın daha önce tanıtılmış olması gönderim bağı kurar.",
+    "nearestAnswer": "gönderim"
+  },
+  {
+    "key": "v61-tarih-t02-q5",
+    "score": 0.1760299625468165,
+    "question": "Bir araştırmacı 1936 düzenlemesinden Lozan’ın başka bir sınır maddesinin de kendiliğinden kalktığını çıkarıyor. Bu sonuçta yapılan hata hükmün konu kapsamının aşılmasıdır.",
+    "answer": "konu kapsamının",
+    "nearestKey": "v53-tarih-radyokarbon-kanit-siniri-q2",
+    "nearestQuestion": "Bir araştırmacı yüz binlerce yıllık organik kalıntının yaşını yalnız radyokarbonla kesinleştirmek istiyor. Yöntemin kullanılabilir yaş aralığı aşılmış olduğundan bu plan uygun değildir.",
+    "nearestAnswer": "uygun değildir"
+  },
+  {
+    "key": "v61-vatandaslik-t03-q2",
+    "score": 0.17582417582417584,
+    "question": "Normu iptal eden AYM’nin yasama organı gibi yeni bir uygulamaya yol açacak hüküm kurması anayasal yetki ayrımı bakımından yasaktır.",
+    "answer": "yasaktır",
+    "nearestKey": "v61-vatandaslik-t03-q5",
+    "nearestQuestion": "İptal hükmü için yayım tarihinden iki yıl sonraya yürürlük tarihi konulması, anayasal bir yıllık üst sınırını aşar.",
+    "nearestAnswer": "bir yıllık"
+  },
+  {
+    "key": "v61-tip-t02-q5",
+    "score": 0.17553191489361702,
+    "question": "Kas ve karaciğer glikojen depoları karşılaştırılıyor. Karaciğerin kana serbest glukoz verebilmesinde, kasta bulunmayan glukoz-6-fosfataz enzimi ayrımı önemlidir.",
+    "answer": "glukoz-6-fosfataz",
+    "nearestKey": "science-tip-safra-kesesi",
+    "nearestQuestion": "Safra kesesi, karaciğerde üretilen safrayı depolar ve yoğunlaştırır. Safra üretimi kesenin değil, karaciğerin görevidir.",
+    "nearestAnswer": "Safra kesesi"
+  },
+  {
+    "key": "v61-kimya-t03-q3",
+    "score": 0.17532467532467533,
+    "question": "ln(k₂/k₁)=ln 4 olarak verilen iki sıcaklık arasındaki hız sabitleri oranı dört olur.",
+    "answer": "dört",
+    "nearestKey": "v57-kimya-t02-q5",
+    "nearestQuestion": "İdeal çözeltide M ve i sabitken sıcaklık 300 K değerinden 450 K değerine çıkarsa osmotik basıncın eskiye oranı 3/2 olur.",
+    "nearestAnswer": "3/2"
+  },
+  {
+    "key": "v61-kimya-t02-q3",
+    "score": 0.17482517482517482,
+    "question": "Aynı sıcaklıkta HA için Ka=10⁻⁴, HB için Ka=10⁻⁷’dir. Eş derişimde daha fazla iyonlaşan asit birinci asit olur.",
+    "answer": "birinci asit",
+    "nearestKey": "v56-kimya-t01-q3",
+    "nearestQuestion": "A⇌B için denge sabiti 3 verildiğinde 2A⇌2B tepkimesinin aynı sıcaklıktaki denge sabiti 9 olur.",
+    "nearestAnswer": "9"
+  },
+  {
+    "key": "v61-muzecilik-t04-q1",
+    "score": 0.17475728155339806,
+    "question": "Sergi ekranında uzun kalan ziyaretçiler görüşmede metni çözemediğini söylüyor. Süreyi tek başına öğrenme saymak, davranışın kullanım güçlüğü açıklamasını göz ardı eder.",
+    "answer": "kullanım güçlüğü",
+    "nearestKey": "v61-muzecilik-t04-q3",
+    "nearestQuestion": "Ekrana ulaşmakta zorlanan ziyaretçinin uzun bekleme süresini ilgi olarak kodlamak yorum hatasıdır.",
+    "nearestAnswer": "yorum"
+  },
+  {
+    "key": "v61-muzecilik-t04-q3",
+    "score": 0.17475728155339806,
+    "question": "Ekrana ulaşmakta zorlanan ziyaretçinin uzun bekleme süresini ilgi olarak kodlamak yorum hatasıdır.",
+    "answer": "yorum",
+    "nearestKey": "v61-muzecilik-t04-q1",
+    "nearestQuestion": "Sergi ekranında uzun kalan ziyaretçiler görüşmede metni çözemediğini söylüyor. Süreyi tek başına öğrenme saymak, davranışın kullanım güçlüğü açıklamasını göz ardı eder.",
+    "nearestAnswer": "kullanım güçlüğü"
+  },
+  {
+    "key": "v61-tip-t03-q5",
+    "score": 0.17435897435897435,
+    "question": "Loş ışıkta duyarlılığı yüksek, renk ayırımı belirgin olmayan başlıca fotoreseptörler çubuk hücreleridir.",
+    "answer": "çubuk",
+    "nearestKey": "science-tip-cubuk-koni",
+    "nearestQuestion": "Retinadaki çubuk hücreleri az ışıkta görmeye, koni hücreleri ise renkli ve ayrıntılı görmeye katkı sağlar. Bu iki alıcı türünün ışığa duyarlılıkları farklıdır.",
+    "nearestAnswer": "koni"
+  },
+  {
+    "key": "v61-teknoloji-t04-q2",
+    "score": 0.17410714285714285,
+    "question": "Bir sayaçta okuma ve yazma ayrı ayrı atomiktir; iki istemci aynı eski değerden hesap yapar. Korunması gereken kapsam tek yazma yerine bütün oku-değiştir-yaz dizisidir.",
+    "answer": "oku-değiştir-yaz",
+    "nearestKey": "v61-teknoloji-t04-q3",
+    "nearestQuestion": "Sayı artırma işlemini sunucuda tek atomik güncelleme olarak yapmak, istemcilerin aynı eski sayıyı okuyup üzerine yazdığı yarış koşulunu azaltır.",
+    "nearestAnswer": "yarış"
+  },
+  {
+    "key": "v61-teknoloji-t04-q3",
+    "score": 0.17410714285714285,
+    "question": "Sayı artırma işlemini sunucuda tek atomik güncelleme olarak yapmak, istemcilerin aynı eski sayıyı okuyup üzerine yazdığı yarış koşulunu azaltır.",
+    "answer": "yarış",
+    "nearestKey": "v61-teknoloji-t04-q2",
+    "nearestQuestion": "Bir sayaçta okuma ve yazma ayrı ayrı atomiktir; iki istemci aynı eski değerden hesap yapar. Korunması gereken kapsam tek yazma yerine bütün oku-değiştir-yaz dizisidir.",
+    "nearestAnswer": "oku-değiştir-yaz"
+  },
+  {
+    "key": "v61-sanat-t04-q1",
+    "score": 0.17391304347826086,
+    "question": "Histogram piksellerin parlaklık dağılımını gösterir; açık bölgenin görüntü içindeki konumunu doğrudan vermez.",
+    "answer": "konumunu",
+    "nearestKey": "v61-sanat-t04-q2",
+    "nearestQuestion": "Sekiz pikselin dördü 0, dördü 255 değerindedir. Konumları rastgele değiştiriliyor. Her değerin frekansı korunduğu için histogram aynı kalır.",
+    "nearestAnswer": "aynı kalır"
+  },
+  {
+    "key": "v61-sanat-t04-q2",
+    "score": 0.17391304347826086,
+    "question": "Sekiz pikselin dördü 0, dördü 255 değerindedir. Konumları rastgele değiştiriliyor. Her değerin frekansı korunduğu için histogram aynı kalır.",
+    "answer": "aynı kalır",
+    "nearestKey": "v61-sanat-t04-q1",
+    "nearestQuestion": "Histogram piksellerin parlaklık dağılımını gösterir; açık bölgenin görüntü içindeki konumunu doğrudan vermez.",
+    "nearestAnswer": "konumunu"
+  },
+  {
+    "key": "v61-muzecilik-t01-q1",
+    "score": 0.17346938775510204,
+    "question": "Sırtı kırılgan kitabı görüntülerken güvenli açıyı koruyan araç bir kitap beşiği olabilir.",
+    "answer": "beşiği",
+    "nearestKey": "humanities-eser-destegi",
+    "nearestQuestion": "Kırılgan bir nesnenin ağırlığını güvenli biçimde dağıtmak için hazırlanan taşıyıcı koruyucu destek olarak kullanılabilir. Destek, eserin hassas bölgelerine baskı yapmamalıdır.",
+    "nearestAnswer": "koruyucu destek"
+  },
+  {
+    "key": "v61-kimya-t04-q3",
+    "score": 0.17346938775510204,
+    "question": "2-bütenin cis ve trans biçimlerinde atomların birbirine bağlanma sırası aynıdır.",
+    "answer": "aynıdır",
+    "nearestKey": "v53-kimya-geometri-molekul-polaritesi-q3",
+    "nearestQuestion": "Merkez atomu çevresinde üç bağ ve bir ortaklanmamış elektron çifti olan NH₃, üçgen piramidal şekillidir. Bütün bağların aynı tür olması, net dipolün sıfır olmasını garanti etmez.",
+    "nearestAnswer": "garanti etmez"
+  },
+  {
+    "key": "v61-muzecilik-t04-q5",
+    "score": 0.17343173431734318,
+    "question": "Tekerlekli sandalye kullanan ziyaretçilerle prototip denenince düğmelerin erişilemediği görülüyor. Bu test, tasarım varsayımını yalnız uzman beğenisi yerine gerçek kullanım kanıtıyla sınar.",
+    "answer": "gerçek kullanım",
+    "nearestKey": "v61-muzecilik-t04-q1",
+    "nearestQuestion": "Sergi ekranında uzun kalan ziyaretçiler görüşmede metni çözemediğini söylüyor. Süreyi tek başına öğrenme saymak, davranışın kullanım güçlüğü açıklamasını göz ardı eder.",
+    "nearestAnswer": "kullanım güçlüğü"
+  },
+  {
+    "key": "v61-psikoloji-t03-q4",
+    "score": 0.17318435754189945,
+    "question": "Eğitimin beceriyi, becerinin iş bulmayı artırdığı modelde beceri aracı değişken olarak ele alınır.",
+    "answer": "aracı",
+    "nearestKey": "v61-psikoloji-t03-q5",
+    "nearestQuestion": "Eğitim→beceri→iş bulma modelinde toplam etki hedeflenirken beceri istatistiksel olarak sabitleniyor. Böylece dolaylı yol kapatılarak daha çok doğrudan etki hedeflenir.",
+    "nearestAnswer": "doğrudan"
+  },
+  {
+    "key": "v61-psikoloji-t03-q5",
+    "score": 0.17318435754189945,
+    "question": "Eğitim→beceri→iş bulma modelinde toplam etki hedeflenirken beceri istatistiksel olarak sabitleniyor. Böylece dolaylı yol kapatılarak daha çok doğrudan etki hedeflenir.",
+    "answer": "doğrudan",
+    "nearestKey": "v61-psikoloji-t03-q4",
+    "nearestQuestion": "Eğitimin beceriyi, becerinin iş bulmayı artırdığı modelde beceri aracı değişken olarak ele alınır.",
+    "nearestAnswer": "aracı"
+  },
+  {
+    "key": "v61-matematik-t02-q4",
+    "score": 0.17307692307692307,
+    "question": "f(x), x<2 için x², x≥2 için ax+b olarak tanımlanıyor. x=2’de türevlenebilmesi için b=−4 olmalıdır.",
+    "answer": "−4",
+    "nearestKey": "v61-matematik-t02-q2",
+    "nearestQuestion": "f(x), x<1 için 2x+a, x≥1 için x²+3 olsun. x=1’de sürekli olması için a=2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-ingilizce-t02-q1",
+    "score": 0.1728395061728395,
+    "question": "Searching through the archive, Leyla found an unlabelled photograph.",
+    "answer": "Searching",
+    "nearestKey": "v61-ingilizce-t04-q3",
+    "nearestQuestion": "They can access the archive, and we can too.",
+    "nearestAnswer": "too"
+  },
+  {
+    "key": "v61-ingilizce-t04-q3",
+    "score": 0.1728395061728395,
+    "question": "They can access the archive, and we can too.",
+    "answer": "too",
+    "nearestKey": "v61-ingilizce-t02-q1",
+    "nearestQuestion": "Searching through the archive, Leyla found an unlabelled photograph.",
+    "nearestAnswer": "Searching"
+  },
+  {
+    "key": "v61-edebiyat-t04-q5",
+    "score": 0.17261904761904762,
+    "question": "Gündüz kapılar açılır, gece bütün sokak kapanır cümlesinde karşıt zaman ve eylemlerin birlikte düzenlenmesi tezat ilişkisini öne çıkarır.",
+    "answer": "tezat",
+    "nearestKey": "v57-edebiyat-t01-q4",
+    "nearestQuestion": "Aruz ölçüsünde kalıp, açık ve kapalı hecelerin düzenli sıralanışıyla ilişkilidir.",
+    "nearestAnswer": "açık ve kapalı hecelerin"
+  },
+  {
+    "key": "v61-astronomi-t03-q4",
+    "score": 0.17197452229299362,
+    "question": "H₀=70 km/s/Mpc ve yakın evren yaklaşımında v=1400 km/s verilirse uzaklık 20 Mpc olur.",
+    "answer": "20",
+    "nearestKey": "v56-astronomi-t03-q1",
+    "nearestQuestion": "Laboratuvar dalga boyu 600 nm olan çizgi 600,2 nm’de gözlenirse, küçük hız yaklaşımında c=300.000 km/s için uzaklaşma hızı 100 km/s olur.",
+    "nearestAnswer": "100 km/s"
+  },
+  {
+    "key": "v61-ingilizce-t03-q3",
+    "score": 0.17142857142857143,
+    "question": "It was Nora who repaired the device cümlesinde vurgulanan öğenin işlevi eylemi yapan kişi olarak tanımlanır.",
+    "answer": "eylemi yapan kişi",
+    "nearestKey": "english-link-who",
+    "nearestQuestion": "Bir öğretmeni tanımlayan yan cümlede insanlar için kullanılan ilgi zamiri: “The teacher who lives next door is kind.”",
+    "nearestAnswer": "who"
+  },
+  {
+    "key": "v61-matematik-t03-q5",
+    "score": 0.17105263157894737,
+    "question": "f sürekli ve ∫₁⁴f(x)dx=7 ise ∫₄¹2f(x)dx=−14 olur.",
+    "answer": "−14",
+    "nearestKey": "v61-matematik-t02-q2",
+    "nearestQuestion": "f(x), x<1 için 2x+a, x≥1 için x²+3 olsun. x=1’de sürekli olması için a=2 olur.",
+    "nearestAnswer": "2"
+  },
+  {
+    "key": "v61-edebiyat-t01-q3",
+    "score": 0.17050691244239632,
+    "question": "I. Araştırma önce yazılı belgeleri sınıfladı. II. Bu sınıflama kaynak türlerini ayırmayı sağladı. III. Bu yöntem ilk cümledeki işlem için kullanılmıştır. İkinci cümlenin başındaki “Bu”, bağdaşıklığı art gönderim yoluyla sağlar.",
+    "answer": "art gönderim",
+    "nearestKey": "legacy-10094",
+    "nearestQuestion": "Göktürkler tarafından dikilen Orhun Yazıtları, Türkçenin bilinen ilk yazılı belgeleri arasındadır.",
+    "nearestAnswer": "Göktürkler"
+  },
+  {
+    "key": "v61-psikoloji-t02-q1",
+    "score": 0.17032967032967034,
+    "question": "Çok kolay sınavda öğrencilerin neredeyse tamamı en yüksek puanı alıyorsa tavan etkisi söz konusu olabilir.",
+    "answer": "tavan",
+    "nearestKey": "v56-psikoloji-t04-q4",
+    "nearestQuestion": "Öğrenciler araştırmacı sınıfa girdiğinde olağandan sessizleşiyorsa ölçülen davranışta gözleniyor olmanın etkisi bulunabilir.",
+    "nearestAnswer": "gözleniyor olmanın"
+  },
+  {
+    "key": "v61-felsefe-t02-q1",
+    "score": 0.1693548387096774,
+    "question": "A, B’den uzunsa B, A’dan uzun değildir. Uzun olma ilişkisi simetrik değildir.",
+    "answer": "simetrik",
+    "nearestKey": "v61-felsefe-t02-q5",
+    "nearestQuestion": "R bağıntısı {1,2,3} üzerinde (1,2), (2,3) ve (1,3) çiftlerinden oluşuyor. Bu tanımda R geçişli fakat simetrik değildir.",
+    "nearestAnswer": "simetrik"
+  },
+  {
+    "key": "v61-felsefe-t02-q5",
+    "score": 0.1693548387096774,
+    "question": "R bağıntısı {1,2,3} üzerinde (1,2), (2,3) ve (1,3) çiftlerinden oluşuyor. Bu tanımda R geçişli fakat simetrik değildir.",
+    "answer": "simetrik",
+    "nearestKey": "v61-felsefe-t02-q1",
+    "nearestQuestion": "A, B’den uzunsa B, A’dan uzun değildir. Uzun olma ilişkisi simetrik değildir.",
+    "nearestAnswer": "simetrik"
+  },
+  {
+    "key": "v61-matematik-t03-q2",
+    "score": 0.16883116883116883,
+    "question": "∫₋₂² x³ dx belirli integralinin değeri 0 olur.",
+    "answer": "0",
+    "nearestKey": "v56-matematik-t02-q4",
+    "nearestQuestion": "log₅a=2 ve log₅b=3 ise log₅(a²/b) ifadesinin değeri 1 olur.",
+    "nearestAnswer": "1"
+  },
+  {
+    "key": "v61-felsefe-t04-q2",
+    "score": 0.16847826086956522,
+    "question": "Kişinin amaçlarını belirleyip kendi yaşamını yönetme kapasitesini vurgulayan tartışma pozitif özgürlükle ilişkilendirilebilir.",
+    "answer": "pozitif",
+    "nearestKey": "v61-felsefe-t04-q1",
+    "nearestQuestion": "Bir kişinin eylemine dışarıdan karışılmamasını merkeze alan yaklaşım negatif özgürlük kavramıyla ilişkilidir.",
+    "nearestAnswer": "negatif"
+  },
+  {
+    "key": "v61-felsefe-t03-q3",
+    "score": 0.16774193548387098,
+    "question": "Öngörülen sonuç çıkmadığında termometrenin doğru çalıştığını ayrıca sınamak yardımcı varsayımın denetimidir.",
+    "answer": "yardımcı",
+    "nearestKey": "v56-felsefe-t01-q3",
+    "nearestQuestion": "“Proje destek aldıysa kurul onayı vardır” kuralından kurul onayı olan her projenin destek aldığı sonucu çıkmaz.",
+    "nearestAnswer": "çıkmaz"
+  },
+  {
+    "key": "v61-ingilizce-t03-q5",
+    "score": 0.16770186335403728,
+    "question": "What surprised the visitors was the scale of the mural cümlesinde odak duvar resminin ölçeği olur.",
+    "answer": "duvar resminin ölçeği",
+    "nearestKey": "v61-ingilizce-t03-q3",
+    "nearestQuestion": "It was Nora who repaired the device cümlesinde vurgulanan öğenin işlevi eylemi yapan kişi olarak tanımlanır.",
+    "nearestAnswer": "eylemi yapan kişi"
+  },
+  {
+    "key": "v61-muzecilik-t01-q3",
+    "score": 0.16666666666666666,
+    "question": "Kırılgan bir yaprak iki köşesinden tutulduğunda kıvrılıyor. Tam yüzeyli sert destek kullanılması öncelikle yerel gerilme yoğunlaşmasını azaltır.",
+    "answer": "gerilme",
+    "nearestKey": "v53-muzecilik-zararli-verisi-q1",
+    "nearestQuestion": "Bir müzenin aynı kapı yanındaki izleme tuzağında üç hafta boyunca koleksiyona zarar verebilen böcekler artıyor; diğer alanlarda artış yok. Öncelikle kapı çevresindeki giriş koşullarını araştırmak uygundur.",
+    "nearestAnswer": "kapı çevresindeki giriş koşullarını"
+  },
+  {
+    "key": "v61-edebiyat-t03-q2",
+    "score": 0.16666666666666666,
+    "question": "Bir roman gerçek bir olaydan esinlenmesine rağmen olağanüstü rastlantılar ve keskin iyi-kötü karşıtlıklarıyla kuruluyor. Akım yorumunda olayın gerçekliği yerine anlatım özellikleri birlikte incelenmelidir.",
+    "answer": "anlatım özellikleri",
+    "nearestKey": "humanities-fabl",
+    "nearestQuestion": "Çoğunlukla hayvanların insan özellikleriyle konuşturulduğu ve bir ders verilen kısa anlatı türü fabldır.",
+    "nearestAnswer": "fabldır"
+  },
+  {
+    "key": "v61-teknoloji-t02-q3",
+    "score": 0.16666666666666666,
+    "question": "İmzası doğrulanan deney raporunda ölçüm hatası bulunuyor. Kriptografik işlem doğrulanmış olsa da bilimsel iddia için ayrıca kanıt değerlendirmesi gerekir.",
+    "answer": "kanıt değerlendirmesi",
+    "nearestKey": "v53-teknoloji-imza-gizlilik-q3",
+    "nearestQuestion": "Saldırgan değiştirmediği eski ve geçerli bir imzalı isteği yeniden yolluyor. İmza kontrolü geçebileceği için ayrıca önlenmesi gereken risk tekrar saldırısı olarak adlandırılır.",
+    "nearestAnswer": "tekrar saldırısı"
+  },
+  {
+    "key": "v61-psikoloji-t04-q5",
+    "score": 0.16606498194945848,
+    "question": "Öğrenci formülü değişmeyen fakat hikâyesi ve sayıları farklı problemleri doğru çözüyor. Salt eski soruyu tekrarlamaya göre bu düzenek öğrenmenin transferini daha iyi sınar.",
+    "answer": "transferini",
+    "nearestKey": "v53-psikoloji-cift-kor-beklenti-q3",
+    "nearestQuestion": "Aynı süre destek alan iki gruptan yalnız biri araştırılan uygulamayı kullanıyor. İki grubun başlangıç ve son değişimlerini karşılaştırmak, tek grubun iyileşmesini doğrudan uygulamaya bağlamaktan daha güçlü kanıt sağlar.",
+    "nearestAnswer": "daha güçlü"
+  },
+  {
+    "key": "v61-mimari-t02-q2",
+    "score": 0.1658291457286432,
+    "question": "İdeal yığma kemerde düşey yük sabit kalırken mesnetler yana açılıyor. Malzeme basınç dayanımı değişmese de incelenmesi gereken temel değişim sınır koşuludur.",
+    "answer": "sınır",
+    "nearestKey": "v61-mimari-t01-q3",
+    "nearestQuestion": "Aynı dış sınır içinde duvarlar kalınlaşırken başka geometri değişmezse net kullanım alanı azalabilir.",
+    "nearestAnswer": "azalabilir"
+  },
+  {
+    "key": "v61-teknoloji-t04-q4",
+    "score": 0.16580310880829016,
+    "question": "Serializable düzeyinde çakışma nedeniyle iptal edilen işlem için uygulamanın uygun durumda yeniden deneme tasarlaması gerekir.",
+    "answer": "yeniden deneme",
+    "nearestKey": "v61-teknoloji-t04-q5",
+    "nearestQuestion": "Veritabanı işlemi yeniden denenirken işlem dışı bir ödeme isteğini de tekrarlamak, dış hizmette ayrıca idempotentlik gerektirebilir.",
+    "nearestAnswer": "idempotentlik"
+  },
+  {
+    "key": "v61-cografya-t02-q5",
+    "score": 0.1657754010695187,
+    "question": "İki depremin Mw değeri aynıyken bir kentte gözlenen etkileri farklıdır. Kentteki gözlenen etkiyi tanımlayan kavram şiddet olur.",
+    "answer": "şiddet",
+    "nearestKey": "v57-cografya-t02-q3",
+    "nearestQuestion": "İki El Niño olayının aynı kentte farklı yağış sonuçları doğurması, bölgesel etkilerin olayın özelliklerine göre değişebileceğini gösterir.",
+    "nearestAnswer": "olayın özelliklerine göre değişebileceğini"
+  },
+  {
+    "key": "v61-psikoloji-t02-q2",
+    "score": 0.16463414634146342,
+    "question": "Çok zor testte grubun çoğu sıfıra yakın puan alıyorsa taban etkisi ayrıştırmayı güçleştirebilir.",
+    "answer": "taban",
+    "nearestKey": "v61-psikoloji-t02-q1",
+    "nearestQuestion": "Çok kolay sınavda öğrencilerin neredeyse tamamı en yüksek puanı alıyorsa tavan etkisi söz konusu olabilir.",
+    "nearestAnswer": "tavan"
+  },
+  {
+    "key": "v61-vatandaslik-t04-q3",
+    "score": 0.16393442622950818,
+    "question": "Bir müdahalenin hakkın temel kullanımıyla tüm bağını keserek hakkı işlevsiz bırakması, hakkın özüne dokunma sorununu gündeme getirir.",
+    "answer": "özüne",
+    "nearestKey": "social-referandum",
+    "nearestQuestion": "Bir düzenleme veya soru hakkında seçmenlerin doğrudan oy kullanmasına referandum, yani halkoylaması denir.",
+    "nearestAnswer": "referandum"
+  },
+  {
+    "key": "v61-tarih-t01-q5",
+    "score": 0.1638655462184874,
+    "question": "Tahrir kaydındaki bir köy adının günümüzde başka adla anılması araştırmada yer adlarının tarihsel eşleştirilmesi sorununu gündeme getirir.",
+    "answer": "eşleştirilmesi",
+    "nearestKey": "legacy-10042",
+    "nearestQuestion": "1215 yılında İngiltere’de kabul edilen Magna Carta, kralın yetkilerine sınırlar getiren tarihsel bir belgedir. Başlangıçta özellikle kral ile baronlar arasındaki anlaşmazlıklarla ilişkiliydi.",
+    "nearestAnswer": "1215"
+  },
+  {
+    "key": "v61-sanat-t01-q3",
+    "score": 0.16363636363636364,
+    "question": "Çok girintili bir modelin tek parça rijit kalıptan zarar görmeden çıkamaması kalıp parçalama ihtiyacını doğurabilir.",
+    "answer": "parçalama",
+    "nearestKey": "v61-sanat-t02-q2",
+    "nearestQuestion": "Bir kil parçada kalın ve ince bölgelerin çok farklı hızda kuruması çatlama riskini artırabilir.",
+    "nearestAnswer": "çatlama"
+  },
+  {
+    "key": "v61-sanat-t02-q2",
+    "score": 0.16363636363636364,
+    "question": "Bir kil parçada kalın ve ince bölgelerin çok farklı hızda kuruması çatlama riskini artırabilir.",
+    "answer": "çatlama",
+    "nearestKey": "v61-sanat-t01-q3",
+    "nearestQuestion": "Çok girintili bir modelin tek parça rijit kalıptan zarar görmeden çıkamaması kalıp parçalama ihtiyacını doğurabilir.",
+    "nearestAnswer": "parçalama"
+  },
+  {
+    "key": "v61-tarih-t01-q2",
+    "score": 0.16304347826086957,
+    "question": "Fermanın yereldeki uygulanmasını araştırırken aynı dönemin tahsil kayıtlarıyla karşılaştırılması çapraz denetim sağlar.",
+    "answer": "çapraz",
+    "nearestKey": "v56-tarih-t02-q5",
+    "nearestQuestion": "Aynı tarihli gazetede haber ile köşe yazısını ayırmak, olaya ilişkin bilgi aktarımıyla yorumu karşılaştırmayı sağlar.",
+    "nearestAnswer": "bilgi aktarımıyla yorumu karşılaştırmayı"
+  },
+  {
+    "key": "v61-fizik-t02-q4",
+    "score": 0.16216216216216217,
+    "question": "Sayfaya dik manyetik akı ⊗ yönündeyken büyüklüğü azalıyorsa indüksiyon alanı sayfa içine yönündedir.",
+    "answer": "içine",
+    "nearestKey": "v56-fizik-t04-q5",
+    "nearestQuestion": "Yalnız düzgün manyetik alan etkisinde, alana dik giren yüklü parçacığın kinetik enerjisi sabit kalır.",
+    "nearestAnswer": "sabit"
+  },
+  {
+    "key": "v61-tarih-t01-q1",
+    "score": 0.16203703703703703,
+    "question": "Bir kanunnamede vergi oranı yazılıdır, aynı yılın tahsil defteri ise bazı kazalarda eksik tahsil gösterir. İlk belge öncelikle öngörülen düzeni kanıtlar.",
+    "answer": "öngörülen",
+    "nearestKey": "v56-tarih-t04-q4",
+    "nearestQuestion": "Bir kasabanın korunmuş vergi defterlerinde kadın adlarının az olması, kadınların kasabada bulunmadığını tek başına kanıtlamaz; önce kaydın kapsamı incelenmelidir.",
+    "nearestAnswer": "kaydın kapsamı"
+  },
+  {
+    "key": "v61-edebiyat-t02-q5",
+    "score": 0.1619718309859155,
+    "question": "Bir tarihî roman yalnız belge sayısıyla övülüyor; karakter ve olay örgüsü hiç tartışılmıyor. Ölçüt, metnin kurmaca niteliğiyle ilişkilendirilmezse değerlendirmede ölçüt-amaç uyumu sorunu doğar.",
+    "answer": "ölçüt-amaç uyumu",
+    "nearestKey": "v53-edebiyat-metinlerarasi-yontem-q2",
+    "nearestQuestion": "Bir öykü, bilinen bir kahramanlık anlatısının olay örgüsünü gündelik bir ofis tartışmasına dönüştürerek önceki metinle mizahi ilişki kuruyor. Bu dönüşüm parodi tekniğiyle açıklanabilir.",
+    "nearestAnswer": "parodi"
+  },
+  {
+    "key": "v61-psikoloji-t01-q3",
+    "score": 0.16184971098265896,
+    "question": "Öğrenilen iki liste birbirine çok benzerse hatırlama güçlüğünde girişim etkisi araştırılabilir.",
+    "answer": "girişim",
+    "nearestKey": "v56-psikoloji-t04-q4",
+    "nearestQuestion": "Öğrenciler araştırmacı sınıfa girdiğinde olağandan sessizleşiyorsa ölçülen davranışta gözleniyor olmanın etkisi bulunabilir.",
+    "nearestAnswer": "gözleniyor olmanın"
+  },
+  {
+    "key": "v61-mimari-t02-q5",
+    "score": 0.16176470588235295,
+    "question": "Kemer uçlarını birbirine bağlayan çekme elemanı yanal açılma eğilimini sınırlamaya yardımcı olabilir.",
+    "answer": "sınırlamaya",
+    "nearestKey": "humanities-rampa",
+    "nearestQuestion": "Farklı yüksekliklerdeki iki düzeyi basamak yerine eğimli bir yüzeyle bağlayan geçiş elemanı rampadır. Eğim ve uzunluk erişilebilirlik açısından birlikte değerlendirilir.",
+    "nearestAnswer": "rampadır"
+  },
+  {
+    "key": "v61-ingilizce-t04-q1",
+    "score": 0.16176470588235295,
+    "question": "Mira’s checked the references, and Arda has too.",
+    "answer": "has",
+    "nearestKey": "v61-ingilizce-t04-q3",
+    "nearestQuestion": "They can access the archive, and we can too.",
+    "nearestAnswer": "too"
+  },
+  {
+    "key": "v61-edebiyat-t01-q1",
+    "score": 0.16071428571428573,
+    "question": "Yöntem hızlıydı. Ancak örneklem küçüktü cümlelerinde ikinci cümle ilk yargıya bir sınırlama getirir.",
+    "answer": "sınırlama",
+    "nearestKey": "v61-edebiyat-t01-q3",
+    "nearestQuestion": "I. Araştırma önce yazılı belgeleri sınıfladı. II. Bu sınıflama kaynak türlerini ayırmayı sağladı. III. Bu yöntem ilk cümledeki işlem için kullanılmıştır. İkinci cümlenin başındaki “Bu”, bağdaşıklığı art gönderim yoluyla sağlar.",
+    "nearestAnswer": "art gönderim"
+  },
+  {
+    "key": "v61-kimya-t02-q1",
+    "score": 0.16058394160583941,
+    "question": "Ka=10⁻⁵, C=0,1 M tek protonlu asitte x≪C yaklaşımıyla [H₃O⁺] yaklaşık 10⁻³ M olur.",
+    "answer": "10⁻³",
+    "nearestKey": "v61-kimya-t02-q2",
+    "nearestQuestion": "Başlangıç derişimi 0,2 M, denge hidronyum derişimi 0,002 M olan tek protonlu zayıf asidin iyonlaşma yüzdesi 1 olur.",
+    "nearestAnswer": "1"
+  },
+  {
+    "key": "v61-kimya-t02-q2",
+    "score": 0.16058394160583941,
+    "question": "Başlangıç derişimi 0,2 M, denge hidronyum derişimi 0,002 M olan tek protonlu zayıf asidin iyonlaşma yüzdesi 1 olur.",
+    "answer": "1",
+    "nearestKey": "v61-kimya-t02-q1",
+    "nearestQuestion": "Ka=10⁻⁵, C=0,1 M tek protonlu asitte x≪C yaklaşımıyla [H₃O⁺] yaklaşık 10⁻³ M olur.",
+    "nearestAnswer": "10⁻³"
+  },
+  {
+    "key": "v61-matematik-t03-q4",
+    "score": 0.16058394160583941,
+    "question": "y=2x ve y=x² eğrileri arasında kalan sınırlı bölgenin alanı 4/3 olur.",
+    "answer": "4/3",
+    "nearestKey": "v57-matematik-t01-q5",
+    "nearestQuestion": "P(x)=x³−4x²+x+6 polinomunda x−2 çarpanı çıkarıldıktan sonra kalan ikinci derece çarpanın kökleri −1 ve 3 olur.",
+    "nearestAnswer": "−1 ve 3"
+  },
+  {
+    "key": "v61-muzecilik-t03-q1",
+    "score": 0.16042780748663102,
+    "question": "Web için küçültülmüş görüntü, yüksek kaliteli ana dosyadan üretilmiş bir erişim kopyasıdır.",
+    "answer": "erişim",
+    "nearestKey": "humanities-replika",
+    "nearestQuestion": "Bir özgün eserin görünüşünü yeniden üreten kopyaya replika denir. Müzelerde eğitim veya erişilebilirlik için kullanılabilir ve kopya olduğu belirtilmelidir.",
+    "nearestAnswer": "replika"
+  },
+  {
+    "key": "v61-mimari-t01-q2",
+    "score": 0.16,
+    "question": "Toplam 200 m² alanın 40 m²’si yalnız dolaşım için ayrılmışsa dolaşım payı yüzde 20 olur.",
+    "answer": "20",
+    "nearestKey": "v61-mimari-t01-q1",
+    "nearestQuestion": "Dış sınır alanı 120 m², tanımlı net kullanım alanı 90 m² olan planda net/dış sınır alanı oranı yüzde 75 olur.",
+    "nearestAnswer": "75"
+  },
+  {
+    "key": "v61-cografya-t03-q5",
+    "score": 0.1596244131455399,
+    "question": "Uzun dönem küresel net enerji yaklaşık dengedeyken tropiklerde fazlalık, kutuplarda açık vardır. Bu düzenin sürmesinde atmosfer ve okyanusların enerji taşınımı rol oynar.",
+    "answer": "enerji taşınımı",
+    "nearestKey": "v56-cografya-t02-q5",
+    "nearestQuestion": "Okyanus akıntılarının kutuplara doğru ısı taşıması, mevcut enerjinin mekânsal olarak yeniden dağıtılmasıdır.",
+    "nearestAnswer": "yeniden dağıtılmasıdır"
+  },
+  {
+    "key": "v61-tarih-t01-q3",
+    "score": 0.1592920353982301,
+    "question": "Bir metnin hükümlerini dönemin gerçekleşmiş davranışlarından ayırmak için kaynakta normatif ile betimleyici nitelik ayrımı yapılır.",
+    "answer": "normatif",
+    "nearestKey": "legacy-10070",
+    "nearestQuestion": "İstanbul’un fethi 1453 yılında gerçekleşmiştir. Bu tarih, Avrupa tarihi için kullanılan yaygın dönemlendirmelerden birinde Orta Çağ’ın sonu olarak alınır.",
+    "nearestAnswer": "1453"
+  },
+  {
+    "key": "v61-tarih-t04-q3",
+    "score": 0.15879828326180256,
+    "question": "Bir ferman ile anayasanın aynı tür kaynak gibi sınıflandırılması belgenin hukukî-kurumsal özelliğini gözden kaçırır.",
+    "answer": "hukukî-kurumsal",
+    "nearestKey": "v61-tarih-t04-q2",
+    "nearestQuestion": "Bir arşivci yalnız 1856 tarihli bir belgeye dayanarak 1876 anayasal kurumunun o gün zaten kurulduğunu ileri sürüyor. Buradaki dönemleri karıştırma hatası anakronizm olarak adlandırılır.",
+    "nearestAnswer": "anakronizm"
+  },
+  {
+    "key": "v61-sanat-t03-q1",
+    "score": 0.15862068965517243,
+    "question": "Işıkların eklenmesiyle renk oluşturulan ekran modeli toplamsal renk karışımıdır.",
+    "answer": "toplamsal",
+    "nearestKey": "humanities-mozaik",
+    "nearestQuestion": "Küçük taş, cam veya seramik parçalarının yan yana yerleştirilmesiyle oluşturulan resim ve bezemeye mozaik denir.",
+    "nearestAnswer": "mozaik"
+  },
+  {
+    "key": "v61-psikoloji-t04-q4",
+    "score": 0.15816326530612246,
+    "question": "Bir programlama dilinde öğrenilen döngü mantığının başka dilde benzer görevi kolaylaştırması olumlu transfere örnektir.",
+    "answer": "olumlu",
+    "nearestKey": "humanities-proaktif-girisim",
+    "nearestQuestion": "Önceden öğrenilen bilginin yeni bilginin hatırlanmasını zorlaştırmasına ileriye ket vurma denir. Eski şifrenin yeni şifreyi hatırlamayı engellemesi buna örnektir.",
+    "nearestAnswer": "ileriye ket vurma"
+  },
+  {
+    "key": "v61-mimari-t02-q3",
+    "score": 0.15813953488372093,
+    "question": "İdeal kemer modelinde yük yolunu gösteren çizginin kesit dışına çıkması açılma ve dönme etkilerinin araştırılmasını gerektirebilir.",
+    "answer": "açılma ve dönme",
+    "nearestKey": "humanities-kat-plani",
+    "nearestQuestion": "Bir yapının belirli seviyeden yatay kesilerek yukarıdan gösterildiği mimari çizime kat planı denir. Oda ve dolaşım ilişkileri bu çizimde okunabilir.",
+    "nearestAnswer": "kat planı"
+  },
+  {
+    "key": "v61-felsefe-t03-q2",
+    "score": 0.1581196581196581,
+    "question": "Bir hipotez yarın belirli koşullarda ölçümün 5 birim olacağını, 7 çıkarsa uyumsuz sayılacağını belirtmiştir. Henüz ölçüm yapılmasa da hipotezin yanlışlanabilirlik koşulu vardır.",
+    "answer": "yanlışlanabilirlik",
+    "nearestKey": "v53-felsefe-ozgurluk-nedensellik-q3",
+    "nearestQuestion": "Bir görüş özgürlükle belirlenimciliğin bir arada olamayacağını savunuyor. Bu görüşün yalnız bu tezinden hareketle belirlenimciliği mutlaka kabul ettiği çıkarımı yapılamaz.",
+    "nearestAnswer": "belirlenimciliği mutlaka kabul ettiği"
+  },
+  {
+    "key": "v61-muzik-t03-q3",
+    "score": 0.15789473684210525,
+    "question": "Üçleme kullanılması, ölçü işaretinin mutlaka değiştiği anlamına gelmez.",
+    "answer": "gelmez",
+    "nearestKey": "v56-muzik-t04-q5",
+    "nearestQuestion": "Aynı motifin hem ana sunumda hem geçişte kullanılması, melodik kimlik korunurken yapısal işlevin değişebileceğini gösterir.",
+    "nearestAnswer": "yapısal işlevin"
+  },
+  {
+    "key": "v61-sanat-t02-q4",
+    "score": 0.15789473684210525,
+    "question": "Seramik sırının pişirimle oluşturduğu yüzey tabakası çoğunlukla camsı yapıdadır.",
+    "answer": "camsı",
+    "nearestKey": "humanities-suluboya",
+    "nearestQuestion": "Suyla seyreltilen pigmentlerle yapılan ve çoğunlukla saydam katmanlar oluşturan resim tekniği suluboyadır.",
+    "nearestAnswer": "suluboyadır"
+  },
+  {
+    "key": "v61-biyoloji-t01-q5",
+    "score": 0.15706806282722513,
+    "question": "Bir baz değişimi sonucu kodlanan amino asit aynı kalıyorsa mutasyon sessiz olarak sınıflandırılır.",
+    "answer": "sessiz",
+    "nearestKey": "v57-biyoloji-t01-q4",
+    "nearestQuestion": "Az sayıda bireyin yeni bir adada kurduğu popülasyonda alel sıklıklarının kaynak popülasyondan rastlantıyla farklılaşması kurucu etkisi olarak adlandırılır.",
+    "nearestAnswer": "kurucu etkisi"
+  },
+  {
+    "key": "v61-kimya-t04-q4",
+    "score": 0.1564245810055866,
+    "question": "H, Cl, Br ve CH₃ gruplarına bağlı tetrahedral karbonun dört grubu farklıdır; bu karbon kiral merkez olabilir.",
+    "answer": "kiral",
+    "nearestKey": "science-kimya-alkol-hidroksil",
+    "nearestQuestion": "Alkoller, doymuş bir karbon atomuna bağlı hidroksil grubu içeren organik bileşiklerdir. Bu grubun formülü −OH olarak gösterilir.",
+    "nearestAnswer": "hidroksil"
+  },
+  {
+    "key": "v61-psikoloji-t01-q2",
+    "score": 0.15625,
+    "question": "Yeni adresine taşındıktan sonra önceki evinin posta kodunu daha zor anımsaması retroaktif girişime örnektir.",
+    "answer": "retroaktif",
+    "nearestKey": "v57-psikoloji-t04-q4",
+    "nearestQuestion": "Hafif temkinli bir grubun tartışmadan sonra çok daha temkinli olması grup kutuplaşmasına örnektir.",
+    "nearestAnswer": "grup kutuplaşmasına"
+  },
+  {
+    "key": "v61-felsefe-t02-q3",
+    "score": 0.15602836879432624,
+    "question": "Bir kişi kendisiyle aynı yaşta olduğundan aynı yaşta olma ilişkisi yansıma özelliği taşır.",
+    "answer": "yansıma",
+    "nearestKey": "v61-felsefe-t02-q4",
+    "nearestQuestion": "A’nın B’yi, B’nin C’yi tanıdığı fakat A’nın C’yi tanımadığı örnek, tanıma ilişkisinin daima geçişli olduğu iddiasını yanlışlar.",
+    "nearestAnswer": "geçişli"
+  },
+  {
+    "key": "v61-muzecilik-t04-q4",
+    "score": 0.15527950310559005,
+    "question": "Yalnız sesle sunulan bir anlatıya işitme erişimi için metin veya altyazı eklenebilir.",
+    "answer": "altyazı",
+    "nearestKey": "humanities-etkilesimli-sergi",
+    "nearestQuestion": "Ziyaretçinin bir düzeneği kullanarak veya seçim yaparak içerikle etkin biçimde ilişki kurabildiği sunum etkileşimli sergidir.",
+    "nearestAnswer": "etkileşimli sergidir"
+  },
+  {
+    "key": "v61-psikoloji-t01-q1",
+    "score": 0.15517241379310345,
+    "question": "Yeni öğrendiği telefon şifresini girmek isterken sürekli eski şifresini yazan kişide proaktif girişim örneği vardır.",
+    "answer": "proaktif",
+    "nearestKey": "v61-psikoloji-t01-q2",
+    "nearestQuestion": "Yeni adresine taşındıktan sonra önceki evinin posta kodunu daha zor anımsaması retroaktif girişime örnektir.",
+    "nearestAnswer": "retroaktif"
+  },
+  {
+    "key": "v61-felsefe-t03-q5",
+    "score": 0.15481171548117154,
+    "question": "İki laboratuvar aynı hatalı kalibrasyon yazılımını kullanarak aynı sonuca ulaşmıştır. Çoklu sonuç görünümüne rağmen kanıtı zayıflatan ortak sorun yöntemlerin bağımsız olmamasıdır.",
+    "answer": "bağımsız",
+    "nearestKey": "v61-felsefe-t04-q3",
+    "nearestQuestion": "Bir eğitim hakkının tanınmış olmasına rağmen erişim maliyeti yüzünden kullanılamaması, hukukî izin ile fiilî olanak ayrımını gösterir.",
+    "nearestAnswer": "olanak"
+  },
+  {
+    "key": "v61-cografya-t04-q4",
+    "score": 0.15447154471544716,
+    "question": "Basit modelde yıllık P=800 mm, ET=500 mm ve Q=250 mm ise depo değişimi 50 mm olur.",
+    "answer": "50",
+    "nearestKey": "v61-cografya-t01-q5",
+    "nearestQuestion": "Yıllık aşılma olasılığı %10 olan bağımsız ve durağan modelde iki yılda hiç aşılmama olasılığı 0,81 olur.",
+    "nearestAnswer": "0,81"
+  },
+  {
+    "key": "v61-matematik-t02-q3",
+    "score": 0.15441176470588236,
+    "question": "g(x)=|x−3| fonksiyonunun x=3 noktasındaki sağ türevi ile sol türevi farkı 2 olur.",
+    "answer": "2",
+    "nearestKey": "v53-matematik-parabol-kisitli-minimum-q1",
+    "nearestQuestion": "f(x)=x²−8x+19 fonksiyonunda x yalnızca [0,3] aralığında alınabiliyor. Bu aralıktaki en küçük fonksiyon değeri 4 olur.",
+    "nearestAnswer": "4"
+  },
+  {
+    "key": "v61-kimya-t02-q4",
+    "score": 0.15436241610738255,
+    "question": "Karekök yaklaşımının geçerli kaldığı bir zayıf asit çözeltisi yüz kat seyreltiliyor. pH yaklaşık 1 birim artar.",
+    "answer": "1",
+    "nearestKey": "v61-kimya-t02-q5",
+    "nearestQuestion": "HA çözeltisinde C=0,010 M ve x=0,004 M hesaplanmışsa x≪C yaklaşımı geçerli değildir.",
+    "nearestAnswer": "geçerli değildir"
+  },
+  {
+    "key": "v61-kimya-t02-q5",
+    "score": 0.15436241610738255,
+    "question": "HA çözeltisinde C=0,010 M ve x=0,004 M hesaplanmışsa x≪C yaklaşımı geçerli değildir.",
+    "answer": "geçerli değildir",
+    "nearestKey": "v61-kimya-t02-q4",
+    "nearestQuestion": "Karekök yaklaşımının geçerli kaldığı bir zayıf asit çözeltisi yüz kat seyreltiliyor. pH yaklaşık 1 birim artar.",
+    "nearestAnswer": "1"
+  },
+  {
+    "key": "v61-ingilizce-t03-q4",
+    "score": 0.15384615384615385,
+    "question": "What the committee needs is a more reliable source of evidence.",
+    "answer": "is",
+    "nearestKey": "v56-ingilizce-t03-q4",
+    "nearestQuestion": "Keep the past simple and focus on the report: “The committee revised the report” becomes “The report was revised by the committee.”",
+    "nearestAnswer": "was revised"
+  },
+  {
+    "key": "v61-teknoloji-t03-q4",
+    "score": 0.15384615384615385,
+    "question": "Aynı hastanın ardışık ölçümleri rastgele satır bölmesiyle hem eğitimde hem testte yer alıyor. Yeni hastaya genelleme hedefinde uygun ayırma birimi hasta kimliği olmalıdır.",
+    "answer": "hasta kimliği",
+    "nearestKey": "v53-teknoloji-model-genelleme-q2",
+    "nearestQuestion": "İki model aynı görevde karşılaştırılıyor. A eğitimde %99, bağımsız testte %61; B eğitimde %89, bağımsız testte %85 başarı veriyor. Veriler temsil ediciyse genelleme açısından B modeli daha güçlü kanıt sunar.",
+    "nearestAnswer": "B modeli"
+  },
+  {
+    "key": "v61-tarih-t02-q3",
+    "score": 0.15352697095435686,
+    "question": "Bir yorum ticaret gemileri için okuduğu hükmü doğrudan savaş gemilerine uyguluyor. Yorumun ilk sınanması gereken boyutu hükmün gemi türü kapsamıdır.",
+    "answer": "gemi türü",
+    "nearestKey": "v53-tarih-radyokarbon-kanit-siniri-q1",
+    "nearestQuestion": "Bir kazıdaki taş aletin yakınında farklı malzemeler bulunuyor. Radyokarbon yöntemiyle doğrudan yaş ölçümü için uygun örnek, işlenmemiş kaya veya metal yerine odun kömürüdür.",
+    "nearestAnswer": "odun kömürüdür"
+  },
+  {
+    "key": "v61-biyoloji-t03-q3",
+    "score": 0.15333333333333332,
+    "question": "r=0,2 gün⁻¹, N=200, K=1000 ise modelin anlık dN/dt değeri 32 birey/gündür.",
+    "answer": "32",
+    "nearestKey": "v61-biyoloji-t03-q5",
+    "nearestQuestion": "K değeri 1000’den 600’e düşen habitatta N=800 ve r>0 olsun. Lojistik modelin net büyüme hızının işareti negatif olur.",
+    "nearestAnswer": "negatif"
+  },
+  {
+    "key": "v61-mimari-t04-q5",
+    "score": 0.15263157894736842,
+    "question": "Doğrudan güneşi kesen bir saçak altındaki noktada yine aydınlık ölçülüyor. Bu durum gökyüzünden gelen dağınık ışıkla açıklanabilir.",
+    "answer": "dağınık",
+    "nearestKey": "humanities-oculus",
+    "nearestQuestion": "Bir kubbe ya da duvarda bulunan dairesel açıklığa oculus denir. Bu açıklık ışık veya hava girişine hizmet edebilir.",
+    "nearestAnswer": "oculus"
+  },
+  {
+    "key": "v61-teknoloji-t04-q1",
+    "score": 0.15196078431372548,
+    "question": "İki iş parçacığı sayaç 10 iken okuyup her biri 11 yazarsa beklenen 12 yerine 11 kalır. Bu kayıp güncelleme örneğidir.",
+    "answer": "kayıp",
+    "nearestKey": "v61-teknoloji-t04-q3",
+    "nearestQuestion": "Sayı artırma işlemini sunucuda tek atomik güncelleme olarak yapmak, istemcilerin aynı eski sayıyı okuyup üzerine yazdığı yarış koşulunu azaltır.",
+    "nearestAnswer": "yarış"
+  },
+  {
+    "key": "v61-biyoloji-t01-q1",
+    "score": 0.15165876777251186,
+    "question": "Başlangıçtan itibaren 90 nükleotitlik kodlayan bölümün son üçlüsü dur kodonudur. İdeal çeviride zincire eklenen amino asit sayısı 29 olur.",
+    "answer": "29",
+    "nearestKey": "science-biyoloji-kodon",
+    "nearestQuestion": "Haberci RNA üzerindeki üç nükleotitlik gruba kodon denir. Kodonlar protein üretiminde bir amino asidi veya dur sinyalini belirtir.",
+    "nearestAnswer": "kodon"
+  },
+  {
+    "key": "v61-sanat-t04-q3",
+    "score": 0.15139442231075698,
+    "question": "Gece sahnesi ile yanlış pozlanmış gündüz sahnesi benzer koyu histogram verebilir. İkisini ayırmak için histogramın yanında sahnenin amacı ve kaydedilen ayrıntı incelenir.",
+    "answer": "kaydedilen ayrıntı",
+    "nearestKey": "v53-sanat-goruntu-anlam-katmanlari-q1",
+    "nearestQuestion": "Bir araştırmacı, bir resim için önce yalnız 'Masada üç kişi ve bir kap bulunuyor' kaydını yazıyor; kişilerin kimliğini veya simgesel anlamı ileri sürmüyor. Bu aşama betimleme düzeyindedir.",
+    "nearestAnswer": "betimleme"
+  },
+  {
+    "key": "v61-fizik-t04-q4",
+    "score": 0.1509433962264151,
+    "question": "Sabit ve rijit yüzeyde kaymadan yuvarlanan tekerleğin yüzeye temas eden noktasının anlık sürati 0 olur.",
+    "answer": "0",
+    "nearestKey": "v61-fizik-t04-q2",
+    "nearestQuestion": "İnce halka için I=mR² verilirse kaymadan yuvarlanmada dönme enerjisinin toplam enerjiye oranı 1/2 olur.",
+    "nearestAnswer": "1/2"
+  },
+  {
+    "key": "v61-tip-t04-q4",
+    "score": 0.1506849315068493,
+    "question": "Anjiyotensinojenden anjiyotensin I oluşmasını başlatan enzim renin olur.",
+    "answer": "renin",
+    "nearestKey": "science-tip-pepsin",
+    "nearestQuestion": "Pepsin, midede proteinlerin parçalanmasına katılan bir enzimdir. Asidik mide ortamı, öncülü pepsinojenin etkinleşmesine yardımcı olur.",
+    "nearestAnswer": "Pepsin"
+  },
+  {
+    "key": "v61-kimya-t03-q2",
+    "score": 0.1503267973856209,
+    "question": "Yönelim faktörü uygun olsa da çarpışma enerjisi etkinleşme engelinden küçükse çarpışma etkin sayılmaz.",
+    "answer": "etkin",
+    "nearestKey": "v61-kimya-t03-q5",
+    "nearestQuestion": "Katalizörün ileri ve geri etkinleşme enerjilerini düşürmesi, tepkimenin standart entalpi değişimini değiştirmez.",
+    "nearestAnswer": "değiştirmez"
+  },
+  {
+    "key": "v61-mimari-t04-q3",
+    "score": 0.15028901734104047,
+    "question": "Yaz ve kış gündönümlerinde Güneş yükseklikleri farklıdır. Tek günün gölge ölçümünü bütün yıla yaymak modelin zamansal kapsamını aşar.",
+    "answer": "zamansal",
+    "nearestKey": "v61-mimari-t04-q2",
+    "nearestQuestion": "Düşey eleman yüksekliği sabitken Güneş yüksekliği artarsa düz zemindeki gölge boyu kısalır.",
+    "nearestAnswer": "kısalır"
+  },
+  {
+    "key": "v61-teknoloji-t02-q5",
+    "score": 0.14977973568281938,
+    "question": "Bir kurum kendi imzaladığı kökü cihazlara güvenli yoldan yüklemiştir. Bu sertifikanın güven dayanağı yalnız matematiksel öz imza değil, kök anahtarın güvenli dağıtımı sürecidir.",
+    "answer": "kök anahtarın güvenli dağıtımı",
+    "nearestKey": "v53-teknoloji-imza-gizlilik-q2",
+    "nearestQuestion": "Bir kullanıcı belgesini kendi özel anahtarıyla imzalıyor. Bu imzayı doğrulayan alıcı, güvenilir biçimde kullanıcıya bağlanmış açık anahtar kullanır.",
+    "nearestAnswer": "açık anahtar"
+  },
+  {
+    "key": "v61-fizik-t02-q1",
+    "score": 0.14935064935064934,
+    "question": "200 sarımlı bobinde her sarımın akısı 0,03 Wb’den 0,01 Wb’ye 0,2 s’de düzgün azalıyor. Emk büyüklüğü 20 V’tur.",
+    "answer": "20",
+    "nearestKey": "v61-fizik-t02-q4",
+    "nearestQuestion": "Sayfaya dik manyetik akı ⊗ yönündeyken büyüklüğü azalıyorsa indüksiyon alanı sayfa içine yönündedir.",
+    "nearestAnswer": "içine"
+  },
+  {
+    "key": "v61-tarih-t03-q5",
+    "score": 0.14903846153846154,
+    "question": "Bir mübadilin hatıratındaki deneyimi bütün grubun kesin ortak deneyimi saymak temsil sorunu yaratır.",
+    "answer": "temsil",
+    "nearestKey": "v53-tarih-kongre-kararlari-karsilastirma-q3",
+    "nearestQuestion": "Sivas Kongresi, önceki bölgesel örgütlenmenin ilkelerini ülke bütününü kapsayan bir yapı içinde genişletiyor. Bu gelişme mücadelede ortak temsilin güçlenmesi olarak yorumlanabilir.",
+    "nearestAnswer": "ortak temsilin"
+  },
+  {
+    "key": "v61-edebiyat-t01-q2",
+    "score": 0.14864864864864866,
+    "question": "“Veriler tek okuldan toplandı; örneklem de dardı. Bu yüzden sonuçlar bütün ülkeye genellenemez.” Boşluğa düşünce ilişkisini koruyan bağlayıcı gelir.",
+    "answer": "Bu yüzden",
+    "nearestKey": "v61-edebiyat-t03-q3",
+    "nearestQuestion": "Bir eserdeki tek duygusal cümleden bütün romanın romantik olduğu sonucuna varmak, tek belirtiden tümüne geçen aşırı genelleme örneğidir.",
+    "nearestAnswer": "aşırı genelleme"
+  },
+  {
+    "key": "v61-edebiyat-t03-q3",
+    "score": 0.14864864864864866,
+    "question": "Bir eserdeki tek duygusal cümleden bütün romanın romantik olduğu sonucuna varmak, tek belirtiden tümüne geçen aşırı genelleme örneğidir.",
+    "answer": "aşırı genelleme",
+    "nearestKey": "v61-edebiyat-t01-q2",
+    "nearestQuestion": "“Veriler tek okuldan toplandı; örneklem de dardı. Bu yüzden sonuçlar bütün ülkeye genellenemez.” Boşluğa düşünce ilişkisini koruyan bağlayıcı gelir.",
+    "nearestAnswer": "Bu yüzden"
+  },
+  {
+    "key": "v61-cografya-t03-q3",
+    "score": 0.14741035856573706,
+    "question": "Yüzey aynı net enerji girdisini alırken buharlaşmaya ayrılan pay artarsa, diğer akılar sabitken duyulur ısıya kalan pay azalır.",
+    "answer": "azalır",
+    "nearestKey": "v61-cografya-t04-q5",
+    "nearestQuestion": "Bir gölün yüzey havzası tamamen haritalanmışken yağış, buharlaşma ve yüzey akışı ile kurulan bilanço gözlenen depo artışını açıklayamıyor. Bağımsız bir olası su girişi olarak sınanması gereken yeraltı suyu akışı yüzey havzası sınırını aşabilir.",
+    "nearestAnswer": "yeraltı suyu"
+  },
+  {
+    "key": "v61-edebiyat-t04-q4",
+    "score": 0.14736842105263157,
+    "question": "Bu görev için yazılmış sağır edici sessizlik söz öbeği, zıt anlamların sıkı birleşmesi bakımından oksimoron örneği olarak okunabilir.",
+    "answer": "oksimoron",
+    "nearestKey": "v61-edebiyat-t04-q3",
+    "nearestQuestion": "Eksiltilen öğenin okur tarafından bağlamdan çıkarılamaması, öncelikle anlam belirsizliği sorunu yaratabilir.",
+    "nearestAnswer": "anlam belirsizliği"
+  },
+  {
+    "key": "v61-edebiyat-t03-q5",
+    "score": 0.14655172413793102,
+    "question": "Gözleme dayalı çevre betimleri ile idealize edilmiş kahraman aynı eserde bulunuyor. Akım sınıflamasını tek dışlayıcı etiket saymak yerine eğilimlerin birlikte bulunabilmesi dikkate alınır.",
+    "answer": "birlikte bulunabilmesi",
+    "nearestKey": "v56-edebiyat-t04-q5",
+    "nearestQuestion": "Bir şiirde dönüş noktasını saptarken yalnız bağlaç saymak yerine bölümlerin anlam ilişkisini incelemek gerekir.",
+    "nearestAnswer": "bölümlerin anlam ilişkisini"
+  },
+  {
+    "key": "v61-ingilizce-t01-q5",
+    "score": 0.14545454545454545,
+    "question": "Only when the gate had been secured was the program allowed to continue.",
+    "answer": "was",
+    "nearestKey": "v61-ingilizce-t02-q5",
+    "nearestQuestion": "Having been revised twice, the proposal was sent for final approval.",
+    "nearestAnswer": "Having been revised"
+  },
+  {
+    "key": "v61-ingilizce-t02-q5",
+    "score": 0.14545454545454545,
+    "question": "Having been revised twice, the proposal was sent for final approval.",
+    "answer": "Having been revised",
+    "nearestKey": "v61-ingilizce-t01-q5",
+    "nearestQuestion": "Only when the gate had been secured was the program allowed to continue.",
+    "nearestAnswer": "was"
+  },
+  {
+    "key": "v61-cografya-t03-q4",
+    "score": 0.14482758620689656,
+    "question": "Dünya’nın termal yayımı, Güneş’ten gelen baskın ışınıma göre daha uzun dalga boyludur.",
+    "answer": "uzun",
+    "nearestKey": "legacy-10080",
+    "nearestQuestion": "Karalardaki en uzun dağ silsilesi olan And Dağları, Güney Amerika'nın batı kıyısı boyunca uzanır.",
+    "nearestAnswer": "And"
+  },
+  {
+    "key": "v61-mimari-t02-q4",
+    "score": 0.14444444444444443,
+    "question": "Kemer mesnetlerinde düşey tepkiye ek olarak yatay yönde itki bulunabilir.",
+    "answer": "itki",
+    "nearestKey": "v61-mimari-t02-q2",
+    "nearestQuestion": "İdeal yığma kemerde düşey yük sabit kalırken mesnetler yana açılıyor. Malzeme basınç dayanımı değişmese de incelenmesi gereken temel değişim sınır koşuludur.",
+    "nearestAnswer": "sınır"
+  },
+  {
+    "key": "v61-tarih-t02-q4",
+    "score": 0.1443850267379679,
+    "question": "Montrö sürecini doğru olay sırasına koymak için Lozan’ın ondan önce olduğunu bilmek gerekir.",
+    "answer": "önce",
+    "nearestKey": "v57-tarih-t03-q5",
+    "nearestQuestion": "Wilson’ın örgütü savunmasına rağmen ABD’nin katılmaması, dış politika önerisi ile iç hukukta gerekli onayın ayrı süreçler olduğunu gösterir.",
+    "nearestAnswer": "iç hukukta gerekli onayın"
+  },
+  {
+    "key": "v61-tip-t01-q3",
+    "score": 0.14393939393939395,
+    "question": "Bir EKG kaydında elektrot yerleri değiştirildiğinde genlik değişiyor. Pompalama hacmi hakkında yorum için gerekli ek ölçüm elektriksel genlik değil, doğrudan mekanik işlev değerlendirmesidir.",
+    "answer": "mekanik işlev",
+    "nearestKey": "science-tip-koklea",
+    "nearestQuestion": "İç kulaktaki koklea, ses titreşimlerinin sinirsel sinyallere çevrildiği spiral biçimli yapıdır. İçindeki tüylü hücreler mekanik hareketi elektriksel yanıta dönüştürür.",
+    "nearestAnswer": "koklea"
+  },
+  {
+    "key": "v61-biyoloji-t04-q2",
+    "score": 0.14391143911439114,
+    "question": "Uygun antijene özgü lenfositlerin seçilip çoğalması klonal genişleme olarak adlandırılır.",
+    "answer": "klonal genişleme",
+    "nearestKey": "v53-biyoloji-bagli-genler-test-caprazlama-q2",
+    "nearestQuestion": "Kontrol çaprazlamasında dört sınıfın sayıları Ab:460, aB:460, AB:40 ve ab:40'tır. Seçilim ve örnekleme etkilerinin ihmal edildiği basit modelde heterozigot ebeveyndeki iki baskın alel farklı homolog kromozomlardadır; bu bağlantı düzeni trans olarak adlandırılır.",
+    "nearestAnswer": "trans"
+  },
+  {
+    "key": "v61-muzik-t04-q5",
+    "score": 0.14388489208633093,
+    "question": "Aralığın derece sayısını belirlemek için önce nota harfleri izlenir.",
+    "answer": "harfleri",
+    "nearestKey": "v61-muzik-t04-q2",
+    "nearestQuestion": "Do ile fa diyez arasındaki aralık, nota harfleri ve nitelik birlikte düşünüldüğünde artmış dörtlü olur.",
+    "nearestAnswer": "artmış dörtlü"
+  },
+  {
+    "key": "v61-tip-t04-q5",
+    "score": 0.1437125748502994,
+    "question": "Aldosteronun distal nefronda artırdığı temel geri emilim iyonu sodyum olur.",
+    "answer": "sodyum",
+    "nearestKey": "science-tip-nefron",
+    "nearestQuestion": "Nefron, böbreğin idrar oluşumunda görev alan temel işlevsel birimidir. Süzme, geri emilim ve salgılama süreçleri bu birimde düzenlenir.",
+    "nearestAnswer": "Nefron"
+  },
+  {
+    "key": "v61-sanat-t02-q3",
+    "score": 0.1437125748502994,
+    "question": "Kurumuş fakat pişmemiş kilin suyla yeniden yumuşaması, kuruma ile pişirimin farklı olduğunu gösterir.",
+    "answer": "farklı",
+    "nearestKey": "v57-sanat-t02-q5",
+    "nearestQuestion": "Fotogramda saydam bir nesnenin opak nesneden farklı iz bırakması, ışık geçirgenliğinin sonucu etkilediğini gösterir.",
+    "nearestAnswer": "ışık geçirgenliğinin"
+  },
+  {
+    "key": "v61-tarih-t04-q5",
+    "score": 0.14285714285714285,
+    "question": "Anayasa metni yürürlükte görünse bile meclisin çalışıp çalışmadığını ayrıca araştırmak, norm ile uygulama ayrımıdır.",
+    "answer": "uygulama",
+    "nearestKey": "v56-tarih-t02-q3",
+    "nearestQuestion": "Bir fabrika görüntüsüyle ücret bordrosu birlikte incelendiğinde çalışma mekânı ve ücretler farklı kanıt türleriyle araştırılabilir.",
+    "nearestAnswer": "farklı kanıt türleriyle"
+  },
+  {
+    "key": "v61-tip-t03-q3",
+    "score": 0.14285714285714285,
+    "question": "Kokleadaki tüy hücresinde stereosilyaların uygun yönde bükülmesi ilk olarak mekanik kapılı kanalları etkiler.",
+    "answer": "mekanik",
+    "nearestKey": "science-tip-koklea",
+    "nearestQuestion": "İç kulaktaki koklea, ses titreşimlerinin sinirsel sinyallere çevrildiği spiral biçimli yapıdır. İçindeki tüylü hücreler mekanik hareketi elektriksel yanıta dönüştürür.",
+    "nearestAnswer": "koklea"
+  },
+  {
+    "key": "v61-teknoloji-t02-q4",
+    "score": 0.14285714285714285,
+    "question": "Bir alan adı sertifikasının başka bir alan adına sunulması, imza zinciri geçerli olsa bile ad eşleşmesi denetiminde sorun oluşturur.",
+    "answer": "ad eşleşmesi",
+    "nearestKey": "v56-teknoloji-t02-q5",
+    "nearestQuestion": "Çok baytlı bir UTF-8 dizisini ortasından kesmek, son parçanın geçerli kodlama olmamasına yol açabilir.",
+    "nearestAnswer": "geçerli kodlama olmamasına"
+  },
+  {
+    "key": "v61-tip-t03-q1",
+    "score": 0.14204545454545456,
+    "question": "Kokleada yüksek frekanslı seslerin en güçlü mekanik yanıtı genellikle baziler zarın tabanına yakınında oluşur.",
+    "answer": "tabanına",
+    "nearestKey": "science-tip-tendon",
+    "nearestQuestion": "Tendon, genellikle kası kemiğe bağlayan yoğun bağ dokusudur. Kasın oluşturduğu kuvvetin kemiğe aktarılmasına yardım eder.",
+    "nearestAnswer": "Tendon"
+  },
+  {
+    "key": "v61-psikoloji-t03-q1",
+    "score": 0.14201183431952663,
+    "question": "Sıcaklık hem dondurma satışını hem yüzmeye bağlı olayları artırıyorsa, satış ile olay arasındaki ilişkide sıcaklık karıştırıcı değişken olabilir.",
+    "answer": "karıştırıcı",
+    "nearestKey": "v61-psikoloji-t03-q4",
+    "nearestQuestion": "Eğitimin beceriyi, becerinin iş bulmayı artırdığı modelde beceri aracı değişken olarak ele alınır.",
+    "nearestAnswer": "aracı"
+  },
+  {
+    "key": "v61-sanat-t03-q3",
+    "score": 0.14102564102564102,
+    "question": "İki RGB dosyası aynı kanal sayılarını taşıyor fakat farklı renk profilleri atanmış. Renk yönetiminde sayılara anlam veren ek bilgi profil olur.",
+    "answer": "profil",
+    "nearestKey": "v53-sanat-baski-edisyon-kanit-q3",
+    "nearestQuestion": "Sanatçı baskı yüzeyini değiştirip yeni çizgiler ekledikten sonra ikinci bir grup basıyor. Önceki ve sonraki tasarımı ayıran kayıt, farklı baskı durumu bilgisi olmalıdır.",
+    "nearestAnswer": "baskı durumu"
+  },
+  {
+    "key": "v61-tip-t02-q2",
+    "score": 0.14049586776859505,
+    "question": "İnsülin düzeyi yüksek olduğu halde hedef dokunun yanıtının az olması, salgı yokluğundan farklı olarak insülin direnci kavramıyla açıklanır.",
+    "answer": "direnci",
+    "nearestKey": "v53-tip-bagisiklik-bellek-aktif-pasif-q3",
+    "nearestQuestion": "A antijeniyle iki kez karşılaşmış bir kişiye farklı B antijeni ilk kez uygulanıyor. B'ye özgü yanıtın, yalnız A için bellek oluştu diye doğrudan ikincil yanıt sayılması doğru değildir.",
+    "nearestAnswer": "doğru değildir"
+  },
+  {
+    "key": "v61-tip-t02-q4",
+    "score": 0.14049586776859505,
+    "question": "Açlıkta karaciğerden kana glukoz sağlanmasını destekleyen pankreas hormonu glukagon olur.",
+    "answer": "glukagon",
+    "nearestKey": "legacy-10147",
+    "nearestQuestion": "İnsülin hormonu pankreasta üretilir ve kan şekerini düşürür.",
+    "nearestAnswer": "pankreasta"
+  },
+  {
+    "key": "v61-cografya-t02-q2",
+    "score": 0.14,
+    "question": "Bir istasyondan yalnız kaynağa uzaklık biliniyorsa, episantr için yüzeyde genel olarak bir aday çember elde edilir.",
+    "answer": "aday çember",
+    "nearestKey": "v61-cografya-t02-q3",
+    "nearestQuestion": "Bir deprem odağı yüzeyin 12 km altında, istasyon ise odağın düşey izdüşümünden yatay 5 km uzaktadır. Düz ve homojen modelde istasyon-odak uzaklığı 13 km olur.",
+    "nearestAnswer": "13"
+  },
+  {
+    "key": "v61-sanat-t01-q1",
+    "score": 0.13953488372093023,
+    "question": "Bir heykelin yüzeyini çukur ve çıkıntıları tersleyen biçimde alan kalıp negatif biçim taşır.",
+    "answer": "negatif",
+    "nearestKey": "humanities-negatif-alan",
+    "nearestQuestion": "Bir kompozisyonda ana biçimlerin çevresinde ya da arasında kalan boşluğa negatif alan denir. Bu boşluk da görsel düzenin parçasıdır.",
+    "nearestAnswer": "negatif alan"
+  },
+  {
+    "key": "v61-felsefe-t04-q5",
+    "score": 0.13852813852813853,
+    "question": "Bir taraf özgürlüğü dış engel yokluğu, diğeri öz yönetim kapasitesi olarak kullanıyor. Aynı sözcükten uzlaşma varmış gibi sonuç çıkarmak bir anlam karışıklığıdır.",
+    "answer": "anlam",
+    "nearestKey": "v56-felsefe-t04-q1",
+    "nearestQuestion": "Bir filozofun adil kuralları varsayımsal bir anlaşmayla gerekçelendirmesi, tarihte gerçekten imzalanmış bir belgeyi zorunlu olarak varsaymaz.",
+    "nearestAnswer": "zorunlu olarak varsaymaz"
+  },
+  {
+    "key": "v61-ingilizce-t01-q2",
+    "score": 0.13836477987421383,
+    "question": "Rarely do these instruments require recalibration under stable laboratory conditions.",
+    "answer": "do",
+    "nearestKey": "v56-ingilizce-t02-q1",
+    "nearestQuestion": "The notice says the laboratory is closed every Sunday. Today is Sunday. Choose the strong negative deduction: It can’t be open today.",
+    "nearestAnswer": "can’t"
+  },
+  {
+    "key": "v61-sanat-t04-q4",
+    "score": 0.13736263736263737,
+    "question": "Kayıt sınırında farklı parlaklıkların aynı en yüksek değere dönüşmesi kırpılma bilgi kaybı doğurabilir.",
+    "answer": "kırpılma",
+    "nearestKey": "v61-sanat-t04-q5",
+    "nearestQuestion": "İki farklı giriş parlaklığı tek kanalda 255’e kırpılmıştır. Sonradan her ikisini 180 yapmak ilk parlaklık farkını yeniden kurmaz.",
+    "nearestAnswer": "yeniden kurmaz"
+  },
+  {
+    "key": "v61-sanat-t04-q5",
+    "score": 0.13736263736263737,
+    "question": "İki farklı giriş parlaklığı tek kanalda 255’e kırpılmıştır. Sonradan her ikisini 180 yapmak ilk parlaklık farkını yeniden kurmaz.",
+    "answer": "yeniden kurmaz",
+    "nearestKey": "v61-sanat-t04-q4",
+    "nearestQuestion": "Kayıt sınırında farklı parlaklıkların aynı en yüksek değere dönüşmesi kırpılma bilgi kaybı doğurabilir.",
+    "nearestAnswer": "kırpılma"
+  },
+  {
+    "key": "v61-tarih-t04-q4",
+    "score": 0.13675213675213677,
+    "question": "1908’deki meşrutiyet gelişmesi Osmanlı’da İkinci Meşrutiyet dönemiyle ilişkilidir.",
+    "answer": "İkinci",
+    "nearestKey": "legacy-10000",
+    "nearestQuestion": "Osmanlı'da ilk kağıt para (Kaime) Sultan Abdülmecid döneminde basılmıştır.",
+    "nearestAnswer": "Kaime"
+  },
+  {
+    "key": "v61-biyoloji-t01-q3",
+    "score": 0.13664596273291926,
+    "question": "Aynı amino asidi kodlayan farklı kodonların bulunması genetik kodun eş anlamlılık özelliğidir.",
+    "answer": "eş anlamlılık",
+    "nearestKey": "science-biyoloji-mantar-kitin",
+    "nearestQuestion": "Mantarların hücre duvarında kitin bulunur. Bu özellik, hücre duvarının önemli bileşeni selüloz olan bitkilerden farklıdır.",
+    "nearestAnswer": "kitin"
+  },
+  {
+    "key": "v61-muzecilik-t03-q2",
+    "score": 0.13636363636363635,
+    "question": "Ana görüntünün yalnız 800 piksellik kayıplı kopyası kalmıştır. Büyük baskı için ilk ayrıntıyı geri kazanmak yerine mümkünse özgün nesneden yeniden sayısallaştırma gerekir.",
+    "answer": "sayısallaştırma",
+    "nearestKey": "humanities-in-situ",
+    "nearestQuestion": "Bir eserin ya da arkeolojik kalıntının bulunduğu özgün yerde korunması in situ koruma olarak adlandırılır.",
+    "nearestAnswer": "in situ"
+  },
+  {
+    "key": "v61-astronomi-t04-q2",
+    "score": 0.13636363636363635,
+    "question": "Kuzey kutbunda kuzey gök kutbu gözlemcinin zenit noktasında yer alır.",
+    "answer": "zenit",
+    "nearestKey": "v61-astronomi-t04-q1",
+    "nearestQuestion": "40° kuzey enleminde kuzey gök kutbunun ideal ufuk üstü yüksekliği kırk derecedir.",
+    "nearestAnswer": "kırk"
+  },
+  {
+    "key": "v61-psikoloji-t04-q2",
+    "score": 0.13548387096774195,
+    "question": "Yalnız yiyecek verilen tonu, yiyecek verilmeyen benzer tondan ayırarak tepki vermek ayırt etme öğrenmesidir.",
+    "answer": "ayırt etme",
+    "nearestKey": "v61-psikoloji-t04-q1",
+    "nearestQuestion": "Bir tona koşullanmış tepkinin ona yakın başka frekanstaki tona da verilmesi uyaran genellemesi örneğidir.",
+    "nearestAnswer": "genellemesi"
+  },
+  {
+    "key": "v61-tarih-t03-q4",
+    "score": 0.13537117903930132,
+    "question": "Devletler arası düzenleme gereği zorunlu nüfus değişimini, bireyin iş bulmak için isteyerek taşınmasıyla özdeş saymak göçün zorunlu-gönüllü ayrımını ihmal eder.",
+    "answer": "zorunlu-gönüllü",
+    "nearestKey": "v57-tarih-t02-q5",
+    "nearestQuestion": "Belirli vergi gelirlerinin Düyun-u Umumiye aracılığıyla alacaklılara ayrılması, devletin bu gelirleri serbestçe kullanabilme alanını daraltmıştır.",
+    "nearestAnswer": "bu gelirleri serbestçe kullanabilme alanını daraltmıştır"
+  },
+  {
+    "key": "v61-felsefe-t03-q4",
+    "score": 0.13537117903930132,
+    "question": "Karşı kanıtı yalnız kuramı korumak için bağımsız sınaması olmayan ek kabulle açıklamak ad hoc savunma riski taşır.",
+    "answer": "ad hoc",
+    "nearestKey": "v61-felsefe-t03-q5",
+    "nearestQuestion": "İki laboratuvar aynı hatalı kalibrasyon yazılımını kullanarak aynı sonuca ulaşmıştır. Çoklu sonuç görünümüne rağmen kanıtı zayıflatan ortak sorun yöntemlerin bağımsız olmamasıdır.",
+    "nearestAnswer": "bağımsız"
+  },
+  {
+    "key": "v61-cografya-t01-q3",
+    "score": 0.13513513513513514,
+    "question": "Birim zamanda taşınan hacmi ifade eden debinin uygun SI birimi m³/s olur.",
+    "answer": "m³/s",
+    "nearestKey": "v61-cografya-t04-q1",
+    "nearestQuestion": "2 km² alana düzgün düşen 10 mm yağışın toplam hacmi 20000 m³ olur.",
+    "nearestAnswer": "20000"
+  },
+  {
+    "key": "v61-astronomi-t04-q3",
+    "score": 0.1348314606741573,
+    "question": "Gök ekvatoruna göre açısal kuzey-güney konumunu veren koordinat deklinasyon olur.",
+    "answer": "deklinasyon",
+    "nearestKey": "science-astronomi-yildiz-paralaksi",
+    "nearestQuestion": "Dünya yörüngesinin farklı noktalarından bakıldığında yakın yıldızın uzak yıldızlara göre görünen konumu değişir. Bu küçük açısal kaymaya paralaks denir.",
+    "nearestAnswer": "paralaks"
+  },
+  {
+    "key": "v61-tip-t03-q4",
+    "score": 0.13414634146341464,
+    "question": "Vertebralı çubuk fotoreseptörde ışık yanıtı tipik olarak zarın hiperpolarize olmasına yol açar.",
+    "answer": "hiperpolarize",
+    "nearestKey": "v61-tip-t03-q5",
+    "nearestQuestion": "Loş ışıkta duyarlılığı yüksek, renk ayırımı belirgin olmayan başlıca fotoreseptörler çubuk hücreleridir.",
+    "nearestAnswer": "çubuk"
+  },
+  {
+    "key": "v61-psikoloji-t01-q4",
+    "score": 0.1340782122905028,
+    "question": "Bir cümleyi rüyada mı yoksa gerçek konuşmada mı duyduğunu karıştırmak kaynak izleme hatasıdır.",
+    "answer": "kaynak",
+    "nearestKey": "humanities-geri-getirme",
+    "nearestQuestion": "Kitaba bakmadan bilgiyi hatırlamaya çalışmak geri getirme alıştırmasıdır. Uygun koşullarda bu yöntem uzun süreli hatırlamayı güçlendirebilir.",
+    "nearestAnswer": "geri getirme alıştırmasıdır"
+  },
+  {
+    "key": "v61-muzecilik-t01-q4",
+    "score": 0.1336405529953917,
+    "question": "Kırılgan sayfalarda kalın pamuk eldivenin dokunma hassasiyetini azaltması eldiven seçiminin riske göre yapılmasını gerektirir.",
+    "answer": "riske",
+    "nearestKey": "v61-muzecilik-t01-q3",
+    "nearestQuestion": "Kırılgan bir yaprak iki köşesinden tutulduğunda kıvrılıyor. Tam yüzeyli sert destek kullanılması öncelikle yerel gerilme yoğunlaşmasını azaltır.",
+    "nearestAnswer": "gerilme"
+  },
+  {
+    "key": "v61-ingilizce-t01-q4",
+    "score": 0.13333333333333333,
+    "question": "Only after the samples had cooled did the technician open the chamber.",
+    "answer": "did",
+    "nearestKey": "v56-ingilizce-t01-q3",
+    "nearestQuestion": "Choose the negative past perfect: The researcher could not compare the samples because she had not labelled them before the power failure.",
+    "nearestAnswer": "had not labelled"
+  },
+  {
+    "key": "v61-biyoloji-t02-q4",
+    "score": 0.13333333333333333,
+    "question": "Kuraklıkta stomaların kapanması transpirasyonu azaltırken yaprak içine CO₂ girişini de sınırlayabilir.",
+    "answer": "CO₂",
+    "nearestKey": "v57-biyoloji-t03-q3",
+    "nearestQuestion": "DNA hasarı saptandığında hücre döngüsünün duraklaması, hasarlı bilginin çoğaltılmasını sınırlayıp onarıma zaman sağlayabilir.",
+    "nearestAnswer": "onarıma zaman"
+  },
+  {
+    "key": "v61-fizik-t03-q4",
+    "score": 0.13333333333333333,
+    "question": "Aynı sayıda ana çekirdeğe sahip iki örnekte λ₁=2λ₂ ise ilk aktivitelerin A₁/A₂ oranı 2 olur.",
+    "answer": "2",
+    "nearestKey": "v61-fizik-t03-q5",
+    "nearestQuestion": "Yarı ömrü 4 saat olan X ile 8 saat olan Y’nin başlangıç aktiviteleri eşittir. 8 saat sonra A_X/A_Y=1/2 olur.",
+    "nearestAnswer": "1/2"
+  },
+  {
+    "key": "v61-muzecilik-t01-q2",
+    "score": 0.1326530612244898,
+    "question": "Kitabı düz tarayıcıya bastırarak sırtını zorlamak, görüntü kalitesi uğruna mekanik hasarı riski yaratır.",
+    "answer": "mekanik",
+    "nearestKey": "v56-muzecilik-t01-q3",
+    "nearestQuestion": "Aynı bağıl nem yüzdesinde farklı malzemelerin farklı hasar riski taşıyabilmesi, koruma kararında malzeme duyarlılığını dikkate almayı gerektirir.",
+    "nearestAnswer": "malzeme duyarlılığını"
+  },
+  {
+    "key": "v61-biyoloji-t01-q2",
+    "score": 0.1323529411764706,
+    "question": "mRNA’daki kodonların ribozomda okunma yönü 5′→3′ olur.",
+    "answer": "5′→3′",
+    "nearestKey": "v61-biyoloji-t01-q4",
+    "nearestQuestion": "Kodlayan dizinin ortasından tek nükleotit silinmesi, sonraki kodonlarda çoğunlukla okuma çerçevesi kaymasına yol açar.",
+    "nearestAnswer": "okuma çerçevesi"
+  },
+  {
+    "key": "v61-biyoloji-t01-q4",
+    "score": 0.1323529411764706,
+    "question": "Kodlayan dizinin ortasından tek nükleotit silinmesi, sonraki kodonlarda çoğunlukla okuma çerçevesi kaymasına yol açar.",
+    "answer": "okuma çerçevesi",
+    "nearestKey": "v61-biyoloji-t01-q2",
+    "nearestQuestion": "mRNA’daki kodonların ribozomda okunma yönü 5′→3′ olur.",
+    "nearestAnswer": "5′→3′"
+  },
+  {
+    "key": "v61-mimari-t03-q2",
+    "score": 0.13218390804597702,
+    "question": "Tek kolda 16 rıht, üst kat döşemesini son basış yüzeyi olarak kullanan şemada bağımsız 15 basamak yüzeyi vardır.",
+    "answer": "15",
+    "nearestKey": "v57-mimari-t04-q2",
+    "nearestQuestion": "Bir duman bariyerinin değerlendirilmesinde duvar yüzeyine ek olarak kapılar ve tesisat geçişleri incelenmelidir.",
+    "nearestAnswer": "kapılar ve tesisat geçişleri"
+  },
+  {
+    "key": "v61-cografya-t04-q3",
+    "score": 0.1320754716981132,
+    "question": "20 mm yağış, 1 m² alan üzerinde yirmi litre suya karşılık gelir.",
+    "answer": "yirmi",
+    "nearestKey": "v61-cografya-t04-q1",
+    "nearestQuestion": "2 km² alana düzgün düşen 10 mm yağışın toplam hacmi 20000 m³ olur.",
+    "nearestAnswer": "20000"
+  },
+  {
+    "key": "v61-ingilizce-t03-q1",
+    "score": 0.13076923076923078,
+    "question": "It was the curator who discovered the missing label.",
+    "answer": "who",
+    "nearestKey": "v61-ingilizce-t03-q3",
+    "nearestQuestion": "It was Nora who repaired the device cümlesinde vurgulanan öğenin işlevi eylemi yapan kişi olarak tanımlanır.",
+    "nearestAnswer": "eylemi yapan kişi"
+  },
+  {
+    "key": "v61-felsefe-t04-q4",
+    "score": 0.13059701492537312,
+    "question": "Bir politika kimseyi yasal olarak engellemiyor fakat yoksul grubun eğitime erişimini fiilen daraltıyor. İlk ifade müdahale yokluğunu, ikinci ifade ise gerçekleştirebilme olanağı boyutunu öne çıkarır.",
+    "answer": "gerçekleştirebilme olanağı",
+    "nearestKey": "v56-felsefe-t03-q5",
+    "nearestQuestion": "Toplam yararı yüksek bir politikanın yükünün sürekli aynı azınlığa düşmesi eleştirisi, toplam ile dağılım arasındaki gerilime dikkat çeker.",
+    "nearestAnswer": "toplam ile dağılım"
+  },
+  {
+    "key": "v61-psikoloji-t02-q3",
+    "score": 0.12994350282485875,
+    "question": "Ölçüm puanlarının dar aralığa sıkışması gözlenen ilişki katsayılarını zayıflatabilen ranj daralmasıdır.",
+    "answer": "ranj",
+    "nearestKey": "v56-psikoloji-t04-q4",
+    "nearestQuestion": "Öğrenciler araştırmacı sınıfa girdiğinde olağandan sessizleşiyorsa ölçülen davranışta gözleniyor olmanın etkisi bulunabilir.",
+    "nearestAnswer": "gözleniyor olmanın"
+  },
+  {
+    "key": "v61-kimya-t01-q4",
+    "score": 0.12837837837837837,
+    "question": "Suyun üstünde 25 °C’de toplanan gazın toplam basıncı 760 mmHg, suyun buhar basıncı 24 mmHg’dir. Kuru gaz basıncı 736 mmHg’dir.",
+    "answer": "736",
+    "nearestKey": "v61-kimya-t01-q1",
+    "nearestQuestion": "2 mol He ve 3 mol Ne içeren ideal karışımın toplam basıncı 10 atm’dir. Ne’nin kısmi basıncı 6 atm olur.",
+    "nearestAnswer": "6"
+  },
+  {
+    "key": "v61-mimari-t03-q5",
+    "score": 0.12834224598930483,
+    "question": "15 yatay basışın her biri 28 cm derinlikteyse, sahanlık hariç yatay geliş 420 cm olur.",
+    "answer": "420",
+    "nearestKey": "v53-mimari-rampa-egim-hesabi-q2",
+    "nearestQuestion": "Bir projede 0,80 m kot farkı için soru koşulu olarak en fazla %5 eğim hedefleniyor. Sahanlıklar hariç gerekli en kısa yatay rampa uzunluğu 16 m olur.",
+    "nearestAnswer": "16 m"
+  },
+  {
+    "key": "v61-tarih-t01-q4",
+    "score": 0.12834224598930483,
+    "question": "Yalnız vergi yükümlüsü erkek haneleri kaydeden defterdeki sayıyı bütün nüfusla özdeş saymak kapsam hatasıdır.",
+    "answer": "kapsam",
+    "nearestKey": "v57-tarih-t04-q3",
+    "nearestQuestion": "1926 Medeni Kanunu ile günümüzdeki kanunun bütün maddelerinin aynı olduğunu varsaymak, sonraki hukuki değişiklikleri göz ardı eder.",
+    "nearestAnswer": "sonraki hukuki değişiklikleri"
+  },
+  {
+    "key": "v61-sanat-t01-q4",
+    "score": 0.12716763005780346,
+    "question": "Kayıp mum yönteminde metalin dolduracağı boşluk mum modelin uzaklaştırılması ile oluşur.",
+    "answer": "uzaklaştırılması",
+    "nearestKey": "v57-sanat-t02-q3",
+    "nearestQuestion": "Bir siyanotipin aynı zamanda fotogram olması mümkündür; çünkü süreç adı ile görüntü oluşturma yöntemi farklı ölçütlerdir.",
+    "nearestAnswer": "süreç adı ile görüntü oluşturma yöntemi"
+  },
+  {
+    "key": "v61-teknoloji-t03-q5",
+    "score": 0.12690355329949238,
+    "question": "Yarınki talebi tahmin ederken modele yarın gerçekleşmiş satış toplamını girdi olarak vermek, zamansal sızıntı örneğidir.",
+    "answer": "sızıntı",
+    "nearestKey": "v56-teknoloji-t04-q4",
+    "nearestQuestion": "Kullanıcı değerini sorgu komutuna metin olarak eklemek yerine parametre olarak bağlamak veri ve komut ayrımını korumaya yardım eder.",
+    "nearestAnswer": "veri ve komut ayrımını"
+  },
+  {
+    "key": "v61-tip-t03-q2",
+    "score": 0.1267605633802817,
+    "question": "Sesin perdesini belirlemede başlıca fiziksel büyüklük frekans olur.",
+    "answer": "frekans",
+    "nearestKey": "v61-tip-t03-q5",
+    "nearestQuestion": "Loş ışıkta duyarlılığı yüksek, renk ayırımı belirgin olmayan başlıca fotoreseptörler çubuk hücreleridir.",
+    "nearestAnswer": "çubuk"
+  },
+  {
+    "key": "v61-muzik-t03-q5",
+    "score": 0.12666666666666668,
+    "question": "İkiye karşı üç ritimde ortak başlangıçtan sonraki iç vuruşların tümü çakışmaz.",
+    "answer": "çakışmaz",
+    "nearestKey": "v56-muzik-t03-q1",
+    "nearestQuestion": "Başlangıç, karşıt bölüm ve başlangıç malzemesinin dönüşünden oluşan temel üç bölmeli düzen A-B-A olarak gösterilir.",
+    "nearestAnswer": "A-B-A"
+  },
+  {
+    "key": "v61-felsefe-t01-q5",
+    "score": 0.12601626016260162,
+    "question": "“Herkesin danıştığı bir uzman vardır” tek ortak uzman anlamında ∃y∀x Rxy ile yazılmıştır. Bunun zorunlu sağladığı daha zayıf biçim ∀x∃y Rxy olur.",
+    "answer": "∀x∃y Rxy",
+    "nearestKey": "v61-felsefe-t03-q5",
+    "nearestQuestion": "İki laboratuvar aynı hatalı kalibrasyon yazılımını kullanarak aynı sonuca ulaşmıştır. Çoklu sonuç görünümüne rağmen kanıtı zayıflatan ortak sorun yöntemlerin bağımsız olmamasıdır.",
+    "nearestAnswer": "bağımsız"
+  },
+  {
+    "key": "v61-ingilizce-t02-q3",
+    "score": 0.12582781456953643,
+    "question": "Walking to the station, the heavy bag broke cümlesindeki temel sorun yanlış özne ilişkisidir.",
+    "answer": "özne",
+    "nearestKey": "english-continuous-am",
+    "nearestQuestion": "Şu anda yemek yapıyorum cümlesinde ben öznesiyle kullanılan yardımcı fiil: “I am cooking now.”",
+    "nearestAnswer": "am"
+  },
+  {
+    "key": "v61-fizik-t02-q5",
+    "score": 0.12571428571428572,
+    "question": "0,4 T alana dik yönde 5 m/s hızla kayan, alana ve hıza dik 0,5 m çubuğun uçlarındaki hareket emk’si 1 V’tur.",
+    "answer": "1",
+    "nearestKey": "v56-fizik-t04-q4",
+    "nearestQuestion": "Aynı yük ve kütleli parçacıkların düzgün manyetik alana dik hızları v ve 3v ise yörünge yarıçaplarının oranı r₂/r₁=3 olur.",
+    "nearestAnswer": "3"
+  },
+  {
+    "key": "v61-matematik-t04-q2",
+    "score": 0.1256544502617801,
+    "question": "Bir çekilişte 1/5 olasılıkla 100 TL, aksi halde 0 TL ödeniyor. Risk nötr beklentiye göre adil giriş bedeli 20 TL’dir.",
+    "answer": "20",
+    "nearestKey": "v53-matematik-kosullu-olasilik-tablosu-q2",
+    "nearestQuestion": "Torbadaki beş mavi ve üç beyaz bilyeden ilk çekilenin mavi olduğu biliniyor; bilye geri konmuyor. İkinci çekilişin mavi olma olasılığı 4/7 olur.",
+    "nearestAnswer": "4/7"
+  },
+  {
+    "key": "v61-muzik-t03-q4",
+    "score": 0.12422360248447205,
+    "question": "Aynı süreyi ikiye ve üçe bölen katmanları en küçük ortak alt bölmede göstermek için 6 eş parça gerekir.",
+    "answer": "6",
+    "nearestKey": "v45-music-ledger-line",
+    "nearestQuestion": "Portenin beş çizgisinin dışına çıkan notaların yerini göstermek için kısa ek çizgiler kullanılır.",
+    "nearestAnswer": "ek çizgiler"
+  },
+  {
+    "key": "v61-psikoloji-t03-q2",
+    "score": 0.12422360248447205,
+    "question": "Bir gözlemsel ilişkiden A’nın B’ye mi yoksa B’nin A’ya mı etki ettiğinin çıkarılamaması yönlülük sorunudur.",
+    "answer": "yönlülük",
+    "nearestKey": "humanities-capalama",
+    "nearestQuestion": "Bir yargının ilk sunulan sayı ya da bilgiye gereğinden fazla bağlanmasına çapa etkisi denir.",
+    "nearestAnswer": "çapa etkisi"
+  },
+  {
+    "key": "v61-felsefe-t02-q2",
+    "score": 0.12337662337662338,
+    "question": "A, B’den ve B, C’den yaşlıysa A, C’den yaşlıdır. Bu çıkarım yaşlı olmanın geçişlilik özelliğine dayanır.",
+    "answer": "geçişlilik",
+    "nearestKey": "v61-felsefe-t02-q4",
+    "nearestQuestion": "A’nın B’yi, B’nin C’yi tanıdığı fakat A’nın C’yi tanımadığı örnek, tanıma ilişkisinin daima geçişli olduğu iddiasını yanlışlar.",
+    "nearestAnswer": "geçişli"
+  },
+  {
+    "key": "v61-psikoloji-t02-q5",
+    "score": 0.12299465240641712,
+    "question": "Yalnız okuma hızını ölçen bir testin genel zekâ testi diye sunulmasında temel sorun yapı geçerliği olabilir.",
+    "answer": "yapı geçerliği",
+    "nearestKey": "humanities-degisim-korlugu",
+    "nearestQuestion": "Görsel bir sahnedeki değişikliğin fark edilmemesine değişim körlüğü denir. Değişim sırasında kısa bir kesinti olması fark etmeyi zorlaştırabilir.",
+    "nearestAnswer": "değişim körlüğü"
+  },
+  {
+    "key": "v61-biyoloji-t04-q1",
+    "score": 0.12272727272727273,
+    "question": "Antikoru yüksek miktarda salgılayan, farklılaşmış B hücresine plazma hücresi denir.",
+    "answer": "plazma",
+    "nearestKey": "v61-biyoloji-t04-q5",
+    "nearestQuestion": "A antijenine yanıt veren bellek hücreleri bulunan kişide B antijenine karşı aynı koruma varsayılıyor. Bu çıkarımda denetlenmesi gereken, reseptörlerin B’yi de tanımasını sağlayabilecek çapraz tanıma olasılığıdır.",
+    "nearestAnswer": "çapraz tanıma"
+  },
+  {
+    "key": "v61-biyoloji-t02-q3",
+    "score": 0.12269938650306748,
+    "question": "Dış çözeltiye geçirimsiz çözünen eklemek, aynı sıcaklıkta dış ortamın ozmotik potansiyelini daha negatif yapar.",
+    "answer": "negatif",
+    "nearestKey": "v61-biyoloji-t02-q2",
+    "nearestQuestion": "Bir bitki hücresinde ozmotik potansiyel −0,7 MPa, basınç potansiyeli +0,4 MPa ise toplam su potansiyeli −0,3 MPa’dır.",
+    "nearestAnswer": "−0,3"
+  },
+  {
+    "key": "v61-sanat-t02-q1",
+    "score": 0.12213740458015267,
+    "question": "Islak kilin yalnız su kaybedip sertleşmesi kurutma aşamasıdır.",
+    "answer": "kurutma",
+    "nearestKey": "v61-sanat-t02-q3",
+    "nearestQuestion": "Kurumuş fakat pişmemiş kilin suyla yeniden yumuşaması, kuruma ile pişirimin farklı olduğunu gösterir.",
+    "nearestAnswer": "farklı"
+  },
+  {
+    "key": "v61-sanat-t03-q5",
+    "score": 0.11888111888111888,
+    "question": "Kaynak ekran rengi hedef baskı gamının dışındaysa dönüşümde bir renk eşlemesi gerekir.",
+    "answer": "eşlemesi",
+    "nearestKey": "v56-sanat-t01-q4",
+    "nearestQuestion": "Bir heykelin ekranda büyük görünmesi, gerçek boyutunun büyük olduğunu tek başına kanıtlamaz.",
+    "nearestAnswer": "kanıtlamaz"
+  },
+  {
+    "key": "v61-ingilizce-t02-q2",
+    "score": 0.11864406779661017,
+    "question": "Stored in a damp cellar for years, the manuscript required careful examination.",
+    "answer": "Stored",
+    "nearestKey": "v57-ingilizce-t04-q1",
+    "nearestQuestion": "The explanation was so clear that nobody needed another example.",
+    "nearestAnswer": "so"
+  },
+  {
+    "key": "v61-mimari-t01-q5",
+    "score": 0.11818181818181818,
+    "question": "1/50 planda 8 cm² ölçülen bölge gerçek ölçekte 2 m² alana karşılık gelir.",
+    "answer": "2",
+    "nearestKey": "v61-mimari-t01-q4",
+    "nearestQuestion": "1/100 çizimde 3 cm ile gösterilen uzunluk gerçekte üç metredir.",
+    "nearestAnswer": "üç"
+  },
+  {
+    "key": "v61-biyoloji-t03-q4",
+    "score": 0.11764705882352941,
+    "question": "Kalabalık arttıkça bulaşmanın kolaylaşması yoğunluğa bağlı sınırlayıcı etkiye örnektir.",
+    "answer": "yoğunluğa",
+    "nearestKey": "science-biyoloji-aktif-tasima",
+    "nearestQuestion": "Hücre zarında aktif taşıma, bir maddenin yoğunluk veya elektrokimyasal gradyanına karşı taşınmasını sağlar. Bu süreç enerji gerektirir ve taşıyıcı proteinler kullanır.",
+    "nearestAnswer": "aktif taşıma"
+  },
+  {
+    "key": "v61-edebiyat-t02-q4",
+    "score": 0.11737089201877934,
+    "question": "Yalnız yayınevi, basım yılı ve olay özeti veren paragrafın baskın işlevi tanıtma olabilir.",
+    "answer": "tanıtma",
+    "nearestKey": "v61-edebiyat-t01-q5",
+    "nearestQuestion": "“Bu yöntem maliyeti azalttı.” cümlesi, yöntemin henüz tanıtılmadığı bağımsız bir paragrafın başına konuluyor. En doğrudan sorun, işaret ifadesinin gönderim karşılığı eksikliğidir.",
+    "nearestAnswer": "gönderim karşılığı"
+  },
+  {
+    "key": "v61-sanat-t01-q2",
+    "score": 0.11538461538461539,
+    "question": "Kalıba dökülen malzemenin katılaşmasıyla elde edilen biçim, modele göre genellikle pozitif kopyadır.",
+    "answer": "pozitif",
+    "nearestKey": "humanities-negatif-alan",
+    "nearestQuestion": "Bir kompozisyonda ana biçimlerin çevresinde ya da arasında kalan boşluğa negatif alan denir. Bu boşluk da görsel düzenin parçasıdır.",
+    "nearestAnswer": "negatif alan"
+  },
+  {
+    "key": "v61-edebiyat-t02-q2",
+    "score": 0.11515151515151516,
+    "question": "Eser iyidir çünkü seviyorum cümlesi, genel bir değer yargısı için açık bir ölçüt sunmaz.",
+    "answer": "ölçüt",
+    "nearestKey": "v61-edebiyat-t02-q1",
+    "nearestQuestion": "Romanın bakış açısı kararsızdır yargısını birbiriyle çelişen anlatıcı bölümleriyle açıklamak gerekçeli eleştiriye örnektir.",
+    "nearestAnswer": "gerekçeli"
+  },
+  {
+    "key": "v61-ingilizce-t04-q5",
+    "score": 0.11363636363636363,
+    "question": "Will the exhibition open on time? I hope so.",
+    "answer": "so",
+    "nearestKey": "v61-ingilizce-t01-q4",
+    "nearestQuestion": "Only after the samples had cooled did the technician open the chamber.",
+    "nearestAnswer": "did"
+  },
+  {
+    "key": "v61-ingilizce-t04-q2",
+    "score": 0.11304347826086956,
+    "question": "I didn’t attend the briefing, but Selin did.",
+    "answer": "did",
+    "nearestKey": "v56-ingilizce-t04-q4",
+    "nearestQuestion": "I no longer work in the archive, but I did so regularly in the past. I used to catalogue documents there.",
+    "nearestAnswer": "used to catalogue"
+  },
+  {
+    "key": "v61-cografya-t02-q4",
+    "score": 0.11049723756906077,
+    "question": "İki levhanın baskın olarak birbirine göre yatay doğrultuda kaydığı sınır transform sınırdır.",
+    "answer": "transform",
+    "nearestKey": "v57-cografya-t01-q5",
+    "nearestQuestion": "Uydu görüntüsündeki sıcak bir çatı ile termometrenin ölçtüğü sokak havasını doğrudan eşitlemek, yüzey sıcaklığı ile hava sıcaklığını karıştırır.",
+    "nearestAnswer": "yüzey sıcaklığı ile hava sıcaklığını"
+  },
+  {
+    "key": "v61-sanat-t02-q5",
+    "score": 0.11046511627906977,
+    "question": "Sırla bünyenin ısıl genleşmelerinin uyumsuzluğu soğumada yüzey çatlaklarına yol açabilir.",
+    "answer": "çatlaklarına",
+    "nearestKey": "humanities-ebru",
+    "nearestQuestion": "Yoğunlaştırılmış su yüzeyinde oluşturulan boya desenlerinin kâğıda aktarılmasıyla yapılan geleneksel sanat ebrudur.",
+    "nearestAnswer": "ebrudur"
+  },
+  {
+    "key": "v61-muzecilik-t02-q5",
+    "score": 0.11009174311926606,
+    "question": "Sensör uyarısını kimin izleyeceği ve ne yapacağı tanımsızsa koruma zincirinin yanıt aşaması zayıftır.",
+    "answer": "yanıt",
+    "nearestKey": "humanities-durum-raporu",
+    "nearestQuestion": "Bir eserin mevcut fiziksel özelliklerini, hasarlarını ve önceki müdahalelerini belgeleyen kayıt durum raporudur. Taşıma öncesi ve sonrası karşılaştırmada kullanılabilir.",
+    "nearestAnswer": "durum raporudur"
+  },
+  {
+    "key": "v61-kimya-t04-q5",
+    "score": 0.10945273631840796,
+    "question": "Birbirinin çakışmayan ayna görüntüsü olan stereoizomerlere enantiyomer denir.",
+    "answer": "enantiyomer",
+    "nearestKey": "science-kimya-izomer",
+    "nearestQuestion": "Molekül formülü aynı olduğu halde atomların bağlanışı veya uzaydaki düzeni farklı olan bileşiklere izomer denir. Aynı atom sayıları, her zaman aynı kimyasal özellikler anlamına gelmez.",
+    "nearestAnswer": "izomer"
+  },
+  {
+    "key": "v61-mimari-t03-q4",
+    "score": 0.1092896174863388,
+    "question": "Yalnız bu soru için 2r+t=63 cm koşulu verilmiştir. r=17 cm ise t=29 cm olur.",
+    "answer": "29",
+    "nearestKey": "v53-mimari-rampa-egim-hesabi-q2",
+    "nearestQuestion": "Bir projede 0,80 m kot farkı için soru koşulu olarak en fazla %5 eğim hedefleniyor. Sahanlıklar hariç gerekli en kısa yatay rampa uzunluğu 16 m olur.",
+    "nearestAnswer": "16 m"
+  },
+  {
+    "key": "v61-teknoloji-t01-q3",
+    "score": 0.10638297872340426,
+    "question": "IPv4’te /24 önek /25’e bölünürse eş büyüklükte 2 alt önek oluşur.",
+    "answer": "2",
+    "nearestKey": "v61-teknoloji-t01-q1",
+    "nearestQuestion": "Klasik IPv4 /26 alt ağında toplam adres sayısı 64 olur.",
+    "nearestAnswer": "64"
+  },
+  {
+    "key": "v61-muzecilik-t02-q4",
+    "score": 0.10526315789473684,
+    "question": "Su kaçağı sensörü önlem katmanları içinde öncelikle tespit işlevi görür.",
+    "answer": "tespit",
+    "nearestKey": "v61-muzecilik-t03-q4",
+    "nearestQuestion": "SHA-256 özetinin eşleşmesi öncelikle dosyanın bayt düzeyinde aynı kaldığını destekler.",
+    "nearestAnswer": "bayt"
+  },
+  {
+    "key": "v61-teknoloji-t03-q1",
+    "score": 0.09933774834437085,
+    "question": "1000 örneğin 20’si pozitiftir. Hepsine negatif diyen modelin doğruluğu yüzde 98 olur.",
+    "answer": "98",
+    "nearestKey": "v56-teknoloji-t04-q3",
+    "nearestQuestion": "İletişimde gizlilik ve bütünlük ile yayımlanan bilginin doğruluğu farklı güven hedefleridir.",
+    "nearestAnswer": "farklı güven hedefleridir"
+  },
+  {
+    "key": "v61-ingilizce-t04-q4",
+    "score": 0.09734513274336283,
+    "question": "These folders are damaged; use the new ones instead.",
+    "answer": "ones",
+    "nearestKey": "v61-ingilizce-t01-q2",
+    "nearestQuestion": "Rarely do these instruments require recalibration under stable laboratory conditions.",
+    "nearestAnswer": "do"
+  },
+  {
+    "key": "v61-muzecilik-t01-q5",
+    "score": 0.0970873786407767,
+    "question": "Pastel gibi kolay tozunan medyayı yüzeye sürten şeffaf kılıfa koymak aşınma hasarı artırabilir.",
+    "answer": "aşınma",
+    "nearestKey": "v61-muzecilik-t01-q3",
+    "nearestQuestion": "Kırılgan bir yaprak iki köşesinden tutulduğunda kıvrılıyor. Tam yüzeyli sert destek kullanılması öncelikle yerel gerilme yoğunlaşmasını azaltır.",
+    "nearestAnswer": "gerilme"
+  },
+  {
+    "key": "v61-kimya-t04-q2",
+    "score": 0.0958904109589041,
+    "question": "CH₂=CHCH₃ molekülü için cis-trans izomerliği mümkün değildir.",
+    "answer": "mümkün değildir",
+    "nearestKey": "v61-kimya-t04-q1",
+    "nearestQuestion": "CH₃CH₂OH ile CH₃OCH₃ aynı formüle sahip fakat farklı atom bağlantılıdır. Aralarındaki ilişki yapı izomerliğidir.",
+    "nearestAnswer": "yapı"
+  },
+  {
+    "key": "v61-sanat-t01-q5",
+    "score": 0.09497206703910614,
+    "question": "Döküm kalıbındaki hava çıkış kanallarının amaçlarından biri boşlukta gaz sıkışmasını azaltmaktır.",
+    "answer": "gaz",
+    "nearestKey": "humanities-negatif-alan",
+    "nearestQuestion": "Bir kompozisyonda ana biçimlerin çevresinde ya da arasında kalan boşluğa negatif alan denir. Bu boşluk da görsel düzenin parçasıdır.",
+    "nearestAnswer": "negatif alan"
+  },
+  {
+    "key": "v61-sanat-t03-q2",
+    "score": 0.07857142857142857,
+    "question": "CMYK sistemindeki K kanalı siyah mürekkebi temsil eder.",
+    "answer": "siyah",
+    "nearestKey": "humanities-serigrafi",
+    "nearestQuestion": "Mürekkebin açık bırakılmış ince elek gözeneklerinden bir yüzeye geçirilmesiyle yapılan baskı serigrafidir.",
+    "nearestAnswer": "serigrafidir"
+  }
+]

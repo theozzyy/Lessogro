@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter.jpg",
+  "sourceTitle": "File:Photo of Abraham Harold Maslow by William Carter.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2025-10-18 18:34:25",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Photo of Abraham Harold Maslow by William Carter",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Abraham Maslow|Images with extracted images|Portrait photographs on dust jackets",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Photo of Abraham Harold Maslow by William Carter",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1971",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<p>Immediate source: <a rel=\"nofollow\" class=\"external free\" href=\"https://motivationfactor.com/6390-2/\">https://motivationfactor.com/6390-2/</a>\n</p>\nOriginal publication: Dust jacket of <cite class=\"book\" style=\"font-style:normal\">Maslow, Abraham H. (1971)      <i> <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/fartherreacheso000masl\">The farther reaches of human nature</a></i>, Viking Press  <small><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/ISBN\" class=\"extiw\" title=\"en:ISBN\"><span lang=\"en\" dir=\"ltr\">ISBN</span></a></span>:  <a href=\"//commons.wikimedia.org/wiki/Special:BookSources/978-0-670-30853-8\" title=\"Special:BookSources/978-0-670-30853-8\">978-0-670-30853-8</a>. </small></cite>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "William Carter",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1215989288,
+    "timestamp": "2026-05-18T06:38:12Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Photo of Abraham Harold Maslow by William Carter}}\n|date=1971\n|source=Immediate source: https://motivationfactor.com/6390-2/\nOriginal publication: Dust jacket of {{Cite book |last=Maslow |first=Abraham H. |url=https://archive.org/details/fartherreacheso000masl |title=The farther reaches of human nature |date=1971 |publisher=Viking Press |place=New York |isbn=978-0-670-30853-8 |via=[[Internet Archive]]}}\n|author=William Carter\n|permission=\n|other versions={{Image extracted|1=Photo of Abraham Harold Maslow by William Carter (cropped).jpg}}\n}}\n\n=={{int:license-header}}==\n{{PD-US-dust-jacket}}\n\n[[Category:Abraham Maslow]]\n[[Category:Portrait photographs on dust jackets]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1215989288",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.582Z"
+}

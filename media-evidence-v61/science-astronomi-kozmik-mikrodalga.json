@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:WMAP_2006_94_GHz_temperature_map.png",
+  "sourceTitle": "File:WMAP 2006 94 GHz temperature map.png",
+  "metadata": {
+    "DateTime": {
+      "value": "2008-01-20 13:26:31",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "WMAP 2006 94 GHz temperature map",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Cosmic microwave background maps|Mollweide projection|PD NASA|WMAP results",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Full-sky temperature map taken by NASA'a Wilkinson Microwave Anisotropy Probe at 94 GHz: 2006 version. Temperature range of ±200 mK is shown",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2006",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://lambda.gsfc.nasa.gov/product/map/dr2/m_images.cfm\" href=\"https://lambda.gsfc.nasa.gov/product/map/dr2/m_images.cfm\">http://lambda.gsfc.nasa.gov/product/map/dr2/m_images.cfm</a> (<a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://lambda.gsfc.nasa.gov/product/map/dr2/map_images/w_3yr_moll2048.png\" href=\"https://lambda.gsfc.nasa.gov/product/map/dr2/map_images/w_3yr_moll2048.png\">image link</a>)",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "NASA/Goddard/WMAP Science Team",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 911158141,
+    "timestamp": "2024-08-17T20:10:16Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|Description={{Multilingual description\n  |en=Full-sky temperature map taken by NASA'a Wilkinson Microwave Anisotropy Probe at 94&nbsp;GHz: 2006 version. Temperature range of ±200&nbsp;mK is shown\n  |ru=Температурная карта, покрывающая всю наблюдаемую с земли сферу небосвода, полученная Зондом измерения микроволновой анизотропии им. Вилкинсона (Wilkinson Microwave Anisotropy Probe), разработанным в NASA. Анизотропия на частоте 94&nbsp;ГГц. Объёдинёные данные по состоянию на 2003 год.<br/>Показан температурный диапазон ±200&nbsp;мК.\n }}\n|Source=http://lambda.gsfc.nasa.gov/product/map/dr2/m_images.cfm ([http://lambda.gsfc.nasa.gov/product/map/dr2/map_images/w_3yr_moll2048.png image link])\n|Date=2006\n|Author=NASA/Goddard/WMAP Science Team\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{PD-USGov-NASA}}\n\n== {{original upload log}} ==\n{{transferred from|en.wikipedia|Papa November}} {{original description page|en.wikipedia|WMAP_2003.png}}\n* 2008-01-20 12:57 [[:en:User:Papa November|Papa November]] 2048×1024×8 (1507322 bytes) ''<nowiki>Rm opaque background using [[GIMP]]. No copyright claimed for non-creative derivative work</nowiki>''\n* 2008-01-20 12:52 [[:en:User:Papa November|Papa November]] 2048×1024×8 (1503871 bytes) ''<nowiki>Uploaded full-res version from source</nowiki>''\n* 2008-01-15 18:39 [[:en:User:Khailarkin|Khailarkin]] 1237×635×8 (1469242 bytes) ''<nowiki>Reverted to version as of 22:54, 27 November 2007</nowiki>''\n* 2007-11-27 22:55 [[:en:User:Chrisbrl88|Chrisbrl88]] 1237×635×8 (1469137 bytes) ''<nowiki>Image taken by NASA'a Wilkinson Microwave Anisotropy Probe in 2003. Derived from a .TIF posted by NASA.</nowiki>''\n* 2007-11-27 22:54 [[:en:User:Chrisbrl88|Chrisbrl88]] 1237×635×8 (1469242 bytes) ''<nowiki>Reverted to version as of 22:29, 27 November 2007</nowiki>''\n* 2007-11-27 22:52 [[:en:User:Chrisbrl88|Chrisbrl88]] 1237×635×8 (1469242 bytes) ''<nowiki>Image taken by NASA'a Wilkinson Microwave Anisotropy Probe in 2003. Derived from a .TIF posted by NASA.</nowiki>''\n* 2007-11-27 22:29 [[:en:User:Chrisbrl88|Chrisbrl88]] 1300×640×8 (1473181 bytes) ''<nowiki>Image taken by NASA'a Wilkinson Microwave Anisotropy Probe in 2003.</nowiki>''\n\n[[Category:WMAP results]]\n[[Category:Mollweide projection]]\n[[Category:Cosmic microwave background maps]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=911158141",
+  "evidenceAccessedAt": "2026-10-17T21:24:17.188Z"
+}

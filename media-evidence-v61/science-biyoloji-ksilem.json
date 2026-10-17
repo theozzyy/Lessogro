@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Cross_section_of_lycopodium.jpg",
+  "sourceTitle": "File:Cross section of lycopodium.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2020-05-28 13:01:39",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Cross section of lycopodium",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Cross sections|Self-published work|Microscopy images from Russian Science Photo Competition 2020|Microscopic images of Lycopodium|Uploaded via Campaign:wsc20-ru",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Cross section of Lycopodium. Red is xylem, green are phloem, inner, middle and outer cortex (from the center to the periphery).",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2019-03-06",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Felix_Skvortsov&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Felix Skvortsov (page does not exist)\">Felix Skvortsov</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1091142955,
+    "timestamp": "2025-09-26T08:54:01Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{ru|1=Поперечный срез плауна. Плектостела, красным окрашена ксилема, зеленым - флоэма, внутренняя, срединная и внешняя кора (из центра к периферии).}}{{en|Cross section of Lycopodium. Red is xylem, green are phloem, inner, middle and outer cortex (from the center to the periphery).}}\n|date=2019-03-06\n|source={{own}}\n|author=[[User:Felix Skvortsov|Felix Skvortsov]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-4.0}}\n\n\n[[Category:Microscopy images from Russian Science Photo Competition 2020]]\n[[Category:Microscopic images of Lycopodium]]\n[[Category:Uploaded via Campaign:wsc20-ru]]\n[[Category:Cross sections]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1091142955",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.029Z"
+}

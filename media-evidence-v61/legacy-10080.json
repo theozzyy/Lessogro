@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Andes_mountains_chile.jpg",
+  "sourceTitle": "File:Andes mountains chile.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2021-04-08 00:40:03",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Andes mountains chile",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Andes|Mountain ranges of Chile|Self-published work",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Aerial view of the Andes mountains a while before landing at the Santiago Airport.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2015-11-22",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:TCdeOLiveira&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:TCdeOLiveira (page does not exist)\">Talita Oliveira</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 973194313,
+    "timestamp": "2024-12-20T20:41:58Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Aerial view of the Andes mountains a while before landing at the Santiago Airport.}}\n{{pt-br|1=Vista aérea da Cordilheira dos Andes no Chile em vôo desde o Brasil. (GRU - SCL)}}\n|date=2015-11-22\n|source={{own}}\n|author=[[User:TCdeOLiveira|Talita Oliveira]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Mountain ranges of Chile]]\n[[Category:Andes]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=973194313",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.580Z"
+}

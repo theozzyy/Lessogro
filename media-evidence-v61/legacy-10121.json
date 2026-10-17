@@ -1,0 +1,79 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg",
+  "sourceTitle": "File:Immanuel Kant - Gemaelde 1.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2018-09-29 06:30:43",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\">Immanuel Kant (1724-1804)</div></div>",
+      "source": "commons-desc-page"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Immanuel Kant|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Images with extracted images|CC-PD-Mark|Paintings without Wikidata item|Immanuel Kant by Johann Gottlieb Becker|PD-Art missing SDC copyright status|PD-old missing SDC copyright status",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "valued",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Artist": {
+      "value": "<div class=\"fn value\">\n<b>Johann Gottlieb Becker</b> (1720-1782)</div>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1768<div style=\"display: none;\">date QS:P571,+1768-00-00T00:00:00Z/9</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20220308160432/https://andreasvieth.de/kant/das-bildmaterial\">https://web.archive.org/web/20220308160432/https://andreasvieth.de/kant/das-bildmaterial</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1132272745,
+    "timestamp": "2025-12-16T19:59:05Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Artwork\n |object type = painting\n|artist     ='''Johann Gottlieb Becker''' (1720-1782)\n|title      ={{title|Immanuel Kant (1724-1804)}}\n|description=\n|date       =1768\n|medium     ={{Oil on canvas}}\n|dimensions =\n|institution=Schiller-Nationalmuseum, Marbach am Neckar, Germany\n|department =<!--within the institution-->\n|references =[https://www.kant.uni-mainz.de/ikonographie/gemaelde.html kant.uni-mainz.de] ; [https://www.bridgemanimages.com/fr/asset/141114/becker-johann-gottlieb-1720-82/portrait-of-emmanuel-kant-1768-oil-on-canvas bridgemanimages.com]\n|source     =https://web.archive.org/web/20220308160432/https://andreasvieth.de/kant/das-bildmaterial\n|other versions={{Image extracted|1=Kant gemaelde 3 (cropped).jpg}}\n}}\n\n=={{int:license-header}}==\n{{PD-Art|PD-old-auto-expired|deathyear=1782}}\n\n{{VI|[[:Category:Immanuel Kant by Johann Gottlieb Becker|Immanuel Kant by Johann Gottlieb Becker]]|00:19, 30 May 2024 (UTC)|\nsubpage=Kant gemaelde 3.jpg}}\n\n[[Category:Immanuel Kant by Johann Gottlieb Becker]]\n[[Category:Valued images of paintings in Germany]]\n[[Category:Valued images of philosophers]]\n[[Category:Immanuel Kant]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1132272745",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.937Z"
+}

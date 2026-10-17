@@ -1,0 +1,92 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Socrate_du_Louvre.jpg",
+  "sourceTitle": "File:Socrate du Louvre.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2020-11-19 21:51:24",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Socrates</i></div></div><div style=\"display: none;\">label QS:Len,\"Socrates\"</div><div style=\"display: none;\">label QS:Lfr,\"Socrate\"</div><div style=\"display: none;\">label QS:Lel,\"Σωκράτης\"</div></div>",
+      "source": "commons-desc-page"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Socrates bust (Louvre, Ma 59)|Self-published work|Musée du Louvre:Inventory/Ma|Artworks with Wikidata item|Artworks with known accession number|Musée du Louvre:Inventory/MR|Derivative versions|Artworks with main subject different depicts|Artworks main subject 3D work",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Artist": {
+      "value": "<div class=\"fn value\">\nCopy of <a href=\"//commons.wikimedia.org/wiki/Lysippos\" class=\"mw-redirect\" title=\"Lysippos\">Lysippos</a> (?)</div>",
+      "source": "commons-desc-page"
+    },
+    "ImageDescription": {
+      "value": "Portrait of <a href=\"https://en.wikipedia.org/wiki/Socrates\" class=\"extiw\" title=\"en:Socrates\">Socrates</a>. Marble, Roman artwork (1st century), perhaps a copy of a lost bronze statue made by Lysippos.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1<sup>st</sup> century <a href=\"https://en.wikipedia.org/wiki/en:Anno_Domini\" class=\"extiw\" title=\"w:en:Anno Domini\">AD</a><div style=\"display: none;\">date QS:P,+050-00-00T00:00:00Z/7</div> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q20669515#P571\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg\" title=\"File:Socrates Louvre.jpg\">Socrates Louvre.jpg</a><br><br>Eric Gaba (<a href=\"//commons.wikimedia.org/wiki/User:Sting\" title=\"User:Sting\">User:Sting</a>), July 2005.",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 2.5",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 2.5",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Attribution": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sting\" title=\"User:Sting\">Sting</a>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-2.5",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1147805411,
+    "timestamp": "2026-01-15T01:41:05Z",
+    "wikitext": "== {{int:filedesc}} ==\n\n{{Artwork\n|wikidata=Q20669515\n |artist           = Copy of [[Lysippos]] (?)\n |title            =\n |description      = {{en|Portrait of [[:en:Socrates|Socrates]]. Marble, Roman artwork (1st century), perhaps a copy of a lost bronze statue made by Lysippos.}}\n{{el|Προτομή του Σωκράτη. Μαρμάρινο ρωμαϊκό έργο τέχνης (1ος αιώνας), ίσως αντίγραφο ενός χαμένου χάλκινου αγάλματος του Λύσιππου}}\n{{fr|Portrait de [[:fr:Socrate|Socrate]]. Marbre, œuvre romaine du I<sup>er</sup> siècle, peut-être une copie d'un bronze perdu réalisé par Lysippe.}}\n |date             = \n |medium           =\n |dimensions       = H. 33.5 cm (13 in.)\n |gallery          = {{:Museum:Louvre}}\n |location         = Department of Greek, Etruscan and Roman Antiquities, Sully wing, ground floor, room 17\n |references       = \n |object history   =\n |credit line      = \n |notes            =\n |accession number = {{Louvre number|Ma 59|MR 652}}\n |source           = {{Derived from|Socrates Louvre.jpg}}<br>Eric Gaba ([[User:Sting]]), July 2005.\n |permission       = \n |other versions   = \n}}\n\n== {{int:license-header}} ==\n{{User:Sting/Credits|type=photo}}\n{{self|cc-by-sa-2.5|author=[[User:Sting|Sting]]}}\n\n[[Category:Socrates bust (Louvre, Ma 59)]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1147805411",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.940Z"
+}

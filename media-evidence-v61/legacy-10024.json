@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Human_skeleton_front_numbered.png",
+  "sourceTitle": "File:Human skeleton front numbered.png",
+  "metadata": {
+    "DateTime": {
+      "value": "2012-08-13 06:22:52",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Human skeleton front numbered",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Self-published work|PD-self|Anatomy of the human skeletal system|Human anatomy diagrams labelled with numbers only",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Diagram of a human female skeleton: the Red lines point individual bones and the names are writen in singular, the blue lines connect to group of bones and are in plural form.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2007-01-03",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "Human_skeleton_front_arrows_numbered.svg",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "LadyofHats",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 901675191,
+    "timestamp": "2024-07-21T14:32:06Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|Description    ={{en|1=Diagram of a human female skeleton: the Red lines point individual bones and the names are writen in singular, the blue lines connect to group of bones and are in plural form.\n}}\n|Source         =Human_skeleton_front_arrows_numbered.svg\n|Author         =LadyofHats \n|Date           =2007-01-03\n|Permission     =\n|other_versions =File:Human skeleton front en.svg\n}}\n\n== {{int:license-header}} ==\n\n\n{{PD-self}}\n\n[[Category:Anatomy of the human skeletal system]]\n[[Category:Human anatomy diagrams labelled with numbers only]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=901675191",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.723Z"
+}

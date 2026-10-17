@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Bluma_Zeigarnik,_April_3,_1921.jpg",
+  "sourceTitle": "File:Bluma Zeigarnik, April 3, 1921.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2021-02-10 13:04:12",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Bluma Zeigarnik, April 3, 1921",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Bluma Zeigarnik|PD-Russia-expired|Flickr images reviewed by FlickreviewR 2",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Bluma Zeigarnik, April 3, 1921",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2003-02-18 01:29:15",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/azeigarnik/48594447977/\">https://www.flickr.com/photos/azeigarnik/48594447977/</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Andrey Zeigarnik",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 893978250,
+    "timestamp": "2024-07-07T17:13:10Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Bluma Zeigarnik, April 3, 1921}}\n|date=2003-02-18 01:29:15\n|source=https://www.flickr.com/photos/azeigarnik/48594447977/\n|author=Andrey Zeigarnik\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{FlickreviewR|status=passed|author=Andrey Zeigarnik|sourceurl=https://flickr.com/photos/12643722@N08/48594447977|archive=|reviewdate=2023-12-04 06:45:12|reviewlicense=Public Domain Mark|reviewer=FlickreviewR 2}}\n{{PD-Russia-expired}}\n\n[[Category:Bluma Zeigarnik]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=893978250",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.732Z"
+}

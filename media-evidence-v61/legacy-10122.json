@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Thales_in_Thomas_Stanley_History_of_Philosophy.jpg",
+  "sourceTitle": "File:Thales in Thomas Stanley History of Philosophy.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2012-09-12 12:51:38",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Thales in Thomas Stanley History of Philosophy",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD-old-100-expired|PD-Art (PD-old-100-expired)|Template Unknown (author)|CC-PD-Mark|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Engravings of philosophers in Thomas Stanley's History of Philosophy|Thales of Miletus in art",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "<a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Thales\" title=\"en:Thales\" class=\"extiw\">Thales</a>, ancient Greek philosopher. From Thomas Stanley, (1655), <i>The history of philosophy: containing the lives, opinions, actions and Discourses of the Philosophers of every Sect, illustrated with effigies of divers of them</i>.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "circa 1655<div style=\"display: none;\">date QS:P,+1655-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "Thomas Stanley, 1655, <i>The history of philosophy</i>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Unknown author<link rel=\"mw:PageProp/Category\" href=\"./Category:Template_Unknown_(author)\"><span style=\"display: none;\">Unknown author</span>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1088050504,
+    "timestamp": "2025-09-20T02:12:09Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[[:en:Thales|Thales]], ancient Greek philosopher. From Thomas Stanley, (1655), ''The history of philosophy: containing the lives, opinions, actions and Discourses of the Philosophers of every Sect, illustrated with effigies of divers of them''.}}\n|Source=Thomas Stanley, 1655, ''The history of philosophy''\n|Author={{unknown|author}}\n|Date={{other date|ca|1655}}\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{PD-Art|PD-old-100-expired}}\n\n[[Category:Engravings of philosophers in Thomas Stanley's History of Philosophy]]\n[[Category:Thales of Miletus in art]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1088050504",
+  "evidenceAccessedAt": "2026-10-17T21:24:17.191Z"
+}

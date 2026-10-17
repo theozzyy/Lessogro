@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:PSR_J0002%2B6216_(Cannonball_Pulsar).jpg",
+  "sourceTitle": "File:PSR J0002+6216 (Cannonball Pulsar).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2022-09-12 15:54:20",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "PSR J0002+6216 (Cannonball Pulsar)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Pulsars|CTB 1",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Observations using the Very Large Array (orange) reveal the needle-like trail of pulsar J0002+6216 outside the shell of its supernova remnant, shown in image from the Canadian Galactic Plane Survey. The pulsar escaped the remnant some 5,000 years after the supernova explosion.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2019-03-19",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://public.nrao.edu/news/cannonball-pulsar/#PRimageSelected\">Official NRAO Link</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20190703163918/https://public.nrao.edu/news/cannonball-pulsar/\">Archived Link</a>)",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Credit: Composite by Jayanne English, University of Manitoba; F. Schinzel et al.; NRAO/AUI/NSF; DRAO/Canadian Galactic Plane Survey; and NASA/IRAS.",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/3.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 942129999,
+    "timestamp": "2024-10-14T08:52:22Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Observations using the Very Large Array (orange) reveal the needle-like trail of pulsar J0002+6216 outside the shell of its supernova remnant, shown in image from the Canadian Galactic Plane Survey. The pulsar escaped the remnant some 5,000 years after the supernova explosion.}}\n|date=2019-03-19\n|source=\n\n[https://public.nrao.edu/news/cannonball-pulsar/#PRimageSelected Official NRAO Link] ([https://web.archive.org/web/20190703163918/https://public.nrao.edu/news/cannonball-pulsar/ Archived Link])\n\n\n\n|author=Credit: Composite by Jayanne English, University of Manitoba; F. Schinzel et al.; NRAO/AUI/NSF; DRAO/Canadian Galactic Plane Survey; and NASA/IRAS.\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-3.0}}\n\n[[Category:Pulsars]]\n[[Category:CTB 1]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=942129999",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.940Z"
+}

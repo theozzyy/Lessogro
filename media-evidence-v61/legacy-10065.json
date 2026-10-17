@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Fig_44_Flying_Buttress_of_the_Nave_of_Amiens.jpg",
+  "sourceTitle": "File:Fig 44 Flying Buttress of the Nave of Amiens.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-08-30 20:24:41",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Fig 44 Flying Buttress of the Nave of Amiens",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Development & Character of Gothic Architecture (1890)|Flying buttresses|PD-old-70-expired|CC-PD-Mark|Flying buttresses in France|PD-old missing SDC copyright status|Moore (1890) HistArch Posted by Chris Light|Cathédrale Notre-Dame d'Amiens (dessins)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Fig 44 Flying Buttress of the Nave of Amiens, Development &amp; Character of Gothic Architecture, pg 82.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2017-08-30",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<cite class=\"book\" style=\"font-style:normal\">Moore, Charles (1890)      <i> Development &amp; Character of Gothic Architecture</i>, <a href=\"https://en.wikipedia.org/wiki/en:London\" class=\"extiw\" title=\"w:en:London\"><span title=\"capital and largest city of England and the United Kingdom\">London</span></a>:  MacMillan and Co.  <small></small></cite>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Charles Herbert Moore (1840-1930)",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1252516974,
+    "timestamp": "2026-07-26T23:51:42Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Fig 44 Flying Buttress of the Nave of Amiens, Development & Character of Gothic Architecture, pg 82.}}\n|date=2017-08-30\n|source={{cite book\n | last = Moore\n | first = Charles\n | author-link = Charles Herbert Moore\n | title = Development & Character of Gothic Architecture\n | publisher = MacMillan and Co.\n | series = \n | volume = \n | edition = \n | location = London\n | date = 1890\n | page = \n | doi = \n | isbn = \n | mr = \n | zbl = }}\n\n|author=Charles Herbert Moore (1840-1930)\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{PD-old-70-1923}}\n\n[[Category:Development & Character of Gothic Architecture (1890)]]\n[[Category:Moore (1890) HistArch Posted by Chris Light]]\n[[Category:Flying buttresses]]\n[[Category:Flying buttresses in France]]\n[[Category:Cathédrale Notre-Dame d'Amiens (dessins)]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1252516974",
+  "evidenceAccessedAt": "2026-10-17T21:11:58.577Z"
+}

@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg",
+  "sourceTitle": "File:Nietzsche1882.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2012-01-29 03:31:33",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Nietzsche1882",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Images with annotations|Author died more than 100 years ago public domain images|PD-scan (PD-old-100)|PD US expired|Files with derivative versions|Featured pictures on Wikipedia, Turkish|CC-PD-Mark|Photo of Friedrich Nietzsche by Gustav-Adolf Schultze, 1882|PD-old missing SDC copyright status|PD-US missing SDC copyright status|Files with Assessments template missing SDC Commons no value quality assessment",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Portrait of Friedrich Nietzsche, 1882; One of five photographies by photographer Gustav Schultze, Naumburg, taken early September 1882.<br>\nPublic domain due to age of photography. Scan processed by Anton (2005)",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1882-09",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<i>Nietzsche</i> by Walter Kaufmann, Princeton Paperbacks, Fourth Edition. <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/ISBN\" class=\"extiw\" title=\"en:ISBN\"><span lang=\"en\" dir=\"ltr\">ISBN</span></a></span> <a href=\"//commons.wikimedia.org/wiki/Special:BookSources/0-691-01983-5\" title=\"Special:BookSources/0-691-01983-5\">0-691-01983-5</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Gustav-Adolf Schultze (d. 1897)",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1189966537,
+    "timestamp": "2026-04-01T08:02:49Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Assessments|trwiki=1}}\n{{Information\n|Description={{en|Portrait of Friedrich Nietzsche, 1882; One of five photographies by photographer Gustav Schultze, Naumburg, taken early September 1882.<br />\nPublic domain due to age of photography. Scan processed by Anton (2005)}}\n{{de|Portät Friedrich Nietzsches, 1882; Das zugrunde liegende Original stammt aus einer Serie von 5 Profilfotographien des [[Naumburg (Saale)|Naumburger]] Fotographen [[Gustav-Adolf Schultze]], Anfang September 1882.}}\n|Source=''Nietzsche'' by Walter Kaufmann, Princeton Paperbacks, Fourth Edition. {{ISBN|0-691-01983-5}}\n|Date=1882-09\n|Author=Gustav-Adolf Schultze (d. 1897)\n|Permission=\n|other_versions={{DerivativeVersions|Nietzsche1882 detail.jpg|Think correct.jpg}}\n}}\n\n== {{int:license-header}} ==\n{{PD-scan|PD-old-100}}\n{{PD-US-expired}}\n{{ImageNote|id=1|x=267|y=236|w=585|h=735|dimx=1274|dimy=1700|style=2}}\nعکس پرتره از فیلسوف آلمانی، فردریش نیچه - عکاسی به صورت سیاه و سفید بر روی شیشه\n{{ImageNoteEnd|id=1}}\n\n[[Category:Photo of Friedrich Nietzsche by Gustav-Adolf Schultze, 1882]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1189966537",
+  "evidenceAccessedAt": "2026-10-17T21:12:05.930Z"
+}

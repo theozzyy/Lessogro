@@ -1,0 +1,113 @@
+{
+  "note": "Excluded source files are not shipped as active images. A valid alternate source for the same card can be approved separately. This is not a legal conclusion that a work cannot be licensed.",
+  "sources": [
+    {
+      "key": "legacy-10029",
+      "title": "Bluma Zeigarnik, April 3, 1921.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bluma_Zeigarnik,_April_3,_1921.jpg",
+      "declaredLicense": "Public domain",
+      "reason": "PD-Russia-expired / Flickr PDM kaydı var; fotoğrafçının ve ilk yayımın tarihi doğrulanmadı. PDM tek başına lisans sayılmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "legacy-10073",
+      "title": "Osman I miniature by Nakkaş Osman.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osman_I_miniature_by_Nakka%C5%9F_Osman.jpg",
+      "declaredLicense": "CC BY-SA 4.0",
+      "reason": "Tarihî eserin reprodüksiyonuna CC BY-SA atanmış; lisansı veren taraf ile modern reprodüksiyonun hak zinciri açık değil. Bu dosya kullanılmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "legacy-10099",
+      "title": "Photo of Abraham Harold Maslow by William Carter.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter.jpg",
+      "declaredLicense": "Public domain",
+      "reason": "PD-US-dust-jacket gerekçesi ABD ile sınırlı; 1971 fotoğrafının diğer ülkelerde ticari dağıtım hakkı doğrulanmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "legacy-10100",
+      "title": "JPiaget-PBovet-1925.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JPiaget-PBovet-1925.jpg",
+      "declaredLicense": "Public domain",
+      "reason": "Fotoğrafçı belirsiz; PD-old etiketi ve vakfın kaynak gösterme koşulu dışında ticari dağıtım için yeterli hak zinciri doğrulanmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "legacy-10128",
+      "title": "Albert Einstein Head.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg",
+      "declaredLicense": "Public domain",
+      "reason": "Dosya sayfası Almanya’da telif korumasını açıkça bildiriyor; ABD’de yenilenmeme gerekçesi genel ticari dağıtım izni sayılmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": true
+    },
+    {
+      "key": "legacy-10153",
+      "title": "Alevi Baglama (Turkish folk instrument) repairman, who has been making baglama for years, plays the instrument he has repaired.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alevi_Baglama_(Turkish_folk_instrument)_repairman,_who_has_been_making_baglama_for_years,_plays_the_instrument_he_has_repaired.jpg",
+      "declaredLicense": "CC BY-SA 4.0",
+      "reason": "Dosya sayfasında personality rights kısıtı var; tanınabilir kişi için izin kapsamı doğrulanmadığından uygulamaya eklenmedi.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "v61-tarih-t03-q1",
+      "title": "Muslim refugee by the compulsory population exchange.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muslim_refugee_by_the_compulsory_population_exchange.jpg",
+      "declaredLicense": "Public domain",
+      "reason": "1923 tarihli fotoğrafın fotoğrafçısı bilinmiyor; kaynak 2010 tarihli bir yeniden yayım. İlk yayımın tarihi doğrulanamadığından PD-TR etiketi tek başına yeterli bulunmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": true
+    },
+    {
+      "key": "v61-tip-t03-q4",
+      "title": "Rods and cones of the primate retina.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rods_and_cones_of_the_primate_retina.jpg",
+      "declaredLicense": "CC BY-SA 4.0",
+      "reason": "Commons dosyasına üçüncü kişi CC BY-SA etiketi eklemiş; Webvision kaynak sayfasında bu fotoğraf için hak sahibinin açık ticari dağıtım izni doğrulanamadı. Etiket hak sahibinin izin beyanı olarak varsayılmadı.",
+      "exclusionCategory": "RIGHTS_CHAIN_NOT_VERIFIED",
+      "currentlyHasApprovedAlternative": true
+    },
+    {
+      "key": "legacy-10135",
+      "title": "Liquid oxygen in a beaker 4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_beaker_4.jpg",
+      "declaredLicense": "Public domain",
+      "reason": "Sıvı oksijen fotoğrafı, kartın esas konusu demirin paslanmasını doğrudan göstermiyor. Daha uygun paslanma görseli bulunmadan bu dolaylı eşleşme kullanılmadı.",
+      "exclusionCategory": "SUBJECT_OR_VISUAL_SIMILARITY",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "science-astronomi-kuiper-kusagi",
+      "title": "Candidate Kuiper Belt object (opo9526b).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candidate_Kuiper_Belt_object_(opo9526b).jpg",
+      "declaredLicense": "Public domain",
+      "reason": "Görüntü gerçek Kuiper nesnesi fotoğrafı değil, eski bir dağılım tasviridir. Sayfa tanımı ile görsel türü uyuşmuyor; güncel konu uygunluğu onaylanmadı.",
+      "exclusionCategory": "SUBJECT_OR_VISUAL_SIMILARITY",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "science-kimya-damitma",
+      "title": "Laboratory distillation apparatus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laboratory_distillation_apparatus.jpg",
+      "declaredLicense": "CC BY-SA 4.0",
+      "reason": "Bu aday gerçek laboratuvar düzeneği fotoğrafı değil bir çizimdir. Doğrudan konuya uyan gerçek cihaz görüntüsü aranması için dışarıda bırakıldı.",
+      "exclusionCategory": "SUBJECT_OR_VISUAL_SIMILARITY",
+      "currentlyHasApprovedAlternative": false
+    },
+    {
+      "key": "science-tip-akyuvar",
+      "title": "Red blood cells (RBCs), platelets and white blood cells or leukocyte (neutrophil) on PBS.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_blood_cells_(RBCs),_platelets_and_white_blood_cells_or_leukocyte_(neutrophil)_on_PBS.jpg",
+      "declaredLicense": "CC BY-SA 4.0",
+      "reason": "Farklı dosya ve görüş alanı olsa da daha önce seçilen merkezde nötrofil bulunan kan yaymasına görsel olarak fazla yakındır. Yakın varyasyon yasağı gereği etkinleştirilmedi.",
+      "exclusionCategory": "SUBJECT_OR_VISUAL_SIMILARITY",
+      "currentlyHasApprovedAlternative": false
+    }
+  ]
+}

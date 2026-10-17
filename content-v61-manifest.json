@@ -1,0 +1,1316 @@
+{
+  "version": 61,
+  "courses": [
+    {
+      "course": "Tarih",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Coğrafya",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Vatandaşlık",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Müzecilik",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Edebiyat",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Psikoloji",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Astronomi",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Biyoloji",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Sanat",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Felsefe",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Fizik",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Kimya",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Matematik",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Tıp",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Müzik",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Mimari",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "Teknoloji",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    },
+    {
+      "course": "İngilizce",
+      "cards": 8,
+      "tests": 4,
+      "questions": 20
+    }
+  ],
+  "cards": 144,
+  "tests": 72,
+  "questions": 360,
+  "questionsPerTest": 5,
+  "minimumCorrect": 3,
+  "preservedFacts": 1805,
+  "oldLessonsPreserved": 331,
+  "lessons": [
+    {
+      "lesson_id": "tarih-v61-tarih-01-v61-tarih-t01-q1",
+      "test_id": "lesson:tarih-v61-tarih-01-v61-tarih-t01-q1",
+      "course": "Tarih",
+      "unit_id": "tarih-v61-tarih-01",
+      "unit_title": "Tarihsel kayıtta norm ile uygulama",
+      "title": "Tarihsel kayıtta norm ile uygulama",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-tarih-t01-q1",
+        "v61-tarih-t01-q2",
+        "v61-tarih-t01-q3",
+        "v61-tarih-t01-q4",
+        "v61-tarih-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "tarih-v61-tarih-02-v61-tarih-t02-q1",
+      "test_id": "lesson:tarih-v61-tarih-02-v61-tarih-t02-q1",
+      "course": "Tarih",
+      "unit_id": "tarih-v61-tarih-02",
+      "unit_title": "Lozan’dan Montrö’ye Boğazlar rejimi",
+      "title": "Lozan’dan Montrö’ye Boğazlar rejimi",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-tarih-t02-q1",
+        "v61-tarih-t02-q2",
+        "v61-tarih-t02-q3",
+        "v61-tarih-t02-q4",
+        "v61-tarih-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "tarih-v61-tarih-03-v61-tarih-t03-q1",
+      "test_id": "lesson:tarih-v61-tarih-03-v61-tarih-t03-q1",
+      "course": "Tarih",
+      "unit_id": "tarih-v61-tarih-03",
+      "unit_title": "Mübadelede ölçüt, istisna ve göç türü",
+      "title": "Mübadelede ölçüt, istisna ve göç türü",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-tarih-t03-q1",
+        "v61-tarih-t03-q2",
+        "v61-tarih-t03-q3",
+        "v61-tarih-t03-q4",
+        "v61-tarih-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "tarih-v61-tarih-04-v61-tarih-t04-q1",
+      "test_id": "lesson:tarih-v61-tarih-04-v61-tarih-t04-q1",
+      "course": "Tarih",
+      "unit_id": "tarih-v61-tarih-04",
+      "unit_title": "Osmanlı anayasal belgelerinde sıra ve kurum",
+      "title": "Osmanlı anayasal belgelerinde sıra ve kurum",
+      "ordinal": 23,
+      "fact_keys": [
+        "v61-tarih-t04-q1",
+        "v61-tarih-t04-q2",
+        "v61-tarih-t04-q3",
+        "v61-tarih-t04-q4",
+        "v61-tarih-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "cografya-v61-cografya-01-v61-cografya-t01-q1",
+      "test_id": "lesson:cografya-v61-cografya-01-v61-cografya-t01-q1",
+      "course": "Coğrafya",
+      "unit_id": "cografya-v61-cografya-01",
+      "unit_title": "Akarsu debisi ve taşkın olasılığı",
+      "title": "Akarsu debisi ve taşkın olasılığı",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-cografya-t01-q1",
+        "v61-cografya-t01-q2",
+        "v61-cografya-t01-q3",
+        "v61-cografya-t01-q4",
+        "v61-cografya-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "cografya-v61-cografya-02-v61-cografya-t02-q1",
+      "test_id": "lesson:cografya-v61-cografya-02-v61-cografya-t02-q1",
+      "course": "Coğrafya",
+      "unit_id": "cografya-v61-cografya-02",
+      "unit_title": "Sismik varış ve levha sınırı yorumu",
+      "title": "Sismik varış ve levha sınırı yorumu",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-cografya-t02-q1",
+        "v61-cografya-t02-q2",
+        "v61-cografya-t02-q3",
+        "v61-cografya-t02-q4",
+        "v61-cografya-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "cografya-v61-cografya-03-v61-cografya-t03-q1",
+      "test_id": "lesson:cografya-v61-cografya-03-v61-cografya-t03-q1",
+      "course": "Coğrafya",
+      "unit_id": "cografya-v61-cografya-03",
+      "unit_title": "Albedo ve yüzey enerji dengesi",
+      "title": "Albedo ve yüzey enerji dengesi",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-cografya-t03-q1",
+        "v61-cografya-t03-q2",
+        "v61-cografya-t03-q3",
+        "v61-cografya-t03-q4",
+        "v61-cografya-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "cografya-v61-cografya-04-v61-cografya-t04-q1",
+      "test_id": "lesson:cografya-v61-cografya-04-v61-cografya-t04-q1",
+      "course": "Coğrafya",
+      "unit_id": "cografya-v61-cografya-04",
+      "unit_title": "Yağış dönüşümü ve havza su bilançosu",
+      "title": "Yağış dönüşümü ve havza su bilançosu",
+      "ordinal": 23,
+      "fact_keys": [
+        "v61-cografya-t04-q1",
+        "v61-cografya-t04-q2",
+        "v61-cografya-t04-q3",
+        "v61-cografya-t04-q4",
+        "v61-cografya-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "vatandaslik-v61-vatandaslik-01-v61-vatandaslik-t01-q1",
+      "test_id": "lesson:vatandaslik-v61-vatandaslik-01-v61-vatandaslik-t01-q1",
+      "course": "Vatandaşlık",
+      "unit_id": "vatandaslik-v61-vatandaslik-01",
+      "unit_title": "Anayasa değişikliğinde teklif ve kabul eşikleri",
+      "title": "Anayasa değişikliğinde teklif ve kabul eşikleri",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-vatandaslik-t01-q1",
+        "v61-vatandaslik-t01-q2",
+        "v61-vatandaslik-t01-q3",
+        "v61-vatandaslik-t01-q4",
+        "v61-vatandaslik-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "vatandaslik-v61-vatandaslik-02-v61-vatandaslik-t02-q1",
+      "test_id": "lesson:vatandaslik-v61-vatandaslik-02-v61-vatandaslik-t02-q1",
+      "course": "Vatandaşlık",
+      "unit_id": "vatandaslik-v61-vatandaslik-02",
+      "unit_title": "Kanunun yayımlanması ve yeniden görüşülmesi",
+      "title": "Kanunun yayımlanması ve yeniden görüşülmesi",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-vatandaslik-t02-q1",
+        "v61-vatandaslik-t02-q2",
+        "v61-vatandaslik-t02-q3",
+        "v61-vatandaslik-t02-q4",
+        "v61-vatandaslik-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "vatandaslik-v61-vatandaslik-03-v61-vatandaslik-t03-q1",
+      "test_id": "lesson:vatandaslik-v61-vatandaslik-03-v61-vatandaslik-t03-q1",
+      "course": "Vatandaşlık",
+      "unit_id": "vatandaslik-v61-vatandaslik-03",
+      "unit_title": "Anayasa yargısında iptal kararı ve zaman",
+      "title": "Anayasa yargısında iptal kararı ve zaman",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-vatandaslik-t03-q1",
+        "v61-vatandaslik-t03-q2",
+        "v61-vatandaslik-t03-q3",
+        "v61-vatandaslik-t03-q4",
+        "v61-vatandaslik-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "vatandaslik-v61-vatandaslik-04-v61-vatandaslik-t04-q1",
+      "test_id": "lesson:vatandaslik-v61-vatandaslik-04-v61-vatandaslik-t04-q1",
+      "course": "Vatandaşlık",
+      "unit_id": "vatandaslik-v61-vatandaslik-04",
+      "unit_title": "Temel hakta kanunilik, öze dokunmama ve güvence",
+      "title": "Temel hakta kanunilik, öze dokunmama ve güvence",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-vatandaslik-t04-q1",
+        "v61-vatandaslik-t04-q2",
+        "v61-vatandaslik-t04-q3",
+        "v61-vatandaslik-t04-q4",
+        "v61-vatandaslik-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzecilik-v61-muzecilik-01-v61-muzecilik-t01-q1",
+      "test_id": "lesson:muzecilik-v61-muzecilik-01-v61-muzecilik-t01-q1",
+      "course": "Müzecilik",
+      "unit_id": "muzecilik-v61-muzecilik-01",
+      "unit_title": "Kırılgan kitap ve kâğıtta güvenli destek",
+      "title": "Kırılgan kitap ve kâğıtta güvenli destek",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-muzecilik-t01-q1",
+        "v61-muzecilik-t01-q2",
+        "v61-muzecilik-t01-q3",
+        "v61-muzecilik-t01-q4",
+        "v61-muzecilik-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzecilik-v61-muzecilik-02-v61-muzecilik-t02-q1",
+      "test_id": "lesson:muzecilik-v61-muzecilik-02-v61-muzecilik-t02-q1",
+      "course": "Müzecilik",
+      "unit_id": "muzecilik-v61-muzecilik-02",
+      "unit_title": "Koleksiyon riskinde olasılık, etki ve öncelik",
+      "title": "Koleksiyon riskinde olasılık, etki ve öncelik",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-muzecilik-t02-q1",
+        "v61-muzecilik-t02-q2",
+        "v61-muzecilik-t02-q3",
+        "v61-muzecilik-t02-q4",
+        "v61-muzecilik-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzecilik-v61-muzecilik-03-v61-muzecilik-t03-q1",
+      "test_id": "lesson:muzecilik-v61-muzecilik-03-v61-muzecilik-t03-q1",
+      "course": "Müzecilik",
+      "unit_id": "muzecilik-v61-muzecilik-03",
+      "unit_title": "Dijital nesnede türev, ana dosya ve sürüm izi",
+      "title": "Dijital nesnede türev, ana dosya ve sürüm izi",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-muzecilik-t03-q1",
+        "v61-muzecilik-t03-q2",
+        "v61-muzecilik-t03-q3",
+        "v61-muzecilik-t03-q4",
+        "v61-muzecilik-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzecilik-v61-muzecilik-04-v61-muzecilik-t04-q1",
+      "test_id": "lesson:muzecilik-v61-muzecilik-04-v61-muzecilik-t04-q1",
+      "course": "Müzecilik",
+      "unit_id": "muzecilik-v61-muzecilik-04",
+      "unit_title": "Sergi değerlendirmesinde gözlem ve erişim",
+      "title": "Sergi değerlendirmesinde gözlem ve erişim",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-muzecilik-t04-q1",
+        "v61-muzecilik-t04-q2",
+        "v61-muzecilik-t04-q3",
+        "v61-muzecilik-t04-q4",
+        "v61-muzecilik-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "edebiyat-v61-edebiyat-01-v61-edebiyat-t01-q1",
+      "test_id": "lesson:edebiyat-v61-edebiyat-01-v61-edebiyat-t01-q1",
+      "course": "Edebiyat",
+      "unit_id": "edebiyat-v61-edebiyat-01",
+      "unit_title": "Paragrafta bağdaşıklık ve düşünce akışı",
+      "title": "Paragrafta bağdaşıklık ve düşünce akışı",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-edebiyat-t01-q1",
+        "v61-edebiyat-t01-q2",
+        "v61-edebiyat-t01-q3",
+        "v61-edebiyat-t01-q4",
+        "v61-edebiyat-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "edebiyat-v61-edebiyat-02-v61-edebiyat-t02-q1",
+      "test_id": "lesson:edebiyat-v61-edebiyat-02-v61-edebiyat-t02-q1",
+      "course": "Edebiyat",
+      "unit_id": "edebiyat-v61-edebiyat-02",
+      "unit_title": "Edebî eleştiride ölçüt ve gerekçe",
+      "title": "Edebî eleştiride ölçüt ve gerekçe",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-edebiyat-t02-q1",
+        "v61-edebiyat-t02-q2",
+        "v61-edebiyat-t02-q3",
+        "v61-edebiyat-t02-q4",
+        "v61-edebiyat-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "edebiyat-v61-edebiyat-03-v61-edebiyat-t03-q1",
+      "test_id": "lesson:edebiyat-v61-edebiyat-03-v61-edebiyat-t03-q1",
+      "course": "Edebiyat",
+      "unit_id": "edebiyat-v61-edebiyat-03",
+      "unit_title": "Romantizm, realizm ve natüralizmde gerekçe",
+      "title": "Romantizm, realizm ve natüralizmde gerekçe",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-edebiyat-t03-q1",
+        "v61-edebiyat-t03-q2",
+        "v61-edebiyat-t03-q3",
+        "v61-edebiyat-t03-q4",
+        "v61-edebiyat-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "edebiyat-v61-edebiyat-04-v61-edebiyat-t04-q1",
+      "test_id": "lesson:edebiyat-v61-edebiyat-04-v61-edebiyat-t04-q1",
+      "course": "Edebiyat",
+      "unit_id": "edebiyat-v61-edebiyat-04",
+      "unit_title": "Eksilti, karşıt anlam ve özgün kısa örnekler",
+      "title": "Eksilti, karşıt anlam ve özgün kısa örnekler",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-edebiyat-t04-q1",
+        "v61-edebiyat-t04-q2",
+        "v61-edebiyat-t04-q3",
+        "v61-edebiyat-t04-q4",
+        "v61-edebiyat-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "psikoloji-v61-psikoloji-01-v61-psikoloji-t01-q1",
+      "test_id": "lesson:psikoloji-v61-psikoloji-01-v61-psikoloji-t01-q1",
+      "course": "Psikoloji",
+      "unit_id": "psikoloji-v61-psikoloji-01",
+      "unit_title": "Bellekte girişim ve kaynak izleme",
+      "title": "Bellekte girişim ve kaynak izleme",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-psikoloji-t01-q1",
+        "v61-psikoloji-t01-q2",
+        "v61-psikoloji-t01-q3",
+        "v61-psikoloji-t01-q4",
+        "v61-psikoloji-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "psikoloji-v61-psikoloji-02-v61-psikoloji-t02-q1",
+      "test_id": "lesson:psikoloji-v61-psikoloji-02-v61-psikoloji-t02-q1",
+      "course": "Psikoloji",
+      "unit_id": "psikoloji-v61-psikoloji-02",
+      "unit_title": "Ölçmede yapı, taban-tavan etkisi ve güvenirlik",
+      "title": "Ölçmede yapı, taban-tavan etkisi ve güvenirlik",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-psikoloji-t02-q1",
+        "v61-psikoloji-t02-q2",
+        "v61-psikoloji-t02-q3",
+        "v61-psikoloji-t02-q4",
+        "v61-psikoloji-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "psikoloji-v61-psikoloji-03-v61-psikoloji-t03-q1",
+      "test_id": "lesson:psikoloji-v61-psikoloji-03-v61-psikoloji-t03-q1",
+      "course": "Psikoloji",
+      "unit_id": "psikoloji-v61-psikoloji-03",
+      "unit_title": "Karıştırıcı değişken ve aracılık ayrımı",
+      "title": "Karıştırıcı değişken ve aracılık ayrımı",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-psikoloji-t03-q1",
+        "v61-psikoloji-t03-q2",
+        "v61-psikoloji-t03-q3",
+        "v61-psikoloji-t03-q4",
+        "v61-psikoloji-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "psikoloji-v61-psikoloji-04-v61-psikoloji-t04-q1",
+      "test_id": "lesson:psikoloji-v61-psikoloji-04-v61-psikoloji-t04-q1",
+      "course": "Psikoloji",
+      "unit_id": "psikoloji-v61-psikoloji-04",
+      "unit_title": "Öğrenmede ayırt etme, genelleme ve transfer",
+      "title": "Öğrenmede ayırt etme, genelleme ve transfer",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-psikoloji-t04-q1",
+        "v61-psikoloji-t04-q2",
+        "v61-psikoloji-t04-q3",
+        "v61-psikoloji-t04-q4",
+        "v61-psikoloji-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "astronomi-v61-astronomi-01-v61-astronomi-t01-q1",
+      "test_id": "lesson:astronomi-v61-astronomi-01-v61-astronomi-t01-q1",
+      "course": "Astronomi",
+      "unit_id": "astronomi-v61-astronomi-01",
+      "unit_title": "Kadir ölçeği ve uzaklık modülü",
+      "title": "Kadir ölçeği ve uzaklık modülü",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-astronomi-t01-q1",
+        "v61-astronomi-t01-q2",
+        "v61-astronomi-t01-q3",
+        "v61-astronomi-t01-q4",
+        "v61-astronomi-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "astronomi-v61-astronomi-02-v61-astronomi-t02-q1",
+      "test_id": "lesson:astronomi-v61-astronomi-02-v61-astronomi-t02-q1",
+      "course": "Astronomi",
+      "unit_id": "astronomi-v61-astronomi-02",
+      "unit_title": "Kaçış hızı ve gezegen ölçekleri",
+      "title": "Kaçış hızı ve gezegen ölçekleri",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-astronomi-t02-q1",
+        "v61-astronomi-t02-q2",
+        "v61-astronomi-t02-q3",
+        "v61-astronomi-t02-q4",
+        "v61-astronomi-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "astronomi-v61-astronomi-03-v61-astronomi-t03-q1",
+      "test_id": "lesson:astronomi-v61-astronomi-03-v61-astronomi-t03-q1",
+      "course": "Astronomi",
+      "unit_id": "astronomi-v61-astronomi-03",
+      "unit_title": "Kozmolojik ölçek faktörü ve yakın evren yaklaşımı",
+      "title": "Kozmolojik ölçek faktörü ve yakın evren yaklaşımı",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-astronomi-t03-q1",
+        "v61-astronomi-t03-q2",
+        "v61-astronomi-t03-q3",
+        "v61-astronomi-t03-q4",
+        "v61-astronomi-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "astronomi-v61-astronomi-04-v61-astronomi-t04-q1",
+      "test_id": "lesson:astronomi-v61-astronomi-04-v61-astronomi-t04-q1",
+      "course": "Astronomi",
+      "unit_id": "astronomi-v61-astronomi-04",
+      "unit_title": "Enlem, gök kutbu ve meridyen yüksekliği",
+      "title": "Enlem, gök kutbu ve meridyen yüksekliği",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-astronomi-t04-q1",
+        "v61-astronomi-t04-q2",
+        "v61-astronomi-t04-q3",
+        "v61-astronomi-t04-q4",
+        "v61-astronomi-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "biyoloji-v61-biyoloji-01-v61-biyoloji-t01-q1",
+      "test_id": "lesson:biyoloji-v61-biyoloji-01-v61-biyoloji-t01-q1",
+      "course": "Biyoloji",
+      "unit_id": "biyoloji-v61-biyoloji-01",
+      "unit_title": "Genetik kod, okuma çerçevesi ve mutasyon",
+      "title": "Genetik kod, okuma çerçevesi ve mutasyon",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-biyoloji-t01-q1",
+        "v61-biyoloji-t01-q2",
+        "v61-biyoloji-t01-q3",
+        "v61-biyoloji-t01-q4",
+        "v61-biyoloji-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "biyoloji-v61-biyoloji-02-v61-biyoloji-t02-q1",
+      "test_id": "lesson:biyoloji-v61-biyoloji-02-v61-biyoloji-t02-q1",
+      "course": "Biyoloji",
+      "unit_id": "biyoloji-v61-biyoloji-02",
+      "unit_title": "Bitkide su potansiyeli ve stomaların dengesi",
+      "title": "Bitkide su potansiyeli ve stomaların dengesi",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-biyoloji-t02-q1",
+        "v61-biyoloji-t02-q2",
+        "v61-biyoloji-t02-q3",
+        "v61-biyoloji-t02-q4",
+        "v61-biyoloji-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "biyoloji-v61-biyoloji-03-v61-biyoloji-t03-q1",
+      "test_id": "lesson:biyoloji-v61-biyoloji-03-v61-biyoloji-t03-q1",
+      "course": "Biyoloji",
+      "unit_id": "biyoloji-v61-biyoloji-03",
+      "unit_title": "Popülasyonda yoğunluğa bağlı büyüme",
+      "title": "Popülasyonda yoğunluğa bağlı büyüme",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-biyoloji-t03-q1",
+        "v61-biyoloji-t03-q2",
+        "v61-biyoloji-t03-q3",
+        "v61-biyoloji-t03-q4",
+        "v61-biyoloji-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "biyoloji-v61-biyoloji-04-v61-biyoloji-t04-q1",
+      "test_id": "lesson:biyoloji-v61-biyoloji-04-v61-biyoloji-t04-q1",
+      "course": "Biyoloji",
+      "unit_id": "biyoloji-v61-biyoloji-04",
+      "unit_title": "Özgül bağışıklıkta sunum, klon ve bellek",
+      "title": "Özgül bağışıklıkta sunum, klon ve bellek",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-biyoloji-t04-q1",
+        "v61-biyoloji-t04-q2",
+        "v61-biyoloji-t04-q3",
+        "v61-biyoloji-t04-q4",
+        "v61-biyoloji-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "sanat-v61-sanat-01-v61-sanat-t01-q1",
+      "test_id": "lesson:sanat-v61-sanat-01-v61-sanat-t01-q1",
+      "course": "Sanat",
+      "unit_id": "sanat-v61-sanat-01",
+      "unit_title": "Heykelde kalıp, döküm ve kayıp mum",
+      "title": "Heykelde kalıp, döküm ve kayıp mum",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-sanat-t01-q1",
+        "v61-sanat-t01-q2",
+        "v61-sanat-t01-q3",
+        "v61-sanat-t01-q4",
+        "v61-sanat-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "sanat-v61-sanat-02-v61-sanat-t02-q1",
+      "test_id": "lesson:sanat-v61-sanat-02-v61-sanat-t02-q1",
+      "course": "Sanat",
+      "unit_id": "sanat-v61-sanat-02",
+      "unit_title": "Seramikte kuruma, pişirim ve sır tabakası",
+      "title": "Seramikte kuruma, pişirim ve sır tabakası",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-sanat-t02-q1",
+        "v61-sanat-t02-q2",
+        "v61-sanat-t02-q3",
+        "v61-sanat-t02-q4",
+        "v61-sanat-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "sanat-v61-sanat-03-v61-sanat-t03-q1",
+      "test_id": "lesson:sanat-v61-sanat-03-v61-sanat-t03-q1",
+      "course": "Sanat",
+      "unit_id": "sanat-v61-sanat-03",
+      "unit_title": "Işık karışımı, baskı ve renk gamı",
+      "title": "Işık karışımı, baskı ve renk gamı",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-sanat-t03-q1",
+        "v61-sanat-t03-q2",
+        "v61-sanat-t03-q3",
+        "v61-sanat-t03-q4",
+        "v61-sanat-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "sanat-v61-sanat-04-v61-sanat-t04-q1",
+      "test_id": "lesson:sanat-v61-sanat-04-v61-sanat-t04-q1",
+      "course": "Sanat",
+      "unit_id": "sanat-v61-sanat-04",
+      "unit_title": "Fotoğrafta histogram ve kırpılan ton bilgisi",
+      "title": "Fotoğrafta histogram ve kırpılan ton bilgisi",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-sanat-t04-q1",
+        "v61-sanat-t04-q2",
+        "v61-sanat-t04-q3",
+        "v61-sanat-t04-q4",
+        "v61-sanat-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "felsefe-v61-felsefe-01-v61-felsefe-t01-q1",
+      "test_id": "lesson:felsefe-v61-felsefe-01-v61-felsefe-t01-q1",
+      "course": "Felsefe",
+      "unit_id": "felsefe-v61-felsefe-01",
+      "unit_title": "Niceleyicide kapsam ve değilleme",
+      "title": "Niceleyicide kapsam ve değilleme",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-felsefe-t01-q1",
+        "v61-felsefe-t01-q2",
+        "v61-felsefe-t01-q3",
+        "v61-felsefe-t01-q4",
+        "v61-felsefe-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "felsefe-v61-felsefe-02-v61-felsefe-t02-q1",
+      "test_id": "lesson:felsefe-v61-felsefe-02-v61-felsefe-t02-q1",
+      "course": "Felsefe",
+      "unit_id": "felsefe-v61-felsefe-02",
+      "unit_title": "Bağıntıda geçişlilik ve karşı örnek",
+      "title": "Bağıntıda geçişlilik ve karşı örnek",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-felsefe-t02-q1",
+        "v61-felsefe-t02-q2",
+        "v61-felsefe-t02-q3",
+        "v61-felsefe-t02-q4",
+        "v61-felsefe-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "felsefe-v61-felsefe-03-v61-felsefe-t03-q1",
+      "test_id": "lesson:felsefe-v61-felsefe-03-v61-felsefe-t03-q1",
+      "course": "Felsefe",
+      "unit_id": "felsefe-v61-felsefe-03",
+      "unit_title": "Bilimsel iddiada sınanabilirlik ve yardımcı varsayım",
+      "title": "Bilimsel iddiada sınanabilirlik ve yardımcı varsayım",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-felsefe-t03-q1",
+        "v61-felsefe-t03-q2",
+        "v61-felsefe-t03-q3",
+        "v61-felsefe-t03-q4",
+        "v61-felsefe-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "felsefe-v61-felsefe-04-v61-felsefe-t04-q1",
+      "test_id": "lesson:felsefe-v61-felsefe-04-v61-felsefe-t04-q1",
+      "course": "Felsefe",
+      "unit_id": "felsefe-v61-felsefe-04",
+      "unit_title": "Özgürlükte müdahale ve olanak ayrımı",
+      "title": "Özgürlükte müdahale ve olanak ayrımı",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-felsefe-t04-q1",
+        "v61-felsefe-t04-q2",
+        "v61-felsefe-t04-q3",
+        "v61-felsefe-t04-q4",
+        "v61-felsefe-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "fizik-v61-fizik-01-v61-fizik-t01-q1",
+      "test_id": "lesson:fizik-v61-fizik-01-v61-fizik-t01-q1",
+      "course": "Fizik",
+      "unit_id": "fizik-v61-fizik-01",
+      "unit_title": "Kondansatörde yük, enerji ve dielektrik",
+      "title": "Kondansatörde yük, enerji ve dielektrik",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-fizik-t01-q1",
+        "v61-fizik-t01-q2",
+        "v61-fizik-t01-q3",
+        "v61-fizik-t01-q4",
+        "v61-fizik-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "fizik-v61-fizik-02-v61-fizik-t02-q1",
+      "test_id": "lesson:fizik-v61-fizik-02-v61-fizik-t02-q1",
+      "course": "Fizik",
+      "unit_id": "fizik-v61-fizik-02",
+      "unit_title": "Manyetik akı değişimi ve indüksiyon",
+      "title": "Manyetik akı değişimi ve indüksiyon",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-fizik-t02-q1",
+        "v61-fizik-t02-q2",
+        "v61-fizik-t02-q3",
+        "v61-fizik-t02-q4",
+        "v61-fizik-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "fizik-v61-fizik-03-v61-fizik-t03-q1",
+      "test_id": "lesson:fizik-v61-fizik-03-v61-fizik-t03-q1",
+      "course": "Fizik",
+      "unit_id": "fizik-v61-fizik-03",
+      "unit_title": "Radyoaktif bozunmada sayı, hız ve kalan oran",
+      "title": "Radyoaktif bozunmada sayı, hız ve kalan oran",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-fizik-t03-q1",
+        "v61-fizik-t03-q2",
+        "v61-fizik-t03-q3",
+        "v61-fizik-t03-q4",
+        "v61-fizik-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "fizik-v61-fizik-04-v61-fizik-t04-q1",
+      "test_id": "lesson:fizik-v61-fizik-04-v61-fizik-t04-q1",
+      "course": "Fizik",
+      "unit_id": "fizik-v61-fizik-04",
+      "unit_title": "Kaymadan yuvarlanmada enerji ve eylemsizlik momenti",
+      "title": "Kaymadan yuvarlanmada enerji ve eylemsizlik momenti",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-fizik-t04-q1",
+        "v61-fizik-t04-q2",
+        "v61-fizik-t04-q3",
+        "v61-fizik-t04-q4",
+        "v61-fizik-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "kimya-v61-kimya-01-v61-kimya-t01-q1",
+      "test_id": "lesson:kimya-v61-kimya-01-v61-kimya-t01-q1",
+      "course": "Kimya",
+      "unit_id": "kimya-v61-kimya-01",
+      "unit_title": "İdeal gaz karışımında mol kesri ve kısmi basınç",
+      "title": "İdeal gaz karışımında mol kesri ve kısmi basınç",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-kimya-t01-q1",
+        "v61-kimya-t01-q2",
+        "v61-kimya-t01-q3",
+        "v61-kimya-t01-q4",
+        "v61-kimya-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "kimya-v61-kimya-02-v61-kimya-t02-q1",
+      "test_id": "lesson:kimya-v61-kimya-02-v61-kimya-t02-q1",
+      "course": "Kimya",
+      "unit_id": "kimya-v61-kimya-02",
+      "unit_title": "Zayıf asitte iyonlaşma ve seyreltme",
+      "title": "Zayıf asitte iyonlaşma ve seyreltme",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-kimya-t02-q1",
+        "v61-kimya-t02-q2",
+        "v61-kimya-t02-q3",
+        "v61-kimya-t02-q4",
+        "v61-kimya-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "kimya-v61-kimya-03-v61-kimya-t03-q1",
+      "test_id": "lesson:kimya-v61-kimya-03-v61-kimya-t03-q1",
+      "course": "Kimya",
+      "unit_id": "kimya-v61-kimya-03",
+      "unit_title": "Tepkime hızında sıcaklık ve katalizör",
+      "title": "Tepkime hızında sıcaklık ve katalizör",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-kimya-t03-q1",
+        "v61-kimya-t03-q2",
+        "v61-kimya-t03-q3",
+        "v61-kimya-t03-q4",
+        "v61-kimya-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "kimya-v61-kimya-04-v61-kimya-t04-q1",
+      "test_id": "lesson:kimya-v61-kimya-04-v61-kimya-t04-q1",
+      "course": "Kimya",
+      "unit_id": "kimya-v61-kimya-04",
+      "unit_title": "Yapı izomerliği ile uzaysal izomerliği ayırmak",
+      "title": "Yapı izomerliği ile uzaysal izomerliği ayırmak",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-kimya-t04-q1",
+        "v61-kimya-t04-q2",
+        "v61-kimya-t04-q3",
+        "v61-kimya-t04-q4",
+        "v61-kimya-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "matematik-v61-matematik-01-v61-matematik-t01-q1",
+      "test_id": "lesson:matematik-v61-matematik-01-v61-matematik-t01-q1",
+      "course": "Matematik",
+      "unit_id": "matematik-v61-matematik-01",
+      "unit_title": "Çemberde analitik uzaklık ve kuvvet",
+      "title": "Çemberde analitik uzaklık ve kuvvet",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-matematik-t01-q1",
+        "v61-matematik-t01-q2",
+        "v61-matematik-t01-q3",
+        "v61-matematik-t01-q4",
+        "v61-matematik-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "matematik-v61-matematik-02-v61-matematik-t02-q1",
+      "test_id": "lesson:matematik-v61-matematik-02-v61-matematik-t02-q1",
+      "course": "Matematik",
+      "unit_id": "matematik-v61-matematik-02",
+      "unit_title": "Parçalı fonksiyonda limit ve süreklilik",
+      "title": "Parçalı fonksiyonda limit ve süreklilik",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-matematik-t02-q1",
+        "v61-matematik-t02-q2",
+        "v61-matematik-t02-q3",
+        "v61-matematik-t02-q4",
+        "v61-matematik-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "matematik-v61-matematik-03-v61-matematik-t03-q1",
+      "test_id": "lesson:matematik-v61-matematik-03-v61-matematik-t03-q1",
+      "course": "Matematik",
+      "unit_id": "matematik-v61-matematik-03",
+      "unit_title": "İşaretli integral ve sınırlı bölgelerin alanı",
+      "title": "İşaretli integral ve sınırlı bölgelerin alanı",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-matematik-t03-q1",
+        "v61-matematik-t03-q2",
+        "v61-matematik-t03-q3",
+        "v61-matematik-t03-q4",
+        "v61-matematik-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "matematik-v61-matematik-04-v61-matematik-t04-q1",
+      "test_id": "lesson:matematik-v61-matematik-04-v61-matematik-t04-q1",
+      "course": "Matematik",
+      "unit_id": "matematik-v61-matematik-04",
+      "unit_title": "Rastgele değişkende beklenen değer ve varyans",
+      "title": "Rastgele değişkende beklenen değer ve varyans",
+      "ordinal": 22,
+      "fact_keys": [
+        "v61-matematik-t04-q1",
+        "v61-matematik-t04-q2",
+        "v61-matematik-t04-q3",
+        "v61-matematik-t04-q4",
+        "v61-matematik-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "tip-v61-tip-01-v61-tip-t01-q1",
+      "test_id": "lesson:tip-v61-tip-01-v61-tip-t01-q1",
+      "course": "Tıp",
+      "unit_id": "tip-v61-tip-01",
+      "unit_title": "Kalp döngüsünde elektrik, basınç ve kapaklar",
+      "title": "Kalp döngüsünde elektrik, basınç ve kapaklar",
+      "ordinal": 17,
+      "fact_keys": [
+        "v61-tip-t01-q1",
+        "v61-tip-t01-q2",
+        "v61-tip-t01-q3",
+        "v61-tip-t01-q4",
+        "v61-tip-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "tip-v61-tip-02-v61-tip-t02-q1",
+      "test_id": "lesson:tip-v61-tip-02-v61-tip-t02-q1",
+      "course": "Tıp",
+      "unit_id": "tip-v61-tip-02",
+      "unit_title": "Glukoz homeostazında hormon ve hedef doku",
+      "title": "Glukoz homeostazında hormon ve hedef doku",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-tip-t02-q1",
+        "v61-tip-t02-q2",
+        "v61-tip-t02-q3",
+        "v61-tip-t02-q4",
+        "v61-tip-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "tip-v61-tip-03-v61-tip-t03-q1",
+      "test_id": "lesson:tip-v61-tip-03-v61-tip-t03-q1",
+      "course": "Tıp",
+      "unit_id": "tip-v61-tip-03",
+      "unit_title": "İşitmede yer kodu ve retinada ışık dönüşümü",
+      "title": "İşitmede yer kodu ve retinada ışık dönüşümü",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-tip-t03-q1",
+        "v61-tip-t03-q2",
+        "v61-tip-t03-q3",
+        "v61-tip-t03-q4",
+        "v61-tip-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "tip-v61-tip-04-v61-tip-t04-q1",
+      "test_id": "lesson:tip-v61-tip-04-v61-tip-t04-q1",
+      "course": "Tıp",
+      "unit_id": "tip-v61-tip-04",
+      "unit_title": "Böbrekte su dengesi ve renin yanıtı",
+      "title": "Böbrekte su dengesi ve renin yanıtı",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-tip-t04-q1",
+        "v61-tip-t04-q2",
+        "v61-tip-t04-q3",
+        "v61-tip-t04-q4",
+        "v61-tip-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzik-v61-muzik-01-v61-muzik-t01-q1",
+      "test_id": "lesson:muzik-v61-muzik-01-v61-muzik-t01-q1",
+      "course": "Müzik",
+      "unit_id": "muzik-v61-muzik-01",
+      "unit_title": "Akorun kökü, bası ve çevrim işaretleri",
+      "title": "Akorun kökü, bası ve çevrim işaretleri",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-muzik-t01-q1",
+        "v61-muzik-t01-q2",
+        "v61-muzik-t01-q3",
+        "v61-muzik-t01-q4",
+        "v61-muzik-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzik-v61-muzik-02-v61-muzik-t02-q1",
+      "test_id": "lesson:muzik-v61-muzik-02-v61-muzik-t02-q1",
+      "course": "Müzik",
+      "unit_id": "muzik-v61-muzik-02",
+      "unit_title": "Donanımda beşliler ve ilgili minör",
+      "title": "Donanımda beşliler ve ilgili minör",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-muzik-t02-q1",
+        "v61-muzik-t02-q2",
+        "v61-muzik-t02-q3",
+        "v61-muzik-t02-q4",
+        "v61-muzik-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzik-v61-muzik-03-v61-muzik-t03-q1",
+      "test_id": "lesson:muzik-v61-muzik-03-v61-muzik-t03-q1",
+      "course": "Müzik",
+      "unit_id": "muzik-v61-muzik-03",
+      "unit_title": "Üçleme ve çoklu ritimde ortak zaman",
+      "title": "Üçleme ve çoklu ritimde ortak zaman",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-muzik-t03-q1",
+        "v61-muzik-t03-q2",
+        "v61-muzik-t03-q3",
+        "v61-muzik-t03-q4",
+        "v61-muzik-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "muzik-v61-muzik-04-v61-muzik-t04-q1",
+      "test_id": "lesson:muzik-v61-muzik-04-v61-muzik-t04-q1",
+      "course": "Müzik",
+      "unit_id": "muzik-v61-muzik-04",
+      "unit_title": "Enharmonik ses ile işlevsel aralık",
+      "title": "Enharmonik ses ile işlevsel aralık",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-muzik-t04-q1",
+        "v61-muzik-t04-q2",
+        "v61-muzik-t04-q3",
+        "v61-muzik-t04-q4",
+        "v61-muzik-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "mimari-v61-mimari-01-v61-mimari-t01-q1",
+      "test_id": "lesson:mimari-v61-mimari-01-v61-mimari-t01-q1",
+      "course": "Mimari",
+      "unit_id": "mimari-v61-mimari-01",
+      "unit_title": "Planda net alan, dolaşım ve alan oranı",
+      "title": "Planda net alan, dolaşım ve alan oranı",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-mimari-t01-q1",
+        "v61-mimari-t01-q2",
+        "v61-mimari-t01-q3",
+        "v61-mimari-t01-q4",
+        "v61-mimari-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "mimari-v61-mimari-02-v61-mimari-t02-q1",
+      "test_id": "lesson:mimari-v61-mimari-02-v61-mimari-t02-q1",
+      "course": "Mimari",
+      "unit_id": "mimari-v61-mimari-02",
+      "unit_title": "Kemerin yük yolu ve yanal itki",
+      "title": "Kemerin yük yolu ve yanal itki",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-mimari-t02-q1",
+        "v61-mimari-t02-q2",
+        "v61-mimari-t02-q3",
+        "v61-mimari-t02-q4",
+        "v61-mimari-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "mimari-v61-mimari-03-v61-mimari-t03-q1",
+      "test_id": "lesson:mimari-v61-mimari-03-v61-mimari-t03-q1",
+      "course": "Mimari",
+      "unit_id": "mimari-v61-mimari-03",
+      "unit_title": "Merdivende kot, rıht ve basamak hesabı",
+      "title": "Merdivende kot, rıht ve basamak hesabı",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-mimari-t03-q1",
+        "v61-mimari-t03-q2",
+        "v61-mimari-t03-q3",
+        "v61-mimari-t03-q4",
+        "v61-mimari-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "mimari-v61-mimari-04-v61-mimari-t04-q1",
+      "test_id": "lesson:mimari-v61-mimari-04-v61-mimari-t04-q1",
+      "course": "Mimari",
+      "unit_id": "mimari-v61-mimari-04",
+      "unit_title": "Gölge geometrisi ve yönlenme",
+      "title": "Gölge geometrisi ve yönlenme",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-mimari-t04-q1",
+        "v61-mimari-t04-q2",
+        "v61-mimari-t04-q3",
+        "v61-mimari-t04-q4",
+        "v61-mimari-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "teknoloji-v61-teknoloji-01-v61-teknoloji-t01-q1",
+      "test_id": "lesson:teknoloji-v61-teknoloji-01-v61-teknoloji-t01-q1",
+      "course": "Teknoloji",
+      "unit_id": "teknoloji-v61-teknoloji-01",
+      "unit_title": "IPv4 alt ağında adres ve önek",
+      "title": "IPv4 alt ağında adres ve önek",
+      "ordinal": 18,
+      "fact_keys": [
+        "v61-teknoloji-t01-q1",
+        "v61-teknoloji-t01-q2",
+        "v61-teknoloji-t01-q3",
+        "v61-teknoloji-t01-q4",
+        "v61-teknoloji-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "teknoloji-v61-teknoloji-02-v61-teknoloji-t02-q1",
+      "test_id": "lesson:teknoloji-v61-teknoloji-02-v61-teknoloji-t02-q1",
+      "course": "Teknoloji",
+      "unit_id": "teknoloji-v61-teknoloji-02",
+      "unit_title": "Açık anahtar, imza ve sertifika zinciri",
+      "title": "Açık anahtar, imza ve sertifika zinciri",
+      "ordinal": 19,
+      "fact_keys": [
+        "v61-teknoloji-t02-q1",
+        "v61-teknoloji-t02-q2",
+        "v61-teknoloji-t02-q3",
+        "v61-teknoloji-t02-q4",
+        "v61-teknoloji-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "teknoloji-v61-teknoloji-03-v61-teknoloji-t03-q1",
+      "test_id": "lesson:teknoloji-v61-teknoloji-03-v61-teknoloji-t03-q1",
+      "course": "Teknoloji",
+      "unit_id": "teknoloji-v61-teknoloji-03",
+      "unit_title": "Sınıflandırmada dengesiz veri ve veri sızıntısı",
+      "title": "Sınıflandırmada dengesiz veri ve veri sızıntısı",
+      "ordinal": 20,
+      "fact_keys": [
+        "v61-teknoloji-t03-q1",
+        "v61-teknoloji-t03-q2",
+        "v61-teknoloji-t03-q3",
+        "v61-teknoloji-t03-q4",
+        "v61-teknoloji-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "teknoloji-v61-teknoloji-04-v61-teknoloji-t04-q1",
+      "test_id": "lesson:teknoloji-v61-teknoloji-04-v61-teknoloji-t04-q1",
+      "course": "Teknoloji",
+      "unit_id": "teknoloji-v61-teknoloji-04",
+      "unit_title": "Eşzamanlılıkta atomiklik ve yarış koşulu",
+      "title": "Eşzamanlılıkta atomiklik ve yarış koşulu",
+      "ordinal": 21,
+      "fact_keys": [
+        "v61-teknoloji-t04-q1",
+        "v61-teknoloji-t04-q2",
+        "v61-teknoloji-t04-q3",
+        "v61-teknoloji-t04-q4",
+        "v61-teknoloji-t04-q5"
+      ]
+    },
+    {
+      "lesson_id": "english-v61-ingilizce-01-l1",
+      "test_id": "lesson:english-v61-ingilizce-01-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v61-ingilizce-01",
+      "unit_title": "B2/C1 · Olumsuz başlangıçta devrik yapı",
+      "title": "B2/C1 · Olumsuz başlangıçta devrik yapı",
+      "ordinal": 35,
+      "fact_keys": [
+        "v61-ingilizce-t01-q1",
+        "v61-ingilizce-t01-q2",
+        "v61-ingilizce-t01-q3",
+        "v61-ingilizce-t01-q4",
+        "v61-ingilizce-t01-q5"
+      ]
+    },
+    {
+      "lesson_id": "english-v61-ingilizce-02-l1",
+      "test_id": "lesson:english-v61-ingilizce-02-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v61-ingilizce-02",
+      "unit_title": "B2/C1 · Ortak özne ve participle clause",
+      "title": "B2/C1 · Ortak özne ve participle clause",
+      "ordinal": 36,
+      "fact_keys": [
+        "v61-ingilizce-t02-q1",
+        "v61-ingilizce-t02-q2",
+        "v61-ingilizce-t02-q3",
+        "v61-ingilizce-t02-q4",
+        "v61-ingilizce-t02-q5"
+      ]
+    },
+    {
+      "lesson_id": "english-v61-ingilizce-03-l1",
+      "test_id": "lesson:english-v61-ingilizce-03-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v61-ingilizce-03",
+      "unit_title": "B2/C1 · Vurguda it-cleft ve what-clause",
+      "title": "B2/C1 · Vurguda it-cleft ve what-clause",
+      "ordinal": 37,
+      "fact_keys": [
+        "v61-ingilizce-t03-q1",
+        "v61-ingilizce-t03-q2",
+        "v61-ingilizce-t03-q3",
+        "v61-ingilizce-t03-q4",
+        "v61-ingilizce-t03-q5"
+      ]
+    },
+    {
+      "lesson_id": "english-v61-ingilizce-04-l1",
+      "test_id": "lesson:english-v61-ingilizce-04-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v61-ingilizce-04",
+      "unit_title": "B2/C1 · Tekrarı önleyen yardımcı ve yerine koyma",
+      "title": "B2/C1 · Tekrarı önleyen yardımcı ve yerine koyma",
+      "ordinal": 38,
+      "fact_keys": [
+        "v61-ingilizce-t04-q1",
+        "v61-ingilizce-t04-q2",
+        "v61-ingilizce-t04-q3",
+        "v61-ingilizce-t04-q4",
+        "v61-ingilizce-t04-q5"
+      ]
+    }
+  ],
+  "collisionFixes": [
+    {
+      "unit": "alan-okuma",
+      "index": 4,
+      "answer": "üç"
+    },
+    {
+      "unit": "gunes-geometri",
+      "index": 1,
+      "answer": "iki"
+    },
+    {
+      "unit": "yagis-su",
+      "index": 3,
+      "answer": "yirmi"
+    },
+    {
+      "unit": "hiz-sicaklik",
+      "index": 3,
+      "answer": "dört"
+    },
+    {
+      "unit": "gokkure",
+      "index": 1,
+      "answer": "kırk"
+    },
+    {
+      "unit": "sureklilik",
+      "index": 1,
+      "answer": "dört"
+    },
+    {
+      "unit": "rasgele",
+      "index": 3,
+      "answer": "bir"
+    },
+    {
+      "unit": "yuvarlanma",
+      "index": 3,
+      "answer": "on"
+    }
+  ]
+}

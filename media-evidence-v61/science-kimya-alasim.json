@@ -1,0 +1,92 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:AbsperrVentilBruch.JPG",
+  "sourceTitle": "File:AbsperrVentilBruch.JPG",
+  "metadata": {
+    "DateTime": {
+      "value": "2008-01-17 23:22:02",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "AbsperrVentilBruch",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "GFDL|Globe valves|User-created GFDL images|Red brass|License migration completed|Pipe bursts|Self-published work",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "cracked valve due to internal formation of ice",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2007-10-26",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a></span> to Commons.</bdi> where it was uploaded by the author",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"https://en.wikipedia.org/wiki/de:User:StromBer\" class=\"extiw\" title=\"w:de:User:StromBer\">StromBer</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a><br>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Attribution": {
+      "value": "<a href=\"https://de.wikipedia.org/wiki/User:StromBer\" class=\"extiw\" title=\"de:User:StromBer\">StromBer</a>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1249193307,
+    "timestamp": "2026-07-19T12:13:26Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description={{de|durch Frost gesprengtes Absperrventil (3/4\") der Fa. \"Jenkins Bros.\" Das Ventil war in einer Stallung nicht gegen Frost geschützt.}}\n{{en|cracked valve due to internal formation of ice}}\n|Source={{transferred from|de.wikipedia|}} where it was uploaded by the author\n|Date=2007-10-26\n|Author={{user at project|StromBer|wikipedia|de}}<br/>\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{GFDL-user|StromBer|de|migration=relicense}}\n\n[[Category:Globe_valves]]\n[[Category:Red brass]]\n[[Category:Pipe bursts]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1249193307",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.024Z"
+}

@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Napier_log_table_45_degrees.agr.jpg",
+  "sourceTitle": "File:Napier log table 45 degrees.agr.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2022-04-04 15:21:42",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Napier log table 45 degrees.agr",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Mirifici Logarithmorum Canonis Descriptio (1614, Napier)|PD-old-70-expired|CC-PD-Mark|PD-old missing SDC copyright status",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Page from the end of Napier's 1614 logarithm table <i>Mirifici Logarithmorum Canonis descriptio.</i> The page cover angles between 44 degrees 30 minutes and 45 degrees 30 minutes. Adjacent to each outermost column is the sine of that angle, followed by the absolute value of the natural log of the sine. One can obtain cosines easily by reading across the page. The middle column gives the difference between the two logs, which is the natural log of the tangent function (cotangent if you reverse sign).",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1614",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://gdz.sub.uni-goettingen.de/id/PPN527914568?tify=%7B%22pages%22\">https://gdz.sub.uni-goettingen.de/id/PPN527914568?tify={%22pages%22</a>:[155],%22panX%22:0.681,%22panY%22:0.783,%22view%22:%22info%22,%22zoom%22:0.519}",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "John Napier",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 658518651,
+    "timestamp": "2022-05-24T10:14:38Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Page from the end of Napier's 1614 logarithm table ''Mirifici Logarithmorum Canonis descriptio.'' The page cover angles between 44 degrees 30 minutes and 45 degrees 30 minutes. Adjacent to each outermost column is the sine of that angle, followed by the absolute value of the natural log of the sine. One can obtain cosines easily by reading across the page. The middle column gives the difference between the two logs, which is the natural log of the tangent function (cotangent if you reverse sign).}}\n|date=1614\n|source=https://gdz.sub.uni-goettingen.de/id/PPN527914568?tify={%22pages%22:[155],%22panX%22:0.681,%22panY%22:0.783,%22view%22:%22info%22,%22zoom%22:0.519}\n|author=John Napier\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{PD-old-70-expired}}\n\n[[Category:Mirifici Logarithmorum Canonis Descriptio (1614, Napier)]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=658518651",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.034Z"
+}

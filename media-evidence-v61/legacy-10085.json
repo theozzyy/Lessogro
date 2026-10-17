@@ -1,0 +1,100 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Council_of_State_(Turkey).jpg",
+  "sourceTitle": "File:Council of State (Turkey).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2022-12-01 20:46:52",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Council of State (Turkey)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Self-published work|Files with coordinates missing SDC location of creation|Ankara photographs taken on 2022-11-20|2022 in Çankaya|Building of the Council of State (Turkey)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "39.907386",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "32.755058",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Council of State (Danıştay) in Ankara, Turkey",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2022-11-20 16:30:08",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Metuboy&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Metuboy (page does not exist)\">Metuboy</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 870085458,
+    "timestamp": "2024-04-22T03:02:02Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Council of State (Danıştay) in Ankara, Turkey}}\n|date=2022-11-20 16:30:08\n|source={{own}}\n|author=[[User:Metuboy|Metuboy]]\n|permission=\n|other versions=\n}}\n{{Location|39.907386|32.755058}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Building of the Council of State (Turkey)]]\n[[Category:Ankara photographs taken on 2022-11-20]]\n[[Category:2022 in Çankaya]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=870085458",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.037Z"
+}

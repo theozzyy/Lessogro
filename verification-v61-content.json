@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "questions": 360,
+  "courses": 18,
+  "newCards": 144,
+  "newLessonTests": 72,
+  "passThresholdCases": 432,
+  "pendingFailureLocks": 72,
+  "oldBankRecordsPreserved": 1805,
+  "oldActiveImagesPreserved": 112,
+  "registryReady": 331,
+  "missing": 1086,
+  "existingFilesChanged": [
+    "index.html"
+  ],
+  "scope": "Index: two additive data scripts and attribution inventory link. No app/theme/scroll/video/advertisement/auth/schema logic changes. Local unit/component data checks; not a live backend installation."
+}

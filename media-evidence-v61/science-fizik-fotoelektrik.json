@@ -1,0 +1,83 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Thomson_photoelectric_experiment_1899.jpg",
+  "sourceTitle": "File:Thomson photoelectric experiment 1899.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2013-08-26 05:14:02",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Thomson photoelectric experiment 1899",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Joseph John Thomson|PD US|Photoelectric effect|PD-US missing SDC copyright status",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Thomson's e/m equipment in his 1899 photoelectric experiment.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2013-08-25 22:01:47",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "Thomson, J. J. On the Masses of the Ions in Gases at Low Pressures. Philosophical Magazine, Series 5. December 1899, 48 (295): pp. 547–567",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "J. J. Thomson",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1098512674,
+    "timestamp": "2025-10-12T17:03:07Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Thomson's e/m equipment in his 1899 photoelectric experiment.}}{{zh-tw|1=湯姆森量度粒子電荷質量比的1899 年光電效應實驗裝置。}}\n|date=2013-08-25 22:01:47\n|source=Thomson, J. J. On the Masses of the Ions in Gases at Low Pressures. Philosophical Magazine, Series 5. December 1899, 48 (295): pp. 547–567\n|author=J. J. Thomson\n|permission=\n|other_versions=\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{PD-US}}\n\n[[Category:Photoelectric effect]]\n[[Category:Joseph John Thomson]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1098512674",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.026Z"
+}

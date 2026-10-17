@@ -1,0 +1,84 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Four_Placebos.jpg",
+  "sourceTitle": "File:Four Placebos.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2007-08-11 20:33:09",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Four Placebos",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "National Institutes of Health images|Placebos|PD US NIH|CC-PD-Mark",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Prescription placebos used in research and practice.",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.nlm.nih.gov/hmd/emotions/self.html\">https://www.nlm.nih.gov/hmd/emotions/self.html</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "NIH, objects donated by Elaine and Arthur Shapiro",
+      "source": "commons-desc-page"
+    },
+    "Permission": {
+      "value": "Original work of the US Federal Government - public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1063838623,
+    "timestamp": "2025-07-31T13:09:47Z",
+    "wikitext": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|Prescription placebos used in research and practice.}}\n{{es|Cuatro medicamentos placebos usados en investigaciones médicas.}}\n|Source= https://www.nlm.nih.gov/hmd/emotions/self.html\n|Date=\n|Author= NIH, objects donated by Elaine and Arthur Shapiro\n|Permission=Original work of the US Federal Government - public domain\n|other_versions= \n}}\n== {{int:license-header}} ==\n{{PD-USGov-HHS-NIH}}\n\n\n[[Category:Placebos]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1063838623",
+  "evidenceAccessedAt": "2026-10-17T21:11:51.719Z"
+}

@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Birefringence.jpg",
+  "sourceTitle": "File:Birefringence.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2020-08-21 11:20:03",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Birefringence",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Polarization (waves)|Birefringence|Self-published work|Polarization microscopy",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Упрощенное описание эффекта: \n<p>Молекулы пластика являются вытянутыми, и в столовых приборах на картинке расположены неизвестным образом. Но из-за того, что они вытянуты, показатель преломления для света, поляризованного вдоль молекул и поперек, вообще говоря, отличается. \n</p><p>Рассмотрим, что происходит при прохождении <b>линейно поляризованного</b> света через слой пластика какой-либо толщины. Из-за того, что молекулы могут быть ориентированы по отношению к исходной поляризации как угодно, то в общем случае она проецируется на направление вдоль молекул и поперек, и из-за разницы показателя преломления две проекции выходят с разной фазой. Фаза зависит от толщины материала и <b>длины волны света</b>. Поскольку на выходе есть две ортогональные по поляризации компоненты света со случайным сдвигом по фазе, это значит, что на выходе поляризация света может быть эллиптической, круговой, линейной, но повернутой относительно исходной, т.е. произвольной в зависимости от ориентации молекул и толщины пластика, при этом разной для разных длин волн. \n</p>\nПри этом при наблюдении прошедшего света через второй поляризатор(анализатор) пройдут только те компоненты, которые поляризованы вдоль оси анализатора. И если исходный свет был белый, а поляризация на выходе разная для разных длин волн, то из белого света будет вырезана только часть спектра, приводящая к окрашиванию пластика как на фото.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2020-08-21",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@vektorfeld\">Vektorfeld</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1080113262,
+    "timestamp": "2025-09-02T20:21:00Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{ru|1=Упрощенное описание эффекта: \nМолекулы пластика являются вытянутыми, и в столовых приборах на картинке расположены неизвестным образом. Но из-за того, что они вытянуты, показатель преломления для света, поляризованного вдоль молекул и поперек, вообще говоря, отличается. \n\nРассмотрим, что происходит при прохождении '''линейно поляризованного''' света через слой пластика какой-либо толщины. Из-за того, что молекулы могут быть ориентированы по отношению к исходной поляризации как угодно, то в общем случае она проецируется на направление вдоль молекул и поперек, и из-за разницы показателя преломления две проекции выходят с разной фазой. Фаза зависит от толщины материала и '''длины волны света'''. Поскольку на выходе есть две ортогональные по поляризации компоненты света со случайным сдвигом по фазе, это значит, что на выходе поляризация света может быть эллиптической, круговой, линейной, но повернутой относительно исходной, т.е. произвольной в зависимости от ориентации молекул и толщины пластика, при этом разной для разных длин волн. \n\nПри этом при наблюдении прошедшего света через второй поляризатор(анализатор) пройдут только те компоненты, которые поляризованы вдоль оси анализатора. И если исходный свет был белый, а поляризация на выходе разная для разных длин волн, то из белого света будет вырезана только часть спектра, приводящая к окрашиванию пластика как на фото.}}\n|date=2020-08-21\n|source={{own}}\n|author=[https://www.youtube.com/@vektorfeld Vektorfeld]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Birefringence]]\n[[Category:Polarization (waves)]]\n[[Category:Polarization microscopy]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1080113262",
+  "evidenceAccessedAt": "2026-10-17T21:40:41.030Z"
+}

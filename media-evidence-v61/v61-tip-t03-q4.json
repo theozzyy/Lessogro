@@ -1,0 +1,87 @@
+{
+  "filePage": "https://commons.wikimedia.org/wiki/File:Rods_and_cones_of_the_primate_retina.jpg",
+  "sourceTitle": "File:Rods and cones of the primate retina.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-08-02 16:31:45",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Rods and cones of the primate retina",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Photoreceptor cells|Rod cell|Cone cell",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Scanning electron micrograph of the rods and cones of the primate retina",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2003-12-10 09:51:06",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "Adapted from 'Photoreceptors' by Helga Kolb <a rel=\"nofollow\" class=\"external free\" href=\"http://webvision.med.utah.edu/book/part-ii-anatomy-and-physiology-of-the-retina/photoreceptors/\">http://webvision.med.utah.edu/book/part-ii-anatomy-and-physiology-of-the-retina/photoreceptors/</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "Helga Kolb",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 4.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 4.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-sa-4.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "checkedAt": "2026-10-17",
+  "pageRevision": {
+    "id": 1284358207,
+    "timestamp": "2026-10-07T23:44:39Z",
+    "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Scanning electron micrograph of the rods and cones of the primate retina}}\n|date=2003-12-10 09:51:06\n|source=Adapted from 'Photoreceptors' by Helga Kolb http://webvision.med.utah.edu/book/part-ii-anatomy-and-physiology-of-the-retina/photoreceptors/\n|author=Helga Kolb\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-sa-4.0}}\n\n[[Category:Rod cell]]\n[[Category:Cone cell]]\n[[Category:Photoreceptor cells]]"
+  },
+  "revisionSource": "https://commons.wikimedia.org/w/index.php?oldid=1284358207",
+  "evidenceAccessedAt": "2026-10-17T21:36:21.772Z"
+}

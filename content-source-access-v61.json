@@ -1,0 +1,715 @@
+[
+  {
+    "url": "https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/",
+    "status": 200,
+    "finalUrl": "https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/",
+    "title": "Basic Structural Design | Architecture | MIT OpenCourseWare",
+    "checkedAt": "2026-10-17T21:38:46.481Z",
+    "units": [
+      "Mimari:kemer-itki"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area",
+    "title": "10.6 Area - Contemporary Mathematics | OpenStax",
+    "checkedAt": "2026-10-17T21:38:46.603Z",
+    "units": [
+      "Mimari:alan-okuma"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "title": "6.2 Solve General Applications of Percent - Prealgebra 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:46.789Z",
+    "units": [
+      "Mimari:merdiven"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+    "status": 200,
+    "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+    "title": "Emphasis: cleft sentences, inversion and auxiliaries | LearnEnglish",
+    "checkedAt": "2026-10-17T21:38:47.580Z",
+    "units": [
+      "İngilizce:inversion",
+      "İngilizce:cleft"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+    "status": 200,
+    "finalUrl": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+    "title": null,
+    "checkedAt": "2026-10-17T21:38:48.467Z",
+    "units": [
+      "Mimari:gunes-geometri"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/participle-clauses",
+    "status": 200,
+    "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+    "title": "Participle clauses | LearnEnglish",
+    "checkedAt": "2026-10-17T21:38:48.817Z",
+    "units": [
+      "İngilizce:participle"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/?v=1.0.22",
+    "error": "TypeError: fetch failed",
+    "checkedAt": "2026-10-17T21:38:48.907Z"
+  },
+  {
+    "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/ellipsis",
+    "status": 200,
+    "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/ellipsis",
+    "title": "Ellipsis | LearnEnglish",
+    "checkedAt": "2026-10-17T21:38:49.373Z",
+    "units": [
+      "İngilizce:substitution"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/basic-care-books.html",
+    "status": 200,
+    "finalUrl": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/basic-care-books.html",
+    "title": "Basic Care of Books – Canadian Conservation Institute (CCI) Notes 11/7 - Canada.ca",
+    "checkedAt": "2026-10-17T21:38:49.950Z",
+    "units": [
+      "Müzecilik:kitap-destek"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/framework-preserving-heritage-collections.html",
+    "status": 200,
+    "finalUrl": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/framework-preserving-heritage-collections.html",
+    "title": "Framework for Preserving Heritage Collections: Strategies for Avoiding or Reducing Damage - Canada.ca",
+    "checkedAt": "2026-10-17T21:38:50.110Z",
+    "units": [
+      "Müzecilik:risk-sirasi"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.nps.gov/subjects/museums/mh3.htm",
+    "status": 200,
+    "finalUrl": "https://www.nps.gov/subjects/museums/mh3.htm",
+    "title": "NPS Museum Handbook, Part III - Museums & Collections (U.S. National Park Service)",
+    "checkedAt": "2026-10-17T21:38:51.057Z",
+    "units": [
+      "Müzecilik:dijital-kayit"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://icom.museum/wp-content/uploads/2018/07/practical_handbook.pdf",
+    "status": 200,
+    "finalUrl": "https://icom.museum/wp-content/uploads/2018/07/practical_handbook.pdf",
+    "title": null,
+    "checkedAt": "2026-10-17T21:38:52.056Z",
+    "units": [
+      "Müzecilik:sergi-degerlendirme"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.usgs.gov/water-science-school/science/water-qa-floods",
+    "status": 200,
+    "finalUrl": "https://www.usgs.gov/water-science-school/science/water-qa-floods",
+    "title": "Water Q&amp;A: Floods | U.S. Geological Survey",
+    "checkedAt": "2026-10-17T21:38:53.535Z",
+    "units": [
+      "Coğrafya:taskin"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+    "status": 200,
+    "finalUrl": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+    "title": "Climate and Earth’s Energy Budget - NASA Science",
+    "checkedAt": "2026-10-17T21:38:53.996Z",
+    "units": [
+      "Coğrafya:enerji-butcesi"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "status": 200,
+    "finalUrl": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "title": "The Science of Earthquakes | U.S. Geological Survey",
+    "checkedAt": "2026-10-17T21:38:54.912Z",
+    "units": [
+      "Coğrafya:sismik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.archives.gov/education/lessons/worksheets",
+    "status": 200,
+    "finalUrl": "https://www.archives.gov/education/lessons/worksheets",
+    "title": "Document Analysis | National Archives",
+    "checkedAt": "2026-10-17T21:38:55.929Z",
+    "units": [
+      "Tarih:belge-turleri"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://atam.gov.tr/kitaplar/bogazlar-meselesi/",
+    "status": 200,
+    "finalUrl": "https://atam.gov.tr/kitaplar/bogazlar-meselesi/",
+    "title": "Boğazlar Meselesi - ATAM | Atatürk Araştırma Merkezi",
+    "checkedAt": "2026-10-17T21:38:56.139Z",
+    "units": [
+      "Tarih:boğazlar"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://atam.gov.tr/kitaplar/bati-trakya-meselesi/",
+    "status": 200,
+    "finalUrl": "https://atam.gov.tr/kitaplar/bati-trakya-meselesi/",
+    "title": "Batı Trakya Meselesi - ATAM | Atatürk Araştırma Merkezi",
+    "checkedAt": "2026-10-17T21:38:56.359Z",
+    "units": [
+      "Tarih:nufus-mubadele"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.tbmm.gov.tr/anayasa/yetmis-alti-kanuni-esasi-metin-degisiklik",
+    "status": 200,
+    "finalUrl": "https://www.tbmm.gov.tr/anayasa/yetmis-alti-kanuni-esasi-metin-degisiklik",
+    "title": "TÜRKİYE BÜYÜK MİLLET MECLİSİ",
+    "checkedAt": "2026-10-17T21:38:57.233Z",
+    "units": [
+      "Tarih:siyasal-kronoloji"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+    "title": "9.3 Stoichiometry of Gaseous Substances, Mixtures, and Reactions - Chemistry 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:57.606Z",
+    "units": [
+      "Kimya:gaz-karisimi"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "title": "14.3 Relative Strengths of Acids and Bases - Chemistry 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:57.750Z",
+    "units": [
+      "Kimya:zayif-asit"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+    "title": "12.5 Collision Theory - Chemistry 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:57.889Z",
+    "units": [
+      "Kimya:hiz-sicaklik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/organic-chemistry/pages/5-1-enantiomers-and-the-tetrahedral-carbon",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/organic-chemistry/pages/5-1-enantiomers-and-the-tetrahedral-carbon",
+    "title": "5.1 Enantiomers and the Tetrahedral Carbon - Organic Chemistry | OpenStax",
+    "checkedAt": "2026-10-17T21:38:58.019Z",
+    "units": [
+      "Kimya:izomeri"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+    "title": "15.1 The Genetic Code - Biology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:58.211Z",
+    "units": [
+      "Biyoloji:kod-mutasyon"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+    "title": "30.5 Transport of Water and Solutes in Plants - Biology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:59.122Z",
+    "units": [
+      "Biyoloji:su-potansiyeli"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+    "title": "45.3 Environmental Limits to Population Growth - Biology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:38:59.251Z",
+    "units": [
+      "Biyoloji:lojistik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+    "title": "42.2 Adaptive Immune Response - Biology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:00.830Z",
+    "units": [
+      "Biyoloji:bagisiklik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+    "title": "19.3 Cardiac Cycle  - Anatomy and Physiology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:00.952Z",
+    "units": [
+      "Tıp:kalp-dongu"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+    "title": "17.9 The Endocrine Pancreas  - Anatomy and Physiology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:01.207Z",
+    "units": [
+      "Tıp:glukoz"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "title": "14.1 Sensory Perception  - Anatomy and Physiology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:01.428Z",
+    "units": [
+      "Tıp:duyu"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+    "title": "25.8 Endocrine Regulation of Kidney Function  - Anatomy and Physiology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:01.650Z",
+    "units": [
+      "Tıp:renal-denge"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+    "title": "17.1 The Brightness of Stars - Astronomy 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:01.812Z",
+    "units": [
+      "Astronomi:kadir"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+    "title": "13.3 Gravitational Potential Energy and Total Energy - University Physics Volume 1 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:02.205Z",
+    "units": [
+      "Astronomi:kacis"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/astronomy/pages/29-2-a-model-of-the-universe",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/astronomy/pages/29-2-a-model-of-the-universe",
+    "title": "29.2 A Model of the Universe - Astronomy | OpenStax",
+    "checkedAt": "2026-10-17T21:39:02.384Z",
+    "units": [
+      "Astronomi:kozmoloji"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+    "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:02.589Z",
+    "units": [
+      "Astronomi:gokkure"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+    "status": 200,
+    "finalUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+    "title": "Water cycle | U.S. Geological Survey",
+    "checkedAt": "2026-10-17T21:39:02.607Z",
+    "units": [
+      "Coğrafya:yagis-su"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://musictheory.pugetsound.edu/mt21c/MajorKeySignatures.html",
+    "status": 200,
+    "finalUrl": "https://musictheory.pugetsound.edu/mt21c/MajorKeySignatures.html",
+    "title": "Major Key Signatures",
+    "checkedAt": "2026-10-17T21:39:04.985Z",
+    "units": [
+      "Müzik:ton-donanim"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://musictheory.pugetsound.edu/mt21c/FiguredBassInversionSymbols.html",
+    "status": 200,
+    "finalUrl": "https://musictheory.pugetsound.edu/mt21c/FiguredBassInversionSymbols.html",
+    "title": "Figured Bass Inversion Symbols",
+    "checkedAt": "2026-10-17T21:39:04.994Z",
+    "units": [
+      "Müzik:cevrim"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://musictheory.pugetsound.edu/mt21c/Intervals.html",
+    "status": 200,
+    "finalUrl": "https://musictheory.pugetsound.edu/mt21c/Intervals.html",
+    "title": "Intervals",
+    "checkedAt": "2026-10-17T21:39:06.009Z",
+    "units": [
+      "Müzik:aralik-yazim"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://musictheory.pugetsound.edu/mt21c/Tuplets.html",
+    "status": 200,
+    "finalUrl": "https://musictheory.pugetsound.edu/mt21c/Tuplets.html",
+    "title": "Tuplets",
+    "checkedAt": "2026-10-17T21:39:06.328Z",
+    "units": [
+      "Müzik:ritmik-bolme"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.metmuseum.org/essays/direct-versus-indirect-casting-of-small-bronzes-in-the-italian-renaissance",
+    "status": 429,
+    "finalUrl": "https://www.metmuseum.org/essays/direct-versus-indirect-casting-of-small-bronzes-in-the-italian-renaissance",
+    "title": "Vercel Security Checkpoint",
+    "checkedAt": "2026-10-17T21:39:06.467Z",
+    "units": [
+      "Sanat:dokum"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://helpx.adobe.com/photoshop/using/color-modes.html",
+    "status": 200,
+    "finalUrl": "https://helpx.adobe.com/photoshop/using/color-modes.html",
+    "title": "Understanding Photoshop color modes | Photoshop",
+    "checkedAt": "2026-10-17T21:39:07.150Z",
+    "units": [
+      "Sanat:renk-baski"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics",
+    "status": 200,
+    "finalUrl": "https://www.vam.ac.uk/articles/a-z-of-ceramics",
+    "title": "An A–Z of Ceramics &middot; V&amp;A",
+    "checkedAt": "2026-10-17T21:39:07.180Z",
+    "units": [
+      "Sanat:seramik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://helpx.adobe.com/photoshop/using/viewing-histograms-pixel-values.html",
+    "status": 200,
+    "finalUrl": "https://helpx.adobe.com/photoshop/using/viewing-histograms-pixel-values.html",
+    "title": "View histograms and pixel values in Photoshop | Photoshop",
+    "checkedAt": "2026-10-17T21:39:07.585Z",
+    "units": [
+      "Sanat:histogram"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://plato.stanford.edu/entries/scientific-method/",
+    "status": 200,
+    "finalUrl": "https://plato.stanford.edu/entries/scientific-method/",
+    "title": "\nScientific Method (Stanford Encyclopedia of Philosophy)\n",
+    "checkedAt": "2026-10-17T21:39:08.825Z",
+    "units": [
+      "Felsefe:bilim-model"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://plato.stanford.edu/entries/logic-classical/",
+    "status": 200,
+    "finalUrl": "https://plato.stanford.edu/entries/logic-classical/",
+    "title": "\nClassical Logic (Stanford Encyclopedia of Philosophy)\n",
+    "checkedAt": "2026-10-17T21:39:08.827Z",
+    "units": [
+      "Felsefe:niceleyici",
+      "Felsefe:iliski"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tde/index.html",
+    "status": 200,
+    "finalUrl": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tde/index.html",
+    "title": "Defterim TDE 9",
+    "checkedAt": "2026-10-17T21:39:08.950Z",
+    "units": [
+      "Edebiyat:paragraf-bag",
+      "Edebiyat:soz-anlam"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://ogmmateryal.eba.gov.tr/dersler-cepte?ders=T%C3%BCrk+Dili+ve+Edebiyat%C4%B1&sinif=11",
+    "status": 200,
+    "finalUrl": "https://ogmmateryal.eba.gov.tr/dersler-cepte?ders=T%C3%BCrk+Dili+ve+Edebiyat%C4%B1&sinif=11",
+    "title": "OGM Materyal",
+    "checkedAt": "2026-10-17T21:39:09.259Z",
+    "units": [
+      "Edebiyat:elestiri-olcut"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page11.html",
+    "status": 200,
+    "finalUrl": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page11.html",
+    "title": "Page 11 - Türk Dili ve Edebiyatı 11 |  Kavram Öğretimi Kitabı",
+    "checkedAt": "2026-10-17T21:39:09.365Z",
+    "units": [
+      "Edebiyat:akim-kars"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/intermediate-algebra-2e/pages/11-1-distance-and-midpoint-formulas-circles",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/intermediate-algebra-2e/pages/11-1-distance-and-midpoint-formulas-circles",
+    "title": "11.1 Distance and Midpoint Formulas; Circles - Intermediate Algebra 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:09.817Z",
+    "units": [
+      "Matematik:cember"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+    "title": "2.4 Continuity - Calculus Volume 1 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:09.965Z",
+    "units": [
+      "Matematik:sureklilik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/calculus-volume-1/pages/5-4-integration-formulas-and-the-net-change-theorem",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/calculus-volume-1/pages/5-4-integration-formulas-and-the-net-change-theorem",
+    "title": "5.4 Integration Formulas and the Net Change Theorem - Calculus Volume 1 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:10.386Z",
+    "units": [
+      "Matematik:alan"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
+    "status": 200,
+    "finalUrl": "https://plato.stanford.edu/entries/liberty-positive-negative/",
+    "title": "\nPositive and Negative Liberty (Stanford Encyclopedia of Philosophy)\n",
+    "checkedAt": "2026-10-17T21:39:10.444Z",
+    "units": [
+      "Felsefe:ozgurluk"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-2-mean-or-expected-value-and-standard-deviation",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/introductory-statistics-2e/pages/4-2-mean-or-expected-value-and-standard-deviation",
+    "title": "4.2 Mean or Expected Value and Standard Deviation - Introductory Statistics 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:10.526Z",
+    "units": [
+      "Matematik:rasgele"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+    "title": "13.1 Faraday’s Law - University Physics Volume 2 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:10.636Z",
+    "units": [
+      "Fizik:induksiyon"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay",
+    "title": "10.3 Radioactive Decay - University Physics Volume 3 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:10.769Z",
+    "units": [
+      "Fizik:bozunma"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor",
+    "title": "8.3 Energy Stored in a Capacitor - University Physics Volume 2 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:10.771Z",
+    "units": [
+      "Fizik:kapasitor"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+    "title": "11.1 Rolling Motion - University Physics Volume 1 | OpenStax",
+    "checkedAt": "2026-10-17T21:39:10.875Z",
+    "units": [
+      "Fizik:yuvarlanma"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc4632",
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/info/rfc4632/",
+    "title": "RFC 4632: Classless Inter-domain Routing (CIDR): The Internet Address Assignment and Aggregation Plan | RFC Editor",
+    "checkedAt": "2026-10-17T21:39:12.296Z",
+    "units": [
+      "Teknoloji:ag-alt"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc5280",
+    "status": 200,
+    "finalUrl": "https://www.rfc-editor.org/info/rfc5280/",
+    "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile | RFC Editor",
+    "checkedAt": "2026-10-17T21:39:12.848Z",
+    "units": [
+      "Teknoloji:anahtar-sertifika"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "title": "PostgreSQL: Documentation: 18: 13.2. Transaction Isolation",
+    "checkedAt": "2026-10-17T21:39:13.383Z",
+    "units": [
+      "Teknoloji:es-zaman"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+    "title": "8.3 Problems with Memory - Psychology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:13.485Z",
+    "units": [
+      "Psikoloji:bellek-giris"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "title": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:13.631Z",
+    "units": [
+      "Psikoloji:olcme",
+      "Psikoloji:nedensellik"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+    "status": 200,
+    "finalUrl": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+    "title": "Classification: Accuracy, recall, precision, and related metrics &nbsp;|&nbsp; Machine Learning &nbsp;|&nbsp; Google for Developers",
+    "checkedAt": "2026-10-17T21:39:13.713Z",
+    "units": [
+      "Teknoloji:ml-olcum"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  },
+  {
+    "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+    "status": 200,
+    "finalUrl": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+    "title": "6.2 Classical Conditioning - Psychology 2e | OpenStax",
+    "checkedAt": "2026-10-17T21:39:13.733Z",
+    "units": [
+      "Psikoloji:ogrenme-transfer"
+    ],
+    "note": "URL access check; teaching content was independently authored. Not an image reuse permission."
+  }
+]
