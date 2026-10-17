@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "bankFilesByteIdentical": 10,
+  "originalBankRecords": 1805,
+  "originalVisibleCards": 1273,
+  "syntax": [
+    "unique-media-v60.js",
+    "media-engine.js",
+    "feed-videos.js",
+    "sw.js"
+  ],
+  "failClosedWhenV60RegistryUnavailable": true,
+  "sourceAttributionAboveLessonText": true,
+  "reportFiltersAndSelfContainedThumbnails": "PASS",
+  "serviceWorkerShellFilesExist": 113,
+  "errors": [],
+  "scope": "Local development component test. No live account or deployment."
+}

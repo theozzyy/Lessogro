@@ -1,0 +1,80 @@
+{
+  "accessedAt": "2026-10-17",
+  "filePage": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg",
+  "sourceSha1": "ad151c157315d9bd36a9c67bdfdb9784c293b7e9",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-02-21 20:42:07",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "OSIRIS Mars true color",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "CC-BY-SA-3.0-IGO|Atmosphere of Mars|Files from external sources with reviewed licenses|Featured pictures on Wikipedia, English|Images with extracted images|Content created by the European Space Agency|Featured pictures on Wikipedia, Chinese|Featured pictures on Wikipedia, Persian|Featured pictures on Wikipedia, Turkish|Taken on missing SDC inception|Photographs taken on 2007-02-24|Featured pictures on Wikipedia, Bengali|Featured pictures on Wikipedia, Arabic|Photographs of hemispheres of Mars|Photos of Mars by Rosetta",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "featured|valued|potd",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "True color image of Mars taken by the OSIRIS instrument on the ESA <i><a href=\"https://en.wikipedia.org/wiki/Rosetta_(spacecraft)\" class=\"extiw\" title=\"w:Rosetta (spacecraft)\">Rosetta</a></i> spacecraft during its February 2007 flyby of the planet. The image was generated using the OSIRIS orange (red), green, and blue filters.<br>Alternative description: The first true-colour image generated using the OSIRIS orange (red), green and blue colour filters. The image was acquired on 24 February 2007 at 19:28 CET from a distance of about 240 000 km; image resolution is about 5 km/pixel.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "Taken on 24 February 2007, 18:28 UTC",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.esa.int/spaceinimages/Images/2007/02/True-colour_image_of_Mars_seen_by_OSIRIS\">http://www.esa.int/spaceinimages/Images/2007/02/True-colour_image_of_Mars_seen_by_OSIRIS</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "ESA &amp; MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.esa.int/spaceinvideos/Terms_and_Conditions\">CC BY-SA 3.0 IGO</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY-SA 3.0 igo",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution-Share Alike 3.0 igo",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Attribution": {
+      "value": "ESA &amp; MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/\">CC BY-SA IGO 3.0</a>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    }
+  }
+}
