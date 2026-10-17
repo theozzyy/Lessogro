@@ -1,0 +1,51 @@
+{
+  "id": "kaldirma",
+  "contentKey": "v56-fizik-t01-q4",
+  "title": "Kaldırma kuvveti: neden yüzeriz?",
+  "duration": 49.623990929705215,
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "sampleRate": 22050,
+  "segments": [
+    {
+      "caption": "Suda serbestçe yüzen bir cisim düşün. Dengedeyken yukarı yönlü kaldırma kuvveti, aşağı yönlü ağırlığa eşittir.",
+      "start": 0.35,
+      "end": 8.265102040816327,
+      "sceneEnd": 8.715102040816326
+    },
+    {
+      "caption": "Arşimet ilkesine göre kaldırma kuvveti, yer değiştiren sıvının ağırlığı kadardır. Hesapta cismin yalnızca sıvı içinde kalan hacmini kullanırız.",
+      "start": 8.715102040816326,
+      "end": 18.069705215419503,
+      "sceneEnd": 18.519705215419503
+    },
+    {
+      "caption": "Homojen cismin batan hacim oranı, cismin yoğunluğunun sıvı yoğunluğuna oranıdır. Cismin yoğunluğu suyun yoğunluğunun onda yedisi ise hacminin yüzde yetmişi batar.",
+      "start": 18.519705215419503,
+      "end": 28.654807256235827,
+      "sceneEnd": 29.104807256235826
+    },
+    {
+      "caption": "Cismin tamamı batmışsa, aynı sıvıda derine indirmek tek başına kaldırma kuvvetini artırmaz. Burada hacmin değişmediğini ve sıvının sıkıştırılamaz olduğunu varsayıyoruz.",
+      "start": 29.104807256235826,
+      "end": 39.73891156462585,
+      "sceneEnd": 40.188911564625855
+    },
+    {
+      "caption": "Son kontrol: ip gerilmesi veya taban teması var mı? Varsa yalnız ağırlık ve kaldırma kuvvetini eşitleme; diğer kuvvetleri de dengeye kat.",
+      "start": 40.188911564625855,
+      "end": 49.174126984126985,
+      "sceneEnd": 49.62412698412699
+    }
+  ],
+  "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+  "voiceModel": "Coqui tr/common-voice/glow-tts",
+  "vocoder": "Coqui tr/common-voice/hifigan",
+  "modelLicense": "MIT",
+  "modelEvidence": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
+  "voiceScope": "Yalnız Lessogro v56-fizik-t01-q4 dersi ve ona bağlı bu video; başka proje/içeriğe aktarılmaz.",
+  "visualRights": "Lessogro için kodla oluşturulmuş özgün hareketli şema. Dış fotoğraf/müzik ve marka kullanılmadı.",
+  "fontRights": "Arial raster çıktı; font dosyası dağıtılmaz.",
+  "createdAt": "2026-10-17"
+}

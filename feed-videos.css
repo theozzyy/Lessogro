@@ -4,8 +4,14 @@
 .reading-reel .video-lesson-notice{margin:8px 16px 0;color:#c6cfcc;font-size:11px;line-height:1.4;}
 .reading-reel .video-lesson-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 16px 3px;font-size:11px;line-height:1.4;}
 .reading-reel .video-lesson-links a,.reading-reel .video-lesson-links button{padding:7px 0;color:#c9dcd5;text-decoration:underline;text-underline-offset:3px;background:none;border:0;font:inherit;}
-:is(#reels-page,#single-note-container) .video-lesson-reel:not(.is-copy-expanded) .content-area{padding-bottom:36px;}
+:is(#reels-page,#single-note-container) .video-lesson-reel:not(.is-copy-expanded) .content-area{padding-bottom:0;}
 :is(#reels-page,#single-note-container) .video-lesson-reel:not(.is-copy-expanded) .feed-copy-preview{-webkit-line-clamp:2;max-height:2.8em;}
 :is(#reels-page,#single-note-container) .video-lesson-reel .video-lesson-notice{margin:5px 0 0;font-size:10px;}
 :is(#reels-page,#single-note-container) .video-lesson-reel .video-lesson-links{margin:0;font-size:10px;gap:4px 12px;}
 :is(#reels-page,#single-note-container) .video-lesson-reel.is-video-playing:not(.is-copy-expanded) .content-area{visibility:hidden;pointer-events:none;}
+/* Kontroller metin arkasında kalmaz; oynarken anlatım alanı genişler. */
+:is(#reels-page,#single-note-container) .video-lesson-reel .lesson-video{position:absolute;top:var(--feed-top,110px);height:calc(100% - var(--feed-top,110px) - var(--lesson-footer,220px));min-height:100px;left:0;}
+:is(#reels-page,#single-note-container) .video-lesson-reel.is-video-playing .lesson-video{height:calc(100% - var(--feed-top,110px) - 18px);}
+:is(#reels-page,#single-note-container) .video-lesson-reel.is-video-playing .content-area{visibility:hidden;pointer-events:none;}
+:is(#reels-page,#single-note-container) .video-lesson-reel .reel-overlay{display:none;}
+.video-lesson-reel :is(.music-info,.img-credit){display:none;}

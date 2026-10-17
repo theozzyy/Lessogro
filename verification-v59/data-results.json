@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "factsPreserved": 1805,
+  "coursesPreserved": 18,
+  "visibleCards": 1273,
+  "missingVisuals": 0,
+  "newPhotoCards": 9,
+  "photoOrScientificExternalCards": 223,
+  "originalDiagramCards": 1050,
+  "externalHashesVerified": 37,
+  "newVideoFilesVerified": 6,
+  "externalLicensesRechecked": 31,
+  "unverifiedLegacyEntries": 573,
+  "unverifiedLocalEntries": 395,
+  "unverifiedRemoteEntries": 178,
+  "unverifiedBrandFiles": 15,
+  "syntaxChecked": [
+    "feed-reading.js",
+    "feed-videos.js",
+    "licensed-media-v59.js",
+    "sw.js"
+  ]
+}

@@ -1,3 +1,7 @@
+# V59 güncellemesi
+
+Güncel kurulum, değişiklik ve doğrulama raporu: [V59-GUNCELLEME-RAPORU.md](V59-GUNCELLEME-RAPORU.md). Eski sürüm kılavuzları tarihsel kayıt olarak korunur.
+
 # Lessogro v56 — Keşfet içeriği ve görsel envanteri
 
 18 dersin her birine 8 kart ve 4 beş soruluk test: **144 kart, 72 test, 360 soru**. Eski sorular ve kimlikler korunur. Keşfet yalnız dosya bazında doğrulanmış 12 görsel varlığını kullanır; kaynak ve lisanslar Ayarlar'dan erişilir. Gerçek anlatımlı video üretilemedi; sahte video eklenmedi.

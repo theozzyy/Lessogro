@@ -1,0 +1,2717 @@
+{
+  "accessedAt": "2026-10-17",
+  "method": "Live Commons imageinfo extmetadata for each of 31 previously active third-party media files; no safety inference from provider name.",
+  "results": [
+    {
+      "file": "assets/licensed-v56/blue-marble.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:The Earth seen from Apollo 17.jpg",
+        "sha1": "229ec1e5d613a8c328a1d5955a7abc407e6968b1",
+        "metadata": {
+          "DateTime": {
+            "value": "2020-09-25 20:35:46",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>The Blue Marble <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q202014#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">label QS:Lar,\"الگُلَّة (البلية) الزرقاء\"</div><div style=\"display: none;\">label QS:Len,\"The Blue Marble\"</div></div>",
+            "source": "commons-desc-page"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "PD NASA|The Blue Marble|Astronomy Picture of the Day|Featured pictures on Wikipedia, English|Formerly featured pictures on Wikimedia Commons|Images used in valued image sets|Featured pictures on Wikipedia, German|Photographs with Wikidata item|Featured pictures on Wikipedia, Chinese|Featured pictures on Wikipedia, Croatian|Featured pictures on Wikipedia, Japanese|Featured pictures on Wikipedia, Persian|Featured pictures on Wikipedia, Spanish|Featured pictures on Wikipedia, Turkish|Featured pictures on Wikipedia, Vietnamese|Great Images in NASA|Files with Assessments template missing SDC Commons quality assessment|Featured pictures on Wikipedia, Bengali|Files with coordinates missing SDC location of creation|Photos taken with Hasselblad|Taken with Hasselblad 500EL|Artworks digital representation of unknown type of work|Files from NASA with known IDs|Artworks with digital representation of different depicts|Featured pictures on Wikipedia, Arabic|Photographs with Wikidata item missing author|Illustrations used in Salute, Jonathan!",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "valued|potd",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "GPSLatitude": {
+            "value": "-26.330278",
+            "source": "commons-desc-page"
+          },
+          "GPSLongitude": {
+            "value": "37.420278",
+            "source": "commons-desc-page"
+          },
+          "GPSMapDatum": {
+            "value": "WGS-84",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Artist": {
+            "value": "<div class=\"fn value\">\nNASA/Apollo 17 crew; taken by either <a href=\"https://en.wikipedia.org/wiki/Harrison_Schmitt\" class=\"extiw\" title=\"en:Harrison Schmitt\">Harrison Schmitt</a> or <a href=\"https://en.wikipedia.org/wiki/Ronald_Evans_(astronaut)\" class=\"extiw\" title=\"en:Ronald Evans (astronaut)\">Ron Evans</a></div>",
+            "source": "commons-desc-page"
+          },
+          "ImageDescription": {
+            "value": "\"<a href=\"https://en.wikipedia.org/wiki/The_Blue_Marble\" class=\"extiw\" title=\"en:The Blue Marble\">The Blue Marble</a>\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the <a href=\"https://en.wikipedia.org/wiki/Apollo_17\" class=\"extiw\" title=\"en:Apollo 17\">Apollo 17</a> spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It shows <a href=\"https://en.wikipedia.org/wiki/Africa\" class=\"extiw\" title=\"en:Africa\">Africa</a>, <a href=\"https://en.wikipedia.org/wiki/Antarctica\" class=\"extiw\" title=\"en:Antarctica\">Antarctica</a>, and the <a href=\"https://en.wikipedia.org/wiki/Arabian_Peninsula\" class=\"extiw\" title=\"en:Arabian Peninsula\">Arabian Peninsula</a>.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "7 December 1972<div style=\"display: none;\">date QS:P571,+1972-12-07T00:00:00Z/11</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20160112123725/http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001138.html\">https://web.archive.org/web/20160112123725/http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001138.html</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20150707070617/http://grin.hq.nasa.gov/IMAGES/LARGE/GPN-2000-001138.jpg\">image link</a>); see also <a rel=\"nofollow\" class=\"external free\" href=\"https://www.nasa.gov/multimedia/imagegallery/image_feature_329.html\">https://www.nasa.gov/multimedia/imagegallery/image_feature_329.html</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/venus-mariner.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_as_captured_by_Mariner_10.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Venus as captured by Mariner 10.jpg",
+        "sha1": "507c67501bac5cb3dfc5eacc56a2fa9f0abc341b",
+        "metadata": {
+          "DateTime": {
+            "value": "2024-01-15 09:50:18",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Venus as captured by Mariner 10",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "PD NASA|Images with extracted images|Clouds on Venus|Files from NASA on The Commons Flickr stream|Photos of Venus by Mariner 10",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Using an ultraviolet filter of imaging system, the photo has been color-enhanced to simulate Venus's natural color as the human eye would see it. Venus is perpetually blanketed by a thick veil of clouds high in carbon dioxide and its surface temperature approaches 900 degrees fahrenheit. Launched on 11/3/73 atop an Atlas-Centaur rocket, Mariner 10 flew by Venus on 2/5/74.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1974-02-05",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://mix.msfc.nasa.gov/abstracts.php?p=339\" href=\"https://mix.msfc.nasa.gov/abstracts.php?p=339\">http://mix.msfc.nasa.gov/abstracts.php?p=339</a><br><a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/nasacommons/7544560662/\">https://www.flickr.com/photos/nasacommons/7544560662/</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://farm9.staticflickr.com/8025/7544560662_2ca81106b4_o_d.jpg\">image link</a>)",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "NASA",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/ganymede-galileo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganymede_g1_true.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Ganymede g1 true.jpg",
+        "sha1": "a22cbee591509d01df083c1fb420c649424044b4",
+        "metadata": {
+          "DateTime": {
+            "value": "2015-04-25 04:36:50",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Ganymede g1 true",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "PD NASA|Photos of Ganymede by Galileo",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "True color image of <a href=\"https://en.wikipedia.org/wiki/Ganymede_(moon)\" class=\"extiw\" title=\"w:Ganymede (moon)\">Ganymede</a>, obtained by the <a href=\"https://en.wikipedia.org/wiki/Galileo_spacecraft\" class=\"extiw\" title=\"w:Galileo spacecraft\"><i>Galileo</i> spacecraft</a>, with enhanced contrast.\n<p>Here is the description from JPL's web entry for PIA00716:\n</p><p>Natural color view of Ganymede from the Galileo spacecraft during its first encounter with the satellite. North is to the top of the picture and the sun illuminates the surface from the right. The dark areas are the older, more heavily cratered regions and the light areas are younger, tectonically deformed regions. The brownish-gray color is due to mixtures of rocky materials and ice. Bright spots are geologically recent impact craters and their ejecta. The finest details that can be discerned in this picture are about 13.4 kilometers across. The images which combine for this color image were taken beginning at Universal Time 8:46:04 UT on June 26, 1996.\n</p>\nThe Jet Propulsion Laboratory, Pasadena, CA manages the mission for NASA's Office of Space Science, Washington, DC. This image and other images and data received from Galileo are posted on the World Wide Web, on the Galileo mission home page at URL <a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://galileo.jpl.nasa.gov\" href=\"https://galileo.jpl.nasa.gov\">http://galileo.jpl.nasa.gov</a>. Background information and educational context for the images can be found at <a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://www.jpl.nasa.gov/galileo/sepo\" href=\"https://www.jpl.nasa.gov/galileo/sepo\">http://www.jpl.nasa.gov/galileo/sepo</a>.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1998-05-08",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA00716\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA00716\">http://photojournal.jpl.nasa.gov/catalog/PIA00716</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "NASA/JPL",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This file is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States because it was solely created by <a href=\"https://en.wikipedia.org/wiki/NASA\" class=\"extiw\" title=\"w:NASA\">NASA</a>. NASA copyright policy states that \"NASA material is not protected by copyright <b>unless noted</b>\". (See <a href=\"//commons.wikimedia.org/wiki/Template:PD-USGov\" title=\"Template:PD-USGov\">Template:PD-USGov</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/multimedia/guidelines/index.html\">NASA copyright policy page</a> or <a rel=\"nofollow\" class=\"external text\" href=\"https://www.jpl.nasa.gov/imagepolicy/\">JPL Image Use Policy</a>.)</i>\n</td>\n<td><figure class=\"mw-halign-right noresize\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/NASA_logo_%282023_colors%29.svg/120px-NASA_logo_%282023_colors%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"54\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/NASA_logo_%282023_colors%29.svg/250px-NASA_logo_%282023_colors%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"110\" data-file-height=\"92\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td><figure class=\"mw-halign-left\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/60px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/120px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></span><figcaption></figcaption></figure>\n</td>\n<td><small><b>Warnings:</b></small><br><div style=\"font-size:85%;\">\n<ul><li>Use of <a href=\"https://en.wikipedia.org/wiki/NASA_logo\" class=\"extiw\" title=\"w:NASA logo\">NASA logos</a>, insignia and emblems is restricted per U.S. law <a rel=\"nofollow\" class=\"external text\" href=\"https://www.govinfo.gov/app/details/CFR-2021-title14-vol5/CFR-2021-title14-vol5-part1221/summary\">14 CFR 1221</a>.</li>\n<li>The NASA website hosts a large number of images from the <a href=\"https://en.wikipedia.org/wiki/Soviet_space_program\" class=\"extiw\" title=\"w:Soviet space program\">Soviet</a>/<a href=\"https://en.wikipedia.org/wiki/Russian_Federal_Space_Agency\" class=\"extiw\" title=\"w:Russian Federal Space Agency\">Russian space agency</a>, and other non-American space agencies. These are <i>not necessarily</i> in the public domain.</li>\n<li>Materials based on <a href=\"https://en.wikipedia.org/wiki/Hubble_Space_Telescope\" class=\"extiw\" title=\"w:Hubble Space Telescope\">Hubble Space Telescope</a> data may be copyrighted if they are not explicitly produced by the <a href=\"https://en.wikipedia.org/wiki/Space_Telescope_Science_Institute\" class=\"extiw\" title=\"w:Space Telescope Science Institute\">STScI</a>.<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://hubblesite.org/copyright/\">[1]</a> See also <a href=\"//commons.wikimedia.org/wiki/Template:PD-Hubble\" title=\"Template:PD-Hubble\"><span style=\"font-family:monospace,monospace;\">{{PD-Hubble}}</span></a> and <a href=\"//commons.wikimedia.org/wiki/Template:Cc-Hubble\" class=\"mw-redirect\" title=\"Template:Cc-Hubble\"><span style=\"font-family:monospace,monospace;\">{{Cc-Hubble}}</span></a>.</li>\n<li>The <a href=\"https://en.wikipedia.org/wiki/Solar_and_Heliospheric_Observatory\" class=\"extiw\" title=\"w:Solar and Heliospheric Observatory\">SOHO (ESA &amp; NASA)</a> joint project implies that all materials created by its probe are copyrighted and require permission for commercial non-educational use. <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://sohowww.nascom.nasa.gov/data/summary/copyright.html\">[2]</a></li>\n<li>Images featured on the <i><a href=\"https://en.wikipedia.org/wiki/Astronomy_Picture_of_the_Day\" class=\"extiw\" title=\"w:Astronomy Picture of the Day\">Astronomy Picture of the Day</a></i> (APOD) web site may be copyrighted. <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://apod.nasa.gov/apod/lib/about_apod.html#srapply\">[3]</a></li>\n<li>The <a href=\"https://en.wikipedia.org/wiki/National_Space_Science_Data_Center\" class=\"extiw\" title=\"w:National Space Science Data Center\">National Space Science Data Center</a> (NSSDC) site has been known to host <a href=\"//commons.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2014/08#Copyright_status_of_File:Venera_13_-_ven13right.png\" title=\"Commons:Village pump/Copyright/Archive/2014/08\">copyrighted content</a>. Its <a rel=\"nofollow\" class=\"external text\" href=\"https://nssdc.gsfc.nasa.gov/photo_gallery/photogallery-faq.html#use\">photo gallery FAQ</a> states that all of the images in the photo gallery are in the public domain \"Unless otherwise noted.\"</li></ul></div>\n</td></tr></tbody></table>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/titan-saturn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Titan_in_front_of_the_ring_and_Saturn.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Titan in front of the ring and Saturn.jpg",
+        "sha1": "62a141204d989e73d7007bb435d4cb0b4c85edab",
+        "metadata": {
+          "DateTime": {
+            "value": "2013-01-15 20:55:14",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Titan in front of the ring and Saturn",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Saturn (planet)|PD NASA|Photos of Titan by Cassini (spacecraft)",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Original Caption Released with Image:\n<p>A giant of a moon appears before a giant of a planet undergoing seasonal changes in this natural color view of Titan and Saturn from NASA's Cassini spacecraft.\n</p><p>Titan, Saturn's largest moon, measures 3,200 miles, or 5,150 kilometers, across and is larger than the planet Mercury. Cassini scientists have been watching the moon's south pole since a vortex appeared in its atmosphere in 2012. See PIA14919 and PIA14920 to learn more about this mass of swirling gas around the pole in the atmosphere of the moon.\n</p><p>As the seasons have changed in the Saturnian system, and spring has come to the north and autumn to the south, the azure blue in the northern Saturnian hemisphere that greeted Cassini upon its arrival in 2004 is now fading. The southern hemisphere, in its approach to winter, is taking on a bluish hue. This change is likely due to the reduced intensity of ultraviolet light and the haze it produces in the hemisphere approaching winter, and the increasing intensity of ultraviolet light and haze production in the hemisphere approaching summer. (The presence of the ring shadow in the winter hemisphere enhances this effect.) The reduction of haze and the consequent clearing of the atmosphere makes for a bluish hue: the increased opportunity for direct scattering of sunlight by the molecules in the air makes the sky blue, as on Earth. The presence of methane, which generally absorbs in the red part of the spectrum, in a now clearer atmosphere also enhances the blue.\n</p><p>This view looks toward the northern, sunlit side of the rings from just above the ring plane.\n</p><p>This mosaic combines six images -- two each of red, green and blue spectral filters -- to create this natural color view. The images were obtained with the Cassini spacecraft wide-angle camera on May 6, 2012, at a distance of approximately 483,000 miles (778,000 kilometers) from Titan. Image scale is 29 miles (46 kilometers) per pixel on Titan.\n</p><p>The Cassini-Huygens mission is a cooperative project of NASA, the European Space Agency and the Italian Space Agency. The Jet Propulsion Laboratory, a division of the California Institute of Technology in Pasadena, manages the mission for NASA's Science Mission Directorate, Washington, D.C. The Cassini orbiter and its two onboard cameras were designed, developed and assembled at JPL. The imaging operations center is based at the Space Science Institute in Boulder, Colo.\n</p>\nFor more information about the Cassini-Huygens mission visit <a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://saturn.jpl.nasa.gov\" href=\"https://saturn.jpl.nasa.gov\">http://saturn.jpl.nasa.gov</a>. The Cassini imaging team homepage is at <a rel=\"nofollow\" class=\"external free\" href=\"http://ciclops.org\">http://ciclops.org</a>.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2012-08-29",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://photojournal.jpl.nasa.gov/catalog/PIA14922\" href=\"https://photojournal.jpl.nasa.gov/catalog/PIA14922\">http://photojournal.jpl.nasa.gov/catalog/PIA14922</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Produced By: Cassini Imaging Team,  Image Credit: NASA/JPL-Caltech/Space Science Institute",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://www.jpl.nasa.gov/imagepolicy/\" href=\"https://www.jpl.nasa.gov/imagepolicy/\">http://www.jpl.nasa.gov/imagepolicy/</a>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/gobekli-tepe.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png",
+      "license": "CC BY 4.0",
+      "currentLicense": "CC BY 4.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:The archaeological site of Göbekli Tepe - main excavation area.png",
+        "sha1": "69aa0b524dfc6e8b9e90d3342e725ce43147fd04",
+        "metadata": {
+          "DateTime": {
+            "value": "2020-05-22 16:26:39",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "The archaeological site of Göbekli Tepe - main excavation area",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Media from PLOS ONE|Images with extracted images|Göbekli Tepe before the roof cover",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "The archaeological site of Göbekli Tepe: main excavation area with four monumental circular buildings and adjacent rectangular buildings (German Archaeological Institute, photo E. Kücük).",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2019-05-01",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<p>Dietrich L, Meister J, Dietrich O, Notroff J, Kiep J, Heeb J, et al. (2019) Cereal processing at Early Neolithic Göbekli Tepe, southeastern Turkey. PLoS ONE 14(5): e0215214. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.1371/journal.pone.0215214\">https://doi.org/10.1371/journal.pone.0215214</a> <br> Image: <a rel=\"nofollow\" class=\"external free\" href=\"https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0215214.g001\">https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0215214.g001</a>\n</p>\n\"Copyright: © 2019 Dietrich et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\" (links to CC BY 4.0 the day the picture is uploaded)",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "German Archaeological Institute, photo E. Kücük.",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 4.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 4.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-4.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/hagia-sophia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2017-09-01_Turkey,_Istanbul_DSC_3511_DxO.jpg",
+      "license": "CC BY 4.0",
+      "currentLicense": "CC BY 4.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:2017-09-01 Turkey, Istanbul DSC 3511 DxO.jpg",
+        "sha1": "ea70fec647b688cd3131019e1d28c3c200962cd6",
+        "metadata": {
+          "DateTime": {
+            "value": "2025-06-08 18:06:24",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "2017-09-01 Turkey, Istanbul DSC 3511 DxO",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Taken with Nikon D300s|Interior of Hagia Sophia|Taken with AF-S DX Nikkor 16-85mm f/3.5-5.6G ED VR|Self-published work|Files with coordinates missing SDC location of creation|Created with DxO PhotoLab|Files uploaded by User:Lrkrol|Photographs by User:Lrkrol",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "GPSLatitude": {
+            "value": "41.008580",
+            "source": "commons-desc-page"
+          },
+          "GPSLongitude": {
+            "value": "28.979530",
+            "source": "commons-desc-page"
+          },
+          "GPSMapDatum": {
+            "value": "WGS-84",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Interior of the Hagia Sophia Grand Mosque, Istanbul, Turkey",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2017-09-01 13:16:36",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:Lrkrol\" title=\"User:Lrkrol\">Laurens R. Krol</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 4.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 4.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-4.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/piano.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Side_view_of_a_Piano.jpg",
+      "license": "CC BY 4.0",
+      "currentLicense": "CC BY 4.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Side view of a Piano.jpg",
+        "sha1": "0523b2cdb1b621d1d30b8a9e6392c3fee275a35b",
+        "metadata": {
+          "DateTime": {
+            "value": "2023-10-11 17:53:21",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Side view of a Piano",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Self-published work|Piano keyboards",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "The side view of an old wooden piano.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2023-07-30",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:X490\" class=\"mw-redirect\" title=\"User:X490\">X490</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 4.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 4.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-4.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/chromatography.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sampling_in_Column_Chromatography.jpg",
+      "license": "CC BY 4.0",
+      "currentLicense": "CC BY 4.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Sampling in Column Chromatography.jpg",
+        "sha1": "70e283c9fc54549361cbeeacbcb67dd4c8c6d401",
+        "metadata": {
+          "DateTime": {
+            "value": "2025-10-20 02:34:49",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Sampling in Column Chromatography",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Generals|Self-published work|Uploaded via Campaign:wsc-bd|General category images from Wiki Science Competition 2025|Images from Wiki Science Competition 2025 in Bangladesh|General category images from Wiki Science Competition 2025 in Bangladesh|General category images from Wiki Science Competition 2025 in Bangladesh (first round)",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Column Chromatographic sampling",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2025-08-07",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ikramul_Hasan_Imran&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ikramul Hasan Imran (page does not exist)\">Ikramul Hasan Imran</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 4.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 4.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-4.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/dna-structure.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:DNA_chemical_structure.svg",
+      "license": "CC0",
+      "currentLicense": "CC BY-SA 3.0",
+      "status": "CONFIRMED_EXPLICIT_CC0",
+      "evidence": {
+        "title": "File:DNA chemical structure.svg",
+        "sha1": "4f25f170228bae83db0e473ab24357f1d5265c02",
+        "metadata": {
+          "DateTime": {
+            "value": "2020-08-28 14:26:00",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "DNA chemical structure",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "GFDL|CC-Zero|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work|Valid SVG created with Inkscape|Translation possible - SVG|DNA chemical structures|SVG chemistry symbols:Embed text|English-language SVG diagrams|Valid SVG created with Chemtool:Diagrams",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Chemical structure of DNA, with colored label identifying the four bases as well as the phosphate and deoxyribose components of the backbone.",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span><div lang=\"en\" dir=\"ltr\" class=\"plainlinks\">\n<table cellspacing=\"0\" style=\"color:inherit;background:var(--background-color-success-subtle,#EFE);border:1px solid #55B05A;margin:.1em;width:;\">\n<tbody><tr>\n<td style=\"height:29px;line-height:2.1em;padding:0;vertical-align:middle\"><span class=\"mw-valign-top\" typeof=\"mw:File\"><a href=\"https://validator.w3.org/\" rel=\"nofollow\"><img alt=\"W3C\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Valid_SVG_1.1_%28green%29.svg/120px-Valid_SVG_1.1_%28green%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"88\" height=\"30\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Valid_SVG_1.1_%28green%29.svg/250px-Valid_SVG_1.1_%28green%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"91\" data-file-height=\"31\"></a></span><span style=\"visibility:hidden; color:transparent;\">i</span>The source code of this  <a href=\"//commons.wikimedia.org/wiki/Help:SVG\" title=\"Help:SVG\">SVG</a> is <span class=\"plainlinks\" style=\"background:#CFA; color: inherit;\"><a rel=\"nofollow\" class=\"external text\" href=\"https://validator.w3.org/check?uri=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FSpecial%3AFilepath%2FDNA_chemical_structure.svg&amp;doctype=Inline\">valid</a></span>.\n</td></tr></tbody></table> </div><div style=\"display:table;width:;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:var(--color-base,#000);background:var(--background-color-neutral-subtle,#F8F9FA);border:1px solid #BAB;border-collapse:separate;border-spacing:0px;;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Inkscape-yes.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Inkscape-yes.svg/40px-Inkscape-yes.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Inkscape-yes.svg/60px-Inkscape-yes.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"390\" data-file-height=\"390\"></a></span> This  <a href=\"https://en.wikipedia.org/wiki/Vector_images\" class=\"extiw\" title=\"w:Vector images\">vector image</a> was created with <a href=\"https://en.wikipedia.org/wiki/Inkscape\" class=\"extiw\" title=\"w:Inkscape\">Inkscape</a> by v .</div>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:Madprime\" title=\"User:Madprime\">Madprime</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Madprime\" title=\"User talk:Madprime\">talk</a><span style=\"white-space:nowrap\"> <span style=\"font-weight:bold;\">·</span></span> <a href=\"//commons.wikimedia.org/wiki/Special:Contributions/Madprime\" title=\"Special:Contributions/Madprime\">contribs</a>)",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "I am declaring this to be CC0. Although you are not legally required to do so, I would appreciate if you credit me (Madeleine Price Ball) when using my work.",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "CC BY-SA 3.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution-Share Alike 3.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-sa-3.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      },
+      "reviewNote": "Birden çok lisans var; API kısa alanı CC BY-SA 3.0 döndürüyor. Dosya sayfası Licensing bölümünde ve hak sahibinin Permission alanında CC0 seçeneği açıkça doğrulandı; CC0 seçildi.",
+      "manualSource": "https://commons.wikimedia.org/wiki/File:DNA_chemical_structure.svg"
+    },
+    {
+      "file": "assets/licensed-v56/chloroplast.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chloroplast_(standalone_version)-en.svg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Chloroplast (standalone version)-en.svg",
+        "sha1": "ea150aebc164fdef8271d1466241c951d2bb22d7",
+        "metadata": {
+          "DateTime": {
+            "value": "2013-02-03 21:52:31",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Chloroplast (standalone version)-en",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "CC-Zero|Self-published work|Formerly featured pictures on Wikimedia Commons|Featured diagrams|English-language SVG diagrams|Ultrastructure diagrams|SVG chloroplasts",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "A diagram of a Chloroplast. <br><b>Editable text</b> <i>For translation help</i> <b>only!</b> <b>Do not use in an article!</b>—<a href=\"//commons.wikimedia.org/wiki/File:Chloroplast_(editors_version).svg\" title=\"File:Chloroplast (editors version).svg\">File:Chloroplast_(editors_version).svg</a>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2012-12-05 17:33:36",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kelvinsong\" class=\"mw-redirect\" title=\"User:Kelvinsong\">Kelvinsong</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/mitochondrion.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitochondrion_structure_drawing.svg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Mitochondrion structure drawing.svg",
+        "sha1": "8aa66a08addd84b36aaaef741900365750b3ec47",
+        "metadata": {
+          "DateTime": {
+            "value": "2013-08-16 16:58:20",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Mitochondrion structure drawing",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "CC-Zero|2013 illustrations|Self-published work|Illustrations by Commons users|SVG mitochondria",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Drawing layer of <a href=\"//commons.wikimedia.org/wiki/File:Mitochondrion_structure.svg\" title=\"File:Mitochondrion structure.svg\">File:Mitochondrion structure.svg</a>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2013-08-16 12:57:28",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kelvinsong\" class=\"mw-redirect\" title=\"User:Kelvinsong\">Kelvinsong</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v56/animal-cell.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_tr.svg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Animal cell structure tr.svg",
+        "sha1": "218a876450658e0baf661f61d1472eb6c43ea211",
+        "metadata": {
+          "DateTime": {
+            "value": "2006-09-29 19:55:53",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Animal cell structure tr",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Self-published work|PD-self|Translation possible - SVG|Featured diagrams|Featured pictures on Wikipedia, Turkish|Turkish-language SVG diagrams|Files with Assessments template missing SDC Commons no value quality assessment|Ultrastructure diagrams|SVG animal cells",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Animal cell structure, labeled in Turkish.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2006-09-29",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg\" title=\"File:Animal cell structure en.svg\">Image:Animal cell structure en.svg</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"https://tr.wikipedia.org/wiki/User:infoCan\" class=\"extiw\" title=\"tr:User:infoCan\">tr:User:infoCan</a>",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>I, the copyright holder of this work, release this work into the <b><a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a></b>. This applies worldwide.<br><small>In some countries this may not be legally possible; if so:</small><br><i>I grant anyone the right to use this work <b>for any purpose</b>, without any conditions, unless such conditions are required by law.</i>\n</td></tr></tbody></table>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/rosetta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARosetta_Stone%2C_British_Museum.jpg",
+      "license": "CC BY 4.0",
+      "currentLicense": "CC BY 4.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Rosetta Stone, British Museum.jpg",
+        "sha1": "948de29147a9e17ecd651cea65603b4514b2f5a5",
+        "metadata": {
+          "DateTime": {
+            "value": "2026-06-09 08:38:31",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Rosetta Stone, British Museum",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Rosetta Stone|Self-published work|Creative Commons Attribution 4.0 missing SDC copyright license|Creative Commons Attribution missing SDC copyright status|Self-published work missing SDC copyright license|Files with coordinates missing SDC location of creation (51° N, 1° W)|British Museum in 2026",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "GPSLatitude": {
+            "value": "51.519275",
+            "source": "commons-desc-page"
+          },
+          "GPSLongitude": {
+            "value": "-0.127200",
+            "source": "commons-desc-page"
+          },
+          "GPSMapDatum": {
+            "value": "WGS-84",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Rosetta Stone, British Museum",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2026-05-14 13:16:16",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:APK\" title=\"User:APK\">APK</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 4.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 4.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-4.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/ecoli.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AE_coli_at_10000x%2C_original.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:E coli at 10000x, original.jpg",
+        "sha1": "76d1ec2c4163274bd024ad77558fe5fbd00d55b1",
+        "metadata": {
+          "DateTime": {
+            "value": "2006-07-18 05:14:09",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "E coli at 10000x, original",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Featured pictures on Wikipedia, English|PD USDA ARS|Featured pictures on Wikipedia, Persian|Featured pictures on Wikipedia, Turkish|Media created by the United States Agricultural Research Service with known IDs|Files with Assessments template missing SDC Commons no value quality assessment|Featured pictures on Wikipedia, Arabic|Scanning electron microscopic images of Escherichia coli",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Low-temperature electron micrograph of a cluster of E. coli bacteria, magnified 10,000 times. Each individual bacterium is oblong shaped.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2005-03",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "This image was released by the <a href=\"https://en.wikipedia.org/wiki/Agricultural_Research_Service\" class=\"extiw\" title=\"en:Agricultural Research Service\">Agricultural Research Service</a>, the research agency of the <a href=\"https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture\" class=\"extiw\" title=\"en:United States Department of Agriculture\">United States Department of Agriculture</a>, with the ID <a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"//www.ars.usda.gov/is/graphics/photos/mar05/K11077-1.htm\" href=\"https://www.ars.usda.gov/is/graphics/photos/mar05/K11077-1.htm\">K11077-1</a> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Category:Media_created_by_the_United_States_Agricultural_Research_Service_with_known_IDs&amp;filefrom=K11077-1#mw-category-media\" href=\"https://commons.wikimedia.org/w/index.php?title=Category:Media_created_by_the_United_States_Agricultural_Research_Service_with_known_IDs&amp;filefrom=K11077-1#mw-category-media\"><small>(next)</small></a>.",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Photo by Eric Erbe, digital colorization by Christopher Pooley, both of USDA, ARS, EMU.",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"boilerplate\" lang=\"en\" id=\"pd\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> because it contains materials that originally came from the <a href=\"https://en.wikipedia.org/wiki/Agricultural_Research_Service\" class=\"extiw\" title=\"w:Agricultural Research Service\">Agricultural Research Service</a>, the research agency of the <a href=\"https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture\" class=\"extiw\" title=\"w:United States Department of Agriculture\">United States Department of Agriculture</a>.</i>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/ar\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/da\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/da\"><bdi class=\"language lang-da\" lang=\"da\">dansk</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/de\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/es\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/es\"><bdi class=\"language lang-es\" lang=\"es\">español</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/fa\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/fa\"><bdi class=\"language lang-fa\" lang=\"fa\">فارسی</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/fr\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/fr\"><bdi class=\"language lang-fr\" lang=\"fr\">français</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/it\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/it\"><bdi class=\"language lang-it\" lang=\"it\">italiano</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/ja\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/ml\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/ml\"><bdi class=\"language lang-ml\" lang=\"ml\">മലയാളം</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/nl\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/nl\"><bdi class=\"language lang-nl\" lang=\"nl\">Nederlands</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/pt\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/scn\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/scn\"><bdi class=\"language lang-scn\" lang=\"scn\">sicilianu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/tr\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/tr\"><bdi class=\"language lang-tr\" lang=\"tr\">Türkçe</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/vi\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/vi\"><bdi class=\"language lang-vi\" lang=\"vi\">Tiếng Việt</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA-ARS/i18n/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-USGov-USDA-ARS/i18n/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-USGov-USDA-ARS/i18n/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td>\n<td><span class=\"skin-invert\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/US-AgriculturalResearchService-Logo.svg/120px-US-AgriculturalResearchService-Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"42\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/US-AgriculturalResearchService-Logo.svg/250px-US-AgriculturalResearchService-Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"720\" data-file-height=\"475\"></span></span>\n</td></tr></tbody></table>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/hela.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHeLa-III.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:HeLa-III.jpg",
+        "sha1": "6f5ec39153b6115d1b30b6f80ac1c741e80d871f",
+        "metadata": {
+          "DateTime": {
+            "value": "2013-11-10 22:17:34",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "HeLa-III",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "PD US Government|HeLa cells|National Institutes of Health images|National Institutes of Health|CC-PD-Mark",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Multiphoton fluorescence image of HeLa cells with cytoskeletal microtubules (magenta) and DNA (cyan). Nikon RTS2000MP custom laser scanning microscope.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2011-08-17 02:40:59",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "National Institutes of Health (NIH)",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "National Institutes of Health (NIH)",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/stomata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASEM_Furcraea_foetida_leave_05.jpg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:SEM Furcraea foetida leave 05.jpg",
+        "sha1": "f958a3548d384fd5733a65c9868107efa3bb049f",
+        "metadata": {
+          "DateTime": {
+            "value": "2024-03-06 16:22:17",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "SEM Furcraea foetida leave 05",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "CC-Zero|Self-published work|Taken with Phenom-World Phenom|Scanning electron microscopic images of Furcraea foetida leaves - epidermis with stomata",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Scanning electron microscope image of the abaxial side of a <i>Furcraea foetida</i> (L.) Haw. leave",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2024-03-06 08:19:59",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:Andel\" title=\"User:Andel\">Andel</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/canyon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGrand_Canyon_South_Rim_at_Sunset.jpg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Grand Canyon South Rim at Sunset.jpg",
+        "sha1": "1e01a2c1e4bf11db33848992cf94b5d44618e216",
+        "metadata": {
+          "DateTime": {
+            "value": "2023-10-26 06:34:37",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Grand Canyon South Rim at Sunset",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "CC-Zero|Self-published work|Grand Canyon, South Rim|Featured pictures of sunsets|May 2018 in Arizona|United States photographs taken on 2018-05-03|Featured photographs in the public domain|Grand Canyon at sunset",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "featured|potd",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Grand Canyon South Rim at Sunset.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2023-09-25",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mgimelfarb\" title=\"User:Mgimelfarb\">Mgimelfarb</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/kadesh.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATreaty_of_Kadesh.jpg",
+      "license": "CC BY 3.0",
+      "currentLicense": "CC BY 3.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Treaty of Kadesh.jpg",
+        "sha1": "d7a9707032c446790c7f6b811109f755989dcb4c",
+        "metadata": {
+          "DateTime": {
+            "value": "2018-12-28 16:25:45",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Treaty of Kadesh",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "GFDL|License migration redundant|Self-published work|Inscriptions in Istanbul|Treaty of Kadesh from Boğazköy",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Smaller tablet of Treaty of Kadesh, discovered at Boğazköy, Turkey. Museum of the Ancient Orient, one of the Istanbul Archaeology Museums.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "15:01 (UTC+3)  Sep. 17, 2009",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "taken by <a href=\"//commons.wikimedia.org/w/index.php?title=User:Iocanus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iocanus (page does not exist)\">Iocanus</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Iocanus\" title=\"User talk:Iocanus\"><span class=\"signature-talk\">talk</span></a>)",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iocanus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iocanus (page does not exist)\">Iocanus</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Iocanus\" title=\"User talk:Iocanus\"><span class=\"signature-talk\">talk</span></a>)",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 3.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 3.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/3.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-3.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/folio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATitle_Page_-_Shakespeare_First_Folio_(1623)%2C_title_page_-_BL.jpg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Title Page - Shakespeare First Folio (1623), title page - BL.jpg",
+        "sha1": "f24325b787aee901b106854bf501a5e7cd0c82e3",
+        "metadata": {
+          "DateTime": {
+            "value": "2014-03-05 01:32:24",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Title Page - Shakespeare First Folio (1623), title page - BL",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Title pages|Images from the British Library|First Folio|CC-Zero|Artworks without Wikidata item|1623 in art|Droeshout portrait of William Shakespeare|Artworks with known accession number|Images with extracted images|GWToolset Batch Upload|Images released by British Library Images Online, March 2014|Uploaded by the British Library",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Artist": {
+            "value": "<div class=\"fn value\">\n<a href=\"//commons.wikimedia.org/w/index.php?title=Creator:Droeshout&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"Creator:Droeshout (page does not exist)\">Creator:Droeshout</a></div>",
+            "source": "commons-desc-page"
+          },
+          "ImageDescription": {
+            "value": "<div class=\"description\">\n<p>William Shakespeare\n</p>\nWilliam Shakespeare (1564 - 1616). English playwright, poet and actor.Portrait.</div>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1623<div style=\"display: none;\">date QS:P571,+1623-00-00T00:00:00Z/9</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.bl.uk/about/cyber-attack\">https://www.bl.uk/about/cyber-attack</a> <br>\n<small><a rel=\"nofollow\" class=\"external text\" href=\"http://explore.bl.uk/BLVU1:LSCOP-ALL:BLL01003349799\">Catalogue entry</a>.</small>",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "<table style=\"width:100%; clear:both; text-align:center; margin:0.5em auto; background-color:var(--background-color-neutral-subtle, #f8f9fa); border:var(--border-subtle, 2px solid #c8ccd1); padding: 0; border-spacing: 8px; color:var(--color-base, #202122);\" dir=\"ltr\" class=\"layouttemplate licensetpl\" lang=\"en\">\n<tbody><tr>\n<td style=\"width:90px;\" rowspan=\"2\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"Creative Commons\"><img alt=\"Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/40px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/60px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"CC-Zero\"><img alt=\"CC-Zero\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/40px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/60px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span>\n</td>\n<td>This file is made available under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/zero/1.0/deed.en\">CC0 1.0 Universal Public Domain Dedication</a>.\n</td></tr>\n<tr style=\"text-align:left;\">\n<td>The person who associated a work with this deed has dedicated the work to the <a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a> by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\n<p><span class=\"licensetpl_link\" style=\"display:none;\">http://creativecommons.org/publicdomain/zero/1.0/deed.en</span><span class=\"licensetpl_short\" style=\"display:none;\">CC0</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Zero, Public Domain Dedication</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span>\n</p>\n</td></tr></tbody></table>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/vermeer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGirl_with_a_Pearl_Earring.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Girl with a Pearl Earring.jpg",
+        "sha1": "d25e342cf59b92d387e25f91921da0cde4e7fed1",
+        "metadata": {
+          "DateTime": {
+            "value": "2009-04-29 21:43:53",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "<div class=\"fn\">\n<div style=\"font-size:0.9em;display:inline-block;\">Dutch:  <div style=\"display:inline-block\" dir=\"ltr\" lang=\"nl\"><i>Meisje met de parel <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q185372#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><br><div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Girl with a Pearl Earring</i></div></div><div style=\"display: none;\">title QS:P1476,nl:\"Meisje met de parel <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q185372#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Lnl,\"Meisje met de parel <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q185372#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Les,\"La joven de la perla\"</div><div style=\"display: none;\">label QS:Lis,\"Stúlka með perlueyrnalokk\"</div><div style=\"display: none;\">label QS:Lps,\"د مرغلرې غوږوالۍ لرونکې نجلۍ\"</div><div style=\"display: none;\">label QS:Lbg,\"Момичето с перлената обица\"</div><div style=\"display: none;\">label QS:Lro,\"Fata cu turban\"</div><div style=\"display: none;\">label QS:Lur,\"موتی کی بالی والی لڑکی (مصوری)\"</div><div style=\"display: none;\">label QS:Lsv,\"Flicka med pärlörhänge\"</div><div style=\"display: none;\">label QS:Luk,\"Дівчина з перловою сережкою\"</div><div style=\"display: none;\">label QS:Lzh-hant,\"戴珍珠耳環的少女\"</div><div style=\"display: none;\">label QS:Lzh-cn,\"戴珍珠耳环的少女\"</div><div style=\"display: none;\">label QS:Lko,\"진주 귀고리를 한 소녀\"</div><div style=\"display: none;\">label QS:Lkk,\"Інжу сырғалы қыз\"</div><div style=\"display: none;\">label QS:Leo,\"Junulino kun perla orelringo\"</div><div style=\"display: none;\">label QS:Lcs,\"Dívka s perlou\"</div><div style=\"display: none;\">label QS:Lbs,\"Djevojka sa bisernom naušnicom\"</div><div style=\"display: none;\">label QS:Lbn,\"হেট মেইশে মেট ড্য পারেল\"</div><div style=\"display: none;\">label QS:Lfr,\"La Jeune Fille à la perle\"</div><div style=\"display: none;\">label QS:Lhr,\"Djevojka s bisernom naušnicom\"</div><div style=\"display: none;\">label QS:Lvi,\"Cô gái đeo hoa tai ngọc trai\"</div><div style=\"display: none;\">label QS:Llv,\"Meitene ar pērļu auskaru\"</div><div style=\"display: none;\">label QS:Laf,\"Die meisie met die pêrel\"</div><div style=\"display: none;\">label QS:Lsr,\"Девојка са бисерном минђушом\"</div><div style=\"display: none;\">label QS:Lpt-br,\"Moça com o Brinco de Pérola\"</div><div style=\"display: none;\">label QS:Lzh-sg,\"戴珍珠耳环的少女\"</div><div style=\"display: none;\">label QS:Llb,\"Meedche mat der Pärel\"</div><div style=\"display: none;\">label QS:Lnan,\"Koà Chin-chu Hīⁿ-kau ê Siàu-lú\"</div><div style=\"display: none;\">label QS:Lnb,\"«Pike med perleøredobb»\"</div><div style=\"display: none;\">label QS:Laz,\"Mirvari tanalı qız\"</div><div style=\"display: none;\">label QS:Len,\"Girl with a Pearl Earring\"</div><div style=\"display: none;\">label QS:Lar,\"فتاة ترتدي قرطًا من اللؤلؤ\"</div><div style=\"display: none;\">label QS:Lbr,\"Plac'h he ferlezenn\"</div><div style=\"display: none;\">label QS:Lmy,\"ပုလဲနားဆွဲနဲ့ မိန်းကလေး\"</div><div style=\"display: none;\">label QS:Lhu,\"Leány gyöngy fülbevalóval\"</div><div style=\"display: none;\">label QS:Leu,\"Neska perlarekin\"</div><div style=\"display: none;\">label QS:Last,\"La moza de la perlla\"</div><div style=\"display: none;\">label QS:Lru,\"Девушка с жемчужной серёжкой\"</div><div style=\"display: none;\">label QS:Lde,\"Das Mädchen mit dem Perlenohrgehänge\"</div><div style=\"display: none;\">label QS:Lga,\"Meisje met de parel\"</div><div style=\"display: none;\">label QS:Lfa,\"دختری با گوشواره مروارید\"</div><div style=\"display: none;\">label QS:Lzh,\"戴珍珠耳環的少女\"</div><div style=\"display: none;\">label QS:Lda,\"Pige med perleørering\"</div><div style=\"display: none;\">label QS:Lka,\"გოგონა მარგალიტის საყურით\"</div><div style=\"display: none;\">label QS:Lja,\"真珠の耳飾りの少女\"</div><div style=\"display: none;\">label QS:Lrki,\"ပုလဲနားဆွဲနန့် မိမ\"</div><div style=\"display: none;\">label QS:Larz,\"فتاه ترتدى قرطا من اللؤلؤ\"</div><div style=\"display: none;\">label QS:Lel,\"Το κορίτσι με το μαργαριταρένιο σκουλαρίκι\"</div><div style=\"display: none;\">label QS:Lhe,\"נערה עם עגיל פנינה\"</div><div style=\"display: none;\">label QS:Ltt,\"Энҗе алкалы кыз\"</div><div style=\"display: none;\">label QS:Lte,\"గర్ల్ విత్ ఎ పెర్ల్ ఇయర్రింగ్\"</div><div style=\"display: none;\">label QS:Lhi,\"गर्ल विथ अ पर्ल इअर रिंग\"</div><div style=\"display: none;\">label QS:Lwuu,\"戴珍珠耳环个少女\"</div><div style=\"display: none;\">label QS:Lfi,\"Turbaanipäinen tyttö\"</div><div style=\"display: none;\">label QS:Luz,\"Marvarid sirg'ali qiz\"</div><div style=\"display: none;\">label QS:Lcv,\"Ĕнчĕ хăлха çаккиллĕ хĕр (ӳкерчĕк)\"</div><div style=\"display: none;\">label QS:Lzh-hk,\"戴珍珠耳環的少女\"</div><div style=\"display: none;\">label QS:Lta,\"முத்துத் தோட்டுடனான சிறுமி\"</div><div style=\"display: none;\">label QS:Lit,\"Ragazza con l'orecchino di perla\"</div><div style=\"display: none;\">label QS:Lbe,\"Дзяўчына з жамчужнай завушніцай\"</div><div style=\"display: none;\">label QS:Lary,\"بنت لابسة زواڭة د اللويز\"</div><div style=\"display: none;\">label QS:Lavk,\"Sardikya dem mard (trutca ke Vermeer)\"</div><div style=\"display: none;\">label QS:Lbe-tarask,\"Дзяўчына з пэрлінавай завушніцай\"</div><div style=\"display: none;\">label QS:Lth,\"สาวใส่ต่างหูมุก\"</div><div style=\"display: none;\">label QS:Ltw,\"Abaayewa / Ɔbaa a ɔhyɛ Pearl asomadeɛ\"</div><div style=\"display: none;\">label QS:Lpnb,\"موتی چمکے نال کڑی\"</div><div style=\"display: none;\">label QS:Let,\"Tütarlaps pärlkõrvarõngaga\"</div><div style=\"display: none;\">label QS:Lca,\"La noia de la perla\"</div><div style=\"display: none;\">label QS:Lpt,\"Rapariga com o Brinco de Pérola\"</div><div style=\"display: none;\">label QS:Lsr-el,\"Devojka sa bisernom minđušom\"</div><div style=\"display: none;\">label QS:Lmt,\"Tfajla bl-imsielet tal-ġawhar\"</div><div style=\"display: none;\">label QS:Lsi,\"මුතු අරුංගලය පැළඳි යුවතිය\"</div><div style=\"display: none;\">label QS:Lbjn,\"Gadis lawan Bonel-bonel Mutiara\"</div><div style=\"display: none;\">label QS:Llt,\"Mergina su perlo auskaru\"</div><div style=\"display: none;\">label QS:Lsl,\"Dekle z bisernim uhanom\"</div><div style=\"display: none;\">label QS:Ltl,\"Dalagitang may Hikaw na Perlas\"</div><div style=\"display: none;\">label QS:Lpa,\"ਗਰਲ ਵਿਦ ਅ ਪਰਲ ਈਅਰ ਰਿੰਗ\"</div><div style=\"display: none;\">label QS:Lhy,\"Մարգարտե ականջօղով աղջիկը\"</div><div style=\"display: none;\">label QS:Lid,\"Gadis dengan Anting-Anting Mutiara\"</div><div style=\"display: none;\">label QS:Lpl,\"Dziewczyna z perłą\"</div><div style=\"display: none;\">label QS:Lml,\"ഗേൾ വിത് എ പേൾ ഈയർറിങ്\"</div><div style=\"display: none;\">label QS:Lzh-tw,\"戴珍珠耳環的少女\"</div><div style=\"display: none;\">label QS:Lio,\"Meisje met de parel\"</div><div style=\"display: none;\">label QS:Ltr,\"İnci Küpeli Kız\"</div><div style=\"display: none;\">label QS:Lsh,\"Djevojka s bisernom naušnicom\"</div><div style=\"display: none;\">label QS:Lmk,\"Девојка со бисерна обетка\"</div><div style=\"display: none;\">label QS:Lgl,\"A rapaza da perla\"</div><div style=\"display: none;\">label QS:Lzh-hans,\"戴珍珠耳环的少女\"</div><div style=\"display: none;\">label QS:Lsr-ec,\"Девојка са бисерном минђушом\"</div></div>",
+            "source": "commons-desc-page"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Girl with a Pearl Earring by Johannes Vermeer|Superseded|Images with annotations|PD-old-100-expired|PD-Art (PD-old-100-expired)|Artworks with Wikidata item|Artworks with known accession number|Featured pictures on Wikipedia, Turkish|CC-PD-Mark|Artworks with accession number from Wikidata|Artworks digital representation of 2D work|Files with Assessments template missing SDC Commons no value quality assessment|Artworks with digital representation of different depicts|Dutch Golden Age paintings in the Mauritshuis",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "GPSLatitude": {
+            "value": "52.080389",
+            "source": "commons-desc-page"
+          },
+          "GPSLongitude": {
+            "value": "4.314306",
+            "source": "commons-desc-page"
+          },
+          "GPSMapDatum": {
+            "value": "WGS-84",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Artist": {
+            "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">Johannes Vermeer</span></a></bdi>",
+            "source": "commons-desc-page"
+          },
+          "ImageDescription": {
+            "value": "<div class=\"description\">\nPortrait of a girl, at bust-length, facing left, looking at the viewer. She is wearing a yellow and blue turban, a light brown coat and an earring with a single pearl. The painting is an example of a <i><a href=\"https://en.wikipedia.org/wiki/Tronie\" class=\"extiw\" title=\"wikipedia:Tronie\">tronie</a></i>, a common genre of the time depicting stock characters rather than any given individual.</div>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1665",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "Geheugen van Nederland : <a rel=\"nofollow\" class=\"external text\" href=\"https://geheugen.delpher.nl/\">Home</a> : <a rel=\"nofollow\" class=\"external text\" href=\"https://resolver.kb.nl/resolve?urn=urn:gvn:MAU01:0670\">Info</a> : <a rel=\"nofollow\" class=\"external text\" href=\"http://resolver.kb.nl/resolve?urn=urn:gvn:MAU01:0670&amp;role=image&amp;size=largest\">Pic</a>",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/aqueduct.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAncient_Roman_aqueduct_(Alba_Fucens).jpg",
+      "license": "CC BY 4.0",
+      "currentLicense": "CC BY 4.0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Ancient Roman aqueduct (Alba Fucens).jpg",
+        "sha1": "0dad1f1be7b78195ecd637f887e918d20a0c0879",
+        "metadata": {
+          "DateTime": {
+            "value": "2024-03-13 09:06:47",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Ancient Roman aqueduct (Alba Fucens)",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Alba Fucens|Views of Abruzzo|Ancient Roman aqueduct (Alba Fucens)|Self-published work|Italy photographs taken on 2024-03-03|March 2024 in Abruzzo|Mura poligonali (Alba Fucens)",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "quality",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Ancient Roman aqueduct (Alba Fucens)",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2024-03-03 12:51:09",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/wiki/User:PaestumPaestum\" title=\"User:PaestumPaestum\">PaestumPaestum</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC BY 4.0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Attribution 4.0",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "true",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc-by-4.0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/finches.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADarwin's_finches_by_Gould.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Darwin's finches by Gould.jpg",
+        "sha1": "17c2d90cf2da7ac969907fbce5fcb8bccc223838",
+        "metadata": {
+          "DateTime": {
+            "value": "2012-02-27 12:51:58",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Darwin's finches by Gould",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Darwin's finches|Camarhynchus parvulus|Disruptive selection|PD-old-100-expired|CC-PD-Mark|Bird head comparisons|Geospiza fortis (illustrations)|Certhidea olivacea (illustrations)|Geospiza magnirostris (illustrations)|The Zoology of the Voyage of H.M.S. Beagle. Part 3. Birds. 1838–1841 (John Gould)|Thraupidae heads|Adaptation",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "<p>Darwin's finches or Galapagos finches. Darwin, 1845. Journal of researches into the natural history and geology of the countries visited during the voyage of H.M.S. Beagle round the world, under the Command of Capt. Fitz Roy, R.N. 2d edition.</p>\n<ul><li>1. (<a rel=\"mw:WikiLink\" href=\"https://commons.wikimedia.org/wiki/Category:Geospiza_magnirostris\" title=\"Category:Geospiza magnirostris\">category</a>) <i><a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Geospiza%20magnirostris\" title=\"en:Geospiza magnirostris\" class=\"extiw\">Geospiza magnirostris</a></i></li>\n<li>2. (<a rel=\"mw:WikiLink\" href=\"https://commons.wikimedia.org/wiki/Category:Geospiza_fortis\" title=\"Category:Geospiza fortis\">category</a>) <i><a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Geospiza%20fortis\" title=\"en:Geospiza fortis\" class=\"extiw\">Geospiza fortis</a></i></li>\n<li>3. <i>Geospiza parvula</i>, now (<a rel=\"mw:WikiLink\" href=\"https://commons.wikimedia.org/wiki/Category:Camarhynchus_parvulus\" title=\"Category:Camarhynchus parvulus\">category</a>) <i><a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Camarhynchus%20parvulus\" title=\"en:Camarhynchus parvulus\" class=\"extiw\">Camarhynchus parvulus</a></i></li>\n<li>4. (<a rel=\"mw:WikiLink\" href=\"https://commons.wikimedia.org/wiki/Category:Certhidea_olivacea\" title=\"Category:Certhidea olivacea\">category</a>) <i><a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Certhidea%20olivacea\" title=\"en:Certhidea olivacea\" class=\"extiw\">Certhidea olivacea</a></i></li></ul>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "before 1882<div style=\"display: none;\">date QS:P,+1882-00-00T00:00:00Z/7,P1326,+1882-00-00T00:00:00Z/9</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "From \"Voyage of the Beagle\" as found on <a rel=\"mw:ExtLink nofollow\" href=\"https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14_fig07.jpg\" class=\"external free\">https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14_fig07.jpg</a>]; also online through Biodiversity Heritage Library at <a rel=\"mw:ExtLink nofollow\" href=\"https://www.biodiversitylibrary.org/page/2010582\" class=\"external free\">https://www.biodiversitylibrary.org/page/2010582</a>.",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a rel=\"mw:WikiLink\" href=\"https://commons.wikimedia.org/wiki/John_Gould\" title=\"John Gould\">John Gould</a> (14.Sep.1804 - 3.Feb.1881)",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "This image is in the public domain because it's copyright has expired in those countries with a copyright term of life of the author plus 100 years or less",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/magna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMagna_Carta_(1215)_-_BL_Cotton_MS_Augustus_II_106.jpg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Magna Carta (1215) - BL Cotton MS Augustus II 106.jpg",
+        "sha1": "c92cf1b46bf0d475ac53ba4a8c1c86fb0c423301",
+        "metadata": {
+          "DateTime": {
+            "value": "2014-03-05 01:12:18",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Magna Carta (1215) - BL Cotton MS Augustus II 106",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Images from the British Library|CC-Zero|Files with no machine-readable author|Artworks without Wikidata item|Artworks with known accession number|GWToolset Batch Upload|Images released by British Library Images Online, March 2014|Uploaded by the British Library|Magna Carta (1215 version) - BL Cotton MS Augustus II 106",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "<div class=\"description\">\n<p>The Magna Carta\n</p>\n[Whole document] Magna Carta. The Great Charter of English liberties, first issued by King John at Runnymede on 15 June 1215. This document is one of the four surviving exemplifications</div>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1215<div style=\"display: none;\">date QS:P571,+1215-00-00T00:00:00Z/9</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "This file has been provided by the British Library from its digital collections. Links to the British Library's website may be broken as the library recovers from a October 2023 cyber attack, and will be updated once material becomes accessible online. For more information on the attack see: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.bl.uk/about/cyber-attack\">https://www.bl.uk/about/cyber-attack</a> <br>\n<small>Catalogue entry: <a rel=\"nofollow\" class=\"external text\" href=\"http://searcharchives.bl.uk/primo_library/libweb/action/search.do?dscnt=0&amp;frbg=&amp;scp.scps=scope:(BL)&amp;tab=local&amp;srt=rank&amp;ct=search&amp;mode=Basic&amp;dum=true&amp;indx=1&amp;vl(freeText0)=%22Cotton+MS+Augustus+II+106%22&amp;vid=IAMS_VU2&amp;fn=search\">Cotton MS Augustus II 106</a></small>",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "<table style=\"width:100%; clear:both; text-align:center; margin:0.5em auto; background-color:var(--background-color-neutral-subtle, #f8f9fa); border:var(--border-subtle, 2px solid #c8ccd1); padding: 0; border-spacing: 8px; color:var(--color-base, #202122);\" dir=\"ltr\" class=\"layouttemplate licensetpl\" lang=\"en\">\n<tbody><tr>\n<td style=\"width:90px;\" rowspan=\"2\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"Creative Commons\"><img alt=\"Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/40px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/60px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"CC-Zero\"><img alt=\"CC-Zero\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/40px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/60px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span>\n</td>\n<td>This file is made available under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/zero/1.0/deed.en\">CC0 1.0 Universal Public Domain Dedication</a>.\n</td></tr>\n<tr style=\"text-align:left;\">\n<td>The person who associated a work with this deed has dedicated the work to the <a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a> by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\n<p><span class=\"licensetpl_link\" style=\"display:none;\">http://creativecommons.org/publicdomain/zero/1.0/deed.en</span><span class=\"licensetpl_short\" style=\"display:none;\">CC0</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Zero, Public Domain Dedication</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span>\n</p>\n</td></tr></tbody></table>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/sivas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASivas_Congress_September_1919.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Sivas Congress September 1919.jpg",
+        "sha1": "845a33b6217316271de9e87ac13569213e99cfda",
+        "metadata": {
+          "DateTime": {
+            "value": "2012-03-31 13:41:13",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Sivas Congress September 1919",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Bekir Sami Kunduh|Muzaffer Kılıç|Ahmet Rüstem Bey|Rauf Orbay|Ruşen Eşref Ünaydın|Mazhar Müfit Kansu|Hüsrev Gerede|Sivas Congress|PD-Ottoman|Template Unknown (author)|Mustafa Kemal Atatürk in 1919",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Sivas Congress September 1919",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1919-09",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.setnetclub.com/Ataturk%20Photographs/1919-09-04_11_Ataturk%20%20Sivas%20Kongresi%20gunlerinde%20delegelerle.jpg\">Image</a> from <a rel=\"nofollow\" class=\"external text\" href=\"http://www.setnetclub.com/ATATURK%2001.htm\">Permanent Pictures Exhibition Hall of Mustafa Kemal Atatürk</a>,  <a rel=\"nofollow\" class=\"external text\" href=\"http://www.meb.gov.tr/belirligunler/ataturk/foto/006/3b05.htm\">alternative image</a> from the official website of <a rel=\"nofollow\" class=\"external text\" href=\"http://www.meb.gov.tr/belirligunler/ataturk/foto/006/Menu/Menu.htm\">the ministry of National Education of Turkey</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/constitution.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKanun-i_Esasi.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Kanun-i Esasi.jpg",
+        "sha1": "2980bfdc2ead4c0194d16f5cef267e795b179ae9",
+        "metadata": {
+          "DateTime": {
+            "value": "2011-01-11 22:57:47",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Kanun-i Esasi",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Ottoman constitution of 1876|PD-old-70-expired|PD-Ottoman|CC-PD-Mark|Tughra in Turkey|PD-old missing SDC copyright status|Greater sultanic coats of arms of the Ottoman Empire|Ottoman Turkish-language books",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "The first page of <a href=\"https://en.wikipedia.org/wiki/Ottoman_constitution_of_1876\" class=\"extiw\" title=\"en:Ottoman constitution of 1876\">Ottoman constitution of 1876</a> <i>(<a href=\"https://en.wikipedia.org/wiki/Turkish\" class=\"extiw\" title=\"en:Turkish\">Turkish</a>: Kanûn-ı Esâsî)</i> of the <a href=\"https://en.wikipedia.org/wiki/First_Constitutional_Era_(Ottoman_Empire)\" class=\"extiw\" title=\"en:First Constitutional Era (Ottoman Empire)\">1st Constitutional Era</a> of the <a href=\"//commons.wikimedia.org/wiki/Ottoman_Empire\" class=\"mw-redirect\" title=\"Ottoman Empire\">Ottoman Empire</a>, inured in 23 December 1876, during the reign of <a href=\"https://en.wikipedia.org/wiki/Abdul_Hamid_II\" class=\"extiw\" title=\"en:Abdul Hamid II\">Sultan Abdulhamid II</a>.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1876-12-23",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "Uploaded from <a class=\"external text\" data-mw-original-href=\"http://de.wikipedia.org/w/index.php?title=Datei:Kanun-i_Esasi.jpg&amp;filetimestamp=20090122214039\" href=\"https://de.wikipedia.org/w/index.php?title=Datei:Kanun-i_Esasi.jpg&amp;filetimestamp=20090122214039\">German Wikipedia</a>, orginally from <a rel=\"nofollow\" class=\"external text\" href=\"http://muallimnurikutuphanesi.com/img021.jpg\">here</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Published by Ahmed Kamil Printing House, <a href=\"//commons.wikimedia.org/wiki/Istanbul\" class=\"mw-redirect\" title=\"Istanbul\">Istanbul</a> <i>(<a href=\"https://en.wikipedia.org/wiki/Ottoman_Turkish_language\" class=\"extiw\" title=\"en:Ottoman Turkish language\">Ottoman Turkish</a>: Matbaa-ı Ahmed Kamil) (<a href=\"https://en.wikipedia.org/wiki/Turkish\" class=\"extiw\" title=\"en:Turkish\">Turkish</a>: Ahmed Kamil Matbaası)</i>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/parliament.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AOttoman_Parliament_1877.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Ottoman Parliament 1877.jpg",
+        "sha1": "9af13431d6e92a4af8e6a67c6c9280d837a1991d",
+        "metadata": {
+          "DateTime": {
+            "value": "2010-04-22 07:32:19",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "<div class=\"fn\">\nMeeting of the First Ottoman Parliament, Constantinople, March 1877.</div>",
+            "source": "commons-desc-page"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "First Constitutional Era|Parliament of the Ottoman Empire|Interior of Dolmabahçe Palace|Artworks without Wikidata item|PD-old-100-expired|PD-Art (PD-old-100-expired)|CC-PD-Mark|1877 in Istanbul|The Graphic 1877|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Ottoman Istanbul in art",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Artist": {
+            "value": "<div class=\"fn value\">\n<i>The Graphic</i></div>",
+            "source": "commons-desc-page"
+          },
+          "ImageDescription": {
+            "value": "Meeting of the First Ottoman Parliament, Constantinople, March 1877. Illustration for The Graphic, 7 April 1877.\n1st meeting of the <a href=\"https://en.wikipedia.org/wiki/Ottoman_Parliament\" class=\"extiw\" title=\"en:Ottoman Parliament\">en:Ottoman Parliament</a>, 19 March 1877",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "7 April 1877<div style=\"display: none;\">date QS:P571,+1877-04-07T00:00:00Z/11</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a href=\"https://en.wikipedia.org/wiki/The_Graphic\" class=\"extiw\" title=\"en:The Graphic\">en:The Graphic</a>, April 7, 1877",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/lausanne.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATreaty_of_Lausanne_1923_(Greek).jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Treaty of Lausanne 1923 (Greek).jpg",
+        "sha1": "2c9694a6becd40a3df1819f73945fb95f4fa0992",
+        "metadata": {
+          "DateTime": {
+            "value": "2022-09-10 01:50:18",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Treaty of Lausanne 1923 (Greek)",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Treaty of Lausanne|PD Greece|Greek-language books",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "<i>Acts Signed in Lausanne on 30 January and 24 July 1923</i>. Athens: National Printing Office. Quarto, 96 pages.",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1923",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "faitatzis.gr",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Ministry of Foreign Affairs of Greece // Υπουργείο Εξωτερικών της Ελλάδας",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/alphabet.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAtaturk-September_20%2C_1928.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Ataturk-September 20, 1928.jpg",
+        "sha1": "a15001cb6d028863db5ff86d9d2436efa1e8fb80",
+        "metadata": {
+          "DateTime": {
+            "value": "2019-03-08 11:46:57",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Ataturk-September 20, 1928",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Blackboards|Alphabet Reform in Turkey|1928 in Kayseri|September 1928 in Turkey|PD Tr|Teaching literacy|Files by User:Dsmurat from tr.wikipedia|Mustafa Kemal Atatürk in 1928|Photographs taken on 1928-09-20|Black and white photographs of men standing",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "<a href=\"https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk\" class=\"extiw\" title=\"en:Mustafa Kemal Atatürk\">Mustafa Kemal Atatürk</a> introducing <a href=\"https://en.wikipedia.org/wiki/Turkish_alphabet\" class=\"extiw\" title=\"en:Turkish alphabet\">the new Turkish alphabet</a> to the people of <a href=\"https://en.wikipedia.org/wiki/Kayseri\" class=\"extiw\" title=\"en:Kayseri\">Kayseri</a>. September 20, 1928",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "Taken on 20 September 1928",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.tccb.gov.tr/sayfa/ata_ozel/fotograf/\">http://www.tccb.gov.tr/sayfa/ata_ozel/fotograf/</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Presidency of the Republic of Turkey",
+            "source": "commons-desc-page"
+          },
+          "Permission": {
+            "value": "This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in <a href=\"https://en.wikipedia.org/wiki/Turkey\" class=\"extiw\" title=\"w:Turkey\">Turkey</a> because it has been <a href=\"//commons.wikimedia.org/wiki/Template:PD-Turkey#Article_47_(%22Expropriation%22)\" title=\"Template:PD-Turkey\">expropriated as national heritage</a> or its copyright has expired. Article 27 of the <a href=\"https://en.wikipedia.org/wiki/Turkish_copyright_law\" class=\"extiw\" title=\"w:Turkish copyright law\">Turkish copyright law</a> states:\n<div style=\"font-size:85%;\">\n<ul><li>The protection period continues during the lifetime of the author of the work and for 70 years after his death.</li>\n<li>For works published after the death of their author, the protection period is 70 years after the date of death.</li>\n<li>In cases stated in the first paragraph of <a href=\"//commons.wikimedia.org/wiki/Template:PD-Turkey#Inferences_on_the_Ownership_of_a_Work\" title=\"Template:PD-Turkey\">Article 12</a>, the protection period is 70 years from the date that the work is published, unless the author of the work discloses his name before the expiry of this period.</li>\n<li>In case the author of the work is a <a href=\"https://en.wikipedia.org/wiki/legal_person\" class=\"extiw\" title=\"w:legal person\">legal person</a>, the protection period is 70 years from the date that the work is published.</li></ul></div>",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/gutenberg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGutenberg_Bible_scan.jpg",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Gutenberg Bible scan.jpg",
+        "sha1": "65c5855167fdb7c64d4af7149789c25a241b58cc",
+        "metadata": {
+          "DateTime": {
+            "value": "2008-08-28 12:31:51",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Gutenberg Bible scan",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "Author died more than 100 years ago public domain images|PD-1996|PD-scan (PD-old-100)|CC-PD-Mark|Jerome's first epistle to Paulinus (Gutenberg Bible preface)|Memory of the World International Register",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Der Anfang der Gutenberg-Bibel, Teil 1. Altes Testament, Vorrede des <a rel=\"mw:WikiLink/Interwiki\" href=\"https://de.wikipedia.org/wiki/Hieronymus%20(Kirchenvater)\" title=\"de:Hieronymus (Kirchenvater)\" class=\"extiw\">Hieronymus</a>",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "between 1452 and 1454<div style=\"display: none;\">date QS:P,+1452-00-00T00:00:00Z/8,P1319,+1452-00-00T00:00:00Z/9,P1326,+1454-00-00T00:00:00Z/9</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "Scan by Ransom Center of the University of Texas at Austin <a rel=\"mw:ExtLink nofollow\" href=\"http://www.hrc.utexas.edu/exhibitions/permanent/gutenberg/\" class=\"external free\">http://www.hrc.utexas.edu/exhibitions/permanent/gutenberg/</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Jerome (* ca 347, † 420) (script), Johannes Gutenberg (* ca. 1400, † 1468) (printing), various employees (decorations)",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/wilson.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A01-08a.gif",
+      "license": "Public domain",
+      "currentLicense": "Public domain",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:01-08a.gif",
+        "sha1": "acf7cf0e38e88cf82e6f5691dba970dc639d03f0",
+        "metadata": {
+          "DateTime": {
+            "value": "2017-01-20 13:43:48",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "01-08a",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "PD US Government|Fourteen Points|CC-PD-Mark|Documents related to Woodrow Wilson",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Original Fourteen Points by Woodrow WIson",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "1918-01-08",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.mrallsophistory.com/revision/wp-content/uploads/2016/03/01-08a.gif\">http://www.mrallsophistory.com/revision/wp-content/uploads/2016/03/01-08a.gif</a>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "Woodrow Wilson",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "assets/licensed-v58/eiffel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AEiffel_tower_in_the_morning.jpg",
+      "license": "CC0",
+      "currentLicense": "CC0",
+      "status": "CONFIRMED",
+      "evidence": {
+        "title": "File:Eiffel tower in the morning.jpg",
+        "sha1": "8091c36c0a79201e9c1c53341d369f00497b450d",
+        "metadata": {
+          "DateTime": {
+            "value": "2025-09-09 11:07:34",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "Eiffel tower in the morning",
+            "source": "mediawiki-metadata"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "CC-Zero|Self-published work|Eiffel Tower from the northwest|Eiffel Tower in 2025|Files with coordinates missing SDC location of creation (48° N, 2° E)",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "GPSLatitude": {
+            "value": "48.861922",
+            "source": "commons-desc-page"
+          },
+          "GPSLongitude": {
+            "value": "2.288714",
+            "source": "commons-desc-page"
+          },
+          "GPSMapDatum": {
+            "value": "WGS-84",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "ImageDescription": {
+            "value": "Eiffel Tower in the morning at 9:11am taken with an iPhone 15 pro",
+            "source": "commons-desc-page"
+          },
+          "DateTimeOriginal": {
+            "value": "2025-08-30 09:11:00",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+            "source": "commons-desc-page"
+          },
+          "Artist": {
+            "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Phivospharconides&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Phivospharconides (page does not exist)\">Phivospharconides</a>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "CC0",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Creative Commons Zero, Public Domain Dedication",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "LicenseUrl": {
+            "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "commons-desc-page"
+          },
+          "Copyrighted": {
+            "value": "True",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "cc0",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        }
+      }
+    }
+  ]
+}

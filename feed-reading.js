@@ -1,8 +1,20 @@
-/* Yalnız Keşfet sunumu: kayıtlı ders metnini değiştirmeden beş satırlık önizleme. */
+/* V59: tek panel içinde kısa okuma; tam metin aynı derse bağlı ayrıntıda. */
 (() => {
     'use strict';
-    const mounted=new Map();let expanded=null,id=0,scheduled=false;
-    const quizRoots=new Set();let quizFrame=0;
+    const mounted=new Map(),quizRoots=new Set();let expanded=null,id=0,scheduled=false,quizFrame=0,detail=null,opener=null;
+    const paragraphs=value=>String(value||'').trim().split(/\n\s*\n/).filter(Boolean);
+    const sentences=(value,language='tr')=>{
+        const text=String(value||'').replace(/\s+/g,' ').trim();
+        if(window.Intl?.Segmenter)return [...new Intl.Segmenter(language,{granularity:'sentence'}).segment(text)].map(x=>x.segment.trim());
+        return text.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g)||[text];
+    };
+    function concise(text,limit,language){
+        const result=[];for(const sentence of sentences(text,language)){
+            if(result.length && [...result,sentence].join(' ').length>limit)break;
+            result.push(sentence);if(result.join(' ').length>=limit || result.length===3)break;
+        }
+        return result.join(' ');
+    }
     function syncQuizSnap(){
         if(quizFrame)return;quizFrame=requestAnimationFrame(()=>{
             quizFrame=0;const feed=document.getElementById('reels-container');if(!feed)return;
@@ -12,91 +24,72 @@
     }
     const quizSize=window.ResizeObserver?new ResizeObserver(syncQuizSnap):null;
     function watchQuiz(node){const feed=node?.closest('#reels-container');if(!feed)return;quizRoots.add(node);quizSize?.observe(node);quizSize?.observe(feed);syncQuizSnap();}
-    const paragraphs=value=>{
-        const raw=String(value || '').trim();
-        if(/\n\s*\n/.test(raw))return raw.split(/\n\s*\n/).filter(Boolean);
-        const sentences=raw.match(/[\s\S]+?(?:[.!?]+(?=\s|$)|$)/g) || [raw],blocks=[];
-        let current='';
-        for(const sentence of sentences){
-            if(current && (current+' '+sentence).length>260){blocks.push(current.trim());current='';}
-            current+=(current?' ':'')+sentence.trim();
-        }
-        if(current)blocks.push(current.trim());return blocks;
-    };
-    const feedOf=state=>state.root.closest('.reels-container,#single-note-container');
+    function makeDetail(){
+        if(detail)return detail;
+        detail=document.createElement('dialog');detail.className='feed-lesson-detail';detail.setAttribute('aria-labelledby','feed-detail-title');
+        const close=document.createElement('button');close.type='button';close.className='feed-detail-close';close.textContent='Derse dön';close.addEventListener('click',()=>detail.close());
+        const article=document.createElement('article');detail.append(close,article);document.body.append(detail);
+        detail.addEventListener('close',()=>{opener?.focus({preventScroll:true});window.dispatchEvent(new Event('lessogro:feed-layout'));});
+        return detail;
+    }
+    function showDetail(state){
+        const dialog=makeDetail(),article=dialog.querySelector('article');article.replaceChildren();opener=state.detailButton;
+        const h=document.createElement('h2');h.id='feed-detail-title';h.textContent=state.note.cardTitle||state.note.topic||state.note.course;article.append(h);
+        const meta=document.createElement('p');meta.className='feed-detail-meta';meta.textContent=[state.note.course,state.note.level,...(state.note.exams||[])].filter(Boolean).join(' · ');article.append(meta);
+        for(const block of paragraphs(state.original)){const p=document.createElement('p');p.textContent=block;article.append(p);}
+        if(state.note.source){const a=document.createElement('a');a.href=state.note.source;a.textContent='Bilginin kaynağını aç';a.target='_blank';a.rel='noopener noreferrer';article.append(a);}
+        window.LessogroFeedVideos?.activate(null);dialog.showModal();dialog.scrollTop=0;
+    }
     function surface(state,open){
-        state.open=open;state.root.classList.toggle('is-copy-expanded',open);
-        state.preview.hidden=open;state.full.hidden=!open;
-        state.button.setAttribute('aria-expanded',String(open));
-        state.label.textContent=open?'Daha az göster':'Daha fazla göster';
+        state.open=open;state.root.classList.toggle('is-copy-expanded',open);state.preview.hidden=open;state.full.hidden=!open;
+        state.button.setAttribute('aria-expanded',String(open));state.label.textContent=open?'Daha az göster':'Daha fazla göster';
+        state.detailButton.hidden=!open;
         if(open)expanded=state;else if(expanded===state)expanded=null;
     }
-    function setOpen(state,open){
-        const feed=feedOf(state),before=state.root.getBoundingClientRect().top;
-        state.feed=feed;
-        // Önce snap'i kapat: kart uzarken tarayıcıyı eski durağa çekmesin.
-        feed?.classList.add('has-expanded-copy');
-        if(open && expanded && expanded!==state){const previous=expanded;surface(previous,false);measure(previous);const oldFeed=feedOf(previous);if(oldFeed!==feed)oldFeed?.classList.remove('has-expanded-copy');}
-        surface(state,open);if(!open)measure(state);
-        if(feed){
-            const top=state.root.getBoundingClientRect().top;
-            feed.scrollTop+=open ? top-before : top-feed.getBoundingClientRect().top;
-            feed.classList.toggle('has-expanded-copy',!!expanded && feedOf(expanded)===feed);
+    function fit(state){
+        if(!state.root.isConnected || !state.target.getBoundingClientRect().width)return;
+        const area=state.root.querySelector('.content-area'),root=state.root.getBoundingClientRect();
+        const feed=state.root.closest('.reels-container,#single-note-container');
+        const top=Math.max(Math.min(140,root.height*.25),root.height*(state.root.classList.contains('video-lesson-reel')?.48:.28));
+        const budget=Math.max(130,(feed?.clientHeight||root.height)-top-32);
+        if(state.open){
+            const summary=concise(state.original,420,state.note.language);state.summary.textContent=summary;state.detailButton.hidden=false;
+            let words=summary.split(/\s+/);
+            while(area.getBoundingClientRect().height>budget && words.length>12){
+                words=words.slice(0,Math.max(12,words.length-4));state.summary.textContent=words.join(' ').replace(/[,;:]$/,'')+'…';
+            }
+            state.detailButton.hidden=state.summary.textContent===state.original;
+        }else{
+            state.preview.hidden=false;state.full.hidden=true;
+            state.button.hidden=state.preview.scrollHeight<=state.preview.clientHeight+2;
         }
-        window.dispatchEvent(new Event('lessogro:feed-layout'));
+        if(state.root.classList.contains('video-lesson-reel'))state.root.style.setProperty('--lesson-footer',Math.ceil(area.getBoundingClientRect().height)+48+'px');
     }
-    function measure(state){
-        if(!state.root.isConnected || state.open)return;
-        // Kısa metinde gizlenen önizlemeyi de yeni ekran genişliğinde ölç.
-        state.preview.hidden=false;state.full.hidden=true;
-        if(!state.preview.getBoundingClientRect().width)return;
-        const needed=state.preview.scrollHeight>state.preview.clientHeight+2;
-        state.button.hidden=!needed;state.preview.hidden=!needed;state.full.hidden=needed;
-    }
-    function schedule(){
-        if(scheduled)return;scheduled=true;
-        requestAnimationFrame(()=>{scheduled=false;for(const [root,state] of mounted){
-            if(!root.isConnected){observer?.unobserve(state.target);mounted.delete(root);if(expanded===state){expanded=null;state.feed?.classList.remove('has-expanded-copy');}}
-            else measure(state);
-        }});
-    }
-    // Sadece genişlik değişiminde yeniden ölç; aç/kapa yüksekliğini izleyip
-    // aynı karede tekrar tekrar düzen ölçen ResizeObserver döngüsü kurma.
+    function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{
+        scheduled=false;for(const [root,state] of mounted){
+            if(!root.isConnected){observer?.unobserve(state.target);mounted.delete(root);if(expanded===state)expanded=null;}else fit(state);
+        }
+    });}
     const widths=new WeakMap();
     const observer=window.ResizeObserver?new ResizeObserver(entries=>{
         if(entries.some(entry=>{const width=entry.contentRect.width,old=widths.get(entry.target);widths.set(entry.target,width);return old!==width;}))schedule();
     }):null;
     function mount(target,note,root){
-        if(!target || !root)return;
-        target.replaceChildren();target.classList.add('feed-copy');
-        if(note.cardTitle){const title=document.createElement('h3');title.className='note-lesson-title';title.textContent=note.cardTitle;target.append(title);}
-        const tags=[note.level,...(note.exams || [])].filter(Boolean);
-        if(tags.length){const meta=document.createElement('p');meta.className='note-lesson-level';meta.textContent=tags.join(' · ');target.append(meta);}
-        const preview=document.createElement('p');preview.className='feed-copy-preview';
+        if(!target||!root)return;target.replaceChildren();target.classList.add('feed-copy');
+        const intro=String(note.intro||'').trim(),text=String(note.text||'').trim();
+        const original=[intro&&!text.startsWith(intro)?intro:'',text].filter(Boolean).join('\n\n');
+        const preview=document.createElement('p');preview.className='feed-copy-preview';preview.textContent=original;
         const full=document.createElement('div');full.className='feed-copy-full';full.id='feed-copy-'+(++id);full.hidden=true;
-        const intro=String(note.intro || '').trim(),text=String(note.text || '');
-        const separateIntro=intro && !text.trimStart().startsWith(intro)?intro:'';
-        preview.textContent=[separateIntro,text].filter(Boolean).join(' ');
-        if(separateIntro){const p=document.createElement('p');p.className='feed-copy-intro';p.textContent=separateIntro;full.append(p);}
-        for(const block of paragraphs(text)){
-            const lines=block.split('\n').map(s=>s.trim()).filter(Boolean);
-            if(lines.length>1 && lines.every(s=>/^[-•]\s+/.test(s))){
-                const list=document.createElement('ul');for(const line of lines){const item=document.createElement('li');item.textContent=line.replace(/^[-•]\s+/,'');list.append(item);}full.append(list);
-            }else{const p=document.createElement('p');p.textContent=block;full.append(p);}
-        }
-        const button=document.createElement('button');button.type='button';button.className='feed-read-more';button.hidden=true;
-        button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',full.id);
-        const label=document.createElement('span');label.textContent='Daha fazla göster';
-        const chevron=document.createElement('span');chevron.className='feed-read-chevron';chevron.textContent='⌄';chevron.setAttribute('aria-hidden','true');button.append(label,chevron);
-        const state={root,target,preview,full,button,label,open:false};
-        button.addEventListener('click',event=>{
-            event.stopPropagation();setOpen(state,!state.open);
-        });
-        target.append(preview,full,button);mounted.set(root,state);observer?.observe(target);schedule();
-        document.fonts?.ready.then(schedule);
+        const summary=document.createElement('p');full.append(summary);
+        const row=document.createElement('div');row.className='feed-copy-controls';
+        const button=document.createElement('button');button.type='button';button.className='feed-read-more';button.hidden=true;button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',full.id);
+        const label=document.createElement('span');label.textContent='Daha fazla göster';button.append(label);
+        const detailButton=document.createElement('button');detailButton.type='button';detailButton.className='feed-full-lesson';detailButton.textContent='Tam dersi oku';detailButton.hidden=true;detailButton.setAttribute('aria-haspopup','dialog');
+        const state={root,target,note,original,preview,full,summary,button,label,detailButton,open:false};
+        button.addEventListener('click',event=>{event.stopPropagation();const open=!state.open;if(open&&expanded&&expanded!==state)surface(expanded,false);surface(state,open);fit(state);window.dispatchEvent(new Event('lessogro:feed-layout'));});
+        detailButton.addEventListener('click',event=>{event.stopPropagation();showDetail(state);});
+        row.append(button,detailButton);target.append(preview,full,row);mounted.set(root,state);observer?.observe(target);schedule();document.fonts?.ready.then(schedule);
     }
     window.addEventListener('resize',()=>{schedule();syncQuizSnap();},{passive:true});
-    // Yeni kart mount() ile kaydolur; yorum/sayaç/video DOM'u bütün kartları
-    // yeniden ölçtürmez. Kaldırılmış kartlar sonraki mount/resize'da temizlenir.
     window.LessogroFeedReading=Object.freeze({mount,paragraphs,refresh:schedule,watchQuiz});
 })();

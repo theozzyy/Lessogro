@@ -1,0 +1,301 @@
+{
+  "status": "PASS",
+  "date": "2026-10-17",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "expanded": {
+        "height": 502,
+        "feedHeight": 502,
+        "top": 0,
+        "areaTop": 156.703125,
+        "areaBottom": 474,
+        "bottom": 502,
+        "buttons": [
+          {
+            "top": 393,
+            "bottom": 437,
+            "left": 14,
+            "right": 95.21875
+          },
+          {
+            "top": 393,
+            "bottom": 437,
+            "left": 105.21875,
+            "right": 181.078125
+          }
+        ],
+        "font": "15px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "PASS (four consecutive swipes)",
+      "touchPositions": [
+        502,
+        1004,
+        1506,
+        2008
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "expanded": {
+        "height": 778,
+        "feedHeight": 778,
+        "top": 0,
+        "areaTop": 482.0625,
+        "areaBottom": 750,
+        "bottom": 778,
+        "buttons": [
+          {
+            "top": 669,
+            "bottom": 713,
+            "left": 14,
+            "right": 101.984375
+          },
+          {
+            "top": 669,
+            "bottom": 713,
+            "left": 113.984375,
+            "right": 189.84375
+          }
+        ],
+        "font": "16px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "PASS (four consecutive swipes)",
+      "touchPositions": [
+        778,
+        1556,
+        2334,
+        3112
+      ]
+    },
+    {
+      "viewport": [
+        508,
+        905
+      ],
+      "expanded": {
+        "height": 839,
+        "feedHeight": 839,
+        "top": 0,
+        "areaTop": 543.0625,
+        "areaBottom": 811,
+        "bottom": 839,
+        "buttons": [
+          {
+            "top": 730,
+            "bottom": 774,
+            "left": 54,
+            "right": 141.984375
+          },
+          {
+            "top": 730,
+            "bottom": 774,
+            "left": 153.984375,
+            "right": 229.84375
+          }
+        ],
+        "font": "16px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "PASS (four consecutive swipes)",
+      "touchPositions": [
+        839,
+        1678,
+        2517,
+        3356
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "expanded": {
+        "height": 324,
+        "feedHeight": 324,
+        "top": 0,
+        "areaTop": 101.046875,
+        "areaBottom": 296,
+        "bottom": 324,
+        "buttons": [
+          {
+            "top": 215,
+            "bottom": 259,
+            "left": 222,
+            "right": 303.21875
+          },
+          {
+            "top": 215,
+            "bottom": 259,
+            "left": 313.21875,
+            "right": 389.078125
+          }
+        ],
+        "font": "15px",
+        "scrollSnap": "y mandatory",
+        "innerScrollers": []
+      },
+      "longLessonsChecked": 25,
+      "fullDetailAndReturn": "PASS",
+      "touchScroll": "not run in landscape",
+      "touchPositions": []
+    },
+    {
+      "interactions": "like, save, open comments, share PASS",
+      "scope": "Real app handlers with local memory/account/share stubs. No user backend data written."
+    },
+    {
+      "newMediaCards": 9,
+      "decodedAll": true,
+      "media": [
+        {
+          "key": "legacy-10034",
+          "file": "assets/licensed-v59/amazon.jpg",
+          "credit": "Amazon havzası — uzaydan nehir ve orman — NASA — Public domain"
+        },
+        {
+          "key": "legacy-10050",
+          "file": "assets/licensed-v59/nile.jpg",
+          "credit": "Nil Deltası — Terra/MISR gözlemi —  — Public domain"
+        },
+        {
+          "key": "legacy-10055",
+          "file": "assets/licensed-v59/olympus.jpg",
+          "credit": "Olympus Mons — Viking görüntü mozaiği — NASA/JPL/USGS — Public domain"
+        },
+        {
+          "key": "legacy-10067",
+          "file": "assets/licensed-v59/bee.jpg",
+          "credit": "Çiçekte polen toplayan arı — Jon Sullivan — Public domain"
+        },
+        {
+          "key": "science-astronomi-ay-tutulmasi",
+          "file": "assets/licensed-v59/eclipse.jpg",
+          "credit": "3 Mart 2007 tam Ay tutulması — fotoğraf dizisi — U.S. Navy photos by Mass Communication Specialist Seaman Joshua Valcarcel — Public domain"
+        },
+        {
+          "key": "science-astronomi-io-volkanlari",
+          "file": "assets/licensed-v59/io.jpg",
+          "credit": "Io — Galileo yüzey mozaiği — NASA / JPL / University of Arizona — Public domain"
+        },
+        {
+          "key": "science-biyoloji-mutualizm",
+          "file": "assets/licensed-v59/bee.jpg",
+          "credit": "Çiçekte polen toplayan arı — Jon Sullivan — Public domain"
+        },
+        {
+          "key": "social-delta",
+          "file": "assets/licensed-v59/nile.jpg",
+          "credit": "Nil Deltası — Terra/MISR gözlemi —  — Public domain"
+        },
+        {
+          "key": "social-menderes",
+          "file": "assets/licensed-v59/amazon.jpg",
+          "credit": "Amazon havzası — uzaydan nehir ve orman — NASA — Public domain"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "newVideo": {
+        "width": 540,
+        "height": 960,
+        "duration": 49.623991,
+        "muted": true,
+        "paused": true,
+        "controls": true,
+        "autoPlay": false,
+        "track": "tr"
+      },
+      "playPause": "PASS (native pause button clicked)",
+      "muteProperty": "PASS",
+      "captionsLoadedAndToggled": "PASS",
+      "hiddenSearchDoesNotBlockPlay": "PASS",
+      "visibleSearchPauses": "PASS",
+      "scrollAwayPause": "PASS",
+      "nativeControlAreaUncovered": true,
+      "scheduler": [
+        {
+          "index": 12,
+          "key": "legacy-10137"
+        },
+        {
+          "index": 25,
+          "key": "science-biyoloji-transkripsiyon"
+        },
+        {
+          "index": 38,
+          "key": "science-fizik-ohm"
+        },
+        {
+          "index": 51,
+          "key": "v56-fizik-t01-q4"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "newVideo": {
+        "width": 540,
+        "height": 960,
+        "duration": 49.623991,
+        "muted": true,
+        "paused": true,
+        "controls": true,
+        "autoPlay": false,
+        "track": "tr"
+      },
+      "playPause": "PASS (native pause button clicked)",
+      "muteProperty": "PASS",
+      "captionsLoadedAndToggled": "PASS",
+      "hiddenSearchDoesNotBlockPlay": "PASS",
+      "visibleSearchPauses": "PASS",
+      "scrollAwayPause": "PASS",
+      "nativeControlAreaUncovered": true,
+      "scheduler": [
+        {
+          "index": 12,
+          "key": "legacy-10137"
+        },
+        {
+          "index": 25,
+          "key": "science-biyoloji-transkripsiyon"
+        },
+        {
+          "index": 38,
+          "key": "science-fizik-ohm"
+        },
+        {
+          "index": 51,
+          "key": "v56-fizik-t01-q4"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "scope": "Headless Chrome mobile component integration with actual CSS/JS, extracted createReelElement and social handlers. Real MP4 decoding. Not a live-account/real-device or backend test."
+}
