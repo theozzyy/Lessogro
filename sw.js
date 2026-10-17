@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v57)
+/* Lessogro — Service Worker (v58)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v57';
+const CACHE = 'lessogro-v58';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -191,6 +191,7 @@ SHELL.push('extra-facts-v53.js');
 SHELL.push('extra-facts-v56.js', 'licensed-media-v56.js', 'gorsel-lisanslari.html', 'media-license-inventory-v56.json');
 SHELL.push('extra-facts-v57.js', 'licensed-media-v57.js', 'feed-reading.js', 'feed-reading.css', 'media-license-inventory-v57.json');
 SHELL.push('feed-videos.js', 'feed-videos.css', 'assets/video-v57/inventory.json');
+SHELL.push('licensed-media-v58.js', 'gorsel-lisanslari-v58.html', 'media-license-inventory-v58.json');
 SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');
 SHELL.push('test-image-policy.js');

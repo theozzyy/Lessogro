@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "modifiedExisting": [
+    "app.js",
+    "content-engine.js",
+    "feed-reading.css",
+    "feed-reading.js",
+    "feed-videos.css",
+    "feed-videos.js",
+    "gorsel-lisanslari.html",
+    "index.html",
+    "sw.js",
+    "viewport.js"
+  ],
+  "noOldFilesDeleted": true,
+  "preservedFacts": 1805,
+  "preservedCourseLessonTrees": {
+    "Tarih": 101,
+    "Coğrafya": 98,
+    "Vatandaşlık": 96,
+    "Müzecilik": 97,
+    "Edebiyat": 98,
+    "Psikoloji": 95,
+    "Astronomi": 92,
+    "Biyoloji": 97,
+    "Sanat": 95,
+    "Felsefe": 97,
+    "Fizik": 96,
+    "Kimya": 96,
+    "Matematik": 98,
+    "Tıp": 90,
+    "Müzik": 96,
+    "Mimari": 96,
+    "Teknoloji": 97,
+    "İngilizce": 170
+  },
+  "visibleCards": 1273,
+  "externalMediaCards": 219,
+  "originalDiagramCards": 1054,
+  "newMediaHashes": 19,
+  "first30": [
+    {
+      "key": "legacy-10109",
+      "external": true
+    },
+    {
+      "key": "english-link-who",
+      "external": false
+    },
+    {
+      "key": "science-fizik-enerji-korunumu",
+      "external": false
+    },
+    {
+      "key": "social-muson",
+      "external": true
+    },
+    {
+      "key": "humanities-yerel-mimari",
+      "external": false
+    },
+    {
+      "key": "legacy-10040",
+      "external": false
+    },
+    {
+      "key": "legacy-10003",
+      "external": true
+    },
+    {
+      "key": "social-deniz-tuzlulugu",
+      "external": false
+    },
+    {
+      "key": "v57-mimari-t01-q4",
+      "external": false
+    },
+    {
+      "key": "social-rosetta",
+      "external": true
+    },
+    {
+      "key": "english-future-will-offer",
+      "external": false
+    },
+    {
+      "key": "science-kimya-doygun-cozelti",
+      "external": false
+    },
+    {
+      "key": "science-biyoloji-ribozom",
+      "external": true
+    },
+    {
+      "key": "social-reform",
+      "external": false
+    },
+    {
+      "key": "science-fizik-polarizasyon",
+      "external": false
+    },
+    {
+      "key": "science-biyoloji-liken",
+      "external": true
+    },
+    {
+      "key": "legacy-10116",
+      "external": false
+    },
+    {
+      "key": "humanities-suphecilik",
+      "external": false
+    },
+    {
+      "key": "science-biyoloji-osmoz",
+      "external": true
+    },
+    {
+      "key": "v45-philosophy-premise",
+      "external": false
+    },
+    {
+      "key": "legacy-10028",
+      "external": false
+    },
+    {
+      "key": "humanities-dijitallestirme",
+      "external": true
+    },
+    {
+      "key": "social-api",
+      "external": false
+    },
+    {
+      "key": "legacy-10132",
+      "external": false
+    },
+    {
+      "key": "social-projeksiyon",
+      "external": true
+    },
+    {
+      "key": "english-future-arrangement",
+      "external": false
+    },
+    {
+      "key": "v45-music-triad",
+      "external": false
+    },
+    {
+      "key": "humanities-ekomuze",
+      "external": true
+    },
+    {
+      "key": "science-fizik-pascal",
+      "external": false
+    },
+    {
+      "key": "v56-kimya-t03-q4",
+      "external": false
+    }
+  ],
+  "wholeCatalogVisitedOnceBeforeRepeat": true,
+  "syntaxFiles": 8,
+  "limits": "Local VM/data checks only; no real account, database, GitHub or ad calls."
+}

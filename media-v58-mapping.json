@@ -1,0 +1,447 @@
+{
+  "date": "2026-10-17",
+  "entries": [
+    {
+      "id": "rosetta",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARosetta_Stone%2C_British_Museum.jpg",
+      "kind": "photograph",
+      "contentKeys": [
+        "legacy-10003",
+        "legacy-10087",
+        "social-paleografi",
+        "social-rosetta",
+        "humanities-muzeoloji",
+        "humanities-epigrafi",
+        "v45-museum-accessioning",
+        "v45-museum-handling-base",
+        "v45-museum-silica-gel"
+      ]
+    },
+    {
+      "id": "ecoli",
+      "source": "https://commons.wikimedia.org/wiki/File%3AE_coli_at_10000x%2C_original.jpg",
+      "kind": "micrograph",
+      "contentKeys": [
+        "science-biyoloji-prokaryot",
+        "science-biyoloji-ayristiricilar",
+        "science-biyoloji-bakteri-bolunme",
+        "science-biyoloji-liken",
+        "v56-biyoloji-t04-q1"
+      ]
+    },
+    {
+      "id": "hela",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHeLa-III.jpg",
+      "kind": "micrograph",
+      "contentKeys": [
+        "legacy-10007",
+        "legacy-10144",
+        "science-biyoloji-ribozom",
+        "science-biyoloji-lizozom",
+        "science-biyoloji-granullu-er",
+        "science-biyoloji-fosfolipit-zar",
+        "science-biyoloji-osmoz",
+        "science-biyoloji-aktif-tasima",
+        "science-biyoloji-mitoz",
+        "science-biyoloji-mayoz",
+        "science-biyoloji-krossing-over",
+        "science-biyoloji-kodon",
+        "science-biyoloji-transkripsiyon",
+        "science-biyoloji-enzim",
+        "science-biyoloji-denaturasyon",
+        "science-biyoloji-biyocesitlilik",
+        "science-biyoloji-virus-konak",
+        "science-biyoloji-knidosit",
+        "science-tip-hemoglobin",
+        "science-tip-akyuvar",
+        "science-tip-sinoatriyal-dugum",
+        "science-tip-glomerulus",
+        "science-tip-safra",
+        "science-tip-pepsin",
+        "science-tip-sinaps",
+        "science-tip-retina",
+        "science-tip-cubuk-koni",
+        "science-tip-koklea",
+        "science-tip-kemik-iligi",
+        "science-tip-lenf-sistemi",
+        "science-tip-dalak",
+        "v53-biyoloji-enzim-veri-yorumlama-q1",
+        "v53-biyoloji-mayoz-n-c-tablosu-q1",
+        "v56-biyoloji-t02-q4",
+        "v56-biyoloji-t04-q4",
+        "v57-biyoloji-t03-q1",
+        "v57-biyoloji-t03-q4",
+        "v57-tip-t03-q1",
+        "v57-tip-t03-q4"
+      ]
+    },
+    {
+      "id": "stomata",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASEM_Furcraea_foetida_leave_05.jpg",
+      "kind": "micrograph",
+      "contentKeys": [
+        "legacy-10109",
+        "legacy-10114",
+        "science-biyoloji-bitki-duvari",
+        "science-biyoloji-ureticiler",
+        "science-biyoloji-mantar-kitin",
+        "science-biyoloji-ksilem",
+        "science-biyoloji-floem",
+        "science-biyoloji-stoma",
+        "science-biyoloji-oksin-isik",
+        "science-biyoloji-tozlasma",
+        "v57-biyoloji-t04-q1",
+        "v57-biyoloji-t04-q4"
+      ]
+    },
+    {
+      "id": "canyon",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGrand_Canyon_South_Rim_at_Sunset.jpg",
+      "kind": "photograph",
+      "contentKeys": [
+        "social-izohips",
+        "social-erozyon",
+        "social-delta",
+        "social-menderes",
+        "social-su-bolumu",
+        "social-karst",
+        "social-buzul-vadisi",
+        "social-kapali-havza",
+        "v56-cografya-t01-q1",
+        "v56-cografya-t01-q4",
+        "v56-cografya-t02-q4",
+        "v56-cografya-t04-q4",
+        "v57-cografya-t04-q4"
+      ]
+    },
+    {
+      "id": "kadesh",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATreaty_of_Kadesh.jpg",
+      "kind": "photograph",
+      "contentKeys": [
+        "legacy-10010",
+        "legacy-10039",
+        "legacy-10066",
+        "legacy-10088",
+        "social-hattusa",
+        "humanities-isik-dozu",
+        "humanities-doga-tarihi",
+        "v45-museum-metal-fingerprints"
+      ]
+    },
+    {
+      "id": "folio",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATitle_Page_-_Shakespeare_First_Folio_(1623)%2C_title_page_-_BL.jpg",
+      "kind": "archival-reproduction",
+      "contentKeys": [
+        "legacy-10046",
+        "legacy-10089",
+        "legacy-10095",
+        "humanities-tragedya",
+        "humanities-eser-odunc",
+        "humanities-dijitallestirme",
+        "humanities-in-situ",
+        "humanities-diorama",
+        "humanities-ekomuze",
+        "v53-muzecilik-provenans-karar-q1",
+        "v53-edebiyat-anlatim-mesafesi-q1",
+        "v56-edebiyat-t02-q1",
+        "v56-muzecilik-t04-q1"
+      ]
+    },
+    {
+      "id": "vermeer",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGirl_with_a_Pearl_Earring.jpg",
+      "kind": "artwork-reproduction",
+      "contentKeys": [
+        "legacy-10090",
+        "humanities-fresk",
+        "humanities-vitray",
+        "humanities-negatif-alan",
+        "humanities-sfumato",
+        "humanities-pointilizm",
+        "humanities-tamamlayici-renk",
+        "humanities-doygunluk",
+        "humanities-otoportre",
+        "humanities-provenans",
+        "humanities-muzeografi",
+        "humanities-dokunsal-kopya",
+        "humanities-sesli-betimleme",
+        "humanities-metadata",
+        "humanities-acik-hava-muzesi",
+        "humanities-somut-olmayan-miras",
+        "v45-museum-dissociation",
+        "v56-muzecilik-t02-q4",
+        "v56-sanat-t02-q4",
+        "v56-sanat-t03-q1",
+        "v57-sanat-t03-q4",
+        "v57-sanat-t04-q1",
+        "v57-sanat-t04-q4"
+      ]
+    },
+    {
+      "id": "aqueduct",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAncient_Roman_aqueduct_(Alba_Fucens).jpg",
+      "kind": "photograph",
+      "contentKeys": [
+        "legacy-10049",
+        "legacy-10065",
+        "social-roma-yollari",
+        "social-roma-su-kemeri",
+        "social-roma-senatosu",
+        "humanities-besik-tonoz",
+        "humanities-kilit-tasi",
+        "v57-mimari-t01-q1"
+      ]
+    },
+    {
+      "id": "finches",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADarwin's_finches_by_Gould.jpg",
+      "kind": "archival-illustration",
+      "contentKeys": [
+        "legacy-10113",
+        "v56-biyoloji-t03-q4",
+        "v57-biyoloji-t01-q4"
+      ]
+    },
+    {
+      "id": "magna",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMagna_Carta_(1215)_-_BL_Cotton_MS_Augustus_II_106.jpg",
+      "kind": "archival-reproduction",
+      "contentKeys": [
+        "legacy-10042",
+        "social-birincil-kaynak",
+        "social-tarih-kaynak-elestirisi",
+        "v56-tarih-t04-q1"
+      ]
+    },
+    {
+      "id": "sivas",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASivas_Congress_September_1919.jpg",
+      "kind": "archival-photograph",
+      "contentKeys": [
+        "social-tbmm-acilisi",
+        "social-sivas-kongresi",
+        "v53-tarih-kongre-kararlari-karsilastirma-q1"
+      ]
+    },
+    {
+      "id": "constitution",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKanun-i_Esasi.jpg",
+      "kind": "archival-reproduction",
+      "contentKeys": [
+        "legacy-10063",
+        "legacy-10091",
+        "social-kanuniesasi",
+        "humanities-koleksiyon-deposu",
+        "humanities-eser-etiketi",
+        "humanities-uv-filtre",
+        "v45-museum-deaccessioning",
+        "v45-museum-emergency-plan"
+      ]
+    },
+    {
+      "id": "parliament",
+      "source": "https://commons.wikimedia.org/wiki/File%3AOttoman_Parliament_1877.jpg",
+      "kind": "archival-illustration",
+      "contentKeys": [
+        "humanities-durum-raporu",
+        "humanities-zararli-izleme",
+        "humanities-eser-destegi",
+        "v45-museum-padded-cart"
+      ]
+    },
+    {
+      "id": "lausanne",
+      "source": "https://commons.wikimedia.org/wiki/File%3ATreaty_of_Lausanne_1923_(Greek).jpg",
+      "kind": "archival-reproduction",
+      "contentKeys": [
+        "legacy-10072"
+      ]
+    },
+    {
+      "id": "alphabet",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAtaturk-September_20%2C_1928.jpg",
+      "kind": "archival-photograph",
+      "contentKeys": [
+        "social-harf-devrimi"
+      ]
+    },
+    {
+      "id": "gutenberg",
+      "source": "https://commons.wikimedia.org/wiki/File%3AGutenberg_Bible_scan.jpg",
+      "kind": "archival-reproduction",
+      "contentKeys": [
+        "social-gutenberg",
+        "humanities-kurator",
+        "humanities-replika",
+        "humanities-etnografya",
+        "v45-museum-location-update",
+        "v53-muzecilik-zararli-verisi-q1"
+      ]
+    },
+    {
+      "id": "wilson",
+      "source": "https://commons.wikimedia.org/wiki/File%3A01-08a.gif",
+      "kind": "archival-reproduction",
+      "contentKeys": [
+        "v57-tarih-t03-q1",
+        "v57-tarih-t03-q4"
+      ]
+    },
+    {
+      "id": "eiffel",
+      "source": "https://commons.wikimedia.org/wiki/File%3AEiffel_tower_in_the_morning.jpg",
+      "kind": "photograph",
+      "contentKeys": [
+        "legacy-10022"
+      ]
+    },
+    {
+      "id": "reuse-blue-marble",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "kind": "previously-verified-media",
+      "contentKeys": [
+        "legacy-10011",
+        "legacy-10015",
+        "legacy-10031",
+        "legacy-10034",
+        "legacy-10045",
+        "legacy-10048",
+        "legacy-10050",
+        "legacy-10078",
+        "legacy-10079",
+        "legacy-10106",
+        "science-astronomi-yildiz-paralaksi",
+        "science-astronomi-ay-evreleri",
+        "science-astronomi-gunes-tutulmasi",
+        "science-astronomi-ay-tutulmasi",
+        "science-astronomi-kutlecekim-kilidi",
+        "science-astronomi-gelgit",
+        "science-astronomi-efemeris-ekliptik",
+        "science-astronomi-pulsar",
+        "science-astronomi-yorungede-serbest-dusus",
+        "social-meridyen",
+        "social-yerel-saat",
+        "social-enlem",
+        "social-muson",
+        "social-savan",
+        "v56-astronomi-t02-q1",
+        "v57-astronomi-t01-q1",
+        "v57-astronomi-t01-q4"
+      ]
+    },
+    {
+      "id": "reuse-gobekli-tepe",
+      "source": "https://commons.wikimedia.org/wiki/File:The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png",
+      "kind": "previously-verified-media",
+      "contentKeys": [
+        "social-arkeoloji",
+        "social-arkeolojik-katman",
+        "social-neolitik-tarim",
+        "humanities-arkeolojik-baglam",
+        "v53-tarih-radyokarbon-kanit-siniri-q1"
+      ]
+    },
+    {
+      "id": "reuse-hagia-sophia",
+      "source": "https://commons.wikimedia.org/wiki/File:2017-09-01_Turkey,_Istanbul_DSC_3511_DxO.jpg",
+      "kind": "previously-verified-media",
+      "contentKeys": [
+        "legacy-10069",
+        "humanities-pandantif"
+      ]
+    },
+    {
+      "id": "reuse-piano",
+      "source": "https://commons.wikimedia.org/wiki/File:Side_view_of_a_Piano.jpg",
+      "kind": "previously-verified-media",
+      "contentKeys": [
+        "humanities-tini",
+        "humanities-oktav",
+        "humanities-yarim-ses",
+        "humanities-pentatonik",
+        "humanities-klavsen",
+        "v45-music-enharmonic",
+        "v53-muzik-armonik-spektrum-q1",
+        "v57-muzik-t01-q1",
+        "v57-muzik-t01-q4",
+        "v57-muzik-t03-q1"
+      ]
+    }
+  ],
+  "distribution": {
+    "Tarih": {
+      "external": 28,
+      "schematic": 45
+    },
+    "Coğrafya": {
+      "external": 25,
+      "schematic": 45
+    },
+    "Vatandaşlık": {
+      "external": 0,
+      "schematic": 66
+    },
+    "Müzecilik": {
+      "external": 47,
+      "schematic": 20
+    },
+    "Edebiyat": {
+      "external": 5,
+      "schematic": 65
+    },
+    "Psikoloji": {
+      "external": 0,
+      "schematic": 63
+    },
+    "Astronomi": {
+      "external": 19,
+      "schematic": 45
+    },
+    "Biyoloji": {
+      "external": 47,
+      "schematic": 20
+    },
+    "Sanat": {
+      "external": 13,
+      "schematic": 54
+    },
+    "Felsefe": {
+      "external": 0,
+      "schematic": 67
+    },
+    "Fizik": {
+      "external": 0,
+      "schematic": 64
+    },
+    "Kimya": {
+      "external": 1,
+      "schematic": 63
+    },
+    "Matematik": {
+      "external": 0,
+      "schematic": 64
+    },
+    "Tıp": {
+      "external": 16,
+      "schematic": 46
+    },
+    "Müzik": {
+      "external": 11,
+      "schematic": 55
+    },
+    "Mimari": {
+      "external": 7,
+      "schematic": 59
+    },
+    "Teknoloji": {
+      "external": 0,
+      "schematic": 67
+    },
+    "İngilizce": {
+      "external": 0,
+      "schematic": 146
+    }
+  }
+}

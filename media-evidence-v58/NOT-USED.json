@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fern",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFern_sporangia_in_Saratoga_CA.jpg",
+    "reason": "Mevcut kartlarda yeterince kesin konu eşleşmesi yok; sırf fotoğraf sayısını artırmak için kullanılmadı."
+  },
+  {
+    "id": "salmonella",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASalmonella_enteritidis_in_color.jpg",
+    "reason": "Mevcut kartlarda yeterince kesin konu eşleşmesi yok; sırf fotoğraf sayısını artırmak için kullanılmadı."
+  },
+  {
+    "id": "volcano",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMSH80_eruption_mount_st_helens_plume_05-18-80.jpg",
+    "reason": "Mevcut kartlarda yeterince kesin konu eşleşmesi yok; sırf fotoğraf sayısını artırmak için kullanılmadı."
+  },
+  {
+    "id": "tanzimat",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATanzimatFermani.png",
+    "reason": "Sayfa PD-old70 etiketli olsa da US etiketi eksik; modern kitap baskısından alınan görselin yapımcısı ve özgün eser kimliği yeterince açık değil. Kullanılmadı."
+  }
+]

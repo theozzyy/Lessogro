@@ -1,0 +1,391 @@
+{
+  "version": 58,
+  "base": 57,
+  "deleted": [],
+  "entries": [
+    {
+      "path": "AKIS-V58-KILAVUZU.md",
+      "change": "added",
+      "bytes": 12792,
+      "sha256": "8044c1903394afd0e92fea903f1825101686455e96d43d16cf974bb6848c67a3"
+    },
+    {
+      "path": "app.js",
+      "change": "modified",
+      "bytes": 117742,
+      "sha256": "62c292c3360f704c92d30490b7474baf7bc29d464bdbb262835bd0ab27ac3006"
+    },
+    {
+      "path": "assets/licensed-v58/alphabet.jpg",
+      "change": "added",
+      "bytes": 212512,
+      "sha256": "5ab456147251f86f1ae6c8bf04f79f16ad4350d931be34211ac7eb6db3a65154"
+    },
+    {
+      "path": "assets/licensed-v58/aqueduct.jpg",
+      "change": "added",
+      "bytes": 222866,
+      "sha256": "bfe36e9d0e44562f9a13560f2b8d922ccdacaa89b6c6cf38bf76a03aebc8a665"
+    },
+    {
+      "path": "assets/licensed-v58/canyon.jpg",
+      "change": "added",
+      "bytes": 658437,
+      "sha256": "8836b69c06c9202b119abcb91701580fe35d5b402d49b13bb0ab9475114b0b18"
+    },
+    {
+      "path": "assets/licensed-v58/constitution.jpg",
+      "change": "added",
+      "bytes": 86153,
+      "sha256": "0e2efe44076599c4e3376177817fa4c10532c977ecfcb7bf093c42abe96a807a"
+    },
+    {
+      "path": "assets/licensed-v58/ecoli.jpg",
+      "change": "added",
+      "bytes": 176291,
+      "sha256": "d890ec6df2acce1af2d03c87da7e6eb6224150744916038b2b1f888aedc363ff"
+    },
+    {
+      "path": "assets/licensed-v58/eiffel.jpg",
+      "change": "added",
+      "bytes": 81812,
+      "sha256": "c1526f9e542fc7a2093c33d69f15ec73e48d6ea3f1dee1ae5396ff96ba38da51"
+    },
+    {
+      "path": "assets/licensed-v58/finches.jpg",
+      "change": "added",
+      "bytes": 146817,
+      "sha256": "b0cd0645871ea58afc83452c3a2edcd19746e02a115d1d073bc49962e07d7bdc"
+    },
+    {
+      "path": "assets/licensed-v58/folio.jpg",
+      "change": "added",
+      "bytes": 529925,
+      "sha256": "0d0acca83c81944b085f799cac16d625d4fe5e8e0e3bc43a315137c90592226d"
+    },
+    {
+      "path": "assets/licensed-v58/gutenberg.jpg",
+      "change": "added",
+      "bytes": 36002,
+      "sha256": "bcbf53c3a9539468c44e60b0471a3efe3c665866ee4fbba82cabd9e7fa1279a5"
+    },
+    {
+      "path": "assets/licensed-v58/hela.jpg",
+      "change": "added",
+      "bytes": 606405,
+      "sha256": "e2a46863c5c75f602b1aa85223f9112db7820004afd1d3bb37e872ed367b6f4e"
+    },
+    {
+      "path": "assets/licensed-v58/kadesh.jpg",
+      "change": "added",
+      "bytes": 531939,
+      "sha256": "d190e94e3f01671a8110302657a0cac2abf340dd09b5acbe9056010a0ae151c1"
+    },
+    {
+      "path": "assets/licensed-v58/lausanne.jpg",
+      "change": "added",
+      "bytes": 142001,
+      "sha256": "e12c2e58b308315a3c71a5bf88acb6964b86bc6c2b03ff5d26b9eca8b5d4d507"
+    },
+    {
+      "path": "assets/licensed-v58/magna.jpg",
+      "change": "added",
+      "bytes": 182242,
+      "sha256": "0bb0cc5b07b78bc1790118573ba3f2a9e35b241be58ad56dc4c80a8614d4a4d3"
+    },
+    {
+      "path": "assets/licensed-v58/parliament.jpg",
+      "change": "added",
+      "bytes": 185535,
+      "sha256": "8ea4fdb4e0692fc8c40d98f7fa151c350cdb3fcce6dbc8bf0f0ccea2416981ab"
+    },
+    {
+      "path": "assets/licensed-v58/rosetta.jpg",
+      "change": "added",
+      "bytes": 686388,
+      "sha256": "7665df3b82e13c0b0dd8947f0ed30acb9855ec4a1eb6ef01374bbc56e81a0b7b"
+    },
+    {
+      "path": "assets/licensed-v58/sivas.jpg",
+      "change": "added",
+      "bytes": 124288,
+      "sha256": "b5af56b92f9e9a2ecb1ce2bc4ae81a53ac3a21f0277b9d46057ea86d140cf49c"
+    },
+    {
+      "path": "assets/licensed-v58/stomata.jpg",
+      "change": "added",
+      "bytes": 431481,
+      "sha256": "08b4d83a7e81adaaaa943a0fb7c08a960fac2ff1cc43bc1b4b29552a6c310fb0"
+    },
+    {
+      "path": "assets/licensed-v58/vermeer.jpg",
+      "change": "added",
+      "bytes": 333433,
+      "sha256": "424018df49148289785ca3f050a515d851ba216310780184a1df337576eb3e58"
+    },
+    {
+      "path": "assets/licensed-v58/wilson.jpg",
+      "change": "added",
+      "bytes": 176416,
+      "sha256": "b69b4bf83fc7003bbdb66642c858640b03420fe601e96d07135741b99ee5005a"
+    },
+    {
+      "path": "content-engine.js",
+      "change": "modified",
+      "bytes": 6569,
+      "sha256": "aec44e34e5cdb635ef012f6f8dc2b03fbed61049a5aab91b68ebf58b668fa41e"
+    },
+    {
+      "path": "feed-reading.css",
+      "change": "modified",
+      "bytes": 6549,
+      "sha256": "db9ca309d10f4ed03f9e374fe4e6a314fd6936a2b762686e2493b8b900bb04c4"
+    },
+    {
+      "path": "feed-reading.js",
+      "change": "modified",
+      "bytes": 6997,
+      "sha256": "4fd2ddb9eb009967c416f7a8ffe7a61fa1f3a69982ea749ecb244d033569cfc9"
+    },
+    {
+      "path": "feed-videos.css",
+      "change": "modified",
+      "bytes": 1419,
+      "sha256": "8b4b29e4087296ac02dafc58953097c5de017c02215f499484f257a4eb62a1b4"
+    },
+    {
+      "path": "feed-videos.js",
+      "change": "modified",
+      "bytes": 5463,
+      "sha256": "0386481259da05cda5dca35ab43c31d6a23c689d2222ce218aac1bb9b9452904"
+    },
+    {
+      "path": "gorsel-lisanslari-v58.html",
+      "change": "added",
+      "bytes": 27362,
+      "sha256": "ed62180ba6d3fdd179f715ff0fa0ab37766d0c2a698100d60fdaf0c4b2d2cf58"
+    },
+    {
+      "path": "gorsel-lisanslari.html",
+      "change": "modified",
+      "bytes": 378030,
+      "sha256": "c898609d43883a242bb2bd9b138260cb09db2724de40847dedb6310f4bdb5b4a"
+    },
+    {
+      "path": "index.html",
+      "change": "modified",
+      "bytes": 45692,
+      "sha256": "bc15aefa341ed13e9b9f8861b1d6e8b40eb1a09d762ea6a332a4df6150a38d5b"
+    },
+    {
+      "path": "licensed-media-v58.js",
+      "change": "added",
+      "bytes": 41654,
+      "sha256": "061ee90c142a09fb21045d1024c163ff7678f9c0b922a7b0e1b4ab2ca4926f99"
+    },
+    {
+      "path": "media-evidence-v58/alphabet.json",
+      "change": "added",
+      "bytes": 1496,
+      "sha256": "450011e9d8268a85a22e03aa4bbdcd12ae23372e73d96a0985a592e347406c08"
+    },
+    {
+      "path": "media-evidence-v58/aqueduct.json",
+      "change": "added",
+      "bytes": 1626,
+      "sha256": "0b9fb6d4bd8b030cbacc2b6c981c2c9e21b07ae53b73f09f9034cf8233266677"
+    },
+    {
+      "path": "media-evidence-v58/canyon.json",
+      "change": "added",
+      "bytes": 1626,
+      "sha256": "95a30e0d5c726f1273296bf6751b46f93afe8c5a272551ceb667872f8d6adceb"
+    },
+    {
+      "path": "media-evidence-v58/constitution.json",
+      "change": "added",
+      "bytes": 2154,
+      "sha256": "3b81cd3fc93ec650ad96cc51a49d62215e7f34ba3b0c1a381d68636959256023"
+    },
+    {
+      "path": "media-evidence-v58/ecoli.json",
+      "change": "added",
+      "bytes": 2573,
+      "sha256": "8c57607b4ffee5a4884de622f0a1da731cf047decd135b5947de10c8ed4e8bc0"
+    },
+    {
+      "path": "media-evidence-v58/eiffel.json",
+      "change": "added",
+      "bytes": 1721,
+      "sha256": "1dcd6058b74a19a230d50011a1cd38b067b2b8bb5d1b39b405dd976f8b8fb0ef"
+    },
+    {
+      "path": "media-evidence-v58/finches.json",
+      "change": "added",
+      "bytes": 1958,
+      "sha256": "1687a543adfef64a753f0607439930d65b1bb17aeabd63114ba4ed9fc4d79caa"
+    },
+    {
+      "path": "media-evidence-v58/folio.json",
+      "change": "added",
+      "bytes": 2292,
+      "sha256": "d6dd4cb25733f72aee0889b73a19f632e2c7e834cf5f514cc32fc8b0d7fea584"
+    },
+    {
+      "path": "media-evidence-v58/gutenberg.json",
+      "change": "added",
+      "bytes": 1670,
+      "sha256": "15a6b2321b72335c0858eac81c55e9601612f2b3f617124e81f1be492208ac6c"
+    },
+    {
+      "path": "media-evidence-v58/hela.json",
+      "change": "added",
+      "bytes": 1360,
+      "sha256": "14ab9b0686a5b12946256d9007ff933d50d4ff583a1ae4e1366bbdb8d6fb367b"
+    },
+    {
+      "path": "media-evidence-v58/kadesh.json",
+      "change": "added",
+      "bytes": 2056,
+      "sha256": "37de71e2c2cef78a3ca9cde10ddd40310301dd2be3eac99d941a9f24665fb652"
+    },
+    {
+      "path": "media-evidence-v58/lausanne.json",
+      "change": "added",
+      "bytes": 1455,
+      "sha256": "25544e3aec91181d0cb76c60e18c2228580fd280f81c4589555d39a9a81f970f"
+    },
+    {
+      "path": "media-evidence-v58/magna.json",
+      "change": "added",
+      "bytes": 2225,
+      "sha256": "81e569602dedebcb07fe18168e05288012c41283232ed596284ba649e6225ff9"
+    },
+    {
+      "path": "media-evidence-v58/NOT-USED.json",
+      "change": "added",
+      "bytes": 1082,
+      "sha256": "a62ef6eaf12338b180b0d35e6a1cd5b1066919a012422932b10b2bf40846ccc1"
+    },
+    {
+      "path": "media-evidence-v58/parliament.json",
+      "change": "added",
+      "bytes": 1481,
+      "sha256": "8dea400186f5d35925971b180ab012751f6678c77e8221d0b5a58ae2309cac76"
+    },
+    {
+      "path": "media-evidence-v58/rosetta.json",
+      "change": "added",
+      "bytes": 1588,
+      "sha256": "4ffeaaff29d5e7f3e00dcfab5b4b5693078ab935eef7facd8139ae56281d9896"
+    },
+    {
+      "path": "media-evidence-v58/sivas.json",
+      "change": "added",
+      "bytes": 2064,
+      "sha256": "a1a1e98ccb180e8229d2cbd8999136450166b67154a0f6c6e50880465424026e"
+    },
+    {
+      "path": "media-evidence-v58/stomata.json",
+      "change": "added",
+      "bytes": 1608,
+      "sha256": "92d32593eaca2d31a76473fcf8fa088530154880fbb8e8df0e0c7ccf9a7874c8"
+    },
+    {
+      "path": "media-evidence-v58/vermeer.json",
+      "change": "added",
+      "bytes": 1881,
+      "sha256": "170be559c00c1a3c324549fa484a1cb242fee55dab5f48201cf847e04bc7d84c"
+    },
+    {
+      "path": "media-evidence-v58/wilson.json",
+      "change": "added",
+      "bytes": 1514,
+      "sha256": "6a369ce153ae54e196339d763818b514b990d8d6756adbb51d5ab5a711a4ab17"
+    },
+    {
+      "path": "media-license-inventory-v58.json",
+      "change": "added",
+      "bytes": 39013,
+      "sha256": "4739a3fa6a46517a8538785c729a3ae251718001faa2887d3f3488bae97e01e2"
+    },
+    {
+      "path": "media-v58-mapping.json",
+      "change": "added",
+      "bytes": 12546,
+      "sha256": "8ff4b820c7867ecd9ac2d60d15de547c45c70050611da76ffbfa47597a8399c3"
+    },
+    {
+      "path": "sw.js",
+      "change": "modified",
+      "bytes": 20729,
+      "sha256": "a4b628141ca7e54a650886811d19b5db0d53e56a47e5557b80801654426c2aa6"
+    },
+    {
+      "path": "tools/build-discover-media-v58.cjs",
+      "change": "added",
+      "bytes": 14952,
+      "sha256": "f94912532e813748f25832b712380d43d78463e77be462d831af96cdc8993bc5"
+    },
+    {
+      "path": "verification-v58/v58-320-collapsed.png",
+      "change": "added",
+      "bytes": 203435,
+      "sha256": "21cb841a167063c8ad0a7b5ee748a996b726a9c73d2a2a3c3499d1bedbac12b1"
+    },
+    {
+      "path": "verification-v58/v58-390-collapsed.png",
+      "change": "added",
+      "bytes": 351555,
+      "sha256": "548e0bf6521b259a24e945e685bf20cce0abc14f87e9aeaea6ec2567a6eaf6e5"
+    },
+    {
+      "path": "verification-v58/v58-508-collapsed.png",
+      "change": "added",
+      "bytes": 414878,
+      "sha256": "31a33e9cad9491dd2f76df9fc95b958d2355f9a8ee0307fd1ab657ca0f4cbb8a"
+    },
+    {
+      "path": "verification-v58/v58-ads-reading-check-results.json",
+      "change": "added",
+      "bytes": 4507,
+      "sha256": "6f3bba0d538849297109d8fa4a020508773cd29056e7a4c654532dab4afb8de7"
+    },
+    {
+      "path": "verification-v58/v58-eyfel-onizleme.png",
+      "change": "added",
+      "bytes": 262725,
+      "sha256": "88beb2a910acb11615ca3c356689cdd60c1ad9505da160838ea6f4f89328dd1f"
+    },
+    {
+      "path": "verification-v58/v58-flow-check-results.json",
+      "change": "added",
+      "bytes": 4055,
+      "sha256": "0b4e92dafd063917c92ec1fbfb00391a4402e521e624a95ffe8fabe87e733901"
+    },
+    {
+      "path": "verification-v58/v58-media-integration-results.json",
+      "change": "added",
+      "bytes": 5710,
+      "sha256": "0a8e5845da725eb792b79f236d99069b8e1df634107f43d62aac290fa880ceac"
+    },
+    {
+      "path": "verification-v58/v58-preservation-check-results.json",
+      "change": "added",
+      "bytes": 3160,
+      "sha256": "6271671c5d901f66778c1002a41bfab5ed86030495f6257b917d9716e1781a44"
+    },
+    {
+      "path": "verification-v58/v58-video-integration-check.json",
+      "change": "added",
+      "bytes": 4131,
+      "sha256": "d655a9ea78b54e982bb5759e86c18acc807d3b21053e290c5bfefa63ff2acc67"
+    },
+    {
+      "path": "viewport.js",
+      "change": "modified",
+      "bytes": 4385,
+      "sha256": "6d5213a2dbef00875c2a316841718b7bbf902456d01cd2c89a8d4041b5c8cd35"
+    }
+  ]
+}

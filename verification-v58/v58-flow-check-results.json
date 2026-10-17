@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "resizeBefore": {
+        "version": 57,
+        "before": 82.8125,
+        "after": 725.21875,
+        "anchorShift": 642.40625
+      },
+      "resizeAfter": {
+        "version": 58,
+        "before": 0.34375,
+        "after": 0.46875,
+        "anchorShift": 0.125
+      }
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "measure": {
+        "width": 320,
+        "card": 502,
+        "feed": 502,
+        "frame": 502,
+        "direction": "column",
+        "actionLeft": 262,
+        "copyRight": 252,
+        "copyTop": 234.046875,
+        "headerBottom": 125,
+        "copyOverflow": "visible",
+        "preview": 108,
+        "line": 21.6,
+        "bodyWidth": 320,
+        "buttons": [
+          {
+            "width": 44,
+            "height": 44,
+            "top": 212.15625
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 282.671875
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 353.1875
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 423.703125
+          }
+        ]
+      },
+      "scrolls": [
+        502,
+        1004,
+        1506,
+        2008
+      ],
+      "opened": {
+        "height": 1056,
+        "inner": 767,
+        "client": 767
+      },
+      "actions": "like/save/comments/share PASS",
+      "expandCollapse": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "measure": {
+        "width": 390,
+        "card": 778,
+        "feed": 778,
+        "frame": 778,
+        "direction": "column",
+        "actionLeft": 332,
+        "copyRight": 322,
+        "copyTop": 485.59375,
+        "headerBottom": 125,
+        "copyOverflow": "visible",
+        "preview": 131,
+        "line": 26.208,
+        "bodyWidth": 390,
+        "buttons": [
+          {
+            "width": 44,
+            "height": 44,
+            "top": 479.8125
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 553.109375
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 626.40625
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 699.703125
+          }
+        ]
+      },
+      "scrolls": [
+        778,
+        1556,
+        2334,
+        3112
+      ],
+      "opened": {
+        "height": 1200,
+        "inner": 795,
+        "client": 795
+      },
+      "actions": "like/save/comments/share PASS",
+      "expandCollapse": "PASS"
+    },
+    {
+      "viewport": [
+        508,
+        905
+      ],
+      "measure": {
+        "width": 428,
+        "card": 839,
+        "feed": 839,
+        "frame": 839,
+        "direction": "column",
+        "actionLeft": 410,
+        "copyRight": 400,
+        "copyTop": 537.609375,
+        "headerBottom": 125,
+        "copyOverflow": "visible",
+        "preview": 140,
+        "line": 28,
+        "bodyWidth": 508,
+        "buttons": [
+          {
+            "width": 44,
+            "height": 44,
+            "top": 540.8125
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 614.109375
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 687.40625
+          },
+          {
+            "width": 44,
+            "height": 44,
+            "top": 760.703125
+          }
+        ]
+      },
+      "scrolls": [
+        839,
+        1678,
+        2517,
+        3356
+      ],
+      "opened": {
+        "height": 1188,
+        "inner": 758,
+        "client": 758
+      },
+      "actions": "like/save/comments/share PASS",
+      "expandCollapse": "PASS"
+    },
+    {
+      "oversizedQuickQuiz": "PASS",
+      "scroll": 466,
+      "fixtureOnly": "Extra-long local feedback for layout stress; no question data or reward written."
+    },
+    {
+      "eiffelExistingLesson": "PASS",
+      "preview": "v58-eyfel-onizleme.png"
+    }
+  ],
+  "errors": [],
+  "remote": []
+}
