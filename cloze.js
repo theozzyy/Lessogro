@@ -2121,7 +2121,7 @@ async function finish() {
     S.ended = true; S.finalizing = true; persistDraft(true); updateHint(); setView('result');
     g('cz-fill').style.width = '100%'; g('cz-fill').classList.toggle('full',passed); g('cz-fill').classList.toggle('failed',!passed); g('cz-step').textContent = '5 / 5';
     const e = g('cz-end'); e.innerHTML = '<p>Test sonucun kaydediliyor…</p>';
-    const pts = calcPoints(S.first,S.retryOk,S.total), [label,icon] = passed ? gradeOf(pts) : ['Başarısız','xc']; S.pts = pts;
+    const pts = calcPoints(S.first,S.retryOk,S.total), [label,icon] = passed ? gradeOf(pts) : ['Başarısız — tekrar dene','xc']; S.pts = pts;
     // Yerel en iyi sonuç bulut ödülünün kanıtı değildir. Yalnız eski makbuz kimlikleri
     // gönderilir; sunucu aynı kullanıcının gerçek eski makbuzlarını doğrular.
     let inkStopped = false;

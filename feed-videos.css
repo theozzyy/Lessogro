@@ -1,0 +1,5 @@
+:is(#reels-page,#single-note-container) .video-lesson-reel .reel-media-frame{height:auto;aspect-ratio:9/16;max-height:none;background:#091319;}
+.reading-reel .lesson-video{position:relative;display:block;width:100%;height:100%;object-fit:contain;z-index:2;background:#091319;}
+.reading-reel .video-lesson-notice{margin:8px 16px 0;color:#c6cfcc;font-size:11px;line-height:1.4;}
+.reading-reel .video-lesson-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 16px 3px;font-size:11px;line-height:1.4;}
+.reading-reel .video-lesson-links a,.reading-reel .video-lesson-links button{padding:7px 0;color:#c9dcd5;text-decoration:underline;text-underline-offset:3px;background:none;border:0;font:inherit;}

@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-10-17T10:08:33.653Z",
+  "component": "Actual createReelElement extracted from app.js, actual reading module and all index stylesheet links in order; minimal local stubs for auth/media/ads/audio.",
+  "results": [
+    {
+      "viewport": "320x568",
+      "collapsed": {
+        "previewHeight": 120,
+        "lineHeight": 24,
+        "copyOverflow": "visible",
+        "copyWidth": 320,
+        "reelWidth": 320,
+        "pageWidth": 320,
+        "scrollWidth": 320,
+        "mediaBottom": 298,
+        "copyTop": 346,
+        "actionsWidth": 288,
+        "actionsDirection": "row"
+      },
+      "expanded": {
+        "overflow": "visible",
+        "body": 320,
+        "content": 623,
+        "height": 623,
+        "outer": 985,
+        "outerHeight": 502
+      },
+      "checks": "PASS"
+    },
+    {
+      "viewport": "360x740",
+      "collapsed": {
+        "previewHeight": 120,
+        "lineHeight": 24,
+        "copyOverflow": "visible",
+        "copyWidth": 360,
+        "reelWidth": 360,
+        "pageWidth": 360,
+        "scrollWidth": 360,
+        "mediaBottom": 414,
+        "copyTop": 462,
+        "actionsWidth": 328,
+        "actionsDirection": "row"
+      },
+      "expanded": {
+        "overflow": "visible",
+        "body": 360,
+        "content": 623,
+        "height": 623,
+        "outer": 1101,
+        "outerHeight": 674
+      },
+      "checks": "PASS"
+    },
+    {
+      "viewport": "390x844",
+      "collapsed": {
+        "previewHeight": 120,
+        "lineHeight": 24,
+        "copyOverflow": "visible",
+        "copyWidth": 390,
+        "reelWidth": 390,
+        "pageWidth": 390,
+        "scrollWidth": 390,
+        "mediaBottom": 455.59375,
+        "copyTop": 503.59375,
+        "actionsWidth": 358,
+        "actionsDirection": "row"
+      },
+      "expanded": {
+        "overflow": "visible",
+        "body": 390,
+        "content": 528,
+        "height": 528,
+        "outer": 1048,
+        "outerHeight": 778
+      },
+      "checks": "PASS"
+    },
+    {
+      "resizing": "900px kısa görünüm →320px beş satır sınırı ve düğme PASS"
+    },
+    {
+      "shortContent": "PASS",
+      "sourcePreservation": "PASS",
+      "safeTextDOM": "PASS",
+      "longTitle": "PASS",
+      "oneExpandedCard": "PASS",
+      "keyboardAndAria": "PASS",
+      "reducedMotion": "PASS",
+      "remoteRequests": 0,
+      "pageErrors": 0
+    }
+  ],
+  "limits": [
+    "Headless Chrome component check; no real-device touch/VoiceOver run.",
+    "No signed-in account, live network, ad request or reward operation tested.",
+    "Local licensed photo is used only to inspect media geometry, not new editorial media mapping."
+  ]
+}

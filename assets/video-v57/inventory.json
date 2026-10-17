@@ -1,0 +1,228 @@
+{
+  "version": 57,
+  "createdAt": "2026-10-17",
+  "media": [
+    {
+      "id": "ohm",
+      "contentKey": "science-fizik-ohm",
+      "title": "Ohm yasası: ne sabit?",
+      "course": "Fizik",
+      "src": "assets/video-v57/ohm.mp4",
+      "poster": "assets/video-v57/ohm-poster.jpg",
+      "captions": "assets/video-v57/ohm.tr.vtt",
+      "transcript": "assets/video-v57/ohm-transcript.txt",
+      "duration": 55.478,
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "voiceLabel": "Türkçe yapay ses",
+      "visualLabel": "Özgün hareketli şema",
+      "aiGeneratedRealisticVisuals": false,
+      "syntheticNarration": true,
+      "impersonation": false,
+      "autoPlaySound": false,
+      "backgroundMusic": false,
+      "textProvenance": "Bu çalışma için yazılmış özgün Türkçe anlatım; bilgi denetimi kaynağı ayrıca belirtilmiştir.",
+      "textRights": "Özgün proje metni; üçüncü taraf anlatım kaydı veya metin kopyası kullanılmadı.",
+      "visualProvenance": "v57-render-videos.py tarafından temel çizgi, şekil ve metinden üretilmiş özgün şema; dış görsel kullanılmadı.",
+      "visualRights": "Özgün proje çizimi; lisanslı stok, üçüncü taraf çizim veya AI gerçekçi görüntü içermiyor.",
+      "fontOutputRights": "Windows Arial raster yazı çıktısı; font dosyası dağıtılmaz. https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+      "voiceModel": "Coqui tts_models/tr/common-voice/glow-tts",
+      "vocoder": "Coqui vocoder_models/tr/common-voice/hifigan",
+      "voiceModelLicense": "MIT",
+      "vocoderLicense": "MIT",
+      "trainingAudioSource": "Mozilla Common Voice",
+      "trainingAudioLicense": "CC0-1.0",
+      "modelEvidence": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
+      "trainingEvidence": "https://commonvoice.mozilla.org/dav/terms",
+      "factsSource": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "files": [
+        {
+          "path": "assets/video-v57/ohm.mp4",
+          "bytes": 1062810,
+          "sha256": "04c8c716e4963d4961fbf77866163c31c2f53e22efb7c8f6396987b27427031b"
+        },
+        {
+          "path": "assets/video-v57/ohm-poster.jpg",
+          "bytes": 65618,
+          "sha256": "8b7f646344118e8f55d07df194f9d8e717e695f5afd8829163601cfe60c6ed15"
+        },
+        {
+          "path": "assets/video-v57/ohm.tr.vtt",
+          "bytes": 1440,
+          "sha256": "3e26d354874e91f616e5bb4dc82e70c841aec0369c0bac66b05e45bb311ec23e"
+        },
+        {
+          "path": "assets/video-v57/ohm-transcript.txt",
+          "bytes": 1212,
+          "sha256": "00fb07b55e6f17d39b4173f267d6b0accacce98db708929c81b3e672c32fce4a"
+        },
+        {
+          "path": "assets/video-v57/ohm.timing.json",
+          "bytes": 2656,
+          "sha256": "f3192a464caf94b7f0034faa98bde6fe9060fdf3a6f3acb3bd2a7738ccf302a3"
+        }
+      ],
+      "captionTiming": "Cümle zamanlamaları içinde sözcük sayısına göre bölünmüş kısa altyazılar; sözcük hizalaması iddiası yoktur.",
+      "createdAt": "2026-10-17",
+      "attribution": "Lessogro için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
+      "licenseEvidence": "assets/video-v57/model-license-evidence.json",
+      "narrationEmbeddedInMP4": true,
+      "audioMaster": {
+        "fileName": "ohm.wav",
+        "retainedLocally": true,
+        "distributedInApp": false,
+        "bytes": 2446632,
+        "sha256": "1d35d2b6d8a7e71d2dcc1fca1e53652dcf08f7fbc6af20d112c8e415975712ac"
+      }
+    },
+    {
+      "id": "pisagor",
+      "contentKey": "legacy-10137",
+      "title": "Pisagor: önce hipotenüsü bul",
+      "course": "Matematik",
+      "src": "assets/video-v57/pisagor.mp4",
+      "poster": "assets/video-v57/pisagor-poster.jpg",
+      "captions": "assets/video-v57/pisagor.tr.vtt",
+      "transcript": "assets/video-v57/pisagor-transcript.txt",
+      "duration": 53.082,
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "voiceLabel": "Türkçe yapay ses",
+      "visualLabel": "Özgün hareketli şema",
+      "aiGeneratedRealisticVisuals": false,
+      "syntheticNarration": true,
+      "impersonation": false,
+      "autoPlaySound": false,
+      "backgroundMusic": false,
+      "textProvenance": "Bu çalışma için yazılmış özgün Türkçe anlatım; bilgi denetimi kaynağı ayrıca belirtilmiştir.",
+      "textRights": "Özgün proje metni; üçüncü taraf anlatım kaydı veya metin kopyası kullanılmadı.",
+      "visualProvenance": "v57-render-videos.py tarafından temel çizgi, şekil ve metinden üretilmiş özgün şema; dış görsel kullanılmadı.",
+      "visualRights": "Özgün proje çizimi; lisanslı stok, üçüncü taraf çizim veya AI gerçekçi görüntü içermiyor.",
+      "fontOutputRights": "Windows Arial raster yazı çıktısı; font dosyası dağıtılmaz. https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+      "voiceModel": "Coqui tts_models/tr/common-voice/glow-tts",
+      "vocoder": "Coqui vocoder_models/tr/common-voice/hifigan",
+      "voiceModelLicense": "MIT",
+      "vocoderLicense": "MIT",
+      "trainingAudioSource": "Mozilla Common Voice",
+      "trainingAudioLicense": "CC0-1.0",
+      "modelEvidence": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
+      "trainingEvidence": "https://commonvoice.mozilla.org/dav/terms",
+      "factsSource": "https://openstax.org/books/elementary-algebra-2e/pages/3-4-solve-geometry-applications-triangles-rectangles-and-the-pythagorean-theorem",
+      "files": [
+        {
+          "path": "assets/video-v57/pisagor.mp4",
+          "bytes": 938297,
+          "sha256": "c7ef65da4bc364212a0b6b00dc08a1a5d4a2d2431295a88d9935a5460e88836c"
+        },
+        {
+          "path": "assets/video-v57/pisagor-poster.jpg",
+          "bytes": 59093,
+          "sha256": "5e0da6064a858e78c52470b5c333297232c6ecf2bc75d670102b7a81c9960c7f"
+        },
+        {
+          "path": "assets/video-v57/pisagor.tr.vtt",
+          "bytes": 1285,
+          "sha256": "ff95a81138d455abdf18bf1d6856e7f2b032566ab86a224ee71f71e9dde6abd7"
+        },
+        {
+          "path": "assets/video-v57/pisagor-transcript.txt",
+          "bytes": 1108,
+          "sha256": "94b72d0b0810058bd16138dae07e0a0f7f2df339a116ea14eb490d9f25e45295"
+        },
+        {
+          "path": "assets/video-v57/pisagor.timing.json",
+          "bytes": 2550,
+          "sha256": "384b40539bcab81f470ba00ec0f9f1b83822e0a8c243a3844c70f7e7adf52c17"
+        }
+      ],
+      "captionTiming": "Cümle zamanlamaları içinde sözcük sayısına göre bölünmüş kısa altyazılar; sözcük hizalaması iddiası yoktur.",
+      "createdAt": "2026-10-17",
+      "attribution": "Lessogro için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
+      "licenseEvidence": "assets/video-v57/model-license-evidence.json",
+      "narrationEmbeddedInMP4": true,
+      "audioMaster": {
+        "fileName": "pisagor.wav",
+        "retainedLocally": true,
+        "distributedInApp": false,
+        "bytes": 2340966,
+        "sha256": "d6e9eddee13bf47459f41c655ef43433b37806d67ec836bf7eaecfaf61a47d48"
+      }
+    },
+    {
+      "id": "transkripsiyon",
+      "contentKey": "science-biyoloji-transkripsiyon",
+      "title": "DNA'dan RNA'ya: transkripsiyon",
+      "course": "Biyoloji",
+      "src": "assets/video-v57/transkripsiyon.mp4",
+      "poster": "assets/video-v57/transkripsiyon-poster.jpg",
+      "captions": "assets/video-v57/transkripsiyon.tr.vtt",
+      "transcript": "assets/video-v57/transkripsiyon-transcript.txt",
+      "duration": 55.526,
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "voiceLabel": "Türkçe yapay ses",
+      "visualLabel": "Özgün hareketli şema",
+      "aiGeneratedRealisticVisuals": false,
+      "syntheticNarration": true,
+      "impersonation": false,
+      "autoPlaySound": false,
+      "backgroundMusic": false,
+      "textProvenance": "Bu çalışma için yazılmış özgün Türkçe anlatım; bilgi denetimi kaynağı ayrıca belirtilmiştir.",
+      "textRights": "Özgün proje metni; üçüncü taraf anlatım kaydı veya metin kopyası kullanılmadı.",
+      "visualProvenance": "v57-render-videos.py tarafından temel çizgi, şekil ve metinden üretilmiş özgün şema; dış görsel kullanılmadı.",
+      "visualRights": "Özgün proje çizimi; lisanslı stok, üçüncü taraf çizim veya AI gerçekçi görüntü içermiyor.",
+      "fontOutputRights": "Windows Arial raster yazı çıktısı; font dosyası dağıtılmaz. https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+      "voiceModel": "Coqui tts_models/tr/common-voice/glow-tts",
+      "vocoder": "Coqui vocoder_models/tr/common-voice/hifigan",
+      "voiceModelLicense": "MIT",
+      "vocoderLicense": "MIT",
+      "trainingAudioSource": "Mozilla Common Voice",
+      "trainingAudioLicense": "CC0-1.0",
+      "modelEvidence": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
+      "trainingEvidence": "https://commonvoice.mozilla.org/dav/terms",
+      "factsSource": "https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription",
+      "files": [
+        {
+          "path": "assets/video-v57/transkripsiyon.mp4",
+          "bytes": 1121440,
+          "sha256": "adc4d887e89308535d1a507cdbfb6b4d3bf4bb5a2c4e836853c278b3acbac676"
+        },
+        {
+          "path": "assets/video-v57/transkripsiyon-poster.jpg",
+          "bytes": 68718,
+          "sha256": "22e47fda271bcb1f6b29364c970aa01cf72b1272962a625a78a9f505d5c5a51b"
+        },
+        {
+          "path": "assets/video-v57/transkripsiyon.tr.vtt",
+          "bytes": 1587,
+          "sha256": "0dcf3c7062070f528b9fdb09f3d57051b34b9e88d9e42781282f97629b866e0a"
+        },
+        {
+          "path": "assets/video-v57/transkripsiyon-transcript.txt",
+          "bytes": 1304,
+          "sha256": "36445a702eb9ae72ba9b3c416b16438bd51e4d4fbd77b109b3b52d40ecef4982"
+        },
+        {
+          "path": "assets/video-v57/transkripsiyon.timing.json",
+          "bytes": 2789,
+          "sha256": "f4b72fec694c0fd1b06a9fba1750879e89f0920d16c5de647232d554e3c0b74c"
+        }
+      ],
+      "captionTiming": "Cümle zamanlamaları içinde sözcük sayısına göre bölünmüş kısa altyazılar; sözcük hizalaması iddiası yoktur.",
+      "createdAt": "2026-10-17",
+      "attribution": "Lessogro için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
+      "licenseEvidence": "assets/video-v57/model-license-evidence.json",
+      "narrationEmbeddedInMP4": true,
+      "audioMaster": {
+        "fileName": "transkripsiyon.wav",
+        "retainedLocally": true,
+        "distributedInApp": false,
+        "bytes": 2448744,
+        "sha256": "2414f4b2224989be05391d6d2e5aaf8f9e9576123b2d79dcfd97926719c66072"
+      }
+    }
+  ]
+}

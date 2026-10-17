@@ -1,0 +1,65 @@
+{
+  "createdAt": "2026-10-17",
+  "checks": [
+    {
+      "id": "ohm",
+      "encodedBytes": 1062810,
+      "duration": 55.478,
+      "fullDecode": "passed",
+      "dimensions": [
+        540,
+        960
+      ],
+      "motionWithinScene": "passed",
+      "captionCues": 14,
+      "maxCaptionLines": 2,
+      "maxCaptionLineCharacters": 39,
+      "captionTranscriptExact": true,
+      "audioSampleRate": 22050,
+      "audioPeak": 0.8787,
+      "audioRMS": 0.1319,
+      "audioClippedSamples": 0,
+      "humanListeningReview": "not independently verified"
+    },
+    {
+      "id": "pisagor",
+      "encodedBytes": 938297,
+      "duration": 53.082,
+      "fullDecode": "passed",
+      "dimensions": [
+        540,
+        960
+      ],
+      "motionWithinScene": "passed",
+      "captionCues": 14,
+      "maxCaptionLines": 2,
+      "maxCaptionLineCharacters": 39,
+      "captionTranscriptExact": true,
+      "audioSampleRate": 22050,
+      "audioPeak": 0.88,
+      "audioRMS": 0.1191,
+      "audioClippedSamples": 0,
+      "humanListeningReview": "not independently verified"
+    },
+    {
+      "id": "transkripsiyon",
+      "encodedBytes": 1121440,
+      "duration": 55.526,
+      "fullDecode": "passed",
+      "dimensions": [
+        540,
+        960
+      ],
+      "motionWithinScene": "passed",
+      "captionCues": 15,
+      "maxCaptionLines": 2,
+      "maxCaptionLineCharacters": 39,
+      "captionTranscriptExact": true,
+      "audioSampleRate": 22050,
+      "audioPeak": 0.8798,
+      "audioRMS": 0.1219,
+      "audioClippedSamples": 0,
+      "humanListeningReview": "not independently verified"
+    }
+  ]
+}

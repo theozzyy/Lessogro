@@ -1,0 +1,1586 @@
+{
+  "v56-tarih-t01-q1": {
+    "kind": "steps",
+    "title": "Belgenin kanıt sınırı",
+    "nodes": [
+      "Yazar ve muhatabı belirle",
+      "Hazırlanma amacını incele",
+      "Desteklenen iddiayı ayır"
+    ],
+    "note": "Çağdaş bir belge, bütün içeriğini otomatik olarak doğrulamaz.",
+    "source": "https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/"
+  },
+  "v56-tarih-t01-q4": {
+    "kind": "compare",
+    "title": "Bağımsız tanıklık",
+    "nodes": [
+      "Aynı ilk haberi aktaran metinler",
+      "Bağımsız oluşmuş kayıtlar",
+      "Bilgi zincirinin niteliği"
+    ],
+    "note": "Metin sayısı ile bağımsız tanık sayısı aynı değildir.",
+    "source": "https://www.archives.gov/education/research/history-in-the-raw.html"
+  },
+  "v56-tarih-t02-q1": {
+    "kind": "steps",
+    "title": "Tarihî fotoğrafı okumak",
+    "nodes": [
+      "Kadrajda görünen ayrıntı",
+      "Çekim yeri, zamanı ve amacı",
+      "Temsil edilebilen grubun sınırı"
+    ],
+    "note": "Bir meydandaki kalabalık, bütün ülkenin görüşünü tek başına göstermez.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/"
+  },
+  "v56-tarih-t02-q4": {
+    "kind": "compare",
+    "title": "Haberde temsil",
+    "nodes": [
+      "Haberde söz verilen kişiler",
+      "Editoryal seçme ve sunum",
+      "Dışarıda kalan olası görüşler"
+    ],
+    "note": "Haberde yer verilmeyen grubun var olmadığı sonucu çıkmaz.",
+    "source": "https://blogs.loc.gov/teachers/2015/10/read-all-about-it-a-new-teachers-guide-to-analyzing-newspapers/"
+  },
+  "v56-tarih-t03-q1": {
+    "kind": "flow",
+    "title": "Marshall Planının işlevi",
+    "nodes": [
+      "Savaş sonrası ekonomik sorunlar",
+      "Üretim ve ticarete destek",
+      "Avrupa’da ekonomik toparlanma"
+    ],
+    "note": "Ekonomik yardım ile askerî ittifak aynı araç değildir.",
+    "source": "https://www.archives.gov/milestone-documents/marshall-plan"
+  },
+  "v56-tarih-t03-q4": {
+    "kind": "compare",
+    "title": "Truman ve Marshall",
+    "nodes": [
+      "Truman: Türkiye ve Yunanistan’a yardım",
+      "Askerî ve ekonomik destek",
+      "Marshall: Avrupa’nın toparlanması"
+    ],
+    "note": "Aynı dönem, programların hedef ve kapsamını özdeş yapmaz.",
+    "source": "https://www.archives.gov/milestone-documents/truman-doctrine"
+  },
+  "v56-tarih-t04-q1": {
+    "kind": "steps",
+    "title": "Hak belgesini bağlamında okumak",
+    "nodes": [
+      "İlk metin ve hak sahipleri",
+      "Dönemin güç ilişkileri",
+      "Sonradan oluşan simgesel anlam"
+    ],
+    "note": "Magna Carta, 1215’te günümüzdeki genel oy hakkını kurmuş değildir.",
+    "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/"
+  },
+  "v56-tarih-t04-q4": {
+    "kind": "steps",
+    "title": "Arşivdeki yokluğu değerlendirmek",
+    "nodes": [
+      "Hangi kayıtlar üretildi?",
+      "Hangileri korundu ve erişilebilir?",
+      "Listenin kapsamı neydi?"
+    ],
+    "note": "Az kayıt, bir topluluğun var olmadığını kendiliğinden kanıtlamaz.",
+    "source": "https://www.nationalarchives.gov.uk/help-with-your-research/start-here/what-are-archives/"
+  },
+  "v56-ingilizce-t01-q1": {
+    "kind": "steps",
+    "title": "Geçmişte önceki olay",
+    "nodes": [
+      "Önce gerçekleşen olay",
+      "had + past participle",
+      "Geçmiş referans anı"
+    ],
+    "note": "Past perfect, her eski olay için otomatik olarak kullanılmaz.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect"
+  },
+  "v56-ingilizce-t01-q4": {
+    "kind": "compare",
+    "title": "Karma koşulun zamanları",
+    "nodes": [
+      "Koşul: Gerçekleşmemiş geçmiş",
+      "If + past perfect",
+      "Sonuç şimdi: would + yalın fiil"
+    ],
+    "note": "Geçmiş koşul ile şimdiki varsayımsal sonuç birbirinden ayrılır.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed"
+  },
+  "v56-ingilizce-t02-q1": {
+    "kind": "compare",
+    "title": "Şimdiki çıkarımın gücü",
+    "nodes": [
+      "must: Güçlü olumlu çıkarım",
+      "may / might: Olasılık",
+      "can’t: Güçlü olumsuz çıkarım"
+    ],
+    "note": "Bunlar çıkarım işlevleridir; kanıt ve bağlam önemlidir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"
+  },
+  "v56-ingilizce-t02-q4": {
+    "kind": "steps",
+    "title": "Geçmişe modal çıkarım",
+    "nodes": [
+      "Mevcut kanıt",
+      "modal + have + üçüncü biçim",
+      "Geçmiş olay hakkında çıkarım"
+    ],
+    "note": "Must have ile geçmiş zorunluluk bildiren had to aynı işlevde değildir.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"
+  },
+  "v56-ingilizce-t03-q1": {
+    "kind": "flow",
+    "title": "Tanımlayan ilgi cümlesi",
+    "nodes": [
+      "Kişi veya nesne grubu",
+      "Ayırt edici ilgi cümlesi",
+      "Kapsamı daralan grup"
+    ],
+    "note": "Bir alt grubun özelliği bütün gruba kendiliğinden yayılmaz.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses"
+  },
+  "v56-ingilizce-t03-q4": {
+    "kind": "steps",
+    "title": "Edilgen bilgi odağı",
+    "nodes": [
+      "Eylemden etkilenen özne",
+      "Zamana uygun be + üçüncü biçim",
+      "Gerekirse by ile yapan"
+    ],
+    "note": "Yapanın yazılmaması, dünyada yapan olmadığı anlamına gelmez.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives"
+  },
+  "v56-ingilizce-t04-q1": {
+    "kind": "compare",
+    "title": "Karşıtlık yapıları",
+    "nodes": [
+      "although + özne ve yüklem",
+      "despite + isim veya -ing",
+      "in spite of + isim veya -ing"
+    ],
+    "note": "Despite of standart yapı değildir; despite the fact that mümkündür.",
+    "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/in-spite-of-and-despite"
+  },
+  "v56-ingilizce-t04-q4": {
+    "kind": "compare",
+    "title": "Used to yapıları",
+    "nodes": [
+      "used to + fiil: Geçmiş alışkanlık",
+      "be used to + -ing: Alışkınlık",
+      "get used to + -ing: Alışma süreci"
+    ],
+    "note": "Alışkınlık yapısındaki to, mastar işareti gibi değerlendirilmez.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to"
+  },
+  "v56-felsefe-t01-q1": {
+    "kind": "compare",
+    "title": "Koşulun yönü",
+    "nodes": [
+      "P ise Q",
+      "P doğru, Q yanlış: Karşı örnek",
+      "Q doğru olması P’yi kanıtlamaz"
+    ],
+    "note": "Gerekli koşul, tek başına yeterli koşul olmak zorunda değildir.",
+    "source": "https://plato.stanford.edu/entries/necessary-sufficient/"
+  },
+  "v56-felsefe-t01-q4": {
+    "kind": "steps",
+    "title": "Geçerlilik ve sağlamlık",
+    "nodes": [
+      "Öncüllerden zorunlu sonuç",
+      "Geçerlilik: Biçimsel ilişki",
+      "Sağlamlık: Geçerli ve doğru öncüller"
+    ],
+    "note": "Sonucun doğru olması tek başına argümanı geçerli yapmaz.",
+    "source": "https://plato.stanford.edu/entries/logic-classical/"
+  },
+  "v56-felsefe-t02-q1": {
+    "kind": "flow",
+    "title": "Tümevarımsal destek",
+    "nodes": [
+      "Gözlenen örnekler",
+      "Daha geniş sonuç",
+      "Kanıtla desteklenen genelleme"
+    ],
+    "note": "Destek artabilir; gözlenmemiş bütün durumlar için zorunluluk çıkmaz.",
+    "source": "https://plato.stanford.edu/entries/induction-problem/"
+  },
+  "v56-felsefe-t02-q4": {
+    "kind": "compare",
+    "title": "Doğru inanç ve bilgi",
+    "nodes": [
+      "Bir şeye inanma",
+      "İnancın doğru olması",
+      "Gerekçe ile rastlantı sorunu"
+    ],
+    "note": "Gettier türü örnekler, gerekçeli doğru inancın yeterliliğini tartışır.",
+    "source": "https://plato.stanford.edu/entries/knowledge-analysis/"
+  },
+  "v56-felsefe-t03-q1": {
+    "kind": "compare",
+    "title": "Kişisel özdeşlik",
+    "nodes": [
+      "Nitelik bakımından benzerlik",
+      "Sayısal olarak aynı kişi olma",
+      "Belleksel veya bedensel süreklilik"
+    ],
+    "note": "Özdeşlik ölçütleri felsefede tartışmalıdır; tıbbi teşhis kuralı değildir.",
+    "source": "https://plato.stanford.edu/entries/identity-personal/"
+  },
+  "v56-felsefe-t03-q4": {
+    "kind": "compare",
+    "title": "Sonuçları değerlendirmek",
+    "nodes": [
+      "Toplam yarar",
+      "Yarar ve yükün dağılımı",
+      "Modelin hesaba kattığı sonuçlar"
+    ],
+    "note": "En yüksek toplam, bütün etik itirazları kendiliğinden çözmez.",
+    "source": "https://plato.stanford.edu/entries/consequentialism/"
+  },
+  "v56-felsefe-t04-q1": {
+    "kind": "steps",
+    "title": "Sözleşmeyle meşruiyet",
+    "nodes": [
+      "Ortak kurallar",
+      "Varsayımsal anlaşma ölçütü",
+      "Otoritenin gerekçelendirilmesi"
+    ],
+    "note": "Sözleşme modeli, gerçekten imzalanmış belgeyi zorunlu varsaymaz.",
+    "source": "https://plato.stanford.edu/entries/contractarianism/"
+  },
+  "v56-felsefe-t04-q4": {
+    "kind": "compare",
+    "title": "Estetik yargının dayanakları",
+    "nodes": [
+      "Kişinin beğeni deneyimi",
+      "Biçim ve ifade gerekçeleri",
+      "Tarihsel veya ekonomik değer"
+    ],
+    "note": "Pahalı veya ünlü olmak tek başına estetik başarıyı kanıtlamaz.",
+    "source": "https://plato.stanford.edu/entries/aesthetic-judgment/"
+  },
+  "v56-edebiyat-t01-q1": {
+    "kind": "steps",
+    "title": "Anlatıcıya güveni incelemek",
+    "nodes": [
+      "Anlatıcının iddiası",
+      "Gösterilen olay ve davranış",
+      "Tutarlılık karşılaştırması"
+    ],
+    "note": "Anlatıcı ile gerçek yazar otomatik olarak aynı kişi sayılmaz.",
+    "source": "https://www.open.edu/openlearn/history-the-arts/literature/approaching-prose-fiction/content-section-2.3"
+  },
+  "v56-edebiyat-t01-q4": {
+    "kind": "compare",
+    "title": "Serbest dolaylı anlatım",
+    "nodes": [
+      "Üçüncü kişi anlatım çerçevesi",
+      "Karakterin duygu ve sözcükleri",
+      "Açık aktarma olmadan karışan sesler"
+    ],
+    "note": "Yalnız zamire değil, değerlendirmelerin kime ait olduğuna bakılır.",
+    "source": "https://www.open.edu/openlearn/education-development/approaching-language-literature-and-childhood/content-section-3.2"
+  },
+  "v56-edebiyat-t02-q1": {
+    "kind": "compare",
+    "title": "Dramatik ironide bilgi",
+    "nodes": [
+      "Okur veya seyircinin bildiği gerçek",
+      "Karakterin eksik bilgisi",
+      "Aynı sözün kazandığı farklı anlam"
+    ],
+    "note": "Bilgi farkı komik veya trajik etki oluşturabilir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/irony"
+  },
+  "v56-edebiyat-t02-q4": {
+    "kind": "compare",
+    "title": "Şiirde konuşan kim?",
+    "nodes": [
+      "Gerçek şair",
+      "Metinde kurulan konuşma kimliği",
+      "Şiirin seslendiği muhatap"
+    ],
+    "note": "Şiirdeki ben, şairin yaşamını doğrudan belgelemek zorunda değildir.",
+    "source": "https://www.poetryfoundation.org/articles/70117/teaching-the-persona-poem"
+  },
+  "v56-edebiyat-t03-q1": {
+    "kind": "flow",
+    "title": "Ad aktarmasında ilişki",
+    "nodes": [
+      "Söylenen sözcük",
+      "Benzerlik dışındaki bağ",
+      "Bağlamda kastedilen kavram"
+    ],
+    "note": "Salon alkışladı örneğinde yer, oradaki insanları temsil eder.",
+    "source": "https://www.poetryfoundation.org/education/glossary/metonymy"
+  },
+  "v56-edebiyat-t03-q4": {
+    "kind": "compare",
+    "title": "İmgenin duyuları",
+    "nodes": [
+      "Görme ve işitme",
+      "Koku ve tat",
+      "Dokunma duyusu"
+    ],
+    "note": "Duyusal imge yalnız görülen manzarayla sınırlı değildir.",
+    "source": "https://www.poetryfoundation.org/articles/70212/learning-image-and-description"
+  },
+  "v56-edebiyat-t04-q1": {
+    "kind": "steps",
+    "title": "Dize ile cümle sınırı",
+    "nodes": [
+      "Dizenin görsel sonu",
+      "Sonraki dizede süren söz grubu",
+      "Anlam ve dil bilgisinin tamamlanması"
+    ],
+    "note": "Anjambman, ölçü veya uyakla aynı özellik değildir.",
+    "source": "https://www.poetryfoundation.org/education/glossary/Enjambment"
+  },
+  "v56-edebiyat-t04-q4": {
+    "kind": "flow",
+    "title": "Şiirde düşünce dönüşü",
+    "nodes": [
+      "Başlangıçtaki sav veya tutum",
+      "Bölümler arasındaki ilişki",
+      "Yeni yön veya yeniden yorum"
+    ],
+    "note": "Volta, yalnız ama sözcüğünün bulunmasına indirgenmez.",
+    "source": "https://www.poetryfoundation.org/education/glossary/volta"
+  },
+  "v56-vatandaslik-t01-q1": {
+    "kind": "steps",
+    "title": "Hak sınırlamasını değerlendirmek",
+    "nodes": [
+      "Kanuni ve anayasal dayanak",
+      "Amaç ile araç ilişkisi",
+      "Ölçülülük ve diğer güvenceler"
+    ],
+    "note": "Kanunda yazılı olmak, diğer anayasal güvenceleri gereksiz kılmaz.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t01-q4": {
+    "kind": "compare",
+    "title": "Eşitlik ve düzenleme",
+    "nodes": [
+      "Farklı durumların incelenmesi",
+      "Erişim için koruyucu tedbir",
+      "Dayanak ve amacın değerlendirilmesi"
+    ],
+    "note": "Farklı işlem her zaman keyfî ayrıcalık veya her zaman meşru değildir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t02-q1": {
+    "kind": "steps",
+    "title": "Cezada zaman ve kanun",
+    "nodes": [
+      "Fiilin işlendiği zaman",
+      "O sıradaki suç ve ceza düzeni",
+      "Sonradan ağırlaştırmama güvencesi"
+    ],
+    "note": "Daha lehe kanunun uygulanması gibi ayrıntılar ayrıca düzenlenir.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t02-q4": {
+    "kind": "compare",
+    "title": "Suçlama ile hüküm",
+    "nodes": [
+      "Soruşturma veya isnat",
+      "Usulüne uygun yargılama",
+      "Suçluluğun hükmen sabit olması"
+    ],
+    "note": "Suçlama ve iddianame, kesin mahkûmiyetin yerine geçmez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t03-q1": {
+    "kind": "compare",
+    "title": "Verginin iki ilkesi",
+    "nodes": [
+      "Mali güç: Yükün dağılımı",
+      "Kanunilik: Hukuki dayanak",
+      "Adaletli ve dengeli vergi yükü"
+    ],
+    "note": "İdarenin gelir ihtiyacı tek başına yeni vergi koyma yetkisi vermez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t03-q4": {
+    "kind": "compare",
+    "title": "Başvurunun amacı",
+    "nodes": [
+      "Dilekçe: Sorun veya şikâyet",
+      "Bilgi edinme: Belgeye erişim",
+      "Usul ve istisnaların değerlendirilmesi"
+    ],
+    "note": "Başvuru hakkı, her talebin mutlaka kabulünü garanti etmez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t04-q1": {
+    "kind": "compare",
+    "title": "İdari birimin niteliği",
+    "nodes": [
+      "Merkezî idarenin taşra birimi",
+      "Mahallî idare",
+      "Hukuki yapı ve organların oluşumu"
+    ],
+    "note": "Aynı ilde hizmet vermek, iki kurumu aynı idari türe dönüştürmez.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-vatandaslik-t04-q4": {
+    "kind": "compare",
+    "title": "Yargısal denetimin sınırı",
+    "nodes": [
+      "İşlemin hukuka uygunluğu",
+      "Hukuka aykırılığın denetimi",
+      "İdare yerine politika seçmeme"
+    ],
+    "note": "Takdir yetkisi hukuki koşulların denetimini ortadan kaldırmaz.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+  },
+  "v56-cografya-t01-q1": {
+    "kind": "steps",
+    "title": "Yüzde eğimi kurmak",
+    "nodes": [
+      "Yükselti farkı",
+      "Yatay uzaklıkla aynı birim",
+      "Fark / yatay uzaklık × 100"
+    ],
+    "note": "Eş yükselti aralığı farklı haritalar doğrudan çizgi sıklığıyla kıyaslanmaz.",
+    "source": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+  },
+  "v56-cografya-t01-q4": {
+    "kind": "flow",
+    "title": "Basit havza su bütçesi",
+    "nodes": [
+      "Su girdileri",
+      "Su çıktıları",
+      "Depolama değişimi = girdi − çıktı"
+    ],
+    "note": "Aynı zaman aralığı ve bütün ilgili akışlar esas alınmalıdır.",
+    "source": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+  },
+  "v56-cografya-t02-q1": {
+    "kind": "flow",
+    "title": "Geçirimsiz yüzeyin etkisi",
+    "nodes": [
+      "Diğer koşullar aynıysa asfalt artışı",
+      "Sızma olanağında azalma",
+      "Daha hızlı yüzey akışı olasılığı"
+    ],
+    "note": "Yağış, eğim ve drenaj koşulları da tepe akımı etkiler.",
+    "source": "https://www.usgs.gov/water-science-school/science/impervious-surfaces-and-flooding?items_per_page=6&page=1&qt-science_center_objects=0"
+  },
+  "v56-cografya-t02-q4": {
+    "kind": "flow",
+    "title": "Okyanusta ısı taşınımı",
+    "nodes": [
+      "Isı depolayan deniz suyu",
+      "Akıntıyla enerji taşınması",
+      "Kıyı iklimine olası etki"
+    ],
+    "note": "Etki, rüzgâr yönü ve kıyı koşullarına da bağlıdır.",
+    "source": "https://oceanexplorer.noaa.gov/ocean-fact/climate/"
+  },
+  "v56-cografya-t03-q1": {
+    "kind": "compare",
+    "title": "Hava ve iklim",
+    "nodes": [
+      "Tek yer ve zamandaki hava",
+      "Uzun dönem dağılım ve ortalama",
+      "İklim normaliyle karşılaştırma"
+    ],
+    "note": "Tek bir soğuk hafta, uzun dönem eğilimini tek başına çürütmez.",
+    "source": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+  },
+  "v56-cografya-t03-q4": {
+    "kind": "steps",
+    "title": "Yaş bağımlılık oranı",
+    "nodes": [
+      "Pay: 0–14 ile 65+ yaş nüfusu",
+      "Payda: 15–64 yaş nüfusu",
+      "Pay / payda × 100"
+    ],
+    "note": "Yaş grubu oranı, fiilen çalışanlarla çalışmayanların sayımı değildir.",
+    "source": "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/final_mvi_report_1.pdf"
+  },
+  "v56-cografya-t04-q1": {
+    "kind": "compare",
+    "title": "Kent nüfusunda iki gösterge",
+    "nodes": [
+      "Kentte yaşayan kişi sayısı",
+      "Toplam nüfus içindeki kentsel pay",
+      "Tanım ve sınır değişiklikleri"
+    ],
+    "note": "Kentsel kişi sayısı azalırken kentleşme oranı yükselebilir.",
+    "source": "https://www.worldbank.org/en/topic/urbandevelopment/publication/demographic-trends-and-urbanization"
+  },
+  "v56-cografya-t04-q4": {
+    "kind": "flow",
+    "title": "Bağlı akifer ve akarsu",
+    "nodes": [
+      "Akiferden akarsuya katkı",
+      "Yoğun kuyu çekimi",
+      "Katkının azalabilmesi"
+    ],
+    "note": "Etki; bağlantı, geçirgenlik, uzaklık ve çekim miktarına bağlıdır.",
+    "source": "https://www.usgs.gov/publications/understanding-and-managing-effects-groundwater-pumping-streamflow"
+  },
+  "v56-psikoloji-t01-q1": {
+    "kind": "steps",
+    "title": "Weber oranını okumak",
+    "nodes": [
+      "Başlangıç uyaran şiddeti",
+      "Fark eşiği",
+      "Oran: Eşik / başlangıç şiddeti"
+    ],
+    "note": "Yaklaşım belirli duyu ve şiddet aralıklarında yaklaşık bir modeldir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception"
+  },
+  "v56-psikoloji-t01-q4": {
+    "kind": "compare",
+    "title": "Bağlam ve yorum",
+    "nodes": [
+      "Aynı belirsiz uyaran",
+      "Farklı bağlam veya beklenti",
+      "Farklı algısal yorum"
+    ],
+    "note": "Yorumun değişmesi, fiziksel uyaranın yok olduğu anlamına gelmez.",
+    "source": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception"
+  },
+  "v56-psikoloji-t02-q1": {
+    "kind": "compare",
+    "title": "Seyirci ve görev",
+    "nodes": [
+      "İyi öğrenilmiş basit görev",
+      "Yeni veya karmaşık görev",
+      "Performansta koşula bağlı etki"
+    ],
+    "note": "Başkalarının bulunması her görevde başarıyı artırmaz.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+  },
+  "v56-psikoloji-t02-q4": {
+    "kind": "flow",
+    "title": "Sosyal kaytarma",
+    "nodes": [
+      "Ortak grup ürünü",
+      "Bireysel katkının ayırt edilmemesi",
+      "Bazı üyelerde çaba azalması"
+    ],
+    "note": "Toplam ürün tek başına her üyenin katkısını göstermez.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+  },
+  "v56-psikoloji-t03-q1": {
+    "kind": "compare",
+    "title": "Uyma davranışının amacı",
+    "nodes": [
+      "Normatif: Kabul görme isteği",
+      "Bilgisel: Doğruyu bulma isteği",
+      "Özel görüş ve gerekçenin incelenmesi"
+    ],
+    "note": "Aynı görünen davranış, farklı etki süreçlerinden doğabilir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+  },
+  "v56-psikoloji-t03-q4": {
+    "kind": "flow",
+    "title": "Bilişsel çelişki",
+    "nodes": [
+      "Önemsenen tutum",
+      "Tutumla uyuşmayan seçilmiş davranış",
+      "Tutarlılığı yeniden kurma girişimi"
+    ],
+    "note": "Her görüş değişikliği bilişsel çelişkiyle açıklanmaz.",
+    "source": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion"
+  },
+  "v56-psikoloji-t04-q1": {
+    "kind": "compare",
+    "title": "Araştırmada zaman",
+    "nodes": [
+      "Kesitsel: Farklı yaşlar aynı zamanda",
+      "Boylamsal: Aynı kişiler zamanla",
+      "Kuşak ve katılımcı kaybı etkileri"
+    ],
+    "note": "Tasarımlar araştırma sorusu ve sınırlılıklarıyla değerlendirilir.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+  },
+  "v56-psikoloji-t04-q4": {
+    "kind": "flow",
+    "title": "Gözlenmenin etkisi",
+    "nodes": [
+      "Araştırmacının varlığının fark edilmesi",
+      "Davranışta olası değişim",
+      "Ölçümün bağlamla değerlendirilmesi"
+    ],
+    "note": "Etkiyi azaltma isteği katılımcı haklarını ortadan kaldırmaz.",
+    "source": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research"
+  },
+  "v56-muzecilik-t01-q1": {
+    "kind": "compare",
+    "title": "Nem ile sıcaklığı birlikte okumak",
+    "nodes": [
+      "Su miktarı değişmeyen kapalı hacim",
+      "Sıcaklık artışı",
+      "Bağıl nemin düşebilmesi"
+    ],
+    "note": "Malzeme, süre ve mikroiklim de koruma kararında önemlidir.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html"
+  },
+  "v56-muzecilik-t01-q4": {
+    "kind": "steps",
+    "title": "Soğuk nesnede uyum",
+    "nodes": [
+      "Soğuk nesne veya kapalı paket",
+      "Sıcak ve nemli çevre",
+      "Yoğuşma riskinin değerlendirilmesi"
+    ],
+    "note": "Paket açılma zamanı malzeme ve sıcaklık farkına göre planlanır.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/care-plastic-negative.html"
+  },
+  "v56-muzecilik-t02-q1": {
+    "kind": "compare",
+    "title": "Ölçümün iki niteliği",
+    "nodes": [
+      "Tekrarlanabilir değerler",
+      "Referansla karşılaştırma",
+      "Sistematik sapmanın belirlenmesi"
+    ],
+    "note": "Düzenli kayıt, kalibrasyonun yerine geçmez.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity/video-monitoring-your-environment.html"
+  },
+  "v56-muzecilik-t02-q4": {
+    "kind": "steps",
+    "title": "Dijital bütünlük denetimi",
+    "nodes": [
+      "Güvenilir önceki dosya özeti",
+      "Yeni hesaplanan özet",
+      "Eşleşme veya farkın incelenmesi"
+    ],
+    "note": "Özet eşleşmesi, telif veya tarihsel tanım doğruluğunu kanıtlamaz.",
+    "source": "https://dpo.si.edu/blog/dpo-mass-digitization-smithsonian-imaging-workflow-part-2"
+  },
+  "v56-muzecilik-t03-q1": {
+    "kind": "flow",
+    "title": "Fotogrametride veri kapsamı",
+    "nodes": [
+      "Örtüşen farklı açılı fotoğraflar",
+      "Görüntülerden hesaplanan geometri",
+      "Görülmeyen yüzeyde veri eksiği"
+    ],
+    "note": "Modelde boşluk, nesnenin o yüzeyinin bulunmadığı anlamına gelmez.",
+    "source": "https://dpo.si.edu/sites/default/files/resources/Smithsonian%20Institution%203D%20Metadata%20Model%20-%20Diagram%20v0.6.pdf"
+  },
+  "v56-muzecilik-t03-q4": {
+    "kind": "steps",
+    "title": "Örnekleme kararını tartmak",
+    "nodes": [
+      "Araştırma sorusu ve beklenen katkı",
+      "Daha az müdahaleli seçenekler",
+      "Örnek yeri, miktarı ve onay kaydı"
+    ],
+    "note": "Bir örnek, heterojen nesnenin bütününü temsil etmeyebilir.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/"
+  },
+  "v56-muzecilik-t04-q1": {
+    "kind": "compare",
+    "title": "Dijital erişim kararları",
+    "nodes": [
+      "Kamusal katalog bilgisi",
+      "Hassas veri ve ayrıntılı konum",
+      "Gerekçeli erişim düzeyi"
+    ],
+    "note": "Açık görsel bulunması yeniden kullanım izni anlamına gelmez.",
+    "source": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/"
+  },
+  "v56-muzecilik-t04-q4": {
+    "kind": "steps",
+    "title": "Formatif sergi değerlendirmesi",
+    "nodes": [
+      "Tasarımdaki prototip",
+      "Ziyaretçiyle kullanım incelemesi",
+      "Üretimden önce iyileştirme"
+    ],
+    "note": "Ziyaretçi sayısı tek başına öğrenme kanıtı değildir.",
+    "source": "https://repository.si.edu/bitstreams/8aebb937-edd4-4f8f-90be-d1f484a1c0b5/download"
+  },
+  "v56-sanat-t01-q1": {
+    "kind": "compare",
+    "title": "Görsel denge",
+    "nodes": [
+      "Biçimlerin büyüklüğü",
+      "Renk, karşıtlık ve konum",
+      "Bütünün görsel ağırlığı"
+    ],
+    "note": "Asimetrik öğeler dengeli kompozisyon oluşturabilir.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/early-modernism-tp.pdf"
+  },
+  "v56-sanat-t01-q4": {
+    "kind": "compare",
+    "title": "Eserin ölçeği",
+    "nodes": [
+      "Eserin fiziksel boyutu",
+      "İzleyicinin konumu",
+      "Görüntüde kaplanan alan"
+    ],
+    "note": "Ekrandaki büyük görüntü, büyük fiziksel eseri tek başına kanıtlamaz.",
+    "source": "https://smarthistory.org/visual-analysis/"
+  },
+  "v56-sanat-t02-q1": {
+    "kind": "flow",
+    "title": "Rakursta kısalma",
+    "nodes": [
+      "Biçimin bakışa göre yönelmesi",
+      "Yüzeye izdüşen görünüş",
+      "Bakış doğrultusunda kısalma"
+    ],
+    "note": "Kısa görünen uzuv, tek başına anatomi hatası kanıtı değildir.",
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/european-renaissance-art-tp2.pdf"
+  },
+  "v56-sanat-t02-q4": {
+    "kind": "compare",
+    "title": "Renk algısında çevre",
+    "nodes": [
+      "Aynı renk örneği",
+      "Farklı komşu tonlar",
+      "Farklı algılanan açıklık"
+    ],
+    "note": "Algı farkı pigmentin kimyasal olarak değiştiğini göstermez.",
+    "source": "https://www.nga.gov/educational-resources/elements-art/elements-art-color"
+  },
+  "v56-sanat-t03-q1": {
+    "kind": "compare",
+    "title": "Koruma müdahalesinin kapsamı",
+    "nodes": [
+      "Özgün sağlam boya",
+      "Kayıp boya alanı",
+      "Belgelenmiş sınırlı tamamlama"
+    ],
+    "note": "Kayıp alanı tamamlama ile sağlam yüzeyi örtme aynı işlem değildir.",
+    "source": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300053723"
+  },
+  "v56-sanat-t03-q4": {
+    "kind": "steps",
+    "title": "Eserin müdahale geçmişi",
+    "nodes": [
+      "İşlem öncesi kayıt",
+      "İşlem sırasında kayıt",
+      "İşlem sonrası görünüş"
+    ],
+    "note": "Görünüş değişikliği tek başına yeni sanatçıya atıf gerektirmez.",
+    "source": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/15/"
+  },
+  "v56-sanat-t04-q1": {
+    "kind": "compare",
+    "title": "Pozlama ve hareket",
+    "nodes": [
+      "Aynı hareket, uzun pozlama",
+      "Daha kısa pozlama",
+      "Daha az hareket bulanıklığı olasılığı"
+    ],
+    "note": "Işık, diyafram, duyarlılık ve kamera sarsıntısı ayrıca değerlendirilir.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture"
+  },
+  "v56-sanat-t04-q4": {
+    "kind": "compare",
+    "title": "Diyafram ve alan derinliği",
+    "nodes": [
+      "f sayısı büyür: Açıklık küçülür",
+      "Diğer koşullar aynı",
+      "Netlik aralığı genellikle artar"
+    ],
+    "note": "Odak uzaklığı ve konu mesafesi de alan derinliğini etkiler.",
+    "source": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-use-aperture-and-nd-filters-to-control-the-depth-of-field-in-movies"
+  },
+  "v56-muzik-t01-q1": {
+    "kind": "flow",
+    "title": "Geçici ton merkezi",
+    "nodes": [
+      "Ana ton içindeki akorlar",
+      "İkincil dominant yönelimi",
+      "Hedef akorun kısa süreli vurgusu"
+    ],
+    "note": "Tek ikincil dominant, kalıcı modülasyonu tek başına kanıtlamaz.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Tonicization.html"
+  },
+  "v56-muzik-t01-q4": {
+    "kind": "compare",
+    "title": "Paralel tondan ödünç alma",
+    "nodes": [
+      "Ana ton: Do majör",
+      "Paralel ton: Do minör",
+      "Ödünç iv: Fa–La♭–Do"
+    ],
+    "note": "Aynı tonik çevresindeki paralel majör ve minör ilişkisi incelenir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ModeMixtureSection.html"
+  },
+  "v56-muzik-t02-q1": {
+    "kind": "steps",
+    "title": "Ritmik büyütme",
+    "nodes": [
+      "Motifin sürelerini belirle",
+      "Bütün süreleri aynı oranla büyüt",
+      "Süreler arası oranı koru"
+    ],
+    "note": "Notaların göreli ritmik ilişkisi korunurken toplam süre büyür.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html"
+  },
+  "v56-muzik-t02-q4": {
+    "kind": "compare",
+    "title": "Motifin iki dönüşümü",
+    "nodes": [
+      "Çevrim: Aralık yönlerini aynala",
+      "Geriye yürütme: Sırayı ters çevir",
+      "Yön ile zaman sırasını ayır"
+    ],
+    "note": "Aralığın yönünü çevirmek, notaları sondan okumakla aynı işlem değildir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html"
+  },
+  "v56-muzik-t03-q1": {
+    "kind": "steps",
+    "title": "Üç bölmeli A–B–A",
+    "nodes": [
+      "A: Başlangıç malzemesi",
+      "B: Karşıt bölüm",
+      "A: Başlangıç malzemesine dönüş"
+    ],
+    "note": "Dönüş bölümü birebir kopya olmak zorunda değildir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/TernaryForm.html"
+  },
+  "v56-muzik-t03-q4": {
+    "kind": "flow",
+    "title": "Askıda sesin hareketi",
+    "nodes": [
+      "Hazırlanan ses",
+      "Akor değişiminde sesin tutulması",
+      "Aşağı basamakla çözülme"
+    ],
+    "note": "Hazırlık, gecikme ve çözülme bağlam içinde birlikte incelenir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/Suspension.html"
+  },
+  "v56-muzik-t04-q1": {
+    "kind": "steps",
+    "title": "Paralel tam beşli",
+    "nodes": [
+      "İki ses arasında tam beşli",
+      "İki sesin aynı yöne hareketi",
+      "Yeni konumda yine tam beşli"
+    ],
+    "note": "Üsluba özgü ses yürütme kuralı bütün müziklere evrenselleştirilmez.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/ObjectionableParallels.html"
+  },
+  "v56-muzik-t04-q4": {
+    "kind": "compare",
+    "title": "Bölümün biçimsel işlevi",
+    "nodes": [
+      "Kararlı bölüm",
+      "Yönelme hazırlayan geçiş",
+      "Yeni kararlı bölüm"
+    ],
+    "note": "Tema adı ile bölümün eserdeki görevi aynı sınıflama değildir.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/FourStructuralFunctions.html"
+  },
+  "v56-mimari-t01-q1": {
+    "kind": "compare",
+    "title": "Hava ve buhar geçişi",
+    "nodes": [
+      "Hava sızıntısı: Açıklık ve birleşimler",
+      "Buhar difüzyonu: Malzeme direnci",
+      "Farklı iki performans"
+    ],
+    "note": "Buhara dirençli membranın açık ekleri hava sızdırabilir.",
+    "source": "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls"
+  },
+  "v56-mimari-t01-q4": {
+    "kind": "steps",
+    "title": "Yüzeyde yoğuşma riski",
+    "nodes": [
+      "Havanın çiy noktası",
+      "Yüzey sıcaklığı",
+      "Yüzey çiy noktasının altındaysa risk"
+    ],
+    "note": "Oda sıcaklığı tek başına bütün yüzeylerdeki riski belirlemez.",
+    "source": "https://www.energy.gov/eere/buildings/articles/building-america-best-practices-series-volume-12-energy-renovations"
+  },
+  "v56-mimari-t02-q1": {
+    "kind": "compare",
+    "title": "Binanın emisyon kaynakları",
+    "nodes": [
+      "Malzeme üretimi ve yapım",
+      "Kullanım sırasındaki enerji",
+      "Yaşam döngüsünde farklı aşamalar"
+    ],
+    "note": "Gömülü ve işletme kaynaklı karbon aynı kapsam değildir.",
+    "source": "https://www.energy.gov/sites/default/files/2024-02/bto-abc-embodied-carbon-reduction-022824.pdf"
+  },
+  "v56-mimari-t02-q4": {
+    "kind": "steps",
+    "title": "Eşdeğer hizmeti karşılaştırmak",
+    "nodes": [
+      "Aynı işlev ve karşılaştırma süresi",
+      "İlk uygulama ve yenilemeler",
+      "Bütün dönem için kaynak hesabı"
+    ],
+    "note": "Yalnız ilk uygulama etkisi, farklı ömürlü seçenekleri eşdeğer kılamaz.",
+    "source": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2032.pdf"
+  },
+  "v56-mimari-t03-q1": {
+    "kind": "compare",
+    "title": "Oda sesi ile ses yalıtımı",
+    "nodes": [
+      "Oda içinde sesin sönmesi",
+      "Komşu hacme ses geçişi",
+      "Farklı akustik ölçütler"
+    ],
+    "note": "Çınlama kontrolü ile bölmelerin ses yalıtımı aynı performans değildir.",
+    "source": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/indoor-environmental-quality"
+  },
+  "v56-mimari-t03-q4": {
+    "kind": "compare",
+    "title": "Aydınlık ve kamaşma",
+    "nodes": [
+      "Çalışma yüzeyindeki aydınlık",
+      "Görüşte çok parlak kaynak",
+      "Görsel konforun değerlendirilmesi"
+    ],
+    "note": "Daha fazla ışık, her koşulda daha iyi görme sağlamaz.",
+    "source": "https://www.energy.gov/articles/energy-101-daylighting"
+  },
+  "v56-mimari-t04-q1": {
+    "kind": "compare",
+    "title": "Depremde iki tehlike",
+    "nodes": [
+      "Taşıyıcı sistemin davranışı",
+      "Eşya ve donatıların devrilmesi",
+      "Yapısal olmayan tehlike"
+    ],
+    "note": "Taşıyıcı hasarı olmaması, eşya kaynaklı yaralanma riskini kaldırmaz.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3495/xfiles/sozluk.pdf"
+  },
+  "v56-mimari-t04-q4": {
+    "kind": "flow",
+    "title": "Eşya ile tahliye ilişkisi",
+    "nodes": [
+      "Devrilebilecek eşya",
+      "Çıkış veya geçişi kapatma olasılığı",
+      "Yerleşimin yeniden değerlendirilmesi"
+    ],
+    "note": "Yalnız eşyanın kendisi değil, etkilediği kaçış yolu da incelenir.",
+    "source": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/3478/xfiles/yapisalolmayanriskler.pdf"
+  },
+  "v56-teknoloji-t01-q1": {
+    "kind": "steps",
+    "title": "İkili aramanın ön koşulu",
+    "nodes": [
+      "Sıralı arama alanı",
+      "Hedefe göre yarıyı eleme",
+      "Aralığın yine yarıya indirilmesi"
+    ],
+    "note": "Sırasız bir listede aynı yarılama mantığı doğrudan kullanılamaz.",
+    "source": "https://cs50.harvard.edu/x/shorts/binary_search/"
+  },
+  "v56-teknoloji-t01-q4": {
+    "kind": "compare",
+    "title": "Döngü sayısını okumak",
+    "nodes": [
+      "Dış döngünün tekrar sayısı",
+      "Her dış adımda iç tekrar sayısı",
+      "Gerçekleşen gövde çalışmaları"
+    ],
+    "note": "İki döngü bulunması tek başına n² çalışma anlamına gelmez.",
+    "source": "https://cs50.harvard.edu/x/2025/notes/3/"
+  },
+  "v56-teknoloji-t02-q1": {
+    "kind": "compare",
+    "title": "OR ile XOR",
+    "nodes": [
+      "OR: En az biri doğruysa doğru",
+      "XOR: Yalnız biri doğruysa doğru",
+      "İkisi doğruysa XOR yanlış"
+    ],
+    "note": "Kapsayıcı veya ile dışlayıcı veya ayrı mantık işlemleridir.",
+    "source": "https://docs.python.org/3/library/operator.html"
+  },
+  "v56-teknoloji-t02-q4": {
+    "kind": "steps",
+    "title": "Metinden bayta",
+    "nodes": [
+      "Karakter dizisi",
+      "UTF-8 kodlama",
+      "Değişebilen bayt sayıları"
+    ],
+    "note": "Karakter sayısı, UTF-8 dosya boyutuyla her zaman aynı değildir.",
+    "source": "https://www.unicode.org/faq/utf_bom.html"
+  },
+  "v56-teknoloji-t03-q1": {
+    "kind": "flow",
+    "title": "İdempotent istek",
+    "nodes": [
+      "İlk isteğin amaçlanan etkisi",
+      "Aynı isteğin tekrarı",
+      "Aynı hedeflenen son durum"
+    ],
+    "note": "Yanıt kodunun değişmesi tek başına idempotent semantiği bozmaz.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent"
+  },
+  "v56-teknoloji-t03-q4": {
+    "kind": "compare",
+    "title": "UDP’nin kapsamı",
+    "nodes": [
+      "Datagram iletimi",
+      "Tek başına sıra garantisi yok",
+      "Tek başına teslim garantisi yok"
+    ],
+    "note": "Uygulama gerekirse ek güvenilirlik mekanizmaları kurabilir.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/UDP"
+  },
+  "v56-teknoloji-t04-q1": {
+    "kind": "compare",
+    "title": "HTTPS’nin güvenlik kapsamı",
+    "nodes": [
+      "Şifreli aktarım",
+      "Sunucuyla doğrulanan bağlantı",
+      "İçerik iddialarını ayrıca inceleme"
+    ],
+    "note": "Geçerli bağlantı, sitedeki her iddiaya doğruluk belgesi vermez.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security"
+  },
+  "v56-teknoloji-t04-q4": {
+    "kind": "steps",
+    "title": "Parametreli sorgu",
+    "nodes": [
+      "Sorgu komutunun yapısı",
+      "Ayrı bağlanan kullanıcı değerleri",
+      "Veri ile komut ayrımı"
+    ],
+    "note": "Kullanıcı girdisini komut metnine birleştirmek enjeksiyon riski doğurur.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Input_validation"
+  },
+  "v56-matematik-t01-q1": {
+    "kind": "steps",
+    "title": "Bileşkenin tanım koşulu",
+    "nodes": [
+      "x, g’nin tanım kümesinde olmalı",
+      "g(x), f’nin tanım kümesinde olmalı",
+      "(f∘g)(x)=f(g(x))"
+    ],
+    "note": "İçteki fonksiyon önce uygulanır; uygun tanım koşulları korunur.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-4-composition-of-functions"
+  },
+  "v56-matematik-t01-q4": {
+    "kind": "compare",
+    "title": "Ters fonksiyonda yön",
+    "nodes": [
+      "f: Girdi → çıktı",
+      "f⁻¹: Çıktı → girdi",
+      "Tanım ve görüntü kümeleri yer değiştirir"
+    ],
+    "note": "Ters fonksiyon, uygun kümelerde birebir ve örten olmayı gerektirir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/1-7-inverse-functions"
+  },
+  "v56-matematik-t02-q1": {
+    "kind": "steps",
+    "title": "Logaritmanın tanım koşulları",
+    "nodes": [
+      "Taban b>0 ve b≠1",
+      "Her argüman ayrı ayrı pozitif",
+      "Koşulların ortak çözümü"
+    ],
+    "note": "Logaritma toplamında yalnız çarpımın pozitifliğine bakmak yeterli değildir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations"
+  },
+  "v56-matematik-t02-q4": {
+    "kind": "compare",
+    "title": "Logaritma kuralları",
+    "nodes": [
+      "u>0, v>0; b>0, b≠1",
+      "log_b(uv)=log_bu+log_bv",
+      "log_b(u^k)=k·log_bu"
+    ],
+    "note": "Kural uygulamalarında tanım koşulları her adımda korunur.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/4-5-logarithmic-properties"
+  },
+  "v56-matematik-t03-q1": {
+    "kind": "steps",
+    "title": "Çift açı bağıntısı",
+    "nodes": [
+      "sin(2a)=2·sin a·cos a",
+      "Cos a işareti açı bölgesine bağlı",
+      "Verilen açı aralığını koru"
+    ],
+    "note": "Sin a bilgisinden cos a seçilirken işaret koşulu dikkate alınır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/7-2-sum-and-difference-identities"
+  },
+  "v56-matematik-t03-q4": {
+    "kind": "compare",
+    "title": "Sinüs teoreminde eşleşme",
+    "nodes": [
+      "a kenarı ↔ karşısındaki α açısı",
+      "b kenarı ↔ karşısındaki β açısı",
+      "a/sin α = b/sin β"
+    ],
+    "note": "Kenar, komşu açıyla değil karşısındaki açıyla eşleştirilir.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines"
+  },
+  "v56-matematik-t04-q1": {
+    "kind": "steps",
+    "title": "Yasak durumu çıkarma",
+    "nodes": [
+      "Bütün geçerli dizilişler",
+      "Yasak koşulu sağlayan dizilişler",
+      "İstenen = bütün − yasak"
+    ],
+    "note": "İki sayım aynı örnek uzayı ve ayrık düzen tanımlarıyla yapılır.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles"
+  },
+  "v56-matematik-t04-q4": {
+    "kind": "steps",
+    "title": "Binomda katsayıyı seçmek",
+    "nodes": [
+      "Genel terimde x kuvvetini belirle",
+      "Hedef kuvveti veren indeksi seç",
+      "x dışındaki çarpanları birleştir"
+    ],
+    "note": "Terim, katsayı ve üs ayrı öğelerdir; işaretler korunur.",
+    "source": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem"
+  },
+  "v56-fizik-t01-q1": {
+    "kind": "compare",
+    "title": "Kirişin statik dengesi",
+    "nodes": [
+      "Düşey kuvvetlerin toplamı sıfır",
+      "Seçilen noktada moment toplamı sıfır",
+      "Yük konumları destekleri etkiler"
+    ],
+    "note": "Ağırlıksız yatay kiriş ve verilen destek düzeni esas alınır.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+  },
+  "v56-fizik-t01-q4": {
+    "kind": "steps",
+    "title": "Serbest yüzen cisim",
+    "nodes": [
+      "Ağırlık ve kaldırma dengede",
+      "Kaldırma, batan hacme bağlı",
+      "Vbatan/Vtoplam = ρcisim/ρsıvı"
+    ],
+    "note": "Homojen cisim serbest yüzer; başka düşey kuvvet uygulanmaz.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+  },
+  "v56-fizik-t02-q1": {
+    "kind": "flow",
+    "title": "Isıl denge hesabı",
+    "nodes": [
+      "Sıcak su enerji verir",
+      "Soğuk su enerji alır",
+      "Denge sıcaklığına ulaşılır"
+    ],
+    "note": "Isı kaybı ve kap ısısı ihmal edilir; hâl değişimi yoktur.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+  },
+  "v56-fizik-t02-q4": {
+    "kind": "compare",
+    "title": "Sabit hacimde ideal gaz",
+    "nodes": [
+      "Mol sayısı ve hacim sabit",
+      "Sıcaklık Kelvin ile okunur",
+      "P/T sabit"
+    ],
+    "note": "Celsius oranı doğrudan basınç oranı olarak kullanılamaz.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas"
+  },
+  "v56-fizik-t03-q1": {
+    "kind": "steps",
+    "title": "İki ucu sabit tel",
+    "nodes": [
+      "İzinli dalga boyları: L=nλ/2",
+      "f_n=n·v/(2L)",
+      "Temel modda n=1"
+    ],
+    "note": "Tel uzunluğu ve dalga hızı belirtilen modelde sabit tutulur.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance"
+  },
+  "v56-fizik-t03-q4": {
+    "kind": "compare",
+    "title": "Doppler’de hareket eden kim?",
+    "nodes": [
+      "Kaynak durgun",
+      "Gözlemci kaynağa yaklaşır",
+      "Duyulan frekans artar"
+    ],
+    "note": "Hızlar ortama göre tanımlanır; yaklaşan kaynak formülüyle karıştırılmaz.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect"
+  },
+  "v56-fizik-t04-q1": {
+    "kind": "steps",
+    "title": "Fotoelektrik enerji bütçesi",
+    "nodes": [
+      "Foton enerjisi hf",
+      "İş fonksiyonu W",
+      "Eşik üstünde Kmax=hf−W"
+    ],
+    "note": "Şiddet ve frekansın elektron sayısı ile enerjisi üzerindeki rolleri ayrılır.",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+  },
+  "v56-fizik-t04-q4": {
+    "kind": "flow",
+    "title": "Dik hızda manyetik hareket",
+    "nodes": [
+      "Manyetik kuvvet hıza dik",
+      "İdeal modelde kuvvet iş yapmaz",
+      "r=m·v/(yük büyüklüğü·B)"
+    ],
+    "note": "Düzgün alanda yalnız manyetik kuvvet ve dik hız koşulu esas alınır.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field"
+  },
+  "v56-kimya-t01-q1": {
+    "kind": "compare",
+    "title": "Qc ile Kc karşılaştırması",
+    "nodes": [
+      "Qc<Kc: Net yön ürünlere",
+      "Qc>Kc: Net yön girenlere",
+      "Qc=Kc: Denge"
+    ],
+    "note": "Aynı tepkime, sıcaklık ve uygun derişim modeliyle karşılaştırılır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+  },
+  "v56-kimya-t01-q4": {
+    "kind": "flow",
+    "title": "Hacim değişiminde gaz dengesi",
+    "nodes": [
+      "Sıcaklık sabit, hacim azalır",
+      "Gaz basınçları yükselir",
+      "Az gaz molü tarafına kayma olabilir"
+    ],
+    "note": "Gaz molü farklı taraflar, ideal gaz yaklaşımında karşılaştırılır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle"
+  },
+  "v56-kimya-t02-q1": {
+    "kind": "compare",
+    "title": "Tamponda pH ve kapasite",
+    "nodes": [
+      "Zayıf asit ve eşlenik baz",
+      "pH≈pKa+log([baz]/[asit])",
+      "Kapasite toplam miktara da bağlı"
+    ],
+    "note": "Aynı oran, farklı derişimlerde aynı tampon kapasitesi demek değildir.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers"
+  },
+  "v56-kimya-t02-q4": {
+    "kind": "steps",
+    "title": "Titrasyonda eşdeğerlik",
+    "nodes": [
+      "Derişim ve hacimden mol hesabı",
+      "Asit-baz tepkime oranı",
+      "Stokiyometrik eşleşme"
+    ],
+    "note": "Eşdeğerlik noktası, her titrasyonda pH=7 anlamına gelmez.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations"
+  },
+  "v56-kimya-t03-q1": {
+    "kind": "steps",
+    "title": "AB₂ tuzunda çözünürlük",
+    "nodes": [
+      "AB₂ → A²⁺ + 2B⁻",
+      "Saf suda [A²⁺]=s, [B⁻]=2s",
+      "Ksp=[A²⁺]·[B⁻]²"
+    ],
+    "note": "Sabit iyon oranı, saf su ve diğer tepkimelerin ihmaliyle kullanılır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution"
+  },
+  "v56-kimya-t03-q4": {
+    "kind": "steps",
+    "title": "Ortak iyon yaklaşımı",
+    "nodes": [
+      "AB için Ksp=[A⁺]·[B⁻]",
+      "Dışarıdan B⁻ derişimi baskınsa",
+      "[A⁺]≈Ksp/[B⁻]"
+    ],
+    "note": "Tuzdan gelen B⁻ katkısı ihmal edilebilir olmalıdır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution"
+  },
+  "v56-kimya-t04-q1": {
+    "kind": "compare",
+    "title": "Standart pil gerilimi",
+    "nodes": [
+      "Katotta indirgenme",
+      "Anotta yükseltgenme",
+      "E°pil=E°katot−E°anot"
+    ],
+    "note": "İndirgenme potansiyelleri, tepkime katsayısıyla çarpılmaz.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+  },
+  "v56-kimya-t04-q4": {
+    "kind": "steps",
+    "title": "Elektrolizde ürün miktarı",
+    "nodes": [
+      "Geçen yük: Q=I·t",
+      "Elektron molü: n(e⁻)=Q/F",
+      "Ürün molü elektron oranından"
+    ],
+    "note": "Hesapta belirtilen akım verimi ve yarı tepkime esas alınır.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis"
+  },
+  "v56-biyoloji-t01-q1": {
+    "kind": "steps",
+    "title": "Rekombinasyon oranı",
+    "nodes": [
+      "Ebeveyn ve rekombinant sınıfları ayır",
+      "Rekombinant yavru sayısını topla",
+      "Rekombinant / toplam × 100"
+    ],
+    "note": "Bağlı gen yorumu, çaprazlama modeli ve sınıflama bilgisine dayanır.",
+    "source": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+  },
+  "v56-biyoloji-t01-q4": {
+    "kind": "compare",
+    "title": "Sağlıklı olma koşulu",
+    "nodes": [
+      "Aa×Aa modelinin genotipleri",
+      "Sağlıklı koşulunda aa dışarıda",
+      "AA ve Aa içinde taşıyıcı olasılığı"
+    ],
+    "note": "Tam baskın otozomal çekinik model ve verilen koşul esas alınır.",
+    "source": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+  },
+  "v56-biyoloji-t02-q1": {
+    "kind": "steps",
+    "title": "Fotosentezde sınırlayıcı etken",
+    "nodes": [
+      "Işık artarken hızda plato",
+      "CO₂ eklenince hız artışı",
+      "İlk platoda CO₂ sınırlaması desteği"
+    ],
+    "note": "Sıcaklık ve ilgili diğer deney koşulları sabit tutulur.",
+    "source": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+  },
+  "v56-biyoloji-t02-q4": {
+    "kind": "flow",
+    "title": "Ayırıcı ve oksidatif ATP",
+    "nodes": [
+      "Protonların zar üzerinden sızması",
+      "Proton gradyanının zayıflaması",
+      "ATP sentaz kaynaklı üretimde azalma"
+    ],
+    "note": "Elektron taşınması ve ATP sentezi aynı süreç değildir.",
+    "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+  },
+  "v56-biyoloji-t03-q1": {
+    "kind": "steps",
+    "title": "Besin zincirinde enerji",
+    "nodes": [
+      "Üreticilerin net üretimi",
+      "Her geçişin aktarım verimi",
+      "Bir sonraki trofik düzeye aktarım"
+    ],
+    "note": "Aktarım verimi soruda verilen varsayımdır; evrensel sabit değildir.",
+    "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+  },
+  "v56-biyoloji-t03-q4": {
+    "kind": "steps",
+    "title": "İşaretleme ve yeniden yakalama",
+    "nodes": [
+      "İlk grupta işaretlenen bireyler",
+      "İkinci örnekte işaretli payı",
+      "Kapalı popülasyon tahmini"
+    ],
+    "note": "Karışma, işaretin korunması ve benzer yakalanma olasılığı varsayılır.",
+    "source": "https://openstax.org/books/biology-2e/pages/45-1-population-demography"
+  },
+  "v56-biyoloji-t04-q1": {
+    "kind": "compare",
+    "title": "Lac operonunda iki kontrol",
+    "nodes": [
+      "Laktoz yok → baskı",
+      "Laktoz var → baskı kalkabilir",
+      "Glikoz düşük → cAMP–CAP uyarımı"
+    ],
+    "note": "Güçlü ifade, laktoz varlığı ve glikoz düşüklüğünün birlikte etkisine bağlıdır.",
+    "source": "https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation"
+  },
+  "v56-biyoloji-t04-q4": {
+    "kind": "steps",
+    "title": "Yarı korunumlu izotop modeli",
+    "nodes": [
+      "Başlangıç: Ağır azotlu DNA",
+      "İlk eşlenme: Tamamı melez",
+      "İkinci eşlenme: Melez ve hafif"
+    ],
+    "note": "Hafif azotlu ortamda yarı korunumlu iki eşlenme modeli esas alınır.",
+    "source": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+  },
+  "v56-astronomi-t01-q1": {
+    "kind": "steps",
+    "title": "Paralakstan uzaklığa",
+    "nodes": [
+      "Yıllık paralaks p yay saniyesi",
+      "Uzaklık d=1/p parsek",
+      "Ölçüm belirsizliğini değerlendirme"
+    ],
+    "note": "Çok küçük paralaksta aynı mutlak hata daha büyük göreli hata doğurabilir.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars"
+  },
+  "v56-astronomi-t01-q4": {
+    "kind": "compare",
+    "title": "Açısal boyutu yorumlamak",
+    "nodes": [
+      "Gerçek çap D",
+      "Uzaklık d",
+      "Küçük açıda θ≈D/d"
+    ],
+    "note": "Açı radyanla ele alınır; açısal çap tek başına gerçek çapı vermez.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes"
+  },
+  "v56-astronomi-t02-q1": {
+    "kind": "compare",
+    "title": "Kepler oranlarının koşulu",
+    "nodes": [
+      "Aynı merkezî kütle",
+      "P² ∝ a³",
+      "Oranlarda yarı büyük ekseni kullan"
+    ],
+    "note": "Farklı merkezî kütlelerde aynı sabit oran doğrudan kullanılamaz.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion"
+  },
+  "v56-astronomi-t02-q4": {
+    "kind": "steps",
+    "title": "Bağlı yörüngenin enerjisi",
+    "nodes": [
+      "Kütleçekimsel potansiyel",
+      "Kinetik enerji",
+      "Bağlı yörüngede toplam enerji negatif"
+    ],
+    "note": "Sıfır enerjisi sonsuzda seçilir; dairesel modelde E=−GMm/(2r).",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy"
+  },
+  "v56-astronomi-t03-q1": {
+    "kind": "steps",
+    "title": "Tayfta Doppler kayması",
+    "nodes": [
+      "Referans dalga boyu λ₀",
+      "Kayma Δλ=λgözlenen−λ₀",
+      "Küçük hızda vr≈c·Δλ/λ₀"
+    ],
+    "note": "Oran ve işaret korunur; bu yaklaşım ışık hızına yakın hızlara uygulanmaz.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect"
+  },
+  "v56-astronomi-t03-q4": {
+    "kind": "flow",
+    "title": "Soğurma tayfı",
+    "nodes": [
+      "Sürekli ışık kaynağı",
+      "Önde daha serin seyrek gaz",
+      "Belirli dalga boylarında karanlık iz"
+    ],
+    "note": "Çizgi, ilgili elementin yokluğunu değil ışığı soğurmasını gösterebilir.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy"
+  },
+  "v56-astronomi-t04-q1": {
+    "kind": "compare",
+    "title": "Işınım gücü ve yarıçap",
+    "nodes": [
+      "Aynı yüzey sıcaklığı",
+      "L=4πR²σT⁴",
+      "Bu koşulda L ∝ R²"
+    ],
+    "note": "Toplam ışınım gücü, uzaklığa bağlı görünen parlaklıkla karıştırılmaz.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram"
+  },
+  "v56-astronomi-t04-q4": {
+    "kind": "flow",
+    "title": "Kırınımla sınırlı ayırma",
+    "nodes": [
+      "Aynı dalga boyu",
+      "Açıklık çapı D artar",
+      "En küçük açısal ayrım ∝ 1/D"
+    ],
+    "note": "Atmosfer ve aygıt koşulları gerçek ayırma gücünü ayrıca sınırlayabilir.",
+    "source": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes"
+  },
+  "v56-tip-t01-q1": {
+    "kind": "steps",
+    "title": "Klirens büyüklüğü",
+    "nodes": [
+      "İdrar derişimi U",
+      "İdrar akımı V, plazma derişimi P",
+      "Klirens=U·V/P"
+    ],
+    "note": "Sonuç birim zamanda temizlenmiş eşdeğer plazma hacmidir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+  },
+  "v56-tip-t01-q4": {
+    "kind": "flow",
+    "title": "Böbrekte madde bütçesi",
+    "nodes": [
+      "Süzülen yük",
+      "Geri emilim yükü azaltır",
+      "Salgılama tübüldeki yükü artırır"
+    ],
+    "note": "Atılım = süzülme − geri emilim + salgılama; birimler aynı olmalıdır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+  },
+  "v56-tip-t02-q1": {
+    "kind": "steps",
+    "title": "Alveoler ventilasyon",
+    "nodes": [
+      "Soluk hacmi VT",
+      "Ölü boşluk VD ve sıklık f",
+      "Alveoler akım=(VT−VD)·f"
+    ],
+    "note": "Dakika ventilasyonu VT·f ile aynı büyüklük değildir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+  },
+  "v56-tip-t02-q4": {
+    "kind": "compare",
+    "title": "Oksijen eğrisinin sağa kayması",
+    "nodes": [
+      "Aynı oksijen kısmi basıncı",
+      "Hemoglobinin daha düşük O₂ ilgisi",
+      "Dokuya bırakmanın kolaylaşabilmesi"
+    ],
+    "note": "Toplam oksijen içeriği hemoglobin miktarı gibi etkenlere de bağlıdır.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+  },
+  "v56-tip-t03-q1": {
+    "kind": "steps",
+    "title": "Kalp debisinin çarpanları",
+    "nodes": [
+      "Atım hacmi",
+      "Dakikadaki atım sayısı",
+      "Debi=atım hacmi × kalp hızı"
+    ],
+    "note": "Bir karıncığın debisi hesaplanır; sağ ve sol debiler toplanmaz.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+  },
+  "v56-tip-t03-q4": {
+    "kind": "compare",
+    "title": "İdeal laminer akış",
+    "nodes": [
+      "Uzunluk ve viskozite sabit",
+      "Direnç yarıçapın dördüncü kuvvetine ters",
+      "Yarıçap azalınca direnç artar"
+    ],
+    "note": "Poiseuille modeli gerçek dolaşımın bütün koşullarını tek başına kapsamaz.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"
+  },
+  "v56-tip-t04-q1": {
+    "kind": "flow",
+    "title": "Primer tiroid yetersizliği modeli",
+    "nodes": [
+      "Tiroid hormonunda azalma",
+      "Hipofize negatif geri bildirim azalır",
+      "TSH yanıtında yükselme"
+    ],
+    "note": "Hipofiz ve hipotalamusun sağlam olduğu koşulda değerlendirilir.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
+  },
+  "v56-tip-t04-q4": {
+    "kind": "flow",
+    "title": "Ventilasyon ve pH yönü",
+    "nodes": [
+      "Alveoler ventilasyon artar",
+      "CO₂ azalabilir",
+      "pH yükseltici yönde etki"
+    ],
+    "note": "Bikarbonat ve CO₂ üretimi gibi diğer koşullar sabit tutulur.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance"
+  }
+}

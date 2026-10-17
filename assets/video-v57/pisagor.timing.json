@@ -1,0 +1,64 @@
+{
+  "id": "pisagor",
+  "contentKey": "legacy-10137",
+  "title": "Pisagor: önce hipotenüsü bul",
+  "course": "Matematik",
+  "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-4-solve-geometry-applications-triangles-rectangles-and-the-pythagorean-theorem",
+  "segments": [
+    {
+      "heading": "Önce dik açıyı bul",
+      "caption": "Dik üçgen sorularında en sık yapılan hata, hipotenüsü yanlış seçmektir. Önce dik açıya bakalım.",
+      "start": 0.4,
+      "end": 7.675419501133788,
+      "sceneEnd": 8.055419501133787
+    },
+    {
+      "heading": "Karşıdaki kenar: hipotenüs",
+      "caption": "Dik açının karşısındaki kenara hipotenüs denir. Bu kenar, dik üçgenin en uzun kenarıdır.",
+      "start": 8.055419501133787,
+      "end": 14.789750566893424,
+      "sceneEnd": 15.169750566893425
+    },
+    {
+      "heading": "a² + b² = c²",
+      "caption": "Dik kenarlar üç ve dört birim olsun. Pisagor bağıntısında dik kenarların karelerini toplarız.",
+      "start": 15.169750566893423,
+      "end": 22.148798185941043,
+      "sceneEnd": 22.528798185941042
+    },
+    {
+      "heading": "9 + 16 = 25",
+      "caption": "Üçün karesi dokuz, dördün karesi on altıdır. Toplam yirmi beş, hipotenüsün karesini verir.",
+      "start": 22.528798185941042,
+      "end": 29.465532879818593,
+      "sceneEnd": 29.84553287981859
+    },
+    {
+      "heading": "c = √25 = 5",
+      "caption": "Hipotenüsün kendisini bulmak için pozitif karekökü alırız. Yirmi beşin karekökü beştir. Sonuç beş birimdir.",
+      "start": 29.84553287981859,
+      "end": 38.64253968253968,
+      "sceneEnd": 39.02253968253968
+    },
+    {
+      "heading": "Uzunluk ve alanı ayır",
+      "caption": "Dokuz ile on altı, kenar uzunlukları değil, bu kenarlara çizilen karelerin alanlarıdır.",
+      "start": 39.02253968253968,
+      "end": 44.92775510204081,
+      "sceneEnd": 45.307755102040815
+    },
+    {
+      "heading": "Dik açı → hipotenüs → bağıntı",
+      "caption": "Unutma: Bu bağıntıyı uygularken üçgenin dik olduğunu doğrula ve hipotenüsü dik açının karşısında ara.",
+      "start": 45.307755102040815,
+      "end": 52.10213151927437,
+      "sceneEnd": 52.482131519274375
+    }
+  ],
+  "duration": 53.08213151927438,
+  "sampleRate": 22050,
+  "tempo": 1,
+  "voiceLabel": "Türkçe yapay ses • Coqui GlowTTS",
+  "narrationEmbeddedInMP4": true,
+  "localAudioMasterFileName": "pisagor.wav"
+}

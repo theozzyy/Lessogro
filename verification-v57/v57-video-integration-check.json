@@ -1,0 +1,149 @@
+{
+  "checkedAt": "2026-10-17T10:14:44.494Z",
+  "status": "PASS",
+  "component": "Actual feed-videos.js/css and extracted createReelElement, getNextNote, selectNoteAudio, mainFlowAudioAllowed from current app.js. Actual local MP4s; minimal auth/audio/ordering stubs.",
+  "results": [
+    {
+      "scheduler": "PASS",
+      "videoIndexesZeroBased": [
+        12,
+        25,
+        38
+      ],
+      "normalCardsBetweenVideos": 12,
+      "firstThreeVideoKeysDistinct": true
+    },
+    {
+      "recentOrdinaryVideoKeyAvoided": "PASS",
+      "selection": {
+        "video": true,
+        "key": "legacy-10137",
+        "recentVideoKey": "science-fizik-ohm"
+      }
+    },
+    {
+      "actualGetNextNote": "PASS",
+      "courseFilter": "Matematik only",
+      "quickQuizPreserved": true
+    },
+    {
+      "noVideoCandidate": "normal flow continues",
+      "emptyPool": "null; no fake video"
+    },
+    {
+      "actualMP4Metadata": "PASS",
+      "loaded": [
+        {
+          "muted": true,
+          "defaultMuted": true,
+          "autoplay": false,
+          "paused": true,
+          "controls": true,
+          "preload": "none",
+          "playsInline": true,
+          "trackLanguage": "tr",
+          "trackDefault": false,
+          "width": 540,
+          "height": 960,
+          "duration": 55.478005,
+          "pausedAfterLoad": true,
+          "browserParsedCues": 14
+        },
+        {
+          "muted": true,
+          "defaultMuted": true,
+          "autoplay": false,
+          "paused": true,
+          "controls": true,
+          "preload": "none",
+          "playsInline": true,
+          "trackLanguage": "tr",
+          "trackDefault": false,
+          "width": 540,
+          "height": 960,
+          "duration": 53.081995,
+          "pausedAfterLoad": true,
+          "browserParsedCues": 14
+        },
+        {
+          "muted": true,
+          "defaultMuted": true,
+          "autoplay": false,
+          "paused": true,
+          "controls": true,
+          "preload": "none",
+          "playsInline": true,
+          "trackLanguage": "tr",
+          "trackDefault": false,
+          "width": 540,
+          "height": 960,
+          "duration": 55.525986,
+          "pausedAfterLoad": true,
+          "browserParsedCues": 15
+        }
+      ]
+    },
+    {
+      "playPause": "PASS",
+      "otherVideoPaused": "PASS",
+      "routeExitPause": "PASS",
+      "syntheticHiddenEventPause": "PASS",
+      "noAutomaticResume": "PASS",
+      "dialogPause": "PASS"
+    },
+    {
+      "actualSelectNoteAudio": "PASS",
+      "backgroundMusicDisabledOnVideo": true,
+      "backgroundMusicRestoredOnNormal": true
+    },
+    {
+      "viewport": "320x568",
+      "metrics": {
+        "width": 294,
+        "height": 524.21875,
+        "objectFit": "contain",
+        "scrollWidth": 320,
+        "reelHeight": 943,
+        "reelContentHeight": 943,
+        "copyOverflowY": "visible",
+        "outerHeight": 568,
+        "outerContentHeight": 943
+      },
+      "controls": {
+        "bottom": 544.21875,
+        "viewport": 568,
+        "outerScrollTop": 99
+      }
+    },
+    {
+      "viewport": "390x844",
+      "metrics": {
+        "width": 364,
+        "height": 648.65625,
+        "objectFit": "contain",
+        "scrollWidth": 390,
+        "reelHeight": 1044,
+        "reelContentHeight": 1044,
+        "copyOverflowY": "visible",
+        "outerHeight": 844,
+        "outerContentHeight": 1044
+      },
+      "controls": {
+        "bottom": 767.65625,
+        "viewport": 844,
+        "outerScrollTop": 0
+      }
+    },
+    {
+      "VTTAndTranscripts": "PASS",
+      "nativeVideoTapNoLike": "PASS",
+      "remoteRequests": 0,
+      "pageErrors": 0
+    }
+  ],
+  "limits": [
+    "Headless Chrome local component check; no account, ad, reward or external request.",
+    "Synthetic visibility change checks document.hidden branch; real OS background behavior is not separately device-tested.",
+    "Audio engine calls are observed through spies; no independent human pronunciation review."
+  ]
+}

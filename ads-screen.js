@@ -38,14 +38,28 @@
             && typeof note.text==='string' && note.text.trim()
             && note.text===(fact.feedCard?.text || fact.text) ? fact : null;
     }
+    const normalizeCopy=value=>String(value || '').replace(/^[-•]\s+/gm,'').replace(/\s+/g,' ').trim();
+    function visibleCopy(node,expected){
+        return expected.reading ? node.querySelector('.feed-copy-preview:not([hidden]),.feed-copy-full:not([hidden])') : node.querySelector(expected.copySelector);
+    }
+    function copyText(copy){
+        return copy?.classList.contains('feed-copy-full') ? [...copy.querySelectorAll('p,li')].map(n=>n.textContent).join(' ') : copy?.textContent;
+    }
     function register(node,note) {
         const fact=publisherFact(note);
         if(!fact || !node?.matches('.reel-item:not(.quiz-reel):not(.empty-reel)'))return false;
-        const copy=node.querySelector(fact.feedCard ? '.note-lesson-copy' : '.note-content');
-        if(!copy || copy.textContent!==note.text)return false;
-        registered.set(node,Object.freeze({key:fact.key,id:String(fact.id),course:fact.course,text:note.text,
-            title:fact.feedCard?.title || '',copySelector:fact.feedCard ? '.note-lesson-copy' : '.note-content'}));
-        node.dataset.publisherLesson=fact.key;node.dataset.publisherCourse=fact.course;schedule();return true;
+        const reading=!!node.querySelector('.feed-copy-preview');
+        const intro=String(fact.feedCard?.intro || '').trim();
+        const separateIntro=intro && !note.text.trimStart().startsWith(intro)?intro:'';
+        const expectedText=reading ? [separateIntro,note.text].filter(Boolean).join(' ') : note.text;
+        const copy=node.querySelector(reading ? '.feed-copy-preview' : fact.feedCard ? '.note-lesson-copy' : '.note-content');
+        if(!copy || normalizeCopy(copy.textContent)!==normalizeCopy(expectedText))return false;
+        registered.set(node,Object.freeze({key:fact.key,id:String(fact.id),course:fact.course,text:expectedText,reading,
+            title:fact.feedCard?.title || '',copySelector:reading ? '.feed-copy-preview' : fact.feedCard ? '.note-lesson-copy' : '.note-content'}));
+        node.dataset.publisherLesson=fact.key;node.dataset.publisherCourse=fact.course;
+        // Aynı karede eklenen sonraki kart, eski false CSS kapısıyla sıfır
+        // genişlikte reklam alanı oluşturmadan önce ekran durumunu eşitle.
+        refresh();schedule();return true;
     }
     function isPublisherElement(node) {
         const expected=node && registered.get(node);
@@ -53,8 +67,8 @@
             || node.dataset.dbId!==expected.id || node.dataset.publisherLesson!==expected.key
             || node.dataset.publisherCourse!==expected.course
             || node.querySelector('.course-tag')?.textContent!==expected.course)return false;
-        const copy=node.querySelector(expected.copySelector);
-        if(!copy || copy.textContent!==expected.text
+        const copy=visibleCopy(node,expected);
+        if(!copy || normalizeCopy(copyText(copy))!==normalizeCopy(expected.text)
             || expected.title && node.querySelector('.note-lesson-title')?.textContent!==expected.title
             || copy.closest('[hidden],[inert],[aria-hidden="true"]'))return false;
         // Komşu kartlar ekran dışında olabilir; fakat gerçek metin kutusu
@@ -78,7 +92,7 @@
     }
     function readableInFeed(node,feed) {
         if(!isPublisherElement(node))return false;
-        const copy=node.querySelector(registered.get(node).copySelector),rect=copy.getBoundingClientRect(),bounds=feed.getBoundingClientRect();
+        const copy=visibleCopy(node,registered.get(node)),rect=copy.getBoundingClientRect(),bounds=feed.getBoundingClientRect();
         const width=Math.min(rect.right,bounds.right,window.innerWidth)-Math.max(rect.left,bounds.left,0);
         const height=Math.min(rect.bottom,bounds.bottom,window.innerHeight)-Math.max(rect.top,bounds.top,0);
         return width>0 && height>0;

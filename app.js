@@ -221,7 +221,7 @@ function buildDatabase() {
     return source.map((base, i) => ({
         id: base.id,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
         contentKey: base.key, topic: base.topic, visual: base.visual, source: base.feedCard?.source || base.source || null,
-        ...(base.feedCard ? {cardTitle:base.feedCard.title, level:base.feedCard.level, exams:base.feedCard.exams} : {}),
+        ...(base.feedCard ? {cardTitle:base.feedCard.title, intro:base.feedCard.intro || '', level:base.feedCard.level, exams:base.feedCard.exams} : {}),
         ...(base.language === 'en' ? { language:base.language, level:base.level, unit:base.unit,
             unitTitle:base.unitTitle, example:base.example, translation:base.translation,
             explanation:base.explanation } : {}),
@@ -355,7 +355,7 @@ function getNextNote() {
     }
     const pool = getFilteredPool();
     if (!pool.length) return { id: -1, isEmpty: true, course: currentCategory, gradient: gradientFor(currentCategory) };
-    const note = nextOrderedNote(pool);
+    const note = window.LessogroFeedVideos?.select(pool,nextOrderedNote) || nextOrderedNote(pool);
     note.gradient = note.gradient || gradientFor(note.course);
     return note;
 }
@@ -770,6 +770,8 @@ function stopFlowAudio() {
 }
 function selectNoteAudio(note, element, restart = false) {
     if (!mainFlowAudioAllowed()) { stopFlowAudio(); return; }
+    window.LessogroFeedVideos?.activate(element);
+    if(note?.lessonVideo){window.LessogroAudio?.setFlowActive(false);pauseAudio();return;}
     if (!window.LessogroAudio) return;
     const fact = note?.isEmpty ? null : soundFactsByKey.get(note?.contentKey) || note;
     window.LessogroAudio.setFact(fact, { restart });
@@ -914,7 +916,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
     let lastTap = 0, tapTimer = null, downX = 0, downY = 0;
     reel.addEventListener('pointerdown', e => { downX = e.clientX; downY = e.clientY; });
     reel.addEventListener('pointerup', e => {
-        if (e.target.closest('.actions, button, a, .media-attribution')) return;
+        if (e.target.closest('.actions, button, a, video, .media-attribution, .feed-copy')) return;
         if (Math.hypot(e.clientX - downX, e.clientY - downY) > 12) return;   // sürükleme dokunuş sayılmaz
         const now = Date.now();
         if (now - lastTap < 300) {
@@ -961,8 +963,17 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             </div>
         </div>`;
 
+    // Medya ayrı alanda kalır; uzun metin yalnız dış akışta açılır.
+    reel.classList.add('reading-reel');
+    const frame = document.createElement('div');frame.className='reel-media-frame';
+    reel.prepend(frame);
+    for (const selector of ['.bg-media','.reel-overlay','.big-heart-animation','.play-indicator']) {
+        const child=reel.querySelector(selector);if(child)frame.append(child);
+    }
+    const actions=reel.querySelector('.actions');if(actions)frame.after(actions);
+    window.LessogroFeedReading?.mount(reel.querySelector('.note-content'),note,reel);
     const imgEl = reel.querySelector('.bg-media');
-    if (imgEl) attachImageFallback(imgEl, note);
+    if (!window.LessogroFeedVideos?.mount(reel,note) && imgEl) attachImageFallback(imgEl, note);
 
     targetContainer.appendChild(reel);
     if (!isModal) reelObserver.observe(reel);
