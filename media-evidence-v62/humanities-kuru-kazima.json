@@ -1,0 +1,121 @@
+{
+  "accessedAt": "2026-10-18",
+  "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/358249",
+  "policy": "https://www.metmuseum.org/hubs/open-access",
+  "fileRightsCheckedVia": "https://collectionapi.metmuseum.org/public/collection/v1/objects/358249",
+  "isPublicDomain": true,
+  "object": {
+    "objectID": 358249,
+    "isHighlight": false,
+    "accessionNumber": "19.73.51",
+    "accessionYear": "1919",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP815733.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP815733.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/dp/original/DP120348.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP102204.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/45233.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 161857,
+        "role": "Artist",
+        "name": "Albrecht Dürer",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115493",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q5580",
+        "gender": ""
+      }
+    ],
+    "department": "Drawings and Prints",
+    "objectName": "Print",
+    "title": "The Holy Family",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Albrecht Dürer",
+    "artistDisplayBio": "German, Nuremberg 1471–1528 Nuremberg",
+    "artistSuffix": "",
+    "artistAlphaSort": "Dürer, Albrecht",
+    "artistNationality": "German",
+    "artistBeginDate": "1471",
+    "artistEndDate": "1528",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q5580",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115493",
+    "objectDate": "1512–13",
+    "objectBeginDate": 1512,
+    "objectEndDate": 1513,
+    "medium": "Drypoint",
+    "dimensions": "Sheet: 8 1/4 x 7 1/8 in. (21 x 18.1 cm)",
+    "measurements": [
+      {
+        "elementName": "Sheet",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 20.955,
+          "Width": 18.0975
+        }
+      }
+    ],
+    "creditLine": "Fletcher Fund, 1919",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Prints",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-08-28T04:59:40.517Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/358249",
+    "tags": [
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      },
+      {
+        "term": "Holy Family",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901001175",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q618057"
+      },
+      {
+        "term": "Virgin Mary",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000032",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q345"
+      },
+      {
+        "term": "Jesus",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q302"
+      },
+      {
+        "term": "Joseph",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000953",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q128267"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q18338521",
+    "isTimelineWork": true,
+    "GalleryNumber": ""
+  },
+  "rightsBasis": "Met Open Access CC0",
+  "downloadedSha256": "d85e9210d09649d3322af56567f910cd24ce7efd54afdf747fa5e15e3405546b"
+}

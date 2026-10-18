@@ -1,0 +1,34 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_Complement.png",
+  "accessedAt": "2026-10-18",
+  "sourceSha1": "bbcde240a45eca484bca2700ddb4468735909f3b",
+  "metadata": {
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jc2773&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jc2773 (page does not exist)\">Jc2773</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Zero, Public Domain Dedication",
+      "source": "commons-desc-page"
+    }
+  },
+  "licensePageChecked": true
+}

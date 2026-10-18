@@ -1,0 +1,133 @@
+{
+  "accessedAt": "2026-10-18",
+  "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/478999",
+  "policy": "https://www.metmuseum.org/hubs/open-access",
+  "fileRightsCheckedVia": "https://collectionapi.metmuseum.org/public/collection/v1/objects/478999",
+  "isPublicDomain": true,
+  "object": {
+    "objectID": 478999,
+    "isHighlight": false,
+    "accessionNumber": "2010.253.1–.12",
+    "accessionYear": "2010",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/cl/original/DP273207.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/cl/web-large/DP273207.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/cl/original/DP273208.jpg"
+    ],
+    "constituents": null,
+    "department": "The Cloisters",
+    "objectName": "Stained glass panels",
+    "title": "Grisaille Panels",
+    "culture": "French",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "1270–80",
+    "objectBeginDate": 1270,
+    "objectEndDate": 1270,
+    "medium": "Pot-metal and colorless glass with vitreous paint",
+    "dimensions": "Overall installation: 11 ft. 6 in. × 28 1/2 in. (350.5 × 72.4 cm)\r\n.1: 20 7/8 × 28 1/2 × 3/8 in. (53 × 72.4 × 1 cm)\r\n.2: 25 in. × 28 1/2 in. × 3/8 in. (63.5 × 72.4 × 1 cm)\r\n.3: 24 5/8 × 28 1/2 × 3/8 in. (62.5 × 72.4 × 1 cm)\r\n.4: 20 13/16 × 28 1/2 × 3/8 in. (52.9 × 72.4 × 1 cm)\r\nModern panel, top: 23 1/4 × 28 1/2 × 3/8 in. (59.1 × 72.4 × 1 cm)\r\nModern panel, bottom: 21 1/2 × 28 5/8 × 3/8 in. (54.6 × 72.7 × 1 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": ".3",
+        "elementMeasurements": {
+          "Depth": 1,
+          "Height": 62.547626,
+          "Width": 72.390144
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": ".2",
+        "elementMeasurements": {
+          "Depth": 1,
+          "Height": 63.500126,
+          "Width": 72.390144
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": ".1",
+        "elementMeasurements": {
+          "Depth": 1,
+          "Height": 53.022606,
+          "Width": 72.390144
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "Overall installation",
+        "elementMeasurements": {
+          "Height": 350.5207,
+          "Width": 72.390144
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "Modern panel, bottom",
+        "elementMeasurements": {
+          "Depth": 0.9525019,
+          "Height": 54.610107,
+          "Width": 72.70764
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "Modern panel, top",
+        "elementMeasurements": {
+          "Depth": 0.9525019,
+          "Height": 59.05512,
+          "Width": 72.390144
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": ".4",
+        "elementMeasurements": {
+          "Depth": 1,
+          "Height": 52.863857,
+          "Width": 72.390144
+        }
+      }
+    ],
+    "creditLine": "The Cloisters Collection, 2010",
+    "geographyType": "Made in",
+    "city": "",
+    "state": "probably Normandy",
+    "county": "",
+    "country": "France",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Glass-Stained",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-12-18T09:36:43.22Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/478999",
+    "tags": null,
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20201017",
+    "isTimelineWork": false,
+    "GalleryNumber": "004"
+  },
+  "rightsBasis": "Met Open Access CC0",
+  "downloadedSha256": "0a6ceb63969be7bb155e5fac6a903413830c91403fc05a9e0f5d6003cd9f3e88"
+}
