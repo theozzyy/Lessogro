@@ -1,0 +1,3 @@
+V63 kaynak güncellemesi
+
+ZIP içeriğini mevcut Lessogro repo köküne birleştirin; önceki dosyaları silmeyin. vercel.json pakete alınmadı. Supabase katalog aktarımı Lessogro projesinde zaten uygulandı ve salt okuma ile doğrulandı; yeniden SQL çalıştırmanız gerekmiyor. GitHub/Vercel yayını bu görevde yapılmadı. Ayrıntılar V63-RAPOR.md ve dosya bazında lisanslar gorsel-lisanslari-v63.html içindedir.

@@ -1,0 +1,868 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "course": "Fizik",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Kimya",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Matematik",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Biyoloji",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Astronomi",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Tıp",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Felsefe",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Psikoloji",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Sanat",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Müzecilik",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Teknoloji",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "İngilizce",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Coğrafya",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Tarih",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Vatandaşlık",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Edebiyat",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Mimari",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Müzik",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Fizik",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Kimya",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Matematik",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Biyoloji",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Astronomi",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Tıp",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Felsefe",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Psikoloji",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Sanat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Müzecilik",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Teknoloji",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "İngilizce",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Coğrafya",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Tarih",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Vatandaşlık",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Edebiyat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Mimari",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Müzik",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Fizik",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Kimya",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Matematik",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Biyoloji",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Astronomi",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Tıp",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Felsefe",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Psikoloji",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Sanat",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Müzecilik",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Teknoloji",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "İngilizce",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Coğrafya",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Tarih",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Vatandaşlık",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Edebiyat",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Mimari",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "course": "Müzik",
+      "viewport": {
+        "width": 508,
+        "height": 1016
+      },
+      "mediaVisible": true,
+      "rightActions": 4,
+      "expandCollapse": true
+    },
+    {
+      "key": "v63-cografya-buzul-kanit-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-cografya-buzul-kanit-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-cografya-adiyabatik-bulut-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-cografya-adiyabatik-bulut-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-biyoloji-cicek-cift-dollenme-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-sanat-izlenim-modernlik-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-sanat-izlenim-modernlik-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-sanat-portre-yorum-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-sanat-portre-yorum-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-sanat-boya-baglayici-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-sanat-boya-baglayici-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-nem-malzeme-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-nem-malzeme-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-zararli-izleme-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-zararli-izleme-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-mense-etik-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-mense-etik-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-nesne-kayit-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-muzecilik-nesne-kayit-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-agirlik-yazit-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-agirlik-yazit-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-misir-temsil-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-misir-temsil-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-arkeolojik-baglam-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-arkeolojik-baglam-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-demiryolu-kaynak-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-tarih-demiryolu-kaynak-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-mimari-mekan-temsil-q1",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "key": "v63-mimari-mekan-temsil-q4",
+      "licenseAndSourceVisible": true
+    },
+    {
+      "severalCardsScroll": true,
+      "scroll": 1556
+    }
+  ],
+  "lessonUI": [
+    {
+      "course": "Tarih",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Coğrafya",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Vatandaşlık",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Müzecilik",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Edebiyat",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Psikoloji",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Astronomi",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Biyoloji",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Sanat",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Felsefe",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Fizik",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Kimya",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Matematik",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Tıp",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Müzik",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Mimari",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "Teknoloji",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "course": "İngilizce",
+      "newTestsVisible": 4,
+      "clickOpenedCorrectTest": true,
+      "questions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "scope": "Actual feed renderer, media engine and lesson path in isolated local Chrome. Previous lessons marked complete in memory only to inspect appended test controls; no real account/score/coin writes."
+}

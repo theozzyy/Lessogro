@@ -1,0 +1,133 @@
+{
+  "verifiedAt": "2026-10-19",
+  "projectRef": "dodrflkwjekldjipgbqd",
+  "mode": "read-only",
+  "result": [
+    {
+      "course": "Astronomi",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Biyoloji",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Coğrafya",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 24,
+      "last_ordinal": 27
+    },
+    {
+      "course": "Edebiyat",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 23,
+      "last_ordinal": 26
+    },
+    {
+      "course": "Felsefe",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 23,
+      "last_ordinal": 26
+    },
+    {
+      "course": "Fizik",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 23,
+      "last_ordinal": 26
+    },
+    {
+      "course": "İngilizce",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 39,
+      "last_ordinal": 42
+    },
+    {
+      "course": "Kimya",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Matematik",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 23,
+      "last_ordinal": 26
+    },
+    {
+      "course": "Mimari",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Müzecilik",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Müzik",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Psikoloji",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Sanat",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 23,
+      "last_ordinal": 26
+    },
+    {
+      "course": "Tarih",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 24,
+      "last_ordinal": 27
+    },
+    {
+      "course": "Teknoloji",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    },
+    {
+      "course": "Tıp",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 21,
+      "last_ordinal": 24
+    },
+    {
+      "course": "Vatandaşlık",
+      "tests": 4,
+      "questions": 20,
+      "first_ordinal": 22,
+      "last_ordinal": 25
+    }
+  ]
+}

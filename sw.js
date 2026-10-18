@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v62)
+/* Lessogro — Service Worker (v63)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v62';
+const CACHE = 'lessogro-v63';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -201,8 +201,8 @@ SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
 SHELL.push('okuma/index.html', 'okuma/okuma.css');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
-SHELL.push('extra-facts-v61.js','unique-media-v61.js','gorsel-lisanslari-v61.html','ORIGINAL-DIAGRAMS-V61.html');
-SHELL.push('unique-media-v62.js','gorsel-lisanslari-v62.html','ORIGINAL-DIAGRAMS-V62.html');
+SHELL.push('extra-facts-v61.js','extra-facts-v63.js','unique-media-v61.js','gorsel-lisanslari-v61.html','ORIGINAL-DIAGRAMS-V61.html');
+SHELL.push('unique-media-v62.js','unique-media-v63.js','gorsel-lisanslari-v63.html','ORIGINAL-DIAGRAMS-V63.html','gorsel-lisanslari-v62.html','ORIGINAL-DIAGRAMS-V62.html');
 SHELL.push('unique-media-v60.js','gorsel-lisanslari-v60.html','ORIGINAL-DIAGRAMS-V60.html','media-unique-v60.json');
 SHELL.push('licensed-media-v59.js','gorsel-lisanslari-v59.html','media-license-inventory-v59.json','assets/video-v59/inventory.json');
 

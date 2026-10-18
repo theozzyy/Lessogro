@@ -1,0 +1,82 @@
+{
+  "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHibiscus%20anther%20and%20stigma.JPG&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1500",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Hibiscus_anther_and_stigma.JPG",
+  "metadata": {
+    "DateTime": {
+      "value": "2013-04-30 10:52:36",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Hibiscus anther and stigma",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Taken with Canon PowerShot SX500 IS|Self-published work|Unidentified Hibiscus|Hibiscus pistils",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "flower",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2013-04-28 04:28:23",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vinorex_ernesto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vinorex ernesto (page does not exist)\">Vinorex ernesto</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC BY 3.0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Attribution 3.0",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "true",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "https://creativecommons.org/licenses/by/3.0",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc-by-3.0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=flower}}\n|date=2013-04-28 04:28:23\n|source={{own}}\n|author=[[User:Vinorex ernesto|Vinorex ernesto]]\n|permission=\n|other_versions=\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-3.0}}\n\n[[Category:Unidentified Hibiscus]]\n[[Category:Hibiscus pistils]]\n[[Category:Taken with Canon PowerShot SX500 IS]]",
+  "accessedAt": "2026-10-18",
+  "downloadSha256": "91f7452d1569547e4f87ebda30abc50e758c0d10b93c1a5f5f56750b611473af"
+}

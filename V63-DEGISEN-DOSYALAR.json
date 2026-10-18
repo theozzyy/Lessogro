@@ -1,0 +1,1182 @@
+{
+  "version": 63,
+  "createdAt": "2026-10-19",
+  "existingModified": [
+    "index.html",
+    "sw.js"
+  ],
+  "oldFilesRemoved": 0,
+  "self": "Bu manifest kendisini hash listesine almaz.",
+  "files": [
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-gecis-derinligi-q1.svg",
+      "status": "added",
+      "bytes": 1901,
+      "sha256": "cc7c3ee54f256ccb8aa1c993bf160b07f688203b0916a229951105696a9e91c8"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-gecis-derinligi-q4.svg",
+      "status": "added",
+      "bytes": 1479,
+      "sha256": "48a045f1181359e5d1aae61a4b840a5e181bf656e3dc7c0bac0ee900033ed4f1"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-orneklem-yanliligi-q1.svg",
+      "status": "added",
+      "bytes": 4810,
+      "sha256": "e24ee0bf22a06a4b99f4dcc7a2c97297d2d1fc3558df4c5ff6b4726247109f97"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-orneklem-yanliligi-q4.svg",
+      "status": "added",
+      "bytes": 2822,
+      "sha256": "e25b1f70aa66e26ac4f1106c8038b6797a79e139f5541b0b51a1ed6bd25797ea"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-radyo-cozunurluk-q1.svg",
+      "status": "added",
+      "bytes": 1279,
+      "sha256": "117064d442837fff939f38dc714870acccf4cd3ad66038cc4f252c99701ac49d"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-radyo-cozunurluk-q4.svg",
+      "status": "added",
+      "bytes": 1594,
+      "sha256": "6d5c20114baf42e1a56f353770ce21a4e948df6ada97d3943b6732b79c439c79"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-ters-kare-aki-q1.svg",
+      "status": "added",
+      "bytes": 1709,
+      "sha256": "64da83f5c28faac82dbb2a712568f0378656f423c8091548405dc48aa9165223"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-astronomi-ters-kare-aki-q4.svg",
+      "status": "added",
+      "bytes": 1684,
+      "sha256": "52fd36b4f02bdef5f7419678fe31762c59651bd769fe500b2bb1af1d7ac13db9"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-baglanti-haritasi-q1.svg",
+      "status": "added",
+      "bytes": 1625,
+      "sha256": "6b6fe75955c3872b1d68d1fd090a3168111534538e0d2877f79911fa6fb51d6b"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-baglanti-haritasi-q4.svg",
+      "status": "added",
+      "bytes": 1700,
+      "sha256": "1b623b4a883ddaf2ba29e60081497ab5304120c799bca987f937088b585b7a16"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-cicek-cift-dollenme-q4.svg",
+      "status": "added",
+      "bytes": 1813,
+      "sha256": "7eb6e3d9e4d1ace9ba24fda76c4e9f4a12baad5da56aa73d056a9d7ed51b8cb4"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-hucre-kontrol-q1.svg",
+      "status": "added",
+      "bytes": 1847,
+      "sha256": "16494792dd4fbcf013b15bef1d280e7642adef28abcfb8e8fd60aa3cae8e51a0"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-hucre-kontrol-q4.svg",
+      "status": "added",
+      "bytes": 2162,
+      "sha256": "38f277ed94a6ed995f399f87fe3ca3ab03f7a6ceec19eb2492a5c25af74ad76c"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-hw-alel-q1.svg",
+      "status": "added",
+      "bytes": 2004,
+      "sha256": "07fa0ada06ab075a5ba0dfe2b3c293ae514399d1a2c4512d867b572391c6b2d2"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-biyoloji-hw-alel-q4.svg",
+      "status": "added",
+      "bytes": 2174,
+      "sha256": "514355f1f8cd79b3b6ae3a21715ad3f5efb575bdfe1d958cdb42bb9796b68a81"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-cografya-derin-okyanus-q1.svg",
+      "status": "added",
+      "bytes": 1563,
+      "sha256": "34ae521e0d15db5cbabd9670208c9d0230c0d7bc7eacaec07b695f05bbcebb76"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-cografya-derin-okyanus-q4.svg",
+      "status": "added",
+      "bytes": 2166,
+      "sha256": "2ab246dcd2c2aea09040af69ecf0606e741b75661e36af3685494910665cf5a4"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-cografya-nufus-bilanco-q1.svg",
+      "status": "added",
+      "bytes": 1671,
+      "sha256": "29c01ed7dad2ec46726cb8679e96063a044db533c715f429993fe55d743705a7"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-cografya-nufus-bilanco-q4.svg",
+      "status": "added",
+      "bytes": 3614,
+      "sha256": "8c88b918cc865fa12248655e5b0f2dfdf31c7c49f6a6e196d9ad131e9886e618"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-anlati-sure-q1.svg",
+      "status": "added",
+      "bytes": 1446,
+      "sha256": "72d191eb904bf5f9001ce285d57aa21cbcb5a2b2ea657d5348ab12360b10c619"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-anlati-sure-q4.svg",
+      "status": "added",
+      "bytes": 2633,
+      "sha256": "f9972f493609e3340faa51cb3ec3f86fc7758fb7c7e49bc47a1549fbdd57c9d3"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-odak-anlatici-q1.svg",
+      "status": "added",
+      "bytes": 1612,
+      "sha256": "48fc40d7cab2ffa33276ee834b4191655309b3ac838df30596346f06fcbbb555"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-odak-anlatici-q4.svg",
+      "status": "added",
+      "bytes": 1713,
+      "sha256": "cc1e7db250a7caf4017ac8b39e9d24c0ab0d5f4c37c6c46928acbe9749ac5211"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-paragraf-kanit-q1.svg",
+      "status": "added",
+      "bytes": 1871,
+      "sha256": "03047f407b2c8adc096cc3cc43614f0e03c12fc87a01d994f8b93b691413e909"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-paragraf-kanit-q4.svg",
+      "status": "added",
+      "bytes": 2144,
+      "sha256": "4eb53bc72aba95bd6d044e5ac2d773786836ff0d0967117249ef519b9f4302fa"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-siir-kanit-q1.svg",
+      "status": "added",
+      "bytes": 1714,
+      "sha256": "d2c8131e053a1f9277369984f44d9a859d3cd5ab5283fc18c0ec31dbd1fec45c"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-edebiyat-siir-kanit-q4.svg",
+      "status": "added",
+      "bytes": 1690,
+      "sha256": "eddca622f9a97af816acb90d7e28acb1738f8f9fe5d5e8bc04d51f48b6bf702f"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-bilgi-sans-q1.svg",
+      "status": "added",
+      "bytes": 2605,
+      "sha256": "5eb8a5d2495b876fcae24ddc1c7b07dd2d7b4104cc8c7ec9bd276b48742931dd"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-bilgi-sans-q4.svg",
+      "status": "added",
+      "bytes": 1461,
+      "sha256": "16d35ac3ff5882b91dce59aab689a26a6002ee2825ee8ba6344a87d60ddcbea4"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-erdem-karakter-q1.svg",
+      "status": "added",
+      "bytes": 1649,
+      "sha256": "cba58c2a8da339baa80d725cf0bac09aeb13ddae112248904ecf301bf0f5472c"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-erdem-karakter-q4.svg",
+      "status": "added",
+      "bytes": 1699,
+      "sha256": "bc63f6c0bac09e7370a89492c7da113986fb7a253c6e7bc58b3f8215aa390699"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-odev-sinir-q1.svg",
+      "status": "added",
+      "bytes": 1550,
+      "sha256": "9bec481ffc90f0670abee20e87b64f6d2aa04265c474e2aa056d5f2118dc31ba"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-odev-sinir-q4.svg",
+      "status": "added",
+      "bytes": 1706,
+      "sha256": "2a4a1081c353bd5d3798a6f2bc94f7154fb99d1f044ccc0df4a37c97eac48850"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-tumevarim-gerekce-q1.svg",
+      "status": "added",
+      "bytes": 1987,
+      "sha256": "ff3b1ce1fe201c733f79f37dc9b9a92800568a101723b52739283a78fe66d417"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-felsefe-tumevarim-gerekce-q4.svg",
+      "status": "added",
+      "bytes": 1401,
+      "sha256": "07a4781045af13659be2a493ddb5fc06b8552e394b389ca02f73a0ee256c0fa8"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-atis-bagimsizligi-q1.svg",
+      "status": "added",
+      "bytes": 1995,
+      "sha256": "2ae84e94d1daab5daa134140ded1bbc317caf9e135e2052e6d26ca5dda1a53bb"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-atis-bagimsizligi-q4.svg",
+      "status": "added",
+      "bytes": 2698,
+      "sha256": "93bb4ca6bca6f375b492eacfc3aa1c8ba5fd6ec4c578c93d46d54d395830fca0"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-hava-sutunu-q1.svg",
+      "status": "added",
+      "bytes": 3217,
+      "sha256": "738d623cc8cdef9ba77562bfa15f2357fbab072366851841344d766fe7e6f87f"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-hava-sutunu-q4.svg",
+      "status": "added",
+      "bytes": 1911,
+      "sha256": "10cffa6d85c46ef55e2036209b46e3254807f8c7fa245a823748ef8db5a9293b"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-hidrostatik-karsilastirma-q1.svg",
+      "status": "added",
+      "bytes": 1640,
+      "sha256": "c1dd3aa473218fb9521eb690536b42e89a1351ab5ecef5da8185a2fe75cc4701"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-hidrostatik-karsilastirma-q4.svg",
+      "status": "added",
+      "bytes": 1759,
+      "sha256": "b4befe9d54abc82cd79010a5bfd1c88109c84167f4c9613c1a531c905dfff688"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-joule-guc-q1.svg",
+      "status": "added",
+      "bytes": 1699,
+      "sha256": "905baa34172b1ee76dcf2b833e024c8f58d423dc968aa7f6884aa87da4d604e5"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-fizik-joule-guc-q4.svg",
+      "status": "added",
+      "bytes": 1794,
+      "sha256": "0fd65e8e553d262c0159c1b52c1b9722ba8e66c2683c81e65eed366474cefb0f"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-mixed-conditions-q1.svg",
+      "status": "added",
+      "bytes": 1744,
+      "sha256": "b8b9492c17080428571d353787c1a483d9e6f9e4ad5b087450dde2b41ae58b98"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-mixed-conditions-q4.svg",
+      "status": "added",
+      "bytes": 1540,
+      "sha256": "30731df66f9351fd80f812717a41c7c1cab90f2f34919e57e0bf59a0bd56abd1"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-past-deduction-q1.svg",
+      "status": "added",
+      "bytes": 1478,
+      "sha256": "e0a0b0115284d770c635448b776b2289ce17df10fe6a4e49a61db1642cf3b837"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-past-deduction-q4.svg",
+      "status": "added",
+      "bytes": 1924,
+      "sha256": "d7a74c2301692d179025b7aaa7d4bf82e89d9429e8b62f4d5f23ebfe487ec304"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-quantifier-nuance-q1.svg",
+      "status": "added",
+      "bytes": 1798,
+      "sha256": "cd2ea9e29505f65246770203a8f5bda98d2aa1074928b264539986e0fe733ff2"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-quantifier-nuance-q4.svg",
+      "status": "added",
+      "bytes": 1826,
+      "sha256": "83f848eeb29d8f36f7e178f2e3b25d480c240038e45145fc159f81fdf1a26641"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-reporting-passive-q1.svg",
+      "status": "added",
+      "bytes": 1604,
+      "sha256": "4cba86ed6520484b250126a7f0b65168e7c88d196f864a2919ec146f2ce6c651"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-ingilizce-reporting-passive-q4.svg",
+      "status": "added",
+      "bytes": 1579,
+      "sha256": "4cb6231b8eff0bc9fb27558988006e09078177365255be1c67dd56bf0ad6b1c6"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-cozunurluk-yorum-q1.svg",
+      "status": "added",
+      "bytes": 4052,
+      "sha256": "563c46b9d386962b70d7b038731c6fe4c20bbb42d5e4b01833d944dc703a0113"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-cozunurluk-yorum-q4.svg",
+      "status": "added",
+      "bytes": 1477,
+      "sha256": "41c83a74335702a9f9ff07fe20ceba7f44e8998c2c199c0f01a5ff04352ce78a"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-denge-etki-q1.svg",
+      "status": "added",
+      "bytes": 1841,
+      "sha256": "6731a186b46c0256129bdc3d9a25b3c86778dfb1e53607ffc7ae467ee12a6402"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-denge-etki-q4.svg",
+      "status": "added",
+      "bytes": 1357,
+      "sha256": "f903552c83d5ca9d2594fb62b6062642aa0ab2d3793a03b908414439743fa8f2"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-elektron-iyon-q1.svg",
+      "status": "added",
+      "bytes": 1862,
+      "sha256": "3e5be3d6ff284dd49128f8b33c292d7c82a4d7dc69135a82193a72278c61a00d"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-elektron-iyon-q4.svg",
+      "status": "added",
+      "bytes": 1825,
+      "sha256": "649eada307fd88707794e791e3b695b2e6dfadda729c81e4544b9a4f6971f628"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-sinirlayici-reaktif-q1.svg",
+      "status": "added",
+      "bytes": 1908,
+      "sha256": "6965564e6aa65e64035055c9bb65e33d4f8d7090042912a87900df20c29b3e4a"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-kimya-sinirlayici-reaktif-q4.svg",
+      "status": "added",
+      "bytes": 1421,
+      "sha256": "5a07af5d822dd0cf9845c9d3957dc6cbf1cb42995c020c520030d0306d94c684"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-aritmetik-terimler-q1.svg",
+      "status": "added",
+      "bytes": 2489,
+      "sha256": "a05ab4b79c95158914ac4f5bcd8772b91b3069c57097df01ceb2e3d038996090"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-aritmetik-terimler-q4.svg",
+      "status": "added",
+      "bytes": 2576,
+      "sha256": "e2adcce631065b86f8e3a303f1c07177ddfa9c9833ee5a5605cd1269cdba9032"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-binom-katsayi-q1.svg",
+      "status": "added",
+      "bytes": 3764,
+      "sha256": "3804b562443a45a9a6f27e7280f453d22d874cc0fec3d4af48c24902ea4d4c54"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-binom-katsayi-q4.svg",
+      "status": "added",
+      "bytes": 1910,
+      "sha256": "1c66081801906c2ae294bef41636b20e7587ab29b7eb592134d04788ae37d59d"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-matris-boyut-q1.svg",
+      "status": "added",
+      "bytes": 1532,
+      "sha256": "dc2fcbad503b0349d29e8d720dabee3364edb87d23cfeea1a2f6142852a55959"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-matris-boyut-q4.svg",
+      "status": "added",
+      "bytes": 1773,
+      "sha256": "b7ab8bc91f84980fba06d43bd8684feea686d53785d7db56b6133ef687761a07"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-trig-donusum-q1.svg",
+      "status": "added",
+      "bytes": 2565,
+      "sha256": "c991aab60d8432e3bd868f81adb61a6997ee21d43783cee0fe4e00a56ee50926"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-matematik-trig-donusum-q4.svg",
+      "status": "added",
+      "bytes": 2502,
+      "sha256": "9bb8c4728572a95fd04df1995dd78dfcf637d9647343a45222b745fbfa5f6d21"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-mimari-dogal-hava-q1.svg",
+      "status": "added",
+      "bytes": 1682,
+      "sha256": "c9109bbe3ca76f6a6da5204f5e440a4f1389cdc1599a709365de87de7a89bae6"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-mimari-dogal-hava-q4.svg",
+      "status": "added",
+      "bytes": 1719,
+      "sha256": "4cd7408beb796158f0c355f9a675800a67f5cbb850855c1257629d66aed639d6"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-mimari-kiris-mesnet-q1.svg",
+      "status": "added",
+      "bytes": 1762,
+      "sha256": "4e8e6f64961c28134db9718b5d2dba9f688a8112f76a18073dd8f0a6cf874706"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-mimari-kiris-mesnet-q4.svg",
+      "status": "added",
+      "bytes": 1574,
+      "sha256": "cda20839ae4c7c5bb8fcb48baf03cb8478df339368f5a36bcec2e75563fb71cf"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-mimari-ucgen-cerceve-q1.svg",
+      "status": "added",
+      "bytes": 1188,
+      "sha256": "bdf014e1d0443fbfa2d84a3119032ae553f1f210b7e8b2f98d458a43088f2c10"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-mimari-ucgen-cerceve-q4.svg",
+      "status": "added",
+      "bytes": 1515,
+      "sha256": "b47f988210451582213e00aef09d0b4631e76bb1483e04cf23076c8f8515567b"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-aaba-bolum-q1.svg",
+      "status": "added",
+      "bytes": 1761,
+      "sha256": "104db64a53c9430f2defa2ad855198a05d1217ca03aaf756dd5e1a78e4628228"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-aaba-bolum-q4.svg",
+      "status": "added",
+      "bytes": 1934,
+      "sha256": "f036ed811ad5537cf7323aa01a98488bb2502bfa353ba0ac46049367f67f6b5c"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-bilesik-vurus-q1.svg",
+      "status": "added",
+      "bytes": 2278,
+      "sha256": "88c25f45f2f2f150571a4132f25dc86539b780de97eb623b3ecd9a181c378abd"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-bilesik-vurus-q4.svg",
+      "status": "added",
+      "bytes": 2520,
+      "sha256": "e7b732eb30557fa14855548c55898ffb2106820a02236db89b654055aaa4f22f"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-dalga-perde-q1.svg",
+      "status": "added",
+      "bytes": 4034,
+      "sha256": "708e218bdd3208aea71734cd37430d571d30ff356042755270c0d7042659f7ab"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-dalga-perde-q4.svg",
+      "status": "added",
+      "bytes": 1558,
+      "sha256": "4f57d9c5edaa578e80a9dedcffadd81b62ea025ba526a921533a309d5263d8c6"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-tonalizasyon-q1.svg",
+      "status": "added",
+      "bytes": 1368,
+      "sha256": "7401c7405932a56c622a60bee1ff2807814ef16586f0fe0c1f6d07a992ec3791"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-muzik-tonalizasyon-q4.svg",
+      "status": "added",
+      "bytes": 1491,
+      "sha256": "ecd593528aeb0ca36239aef09617a691823d78d7b9719a8eda23e3fa9cc6f5eb"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-atfetme-durum-q1.svg",
+      "status": "added",
+      "bytes": 1777,
+      "sha256": "99dfc69113bbe1984d3ae459ae828b4b568eafc8f6b75e7d7393dc2291cd6f6c"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-atfetme-durum-q4.svg",
+      "status": "added",
+      "bytes": 2048,
+      "sha256": "8535170992780d79a836608578106bf6c404c6c8131573a0e825e060688fb4d0"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-gestalt-uygulama-q1.svg",
+      "status": "added",
+      "bytes": 2870,
+      "sha256": "3eb3a1ae8f3d8909af40d92eba393c5b276dc7d8578ca226af825a780b6fbc99"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-gestalt-uygulama-q4.svg",
+      "status": "added",
+      "bytes": 1220,
+      "sha256": "e752b2f380c876434adc3a3af04345a7158aff42126882d57d7a6ce4aaccb33f"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-sinyal-karar-q1.svg",
+      "status": "added",
+      "bytes": 2096,
+      "sha256": "0a486ee8f502ad620f33c8df938fde0ece82607a2ffec9fdb2fce048d08ac223"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-sinyal-karar-q4.svg",
+      "status": "added",
+      "bytes": 4349,
+      "sha256": "80ef4fbee7eadf70d7c1d87ed0e1092eef02d9fd7d8d9d2e24c2497ab348e3b2"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-uyku-evre-q1.svg",
+      "status": "added",
+      "bytes": 1255,
+      "sha256": "aaecb9bf685dd696aae45373d3f381c6581ef87df07325f2ff86d4ae1b0cb5e6"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-psikoloji-uyku-evre-q4.svg",
+      "status": "added",
+      "bytes": 6641,
+      "sha256": "14cdf5626897712130fd75a5b6d3b383efae712877011bb1f554c655f5716f03"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-sanat-baski-matris-q1.svg",
+      "status": "added",
+      "bytes": 1840,
+      "sha256": "149eee91dcec0b93639e75811bc2238fdaf9561d521b19ef00e849d62cd63905"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-sanat-baski-matris-q4.svg",
+      "status": "added",
+      "bytes": 1611,
+      "sha256": "07bf12f602a70367df3c1a49e33d4ae5f650b4449c8034380dd068d9a4f3a34e"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-algoritma-olcek-q1.svg",
+      "status": "added",
+      "bytes": 1705,
+      "sha256": "36e6a1cc4793917aff55040fabfeeef2ef96778d34c7ff6233ab0114df7984fc"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-algoritma-olcek-q4.svg",
+      "status": "added",
+      "bytes": 3770,
+      "sha256": "a158135f436e00361ee9acfe835b6ac17ff1fc1d4509c3cb4d319bc0c72c5a2a"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-db-tutarlilik-q1.svg",
+      "status": "added",
+      "bytes": 1744,
+      "sha256": "4274b7a3245ab267f4410a05e2260c6912763f57cef2e7ad5ddcd9c90c74631d"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-db-tutarlilik-q4.svg",
+      "status": "added",
+      "bytes": 1627,
+      "sha256": "617fa15f4a95a26c01d590f9d9813cda82795f20e68711dfc0d9a9f8ce1697b1"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-http-dogrulama-q1.svg",
+      "status": "added",
+      "bytes": 1815,
+      "sha256": "cf1fc9ee41b79485f4efb34fc2061e952fb131bbf3e783b3e6d705ffc6b501ff"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-http-dogrulama-q4.svg",
+      "status": "added",
+      "bytes": 2126,
+      "sha256": "2e6e592bc3c236592066a53e4dd8bd733454b943b36bfa7f1d969bd0c28d52d9"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-unicode-bayt-q1.svg",
+      "status": "added",
+      "bytes": 1853,
+      "sha256": "3e2038def17a5d24e72f7498e4ab4e7a93688a6190cd4b10a77e3b88a2f6e304"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-teknoloji-unicode-bayt-q4.svg",
+      "status": "added",
+      "bytes": 1796,
+      "sha256": "282c5f25e6fcf5f5c2b32e47b9f3177ed5f737a385ef085add6c4d16bea09480"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-aksiyon-esik-q1.svg",
+      "status": "added",
+      "bytes": 1490,
+      "sha256": "1b99fb2fd71ed50ec844894fe7422cded4cc20ba7f1bd3da3268bcafc86470eb"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-aksiyon-esik-q4.svg",
+      "status": "added",
+      "bytes": 1434,
+      "sha256": "d3a8a05c4568b9be6a52a2f4130053a16308b1addcf3c6b2566dc2a1ea211958"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-asit-baz-fizyoloji-q1.svg",
+      "status": "added",
+      "bytes": 1823,
+      "sha256": "1c34767482ea91259ce36c1c52268d9c4a905a4992f493bdb7a76cf46b3e3465"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-asit-baz-fizyoloji-q4.svg",
+      "status": "added",
+      "bytes": 2041,
+      "sha256": "4bcdc6ad138fb4651dedd4a1ca6174dabf89484cb5c6191f4ef0bddfe41c8c14"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-soluk-hacimleri-q1.svg",
+      "status": "added",
+      "bytes": 1422,
+      "sha256": "cd7eeaa10a5bba59644d9e66f793d115cef831b9faefae904e0f1518d7ac9548"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-soluk-hacimleri-q4.svg",
+      "status": "added",
+      "bytes": 1426,
+      "sha256": "5789e48ba4bc4c2dbcf1ac835558f52440f2714720e98794caa5fd8c4638a8a7"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-yutma-yolu-q1.svg",
+      "status": "added",
+      "bytes": 2166,
+      "sha256": "0d2ea96de1cee5b8dc41f90421d11953ed9da973b7be17346eedffbfe78303d7"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-tip-yutma-yolu-q4.svg",
+      "status": "added",
+      "bytes": 1337,
+      "sha256": "f89f9fcea3891efca18bd91b4a42ca458265ebb3e10808e8b76054c795f2c3fc"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-idare-butunluk-q1.svg",
+      "status": "added",
+      "bytes": 1570,
+      "sha256": "5825f6a912bb5fb07ad0417fd628c2758533dee1b2c6a0f00eb0e0a6ae50cc33"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-idare-butunluk-q4.svg",
+      "status": "added",
+      "bytes": 1588,
+      "sha256": "863d3a0a1342910e16c40a67f54f5f366b2629573705633ac620c37577dc74f1"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-secim-guvence-q1.svg",
+      "status": "added",
+      "bytes": 2045,
+      "sha256": "c8bead0fd3790f8d8ddeee08dff0049e9deed0bacc9510bf932a6bf7d5080170"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-secim-guvence-q4.svg",
+      "status": "added",
+      "bytes": 2511,
+      "sha256": "f8e521e1d988e54e6bcadb405eb64b5264cc2dd76e61b636d8caf273b56dd628"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-sosyal-devlet-q1.svg",
+      "status": "added",
+      "bytes": 1584,
+      "sha256": "9d12fdb8c854c940b8309a27cd9e97498abbb4cd7cf721521d2719d898196d8f"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-sosyal-devlet-q4.svg",
+      "status": "added",
+      "bytes": 1672,
+      "sha256": "4aafccedee045c904c5c8e4b75f55a1bb728abf03b3e51804f48e577575a215a"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-yargi-bagimsizlik-q1.svg",
+      "status": "added",
+      "bytes": 1235,
+      "sha256": "c1f83d7651d2f7b81d631016302034eb8c1a14f6e0f87210b0c7803055577325"
+    },
+    {
+      "path": "assets/diagrams-v63/v63-vatandaslik-yargi-bagimsizlik-q4.svg",
+      "status": "added",
+      "bytes": 1712,
+      "sha256": "38b87cfd9933c6cbc5d7ff152f260949a3dd1cc2ab0c23d676f85fdb102fffc4"
+    },
+    {
+      "path": "assets/licensed-v63/v63-biyoloji-cicek-cift-dollenme-q1.jpg",
+      "status": "added",
+      "bytes": 352942,
+      "sha256": "b550e3dd31291cf2e0003af1ad67996bebe051b8ef57877027759b330b8d0615"
+    },
+    {
+      "path": "assets/licensed-v63/v63-cografya-adiyabatik-bulut-q1.jpg",
+      "status": "added",
+      "bytes": 414528,
+      "sha256": "2d4dd4e526d919cd6026fae13ebc0d38e08aed91ca8e0f2eaedbe2d419a8d734"
+    },
+    {
+      "path": "assets/licensed-v63/v63-cografya-adiyabatik-bulut-q4.jpg",
+      "status": "added",
+      "bytes": 304429,
+      "sha256": "4b0e59ab5a9a621b2b027c6d759b40a337375037578f66fd206a22975f2e1b8f"
+    },
+    {
+      "path": "assets/licensed-v63/v63-cografya-buzul-kanit-q1.jpg",
+      "status": "added",
+      "bytes": 505644,
+      "sha256": "e2e1e251c5a0bd5de5279c537dbae51df4367dfd60f6bde555616f83fb467719"
+    },
+    {
+      "path": "assets/licensed-v63/v63-cografya-buzul-kanit-q4.jpg",
+      "status": "added",
+      "bytes": 666345,
+      "sha256": "5469483475dec29828e6621f0ed08d0853a48a79667fbff24bdf6bf5a565c4cb"
+    },
+    {
+      "path": "assets/licensed-v63/v63-mimari-mekan-temsil-q1.jpg",
+      "status": "added",
+      "bytes": 100924,
+      "sha256": "f89d3ab9a6eaa62b9549c965d5070f9f8d1b1c7147a6fc52eca2fae3e3a7c2bc"
+    },
+    {
+      "path": "assets/licensed-v63/v63-mimari-mekan-temsil-q4.jpg",
+      "status": "added",
+      "bytes": 92299,
+      "sha256": "1117c6fe15ae2cccebe648230ef275d5b56c44964e2938dc2d40b58fc5ba9868"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-mense-etik-q1.jpg",
+      "status": "added",
+      "bytes": 32645,
+      "sha256": "536bd6d9fe884ba3e6449ab7e28c1be6782dd1d592cc5abed1a008be52748662"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-mense-etik-q4.jpg",
+      "status": "added",
+      "bytes": 33904,
+      "sha256": "59183a4555307bb8398d4dab07cc1659b81cdf2ec81307c603acd383ec0ffccd"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-nem-malzeme-q1.jpg",
+      "status": "added",
+      "bytes": 41199,
+      "sha256": "84c98db70b32335b703234130b9b423fbee5b83bc1a9b84a04c4be23d6f30e42"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-nem-malzeme-q4.jpg",
+      "status": "added",
+      "bytes": 72860,
+      "sha256": "7db9bc288187102463c26928ecc60aab57f45e97e331bb390867f7c07c532d94"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-nesne-kayit-q1.jpg",
+      "status": "added",
+      "bytes": 29508,
+      "sha256": "4a85ef1c90f774e4b8f2ac9ade9f19d9b742c6faf4d6f0940802d78c9ea54939"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-nesne-kayit-q4.jpg",
+      "status": "added",
+      "bytes": 53125,
+      "sha256": "8ad53feb9af3c5b21691fb2182bc9b67501ee05cd0d6965319b42f1520f620dc"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-zararli-izleme-q1.jpg",
+      "status": "added",
+      "bytes": 97081,
+      "sha256": "237eb810b6df2b41007bf1a354e2a0daba56e10c4e3c5f3b78b7564729d22bf4"
+    },
+    {
+      "path": "assets/licensed-v63/v63-muzecilik-zararli-izleme-q4.jpg",
+      "status": "added",
+      "bytes": 55505,
+      "sha256": "e5a2bd23966d8302b647f5c347340f01ac62a243ea13c35a7b2ee25093bd4322"
+    },
+    {
+      "path": "assets/licensed-v63/v63-sanat-boya-baglayici-q1.jpg",
+      "status": "added",
+      "bytes": 70052,
+      "sha256": "caa5777421e598e55683e20dbb0602a969bef56d600bca629a130a85acff09c2"
+    },
+    {
+      "path": "assets/licensed-v63/v63-sanat-boya-baglayici-q4.jpg",
+      "status": "added",
+      "bytes": 157306,
+      "sha256": "e1175bb7167e3f9533d3a291abd7e11c3ff8c3405ae750d8af2a9d38be412fce"
+    },
+    {
+      "path": "assets/licensed-v63/v63-sanat-izlenim-modernlik-q1.jpg",
+      "status": "added",
+      "bytes": 103858,
+      "sha256": "8ac961c83f4456a27b0bb96cd14bb953a542a36737867f764fc50028b0517ec5"
+    },
+    {
+      "path": "assets/licensed-v63/v63-sanat-izlenim-modernlik-q4.jpg",
+      "status": "added",
+      "bytes": 102249,
+      "sha256": "f53a0ed9a479242a1eb185b40c90ade57b71bfccae842a3e7d5cb4017b09b12b"
+    },
+    {
+      "path": "assets/licensed-v63/v63-sanat-portre-yorum-q1.jpg",
+      "status": "added",
+      "bytes": 60356,
+      "sha256": "1b7e36ec3c508ced3885ef636fd6e195aee930f1ae350a8becae9b4ea4d2b64d"
+    },
+    {
+      "path": "assets/licensed-v63/v63-sanat-portre-yorum-q4.jpg",
+      "status": "added",
+      "bytes": 191900,
+      "sha256": "9a7c47199822bbb871c160515fbcc7ebd84eab0305ca4320deea59e1df448be4"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-agirlik-yazit-q1.jpg",
+      "status": "added",
+      "bytes": 31318,
+      "sha256": "d8206a9ca450e09f18d5f5f54b2f54260f97641d2905e938346781731ac84acb"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-agirlik-yazit-q4.jpg",
+      "status": "added",
+      "bytes": 77350,
+      "sha256": "8a0401c63ed91c3189c3937ca1a27e3b8cb3f0d2f228ac9b9577653ed24973e6"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-arkeolojik-baglam-q1.jpg",
+      "status": "added",
+      "bytes": 35452,
+      "sha256": "85fdcf3541ac7711cff057ecf1de9f0e783c2f318b9b6cd9f73f9b6226c0abdf"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-arkeolojik-baglam-q4.jpg",
+      "status": "added",
+      "bytes": 10153,
+      "sha256": "f4d98f578886e851101691bab4d1ea9e707be2b7a12167b8a066c0cc92a49a40"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-demiryolu-kaynak-q1.jpg",
+      "status": "added",
+      "bytes": 74538,
+      "sha256": "a1f9cd66f61ae5568c2de1743317c26c45c0eefa400081e925c44415dc095232"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-demiryolu-kaynak-q4.jpg",
+      "status": "added",
+      "bytes": 53390,
+      "sha256": "692129fa848383dfca2e56e53a4eb7c280a5bd6f4cfb6e6eaf585b314d243a46"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-misir-temsil-q1.jpg",
+      "status": "added",
+      "bytes": 45414,
+      "sha256": "c4cb18aad1dc0cb3791587ec327574a61ff4c6a4d17e40392e4663b7ac9f1244"
+    },
+    {
+      "path": "assets/licensed-v63/v63-tarih-misir-temsil-q4.jpg",
+      "status": "added",
+      "bytes": 60828,
+      "sha256": "f17d50d5172e5624516563cea074338589ea4b873cfbf899fec390342f6b8d51"
+    },
+    {
+      "path": "content-v63-authored.json",
+      "status": "added",
+      "bytes": 210831,
+      "sha256": "57077b28e65135a25b4e76151cfabe6bcf0df646eb18301d5d790271a2840baa"
+    },
+    {
+      "path": "content-v63-manifest.json",
+      "status": "added",
+      "bytes": 218722,
+      "sha256": "f22598132cff5325ea7b9897254b4c87103a45afcc72bf7301975b59d86874fd"
+    },
+    {
+      "path": "extra-facts-v63.js",
+      "status": "added",
+      "bytes": 445323,
+      "sha256": "f3ef5950546fe12bae1d3437f753206ee37ffe75cda809dde00728d8adadb747"
+    },
+    {
+      "path": "gorsel-lisanslari-v63.html",
+      "status": "added",
+      "bytes": 251057,
+      "sha256": "51ed51f5c355d671a644d270b023e33fdfd044565e54d2b7e39c2730ff2e5a16"
+    },
+    {
+      "path": "index.html",
+      "status": "modified",
+      "bytes": 46074,
+      "sha256": "7a3bbacf8183537d186a3eacd9927e3e371fe9466ee5ff1f85fa346fd9dfb312"
+    },
+    {
+      "path": "kontroller-v63/data-check.json",
+      "status": "added",
+      "bytes": 3512,
+      "sha256": "708884f7ae0c053d73f425611bd8e5b3033276b01a89cde963cecdb3254c5f5e"
+    },
+    {
+      "path": "kontroller-v63/final-check.json",
+      "status": "added",
+      "bytes": 505,
+      "sha256": "a37561c38543b46f55dd168db26e55efc8d4f4a52ca4e8873c1876265fc7c82b"
+    },
+    {
+      "path": "kontroller-v63/image-verification.json",
+      "status": "added",
+      "bytes": 41301,
+      "sha256": "8d9bd04e3ba30e37bb8706b94d6dfad7f6d29065b4ac420a2451208b13143b07"
+    },
+    {
+      "path": "kontroller-v63/layout-warnings.json",
+      "status": "added",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "kontroller-v63/mobile-check.json",
+      "status": "added",
+      "bytes": 16964,
+      "sha256": "2df9ae3c8f9bf5ae8717a7a37c13a4d4fa8502b3045db14563946ea00411208f"
+    },
+    {
+      "path": "kontroller-v63/v63-db-courses.json",
+      "status": "added",
+      "bytes": 2519,
+      "sha256": "acde259b70df88cb09d2f395bf7e82f4adcbf5d8eb4b7dbc6201ee1a71e19294"
+    },
+    {
+      "path": "kontroller-v63/v63-db-exact-match.json",
+      "status": "added",
+      "bytes": 253,
+      "sha256": "d4e24fc890fbe48ddba6821d02de97ef588ea50c4c111861f9259e913542bf56"
+    },
+    {
+      "path": "kontroller-v63/v63-db-final-verification.json",
+      "status": "added",
+      "bytes": 558,
+      "sha256": "afda6192fc7d54aab3be565e002450f3839eed0ed3d523ee6029cd9aa9ba8ab2"
+    },
+    {
+      "path": "media-evidence-v63/v63-biyoloji-cicek-cift-dollenme-q1.json",
+      "status": "added",
+      "bytes": 2843,
+      "sha256": "0cc2761334567a48dedba06ff570f98e27c222aa53a4b41b52412e9c3167be08"
+    },
+    {
+      "path": "media-evidence-v63/v63-cografya-adiyabatik-bulut-q1.json",
+      "status": "added",
+      "bytes": 6381,
+      "sha256": "59f1ee6aa0b23b84cfeec737af5e7c2412def5742f4dc8323175a73c426a4094"
+    },
+    {
+      "path": "media-evidence-v63/v63-cografya-adiyabatik-bulut-q4.json",
+      "status": "added",
+      "bytes": 4566,
+      "sha256": "e4754121578d0124c1f954ea3ef9ca5d78d2513349d0834ad22b752e7d02e5c7"
+    },
+    {
+      "path": "media-evidence-v63/v63-cografya-buzul-kanit-q1.json",
+      "status": "added",
+      "bytes": 4783,
+      "sha256": "bca18831d5d8826c186939f1321aa16679d3070c7a0f77fe361cf29b4836f620"
+    },
+    {
+      "path": "media-evidence-v63/v63-cografya-buzul-kanit-q4.json",
+      "status": "added",
+      "bytes": 3671,
+      "sha256": "e28f46b5ef362be5e135b8c318b9f836b835f1b0d661ce8b84cd15f44bf808dc"
+    },
+    {
+      "path": "media-evidence-v63/v63-mimari-mekan-temsil-q1.json",
+      "status": "added",
+      "bytes": 6217,
+      "sha256": "6a3b3f94c54ee602283ec09885874d4a0a27e0642c4e91fcea4a6de0b0016aa3"
+    },
+    {
+      "path": "media-evidence-v63/v63-mimari-mekan-temsil-q4.json",
+      "status": "added",
+      "bytes": 5364,
+      "sha256": "d4486311b771f18fc77337dd2156c0d4e3922c05da067c4efff511c998196c38"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-mense-etik-q1.json",
+      "status": "added",
+      "bytes": 3184,
+      "sha256": "9e9094ad9d7bca7c2e8b56afa3426ef340401aa9499ef88052d996f9ce1e5cf0"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-mense-etik-q4.json",
+      "status": "added",
+      "bytes": 2724,
+      "sha256": "a333bb5e0e9002cd79fe3af3675e75769ac2e1a265405915c35760e9109f05ba"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-nem-malzeme-q1.json",
+      "status": "added",
+      "bytes": 3020,
+      "sha256": "e61ff225acb6f973e6758d28b708f7d48543bd7f4856bda652a518630ae248ad"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-nem-malzeme-q4.json",
+      "status": "added",
+      "bytes": 2236,
+      "sha256": "612e23cce24d1b825ebaf16ac99fd2cbe6331e3c0df4dc6c219445f6cc5f4be4"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-nesne-kayit-q1.json",
+      "status": "added",
+      "bytes": 3505,
+      "sha256": "335bc6f185cedc894c371c918225f634a0e7a723c8dcaa47557f5e6f4a15b53b"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-nesne-kayit-q4.json",
+      "status": "added",
+      "bytes": 2372,
+      "sha256": "227984d1e112e8f45476110efc464d25103694eed3aaefce326412aaeda7e498"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-zararli-izleme-q1.json",
+      "status": "added",
+      "bytes": 3846,
+      "sha256": "deea167d8eb6fe58ed11780425b85cb674f9b996abbdbb9a61ffe6c8f4770c92"
+    },
+    {
+      "path": "media-evidence-v63/v63-muzecilik-zararli-izleme-q4.json",
+      "status": "added",
+      "bytes": 2691,
+      "sha256": "8fc40f70eaf1211628477f12e105919607dda1220d161849aefb410deb40c280"
+    },
+    {
+      "path": "media-evidence-v63/v63-sanat-boya-baglayici-q1.json",
+      "status": "added",
+      "bytes": 3443,
+      "sha256": "651c92ba9830cf17c8f5562de5f738b0125d1053614a73c7f0cbe818210f2e62"
+    },
+    {
+      "path": "media-evidence-v63/v63-sanat-boya-baglayici-q4.json",
+      "status": "added",
+      "bytes": 3027,
+      "sha256": "4c69cb70e89e2d6b17db61f5b4084fa84da9e8313c0ce5f7b4af7336bb8ad38e"
+    },
+    {
+      "path": "media-evidence-v63/v63-sanat-izlenim-modernlik-q1.json",
+      "status": "added",
+      "bytes": 3276,
+      "sha256": "6e46f6b362f627ad1610503d32e47bbeb268c123d3e431b01519daec25b3cfbf"
+    },
+    {
+      "path": "media-evidence-v63/v63-sanat-izlenim-modernlik-q4.json",
+      "status": "added",
+      "bytes": 3661,
+      "sha256": "df1fdfb2aff3beec8bb755130c12e7411434d63e04ec11822631f954062c2cf2"
+    },
+    {
+      "path": "media-evidence-v63/v63-sanat-portre-yorum-q1.json",
+      "status": "added",
+      "bytes": 4997,
+      "sha256": "bdb35b2e861d749bc9c77beb6c85cf34adaff0c3ffffa34748b70a92f4dc221e"
+    },
+    {
+      "path": "media-evidence-v63/v63-sanat-portre-yorum-q4.json",
+      "status": "added",
+      "bytes": 3324,
+      "sha256": "6f4faae4f73abbf17b105e613b5685f9017f53041428897637d0c740fa6718ba"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-agirlik-yazit-q1.json",
+      "status": "added",
+      "bytes": 2776,
+      "sha256": "b54183647bd9c09b8988b83e0d95c85272cd68d73f57a9a9bcf62998209d22b7"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-agirlik-yazit-q4.json",
+      "status": "added",
+      "bytes": 3356,
+      "sha256": "cd2071ae200c1d39698c7f75cddedddccb0d703b52ac1dbb3e8b9756e1e2a98c"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-arkeolojik-baglam-q1.json",
+      "status": "added",
+      "bytes": 2699,
+      "sha256": "84aeead9b5fede690e132045f57434e88add59b7ae8b1563b2943d031d60fac4"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-arkeolojik-baglam-q4.json",
+      "status": "added",
+      "bytes": 2227,
+      "sha256": "0d616b18e58511b5cd157a67095d9586b3e5d3529c2370b76414e859d3eeba7b"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-demiryolu-kaynak-q1.json",
+      "status": "added",
+      "bytes": 3794,
+      "sha256": "6b058500570e97fad1a2eb1ba0741e9c99cdb36f6cc186cda356f7e7f79b25c6"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-demiryolu-kaynak-q4.json",
+      "status": "added",
+      "bytes": 3843,
+      "sha256": "bd02844edda34aaa8378582015de7c372f108e514595633d1ada6c1de5eb338e"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-misir-temsil-q1.json",
+      "status": "added",
+      "bytes": 3349,
+      "sha256": "02b8e9ff2d2763904fdebdbf26be2a42b617965a51f25de4fc327d4af87c7f9c"
+    },
+    {
+      "path": "media-evidence-v63/v63-tarih-misir-temsil-q4.json",
+      "status": "added",
+      "bytes": 3219,
+      "sha256": "c955388afec92d25b6ce25cff4d431ff82495ee41c64f1421d7dd71f34d4407a"
+    },
+    {
+      "path": "media-license-inventory-v63.json",
+      "status": "added",
+      "bytes": 289947,
+      "sha256": "1d8a5d54b794721c0e4f6e08392003b1023d877a3f769f51988fd40b5c8f999f"
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V63.html",
+      "status": "added",
+      "bytes": 1040,
+      "sha256": "6593fcc3b9262ea54215f5c73471b27fd45a679be881ecca473ff7ace57a469f"
+    },
+    {
+      "path": "sw.js",
+      "status": "modified",
+      "bytes": 21356,
+      "sha256": "992cfdde9452e021db6ddde5110e55924bdc18d0c5ec1269fb5d3b6f4dc7d280"
+    },
+    {
+      "path": "unique-media-v63.js",
+      "status": "added",
+      "bytes": 260316,
+      "sha256": "00793f53b21b5a210758f230c8eba89239ad4968fe346ef68b0e4a0d43c60b51"
+    },
+    {
+      "path": "V63-BILGI-KAYNAKLARI.json",
+      "status": "added",
+      "bytes": 68948,
+      "sha256": "486a95135c32d156746ce1f43f4309d4d1564b00c3498d6b3e652a0518279b49"
+    },
+    {
+      "path": "V63-DERS-GORSEL-LISTESI.csv",
+      "status": "added",
+      "bytes": 79241,
+      "sha256": "19365e4a7e910e7bc373b3a9ea5f8f45307f9e84e09231de60b73c275eaf0d52"
+    },
+    {
+      "path": "V63-ICERIK-KATALOG.sql",
+      "status": "added",
+      "bytes": 350465,
+      "sha256": "c8f467738ce2f4e27a93bf624ad99becfb7a8a6f3e9e66fe83e4926cb792f2d5"
+    },
+    {
+      "path": "V63-KURULUM.txt",
+      "status": "added",
+      "bytes": 427,
+      "sha256": "e44181d01307ea249ef1b34b67498677aaf89b9aa237cbd9c326b9fc704172c0"
+    },
+    {
+      "path": "V63-RAPOR.md",
+      "status": "added",
+      "bytes": 14194,
+      "sha256": "bcfee64c70072bd4b537cd3b30a859f1aa18ad9752ef99a49ef9e0f9357d5f3c"
+    }
+  ]
+}

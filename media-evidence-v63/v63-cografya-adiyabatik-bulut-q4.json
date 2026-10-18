@@ -1,0 +1,95 @@
+{
+  "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThunder%20cloud%20over%20G%C3%A5seberg.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1500",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Thunder_cloud_over_G%C3%A5seberg.jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2017-08-27 11:32:00",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Thunder cloud over Gåseberg",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "CC-Zero|Retouched pictures|Self-published work|Images by W.carter|Wooden houses in Lysekil Municipality|Files with coordinates missing SDC location of creation|Featured pictures of Lysekil Municipality|Featured pictures of clouds|Featured photographs in the public domain|Gåseberg, Lysekil Municipality|Featured pictures taken with compact digital camera|Partial views of cumulonimbus clouds|Images by W.carter, my own favorites|Clouds in Lysekil Municipality|Featured pictures by W.carter|Illustrations used in Salute, Jonathan!",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "quality|featured",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "GPSLatitude": {
+      "value": "58.358900",
+      "source": "commons-desc-page"
+    },
+    "GPSLongitude": {
+      "value": "11.517968",
+      "source": "commons-desc-page"
+    },
+    "GPSMapDatum": {
+      "value": "WGS-84",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Incomming thunder clouds, rain and thunder over a house in Gåseberg, Lysekil Municipality, Sweden.",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2017-08-21 17:52:00",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a href=\"//commons.wikimedia.org/wiki/User:W.carter\" title=\"User:W.carter\">W.carter</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "CC0",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Creative Commons Zero, Public Domain Dedication",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseUrl": {
+      "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "commons-desc-page"
+    },
+    "Copyrighted": {
+      "value": "True",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "cc0",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "wikitext": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Incomming thunder clouds, rain and thunder over a house in Gåseberg, Lysekil Municipality, Sweden.}}\n|date=2017-08-21 17:52:00\n|source={{own}}\n|author=[[User:W.carter|W.carter]]\n|permission=\n|other versions=\n}}\n{{Location|58.3589|11.517968}}\n{{Assessments|featured=1}}\n{{retouched|small part of a car has been cloned out}}\n{{Top icon|imagename=Nuvola apps package favorite.svg|wikilink=User:W.carter/Favorite pictures|description=This is one of the author's favorite photos |width=20|height=20|sortkey=zzz}}\n\n=={{int:license-header}}==\n{{self|cc-zero}}\n{{QualityImage}}\n\n[[Category:Partial views of cumulonimbus clouds]]\n[[Category:Gåseberg, Lysekil Municipality]]\n[[Category:Wooden houses in Lysekil Municipality]]\n[[Category:Images by W.carter]]\n[[Category:Clouds in Lysekil Municipality]]\n[[Category:Featured pictures of Lysekil Municipality]]\n[[Category:Featured pictures by W.carter]]\n[[Category:Featured pictures taken with compact digital camera]]\n[[Category:Quality images by W.carter]]\n[[Category:Quality images of Lysekil Municipality]]\n[[Category:Featured pictures of clouds]]\n[[Category:Images by W.carter, my own favorites]]\n[[Category:Featured photographs in the public domain]]\n[[Category:Illustrations used in Salute, Jonathan!]]",
+  "accessedAt": "2026-10-18",
+  "downloadSha256": "0dc2004451a04eb2318b28c2d9553f5704ee71e2c5869b062a33bde283460bfc"
+}

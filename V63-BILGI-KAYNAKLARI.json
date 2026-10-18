@@ -1,0 +1,1265 @@
+{
+  "reviewedAt": "2026-10-18/19",
+  "references": [
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+      "lessons": [
+        "Fizik / Hidrostatikte kap biçimi ve basınç farkı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+        "title": "11.4 Variation of Pressure with Depth in a Fluid - College Physics 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.236Z",
+        "bodySha256": "a3abe9b6976d6a16557382002873db8775b19c436f29691e4bca61172b8003ac",
+        "units": [
+          "Fizik:hidrostatik-karsilastirma"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "lessons": [
+        "Fizik / Direnç devrelerinde güç ve enerji ayrımı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+        "title": "20.2 Ohm’s Law: Resistance and Simple Circuits - College Physics 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.235Z",
+        "bodySha256": "2af99218f1cbc2a87e48d3d2c5d45280c751cbd2ec41fed40fa8dc8607d09618",
+        "units": [
+          "Fizik:joule-guc"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+      "lessons": [
+        "Fizik / Hava sütunlarında sınır koşulları ve harmonikler"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+        "title": "17.5 Sound Interference and Resonance: Standing Waves in Air Columns - College Physics 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.238Z",
+        "bodySha256": "c6ee9a215da9e7cefeae4c682fcc720327b627eeea501838c36c667e38825222",
+        "units": [
+          "Fizik:hava-sutunu"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion",
+      "lessons": [
+        "Fizik / Yatay ve düşey hareketin bağımsızlığı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion",
+        "title": "3.4 Projectile Motion - College Physics 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.240Z",
+        "bodySha256": "3fa13547c7cd351c8a2fd113a18d5ac6875b481887c30bba8f582b89d67c489f",
+        "units": [
+          "Fizik:atis-bagimsizligi"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields",
+      "lessons": [
+        "Kimya / Sınırlayıcı reaktiften kuramsal verime"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields",
+        "title": "4.4 Reaction Yields - Chemistry 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.516Z",
+        "bodySha256": "c8d419bfa36466002afc8a1f73346bbd35d7c7399d4367b80f7985423c297f10",
+        "units": [
+          "Kimya:sinirlayici-reaktif"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+      "lessons": [
+        "Kimya / Dengede miktar değişimi ile sabit değişimini ayırmak"
+      ],
+      "accessCheck": null,
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+      "lessons": [
+        "Kimya / Elektron diziliminden iyon ve eşleşme yorumu"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+        "title": "6.4 Electronic Structure of Atoms (Electron Configurations) - Chemistry 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.509Z",
+        "bodySha256": "91c72370a6dcf802a3df29693b3c845b82a97d56271b5cc94a47136083000677",
+        "units": [
+          "Kimya:elektron-iyon"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+      "lessons": [
+        "Kimya / Çözünürlükte sıcaklık, basınç ve doymuşluk"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+        "title": "11.3 Solubility - Chemistry 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:25.512Z",
+        "bodySha256": "c4e143f0897e2bb9267aa3bec882814d6c4f1be9acee0d74960c15b5e950b6d9",
+        "units": [
+          "Kimya:cozunurluk-yorum"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/precalculus-2e/pages/6-1-graphs-of-the-sine-and-cosine-functions",
+      "lessons": [
+        "Matematik / Trigonometrik grafikte periyot ve orta çizgi"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/precalculus-2e/pages/6-1-graphs-of-the-sine-and-cosine-functions",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/precalculus-2e/pages/6-1-graphs-of-the-sine-and-cosine-functions",
+        "title": "6.1 Graphs of the Sine and Cosine Functions - Precalculus 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:12.306Z",
+        "bodySha256": "b72ce43613f24fa45a8ef12c62e0bf98a30cd267a4419a88773f92b1ae1c7c58",
+        "units": [
+          "Matematik:trig-donusum"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/precalculus-2e/pages/9-5-matrices-and-matrix-operations",
+      "lessons": [
+        "Matematik / Matrislerde boyut ve işlem sırası"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/precalculus-2e/pages/9-5-matrices-and-matrix-operations",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/precalculus-2e/pages/9-5-matrices-and-matrix-operations",
+        "title": "9.5 Matrices and Matrix Operations - Precalculus 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:12.313Z",
+        "bodySha256": "5bb19c499db6627c1cd83014f96d8b79cf67e7a90b8a437d0fd7dcbb720645da",
+        "units": [
+          "Matematik:matris-boyut"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+      "lessons": [
+        "Matematik / Aritmetik dizide aralık sayısını doğru saymak"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/precalculus-2e/pages/11-2-arithmetic-sequences",
+        "title": "11.2 Arithmetic Sequences - Precalculus 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:13.475Z",
+        "bodySha256": "f146cca9a8d45d416b7dbd9c50bb8d3ad487e8580279bff44184aabbbd1719ad",
+        "units": [
+          "Matematik:aritmetik-terimler"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem",
+      "lessons": [
+        "Matematik / Binomda terim, katsayı ve sabit terim"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/precalculus-2e/pages/11-6-binomial-theorem",
+        "title": "11.6 Binomial Theorem - Precalculus 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:13.472Z",
+        "bodySha256": "31327312ecca7e4e404b3f4eab428d6eba0551487babc7e9709ed17e8eeb68e6",
+        "units": [
+          "Matematik:binom-katsayi"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+      "lessons": [
+        "Biyoloji / Bağlı genlerde rekombinasyon ve harita uzaklığı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+        "title": "13.1 Chromosomal Theory and Genetic Linkage - Biology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:13.594Z",
+        "bodySha256": "886f4e75749efbc4da55003fa447cc8b759212cfe569676f7074f82ae2abb6c2",
+        "units": [
+          "Biyoloji:baglanti-haritasi"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+      "lessons": [
+        "Biyoloji / Alel sayımı ve gözlenen–beklenen genotip ayrımı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution",
+        "title": "19.1 Population Evolution - Biology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:13.615Z",
+        "bodySha256": "37f63b1af2ad3ed7d6fc76c3e7b7263f23d3b388a74b5450a55240a39d5ec9a8",
+        "units": [
+          "Biyoloji:hw-alel"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle",
+      "lessons": [
+        "Biyoloji / Hücre döngüsünde kontrol ve kanserleşme"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle",
+        "title": "10.4 Cancer and the Cell Cycle - Biology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:14.102Z",
+        "bodySha256": "e0a741e367d104ef5d520e371dceb52c03dce8c454e534dd3ff4348fd19694c9",
+        "units": [
+          "Biyoloji:hucre-kontrol"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+      "lessons": [
+        "Biyoloji / Çiçekte çift döllenme ve yapıların kökeni"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+        "title": "32.1 Reproductive Development and Structure - Biology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:14.132Z",
+        "bodySha256": "cf09389fdbd06594c157fd4ce20386da7495258f9f5b558c6a7a93e51d681d7b",
+        "units": [
+          "Biyoloji:cicek-cift-dollenme"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://science.nasa.gov/universe/exoplanets/exoplanet-detection-methods/exoplanet-transits/hidden-stars-may-make-planets-appear-smaller/",
+      "lessons": [
+        "Astronomi / Geçiş sinyalinde zamanlama ve karışan ışık"
+      ],
+      "accessCheck": null,
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+      "lessons": [
+        "Astronomi / Radyo girişimölçerinde baz uzunluğu ve duyarlık"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+        "title": "6.4 Radio Telescopes - Astronomy 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:10.456Z",
+        "bodySha256": "39f9ccf7dca40312d39cf10f99e5f966a49fd8ec4eeaf92b92a39a7624b06ae2",
+        "units": [
+          "Astronomi:radyo-cozunurluk"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census",
+      "lessons": [
+        "Astronomi / Yıldız sayımında yakın örneklem ve parlak örneklem"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census",
+        "title": "18.1 A Stellar Census - Astronomy 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:11.616Z",
+        "bodySha256": "f34f31fcbaeedc389bb2b4539701be8dfb2881bcf8bc143b0cfb57a46e226a42",
+        "units": [
+          "Astronomi:orneklem-yanliligi"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+      "lessons": [
+        "Astronomi / Yıldız ışığında ters kare yasası ve toplam akı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+        "title": "17.1 The Brightness of Stars - Astronomy 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:11.619Z",
+        "bodySha256": "bc0c44e29af8c1034ad62255cf7f484ec3bb4c4001bce742fc24647bcb87c841",
+        "units": [
+          "Astronomi:ters-kare-aki"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "lessons": [
+        "Tıp / Solunumda hacim ile etkin havalanmayı ayırmak"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+        "title": "22.3 The Process of Breathing - Anatomy and Physiology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:11.877Z",
+        "bodySha256": "6cbbf7518ff9cca964860659231685cef042e38832784174966a17fd5d07b604",
+        "units": [
+          "Tıp:soluk-hacimleri"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+      "lessons": [
+        "Tıp / Asit–baz dengesinde tampon ve organ yanıtı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+        "title": "26.4 Acid-Base Balance - Anatomy and Physiology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:11.875Z",
+        "bodySha256": "ae8bcaaf33ed077ca5823da97563c977d8ba8a3cb669211786bf32feeaab7c38",
+        "units": [
+          "Tıp:asit-baz-fizyoloji"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "lessons": [
+        "Tıp / Aksiyon potansiyelinde eşik ve refrakter dönem"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "title": "12.4 The Action Potential - Anatomy and Physiology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:12.303Z",
+        "bodySha256": "9ea3e96cdff295750080a8aa60eda93a7ed4ba32b392b5342f95504f7d0ca481",
+        "units": [
+          "Tıp:aksiyon-esik"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "lessons": [
+        "Tıp / Yutma ve sindirimde mekanik–kimyasal ayrımı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+        "title": "23.3 The Mouth, Pharynx, and Esophagus - Anatomy and Physiology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:13.101Z",
+        "bodySha256": "65b050a52ae2ee3e244b2575d742302ee609690c9713f0c82af27be64bf59c02",
+        "units": [
+          "Tıp:yutma-yolu"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "lessons": [
+        "Felsefe / Erdem etiğinde alışkanlık ve pratik bilgelik"
+      ],
+      "accessCheck": {
+        "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+        "status": 200,
+        "finalUrl": "https://plato.stanford.edu/entries/ethics-virtue/",
+        "title": " Virtue Ethics (Stanford Encyclopedia of Philosophy) ",
+        "checkedAt": "2026-10-18T20:50:24.222Z",
+        "bodySha256": "b65658a0a276e5d9a12094ce6a6fd41e3557a857f25d5ed600aafdd5bc4b84f2",
+        "units": [
+          "Felsefe:erdem-karakter"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+      "lessons": [
+        "Felsefe / Ödev etiğinde araç, amaç ve eylem sınırları"
+      ],
+      "accessCheck": {
+        "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+        "status": 200,
+        "finalUrl": "https://plato.stanford.edu/entries/ethics-deontological/",
+        "title": " Deontological Ethics (Stanford Encyclopedia of Philosophy) ",
+        "checkedAt": "2026-10-18T20:50:21.164Z",
+        "bodySha256": "396508a5334e186580c287d9d5a6cf83de3959761f19f1e1ef9446b883d7ba82",
+        "units": [
+          "Felsefe:odev-sinir"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/induction-problem/",
+      "lessons": [
+        "Felsefe / Tümevarımda geçmiş başarı ve döngüsellik"
+      ],
+      "accessCheck": {
+        "url": "https://plato.stanford.edu/entries/induction-problem/",
+        "status": 200,
+        "finalUrl": "https://plato.stanford.edu/entries/induction-problem/",
+        "title": " The Problem of Induction (Stanford Encyclopedia of Philosophy) ",
+        "checkedAt": "2026-10-18T20:50:21.819Z",
+        "bodySha256": "7cbac489f6601704e45a6471958d488187a359e18cff5752e6deef927e02f62c",
+        "units": [
+          "Felsefe:tumevarim-gerekce"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+      "lessons": [
+        "Felsefe / Doğru inanç, gerekçe ve epistemik şans"
+      ],
+      "accessCheck": {
+        "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+        "status": 200,
+        "finalUrl": "https://plato.stanford.edu/entries/knowledge-analysis/",
+        "title": " The Analysis of Knowledge (Stanford Encyclopedia of Philosophy) ",
+        "checkedAt": "2026-10-18T20:50:24.003Z",
+        "bodySha256": "0157e33c1698bec237e8b6a6897fb266ae8efa6d5f09a75b07fb4fa7745cec65",
+        "units": [
+          "Felsefe:bilgi-sans"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception",
+      "lessons": [
+        "Psikoloji / Algısal örgütlemede gruplaşma ipuçları"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception",
+        "title": "5.6 Gestalt Principles of Perception - Psychology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:24.756Z",
+        "bodySha256": "f10724f27b72007d98e048270c01c7da3ec4be20cb408c1fecff2cbb5800038b",
+        "units": [
+          "Psikoloji:gestalt-uygulama"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep",
+      "lessons": [
+        "Psikoloji / Uyku evrelerinde kayıt ve yanlış genellemeler"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep",
+        "title": "4.3 Stages of Sleep - Psychology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:24.754Z",
+        "bodySha256": "58a2eb10b2f53fd0da6ed86ac66309234c67acc36e109db546dd9f0475345eb2",
+        "units": [
+          "Psikoloji:uyku-evre"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+      "lessons": [
+        "Psikoloji / Atfetmede kişi ve durum bilgisini tartmak"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+        "title": "12.1 What Is Social Psychology? - Psychology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:24.752Z",
+        "bodySha256": "735205bd048f5f061d1b22710ea806964caa00bddf8958f7a2d840250758bd4f",
+        "units": [
+          "Psikoloji:atfetme-durum"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+      "lessons": [
+        "Psikoloji / Sinyal algılamada duyarlık ve karar ölçütü"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+        "title": "5.1 Sensation versus Perception - Psychology 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:24.755Z",
+        "bodySha256": "e31aa725c1741847d49824cdc04e03ee44406b3426d9bb3382621ab105200f83",
+        "units": [
+          "Psikoloji:sinyal-karar"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/essays/impressionism-art-and-modernity",
+      "lessons": [
+        "Sanat / İzlenimcilikte gündelik sahne ve değişen bakış"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/essays/impressionism-art-and-modernity",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/essays/impressionism-art-and-modernity",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:07.214Z",
+        "bodySha256": "44d3474f6c5303d0caa885d8a04eacb617c015257c2db7a4f14bfe86cc370ebf",
+        "units": [
+          "Sanat:izlenim-modernlik"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/essays/portraiture-in-renaissance-and-baroque-europe",
+      "lessons": [
+        "Sanat / Portrede temsil, özne ve gözlem sınırları"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/essays/portraiture-in-renaissance-and-baroque-europe",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/essays/portraiture-in-renaissance-and-baroque-europe",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:08.799Z",
+        "bodySha256": "63105de2c89b7d3d8f5641d2ad8ab459478cff6227b9f5c68c7306aa9f147cf5",
+        "units": [
+          "Sanat:portre-yorum"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/essays/painting-in-oil-in-the-low-countries-and-its-spread-to-southern-europe",
+      "lessons": [
+        "Sanat / Resim tekniğinde pigment ve bağlayıcı"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/essays/painting-in-oil-in-the-low-countries-and-its-spread-to-southern-europe",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/essays/painting-in-oil-in-the-low-countries-and-its-spread-to-southern-europe",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:09.113Z",
+        "bodySha256": "88e13b32af1c29d9229eb0716763f90b088107ef62a5c37acdc6354e7f79acf5",
+        "units": [
+          "Sanat:boya-baglayici"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut",
+      "lessons": [
+        "Sanat / Baskıda yüksek ve çukur yüzey mantığı"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:09.100Z",
+        "bodySha256": "a664c423695a3fb36d9cb94d0b14163129817dab2f64ac5146dc34560f659392",
+        "units": [
+          "Sanat:baski-matris"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+      "lessons": [
+        "Müzecilik / Koleksiyonda bağıl nem ve karma malzeme"
+      ],
+      "accessCheck": {
+        "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+        "status": 200,
+        "finalUrl": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/humidity.html",
+        "title": "Incorrect relative humidity - Canada.ca",
+        "checkedAt": "2026-10-18T20:50:09.804Z",
+        "bodySha256": "496eb7b92ae2c68babab1cced4b4bb28ff763a9717d983c875394fd4421166c8",
+        "units": [
+          "Müzecilik:nem-malzeme"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests.html",
+      "lessons": [
+        "Müzecilik / Bütünleşik zararlı yönetiminde iz ve kanıt"
+      ],
+      "accessCheck": {
+        "url": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests.html",
+        "status": 200,
+        "finalUrl": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests.html",
+        "title": "Pests - Canada.ca",
+        "checkedAt": "2026-10-18T20:50:10.162Z",
+        "bodySha256": "023c86710c232a0a398ab9a4fbf46638de6efcbb39bbb9fbe493ac6098d910d7",
+        "units": [
+          "Müzecilik:zararli-izleme"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+      "lessons": [
+        "Müzecilik / Edinimde köken zinciri ve özen yükümlülüğü",
+        "Müzecilik / Nesne tanımı ile sergileme yorumunu ayırmak"
+      ],
+      "accessCheck": {
+        "url": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+        "status": 200,
+        "finalUrl": "https://icom.museum/en/resources/standards-guidelines/code-of-ethics/",
+        "title": " Code of Ethics - International Council of Museums - International Council of Museums ",
+        "checkedAt": "2026-10-18T20:50:11.315Z",
+        "bodySha256": "df15cc3c2e5166d0270bda7f080d74c1f5fa034f8e06c2fd75cfe0a863388cac",
+        "units": [
+          "Müzecilik:mense-etik",
+          "Müzecilik:nesne-kayit"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "lessons": [
+        "Teknoloji / Veri tabanında anahtar ve referans bütünlüğü"
+      ],
+      "accessCheck": {
+        "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+        "status": 200,
+        "finalUrl": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+        "title": "PostgreSQL: Documentation: 18: 5.5. Constraints",
+        "checkedAt": "2026-10-18T20:50:16.149Z",
+        "bodySha256": "dbad83503774b48b2a33f70bbc9e3b21cbea40949680e1c4f6d29c206048c1aa",
+        "units": [
+          "Teknoloji:db-tutarlilik"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "lessons": [
+        "Teknoloji / HTTP önbelleğinde tazelik ve yeniden doğrulama"
+      ],
+      "accessCheck": {
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+        "status": 200,
+        "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+        "title": "HTTP caching - HTTP | MDN",
+        "checkedAt": "2026-10-18T20:50:16.198Z",
+        "bodySha256": "156dabba27104de76e7278f5a8aa28780fbd72685578bb67507af78012e7b057",
+        "units": [
+          "Teknoloji:http-dogrulama"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "lessons": [
+        "Teknoloji / Algoritmada büyüme hızı ve ön koşullar"
+      ],
+      "accessCheck": {
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+        "status": 200,
+        "finalUrl": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+        "title": "Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare",
+        "checkedAt": "2026-10-18T20:50:16.120Z",
+        "bodySha256": "f1027f7dacac4292791bc57bd501d05c0b9e0f7bb17ea3b3e5496dffb3176be5",
+        "units": [
+          "Teknoloji:algoritma-olcek"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.unicode.org/faq/utf_bom.html",
+      "lessons": [
+        "Teknoloji / Unicode’da karakter, kod noktası ve bayt"
+      ],
+      "accessCheck": {
+        "url": "https://www.unicode.org/faq/utf_bom.html",
+        "status": 200,
+        "finalUrl": "https://www.unicode.org/faq/utf_bom.html",
+        "title": "FAQ - UTF-8, UTF-16, UTF-32 &amp; BOM",
+        "checkedAt": "2026-10-18T20:50:16.437Z",
+        "bodySha256": "46b8326b26c49a322d5e798f75843dde91a43daa7666b25d431be3d3c83b43d0",
+        "units": [
+          "Teknoloji:unicode-bayt"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "lessons": [
+        "İngilizce / B2/C1 · Karışık koşullarda zaman ilişkisi"
+      ],
+      "accessCheck": {
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "status": 200,
+        "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "title": "Conditionals: third and mixed | LearnEnglish",
+        "checkedAt": "2026-10-18T20:50:17.355Z",
+        "bodySha256": "bc54bf8137df885737f6bc1eb21d93c19b437772371c7f5e9bcea806209b475a",
+        "units": [
+          "İngilizce:mixed-conditions"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+      "lessons": [
+        "İngilizce / B2 · Geçmiş olaylar hakkında çıkarım"
+      ],
+      "accessCheck": {
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "status": 200,
+        "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "title": "Modals: deductions about the past | LearnEnglish",
+        "checkedAt": "2026-10-18T20:50:17.262Z",
+        "bodySha256": "b642d9f1c31414ca7386688e2c7f3b820a3a5a57beea4b4c797fd4eeb5a408b6",
+        "units": [
+          "İngilizce:past-deduction"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review",
+      "lessons": [
+        "İngilizce / C1 · Aktarılan bilgide edilgen raporlama"
+      ],
+      "accessCheck": {
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review",
+        "status": 200,
+        "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review",
+        "title": "Advanced passives review | LearnEnglish",
+        "checkedAt": "2026-10-18T20:50:17.527Z",
+        "bodySha256": "59294acd0523853c445e01a7c1f69addbbb1fd8a285645e1ab367b4c899d1613",
+        "units": [
+          "İngilizce:reporting-passive"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers",
+      "lessons": [
+        "İngilizce / B2 · Nicelik sözcüklerinde sayı ve anlam"
+      ],
+      "accessCheck": {
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers",
+        "status": 200,
+        "finalUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/quantifiers",
+        "title": "Quantifiers | LearnEnglish",
+        "checkedAt": "2026-10-18T20:50:17.263Z",
+        "bodySha256": "615bdc98db375a5dd76e481efb6e35a5af521d65998a525a5221f88e39fbed0d",
+        "units": [
+          "İngilizce:quantifier-nuance"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm",
+      "lessons": [
+        "Coğrafya / Buzul arazisinde aşındırma ile biriktirme"
+      ],
+      "accessCheck": {
+        "url": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm",
+        "status": 200,
+        "finalUrl": "https://www.nps.gov/glac/learn/nature/glacial-geology.htm",
+        "title": "Glacial Geology - Glacier National Park (U.S. National Park Service)",
+        "checkedAt": "2026-10-18T20:50:18.181Z",
+        "bodySha256": "1dbd62e528973231d719d83d9dd2748c27e27ba3dd7bd3fe9b50a1252cef5be2",
+        "units": [
+          "Coğrafya:buzul-kanit"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+      "lessons": [
+        "Coğrafya / Yükselen havada soğuma ve yoğunlaşma"
+      ],
+      "accessCheck": {
+        "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "status": 403,
+        "finalUrl": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "title": "ERROR: The request could not be satisfied",
+        "checkedAt": "2026-10-18T20:50:18.183Z",
+        "bodySha256": "b5c83e0faab156e8aa1ea656cb5916c6c3a404fde2363683d5dfdc5e020d3421",
+        "units": [
+          "Coğrafya:adiyabatik-bulut"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html",
+      "lessons": [
+        "Coğrafya / Deniz suyunda yoğunluk ve derin dolaşım"
+      ],
+      "accessCheck": {
+        "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html",
+        "status": 200,
+        "finalUrl": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html",
+        "title": "Thermohaline Circulation - Currents: NOAA's National Ocean Service Education",
+        "checkedAt": "2026-10-18T20:50:18.619Z",
+        "bodySha256": "bb2311b47822ec1455cc666bb7ff5836747add1f005591062acbcadd197f50d4",
+        "units": [
+          "Coğrafya:derin-okyanus"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://population.un.org/wpp/",
+      "lessons": [
+        "Coğrafya / Nüfus bilançosunda sayı, oran ve göç"
+      ],
+      "accessCheck": {
+        "url": "https://population.un.org/wpp/",
+        "status": 200,
+        "finalUrl": "https://population.un.org/wpp/",
+        "title": "World Population Prospects",
+        "checkedAt": "2026-10-18T20:50:19.088Z",
+        "bodySha256": "081714e07350ddb4047087af9c7bd0b933625649ff5665e995d263231e5cb883",
+        "units": [
+          "Coğrafya:nufus-bilanco"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/544069",
+      "lessons": [
+        "Tarih / Antik ağırlıkta yazı ile ölçümün karşılaştırılması"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/art/collection/search/544069",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/art/collection/search/544069",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:19.357Z",
+        "bodySha256": "110ac769e9660d08c5781d612c0e90ec0a900fdf8977c16e26c1efc74207e82b",
+        "units": [
+          "Tarih:agirlik-yazit"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/544442",
+      "lessons": [
+        "Tarih / Hatshepsut heykellerinde hükümdarlık temsili"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/art/collection/search/544442",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/art/collection/search/544442",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:19.306Z",
+        "bodySha256": "56b2b593839baa599d03bdc4c0009c672dbf1fddfa53cb33a2c5aa4dacd697c3",
+        "units": [
+          "Tarih:misir-temsil"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/327100",
+      "lessons": [
+        "Tarih / Mühür ve silahın buluntu bağlamı"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/art/collection/search/327100",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/art/collection/search/327100",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:19.332Z",
+        "bodySha256": "ce8253ec2169eaf2aa63fbd31652ed0c1d93398c16a3499d0b2bfc1c6fa0335e",
+        "units": [
+          "Tarih:arkeolojik-baglam"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/436095",
+      "lessons": [
+        "Tarih / Sanayileşmenin toplumsal izlerini resimden okumak"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/art/collection/search/436095",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/art/collection/search/436095",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:50:19.338Z",
+        "bodySha256": "0a4e21665cc515637f36c815010588a5b2da472f1d279fde86ca0ca2b7139ac9",
+        "units": [
+          "Tarih:demiryolu-kaynak"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "lessons": [
+        "Vatandaşlık / Seçimde gizli oy ve açık sayımın farklı işlevleri",
+        "Vatandaşlık / Sosyal devlet ve biçimsel eşitlik ayrımı",
+        "Vatandaşlık / Yargı bağımsızlığında hukukla bağlılık"
+      ],
+      "accessCheck": {
+        "url": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+        "error": "fetch failed",
+        "units": [
+          "Vatandaşlık:secim-guvence",
+          "Vatandaşlık:sosyal-devlet",
+          "Vatandaşlık:yargi-bagimsizlik"
+        ]
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://normkararlarbilgibankasi.anayasa.gov.tr/ND/2023/212",
+      "lessons": [
+        "Vatandaşlık / İdarenin bütünlüğünde hiyerarşi ve vesayet"
+      ],
+      "accessCheck": {
+        "url": "https://normkararlarbilgibankasi.anayasa.gov.tr/ND/2023/212",
+        "status": 200,
+        "finalUrl": "https://normkararlarbilgibankasi.anayasa.gov.tr/kbb/ND/2023/212",
+        "title": "Anayasa Mahkemesi Kararlar bilgi Bankası",
+        "checkedAt": "2026-10-18T20:50:14.512Z",
+        "bodySha256": "5c49ced7964fdcdf795be049c96048a885fa78a4094e57d6cec1d05ac0e94a7f",
+        "units": [
+          "Vatandaşlık:idare-butunluk"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/26.html",
+      "lessons": [
+        "Edebiyat / Anlatıda ses ile bakış açısını ayırmak"
+      ],
+      "accessCheck": {
+        "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/26.html",
+        "status": 200,
+        "finalUrl": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/26.html",
+        "title": "Perspective – Point of View | the living handbook of narratology",
+        "checkedAt": "2026-10-18T20:50:15.301Z",
+        "bodySha256": "f6334155e5bb677e1d14983d4bedae4787abd679cb0fb0ba90e9b2fb8dd7fa14",
+        "units": [
+          "Edebiyat:odak-anlatici"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+      "lessons": [
+        "Edebiyat / Anlatıda süre, sıra ve sıklık"
+      ],
+      "accessCheck": {
+        "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+        "status": 200,
+        "finalUrl": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+        "title": "Time | the living handbook of narratology",
+        "checkedAt": "2026-10-18T20:50:15.244Z",
+        "bodySha256": "cfcec639052c01883711e87f25103049e1cde8141a2c5474f496abcdfe8fc7b1",
+        "units": [
+          "Edebiyat:anlati-sure"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://writingcenter.unc.edu/tips-and-tools/poetry-explications/",
+      "lessons": [
+        "Edebiyat / Şiir yorumunda imge ile metin kanıtı"
+      ],
+      "accessCheck": {
+        "url": "https://writingcenter.unc.edu/tips-and-tools/poetry-explications/",
+        "status": 200,
+        "finalUrl": "https://writingcenter.unc.edu/tips-and-tools/poetry-explications/",
+        "title": "Poetry Explications &#8211; The Writing Center",
+        "checkedAt": "2026-10-18T20:50:15.623Z",
+        "bodySha256": "50411facd7443e11ad0c99e90ee61d1b2f4eeff2bfd29f9584d331ba7dcb91be",
+        "units": [
+          "Edebiyat:siir-kanit"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://writingcenter.unc.edu/tips-and-tools/paragraphs/",
+      "lessons": [
+        "Edebiyat / Paragrafta iddia, dayanak ve açıklama bağı"
+      ],
+      "accessCheck": {
+        "url": "https://writingcenter.unc.edu/tips-and-tools/paragraphs/",
+        "status": 200,
+        "finalUrl": "https://writingcenter.unc.edu/tips-and-tools/paragraphs/",
+        "title": "Paragraphs &#8211; The Writing Center",
+        "checkedAt": "2026-10-18T20:50:15.712Z",
+        "bodySha256": "06a5cb5ed6bb48e6a82458b0b8101ffab804a11e0f0c0e2c5ea4df3cb197db61",
+        "units": [
+          "Edebiyat:paragraf-kanit"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/",
+      "lessons": [
+        "Mimari / Çerçevede geometrik kararlılık ve çapraz",
+        "Mimari / Basit kirişte yük yeri ve mesnet tepkisi"
+      ],
+      "accessCheck": {
+        "url": "https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/",
+        "status": 200,
+        "finalUrl": "https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/",
+        "title": "Basic Structural Design | Architecture | MIT OpenCourseWare",
+        "checkedAt": "2026-10-18T20:49:55.798Z",
+        "bodySha256": "95e8995340a0089d5f866cf9482580ff8857c6df344721680465c7978d3eea04",
+        "units": [
+          "Mimari:ucgen-cerceve",
+          "Mimari:kiris-mesnet"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
+      "lessons": [
+        "Mimari / Doğal havalandırmada rüzgâr ve baca etkisi"
+      ],
+      "accessCheck": {
+        "url": "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
+        "error": "fetch failed",
+        "units": [
+          "Mimari:dogal-hava"
+        ]
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/198556",
+      "lessons": [
+        "Mimari / Mekânda simge ve yanılsamanın mimari işlevi"
+      ],
+      "accessCheck": {
+        "url": "https://www.metmuseum.org/art/collection/search/198556",
+        "status": 429,
+        "finalUrl": "https://www.metmuseum.org/art/collection/search/198556",
+        "title": "Vercel Security Checkpoint",
+        "checkedAt": "2026-10-18T20:49:56.102Z",
+        "bodySha256": "5632abf3d5a8cce9852c4919aa36522d7b78f770e98f204263cdc81cdb2b2774",
+        "units": [
+          "Mimari:mekan-temsil"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://musictheory.pugetsound.edu/mt21c/meter.html",
+      "lessons": [
+        "Müzik / Bileşik ölçüde alt bölünme ve ana vuruş"
+      ],
+      "accessCheck": {
+        "url": "https://musictheory.pugetsound.edu/mt21c/meter.html",
+        "error": "fetch failed",
+        "units": [
+          "Müzik:bilesik-vurus"
+        ]
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://musictheory.pugetsound.edu/mt21c/AABAForm.html",
+      "lessons": [
+        "Müzik / AABA biçiminde tekrar ve karşıt bölüm"
+      ],
+      "accessCheck": {
+        "url": "https://musictheory.pugetsound.edu/mt21c/AABAForm.html",
+        "error": "fetch failed",
+        "units": [
+          "Müzik:aaba-bolum"
+        ]
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://musictheory.pugetsound.edu/mt21c/Modulation.html",
+      "lessons": [
+        "Müzik / Kısa tonikleştirme ile modülasyon ayrımı"
+      ],
+      "accessCheck": {
+        "url": "https://musictheory.pugetsound.edu/mt21c/Modulation.html",
+        "status": 200,
+        "finalUrl": "https://musictheory.pugetsound.edu/mt21c/Modulation.html",
+        "title": "Modulation",
+        "checkedAt": "2026-10-18T20:50:08.712Z",
+        "bodySha256": "d2c960ba0eb1260e68d0704176582273b92d99520cc8b6139ebf574d00fc80b5",
+        "units": [
+          "Müzik:tonalizasyon"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength",
+      "lessons": [
+        "Müzik / Ses perdesinde frekans ve dalga boyu oranı"
+      ],
+      "accessCheck": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength",
+        "status": 200,
+        "finalUrl": "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength",
+        "title": "17.2 Speed of Sound, Frequency, and Wavelength - College Physics 2e | OpenStax",
+        "checkedAt": "2026-10-18T20:50:07.470Z",
+        "bodySha256": "1ac0dd4fa810930a6fefc87f73d151c4c32966bb36a48e55db18f6902f06fbb8",
+        "units": [
+          "Müzik:dalga-perde"
+        ],
+        "scope": "Access and identity check; original lessons and scenarios separately reviewed. Not a reproduction license."
+      },
+      "notes": "Kaynak olgusal doğrulama içindir; metin/görsel kopyalama izni değildir. HTTP kontrolü sayfa kimliği/erişimi denetimidir; tek başına içerik doğruluğu kanıtı sayılmaz."
+    }
+  ],
+  "accessLimitations": "Doğrudan isteklerin bir bölümü 403/429 veya bağlantı engeli verdi. Met için eser API kayıtları ve dosya bazındaki hak kanıtları; AYM için resmî metin/karar arama sonuçları; diğer kaynaklar için resmî sayfaların web okuması kullanıldı. Eski erişim raporundaki iki URL, son taslakta NASA geçiş sinyali ve OpenStax denge sabitleri sayfalarıyla değiştirildi. Son URL listesi bu dosyadadır. HTTP 200 bütün kaynaklar için iddia edilmez.",
+  "mediaRights": "Görsel hak kanıtları ayrı media-evidence-v63/ klasöründe; kullanım ve atıf kayıtları media-license-inventory-v63.json içinde."
+}
