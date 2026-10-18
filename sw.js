@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v60)
+/* Lessogro — Service Worker (v62)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v60';
+const CACHE = 'lessogro-v62';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -201,6 +201,8 @@ SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
 SHELL.push('okuma/index.html', 'okuma/okuma.css');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
+SHELL.push('extra-facts-v61.js','unique-media-v61.js','gorsel-lisanslari-v61.html','ORIGINAL-DIAGRAMS-V61.html');
+SHELL.push('unique-media-v62.js','gorsel-lisanslari-v62.html','ORIGINAL-DIAGRAMS-V62.html');
 SHELL.push('unique-media-v60.js','gorsel-lisanslari-v60.html','ORIGINAL-DIAGRAMS-V60.html','media-unique-v60.json');
 SHELL.push('licensed-media-v59.js','gorsel-lisanslari-v59.html','media-license-inventory-v59.json','assets/video-v59/inventory.json');
 
@@ -241,7 +243,7 @@ self.addEventListener('fetch', event => {
         const legalSlug = legalMatch?.[1] || null;
         const appPage = url.pathname==='/' || url.pathname==='/index.html';
         const readingKey = READING_PAGES[url.pathname] || null;
-        const licensePage = /^\/(?:gorsel-lisanslari(?:-v(?:58|59|60))?|ORIGINAL-DIAGRAMS-V60)\.html$/.test(url.pathname) ? url.pathname.slice(1) : null;
+        const licensePage = /^\/(?:gorsel-lisanslari(?:-v(?:58|59|60|61|62))?|ORIGINAL-DIAGRAMS-V(?:60|61|62))\.html$/.test(url.pathname) ? url.pathname.slice(1) : null;
         const pageKey = legalSlug ? legalSlug+'.html' : readingKey || licensePage || (appPage ? 'index.html' : null);
         // Navigasyon ağı sonsuza dek beklerse HTML bile boyanamaz. Kısa
         // zaman aşımından sonra mevcut aynı uygulama kabuğunu aç.

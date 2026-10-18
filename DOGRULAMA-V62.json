@@ -1,0 +1,316 @@
+{
+  "version": 62,
+  "baselineCommit": "00a0e448fd791b12a71c41de443332e8c4d3c33d",
+  "editorialCards": 1417,
+  "retainedReady": 331,
+  "fixed": 1086,
+  "remainingMissing": 0,
+  "originalDiagrams": 1057,
+  "externalMedia": 29,
+  "allCardsBrowserDecode": {
+    "status": "PASS",
+    "passed": 1417,
+    "failed": 0,
+    "errors": [],
+    "outbound": []
+  },
+  "finalUpdatedDiagrams": {
+    "status": "PASS",
+    "keys": [
+      "v56-astronomi-t03-q4",
+      "v56-astronomi-t04-q4"
+    ]
+  },
+  "allFiles": {
+    "checked": 1417,
+    "errors": [],
+    "duplicateFiles": [],
+    "duplicatePaths": [],
+    "duplicateSourceIdentities": [],
+    "geometryCopiesIgnoringTextAndColor": []
+  },
+  "rasterReuseScreen": {
+    "rasterFiles": 177,
+    "nearPairs": [],
+    "scope": "dHash on full image and 85% center; screening for reused/cropped raster sources; not an independent copyright or topic proof."
+  },
+  "svgTextLayoutWarnings": [],
+  "mobile": {
+    "status": "PASS",
+    "checks": [
+      {
+        "key": "v53-vatandaslik-cbk-kanun-siniri-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "width": 320.00457763671875,
+        "height": 674.0096435546875,
+        "overflow": false
+      },
+      {
+        "key": "humanities-natürmort",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "width": 320,
+        "height": 674,
+        "overflow": false
+      },
+      {
+        "key": "v56-fizik-t04-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "width": 320.00408935546875,
+        "height": 674.0086059570312,
+        "overflow": false
+      },
+      {
+        "key": "v56-muzik-t02-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "width": 320.00408935546875,
+        "height": 674.0086059570312,
+        "overflow": false
+      },
+      {
+        "key": "social-fenike-alfabesi",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "width": 320,
+        "height": 674,
+        "overflow": false
+      },
+      {
+        "key": "v53-vatandaslik-cbk-kanun-siniri-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "width": 390.0049743652344,
+        "height": 778.0099487304688,
+        "overflow": false
+      },
+      {
+        "key": "humanities-natürmort",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "width": 390,
+        "height": 778,
+        "overflow": false
+      },
+      {
+        "key": "v56-fizik-t04-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "width": 390.0049743652344,
+        "height": 778.0099487304688,
+        "overflow": false
+      },
+      {
+        "key": "v56-muzik-t02-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "width": 390.0049743652344,
+        "height": 778.0099487304688,
+        "overflow": false
+      },
+      {
+        "key": "social-fenike-alfabesi",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "width": 390,
+        "height": 778,
+        "overflow": false
+      },
+      {
+        "key": "v53-vatandaslik-cbk-kanun-siniri-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "width": 428.0054626464844,
+        "height": 950.0121459960938,
+        "overflow": false
+      },
+      {
+        "key": "humanities-natürmort",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "width": 428,
+        "height": 950,
+        "overflow": false
+      },
+      {
+        "key": "v56-fizik-t04-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "width": 428.0054626464844,
+        "height": 950.0121459960938,
+        "overflow": false
+      },
+      {
+        "key": "v56-muzik-t02-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "width": 428.0054626464844,
+        "height": 950.0121459960938,
+        "overflow": false
+      },
+      {
+        "key": "social-fenike-alfabesi",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "width": 428,
+        "height": 950,
+        "overflow": false
+      },
+      {
+        "key": "legacy-10115",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "legacy-10135",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-astronomi-ay-evreleri",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-astronomi-yildiz-spektrum",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-biyoloji-granullu-er",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-biyoloji-bitki-duvari",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-biyoloji-fosfolipit-zar",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-biyoloji-homeostazi",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-kimya-elektroliz",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-kimya-damitma",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-kimya-tampon",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-matematik-tumleyen-olasilik",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-matematik-asal-carpan",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-tip-kilcal-damar",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-tip-safra-kesesi",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-tip-pepsin",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "science-tip-beyincik",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-otoportre",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-natürmort",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-peyzaj",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-pointilizm",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-atmosferik-perspektif",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-tempera",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-fresk",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-vitray",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-kuru-kazima",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "humanities-rolyef",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "social-fenike-alfabesi",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "key": "social-reform",
+        "sourceAndLicenseVisible": true
+      },
+      {
+        "scrollAfterWheel": 778,
+        "expandCollapse": true
+      }
+    ],
+    "errors": [],
+    "outbound": []
+  },
+  "scope": "Actual createReelElement and media-engine with current CSS in local Headless Chrome. Isolated account/audio/ads. No live account or server write. Mobile portrait widths 320/390/508. No live deployment, physical Android device or private user-upload audit."
+}
