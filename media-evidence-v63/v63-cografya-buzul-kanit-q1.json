@@ -1,0 +1,78 @@
+{
+  "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AOolah%20Valley%20(16089307144).jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1500",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Oolah_Valley_(16089307144).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2015-12-30 23:53:24",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Oolah Valley (16089307144)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "PD US NPS|Flickr images reviewed by FlickreviewR|Geology of Gates of the Arctic National Park|Screes in Alaska|July 2014 in Alaska|Tilted strata in Alaska|Water reflections of mountains in Alaska|Featured pictures of Gates of the Arctic National Park|United States photographs taken on 2014-07-30|Glacial valleys in Alaska|Vertically tilted strata in the United States|Snow in the United States in July|Mountains with snow in the United States|Blue sky in Alaska|Reflections in still water|Shadows of mountains|Featured pictures from Flickr|Files from the National Park Service Alaska Region Flickr stream",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "featured",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "Small tarn in a hidden valley in the Itkillik Preserve, sometimes called the Yosemite of the Arctic. <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Gates%20of%20the%20Arctic%20National%20Park%20and%20Preserve\" title=\"w:Gates of the Arctic National Park and Preserve\" class=\"extiw\">Gates of the Arctic National Park and Preserve</a>. NPS Photo/Cadence Cook",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2014-07-30 13:06",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"mw:ExtLink nofollow\" href=\"https://www.flickr.com/photos/alaskanps/16089307144/\" class=\"external text\">Oolah Valley</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"mw:ExtLink nofollow\" href=\"https://www.flickr.com/people/75182224@N04\" class=\"external text\">National Park Service, Alaska Region</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "wikitext": "== {{int:filedesc}} ==\n{{Information\n| Description = Small tarn in a hidden valley in the Itkillik Preserve, sometimes called the Yosemite of the Arctic. [[w:Gates of the Arctic National Park and Preserve|Gates of the Arctic National Park and Preserve]]. NPS Photo/Cadence Cook\n| Source      = [https://www.flickr.com/photos/alaskanps/16089307144/ Oolah Valley]\n| Date        = 2014-07-30 13:06\n| Author      = [https://www.flickr.com/people/75182224@N04 National Park Service, Alaska Region]\n| Permission  = \n| other_versions=\n}}\n{{Assessments|featured=1}}\n\n=={{int:license-header}}==\n{{cc-by-2.0}}\n{{User:FlickreviewR/reviewed-pass|AlaskaNPS|https://flickr.com/photos/75182224@N04/16089307144|2015-12-31 00:10:37|cc-by-2.0|}}\n\n[[Category:Featured pictures of Gates of the Arctic National Park]]\n[[Category:Water reflections of mountains in Alaska]]\n[[Category:Files from the National Park Service Alaska Region Flickr stream]]\n[[Category:Glacial valleys in Alaska]]\n[[Category:Screes in Alaska]]\n[[Category:Tilted strata in Alaska]]\n[[Category:Reflections in still water]]\n[[Category:Vertically tilted strata in the United States]]\n[[Category:Geology of Gates of the Arctic National Park]]\n[[Category:Blue sky in Alaska]]\n[[Category:Mountains with snow in the United States]]\n[[Category:Snow in the United States in July]]\n[[Category:July 2014 in Alaska]]\n[[Category:Shadows of mountains]]\n[[Category:United States photographs taken on 2014-07-30]]\n[[Category:Featured pictures from Flickr]]\n{{PD-USGov-NPS}}",
+  "accessedAt": "2026-10-18",
+  "downloadSha256": "b4cd1cbb902287f75a763ed89613d0ecee1154f9d2eb4cfb82ee3ac0e27e7795"
+}

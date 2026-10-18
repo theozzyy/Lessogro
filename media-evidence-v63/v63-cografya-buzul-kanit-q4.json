@@ -1,0 +1,78 @@
+{
+  "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHiking%20the%20Kennicott%20Glacier%20Lateral%20Moraine%20(20976855923).jpg&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1500",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Hiking_the_Kennicott_Glacier_Lateral_Moraine_(20976855923).jpg",
+  "metadata": {
+    "DateTime": {
+      "value": "2015-12-31 17:40:32",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Hiking the Kennicott Glacier Lateral Moraine (20976855923)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "Kennicott Glacier|Black ice|PD US NPS|Moraines in Alaska|Hikers in Alaska|Ablation till in Alaska|Ice-marginal lakes in Alaska|Glacial deposition in Alaska|Valley glaciers in Alaska in 2015|Rock glaciers of Alaska|Lateral moraines of the Kennicott Glacier|Crevasse-like cracks in rock glaciers|Files from the National Park Service Alaska Region Flickr stream",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "NPS / Jacob W. Frank",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "2015-07-19 13:34",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/alaskanps/20976855923/\">Hiking the Kennicott Glacier Lateral Moraine</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/75182224@N04\">National Park Service, Alaska Region</a>",
+      "source": "commons-desc-page"
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "wikitext": "== {{int:filedesc}} ==\n{{Information\n| Description = NPS / Jacob W. Frank\n| Source      = [https://www.flickr.com/photos/alaskanps/20976855923/ Hiking the Kennicott Glacier Lateral Moraine]\n| Date        = 2015-07-19 13:34\n| Author      = [https://www.flickr.com/people/75182224@N04 National Park Service, Alaska Region]\n| Permission  = \n| other_versions=\n}}\n\n=={{int:license-header}}==\n{{PD-USGov-NPS}}\n\n[[Category:Hikers in Alaska]]\n[[Category:Kennicott Glacier]]\n[[Category:Moraines in Alaska]]\n[[Category:Lateral moraines of the Kennicott Glacier]]\n[[Category:Files from the National Park Service Alaska Region Flickr stream]]\n[[Category:Glacial deposition in Alaska]]\n[[Category:Ice-marginal lakes in Alaska]]\n[[Category:Ablation till in Alaska]]\n[[Category:Black ice]]\n[[Category:Rock glaciers of Alaska]]\n[[Category:Valley glaciers in Alaska in 2015]]\n[[Category:Crevasse-like cracks in rock glaciers]]",
+  "accessedAt": "2026-10-18",
+  "downloadSha256": "85c7be859adf559fb31030639dab449920a2fbef9edd5df6ced9f77d42b2c290"
+}

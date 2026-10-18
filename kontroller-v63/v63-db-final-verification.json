@@ -1,0 +1,21 @@
+{
+  "verifiedAt": "2026-10-19",
+  "projectRef": "dodrflkwjekldjipgbqd",
+  "mode": "read-only",
+  "result": [
+    {
+      "verification": {
+        "tests": 3000,
+        "lessons": 475,
+        "questions": 2525,
+        "v63_lessons": 72,
+        "v63_questions": 360,
+        "old_tests_hash": "61a251b0c502332e3dbca5ecd0fccb81",
+        "old_lessons_hash": "63aaff76de4d902160cc70b53f67e9d9",
+        "old_questions_hash": "473e1359ec005baa0979933b6fd590a9",
+        "duplicate_question_ids": 0,
+        "duplicate_lesson_ordinals": 0
+      }
+    }
+  ]
+}

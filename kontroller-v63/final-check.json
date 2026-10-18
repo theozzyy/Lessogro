@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "canonicalAnswersAccepted": 360,
+  "authoredDistractorsRejected": 1080,
+  "passThresholdCombinations": 21,
+  "incompleteRoundRejected": true,
+  "existingChangedFiles": [
+    "index.html",
+    "sw.js"
+  ],
+  "existingUnchangedFiles": 3695,
+  "oldFilesRemoved": 0,
+  "newFiles": 181,
+  "newMediaWithCompleteInventory": 144,
+  "scope": "Local content, answer matcher, progression and byte comparison against V62/main application baseline. No account changes or real advertisements."
+}

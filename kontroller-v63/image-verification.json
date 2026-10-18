@@ -1,0 +1,1595 @@
+{
+  "status": "PASS",
+  "passed": 144,
+  "failed": 0,
+  "cards": [
+    {
+      "key": "v63-cografya-buzul-kanit-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-cografya-buzul-kanit-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        1500,
+        996
+      ]
+    },
+    {
+      "key": "v63-cografya-buzul-kanit-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-cografya-buzul-kanit-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "key": "v63-cografya-adiyabatik-bulut-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-cografya-adiyabatik-bulut-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "key": "v63-cografya-adiyabatik-bulut-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-cografya-adiyabatik-bulut-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        1370,
+        1800
+      ]
+    },
+    {
+      "key": "v63-biyoloji-cicek-cift-dollenme-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-biyoloji-cicek-cift-dollenme-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "key": "v63-sanat-izlenim-modernlik-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-sanat-izlenim-modernlik-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        494,
+        625
+      ]
+    },
+    {
+      "key": "v63-sanat-izlenim-modernlik-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-sanat-izlenim-modernlik-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        488
+      ]
+    },
+    {
+      "key": "v63-sanat-portre-yorum-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-sanat-portre-yorum-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        490,
+        624
+      ]
+    },
+    {
+      "key": "v63-sanat-portre-yorum-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-sanat-portre-yorum-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        502,
+        625
+      ]
+    },
+    {
+      "key": "v63-sanat-boya-baglayici-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-sanat-boya-baglayici-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        599,
+        235
+      ]
+    },
+    {
+      "key": "v63-sanat-boya-baglayici-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-sanat-boya-baglayici-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        599,
+        501
+      ]
+    },
+    {
+      "key": "v63-muzecilik-nem-malzeme-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-nem-malzeme-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        468,
+        624
+      ]
+    },
+    {
+      "key": "v63-muzecilik-nem-malzeme-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-nem-malzeme-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        412
+      ]
+    },
+    {
+      "key": "v63-muzecilik-zararli-izleme-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-zararli-izleme-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        468,
+        624
+      ]
+    },
+    {
+      "key": "v63-muzecilik-zararli-izleme-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-zararli-izleme-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        399
+      ]
+    },
+    {
+      "key": "v63-muzecilik-mense-etik-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-mense-etik-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        468,
+        624
+      ]
+    },
+    {
+      "key": "v63-muzecilik-mense-etik-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-mense-etik-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        423,
+        624
+      ]
+    },
+    {
+      "key": "v63-muzecilik-nesne-kayit-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-nesne-kayit-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        416,
+        624
+      ]
+    },
+    {
+      "key": "v63-muzecilik-nesne-kayit-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-muzecilik-nesne-kayit-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        468,
+        625
+      ]
+    },
+    {
+      "key": "v63-tarih-agirlik-yazit-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-agirlik-yazit-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        480
+      ]
+    },
+    {
+      "key": "v63-tarih-agirlik-yazit-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-agirlik-yazit-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        468,
+        624
+      ]
+    },
+    {
+      "key": "v63-tarih-misir-temsil-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-misir-temsil-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        450
+      ]
+    },
+    {
+      "key": "v63-tarih-misir-temsil-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-misir-temsil-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        337,
+        625
+      ]
+    },
+    {
+      "key": "v63-tarih-arkeolojik-baglam-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-arkeolojik-baglam-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        608
+      ]
+    },
+    {
+      "key": "v63-tarih-arkeolojik-baglam-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-arkeolojik-baglam-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        132,
+        621
+      ]
+    },
+    {
+      "key": "v63-tarih-demiryolu-kaynak-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-demiryolu-kaynak-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        437
+      ]
+    },
+    {
+      "key": "v63-tarih-demiryolu-kaynak-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-tarih-demiryolu-kaynak-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        599,
+        399
+      ]
+    },
+    {
+      "key": "v63-mimari-mekan-temsil-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-mimari-mekan-temsil-q1.jpg",
+      "placeholder": false,
+      "natural": [
+        600,
+        480
+      ]
+    },
+    {
+      "key": "v63-mimari-mekan-temsil-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/licensed-v63/v63-mimari-mekan-temsil-q4.jpg",
+      "placeholder": false,
+      "natural": [
+        467,
+        624
+      ]
+    },
+    {
+      "key": "v63-fizik-hidrostatik-karsilastirma-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-hidrostatik-karsilastirma-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-hidrostatik-karsilastirma-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-hidrostatik-karsilastirma-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-joule-guc-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-joule-guc-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-joule-guc-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-joule-guc-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-hava-sutunu-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-hava-sutunu-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-hava-sutunu-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-hava-sutunu-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-atis-bagimsizligi-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-atis-bagimsizligi-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-fizik-atis-bagimsizligi-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-fizik-atis-bagimsizligi-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-sinirlayici-reaktif-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-sinirlayici-reaktif-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-sinirlayici-reaktif-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-sinirlayici-reaktif-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-denge-etki-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-denge-etki-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-denge-etki-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-denge-etki-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-elektron-iyon-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-elektron-iyon-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-elektron-iyon-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-elektron-iyon-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-cozunurluk-yorum-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-cozunurluk-yorum-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-kimya-cozunurluk-yorum-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-kimya-cozunurluk-yorum-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-trig-donusum-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-trig-donusum-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-trig-donusum-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-trig-donusum-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-matris-boyut-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-matris-boyut-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-matris-boyut-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-matris-boyut-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-aritmetik-terimler-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-aritmetik-terimler-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-aritmetik-terimler-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-aritmetik-terimler-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-binom-katsayi-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-binom-katsayi-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-matematik-binom-katsayi-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-matematik-binom-katsayi-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-baglanti-haritasi-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-baglanti-haritasi-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-baglanti-haritasi-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-baglanti-haritasi-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-hw-alel-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-hw-alel-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-hw-alel-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-hw-alel-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-hucre-kontrol-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-hucre-kontrol-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-hucre-kontrol-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-hucre-kontrol-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-biyoloji-cicek-cift-dollenme-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-biyoloji-cicek-cift-dollenme-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-gecis-derinligi-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-gecis-derinligi-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-gecis-derinligi-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-gecis-derinligi-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-radyo-cozunurluk-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-radyo-cozunurluk-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-radyo-cozunurluk-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-radyo-cozunurluk-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-orneklem-yanliligi-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-orneklem-yanliligi-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-orneklem-yanliligi-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-orneklem-yanliligi-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-ters-kare-aki-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-ters-kare-aki-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-astronomi-ters-kare-aki-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-astronomi-ters-kare-aki-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-soluk-hacimleri-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-soluk-hacimleri-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-soluk-hacimleri-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-soluk-hacimleri-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-asit-baz-fizyoloji-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-asit-baz-fizyoloji-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-asit-baz-fizyoloji-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-asit-baz-fizyoloji-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-aksiyon-esik-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-aksiyon-esik-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-aksiyon-esik-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-aksiyon-esik-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-yutma-yolu-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-yutma-yolu-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-tip-yutma-yolu-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-tip-yutma-yolu-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-erdem-karakter-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-erdem-karakter-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-erdem-karakter-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-erdem-karakter-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-odev-sinir-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-odev-sinir-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-odev-sinir-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-odev-sinir-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-tumevarim-gerekce-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-tumevarim-gerekce-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-tumevarim-gerekce-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-tumevarim-gerekce-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-bilgi-sans-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-bilgi-sans-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-felsefe-bilgi-sans-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-felsefe-bilgi-sans-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-gestalt-uygulama-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-gestalt-uygulama-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-gestalt-uygulama-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-gestalt-uygulama-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-uyku-evre-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-uyku-evre-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-uyku-evre-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-uyku-evre-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-atfetme-durum-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-atfetme-durum-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-atfetme-durum-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-atfetme-durum-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-sinyal-karar-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-sinyal-karar-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-psikoloji-sinyal-karar-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-psikoloji-sinyal-karar-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-sanat-baski-matris-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-sanat-baski-matris-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-sanat-baski-matris-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-sanat-baski-matris-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-db-tutarlilik-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-db-tutarlilik-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-db-tutarlilik-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-db-tutarlilik-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-http-dogrulama-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-http-dogrulama-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-http-dogrulama-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-http-dogrulama-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-algoritma-olcek-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-algoritma-olcek-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-algoritma-olcek-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-algoritma-olcek-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-unicode-bayt-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-unicode-bayt-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-teknoloji-unicode-bayt-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-teknoloji-unicode-bayt-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-mixed-conditions-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-mixed-conditions-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-past-deduction-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-past-deduction-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-reporting-passive-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-reporting-passive-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-quantifier-nuance-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-ingilizce-quantifier-nuance-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-cografya-derin-okyanus-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-cografya-derin-okyanus-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-cografya-derin-okyanus-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-cografya-derin-okyanus-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-cografya-nufus-bilanco-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-cografya-nufus-bilanco-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-cografya-nufus-bilanco-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-cografya-nufus-bilanco-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-secim-guvence-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-secim-guvence-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-secim-guvence-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-secim-guvence-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-idare-butunluk-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-idare-butunluk-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-idare-butunluk-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-idare-butunluk-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-sosyal-devlet-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-sosyal-devlet-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-sosyal-devlet-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-sosyal-devlet-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-yargi-bagimsizlik-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-yargi-bagimsizlik-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-vatandaslik-yargi-bagimsizlik-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-vatandaslik-yargi-bagimsizlik-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-odak-anlatici-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-odak-anlatici-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-odak-anlatici-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-odak-anlatici-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-anlati-sure-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-anlati-sure-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-anlati-sure-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-anlati-sure-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-siir-kanit-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-siir-kanit-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-siir-kanit-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-siir-kanit-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-paragraf-kanit-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-paragraf-kanit-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-edebiyat-paragraf-kanit-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-edebiyat-paragraf-kanit-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-mimari-ucgen-cerceve-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-mimari-ucgen-cerceve-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-mimari-ucgen-cerceve-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-mimari-ucgen-cerceve-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-mimari-kiris-mesnet-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-mimari-kiris-mesnet-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-mimari-kiris-mesnet-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-mimari-kiris-mesnet-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-mimari-dogal-hava-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-mimari-dogal-hava-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-mimari-dogal-hava-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-mimari-dogal-hava-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-bilesik-vurus-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-bilesik-vurus-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-bilesik-vurus-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-bilesik-vurus-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-aaba-bolum-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-aaba-bolum-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-aaba-bolum-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-aaba-bolum-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-tonalizasyon-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-tonalizasyon-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-tonalizasyon-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-tonalizasyon-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-dalga-perde-q1",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-dalga-perde-q1.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    },
+    {
+      "key": "v63-muzik-dalga-perde-q4",
+      "decoded": true,
+      "visible": true,
+      "url": "https://lessogro-local.invalid/assets/diagrams-v63/v63-muzik-dalga-perde-q4.svg",
+      "placeholder": false,
+      "natural": [
+        94,
+        150
+      ]
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "outbound": [],
+  "scope": "Actual createReelElement and media-engine with current CSS in local Headless Chrome. Isolated account/audio/ads. No live account or server write."
+}

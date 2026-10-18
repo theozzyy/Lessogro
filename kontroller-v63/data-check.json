@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "newCards": 144,
+  "newTests": 72,
+  "newQuestions": 360,
+  "activeFeedCards": 1561,
+  "allQuestions": 2525,
+  "mediaReady": 144,
+  "placeholderCount": 0,
+  "externalImages": 29,
+  "originalDiagrams": 115,
+  "duplicateMediaIdentities": 0,
+  "duplicateNewGeometry": 0,
+  "progression": [
+    {
+      "course": "Tarih",
+      "first": "tarih-v63-tarih-agirlik-yazit-v63-tarih-agirlik-yazit-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Coğrafya",
+      "first": "cografya-v63-cografya-buzul-kanit-v63-cografya-buzul-kanit-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Vatandaşlık",
+      "first": "vatandaslik-v63-vatandaslik-secim-guvence-v63-vatandaslik-secim-guvence-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Müzecilik",
+      "first": "muzecilik-v63-muzecilik-nem-malzeme-v63-muzecilik-nem-malzeme-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Edebiyat",
+      "first": "edebiyat-v63-edebiyat-odak-anlatici-v63-edebiyat-odak-anlatici-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Psikoloji",
+      "first": "psikoloji-v63-psikoloji-gestalt-uygulama-v63-psikoloji-gestalt-uygulama-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Astronomi",
+      "first": "astronomi-v63-astronomi-gecis-derinligi-v63-astronomi-gecis-derinligi-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Biyoloji",
+      "first": "biyoloji-v63-biyoloji-baglanti-haritasi-v63-biyoloji-baglanti-haritasi-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Sanat",
+      "first": "sanat-v63-sanat-izlenim-modernlik-v63-sanat-izlenim-modernlik-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Felsefe",
+      "first": "felsefe-v63-felsefe-erdem-karakter-v63-felsefe-erdem-karakter-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Fizik",
+      "first": "fizik-v63-fizik-hidrostatik-karsilastirma-v63-fizik-hidrostatik-karsilastirma-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Kimya",
+      "first": "kimya-v63-kimya-sinirlayici-reaktif-v63-kimya-sinirlayici-reaktif-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Matematik",
+      "first": "matematik-v63-matematik-trig-donusum-v63-matematik-trig-donusum-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Tıp",
+      "first": "tip-v63-tip-soluk-hacimleri-v63-tip-soluk-hacimleri-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Müzik",
+      "first": "muzik-v63-muzik-bilesik-vurus-v63-muzik-bilesik-vurus-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Mimari",
+      "first": "mimari-v63-mimari-ucgen-cerceve-v63-mimari-ucgen-cerceve-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "Teknoloji",
+      "first": "teknoloji-v63-teknoloji-db-tutarlilik-v63-teknoloji-db-tutarlilik-q1",
+      "nextLockedAfterFailureAndReload": true
+    },
+    {
+      "course": "İngilizce",
+      "first": "english-v63-ingilizce-mixed-conditions-l1",
+      "nextLockedAfterFailureAndReload": true
+    }
+  ],
+  "oldFactsPreserved": 2165,
+  "scope": "Current data, existing learning path and exact asset bytes; no account writes or ad requests."
+}
