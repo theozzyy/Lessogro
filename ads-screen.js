@@ -6,7 +6,7 @@
     const registered=new WeakMap(),manualAds=new WeakMap();
     let bank=null,facts=new Map(),lastState='',frame=0;
     const overlaySelectors=[
-        'dialog[open]','#toast.active',
+        'dialog[open]','.safety-options','#toast.active',
         '#single-note-modal.active','#comments-modal.active','#settings-modal.active',
         '.course-search-overlay:not([hidden])','#owl-guide:not([hidden])',
         '.ask-overlay','.media-attribution.is-open',
@@ -136,7 +136,7 @@
     }
     const watched='#setup-page,#study-boot,#account-sync-status,#reels-container,.page,.app-container,'+
         '.reel-item,.feed-ad,.note-content,.note-lesson-copy,.note-lesson-title,.content-area,.course-tag,'+
-        'dialog,[role="dialog"],[role="alert"],#toast,.course-search-overlay,#owl-guide,.ask-overlay,.media-attribution,.media-tooltip,'+
+        'dialog,.safety-options,[role="dialog"],[role="alert"],#toast,.course-search-overlay,#owl-guide,.ask-overlay,.media-attribution,.media-tooltip,'+
         '#cz-resource-overlay,#cz-ad-modal,#single-note-modal,#comments-modal,#settings-modal';
     const observer=new MutationObserver(changes=>{
         if(changes.some(change=>change.type==='childList'

@@ -12,6 +12,6 @@
 /* Kontroller metin arkasında kalmaz; oynarken anlatım alanı genişler. */
 :is(#reels-page,#single-note-container) .video-lesson-reel .lesson-video{position:absolute;top:var(--feed-top,110px);height:calc(100% - var(--feed-top,110px) - var(--lesson-footer,220px));min-height:100px;left:0;}
 :is(#reels-page,#single-note-container) .video-lesson-reel.is-video-playing .lesson-video{height:calc(100% - var(--feed-top,110px) - 18px);}
-:is(#reels-page,#single-note-container) .video-lesson-reel.is-video-playing .content-area{visibility:hidden;pointer-events:none;}
+:is(#reels-page,#single-note-container) .video-lesson-reel.is-video-playing:not(.is-copy-expanded) .content-area{visibility:hidden;pointer-events:none;}
 :is(#reels-page,#single-note-container) .video-lesson-reel .reel-overlay{display:none;}
 .video-lesson-reel :is(.music-info,.img-credit){display:none;}
