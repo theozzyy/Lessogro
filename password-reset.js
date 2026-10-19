@@ -206,7 +206,7 @@ async function submitNewPassword(event) {
         byId('new-password-modal').close();
         byId('new-password-form').reset();
         finishRecovery();
-        announce('Şifren güncellendi. Lessogro kullanmaya devam edebilirsin.');
+        announce('Şifren güncellendi. KonuPik kullanmaya devam edebilirsin.');
         dialogChanged();
     } catch (error) {
         if (attempt !== recoveryRevision) return;

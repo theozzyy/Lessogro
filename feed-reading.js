@@ -1,4 +1,4 @@
-/* V59: tek panel içinde kısa okuma; tam metin aynı derse bağlı ayrıntıda. */
+/* V64: beş satır önizleme; tam metin aynı kartta, yalnız akış kayar. */
 (() => {
     'use strict';
     const mounted=new Map(),quizRoots=new Set();let expanded=null,id=0,scheduled=false,quizFrame=0,detail=null,opener=null;
@@ -43,8 +43,9 @@
     function surface(state,open){
         state.open=open;state.root.classList.toggle('is-copy-expanded',open);state.preview.hidden=open;state.full.hidden=!open;
         state.button.setAttribute('aria-expanded',String(open));state.label.textContent=open?'Daha az göster':'Daha fazla göster';
-        state.detailButton.hidden=!open;
+        state.detailButton.hidden=true;
         if(open)expanded=state;else if(expanded===state)expanded=null;
+        document.querySelectorAll('.reels-container').forEach(feed=>feed.classList.toggle('has-expanded-copy',!!expanded?.root.isConnected&&feed.contains(expanded.root)));
     }
     function fit(state){
         if(!state.root.isConnected || !state.target.getBoundingClientRect().width)return;
@@ -53,12 +54,7 @@
         const top=Math.max(Math.min(140,root.height*.25),root.height*(state.root.classList.contains('video-lesson-reel')?.48:.28));
         const budget=Math.max(130,(feed?.clientHeight||root.height)-top-32);
         if(state.open){
-            const summary=concise(state.original,420,state.note.language);state.summary.textContent=summary;state.detailButton.hidden=false;
-            let words=summary.split(/\s+/);
-            while(area.getBoundingClientRect().height>budget && words.length>12){
-                words=words.slice(0,Math.max(12,words.length-4));state.summary.textContent=words.join(' ').replace(/[,;:]$/,'')+'…';
-            }
-            state.detailButton.hidden=state.summary.textContent===state.original;
+            state.summary.hidden=true;state.detailButton.hidden=true;
         }else{
             state.preview.hidden=false;state.full.hidden=true;
             state.button.hidden=state.preview.scrollHeight<=state.preview.clientHeight+2;
@@ -69,6 +65,7 @@
         scheduled=false;for(const [root,state] of mounted){
             if(!root.isConnected){observer?.unobserve(state.target);mounted.delete(root);if(expanded===state)expanded=null;}else fit(state);
         }
+        document.querySelectorAll('.reels-container').forEach(feed=>feed.classList.toggle('has-expanded-copy',!!expanded?.root.isConnected&&feed.contains(expanded.root)));
     });}
     const widths=new WeakMap();
     const observer=window.ResizeObserver?new ResizeObserver(entries=>{
@@ -80,13 +77,14 @@
         const original=[intro&&!text.startsWith(intro)?intro:'',text].filter(Boolean).join('\n\n');
         const preview=document.createElement('p');preview.className='feed-copy-preview';preview.textContent=original;
         const full=document.createElement('div');full.className='feed-copy-full';full.id='feed-copy-'+(++id);full.hidden=true;
-        const summary=document.createElement('p');full.append(summary);
+        const summary=document.createElement('p');summary.hidden=true;full.append(summary);
+        for(const block of paragraphs(original)){const p=document.createElement('p');p.textContent=block;full.append(p);}
         const row=document.createElement('div');row.className='feed-copy-controls';
         const button=document.createElement('button');button.type='button';button.className='feed-read-more';button.hidden=true;button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',full.id);
         const label=document.createElement('span');label.textContent='Daha fazla göster';button.append(label);
         const detailButton=document.createElement('button');detailButton.type='button';detailButton.className='feed-full-lesson';detailButton.textContent='Tam dersi oku';detailButton.hidden=true;detailButton.setAttribute('aria-haspopup','dialog');
         const state={root,target,note,original,preview,full,summary,button,label,detailButton,open:false};
-        button.addEventListener('click',event=>{event.stopPropagation();const open=!state.open;if(open&&expanded&&expanded!==state)surface(expanded,false);surface(state,open);fit(state);window.dispatchEvent(new Event('lessogro:feed-layout'));});
+        button.addEventListener('click',event=>{event.stopPropagation();const feed=root.closest('.reels-container'),before=root.getBoundingClientRect().top,open=!state.open;if(open&&expanded&&expanded!==state)surface(expanded,false);surface(state,open);fit(state);if(feed){const delta=root.getBoundingClientRect().top-before;if(Math.abs(delta)>1)feed.scrollTop+=delta;}window.dispatchEvent(new Event('lessogro:feed-layout'));});
         detailButton.addEventListener('click',event=>{event.stopPropagation();showDetail(state);});
         row.append(button,detailButton);target.append(preview,full,row);mounted.set(root,state);observer?.observe(target);schedule();document.fonts?.ready.then(schedule);
     }

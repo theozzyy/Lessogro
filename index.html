@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
-    <title>Lessogro</title>
-    <meta name="description" content="Lessogro ile ders anlatımlarını oku ve testlerle öğrenmeni pekiştir. Herkese açık ders anlatımları için /dersler okuma alanını ziyaret et.">
+    <title>KonuPik</title>
+    <meta name="description" content="KonuPik ile ders anlatımlarını oku ve testlerle öğrenmeni pekiştir. Herkese açık ders anlatımları için /dersler okuma alanını ziyaret et.">
     <link rel="canonical" href="https://lessogro.vercel.app/">
     <!-- Sahiplik meta etiketi reklam çağırmaz. SDK yalnız uygun ders akışında gerçek izinle, tek kez head'e eklenir. -->
     <meta name="google-adsense-account" content="ca-pub-2289264236304057">
@@ -129,10 +129,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <meta name="theme-color" content="#000000">
     <script defer src="storage.js"></script>
     <script defer src="preferences.js"></script>
-    <meta name="application-name" content="Lessogro">
+    <meta name="application-name" content="KonuPik">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Lessogro">
+    <meta name="apple-mobile-web-app-title" content="KonuPik">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="format-detection" content="telephone=no">
     <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
@@ -167,9 +167,9 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <link rel="preconnect" href="https://thumb.wikimedia.org">
     <link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
     <link rel="preconnect" href="https://images.unsplash.com">
-</head>
+<link rel="stylesheet" href="brand.css"><script defer src="brand.js"></script></head>
 <body>
-    <div id="study-boot" data-state="loading" role="dialog" aria-modal="true" aria-label="Lessogro açılıyor" tabindex="-1"><div class="sb-content">
+    <div id="study-boot" data-state="loading" role="dialog" aria-modal="true" aria-label="KonuPik açılıyor" tabindex="-1"><div class="sb-content">
       <div class="sb-scene" aria-hidden="true">
         <div class="sb-book">
           <svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg" focusable="false">
@@ -210,7 +210,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
           <img class="sb-owl" src="mascot-owl.png" width="140" height="167" alt="" fetchpriority="high" decoding="async">
         </div>
       </div>
-      <div class="sb-brand" aria-hidden="true">Lessogro</div>
+      <div class="sb-brand" aria-hidden="true" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
       <div class="sb-status" role="status" aria-live="polite" aria-atomic="true">
         <span class="sb-wait-dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <p id="study-boot-message"></p>
@@ -220,7 +220,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 
     <div id="setup-page" class="setup-overlay">
         <div class="setup-box">
-            <div class="setup-logo">Lessogro</div>
+            <div class="setup-logo" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
             <h2 id="auth-title">Kayıt Ol</h2>
             <p id="auth-desc">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
             
@@ -257,7 +257,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         <form id="forgot-password-form" class="pw-panel p-6 sm:p-8">
             <div class="pw-heading flex items-start justify-between gap-4">
                 <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500">LESSOGRO</span>
+                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></span>
                     <h2 id="forgot-password-title" class="pw-title mt-2 text-xl font-semibold">Şifremi Unuttum</h2>
                 </div>
                 <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request" aria-label="Şifre sıfırlama penceresini kapat">
@@ -301,7 +301,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         <div id="top-controls" class="top-controls">
             <div class="top-header-row">
                 <div class="brand-group">
-                    <div class="logo">Lessogro</div>
+                    <div class="logo" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
                     <!-- AŞAMA 2: Günlük Seri Rozeti -->
                     <div class="streak-badge" id="streak-badge" onclick="showStreakInfo()">
                         <span class="streak-ico" data-ico="flame" data-size="16"></span><span id="streak-count">1</span>
@@ -432,7 +432,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <div class="settings-content">
                 <section class="preferences-panel rounded-2xl border border-zinc-800 bg-zinc-950 p-5" aria-labelledby="preferences-title">
                     <h4 id="preferences-title" class="preferences-heading text-base font-semibold">Görünüm ve performans</h4>
-                    <p class="preferences-description mt-2 text-sm text-zinc-400">Lessogro’yu sana uygun şekilde kullan.</p>
+                    <p class="preferences-description mt-2 text-sm text-zinc-400">KonuPik’yu sana uygun şekilde kullan.</p>
                     <fieldset class="preference-group mt-5">
                         <legend class="preference-label text-sm font-medium">Tema</legend>
                         <div class="theme-options mt-2 grid grid-cols-2 gap-3">
@@ -464,13 +464,17 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     Gizlilik Politikası
                 </a>
                 <a class="settings-option" href="/dersler" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Ders anlatımlarını oku</span></a>
-                <a class="settings-option" href="/gorsel-lisanslari-v63.html" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Görsel kaynakları ve lisanslar</span></a>
+                <a class="settings-option" href="/gorsel-lisanslari-v64.html" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Görsel kaynakları ve lisanslar</span></a>
                 <a class="settings-option" href="/kullanim-kosullari" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Kullanım Koşulları</span></a>
                 <a class="settings-option" href="/telif-icerik-bildirimi" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Telif / İçerik Bildirimi</span></a>
                 <button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>
                     Ana Ekrana Ekle (Uygulamayı Yükle)
                 </button>
+                <button type="button" class="settings-option" onclick="LessogroSafety.showBlocks()">Engellenen hesaplar</button>
+                <button type="button" class="settings-option" id="safety-moderation" hidden onclick="LessogroSafety.moderation()">İçerik bildirimlerini incele</button>
+                <button type="button" class="settings-option text-danger" onclick="LessogroAccountDeletion.open()">Hesabımı sil</button>
+                <a class="settings-option" href="/hesap-silme">Hesap silme web sayfası</a>
                 <button class="settings-option text-danger" onclick="logout()">
                     <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
                     Hesaptan Çıkış Yap
@@ -500,6 +504,9 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="leaderboard-reader.js"></script>
     <script defer src="supabase.js"></script>
     <script defer src="studio-service.js"></script>
+    <script defer src="safety.js"></script>
+    <script defer src="account-deletion.js"></script>
+    <link rel="stylesheet" href="safety.css">
     <script defer src="backend-league.js"></script>
     <script defer src="rewarded-ad-config.js" data-optional="true"></script>
     <script defer src="rewarded-ads.js" data-optional="true"></script>
@@ -516,6 +523,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="extra-facts-v57.js"></script>
     <script defer src="extra-facts-v61.js"></script>
     <script defer src="extra-facts-v63.js"></script>
+    <script defer src="extra-facts-v64.js"></script>
     <script defer src="answer-metadata-v45.js"></script>
     <script defer src="answer-policy.js"></script>
     <script defer src="test-image-policy.js"></script>
@@ -536,6 +544,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="unique-media-v61.js"></script>
     <script defer src="unique-media-v62.js"></script>
     <script defer src="unique-media-v63.js"></script>
+    <script defer src="unique-media-v64.js"></script>
     <script defer src="media-engine.js"></script>
     <script defer src="photos.js"></script>
     <script defer src="audio-dna.js"></script>

@@ -130,6 +130,8 @@
     }
     async function publish({ clientId, course, text, img = null, customAudio = null, musicIndex = null } = {}) {
         const context = await approvedContext();
+        if(!window.LessogroSafety || !await LessogroSafety.ensureTerms())throw problem('UGC_TERMS_REQUIRED','Paylaşım kurallarını kabul etmeden gönderi yayımlanmaz.');
+        assertContext(context);
         course = String(course || '').trim();
         text = String(text || '').trim();
         if (!UUID.test(String(clientId || '')) || !course || course.length > 128 || text.length < 10 || text.length > 400 ||

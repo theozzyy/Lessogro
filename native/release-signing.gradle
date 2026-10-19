@@ -1,0 +1,17 @@
+// apply from: '../../native/release-signing.gradle' in android/app/build.gradle.
+// Parolalar Gradle komut satırına veya kaynak dosyasına yazılmaz.
+def names = ['KONUPIK_KEYSTORE','KONUPIK_STORE_PASSWORD','KONUPIK_KEY_ALIAS','KONUPIK_KEY_PASSWORD']
+def values = names.collectEntries { [(it): System.getenv(it)] }
+def supplied = values.values().count { it }
+if (supplied != 0 && supplied != 4) throw new GradleException('Incomplete KonuPik signing environment')
+if (supplied == 4) {
+    android.signingConfigs {
+        konupikRelease {
+            storeFile file(values.KONUPIK_KEYSTORE)
+            storePassword values.KONUPIK_STORE_PASSWORD
+            keyAlias values.KONUPIK_KEY_ALIAS
+            keyPassword values.KONUPIK_KEY_PASSWORD
+        }
+    }
+    android.buildTypes.release.signingConfig = android.signingConfigs.konupikRelease
+}

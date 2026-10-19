@@ -2,6 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/hesap-silme",
+      "destination": "/hesap-silme.html"
+    },
+    {
       "source": "/gizlilik-politikasi",
       "destination": "/gizlilik-politikasi.html"
     },
@@ -350,7 +354,8 @@
       "codex/v58-tam-ekran-akis": false,
       "codex/v59-kesfet-guncelleme": false,
       "codex/v60-benzersiz-gorseller": false,
-      "codex/v62-gorsel-tamamlama": false
+      "codex/v62-gorsel-tamamlama": false,
+      "codex/konupik-v65": false
     }
   }
 }

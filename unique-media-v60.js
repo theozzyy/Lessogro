@@ -1777,7 +1777,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kalan, saat kadranında aynı yere döner",
     "context": "12 ile bölümde 17 ve 5 aynı kalanı verir. Saat kadranı modüler yapıyı gösteren temsilî modeldir.",
-    "sha256": "48cd41cc274c74f3a42bb41450375e9985a97b241bce1881bfa9964c4e789330",
+    "sha256": "130e6c134d9e8477ac0b1b6a15e6cd626b90dd5d5668a6e8e73c331481e6cd55",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-moduler-aritmetik.svg",
     "contentKeys": [
       "science-matematik-moduler-aritmetik"
@@ -1806,7 +1806,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Mutlak değer: sıfıra uzaklık",
     "context": "Sayı doğrusunda −3 ve 3, sıfırdan eşit uzaklıktadır.",
-    "sha256": "f9e483b08e6c21fa521aac3f0b79b8d04dd779fd245521b1ad3adcec346d7b36",
+    "sha256": "98838298ea57888cbf5a89e165bcc2270ec221f9803f5c4934f39e662dc17808",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-mutlak-deger.svg",
     "contentKeys": [
       "science-matematik-mutlak-deger"
@@ -1835,7 +1835,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Rasyonel sayı bir oranı anlatır",
     "context": "3/4, dört eşit parçadan üçünü gösterir; payda sıfır olamaz.",
-    "sha256": "72869c2d2f6a5023873a7476eaab741c710fba1a32adbe746c9a0195d075283d",
+    "sha256": "754ce5b0681c25a54378c9e641e104500b114960b35ebad7948fe561e54d6ff9",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-rasyonel.svg",
     "contentKeys": [
       "science-matematik-rasyonel"
@@ -1864,7 +1864,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Yüzde: yüz eşit parçalık bütün",
     "context": "Yüz kutunun yirmi beşi boyalıdır. Kutular ölçüm verisi değil, oran örneğidir.",
-    "sha256": "23378db51fa5379de102635947f9798b6aa11d5cfb696aa135ae36928ea4d225",
+    "sha256": "9bbfdd9710d5d9da28ff95484831039201a082a7e2257f11dbc7c96f767e50e3",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-yuzde.svg",
     "contentKeys": [
       "science-matematik-yuzde"
@@ -1893,7 +1893,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Ters orantıda çarpım sabit",
     "context": "Pozitif x ve y için y=8/x örnek eğrisi gösterilir; x büyürken y küçülür.",
-    "sha256": "637877c6b7a87edbe7d2992d1365092bd955852b0a9bb334eb4e9e9f28277e90",
+    "sha256": "349d7f147f41d0044db31ce33d11b9b0d9cf428a2a04606db4a8e766a7090a31",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-ters-oranti.svg",
     "contentKeys": [
       "science-matematik-ters-oranti"
@@ -1922,7 +1922,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kesişim: ortak bölge",
     "context": "İki kümenin kesişimi yalnız iki kümeye birden ait olan elemanları içerir.",
-    "sha256": "0122bf5e9f0b852c86676fead6210b22b161e466f905d9a91a885e9e80895553",
+    "sha256": "fdf2c708129d1dc6a6789f756020bb06b20d9ffaf58b4d5d4b79753567b0d918",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-kume-kesisim.svg",
     "contentKeys": [
       "science-matematik-kume-kesisim"
@@ -1951,7 +1951,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Fonksiyon: her girdinin tek çıktısı",
     "context": "Farklı iki girdi aynı çıktıya gidebilir; her girdinin tek görüntüsü vardır.",
-    "sha256": "8eafe4a620470f104ceaa2c447fe3e735ed8be8c16047b32ce0529702b79c874",
+    "sha256": "5950c195c93260482748397a85b2d772ba58b770315da4bb695d2035604bb955",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-fonksiyon.svg",
     "contentKeys": [
       "science-matematik-fonksiyon"
@@ -1980,7 +1980,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Diskriminant ve x ekseniyle kesişim",
     "context": "Parabol şemaları diskriminantın gerçek kök sayısını nasıl ayırdığını gösterir; ölçekli veri grafiği değildir.",
-    "sha256": "15b7588d48da6a6c89a77526a57bbdac2184562b1a0d40509fae1a09b238ff43",
+    "sha256": "8752e4fa66de5fdfad32452c2d530efe811747fe8971cb4a8e642db58c3540da",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-diskriminant.svg",
     "contentKeys": [
       "science-matematik-diskriminant"
@@ -2009,7 +2009,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Eğim: düşey değişim / yatay değişim",
     "context": "Aynı doğrunun seçilen iki noktası arasında yatay ve düşey değişim gösterilir.",
-    "sha256": "8a7aac2ec42c25b6f7198012927c5f242d6b72b11bf39d2b003db607d0a2c6ab",
+    "sha256": "23847d855ab6939db401b45ef56b06c0f88265ced689edd7b4fce3d2709d9a5d",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-egim.svg",
     "contentKeys": [
       "science-matematik-egim"
@@ -2038,7 +2038,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Üçgende yüksekliği tabana dik ölç",
     "context": "Üçgenin seçilen tabanı ve bu tabana dik yüksekliği gösterilir.",
-    "sha256": "601466ba540341f5b318006574d8670215b4464fa0a64306fad60239cd7120c9",
+    "sha256": "e6d4d89b0110711dc291213d5ab3dacec1792a9e9dec639a899398036eec2b27",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-ucgen-alani.svg",
     "contentKeys": [
       "science-matematik-ucgen-alani"
@@ -2067,7 +2067,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Bir radyan: yay uzunluğu yarıçap kadar",
     "context": "Şemada bir radyanlık merkez açı ve ona karşılık gelen yay gösterilir.",
-    "sha256": "eced9c982751a773bca39ba9472479a71068a1691b39de6fba4d8ade8ee3e89b",
+    "sha256": "9d8b797486ee4d47354a19d5f0d0021c6cfa7ef54b9bb7699eaaabba606b45a0",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-yay-radyan.svg",
     "contentKeys": [
       "science-matematik-yay-radyan"
@@ -2096,7 +2096,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Bağımsız iki para atışının sonuç ağacı",
     "context": "Adil bir paranın bağımsız iki atışı örneğinde dört olası sıralı sonuç gösterilir.",
-    "sha256": "4de793603eb1dd872018a45296f3d33ba4c9a37ac500c0df2549fe1804c4c587",
+    "sha256": "8f64fd65d9e8f830300c8e00414b5b017bdb71f0b4aee25c4211786010eaa744",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-bagimsiz-olay.svg",
     "contentKeys": [
       "science-matematik-bagimsiz-olay"
@@ -2125,7 +2125,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Medyan: sıralı verinin ortası",
     "context": "Beş gözlemli örnekte ortadaki değer vurgulanır; gerçek ölçüm verisi değildir.",
-    "sha256": "e0ab07db5008356f334b797438b46fb460d1ccc3982f6b8636f40897043bcf43",
+    "sha256": "96379d9748c98f9051877fed4c84e7903cb97de5b3356dff13adc136f3c041b6",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-medyan.svg",
     "contentKeys": [
       "science-matematik-medyan"
@@ -2154,7 +2154,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Her kenarın iki ucu vardır",
     "context": "Beş düğümlü, altı kenarlı örnekte derece toplamı kenar sayısının iki katıdır.",
-    "sha256": "d934112497b44cf0ca8aa3fd4e92401876b6feb307d1cabf757c47923821ea71",
+    "sha256": "4b48ce32b2d913fe94608ab8f095a3ef55a6190c1beb5fba755b9716051d768f",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-graf-derece.svg",
     "contentKeys": [
       "science-matematik-graf-derece"
@@ -2183,7 +2183,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Karmaşık sayı düzlemde iki bileşen taşır",
     "context": "a+bi sayısının gerçek ve sanal bileşenleri temsil edilir; i²=−1.",
-    "sha256": "4a6a237ae0c06753895a0910745a76b2592173dae6b624ae4f7d22aa4243d0b2",
+    "sha256": "ac59199d6a524b7a4b2a5503a950338ca06edaebe1fe785d5b7f6c635122ebfe",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-sanal-birim.svg",
     "contentKeys": [
       "science-matematik-sanal-birim"
@@ -2212,7 +2212,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Belirli integral işaretli alanı toplar",
     "context": "Eksen üstü ve altındaki alanların işaretleri farklıdır; çizim temsilîdir.",
-    "sha256": "02908faf80501f762e11d2fdbfccf62cf8a32d8ee1c6b49973c548924c6fc68c",
+    "sha256": "95baf91c3d9cb99a4ddfa5714af9837a114265ce0f8e898c0b275b95fd5e53c7",
     "sourceIdentity": "assets/diagrams-v60/science-matematik-integral.svg",
     "contentKeys": [
       "science-matematik-integral"
@@ -2241,7 +2241,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kuvvet harekete dikse mekanik iş sıfır",
     "context": "Düşey kuvvet ve yatay yer değiştirme vektörleri arasındaki dik açı gösterilir.",
-    "sha256": "3f8602e069d7c601e86b2a17042a05b14821fc56e9bd569d7405a0acc141725f",
+    "sha256": "c0901176264df01a0211fb990134fa9e8cb51fa771a09c504aeaf0091bc0d025",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-is.svg",
     "contentKeys": [
       "science-fizik-is"
@@ -2270,7 +2270,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Yayın geri çağırıcı kuvveti",
     "context": "Aynı yayın uzamamış ve uzamış hâli karşılaştırılır; kuvvet uzamaya zıttır.",
-    "sha256": "ba26da9d0fbc584bc239194b9e675e74593561ecd4d6e7d1d5df3e75e71754cd",
+    "sha256": "37b7936bab012a4f778462695fc81ce9592b4766dbeab34f08af25f60fe96c09",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-hooke.svg",
     "contentKeys": [
       "science-fizik-hooke"
@@ -2299,7 +2299,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kapıyı menteşeden uzakta itmek",
     "context": "Aynı kuvvetin menteşeye uzak uygulama noktasında döndürme etkisi büyür.",
-    "sha256": "eb73aac2921747f470da55f5a6fd8a69d7d6a89989e132cad389efe7f91483b8",
+    "sha256": "6d83c056b9c4a72270cc7eaae4bbfa00014337bd9740fa2924ff933a85dd41db",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-tork.svg",
     "contentKeys": [
       "science-fizik-tork"
@@ -2328,7 +2328,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Hidrolik sistemde aynı basınç değişimi",
     "context": "Birbirine bağlı kapalı sıvıda farklı piston alanları kuvvetlerin oranını değiştirir.",
-    "sha256": "bf829577f8a86da67421ef2cf2e42c6a40e65a00e440c459c66e6f54c6bac29e",
+    "sha256": "e29450b8f512f2bf52e51689bf77bc9a1f44320b649003708f30927b169775ca",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-pascal.svg",
     "contentKeys": [
       "science-fizik-pascal"
@@ -2357,7 +2357,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Dar kesitte hız ve basınç",
     "context": "Kararlı ve sıkıştırılamaz ideal akışta aynı yükseklikteki kesitler karşılaştırılır.",
-    "sha256": "f873bca8417ba955ab9ed095ca23d396a61d22fd25ed019a584e8b1f4371cfd9",
+    "sha256": "b3eacf11b580428b7f1df6daef4db95e763775bf88714a9884ca37ccf9829d2b",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-bernoulli.svg",
     "contentKeys": [
       "science-fizik-bernoulli"
@@ -2386,7 +2386,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Taşınımda madde de yer değiştirir",
     "context": "Isınan ve daha soğuk sıvı bölümlerinin temsilî dolaşım yönleri gösterilir.",
-    "sha256": "244df3e5b8e77ea724b5ed52f4398164ad9b3f1e216c8e3b685fa1f13d55e321",
+    "sha256": "4af7818fed544a5170ecc7dc83a0414a748f861d3283e2fafa45065286e475df",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-isi-tasinimi.svg",
     "contentKeys": [
       "science-fizik-isi-tasinimi"
@@ -2415,7 +2415,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Hareketli kaynağın dalga cepheleri",
     "context": "Dalga kaynağının hareketi, cephelerin önde sıklaşmasına ve arkada açılmasına neden olur.",
-    "sha256": "43efa85ebe9c58f3e9a18f7acda699a86288eaaaa27d27e339b8acefec000121",
+    "sha256": "2e90098e065c90a5c9db90e0a312aeafa8cae6add899fd4a2c738794e4234709",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-doppler.svg",
     "contentKeys": [
       "science-fizik-doppler"
@@ -2444,7 +2444,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Dar aralıktan geçen dalga açılır",
     "context": "Düzlemsel dalga cephelerinin dar açıklıktan sonra yayılması temsil edilir.",
-    "sha256": "30759a9331d78332f5d9557654cb1878e436130600aa8dc40677d95cd44b4cda",
+    "sha256": "170f026d9c9cc2e7ba027bb4b86c0426e63622da55362f80fa639c903f7a404d",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-kirinim.svg",
     "contentKeys": [
       "science-fizik-kirinim"
@@ -2473,7 +2473,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Mercekte paralel ışınların odağı",
     "context": "Havadaki ince kenarlı cam mercekte asal eksene paralel iki ışın odağa yönelir.",
-    "sha256": "3c9f1857be615c43901bfa0b0f1c7fb320da0bc9e914e40614528d469c4a80b9",
+    "sha256": "4380de6732438166ca1d1c17324095f67bfe3cd08bbf4c82955be1dad3644389",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-ince-kenarli-mercek.svg",
     "contentKeys": [
       "science-fizik-ince-kenarli-mercek"
@@ -2502,7 +2502,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Paralel dirençler aynı uçları paylaşır",
     "context": "İki direnç aynı bağlantı noktalarına bağlıdır; uçlarındaki gerilim eşittir.",
-    "sha256": "0f499594edd1f256ed2f1ae538996e3379c0e578b101e98b8657edb07386de42",
+    "sha256": "7ad23d65b8632f9390e73c59b1fece5dce6dfac15009c470ce53f356006fa2b8",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-paralel-devre.svg",
     "contentKeys": [
       "science-fizik-paralel-devre"
@@ -2531,7 +2531,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Manyetik kuvvet hızın yönünü değiştirir",
     "context": "Pozitif yükün sayfa içine manyetik alandaki dairesel hareketinde kuvvet hıza diktir; yük işareti yönü etkiler.",
-    "sha256": "dcaa5e383e0eb0011e8b919fffdf0134ff3fea094f4d6b4e62389fee567b1aeb",
+    "sha256": "2674978ad464c56c97ae95dbb66c78f7dc3c98bcc86144abba7d031a72780fd8",
     "sourceIdentity": "assets/diagrams-v60/science-fizik-manyetik-kuvvet.svg",
     "contentKeys": [
       "science-fizik-manyetik-kuvvet"
@@ -2560,7 +2560,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Süblimleşme: doğrudan katıdan gaza",
     "context": "Parçacıkların katıdaki düzenli yerleşiminden gazdaki dağınık yerleşime geçişi temsil edilir.",
-    "sha256": "454628133cbb48e5a49a68c6971766a727306bb0b09e3e7e59ff0058e69ca53c",
+    "sha256": "ca9519ec379377861d5b9e62b029252b5b83e14aca86ac0e8bb4db4b6925bbac",
     "sourceIdentity": "assets/diagrams-v60/legacy-10136.svg",
     "contentKeys": [
       "legacy-10136"
@@ -2589,7 +2589,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Karbonun iki farklı düzeni",
     "context": "Grafit tabakası ve elmasın uzaysal bağ ağı basitleştirilmiş temsillerle karşılaştırılır; molekül fotoğrafı değildir.",
-    "sha256": "da1eac9f3dda668346d71fa8b4e810e6ed92eaf158f9ef4d4594d0bc59f492a9",
+    "sha256": "bfe94aa30eb06cd1e1ab54309ecccbc2d879671ac167da1b31670fd700ef309b",
     "sourceIdentity": "assets/diagrams-v60/legacy-10033.svg",
     "contentKeys": [
       "legacy-10033"
@@ -2618,7 +2618,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "İyonik bağda elektron aktarımı",
     "context": "Sodyumun dış kabuğundaki elektronun klora aktarılması temsil edilir; yalnız değerlik elektronları gösterilir.",
-    "sha256": "d38fd68444ac48f76ce91ddd1b5974b53637f7c67dd309098c1ddde6d8b211e6",
+    "sha256": "80962aceb248d843a2757adcb1423961e72bacac74457015de28f0debcb3e689",
     "sourceIdentity": "assets/diagrams-v60/science-kimya-iyonik-bag.svg",
     "contentKeys": [
       "science-kimya-iyonik-bag"
@@ -2647,7 +2647,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kovalent bağda ortak elektron çifti",
     "context": "İki hidrojen atomunun ortaklaşa kullandığı elektron çifti basitleştirilmiş olarak gösterilir.",
-    "sha256": "886cee3f962c49ac970b0eeab33d314d9eba49f4c531430b5e9df68995615785",
+    "sha256": "04e83dca6c3e00aeacaa75c5990f3d96d609d630a90e3cf2e06b8b5b7390f54d",
     "sourceIdentity": "assets/diagrams-v60/science-kimya-kovalent-bag.svg",
     "contentKeys": [
       "science-kimya-kovalent-bag"
@@ -2676,7 +2676,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Bağlanış değişirse yapı da değişir",
     "context": "Bütan ve izobütanın iskelet formülleri; köşe ve uçlarda karbonlar, eksik değerliklerde hidrojenler varsayılır.",
-    "sha256": "50c6ccb5612d479d2a61ffbe960a0f8151f5f01df894ab77b7a89c3827cb53ab",
+    "sha256": "73de4c7686b15b2d5f5936d3fe42b8d55e28939a119c6442134b3f1d8d39a048",
     "sourceIdentity": "assets/diagrams-v60/science-kimya-izomer.svg",
     "contentKeys": [
       "science-kimya-izomer"
@@ -2705,7 +2705,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Bir bayt sekiz bit içerir",
     "context": "Sekiz hücreli özgün bit çizimi, bir baytın genişliğini gösterir.",
-    "sha256": "18693375ed9b72c46ebdceea84a2112432773d5336679f9faa1bab357d0a08f2",
+    "sha256": "06b2feadb3fb7c39566a400fad6a3ea63bf6573439556d456f10af4ac27355b1",
     "sourceIdentity": "assets/diagrams-v60/legacy-10164.svg",
     "contentKeys": [
       "legacy-10164"
@@ -2734,7 +2734,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Mantıksal VE: iki koşul birlikte",
     "context": "Doğruluk tablosu ve VE kapısı aynı ilişkiyi gösterir; elektronik ölçüm verisi değildir.",
-    "sha256": "0fb59d6b9420c1ab173849401dd01795c839d5a37eb0d8335a81a8ca08fae015",
+    "sha256": "c930a5408c463a678af9d76acb0d9985eeaa79529d75f1546c9d5e62dea6f4ba",
     "sourceIdentity": "assets/diagrams-v60/social-mantik-ve.svg",
     "contentKeys": [
       "social-mantik-ve"
@@ -2763,7 +2763,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "İletişimde mesaj paketlere ayrılır",
     "context": "Ayrılmış üç paket ve alıcıdaki sıralı bütün basitleştirilmiş olarak gösterilir; ağ protokolünün tüm ayrıntıları kapsanmaz.",
-    "sha256": "ff663b9aa51a026c296d4269a6da8011a6d8e94e1b4b7a6ab643a53517aa67fe",
+    "sha256": "d6551bcdd9033f08fe318ec0d08e5654bf712e77ba45335f3618cbaf695876a1",
     "sourceIdentity": "assets/diagrams-v60/legacy-10161.svg",
     "contentKeys": [
       "legacy-10161"
@@ -2792,7 +2792,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kubbe: eğrisel örtünün kesiti",
     "context": "Tarihî bir yapının çizim kopyası değil, özgün kubbe kesit şemasıdır. Yük yolu temsilîdir.",
-    "sha256": "4a5c030e2e5f964c3143796d3cbdf964b953f0db6e5788b0a9d19a70ec5e4343",
+    "sha256": "b6e30c9d8aee70c95f87162adccebce5e8e1e1c44139c2440a3b823b512d98c8",
     "sourceIdentity": "assets/diagrams-v60/humanities-kubbe.svg",
     "contentKeys": [
       "humanities-kubbe"
@@ -2821,7 +2821,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Mozaikte bütün, ayrı parçalardan oluşur",
     "context": "Farklı biçimde özgün tessera parçalarıyla oluşturulmuş temsilî desen; dış eser parçası kullanılmadı.",
-    "sha256": "41591ed8ddcc8c1b6f01981dd5adab90c6f48a3044f338ad0ae6680eb817b090",
+    "sha256": "154269b70065703acab2ff68d33e07f4293561de869d65d1861c4f62d6adac70",
     "sourceIdentity": "assets/diagrams-v60/humanities-mozaik.svg",
     "contentKeys": [
       "humanities-mozaik"
@@ -2850,7 +2850,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Suluboyada saydam katmanlar",
     "context": "Kâğıt üstündeki iki saydam boya alanı ve fırça, suluboyanın malzemesini temsil eder. Gerçek boya deneyi değildir.",
-    "sha256": "5d62ee969d924740e3e386ae30c15785fbe6a9207f738f937880756a970a9539",
+    "sha256": "7ba4a98b70bba8791e2dcfcc44e180e384002a7b1bbf0164e6019f9ec617c4b4",
     "sourceIdentity": "assets/diagrams-v60/humanities-suluboya.svg",
     "contentKeys": [
       "humanities-suluboya"
@@ -2879,7 +2879,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Kervansarayda avlu ve çevre birimler",
     "context": "Gerçek tarihî binaya ait plan değildir. Avlu ve etrafında yerleşen konaklama birimleri temsilî olarak çizildi.",
-    "sha256": "5c2cd6b66b3e1b91910c97f1c3013c9b5fbfd318a158e1f1ea9a033b88d35c03",
+    "sha256": "bb04963615784da7d186624243edb46f559442458ef8bdde07168351acbc6cbc",
     "sourceIdentity": "assets/diagrams-v60/social-kervansaray.svg",
     "contentKeys": [
       "social-kervansaray"
@@ -2908,7 +2908,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Hava olaylarının katmanı",
     "context": "Dünya yüzeyi üstündeki troposfer ve bulut/yağış bağlamı temsilî kesitte gösterilir. Yükseklik ölçeği verilmez.",
-    "sha256": "9e16f4f7b26424c7877fa06ec253e722418b2d86a27ea55380c29ebb285c6857",
+    "sha256": "14056492f9ee30357123b534733f43a7a524868a097007d82cf53a9a409843dc",
     "sourceIdentity": "assets/diagrams-v60/social-troposfer.svg",
     "contentKeys": [
       "social-troposfer"
@@ -2937,7 +2937,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "Moren: buzulun taşıdığı malzeme",
     "context": "Vadi içindeki buzul kenar ve ucunda farklı boyutlu kaya birikintileri temsilî olarak gösterilir; gerçek arazi haritası değildir.",
-    "sha256": "11df27fb574c725323692c0fcf201bf5cae97bb2515515765736ae92bda4c044",
+    "sha256": "cbba73db81f6f08d875679d28dd4cfa621b3533810ca135f328bbd4b2e9427e8",
     "sourceIdentity": "assets/diagrams-v60/social-moren.svg",
     "contentKeys": [
       "social-moren"
@@ -2966,7 +2966,7 @@ const candidates=[
     "kind": "original-diagram",
     "topic": "İyon ve toz kuyrukları farklı davranır",
     "context": "Güneş rüzgârına bağlı iyon kuyruğunun Güneş’ten dışarı yönelmesi ve eğri toz kuyruğu temsil edilir; ölçekli yörünge değildir.",
-    "sha256": "2de184573180d1b20d36d655cb2d7dc00a38cba0049a0bf27f04f0917d7bed99",
+    "sha256": "69edb008b44e2595cc47a5d8ffb2b1ce38aebf538ba6e7104a1dbf6bfbe00b8e",
     "sourceIdentity": "assets/diagrams-v60/science-astronomi-kuyrukluyildiz.svg",
     "contentKeys": [
       "science-astronomi-kuyrukluyildiz"
@@ -3140,7 +3140,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Pisagor",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "5e0da6064a858e78c52470b5c333297232c6ecf2bc75d670102b7a81c9960c7f",
+    "sha256": "7ac85b474db44859abf65fbb98113334088f164075a92bee3689927c0b473f44",
     "sourceIdentity": "assets/video-v57/pisagor-poster.jpg",
     "contentKeys": [
       "legacy-10137"
@@ -3169,7 +3169,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Ohm yasası",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "8b7f646344118e8f55d07df194f9d8e717e695f5afd8829163601cfe60c6ed15",
+    "sha256": "309d0d79b05e5443f65be1fc479fb80081a4acd969d48368928a0b143903ed2e",
     "sourceIdentity": "assets/video-v57/ohm-poster.jpg",
     "contentKeys": [
       "science-fizik-ohm"
@@ -3198,7 +3198,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Transkripsiyon",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "22e47fda271bcb1f6b29364c970aa01cf72b1272962a625a78a9f505d5c5a51b",
+    "sha256": "11627d9e2cbe39ba583912344583c5cada9c3345c88e54caf95d106db10bc388",
     "sourceIdentity": "assets/video-v57/transkripsiyon-poster.jpg",
     "contentKeys": [
       "science-biyoloji-transkripsiyon"
@@ -3227,7 +3227,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Kaldırma kuvvetinden batma oranına",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "02ed7535ed5db4be81aedc3e9acd82c6c255b9f4033aa4b1c5bf58827404b9ec",
+    "sha256": "a23e7b7d07842285bc5975b66ffed713d41e0f83552bbcb54a02010dede0cd90",
     "sourceIdentity": "assets/video-v59/kaldirma-poster.jpg",
     "contentKeys": [
       "v56-fizik-t01-q4"

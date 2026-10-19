@@ -1,0 +1,695 @@
+{
+  "version": 64,
+  "batch": 1,
+  "projectRef": "dodrflkwjekldjipgbqd",
+  "cards": 12,
+  "tests": 6,
+  "questions": 30,
+  "minimumCorrect": 3,
+  "courses": [
+    {
+      "course": "Matematik",
+      "cards": 2,
+      "tests": 1,
+      "questions": 5
+    },
+    {
+      "course": "Fizik",
+      "cards": 2,
+      "tests": 1,
+      "questions": 5
+    },
+    {
+      "course": "Kimya",
+      "cards": 2,
+      "tests": 1,
+      "questions": 5
+    },
+    {
+      "course": "Teknoloji",
+      "cards": 2,
+      "tests": 1,
+      "questions": 5
+    },
+    {
+      "course": "Tarih",
+      "cards": 2,
+      "tests": 1,
+      "questions": 5
+    },
+    {
+      "course": "Sanat",
+      "cards": 2,
+      "tests": 1,
+      "questions": 5
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_id": "tarih-v64-tarih-roma-gorsel-mesaj-v64-tarih-roma-gorsel-mesaj-q1",
+      "test_id": "lesson:tarih-v64-tarih-roma-gorsel-mesaj-v64-tarih-roma-gorsel-mesaj-q1",
+      "course": "Tarih",
+      "unit_id": "tarih-v64-tarih-roma-gorsel-mesaj",
+      "unit_title": "Roma imgelerini tarihsel kanıt olarak okumak",
+      "title": "Roma imgelerini tarihsel kanıt olarak okumak",
+      "ordinal": 28,
+      "fact_keys": [
+        "v64-tarih-roma-gorsel-mesaj-q1",
+        "v64-tarih-roma-gorsel-mesaj-q2",
+        "v64-tarih-roma-gorsel-mesaj-q3",
+        "v64-tarih-roma-gorsel-mesaj-q4",
+        "v64-tarih-roma-gorsel-mesaj-q5"
+      ]
+    },
+    {
+      "lesson_id": "sanat-v64-sanat-suluboya-kenar-v64-sanat-suluboya-kenar-q1",
+      "test_id": "lesson:sanat-v64-sanat-suluboya-kenar-v64-sanat-suluboya-kenar-q1",
+      "course": "Sanat",
+      "unit_id": "sanat-v64-sanat-suluboya-kenar",
+      "unit_title": "Suluboyada kenar ve kâğıt ışığı",
+      "title": "Suluboyada kenar ve kâğıt ışığı",
+      "ordinal": 27,
+      "fact_keys": [
+        "v64-sanat-suluboya-kenar-q1",
+        "v64-sanat-suluboya-kenar-q2",
+        "v64-sanat-suluboya-kenar-q3",
+        "v64-sanat-suluboya-kenar-q4",
+        "v64-sanat-suluboya-kenar-q5"
+      ]
+    },
+    {
+      "lesson_id": "fizik-v64-fizik-potansiyel-egimi-v64-fizik-potansiyel-egimi-q1",
+      "test_id": "lesson:fizik-v64-fizik-potansiyel-egimi-v64-fizik-potansiyel-egimi-q1",
+      "course": "Fizik",
+      "unit_id": "fizik-v64-fizik-potansiyel-egimi",
+      "unit_title": "Potansiyel enerji grafiğinden kuvvete",
+      "title": "Potansiyel enerji grafiğinden kuvvete",
+      "ordinal": 27,
+      "fact_keys": [
+        "v64-fizik-potansiyel-egimi-q1",
+        "v64-fizik-potansiyel-egimi-q2",
+        "v64-fizik-potansiyel-egimi-q3",
+        "v64-fizik-potansiyel-egimi-q4",
+        "v64-fizik-potansiyel-egimi-q5"
+      ]
+    },
+    {
+      "lesson_id": "kimya-v64-kimya-arrhenius-egim-v64-kimya-arrhenius-egim-q1",
+      "test_id": "lesson:kimya-v64-kimya-arrhenius-egim-v64-kimya-arrhenius-egim-q1",
+      "course": "Kimya",
+      "unit_id": "kimya-v64-kimya-arrhenius-egim",
+      "unit_title": "Arrhenius grafiğinde eğim ve ölçek",
+      "title": "Arrhenius grafiğinde eğim ve ölçek",
+      "ordinal": 26,
+      "fact_keys": [
+        "v64-kimya-arrhenius-egim-q1",
+        "v64-kimya-arrhenius-egim-q2",
+        "v64-kimya-arrhenius-egim-q3",
+        "v64-kimya-arrhenius-egim-q4",
+        "v64-kimya-arrhenius-egim-q5"
+      ]
+    },
+    {
+      "lesson_id": "matematik-v64-matematik-uygun-bolge-v64-matematik-uygun-bolge-q1",
+      "test_id": "lesson:matematik-v64-matematik-uygun-bolge-v64-matematik-uygun-bolge-q1",
+      "course": "Matematik",
+      "unit_id": "matematik-v64-matematik-uygun-bolge",
+      "unit_title": "Doğrusal optimizasyonda uygun bölge",
+      "title": "Doğrusal optimizasyonda uygun bölge",
+      "ordinal": 27,
+      "fact_keys": [
+        "v64-matematik-uygun-bolge-q1",
+        "v64-matematik-uygun-bolge-q2",
+        "v64-matematik-uygun-bolge-q3",
+        "v64-matematik-uygun-bolge-q4",
+        "v64-matematik-uygun-bolge-q5"
+      ]
+    },
+    {
+      "lesson_id": "teknoloji-v64-teknoloji-sql-uc-deger-v64-teknoloji-sql-uc-deger-q1",
+      "test_id": "lesson:teknoloji-v64-teknoloji-sql-uc-deger-v64-teknoloji-sql-uc-deger-q1",
+      "course": "Teknoloji",
+      "unit_id": "teknoloji-v64-teknoloji-sql-uc-deger",
+      "unit_title": "SQL’de belirsizliğin mantığı",
+      "title": "SQL’de belirsizliğin mantığı",
+      "ordinal": 26,
+      "fact_keys": [
+        "v64-teknoloji-sql-uc-deger-q1",
+        "v64-teknoloji-sql-uc-deger-q2",
+        "v64-teknoloji-sql-uc-deger-q3",
+        "v64-teknoloji-sql-uc-deger-q4",
+        "v64-teknoloji-sql-uc-deger-q5"
+      ]
+    }
+  ],
+  "questionCatalog": [
+    {
+      "question_key": "v64-matematik-uygun-bolge-q1",
+      "note_id": 1226379119,
+      "course": "Matematik",
+      "topic": "En iyi nokta önce izin verilen bölgede olmalı",
+      "accepted_answers": [
+        "20"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-matematik-uygun-bolge-q2",
+      "note_id": 1243156738,
+      "course": "Matematik",
+      "topic": "En iyi nokta önce izin verilen bölgede olmalı",
+      "accepted_answers": [
+        "sonsuzdur"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-matematik-uygun-bolge-q3",
+      "note_id": 1259934357,
+      "course": "Matematik",
+      "topic": "En iyi nokta önce izin verilen bölgede olmalı",
+      "accepted_answers": [
+        "0"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-matematik-uygun-bolge-q4",
+      "note_id": 1142491024,
+      "course": "Matematik",
+      "topic": "Sınırsız bölge, sınırsız amaç değeri demek değildir",
+      "accepted_answers": [
+        "yoktur"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-matematik-uygun-bolge-q5",
+      "note_id": 1159268643,
+      "course": "Matematik",
+      "topic": "Sınırsız bölge, sınırsız amaç değeri demek değildir",
+      "accepted_answers": [
+        "uygun değildir"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-fizik-potansiyel-egimi-q1",
+      "note_id": 2304853569,
+      "course": "Fizik",
+      "topic": "Enerji grafiğinin yüksekliği kuvvet değildir",
+      "accepted_answers": [
+        "−5"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-fizik-potansiyel-egimi-q2",
+      "note_id": 2254520712,
+      "course": "Fizik",
+      "topic": "Enerji grafiğinin yüksekliği kuvvet değildir",
+      "accepted_answers": [
+        "3"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-fizik-potansiyel-egimi-q3",
+      "note_id": 2271298331,
+      "course": "Fizik",
+      "topic": "Enerji grafiğinin yüksekliği kuvvet değildir",
+      "accepted_answers": [
+        "değişmez"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-fizik-potansiyel-egimi-q4",
+      "note_id": 2355186426,
+      "course": "Fizik",
+      "topic": "Her sıfır eğim kararlı denge değildir",
+      "accepted_answers": [
+        "kararlı"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-fizik-potansiyel-egimi-q5",
+      "note_id": 2371964045,
+      "course": "Fizik",
+      "topic": "Her sıfır eğim kararlı denge değildir",
+      "accepted_answers": [
+        "büyüme eğilimindedir"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-kimya-arrhenius-egim-q1",
+      "note_id": 208052837,
+      "course": "Kimya",
+      "topic": "Doğru çizgiyi sıcaklığın tersiyle ara",
+      "accepted_answers": [
+        "49,8"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-kimya-arrhenius-egim-q2",
+      "note_id": 157719980,
+      "course": "Kimya",
+      "topic": "Doğru çizgiyi sıcaklığın tersiyle ara",
+      "accepted_answers": [
+        "0,434"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-kimya-arrhenius-egim-q3",
+      "note_id": 174497599,
+      "course": "Kimya",
+      "topic": "Doğru çizgiyi sıcaklığın tersiyle ara",
+      "accepted_answers": [
+        "−6000"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-kimya-arrhenius-egim-q4",
+      "note_id": 124164742,
+      "course": "Kimya",
+      "topic": "Dik eğim, büyük hız sabiti anlamına gelmez",
+      "accepted_answers": [
+        "farklıdır"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-kimya-arrhenius-egim-q5",
+      "note_id": 140942361,
+      "course": "Kimya",
+      "topic": "Dik eğim, büyük hız sabiti anlamına gelmez",
+      "accepted_answers": [
+        "artar"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-teknoloji-sql-uc-deger-q1",
+      "note_id": 3688549354,
+      "course": "Teknoloji",
+      "topic": "Bilinmeyen, yanlışın başka adı değildir",
+      "accepted_answers": [
+        "TRUE"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-teknoloji-sql-uc-deger-q2",
+      "note_id": 3671771735,
+      "course": "Teknoloji",
+      "topic": "Bilinmeyen, yanlışın başka adı değildir",
+      "accepted_answers": [
+        "FALSE"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-teknoloji-sql-uc-deger-q3",
+      "note_id": 3654994116,
+      "course": "Teknoloji",
+      "topic": "Bilinmeyen, yanlışın başka adı değildir",
+      "accepted_answers": [
+        "NULL"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-teknoloji-sql-uc-deger-q4",
+      "note_id": 3638216497,
+      "course": "Teknoloji",
+      "topic": "WHERE ile CHECK aynı süzgeç değildir",
+      "accepted_answers": [
+        "elenir"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-teknoloji-sql-uc-deger-q5",
+      "note_id": 3621438878,
+      "course": "Teknoloji",
+      "topic": "WHERE ile CHECK aynı süzgeç değildir",
+      "accepted_answers": [
+        "kabul edilir"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-tarih-roma-gorsel-mesaj-q1",
+      "note_id": 2164377629,
+      "course": "Tarih",
+      "topic": "Sikkedeki portre, tarafsız bir fotoğraf değildir",
+      "accepted_answers": [
+        "kamusal temsilini"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-tarih-roma-gorsel-mesaj-q2",
+      "note_id": 2114044772,
+      "course": "Tarih",
+      "topic": "Sikkedeki portre, tarafsız bir fotoğraf değildir",
+      "accepted_answers": [
+        "aşılmış olur"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-tarih-roma-gorsel-mesaj-q3",
+      "note_id": 2130822391,
+      "course": "Tarih",
+      "topic": "Sikkedeki portre, tarafsız bir fotoğraf değildir",
+      "accepted_answers": [
+        "belirlemez"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-tarih-roma-gorsel-mesaj-q4",
+      "note_id": 2080489534,
+      "course": "Tarih",
+      "topic": "Aynı yönetici, farklı yüzeylerde farklı mesajlar",
+      "accepted_answers": [
+        "kullanım ve izleyici bağlamı"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-tarih-roma-gorsel-mesaj-q5",
+      "note_id": 2097267153,
+      "course": "Tarih",
+      "topic": "Aynı yönetici, farklı yüzeylerde farklı mesajlar",
+      "accepted_answers": [
+        "kaynakları çapraz denetleme"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-sanat-suluboya-kenar-q1",
+      "note_id": 3487173767,
+      "course": "Sanat",
+      "topic": "Yumuşak kenarı yalnız fırça biçimi belirlemez",
+      "accepted_answers": [
+        "yüzeydeki suyla"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-sanat-suluboya-kenar-q2",
+      "note_id": 3503951386,
+      "course": "Sanat",
+      "topic": "Yumuşak kenarı yalnız fırça biçimi belirlemez",
+      "accepted_answers": [
+        "kuru"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-sanat-suluboya-kenar-q3",
+      "note_id": 3520729005,
+      "course": "Sanat",
+      "topic": "Yumuşak kenarı yalnız fırça biçimi belirlemez",
+      "accepted_answers": [
+        "ışıklılık"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-sanat-suluboya-kenar-q4",
+      "note_id": 3403285672,
+      "course": "Sanat",
+      "topic": "Beyazlık bazen eklenen boya değil, korunmuş yüzeydir",
+      "accepted_answers": [
+        "güvenilir değildir"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v64-sanat-suluboya-kenar-q5",
+      "note_id": 3420063291,
+      "course": "Sanat",
+      "topic": "Beyazlık bazen eklenen boya değil, korunmuş yüzeydir",
+      "accepted_answers": [
+        "guaj"
+      ],
+      "answer_language": "tr",
+      "answer_policy": {}
+    }
+  ],
+  "testCatalog": [
+    {
+      "test_id": "quick:v64-matematik-uygun-bolge-q1",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-matematik-uygun-bolge-q2",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-matematik-uygun-bolge-q3",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-matematik-uygun-bolge-q4",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-matematik-uygun-bolge-q5",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-fizik-potansiyel-egimi-q1",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-fizik-potansiyel-egimi-q2",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-fizik-potansiyel-egimi-q3",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-fizik-potansiyel-egimi-q4",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-fizik-potansiyel-egimi-q5",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-kimya-arrhenius-egim-q1",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-kimya-arrhenius-egim-q2",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-kimya-arrhenius-egim-q3",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-kimya-arrhenius-egim-q4",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-kimya-arrhenius-egim-q5",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-teknoloji-sql-uc-deger-q1",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-teknoloji-sql-uc-deger-q2",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-teknoloji-sql-uc-deger-q3",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-teknoloji-sql-uc-deger-q4",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-teknoloji-sql-uc-deger-q5",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-tarih-roma-gorsel-mesaj-q1",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-tarih-roma-gorsel-mesaj-q2",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-tarih-roma-gorsel-mesaj-q3",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-tarih-roma-gorsel-mesaj-q4",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-tarih-roma-gorsel-mesaj-q5",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-sanat-suluboya-kenar-q1",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-sanat-suluboya-kenar-q2",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-sanat-suluboya-kenar-q3",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-sanat-suluboya-kenar-q4",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "quick:v64-sanat-suluboya-kenar-q5",
+      "kind": "quick",
+      "max_points": 10,
+      "total": 1
+    },
+    {
+      "test_id": "lesson:tarih-v64-tarih-roma-gorsel-mesaj-v64-tarih-roma-gorsel-mesaj-q1",
+      "kind": "lesson",
+      "max_points": 100,
+      "total": 5
+    },
+    {
+      "test_id": "lesson:sanat-v64-sanat-suluboya-kenar-v64-sanat-suluboya-kenar-q1",
+      "kind": "lesson",
+      "max_points": 100,
+      "total": 5
+    },
+    {
+      "test_id": "lesson:fizik-v64-fizik-potansiyel-egimi-v64-fizik-potansiyel-egimi-q1",
+      "kind": "lesson",
+      "max_points": 100,
+      "total": 5
+    },
+    {
+      "test_id": "lesson:kimya-v64-kimya-arrhenius-egim-v64-kimya-arrhenius-egim-q1",
+      "kind": "lesson",
+      "max_points": 100,
+      "total": 5
+    },
+    {
+      "test_id": "lesson:matematik-v64-matematik-uygun-bolge-v64-matematik-uygun-bolge-q1",
+      "kind": "lesson",
+      "max_points": 100,
+      "total": 5
+    },
+    {
+      "test_id": "lesson:teknoloji-v64-teknoloji-sql-uc-deger-v64-teknoloji-sql-uc-deger-q1",
+      "kind": "lesson",
+      "max_points": 100,
+      "total": 5
+    }
+  ]
+}

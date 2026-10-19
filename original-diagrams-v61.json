@@ -22,7 +22,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "d34d1487edfacad5003414a48d98b70816f5d3afd8acb53ccfbfbe692eb9e1ad",
+    "sha256": "90d2733c415c0c011803698441cc54c691e7829056eefa3aa101bcf7380298b3",
     "lessonId": 774012321,
     "lessonCourse": "Mimari",
     "lessonText": "Bir planın net kullanılabilir alanı, dolaşım alanı ve dış sınırla hesaplanan alanı farklı paydalar oluşturur. Soruda duvarların ve ortak alanların hangi kapsama alındığı açıkça belirtilmelidir. Aynı oda sayısı farklı alan verimlerine sahip olabilir; verim tek başına mekân kalitesini açıklamaz.\n\nÇalışılmış örnek: Dış sınır alanı 120 m², tanımlı net kullanım alanı 90 m² olan planda net/dış sınır alanı oranı yüzde 75 olur.\n90/120=0,75; payda oda sayısı veya dolaşım alanı değildir.\n\nDikkat: Bir alan oranını yorumlamadan önce pay ve paydanın hangi sınırlarla ölçüldüğünü denetle."
@@ -50,7 +50,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "b6b71a3518437b5fc87afc39d5872201503b7edb8733410dbde86b11a4a1c153",
+    "sha256": "650672a7255a0cb0683bb36e6d01ca6e164843ae0f356a7cc00d4f15c65a380d",
     "lessonId": 3661069626,
     "lessonCourse": "Mimari",
     "lessonText": "İdeal yığma kemer, parçalar arasındaki temasla basınç kuvvetlerini mesnetlere aktarır. Kemerin açıklığı, yükselişi ve yük düzeni, kuvvet yolunu etkiler. Taş malzemenin basınca dayanması, her geometride ve desteksiz durumda güvenli bir kemer oluşacağını göstermez.\n\nÇalışılmış örnek: İdeal yığma kemerin taşları arasında aktarılması beklenen baskın iç kuvvet basınç olur.\nTaş blokların temasla kuvvet aktardığı ideal model basınç ağırlıklıdır.\n\nDikkat: Temsilî kuvvet şeması gerçek taşıyıcı proje veya güvenlik onayı değildir."
@@ -78,7 +78,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "a84f990ad97a780430a8437a56c21cd3e33ff1125a01a05eda0ab25d9ad665ff",
+    "sha256": "e277627a3c9ce9d332fe2e911a3194ef1ce790d18e4c76dbaa29d95863c4b08b",
     "lessonId": 3610736769,
     "lessonCourse": "Mimari",
     "lessonText": "Kemer mesnetlerinde düşey bileşenin yanında yanal itki de bulunabilir. Payanda, bağ elemanı veya komşu yapı düzeni bu bileşeni karşılamada rol oynar. İtiş çizgisinin kesit içinde kalması gibi ideal kavramlar, gerçek yapıdaki çatlak ve sınır koşullarından ayrı varsayım olarak ele alınır.\n\nÇalışılmış örnek: Kemer mesnetlerinde düşey tepkiye ek olarak yatay yönde itki bulunabilir.\nEğrisel yük yolu mesnetlere yatay bileşen aktarabilir.\n\nDikkat: Kemerin kendi biçimini, mesnetlerin yanal kapasitesinden bağımsız düşünme."
@@ -106,7 +106,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "03e5eff9b0c123555cf057d069fea2131f412a2e22833c6ea169893e6b267f6e",
+    "sha256": "fb208945ce8cfb0ae91bfe540a65b40751df4462610cffedfcc3ee34582e0682",
     "lessonId": 9986308,
     "lessonCourse": "Mimari",
     "lessonText": "Öğretici sorularda 2r+t gibi bir ilişki verilerek rıht yüksekliği ile basamak derinliği birlikte hesaplanabilir. Bu bağıntı tek başına gerçek binanın mevzuata, erişilebilirliğe veya güvenliğe uygunluğunu kanıtlamaz. Sahanlık, baş mesafesi ve kullanım koşulları ayrı boyutlardır.\n\nÇalışılmış örnek: Yalnız bu soru için 2r+t=63 cm koşulu verilmiştir. r=17 cm ise t=29 cm olur.\nt=63−2·17=29 cm; ilişki burada hesap varsayımıdır, genel mevzuat beyanı değildir.\n\nDikkat: Hesap için verilen ergonomik varsayımı bütün yapılar için bağlayıcı standart gibi sunma."
@@ -134,7 +134,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "c51e5857580015c0fdcf5d441625a343cf65375ac7f03119ba31a5bf90adc7f4",
+    "sha256": "20c161eb062ba40289c89991c09ba0aaaa551ea59836272d8f6042b9f6a61496",
     "lessonId": 2851933636,
     "lessonCourse": "Mimari",
     "lessonText": "İdeal düz zeminde düşey bir elemanın gölgesi, Güneş yüksekliği ve eleman boyundan geometrik olarak hesaplanabilir. Güneş yükseldikçe aynı elemanın gölgesi kısalır. Gerçek çevrede arazi, başka yapılar ve yansıma gibi koşullar modeli değiştirir.\n\nÇalışılmış örnek: Düz zemindeki 2 m düşey çubuk için Güneş yüksekliği 45° olduğunda ideal gölge boyu iki m olur.\ntan45°=H/L=1 olduğundan L=H=2 m bulunur.\n\nDikkat: Tek bir saatteki gölgeyi bütün yılın güneş erişimi diye değerlendirme."
@@ -162,7 +162,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "db15ec681565dc85bb103a49e449a4c4d455064fe6ae5699e0115adeda3df5fd",
+    "sha256": "c993cc951a1290d700970899f7ae75bf7f0331d9031ca8497a7e773f1fc5452e",
     "lessonId": 2805702610,
     "lessonCourse": "İngilizce",
     "lessonText": "Never, rarely veya not until gibi sınırlayıcı/olumsuz bir başlangıç, belirli yapılarda özne-yardımcı fiil devrikliğini gerektirir. Anlamı vurgulamak yalnız sözcükleri ters çevirmek değildir; zaman ve yardımcı fiil yapısı korunur. Sıradan bir bildirme cümlesiyle soru biçimi arasında işlev ayrımı vardır.\n\nÇalışılmış örnek: Never before had the archivist encountered such a complete set of maps.\nPast perfect yapısında had öznenin önüne gelir; encountered burada geçmiş ortaçtır.\n\nDikkat: Devrik bildirme yapısını mutlaka soru anlamı taşıyor diye yorumlama."
@@ -190,7 +190,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "868a1afb9982fff5a290d3d5230ee2a3683a6652f143831f5e4ad4624b7e6ff9",
+    "sha256": "eaeea8756b63fb69ab2f7c84ab15a774a0addf29df72fd93134a4a571d1c29c3",
     "lessonId": 2755369753,
     "lessonCourse": "İngilizce",
     "lessonText": "Only after veya only when ile başa alınan zaman yan cümlesinden sonra ana cümlede devriklik oluşabilir. Yan cümlenin içindeki söz dizimi sırf öne alındığı için ayrıca soru düzenine çevrilmez. Hangi bölümün vurgulandığı ve hangi fiilin yardımcı aldığı birlikte izlenir.\n\nÇalışılmış örnek: Only after the samples had cooled did the technician open the chamber.\nZaman yan cümlesi normal kalır; ana cümle did the technician open biçiminde devriktir.\n\nDikkat: Yan cümle ile ana cümlenin sınırını belirlemeden her iki bölümü devrik kurma."
@@ -218,7 +218,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "375aa13fc137a847a2ad8b36f81b145feb50fecc0cd3e86ebf52e8619a6d831d",
+    "sha256": "e6a93182241974a55b8e6edaaa745b20d1f6a7dd65cfc5e227f7d5529b26191c",
     "lessonId": 1608249081,
     "lessonCourse": "İngilizce",
     "lessonText": "Participle clause kullanıldığında eylemin anlamsal öznesiyle ana cümlenin öznesi çoğunlukla aynı olmalıdır. Etkin anlam için -ing, edilgen anlam için geçmiş ortaç kullanımı ayırt edilir. Biçimsel kısaltma, eylemi kimin yaptığı bilgisini yanlışlıkla değiştirmemelidir.\n\nÇalışılmış örnek: Searching through the archive, Leyla found an unlabelled photograph.\nLeyla arayan kişidir; etkin ve ana olayla ilişkili süreç için searching uygundur.\n\nDikkat: Baştaki -ing bölümünü, eylemi yapamayacak bir nesneye bağlayarak dangling modifier oluşturma."
@@ -246,7 +246,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "18f5bc566bd2344ddcdf90495c62c7f3e4bbf01135f97f8422343f5b7b072fc7",
+    "sha256": "6613358aea982f37b43b5ac4086df38138abf4defe40b0cbf5fc97ddefc15f3e",
     "lessonId": 1658581938,
     "lessonCourse": "İngilizce",
     "lessonText": "Having + geçmiş ortaç, ana olaydan önce tamamlanmış eylemi vurgulayabilir. Having been + geçmiş ortaç ise önceki edilgen eylemi kurar. Zaman ilişkisi yalnız sözcük sırasından değil, bu yapı ve bağlamdan birlikte çıkarılır.\n\nÇalışılmış örnek: Having completed the measurements, the team compared the results.\nTamamlanmış önceki etkin eylem having + past participle ile kurulur.\n\nDikkat: Having biçimini her durumda şimdiki zaman eylemi gibi okumak önce-sonra ilişkisini bozar."
@@ -274,7 +274,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "9f2d2407e196176cbb6af6efa28d892473b987f9a2ac91850a8a2472c86dd15c",
+    "sha256": "599e242a51ab0c59c879757ea07424678d8db7356a59ab73c817e5d9a4f6819c",
     "lessonId": 3137530208,
     "lessonCourse": "İngilizce",
     "lessonText": "It was X that/who yapısı kişi, zaman veya başka bir öğeyi odaklayabilir. Bu yapı, temel olayın katılımcılarını değiştirmeden bilgi vurgusunu yeniden düzenler. Vurgulanan kişi ile eylemi yapanın ilişkisi cümledeki bağa göre izlenir.\n\nÇalışılmış örnek: It was the curator who discovered the missing label.\nVurgulanan kişi, discovered fiilinin öznesidir; kişi için who uygun bağdır.\n\nDikkat: Vurgu yapısını yeni bir zaman ifadesi veya ikinci bağımsız olay sanma."
@@ -302,7 +302,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "75af93e027043dd11d1338b944f171e9bca31f7c11a9810412cd0b87abb71af7",
+    "sha256": "8e39ca5ff57707d01813c13bca2f2964d80093cbea1b9ab8f12b1ce9e29b4a62",
     "lessonId": 3221418303,
     "lessonCourse": "İngilizce",
     "lessonText": "What-clause ile başlayan yapılarda bu bölüm bir ihtiyaç, istek veya yapılan iş çerçevesi kurabilir; be sonrasında gelen kısım odak olur. Sözdizimi ile anlam birlikte okunur. Cümleyi yalnız bire bir kelime çevirisiyle çözmek vurguyu kaçırabilir.\n\nÇalışılmış örnek: What the committee needs is a more reliable source of evidence.\nWhat-clause burada tek bir ihtiyaç içeriği kurar; a more reliable source tekil odaktır.\n\nDikkat: What sözcüğü her kullanıldığında doğrudan soru cümlesi başladığını varsayma."
@@ -330,7 +330,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "d1ae712845867c9565dbb0192bb6768ba547388cb0d240ffb8ee5591421ba530",
+    "sha256": "1776de608aff7168c20126c2ca2d28c696a166a3c873e6140c8dfdbc1c064714",
     "lessonId": 4188322175,
     "lessonCourse": "İngilizce",
     "lessonText": "İngilizcede tekrar eden fiil öbeği, bağlam açık olduğunda yardımcı fiille temsil edilebilir. Kullanılan yardımcı zaman, kip ve olumlu-olumsuz uyumunu korur. Bu eksilti fiilin sözlük anlamının kaybolması değil, önceki bölümden geri getirilmesidir.\n\nÇalışılmış örnek: Mira’s checked the references, and Arda has too.\nÖnceki present perfect fiil öbeğini has yardımcı fiili temsil eder.\n\nDikkat: Önceki bütün cümleyi kopyalamadan da zaman ve özne uyumu korunmalıdır."
@@ -358,7 +358,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "60a13f8b833e5cbd265d5ff982faa242eb0416d6c546f53e315025e7326fa458",
+    "sha256": "ac089680e2ec89d882affa50fd94310ecda14078f880f1e5c3987c74e988fae2",
     "lessonId": 4104434080,
     "lessonCourse": "İngilizce",
     "lessonText": "One/ones sayılabilir bir ismin tekrarını önleyebilir. Tekil-çoğul uyumu ve belirleyici yapısı korunur; sayılamayan madde adları her durumda aynı biçimde yerine konamaz. So ve not da uygun fiillerden sonra tümce içeriğine gönderimde kullanılabilir.\n\nÇalışılmış örnek: These folders are damaged; use the new ones instead.\nFolders çoğul sayılabilir isimdir; yerine çoğul ones gelir.\n\nDikkat: Yerine koymayı yalnız en yakındaki kelimeye bakarak değil, temsil edilen bütün öğeyle değerlendir."
@@ -386,7 +386,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "cf13de20013beb65a7c9bb48d108e45704048a5833404972cf333349d56ec45b",
+    "sha256": "066361be5c84b25abebf7da3c68af1b16d334cd2a098f5ca307c95b6e5edeee5",
     "lessonId": 1096449552,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "600 üyeli TBMM üzerinden anayasa değişikliği için yazılı teklif eşiği üye tamsayısının üçte biri, kabul eşiği en az beşte üçüdür. Teklifin verilebilmesi kabul edildiği anlamına gelmez. Hesaplamada toplantıya katılanların sayısı değil, anayasanın belirttiği üye tamsayısı esas alınır.\n\nÇalışılmış örnek: 600 üyeli TBMM’de anayasa değişikliği teklifini yazılı olarak sunmak için en az 200 milletvekili gerekir.\nMadde 175’teki teklif eşiği üye tamsayısının üçte biridir: 600/3=200.\n\nDikkat: Oturuma katılım sayısını kanunda açıkça üye tamsayısına bağlanan eşiklerin yerine kullanma."
@@ -414,7 +414,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "75b1480d6195b5fb8ec388e464cce9c8443684ed7546f679feed47e1e1ac4a27",
+    "sha256": "968f01b7ba357de1623ecff84adcd100226a3c7d02bda3ad41b3b06af7f29497",
     "lessonId": 1847132307,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Cumhurbaşkanının TBMM’ce kabul edilen kanunları yayımlaması veya uygun bulmadığı hükümler için yeniden görüşme istemesi anayasal usule bağlıdır. Geri gönderme mutlak ve kalıcı bir veto ile aynı değildir. Bütçe kanunlarına ilişkin özel durum ayrıca korunur.\n\nÇalışılmış örnek: Anayasa madde 89’a göre Cumhurbaşkanı TBMM’ce kabul edilen kanunları kural olarak 15 gün içinde yayımlar.\nAnayasal yayımlama/geri gönderme süresi on beş gündür; özel bütçe durumu saklıdır.\n\nDikkat: Kanun teklifini, kabulünü ve yayımlanmasını tek bir makamın tek işlemi gibi düşünme."
@@ -442,7 +442,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "3cec3a62fd44772a4c51359220de10f6d44b4bab70f53645864e17cf1abe460b",
+    "sha256": "f61829d9444c4b1dbd93fc74cce9b54d1e11e70dcb3790b4e3c48ae19cd930f9",
     "lessonId": 1897465164,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Cumhurbaşkanınca geri gönderilmiş kanunun TBMM tarafından aynen kabulünde üye tamsayısının salt çoğunluğu aranır. TBMM metinde değişiklik yaparsa Cumhurbaşkanının yeniden geri gönderme olanağı ayrı değerlendirilir. Sayısal eşik sorularında hangi usul aşamasında bulunulduğu belirleyicidir.\n\nÇalışılmış örnek: 600 üyeli TBMM’nin geri gönderilen kanunu aynen kabul etmesi için üye tamsayısının salt çoğunluğu, yani en az 301 oy gerekir.\nSalt çoğunluk yarıdan fazladır: 600/2+1=301. Bu, anayasa değişikliği eşiği değildir.\n\nDikkat: Her oylamanın paydasını katılanların çoğunluğu saymak, özel anayasal eşiği ortadan kaldırır."
@@ -470,7 +470,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "13230da66121dfcfb2e15e20cb2111ae5aaa18f16f70b45832b1c6e676302177",
+    "sha256": "584f15890986f096651187d1022de0080e28d41b2bb10315cd62af00b3293200",
     "lessonId": 3124334338,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Anayasa Mahkemesi, norm denetiminde yetkisi içinde anayasaya uygunluğu inceler. İptal kararı verirken yasama organının yerine geçerek yeni bir uygulama yaratacak biçimde hüküm kuramaz. Yasama yetkisi ile anayasal denetim yetkisi aynı görev değildir.\n\nÇalışılmış örnek: Anayasa Mahkemesinin kararları anayasal düzende kesin niteliktedir.\nMadde 153 kararların kesinliğini ve bağlayıcılığını düzenler.\n\nDikkat: Mahkemenin bir normu iptal etmesini, onun yerine istediği ayrıntıda yeni kanun yazması gibi yorumlama."
@@ -498,7 +498,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "3356a0a3b27ddab5cbd14a2c875fe7eab5b4267bf7b01048b84a3e335db8fe9a",
+    "sha256": "9f292388a20fe82da448310f00916498aecdb0afd39d881d4c5be79adee4dbc2",
     "lessonId": 3074001481,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "İptal kararının yürürlüğe giriş zamanı ile kararın verildiği gün her durumda aynı olmayabilir. Anayasa, gerekli hâllerde yayımdan itibaren bir yılı aşmayan erteleme olanağı tanır. İptal kararları geriye yürümez; somut uyuşmazlıkların hukuki sonuçları ilgili usuller içinde ayrıca değerlendirilir.\n\nÇalışılmış örnek: AYM’nin iptal hükmünün yürürlüğünü yayımından itibaren erteleyebileceği anayasal üst süre 1 yıldır.\nMadde 153’te erteleme süresinin bir yılı geçemeyeceği belirtilir.\n\nDikkat: Genel kuralı kişilerin geçmiş bütün işlemlerinin otomatik silinmesi gibi genişletme."
@@ -526,7 +526,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "67bdd45c72c42257b0fcfd34b7ec0c4b02108adf537d82f9e4740d60ffd8705c",
+    "sha256": "4f71f6af4aab05a2687c1fbdac3cb393b5d76a663f115d3c0ef0eb1f701d757a",
     "lessonId": 3875017093,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Temel hakların sınırlanmasında kanunla düzenleme bulunması tek başına yeterli değildir. İlgili anayasal sebepler, hakkın özü, demokratik toplum düzeni, laik Cumhuriyet ve ölçülülük gibi güvenceler birlikte ele alınır. Bir koşulu karşılamak kalanlarını yok etmez.\n\nÇalışılmış örnek: Anayasa madde 13 kapsamında temel hak sınırlamasının dayanağı kural olarak kanun olmalıdır.\nKanunilik temel koşuldur; anayasal diğer güvenceler de ayrıca sağlanmalıdır.\n\nDikkat: Yasal dayanak varlığını her sınırlamanın otomatik meşruluğu gibi kullanma."
@@ -554,7 +554,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5f346e7c87739d0b990c2b9d9739a009c9d1da92465964a2214441d1e32b3d86",
+    "sha256": "e66ab4b942446fcb30910f0d5a77f25ac520ef9945ad957b272846552ed635b0",
     "lessonId": 3791128998,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Hakkın kullanımına ilişkin teknik bir düzenleme ile hakkı işlevsiz bırakan müdahale aynı değildir. Güvencelerin amacı yalnız metinde hak adının bulunmasını değil, kullanılabilirliğinin korunmasını da içerir. Hak değerlendirmesinde somut koşul ve müdahalenin kapsamı önem taşır.\n\nÇalışılmış örnek: Elverişli daha hafif bir araç varken çok ağır müdahale seçilmesi, ölçülülüğün gereklilik boyutuyla özellikle ilişkilidir.\nAynı meşru amaca daha az sınırlayıcı etkili araçla ulaşılabiliyorsa gereklilik sorgulanır.\n\nDikkat: Hak güvencesini bütün düzenlemeleri yasaklayan sınırsızlık iddiasına dönüştürme."
@@ -582,7 +582,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "438ae10e69015bc4282c6a34266f8c8a42baad019e629e18d316c64a3c50d745",
+    "sha256": "f05f307adee5aa44ae82fe2e1eb8ff83ceecebeb10683521cb838650774acc86",
     "lessonId": 3658516791,
     "lessonCourse": "Müzecilik",
     "lessonText": "Eski bir kitabın sırtı tam düz açılmaya uygun olmayabilir. Destekli bir beşik, kapakları ve yaprakları kitabın güvenli açılma aralığında taşır. Kolaylık için cildi zorla düzleştirmek hem bağ yapısına hem sayfalara zarar verebilir. Fotoğraf veya okuma yöntemi nesnenin durumuna uyarlanmalıdır.\n\nÇalışılmış örnek: Sırtı kırılgan kitabı görüntülerken güvenli açıyı koruyan araç bir kitap beşiği olabilir.\nBeşik, cildi zorlamadan kapak ve sayfalara açılı destek sağlar.\n\nDikkat: Düz tarayıcıya uyum sağlatmak için bütün kitapları aynı açıya zorlamak koruma yöntemi değildir."
@@ -610,7 +610,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "bb458b4db39e4924ea6a5c83aa2d0581ed998e817243491126384a50c8244e10",
+    "sha256": "4fea182c8571bc97230f674695e2a724d8442ef43f4cd6e76ea7228c1ec14951",
     "lessonId": 3574628696,
     "lessonCourse": "Müzecilik",
     "lessonText": "Temiz eller veya uygun eldiven kararı malzeme ve kavrama gereksinimiyle verilir; kalın pamuk eldiven kırılgan sayfalarda dokunma hassasiyetini azaltabilir. Kâğıt destek ve uygun muhafaza, nesnenin kendi ağırlığını güvenli dağıtır. Kırılgan yüzeyi sürtünmeye maruz bırakan şeffaf kılıf her eser için doğru değildir.\n\nÇalışılmış örnek: Kırılgan sayfalarda kalın pamuk eldivenin dokunma hassasiyetini azaltması eldiven seçiminin riske göre yapılmasını gerektirir.\nMalzeme, yüzey ve kavrama gereksinimi birlikte değerlendirilir; tek tip kural yeterli değildir.\n\nDikkat: Tek bir eldiven türünü bütün koleksiyon malzemeleri için koşulsuz kural olarak sunma."
@@ -638,7 +638,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "2cc7baf9d150bfabde8ecb299b7ecf9026dbfe0d2858a9748d6ba5a33cc40689",
+    "sha256": "63a0ef91c8ecba268d9cf1a0e2b517fcc1a52535305dc26c28268060fcf16a30",
     "lessonId": 4066901876,
     "lessonCourse": "Müzecilik",
     "lessonText": "Risk yalnız olay sıklığı değildir; olay gerçekleştiğinde ne kadar nesnenin ne ölçüde etkileneceği de önemlidir. Basit beklenen kayıp modelleri öncelik tartışmasını görünür kılar fakat tüm kültürel değerleri tek bir parasal sayıya indirgemez. Belirsiz varsayımlar açıkça yazılmalıdır.\n\nÇalışılmış örnek: Olay olasılığı 0,02 ve gerçekleşirse varsayılan kayıp 100 birim ise basit beklenen kayıp 2 birim olur.\nÖğretici modelde olasılık×etki=0,02·100=2; modelin değer ve belirsizlik sınırları saklıdır.\n\nDikkat: Çok nadir olayı otomatik önemsiz, sık olayı otomatik en büyük risk sayma."
@@ -666,7 +666,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "8e96a01d5154df7409303a2a6dfb0ac572282e947bfb6d4140432966b44ab809",
+    "sha256": "4193da5d1036c3655c8b3bab8276b0547ffde7b299df127808865023d2a21885",
     "lessonId": 4016569019,
     "lessonCourse": "Müzecilik",
     "lessonText": "Risk yönetiminde tehlikeyi kaynağında önlemek, nesneye ulaşmasını engellemek, erken tespit etmek ve olay sonrası yanıt vermek farklı katmanlardır. Bir sensör tehlikeyi fiziksel olarak ortadan kaldırmaz; algılamayı işe yarar müdahaleye bağlayan plan gerekir.\n\nÇalışılmış örnek: Su kaçağı sensörü önlem katmanları içinde öncelikle tespit işlevi görür.\nSensör kaçağı fark ettirir; vanayı kapatma, taşıma ve kurutma ayrı yanıt adımlarıdır.\n\nDikkat: Cihazın bulunmasını, düzenli kontrol ve sorumlu kişi olmadan tam korunma sayma."
@@ -694,7 +694,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "adfccb3d3e3d0aa19af33feeb95a618480bafe7d1432ac2be089bba9fd2f6cba",
+    "sha256": "6e3daa1be6b0ed10452702213372e932d8a1f47bda1b5b9a691ba744fded1c4c",
     "lessonId": 2537620749,
     "lessonCourse": "Müzecilik",
     "lessonText": "Yüksek kaliteli ana görüntü ile web için küçültülmüş erişim kopyası farklı amaçlara hizmet eder. Türev üretirken ana dosyanın üzerine yazmamak yeniden işleme ve kaliteyi koruma olanağı sağlar. Dosya adı tek başına dosyanın provenansını veya doğru sürüm olduğunu garanti etmez.\n\nÇalışılmış örnek: Web için küçültülmüş görüntü, yüksek kaliteli ana dosyadan üretilmiş bir erişim kopyasıdır.\nErişim türevi hızlı dağıtıma uygundur; ana dosyanın saklanma amacı farklıdır.\n\nDikkat: Küçük dosyanın hızlı açılmasını uzun vadeli koruma kalitesiyle eşitleme."
@@ -722,7 +722,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "64c1a3bc1c46d5c45bbbb5c9e058cb790c7d481f60f9e9bc75e392ea5fd71d77",
+    "sha256": "4ea688e30fb6a01f77b78bb34713782472858504f14f584c666ecb4a5c10b348",
     "lessonId": 2453732654,
     "lessonCourse": "Müzecilik",
     "lessonText": "Kalıcı nesne kimliği, dosyayı koleksiyon kaydıyla ilişkilendirir; sağlama özeti ise bayt değişimini denetler. Bunlar aynı iş değildir. Görüntüye renk düzeltmesi veya yeniden boyutlandırma yapılınca türevin özeti değişir; işlem kaydı hangi dosyanın neden üretildiğini açıklar.\n\nÇalışılmış örnek: SHA-256 özetinin eşleşmesi öncelikle dosyanın bayt düzeyinde aynı kaldığını destekler.\nKriptografik özet içerik baytlarının değişimini saptar; tarihsel tanımlama veya hak sahipliği kanıtı değildir.\n\nDikkat: Özetin eşleşmesi nesnenin doğru tarihsel tanımlandığını tek başına kanıtlamaz."
@@ -750,7 +750,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "d2d151393276615d63370f3aaa375aac236d4dff0c6c6713245062b1eb48ef43",
+    "sha256": "c499f8c9e0b59bfde97494342a7ab2b6c120107a05e3b29cfc30b83a64387af3",
     "lessonId": 581070570,
     "lessonCourse": "Müzecilik",
     "lessonText": "Bir sergi durağında uzun kalmak ilgiye, karışıklığa, kalabalığa veya erişim engeline işaret edebilir. Süre ölçümü başka gözlem ve ziyaretçi geri bildirimleriyle birlikte yorumlanmalıdır. Ölçümün hangi öğrenme veya erişim amacına karşılık geldiği önceden tanımlanır.\n\nÇalışılmış örnek: Sergi ekranında uzun kalan ziyaretçiler görüşmede metni çözemediğini söylüyor. Süreyi tek başına öğrenme saymak, davranışın kullanım güçlüğü açıklamasını göz ardı eder.\nAynı süre ilgi veya karışıklıkla oluşabilir; görüşme davranışın bağlamını ayırmaya yardım eder.\n\nDikkat: Tek bir davranış göstergesini doğrudan öğrenme kazanımı sayma."
@@ -778,7 +778,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "6838b1ca736407cf48dd8aebabd67a3bcf2b4142b965c2ce0e710b61f3186b00",
+    "sha256": "63cde84765bccc63701fab8e66a6249032cca19fbbf88e399b078730da531ecd",
     "lessonId": 530737713,
     "lessonCourse": "Müzecilik",
     "lessonText": "Sesli anlatım, altyazı, okunabilir metin, fiziksel yaklaşma ve dokunsal örnek gibi araçlar farklı erişim ihtiyaçlarına yanıt verir. Bir çözüm başka bir duyusal veya fiziksel gruba yeni engel yaratabilir. Kullanıcılarla deneme ve alternatif yollar, tasarımın gerçekten çalışıp çalışmadığını sınar.\n\nÇalışılmış örnek: Yalnız sesle sunulan bir anlatıya işitme erişimi için metin veya altyazı eklenebilir.\nEşdeğer metin yolu ses içeriğine başka bir erişim kanalı sağlar.\n\nDikkat: Erişilebilirliği yalnız tek rampa veya tek dijital ekran eklemekle tamamlanmış sayma."
@@ -806,7 +806,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "4e343fbf3da007bfa7d9dad5997c1583a9ea171040bb7e5fdb5af3b6ab991ba8",
+    "sha256": "aaf0ed6ffd7977a660db17b6b0b39390ec4f77597797a6fa263c493e24eeefbf",
     "lessonId": 994142284,
     "lessonCourse": "Coğrafya",
     "lessonText": "Debi bir kesitten birim zamanda geçen su hacmidir. Basitleştirilmiş modelde Q=A·v kullanılır; v kesitteki ortalama hızdır. Su seviyesi yükselmesi, kesit şekli ve hızla birlikte değerlendirilmeden debi değişimine bire bir çevrilemez.\n\nÇalışılmış örnek: Ortalama akım hızı 2,5 m/s ve ıslak kesit alanı 12 m² olan akarsuyun debisi 30 m³/s olur.\nQ=A·v=12·2,5=30 m³/s’dir; kesitteki ortalama hız kullanılır.\n\nDikkat: Yüzeyde ölçülen tek nokta hızı her durumda bütün kesitin ortalama hızı değildir."
@@ -834,7 +834,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "6ae098dcc1c404f35acc5059ca42e1aa9375e5709a4da65228c91c6eb077781d",
+    "sha256": "2ed7192f32e566df2edb91aedd85f13f12b996604ee6cf2d71999a386e4bf25b",
     "lessonId": 3191120719,
     "lessonCourse": "Coğrafya",
     "lessonText": "Basitleştirilmiş homojen ortamda daha hızlı P dalgası, S dalgasından önce varır. Varış zamanları farkı, hızlar biliniyorsa kaynağa uzaklık için kullanılabilir. Gerçek Yer katmanlıdır; uygulamada seyahat-zaman eğrileri ve çok sayıda istasyon kullanılır.\n\nÇalışılmış örnek: İdeal homojen modelde vP=6 km/s, vS=3 km/s ve S−P farkı 10 s ise kaynağa yol uzaklığı 60 km olur.\nΔt=d(1/vS−1/vP)=d/6 olduğundan d=60 km’dir.\n\nDikkat: Tek istasyonun uzaklık bilgisi tek başına haritada tek bir episantr noktası vermez."
@@ -862,7 +862,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f2cb682b05722de83e46925995686543a08f2c184655f6fa703fd564a5da0190",
+    "sha256": "8ebe417f929e33f82deda419645c00acdc72200ff9cfeb5db17583815d051ca7",
     "lessonId": 3346343421,
     "lessonCourse": "Coğrafya",
     "lessonText": "Dünya sistemi Güneş’ten kısa dalga enerji alır ve uzaya uzun dalga enerji yayar. Denge yorumunda yansıtılan enerji ile yüzeyin yaydığı termal enerji ayrı kalemlerdir. Küresel ve uzun dönem ortalama denge, her bölgenin ve her anın ayrı ayrı dengede olduğu anlamına gelmez.\n\nÇalışılmış örnek: Dünya’nın termal yayımı, Güneş’ten gelen baskın ışınıma göre daha uzun dalga boyludur.\nDaha düşük sıcaklıktaki Dünya, enerjiyi ağırlıkla uzun dalga kızılötesinde yayar.\n\nDikkat: Bir bölgedeki enerji açığı, atmosfer ve okyanus taşınımı olmaksızın tüm sistemi temsil etmez."
@@ -890,7 +890,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "417d939c871c539541610e9e0fc98580e479ef22f47e430a50bf8c73a902d396",
+    "sha256": "be342facc6436f9e1cda5bf857d9683c2a1aeeb790b7e4eb55b5d136e79ab09a",
     "lessonId": 1608271170,
     "lessonCourse": "Coğrafya",
     "lessonText": "Basit havza bilançosunda girişler eksi çıkışlar depolama değişimine eşittir. Belirli dönemde yağış akış ve buharlaşma toplamını aşarsa depo artabilir; tersi durumda önceki depodan kullanım olabilir. Yeraltı sınırı ile yüzey havzası sınırı her yerde aynı olmak zorunda değildir.\n\nÇalışılmış örnek: Basit modelde yıllık P=800 mm, ET=500 mm ve Q=250 mm ise depo değişimi 50 mm olur.\nΔS=P−ET−Q=800−500−250=50 mm; depoda net artış vardır.\n\nDikkat: Dönem içi depo azalmasını yalnız o dönemdeki yağış eksikliğiyle değil, tüm giriş ve çıkışlarla değerlendir."
@@ -918,7 +918,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "e99fec936ba2ad3b80084882a3942ab4119981c098ad4ece657be59e67ebc07d",
+    "sha256": "cec47c7327a3f7d342d2a4eedf0f7893d401399060d36296d1282c618b338506",
     "lessonId": 2531052318,
     "lessonCourse": "Tarih",
     "lessonText": "Bir ferman veya yönetmelik, yetkili makamın nasıl bir düzen öngördüğünü gösterir. Bu düzenin her yerde aynı biçimde uygulanıp uygulanmadığını öğrenmek için mahkeme, maliye veya yerel yazışma kayıtları gibi başka kanıtlar gerekir. Kaynakların tür ve üretim amaçları birlikte okunur.\n\nÇalışılmış örnek: Bir kanunnamede vergi oranı yazılıdır, aynı yılın tahsil defteri ise bazı kazalarda eksik tahsil gösterir. İlk belge öncelikle öngörülen düzeni kanıtlar.\nNormatif kaynak buyruğu gösterir; uygulamanın kapsamı farklı tür kayıtlarla sınanır.\n\nDikkat: Buyrukta yazılanı toplumun bütün kesimlerinde olmuş bitmiş gerçek gibi sunma."
@@ -946,7 +946,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "880cabc209ca41fb6fe951654af4c7a419f17c8dd438b9cfb680ea5170ee3a8f",
+    "sha256": "90d087a9d4c1ad74088d6a44d3ccfb1eaf8244d7df2643bd7cae9a6c0a0f9621",
     "lessonId": 2614940413,
     "lessonCourse": "Tarih",
     "lessonText": "Vergi veya sayım defterleri belirli idari amaçlarla tutulur. Deftere alınan birimlerle bütün yaşayan nüfus her zaman eşit değildir. Tarihçi, kaydın hangi kategorileri kapsadığını ve hangi grupları dışarıda bırakabileceğini sorgular; boşlukları keyfî sayılarla tamamlamaz.\n\nÇalışılmış örnek: Yalnız vergi yükümlüsü erkek haneleri kaydeden defterdeki sayıyı bütün nüfusla özdeş saymak kapsam hatasıdır.\nKayıt birimi ve kapsanan gruplar tüm nüfusun doğrudan karşılığı değildir.\n\nDikkat: Eksik kapsamdan kesin toplam üretmek yerine sınırı ve belirsizliği raporla."
@@ -974,7 +974,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "92dfd11786cb5cf16a5b50906dd4935e48c19ca1e930665a2fae7091cde0e983",
+    "sha256": "e54e328a3284063b10d68cd7989624db7ab2d27440d62d598279c66cb632c316",
     "lessonId": 3975316133,
     "lessonCourse": "Tarih",
     "lessonText": "1923 Lozan Boğazlar düzeni ile 1936 Montrö Boğazlar Sözleşmesi aynı tarihli ve aynı içerikli belgeler değildir. Montrö, değişen güvenlik koşullarında askerîleştirme ve rejimin yürütülmesinde Türkiye’nin yetkileri bakımından değişiklik getirmiştir. Ticaret ve savaş gemilerinin geçişleri de aynı koşullara indirgenmez.\n\nÇalışılmış örnek: 1936’da Boğazlar rejimini yeniden düzenleyen sözleşme Montrö Sözleşmesi’dir.\nMontrö 1936’da Lozan Boğazlar rejimini değiştirmiştir; Mudanya bir ateşkes belgesidir.\n\nDikkat: Montrö’yü bütün gemiler için sınırsız veya tamamen kapalı geçiş kuralı gibi özetleme."
@@ -1002,7 +1002,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "b612bcdb09c388430a7f02643c1803feec4b4c2ca0690570e241f227db130a1c",
+    "sha256": "507649ca1f42f58b132fda8420f15edc82796c9216b405b51f3cf6cdebb974bc",
     "lessonId": 3891428038,
     "lessonCourse": "Tarih",
     "lessonText": "Boğazlar rejiminin değiştirilmesi çok taraflı diplomasiyle yürütülmüştür. Sonuç yorumlanırken güvenlik, egemenlik yetkisi ve uluslararası deniz ulaşımı boyutları ayrılır. Belgenin bir hükmünü başka bir antlaşmanın tüm konularını ortadan kaldırmış gibi okumamak gerekir.\n\nÇalışılmış örnek: Montrö sürecini doğru olay sırasına koymak için Lozan’ın ondan önce olduğunu bilmek gerekir.\nLozan 1923, Montrö 1936’dır; rejimin değişimi bu sıra içinde anlaşılır.\n\nDikkat: Bir diplomatik düzenleme başka bir antlaşmanın bütün maddelerini kendiliğinden hükümsüz kılmaz."
@@ -1030,7 +1030,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "4af090018df61a4032e85e2789fa0c92acfe538c96e2904fa5bb5787af01c919",
+    "sha256": "1186e870fa83cb768c58424ee9b20088715577ff1f6ff4dd3fe58d34fa605be7",
     "lessonId": 262739276,
     "lessonCourse": "Tarih",
     "lessonText": "1923 Türk-Yunan nüfus mübadelesinde kapsamı belirleyen temel ölçüt dinî aidiyet üzerinden tanımlanmıştır. Bu nedenle aynı dili konuşmak herkesin aynı hukuki gruba dahil edildiği anlamına gelmez. İstanbul Rumları ve Batı Trakya Müslümanları gibi istisnalar, anlaşmanın kendi koşullarıyla değerlendirilir.\n\nÇalışılmış örnek: 1923 Türk-Yunan nüfus mübadelesinin kapsamındaki temel kategorileştirme dil yerine dinî aidiyet üzerinden kurulmuştur.\nDönemin sözleşmesinde din temelli tanım kullanılır; dil ve etnik öz tanım bununla bire bir örtüşmeyebilir.\n\nDikkat: Tarihsel kategorileri günümüz vatandaşlık veya etnik kimlik algısıyla otomatik olarak eşleştirme."
@@ -1058,7 +1058,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5c93ae2ced000b3f10b73bcb61bc8302358138091fdee21d54f9c41a412fa572",
+    "sha256": "c3260eaea89bf2d6fbc359de21938ac298b941354890ac308790303e8bb66e56",
     "lessonId": 212406419,
     "lessonCourse": "Tarih",
     "lessonText": "Mübadele, iki devlet arasındaki düzenleme uyarınca gerçekleştirilen zorunlu nüfus değişimi bağlamındadır. İskân, taşınmaz mallar ve uyum gibi boyutları yalnız kişi sayısı açıklayamaz. Bir hatırat bireysel deneyimi gösterebilir; toplam ölçek için başka kayıtlarla birlikte kullanılır.\n\nÇalışılmış örnek: Devletler arası düzenleme gereği zorunlu nüfus değişimini, bireyin iş bulmak için isteyerek taşınmasıyla özdeş saymak göçün zorunlu-gönüllü ayrımını ihmal eder.\nHareketin baskı ve karar koşulları göç türünün önemli boyutudur.\n\nDikkat: Bireysel tanıklıktan tek başına bütün göçmen grubunun aynı deneyimi yaşadığı sonucuna atlama."
@@ -1086,7 +1086,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "0e01841f60a7429b098f743be67c877158dd5704403a6348af1b56be3d3cdeaf",
+    "sha256": "fb39b9724b88d5c350736f809bc79f449616f8591dabfe734012f5ade785f0ea",
     "lessonId": 12176435,
     "lessonCourse": "Tarih",
     "lessonText": "Tanzimat Fermanı, Islahat Fermanı ve Kanun-ı Esasi farklı tarihlerde farklı bağlamlarda ortaya çıkmıştır. İlk ikisiyle anayasal metin ve meclisli yönetimi aynı kurumsal adım olarak görmek kronolojiyi ve kapsamı siler. Değişim tek belgeyle bütün uygulamaların eş anda dönüşmesi demek değildir.\n\nÇalışılmış örnek: 1839 ve 1856 fermanları ile 1876 anayasal düzeni karşılaştırılıyor. Son metnin meclisli yönetim boyutunu araştırmak için yalnız hak ifadeleri değil parlamento kurumunun yetkileri de incelenir.\n1876 anayasal deneyiminin kurumsal kapsamı temsilî meclislerle ilişkilidir; fermanlarla aynı belge türü veya aynı dönüşüm sayılmaz.\n\nDikkat: Bir belgenin ilanını, sonraki bütün hak ve kurumların tamamlandığı an olarak gösterme."
@@ -1114,7 +1114,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "e159885fd91856c039c0b61ae9fb747c147a0b186e1c148ae546df4a6cd285a9",
+    "sha256": "685df05aebe69200577d61c523cb105bea4ab2d7d391d9c9c40b7a10de0be61c",
     "lessonId": 62509292,
     "lessonCourse": "Tarih",
     "lessonText": "Kanun-ı Esasi’nin ilanı ile parlamentonun sürekli açık kalması farklı iddialardır. Meclisin kapatılması ve yeniden toplanması dönemleri anayasal deneyimin sürekliliğini sorgulatır. 1908’deki gelişmeyi 1876’daki ilk ilanla karıştırmamak gerekir.\n\nÇalışılmış örnek: 1908’deki meşrutiyet gelişmesi Osmanlı’da İkinci Meşrutiyet dönemiyle ilişkilidir.\n1876 Birinci, 1908 İkinci Meşrutiyet olarak adlandırılır.\n\nDikkat: Anayasa metninin varlığı, her dönemde aynı siyasal uygulamanın bulunduğunu garanti etmez."
@@ -1142,7 +1142,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "716d7cf651c5b25111af01aafd66c1416ff7fdaf999ddd529dafb168e963f822",
+    "sha256": "ff686b84c55baa31a7f5814da885f16f2f7c26c0ef22ea7d3582cc943687a88f",
     "lessonId": 1961388527,
     "lessonCourse": "Tıp",
     "lessonText": "EKG, vücut yüzeyinden kaydedilen elektriksel potansiyel farklarını gösterir. P dalgası atriyal, QRS kompleksi ventriküler depolarizasyonla ilişkilidir. Mekanik kasılma elektriksel uyarıyı izler; EKG yüksekliğini doğrudan pompalama hacmi olarak okumak doğru değildir.\n\nÇalışılmış örnek: Standart öğretici EKG’de ventriküllerin depolarizasyonu esas olarak QRS kompleksiyle ilişkilidir.\nQRS ventriküler elektriksel etkinleşmeyi yansıtır; kasılma bunun mekanik sonucudur.\n\nDikkat: Normal öğretici modelin ilişkileri kişiye özel tanı yerine kullanılamaz; burada fizyolojik sıralama incelenir."
@@ -1170,7 +1170,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "82095887fca4897397c9573ba707c72d0fcb5c73d61cf3793d39b75c0d25d091",
+    "sha256": "b2ad81d1f3f19991ecad41df9182feb2b316e5a0c82742299ba35f7d9489ec97",
     "lessonId": 1877500432,
     "lessonCourse": "Tıp",
     "lessonText": "Kapaklar kanın yönlü akışını basınç farklarına yanıt vererek sınırlar. İzovolümetrik kasılmada tüm kapaklar kapalıyken basınç yükselir ve ventrikül hacmi henüz değişmez. Ejeksiyon, ventrikül basıncı ilgili büyük damar basıncını aştığında başlar.\n\nÇalışılmış örnek: İzovolümetrik ventrikül kasılmasında kapaklar kapalıyken ventrikül hacmi değişmez.\nKan giriş çıkışı olmadığı için hacim sabit, duvar kasılmasıyla basınç yükselişi vardır.\n\nDikkat: Kapakların aktif biçimde kasılarak açıldığını varsayma; kasılan kalp duvarı basınç koşulunu oluşturur."
@@ -1198,7 +1198,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "a7a680e8034ddd7d10a520653bdd7db8a31833729af2a033ff0a78bca61f1a13",
+    "sha256": "79443c7164d03f25a0d1202621d5e5f9d3c4438608924860e85ee2f04c7017a1",
     "lessonId": 1699665004,
     "lessonCourse": "Tıp",
     "lessonText": "Yemek sonrası glukoz artışı pankreas beta hücrelerinin insülin salgısını destekler. İnsülin, iskelet kası ve yağ dokusu gibi hedeflerde glukoz kullanım ve depolama süreçlerini etkiler; karaciğerin glukoz üretimini de baskılayabilir. Bütün hücrelerin glukoz alımı aynı taşıyıcıya bağımlı değildir.\n\nÇalışılmış örnek: İnsülin salgılayan pankreas adacık hücreleri beta hücreleridir.\nBeta hücreleri insülin; alfa hücreleri glukagon salgılar. Hücre tipi ile hormon eşleştirilir.\n\nDikkat: Hormonun kanda bulunması ile hedef dokunun ona verdiği yanıt ayrı ölçümlerdir."
@@ -1226,7 +1226,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "24e8e7a89c48755382104b9e0144fe5bebcf48d64ad2a9c71cef8428008d0ae5",
+    "sha256": "9c6940cea5088e8940bdb7481bca8e7a96994792fe6b6f9237364c08ff4e4011",
     "lessonId": 1649332147,
     "lessonCourse": "Tıp",
     "lessonText": "Glukagon, pankreas alfa hücrelerinden salgılanarak özellikle karaciğerin kana glukoz sağlama yollarını destekler. Karaciğer glikojeni kan glukozuna katkı verebilir; iskelet kası glikojeni daha çok kasın kendi gereksinimine hizmet eder. Bu ayrım doku enzimlerinin farklılığıyla ilişkilidir.\n\nÇalışılmış örnek: Açlıkta karaciğerden kana glukoz sağlanmasını destekleyen pankreas hormonu glukagon olur.\nGlukagon karaciğerde glikojen yıkımı ve glukoneogenez yollarını destekler.\n\nDikkat: Bu öğretici denge modeli tedavi dozu veya kişisel beslenme önerisi değildir."
@@ -1254,7 +1254,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "fdbd44645a332bf97b05d3073f00563abb54a0d5ad319a2a42ee5964ecd77113",
+    "sha256": "5e68ef543aace9432da4e70017905ad9b5d4eefe5dce045906e279e4f7c40a98",
     "lessonId": 1329451717,
     "lessonCourse": "Tıp",
     "lessonText": "Baziler zarın mekanik özellikleri tabandan apekse değişir. Yüksek frekanslar daha sert tabana yakın bölgeyi, düşük frekanslar daha esnek apekse yakın bölgeyi daha fazla uyarır. Tüy hücreleri mekanik bükülmeyi elektriksel işarete dönüştürür.\n\nÇalışılmış örnek: Kokleada yüksek frekanslı seslerin en güçlü mekanik yanıtı genellikle baziler zarın tabanına yakınında oluşur.\nTaban daha sert ve dardır; yüksek frekanslara daha iyi yanıt verir.\n\nDikkat: Sesin yüksekliğiyle perdesini karıştırma; genlik ve frekans farklı özelliklerdir."
@@ -1282,7 +1282,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "61ef99ebd69ee92b404168ae1492551b1a20e30f841f2f6e8360fff1c2e02b4d",
+    "sha256": "5c38896fdc2668b83ff8b6f5841b99994eda0c80a53f112512b0f36a57e2bb68",
     "lessonId": 1245563622,
     "lessonCourse": "Tıp",
     "lessonText": "Vertebralı fotoreseptörlerde ışık, karanlık akımına katkı veren kanalların kapanmasına yol açan bir sinyal zincirini başlatır. Fotoreseptör hiperpolarize olur ve nörotransmiter salımı değişir. Çubuk ve koniler duyarlılık ve renk ayrımı bakımından farklı görevler taşır.\n\nÇalışılmış örnek: Vertebralı çubuk fotoreseptörde ışık yanıtı tipik olarak zarın hiperpolarize olmasına yol açar.\nIşık cGMP yolunu etkiler, katyon girişini azaltır ve membranı daha negatif yapar.\n\nDikkat: Bütün duyu reseptörlerinin uyaran karşısında mutlaka depolarize olduğu genellemesi doğru değildir."
@@ -1310,7 +1310,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "2290eba221bcd356dd88926de0b7189e352591390bb99eb6dc6afab8b50b531f",
+    "sha256": "d1db6fb7637f962f68353f9bb3844cd9c5037dd4d7cc1987c522382db07bdbe3",
     "lessonId": 578768962,
     "lessonCourse": "Tıp",
     "lessonText": "ADH, uygun hedef bölgelerde akuaporinlerin hücre yüzeyine yerleşmesini artırarak su geçirgenliğini etkiler. Su geri emilimi artınca daha küçük hacimde daha yoğun idrar oluşabilir. Bu yanıt, glomerülden ilk süzülen toplam hacmin aynı oranda değişmesi demek değildir.\n\nÇalışılmış örnek: ADH etkisiyle toplayıcı kanalda apikal zar yerleşimi artabilen su kanalı akuaporin-2 olarak adlandırılır.\nAkuaporin-2 su geçirgenliğini düzenler. GLUT4 ise glukoz taşıma bağlamındadır.\n\nDikkat: İdrar hacmi, yalnız filtrasyon hızının kopyası değildir; tübüler işlemler de sonucu belirler."
@@ -1338,7 +1338,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "aad3d50dee78569741594e8908727543fa49c8d6a938a551a5e76a68d46062d5",
+    "sha256": "2a0128b0bcf16e3de03e8c23a754cdfcfcf2463b3eef9c9c8f2f2e49a2012b0d",
     "lessonId": 528436105,
     "lessonCourse": "Tıp",
     "lessonText": "Renin-anjiyotensin-aldosteron sistemi dolaşım ve sodyum dengesiyle ilişkilidir. Renin salgısı uygun düşük perfüzyon koşullarında artabilir; anjiyotensin II ve aldosteron üzerinden farklı hedef yanıtlar oluşur. ADH ile aldosteron aynı hormon değildir ve aynı taşıyıcıya etki etmez.\n\nÇalışılmış örnek: Anjiyotensinojenden anjiyotensin I oluşmasını başlatan enzim renin olur.\nRenin ilk proteolitik basamağı başlatır; ACE sonraki I→II dönüşümünde görev alır.\n\nDikkat: Mekanizmanın öğretici sıralaması, kişiye özel tansiyon değerlendirmesi veya tedavi planı değildir."
@@ -1366,7 +1366,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "a98ea3880d5b4a8575f651252513125f5ec4f7ed8367192a24fe9dfed188653c",
+    "sha256": "a13e3bec4ca50c66d64d669b29c9d9afd3d51d60d7e4b8cb061f32481bb75e05",
     "lessonId": 3015466386,
     "lessonCourse": "Astronomi",
     "lessonText": "Görünür kadir logaritmik bir parlaklık ölçeğidir. Beş kadirlik fark, aynı bantta yüz kat akı oranına karşılık gelir; daha küçük kadir sayısı daha parlak görünümü belirtir. Farklı dalga boyu bantları veya sönümleme koşulları karşılaştırmaya doğrudan karıştırılmamalıdır.\n\nÇalışılmış örnek: A yıldızı B’den 5 kadir daha küçük görünür kadire sahiptir. Aynı bantta A’nın gözlenen akısı B’nin 100 katıdır.\nBeş kadir 100 kat akı farkıdır; küçük kadir daha parlak olduğundan oran 100’dür.\n\nDikkat: Görünür parlaklık ile yıldızın öz ışınım gücünü tek ölçümle eşitleme."
@@ -1394,7 +1394,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f9e9652e5449b6fbfe277196ef551a249f292c11b345f6f537e6e42698321c4a",
+    "sha256": "15efcd1b778faf6c3c8dced13c22db615a4b58fe24d9f32bc4a1f59e7e319bdd",
     "lessonId": 2965133529,
     "lessonCourse": "Astronomi",
     "lessonText": "Mutlak kadir, nesnenin 10 pc uzaklıkta gözlenecek kadir değeridir. Sönümleme ihmal edilen öğretici modelde m−M=5log₁₀(d/10 pc) kullanılır. Uzaklık on kat artınca görünür kadir beş artar; bu doğrusal uzaklık farkı değil, çarpan ilişkisidir.\n\nÇalışılmış örnek: Sönümleme yokken M=2 olan yıldız d=100 pc’de gözleniyor. Görünür kadiri 7 olur.\nm−M=5log(100/10)=5; m=7 bulunur.\n\nDikkat: Formüle ışık yılı sayısını parsekmiş gibi yazma; birimi önce dönüştür."
@@ -1422,7 +1422,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "a48f42e7cf56c38e7280e3d55628cfac478c70f0f2af9bb3ec54eff6bf596108",
+    "sha256": "37d5e90c95b348f78bcca51748fb1cf15a1a6e2ada0b5447bfc16ac3ed719820",
     "lessonId": 1776436153,
     "lessonCourse": "Astronomi",
     "lessonText": "Atmosfer direnci ve başka gökcisimleri ihmal edildiğinde, yüzeyden asgari kaçış hızında başlayan cismin sonsuzdaki hızı sıfıra yaklaşır. Enerji denklemi vₑ=√(2GM/R) verir. Cismin kendi kütlesi sadeleşir; kaçış hızı Dünya’dan ayrılınca hiç çekim kalmaması demek değildir.\n\nÇalışılmış örnek: İdeal kaçış hızı bağıntısında yüzeyden fırlatılan deneme cisminin kendi kütlesi sonuca etki etmez.\nKinetik ve çekim potansiyel enerjisindeki deneme kütlesi sadeleşir.\n\nDikkat: Kaçış için motorun sürekli çalışması şart değildir; ideal başlangıç hızı yeterli toplam enerjiyi sağlayabilir."
@@ -1450,7 +1450,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f827727b5d984015fed896b7b7c7ec83bfcca136fd2d6859db244999a28c91ed",
+    "sha256": "d6bee99b54f04057dc64dab66848f6dc714e5c1ce7bf715eec087aa3c8406cab",
     "lessonId": 1826769010,
     "lessonCourse": "Astronomi",
     "lessonText": "Kaçış hızı M/R oranının kareköküne bağlıyken yüzey çekimi M/R² ile değişir. Bu iki büyüklük aynı oranda değişmek zorunda değildir. Ortalama yoğunluk sabitse M∝R³ olur ve kaçış hızı R ile doğru orantılı değişir.\n\nÇalışılmış örnek: Aynı ortalama yoğunluktaki iki küresel gezegenden yarıçapı üç kat büyük olanın kaçış hızı 3 kat büyüktür.\nM∝R³ olduğundan M/R∝R², karekökü R ile orantılıdır.\n\nDikkat: Gezegenin yalnız çapını veya yalnız kütlesini okuyarak sonucu kestirmeden önce sabit tutulan koşulu belirle."
@@ -1478,7 +1478,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "efdad48c41c66a736dd25a792d842636aaeab247e6f3f6bf50399601d30698b0",
+    "sha256": "a315c90069c2924f5ccca00949fb886c3971adfd2e130248dd8dba4fb452a853",
     "lessonId": 3431182079,
     "lessonCourse": "Astronomi",
     "lessonText": "Yakın evrende ve özel hızların küçük olduğu örneklerde v≈H₀d yaklaşık ilişkisi kullanılabilir. Çok yakındaki galaksilerin yerel hareketi oranı bozabilir; çok uzak galaksilerde ise kozmolojik model ve uygun uzaklık tanımı gerekir. H₀ için soruda verilen değer öğretici hesap girdisidir.\n\nÇalışılmış örnek: H₀=70 km/s/Mpc ve yakın evren yaklaşımında v=1400 km/s verilirse uzaklık 20 Mpc olur.\nd=v/H₀=1400/70=20 Mpc. Yerel özel hızların ihmal edildiği varsayılır.\n\nDikkat: km/s ile Mpc birimlerini karıştırma; H₀’ın birimi bir orandır, galaksinin hızı değildir."
@@ -1506,7 +1506,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "2e734706750db436cc481db6be4d38a048c1e7563da38de92ac6fd7974663f2d",
+    "sha256": "b89822b09220fbd71543e18270ddf3bf26848cd205c31003cf9bb9261735c23e",
     "lessonId": 103118655,
     "lessonCourse": "Astronomi",
     "lessonText": "Kuzey yarımkürede ideal geometrik ufuk için kuzey gök kutbunun yüksekliği gözlemcinin enlemine eşittir. Deklinasyon gök ekvatoruna göre açısal konumdur; yüksekliğin tersine yalnız gözlem anındaki ufka göre tanımlanmaz. Atmosferik kırılma bu ideal modelde ihmal edilir.\n\nÇalışılmış örnek: 40° kuzey enleminde kuzey gök kutbunun ideal ufuk üstü yüksekliği kırk derecedir.\nİdeal ufuk geometrisinde gök kutbu yüksekliği enleme eşittir.\n\nDikkat: Gök kutbu ile Kutup Yıldızı tam aynı nokta değildir; hesap gök kutbu üzerinden yapılır."
@@ -1534,7 +1534,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "baf4097ec7c94efb7bfa52ccee0e3041650a825506072cc22fe6e94e471e70da",
+    "sha256": "f88c4792763ca969c3dcf111952917fda31c63427251717ba29f2da46cdf3f72",
     "lessonId": 2297988804,
     "lessonCourse": "Müzik",
     "lessonText": "Bir üçlünün kökü, akorun üçlüler dizisiyle kurulmasından bulunur. Bas en altta duyulan sestir; kökten farklı olabilir. Do-mi-sol akorunda mi’nin basa alınması akorun adını mi akoruna çevirmez, birinci çevrim oluşturur.\n\nÇalışılmış örnek: Mi-sol-do sesleriyle ve mi basıyla duyulan do majör akoru birinci çevrimdedir.\nÜçlü akorun üçlüsü basta olduğunda birinci çevrim oluşur; kök do olarak kalır.\n\nDikkat: Seslerin dizilişi değişince kök ve akor niteliğinin mutlaka değiştiğini varsayma."
@@ -1562,7 +1562,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "50cb66758e00d257832338f3ceef5cf362b2db4dfd4d8ffd4822baa2639445ba",
+    "sha256": "0347cd60bb4644251877e1ba30cf2aa699146e5a1383e24b4e0604f12fb29236",
     "lessonId": 2247655947,
     "lessonCourse": "Müzik",
     "lessonText": "Üçlü akorun birinci çevrimi yaygın kısaltmada 6, ikinci çevrimi 6/4 ile gösterilir. Yedili akorlarda 7, 6/5, 4/3 ve 4/2 çevrim göstergeleri kullanılır. Bu sayılar sesin mutlak perdesi değil, basla kurulan aralık düzenidir.\n\nÇalışılmış örnek: Üçlü akorun ikinci çevriminin yaygın rakamlı bas göstergesi 6/4 olur.\nİkinci çevrimde akorun beşlisi bastadır; üst seslerle dörtlü ve altılı aralık düzeni oluşur.\n\nDikkat: 6/4 işaretini ölçü sayısı veya altıncı derece köküyle karıştırma."
@@ -1590,7 +1590,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "344c8f26e622e7d3f31ec1d8582c9e264320483acb28f72fa54f62956e6ea05f",
+    "sha256": "113fe9de6a18b79c99b76960f49a0e5f51c96e7baf3e4dde17cc62575eccbcae",
     "lessonId": 901239495,
     "lessonCourse": "Müzik",
     "lessonText": "Diyezli majör tonaliteler beşliler yönünde ilerlerken diyez sayısı artar; bemollü yönde karşı ilişki izlenir. Donanım, parça boyunca hiç arıza kullanılmayacağı anlamına gelmez. Aynı donanımı paylaşan majör ve ilgili minör farklı merkezlere sahip olabilir.\n\nÇalışılmış örnek: Do majörden beşli yukarı gidilen sol majörün donanımında 1 diyez bulunur.\nSol majör, fa diyez içerir; diyezli beşliler dizisinin ilk adımıdır.\n\nDikkat: Aynı donanımı aynı tonik veya aynı duyuluş diye yorumlama."
@@ -1618,7 +1618,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "d4b95a2d02e19ebbefd31596bcf5bac7e6675e70fe01d4e9a1eb03c961a2e97a",
+    "sha256": "537adc2a0d5daec84967fcac857a47c426519553c1eb81832e5835b402e78df6",
     "lessonId": 817351400,
     "lessonCourse": "Müzik",
     "lessonText": "İlgili doğal minör, majör dizinin altıncı derecesini tonik alır ve aynı donanımı paylaşır. Paralel minör ise aynı toniği korur, donanımı genellikle farklıdır. Geçici arızalarla oluşturulan armonik veya melodik değişiklikler bu temel akrabalığı ortadan kaldırmaz.\n\nÇalışılmış örnek: Bir diyezli donanımı paylaşan iki parçada karar sesleri sırasıyla sol ve mi’dir. İkinci parçanın tonal merkezi mi minör olur.\nSol majörün altıncı derecesi mi’dir. Aynı donanımda mi merkezli doğal minör, ilgili minördür; merkez donanımdan ayrı değerlendirilir.\n\nDikkat: İlgili ile paralel terimlerini yalnız ikisinin de minör olması nedeniyle eşitleme."
@@ -1646,7 +1646,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f4cb78bb27f60e46b11b1ad25d4da0b2b04a7384431bddcad59afbece18dfb5e",
+    "sha256": "53f56dd559e7a4bba8f90f7ee59e45ddd09bbdc707ddb17d1021074b4d3ce2a1",
     "lessonId": 3571589750,
     "lessonCourse": "Müzik",
     "lessonText": "Üçleme, belirtilen olağan süre içine üç eş bölüm yerleştirir. Üç sekizli nota, olağan iki sekizlinin kapladığı zaman içine yayılabilir. Yazılan nota sayısı ile toplam geçen süre ayrı şeylerdir; hız veya ölçü değişmesi zorunlu değildir.\n\nÇalışılmış örnek: Dörtlük vuruş dakikada 120 ise bir vuruş 1/2 saniyedir. Bu süreye eşit yayılan sekizlik üçlemenin her notası 1/6 saniye sürer.\nBir vuruş süresi 60/120=1/2 s. Üç eş parçanın her biri (1/2)/3=1/6 s olur.\n\nDikkat: Üç nota görünmesini kendiliğinden ölçünün 3/4’e dönüştüğü biçiminde yorumlama."
@@ -1674,7 +1674,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "c25c3d7751fe49a0440c7f03b4e7a273c3a186c18fe42de1fb1b81ee26c545a9",
+    "sha256": "eef45ab692b23a1c0f2ead54fa73fd9e5d138aa9a2bdbd1619637e6d1c77e8df",
     "lessonId": 3655477845,
     "lessonCourse": "Müzik",
     "lessonText": "Aynı zaman aralığını bir el ikiye, diğeri üçe böldüğünde en küçük ortak alt bölüm altıdır. Bu şema vurgu yerlerinin zaman içindeki ilişkisini görselleştirmeye yardımcı olur. Ortak başlangıç ve bitiş bulunması aradaki bütün vuruşların çakıştığını göstermez.\n\nÇalışılmış örnek: Aynı süreyi ikiye ve üçe bölen katmanları en küçük ortak alt bölmede göstermek için 6 eş parça gerekir.\n2 ve 3’ün en küçük ortak katı 6’dır; iki vuruş 0–3, üç vuruş 0–2–4 noktalarında başlar.\n\nDikkat: Poliritim ile yalnız daha hızlı çalmayı aynı terim sayma."
@@ -1702,7 +1702,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "86b82d65d7f247c1baadf013309fa600ca9722a2fe5e55f532d1ba71bc87ac27",
+    "sha256": "ae1b88283f775a6383136839c809a518c6f529daf30922b7e5cab6e58d37e652",
     "lessonId": 270400346,
     "lessonCourse": "Müzik",
     "lessonText": "Bir aralığın sayısı nota harflerinin kapsadığı derece sayısıyla, niteliği ise yarım ses yapısıyla belirlenir. Do-fa diyez ile do-sol bemol eşit aralıklı klavyede aynı genişlikte olabilir; ilki artmış dörtlü, ikincisi eksilmiş beşli diye yazılır.\n\nÇalışılmış örnek: Do-mi bemol aralığı eşit aralıklı düzende 3 yarım sestir.\nDo–re iki, re–mi bemol bir yarım sestir; toplam üç ve aralık küçük üçlüdür.\n\nDikkat: Yalnız yarım ses sayarak dörtlü ile beşli yazımını ayırt edemezsin."
@@ -1730,7 +1730,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "6fefe1657ed4fe9cfebca7962d5d354a6af0dac4b078375f43af928a9aade21a",
+    "sha256": "99bd56458efaf71a8f428170b18a66c622ff6355da22740745f66cbcf2bd320b",
     "lessonId": 2463186161,
     "lessonCourse": "Sanat",
     "lessonText": "Kalıp nesnenin yüzey biçimini negatif olarak alır; içine uygun malzeme döküldüğünde pozitif biçim üretilebilir. Model, kalıp ve son döküm aynı nesne değildir. Kalıbın parça sayısı, çıkıntı ve girintiler gibi geometrik özelliklerle ilişkilidir.\n\nÇalışılmış örnek: Bir heykelin yüzeyini çukur ve çıkıntıları tersleyen biçimde alan kalıp negatif biçim taşır.\nKalıbın boşluğu modelin ters yüzeyini verir; döküm o boşluğu pozitif olarak doldurur.\n\nDikkat: Kalıptan çoğaltılmış bir heykeli doğrudan taş yontma tekniğiyle yapılmış sayma."
@@ -1758,7 +1758,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "852e46d21e8a12ad5becf5b33df2f47861d00458cb8bd7d7f41eb639a25789a2",
+    "sha256": "43c0c6f18a950d810f2ba43e72cc308e4c1fc4ef6891c198e80ea2629e2036ee",
     "lessonId": 2513519018,
     "lessonCourse": "Sanat",
     "lessonText": "Kayıp mum yönteminde mum modelin çevresi refrakter malzemeyle desteklenir; mum uzaklaştırılınca oluşan boşluk metalin yerini alacağı hacmi tanımlar. Yolluk ve hava çıkışı gibi ayrıntılar dökümün dolmasını etkiler. Teknik, gerçek üretimde güvenlik ve uzmanlık gerektirir.\n\nÇalışılmış örnek: Kayıp mum yönteminde metalin dolduracağı boşluk mum modelin uzaklaştırılması ile oluşur.\nMum uzaklaştırıldığında aynı hacmin negatif boşluğu kalır.\n\nDikkat: Bu anlatım işlem sırasını öğretir; evde metal dökümü uygulama kılavuzu değildir."
@@ -1786,7 +1786,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "1f6c30763a16a183f67f8b39a9b39fded3aac8dc9974ca91c005a2b45e41aea8",
+    "sha256": "6cebfb85aae6047dce600d1ee2ffa4170deb6b69f9958e4e593e07efc4073229",
     "lessonId": 1055276170,
     "lessonCourse": "Sanat",
     "lessonText": "Islak kil kururken su kaybı ve büzülme görülebilir; hızlı veya düzensiz kuruma gerilme oluşturabilir. Pişirim ise kil bünyesinde daha kalıcı malzeme dönüşümleri yaratır. Kurumuş ham kil ile pişmiş seramik aynı suya dayanım ve yapıya sahip değildir.\n\nÇalışılmış örnek: Islak kilin yalnız su kaybedip sertleşmesi kurutma aşamasıdır.\nKurutma, pişirimdeki kalıcı termal dönüşümlerle aynı değildir.\n\nDikkat: Yalnız kuru görünmeyi, bütün suyun çıkması veya nesnenin pişmiş olmasıyla eşitleme."
@@ -1814,7 +1814,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f42f62c0131a7a83520b09fdf265f93f5968a25272caff1f08b576d220864e25",
+    "sha256": "bd8ad56b3165e7d6b4527a789a701b770a61e3c02c58906408cd24bd13f0313f",
     "lessonId": 1004943313,
     "lessonCourse": "Sanat",
     "lessonText": "Sır pişirimle yüzeyde camsı bir tabaka oluşturabilir. Sır ile bünyenin ısıl genleşme uyumu, soğumada çatlak veya ayrılma riskini etkiler. Sır yalnız dekoratif renk değildir; yüzey davranışıyla da ilişkilidir. Her sır bütün kullanımlar için uygun kabul edilemez.\n\nÇalışılmış örnek: Seramik sırının pişirimle oluşturduğu yüzey tabakası çoğunlukla camsı yapıdadır.\nSır bileşimi ısı etkisiyle cam benzeri bir yüzey tabakası oluşturabilir.\n\nDikkat: Bir nesnenin sırlı olmasını her koşulda gıda temasına uygunluk kanıtı sayma."
@@ -1842,7 +1842,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "8874a5f7d67645e20000eb367e9053d43752069b958ae2dd81a1d07b8db5e654",
+    "sha256": "d55bdbbb6bcdf772f4fbec6a3440f7c1dea55941929c30a90ae365e2dce76bf6",
     "lessonId": 3584082203,
     "lessonCourse": "Sanat",
     "lessonText": "Ekran ışığı toplamsal, mürekkep veya boya katmanları ise büyük ölçüde çıkarımsal renk oluşumu bağlamında incelenir. RGB ve CMYK aynı sayısal kanalları taşımaz. Bir ekrandaki rengin baskıda aynı görünmesi ortam, kâğıt ve profil koşullarına bağlıdır.\n\nÇalışılmış örnek: Işıkların eklenmesiyle renk oluşturulan ekran modeli toplamsal renk karışımıdır.\nRGB ışık kanalları birlikte gözlenen ışığa katkı verir; boya soğurmasına dayalı modelden ayrılır.\n\nDikkat: RGB sayıları ile CMYK yüzdelerini doğrudan aynı renk tarifi gibi kullanma."
@@ -1870,7 +1870,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "9b1c33a1ca6ca4c2e154a53f35668ad4dc4a33164981448dc80ef55bcdc4a72d",
+    "sha256": "c028771ba2bbc4f491b94e71820096b53aef884a9bde6e6128fb45e787a1a9d7",
     "lessonId": 3634415060,
     "lessonCourse": "Sanat",
     "lessonText": "Bir aygıtın üretebildiği renk alanına gam denir. Kaynak rengin hedef baskı gamı dışında olması dönüşümde eşleme gerektirir; bazı doygun renkler aynen korunamayabilir. Ekran parlaklığı ve izleme ışığı da görsel karşılaştırmayı etkiler.\n\nÇalışılmış örnek: Bir aygıtın üretebildiği renkler kümesi renk gamı olarak adlandırılır.\nGam renk kapsamını, çözünürlük ise uzamsal örneklemeyi anlatır.\n\nDikkat: Profil dönüşümünü fiziksel olarak üretilemeyen bütün renkleri kusursuz üreten bir işlem sayma."
@@ -1898,7 +1898,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "fc4468de483230e6dffe74c855935d3663a079374d282fcf1eed00d9cf50c082",
+    "sha256": "32f68f878979465d6b30148f533dcd933060aacf1f361179f3443b358dab8fed",
     "lessonId": 2181395092,
     "lessonCourse": "Sanat",
     "lessonText": "Histogram, piksel değerlerinin dağılımını gösterir; aynı dağılıma sahip iki fotoğrafta açık ve koyu bölgelerin konumu farklı olabilir. Dağılım pozlama değerlendirmesine yardımcıdır fakat tek başına kompozisyon veya konu anlamını göstermez.\n\nÇalışılmış örnek: Histogram piksellerin parlaklık dağılımını gösterir; açık bölgenin görüntü içindeki konumunu doğrudan vermez.\nYer bilgisi dağılımda toplanmıştır; aynı histogram farklı mekânsal düzenlerden gelebilir.\n\nDikkat: Histogramı fotoğrafın küçük bir geometrik haritası gibi yorumlama."
@@ -1926,7 +1926,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "e0b36f6a9d603846164627f474beb41fe5a0c766f41264284e737a9109b302c9",
+    "sha256": "baa061aa24b0dc52d2d944302194cb63a5f25a5821a69f296ae2db4a72a923a5",
     "lessonId": 2131062235,
     "lessonCourse": "Sanat",
     "lessonText": "Bir kanal doygunluğa ulaşıp ayrıntı kaybolduğunda kırpılma ortaya çıkabilir. Görüntüyü sonradan koyulaştırmak, hiç kaydedilmemiş vurgu ayrıntısını geri getirmeyi garanti etmez. RAW ve işlenmiş görüntülerin sunduğu esneklik de dosyanın gerçekten tuttuğu bilgiye bağlıdır.\n\nÇalışılmış örnek: Kayıt sınırında farklı parlaklıkların aynı en yüksek değere dönüşmesi kırpılma bilgi kaybı doğurabilir.\nFarklı gerçek ışık düzeyleri aynı tavan değerde birleştiğinde ayrım kaydedilemez.\n\nDikkat: Parlak alanın bulunmasını otomatik hatalı pozlama sayma; amaç ve kaydedilen ayrıntı birlikte değerlendirilir."
@@ -1954,7 +1954,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "446dab679480e6c33ad2f889d919839cdbc52184c5685b1326cd1737e05129f1",
+    "sha256": "2f4619f9a0d90cea459fcfa2e9cd98bb6336bf41d79c221f59dfebfcc3cac03f",
     "lessonId": 1140883410,
     "lessonCourse": "Felsefe",
     "lessonText": "Bütün S’ler P’dir önermesinin değili, en az bir S’nin P olmamasıdır. Hiçbir S, P değildir önermesinin değili ise en az bir S’nin P olmasıdır. Gündelik dildeki bütün değil sözü, yanlış biçimde hiçbir diye okunursa mantıksal kapsam değişir.\n\nÇalışılmış örnek: Bütün araştırmacılar bu görüşü savunur önermesinin değili, bazı araştırmacıların görüşü savunmamasıdır biçimindedir.\nEvrensel olumlu önermeyi tek karşı örnek yanlışlar; hiçbiri sonucu gereğinden güçlüdür.\n\nDikkat: Değillemede yalnız yükleme değil, bütün ve bazı niceleyicilerinin birbirine dönüşmesine de dikkat et."
@@ -1982,7 +1982,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "4e3968ff6c4c982763f0b6508bbecc4f8baf385fc64de7b9308c7d9a9c60e0fe",
+    "sha256": "227076b8f57ef5e6553ea2155c4378c29b8571dfd14cabadf1e6d79f50f7af0f",
     "lessonId": 1090550553,
     "lessonCourse": "Felsefe",
     "lessonText": "Her öğrencinin okuduğu bir kitap vardır ifadesi, bütün öğrencilerin okuduğu tek bir kitabın bulunduğunu garanti etmez. İlkinde kitap öğrenciden öğrenciye değişebilir. Niceleyicilerin sırası, birbiriyle ilişkili nesnelerin aynı mı farklı mı olabileceğini belirler.\n\nÇalışılmış örnek: Her öğrencinin okuduğu bir kitap olması, hepsinin aynı kitabı okuduğu sonucunu garanti etmez.\n∀x∃y ile ∃y∀x aynı değildir; ilkinde y kişiye göre değişebilir.\n\nDikkat: Değişkenlerin sırasını yer değiştirmenin yalnız yazım farkı olduğunu sanma."
@@ -2010,7 +2010,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5b95d40680446e08eb4e99d0f8ff13fdfdcc3cf83f140c11acb59a1af7ce36f8",
+    "sha256": "85c26b960e4522dcbe05376642ebb5d79adaa9bf5824aa483e1d985e5c19addd",
     "lessonId": 4238397177,
     "lessonCourse": "Felsefe",
     "lessonText": "Birlikte yaşamak, akrabalık veya sayısal büyüklük gibi ilişkiler aynı mantıksal özellikleri taşımaz. Simetri, A’nın B ile ilişkili olmasından B’nin A ile ilişkili olmasını; geçişlilik ise A–B ve B–C’den A–C’yi gerektirir. Bu özellikler birbirini otomatik doğurmaz.\n\nÇalışılmış örnek: A, B’den uzunsa B, A’dan uzun değildir. Uzun olma ilişkisi simetrik değildir.\nA R B’den B R A çıkmadığı için simetri yoktur; uzunluk karşılaştırması geçişli olabilir.\n\nDikkat: İlişkinin gündelik adından değil, tanımlanmış koşulundan hareket et."
@@ -2038,7 +2038,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "4d32070b9e5448a0a466f44effdab8e1842ece0a28194c88ef1c47d5f79d6b43",
+    "sha256": "c4c9eb7ada7b901c3c259e55a28d1044b19f3d2d184cc1445acca4bfa7a365fe",
     "lessonId": 4288730034,
     "lessonCourse": "Felsefe",
     "lessonText": "Bir ilişkinin her durumda geçişli olduğu iddiasını yanlışlamak için ilk iki bağıntının doğru, sonuç bağıntısının yanlış olduğu bir örnek yeterlidir. Çok sayıda doğrulayıcı örnek, bu karşı örneği mantıksal olarak etkisiz kılamaz. İddianın kapsamı değişirse karşı örnek de yeniden değerlendirilir.\n\nÇalışılmış örnek: A’nın B’yi, B’nin C’yi tanıdığı fakat A’nın C’yi tanımadığı örnek, tanıma ilişkisinin daima geçişli olduğu iddiasını yanlışlar.\nGeçişliliğin iki öncülü sağlanırken sonucu sağlanmamıştır; uygun karşı örnek kurulmuştur.\n\nDikkat: Bir özelliğin bazı örneklerde görülmesi ile ilişkinin tanım gereği o özelliğe sahip olması ayrıdır."
@@ -2066,7 +2066,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "7c3f7ddf442753060c0933987ed7f310d578a70c3965a6f45b21cab8dc146cc4",
+    "sha256": "9a4813164fc07557296bac52d985314848fccaf9074a5bd2156db071f171ee64",
     "lessonId": 1472711008,
     "lessonCourse": "Felsefe",
     "lessonText": "Bir iddianın ampirik olarak sınanması, hangi gözlemin iddiayı destekleyeceğinin yanında hangi sonucun onunla bağdaşmayacağını da açıklamayı gerektirir. Her sonucu kendisiyle uyumlu gösteren bir açıklama, bilgi verici test üretmekte zorlanır. Sınanabilir olmak iddianın doğru olduğunu göstermez.\n\nÇalışılmış örnek: Bir açıklama her olası gözlemle bağdaşacak biçimde kurulmuşsa ampirik sınanma gücü sınırlıdır.\nAykırı olabilecek gözlem tanımlanmadan bilgi verici bir test kurmak zorlaşır.\n\nDikkat: Yanlış çıkma olanağı ile hâlihazırda yanlış olmayı aynı sayma."
@@ -2094,7 +2094,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f59ee2003d41e16a411ff4d157e775f494ff14b4f0ccaa716f9e730dfc84b118",
+    "sha256": "d3f2c2137813fcfe1e83bcfb563f257c38308025cc5c7f8fb03aefa0ba08a3ec",
     "lessonId": 1556599103,
     "lessonCourse": "Felsefe",
     "lessonText": "Deney öngörüsü çoğu zaman kuram, başlangıç koşulu, ölçüm aracı ve yardımcı varsayımlara birlikte dayanır. Beklenmeyen sonuçta hangi bileşenin sorunlu olduğu araştırılmalıdır. Bu durum her karşı kanıtı keyfî mazeretle dışlamaya izin vermez; bağımsız denetim ve yeni sınamalar gerekir.\n\nÇalışılmış örnek: Karşı kanıtı yalnız kuramı korumak için bağımsız sınaması olmayan ek kabulle açıklamak ad hoc savunma riski taşır.\nSırf olumsuz sonucu etkisiz kılan, bağımsız test üretmeyen ek varsayım açıklamanın bilgi değerini zayıflatabilir.\n\nDikkat: Test hatasını da kuram eleştirisini de önceden olanaksız ilan etme."
@@ -2122,7 +2122,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "0e63da04a9320a8728d3a77cf505137cd10fc8ef69afaa71ec9ac11102a6f398",
+    "sha256": "1eb2b237792aff13be44991d39a842e7c276f901d546ff741ef39510aaa5ee2f",
     "lessonId": 2523502975,
     "lessonCourse": "Felsefe",
     "lessonText": "Negatif özgürlük tartışmaları, dış müdahalenin bulunmaması üzerinde durur. Pozitif özgürlük tartışmaları ise kişinin kendini yönetmesi ve amaçlarını gerçekleştirebilmesi gibi boyutları öne çıkarabilir. Kavramların farklı yorumları vardır; biri ötekini tek cümleyle ortadan kaldırmaz.\n\nÇalışılmış örnek: Bir kişinin eylemine dışarıdan karışılmamasını merkeze alan yaklaşım negatif özgürlük kavramıyla ilişkilidir.\nNegatif özgürlük müdahale yokluğu boyutunu öne çıkarır; olumsuz veya kötü özgürlük demek değildir.\n\nDikkat: Bir hakkın hukuken tanınması ile o hakkı fiilen kullanabilecek koşulların bulunmasını özdeş sayma."
@@ -2150,7 +2150,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "1109a51c3982a8845404b742345f5f232c8625c05aef7d996a9daba2dc941e28",
+    "sha256": "7781449a015f8b592947cd9268ace7396dc0a4df6766d3e655836dc9f3a712db",
     "lessonId": 2439614880,
     "lessonCourse": "Felsefe",
     "lessonText": "Bir müdahalenin bir grubun seçeneklerini azaltırken başka bir grubun katılımını artırması, hangi özgürlük anlayışının ve kimin durumunun değerlendirildiğini görünür kılar. Gerekçe kurulurken amaç, araç ve etkilenen gruplar ayrılır. Kavramsal ayrım politika sonucunu tek başına belirlemez.\n\nÇalışılmış örnek: Bir politika kimseyi yasal olarak engellemiyor fakat yoksul grubun eğitime erişimini fiilen daraltıyor. İlk ifade müdahale yokluğunu, ikinci ifade ise gerçekleştirebilme olanağı boyutunu öne çıkarır.\nHukuken izin ile fiilî kapasite farklı sorulardır. Özgürlük anlayışı ve değerlendirilen grup açık belirtilmelidir.\n\nDikkat: Özgürlük sözcüğünün aynı tartışmada herkesçe aynı anlamda kullanıldığını varsayma."
@@ -2178,7 +2178,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "6935d16056ca18a6b094d0c436253ca9c50c8c2ae3ccf1655d2c4fa9d17f54a5",
+    "sha256": "7ad34eafe44c516532696b70d327c4be47119cddbd2148dad016d9b1ceb27a03",
     "lessonId": 3433898785,
     "lessonCourse": "Edebiyat",
     "lessonText": "Ancak, bu yüzden, üstelik gibi bağlayıcılar cümleler arasındaki karşıtlık, sonuç veya ek gerekçe ilişkisini görünür kılar. Bir cümlenin doğru bilgiyi taşıması, paragrafta doğru yerde bulunduğunu garanti etmez. Konu ve mantıksal işlev birlikte izlenir.\n\nÇalışılmış örnek: Yöntem hızlıydı. Ancak örneklem küçüktü cümlelerinde ikinci cümle ilk yargıya bir sınırlama getirir.\nAncak, olumlu hız yargısının kapsamını örneklem koşuluyla sınırlar.\n\nDikkat: Paragraf bütünlüğünü yalnız aynı anahtar sözcüğün tekrarına indirgeme."
@@ -2206,7 +2206,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "773f95ebcfc57dce7710f98a338fbbab2c4e75ae02c03c0b02283fe54ccfeca5",
+    "sha256": "18d781fc7924c19b43eb207fdcb97749f7058fa04db921236dfae1d4a17c1cac",
     "lessonId": 3484231642,
     "lessonCourse": "Edebiyat",
     "lessonText": "Bu yöntem, söz konusu eser veya o dönem gibi ifadeler önceki bir unsura gönderimde bulunabilir. Gönderimin belirsiz veya yanlış yerde olması metnin anlam akışını bozar. Cümle sıralama sorularında yalnız kronoloji değil, bu dilsel bağlar da kanıt olarak kullanılır.\n\nÇalışılmış örnek: Bu yaklaşım ifadesiyle başlayan cümlede yaklaşımın daha önce tanıtılmış olması gönderim bağı kurar.\nİşaret ifadesi önceki kavrama bağlanarak cümleler arasında dilsel ilişki oluşturur.\n\nDikkat: Bir işaret sözcüğüne metinde bulunmayan bir karşılık uydurarak sıralama kurma."
@@ -2234,7 +2234,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5ed4f4684ab75c2f202361bcc28b8eb20f4bfd76679db8a1352b675471e15b75",
+    "sha256": "83e15289e4b001ccb0f4130a64ef62219d5dba4ab945e6ae86c1e36804d748ad",
     "lessonId": 2025988794,
     "lessonCourse": "Edebiyat",
     "lessonText": "Bir eserin başarılı veya zayıf olduğuna ilişkin eleştirel yargı, hangi ölçüte dayandığını açıklamalıdır. Karakter tutarlılığı, dil, kompozisyon veya tarihsel bağlam farklı sorulardır. Kişisel beğeni eleştirinin parçası olabilir fakat örnek verilmeden evrensel sonuca dönüştürülmez.\n\nÇalışılmış örnek: Romanın bakış açısı kararsızdır yargısını birbiriyle çelişen anlatıcı bölümleriyle açıklamak gerekçeli eleştiriye örnektir.\nYargının dayanağı metin içindeki örneklerle görünür hâle getirilmiştir.\n\nDikkat: Yazarın yaşamına dair bir bilgi, her metinsel yorumu kendiliğinden doğrulamaz."
@@ -2262,7 +2262,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "8150ca19d9e654c6d635969abeda71761dbf984595403827d138fb0496319c59",
+    "sha256": "89b6f663828e637718d9b38a2c545ea8a960f03477d6c43b9994de6e0a28a063",
     "lessonId": 1975655937,
     "lessonCourse": "Edebiyat",
     "lessonText": "Eserin konusunu ve yayımlanma bilgilerini aktarmak tanıtıcı işlev taşıyabilir. Yorumun değerlendirmeye dönüşmesi, ölçüt ile metin örneği arasında gerekçeli bağ kurulmasını gerektirir. Bir paragraf iki işlevi birlikte de taşıyabilir; baskın amaç bağlamla belirlenir.\n\nÇalışılmış örnek: Yalnız yayınevi, basım yılı ve olay özeti veren paragrafın baskın işlevi tanıtma olabilir.\nBilgi sunulmuştur; açık başarı ölçütü ve değerlendirme gerekçesi henüz yoktur.\n\nDikkat: Sadece olumlu sıfatlar kullanmayı kanıta dayalı eleştiri yerine koyma."
@@ -2290,7 +2290,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "90f2be315a906b88857ba2791293baea975c3edb180df29f015c45ba51d24637",
+    "sha256": "9cfb6431946b382c098156d340f2dbde26534741d862402d00a92d8ee3bf8611",
     "lessonId": 2619539915,
     "lessonCourse": "Edebiyat",
     "lessonText": "Edebî akımlar, bir metindeki tek sıfattan değil anlatıcı tutumu, insan ve çevre tasarımı gibi özelliklerin birlikte değerlendirilmesinden anlaşılır. Realist gözlem ile natüralist çevre ve kalıtım vurguları yakınlaşabilir; aynı kavram değildir. Romantik duyarlılık ise olağanüstülük veya güçlü karşıtlıklarla desteklenebilir.\n\nÇalışılmış örnek: Davranışı özellikle kalıtım ve çevre koşullarıyla açıklayan anlatım natüralist eğilime yakındır.\nNatüralizm çevre ve kalıtımı belirleyici açıklamalar olarak öne çıkarabilir.\n\nDikkat: Her duygusal cümleyi romantik, her gerçek olaydan esinlenmiş eseri realist sayma."
@@ -2318,7 +2318,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5bdef26109e4e4f4b9d135a0cb4aeff282241347c661a398c60eb0888ee726b9",
+    "sha256": "3ab53e44e8b3ee83fa4461dd382c3901b18b05fedfda308efa23bb9eb9c838dd",
     "lessonId": 2669872772,
     "lessonCourse": "Edebiyat",
     "lessonText": "Natüralist eğilimli yorumda davranışın biyolojik ve toplumsal koşullarla açıklanması öne çıkar. Bu, bir kurmaca metnin gerçek bilimsel deney yerine geçtiği anlamına gelmez. Akım özellikleri ideal tiplerdir; eserlerde farklı eğilimler birlikte bulunabilir.\n\nÇalışılmış örnek: Bir romanda karakterin davranışı kalıtıma bağlanıyor. Bu anlatım natüralist eğilimi destekleyebilir; bilimsel iddia içinse ayrıca ampirik sınama gerekir.\nKurmaca temsil ile bilimsel kanıt farklı yöntemlerle değerlendirilir; edebî sahne biyolojik hipotezi deneysel olarak doğrulamaz.\n\nDikkat: Edebi tekniği bilimsel kuramın doğrulanmasıyla özdeşleştirme."
@@ -2346,7 +2346,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "6641cc61f24f19e54da2c4eb81ed5aa873d93a73ef0a16b64170bf836cd75e45",
+    "sha256": "56e4ad122cdd08e896d172cc869c355cadfe8d68d1c93849105ce612b80005f0",
     "lessonId": 1216852804,
     "lessonCourse": "Edebiyat",
     "lessonText": "Eksiltili ifadede cümlenin kimi öğeleri açık yazılmasa da bağlam anlamı tamamlamaya izin verir. Her kısa veya yüklemsiz söz otomatik anlatım bozukluğu değildir. Buna karşılık bağlamdan çıkarılamayan zorunlu öğe eksikliği anlamı belirsizleştirebilir.\n\nÇalışılmış örnek: Ben kıyıya, o istasyona ifadesinde ortak yüklemin bağlamdan tamamlanması mümkünse eksilti kullanımı söz konusu olabilir.\nYüklem açık söylenmez; önceki bağlam sayesinde tamamlanır.\n\nDikkat: Edebi amaçlı eksiltiyi, yanlışlık değerlendirmesinden önce bağlam içinde oku."
@@ -2374,7 +2374,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5a75debcd9775d07e725dd9cdb191222bef94e430da54d94d0b9707d8425d2da",
+    "sha256": "3abd90fb54914ea9f4045032c1ff14551f64949efe1b7954fd0f5a0c737ccef0",
     "lessonId": 1166519947,
     "lessonCourse": "Edebiyat",
     "lessonText": "Tezat, karşıt kavramları bir ilişki içinde karşılaştırırken oksimoron alışılmadık karşıtlıkları sıkı bir söz öbeğinde birleştirebilir. Okur yalnız sözcükleri işaretlemekle kalmayıp bu ilişkinin bağlamda nasıl bir anlam ürettiğini açıklamalıdır. Örnekler bu paket için yazılmıştır.\n\nÇalışılmış örnek: Bu görev için yazılmış sağır edici sessizlik söz öbeği, zıt anlamların sıkı birleşmesi bakımından oksimoron örneği olarak okunabilir.\nDuyusal olarak karşıt özellikler tek öbekte yoğunlaştırılmıştır; anlam bağlamla yorumlanır.\n\nDikkat: Aynı metinde iki zıt kelime bulunmasını, aralarında işlevsel ilişki kurulmasa da otomatik sanat sayma."
@@ -2402,7 +2402,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "b73933c7125e52d2eb38da7576c500be5c3a147ee3860d7d0357a96fdd142923",
+    "sha256": "db02d570735f410edf8c60650e09ca9080c9835fceb34875c2cdf66f93eb5374",
     "lessonId": 2227193223,
     "lessonCourse": "Matematik",
     "lessonText": "Çember denklemi önce tam kareye tamamlanır. x² ve y² katsayılarının eşit olması tek başına gerçek bir çemberi garanti etmez: kareler toplamının sağında kalan sayı yarıçapın karesi olmalı ve pozitif olmalıdır. Merkezin koordinatları parantez içindeki sabitlerin ters işaretlisidir.\n\nÇalışılmış örnek: x²+y²−6x+8y−11=0 çemberinin yarıçapı 6 birimdir.\n(x−3)²+(y+4)²=36 elde edilir; merkez (3,−4), yarıçap 6’dır.\n\nDikkat: Yarıçapı sağ taraftaki sayının kendisi sanma; karekökünü al."
@@ -2430,7 +2430,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "ad8faa1e526d3ff4ebe519ab5654c41d3eae0a35a6146085199ba1e16e71541b",
+    "sha256": "88cb40b03918f8dfc98d1bb3b668a6b3696a358373d6e40988548638984271b6",
     "lessonId": 2143305128,
     "lessonCourse": "Matematik",
     "lessonText": "Merkezden doğruya dik uzaklık yarıçapla karşılaştırılır. Uzaklık büyükse kesişme yok, eşitse tek teğet noktası, küçükse iki kesişme vardır. Çemberin kuvveti ise noktanın merkeze uzaklığının karesinden yarıçapın karesinin çıkarılmasıyla bulunur.\n\nÇalışılmış örnek: Merkezi (1,2), yarıçapı 3 olan çembere 3x+4y+c=0 doğrusunun teğet olabilmesi için c değerleri toplamı −22 olur.\nMerkez uzaklığı |11+c|/5=3 verir. c=4 veya −26; toplam −22’dir.\n\nDikkat: Negatif kuvvet noktanın içeride olduğunu gösterir; uzaklık negatif olmaz."
@@ -2458,7 +2458,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "c2f8ea42ea457669db0d75a03feeab18391f29ae788717fcd0c6cbc4a97fae84",
+    "sha256": "dfcb52c202a15475ca11fd395aaa53d7366e35ee14de9ef48273fa7f96bdf921",
     "lessonId": 3623942532,
     "lessonCourse": "Matematik",
     "lessonText": "Bir fonksiyonun bir noktada tanımlı olması, o noktada sürekli olmasına yetmez. Soldan ve sağdan limitler aynı sonlu sayıya yaklaşmalı, ardından bu ortak değer fonksiyonun o noktadaki değerine eşit olmalıdır. Sadeleştirilen ifade, ilk tanımda yasak olan noktayı otomatik olarak tanımlamaz.\n\nÇalışılmış örnek: x≠2 için f(x)=(x²−4)/(x−2) ve f(2)=a veriliyor. Süreklilik için a=dört seçilir.\nx≠2 iken ifade x+2’ye eşittir. Limit 4 olduğundan nokta değeri de 4 olmalıdır.\n\nDikkat: Cebirsel sadeleştirme, tanım kümesinden çıkarılmış noktayı kendiliğinden geri getirmez."
@@ -2486,7 +2486,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "9f6eb99b5cf5e78c00768f9bd81033930fcc504012827dabc124f696cc0473f5",
+    "sha256": "a6df16275cd32b1616f8c4c019ddec8d838678b3a836a57fdec527299fd220e2",
     "lessonId": 3573609675,
     "lessonCourse": "Matematik",
     "lessonText": "Parçalı bir fonksiyonun birleşme noktasında türevlenebilmesi önce süreklilik, sonra sol ve sağ türevlerin eşitliğini gerektirir. Eğimler aynı değilse grafikte köşe oluşabilir. Sürekli bir grafik mutlaka türevlenebilir değildir; mutlak değer bu ayrımın temel örneğidir.\n\nÇalışılmış örnek: f(x), x<2 için x², x≥2 için ax+b olarak tanımlanıyor. x=2’de türevlenebilmesi için b=−4 olmalıdır.\nTürev eşitliği a=4 verir. Süreklilikten 4=2a+b=8+b, dolayısıyla b=−4’tür.\n\nDikkat: Yalnız türev ifadelerini eşitleyip fonksiyon değerlerini denetlememek eksik çözümdür."
@@ -2514,7 +2514,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "2060bca47c176bcff81b0aed4c457d09900cbc4e801e6b0e7d0e6d7ed507659a",
+    "sha256": "4dcba270d3054ebb9f6afe23241e1f76af3cff7e958c57c73b47b28a25a7d944",
     "lessonId": 894016861,
     "lessonCourse": "Matematik",
     "lessonText": "Belirli integral işaretli bir toplamdır. Eğri x ekseninin altında kalıyorsa katkı negatiftir; geometrik alan ise negatif olamaz. Bu yüzden toplam alan hesabında önce köklerle aralıklar ayrılır ve her parçanın mutlak katkısı alınır.\n\nÇalışılmış örnek: y=x−1 doğrusu ile x ekseni arasında 0≤x≤3 aralığındaki toplam alan 5/2 birimkaredir.\n[0,1] üçgeninin alanı 1/2, [1,3] üçgeninin alanı 2’dir. Toplam 5/2 olur.\n\nDikkat: İntegralin sıfır olması, eğriyle eksen arasında hiç alan bulunmadığı anlamına gelmez."
@@ -2542,7 +2542,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "bf6f165c841e2852fe5768579eb505a272d0c45f9cca58121c1f108db9966bd5",
+    "sha256": "b08dbb278d5b8108de25b34303cf5c94b2956671ff6d24c427afc9418dd33264",
     "lessonId": 810128766,
     "lessonCourse": "Matematik",
     "lessonText": "İki grafik arasındaki alan, kesişme sınırları belirlendikten sonra üstteki fonksiyon eksi alttaki fonksiyon integraliyle bulunur. Üstlük sırası değişiyorsa integral bölünür. Sınırların ters yazılması işaret değiştirir; fiziksel alan yorumunu ayrıca korumak gerekir.\n\nÇalışılmış örnek: y=2x ve y=x² eğrileri arasında kalan sınırlı bölgenin alanı 4/3 olur.\nKesişimler 0 ve 2’dir. [0,2] aralığında 2x üstte; ∫(2x−x²)dx=4/3 bulunur.\n\nDikkat: Kesişme noktalarını varsayma; eşitlikten çöz ve aradaki bir noktada sırayı denetle."
@@ -2570,7 +2570,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "ec4c49c926db7d74b3b0d0ce519db997a254fd31f505a8755441fbd0800aeb42",
+    "sha256": "30e2d7b0b62d7503aa55936cd648017b3bbfb6321483f6db43897b5ed3652c97",
     "lessonId": 179687930,
     "lessonCourse": "Matematik",
     "lessonText": "Beklenen değer, olası sonuçların eşit ağırlıklı ortalaması değil, her sonucun olasılığıyla çarpılıp toplanmasıdır. Bir oyunun adil giriş bedeli, net kazancın beklenen değerini sıfıra getiren bedeldir. Beklenen sonuç tek bir denemede gerçekleşmek zorunda değildir.\n\nÇalışılmış örnek: X, 0 değerini 1/2, 4 değerini 1/4 ve 8 değerini 1/4 olasılıkla alıyor. E(X)=3 olur.\n0·1/2+4·1/4+8·1/4=3 bulunur. Sonuçların yalın ortalaması kullanılamaz.\n\nDikkat: Brüt ödül ile giriş bedeli çıkarılmış net kazancı karıştırma."
@@ -2598,7 +2598,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "eeedfb3242561980654e9225f635436ca2d12b63bf9688db6643d5ef78e9421c",
+    "sha256": "e7dba904e19c683a1dbe7f3fa8e584012567ae4f8f8ab3d124584965534f4bea",
     "lessonId": 129355073,
     "lessonCourse": "Matematik",
     "lessonText": "Y=aX+b dönüşümünde ortalama a ile ölçeklenip b kadar kayar. Varyans ise a² ile çarpılır; sabit kaydırma saçılmayı değiştirmez. Bağımsız toplamların varyansları toplanır, ancak bağımsızlık verilmeden kovaryans terimi yok sayılamaz.\n\nÇalışılmış örnek: Var(X)=4 iken Y=3X−7 için Var(Y)=36 olur.\nSabit kaydırma etkisizdir. Var(3X−7)=9Var(X)=36’dır.\n\nDikkat: Varyansın birimi kareseldir; standart sapmayı bulmak için karekök alınır."
@@ -2626,7 +2626,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "a49b932b6740bcfbf32a2cc6c23c4a7895d9841c74f4527f91fef17eff22dbb3",
+    "sha256": "1dbd6bce2e187c7d679feb39a66bfc0b1b9046f1c5527345383844d05f1db0b8",
     "lessonId": 147178075,
     "lessonCourse": "Fizik",
     "lessonText": "Kondansatörün sığası geometrisi ve aradaki ortamla belirlenir. Pil bağlı kalırsa potansiyel fark sabittir; pil ayrılıp yalıtılırsa serbest yük korunur. Dielektrik eklendiğinde enerji değişiminin yönü, hangi büyüklüğün sabit tutulduğuna göre değişir.\n\nÇalışılmış örnek: 4 μF kondansatör 10 V’a bağlanıyor. Depolanan enerji 200 μJ’dür.\nU=CV²/2=4·100/2=200 μJ. Birimler mikrofarad ve voltla uyumludur.\n\nDikkat: Aynı U=CV²/2 bağıntısında C ve V’yi bağımsız sabitler sanma."
@@ -2654,7 +2654,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "24d77f46672a91bd166e9fe1a5847873145c566db071349725a49e61af434f1b",
+    "sha256": "5152ab1fc9c275db9f780416c3e5825cce240575df7dc110437bcaf1d3644eec",
     "lessonId": 197510932,
     "lessonCourse": "Fizik",
     "lessonText": "Seri kondansatörlerde yük büyüklüğü aynı, paralel kondansatörlerde gerilim aynıdır. Eşdeğer sığa bu koşullardan türetilir. İki yalıtılmış kondansatör yük paylaştığında toplam yük korunabilir; depolanmış elektrostatik enerjinin tamamı korunmak zorunda değildir.\n\nÇalışılmış örnek: 6 μF ve 3 μF kondansatörler seri bağlandığında eşdeğer sığa 2 μF olur.\n1/Ceş=1/6+1/3=1/2 olduğundan Ceş=2 μF olur.\n\nDikkat: Eksilen elektrostatik enerji iletkenlerde ısı ve elektromanyetik ışınım gibi biçimlere dönüşebilir."
@@ -2682,7 +2682,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5da0e3a40cea6e1b62344712e9476d3f456bfe45dc2a8088287dc98e34450a58",
+    "sha256": "39424729521efcd5bb681117d9212cc11be701bcacb95da93561967b16286bcb",
     "lessonId": 3686239736,
     "lessonCourse": "Fizik",
     "lessonText": "Bir çerçeveden geçen manyetik akı BA cosθ ile bulunur; θ alan ile yüzey normali arasındaki açıdır. Alan, yüzölçümü veya açı değişirse akı değişebilir. Sabit manyetik alan içinde dönen bir bobinde de emk üretilebilir.\n\nÇalışılmış örnek: 200 sarımlı bobinde her sarımın akısı 0,03 Wb’den 0,01 Wb’ye 0,2 s’de düzgün azalıyor. Emk büyüklüğü 20 V’tur.\n|ε|=N|ΔΦ|/Δt=200·0,02/0,2=20 V bulunur.\n\nDikkat: Açı yüzeyle verilmişse normalle olan açıya dönüştür; sabit B, sabit akı demek değildir."
@@ -2710,7 +2710,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "a0b47a5cebb5da2c487e6a1f3115046ee14e11535f081ebed8ecb1a78baa3640",
+    "sha256": "5b2bfe0331b53f1b06ecd1888a0b049bc2d3ea598c07c15089eb88e2826e16c7",
     "lessonId": 3770127831,
     "lessonCourse": "Fizik",
     "lessonText": "İndüksiyon akımının oluşturduğu alan başlangıç alanını her zaman yok etmeye çalışmaz; akıdaki artış veya azalışa karşı koyar. Alan azalıyorsa mevcut yönü destekleyebilir. Hareketli iletkende emk, hızın alan ve çubuğa göre yönleriyle birlikte değerlendirilir.\n\nÇalışılmış örnek: Sayfaya dik manyetik akı ⊗ yönündeyken büyüklüğü azalıyorsa indüksiyon alanı sayfa içine yönündedir.\nLenz yasası azalmaya karşı koymak için başlangıç alanıyla aynı yönde bir alan gerektirir.\n\nDikkat: Akımın yönünü bulurken önce akının artış mı azalış mı gösterdiğini belirle."
@@ -2738,7 +2738,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "310abf5d770d3e699bf311ae8f63cd2ca03d7450540b8ba7d80155a57c1bb582",
+    "sha256": "f8dc3b65a11460e82fd6c6b02752964a2b4ea5a85e5fb2397a8c25ec94e7b0a4",
     "lessonId": 3321249329,
     "lessonCourse": "Fizik",
     "lessonText": "Aktivite, birim zamanda beklenen bozunma sayısıdır ve A=λN ile tanımlanır. Aynı izotopta λ sabit olduğundan aktivite ile henüz bozunmamış çekirdek sayısı aynı oranda azalır. Farklı izotopların aktivitesini yalnız örnek kütlesiyle karşılaştırmak yeterli değildir.\n\nÇalışılmış örnek: Başlangıç aktivitesi 640 Bq olan örnek dört yarı ömür sonra 40 Bq aktivite gösterir.\nA/A₀=(1/2)⁴=1/16; 640/16=40 Bq bulunur.\n\nDikkat: Yarı ömür süresi geçince bozunan toplam miktar her aralıkta aynı kalmaz."
@@ -2766,7 +2766,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "93dd991467c75a4437bfd0fce5f63e9974e3bf8832af6e693bb2b109927c1701",
+    "sha256": "7c008ddc0e04f6e5a3aff525a4d150e278b0d6d2c86f5d7b850a18857df1c39e",
     "lessonId": 3371582186,
     "lessonCourse": "Fizik",
     "lessonText": "Her yarı ömürde kalan miktar yarıya iner. Birden çok örnekte süreyi ortak zaman biriminde ifade edip her örneğin kendi yarı ömrünü kullanmak gerekir. Kararlı ürünlü ideal modelde ana çekirdek azalırken bozunma ürünü artar; ara ürün zincirlerinde ayrı denklemler gerekir.\n\nÇalışılmış örnek: Aynı sayıda ana çekirdeğe sahip iki örnekte λ₁=2λ₂ ise ilk aktivitelerin A₁/A₂ oranı 2 olur.\nA=λN bağıntısında N aynı olduğundan aktivite bozunma sabitiyle orantılıdır.\n\nDikkat: Kalan ve bozunan oranları birbirinin tümleyenidir; aynı yüzde değildir."
@@ -2794,7 +2794,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "cf0d5f8575810734e3bece62c58f3d91e61d8e2bfa32bd015f3514009587cc5e",
+    "sha256": "2a1b66a19e67510d40ae802c5082ec6eccda9bcc2833c83ebe1aae0fe0d138a4",
     "lessonId": 2336227590,
     "lessonCourse": "Fizik",
     "lessonText": "Kaymadan yuvarlanan rijit cismin kütle merkezi ilerlerken cisim kendi ekseni çevresinde döner. Toplam kinetik enerji mv²/2+Iω²/2, kaymama koşulu v=ωR’dir. Kütle dağılımı, aynı yükseklikten inen cisimlerin son hızını etkiler.\n\nÇalışılmış örnek: I=mR²/2 olan düzgün silindir v hızıyla kaymadan yuvarlanıyor. Toplam kinetik enerjisi mv²’nin 3/4 katıdır.\nÖteleme mv²/2, dönme (mR²/2)(v/R)²/2=mv²/4; toplam 3mv²/4’tür.\n\nDikkat: Dönme enerjisini yok saymak yuvarlanan cismi sürtünmesiz kayan noktasal cisimle karıştırır."
@@ -2822,7 +2822,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "3e8c1b2b3f206c38a8b7dcc16fd8f97afb90a4eb0f20caea8c3b70db39645836",
+    "sha256": "2070636d20dd883b8fc4799f655b01540161dbba4c07a80d959483445b6bdeb0",
     "lessonId": 2420115685,
     "lessonCourse": "Fizik",
     "lessonText": "İdeal sabit yüzeyde kaymadan yuvarlanma sırasında temas noktası anlık durgundur. Statik sürtünme dönmeyi sağlayabilir; mekanik enerjiyi mutlaka ısıya dönüştüren kayma sürtünmesiyle aynı rolü oynamaz. Yeterli sürtünme yoksa v=ωR koşulu bozulabilir.\n\nÇalışılmış örnek: Sabit ve rijit yüzeyde kaymadan yuvarlanan tekerleğin yüzeye temas eden noktasının anlık sürati 0 olur.\nKütle merkezinin öteleme ve dönmenin temas noktasındaki hızları ters yönlü eşit olduğundan toplam sıfırdır.\n\nDikkat: Kaymadan yuvarlanma varsayımını, her eğimde kendiliğinden sağlanan bir sonuç gibi kullanma."
@@ -2850,7 +2850,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "9c36a3ca2f745ae48564afc7e2c95cb6cb0f6abda9e0ceeb6b929743928a57bf",
+    "sha256": "551f79a30bba6958c41878dcebb97099eea5acaed7527430a8d3d8d6ad5846c4",
     "lessonId": 302496939,
     "lessonCourse": "Kimya",
     "lessonText": "İdeal ve tepkimeye girmeyen gazların aynı sıcaklık ve hacimde oluşturduğu toplam basınç, kısmi basınçların toplamıdır. Bir gazın mol kesri toplam mol içindeki payıdır; ideal karışımda bu pay basınç payına da eşittir. Kütle kesri ise farklı mol kütleleri nedeniyle aynı olmak zorunda değildir.\n\nÇalışılmış örnek: 2 mol He ve 3 mol Ne içeren ideal karışımın toplam basıncı 10 atm’dir. Ne’nin kısmi basıncı 6 atm olur.\nNe’nin mol kesri 3/5’tir. P_Ne=(3/5)·10=6 atm olur.\n\nDikkat: Kütleden verilen bileşimi önce mol sayısına dönüştür; gramları doğrudan toplayarak mol kesri kurma."
@@ -2878,7 +2878,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "add810b8ec2e611c32890951dbe7dbf2008009c667b3a8cd1867931bbd66653a",
+    "sha256": "d83ea06df8c793c42633dd679fda49c2dc27aba1f78b0bccd938b767ed64a2b4",
     "lessonId": 352829796,
     "lessonCourse": "Kimya",
     "lessonText": "Suyun üzerinde toplanan gazın ölçülen basıncı kuru gaz ile doymuş su buharının katkısını içerir. Kuru gazın molünü hesaplamak için su buharı basıncı toplamdan çıkarılır. Farklı kaplar birleştirilince de her bileşenin molü korunur; son hacim ve sıcaklık ortak denkleme yazılır.\n\nÇalışılmış örnek: Suyun üstünde 25 °C’de toplanan gazın toplam basıncı 760 mmHg, suyun buhar basıncı 24 mmHg’dir. Kuru gaz basıncı 736 mmHg’dir.\nDalton yasasına göre P_kuru=P_toplam−P_su=736 mmHg olur.\n\nDikkat: Su buharını çıkarmadan ideal gaz bağıntısı kullanmak, kuru gazın miktarını fazla hesaplatır."
@@ -2906,7 +2906,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "9cb759c2adaebefdd0a74bf3e3cb13b372b52a19d46ee0a2c843dfb3655667ec",
+    "sha256": "1790c8934d1cee3ba927e74be40b92e036687928136b97d289758cef4838eff2",
     "lessonId": 747235848,
     "lessonCourse": "Kimya",
     "lessonText": "Tek protonlu zayıf asit için Ka=x²/(C−x) yazılır. x iyonlaşan miktarı ve suyun katkısının ihmal edildiği durumda hidronyum derişimini gösterir. x≪C koşulu sağlandığında karekök yaklaşımı yapılabilir; bu koşul kontrol edilmeden her zayıf aside uygulanmaz.\n\nÇalışılmış örnek: Ka=10⁻⁵, C=0,1 M tek protonlu asitte x≪C yaklaşımıyla [H₃O⁺] yaklaşık 10⁻³ M olur.\n√(KaC)=√10⁻⁶=10⁻³ M olur. x/C=%1 olduğundan yaklaşım uygundur.\n\nDikkat: Zayıflık ile seyreklik farklıdır. Ka asidin denge özelliği, C hazırlanan çözeltinin derişimidir."
@@ -2934,7 +2934,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "c6609ee5dabfe65ed4ba95b0bc304ae62ed75501a4c646d8a64e1e838e1355d9",
+    "sha256": "515a7e22cf07e630a43ff2a9a6a0ad2a9ee89216fb771d92fbb13f38c6be5124",
     "lessonId": 831123943,
     "lessonCourse": "Kimya",
     "lessonText": "Zayıf asit yeterince iyonlaşmamışken [H₃O⁺]≈√(KaC) olur. Derişimi yüz kat azaltmak hidronyumu yaklaşık on kat azaltır ve pH’ı yaklaşık bir artırır. İyonlaşma yüzdesi ise artabilir; çok büyük seyreltmede suyun otoiyonlaşması ihmal edilemez.\n\nÇalışılmış örnek: Karekök yaklaşımının geçerli kaldığı bir zayıf asit çözeltisi yüz kat seyreltiliyor. pH yaklaşık 1 birim artar.\nHidronyum yaklaşık √100=10 kat azalır; −log ölçeğinde pH 1 artar.\n\nDikkat: pH değişimini kuvvetli asit gibi doğrudan derişim oranının logaritmasıyla hesaplama."
@@ -2962,7 +2962,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "10a46abb2259ede037a09d7118170e4b4b6eea5dda96fd93e4745205b9fb0eb9",
+    "sha256": "41ac675ec547687d18d6fc7e6a4a6dfc0d770d4a9faf8a247e078463cfdb1ef9",
     "lessonId": 3476568193,
     "lessonCourse": "Kimya",
     "lessonText": "Etkin çarpışma için yeterli enerjiye ve uygun yönelime ihtiyaç vardır. Sıcaklık artışı, etkinleşme enerjisini aşan taneciklerin oranını büyütür. Arrhenius bağıntısında aynı mekanizma için hız sabiti sıcaklığa üstel biçimde bağlıdır.\n\nÇalışılmış örnek: Bir tepkimede sıcaklık artışıyla hız sabiti yükselirken, aynı mekanizmanın etkinleşme enerjisi yaklaşık sabit kabul edilir.\nArrhenius modelinde sıcaklığın etkisi dağılım ve üstel terimdedir; Ea mekanizmanın engelidir.\n\nDikkat: Sıcaklık artınca etkinleşme enerjisinin otomatik olarak azaldığını söyleme; dağılım değişir."
@@ -2990,7 +2990,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "330e247fa55e6f47b5d49c9209d0ef0392b0427acb0948c23b696672fd43917c",
+    "sha256": "176949fdf6ac75ddc730ed2a4f0055d18b6e9af5cd0367b26dff3d376874ec52",
     "lessonId": 3526901050,
     "lessonCourse": "Kimya",
     "lessonText": "Katalizör alternatif bir mekanizma sunarak daha düşük etkinleşme engeli sağlayabilir. İleri ve geri süreçleri hızlandırır, fakat aynı sıcaklıkta tepkimenin ΔG° değerini veya denge sabitini değiştirmez. Dengeye ulaşma süresi ile denge bileşimi ayrı kavramlardır.\n\nÇalışılmış örnek: Aynı sıcaklıkta katalizör eklenen tersinir tepkimenin denge sabiti K değişmez.\nK yalnız sıcaklık ve standart termodinamik özelliklerle ilişkilidir; alternatif yol dengeyi değiştirmez.\n\nDikkat: Katalizörü dengeyi ürünlere kaydıran bir madde gibi yorumlama."
@@ -3018,7 +3018,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "8eb965f6036b13769b1016a00aeb8cdbbd29ed84d0d518e9d3a01bb6614fed76",
+    "sha256": "61dce5485a9c92613c9516d8813e318c91042c5f71ca647c95841874a9367bb1",
     "lessonId": 2533123158,
     "lessonCourse": "Kimya",
     "lessonText": "Aynı molekül formülü farklı atom bağlantıları içeriyorsa yapı izomerliği vardır. Bağlantılar aynı olduğu hâlde uzayda yerleşim değişiyorsa stereoizomerlik söz konusudur. Bir çift bağ etrafında dönmenin kısıtlanması, uygun gruplar varsa geometrik izomerliği mümkün kılar.\n\nÇalışılmış örnek: CH₃CH₂OH ile CH₃OCH₃ aynı formüle sahip fakat farklı atom bağlantılıdır. Aralarındaki ilişki yapı izomerliğidir.\nEtanol ile dimetil eterde bağlanma sırası ve fonksiyonel grup değişir; stereoizomer değildirler.\n\nDikkat: Her çift bağ cis-trans izomerliği göstermez; her çift bağlı karbon üzerindeki iki grup farklı olmalıdır."
@@ -3046,7 +3046,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "5847ba85ec3ad43c8fcc98343687962358f2e03d179aca9584605fc4903fd871",
+    "sha256": "0f026f260b9f2a9c7cbf8f22ffc475a94f244aba77ba39a20967257455ff863a",
     "lessonId": 2617011253,
     "lessonCourse": "Kimya",
     "lessonText": "Dört farklı gruba bağlı tetrahedral karbon, basit örneklerde kiral merkez oluşturabilir. Enantiyomerler birbiriyle çakışmayan ayna görüntüleridir. Bir molekülün tüm kiralite değerlendirmesi yalnız merkez saymaya indirgenemez; simetri nedeniyle mezo yapılar olabilir.\n\nÇalışılmış örnek: H, Cl, Br ve CH₃ gruplarına bağlı tetrahedral karbonun dört grubu farklıdır; bu karbon kiral merkez olabilir.\nDört farklı grup ayna görüntüsüyle çakışmayan iki düzenleniş olanağı verir.\n\nDikkat: Dört bağ görmek dört farklı grup görmek demek değildir; aynı iki grup varsa bu merkez kiral değildir."
@@ -3074,7 +3074,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "fa3a97d3a6de0baf5bb3d5e5f2d57c05a5331f5d3a5b4361d9521ee62d1e09f2",
+    "sha256": "c5896bb4a8f41d4caf43995bcd84100e0b5990526dd50a37ed8949be8687ef7c",
     "lessonId": 3322229021,
     "lessonCourse": "Biyoloji",
     "lessonText": "Ribozom mRNA’yı 5′→3′ yönünde üçlü kodonlarla okur. Başlangıç kodonu okuma çerçevesini belirler; dur kodonları amino asit ekletmez. Kodun eş anlamlı olması, bir amino asidin birden çok kodonla kodlanabilmesidir; her kodonun birden çok amino asit seçmesi değildir.\n\nÇalışılmış örnek: Başlangıçtan itibaren 90 nükleotitlik kodlayan bölümün son üçlüsü dur kodonudur. İdeal çeviride zincire eklenen amino asit sayısı 29 olur.\n90/3=30 kodonun biri sonlandırma içindir; amino asit kodlayan 29 kodon kalır.\n\nDikkat: Kodon sayısını protein uzunluğuna çevirirken sonlandırma kodonunu amino asit gibi sayma."
@@ -3102,7 +3102,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "2cc962d87bb60e9b37123b298a5ceaa1ae395da4f54f616376669aad6319eac6",
+    "sha256": "749f010a430cb28541893443cf52a510d518a05db1604bff325a0467ff2856a4",
     "lessonId": 3238340926,
     "lessonCourse": "Biyoloji",
     "lessonText": "Baz değişimi aynı amino asidi koruyabilir, başka bir amino aside veya erken dur kodonuna yol açabilir. Kodlayan bölgede üçe bölünmeyen ekleme/silme ise aşağı akımdaki okuma çerçevesini kaydırabilir. Her mutasyonun aynı şiddette sonuç doğurması beklenmez.\n\nÇalışılmış örnek: Kodlayan dizinin ortasından tek nükleotit silinmesi, sonraki kodonlarda çoğunlukla okuma çerçevesi kaymasına yol açar.\nBir bazlık silinme üçlü gruplamayı değiştirir. Etki silinmenin aşağı akımında yayılabilir.\n\nDikkat: Bir nükleotit değişimi ile bir kodon eklenmesini aynı çerçeve etkisiyle değerlendirme."
@@ -3130,7 +3130,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "03d692507edf8fcff2f7fd871a6aca1228c893ce0323d32fdbf473481233bcae",
+    "sha256": "f96fd945718cd76f6be1b558790277827b80e0633a31ee8678016ccf8218d985",
     "lessonId": 3030788342,
     "lessonCourse": "Biyoloji",
     "lessonText": "Su, diğer koşullar eşitken daha yüksek su potansiyelinden daha düşük su potansiyeline doğru hareket eder. Çözünen maddeler ozmotik potansiyeli düşürür; pozitif basınç toplam potansiyeli yükseltebilir. Bu yüzden iki hücre arasındaki akış yalnız şeker miktarıyla kestirilemez.\n\nÇalışılmış örnek: A hücresinin su potansiyeli −0,3 MPa, B’ninki −0,8 MPa’dır. Geçirgen bağlantıda suyun net yönü A’dan B’ye olur.\n−0,3 daha yüksek, −0,8 daha düşük potansiyeldir. Su yüksekten düşüğe gider.\n\nDikkat: Negatif sayılarda daha yüksek potansiyel, sıfıra daha yakın olan değerdir."
@@ -3158,7 +3158,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "65719fca0151d91ff77fe7bfb00e3eb5752a09a89cf19904b70cbc7cc1cdd846",
+    "sha256": "6310dd9eda2f96928e2b9216b39d5f5ff52865e9f1a8c41857e8fc4e52581d76",
     "lessonId": 360438087,
     "lessonCourse": "Biyoloji",
     "lessonText": "Lojistik modelde dN/dt=rN(1−N/K) kullanılır. N küçükken büyüme üstele yaklaşabilir; N, K’ye yaklaştıkça kaynak kısıtı net büyümeyi azaltır. K bütün zamanlar için değişmez bir tür özelliği değil, belirli çevre koşullarındaki taşıma kapasitesidir.\n\nÇalışılmış örnek: Lojistik modelde N=K olduğunda r pozitif olsa da net büyüme hızı 0 olur.\n(1−N/K) çarpanı sıfırdır. Doğum ve kayıpların net dengesi modelde sıfır büyüme verir.\n\nDikkat: Büyüme hızı ile nüfus büyüklüğünü ayır: en yüksek nüfus, en hızlı artış noktası değildir."
@@ -3186,7 +3186,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "552825910e9ff9d36c524f689dd765f0ce429ee57d0dcb58565d04507e86d70f",
+    "sha256": "4d2ee8bb3cd8c129e9edc4de66c4fc58de0dc82d972fa5e91e6d6c1926475839",
     "lessonId": 276549992,
     "lessonCourse": "Biyoloji",
     "lessonText": "Besin rekabeti ve bulaşıcı hastalık gibi süreçler yoğunlukla güçlenebilir. Sert don veya ani yangın ise yoğunluktan bağımsız önemli kayıp yaratabilir. Gerçek popülasyonlar mevsim, göç ve gecikmeli etkiler yüzünden basit eğriyi tam izlemez.\n\nÇalışılmış örnek: Kalabalık arttıkça bulaşmanın kolaylaşması yoğunluğa bağlı sınırlayıcı etkiye örnektir.\nTemas sıklığı ve bulaşma yoğunlukla artabilir; bu yoğunluğa bağlı geri beslemedir.\n\nDikkat: Lojistik eğriyi gözlem verisinin değişmez kuralı değil, varsayımlı bir model olarak oku."
@@ -3214,7 +3214,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "521cfa7292cca0418efd9b908b776cd80444d39b9334be29689a093fbe0d3cf2",
+    "sha256": "69e53549ab31e8f4beb1992b4e01503455c877f6684cb41dead6ad2eafcfcb01",
     "lessonId": 1244901032,
     "lessonCourse": "Biyoloji",
     "lessonText": "Özgül bağışıklıkta bir antijene uygun reseptörü olan lenfositler seçilip çoğalır. B hücreleri plazma hücrelerine dönüşerek antikor salgılayabilir; sitotoksik T hücreleri ise uygun sunumla enfekte hücreleri hedefler. Bu iki yol aynı işi aynı araçla yapmaz.\n\nÇalışılmış örnek: Antikoru yüksek miktarda salgılayan, farklılaşmış B hücresine plazma hücresi denir.\nAntijenle etkinleşen B hücrelerinin bir kısmı antikor üreten plazma hücrelerine farklılaşır.\n\nDikkat: Antikorların bütün enfekte hücrelerin içine girerek virüs çoğalmasını doğrudan durdurduğunu varsayma."
@@ -3242,7 +3242,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "d358b9e49301441de863fd251442d1be66beaba2953c3495108f3219ca4bc412",
+    "sha256": "bfd075b8cb6876dacf3d23e96552e59f4d222a20c168f40dbbcb97ae4b61e780",
     "lessonId": 1328789127,
     "lessonCourse": "Biyoloji",
     "lessonText": "İlk karşılaşma sonrası kalan bellek hücreleri, aynı antijenle yeniden karşılaşmada daha hızlı ve güçlü bir yanıt sağlayabilir. Yanıtın özgüllüğü nedeniyle bir etkene karşı bellek bütün başka etkenlere otomatik koruma oluşturmaz. Hücresel ve humoral bellek birlikte ele alınır.\n\nÇalışılmış örnek: Aynı antijenle ikinci karşılaşmadaki daha hızlı yanıtın önemli nedeni bellek hücrelerinin bulunmasıdır.\nBellek lenfositleri daha önceden oluşmuş özgül yanıt potansiyelini korur.\n\nDikkat: Belleği hazır antikor aktarımıyla özdeş sayma; hücresel süreç ve süre farklıdır."
@@ -3270,7 +3270,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "d2419c133fb1f6ce25b7fe1fa505a62a7d1be59885f560d84b44ae61d161a5c6",
+    "sha256": "58d52fdd6e1805652d55cf8d91010fc78cdf68cdc764f7f430149bd2565f5032",
     "lessonId": 3841048517,
     "lessonCourse": "Teknoloji",
     "lessonText": "CIDR gösteriminde /n, IPv4 adresinin ağ öneki için ayrılmış bit sayısını belirtir. Kalan 32−n bit, o önek altındaki adres sayısını belirler. Klasik çok erişimli bir alt ağda ağ ve yayın adresi genellikle uç bilgisayara atanmaz; /31 ve /32 gibi özel kullanımlar ayrı değerlendirilir.\n\nÇalışılmış örnek: Klasik IPv4 /26 alt ağında toplam adres sayısı 64 olur.\n32−26=6 ana bilgisayar biti vardır; 2⁶=64 toplam adres bulunur.\n\nDikkat: Bütün IPv4 alt ağlarında iki adresi körlemesine çıkarmak doğru değildir; sorunun kullanım varsayımını izle."
@@ -3298,7 +3298,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "911fa89bec2b8a37b3b9764efae96c03416e800f09fa5f5f2a7c66872032dc08",
+    "sha256": "4dcef1597aa20431f79c2c64cd995924d7f7e99c659fc7176de0456f107e20fe",
     "lessonId": 3757160422,
     "lessonCourse": "Teknoloji",
     "lessonText": "Aynı görünen ilk üç ondalık alan tek başına aynı alt ağı garanti etmez; maske belirleyicidir. Adres ile maskenin bit düzeyinde VE işlemi ağ adresini verir. Alt ağ küçüldükçe adres bloklarının başlangıçları ve sınırları değişir.\n\nÇalışılmış örnek: 192.0.2.130/26 adresinin ağ adresi 192.0.2.128 olur.\nSon oktet 64’lük bloklara ayrılır. 130, 128–191 bloğunda bulunur.\n\nDikkat: Adresin noktalı ondalık yazımı gösterimdir; ağ sınırları bit düzeyinde tanımlanır."
@@ -3326,7 +3326,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "44d6e9286f0f102f49b74f81de8cdda1fbcd4faef0e32a6d3ca1bbc21dc54acf",
+    "sha256": "ca240825318b3606dec47d39824c1050c3ed684fbd555b059d19701840af631e",
     "lessonId": 2438361406,
     "lessonCourse": "Teknoloji",
     "lessonText": "Açık anahtarlı şemalarda iki anahtar farklı rollere sahiptir. İmza üretme işlemi özel anahtarla, doğrulama ise karşılık gelen açık anahtarla yapılır. İmza bütünlük ve anahtar sahipliğiyle ilgili kanıt sağlar; tek başına veriyi gizlemez veya imzalanan her iddianın doğru olduğunu kanıtlamaz.\n\nÇalışılmış örnek: Açık anahtarlı dijital imzada imzayı üretmek için kullanılan gizli anahtar özel anahtardır.\nÖzel anahtar imza üretir; açık anahtar doğrulamaya yarar.\n\nDikkat: Şifreleme ile imzayı aynı işlem gibi anlatmak hangi güvenceye ihtiyaç duyulduğunu gizler."
@@ -3354,7 +3354,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "eac29283b6f2e448d2db190774bc177d2d97927cafdcbc2566fa2971beb238a0",
+    "sha256": "c5d41fae731844f00c203753f0ff653bfc75dc70b113d6dcf5c912d82f95b64f",
     "lessonId": 2522249501,
     "lessonCourse": "Teknoloji",
     "lessonText": "Dijital sertifika bir açık anahtarı kimlik veya alan adı gibi bilgilerle, belirli bir verenin imzası altında ilişkilendirir. Doğrulama zincir, geçerlilik süresi, kullanım amacı ve ad eşleşmesi gibi koşulları birlikte denetler. Kendinden imzalı olmak matematiksel imzayı geçersiz yapmaz; güven dayanağını ayrı kurmayı gerektirir.\n\nÇalışılmış örnek: Bir alan adı sertifikasının başka bir alan adına sunulması, imza zinciri geçerli olsa bile ad eşleşmesi denetiminde sorun oluşturur.\nSertifikadaki yetkili adlarla istenen hizmetin adı eşleşmelidir.\n\nDikkat: Sertifika zincirinin doğrulanması web sayfasındaki her içeriğin gerçek veya iyi niyetli olduğunu garanti etmez."
@@ -3382,7 +3382,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "ada68f870a5adfe7e882ba123956f074a0db8daf42112519f53b7739267ffc11",
+    "sha256": "631a50b4107b6af6ccb932cca4a28f021e301b822525e6f01fc920861dce9fb0",
     "lessonId": 178018031,
     "lessonCourse": "Teknoloji",
     "lessonText": "Pozitif sınıfın az olduğu veri kümesinde her girdiyi negatif sayan model yüksek doğruluk gösterebilir. Kesinlik, pozitif tahminlerin ne kadarının doğru olduğunu; duyarlılık ise gerçek pozitiflerin ne kadarının yakalandığını ölçer. Hata maliyetleri ve eşik birlikte değerlendirilir.\n\nÇalışılmış örnek: 1000 örneğin 20’si pozitiftir. Hepsine negatif diyen modelin doğruluğu yüzde 98 olur.\n980 doğru negatif /1000=0,98; buna karşın pozitifleri yakalama oranı sıfırdır.\n\nDikkat: Sınıf sıklığını okumadan yalnız doğruluk yüzdesiyle model seçme."
@@ -3410,7 +3410,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "10ef0a43f0ccf5bf00107018a9efed1d71ba8d6086459701a2055e011edd369d",
+    "sha256": "96eae5993392217b617bbd89c6422ac30a093d7823a516b07132c4ff71968e28",
     "lessonId": 94129936,
     "lessonCourse": "Teknoloji",
     "lessonText": "Ön işleme istatistiklerini tüm veriden hesaplamak veya test sonucuna bakarak sürekli model seçmek, değerlendirme bilgisini eğitime sızdırabilir. Eğitim, doğrulama ve test rollerinin ayrılması bu iyimserliği azaltır. Zaman sıralı veride geleceğin geçmişi tahmin etmesine izin verilmemelidir.\n\nÇalışılmış örnek: Aynı hastanın ardışık ölçümleri rastgele satır bölmesiyle hem eğitimde hem testte yer alıyor. Yeni hastaya genelleme hedefinde uygun ayırma birimi hasta kimliği olmalıdır.\nİlişkili kayıtların iki kümeye dağılması hastaya özgü bilgiyi sızdırabilir. Kişi bazında grup bölmesi yeni kişiye genellemeyi daha iyi sınar.\n\nDikkat: Rastgele bölmenin her veri türünde güvenli olduğunu varsayma; aynı kişi veya zaman serisi iki tarafta bulunabilir."
@@ -3438,7 +3438,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "bd68d9acd808e87c085aec0a285236c9b37952bf4efac2bd450115e4db506107",
+    "sha256": "381c0bf7f1ca4fd74a6ffe86c11d3f495979db9aaf7dc6dad91066c949f4e886",
     "lessonId": 1062480976,
     "lessonCourse": "Teknoloji",
     "lessonText": "İki işlemin aynı eski değeri okuyup ayrı yeni değer yazması güncellemelerden birinin kaybolmasına yol açabilir. Tek tek okuma ve yazmaların hatasız olması bütün diziyi atomik yapmaz. Atomik güncelleme, kilit veya uygun eşzamanlılık denetimi işlemin bütününü korumalıdır.\n\nÇalışılmış örnek: İki iş parçacığı sayaç 10 iken okuyup her biri 11 yazarsa beklenen 12 yerine 11 kalır. Bu kayıp güncelleme örneğidir.\nHer ikisi aynı eski değerden hesapladığı için artışlardan biri son duruma yansımaz.\n\nDikkat: Sıralı çalışınca doğru olan kodun eşzamanlı çalışmada da doğru olduğunu varsayma."
@@ -3466,7 +3466,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "3dc2ed35292ef79dcb812e221c21f8814771fb39bfb6229b36ef1fc4cffa3e21",
+    "sha256": "a494ab9903380113fd48f5a2b1ac25e63e7e4cbe5a561b862f65751e11f2ab29",
     "lessonId": 1146369071,
     "lessonCourse": "Teknoloji",
     "lessonText": "Veritabanı işlemleri eşzamanlılığı farklı izolasyon güvenceleriyle yönetir. Daha güçlü yalıtım da uygulamanın seri hale getirme hatalarında yeniden deneme gereksinimini ortadan kaldırmaz. Bir işlemin başarısızlık sonrası yeniden denenmesi, dış yan etkiler için ayrıca tasarlanmalıdır.\n\nÇalışılmış örnek: Serializable düzeyinde çakışma nedeniyle iptal edilen işlem için uygulamanın uygun durumda yeniden deneme tasarlaması gerekir.\nSeri hale getirme hataları güçlü izolasyonda normal bir eşzamanlılık sonucu olabilir.\n\nDikkat: İşlem içindeki atomiklik ile e-postanın iki kez gönderilmemesi gibi dış sistem güvencelerini aynı sayma."
@@ -3494,7 +3494,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "7bea9f7f486df5d6bcfcc50f7729c83be82b6e55da3b1ca93c1061de62f05148",
+    "sha256": "fe3a43303e5e14a48d742bd4324a188e3d31f6ede9a5dbbe9c8acb23f9a8b310",
     "lessonId": 275163550,
     "lessonCourse": "Psikoloji",
     "lessonText": "Önceden öğrenilmiş bilgi yeni bilgiyi hatırlamayı zorlaştırıyorsa proaktif girişim; yeni öğrenme eski bilginin hatırlanmasını zorlaştırıyorsa retroaktif girişim söz konusudur. Yön, hangi öğrenmenin diğerini etkilediğine göre belirlenir. Unutma tek bir nedene indirgenemez.\n\nÇalışılmış örnek: Yeni öğrendiği telefon şifresini girmek isterken sürekli eski şifresini yazan kişide proaktif girişim örneği vardır.\nEski öğrenme yeni hedefin geri getirilmesini engelliyor; yön eskiden yeniye doğrudur.\n\nDikkat: Önce ve sonra sözcüklerini değil, engellenen hedef anının hangi döneme ait olduğunu izle."
@@ -3522,7 +3522,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "2741bcf2c555f8286b8a519cf047a6c5517d5bbfe2ffcedef10828704bc5222e",
+    "sha256": "41771c123880629c64d91e8e2a58c17057af7d90eb8f329a6fc3989d9c3a0b80",
     "lessonId": 359051645,
     "lessonCourse": "Psikoloji",
     "lessonText": "Bir bilginin tanıdık gelmesi, onun nereden öğrenildiğinin doğru hatırlandığı anlamına gelmez. Kaynak izleme hataları, duyulan bir ifadenin gerçekten görülmüş olay sanılması gibi karışıklıklara yol açabilir. Olay sonrası bilgi ve yönlendirici sorular hatırlama raporunu etkileyebilir.\n\nÇalışılmış örnek: Bir cümleyi rüyada mı yoksa gerçek konuşmada mı duyduğunu karıştırmak kaynak izleme hatasıdır.\nHatırlanan içeriğin kökeni yanlış atanmıştır.\n\nDikkat: Kişinin anısından emin olması, doğruluk için tek başına bağımsız kanıt değildir."
@@ -3550,7 +3550,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "4e7fd1b55460b220356f0de9345cbcc9bd33c6c64840951cde856a444626bedc",
+    "sha256": "38a04205e37ea5f42c2b2d28dd86812aaeecf038c8e2ceb8506e15b228c2d1b0",
     "lessonId": 1719427365,
     "lessonCourse": "Psikoloji",
     "lessonText": "Çok kolay testte puanlar üst sınıra yığılırsa tavan etkisi, çok zor testte alt sınıra yığılırsa taban etkisi oluşabilir. Bu yığılmalar farklı yetenek düzeylerini veya müdahale etkilerini ayırmayı zorlaştırır. Testin güçlüğü hedef grupla birlikte düşünülmelidir.\n\nÇalışılmış örnek: Çok kolay sınavda öğrencilerin neredeyse tamamı en yüksek puanı alıyorsa tavan etkisi söz konusu olabilir.\nÜst sınıra yığılma yüksek düzeydeki farklılıkların görünmesini sınırlar.\n\nDikkat: Puanların birbirine yakın olması, katılımcıların gerçek özelliklerinin mutlaka aynı olduğunu göstermez."
@@ -3578,7 +3578,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "60c48ffab24eb6537880f64a72bce813826cf85cc86ae0e53e077bbdf312f407",
+    "sha256": "e6ae6ca8d2e92243f569809227c520b0fc1b5c64ad2404e7d0dbc9d7abeaa3aa",
     "lessonId": 1635539270,
     "lessonCourse": "Psikoloji",
     "lessonText": "Bir araç farklı ölçümlerde tutarlı sonuç verebilir fakat hedeflenen yapının yerine başka bir özelliği ölçebilir. İç tutarlılık, test-tekrar test ve ölçüt ilişkileri ayrı sorulara yanıt verir. Tek bir katsayı bütün geçerlik iddialarını doğrulamaz.\n\nÇalışılmış örnek: Bir araç aynı kişiye iki yakın zamanda benzer sonuçlar veriyorsa bu bulgu doğrudan test-tekrar test güvenirliğini destekler.\nZamansal kararlılık incelenmiştir; hangi yapının ölçüldüğü ayrıca değerlendirilir.\n\nDikkat: Tutarlı biçimde aynı hatayı yapan ölçüm güvenilir görünebilir; bu geçerliği garanti etmez."
@@ -3606,7 +3606,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "8dd8d956c7266aa8b749e3a283ae6c9e7e5d40af5025e24e8c5efa528680a25c",
+    "sha256": "cc0d61409f112baf229007d284b206dfbb87149feb60dfbb15cb1944bf359a51",
     "lessonId": 2301817804,
     "lessonCourse": "Psikoloji",
     "lessonText": "İki değişken birlikte değişse de aralarında doğrudan nedensellik bulunmayabilir. Ortak bir üçüncü etken her ikisini de etkileyebilir. Rastgele atama ve uygun kontrol, bu alternatifleri azaltmaya yardımcı olur; gözlemsel düzeltme bütün bilinmeyen etkenleri otomatik yok etmez.\n\nÇalışılmış örnek: Sıcaklık hem dondurma satışını hem yüzmeye bağlı olayları artırıyorsa, satış ile olay arasındaki ilişkide sıcaklık karıştırıcı değişken olabilir.\nOrtak neden iki gözlemi birlikte etkileyerek doğrudan bağ izlenimi yaratabilir.\n\nDikkat: Korelasyondan nedenin yönünü veya gizli ortak nedeni tek başına çıkarma."
@@ -3634,7 +3634,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "af74ceee9f5580ed76700dda296fd9e77e023fd37e4a3c64a28a21de1b32d7c2",
+    "sha256": "ae6875dddb95348ec0a101cf0f25391d6ab5e29ff3a42d71a9c9a4ff87ad4960",
     "lessonId": 2251484947,
     "lessonCourse": "Psikoloji",
     "lessonText": "Aracı değişken, öne sürülen nedensel zincirin içinde yer alır. Karıştırıcı ise incelenen iki değişkenin ortak nedenlerinden biridir. Aynı istatistiksel modele eklenmeleri aynı anlama gelmez; yanlış değişkeni kontrol etmek ilgilenilen etkinin bir bölümünü silebilir.\n\nÇalışılmış örnek: Eğitimin beceriyi, becerinin iş bulmayı artırdığı modelde beceri aracı değişken olarak ele alınır.\nBeceri, ileri sürülen eğitim→beceri→iş yolunun içindedir.\n\nDikkat: Diyagramdaki oklar tek başına kanıt değildir; araştırma tasarımı ve zaman sırası gerekir."
@@ -3662,7 +3662,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "243283cf1ea8e23710b87a17a15102e449a391cbeabac24c7f1498ca93ef2d50",
+    "sha256": "72579738a276b12ff7abbc0db7b419e40a1969e621d7c520dff7605d8b60797f",
     "lessonId": 2051254963,
     "lessonCourse": "Psikoloji",
     "lessonText": "Öğrenilmiş tepkinin başlangıçtaki uyarana benzeyen başka uyaranlarda görülmesi uyaran genellemesidir. Benzer uyaranları sonuçlarına göre ayırabilme ise ayırt etmedir. Bu süreçler kavram öğrenme ve günlük davranışlarda birlikte bulunabilir.\n\nÇalışılmış örnek: Bir tona koşullanmış tepkinin ona yakın başka frekanstaki tona da verilmesi uyaran genellemesi örneğidir.\nBenzer uyaran yeni öğrenme olmaksızın benzer tepkiyi çağırabilir.\n\nDikkat: Genelleme ile bir uyaranın etkisine alışarak yanıtın azalmasını aynı sayma."
@@ -3690,7 +3690,7 @@
     "shareAlike": false,
     "accessedAt": "2026-10-17",
     "changes": "Bu derse özel geometri sıfırdan kodla oluşturuldu; dış eser/fotoğraf veya font dosyası içe aktarılmadı. Şablonun yalnız rengini/metnini değiştirme yöntemi kullanılmadı.",
-    "sha256": "f2a8d7efc1e627891328a3c110d1e8b9fc8a4739df2f290e2f8e1383983b30da",
+    "sha256": "c19ac54dc66266f4fdcfbba62b48bb6b78eb12cf06251be12b66f0aeff73d847",
     "lessonId": 2101587820,
     "lessonCourse": "Psikoloji",
     "lessonText": "Bir becerinin yeni görevde performansı kolaylaştırması olumlu, zorlaştırması olumsuz transfer olarak incelenebilir. Yalnız aynı soruyu ezberden çözebilmek aktarımı kanıtlamaz. Yapısal olarak benzer fakat yüzey ayrıntıları farklı problemler, öğrenmenin kapsamını sınamak için kullanılabilir.\n\nÇalışılmış örnek: Bir programlama dilinde öğrenilen döngü mantığının başka dilde benzer görevi kolaylaştırması olumlu transfere örnektir.\nÖnceki bilgi yeni görevin performansına yardımcı olmuştur.\n\nDikkat: Yeni bağlamda başarısızlık önceki hiçbir şeyin öğrenilmediğini zorunlu olarak göstermez; transfer sınırlı olabilir."

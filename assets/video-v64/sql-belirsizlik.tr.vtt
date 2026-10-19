@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.180
+Veri tabanında bilinmeyen değer,
+yanlış değerle aynı şey değildir.
+
+00:00:04.180 --> 00:00:07.960
+Mantıkta üçüncü bir durum vardır.
+
+00:00:08.340 --> 00:00:11.768
+Doğru veya bilinmeyen ifadesi
+doğrudur. Bilinmeyen hangi değerde
+
+00:00:11.768 --> 00:00:15.196
+olursa olsun sonuç değişmez.
+
+00:00:15.576 --> 00:00:18.732
+Yanlış ve bilinmeyen ifadesi
+yanlıştır. Bilinmeyenin değili ise
+
+00:00:18.732 --> 00:00:21.888
+yine bilinmeyendir.
+
+00:00:22.268 --> 00:00:25.741
+Satır süzen koşul yalnız doğru
+sonuçları geçirir. Bilinmeyen sonuç
+
+00:00:25.741 --> 00:00:29.215
+veren satır elenir.
+
+00:00:29.595 --> 00:00:34.386
+Kısıt kontrolü farklıdır: bilinmeyen
+sonuç tek başına ihlal sayılmaz.
+
+00:00:34.386 --> 00:00:39.177
+Boşluğu yasaklamak için ayrı bir boş
+olamaz kısıtı gerekir.

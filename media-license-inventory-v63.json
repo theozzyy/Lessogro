@@ -832,7 +832,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "c1dd3aa473218fb9521eb690536b42e89a1351ab5ecef5da8185a2fe75cc4701",
+    "sha256": "0254004d2b4d02873fa82b63b6d7731c7981d2ce44a6265e283acb53c53dfea8",
     "lessonId": 3364308838,
     "lessonCourse": "Fizik",
     "lessonText": "Durgun ve yoğunluğu sabit sıvıda basınç artışı ρgh ile bulunur. Aynı sıvıda, aynı açık yüzeyin altında eşit derinlikler eşit basınç verir. Kabın genişliği toplam kuvveti etkileyebilir; basıncı doğrudan belirlemez.\n\nDikkat: Basınç ile tabana etkiyen kuvveti ayır: kuvvet için ayrıca alan gerekir."
@@ -858,7 +858,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "b4befe9d54abc82cd79010a5bfd1c88109c84167f4c9613c1a531c905dfff688",
+    "sha256": "6f0c531e93e050fefae1cbcfc64d9a363b4976b2f9c451a4400278a2d5af301d",
     "lessonId": 3448196933,
     "lessonCourse": "Fizik",
     "lessonText": "Manometrik basınç ortam basıncına göre farkı anlatır. Açık kaptaki sıvıda mutlak basınç, atmosfer basıncıyla sıvı katkısının toplamıdır. İki derinlik arasındaki fark hesaplanırken ortak yüzey basıncı çıkar.\n\nDikkat: ρgh bağıntısını değişken yoğunluklu atmosferin tamamına sabit yoğunlukla uygulama."
@@ -884,7 +884,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "905baa34172b1ee76dcf2b833e024c8f58d423dc968aa7f6884aa87da4d604e5",
+    "sha256": "e28d90f2cbe45eccb78b01cc6acf03cc9ca39c806d493434612940d3452d0f95",
     "lessonId": 328928535,
     "lessonCourse": "Fizik",
     "lessonText": "Ohmik dirençte P=VI=I²R=V²/R bağıntıları aynı durumu anlatır. Hangisinin kullanılacağı sabit tutulan büyüklüğe bağlıdır. Sabit gerilimde direnç artışı gücü azaltırken sabit akımda artırır.\n\nDikkat: Bir değişkenin etkisini yorumlamadan önce devrenin neyi sabit tuttuğunu belirle."
@@ -910,7 +910,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "0fd65e8e553d262c0159c1b52c1b9722ba8e66c2683c81e65eed366474cefb0f",
+    "sha256": "d54a567ceda9e54da61795513d02425c4c34ecefb4ed8b6fa20126bd4eaee3e1",
     "lessonId": 245040440,
     "lessonCourse": "Fizik",
     "lessonText": "Güç enerjinin aktarılma hızıdır. Sabit güçte tüketilen elektrik enerjisi E=Pt olur. Süre saat ve güç kilovat seçildiğinde sonuç kWh çıkar; bu bir enerji birimidir.\n\nDikkat: Aynı enerji farklı güçlerle farklı sürelerde aktarılabilir."
@@ -936,7 +936,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "738d623cc8cdef9ba77562bfa15f2357fbab072366851841344d766fe7e6f87f",
+    "sha256": "819aad612f91542a828e06d11efed529989c0eb3b1b00dd6938974f2eb24b29e",
     "lessonId": 1581252985,
     "lessonCourse": "Fizik",
     "lessonText": "İdeal boruda açık uç, havanın yer değiştirmesi için karın; kapalı uç düğümdür. İki açık uçlu borunun temel modunda uzunluk yarım dalga boyudur. Bir ucu kapalı boruda çeyrek dalga boyudur.\n\nDikkat: Basınç düğümüyle yer değiştirme düğümünü karıştırma; konumları birbirinin tersidir."
@@ -962,7 +962,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "10cffa6d85c46ef55e2036209b46e3254807f8c7fa245a823748ef8db5a9293b",
+    "sha256": "2d9f366b72384b3caf7baa974736e2dec68a906581ea56eb31e90d70274ae4eb",
     "lessonId": 1631585842,
     "lessonCourse": "Fizik",
     "lessonText": "İdeal iki ucu açık boruda tam sayı katlı harmonikler, tek ucu kapalı boruda yalnız tek sayılı harmonikler bulunur. Boru uzarsa temel frekans düşer. Bu model uç düzeltmesini ve gerçek çalgı ayrıntılarını ihmal eder.\n\nDikkat: Üçüncü harmonik, tek ucu kapalı borunun ikinci izinli titreşimidir."
@@ -988,7 +988,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "2ae84e94d1daab5daa134140ded1bbc317caf9e135e2052e6d26ca5dda1a53bb",
+    "sha256": "33b0132e077c012aa0ed53593a8486f70398aea69f92c574c5167b884708ce59",
     "lessonId": 301304951,
     "lessonCourse": "Fizik",
     "lessonText": "Hava direnci yoksa yatay atışta yatay hız sabit, düşey hız yer çekimiyle değişkendir. Aynı yükseklikten aynı anda ve düşey başlangıç hızı olmadan bırakılan cisimler yatay hızlarından bağımsız olarak aynı sürede yere ulaşır.\n\nDikkat: Sonuç, zemin yüksekliği aynı ve hava direnci ihmal edilmişse geçerlidir."
@@ -1014,7 +1014,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "93bb4ca6bca6f375b492eacfc3aa1c8ba5fd6ec4c578c93d46d54d395830fca0",
+    "sha256": "5056d45d05196aeba6ea1f982788770757f7943a15b05fbcee7bf5bd13405f48",
     "lessonId": 217416856,
     "lessonCourse": "Fizik",
     "lessonText": "Eğik atışta en yüksek noktada yalnız düşey hız bileşeni sıfırdır; yatay bileşen sürer. İvme ise hareketin her anında aşağı yönlüdür. Eşit seviyeye dönüşte menzil hem hız hem açıya bağlıdır.\n\nDikkat: Hız sıfır olan bileşen ile ivmesi sıfır olan bileşeni ayrı izle."
@@ -1040,7 +1040,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "6965564e6aa65e64035055c9bb65e33d4f8d7090042912a87900df20c29b3e4a",
+    "sha256": "01d73abec4f25488e5d181b75bb46cd9bae1c4337e658043b29d6e38d11e1770",
     "lessonId": 38979067,
     "lessonCourse": "Kimya",
     "lessonText": "Tepkimede mol miktarları katsayı oranlarıyla karşılaştırılır. n/katsayı değeri küçük olan reaktif ürünü sınırlar. Artan reaktifin varlığı tepkimenin tamamlanmadığını göstermez.\n\nDikkat: Kütleleri veya molleri katsayıları dikkate almadan doğrudan karşılaştırma."
@@ -1066,7 +1066,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "5a07af5d822dd0cf9845c9d3957dc6cbf1cb42995c020c520030d0306d94c684",
+    "sha256": "55c8c0567373a1fe3d1d92e668f2f71916c8d988fb81073d49c94d146a7c646d",
     "lessonId": 89311924,
     "lessonCourse": "Kimya",
     "lessonText": "Kuramsal ürün sınırlayıcı reaktiften hesaplanır. Gerçekte toplanan ürün bu değere bölünerek yüzde verim bulunur. Saf olmayan veya ıslak ürün tartımı görünürde yüksek verim oluşturabilir; bu yeni madde yaratıldığı anlamına gelmez.\n\nDikkat: Verim hesabının paydası başlangıç reaktifinin kütlesi değildir."
@@ -1092,7 +1092,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "6731a186b46c0256129bdc3d9a25b3c86778dfb1e53607ffc7ae467ee12a6402",
+    "sha256": "ea12a6f301511f542b5ab9243ef75bf97669205877733ee4b64cbdbe5ffe85c8",
     "lessonId": 4105247211,
     "lessonCourse": "Kimya",
     "lessonText": "Tepkime bölümü Q, o anda ölçülen derişimlerden yazılır; K aynı ifadenin dengedeki değeridir. Q<K ise ürün oluşumu, Q>K ise geri tepkime net olarak desteklenir. Bu karşılaştırma başlangıç miktarından daha doğrudan yön bilgisi verir.\n\nDikkat: Sıcaklık sabitken derişim müdahalesi Q’yu değiştirir; K’yı değiştirmez."
@@ -1118,7 +1118,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "f903552c83d5ca9d2594fb62b6062642aa0ab2d3793a03b908414439743fa8f2",
+    "sha256": "6a0730d57014e4de698b4669637b93bb2ac30ab4be8dfcee6d3977c7ba3a7c1f",
     "lessonId": 4155580068,
     "lessonCourse": "Kimya",
     "lessonText": "Denge ifadesindeki üsler denkleştirilmiş tepkimenin katsayılarından gelir. Bir türün derişimini ikiye katlamak, o tür ikinci kuvvetteyse Q’ya dört kat etkileyebilir. Çarpanları tepkimenin tümüne uygulamadan önce değiştirilen türleri ayrı izle.\n\nDikkat: Denge konumu için Q–K karşılaştırması, dengeye ulaşma süresini vermez."
@@ -1144,7 +1144,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "3e5be3d6ff284dd49128f8b33c292d7c82a4d7dc69135a82193a72278c61a00d",
+    "sha256": "84bbeb6eb986ca0fd2c4d3e2a1951a22966bc1664fe5dc0fe32f3a92f24a448a",
     "lessonId": 2616201482,
     "lessonCourse": "Kimya",
     "lessonText": "İyonlaşmada çekirdek yükü değişmez; elektron sayısı değişir. Elektron alan anyon, veren katyon olur. İzoelektronik türlerin elektron sayıları eşit olsa da proton sayıları farklı olabildiği için özellikleri aynı değildir.\n\nDikkat: Yük, atom numarası ve kütle numarası birbirinin yerine kullanılamaz."
@@ -1170,7 +1170,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "649eada307fd88707794e791e3b695b2e6dfadda729c81e4544b9a4f6971f628",
+    "sha256": "6b6f78633200d69709d2dede6210b118f748f21d316fbeb08c8f3dafe5177b2f",
     "lessonId": 2565868625,
     "lessonCourse": "Kimya",
     "lessonText": "Bir orbital en çok zıt spinli iki elektron barındırır. Eş enerjili orbitaller temel durumda önce tek tek dolar. Bu kurallar eşleşmemiş elektron sayısının dizilimden çıkarılmasına yardım eder.\n\nDikkat: Elektron alışverişinde katman düzeni değişebilir; nötr atomun dizilimini doğrudan iyona kopyalama."
@@ -1196,7 +1196,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "563c46b9d386962b70d7b038731c6fe4c20bbb42d5e4b01833d944dc703a0113",
+    "sha256": "82fc77e7a619fba43aef6d0b4fa87fab494cd022d4d32f522d5e9815097ec695",
     "lessonId": 149136937,
     "lessonCourse": "Kimya",
     "lessonText": "Belirli sıcaklıkta çözücüde kalabilecek çözünmüş miktarın sınırı çözünürlüktür. Doymuşluk derişimin yüksekliğiyle aynı değildir; az çözünen bir tuzun doymuş çözeltisi seyreltik olabilir.\n\nDikkat: Çözünme hızı ile denge çözünürlüğünü ayır: karıştırma her ikisini aynı biçimde değiştirmez."
@@ -1222,7 +1222,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "41c83a74335702a9f9ff07fe20ceba7f44e8998c2c199c0f01a5ff04352ce78a",
+    "sha256": "72dba6779dbf010ac20d5f45cccbf921bec5e0df13c291ace0695d33f703a420",
     "lessonId": 199469794,
     "lessonCourse": "Kimya",
     "lessonText": "Sabit sıcaklıkta tepkime vermeyen seyreltik gazlar için Henry yaklaşımı çözünmüş derişimi gazın kısmi basıncıyla ilişkilendirir. Gazoz açılınca basınç düşmesi gaz çıkışını kolaylaştırır. Katılarda sıcaklık etkisi maddeye bağlıdır.\n\nDikkat: Bütün katıların çözünürlüğü ısınmayla artar genellemesi yapma."
@@ -1248,7 +1248,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "c991aab60d8432e3bd868f81adb61a6997ee21d43783cee0fe4e00a56ee50926",
+    "sha256": "eefb9462c139869b2b190bcf2eab63af83e04dba2f37328de668e4bdc030a807",
     "lessonId": 2137558850,
     "lessonCourse": "Matematik",
     "lessonText": "y=A sin(Bx)+D grafiğinde genlik mutlak A, orta çizgi y=D olur. En büyük ve en küçük değerler bu orta çizgiden eşit uzaklıktadır. Katsayının negatifliği genliği negatif yapmaz; grafiği orta çizgiye göre yansıtır.\n\nDikkat: Genlik, maksimum değer değildir; maksimumla minimum arasındaki farkın yarısıdır."
@@ -1274,7 +1274,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "9bb8c4728572a95fd04df1995dd78dfcf637d9647343a45222b745fbfa5f6d21",
+    "sha256": "649964a36a4f8a46f47550da455cc0f822fa658a9fedf4741ba38050f43d8bfa",
     "lessonId": 2087225993,
     "lessonCourse": "Matematik",
     "lessonText": "Radyanla çalışan sinüs ve kosinüste periyot 2π/|B| olur. B büyürken grafik yatayda sıkışır. İçeriye eklenen sabit yatay öteleme oluşturur; işaret, ifadenin çarpanlarına ayrılmasından sonra okunur.\n\nDikkat: Derece ve radyan birimlerini aynı formülde karıştırma."
@@ -1300,7 +1300,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "dc2fcbad503b0349d29e8d720dabee3364edb87d23cfeea1a2f6142852a55959",
+    "sha256": "7d41d964469467fdf8de377f26328b57bd3ffce14790a8a01528f193d456b479",
     "lessonId": 4206868560,
     "lessonCourse": "Matematik",
     "lessonText": "A matrisi m×n, B matrisi n×p ise AB tanımlıdır ve m×p boyutludur. Elemanlar karşılıklı konumdakileri çarpmakla değil, satır-sütun iç çarpımıyla bulunur.\n\nDikkat: AB tanımlı olsa bile BA tanımlı olmayabilir."
@@ -1326,7 +1326,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "b7ab8bc91f84980fba06d43bd8684feea686d53785d7db56b6133ef687761a07",
+    "sha256": "f0a0e711100dba1a1a4a9531bbab516d726fee75b773ceeea657618dd65da7c5",
     "lessonId": 4290756655,
     "lessonCourse": "Matematik",
     "lessonText": "Matris toplamı aynı boyut ister; çarpım farklı bir koşula bağlıdır. Matris çarpması genelde değişmeli değildir. Birim matris uygun boyutta çarpanı değiştirmez; sıfır matrisiyle aynı nesne değildir.\n\nDikkat: Boyut kontrolünü sayısal işlemlerden önce yaparak tanımsız işlemi erken fark et."
@@ -1352,7 +1352,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "a05ab4b79c95158914ac4f5bcd8772b91b3069c57097df01ceb2e3d038996090",
+    "sha256": "07c04b15afb5cd218545bb956c6ec10dfe5fcf64af056d1f606a31a6f840ff51",
     "lessonId": 2026779663,
     "lessonCourse": "Matematik",
     "lessonText": "Aritmetik dizide aₙ=a₁+(n−1)d kullanılır. Birinci terimden n’inciye n−1 eşit adım vardır. Ortak fark negatif olabilir; dizi bu durumda azalır.\n\nDikkat: İki terim arasındaki farkı bulurken sıra numaralarının farkına böl."
@@ -1378,7 +1378,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "e2adcce631065b86f8e3a303f1c07177ddfa9c9833ee5a5605cd1269cdba9032",
+    "sha256": "5c404fd0a497f13658d38736cf6c661e059df4f4dacf7075de1448dc8f889fa2",
     "lessonId": 1942891568,
     "lessonCourse": "Matematik",
     "lessonText": "Ardışık terimler arasında eklenen miktar sabitse aritmetik model kurulur. Oranın sabit olması başka bir diziyi, geometrik modeli gösterir. Model seçimi birkaç terimin biçimine değil, verilen üretim kuralına dayanmalıdır.\n\nDikkat: Eşit zaman aralıklarında eşit miktar artışı, yüzde artışıyla aynı değildir."
@@ -1404,7 +1404,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "3804b562443a45a9a6f27e7280f453d22d874cc0fec3d4af48c24902ea4d4c54",
+    "sha256": "5627d419535fb0a0f8baf6aeb33ccd6ade5d59b24a76d0cc1d31c2df5464ab4a",
     "lessonId": 441298822,
     "lessonCourse": "Matematik",
     "lessonText": "(a+b)ⁿ açılımında genel terim C(n,k)aⁿ⁻ᵏbᵏ olur. Kombinasyon katsayısı aynı çarpımın kaç seçimle oluştuğunu sayar. İşaretler b’nin eksi olmasına göre ayrıca taşınır.\n\nDikkat: Terim sırası ile k aynı değildir: k=0 ilk terimi verir."
@@ -1430,7 +1430,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "1c66081801906c2ae294bef41636b20e7587ab29b7eb592134d04788ae37d59d",
+    "sha256": "fdec6cbbed2e725821a3e56d8e86495750e5f52e4456ad2b6c779e8a47239892",
     "lessonId": 525186917,
     "lessonCourse": "Matematik",
     "lessonText": "Bir polinomda x=1 değeri katsayıların toplamıdır. x=0 ise sabit terimi seçer. Bu kestirme, belirli bir kuvvetin katsayısını bulmakla aynı işlem değildir.\n\nDikkat: Çok değişkenli açılımlarda hangi değişkene göre katsayı arandığını açık tut."
@@ -1456,7 +1456,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "6b6fe75955c3872b1d68d1fd090a3168111534538e0d2877f79911fa6fb51d6b",
+    "sha256": "cc392f3bf0b345aa0dbd3ddce31a7e2efd6b063688cf88d96a6d9ecc87711cf0",
     "lessonId": 2884922622,
     "lessonCourse": "Biyoloji",
     "lessonText": "Bir kromozomdaki yakın genler birlikte aktarılma eğilimindedir. Homologlar arasındaki parça değişimi yeni alel birleşimleri üretir. Test çaprazlamasındaki az sayıdaki sınıflar, uygun koşullarda rekombinantları gösterebilir.\n\nDikkat: Bağlı genler hiç ayrılmaz demek yanlıştır; bağlantı mutlak birliktelik değildir."
@@ -1482,7 +1482,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "1b623b4a883ddaf2ba29e60081497ab5304120c799bca987f937088b585b7a16",
+    "sha256": "77196225708e303629bb36efb23ef5e4b4669963c45375a8f65ae50881c9b284",
     "lessonId": 2968810717,
     "lessonCourse": "Biyoloji",
     "lessonText": "Kısa aralıklar için yüzde rekombinasyon yaklaşık santimorgan karşılığıdır. Uzak genlerde çoklu crossing-over gözlenen oranı azaltabilir. Gözlenen rekombinasyonun yüzde 50’ye yaklaşması bağımsız dağılımla da uyumludur.\n\nDikkat: Harita birimi doğrudan baz çifti sayısı veya fiziksel uzunluk değildir."
@@ -1508,7 +1508,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "07fa0ada06ab075a5ba0dfe2b3c293ae514399d1a2c4512d867b572391c6b2d2",
+    "sha256": "c2e8968a56065ccac921e64fc890b8a4b4a80ecec8fc164dfb60ca0307244a35",
     "lessonId": 3557679054,
     "lessonCourse": "Biyoloji",
     "lessonText": "Diploit örneklemde her birey lokusa iki alel katkısı yapar. A aleli sayısı 2×AA + Aa ile bulunur; payda iki kat birey sayısıdır. Bu doğrudan sayım için Hardy–Weinberg dengesini varsaymak gerekmez.\n\nDikkat: Gözlenen genotip oranını denge formülüyle değiştirme; önce örneklemde ne sayıldığını belirle."
@@ -1534,7 +1534,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "514355f1f8cd79b3b6ae3a21715ad3f5efb575bdfe1d958cdb42bb9796b68a81",
+    "sha256": "c025b0c6735255b73c4bc630be105f967f5021adf105ec1fb9ad9350fee65c7f",
     "lessonId": 3641567149,
     "lessonCourse": "Biyoloji",
     "lessonText": "Alel sıklıklarından beklenen genotipler kurulup gözlenen dağılımla karşılaştırılabilir. Aynı alel sıklığı farklı heterozigot oranlarıyla birlikte bulunabilir. Tek lokustaki uyum, göç ya da seçilimin her yerde yokluğuna ilişkin kesin kanıt değildir.\n\nDikkat: Eşleşme düzeni genotip oranını etkileyebilir; genotip değişimi ile alel değişimi aynı ölçüm değildir."
@@ -1560,7 +1560,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "16494792dd4fbcf013b15bef1d280e7642adef28abcfb8e8fd60aa3cae8e51a0",
+    "sha256": "ce6373eeacbaa55d599c295e30d2c0f8486a03fd8b98bcd74d013427bc21bf39",
     "lessonId": 2017654525,
     "lessonCourse": "Biyoloji",
     "lessonText": "Hücre döngüsü ilerletici sinyaller ve durdurucu kontrol mekanizmalarıyla düzenlenir. Protoonkogenlerin işlev kazanması büyümeyi destekleyebilir; tümör baskılayıcı işlevin kaybı denetimi zayıflatabilir.\n\nDikkat: Her mutasyon kanser yapmaz; hücresel bağlam ve biriken değişiklikler önemlidir."
@@ -1586,7 +1586,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "38f277ed94a6ed995f399f87fe3ca3ab03f7a6ceec19eb2492a5c25af74ad76c",
+    "sha256": "ece845587397271a56172244e54fc3d4e3f047e02e6bbd3909b8ceff8ba53f14",
     "lessonId": 1933766430,
     "lessonCourse": "Biyoloji",
     "lessonText": "DNA hasarı algılandığında döngünün durması hataların aktarılmasını azaltabilir. Onarım başarısızsa programlı hücre ölümü seçeneklerden biridir. Denetimin bozulması, hasarlı genomun çoğalmasına izin verebilir.\n\nDikkat: Hızlı bölünme normal gelişimde de vardır; tek başına hastalık tanısı değildir."
@@ -1612,7 +1612,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "7eb6e3d9e4d1ace9ba24fda76c4e9f4a12baad5da56aa73d056a9d7ed51b8cb4",
+    "sha256": "c33e29594512185f9a515139cc1a30c80f9d2db5de364c31fa30942264944dc2",
     "lessonId": 3772909830,
     "lessonCourse": "Biyoloji",
     "lessonText": "Tipik embriyo kesesinde bir sperm yumurtayla birleşerek diploit zigotu, diğeri iki kutup çekirdeğiyle birleşerek çoğunlukla triploit endospermi oluşturur. Besleyici doku ile embriyo aynı kökenden gelmez.\n\nDikkat: Bu ploidi yorumu tipik kapalı tohumlu düzeni içindir."
@@ -1638,7 +1638,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cc7c3ee54f256ccb8aa1c993bf160b07f688203b0916a229951105696a9e91c8",
+    "sha256": "5a0d3bc2f986ad353e51b0c3683932bf4e6921ec96f158f650c82f0e24fc0fad",
     "lessonId": 52941000,
     "lessonCourse": "Astronomi",
     "lessonText": "Dedektör aynı alandaki iki yıldızın ışığını ayıramıyorsa bir yıldızdaki tutulmanın toplam akıya göre derinliği küçülür. Basit örtülme modelini uygulamadan önce ölçülen ışığın hangi kaynaklardan geldiğini denetlemek gerekir.\n\nDikkat: Seyreltilmiş ışıkta derinlikten doğrudan yarıçap çıkarmak ek varsayım ister."
@@ -1664,7 +1664,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "48a045f1181359e5d1aae61a4b840a5e181bf656e3dc7c0bac0ee900033ed4f1",
+    "sha256": "9b7f13718ee0c300fc9699910213597c58f17e47dd5d3bff86796bc9b1d017d1",
     "lessonId": 136829095,
     "lessonCourse": "Astronomi",
     "lessonText": "Düzenli ışık düşüşleri aday sistem üretir; gezegen yorumu için farklı açıklamalar araştırılır. Ardışık olayların aralıkları, tayf ve eşlik eden yıldız olasılığı birlikte değerlendirilir. Dönemsel olay gezegen olmak zorunda değildir.\n\nDikkat: Adayı doğrulanmış nesne diye sunma; gözlenen sinyal ile yorum ayrımını koru."
@@ -1690,7 +1690,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "117064d442837fff939f38dc714870acccf4cd3ad66038cc4f252c99701ac49d",
+    "sha256": "141cdaf0a8b547a5ba6d229c8422fcacbf774a6295d6b76a71a4020b701cd011",
     "lessonId": 3350186803,
     "lessonCourse": "Astronomi",
     "lessonText": "Girişimölçerde antenler arası uzaklık, ayrıntı çözme gücünde büyük bir açıklık gibi çalışır. Aynı dalga boyunda daha uzun baz daha küçük açısal yapıların ayırt edilmesini sağlar.\n\nDikkat: Ayrıntı çözmek ile daha çok foton toplamak farklı özelliklerdir."
@@ -1716,7 +1716,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "6d5c20114baf42e1a56f353770ce21a4e948df6ada97d3943b6732b79c439c79",
+    "sha256": "1b06db26f31f84ce11704d6cbfc80e8f8833f3f00ffb5163e572a339e0bb1878",
     "lessonId": 3400519660,
     "lessonCourse": "Astronomi",
     "lessonText": "Uzaydan gelen radyo dalgaları elektromanyetik ışınımdır. İşlenmiş haritalardaki renkler şiddet gibi ölçümleri kodlayabilir; bunları çıplak gözle görülen renkler sanmamak gerekir.\n\nDikkat: Aynı bazda dalga boyu uzarsa açısal çözünürlük kötüleşir; küçük açı değeri daha iyi çözünürlük demektir."
@@ -1742,7 +1742,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "e24ee0bf22a06a4b99f4dcc7a2c97297d2d1fc3558df4c5ff6b4726247109f97",
+    "sha256": "22cf51f6f255b939ef83f9b51f01d6781ee842db8f4cbd3946f60d50af8e46cd",
     "lessonId": 132066065,
     "lessonCourse": "Astronomi",
     "lessonText": "Görünür parlaklıkla seçilmiş listeler uzaktaki çok ışınımlı yıldızları fazla temsil eder. Yakın çevreye dayalı hacim sınırlı sayım sönük yıldızları da kapsar. Bu iki örneklemin farklı olması çelişki değildir.\n\nDikkat: Gözlemde kolay seçileni, evrende en bol bulunanla eşitleme."
@@ -1768,7 +1768,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "e25b1f70aa66e26ac4f1106c8038b6797a79e139f5541b0b51a1ed6bd25797ea",
+    "sha256": "e2da77c1d17098819a59b61f3244b49c7899632cfef27b5c6908caa0187553aa",
     "lessonId": 182398922,
     "lessonCourse": "Astronomi",
     "lessonText": "Bir yıldızın yüzey sıcaklığı, yarıçapı ve ışınım gücü farklı büyüklüklerdir. Küçük sıcak yıldızla büyük soğuk yıldız aynı toplam ışınım gücüne sahip olabilir. Gözlenen parlaklık uzaklığa da bağlıdır.\n\nDikkat: Tek bir fotoğraftaki parlaklık yıldızın evrim evresini tek başına belirlemez."
@@ -1794,7 +1794,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "64da83f5c28faac82dbb2a712568f0378656f423c8091548405dc48aa9165223",
+    "sha256": "8545f55dca41070b29d318bdb5981519014fdc3a4da7be719fc0c1628424ad48",
     "lessonId": 1777483357,
     "lessonCourse": "Astronomi",
     "lessonText": "Soğurma yoksa yıldızdan gelen akı, ışınım gücünün uzaklığın karesine bölünmesiyle ölçeklenir. Uzaklığı üç katına çıkan aynı kaynak dokuz kat sönük görünür.\n\nDikkat: Bu karşılaştırmada kaynağın ışınım gücü değişmemiş olmalıdır."
@@ -1820,7 +1820,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "52fd36b4f02bdef5f7419678fe31762c59651bd769fe500b2bb1af1d7ac13db9",
+    "sha256": "8d5853121a1a1ae06fc69111d1c082e6959f261543e0f0dbffd51dda77d2a5c5",
     "lessonId": 1693595262,
     "lessonCourse": "Astronomi",
     "lessonText": "Ayrılamayan iki kaynağın ışıkları dedektöre birlikte ulaşır. Toplam akı tek tek akıların toplamıdır. Işınım gücü içsel bir özellik, akı ise gözlemcinin aldığı birim alan başına güçtür.\n\nDikkat: Toz soğurması ve farklı uzaklıklar gözlenen akıyı etkiler; yalnız fotoğrafla içsel gücü eşitleme."
@@ -1846,7 +1846,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cd7eeaa10a5bba59644d9e66f793d115cef831b9faefae904e0f1518d7ac9548",
+    "sha256": "901854c05e597da7a06480f63524547f61bd31ea853f4be3640a86f6f1fd0c5a",
     "lessonId": 2111286165,
     "lessonCourse": "Tıp",
     "lessonText": "Dakika ventilasyonu soluk hacmiyle frekansın çarpımıdır. İletici hava yollarındaki anatomik ölü boşluk, bu havanın bir kısmının alveol değişimine katılmaması demektir. Etkin alveol havalanması bu hacim çıkarılarak hesaplanır.\n\nDikkat: Ölü boşluk terimi dokunun ölü olduğu anlamına gelmez; gaz değişimi işlevini tanımlar."
@@ -1872,7 +1872,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "5789e48ba4bc4c2dbcf1ac835558f52440f2714720e98794caa5fd8c4638a8a7",
+    "sha256": "18cd429f27b27e63df2c253fa15321383b5f8f21c1d74717a9c7e8f39317b59e",
     "lessonId": 2027398070,
     "lessonCourse": "Tıp",
     "lessonText": "Sakin soluk almada göğüs boşluğu genişler, alveol basıncı ortamın altına iner ve hava içeri akar. Sakin soluk verme çoğunlukla elastik geri dönüşle olur. Bu anlatım sağlık önerisi değil temel fizyoloji modelidir.\n\nDikkat: Havanın hareket yönünü yalnız kas adına değil basınç farkına bağla."
@@ -1898,7 +1898,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "1c34767482ea91259ce36c1c52268d9c4a905a4992f493bdb7a76cf46b3e3465",
+    "sha256": "9198e1df3c7b53d388d04807dd78aea3709cfcb51ac4b5e1b226cc717f58a8a3",
     "lessonId": 3846011529,
     "lessonCourse": "Tıp",
     "lessonText": "Tampon sistemleri eklenen asit veya bazın etkisini sınırlar. Bikarbonat-karbondioksit sistemi solunumla bağlantılıdır. Tampon kapasitesi sonludur; büyük yükleri sınırsız karşılayamaz.\n\nDikkat: Bu konu tanı veya kişisel tedavi yöntemi değildir; fizyolojik düzenleme modelidir."
@@ -1924,7 +1924,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4bcdc6ad138fb4651dedd4a1ca6174dabf89484cb5c6191f4ef0bddfe41c8c14",
+    "sha256": "81217d9eb8f405990a9e5eb42594e836642232a76d6d3137aa204890b9987446",
     "lessonId": 3896344386,
     "lessonCourse": "Tıp",
     "lessonText": "Ventilasyon karbondioksit atımını, böbrekler H⁺ atımı ve bikarbonat yönetimini etkiler. Karbondioksit tutulumu asitleşme yönünde etki yapar. Telafi, ilk bozukluğu otomatik olarak ortadan kaldırmış sayılmaz.\n\nDikkat: pH’ın normale yaklaşması altta yatan bütün süreçlerin normal olduğunu kanıtlamaz."
@@ -1950,7 +1950,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "1b99fb2fd71ed50ec844894fe7422cded4cc20ba7f1bd3da3268bcafc86470eb",
+    "sha256": "5cac160f4f6e1b47771b97b9ff3519749e0b498caf6513bf11e44682041bc950",
     "lessonId": 2735241065,
     "lessonCourse": "Tıp",
     "lessonText": "Eşiğe ulaşan zar, aksiyon potansiyelini ya hep ya hiç biçiminde üretir. Uyaran şiddeti çoğunlukla impuls sıklığı ve etkinleşen lif sayısıyla kodlanır. Tek bir lifte impuls genliği sürekli büyümez.\n\nDikkat: Dereceli potansiyellerle aksiyon potansiyelini aynı tepki türü sanma."
@@ -1976,7 +1976,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "d3a8a05c4568b9be6a52a2f4130053a16308b1addcf3c6b2566dc2a1ea211958",
+    "sha256": "74b284244efb2bbf42a839fabe7e26b663c0529235a15e53a73680241e71f3f6",
     "lessonId": 2785573922,
     "lessonCourse": "Tıp",
     "lessonText": "Mutlak refrakter dönemde yeni aksiyon potansiyeli üretilemez. Sodyum kanallarının durum değişimleri bunda etkilidir. Göreli refrakter dönemde daha güçlü uyaran gerekebilir.\n\nDikkat: Uyarı şiddetiyle iletim hızını doğrudan eşitleme; lifin özellikleri de önemlidir."
@@ -2002,7 +2002,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "0d2ea96de1cee5b8dc41f90421d11953ed9da973b7be17346eedffbfe78303d7",
+    "sha256": "03a059ac79b926deb6737b283c5e6a27f077e5f459ad7fef52127223a4127441",
     "lessonId": 3971467454,
     "lessonCourse": "Tıp",
     "lessonText": "Mekanik parçalama lokmayı küçültür ve enzimlere daha fazla yüzey sunar. Tükürük amilazı nişasta sindirimini başlatır. Her mekanik işlem kimyasal sindirim değildir; her besin de ağızda aynı enzimle sindirilmez.\n\nDikkat: Yüzey artışı ile besinin temel kimyasal yapısının değişmesini ayır."
@@ -2028,7 +2028,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "f89f9fcea3891efca18bd91b4a42ca458265ebb3e10808e8b76054c795f2c3fc",
+    "sha256": "d6350f11a8e0d9ebca3f469dc4d8e617ca89e86ee1b240f95e7d466f184f8c21",
     "lessonId": 4055355549,
     "lessonCourse": "Tıp",
     "lessonText": "Yutma başlangıçta istemli, daha sonraki basamaklarda refleks bileşenler içerir. Peristaltik kasılmalar lokmayı mideye ilerletir. Solunum yolunun korunması birçok yapının eşgüdümünü gerektirir.\n\nDikkat: Özofagusun taşıma işlevi, besinlerin büyük bölümünün orada emildiği anlamına gelmez."
@@ -2054,7 +2054,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cba58c2a8da339baa80d725cf0bac09aeb13ddae112248904ecf301bf0f5472c",
+    "sha256": "164d0485b0e16f6c687cbb42b199498b1fd04b42cd90d7daab79c3e67e544827",
     "lessonId": 1901456040,
     "lessonCourse": "Felsefe",
     "lessonText": "Erdem etiği yalnız bir eylemin sonucunu değil, kişinin karakterini ve gerekçelerini inceler. Tesadüfen doğru davranmak, uygun nedenlerle ve yerleşik eğilimle davranmaya eşit değildir.\n\nDikkat: Erdem yaklaşımı, sonuçları hiç önemsememek demek değildir; değerlendirme odağını karaktere taşır."
@@ -2080,7 +2080,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "bc63f6c0bac09e7370a89492c7da113986fb7a253c6e7bc58b3f8215aa390699",
+    "sha256": "d1e5655a3352b6db45e37e43a8f7588a1981dee4c88c6881fe95b2c43cef13a7",
     "lessonId": 1985344135,
     "lessonCourse": "Felsefe",
     "lessonText": "Cesaret, her tehlikeye koşmakla veya bütün risklerden kaçınmakla eşitlenmez. Uygun eylem koşulları tartmayı gerektirir. Aristotelesçi orta fikri sayısal ortalama değil, bağlama ve akla uygunluktur.\n\nDikkat: Bağlama duyarlılık, hiçbir ölçüt olmadığı sonucunu vermez."
@@ -2106,7 +2106,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "9bec481ffc90f0670abee20e87b64f6d2aa04265c474e2aa056d5f2118dc31ba",
+    "sha256": "49501e9b15d7884189550330c1d9f7917f9a10f26f661dcf013aa66e3d4bb09d",
     "lessonId": 1130252725,
     "lessonCourse": "Felsefe",
     "lessonText": "Ödev yaklaşımları bazı eylem sınırlarının toplam yarar hesabına indirgenemeyeceğini savunur. Kişinin hakları ve başkasına yüklenen davranışın niteliği değerlendirmede yer tutar. Bütün ödev kuramları aynı mutlaklık iddiasını taşımaz.\n\nDikkat: Ödev etiğini yalnız yasalara körü körüne uyma olarak tanımlama."
@@ -2132,7 +2132,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "2a4a1081c353bd5d3798a6f2bc94f7154fb99d1f044ccc0df4a37c97eac48850",
+    "sha256": "37ecde2b731acfb4b12b7568511755dc11346f0caf9071c4b224664660f40e9b",
     "lessonId": 1046364630,
     "lessonCourse": "Felsefe",
     "lessonText": "Kantçı tartışmada bir insanın amaçlarına ve akıl sahibi özne oluşuna saygı önemlidir. İnsanlarla işbirliği içinde araçsal ilişkiler kurmak, onları yalnızca araç yerine koymakla aynı değildir.\n\nDikkat: İşbirliği, rıza ve aldatma ayrımlarını göz ardı eden örnekler yanıltıcı olabilir."
@@ -2158,7 +2158,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "ff3b1ce1fe201c733f79f37dc9b9a92800568a101723b52739283a78fe66d417",
+    "sha256": "064784f165e36f1c1dab617877b857de5c361d02ac72776c17581003a194804f",
     "lessonId": 1222550916,
     "lessonCourse": "Felsefe",
     "lessonText": "Geçmişte aynı şekilde sonuçlanan olaylar geleceğe yönelik beklentiyi destekleyebilir. Ancak tekil gözlemlerden bütün geleceğe geçiş, tümdengelimsel zorunluluk oluşturmaz. Tümevarım problemi bu geçişin gerekçesini sorgular.\n\nDikkat: Bu sorgu bütün bilimsel öngörülerin değersiz olduğu iddiasıyla aynı değildir."
@@ -2184,7 +2184,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "07a4781045af13659be2a493ddb5fc06b8552e394b389ca02f73a0ee256c0fa8",
+    "sha256": "98830c1dee27363e0a1cdb24fefe5037016c3ea7f56d528fe9fee4bbd707e756",
     "lessonId": 1172218059,
     "lessonCourse": "Felsefe",
     "lessonText": "Tümevarım geçmişte işe yaradı, yine yarar savunması da geçmişten geleceğe çıkarım yapar. Böyle bir savunma tartışılan ilkeyi zaten kullanır. Olasılıksal güven ile mantıksal garanti ayrı tutulmalıdır.\n\nDikkat: Karşı örnek olasılığını kabul etmek, bütün beklentileri eşit derecede makul saymak değildir."
@@ -2210,7 +2210,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "5eb8a5d2495b876fcae24ddc1c7b07dd2d7b4104cc8c7ec9bd276b48742931dd",
+    "sha256": "8f508d1bc3f61ac33fcae91837d3ef8bc5c4c065058469cc679a5e15ceb952fd",
     "lessonId": 1517464666,
     "lessonCourse": "Felsefe",
     "lessonText": "Bir inanç gerçeğe rastlantıyla uyabilir. Bilgi çözümlemeleri inancın doğruluğunun yanı sıra kişinin gerekçesini ve doğrulukla kurduğu bağlantıyı tartışır. Yanlış bir öncüle dayanan isabetli sonuç bu ayrımı görünür kılar.\n\nDikkat: Gettier tartışmaları doğru ve gerekçeli inancın yeterli olup olmadığını sorgular."
@@ -2236,7 +2236,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "16d35ac3ff5882b91dce59aab689a26a6002ee2825ee8ba6344a87d60ddcbea4",
+    "sha256": "ab0be50f2f52a715ef8349a388e96a38182544d09f3e23e5317f81d1d7bd0eb5",
     "lessonId": 1467131809,
     "lessonCourse": "Felsefe",
     "lessonText": "Tahminin isabet etmesi başlangıçtaki yöntemi otomatik olarak güvenilir yapmaz. Benzer durumlarda kolayca yanılabilecek yöntem ile sağlam kanıtı ayırmak gerekir. Bu, bilginin şanstan nasıl ayrıldığını araştıran sorudur.\n\nDikkat: Şansın rolünü tartışırken gerçek dünya doğruluğunu kişinin eminlik duygusuyla karıştırma."
@@ -2262,7 +2262,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "3eb3a1ae8f3d8909af40d92eba393c5b276dc7d8578ca226af825a780b6fbc99",
+    "sha256": "1c4bf8c2f17136d0e0f9616eaedb27c9f49912b0e422bd9aacfd3db562a2f141",
     "lessonId": 3004766555,
     "lessonCourse": "Psikoloji",
     "lessonText": "Birbirine yakın işaretler tek grup gibi algılanabilir; benzer renk veya biçimler de gruplaşmayı destekleyebilir. Bu iki ipucu bazen aynı, bazen karşıt gruplama önerir. Algı yalnız tek tek duyumların toplamı değildir.\n\nDikkat: Bir örnekteki sonucu bütün izleyiciler için değişmez yasa gibi sunma; bağlam etkili olabilir."
@@ -2288,7 +2288,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "e752b2f380c876434adc3a3af04345a7158aff42126882d57d7a6ce4aaccb33f",
+    "sha256": "622545c21e16682cec07609991a0ce5588932a739a66f6d8bd70b07b1b50b154",
     "lessonId": 3055099412,
     "lessonCourse": "Psikoloji",
     "lessonText": "Kapanma eğilimi, kesik parçalardan bütün bir şekil algılamaya yardımcı olur. Şekil-zemin ayrımı hangi alanın nesne olarak öne çıktığını belirler. Belirsiz görüntüde odak değişince algı da değişebilir.\n\nDikkat: Algılanan bütünlük görüntüde gerçekten bütün çizgilerin bulunduğu anlamına gelmez."
@@ -2314,7 +2314,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "aaecb9bf685dd696aae45373d3f381c6581ef87df07325f2ff86d4ae1b0cb5e6",
+    "sha256": "f5896f748282e2144a9b9c5a25654b1aad4d03cd0acb8884013c731aa6055788",
     "lessonId": 2110784364,
     "lessonCourse": "Psikoloji",
     "lessonText": "Uyku döngüsü NREM ve REM evrelerinden oluşur. NREM’in derin evresinde yavaş dalgalar belirginleşirken REM’de göz hareketleri ve farklı beyin etkinliği görülür. Döngü gece boyunca tekrarlar.\n\nDikkat: REM uykusu ile yalnız rüya görme eşanlamlı değildir; rüya raporları NREM’de de olabilir."
@@ -2340,7 +2340,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "14cdf5626897712130fd75a5b6d3b383efae712877011bb1f554c655f5716f03",
+    "sha256": "b3bb3e429cb00321407539a8bf1960d21b7f5cbd1ac95611c3f3a57f9e000365",
     "lessonId": 2060451507,
     "lessonCourse": "Psikoloji",
     "lessonText": "İğcikler ve K kompleksleri NREM 2 ile ilişkilidir; yavaş dalga etkinliği NREM 3’te belirgindir. Uykunun değişen evreleri bellek ve bedensel düzenlemeyle ilişkilidir. Tek bir belirtiyle kişisel tanı kurulmaz.\n\nDikkat: Uyku anlatımı temel psikoloji bilgisidir; tedavi veya kişisel uyku önerisi değildir."
@@ -2366,7 +2366,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "99dfc69113bbe1984d3ae459ae828b4b568eafc8f6b75e7d7393dc2291cd6f6c",
+    "sha256": "8b9af90f5ae8a2fbc3784150717a82bd972f48ad8d633ff01d5fefcf38b7f661",
     "lessonId": 1357965063,
     "lessonCourse": "Psikoloji",
     "lessonText": "Başkasının davranışını açıklarken çevresel engeller gözden kaçırılabilir. Temel atfetme hatası, bağlamı küçümseyip kişisel özellikleri fazla ağırlıklandırma eğilimidir. Bu kavram her kişilik çıkarımının yanlış olduğunu söylemez.\n\nDikkat: Bir gecikmeden sürekli sorumsuz karakter sonucu çıkarmadan durum bilgisini denetle."
@@ -2392,7 +2392,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "8535170992780d79a836608578106bf6c404c6c8131573a0e825e060688fb4d0",
+    "sha256": "6c94e750ff72608dcd4bad0d0fe50031e5eca202192c5c96ecc9288d8d81bd45",
     "lessonId": 1274076968,
     "lessonCourse": "Psikoloji",
     "lessonText": "Kişi kendi davranışında durumsal koşullara daha fazla erişirken başkasını dışarıdan gözler. Başarıyı kendine, başarısızlığı dış etkenlere bağlamak kendine hizmet eden açıklama örüntüsü olabilir.\n\nDikkat: Tek bir olaydan kalıcı bir psikolojik özellik veya klinik tanı çıkarma."
@@ -2418,7 +2418,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "0a486ee8f502ad620f33c8df938fde0ece82607a2ffec9fdb2fce048d08ac223",
+    "sha256": "efa260caa19491449dac7f8a4838e21197ca66e5e9f2bfb8d310b827c341fb4a",
     "lessonId": 3416972189,
     "lessonCourse": "Psikoloji",
     "lessonText": "Sinyal saptama yaklaşımı, sinyalin gerçekten varlığıyla kişinin var demesini ayrı izler. İsabet, kaçırma, yanlış alarm ve doğru ret dört farklı sonuçtur. Beklenti ve maliyet karar eşiğini değiştirebilir.\n\nDikkat: Daha çok evet demek duyusal duyarlığın zorunlu olarak arttığını göstermez."
@@ -2444,7 +2444,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "80ef4fbee7eadf70d7c1d87ed0e1092eef02d9fd7d8d9d2e24c2497ab348e3b2",
+    "sha256": "7c55dab36304d5371bd6ca907679023889b65011367dccf80707a7fbdc3fc84e",
     "lessonId": 3333084094,
     "lessonCourse": "Psikoloji",
     "lessonText": "Ölçüt gevşediğinde hem isabetler hem yanlış alarmlar artabilir. Duyarlık sinyal ile gürültünün ne kadar ayrılabildiğiyle ilgilidir. Bir sistemi değerlendirmek için hata türlerinin maliyetlerini de açık tutmak gerekir.\n\nDikkat: Sadece doğruluk yüzdesi, sinyalin nadir olduğu durumda yanıltıcı olabilir."
@@ -2470,7 +2470,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "149eee91dcec0b93639e75811bc2238fdaf9561d521b19ef00e849d62cd63905",
+    "sha256": "319833f477d064adff264515e2ea0074f07d25d55d1e4f866d15b345efd12dbe",
     "lessonId": 347619807,
     "lessonCourse": "Sanat",
     "lessonText": "Yüksek baskıda mürekkep yükseltilmiş yüzeyde kalır; oyulan boşluklar genellikle basılmaz. Çukur baskıda çizgilerin içine yerleşen mürekkep basınçla kâğıda aktarılır. Görüntünün çokluğu bu üretim düzeninden kaynaklanır.\n\nDikkat: Ahşap oyma ile metal kazıma arasında yalnız malzeme değil, mürekkep taşıyan bölüm de değişir."
@@ -2496,7 +2496,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "07bf12f602a70367df3c1a49e33d4ae5f650b4449c8034380dd068d9a4f3a34e",
+    "sha256": "63b9a706272d65f744cbfeb9a05537a5a5f55adf9bc0f5754665cc11f60c6555",
     "lessonId": 263731712,
     "lessonCourse": "Sanat",
     "lessonText": "Doğrudan kalıptan kâğıda aktarım çoğunlukla sağ-sol ters görüntü verir. Yazı kullanılıyorsa bu dönüşüm önceden düşünülür. Baskı sayısı ile eserin özgün baskı olarak niteliği birbirinden farklı konulardır.\n\nDikkat: Birden çok nüsha olması otomatik olarak fotokopi veya yetkisiz kopya demek değildir."
@@ -2522,7 +2522,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4274b7a3245ab267f4410a05e2260c6912763f57cef2e7ad5ddcd9c90c74631d",
+    "sha256": "ef00c65a6ab981655bab66a36fd343a2e89d1dbd02da8f4c8d4876e8cfee0fbc",
     "lessonId": 482721900,
     "lessonCourse": "Teknoloji",
     "lessonText": "Birincil anahtar her satır için tekil ve boş olmayan kimlik sağlar. Görünen kullanıcı adı değişebilir; başka kayıtlarla ilişki için kararlı kimlik kullanmak daha güvenlidir. Tekillik kısıtı uygulama içindeki basit kontrolden farklı olarak eşzamanlı yazmalarda da korunur.\n\nDikkat: Birincil anahtar gizlilik veya yetkilendirme kontrolü değildir."
@@ -2548,7 +2548,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "617fa15f4a95a26c01d590f9d9813cda82795f20e68711dfc0d9a9f8ce1697b1",
+    "sha256": "eaa0099677d8df4c75137bcb7d414197780773207f406e18549a231e8be7d73e",
     "lessonId": 432389043,
     "lessonCourse": "Teknoloji",
     "lessonText": "Yabancı anahtar, bir satırın başvurduğu diğer kaydın varlığını sınırlar. Silme davranışı ayrıca seçilir; ilişki bulunması otomatik olarak bütün ilişkili verilerin silineceği anlamına gelmez.\n\nDikkat: Doğru ilişki kurmak kullanıcının o satırı görmeye yetkili olduğunu tek başına kanıtlamaz."
@@ -2574,7 +2574,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cf1fc9ee41b79485f4efb34fc2061e952fb131bbf3e783b3e6d705ffc6b501ff",
+    "sha256": "c345aee426504878b46f35f971a3a856365a2fb62c75a4c2a03267f183a62338",
     "lessonId": 995370305,
     "lessonCourse": "Teknoloji",
     "lessonText": "no-cache yanıtın kullanılmadan önce doğrulanmasını ister; depolamayı doğrudan yasaklamaz. no-store yanıtın saklanmamasını söyler. Bu fark, özel hesap yanıtlarında uygun önbellek tasarımını etkiler.\n\nDikkat: Bir çerez bulunması yanıtın ortak önbellekte kendiliğinden güvenli olduğu anlamına gelmez."
@@ -2600,7 +2600,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "2e6e592bc3c236592066a53e4dd8bd733454b943b36bfa7f1d969bd0c28d52d9",
+    "sha256": "80a16550d306b2b0e6473e8479a411cf26101094dda1ef5b885ff1a3272de133",
     "lessonId": 1045703162,
     "lessonCourse": "Teknoloji",
     "lessonText": "ETag gibi doğrulayıcılar istemcideki kopyayla sunucudaki sürümü karşılaştırır. İçerik değişmemişse 304 yanıtıyla mevcut kopya yeniden kullanılabilir. Tazelik süresi ile içeriğin sürüm kimliği farklı kavramlardır.\n\nDikkat: Önbellek hız kazandırır; kişisel yanıtları herkesle paylaşma izni vermez."
@@ -2626,7 +2626,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "36e6a1cc4793917aff55040fabfeeef2ef96778d34c7ff6233ab0114df7984fc",
+    "sha256": "28bcf60cf4a19079a5a7eedeffacf2d416d3f1093d4d1fc5c97632d0bcdcdc61",
     "lessonId": 4258627041,
     "lessonCourse": "Teknoloji",
     "lessonText": "İkili arama her adımda aday aralığı yaklaşık yarıya indirir. Aranan anahtara göre düzenli sıra bulunmadığında bu karar güvenilir olmaz. Yöntemin ön koşulu, işlem sayısı kadar önemlidir.\n\nDikkat: Sıralama maliyetini tek sorgunun arama maliyetiyle karıştırma."
@@ -2652,7 +2652,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "a158135f436e00361ee9acfe835b6ac17ff1fc1d4509c3cb4d319bc0c72c5a2a",
+    "sha256": "3f31b95dbb8e103926dc777bd45ca00501a1d2d9807b719c158f24fdbcf10445",
     "lessonId": 13992602,
     "lessonCourse": "Teknoloji",
     "lessonText": "Asimptotik büyüme, girdi büyüdükçe iş miktarının nasıl ölçeklendiğini anlatır. Sabit çarpanlar, donanım ve veri düzeni gerçek süreyi etkiler. O(n log n) her küçük girdide O(n²) uygulamadan hızlı olmak zorunda değildir.\n\nDikkat: Karmaşıklık sınırı ile belirli bir bilgisayardaki ölçümü ayrı raporla."
@@ -2678,7 +2678,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "3e2038def17a5d24e72f7498e4ab4e7a93688a6190cd4b10a77e3b88a2f6e304",
+    "sha256": "3d20d4704e0049b6d26cd171d391d773b941a25a98c878507fe8a4f87831e19b",
     "lessonId": 3676751010,
     "lessonCourse": "Teknoloji",
     "lessonText": "UTF-8 değişken uzunluklu bir kodlamadır. ASCII aralığı bir baytla gösterilir; birçok başka kod noktası daha fazla bayt ister. Bu yüzden metindeki harf sayısıyla dosya boyutu her zaman aynı değildir.\n\nDikkat: Ekranda tek görünen işaret birden fazla kod noktasından da oluşabilir."
@@ -2704,7 +2704,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "282c5f25e6fcf5f5c2b32e47b9f3177ed5f737a385ef085add6c4d16bea09480",
+    "sha256": "51ad690e5d7d3eea76352bdcc15abddabafb329fe1524a76274c163cfd96e7cb",
     "lessonId": 3626418153,
     "lessonCourse": "Teknoloji",
     "lessonText": "Aksanlı harfler bazı durumlarda tek kod noktasıyla veya harf-artı-birleştirici işaretle temsil edilebilir. Normalleştirme karşılaştırmaya yardımcı olur. Bu, dillerde anlam ayırt eden harfleri gelişigüzel silmek değildir.\n\nDikkat: Kodlama çözümleme hatası içerik bozulmasına yol açabilir; metni doğru kodlamayla oku."
@@ -2730,7 +2730,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "b8b9492c17080428571d353787c1a483d9e6f9e4ad5b087450dde2b41ae58b98",
+    "sha256": "9e08915e46474b3c8cbb9da7bf0b40abbdd6717483d846e4315b3dfc40029ccd",
     "lessonId": 1480914369,
     "lessonCourse": "İngilizce",
     "lessonText": "If + past perfect ile geçmişte gerçekleşmemiş koşul, would + fiil ile bugünkü varsayımsal sonuç kurulabilir. Zamanı yalnız fiil biçiminden değil, now ve yesterday gibi bağlam işaretlerinden de oku.\n\nDikkat: Her koşul cümlesinde iki bölüm aynı zamanı anlatmak zorunda değildir."
@@ -2756,7 +2756,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "30731df66f9351fd80f812717a41c7c1cab90f2f34919e57e0bf59a0bd56abd1",
+    "sha256": "b55f52ea6e66be6f02239d0ddf97f26c19e9b2d970bf9ba3d37780374bcee1c5",
     "lessonId": 1531247226,
     "lessonCourse": "İngilizce",
     "lessonText": "If + past simple ile genel veya şimdiki karşıt durum, would have + üçüncü hâl ile geçmiş sonuç bağlanabilir. Bu yapı üçüncü koşulla aynı zaman eşleşmesine sahip değildir.\n\nDikkat: Gerçek dışılık bildiren geçmiş biçimi her zaman kronolojik geçmiş anlamına gelmez."
@@ -2782,7 +2782,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "e0a0b0115284d770c635448b776b2289ce17df10fe6a4e49a61db1642cf3b837",
+    "sha256": "91a39cc32587ef4a70935678cc2ccc6ff4c4bd1594006908311115c7d293f51b",
     "lessonId": 1629894079,
     "lessonCourse": "İngilizce",
     "lessonText": "must have + V3 geçmiş hakkında güçlü çıkarım kurar. had to ise geçmişteki zorunluluğu anlatabilir. Kanıtın kuvveti ile kişinin yapmak zorunda olduğu şeyi aynı yapıyla karşılamamak gerekir.\n\nDikkat: Must have done, kesin gözlem raporu değil güçlü yorumdur."
@@ -2808,7 +2808,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "d7a74c2301692d179025b7aaa7d4bf82e89d9429e8b62f4d5f23ebfe487ec304",
+    "sha256": "a33a31a3a84a7221fae94e97389d37c8866d47ec510a7c82dbf660cb70f4b754",
     "lessonId": 1546005984,
     "lessonCourse": "İngilizce",
     "lessonText": "might have ve may have geçmişte olası olayları, can’t have güçlü olumsuz çıkarımı anlatır. Should have eleştiri veya gerçekleşmemiş beklenti kurabilir. Bağlam hangi anlamın istendiğini belirler.\n\nDikkat: Tüm yardımcıları yalnız geçmiş zaman çekimi gibi düşünme."
@@ -2834,7 +2834,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4cba86ed6520484b250126a7f0b65168e7c88d196f864a2919ec146f2ce6c651",
+    "sha256": "de5bdef0e495a7c5e79f1e69fd7f71de35f36acd415e8fd988dfb7aac742e211",
     "lessonId": 1342984719,
     "lessonCourse": "İngilizce",
     "lessonText": "It is believed that… yapısı raporlanan görüşü öne çıkarır. Özneyle başlayan He is believed to… biçimi de benzer aktarım kurar. Edilgen raporlama, aktarılan iddianın doğruluğunu kendiliğinden kanıtlamaz.\n\nDikkat: Dilbilgisel mesafe ile olgusal doğrulamayı birbirinden ayır."
@@ -2860,7 +2860,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4cb6231b8eff0bc9fb27558988006e09078177365255be1c67dd56bf0ad6b1c6",
+    "sha256": "f983d4d2bc7bbab5f3070997fdb1ed70eda6fbd93986e72d1f880bfb5607ff24",
     "lessonId": 1259096624,
     "lessonCourse": "İngilizce",
     "lessonText": "Raporlama zamanından önce gerçekleştiği söylenen olay için to have + V3 kullanılır. Aynı zamanlı durum to be veya yalın mastarla verilebilir. Bu zaman farkı çeviride kolayca kaybolur.\n\nDikkat: To have done burada sahip olmak değil, önceki olayı belirleyen perfect mastardır."
@@ -2886,7 +2886,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cd2ea9e29505f65246770203a8f5bda98d2aa1074928b264539986e0fe733ff2",
+    "sha256": "e317ee7e103915e2d9575932511b3a4452cbfa6daa361effdf9a9c2216a646a5",
     "lessonId": 3450044454,
     "lessonCourse": "İngilizce",
     "lessonText": "Sayılabilen çoğul isimlerde a few bir miktar bulunduğunu, few ise sayının azlığına ilişkin olumsuz vurguyu öne çıkarabilir. Sayılamayanlarda little ve a little benzer ayrım kurar.\n\nDikkat: Bir artikel değişikliği yalnız biçimi değil konuşanın değerlendirmesini de etkileyebilir."
@@ -2912,7 +2912,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "83f848eeb29d8f36f7e178f2e3b25d480c240038e45145fc159f81fdf1a26641",
+    "sha256": "e8ede69b0fff3562e0b85f6e171eed32651ce93e12bc65dc42a05912ef29910c",
     "lessonId": 3533932549,
     "lessonCourse": "İngilizce",
     "lessonText": "Many çoğul sayılabilen isimlerle, much sayılamayan isimlerle kullanılır. Information gibi İngilizcede sayılamayan isimler Türkçedeki kullanım sezgisiyle çoğullaştırılmamalıdır. Birim belirtmek için a piece of gibi yapı seçilebilir.\n\nDikkat: Nicelik ifadesini çevirmeden önce ismin o bağlamdaki sayılabilirliğini kontrol et."
@@ -2938,7 +2938,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "34ae521e0d15db5cbabd9670208c9d0230c0d7bc7eacaec07b695f05bbcebb76",
+    "sha256": "6d20be66bd817077a198d4ff88533b52fc395bf861c3be9b02acdc4dd57a1efb",
     "lessonId": 2777290542,
     "lessonCourse": "Coğrafya",
     "lessonText": "Deniz suyunun yoğunluğu sıcaklık ve tuzluluktan etkilenir. Genel karşılaştırmada soğuma ve tuzluluk artışı yoğunluğu yükseltip batmayı destekleyebilir. Derin dolaşımın bu bileşeni termohalin dolaşım olarak adlandırılır.\n\nDikkat: Farklı sıcaklık ve tuzluluk aynı anda değişiyorsa tek değişkene bakarak kesin sıralama yapma."
@@ -2964,7 +2964,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "2ab246dcd2c2aea09040af69ecf0606e741b75661e36af3685494910665cf5a4",
+    "sha256": "087fde33b4eb687fe785644943cf8a18622459aaaf03a642d8be1a7fc73c5230",
     "lessonId": 2861178637,
     "lessonCourse": "Coğrafya",
     "lessonText": "Buz oluşumunda tuzun önemli bölümü çevredeki sıvıda kalır. Kalan suyun tuzluluğu ve yoğunluğu artabilir. Erimeyle gelen tatlı su ise yüzeyi seyrelterek bu etkiye karşı çalışabilir.\n\nDikkat: Yüzey rüzgâr akıntılarıyla derin yoğunluk dolaşımını aynı mekanizma sayma."
@@ -2990,7 +2990,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "29c01ed7dad2ec46726cb8679e96063a044db533c715f429993fe55d743705a7",
+    "sha256": "5471da5e53cd83c905e6846910746f87872ac17705b6c66d0d7224a59f7a580d",
     "lessonId": 3175609437,
     "lessonCourse": "Coğrafya",
     "lessonText": "Nüfusun dönem sonu değişimi doğum eksi ölüm ve alınan göç eksi verilen göçle birlikte hesaplanır. Doğal artış pozitifken net dış göç toplam nüfusu azaltabilir. Bu bir sayım bilançosudur; nedenleri açıklamak için ek veri gerekir.\n\nDikkat: Kişi sayısı ile binde oranı aynı birimle toplama."
@@ -3016,7 +3016,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "8c88b918cc865fa12248655e5b0f2dfdf31c7c49f6a6e196d9ad131e9886e618",
+    "sha256": "7bd7fc5c66b93838be87dd47bf64b4b4bc8a7e3535d698a473df522daf843245",
     "lessonId": 3091721342,
     "lessonCourse": "Coğrafya",
     "lessonText": "Aynı doğum sayısı farklı büyüklükteki nüfuslarda farklı kaba doğum oranı verir. Yaş yapısı kaba oranı etkileyebilir. İki yerin tek bir toplam sayısını karşılaştırmak bireysel davranışı doğrudan göstermez.\n\nDikkat: Kaba doğum oranı ile kadın başına toplam doğurganlık aynı gösterge değildir."
@@ -3042,7 +3042,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "c8bead0fd3790f8d8ddeee08dff0049e9deed0bacc9510bf932a6bf7d5080170",
+    "sha256": "044411c3ab6cc3184d6466df08ee5d8b3f8545739be35e57a202aad93b6f08ee",
     "lessonId": 1911159978,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Gizli oy seçmenin tercihini baskıdan korumayı; açık sayım ve döküm, sonucun denetlenebilirliğini destekler. Bu ilkeler çelişmez; farklı aşamalarda farklı güvenceler kurar. Anayasa’nın 67. maddesi temel seçim esaslarını düzenler.\n\nDikkat: Oy verme gizliliğini sonuçların gizlenmesiyle aynı sayma."
@@ -3068,7 +3068,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "f8e521e1d988e54e6bcadb405eb64b5264cc2dd76e61b636d8caf273b56dd628",
+    "sha256": "5ccb68eaabfd0d793c1773eb5575ff73b3cc8238c986b689ab7fbac76ac4177f",
     "lessonId": 1860827121,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Genel oy, keyfî toplumsal ayrıcalıklarla seçmenliğin daraltılmamasıyla; eşit oy, oyların hukuki ağırlığıyla ilgilidir. Seçimlerin serbestliği baskı ve zorlamadan uzak tercihi gerektirir.\n\nDikkat: Oy hakkının anayasal ve kanuni koşulları bulunması, her koşulun keyfî biçimde konabileceği anlamına gelmez."
@@ -3094,7 +3094,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "5825f6a912bb5fb07ad0417fd628c2758533dee1b2c6a0f00eb0e0a6ae50cc33",
+    "sha256": "9a165a50845f5bb8afee97814f53d6c35e672afd6ce81ba8a5dbbf48eb754e1a",
     "lessonId": 3837654739,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Merkezden ve yerinden yönetim anayasal idare düzeninde birlikte bulunur. İdarenin bütünlüğü, bütün kuruluşların aynı tüzel kişi olmasını gerektirmez. İlişkinin hukuki türü kurumların konumuna göre belirlenir.\n\nDikkat: Aynı idare düzeninde bulunmak her kurumun birbirine hiyerarşik üst olduğu anlamına gelmez."
@@ -3120,7 +3120,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "863d3a0a1342910e16c40a67f54f5f366b2629573705633ac620c37577dc74f1",
+    "sha256": "008b511ffcff0599157ade81d73a718f879a512e49a3bf9d5e7e60c5579e6f89",
     "lessonId": 3887987596,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "İdari vesayet kanunla çizilen sınırlar içinde kullanılan istisnai denetim ilişkisidir. Hiyerarşiyle aynı kapsamda düşünülmemelidir. Bir yetkinin varlığı, kapsamı ve kullanım koşulu ilgili düzenlemeden araştırılır.\n\nDikkat: Bu genel ders, belirli işlemin hukuka uygunluğu hakkında kişisel hukuki görüş vermez."
@@ -3146,7 +3146,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "9d12fdb8c854c940b8309a27cd9e97498abbb4cd7cf721521d2719d898196d8f",
+    "sha256": "7381aa94205ba1b44cecb60470349a7cfca4f8a5f2ac5fda3e4dbab322d8e611",
     "lessonId": 2725011233,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Sosyal devlet yaklaşımı sosyal adalet ve insan onuruna uygun yaşam koşullarıyla ilişkilidir. Dezavantajlı koşulları gidermeye yönelik önlemler salt herkes için aynı işlemi yapma anlayışından ayrılabilir.\n\nDikkat: Sosyal amaç, kamu gücünün hukuki sınırlarını kaldırmaz."
@@ -3172,7 +3172,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4aafccedee045c904c5c8e4b75f55a1bb728abf03b3e51804f48e577575a215a",
+    "sha256": "9a3506808dcaef53d3404fdf345d67ba1ba46e57c8cb5dd0c141b27b66d33625",
     "lessonId": 2775344090,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Kamusal sosyal güvenceler yalnız kişisel hayırseverlik olarak açıklanamaz. Hukuk devletinde düzenleme, öngörülebilirlik ve denetlenebilirlik önemlidir. Politikanın amacıyla uygulama yönteminin hukuka uygunluğu ayrı değerlendirilir.\n\nDikkat: Bir politikanın adı sosyal olması, bütün sonuçlarının adil olduğunu tek başına kanıtlamaz."
@@ -3198,7 +3198,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "c1f83d7651d2f7b81d631016302034eb8c1a14f6e0f87210b0c7803055577325",
+    "sha256": "55dc4e46720d652249fa8acb0348213e0aea504d1a4020fb0bc68e30cf05c469",
     "lessonId": 1740423386,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Hâkimlerin görevlerinde bağımsızlığı, kararın dış baskı ve talimatla belirlenmemesini amaçlar. Anayasa, kanun ve hukuka bağlılık bu güvencenin karşıtı değildir. Vicdani kanaat de hukuki çerçeve içinde değerlendirilir.\n\nDikkat: Yargısal kararı beğenmemek, onu talimatla değiştirme yetkisi oluşturmaz."
@@ -3224,7 +3224,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "38b87cfd9933c6cbc5d7ff152f260949a3dd1cc2ab0c23d676f85fdb102fffc4",
+    "sha256": "07fa71a7ee9e629f1e293db4e6f720148ae59cac7226b83576b28b066193dfa5",
     "lessonId": 1690090529,
     "lessonCourse": "Vatandaşlık",
     "lessonText": "Devlet yetkisi anayasal kaynaktan doğmalıdır. Makamın etkili olması, tanınmamış yetkiyi meşrulaştırmaz. Yetki tartışması ile kararın yerindeliğine ilişkin eleştiri aynı değerlendirme değildir.\n\nDikkat: Bir işlem için iyi niyet ileri sürmek yetki eksikliğini kendiliğinden gidermez."
@@ -3250,7 +3250,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "48fc40d7cab2ffa33276ee834b4191655309b3ac838df30596346f06fcbbb555",
+    "sha256": "7d95e599d83e4eb830a74d07e134efda62c728734154893b2254ca6f48265cf3",
     "lessonId": 1952694217,
     "lessonCourse": "Edebiyat",
     "lessonText": "Üçüncü kişiyle kurulan anlatı tek bir kişinin bildikleriyle sınırlanabilir. Anlatıcı sesiyle olayların algılandığı odak ayrı sorulardır. Zamir seçimi tek başına anlatıcının her şeyi bildiğini göstermez.\n\nDikkat: Bir kişinin düşüncesine erişim bütün kişilerin zihnine erişim demek değildir."
@@ -3276,7 +3276,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cc1e7db250a7caf4017ac8b39e9d24c0ab0d5f4c37c6c46928acbe9749ac5211",
+    "sha256": "55065a7922c10af4beac474c79ef8df7a6d8f34fedb961965fa92cac5d5324c5",
     "lessonId": 2003027074,
     "lessonCourse": "Edebiyat",
     "lessonText": "Yalnız görülen hareket ve duyulan sözleri veren bölüm, iç düşünceyi doğrudan açıklamaz. Anlatının bir anda başka kişinin iç dünyasına geçmesi bilgi kapsamını değiştirir. Kapsam metindeki kanıtla belirlenir.\n\nDikkat: Anlatıcıyı eserin gerçek yazarıyla otomatik olarak özdeşleştirme."
@@ -3302,7 +3302,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "72d191eb904bf5f9001ce285d57aa21cbcb5a2b2ea657d5348ab12360b10c619",
+    "sha256": "674d190dfe22897278c43f108f7f6532f8ab7d1cdfb6b1837772fbb99d039ea7",
     "lessonId": 1017819059,
     "lessonCourse": "Edebiyat",
     "lessonText": "Olay zamanı ile anlatım için ayrılan metin uzunluğu aynı ölçü değildir. Uzun bir dönemi birkaç cümlede veren özetleme anlatı hızını artırabilir. Kısa bir anın uzun betimlenmesi anlatı hızını yavaşlatabilir.\n\nDikkat: Yalnız sayfa sayısından olayların kaç gün sürdüğünü çıkarma."
@@ -3328,7 +3328,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "f9972f493609e3340faa51cb3ec3f86fc7758fb7c7e49bc47a1549fbdd57c9d3",
+    "sha256": "f0765e5e04182a3364cca51b92183e9c5170117811cc6d509f0518e2a13fac51",
     "lessonId": 1068151916,
     "lessonCourse": "Edebiyat",
     "lessonText": "Bir kez olmuş olayın farklı kişilerce tekrar anlatılması sıklık düzenini değiştirir. Her gün yapılan eylemi tek cümleyle vermek de tekrar eden çok olayı topluca anlatır. Sıra, süre ve sıklık ayrı çözümleme eksenleridir.\n\nDikkat: Yeniden anlatma her zaman olayın yeniden gerçekleşmesi değildir."
@@ -3354,7 +3354,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "d2c8131e053a1f9277369984f44d9a859d3cd5ab5283fc18c0ec31dbd1fec45c",
+    "sha256": "be789058806a1d71f891bed2a59c3019b15a3d8d741e9c44627be6d8d84b99d7",
     "lessonId": 2826882299,
     "lessonCourse": "Edebiyat",
     "lessonText": "Şiirde konuşan özne, gerçek şairin tüm düşüncelerinin doğrudan kaydı sayılamaz. İmge, sözcük seçimi ve ses düzeni metin içinde birlikte incelenir. Yorumun gücü, ilgili ayrıntılarla kurduğu bağdan gelir.\n\nDikkat: Her şiir tek anlamlı değildir; bu, her yorumun eşit ölçüde kanıtlı olduğu anlamına gelmez."
@@ -3380,7 +3380,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "eddca622f9a97af816acb90d7e28acb1738f8f9fe5d5e8bc04d51f48b6bf702f",
+    "sha256": "4a8055e4e499115b2c9c4020929337a58f0cc88f226cd08976ee910c5233d339",
     "lessonId": 2877215156,
     "lessonCourse": "Edebiyat",
     "lessonText": "Tekrarlanan sesler ve duraklar okuma ritmini etkiler. Dize sınırının sözdizimiyle çakışmaması vurgu veya akış yaratabilir. Bu etkiyi açıklarken yalnız terim adı vermek yerine dizenin işleyişini göster.\n\nDikkat: Özgün alıştırma dizeleri gerçek bir şairden alınmış gibi sunulmaz."
@@ -3406,7 +3406,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "03047f407b2c8adc096cc3cc43614f0e03c12fc87a01d994f8b93b691413e909",
+    "sha256": "a8c98e241cf57b60e21a6505bbf006c3bf0efdb173fc4747fc73e8d797bae0a9",
     "lessonId": 2475329266,
     "lessonCourse": "Edebiyat",
     "lessonText": "Bir paragraf ana iddiayı dayanakla desteklerken aradaki ilişkiyi de açıklamalıdır. Veri veya örnek, neden o sonucu desteklediği gösterilmediğinde metinde askıda kalabilir.\n\nDikkat: Bir otoritenin adını yazmak, iddianın kanıtlandığını tek başına göstermez."
@@ -3432,7 +3432,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4eb53bc72aba95bd6d044e5ac2d773786836ff0d0967117249ef519b9f4302fa",
+    "sha256": "c5f82c449ebce3d6a609ad38bc48cb7455e124ab765865b0c1cb50928c9af402",
     "lessonId": 2424996409,
     "lessonCourse": "Edebiyat",
     "lessonText": "Paragraf birliği cümlelerin ortak düşünceye hizmet etmesiyle kurulur. Bağlantı sözcükleri ilişkiyi görünür kılar ama ilgisiz cümleyi kendiliğinden ilgili yapmaz. Düşünce akışı içerik düzeyinde de denetlenmelidir.\n\nDikkat: Uzunluk tek başına iyi veya kötü paragraf ölçüsü değildir."
@@ -3458,7 +3458,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "bdf014e1d0443fbfa2d84a3119032ae553f1f210b7e8b2f98d458a43088f2c10",
+    "sha256": "42ed2fffd3ad3fe6932ce0d3a938bb4b844501bc330f425e33ae75a2c7d2ffcb",
     "lessonId": 459651746,
     "lessonCourse": "Mimari",
     "lessonText": "Çubukları sabit uzunlukta ve birleşimleri ideal mafsallı dörtgen, açıları değişerek yana yatabilir. Çapraz eklemek üçgenler kurup bu mekanizmayı sınırlar. Gerçek yapıda bağlantı ve malzeme özellikleri de gerekir.\n\nDikkat: Yalnız çizimde üçgen görmek bütün güvenlik koşullarının sağlandığını göstermez."
@@ -3484,7 +3484,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "b47f988210451582213e00aef09d0b4631e76bb1483e04cf23076c8f8515567b",
+    "sha256": "cf7e19f592a78b5ef935fa72e0b47363a2cbb2b7c5881d8ff7644e5ff18a8329",
     "lessonId": 409318889,
     "lessonCourse": "Mimari",
     "lessonText": "İnce kablo çekme taşır; basınçta aynı işi yapamaz. Yük yönü değiştiğinde çaprazdaki kuvvet türü değişebilir. Kararlılık, geometriyle birlikte bağlantı ve elemanın taşıma türüne bağlıdır.\n\nDikkat: Şema öğretici modeldir; uygulama projesi veya deprem güvenlik belgesi değildir."
@@ -3510,7 +3510,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4e8e6f64961c28134db9718b5d2dba9f688a8112f76a18073dd8f0a6cf874706",
+    "sha256": "5e989136ac9c8571297ac3479f8b2b1129605ca6595221bec747946841b5fb84",
     "lessonId": 2470245077,
     "lessonCourse": "Mimari",
     "lessonText": "İki uçtan basit mesnetli kirişte düşey tepkilerin toplamı düşey yüklere eşittir. Yükün konumu moment dengesiyle tepkilerin paylaşımını belirler. Ortadaki yük simetrik, kenara yakın yük asimetrik paylaşılır.\n\nDikkat: Bu denge hesabı kesit dayanımını tek başına doğrulamaz."
@@ -3536,7 +3536,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "cda20839ae4c7c5bb8fcb48baf03cb8478df339368f5a36bcec2e75563fb71cf",
+    "sha256": "6fecbd3a13daa835e204ddcca8564fb475fb3e8ffbc3ad1f8d77c545ef56afca",
     "lessonId": 2386356982,
     "lessonCourse": "Mimari",
     "lessonText": "Tek düşey yük bir mesnete yaklaştıkça o mesnetin tepki payı artar. Yükün çarpanı kuvvet koludur; yalnız kuvvet büyüklüğüne bakmak yetmez. Model kirişin kendi ağırlığı ihmal edilerek kurulabilir.\n\nDikkat: Dış denge ile iç gerilme hesabı farklı aşamalardır."
@@ -3562,7 +3562,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "c9109bbe3ca76f6a6da5204f5e440a4f1389cdc1599a709365de87de7a89bae6",
+    "sha256": "82aef9498fc6f67823427386068930f8de9302a6792cc278184b6d039e836de2",
     "lessonId": 1122361820,
     "lessonCourse": "Mimari",
     "lessonText": "Doğal havalandırma basınç farkı ve uygun hava yolu ister. Rüzgârın bina yüzeylerinde oluşturduğu fark çapraz akışı destekleyebilir. Açıklıkların yeri kadar dış koşullar ve içerideki engeller de önemlidir.\n\nDikkat: Doğal çözüm her iklimde aynı soğutma sonucunu vermez."
@@ -3588,7 +3588,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4cd7408beb796158f0c355f9a675800a67f5cbb850855c1257629d66aed639d6",
+    "sha256": "837a42c7ffd4850f65a6603367f5241641a413da835f6e5216971b3ef0a6214b",
     "lessonId": 1072028963,
     "lessonCourse": "Mimari",
     "lessonText": "Isınan iç havanın üst açıklıktan çıkıp daha serin havanın alttan girmesi baca etkisine örnektir. Yükseklik ve sıcaklık farkı itici basıncı etkiler. Kontrolsüz sızıntı ile tasarlanmış havalandırma aynı değildir.\n\nDikkat: Dış hava uygun değilse pencere açmak konforu veya hava kalitesini otomatik iyileştirmez."
@@ -3614,7 +3614,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "88c25f45f2f2f150571a4132f25dc86539b780de97eb623b3ecd9a181c378abd",
+    "sha256": "cec9dde47ffd77036f626d731f6e8f789fd38735bafc7034973669e638904cd2",
     "lessonId": 1465503934,
     "lessonCourse": "Müzik",
     "lessonText": "Yaygın bileşik ikili yorumda 6/8 ölçü iki ana vuruşa, her vuruş üç sekizliğe ayrılır. 3/4 ise üç ana vuruşun ikişer sekizlik bölünmesiyle farklı vurgu düzeni kurar. Toplam süre eşit olabilir.\n\nDikkat: Ölçü sayacı ile algılanan ana vuruş sayısını otomatik eşitleme."
@@ -3640,7 +3640,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "e7b732eb30557fa14855548c55898ffb2106820a02236db89b654055aaa4f22f",
+    "sha256": "32977e3e055b09909a76eb278da11780ae4384bbc1a564d96d414b0f5f8c4ac0",
     "lessonId": 1549392029,
     "lessonCourse": "Müzik",
     "lessonText": "Bileşik ölçüde noktalı dörtlük sık kullanılan ana vuruş birimidir. Tempo işareti hangi nota değerinin sayıldığını belirtmelidir. Aynı sayı, farklı birimlerle farklı toplam süreler verebilir.\n\nDikkat: Vuruş birimini belirtmeden yalnız 60 BPM yazmak bağlamı eksik bırakabilir."
@@ -3666,7 +3666,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "104db64a53c9430f2defa2ad855198a05d1217ca03aaf756dd5e1a78e4628228",
+    "sha256": "db34393071716c58da051526b85dc61b84e6e20f6c45b6d7ff34ececd90e0ba6",
     "lessonId": 2960869916,
     "lessonCourse": "Müzik",
     "lessonText": "AABA şemasında ilk iki bölüm ve sondaki bölüm benzer malzemeyle ilişkilidir. B bölümü karşıtlık kurabilir. Harfler ses perdesi değil biçimsel bölümleri etiketler; A’ya dönüş her notanın aynen kopyalanmasını gerektirmez.\n\nDikkat: Biçim harfi ile akor veya nota adını aynı anlamda okuma."
@@ -3692,7 +3692,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "f036ed811ad5537cf7323aa01a98488bb2502bfa353ba0ac46049367f67f6b5c",
+    "sha256": "8c27500f89ebddad306633c5dc0a4d0e8f5f7b41733a5c01671834d6b6429ede",
     "lessonId": 2910537059,
     "lessonCourse": "Müzik",
     "lessonText": "B bölümünün farklı armoni, ezgi veya doku kullanması A’nın dönüşünü belirginleştirebilir. Sekiz ölçülük dört bölüm, yaygın 32 ölçü örneği verir; bu sayı her eser için zorunlu değildir.\n\nDikkat: Bölüm sınırını yalnız sözlerin değişmesine göre belirleme; müzikal malzeme de izlenir."
@@ -3718,7 +3718,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "7401c7405932a56c622a60bee1ff2807814ef16586f0fe0c1f6d07a992ec3791",
+    "sha256": "fe72d04b1803337963abcab39ddf001eb629d6efe3431f955d4b8bf611fb90f8",
     "lessonId": 957377350,
     "lessonCourse": "Müzik",
     "lessonText": "Bir akorun geçici olarak hedeflenmesi tonikleştirme olabilir. Modülasyonda yeni tonal merkez daha kalıcı biçimde kurulur ve desteklenir. Süre, kadans ve cümle bağlamı değerlendirmeye katılır.\n\nDikkat: Tek bir diyez veya bemol gördüğünde otomatik olarak ton değişti deme."
@@ -3744,7 +3744,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "ecd593528aeb0ca36239aef09617a691823d78d7b9719a8eda23e3fa9cc6f5eb",
+    "sha256": "ecc385f8bddaeac9b3497a4fe8e588b3c6b953d73ab91f5fa1f0c9ca8129ce5d",
     "lessonId": 1041265445,
     "lessonCourse": "Müzik",
     "lessonText": "Pivot akor, iki ton içinde farklı derecelerle yorumlanabilir. Geçişin işlevi sonraki akorlarla belirginleşir. Aynı ses kümesinin işlevi bağlamla değişebilir.\n\nDikkat: Her modülasyon ortak akorla yapılmaz; başka geçiş yolları da vardır."
@@ -3770,7 +3770,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "708e218bdd3208aea71734cd37430d571d30ff356042755270c0d7042659f7ab",
+    "sha256": "c9e804f536022db97b9caf19c7836ecaf676e60eef3f83af8a42ecfc6a4f8ddf",
     "lessonId": 4234481315,
     "lessonCourse": "Müzik",
     "lessonText": "Aynı ortamda koşullar sabitse ses hızı yaklaşık aynı kalır. Frekans arttıkça dalga boyu azalır. Ses perdesiyle genlik ayrı özelliklerdir; güçlü çalmak notayı zorunlu olarak tizleştirmez.\n\nDikkat: Çalgının titreşim frekansı ile sesin ortamda yayılma hızını ayır."
@@ -3796,7 +3796,7 @@
     "changes": "Sıfırdan kodla çizildi; başka bir dersin dosyası, kırpımı veya renk varyasyonu kullanılmadı.",
     "accessedAt": "2026-10-18",
     "addedAt": "2026-10-18",
-    "sha256": "4f57d9c5edaa578e80a9dedcffadd81b62ea025ba526a921533a309d5263d8c6",
+    "sha256": "58b446c17137a3d1f8cc60e48df1f1229e71383301c5c2ce1e83e36fc5efdfc0",
     "lessonId": 4284814172,
     "lessonCourse": "Müzik",
     "lessonText": "Ses başka ortama geçerken kaynağın frekansı korunabilir; yayılma hızı değiştiğinde dalga boyu da değişir. v=fλ bağıntısı hangi büyüklüğün sabit kaldığı belirtilerek yorumlanır.\n\nDikkat: Bu anlatım sesin fiziksel modelidir; bir eserin estetik değerini frekansla ölçmez."

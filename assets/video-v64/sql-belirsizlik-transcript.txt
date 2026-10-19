@@ -1,0 +1,14 @@
+Bilinmeyen yanlış değildir
+Türkçe yapay ses · Özgün hareketli şema
+
+Veri tabanında bilinmeyen değer, yanlış değerle aynı şey değildir. Mantıkta üçüncü bir durum vardır.
+
+Doğru veya bilinmeyen ifadesi doğrudur. Bilinmeyen hangi değerde olursa olsun sonuç değişmez.
+
+Yanlış ve bilinmeyen ifadesi yanlıştır. Bilinmeyenin değili ise yine bilinmeyendir.
+
+Satır süzen koşul yalnız doğru sonuçları geçirir. Bilinmeyen sonuç veren satır elenir.
+
+Kısıt kontrolü farklıdır: bilinmeyen sonuç tek başına ihlal sayılmaz. Boşluğu yasaklamak için ayrı bir boş olamaz kısıtı gerekir.
+
+Bilginin kaynağı: https://www.postgresql.org/docs/current/functions-logical.html

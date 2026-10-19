@@ -44,25 +44,25 @@
   "vocoder": "Coqui tr/common-voice/hifigan",
   "modelLicense": "MIT",
   "modelEvidence": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
-  "voiceScope": "Yalnız Lessogro v56-fizik-t01-q4 dersi ve ona bağlı bu video; başka proje/içeriğe aktarılmaz.",
-  "visualRights": "Lessogro için kodla oluşturulmuş özgün hareketli şema. Dış fotoğraf/müzik ve marka kullanılmadı.",
+  "voiceScope": "Yalnız KonuPik v56-fizik-t01-q4 dersi ve ona bağlı bu video; başka proje/içeriğe aktarılmaz.",
+  "visualRights": "KonuPik için kodla oluşturulmuş özgün hareketli şema. Dış fotoğraf/müzik ve marka kullanılmadı.",
   "fontRights": "Arial raster çıktı; font dosyası dağıtılmaz.",
   "createdAt": "2026-10-17",
   "files": [
     {
       "file": "kaldirma-poster.jpg",
-      "bytes": 49963,
-      "sha256": "02ed7535ed5db4be81aedc3e9acd82c6c255b9f4033aa4b1c5bf58827404b9ec"
+      "bytes": 53558,
+      "sha256": "a23e7b7d07842285bc5975b66ffed713d41e0f83552bbcb54a02010dede0cd90"
     },
     {
       "file": "kaldirma-transcript.txt",
-      "bytes": 1110,
-      "sha256": "a4e96d05e1e6654cdc03ab1d374898b695f27e0bc512480e93d17af476ca0167"
+      "bytes": 1108,
+      "sha256": "adcfe75b6060ae23a1f73f21a8ce19e2959db995abe0b6d21f140714f847f5ae"
     },
     {
       "file": "kaldirma.mp4",
-      "bytes": 859438,
-      "sha256": "b57d0a29145ba513e348ed0b20a31f8e7d6fcaab72ecfc430b6bf5701a5a2524"
+      "bytes": 902512,
+      "sha256": "e3d2a801c434a9bff1c715be0fbad261ac90bfdb5443204929c4b7d1c5f3ed5c"
     },
     {
       "file": "kaldirma.timing.json",
