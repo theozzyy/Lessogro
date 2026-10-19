@@ -1,0 +1,21 @@
+{
+  "appId": "com.konupik.app",
+  "appName": "KonuPik",
+  "webDir": "www",
+  "backgroundColor": "#090c0e",
+  "android": {
+    "backgroundColor": "#090c0e",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#090c0e",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#090c0e"
+    }
+  }
+}

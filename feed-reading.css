@@ -52,3 +52,9 @@
 .lesson-visual-missing{position:absolute;inset:calc(var(--feed-top,110px) + 28px) 72px auto 18px;margin:0;color:#b9c4c0;font:13px/1.5 system-ui;z-index:4;pointer-events:none;}
 .is-copy-expanded .lesson-visual-missing{display:none;}
 @media(max-height:450px){.lesson-visual-missing{display:none;}}
+
+/* V64: açılan ders kesilmez; yeni pencere ve kart içi kaydırıcı yoktur. */
+:is(#reels-page,#single-note-container) .reel-item.reading-reel.is-copy-expanded{height:auto;min-height:100%;flex:0 0 auto;overflow:visible;justify-content:flex-end;padding-top:calc(var(--feed-top,110px) + min(32svh,260px));padding-bottom:48px;}
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .note-content{font-size:16px;line-height:1.5;font-weight:550;overflow:visible;}
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded>.actions{top:calc(var(--feed-top,110px) + 40px);bottom:auto;}
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-full{overflow:visible;max-height:none;}

@@ -1,0 +1,118 @@
+{
+  "version": 64,
+  "createdAt": "2026-10-19",
+  "media": [
+    {
+      "id": "sql-belirsizlik",
+      "contentKey": "v64-teknoloji-sql-uc-deger-q1",
+      "course": "Teknoloji",
+      "title": "Bilinmeyen yanlış değildir",
+      "source": "https://www.postgresql.org/docs/current/functions-logical.html",
+      "duration": 40.1572335600907,
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "syntheticNarration": true,
+      "impersonation": false,
+      "visuals": "Sıfırdan çizilen hareketli şekil ve metin; gerçekçi AI görüntüsü veya dış stok kullanılmadı.",
+      "voiceModel": "Coqui Turkish Common Voice GlowTTS + HifiGAN",
+      "modelLicense": "MIT",
+      "modelEvidence": "model-license-evidence.json",
+      "font": "Windows Arial raster çıktısı; font dosyası dağıtılmaz.",
+      "autoPlaySound": false,
+      "decodeCheck": "PASS",
+      "files": [
+        {
+          "file": "sql-belirsizlik-poster.jpg",
+          "bytes": 68777,
+          "sha256": "25a3ebe89e3f23447c3c6f82d8c12dc131c0fd49a887379c5c2ff69b145bedd4"
+        },
+        {
+          "file": "sql-belirsizlik-transcript.txt",
+          "bytes": 726,
+          "sha256": "0f752f98d5d5d676cdcef2d52a1b07358722f1c598eeee1b1adfbd9766f4d45c"
+        },
+        {
+          "file": "sql-belirsizlik.mp4",
+          "bytes": 703121,
+          "sha256": "591ecff7e5d6570f92bd2f3436fbc4ecad6118a50bea1ba43c56e680527876cf"
+        },
+        {
+          "file": "sql-belirsizlik.timing.json",
+          "bytes": 1688,
+          "sha256": "3e5b5ae1c1628ebd4e3c7cb2a2e9c44f4d0da87664e02b63757fb7be49a532f0"
+        },
+        {
+          "file": "sql-belirsizlik.tr.vtt",
+          "bytes": 903,
+          "sha256": "8fb59760a74bcdc3a4677e8052ff6d301305c397f6233a4244b171ef4a6e0b33"
+        },
+        {
+          "file": "sql-belirsizlik.wav",
+          "bytes": 1770978,
+          "sha256": "a0d43afb90b06f991a538f63222074ecde1155cc97bf3aa48858ae740a7c562e"
+        }
+      ]
+    },
+    {
+      "id": "uygun-bolge",
+      "contentKey": "v64-matematik-uygun-bolge-q1",
+      "course": "Matematik",
+      "title": "Önce uygun bölge",
+      "source": "https://openstax.org/books/contemporary-mathematics/pages/5-11-linear-programming",
+      "duration": 38.76299319727891,
+      "width": 540,
+      "height": 960,
+      "fps": 24,
+      "syntheticNarration": true,
+      "impersonation": false,
+      "visuals": "Sıfırdan çizilen hareketli şekil ve metin; gerçekçi AI görüntüsü veya dış stok kullanılmadı.",
+      "voiceModel": "Coqui Turkish Common Voice GlowTTS + HifiGAN",
+      "modelLicense": "MIT",
+      "modelEvidence": "model-license-evidence.json",
+      "font": "Windows Arial raster çıktısı; font dosyası dağıtılmaz.",
+      "autoPlaySound": false,
+      "decodeCheck": "PASS",
+      "files": [
+        {
+          "file": "uygun-bolge-poster.jpg",
+          "bytes": 57728,
+          "sha256": "3c50a990f952b01d7623066de27e5ca0d4b54d3da628684acde460051d237660"
+        },
+        {
+          "file": "uygun-bolge-transcript.txt",
+          "bytes": 723,
+          "sha256": "4631afb5b26e5d0a4b36ce7427575cf44a781ab0442eb16c5273d5eb042bef71"
+        },
+        {
+          "file": "uygun-bolge.mp4",
+          "bytes": 678219,
+          "sha256": "bb85a10a78fc69f161c00055b3d58864ebb8723484a6f208b2183010b96e4d48"
+        },
+        {
+          "file": "uygun-bolge.timing.json",
+          "bytes": 1674,
+          "sha256": "a9824cd2b6e68bfeb5bd026d1b038e9b7304db7234c8d5e3938adfca7430efe1"
+        },
+        {
+          "file": "uygun-bolge.tr.vtt",
+          "bytes": 892,
+          "sha256": "b72de2dd7b30044ffdb13d2e6d93929799075c9bc2c263cb1da6a1ea73bcb566"
+        },
+        {
+          "file": "uygun-bolge.wav",
+          "bytes": 1709492,
+          "sha256": "b56561517aadd44650e81341e26744b34dddec1cfb5f4a6d9f26e7497f25fab2"
+        }
+      ]
+    }
+  ],
+  "rights": {
+    "text": "Bu parti için özgün Türkçe anlatım; üçüncü taraf metni veya ses kaydı kopyası değil.",
+    "visual": "Özgün çizgi, şekil ve animasyon; dış görüntü yok. Lessogro ticari uygulamasında kullanım için teslim edildi.",
+    "runtime": "Coqui TTS MPL-2.0 yalnız üretim aracıdır; kod/model paketlenmez. MIT lisanslı Türkçe GlowTTS ve HifiGAN modeliyle üretilen genel sentetik ses; gerçek kişi taklidi yapılmaz.",
+    "font": "Arial raster çıktısı; font dosyası dağıtılmaz.",
+    "modelSource": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
+    "fontSource": "https://learn.microsoft.com/en-us/typography/fonts/font-faq"
+  }
+}

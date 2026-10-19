@@ -12651,7 +12651,7 @@
     },
     {
       "file": "assets/diagrams-v60/humanities-kubbe.svg",
-      "sha256": "4a5c030e2e5f964c3143796d3cbdf964b953f0db6e5788b0a9d19a70ec5e4343",
+      "sha256": "b6e30c9d8aee70c95f87162adccebce5e8e1e1c44139c2440a3b823b512d98c8",
       "geometry": "1b5e4c6bc4f6695d1d90a56a09f402c542684d425dd1d8a680900e1af8f8d076",
       "active": true,
       "fullHash": "2bfce417394c2523",
@@ -12659,7 +12659,7 @@
     },
     {
       "file": "assets/diagrams-v60/humanities-mozaik.svg",
-      "sha256": "41591ed8ddcc8c1b6f01981dd5adab90c6f48a3044f338ad0ae6680eb817b090",
+      "sha256": "154269b70065703acab2ff68d33e07f4293561de869d65d1861c4f62d6adac70",
       "geometry": "f1f0958cfe6773dfc64b037b1718eaa7cc23747b73725d6d170b40617ef451a7",
       "active": true,
       "fullHash": "02b6fd08d8f6223b",
@@ -12667,7 +12667,7 @@
     },
     {
       "file": "assets/diagrams-v60/humanities-suluboya.svg",
-      "sha256": "5d62ee969d924740e3e386ae30c15785fbe6a9207f738f937880756a970a9539",
+      "sha256": "7ba4a98b70bba8791e2dcfcc44e180e384002a7b1bbf0164e6019f9ec617c4b4",
       "geometry": "c4716060bd76c0ad57e9736f6b55cb1ff412a271b11cb274597060cb666c1276",
       "active": true,
       "fullHash": "6dd292ad2938ca6a",
@@ -12675,7 +12675,7 @@
     },
     {
       "file": "assets/diagrams-v60/legacy-10033.svg",
-      "sha256": "da1eac9f3dda668346d71fa8b4e810e6ed92eaf158f9ef4d4594d0bc59f492a9",
+      "sha256": "bfe94aa30eb06cd1e1ab54309ecccbc2d879671ac167da1b31670fd700ef309b",
       "geometry": "99f388120b9478a096dbe0f552a95fa0da56bdb8873abc92b95adf1e56e4ca2f",
       "active": true,
       "fullHash": "5d84a4f17a1a45e5",
@@ -12683,7 +12683,7 @@
     },
     {
       "file": "assets/diagrams-v60/legacy-10136.svg",
-      "sha256": "454628133cbb48e5a49a68c6971766a727306bb0b09e3e7e59ff0058e69ca53c",
+      "sha256": "ca9519ec379377861d5b9e62b029252b5b83e14aca86ac0e8bb4db4b6925bbac",
       "geometry": "0e8256bd809061c83e6d273fbeb6b59b71b597645a631528037555f168b25767",
       "active": true,
       "fullHash": "0edbf10a1ecc09f1",
@@ -12691,7 +12691,7 @@
     },
     {
       "file": "assets/diagrams-v60/legacy-10161.svg",
-      "sha256": "ff663b9aa51a026c296d4269a6da8011a6d8e94e1b4b7a6ab643a53517aa67fe",
+      "sha256": "d6551bcdd9033f08fe318ec0d08e5654bf712e77ba45335f3618cbaf695876a1",
       "geometry": "7cdc164517ed6cd3a8507652fc87ae9ece3b7d27a985cfdfe3675b71ab005ff8",
       "active": true,
       "fullHash": "73b4ae0454ebb30c",
@@ -12699,7 +12699,7 @@
     },
     {
       "file": "assets/diagrams-v60/legacy-10164.svg",
-      "sha256": "18693375ed9b72c46ebdceea84a2112432773d5336679f9faa1bab357d0a08f2",
+      "sha256": "06b2feadb3fb7c39566a400fad6a3ea63bf6573439556d456f10af4ac27355b1",
       "geometry": "737a03155c6adb63e1fe24e2fcb91cf483a60920a4794c98417f2406c5ff070b",
       "active": true,
       "fullHash": "65b2fc1c19a49a66",
@@ -12707,7 +12707,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-astronomi-kuyrukluyildiz.svg",
-      "sha256": "2de184573180d1b20d36d655cb2d7dc00a38cba0049a0bf27f04f0917d7bed99",
+      "sha256": "69edb008b44e2595cc47a5d8ffb2b1ce38aebf538ba6e7104a1dbf6bfbe00b8e",
       "geometry": "9839d526d94e765ac706626016375d36e03e99763e3f6abfb24f8cc8b6b6d2d2",
       "active": true,
       "fullHash": "403eff23205ee8a5",
@@ -12715,7 +12715,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-bernoulli.svg",
-      "sha256": "f873bca8417ba955ab9ed095ca23d396a61d22fd25ed019a584e8b1f4371cfd9",
+      "sha256": "b3eacf11b580428b7f1df6daef4db95e763775bf88714a9884ca37ccf9829d2b",
       "geometry": "e4ddeee1a1712652236e5019664bf6a246826aa99076a342ae1e55945edf9a23",
       "active": true,
       "fullHash": "2f849af16d505a87",
@@ -12723,7 +12723,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-doppler.svg",
-      "sha256": "43efa85ebe9c58f3e9a18f7acda699a86288eaaaa27d27e339b8acefec000121",
+      "sha256": "2e90098e065c90a5c9db90e0a312aeafa8cae6add899fd4a2c738794e4234709",
       "geometry": "49f33e853d51e6acb597d04c71f7217823416fc68852fd1102dde7f0e49f38db",
       "active": true,
       "fullHash": "2edb1a26699ce452",
@@ -12731,7 +12731,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-hooke.svg",
-      "sha256": "ba26da9d0fbc584bc239194b9e675e74593561ecd4d6e7d1d5df3e75e71754cd",
+      "sha256": "37b7936bab012a4f778462695fc81ce9592b4766dbeab34f08af25f60fe96c09",
       "geometry": "dd213f6dfda895fb0a30e7d27d13d782b1ea22a2ee859d4405cbe5bc4bb19a09",
       "active": true,
       "fullHash": "00b6ff4931b60a3d",
@@ -12739,7 +12739,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-ince-kenarli-mercek.svg",
-      "sha256": "3c9f1857be615c43901bfa0b0f1c7fb320da0bc9e914e40614528d469c4a80b9",
+      "sha256": "4380de6732438166ca1d1c17324095f67bfe3cd08bbf4c82955be1dad3644389",
       "geometry": "0f9300bcd63334804e1b29d366781cd898f95dda03894fd2f69be6de709c5091",
       "active": true,
       "fullHash": "3386ecf26a95330a",
@@ -12747,7 +12747,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-is.svg",
-      "sha256": "3f8602e069d7c601e86b2a17042a05b14821fc56e9bd569d7405a0acc141725f",
+      "sha256": "c0901176264df01a0211fb990134fa9e8cb51fa771a09c504aeaf0091bc0d025",
       "geometry": "88204cef561b201360119f384c74e72f8f2949c309ddaf24237f120f61f3dcd5",
       "active": true,
       "fullHash": "73930c7c348b35f0",
@@ -12755,7 +12755,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-isi-tasinimi.svg",
-      "sha256": "244df3e5b8e77ea724b5ed52f4398164ad9b3f1e216c8e3b685fa1f13d55e321",
+      "sha256": "4af7818fed544a5170ecc7dc83a0414a748f861d3283e2fafa45065286e475df",
       "geometry": "224395fd7399c3fbe1134d8ae070caceaafeb0ee340e1478bf3b88ce8dca3d7a",
       "active": true,
       "fullHash": "3ac1e13a8b1790e7",
@@ -12763,7 +12763,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-kirinim.svg",
-      "sha256": "30759a9331d78332f5d9557654cb1878e436130600aa8dc40677d95cd44b4cda",
+      "sha256": "170f026d9c9cc2e7ba027bb4b86c0426e63622da55362f80fa639c903f7a404d",
       "geometry": "17973e33682c01a4e32ec7cb221002d2a25b5fed8b60b34527d62427b16abb2d",
       "active": true,
       "fullHash": "2366fc1b4c9919cc",
@@ -12771,7 +12771,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-manyetik-kuvvet.svg",
-      "sha256": "dcaa5e383e0eb0011e8b919fffdf0134ff3fea094f4d6b4e62389fee567b1aeb",
+      "sha256": "2674978ad464c56c97ae95dbb66c78f7dc3c98bcc86144abba7d031a72780fd8",
       "geometry": "2790cad4b09286afd398b177096a215b751514c02dc9905a5f9e3d76035496d3",
       "active": true,
       "fullHash": "6d4f121e6d6130e3",
@@ -12779,7 +12779,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-paralel-devre.svg",
-      "sha256": "0f499594edd1f256ed2f1ae538996e3379c0e578b101e98b8657edb07386de42",
+      "sha256": "7ad23d65b8632f9390e73c59b1fece5dce6dfac15009c470ce53f356006fa2b8",
       "geometry": "882b65066b8bcfbcf1c14a679ea486356f189b9d280da02a4d71d25d8a548eb6",
       "active": true,
       "fullHash": "2bd47e80fb0b813a",
@@ -12787,7 +12787,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-pascal.svg",
-      "sha256": "bf829577f8a86da67421ef2cf2e42c6a40e65a00e440c459c66e6f54c6bac29e",
+      "sha256": "e29450b8f512f2bf52e51689bf77bc9a1f44320b649003708f30927b169775ca",
       "geometry": "bce5bd7348b56e9cf128de21d090369c3548ae677b20371ca0152e16d894b3f6",
       "active": true,
       "fullHash": "0bc9f43a4d8934b5",
@@ -12795,7 +12795,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-fizik-tork.svg",
-      "sha256": "eb73aac2921747f470da55f5a6fd8a69d7d6a89989e132cad389efe7f91483b8",
+      "sha256": "6d83c056b9c4a72270cc7eaae4bbfa00014337bd9740fa2924ff933a85dd41db",
       "geometry": "2740952dd5083b40496a1d2aedb4c11a80f8c8d9076ee9388b848e97c596b173",
       "active": true,
       "fullHash": "3f83c8646bb61e48",
@@ -12803,7 +12803,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-kimya-iyonik-bag.svg",
-      "sha256": "d38fd68444ac48f76ce91ddd1b5974b53637f7c67dd309098c1ddde6d8b211e6",
+      "sha256": "80962aceb248d843a2757adcb1423961e72bacac74457015de28f0debcb3e689",
       "geometry": "a0689dba55a1b1630831ef02e2e34584b5ba77a268658b4617fb7220aef66259",
       "active": true,
       "fullHash": "6b0fb0d04d0aea37",
@@ -12811,7 +12811,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-kimya-izomer.svg",
-      "sha256": "50c6ccb5612d479d2a61ffbe960a0f8151f5f01df894ab77b7a89c3827cb53ab",
+      "sha256": "73de4c7686b15b2d5f5936d3fe42b8d55e28939a119c6442134b3f1d8d39a048",
       "geometry": "7ee8ce7b0b33a8e268ad44ddec072e75838bf73c985bff4b56cb8c07d07cbf6b",
       "active": true,
       "fullHash": "7aa22f8c291bd6e0",
@@ -12819,7 +12819,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-kimya-kovalent-bag.svg",
-      "sha256": "886cee3f962c49ac970b0eeab33d314d9eba49f4c531430b5e9df68995615785",
+      "sha256": "04e83dca6c3e00aeacaa75c5990f3d96d609d630a90e3cf2e06b8b5b7390f54d",
       "geometry": "f529eab9e1dbc773c008fab4269fb78401db688c0d7465da86f9c5cf7157a711",
       "active": true,
       "fullHash": "2b9a693a6f31c864",
@@ -12827,7 +12827,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-bagimsiz-olay.svg",
-      "sha256": "4de793603eb1dd872018a45296f3d33ba4c9a37ac500c0df2549fe1804c4c587",
+      "sha256": "8f64fd65d9e8f830300c8e00414b5b017bdb71f0b4aee25c4211786010eaa744",
       "geometry": "8eab86d03722bee96089db7e48ab687d9024733015c31d4a0ce9cfd0994cec77",
       "active": true,
       "fullHash": "6a2afb0e07783cc1",
@@ -12835,7 +12835,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-diskriminant.svg",
-      "sha256": "15b7588d48da6a6c89a77526a57bbdac2184562b1a0d40509fae1a09b238ff43",
+      "sha256": "8752e4fa66de5fdfad32452c2d530efe811747fe8971cb4a8e642db58c3540da",
       "geometry": "b61b26aa2dd1178026e0aa41120fa9a59ce668d46bb451e8aac8518de44ec37f",
       "active": true,
       "fullHash": "27da7a06795d0aa4",
@@ -12843,7 +12843,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-egim.svg",
-      "sha256": "8a7aac2ec42c25b6f7198012927c5f242d6b72b11bf39d2b003db607d0a2c6ab",
+      "sha256": "23847d855ab6939db401b45ef56b06c0f88265ced689edd7b4fce3d2709d9a5d",
       "geometry": "db07b3a1f828ef462b211e7d5ffa8e499fe5e057e7952edaf8fa9f034351ccfc",
       "active": true,
       "fullHash": "6bca363f29430eb0",
@@ -12851,7 +12851,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-fonksiyon.svg",
-      "sha256": "8eafe4a620470f104ceaa2c447fe3e735ed8be8c16047b32ce0529702b79c874",
+      "sha256": "5950c195c93260482748397a85b2d772ba58b770315da4bb695d2035604bb955",
       "geometry": "273abb0d87d73ef85bf0f304deb3577201760e74aa8bfeaac5768a28e7390895",
       "active": true,
       "fullHash": "6d96b26a341a4b35",
@@ -12859,7 +12859,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-graf-derece.svg",
-      "sha256": "d934112497b44cf0ca8aa3fd4e92401876b6feb307d1cabf757c47923821ea71",
+      "sha256": "4b48ce32b2d913fe94608ab8f095a3ef55a6190c1beb5fba755b9716051d768f",
       "geometry": "9e012c6ff8cbccb0ab5d5b803fadb37d9c42e4c22e23e77e6c07961630a0d60e",
       "active": true,
       "fullHash": "29eff95086bb0d01",
@@ -12867,7 +12867,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-integral.svg",
-      "sha256": "02908faf80501f762e11d2fdbfccf62cf8a32d8ee1c6b49973c548924c6fc68c",
+      "sha256": "95baf91c3d9cb99a4ddfa5714af9837a114265ce0f8e898c0b275b95fd5e53c7",
       "geometry": "77a8eb79a22e6cf60d9d2411179ee9ab282bf01aa583d3c34dae922989f90718",
       "active": true,
       "fullHash": "2f94e1633fac6211",
@@ -12875,7 +12875,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-kume-kesisim.svg",
-      "sha256": "0122bf5e9f0b852c86676fead6210b22b161e466f905d9a91a885e9e80895553",
+      "sha256": "fdf2c708129d1dc6a6789f756020bb06b20d9ffaf58b4d5d4b79753567b0d918",
       "geometry": "87285aa32101c1583f5f721bd61ffe0206663e394629543cd95323b278b5672c",
       "active": true,
       "fullHash": "66909966663c5e2d",
@@ -12883,7 +12883,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-medyan.svg",
-      "sha256": "e0ab07db5008356f334b797438b46fb460d1ccc3982f6b8636f40897043bcf43",
+      "sha256": "96379d9748c98f9051877fed4c84e7903cb97de5b3356dff13adc136f3c041b6",
       "geometry": "d28196a5b5997bf1011a5b1e66859af484e1d6309a04e3c5ec879c793f8681cb",
       "active": true,
       "fullHash": "338cb93c76308c73",
@@ -12891,7 +12891,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-moduler-aritmetik.svg",
-      "sha256": "48cd41cc274c74f3a42bb41450375e9985a97b241bce1881bfa9964c4e789330",
+      "sha256": "130e6c134d9e8477ac0b1b6a15e6cd626b90dd5d5668a6e8e73c331481e6cd55",
       "geometry": "5e10471e61ce67d1b8b3ff79533789a6a34174be2643583a8693aff275ed0819",
       "active": true,
       "fullHash": "6e0933461b396cb3",
@@ -12899,7 +12899,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-mutlak-deger.svg",
-      "sha256": "f9e483b08e6c21fa521aac3f0b79b8d04dd779fd245521b1ad3adcec346d7b36",
+      "sha256": "98838298ea57888cbf5a89e165bcc2270ec221f9803f5c4934f39e662dc17808",
       "geometry": "ff5e0aed02cb79127e3c9d8430be2c27786f6e5faa4dfe0053b6d6e94e7d3985",
       "active": true,
       "fullHash": "3339b9911332bc74",
@@ -12907,7 +12907,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-rasyonel.svg",
-      "sha256": "72869c2d2f6a5023873a7476eaab741c710fba1a32adbe746c9a0195d075283d",
+      "sha256": "754ce5b0681c25a54378c9e641e104500b114960b35ebad7948fe561e54d6ff9",
       "geometry": "0ff8d0a5478cd80a7be4d77dc72cef3329d7ebbf5978d0de2f06217782f1d802",
       "active": true,
       "fullHash": "39c8e61f21f01f26",
@@ -12915,7 +12915,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-sanal-birim.svg",
-      "sha256": "4a6a237ae0c06753895a0910745a76b2592173dae6b624ae4f7d22aa4243d0b2",
+      "sha256": "ac59199d6a524b7a4b2a5503a950338ca06edaebe1fe785d5b7f6c635122ebfe",
       "geometry": "d6a1c46e65c5495794fa635422aaf58bf1b5fb9c39780106df36a1926f5f865d",
       "active": true,
       "fullHash": "623b1d2deb522495",
@@ -12923,7 +12923,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-ters-oranti.svg",
-      "sha256": "637877c6b7a87edbe7d2992d1365092bd955852b0a9bb334eb4e9e9f28277e90",
+      "sha256": "349d7f147f41d0044db31ce33d11b9b0d9cf428a2a04606db4a8e766a7090a31",
       "geometry": "5c159cdb94ebb2291cc72df2b7e5e4d898ecf23693a21b407373650238630499",
       "active": true,
       "fullHash": "69b16c35a440f98f",
@@ -12931,7 +12931,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-ucgen-alani.svg",
-      "sha256": "601466ba540341f5b318006574d8670215b4464fa0a64306fad60239cd7120c9",
+      "sha256": "e6d4d89b0110711dc291213d5ab3dacec1792a9e9dec639a899398036eec2b27",
       "geometry": "c4f0050eee30cb3aa97982759be5a3cc6b92e23a00caaf75d02bd30634e4da8d",
       "active": true,
       "fullHash": "3bdcc60e3c321b85",
@@ -12939,7 +12939,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-yay-radyan.svg",
-      "sha256": "eced9c982751a773bca39ba9472479a71068a1691b39de6fba4d8ade8ee3e89b",
+      "sha256": "9d8b797486ee4d47354a19d5f0d0021c6cfa7ef54b9bb7699eaaabba606b45a0",
       "geometry": "9c9721abe0ccec6c2e9cf7cfeefdb027d5f0f9ec6262854bb1cb454f2072c56f",
       "active": true,
       "fullHash": "274b788e67334e30",
@@ -12947,7 +12947,7 @@
     },
     {
       "file": "assets/diagrams-v60/science-matematik-yuzde.svg",
-      "sha256": "23378db51fa5379de102635947f9798b6aa11d5cfb696aa135ae36928ea4d225",
+      "sha256": "9bbfdd9710d5d9da28ff95484831039201a082a7e2257f11dbc7c96f767e50e3",
       "geometry": "f1f62a44e2faba06d4f9763d09cda12b829b56d97d044bf1a9671f91fae9cff4",
       "active": true,
       "fullHash": "3c3cc3c3cb3c3c24",
@@ -12955,7 +12955,7 @@
     },
     {
       "file": "assets/diagrams-v60/social-kervansaray.svg",
-      "sha256": "5c2cd6b66b3e1b91910c97f1c3013c9b5fbfd318a158e1f1ea9a033b88d35c03",
+      "sha256": "bb04963615784da7d186624243edb46f559442458ef8bdde07168351acbc6cbc",
       "geometry": "41ca2913e14f0a709be0e3ee9b4fd0d18d030c1df43eb01ce79f34a0aeca49c8",
       "active": true,
       "fullHash": "5338b89692135de3",
@@ -12963,7 +12963,7 @@
     },
     {
       "file": "assets/diagrams-v60/social-mantik-ve.svg",
-      "sha256": "0fb59d6b9420c1ab173849401dd01795c839d5a37eb0d8335a81a8ca08fae015",
+      "sha256": "c930a5408c463a678af9d76acb0d9985eeaa79529d75f1546c9d5e62dea6f4ba",
       "geometry": "ea8c68ab7ee6b9a00eb37d001b2b4e7581537c95620ec66f92939a2875e028bb",
       "active": true,
       "fullHash": "2e95f1686a1d0dd2",
@@ -12971,7 +12971,7 @@
     },
     {
       "file": "assets/diagrams-v60/social-moren.svg",
-      "sha256": "11df27fb574c725323692c0fcf201bf5cae97bb2515515765736ae92bda4c044",
+      "sha256": "cbba73db81f6f08d875679d28dd4cfa621b3533810ca135f328bbd4b2e9427e8",
       "geometry": "c231b764da610609577faa4052940080893a47b37fa1ab3ad04adff72a067741",
       "active": true,
       "fullHash": "2ccedb302a2f45b1",
@@ -12979,7 +12979,7 @@
     },
     {
       "file": "assets/diagrams-v60/social-troposfer.svg",
-      "sha256": "9e16f4f7b26424c7877fa06ec253e722418b2d86a27ea55380c29ebb285c6857",
+      "sha256": "14056492f9ee30357123b534733f43a7a524868a097007d82cf53a9a409843dc",
       "geometry": "f2f1078246a0d9f91df074f43fcaa9bc7f1582ec852ffc9c4aa116accf89c8d8",
       "active": true,
       "fullHash": "63e19c1563c13ea6",
@@ -16651,7 +16651,7 @@
     },
     {
       "file": "assets/video-v57/ohm-poster.jpg",
-      "sha256": "8b7f646344118e8f55d07df194f9d8e717e695f5afd8829163601cfe60c6ed15",
+      "sha256": "309d0d79b05e5443f65be1fc479fb80081a4acd969d48368928a0b143903ed2e",
       "geometry": null,
       "active": true,
       "fullHash": "5a78d533299d0ce4",
@@ -16659,7 +16659,7 @@
     },
     {
       "file": "assets/video-v57/pisagor-poster.jpg",
-      "sha256": "5e0da6064a858e78c52470b5c333297232c6ecf2bc75d670102b7a81c9960c7f",
+      "sha256": "7ac85b474db44859abf65fbb98113334088f164075a92bee3689927c0b473f44",
       "geometry": null,
       "active": true,
       "fullHash": "507fbf9ce02316c0",
@@ -16667,7 +16667,7 @@
     },
     {
       "file": "assets/video-v57/transkripsiyon-poster.jpg",
-      "sha256": "22e47fda271bcb1f6b29364c970aa01cf72b1272962a625a78a9f505d5c5a51b",
+      "sha256": "11627d9e2cbe39ba583912344583c5cada9c3345c88e54caf95d106db10bc388",
       "geometry": null,
       "active": true,
       "fullHash": "046ccbd3be955918",
@@ -16675,7 +16675,7 @@
     },
     {
       "file": "assets/video-v59/kaldirma-poster.jpg",
-      "sha256": "02ed7535ed5db4be81aedc3e9acd82c6c255b9f4033aa4b1c5bf58827404b9ec",
+      "sha256": "a23e7b7d07842285bc5975b66ffed713d41e0f83552bbcb54a02010dede0cd90",
       "geometry": null,
       "active": true,
       "fullHash": "5acb72f698c96124",

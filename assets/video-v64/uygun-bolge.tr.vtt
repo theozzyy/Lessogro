@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.264
+Bir optimizasyon probleminde büyük
+sonuç veren her nokta kullanılabilir
+
+00:00:03.264 --> 00:00:06.127
+değildir.
+
+00:00:06.507 --> 00:00:10.142
+Önce bütün eşitsizliklerin ortak
+bölgesini buluruz. Negatif olmama
+
+00:00:10.142 --> 00:00:13.778
+koşullarını da ekleriz.
+
+00:00:14.158 --> 00:00:17.613
+Kapalı ve sınırlı çokgensel bölgede
+doğrusal amaç fonksiyonunun en iyi
+
+00:00:17.613 --> 00:00:21.068
+değerini köşelerde arayabiliriz.
+
+00:00:21.448 --> 00:00:25.097
+Örneğimizde üç ve dört noktasında amaç
+değeri yirmidir. Diğer köşelerdeki
+
+00:00:25.097 --> 00:00:28.745
+değerler daha küçüktür.
+
+00:00:29.125 --> 00:00:33.454
+Amaç doğrusu bir kenara paralelse
+birden fazla en iyi çözüm olabilir.
+
+00:00:33.454 --> 00:00:37.783
+Tam sayı şartı varsa ayrıca kontrol
+ederiz.

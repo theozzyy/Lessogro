@@ -1,0 +1,44 @@
+{
+  "id": "uygun-bolge",
+  "contentKey": "v64-matematik-uygun-bolge-q1",
+  "course": "Matematik",
+  "title": "Önce uygun bölge",
+  "source": "https://openstax.org/books/contemporary-mathematics/pages/5-11-linear-programming",
+  "segments": [
+    {
+      "caption": "Bir optimizasyon probleminde büyük sonuç veren her nokta kullanılabilir değildir.",
+      "start": 0.4,
+      "end": 6.127301587301588,
+      "sceneEnd": 6.507301587301588
+    },
+    {
+      "caption": "Önce bütün eşitsizliklerin ortak bölgesini buluruz. Negatif olmama koşullarını da ekleriz.",
+      "start": 6.507301587301588,
+      "end": 13.777551020408165,
+      "sceneEnd": 14.157551020408166
+    },
+    {
+      "caption": "Kapalı ve sınırlı çokgensel bölgede doğrusal amaç fonksiyonunun en iyi değerini köşelerde arayabiliriz.",
+      "start": 14.157551020408164,
+      "end": 21.0681179138322,
+      "sceneEnd": 21.4481179138322
+    },
+    {
+      "caption": "Örneğimizde üç ve dört noktasında amaç değeri yirmidir. Diğer köşelerdeki değerler daha küçüktür.",
+      "start": 21.4481179138322,
+      "end": 28.74512471655329,
+      "sceneEnd": 29.125124716553287
+    },
+    {
+      "caption": "Amaç doğrusu bir kenara paralelse birden fazla en iyi çözüm olabilir. Tam sayı şartı varsa ayrıca kontrol ederiz.",
+      "start": 29.125124716553287,
+      "end": 37.78299319727891,
+      "sceneEnd": 38.162993197278915
+    }
+  ],
+  "duration": 38.76299319727891,
+  "sampleRate": 22050,
+  "tempo": 1,
+  "voiceLabel": "Türkçe yapay ses • Coqui GlowTTS",
+  "narrationPath": "assets/video-v64/uygun-bolge.wav"
+}

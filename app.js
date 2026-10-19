@@ -86,7 +86,7 @@ const SCALES = {
     major:  [0, 2, 4, 5, 7, 9, 11], minor: [0, 2, 3, 5, 7, 8, 10], dorian: [0, 2, 3, 5, 7, 9, 10],
     lydian: [0, 2, 4, 6, 7, 9, 11], mixo:  [0, 2, 4, 5, 7, 9, 10], phryg:  [0, 1, 3, 5, 7, 8, 10]
 };
-const SYNTH_ARTIST = 'Lessogro Stüdyo', SYNTH_LICENSE = 'Özgün (üretken)';
+const SYNTH_ARTIST = 'KonuPik Stüdyo', SYNTH_LICENSE = 'Özgün (üretken)';
 const MUSIC_LIBRARY = [
     { mood: 'calm',    style: 'pad',   title: 'Sabah Işığı',      root: 48, scale: 'major',  bpm: 68, prog: [0, 4, 5, 3], crackle: true },
     { mood: 'calm',    style: 'pad',   title: 'Eski Kütüphane',   root: 50, scale: 'dorian', bpm: 62, prog: [0, 3, 0, 4], crackle: true },
@@ -339,9 +339,10 @@ function markCardViewed(noteId) {
 const matchesFeedCourse = course => currentCategory === 'all'
     || StudyBank.normalize(course) === StudyBank.normalize(currentCategory);
 function getFilteredPool() {
-    if (currentCategory === 'all') return notesDatabase;
+    const visible=notesDatabase.filter(n=>!window.LessogroSafety?.isBlocked(n));
+    if (currentCategory === 'all') return visible;
     // Yalnız gerçek ders etiketi; başlık/metin üzerinden tahmin yapılmaz.
-    return notesDatabase.filter(n => matchesFeedCourse(n.course || ''));
+    return visible.filter(n => matchesFeedCourse(n.course || ''));
 }
 
 function nextOrderedNote(pool) {
@@ -940,7 +941,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
         <div class="content-area">
             <div class="course-tag">${esc(note.course)}</div>
             <div class="note-content">${note.cardTitle ? `<h3 class="note-lesson-title">${esc(note.cardTitle)}</h3><p class="note-lesson-level">${esc([note.level,...(note.exams || [])].filter(Boolean).join(' · '))}</p><p class="note-lesson-copy">${esc(note.text)}</p>` : esc(note.text)}</div>
-            <div class="music-info">${window.LessogroAudio?.managesMusic ? `${Ico.html('music', 13, 'ico-inline')} Lessogro Stüdyo – Piyano &amp; Yaylılar <span class="lic">ÖZGÜN</span>` : track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
+            <div class="music-info">${window.LessogroAudio?.managesMusic ? `${Ico.html('music', 13, 'ico-inline')} KonuPik Stüdyo – Piyano &amp; Yaylılar <span class="lic">ÖZGÜN</span>` : track ? `${Ico.html('music', 13, 'ico-inline')} ${esc(track.artist)} – ${esc(track.title)} <span class="lic">${esc(track.license)}</span>` : 'Orijinal İçerik'} · @${esc(note.author || 'lessogro')}</div>
             <div class="img-credit"><span class="photo-credit"></span>${note.source ? ` · <a href="${esc(note.source)}" target="_blank" rel="noopener noreferrer">Bilginin kaynağı</a>` : ''}</div>
         </div>
         <svg class="big-heart-animation" viewBox="0 0 24 24" width="100" height="100"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
@@ -979,6 +980,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
     const imgEl = reel.querySelector('.bg-media');
     if (!window.LessogroFeedVideos?.mount(reel,note) && imgEl) attachImageFallback(imgEl, note);
 
+    window.LessogroSafety?.mount(reel,note);
     targetContainer.appendChild(reel);
     if (!isModal) reelObserver.observe(reel);
     if (!isModal && targetContainer === reelsContainer) window.StudyFeedAds?.afterOrganic(reel, note);
@@ -1099,12 +1101,12 @@ function answerQuiz(btn, uid, userChoice) {
 async function shareNote(id) {
     const note = notesDatabase.find(n => n.id === id);
     if (!note) return;
-    const text = `Bunu biliyor muydun?\n\n"${note.text}"\n\nLessogro ile keşfet:`;
+    const text = `Bunu biliyor muydun?\n\n"${note.text}"\n\nKonuPik ile keşfet:`;
     const url = (location.protocol.startsWith('http')) ? location.origin + location.pathname : '';
     const full = url ? `${text} ${url}` : text;
 
     if (navigator.share) {
-        try { await navigator.share({ title: 'Lessogro - ' + note.course, text, url }); return; }
+        try { await navigator.share({ title: 'KonuPik - ' + note.course, text, url }); return; }
         catch (e) { if (e && e.name === 'AbortError') return; }
     }
     try {
@@ -1518,11 +1520,14 @@ function openComments(noteId) {
     $('comments-modal').classList.add('active');
 }
 function closeComments() { $('comments-modal').classList.remove('active'); $('comment-input').value = ''; }
-function postComment() {
+async function postComment() {
     const input = $('comment-input');
     const text = input.value.trim().slice(0, 300);
     if (!text) return;
     if (!currentUser) { showToast('Yorum yapmak için giriş yapmalısın.'); return; }
+    const commentOwner=currentUser;
+    try{if(!await window.LessogroSafety?.ensureTerms())return;}catch{showToast('Paylaşım kuralları doğrulanamadı. Yeniden dene.');return;}
+    if(currentUser!==commentOwner)return;
     const note = notesDatabase.find(n => n.id === currentCommentNoteId);
     if (!note) return;
     (note.comments = note.comments || []).push({ user: currentUser, text });
@@ -1532,6 +1537,19 @@ function postComment() {
     syncFeedButtons();
 }
 $('comment-input').addEventListener('keydown', e => { if (e.key === 'Enter') postComment(); });
+
+window.addEventListener('lessogro:safety-changed',()=>{
+    if(document.getElementById('reels-page')?.classList.contains('active'))loadInitialReels();
+});
+window.addEventListener('lessogro:account-deleted',event=>{
+    const {ownerId,username}=event.detail||{};if(!ownerId)return;
+    notesDatabase=notesDatabase.filter(n=>n.ownerId!==ownerId&&!(n.id>1e11&&!n.cloudBacked&&n.author===username));
+    for(const note of notesDatabase)if(Array.isArray(note.comments))note.comments=note.comments.filter(c=>c.user!==username);
+    registeredUsers=registeredUsers.filter(u=>u.username!==username);store(USERS_KEY,registeredUsers);
+    if(username){for(const key of [LIKES_KEY,SAVES_KEY])StudyStorage.removeItem(key+'::'+username);StudyStorage.removeItem('LessogroPP_'+username);}
+    saveDB();currentUser=null;StudyStorage.removeItem(SESSION_KEY);loadUserState();stopFlowAudio();
+    window.LessogroSafety?.refresh();checkUserSetup();loadProfilePic();updateProfileUI();
+});
 
 // ---------- Profil ----------
 const likeIcon = `<svg viewBox="0 0 24 24" width="12" height="12" fill="white" stroke="white"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`;
@@ -1938,7 +1956,7 @@ window.addEventListener('appinstalled', () => {
     deferredInstall = null;
     hideInstallBanner();
     refreshInstallUI();
-    showToast('Lessogro ana ekrana eklendi', 'party');
+    showToast('KonuPik ana ekrana eklendi', 'party');
 });
 
 function refreshInstallUI() {
@@ -1947,7 +1965,7 @@ function refreshInstallUI() {
 }
 
 function showIosInstallHelp() {
-    askConfirm('Ana Ekrana Ekle', 'Safari\'de alttaki Paylaş (yukarı oklu kare) simgesine dokun, ardından "Ana Ekrana Ekle"yi seç. Lessogro adres çubuğu olmadan tam ekran açılır.', () => { });
+    askConfirm('Ana Ekrana Ekle', 'Safari\'de alttaki Paylaş (yukarı oklu kare) simgesine dokun, ardından "Ana Ekrana Ekle"yi seç. KonuPik adres çubuğu olmadan tam ekran açılır.', () => { });
 }
 
 async function installApp() {

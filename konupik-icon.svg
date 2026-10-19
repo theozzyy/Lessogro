@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="name description">
+ <title id="name">KonuPik uygulama simgesi</title><desc id="description">Koyu zeminde açık kitap çizgileri, beyaz K ve altın tüy. KonuPik için özgün vektör simge.</desc>
+ <defs><radialGradient id="bg"><stop stop-color="#18211d"/><stop offset="1" stop-color="#090c0e"/></radialGradient><linearGradient id="gold" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#c49530"/><stop offset="1" stop-color="#fbbf24"/></linearGradient></defs>
+ <path fill="url(#bg)" d="M0 0h1024v1024H0z"/>
+ <path fill="#fffdf4" d="M282 266h88v229l210-229h113L460 520l242 231H576L370 551v200h-88z"/>
+ <path fill="url(#gold)" d="M438 535c38-161 137-240 277-335 20 103-14 164-96 212l58-13c-36 76-111 87-174 114l-65 73 35-82 134-176C531 375 472 451 438 535z"/>
+ <path fill="none" stroke="#fbbf24" stroke-width="15" stroke-linecap="round" d="M260 788c95-10 171 5 248 36 77-31 153-46 248-36"/>
+ <path fill="none" stroke="#fffdf4" stroke-width="10" stroke-linecap="round" d="M280 818c82-2 155 11 228 38 73-27 146-40 228-38"/>
+</svg>

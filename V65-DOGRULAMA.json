@@ -1,0 +1,498 @@
+{
+  "date": "2026-10-19",
+  "brand": "KonuPik",
+  "applicationId": "com.konupik.app",
+  "targetSdk": 36,
+  "minSdk": 24,
+  "productionBuild": "BUILD SUCCESSFUL",
+  "aab": {
+    "path": "android/app/build/outputs/bundle/release/app-release.aab",
+    "bytes": 63755787,
+    "sha256": "1c94a3358f909b173cbb2e88cb67698ce4b9837e3664b791b59002ed468f6c81",
+    "signed": false,
+    "zipCrc": "PASS",
+    "bundledApplication": true,
+    "remoteServerUrl": false
+  },
+  "protectedFilesUnchanged": [
+    "facts.js",
+    "config.js",
+    "supabase.js",
+    "ads-config.js",
+    "ads-consent.js",
+    "ads-screen.js",
+    "ads-site.js",
+    "feed-ads.js",
+    "account-sync.js",
+    "learning-path.js",
+    "test-scores.js",
+    "extra-facts-english.js",
+    "extra-facts-humanities.js",
+    "extra-facts-science.js",
+    "extra-facts-social.js",
+    "extra-facts-v45.js",
+    "extra-facts-v53.js",
+    "extra-facts-v56.js",
+    "extra-facts-v57.js",
+    "extra-facts-v61.js",
+    "extra-facts-v63.js",
+    "extra-facts-v64.js",
+    "supabase-online.sql",
+    "supabase-setup.sql",
+    "V56-ICERIK-KATALOG.sql",
+    "V57-BASARI-BAGLANTISI.sql",
+    "V57-ICERIK-KATALOG.sql",
+    "V61-ICERIK-KATALOG.sql",
+    "V63-ICERIK-KATALOG.sql",
+    "V64-ICERIK-KATALOG.sql",
+    "verification-v57/v57-progression-check.sql",
+    "supabase/migrations/20261019165453_play_account_safety.sql"
+  ],
+  "mobile": {
+    "status": "PASS",
+    "scope": "Isolated actual feed renderer/media/reading modules in Chrome mobile viewport; external services blocked. Not a native device or real-account end-to-end test.",
+    "checks": [
+      {
+        "key": "v64-matematik-uygun-bolge-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-fizik-potansiyel-egimi-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-fizik-potansiyel-egimi-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-kimya-arrhenius-egim-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-kimya-arrhenius-egim-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-tarih-roma-gorsel-mesaj-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-tarih-roma-gorsel-mesaj-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-sanat-suluboya-kenar-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-sanat-suluboya-kenar-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-fizik-potansiyel-egimi-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-fizik-potansiyel-egimi-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-kimya-arrhenius-egim-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-kimya-arrhenius-egim-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-tarih-roma-gorsel-mesaj-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-tarih-roma-gorsel-mesaj-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-sanat-suluboya-kenar-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-sanat-suluboya-kenar-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-fizik-potansiyel-egimi-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-fizik-potansiyel-egimi-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-kimya-arrhenius-egim-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-kimya-arrhenius-egim-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-tarih-roma-gorsel-mesaj-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-tarih-roma-gorsel-mesaj-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-sanat-suluboya-kenar-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v64-sanat-suluboya-kenar-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      }
+    ],
+    "touchScroll": 778,
+    "errors": [],
+    "externalRequests": []
+  },
+  "video": {
+    "status": "PASS",
+    "checks": [
+      {
+        "key": "v64-matematik-uygun-bolge-q1",
+        "id": "uygun-bolge",
+        "muted": true,
+        "controls": true,
+        "width": 540,
+        "height": 960,
+        "duration": 38.762993,
+        "autoplay": false,
+        "captions": true,
+        "playPause": true
+      },
+      {
+        "key": "v64-teknoloji-sql-uc-deger-q1",
+        "id": "sql-belirsizlik",
+        "muted": true,
+        "controls": true,
+        "width": 540,
+        "height": 960,
+        "duration": 40.157007,
+        "autoplay": false,
+        "captions": true,
+        "playPause": true
+      }
+    ],
+    "errors": [],
+    "externalRequests": [],
+    "scope": "Real local MP4 playback and VTT captions in desktop Chrome mobile viewport. Not Android hardware playback or human listening review."
+  },
+  "limitations": [
+    "No Android physical-device or real-account end-to-end validation",
+    "Play applicationId availability unverified",
+    "No signing keys or passwords generated",
+    "Prior V64 server safety/catalog preparations not applied by this task",
+    "No Supabase operations, deployment or Play submission"
+  ],
+  "licensedExternalMediaUnchanged": 212,
+  "audioPreservation": [
+    {
+      "file": "assets/video-v57/ohm.mp4",
+      "compressedAudioHash": "SHA256=207011c026df7418d33ee08434e9ded81f346d34fd5f58d1baef0c909548684b",
+      "unchanged": true
+    },
+    {
+      "file": "assets/video-v57/pisagor.mp4",
+      "compressedAudioHash": "SHA256=447f85e7b7d3cf0d539a90ed530cfcd66455816d93b32ea78954578641b72ed8",
+      "unchanged": true
+    },
+    {
+      "file": "assets/video-v57/transkripsiyon.mp4",
+      "compressedAudioHash": "SHA256=5b490bfa4fb6b956d69d48805de9371150d7e1e2b29f56209640a5b82d96fe33",
+      "unchanged": true
+    },
+    {
+      "file": "assets/video-v59/kaldirma.mp4",
+      "compressedAudioHash": "SHA256=c89847d9ec36a2467d572b55a9215dfba3ae5590065b92df56ac29233fd7f725",
+      "unchanged": true
+    },
+    {
+      "file": "assets/video-v64/sql-belirsizlik.mp4",
+      "compressedAudioHash": "SHA256=35ea33ccd58d047066bb0cb65e528c7b8051fc26037cdaf4ecff8c97f3ec89db",
+      "unchanged": true
+    },
+    {
+      "file": "assets/video-v64/uygun-bolge.mp4",
+      "compressedAudioHash": "SHA256=2be7ec021bed37fa53ad2ca7dd9519e25f8da917e455d3a50e0d9668b805b3a8",
+      "unchanged": true
+    }
+  ],
+  "sourceContentCounts": {
+    "activeCards": 1573,
+    "questionCount": 2555,
+    "tests": 481
+  },
+  "mergedManifest": "com.konupik.app / minSdk 24 / targetSdk 36 / cleartext false"
+}

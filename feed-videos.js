@@ -3,6 +3,8 @@
     'use strict';
     const settings=Object.freeze({everyOrganic:12});
     const entries=[
+        {id:'uygun-bolge',key:'v64-matematik-uygun-bolge-q1',title:'Önce uygun bölge',base:'assets/video-v64/uygun-bolge',inventoryUrl:'gorsel-lisanslari-v64.html#videolar'},
+        {id:'sql-belirsizlik',key:'v64-teknoloji-sql-uc-deger-q1',title:'Bilinmeyen yanlış değildir',base:'assets/video-v64/sql-belirsizlik',inventoryUrl:'gorsel-lisanslari-v64.html#videolar'},
         {id:'kaldirma',key:'v56-fizik-t01-q4',title:'Kaldırma kuvveti: neden yüzeriz?',base:'assets/video-v59/kaldirma'},
         {id:'pisagor',key:'legacy-10137',title:'Pisagor: önce hipotenüsü bul'},
         {id:'ohm',key:'science-fizik-ohm',title:'Ohm yasası: ne sabit?'},
@@ -43,7 +45,7 @@
         const track=document.createElement('track');track.kind='captions';track.srclang='tr';track.label='Türkçe';track.src=base+'.tr.vtt';video.append(track);
         const notice=document.createElement('p');notice.className='video-lesson-notice';notice.textContent='Türkçe yapay ses · Özgün hareketli şema';
         const links=document.createElement('div');links.className='video-lesson-links';
-        for(const [label,url] of [['Metin dökümü',base+'-transcript.txt'],['Ses ve görüntü kaynakları',entry.base?'gorsel-lisanslari-v59.html#video-kaldirma':'gorsel-lisanslari.html#videolar-v57']]){
+        for(const [label,url] of [['Metin dökümü',base+'-transcript.txt'],['Ses ve görüntü kaynakları',entry.inventoryUrl||(entry.base?'gorsel-lisanslari-v59.html#video-kaldirma':'gorsel-lisanslari.html#videolar-v57')]]){
             const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a);
         }
         frame.prepend(video);root.querySelector('.content-area')?.append(notice,links);mounted.set(root,video);

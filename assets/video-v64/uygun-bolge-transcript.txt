@@ -1,0 +1,14 @@
+Önce uygun bölge
+Türkçe yapay ses · Özgün hareketli şema
+
+Bir optimizasyon probleminde büyük sonuç veren her nokta kullanılabilir değildir.
+
+Önce bütün eşitsizliklerin ortak bölgesini buluruz. Negatif olmama koşullarını da ekleriz.
+
+Kapalı ve sınırlı çokgensel bölgede doğrusal amaç fonksiyonunun en iyi değerini köşelerde arayabiliriz.
+
+Örneğimizde üç ve dört noktasında amaç değeri yirmidir. Diğer köşelerdeki değerler daha küçüktür.
+
+Amaç doğrusu bir kenara paralelse birden fazla en iyi çözüm olabilir. Tam sayı şartı varsa ayrıca kontrol ederiz.
+
+Bilginin kaynağı: https://openstax.org/books/contemporary-mathematics/pages/5-11-linear-programming

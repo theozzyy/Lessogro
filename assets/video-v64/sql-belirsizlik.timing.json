@@ -1,0 +1,44 @@
+{
+  "id": "sql-belirsizlik",
+  "contentKey": "v64-teknoloji-sql-uc-deger-q1",
+  "course": "Teknoloji",
+  "title": "Bilinmeyen yanlış değildir",
+  "source": "https://www.postgresql.org/docs/current/functions-logical.html",
+  "segments": [
+    {
+      "caption": "Veri tabanında bilinmeyen değer, yanlış değerle aynı şey değildir. Mantıkta üçüncü bir durum vardır.",
+      "start": 0.4,
+      "end": 7.960498866213152,
+      "sceneEnd": 8.340498866213153
+    },
+    {
+      "caption": "Doğru veya bilinmeyen ifadesi doğrudur. Bilinmeyen hangi değerde olursa olsun sonuç değişmez.",
+      "start": 8.340498866213151,
+      "end": 15.195827664399093,
+      "sceneEnd": 15.575827664399094
+    },
+    {
+      "caption": "Yanlış ve bilinmeyen ifadesi yanlıştır. Bilinmeyenin değili ise yine bilinmeyendir.",
+      "start": 15.575827664399092,
+      "end": 21.88766439909297,
+      "sceneEnd": 22.26766439909297
+    },
+    {
+      "caption": "Satır süzen koşul yalnız doğru sonuçları geçirir. Bilinmeyen sonuç veren satır elenir.",
+      "start": 22.267664399092972,
+      "end": 29.21469387755102,
+      "sceneEnd": 29.59469387755102
+    },
+    {
+      "caption": "Kısıt kontrolü farklıdır: bilinmeyen sonuç tek başına ihlal sayılmaz. Boşluğu yasaklamak için ayrı bir boş olamaz kısıtı gerekir.",
+      "start": 29.594693877551023,
+      "end": 39.177233560090706,
+      "sceneEnd": 39.55723356009071
+    }
+  ],
+  "duration": 40.1572335600907,
+  "sampleRate": 22050,
+  "tempo": 1,
+  "voiceLabel": "Türkçe yapay ses • Coqui GlowTTS",
+  "narrationPath": "assets/video-v64/sql-belirsizlik.wav"
+}

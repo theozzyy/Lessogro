@@ -7,7 +7,7 @@
         provider:'google-ad-manager',
         format:'rewarded',
         rewardCoins:5,
-        rewardCurrency:'Lessogro Sikke',
+        rewardCurrency:'KonuPik Sikke',
         // Gerçek Ad Manager reklam birimi ve güvenilir sunucu doğrulaması henüz yok.
         adUnitPath:null,
         verificationContractVersion:null,

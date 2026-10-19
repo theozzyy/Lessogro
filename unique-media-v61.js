@@ -2443,7 +2443,7 @@
     "kind": "original-diagram",
     "topic": "Planda tanımlı net alanın dış sınıra oranı",
     "context": "Bu derse özel özgün konu çizimi. Planda tanımlı net alanın dış sınıra oranı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "d34d1487edfacad5003414a48d98b70816f5d3afd8acb53ccfbfbe692eb9e1ad",
+    "sha256": "90d2733c415c0c011803698441cc54c691e7829056eefa3aa101bcf7380298b3",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-mimari-t01-q1",
     "contentKeys": [
       "v61-mimari-t01-q1"
@@ -2471,7 +2471,7 @@
     "kind": "original-diagram",
     "topic": "Kemer basınç kuvvetlerini mesnetlere aktarır",
     "context": "Bu derse özel özgün konu çizimi. Kemer basınç kuvvetlerini mesnetlere aktarır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "b6b71a3518437b5fc87afc39d5872201503b7edb8733410dbde86b11a4a1c153",
+    "sha256": "650672a7255a0cb0683bb36e6d01ca6e164843ae0f356a7cc00d4f15c65a380d",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-mimari-t02-q1",
     "contentKeys": [
       "v61-mimari-t02-q1"
@@ -2499,7 +2499,7 @@
     "kind": "original-diagram",
     "topic": "Kemer mesnedinde yanal itki bileşeni",
     "context": "Bu derse özel özgün konu çizimi. Kemer mesnedinde yanal itki bileşeni. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "a84f990ad97a780430a8437a56c21cd3e33ff1125a01a05eda0ab25d9ad665ff",
+    "sha256": "e277627a3c9ce9d332fe2e911a3194ef1ce790d18e4c76dbaa29d95863c4b08b",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-mimari-t02-q4",
     "contentKeys": [
       "v61-mimari-t02-q4"
@@ -2527,7 +2527,7 @@
     "kind": "original-diagram",
     "topic": "Verilmiş 2r+t bağıntısında iki boyutu ayırmak",
     "context": "Bu derse özel özgün konu çizimi. Verilmiş 2r+t bağıntısında iki boyutu ayırmak. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "03e5eff9b0c123555cf057d069fea2131f412a2e22833c6ea169893e6b267f6e",
+    "sha256": "fb208945ce8cfb0ae91bfe540a65b40751df4462610cffedfcc3ee34582e0682",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-mimari-t03-q4",
     "contentKeys": [
       "v61-mimari-t03-q4"
@@ -2555,7 +2555,7 @@
     "kind": "original-diagram",
     "topic": "Güneş yüksekliği 45° iken gölge boyu",
     "context": "Bu derse özel özgün konu çizimi. Güneş yüksekliği 45° iken gölge boyu. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "c51e5857580015c0fdcf5d441625a343cf65375ac7f03119ba31a5bf90adc7f4",
+    "sha256": "20c161eb062ba40289c89991c09ba0aaaa551ea59836272d8f6042b9f6a61496",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-mimari-t04-q1",
     "contentKeys": [
       "v61-mimari-t04-q1"
@@ -2583,7 +2583,7 @@
     "kind": "original-diagram",
     "topic": "Negative opener → auxiliary before subject",
     "context": "Bu derse özel özgün konu çizimi. Negative opener → auxiliary before subject. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "db15ec681565dc85bb103a49e449a4c4d455064fe6ae5699e0115adeda3df5fd",
+    "sha256": "c993cc951a1290d700970899f7ae75bf7f0331d9031ca8497a7e773f1fc5452e",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t01-q1",
     "contentKeys": [
       "v61-ingilizce-t01-q1"
@@ -2611,7 +2611,7 @@
     "kind": "original-diagram",
     "topic": "Only after: inversion belongs to the main clause",
     "context": "Bu derse özel özgün konu çizimi. Only after: inversion belongs to the main clause. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "868a1afb9982fff5a290d3d5230ee2a3683a6652f143831f5e4ad4624b7e6ff9",
+    "sha256": "eaeea8756b63fb69ab2f7c84ab15a774a0addf29df72fd93134a4a571d1c29c3",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t01-q4",
     "contentKeys": [
       "v61-ingilizce-t01-q4"
@@ -2639,7 +2639,7 @@
     "kind": "original-diagram",
     "topic": "Participle clause: keep the agent consistent",
     "context": "Bu derse özel özgün konu çizimi. Participle clause: keep the agent consistent. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "375aa13fc137a847a2ad8b36f81b145feb50fecc0cd3e86ebf52e8619a6d831d",
+    "sha256": "e6a93182241974a55b8e6edaaa745b20d1f6a7dd65cfc5e227f7d5529b26191c",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t02-q1",
     "contentKeys": [
       "v61-ingilizce-t02-q1"
@@ -2667,7 +2667,7 @@
     "kind": "original-diagram",
     "topic": "Having completed: completion before the main event",
     "context": "Bu derse özel özgün konu çizimi. Having completed: completion before the main event. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "18f5bc566bd2344ddcdf90495c62c7f3e4bbf01135f97f8422343f5b7b072fc7",
+    "sha256": "6613358aea982f37b43b5ac4086df38138abf4defe40b0cbf5fc97ddefc15f3e",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t02-q4",
     "contentKeys": [
       "v61-ingilizce-t02-q4"
@@ -2695,7 +2695,7 @@
     "kind": "original-diagram",
     "topic": "It-cleft: focus without changing the underlying event",
     "context": "Bu derse özel özgün konu çizimi. It-cleft: focus without changing the underlying event. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "9f2d2407e196176cbb6af6efa28d892473b987f9a2ac91850a8a2472c86dd15c",
+    "sha256": "599e242a51ab0c59c879757ea07424678d8db7356a59ab73c817e5d9a4f6819c",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t03-q1",
     "contentKeys": [
       "v61-ingilizce-t03-q1"
@@ -2723,7 +2723,7 @@
     "kind": "original-diagram",
     "topic": "What-clause sets a frame; the complement carries focus",
     "context": "Bu derse özel özgün konu çizimi. What-clause sets a frame; the complement carries focus. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "75af93e027043dd11d1338b944f171e9bca31f7c11a9810412cd0b87abb71af7",
+    "sha256": "8e39ca5ff57707d01813c13bca2f2964d80093cbea1b9ab8f12b1ce9e29b4a62",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t03-q4",
     "contentKeys": [
       "v61-ingilizce-t03-q4"
@@ -2751,7 +2751,7 @@
     "kind": "original-diagram",
     "topic": "Auxiliary ellipsis: recover the earlier verb phrase",
     "context": "Bu derse özel özgün konu çizimi. Auxiliary ellipsis: recover the earlier verb phrase. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "d1ae712845867c9565dbb0192bb6768ba547388cb0d240ffb8ee5591421ba530",
+    "sha256": "1776de608aff7168c20126c2ca2d28c696a166a3c873e6140c8dfdbc1c064714",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t04-q1",
     "contentKeys": [
       "v61-ingilizce-t04-q1"
@@ -2779,7 +2779,7 @@
     "kind": "original-diagram",
     "topic": "Ones substitutes for a plural countable noun",
     "context": "Bu derse özel özgün konu çizimi. Ones substitutes for a plural countable noun. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "60a13f8b833e5cbd265d5ff982faa242eb0416d6c546f53e315025e7326fa458",
+    "sha256": "ac089680e2ec89d882affa50fd94310ecda14078f880f1e5c3987c74e988fae2",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-ingilizce-t04-q4",
     "contentKeys": [
       "v61-ingilizce-t04-q4"
@@ -2807,7 +2807,7 @@
     "kind": "original-diagram",
     "topic": "Anayasa değişikliği: teklif ile kabul eşiği",
     "context": "Bu derse özel özgün konu çizimi. Anayasa değişikliği: teklif ile kabul eşiği. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "cf13de20013beb65a7c9bb48d108e45704048a5833404972cf333349d56ec45b",
+    "sha256": "066361be5c84b25abebf7da3c68af1b16d334cd2a098f5ca307c95b6e5edeee5",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t01-q1",
     "contentKeys": [
       "v61-vatandaslik-t01-q1"
@@ -2835,7 +2835,7 @@
     "kind": "original-diagram",
     "topic": "Kanunun yayımlanması ve geri gönderme",
     "context": "Bu derse özel özgün konu çizimi. Kanunun yayımlanması ve geri gönderme. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "75b1480d6195b5fb8ec388e464cce9c8443684ed7546f679feed47e1e1ac4a27",
+    "sha256": "968f01b7ba357de1623ecff84adcd100226a3c7d02bda3ad41b3b06af7f29497",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t02-q1",
     "contentKeys": [
       "v61-vatandaslik-t02-q1"
@@ -2863,7 +2863,7 @@
     "kind": "original-diagram",
     "topic": "Geri gönderilen kanunu aynen kabul: 301",
     "context": "Bu derse özel özgün konu çizimi. Geri gönderilen kanunu aynen kabul: 301. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "3cec3a62fd44772a4c51359220de10f6d44b4bab70f53645864e17cf1abe460b",
+    "sha256": "f61829d9444c4b1dbd93fc74cce9b54d1e11e70dcb3790b4e3c48ae19cd930f9",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t02-q4",
     "contentKeys": [
       "v61-vatandaslik-t02-q4"
@@ -2891,7 +2891,7 @@
     "kind": "original-diagram",
     "topic": "Norm denetimi ile kanun koymayı ayırmak",
     "context": "Bu derse özel özgün konu çizimi. Norm denetimi ile kanun koymayı ayırmak. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "13230da66121dfcfb2e15e20cb2111ae5aaa18f16f70b45832b1c6e676302177",
+    "sha256": "584f15890986f096651187d1022de0080e28d41b2bb10315cd62af00b3293200",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t03-q1",
     "contentKeys": [
       "v61-vatandaslik-t03-q1"
@@ -2919,7 +2919,7 @@
     "kind": "original-diagram",
     "topic": "İptal hükmünde yürürlüğün ertelenmesi",
     "context": "Bu derse özel özgün konu çizimi. İptal hükmünde yürürlüğün ertelenmesi. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "3356a0a3b27ddab5cbd14a2c875fe7eab5b4267bf7b01048b84a3e335db8fe9a",
+    "sha256": "9f292388a20fe82da448310f00916498aecdb0afd39d881d4c5be79adee4dbc2",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t03-q4",
     "contentKeys": [
       "v61-vatandaslik-t03-q4"
@@ -2947,7 +2947,7 @@
     "kind": "original-diagram",
     "topic": "Temel hak sınırlamasında koşullar birlikte aranır",
     "context": "Bu derse özel özgün konu çizimi. Temel hak sınırlamasında koşullar birlikte aranır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "67bdd45c72c42257b0fcfd34b7ec0c4b02108adf537d82f9e4740d60ffd8705c",
+    "sha256": "4f71f6af4aab05a2687c1fbdac3cb393b5d76a663f115d3c0ef0eb1f701d757a",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t04-q1",
     "contentKeys": [
       "v61-vatandaslik-t04-q1"
@@ -2975,7 +2975,7 @@
     "kind": "original-diagram",
     "topic": "Gereklilik: aynı amaca ulaşan daha hafif araç",
     "context": "Bu derse özel özgün konu çizimi. Gereklilik: aynı amaca ulaşan daha hafif araç. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5f346e7c87739d0b990c2b9d9739a009c9d1da92465964a2214441d1e32b3d86",
+    "sha256": "e66ab4b942446fcb30910f0d5a77f25ac520ef9945ad957b272846552ed635b0",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-vatandaslik-t04-q4",
     "contentKeys": [
       "v61-vatandaslik-t04-q4"
@@ -3003,7 +3003,7 @@
     "kind": "original-diagram",
     "topic": "Kırılgan kitap için açıyı koruyan beşik",
     "context": "Bu derse özel özgün konu çizimi. Kırılgan kitap için açıyı koruyan beşik. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "438ae10e69015bc4282c6a34266f8c8a42baad019e629e18d316c64a3c50d745",
+    "sha256": "f05f307adee5aa44ae82fe2e1eb8ff83ceecebeb10683521cb838650774acc86",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t01-q1",
     "contentKeys": [
       "v61-muzecilik-t01-q1"
@@ -3031,7 +3031,7 @@
     "kind": "original-diagram",
     "topic": "Temas ve kavrama riski eldiven kararını etkiler",
     "context": "Bu derse özel özgün konu çizimi. Temas ve kavrama riski eldiven kararını etkiler. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "bb458b4db39e4924ea6a5c83aa2d0581ed998e817243491126384a50c8244e10",
+    "sha256": "4fea182c8571bc97230f674695e2a724d8442ef43f4cd6e76ea7228c1ec14951",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t01-q4",
     "contentKeys": [
       "v61-muzecilik-t01-q4"
@@ -3059,7 +3059,7 @@
     "kind": "original-diagram",
     "topic": "Beklenen kayıp: olasılık ve etki birlikte",
     "context": "Bu derse özel özgün konu çizimi. Beklenen kayıp: olasılık ve etki birlikte. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "2cc7baf9d150bfabde8ecb299b7ecf9026dbfe0d2858a9748d6ba5a33cc40689",
+    "sha256": "63a0ef91c8ecba268d9cf1a0e2b517fcc1a52535305dc26c28268060fcf16a30",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t02-q1",
     "contentKeys": [
       "v61-muzecilik-t02-q1"
@@ -3087,7 +3087,7 @@
     "kind": "original-diagram",
     "topic": "Kaçak sensörü: tespit, ardından yanıt",
     "context": "Bu derse özel özgün konu çizimi. Kaçak sensörü: tespit, ardından yanıt. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "8e96a01d5154df7409303a2a6dfb0ac572282e947bfb6d4140432966b44ab809",
+    "sha256": "4193da5d1036c3655c8b3bab8276b0547ffde7b299df127808865023d2a21885",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t02-q4",
     "contentKeys": [
       "v61-muzecilik-t02-q4"
@@ -3115,7 +3115,7 @@
     "kind": "original-diagram",
     "topic": "Ana görüntüyü koru, erişim türevi üret",
     "context": "Bu derse özel özgün konu çizimi. Ana görüntüyü koru, erişim türevi üret. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "adfccb3d3e3d0aa19af33feeb95a618480bafe7d1432ac2be089bba9fd2f6cba",
+    "sha256": "6e3daa1be6b0ed10452702213372e932d8a1f47bda1b5b9a691ba744fded1c4c",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t03-q1",
     "contentKeys": [
       "v61-muzecilik-t03-q1"
@@ -3143,7 +3143,7 @@
     "kind": "original-diagram",
     "topic": "Nesne kimliği, özet ve işlem geçmişi farklıdır",
     "context": "Bu derse özel özgün konu çizimi. Nesne kimliği, özet ve işlem geçmişi farklıdır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "64c1a3bc1c46d5c45bbbb5c9e058cb790c7d481f60f9e9bc75e392ea5fd71d77",
+    "sha256": "4ea688e30fb6a01f77b78bb34713782472858504f14f584c666ecb4a5c10b348",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t03-q4",
     "contentKeys": [
       "v61-muzecilik-t03-q4"
@@ -3171,7 +3171,7 @@
     "kind": "original-diagram",
     "topic": "Uzun ziyaret süresinin birden çok açıklaması vardır",
     "context": "Bu derse özel özgün konu çizimi. Uzun ziyaret süresinin birden çok açıklaması vardır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "d2d151393276615d63370f3aaa375aac236d4dff0c6c6713245062b1eb48ef43",
+    "sha256": "c499f8c9e0b59bfde97494342a7ab2b6c120107a05e3b29cfc30b83a64387af3",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t04-q1",
     "contentKeys": [
       "v61-muzecilik-t04-q1"
@@ -3199,7 +3199,7 @@
     "kind": "original-diagram",
     "topic": "Eşdeğer erişim için farklı anlatım yolları",
     "context": "Bu derse özel özgün konu çizimi. Eşdeğer erişim için farklı anlatım yolları. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "6838b1ca736407cf48dd8aebabd67a3bcf2b4142b965c2ce0e710b61f3186b00",
+    "sha256": "63cde84765bccc63701fab8e66a6249032cca19fbbf88e399b078730da531ecd",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzecilik-t04-q4",
     "contentKeys": [
       "v61-muzecilik-t04-q4"
@@ -3227,7 +3227,7 @@
     "kind": "original-diagram",
     "topic": "Debi: kesit alanı ile ortalama hızın çarpımı",
     "context": "Bu derse özel özgün konu çizimi. Debi: kesit alanı ile ortalama hızın çarpımı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "4e343fbf3da007bfa7d9dad5997c1583a9ea171040bb7e5fdb5af3b6ab991ba8",
+    "sha256": "aaf0ed6ffd7977a660db17b6b0b39390ec4f77597797a6fa263c493e24eeefbf",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-cografya-t01-q1",
     "contentKeys": [
       "v61-cografya-t01-q1"
@@ -3255,7 +3255,7 @@
     "kind": "original-diagram",
     "topic": "P ve S varış farkı uzaklığa bağlıdır",
     "context": "Bu derse özel özgün konu çizimi. P ve S varış farkı uzaklığa bağlıdır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "6ae098dcc1c404f35acc5059ca42e1aa9375e5709a4da65228c91c6eb077781d",
+    "sha256": "2ed7192f32e566df2edb91aedd85f13f12b996604ee6cf2d71999a386e4bf25b",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-cografya-t02-q1",
     "contentKeys": [
       "v61-cografya-t02-q1"
@@ -3283,7 +3283,7 @@
     "kind": "original-diagram",
     "topic": "Dünya enerji bütçesinde dalga boyları ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Dünya enerji bütçesinde dalga boyları ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f2cb682b05722de83e46925995686543a08f2c184655f6fa703fd564a5da0190",
+    "sha256": "8ebe417f929e33f82deda419645c00acdc72200ff9cfeb5db17583815d051ca7",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-cografya-t03-q4",
     "contentKeys": [
       "v61-cografya-t03-q4"
@@ -3311,7 +3311,7 @@
     "kind": "original-diagram",
     "topic": "Havzada su depolama bilançosu",
     "context": "Bu derse özel özgün konu çizimi. Havzada su depolama bilançosu. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "417d939c871c539541610e9e0fc98580e479ef22f47e430a50bf8c73a902d396",
+    "sha256": "be342facc6436f9e1cda5bf857d9683c2a1aeeb790b7e4eb55b5d136e79ab09a",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-cografya-t04-q4",
     "contentKeys": [
       "v61-cografya-t04-q4"
@@ -3339,7 +3339,7 @@
     "kind": "original-diagram",
     "topic": "Normatif belge ile uygulama kanıtını karşılaştırmak",
     "context": "Bu derse özel özgün konu çizimi. Normatif belge ile uygulama kanıtını karşılaştırmak. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "e99fec936ba2ad3b80084882a3942ab4119981c098ad4ece657be59e67ebc07d",
+    "sha256": "cec47c7327a3f7d342d2a4eedf0f7893d401399060d36296d1282c618b338506",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t01-q1",
     "contentKeys": [
       "v61-tarih-t01-q1"
@@ -3367,7 +3367,7 @@
     "kind": "original-diagram",
     "topic": "Kayıt kapsamı ile bütün nüfus ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Kayıt kapsamı ile bütün nüfus ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "880cabc209ca41fb6fe951654af4c7a419f17c8dd438b9cfb680ea5170ee3a8f",
+    "sha256": "90d087a9d4c1ad74088d6a44d3ccfb1eaf8244d7df2643bd7cae9a6c0a0f9621",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t01-q4",
     "contentKeys": [
       "v61-tarih-t01-q4"
@@ -3395,7 +3395,7 @@
     "kind": "original-diagram",
     "topic": "Lozan ve Montrö: aynı bölge, farklı rejim",
     "context": "Bu derse özel özgün konu çizimi. Lozan ve Montrö: aynı bölge, farklı rejim. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "92dfd11786cb5cf16a5b50906dd4935e48c19ca1e930665a2fae7091cde0e983",
+    "sha256": "e54e328a3284063b10d68cd7989624db7ab2d27440d62d598279c66cb632c316",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t02-q1",
     "contentKeys": [
       "v61-tarih-t02-q1"
@@ -3423,7 +3423,7 @@
     "kind": "original-diagram",
     "topic": "Diplomatik değişimin kapsamını sınırla",
     "context": "Bu derse özel özgün konu çizimi. Diplomatik değişimin kapsamını sınırla. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "b612bcdb09c388430a7f02643c1803feec4b4c2ca0690570e241f227db130a1c",
+    "sha256": "507649ca1f42f58b132fda8420f15edc82796c9216b405b51f3cf6cdebb974bc",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t02-q4",
     "contentKeys": [
       "v61-tarih-t02-q4"
@@ -3451,7 +3451,7 @@
     "kind": "original-diagram",
     "topic": "Mübadele kapsamı: ölçüt ve istisna birlikte okunur",
     "context": "Bu derse özel özgün konu çizimi. Mübadele kapsamı: ölçüt ve istisna birlikte okunur. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "4af090018df61a4032e85e2789fa0c92acfe538c96e2904fa5bb5787af01c919",
+    "sha256": "1186e870fa83cb768c58424ee9b20088715577ff1f6ff4dd3fe58d34fa605be7",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t03-q1",
     "contentKeys": [
       "v61-tarih-t03-q1"
@@ -3479,7 +3479,7 @@
     "kind": "original-diagram",
     "topic": "Göç deneyimi ile toplam ölçeğin kanıtı ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Göç deneyimi ile toplam ölçeğin kanıtı ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5c93ae2ced000b3f10b73bcb61bc8302358138091fdee21d54f9c41a412fa572",
+    "sha256": "c3260eaea89bf2d6fbc359de21938ac298b941354890ac308790303e8bb66e56",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t03-q4",
     "contentKeys": [
       "v61-tarih-t03-q4"
@@ -3507,7 +3507,7 @@
     "kind": "original-diagram",
     "topic": "Fermanlardan ilk Osmanlı anayasasına",
     "context": "Bu derse özel özgün konu çizimi. Fermanlardan ilk Osmanlı anayasasına. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "0e01841f60a7429b098f743be67c877158dd5704403a6348af1b56be3d3cdeaf",
+    "sha256": "fb39b9724b88d5c350736f809bc79f449616f8591dabfe734012f5ade785f0ea",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t04-q1",
     "contentKeys": [
       "v61-tarih-t04-q1"
@@ -3535,7 +3535,7 @@
     "kind": "original-diagram",
     "topic": "Meşrutiyetin ilanı ve parlamentonun fiilî işleyişi",
     "context": "Bu derse özel özgün konu çizimi. Meşrutiyetin ilanı ve parlamentonun fiilî işleyişi. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "e159885fd91856c039c0b61ae9fb747c147a0b186e1c148ae546df4a6cd285a9",
+    "sha256": "685df05aebe69200577d61c523cb105bea4ab2d7d391d9c9c40b7a10de0be61c",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tarih-t04-q4",
     "contentKeys": [
       "v61-tarih-t04-q4"
@@ -3563,7 +3563,7 @@
     "kind": "original-diagram",
     "topic": "EKG: elektriksel olayların sırası",
     "context": "Bu derse özel özgün konu çizimi. EKG: elektriksel olayların sırası. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "716d7cf651c5b25111af01aafd66c1416ff7fdaf999ddd529dafb168e963f822",
+    "sha256": "ff686b84c55baa31a7f5814da885f16f2f7c26c0ef22ea7d3582cc943687a88f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t01-q1",
     "contentKeys": [
       "v61-tip-t01-q1"
@@ -3591,7 +3591,7 @@
     "kind": "original-diagram",
     "topic": "İzovolümetrik kasılma: hacim aynı, basınç artar",
     "context": "Bu derse özel özgün konu çizimi. İzovolümetrik kasılma: hacim aynı, basınç artar. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "82095887fca4897397c9573ba707c72d0fcb5c73d61cf3793d39b75c0d25d091",
+    "sha256": "b2ad81d1f3f19991ecad41df9182feb2b316e5a0c82742299ba35f7d9489ec97",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t01-q4",
     "contentKeys": [
       "v61-tip-t01-q4"
@@ -3619,7 +3619,7 @@
     "kind": "original-diagram",
     "topic": "İnsülin, kas hücresinde GLUT4 yerleşimini etkiler",
     "context": "Bu derse özel özgün konu çizimi. İnsülin, kas hücresinde GLUT4 yerleşimini etkiler. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "a7a680e8034ddd7d10a520653bdd7db8a31833729af2a033ff0a78bca61f1a13",
+    "sha256": "79443c7164d03f25a0d1202621d5e5f9d3c4438608924860e85ee2f04c7017a1",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t02-q1",
     "contentKeys": [
       "v61-tip-t02-q1"
@@ -3647,7 +3647,7 @@
     "kind": "original-diagram",
     "topic": "Açlıkta karaciğerden glukoz desteği",
     "context": "Bu derse özel özgün konu çizimi. Açlıkta karaciğerden glukoz desteği. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "24e8e7a89c48755382104b9e0144fe5bebcf48d64ad2a9c71cef8428008d0ae5",
+    "sha256": "9c6940cea5088e8940bdb7481bca8e7a96994792fe6b6f9237364c08ff4e4011",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t02-q4",
     "contentKeys": [
       "v61-tip-t02-q4"
@@ -3675,7 +3675,7 @@
     "kind": "original-diagram",
     "topic": "Kokleada tonotopi: tabandan apekse",
     "context": "Bu derse özel özgün konu çizimi. Kokleada tonotopi: tabandan apekse. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "fdbd44645a332bf97b05d3073f00563abb54a0d5ad319a2a42ee5964ecd77113",
+    "sha256": "5e68ef543aace9432da4e70017905ad9b5d4eefe5dce045906e279e4f7c40a98",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t03-q1",
     "contentKeys": [
       "v61-tip-t03-q1"
@@ -3703,7 +3703,7 @@
     "kind": "original-diagram",
     "topic": "Fotoreseptör: ışıkta katyon girişi azalır",
     "context": "Bu derse özel özgün konu çizimi. Fotoreseptör: ışıkta katyon girişi azalır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "61ef99ebd69ee92b404168ae1492551b1a20e30f841f2f6e8360fff1c2e02b4d",
+    "sha256": "5c38896fdc2668b83ff8b6f5841b99994eda0c80a53f112512b0f36a57e2bb68",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t03-q4",
     "contentKeys": [
       "v61-tip-t03-q4"
@@ -3731,7 +3731,7 @@
     "kind": "original-diagram",
     "topic": "ADH ve toplayıcı kanalda su geri emilimi",
     "context": "Bu derse özel özgün konu çizimi. ADH ve toplayıcı kanalda su geri emilimi. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "2290eba221bcd356dd88926de0b7189e352591390bb99eb6dc6afab8b50b531f",
+    "sha256": "d1db6fb7637f962f68353f9bb3844cd9c5037dd4d7cc1987c522382db07bdbe3",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t04-q1",
     "contentKeys": [
       "v61-tip-t04-q1"
@@ -3759,7 +3759,7 @@
     "kind": "original-diagram",
     "topic": "Renin sisteminde enzim ve ürün ayrımı",
     "context": "Bu derse özel özgün konu çizimi. Renin sisteminde enzim ve ürün ayrımı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "aad3d50dee78569741594e8908727543fa49c8d6a938a551a5e76a68d46062d5",
+    "sha256": "2a0128b0bcf16e3de03e8c23a754cdfcfcf2463b3eef9c9c8f2f2e49a2012b0d",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-tip-t04-q4",
     "contentKeys": [
       "v61-tip-t04-q4"
@@ -3787,7 +3787,7 @@
     "kind": "original-diagram",
     "topic": "Beş kadir farkı: yüz kat gözlenen akı",
     "context": "Bu derse özel özgün konu çizimi. Beş kadir farkı: yüz kat gözlenen akı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "a98ea3880d5b4a8575f651252513125f5ec4f7ed8367192a24fe9dfed188653c",
+    "sha256": "a13e3bec4ca50c66d64d669b29c9d9afd3d51d60d7e4b8cb061f32481bb75e05",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-astronomi-t01-q1",
     "contentKeys": [
       "v61-astronomi-t01-q1"
@@ -3815,7 +3815,7 @@
     "kind": "original-diagram",
     "topic": "Uzaklık modülü: 10 pc ortak başvuru",
     "context": "Bu derse özel özgün konu çizimi. Uzaklık modülü: 10 pc ortak başvuru. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f9e9652e5449b6fbfe277196ef551a249f292c11b345f6f537e6e42698321c4a",
+    "sha256": "15efcd1b778faf6c3c8dced13c22db615a4b58fe24d9f32bc4a1f59e7e319bdd",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-astronomi-t01-q4",
     "contentKeys": [
       "v61-astronomi-t01-q4"
@@ -3843,7 +3843,7 @@
     "kind": "original-diagram",
     "topic": "Kaçış eşiğinde enerji hesabı",
     "context": "Bu derse özel özgün konu çizimi. Kaçış eşiğinde enerji hesabı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "a48f42e7cf56c38e7280e3d55628cfac478c70f0f2af9bb3ec54eff6bf596108",
+    "sha256": "37d5e90c95b348f78bcca51748fb1cf15a1a6e2ada0b5447bfc16ac3ed719820",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-astronomi-t02-q1",
     "contentKeys": [
       "v61-astronomi-t02-q1"
@@ -3871,7 +3871,7 @@
     "kind": "original-diagram",
     "topic": "Aynı yoğunlukta yarıçap ve kaçış hızı",
     "context": "Bu derse özel özgün konu çizimi. Aynı yoğunlukta yarıçap ve kaçış hızı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f827727b5d984015fed896b7b7c7ec83bfcca136fd2d6859db244999a28c91ed",
+    "sha256": "d6bee99b54f04057dc64dab66848f6dc714e5c1ce7bf715eec087aa3c8406cab",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-astronomi-t02-q4",
     "contentKeys": [
       "v61-astronomi-t02-q4"
@@ -3899,7 +3899,7 @@
     "kind": "original-diagram",
     "topic": "Yakın evrende Hubble bağıntısı",
     "context": "Bu derse özel özgün konu çizimi. Yakın evrende Hubble bağıntısı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "efdad48c41c66a736dd25a792d842636aaeab247e6f3f6bf50399601d30698b0",
+    "sha256": "a315c90069c2924f5ccca00949fb886c3971adfd2e130248dd8dba4fb452a853",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-astronomi-t03-q4",
     "contentKeys": [
       "v61-astronomi-t03-q4"
@@ -3927,7 +3927,7 @@
     "kind": "original-diagram",
     "topic": "Kuzey gök kutbu yüksekliği enleme eşittir",
     "context": "Bu derse özel özgün konu çizimi. Kuzey gök kutbu yüksekliği enleme eşittir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "2e734706750db436cc481db6be4d38a048c1e7563da38de92ac6fd7974663f2d",
+    "sha256": "b89822b09220fbd71543e18270ddf3bf26848cd205c31003cf9bb9261735c23e",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-astronomi-t04-q1",
     "contentKeys": [
       "v61-astronomi-t04-q1"
@@ -3955,7 +3955,7 @@
     "kind": "original-diagram",
     "topic": "Do majörün birinci çevrimi: mi bası",
     "context": "Bu derse özel özgün konu çizimi. Do majörün birinci çevrimi: mi bası. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "baf4097ec7c94efb7bfa52ccee0e3041650a825506072cc22fe6e94e471e70da",
+    "sha256": "f88c4792763ca969c3dcf111952917fda31c63427251717ba29f2da46cdf3f72",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t01-q1",
     "contentKeys": [
       "v61-muzik-t01-q1"
@@ -3983,7 +3983,7 @@
     "kind": "original-diagram",
     "topic": "İkinci çevrim: basa göre 6 ve 4 aralıkları",
     "context": "Bu derse özel özgün konu çizimi. İkinci çevrim: basa göre 6 ve 4 aralıkları. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "50cb66758e00d257832338f3ceef5cf362b2db4dfd4d8ffd4822baa2639445ba",
+    "sha256": "0347cd60bb4644251877e1ba30cf2aa699146e5a1383e24b4e0604f12fb29236",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t01-q4",
     "contentKeys": [
       "v61-muzik-t01-q4"
@@ -4011,7 +4011,7 @@
     "kind": "original-diagram",
     "topic": "Beşliler yönünde diyezli donanımlar",
     "context": "Bu derse özel özgün konu çizimi. Beşliler yönünde diyezli donanımlar. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "344c8f26e622e7d3f31ec1d8582c9e264320483acb28f72fa54f62956e6ea05f",
+    "sha256": "113fe9de6a18b79c99b76960f49a0e5f51c96e7baf3e4dde17cc62575eccbcae",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t02-q1",
     "contentKeys": [
       "v61-muzik-t02-q1"
@@ -4039,7 +4039,7 @@
     "kind": "original-diagram",
     "topic": "İlgili minör majörün altıncı derecesinden başlar",
     "context": "Bu derse özel özgün konu çizimi. İlgili minör majörün altıncı derecesinden başlar. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "d4b95a2d02e19ebbefd31596bcf5bac7e6675e70fe01d4e9a1eb03c961a2e97a",
+    "sha256": "537adc2a0d5daec84967fcac857a47c426519553c1eb81832e5835b402e78df6",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t02-q4",
     "contentKeys": [
       "v61-muzik-t02-q4"
@@ -4067,7 +4067,7 @@
     "kind": "original-diagram",
     "topic": "Üçleme: aynı zaman aralığında üç eş bölüm",
     "context": "Bu derse özel özgün konu çizimi. Üçleme: aynı zaman aralığında üç eş bölüm. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f4cb78bb27f60e46b11b1ad25d4da0b2b04a7384431bddcad59afbece18dfb5e",
+    "sha256": "53f56dd559e7a4bba8f90f7ee59e45ddd09bbdc707ddb17d1021074b4d3ce2a1",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t03-q1",
     "contentKeys": [
       "v61-muzik-t03-q1"
@@ -4095,7 +4095,7 @@
     "kind": "original-diagram",
     "topic": "İkiye karşı üç: altı ortak alt bölüm",
     "context": "Bu derse özel özgün konu çizimi. İkiye karşı üç: altı ortak alt bölüm. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "c25c3d7751fe49a0440c7f03b4e7a273c3a186c18fe42de1fb1b81ee26c545a9",
+    "sha256": "eef45ab692b23a1c0f2ead54fa73fd9e5d138aa9a2bdbd1619637e6d1c77e8df",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t03-q4",
     "contentKeys": [
       "v61-muzik-t03-q4"
@@ -4123,7 +4123,7 @@
     "kind": "original-diagram",
     "topic": "Aynı yarım ses sayısı, farklı aralık adı",
     "context": "Bu derse özel özgün konu çizimi. Aynı yarım ses sayısı, farklı aralık adı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "86b82d65d7f247c1baadf013309fa600ca9722a2fe5e55f532d1ba71bc87ac27",
+    "sha256": "ae1b88283f775a6383136839c809a518c6f529daf30922b7e5cab6e58d37e652",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-muzik-t04-q4",
     "contentKeys": [
       "v61-muzik-t04-q4"
@@ -4151,7 +4151,7 @@
     "kind": "original-diagram",
     "topic": "Modelin pozitif biçimi, kalıbın negatif boşluğu",
     "context": "Bu derse özel özgün konu çizimi. Modelin pozitif biçimi, kalıbın negatif boşluğu. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "6fefe1657ed4fe9cfebca7962d5d354a6af0dac4b078375f43af928a9aade21a",
+    "sha256": "99bd56458efaf71a8f428170b18a66c622ff6355da22740745f66cbcf2bd320b",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t01-q1",
     "contentKeys": [
       "v61-sanat-t01-q1"
@@ -4179,7 +4179,7 @@
     "kind": "original-diagram",
     "topic": "Kayıp mum: mum uzaklaşır, boşluğu metal doldurur",
     "context": "Bu derse özel özgün konu çizimi. Kayıp mum: mum uzaklaşır, boşluğu metal doldurur. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "852e46d21e8a12ad5becf5b33df2f47861d00458cb8bd7d7f41eb639a25789a2",
+    "sha256": "43c0c6f18a950d810f2ba43e72cc308e4c1fc4ef6891c198e80ea2629e2036ee",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t01-q4",
     "contentKeys": [
       "v61-sanat-t01-q4"
@@ -4207,7 +4207,7 @@
     "kind": "original-diagram",
     "topic": "Kurutma ve pişirim aynı dönüşüm değildir",
     "context": "Bu derse özel özgün konu çizimi. Kurutma ve pişirim aynı dönüşüm değildir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "1f6c30763a16a183f67f8b39a9b39fded3aac8dc9974ca91c005a2b45e41aea8",
+    "sha256": "6cebfb85aae6047dce600d1ee2ffa4170deb6b69f9958e4e593e07efc4073229",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t02-q1",
     "contentKeys": [
       "v61-sanat-t02-q1"
@@ -4235,7 +4235,7 @@
     "kind": "original-diagram",
     "topic": "Sır ve bünye: yüzey tabakası ile ısıl uyum",
     "context": "Bu derse özel özgün konu çizimi. Sır ve bünye: yüzey tabakası ile ısıl uyum. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f42f62c0131a7a83520b09fdf265f93f5968a25272caff1f08b576d220864e25",
+    "sha256": "bd8ad56b3165e7d6b4527a789a701b770a61e3c02c58906408cd24bd13f0313f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t02-q4",
     "contentKeys": [
       "v61-sanat-t02-q4"
@@ -4263,7 +4263,7 @@
     "kind": "original-diagram",
     "topic": "Işık eklenmesi ve mürekkep soğurması ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Işık eklenmesi ve mürekkep soğurması ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "8874a5f7d67645e20000eb367e9053d43752069b958ae2dd81a1d07b8db5e654",
+    "sha256": "d55bdbbb6bcdf772f4fbec6a3440f7c1dea55941929c30a90ae365e2dce76bf6",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t03-q1",
     "contentKeys": [
       "v61-sanat-t03-q1"
@@ -4291,7 +4291,7 @@
     "kind": "original-diagram",
     "topic": "Kaynak rengin hedef gamın dışında kalması",
     "context": "Bu derse özel özgün konu çizimi. Kaynak rengin hedef gamın dışında kalması. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "9b1c33a1ca6ca4c2e154a53f35668ad4dc4a33164981448dc80ef55bcdc4a72d",
+    "sha256": "c028771ba2bbc4f491b94e71820096b53aef884a9bde6e6128fb45e787a1a9d7",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t03-q4",
     "contentKeys": [
       "v61-sanat-t03-q4"
@@ -4319,7 +4319,7 @@
     "kind": "original-diagram",
     "topic": "Aynı histogram farklı uzamsal düzenleri gizler",
     "context": "Bu derse özel özgün konu çizimi. Aynı histogram farklı uzamsal düzenleri gizler. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "fc4468de483230e6dffe74c855935d3663a079374d282fcf1eed00d9cf50c082",
+    "sha256": "32f68f878979465d6b30148f533dcd933060aacf1f361179f3443b358dab8fed",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t04-q1",
     "contentKeys": [
       "v61-sanat-t04-q1"
@@ -4347,7 +4347,7 @@
     "kind": "original-diagram",
     "topic": "Kırpılma farklı girişleri aynı üst değere eşler",
     "context": "Bu derse özel özgün konu çizimi. Kırpılma farklı girişleri aynı üst değere eşler. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "e0b36f6a9d603846164627f474beb41fe5a0c766f41264284e737a9109b302c9",
+    "sha256": "baa061aa24b0dc52d2d944302194cb63a5f25a5821a69f296ae2db4a72a923a5",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-sanat-t04-q4",
     "contentKeys": [
       "v61-sanat-t04-q4"
@@ -4375,7 +4375,7 @@
     "kind": "original-diagram",
     "topic": "“Hepsi değil” en az bir karşı örnek ister",
     "context": "Bu derse özel özgün konu çizimi. “Hepsi değil” en az bir karşı örnek ister. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "446dab679480e6c33ad2f889d919839cdbc52184c5685b1326cd1737e05129f1",
+    "sha256": "2f4619f9a0d90cea459fcfa2e9cd98bb6336bf41d79c221f59dfebfcc3cac03f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t01-q1",
     "contentKeys": [
       "v61-felsefe-t01-q1"
@@ -4403,7 +4403,7 @@
     "kind": "original-diagram",
     "topic": "Her öğrenciye bir kitap: tek ortak kitap gerekmeyebilir",
     "context": "Bu derse özel özgün konu çizimi. Her öğrenciye bir kitap: tek ortak kitap gerekmeyebilir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "4e3968ff6c4c982763f0b6508bbecc4f8baf385fc64de7b9308c7d9a9c60e0fe",
+    "sha256": "227076b8f57ef5e6553ea2155c4378c29b8571dfd14cabadf1e6d79f50f7af0f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t01-q4",
     "contentKeys": [
       "v61-felsefe-t01-q4"
@@ -4431,7 +4431,7 @@
     "kind": "original-diagram",
     "topic": "Simetri ve geçişlilik aynı özellik değildir",
     "context": "Bu derse özel özgün konu çizimi. Simetri ve geçişlilik aynı özellik değildir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5b95d40680446e08eb4e99d0f8ff13fdfdcc3cf83f140c11acb59a1af7ce36f8",
+    "sha256": "85c26b960e4522dcbe05376642ebb5d79adaa9bf5824aa483e1d985e5c19addd",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t02-q1",
     "contentKeys": [
       "v61-felsefe-t02-q1"
@@ -4459,7 +4459,7 @@
     "kind": "original-diagram",
     "topic": "Geçişliliğe karşı örnek: tanıma zinciri",
     "context": "Bu derse özel özgün konu çizimi. Geçişliliğe karşı örnek: tanıma zinciri. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "4d32070b9e5448a0a466f44effdab8e1842ece0a28194c88ef1c47d5f79d6b43",
+    "sha256": "c4c9eb7ada7b901c3c259e55a28d1044b19f3d2d184cc1445acca4bfa7a365fe",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t02-q4",
     "contentKeys": [
       "v61-felsefe-t02-q4"
@@ -4487,7 +4487,7 @@
     "kind": "original-diagram",
     "topic": "Bilgi verici sınama aykırı sonucu da tanımlar",
     "context": "Bu derse özel özgün konu çizimi. Bilgi verici sınama aykırı sonucu da tanımlar. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "7c3f7ddf442753060c0933987ed7f310d578a70c3965a6f45b21cab8dc146cc4",
+    "sha256": "9a4813164fc07557296bac52d985314848fccaf9074a5bd2156db071f171ee64",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t03-q1",
     "contentKeys": [
       "v61-felsefe-t03-q1"
@@ -4515,7 +4515,7 @@
     "kind": "original-diagram",
     "topic": "Beklenmeyen sonuçta yardımcı koşulları da denetle",
     "context": "Bu derse özel özgün konu çizimi. Beklenmeyen sonuçta yardımcı koşulları da denetle. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f59ee2003d41e16a411ff4d157e775f494ff14b4f0ccaa716f9e730dfc84b118",
+    "sha256": "d3f2c2137813fcfe1e83bcfb563f257c38308025cc5c7f8fb03aefa0ba08a3ec",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t03-q4",
     "contentKeys": [
       "v61-felsefe-t03-q4"
@@ -4543,7 +4543,7 @@
     "kind": "original-diagram",
     "topic": "Müdahale yokluğu ile yapabilme gücünü ayırmak",
     "context": "Bu derse özel özgün konu çizimi. Müdahale yokluğu ile yapabilme gücünü ayırmak. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "0e63da04a9320a8728d3a77cf505137cd10fc8ef69afaa71ec9ac11102a6f398",
+    "sha256": "1eb2b237792aff13be44991d39a842e7c276f901d546ff741ef39510aaa5ee2f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t04-q1",
     "contentKeys": [
       "v61-felsefe-t04-q1"
@@ -4571,7 +4571,7 @@
     "kind": "original-diagram",
     "topic": "Bir düzenlemede kimin seçenekleri değişiyor?",
     "context": "Bu derse özel özgün konu çizimi. Bir düzenlemede kimin seçenekleri değişiyor?. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "1109a51c3982a8845404b742345f5f232c8625c05aef7d996a9daba2dc941e28",
+    "sha256": "7781449a015f8b592947cd9268ace7396dc0a4df6766d3e655836dc9f3a712db",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-felsefe-t04-q4",
     "contentKeys": [
       "v61-felsefe-t04-q4"
@@ -4599,7 +4599,7 @@
     "kind": "original-diagram",
     "topic": "“Ancak” ilk yargıya sınırlama getirir",
     "context": "Bu derse özel özgün konu çizimi. “Ancak” ilk yargıya sınırlama getirir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "6935d16056ca18a6b094d0c436253ca9c50c8c2ae3ccf1655d2c4fa9d17f54a5",
+    "sha256": "7ad34eafe44c516532696b70d327c4be47119cddbd2148dad016d9b1ceb27a03",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t01-q1",
     "contentKeys": [
       "v61-edebiyat-t01-q1"
@@ -4627,7 +4627,7 @@
     "kind": "original-diagram",
     "topic": "Gönderim zinciri: önce tanıtım, sonra işaret",
     "context": "Bu derse özel özgün konu çizimi. Gönderim zinciri: önce tanıtım, sonra işaret. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "773f95ebcfc57dce7710f98a338fbbab2c4e75ae02c03c0b02283fe54ccfeca5",
+    "sha256": "18d781fc7924c19b43eb207fdcb97749f7058fa04db921236dfae1d4a17c1cac",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t01-q4",
     "contentKeys": [
       "v61-edebiyat-t01-q4"
@@ -4655,7 +4655,7 @@
     "kind": "original-diagram",
     "topic": "Eleştirel yargıyı metin içi örnekle gerekçelendirmek",
     "context": "Bu derse özel özgün konu çizimi. Eleştirel yargıyı metin içi örnekle gerekçelendirmek. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5ed4f4684ab75c2f202361bcc28b8eb20f4bfd76679db8a1352b675471e15b75",
+    "sha256": "83e15289e4b001ccb0f4130a64ef62219d5dba4ab945e6ae86c1e36804d748ad",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t02-q1",
     "contentKeys": [
       "v61-edebiyat-t02-q1"
@@ -4683,7 +4683,7 @@
     "kind": "original-diagram",
     "topic": "Tanıtma ve değerlendirme farklı işlevler taşır",
     "context": "Bu derse özel özgün konu çizimi. Tanıtma ve değerlendirme farklı işlevler taşır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "8150ca19d9e654c6d635969abeda71761dbf984595403827d138fb0496319c59",
+    "sha256": "89b6f663828e637718d9b38a2c545ea8a960f03477d6c43b9994de6e0a28a063",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t02-q4",
     "contentKeys": [
       "v61-edebiyat-t02-q4"
@@ -4711,7 +4711,7 @@
     "kind": "original-diagram",
     "topic": "Akım yorumunda özellikler birlikte değerlendirilir",
     "context": "Bu derse özel özgün konu çizimi. Akım yorumunda özellikler birlikte değerlendirilir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "90f2be315a906b88857ba2791293baea975c3edb180df29f015c45ba51d24637",
+    "sha256": "9cfb6431946b382c098156d340f2dbde26534741d862402d00a92d8ee3bf8611",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t03-q1",
     "contentKeys": [
       "v61-edebiyat-t03-q1"
@@ -4739,7 +4739,7 @@
     "kind": "original-diagram",
     "topic": "Kurmaca açıklama ile bilimsel doğrulama ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Kurmaca açıklama ile bilimsel doğrulama ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5bdef26109e4e4f4b9d135a0cb4aeff282241347c661a398c60eb0888ee726b9",
+    "sha256": "3ab53e44e8b3ee83fa4461dd382c3901b18b05fedfda308efa23bb9eb9c838dd",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t03-q4",
     "contentKeys": [
       "v61-edebiyat-t03-q4"
@@ -4767,7 +4767,7 @@
     "kind": "original-diagram",
     "topic": "Eksiltide ortak yüklem bağlamdan tamamlanır",
     "context": "Bu derse özel özgün konu çizimi. Eksiltide ortak yüklem bağlamdan tamamlanır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "6641cc61f24f19e54da2c4eb81ed5aa873d93a73ef0a16b64170bf836cd75e45",
+    "sha256": "56e4ad122cdd08e896d172cc869c355cadfe8d68d1c93849105ce612b80005f0",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t04-q1",
     "contentKeys": [
       "v61-edebiyat-t04-q1"
@@ -4795,7 +4795,7 @@
     "kind": "original-diagram",
     "topic": "Karşıt anlamların sıkı birleşmesi: oksimoron",
     "context": "Bu derse özel özgün konu çizimi. Karşıt anlamların sıkı birleşmesi: oksimoron. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5a75debcd9775d07e725dd9cdb191222bef94e430da54d94d0b9707d8425d2da",
+    "sha256": "3abd90fb54914ea9f4045032c1ff14551f64949efe1b7954fd0f5a0c737ccef0",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-edebiyat-t04-q4",
     "contentKeys": [
       "v61-edebiyat-t04-q4"
@@ -4823,7 +4823,7 @@
     "kind": "original-diagram",
     "topic": "Merkez ve yarıçap ayrı büyüklüklerdir",
     "context": "Bu derse özel özgün konu çizimi. Merkez ve yarıçap ayrı büyüklüklerdir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "b73933c7125e52d2eb38da7576c500be5c3a147ee3860d7d0357a96fdd142923",
+    "sha256": "db02d570735f410edf8c60650e09ca9080c9835fceb34875c2cdf66f93eb5374",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t01-q1",
     "contentKeys": [
       "v61-matematik-t01-q1"
@@ -4851,7 +4851,7 @@
     "kind": "original-diagram",
     "topic": "Kuvvet: merkez uzaklığı ile teğetin bağı",
     "context": "Bu derse özel özgün konu çizimi. Kuvvet: merkez uzaklığı ile teğetin bağı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "ad8faa1e526d3ff4ebe519ab5654c41d3eae0a35a6146085199ba1e16e71541b",
+    "sha256": "88cb40b03918f8dfc98d1bb3b668a6b3696a358373d6e40988548638984271b6",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t01-q4",
     "contentKeys": [
       "v61-matematik-t01-q4"
@@ -4879,7 +4879,7 @@
     "kind": "original-diagram",
     "topic": "Boşluk ve dolu nokta: limitin ayrı rolü",
     "context": "Bu derse özel özgün konu çizimi. Boşluk ve dolu nokta: limitin ayrı rolü. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "c2f8ea42ea457669db0d75a03feeab18391f29ae788717fcd0c6cbc4a97fae84",
+    "sha256": "dfcb52c202a15475ca11fd395aaa53d7366e35ee14de9ef48273fa7f96bdf921",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t02-q1",
     "contentKeys": [
       "v61-matematik-t02-q1"
@@ -4907,7 +4907,7 @@
     "kind": "original-diagram",
     "topic": "Süreklilik köşeyi ortadan kaldırmaz",
     "context": "Bu derse özel özgün konu çizimi. Süreklilik köşeyi ortadan kaldırmaz. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "9f6eb99b5cf5e78c00768f9bd81033930fcc504012827dabc124f696cc0473f5",
+    "sha256": "a6df16275cd32b1616f8c4c019ddec8d838678b3a836a57fdec527299fd220e2",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t02-q4",
     "contentKeys": [
       "v61-matematik-t02-q4"
@@ -4935,7 +4935,7 @@
     "kind": "original-diagram",
     "topic": "Eksenin iki yanındaki üçgensel bölgeler",
     "context": "Bu derse özel özgün konu çizimi. Eksenin iki yanındaki üçgensel bölgeler. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "2060bca47c176bcff81b0aed4c457d09900cbc4e801e6b0e7d0e6d7ed507659a",
+    "sha256": "4dcba270d3054ebb9f6afe23241e1f76af3cff7e958c57c73b47b28a25a7d944",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t03-q1",
     "contentKeys": [
       "v61-matematik-t03-q1"
@@ -4963,7 +4963,7 @@
     "kind": "original-diagram",
     "topic": "İki eğri arasında kapalı bölge",
     "context": "Bu derse özel özgün konu çizimi. İki eğri arasında kapalı bölge. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "bf6f165c841e2852fe5768579eb505a272d0c45f9cca58121c1f108db9966bd5",
+    "sha256": "b08dbb278d5b8108de25b34303cf5c94b2956671ff6d24c427afc9418dd33264",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t03-q4",
     "contentKeys": [
       "v61-matematik-t03-q4"
@@ -4991,7 +4991,7 @@
     "kind": "original-diagram",
     "topic": "Olasılıkların ağırlığı eşit değildir",
     "context": "Bu derse özel özgün konu çizimi. Olasılıkların ağırlığı eşit değildir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "ec4c49c926db7d74b3b0d0ce519db997a254fd31f505a8755441fbd0800aeb42",
+    "sha256": "30e2d7b0b62d7503aa55936cd648017b3bbfb6321483f6db43897b5ed3652c97",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t04-q1",
     "contentKeys": [
       "v61-matematik-t04-q1"
@@ -5019,7 +5019,7 @@
     "kind": "original-diagram",
     "topic": "Doğrusal ölçekte uzaklıklar ve kareleri",
     "context": "Bu derse özel özgün konu çizimi. Doğrusal ölçekte uzaklıklar ve kareleri. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "eeedfb3242561980654e9225f635436ca2d12b63bf9688db6643d5ef78e9421c",
+    "sha256": "e7dba904e19c683a1dbe7f3fa8e584012567ae4f8f8ab3d124584965534f4bea",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-matematik-t04-q4",
     "contentKeys": [
       "v61-matematik-t04-q4"
@@ -5047,7 +5047,7 @@
     "kind": "original-diagram",
     "topic": "Dielektrikte sabit tutulan büyüklük",
     "context": "Bu derse özel özgün konu çizimi. Dielektrikte sabit tutulan büyüklük. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "a49b932b6740bcfbf32a2cc6c23c4a7895d9841c74f4527f91fef17eff22dbb3",
+    "sha256": "1dbd6bce2e187c7d679feb39a66bfc0b1b9046f1c5527345383844d05f1db0b8",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t01-q1",
     "contentKeys": [
       "v61-fizik-t01-q1"
@@ -5075,7 +5075,7 @@
     "kind": "original-diagram",
     "topic": "Yük ve enerji aynı korunum iddiası değildir",
     "context": "Bu derse özel özgün konu çizimi. Yük ve enerji aynı korunum iddiası değildir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "24d77f46672a91bd166e9fe1a5847873145c566db071349725a49e61af434f1b",
+    "sha256": "5152ab1fc9c275db9f780416c3e5825cce240575df7dc110437bcaf1d3644eec",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t01-q4",
     "contentKeys": [
       "v61-fizik-t01-q4"
@@ -5103,7 +5103,7 @@
     "kind": "original-diagram",
     "topic": "Akıda açı yüzey normaliyle ölçülür",
     "context": "Bu derse özel özgün konu çizimi. Akıda açı yüzey normaliyle ölçülür. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5da0e3a40cea6e1b62344712e9476d3f456bfe45dc2a8088287dc98e34450a58",
+    "sha256": "39424729521efcd5bb681117d9212cc11be701bcacb95da93561967b16286bcb",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t02-q1",
     "contentKeys": [
       "v61-fizik-t02-q1"
@@ -5131,7 +5131,7 @@
     "kind": "original-diagram",
     "topic": "Lenz yönü başlangıca değil değişime bağlıdır",
     "context": "Bu derse özel özgün konu çizimi. Lenz yönü başlangıca değil değişime bağlıdır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "a0b47a5cebb5da2c487e6a1f3115046ee14e11535f081ebed8ecb1a78baa3640",
+    "sha256": "5b2bfe0331b53f1b06ecd1888a0b049bc2d3ea598c07c15089eb88e2826e16c7",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t02-q4",
     "contentKeys": [
       "v61-fizik-t02-q4"
@@ -5159,7 +5159,7 @@
     "kind": "original-diagram",
     "topic": "Aktivitenin yarı ömür adımları",
     "context": "Bu derse özel özgün konu çizimi. Aktivitenin yarı ömür adımları. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "310abf5d770d3e699bf311ae8f63cd2ca03d7450540b8ba7d80155a57c1bb582",
+    "sha256": "f8dc3b65a11460e82fd6c6b02752964a2b4ea5a85e5fb2397a8c25ec94e7b0a4",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t03-q1",
     "contentKeys": [
       "v61-fizik-t03-q1"
@@ -5187,7 +5187,7 @@
     "kind": "original-diagram",
     "topic": "Kalan ile bozunan birbirinin tümleyenidir",
     "context": "Bu derse özel özgün konu çizimi. Kalan ile bozunan birbirinin tümleyenidir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "93dd991467c75a4437bfd0fce5f63e9974e3bf8832af6e693bb2b109927c1701",
+    "sha256": "7c008ddc0e04f6e5a3aff525a4d150e278b0d6d2c86f5d7b850a18857df1c39e",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t03-q4",
     "contentKeys": [
       "v61-fizik-t03-q4"
@@ -5215,7 +5215,7 @@
     "kind": "original-diagram",
     "topic": "Yuvarlanmada iki enerji bileşeni",
     "context": "Bu derse özel özgün konu çizimi. Yuvarlanmada iki enerji bileşeni. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "cf0d5f8575810734e3bece62c58f3d91e61d8e2bfa32bd015f3514009587cc5e",
+    "sha256": "2a1b66a19e67510d40ae802c5082ec6eccda9bcc2833c83ebe1aae0fe0d138a4",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t04-q1",
     "contentKeys": [
       "v61-fizik-t04-q1"
@@ -5243,7 +5243,7 @@
     "kind": "original-diagram",
     "topic": "Temas noktasının hızları birbirini götürür",
     "context": "Bu derse özel özgün konu çizimi. Temas noktasının hızları birbirini götürür. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "3e8c1b2b3f206c38a8b7dcc16fd8f97afb90a4eb0f20caea8c3b70db39645836",
+    "sha256": "2070636d20dd883b8fc4799f655b01540161dbba4c07a80d959483445b6bdeb0",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-fizik-t04-q4",
     "contentKeys": [
       "v61-fizik-t04-q4"
@@ -5271,7 +5271,7 @@
     "kind": "original-diagram",
     "topic": "Mol kesri kısmi basıncı paylaşır",
     "context": "Bu derse özel özgün konu çizimi. Mol kesri kısmi basıncı paylaşır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "9c36a3ca2f745ae48564afc7e2c95cb6cb0f6abda9e0ceeb6b929743928a57bf",
+    "sha256": "551f79a30bba6958c41878dcebb97099eea5acaed7527430a8d3d8d6ad5846c4",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t01-q1",
     "contentKeys": [
       "v61-kimya-t01-q1"
@@ -5299,7 +5299,7 @@
     "kind": "original-diagram",
     "topic": "Su üstünde toplanan gazın iki katkısı",
     "context": "Bu derse özel özgün konu çizimi. Su üstünde toplanan gazın iki katkısı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "add810b8ec2e611c32890951dbe7dbf2008009c667b3a8cd1867931bbd66653a",
+    "sha256": "d83ea06df8c793c42633dd679fda49c2dc27aba1f78b0bccd938b767ed64a2b4",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t01-q4",
     "contentKeys": [
       "v61-kimya-t01-q4"
@@ -5327,7 +5327,7 @@
     "kind": "original-diagram",
     "topic": "Kısmi iyonlaşmada denge miktarları",
     "context": "Bu derse özel özgün konu çizimi. Kısmi iyonlaşmada denge miktarları. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "9cb759c2adaebefdd0a74bf3e3cb13b372b52a19d46ee0a2c843dfb3655667ec",
+    "sha256": "1790c8934d1cee3ba927e74be40b92e036687928136b97d289758cef4838eff2",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t02-q1",
     "contentKeys": [
       "v61-kimya-t02-q1"
@@ -5355,7 +5355,7 @@
     "kind": "original-diagram",
     "topic": "Seyreltmede derişim ile yüzde ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Seyreltmede derişim ile yüzde ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "c6609ee5dabfe65ed4ba95b0bc304ae62ed75501a4c646d8a64e1e838e1355d9",
+    "sha256": "515a7e22cf07e630a43ff2a9a6a0ad2a9ee89216fb771d92fbb13f38c6be5124",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t02-q4",
     "contentKeys": [
       "v61-kimya-t02-q4"
@@ -5383,7 +5383,7 @@
     "kind": "original-diagram",
     "topic": "Sıcaklık engeli değil enerji dağılımını değiştirir",
     "context": "Bu derse özel özgün konu çizimi. Sıcaklık engeli değil enerji dağılımını değiştirir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "10a46abb2259ede037a09d7118170e4b4b6eea5dda96fd93e4745205b9fb0eb9",
+    "sha256": "41ac675ec547687d18d6fc7e6a4a6dfc0d770d4a9faf8a247e078463cfdb1ef9",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t03-q1",
     "contentKeys": [
       "v61-kimya-t03-q1"
@@ -5411,7 +5411,7 @@
     "kind": "original-diagram",
     "topic": "Katalizör farklı enerji yolu sağlar",
     "context": "Bu derse özel özgün konu çizimi. Katalizör farklı enerji yolu sağlar. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "330e247fa55e6f47b5d49c9209d0ef0392b0427acb0948c23b696672fd43917c",
+    "sha256": "176949fdf6ac75ddc730ed2a4f0055d18b6e9af5cd0367b26dff3d376874ec52",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t03-q4",
     "contentKeys": [
       "v61-kimya-t03-q4"
@@ -5439,7 +5439,7 @@
     "kind": "original-diagram",
     "topic": "Formül aynı, bağlanma sırası farklı",
     "context": "Bu derse özel özgün konu çizimi. Formül aynı, bağlanma sırası farklı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "8eb965f6036b13769b1016a00aeb8cdbbd29ed84d0d518e9d3a01bb6614fed76",
+    "sha256": "61dce5485a9c92613c9516d8813e318c91042c5f71ca647c95841874a9367bb1",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t04-q1",
     "contentKeys": [
       "v61-kimya-t04-q1"
@@ -5467,7 +5467,7 @@
     "kind": "original-diagram",
     "topic": "Dört farklı grubun ayna ilişkisi",
     "context": "Bu derse özel özgün konu çizimi. Dört farklı grubun ayna ilişkisi. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "5847ba85ec3ad43c8fcc98343687962358f2e03d179aca9584605fc4903fd871",
+    "sha256": "0f026f260b9f2a9c7cbf8f22ffc475a94f244aba77ba39a20967257455ff863a",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-kimya-t04-q4",
     "contentKeys": [
       "v61-kimya-t04-q4"
@@ -5495,7 +5495,7 @@
     "kind": "original-diagram",
     "topic": "Dur kodonu amino asit değildir",
     "context": "Bu derse özel özgün konu çizimi. Dur kodonu amino asit değildir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "fa3a97d3a6de0baf5bb3d5e5f2d57c05a5331f5d3a5b4361d9521ee62d1e09f2",
+    "sha256": "c5896bb4a8f41d4caf43995bcd84100e0b5990526dd50a37ed8949be8687ef7c",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t01-q1",
     "contentKeys": [
       "v61-biyoloji-t01-q1"
@@ -5523,7 +5523,7 @@
     "kind": "original-diagram",
     "topic": "Silinme okuma çerçevesini kaydırabilir",
     "context": "Bu derse özel özgün konu çizimi. Silinme okuma çerçevesini kaydırabilir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "2cc962d87bb60e9b37123b298a5ceaa1ae395da4f54f616376669aad6319eac6",
+    "sha256": "749f010a430cb28541893443cf52a510d518a05db1604bff325a0467ff2856a4",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t01-q4",
     "contentKeys": [
       "v61-biyoloji-t01-q4"
@@ -5551,7 +5551,7 @@
     "kind": "original-diagram",
     "topic": "Su potansiyelinde negatif değerleri karşılaştırmak",
     "context": "Bu derse özel özgün konu çizimi. Su potansiyelinde negatif değerleri karşılaştırmak. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "03d692507edf8fcff2f7fd871a6aca1228c893ce0323d32fdbf473481233bcae",
+    "sha256": "f96fd945718cd76f6be1b558790277827b80e0633a31ee8678016ccf8218d985",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t02-q1",
     "contentKeys": [
       "v61-biyoloji-t02-q1"
@@ -5579,7 +5579,7 @@
     "kind": "original-diagram",
     "topic": "Lojistik modelde büyüklük ile artış hızı ayrılır",
     "context": "Bu derse özel özgün konu çizimi. Lojistik modelde büyüklük ile artış hızı ayrılır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "65719fca0151d91ff77fe7bfb00e3eb5752a09a89cf19904b70cbc7cc1cdd846",
+    "sha256": "6310dd9eda2f96928e2b9216b39d5f5ff52865e9f1a8c41857e8fc4e52581d76",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t03-q1",
     "contentKeys": [
       "v61-biyoloji-t03-q1"
@@ -5607,7 +5607,7 @@
     "kind": "original-diagram",
     "topic": "Yoğunluk geri beslemesi ile dış olay ayrımı",
     "context": "Bu derse özel özgün konu çizimi. Yoğunluk geri beslemesi ile dış olay ayrımı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "552825910e9ff9d36c524f689dd765f0ce429ee57d0dcb58565d04507e86d70f",
+    "sha256": "4d2ee8bb3cd8c129e9edc4de66c4fc58de0dc82d972fa5e91e6d6c1926475839",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t03-q4",
     "contentKeys": [
       "v61-biyoloji-t03-q4"
@@ -5635,7 +5635,7 @@
     "kind": "original-diagram",
     "topic": "Humoral yanıtın salgılanan araçları",
     "context": "Bu derse özel özgün konu çizimi. Humoral yanıtın salgılanan araçları. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "521cfa7292cca0418efd9b908b776cd80444d39b9334be29689a093fbe0d3cf2",
+    "sha256": "69e53549ab31e8f4beb1992b4e01503455c877f6684cb41dead6ad2eafcfcb01",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t04-q1",
     "contentKeys": [
       "v61-biyoloji-t04-q1"
@@ -5663,7 +5663,7 @@
     "kind": "original-diagram",
     "topic": "Bellek hücresi yanıtın zamanını değiştirir",
     "context": "Bu derse özel özgün konu çizimi. Bellek hücresi yanıtın zamanını değiştirir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "d358b9e49301441de863fd251442d1be66beaba2953c3495108f3219ca4bc412",
+    "sha256": "bfd075b8cb6876dacf3d23e96552e59f4d222a20c168f40dbbcb97ae4b61e780",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-biyoloji-t04-q4",
     "contentKeys": [
       "v61-biyoloji-t04-q4"
@@ -5691,7 +5691,7 @@
     "kind": "original-diagram",
     "topic": "IPv4 /26: ağ öneki ve altı adres biti",
     "context": "Bu derse özel özgün konu çizimi. IPv4 /26: ağ öneki ve altı adres biti. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "d2419c133fb1f6ce25b7fe1fa505a62a7d1be59885f560d84b44ae61d161a5c6",
+    "sha256": "58d52fdd6e1805652d55cf8d91010fc78cdf68cdc764f7f430149bd2565f5032",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t01-q1",
     "contentKeys": [
       "v61-teknoloji-t01-q1"
@@ -5719,7 +5719,7 @@
     "kind": "original-diagram",
     "topic": "Son oktette /26 sınırları",
     "context": "Bu derse özel özgün konu çizimi. Son oktette /26 sınırları. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "911fa89bec2b8a37b3b9764efae96c03416e800f09fa5f5f2a7c66872032dc08",
+    "sha256": "4dcef1597aa20431f79c2c64cd995924d7f7e99c659fc7176de0456f107e20fe",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t01-q4",
     "contentKeys": [
       "v61-teknoloji-t01-q4"
@@ -5747,7 +5747,7 @@
     "kind": "original-diagram",
     "topic": "Dijital imzada üretme ve doğrulama",
     "context": "Bu derse özel özgün konu çizimi. Dijital imzada üretme ve doğrulama. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "44d6e9286f0f102f49b74f81de8cdda1fbcd4faef0e32a6d3ca1bbc21dc54acf",
+    "sha256": "ca240825318b3606dec47d39824c1050c3ed684fbd555b059d19701840af631e",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t02-q1",
     "contentKeys": [
       "v61-teknoloji-t02-q1"
@@ -5775,7 +5775,7 @@
     "kind": "original-diagram",
     "topic": "Sertifika zinciri ve ad eşleşmesi ayrı kontrollerdir",
     "context": "Bu derse özel özgün konu çizimi. Sertifika zinciri ve ad eşleşmesi ayrı kontrollerdir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "eac29283b6f2e448d2db190774bc177d2d97927cafdcbc2566fa2971beb238a0",
+    "sha256": "c5d41fae731844f00c203753f0ff653bfc75dc70b113d6dcf5c912d82f95b64f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t02-q4",
     "contentKeys": [
       "v61-teknoloji-t02-q4"
@@ -5803,7 +5803,7 @@
     "kind": "original-diagram",
     "topic": "Dengesiz veride doğruluk yanıltabilir",
     "context": "Bu derse özel özgün konu çizimi. Dengesiz veride doğruluk yanıltabilir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "ada68f870a5adfe7e882ba123956f074a0db8daf42112519f53b7739267ffc11",
+    "sha256": "631a50b4107b6af6ccb932cca4a28f021e301b822525e6f01fc920861dce9fb0",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t03-q1",
     "contentKeys": [
       "v61-teknoloji-t03-q1"
@@ -5831,7 +5831,7 @@
     "kind": "original-diagram",
     "topic": "Değerlendirme bilgisinin eğitime sızması",
     "context": "Bu derse özel özgün konu çizimi. Değerlendirme bilgisinin eğitime sızması. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "10ef0a43f0ccf5bf00107018a9efed1d71ba8d6086459701a2055e011edd369d",
+    "sha256": "96eae5993392217b617bbd89c6422ac30a093d7823a516b07132c4ff71968e28",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t03-q4",
     "contentKeys": [
       "v61-teknoloji-t03-q4"
@@ -5859,7 +5859,7 @@
     "kind": "original-diagram",
     "topic": "Kayıp güncelleme: iki okuma, aynı eski değer",
     "context": "Bu derse özel özgün konu çizimi. Kayıp güncelleme: iki okuma, aynı eski değer. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "bd68d9acd808e87c085aec0a285236c9b37952bf4efac2bd450115e4db506107",
+    "sha256": "381c0bf7f1ca4fd74a6ffe86c11d3f495979db9aaf7dc6dad91066c949f4e886",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t04-q1",
     "contentKeys": [
       "v61-teknoloji-t04-q1"
@@ -5887,7 +5887,7 @@
     "kind": "original-diagram",
     "topic": "İşlem yeniden denenirken dış yan etki",
     "context": "Bu derse özel özgün konu çizimi. İşlem yeniden denenirken dış yan etki. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "3dc2ed35292ef79dcb812e221c21f8814771fb39bfb6229b36ef1fc4cffa3e21",
+    "sha256": "a494ab9903380113fd48f5a2b1ac25e63e7e4cbe5a561b862f65751e11f2ab29",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-teknoloji-t04-q4",
     "contentKeys": [
       "v61-teknoloji-t04-q4"
@@ -5915,7 +5915,7 @@
     "kind": "original-diagram",
     "topic": "Girişimde engelleyen bilginin yönü",
     "context": "Bu derse özel özgün konu çizimi. Girişimde engelleyen bilginin yönü. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "7bea9f7f486df5d6bcfcc50f7729c83be82b6e55da3b1ca93c1061de62f05148",
+    "sha256": "fe3a43303e5e14a48d742bd4324a188e3d31f6ede9a5dbbe9c8acb23f9a8b310",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t01-q1",
     "contentKeys": [
       "v61-psikoloji-t01-q1"
@@ -5943,7 +5943,7 @@
     "kind": "original-diagram",
     "topic": "Kaynak izleme: içerik ile köken ayrılabilir",
     "context": "Bu derse özel özgün konu çizimi. Kaynak izleme: içerik ile köken ayrılabilir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "2741bcf2c555f8286b8a519cf047a6c5517d5bbfe2ffcedef10828704bc5222e",
+    "sha256": "41771c123880629c64d91e8e2a58c17057af7d90eb8f329a6fc3989d9c3a0b80",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t01-q4",
     "contentKeys": [
       "v61-psikoloji-t01-q4"
@@ -5971,7 +5971,7 @@
     "kind": "original-diagram",
     "topic": "Tavan etkisi yüksek düzeyleri sıkıştırır",
     "context": "Bu derse özel özgün konu çizimi. Tavan etkisi yüksek düzeyleri sıkıştırır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "4e7fd1b55460b220356f0de9345cbcc9bd33c6c64840951cde856a444626bedc",
+    "sha256": "38a04205e37ea5f42c2b2d28dd86812aaeecf038c8e2ceb8506e15b228c2d1b0",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t02-q1",
     "contentKeys": [
       "v61-psikoloji-t02-q1"
@@ -5999,7 +5999,7 @@
     "kind": "original-diagram",
     "topic": "Kararlılık ile yapı geçerliğini ayırmak",
     "context": "Bu derse özel özgün konu çizimi. Kararlılık ile yapı geçerliğini ayırmak. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "60c48ffab24eb6537880f64a72bce813826cf85cc86ae0e53e077bbdf312f407",
+    "sha256": "e6ae6ca8d2e92243f569809227c520b0fc1b5c64ad2404e7d0dbc9d7abeaa3aa",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t02-q4",
     "contentKeys": [
       "v61-psikoloji-t02-q4"
@@ -6027,7 +6027,7 @@
     "kind": "original-diagram",
     "topic": "Ortak neden doğrudan ilişki izlenimi verebilir",
     "context": "Bu derse özel özgün konu çizimi. Ortak neden doğrudan ilişki izlenimi verebilir. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "8dd8d956c7266aa8b749e3a283ae6c9e7e5d40af5025e24e8c5efa528680a25c",
+    "sha256": "cc0d61409f112baf229007d284b206dfbb87149feb60dfbb15cb1944bf359a51",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t03-q1",
     "contentKeys": [
       "v61-psikoloji-t03-q1"
@@ -6055,7 +6055,7 @@
     "kind": "original-diagram",
     "topic": "Aracı değişken öne sürülen etki yolundadır",
     "context": "Bu derse özel özgün konu çizimi. Aracı değişken öne sürülen etki yolundadır. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "af74ceee9f5580ed76700dda296fd9e77e023fd37e4a3c64a28a21de1b32d7c2",
+    "sha256": "ae6875dddb95348ec0a101cf0f25391d6ab5e29ff3a42d71a9c9a4ff87ad4960",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t03-q4",
     "contentKeys": [
       "v61-psikoloji-t03-q4"
@@ -6083,7 +6083,7 @@
     "kind": "original-diagram",
     "topic": "Uyaran genellemesi ve ayırt etme",
     "context": "Bu derse özel özgün konu çizimi. Uyaran genellemesi ve ayırt etme. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "243283cf1ea8e23710b87a17a15102e449a391cbeabac24c7f1498ca93ef2d50",
+    "sha256": "72579738a276b12ff7abbc0db7b419e40a1969e621d7c520dff7605d8b60797f",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t04-q1",
     "contentKeys": [
       "v61-psikoloji-t04-q1"
@@ -6111,7 +6111,7 @@
     "kind": "original-diagram",
     "topic": "Transfer: farklı dilde aynı biriktirme mantığı",
     "context": "Bu derse özel özgün konu çizimi. Transfer: farklı dilde aynı biriktirme mantığı. Temsilî geometri; gerçek fotoğraf, deney kaydı veya ölçekli proje değildir.",
-    "sha256": "f2a8d7efc1e627891328a3c110d1e8b9fc8a4739df2f290e2f8e1383983b30da",
+    "sha256": "c19ac54dc66266f4fdcfbba62b48bb6b78eb12cf06251be12b66f0aeff73d847",
     "sourceIdentity": "tools/v61/render-diagrams.cjs#v61-psikoloji-t04-q4",
     "contentKeys": [
       "v61-psikoloji-t04-q4"

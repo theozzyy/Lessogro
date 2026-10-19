@@ -39,13 +39,13 @@
       "files": [
         {
           "path": "assets/video-v57/ohm.mp4",
-          "bytes": 1062810,
-          "sha256": "04c8c716e4963d4961fbf77866163c31c2f53e22efb7c8f6396987b27427031b"
+          "bytes": 1152648,
+          "sha256": "59fc2d33af4dc98c8efd0fbb901893074910572cd210157fd27c4130929adcf1"
         },
         {
           "path": "assets/video-v57/ohm-poster.jpg",
-          "bytes": 65618,
-          "sha256": "8b7f646344118e8f55d07df194f9d8e717e695f5afd8829163601cfe60c6ed15"
+          "bytes": 65403,
+          "sha256": "309d0d79b05e5443f65be1fc479fb80081a4acd969d48368928a0b143903ed2e"
         },
         {
           "path": "assets/video-v57/ohm.tr.vtt",
@@ -65,7 +65,7 @@
       ],
       "captionTiming": "Cümle zamanlamaları içinde sözcük sayısına göre bölünmüş kısa altyazılar; sözcük hizalaması iddiası yoktur.",
       "createdAt": "2026-10-17",
-      "attribution": "Lessogro için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
+      "attribution": "KonuPik için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
       "licenseEvidence": "assets/video-v57/model-license-evidence.json",
       "narrationEmbeddedInMP4": true,
       "audioMaster": {
@@ -113,13 +113,13 @@
       "files": [
         {
           "path": "assets/video-v57/pisagor.mp4",
-          "bytes": 938297,
-          "sha256": "c7ef65da4bc364212a0b6b00dc08a1a5d4a2d2431295a88d9935a5460e88836c"
+          "bytes": 1013651,
+          "sha256": "5c6f18c445b01850c41d1ba1c5150547de8de8f2cd62d7d683e2cf1fc23555e5"
         },
         {
           "path": "assets/video-v57/pisagor-poster.jpg",
-          "bytes": 59093,
-          "sha256": "5e0da6064a858e78c52470b5c333297232c6ecf2bc75d670102b7a81c9960c7f"
+          "bytes": 58973,
+          "sha256": "7ac85b474db44859abf65fbb98113334088f164075a92bee3689927c0b473f44"
         },
         {
           "path": "assets/video-v57/pisagor.tr.vtt",
@@ -139,7 +139,7 @@
       ],
       "captionTiming": "Cümle zamanlamaları içinde sözcük sayısına göre bölünmüş kısa altyazılar; sözcük hizalaması iddiası yoktur.",
       "createdAt": "2026-10-17",
-      "attribution": "Lessogro için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
+      "attribution": "KonuPik için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
       "licenseEvidence": "assets/video-v57/model-license-evidence.json",
       "narrationEmbeddedInMP4": true,
       "audioMaster": {
@@ -187,13 +187,13 @@
       "files": [
         {
           "path": "assets/video-v57/transkripsiyon.mp4",
-          "bytes": 1121440,
-          "sha256": "adc4d887e89308535d1a507cdbfb6b4d3bf4bb5a2c4e836853c278b3acbac676"
+          "bytes": 1225833,
+          "sha256": "4209256e144561175685425e4f17e21d7ab0329c42cf0de112e705ecd525b2a8"
         },
         {
           "path": "assets/video-v57/transkripsiyon-poster.jpg",
-          "bytes": 68718,
-          "sha256": "22e47fda271bcb1f6b29364c970aa01cf72b1272962a625a78a9f505d5c5a51b"
+          "bytes": 68203,
+          "sha256": "11627d9e2cbe39ba583912344583c5cada9c3345c88e54caf95d106db10bc388"
         },
         {
           "path": "assets/video-v57/transkripsiyon.tr.vtt",
@@ -213,7 +213,7 @@
       ],
       "captionTiming": "Cümle zamanlamaları içinde sözcük sayısına göre bölünmüş kısa altyazılar; sözcük hizalaması iddiası yoktur.",
       "createdAt": "2026-10-17",
-      "attribution": "Lessogro için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
+      "attribution": "KonuPik için özgün Türkçe metin ve hareketli şema. Türkçe yapay ses: Coqui GlowTTS / HiFiGAN; model yazarları Fatih Akademi; modeller MIT, Common Voice ses veri kümesi CC0.",
       "licenseEvidence": "assets/video-v57/model-license-evidence.json",
       "narrationEmbeddedInMP4": true,
       "audioMaster": {

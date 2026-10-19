@@ -105,6 +105,7 @@
         Object.assign(s,{badge,button,panel});
     }
     function credit(s,meta,context='') {
+        meta=window.KonuPikBrand?.ownCredit(meta)||meta;
         if(!alive(s))return;
         // Keşfet'te görsel yoksa lisanslı bir varlık varmış gibi bilgi düğmesi üretme.
         if(s.discover && !meta?.source) {
@@ -117,7 +118,7 @@
             s.badge.classList.remove('is-open');s.button.setAttribute('aria-expanded','false');
             s.panel.replaceChildren();return;
         }
-        const author=cleanArtist(meta?.author), provider=plain(meta?.provider || 'Lessogro',45);
+        const author=cleanArtist(meta?.author), provider=plain(meta?.provider || 'KonuPik',45);
         const license=cleanLicense(meta?.license), line=document.createElement('div');line.className='media-credit-line';
         const label=author && author!==provider?author+' · '+provider:provider;
         line.textContent='Görsel: '+label+' ('+license+')';
@@ -150,7 +151,7 @@
             children.push(changes);
             if(window.StudyMediaSources?.licenseFor?.(meta)?.shareAlike) {
                 const shareAlike=document.createElement('small');
-                shareAlike.textContent='ShareAlike: Bu görselin Lessogro tarafından yapılan uyarlamaları aynı lisansla paylaşılır; lisans bağlantısı yukarıdadır.';
+                shareAlike.textContent='ShareAlike: Bu görselin KonuPik tarafından yapılan uyarlamaları aynı lisansla paylaşılır; lisans bağlantısı yukarıdadır.';
                 children.push(shareAlike);
             }
             const previous=plain(meta?.changes,Number.MAX_SAFE_INTEGER);
@@ -158,7 +159,7 @@
         }
         s.panel.replaceChildren(...children);
     }
-    const localCredit={provider:'Lessogro',license:'Konu şeması'};
+    const localCredit={provider:'KonuPik',license:'Konu şeması'};
     function local(s) {
         if(!alive(s))return;
         s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
@@ -180,7 +181,7 @@
         }
         if(s.schematic)s.schematic.hidden=s.quiz || s.assessment && !s.answerRevealed;
         if(!s.video?.classList.contains('media-ready') && !s.photo?.classList.contains('media-ready'))
-            credit(s,s.schematic?localCredit:{provider:'Lessogro',license:'CSS ders teması'},
+            credit(s,s.schematic?localCredit:{provider:'KonuPik',license:'CSS ders teması'},
                 s.schematic?(s.entry?.topic || s.note.topic || s.note.course)+' için konu çizimi':s.note.course+' için renk teması');
     }
     async function photoFor(s,task={}) {
@@ -360,7 +361,7 @@
                 if(!alive(s))return;
                 if(!wantsVideo(s)){stopVideo(s);return;}
                 clearTimeout(s.videoTimer);clearTimeout(s.stallTimer);s.videoTimer=null;s.stallTimer=null;video.classList.add('media-ready');
-                credit(s,s.entry?.videoAttribution || s.note.videoAttribution || {provider:'Lessogro',license:'Video kaynağı'});
+                credit(s,s.entry?.videoAttribution || s.note.videoAttribution || {provider:'KonuPik',license:'Video kaynağı'});
             });
             const stall=()=>{
                 if(!wantsVideo(s))return;

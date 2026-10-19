@@ -44,8 +44,8 @@
   "vocoder": "Coqui tr/common-voice/hifigan",
   "modelLicense": "MIT",
   "modelEvidence": "https://github.com/coqui-ai/TTS/blob/dev/TTS/.models.json",
-  "voiceScope": "Yalnız Lessogro v56-fizik-t01-q4 dersi ve ona bağlı bu video; başka proje/içeriğe aktarılmaz.",
-  "visualRights": "Lessogro için kodla oluşturulmuş özgün hareketli şema. Dış fotoğraf/müzik ve marka kullanılmadı.",
+  "voiceScope": "Yalnız KonuPik v56-fizik-t01-q4 dersi ve ona bağlı bu video; başka proje/içeriğe aktarılmaz.",
+  "visualRights": "KonuPik için kodla oluşturulmuş özgün hareketli şema. Dış fotoğraf/müzik ve marka kullanılmadı.",
   "fontRights": "Arial raster çıktı; font dosyası dağıtılmaz.",
   "createdAt": "2026-10-17"
 }

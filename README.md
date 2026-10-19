@@ -1,3 +1,7 @@
+# KonuPik · Android V65
+
+Güncel marka **KonuPik**, Android kimliği **com.konupik.app**. Güncel teslim/derleme durumu ve komutlar: [KONUPIK-ANDROID-V65.md](KONUPIK-ANDROID-V65.md). Aşağıdaki eski sürüm kayıtları tarihçedir; güncel yayın veya derleme onayı değildir.
+
 # V60: benzersiz ders görselleri
 
 Güncel sürüm: [V60-GUNCELLEME-RAPORU.md](V60-GUNCELLEME-RAPORU.md). **1.273 kartın 112’sinde onaylı ayrı görsel var; 1.161 kart görsel bekliyor.** Eksik kartlar başka ders görseli kullanmaz. [Ders–görsel–lisans listesi](gorsel-lisanslari-v60.html) ve [JSON eşleme](media-unique-v60.json). Önceki kılavuzlardaki görsel kapsama sayıları tarihsel kayıttır.

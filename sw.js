@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'lessogro-v63';
+const CACHE = 'konupik-v65';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -172,7 +172,7 @@ const READING_PAGES = Object.freeze({
   "/okuma/ingilizce/unite-13.html": "okuma/ingilizce/unite-13.html"
 });
 // PUBLIC_READING_ROUTES_END
-const SHELL = ['./', 'index.html', 'style.css', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const SHELL = ['./', 'index.html', 'style.css','brand.css','brand.js', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 SHELL.push('password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
 SHELL.push('extra-facts-english.js', 'mascot-owl.png');
@@ -201,8 +201,8 @@ SHELL.push('rewarded-ad-config.js', 'rewarded-ads.js');
 SHELL.push('okuma/index.html', 'okuma/okuma.css');
 SHELL.push('assets/frames/monthly-gold.svg', 'assets/frames/monthly-silver.svg', 'assets/frames/monthly-bronze.svg');
 
-SHELL.push('extra-facts-v61.js','extra-facts-v63.js','unique-media-v61.js','gorsel-lisanslari-v61.html','ORIGINAL-DIAGRAMS-V61.html');
-SHELL.push('unique-media-v62.js','unique-media-v63.js','gorsel-lisanslari-v63.html','ORIGINAL-DIAGRAMS-V63.html','gorsel-lisanslari-v62.html','ORIGINAL-DIAGRAMS-V62.html');
+SHELL.push('extra-facts-v61.js','extra-facts-v63.js','extra-facts-v64.js','unique-media-v61.js','gorsel-lisanslari-v61.html','ORIGINAL-DIAGRAMS-V61.html');
+SHELL.push('unique-media-v62.js','unique-media-v63.js','unique-media-v64.js','safety.js','safety.css','account-deletion.js','hesap-silme.html','gorsel-lisanslari-v64.html','ORIGINAL-DIAGRAMS-V64.html','gorsel-lisanslari-v63.html','ORIGINAL-DIAGRAMS-V63.html','gorsel-lisanslari-v62.html','ORIGINAL-DIAGRAMS-V62.html');
 SHELL.push('unique-media-v60.js','gorsel-lisanslari-v60.html','ORIGINAL-DIAGRAMS-V60.html','media-unique-v60.json');
 SHELL.push('licensed-media-v59.js','gorsel-lisanslari-v59.html','media-license-inventory-v59.json','assets/video-v59/inventory.json');
 
@@ -217,7 +217,7 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
     event.waitUntil(
-        caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('lessogro-') && k !== CACHE).map(k => caches.delete(k))))
+        caches.keys().then(keys => Promise.all(keys.filter(k => (k.startsWith('lessogro-') || k.startsWith('konupik-')) && k !== CACHE).map(k => caches.delete(k))))
             .then(() => self.clients.claim())
             .catch(() => { })
     );
@@ -261,10 +261,10 @@ self.addEventListener('fetch', event => {
                 const cached=pageKey ? await (await caches.open(CACHE)).match(pageKey) : null;if(cached)return cached;
                 if(!appPage) {
                     const title=legalSlug ? legalPages[legalSlug] : 'Sayfa yüklenemedi';
-                    return new Response(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><meta name="robots" content="noindex"><title>${title} · Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style></head><body><main><h1>${title}</h1><p>Bu sayfa çevrimdışı kullanılamıyor. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/dersler">Ders anlatımları</a> · <a href="/">Uygulamaya dön</a></p></main></body></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','X-Robots-Tag':'noindex'}});
+                    return new Response(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><meta name="robots" content="noindex"><title>${title} · KonuPik</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style></head><body><main><h1>${title}</h1><p>Bu sayfa çevrimdışı kullanılamıyor. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/dersler">Ders anlatımları</a> · <a href="/">Uygulamaya dön</a></p></main></body></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','X-Robots-Tag':'noindex'}});
                 }
 
-                return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>Lessogro</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>Lessogro</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+                return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>KonuPik</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>KonuPik</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
             } finally {clearTimeout(timer);}
         })());
         return;

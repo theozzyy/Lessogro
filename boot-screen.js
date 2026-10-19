@@ -51,7 +51,7 @@
           <img class="sb-owl" src="mascot-owl.png" width="140" height="167" alt="" fetchpriority="high" decoding="async">
         </div>
       </div>
-      <div class="sb-brand" aria-hidden="true">Lessogro</div>
+      <div class="sb-brand" aria-hidden="true" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
       <div class="sb-status" role="status" aria-live="polite" aria-atomic="true">
         <span class="sb-wait-dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <p id="study-boot-message"></p>
@@ -71,7 +71,7 @@
     screen.dataset.state = 'loading';
     screen.setAttribute('role', 'dialog');
     screen.setAttribute('aria-modal', 'true');
-    screen.setAttribute('aria-label', 'Lessogro açılıyor');
+    screen.setAttribute('aria-label', 'KonuPik açılıyor');
     screen.setAttribute('tabindex', '-1');
     const message = screen.querySelector('#study-boot-message');
     const retryButton = screen.querySelector('#study-boot-retry');
