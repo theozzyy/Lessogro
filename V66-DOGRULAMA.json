@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-20",
+  "status": "PASS",
+  "checks": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "anchoredMenu": true,
+      "escapeAndFocus": true,
+      "correctReportTarget": true,
+      "reportTransport": "stubbed only",
+      "bottomSheet": true,
+      "inlineFullText": true,
+      "expandedFont": 15,
+      "noNestedScroll": true,
+      "wheelMoved": 450,
+      "touchMoved": 467,
+      "collapseSameCard": true,
+      "switchingExpandedCardKeepsAnchor": true,
+      "socialControls": true,
+      "noStateLeak": true,
+      "routeClosesReport": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "anchoredMenu": true,
+      "escapeAndFocus": true,
+      "correctReportTarget": true,
+      "reportTransport": "stubbed only",
+      "bottomSheet": true,
+      "inlineFullText": true,
+      "expandedFont": 15.6,
+      "noNestedScroll": true,
+      "wheelMoved": 450,
+      "touchMoved": 345,
+      "collapseSameCard": true,
+      "switchingExpandedCardKeepsAnchor": true,
+      "socialControls": true,
+      "noStateLeak": true,
+      "routeClosesReport": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "anchoredMenu": true,
+      "escapeAndFocus": true,
+      "correctReportTarget": true,
+      "reportTransport": "stubbed only",
+      "bottomSheet": false,
+      "inlineFullText": true,
+      "expandedFont": 16,
+      "noNestedScroll": true,
+      "wheelMoved": 450,
+      "touchMoved": null,
+      "collapseSameCard": true,
+      "switchingExpandedCardKeepsAnchor": true,
+      "socialControls": true,
+      "noStateLeak": true,
+      "routeClosesReport": true,
+      "noHorizontalOverflow": true
+    }
+  ],
+  "errors": [],
+  "scope": "Actual renderer, stylesheet and reporting UI, local browser only. Report RPC transport stubbed; no live report written. Not Android device verification.",
+  "changedRuntimeFiles": [
+    "ads-screen.js",
+    "app.js",
+    "feed-reading.css",
+    "feed-reading.js",
+    "feed-videos.css",
+    "safety.css",
+    "safety.js",
+    "sw.js"
+  ],
+  "reportRpcTransportUnchanged": true,
+  "appOutsideKeyboardBlockUnchanged": true,
+  "content": {
+    "cards": 1573,
+    "questions": 2555,
+    "tests": 481,
+    "remainingTo10000": 8427,
+    "missingMedia": 0,
+    "hashMismatches": 0,
+    "scope": "No lesson/question/media/license changes in this UI batch; no claim that all historical licenses are independently verified."
+  },
+  "live": {
+    "reportingRpcInstalled": false,
+    "deletionRpcInstalled": false,
+    "backupSettingsVerified": false,
+    "sqlAppliedInThisBatch": false,
+    "realAndroidDeviceTested": false
+  },
+  "allPlayPreparationComplete": false
+}
