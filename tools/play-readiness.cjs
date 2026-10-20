@@ -1,0 +1,20 @@
+'use strict';
+// Kaynak/envanter denetimi. Belge veya gerçek cihaz kanıtını uydurmaz.
+const fs=require('fs'),path=require('path');
+const {root,report:content}=require('./audit-content.cjs');
+const evidence=JSON.parse(fs.readFileSync(path.join(root,'V67-DOGRULAMA.json'),'utf8'));
+const blockers=[];
+if(content.activeCards<10000)blockers.push({code:'CONTENT_TARGET',remaining:10000-content.activeCards});
+for(const [key,code]of [['missingMedia','MISSING_MEDIA'],['hashMismatches','MEDIA_HASH'],['incompleteAttribution','ATTRIBUTION_FIELDS'],['duplicates','EXACT_DUPLICATES']])if(content[key].length)blockers.push({code,count:content[key].length});
+if(evidence.content.missingInformationSourceUrls)blockers.push({code:'INFORMATION_SOURCE_REVIEW',count:evidence.content.missingInformationSourceUrls});
+if(!evidence.content.independentLegacyLicenseReviewComplete)blockers.push({code:'LEGACY_RIGHTS_REVIEW'});
+if(!evidence.native.signed)blockers.push({code:'RELEASE_SIGNATURE'});
+if(!evidence.native.deviceConnected)blockers.push({code:'ANDROID_DEVICE_CHECK'});
+if(!evidence.live.backupSettingsVerified||!evidence.live.logRetentionVerified)blockers.push({code:'PROVIDER_RETENTION_SETTINGS'});
+if(!evidence.live.transferDocumentsVerified)blockers.push({code:'TRANSFER_DOCUMENTS'});
+if(!evidence.live.moderators)blockers.push({code:'MODERATOR_ASSIGNMENT_AND_OPERATION'});
+if(!evidence.live.realAccountDeletionTested)blockers.push({code:'AUTH_DELETION_END_TO_END'});
+const result={playReady:blockers.length===0,scope:'Source evidence only; not Play Console acceptance, legal approval or device verification.',activeCards:content.activeCards,questions:content.questionCount,tests:content.tests,blockers};
+console.log(JSON.stringify(result,null,2));
+if(process.argv[3])fs.writeFileSync(path.resolve(process.argv[3]),JSON.stringify(result,null,2)+'\n');
+if(blockers.length)process.exitCode=2;

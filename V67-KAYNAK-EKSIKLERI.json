@@ -1,0 +1,3117 @@
+{
+  "date": "2026-10-20",
+  "count": 622,
+  "scope": "Missing information-source URL, not image license. Original content not altered.",
+  "cards": [
+    {
+      "key": "legacy-10000",
+      "course": "Tarih",
+      "title": "Kaime"
+    },
+    {
+      "key": "legacy-10001",
+      "course": "Coğrafya",
+      "title": "Doğu"
+    },
+    {
+      "key": "legacy-10002",
+      "course": "Vatandaşlık",
+      "title": "5"
+    },
+    {
+      "key": "legacy-10004",
+      "course": "Edebiyat",
+      "title": "Şemsettin"
+    },
+    {
+      "key": "legacy-10005",
+      "course": "Psikoloji",
+      "title": "Klasik"
+    },
+    {
+      "key": "legacy-10006",
+      "course": "Astronomi",
+      "title": "Delik"
+    },
+    {
+      "key": "legacy-10008",
+      "course": "Sanat",
+      "title": "kaşlar"
+    },
+    {
+      "key": "legacy-10010",
+      "course": "Tarih",
+      "title": "Kadeş"
+    },
+    {
+      "key": "legacy-10011",
+      "course": "Coğrafya",
+      "title": "Mariana"
+    },
+    {
+      "key": "legacy-10012",
+      "course": "Fizik",
+      "title": "ışık"
+    },
+    {
+      "key": "legacy-10013",
+      "course": "Kimya",
+      "title": "yoğun"
+    },
+    {
+      "key": "legacy-10014",
+      "course": "Biyoloji",
+      "title": "bakır"
+    },
+    {
+      "key": "legacy-10017",
+      "course": "Edebiyat",
+      "title": "Cervantes"
+    },
+    {
+      "key": "legacy-10018",
+      "course": "Psikoloji",
+      "title": "Mandela"
+    },
+    {
+      "key": "legacy-10021",
+      "course": "Tarih",
+      "title": "kızaklar"
+    },
+    {
+      "key": "legacy-10022",
+      "course": "Mimari",
+      "title": "genleştiği"
+    },
+    {
+      "key": "legacy-10023",
+      "course": "Felsefe",
+      "title": "Descartes"
+    },
+    {
+      "key": "legacy-10024",
+      "course": "Biyoloji",
+      "title": "206"
+    },
+    {
+      "key": "legacy-10025",
+      "course": "Coğrafya",
+      "title": "tuzludur"
+    },
+    {
+      "key": "legacy-10027",
+      "course": "Edebiyat",
+      "title": "Eylül"
+    },
+    {
+      "key": "legacy-10028",
+      "course": "Sanat",
+      "title": "ölümünden"
+    },
+    {
+      "key": "legacy-10030",
+      "course": "Tarih",
+      "title": "Sakarya"
+    },
+    {
+      "key": "legacy-10031",
+      "course": "Astronomi",
+      "title": "santimetre"
+    },
+    {
+      "key": "legacy-10033",
+      "course": "Kimya",
+      "title": "karbondan"
+    },
+    {
+      "key": "legacy-10034",
+      "course": "Coğrafya",
+      "title": "Amazon"
+    },
+    {
+      "key": "legacy-10036",
+      "course": "Tarih",
+      "title": "Göbeklitepe"
+    },
+    {
+      "key": "legacy-10037",
+      "course": "Edebiyat",
+      "title": "Prens"
+    },
+    {
+      "key": "legacy-10038",
+      "course": "Teknoloji",
+      "title": "Lovelace"
+    },
+    {
+      "key": "legacy-10041",
+      "course": "Fizik",
+      "title": "Dolanıklık"
+    },
+    {
+      "key": "legacy-10042",
+      "course": "Tarih",
+      "title": "1215"
+    },
+    {
+      "key": "legacy-10043",
+      "course": "Biyoloji",
+      "title": "bağımsız"
+    },
+    {
+      "key": "legacy-10045",
+      "course": "Coğrafya",
+      "title": "Atacama"
+    },
+    {
+      "key": "legacy-10047",
+      "course": "Psikoloji",
+      "title": "Bilişsel"
+    },
+    {
+      "key": "legacy-10048",
+      "course": "Astronomi",
+      "title": "Jüpiter"
+    },
+    {
+      "key": "legacy-10049",
+      "course": "Tarih",
+      "title": "330"
+    },
+    {
+      "key": "legacy-10050",
+      "course": "Coğrafya",
+      "title": "11"
+    },
+    {
+      "key": "legacy-10051",
+      "course": "Fizik",
+      "title": "suda"
+    },
+    {
+      "key": "legacy-10052",
+      "course": "Kimya",
+      "title": "Mendeleyev"
+    },
+    {
+      "key": "legacy-10053",
+      "course": "Matematik",
+      "title": "irrasyoneldir"
+    },
+    {
+      "key": "legacy-10054",
+      "course": "Biyoloji",
+      "title": "deridir"
+    },
+    {
+      "key": "legacy-10055",
+      "course": "Astronomi",
+      "title": "Olympus"
+    },
+    {
+      "key": "legacy-10056",
+      "course": "Psikoloji",
+      "title": "Aralıklı"
+    },
+    {
+      "key": "legacy-10057",
+      "course": "Edebiyat",
+      "title": "Karabibik"
+    },
+    {
+      "key": "legacy-10059",
+      "course": "Felsefe",
+      "title": "Mağara"
+    },
+    {
+      "key": "legacy-10061",
+      "course": "Müzik",
+      "title": "çelik"
+    },
+    {
+      "key": "legacy-10063",
+      "course": "Müzecilik",
+      "title": "Hümayun"
+    },
+    {
+      "key": "legacy-10064",
+      "course": "Teknoloji",
+      "title": "1969"
+    },
+    {
+      "key": "legacy-10065",
+      "course": "Mimari",
+      "title": "sivri"
+    },
+    {
+      "key": "legacy-10066",
+      "course": "Tarih",
+      "title": "çivi"
+    },
+    {
+      "key": "legacy-10067",
+      "course": "Biyoloji",
+      "title": "haplodiploidi"
+    },
+    {
+      "key": "legacy-10068",
+      "course": "Psikoloji",
+      "title": "melatonin"
+    },
+    {
+      "key": "legacy-10069",
+      "course": "Tarih",
+      "title": "1071"
+    },
+    {
+      "key": "legacy-10070",
+      "course": "Tarih",
+      "title": "1453"
+    },
+    {
+      "key": "legacy-10071",
+      "course": "Tarih",
+      "title": "1789"
+    },
+    {
+      "key": "legacy-10072",
+      "course": "Tarih",
+      "title": "Lozan"
+    },
+    {
+      "key": "legacy-10073",
+      "course": "Tarih",
+      "title": "Osman"
+    },
+    {
+      "key": "legacy-10074",
+      "course": "Tarih",
+      "title": "Samsun"
+    },
+    {
+      "key": "legacy-10075",
+      "course": "Tarih",
+      "title": "1915"
+    },
+    {
+      "key": "legacy-10076",
+      "course": "Coğrafya",
+      "title": "Ağrı"
+    },
+    {
+      "key": "legacy-10077",
+      "course": "Coğrafya",
+      "title": "Kızılırmak"
+    },
+    {
+      "key": "legacy-10078",
+      "course": "Coğrafya",
+      "title": "Pasifik"
+    },
+    {
+      "key": "legacy-10079",
+      "course": "Coğrafya",
+      "title": "Ekvator"
+    },
+    {
+      "key": "legacy-10080",
+      "course": "Coğrafya",
+      "title": "And"
+    },
+    {
+      "key": "legacy-10081",
+      "course": "Coğrafya",
+      "title": "Van"
+    },
+    {
+      "key": "legacy-10082",
+      "course": "Vatandaşlık",
+      "title": "1923"
+    },
+    {
+      "key": "legacy-10084",
+      "course": "Vatandaşlık",
+      "title": "600"
+    },
+    {
+      "key": "legacy-10085",
+      "course": "Vatandaşlık",
+      "title": "Danıştay"
+    },
+    {
+      "key": "legacy-10086",
+      "course": "Vatandaşlık",
+      "title": "18"
+    },
+    {
+      "key": "legacy-10087",
+      "course": "Müzecilik",
+      "title": "1924"
+    },
+    {
+      "key": "legacy-10088",
+      "course": "Müzecilik",
+      "title": "ICOM"
+    },
+    {
+      "key": "legacy-10089",
+      "course": "Müzecilik",
+      "title": "Louvre"
+    },
+    {
+      "key": "legacy-10090",
+      "course": "Müzecilik",
+      "title": "önleyici"
+    },
+    {
+      "key": "legacy-10091",
+      "course": "Müzecilik",
+      "title": "envanter"
+    },
+    {
+      "key": "legacy-10092",
+      "course": "Edebiyat",
+      "title": "gazeldir"
+    },
+    {
+      "key": "legacy-10093",
+      "course": "Edebiyat",
+      "title": "ilahilerle"
+    },
+    {
+      "key": "legacy-10094",
+      "course": "Edebiyat",
+      "title": "Göktürkler"
+    },
+    {
+      "key": "legacy-10095",
+      "course": "Edebiyat",
+      "title": "Silistre"
+    },
+    {
+      "key": "legacy-10096",
+      "course": "Edebiyat",
+      "title": "Hugo"
+    },
+    {
+      "key": "legacy-10097",
+      "course": "Edebiyat",
+      "title": "Feride"
+    },
+    {
+      "key": "legacy-10098",
+      "course": "Psikoloji",
+      "title": "psikanalizin"
+    },
+    {
+      "key": "legacy-10099",
+      "course": "Psikoloji",
+      "title": "fizyolojik"
+    },
+    {
+      "key": "legacy-10100",
+      "course": "Psikoloji",
+      "title": "Piaget"
+    },
+    {
+      "key": "legacy-10101",
+      "course": "Psikoloji",
+      "title": "Skinner"
+    },
+    {
+      "key": "legacy-10102",
+      "course": "Psikoloji",
+      "title": "Stroop"
+    },
+    {
+      "key": "legacy-10104",
+      "course": "Astronomi",
+      "title": "Venüs"
+    },
+    {
+      "key": "legacy-10105",
+      "course": "Astronomi",
+      "title": "sarmal"
+    },
+    {
+      "key": "legacy-10106",
+      "course": "Astronomi",
+      "title": "8"
+    },
+    {
+      "key": "legacy-10107",
+      "course": "Astronomi",
+      "title": "demir"
+    },
+    {
+      "key": "legacy-10108",
+      "course": "Astronomi",
+      "title": "buz"
+    },
+    {
+      "key": "legacy-10109",
+      "course": "Biyoloji",
+      "title": "karbondioksit"
+    },
+    {
+      "key": "legacy-10110",
+      "course": "Biyoloji",
+      "title": "mitokondridir"
+    },
+    {
+      "key": "legacy-10113",
+      "course": "Biyoloji",
+      "title": "Darwin"
+    },
+    {
+      "key": "legacy-10114",
+      "course": "Biyoloji",
+      "title": "bezelye"
+    },
+    {
+      "key": "legacy-10115",
+      "course": "Sanat",
+      "title": "Milano"
+    },
+    {
+      "key": "legacy-10116",
+      "course": "Sanat",
+      "title": "Kübizm"
+    },
+    {
+      "key": "legacy-10117",
+      "course": "Sanat",
+      "title": "Empresyonizm"
+    },
+    {
+      "key": "legacy-10118",
+      "course": "Sanat",
+      "title": "İtalya"
+    },
+    {
+      "key": "legacy-10119",
+      "course": "Sanat",
+      "title": "Sürrealizm"
+    },
+    {
+      "key": "legacy-10120",
+      "course": "Felsefe",
+      "title": "İskender"
+    },
+    {
+      "key": "legacy-10121",
+      "course": "Felsefe",
+      "title": "eleştiricilik"
+    },
+    {
+      "key": "legacy-10122",
+      "course": "Felsefe",
+      "title": "Thales"
+    },
+    {
+      "key": "legacy-10123",
+      "course": "Felsefe",
+      "title": "ebelik"
+    },
+    {
+      "key": "legacy-10124",
+      "course": "Felsefe",
+      "title": "Nietzsche"
+    },
+    {
+      "key": "legacy-10125",
+      "course": "Fizik",
+      "title": "eylemsizlik"
+    },
+    {
+      "key": "legacy-10126",
+      "course": "Fizik",
+      "title": "amperdir"
+    },
+    {
+      "key": "legacy-10127",
+      "course": "Fizik",
+      "title": "boşlukta"
+    },
+    {
+      "key": "legacy-10128",
+      "course": "Fizik",
+      "title": "Einstein"
+    },
+    {
+      "key": "legacy-10129",
+      "course": "Fizik",
+      "title": "kelvindir"
+    },
+    {
+      "key": "legacy-10130",
+      "course": "Fizik",
+      "title": "kırılma"
+    },
+    {
+      "key": "legacy-10131",
+      "course": "Kimya",
+      "title": "hidrojendir"
+    },
+    {
+      "key": "legacy-10133",
+      "course": "Kimya",
+      "title": "sodyum"
+    },
+    {
+      "key": "legacy-10134",
+      "course": "Kimya",
+      "title": "Au"
+    },
+    {
+      "key": "legacy-10135",
+      "course": "Kimya",
+      "title": "oksijen"
+    },
+    {
+      "key": "legacy-10136",
+      "course": "Kimya",
+      "title": "süblimleşme"
+    },
+    {
+      "key": "legacy-10137",
+      "course": "Matematik",
+      "title": "Pisagor"
+    },
+    {
+      "key": "legacy-10138",
+      "course": "Matematik",
+      "title": "çapına"
+    },
+    {
+      "key": "legacy-10139",
+      "course": "Matematik",
+      "title": "2"
+    },
+    {
+      "key": "legacy-10140",
+      "course": "Matematik",
+      "title": "180"
+    },
+    {
+      "key": "legacy-10141",
+      "course": "Matematik",
+      "title": "Fibonacci"
+    },
+    {
+      "key": "legacy-10142",
+      "course": "Matematik",
+      "title": "sıfırıncı"
+    },
+    {
+      "key": "legacy-10143",
+      "course": "Tıp",
+      "title": "femurdur"
+    },
+    {
+      "key": "legacy-10145",
+      "course": "Tıp",
+      "title": "kulakçık"
+    },
+    {
+      "key": "legacy-10146",
+      "course": "Tıp",
+      "title": "Fleming"
+    },
+    {
+      "key": "legacy-10147",
+      "course": "Tıp",
+      "title": "pankreasta"
+    },
+    {
+      "key": "legacy-10148",
+      "course": "Tıp",
+      "title": "Jenner"
+    },
+    {
+      "key": "legacy-10149",
+      "course": "Müzik",
+      "title": "Mozart"
+    },
+    {
+      "key": "legacy-10150",
+      "course": "Müzik",
+      "title": "Vivaldi"
+    },
+    {
+      "key": "legacy-10151",
+      "course": "Müzik",
+      "title": "yaylı"
+    },
+    {
+      "key": "legacy-10152",
+      "course": "Müzik",
+      "title": "forte"
+    },
+    {
+      "key": "legacy-10153",
+      "course": "Müzik",
+      "title": "Bağlama"
+    },
+    {
+      "key": "legacy-10154",
+      "course": "Mimari",
+      "title": "Selimiye"
+    },
+    {
+      "key": "legacy-10155",
+      "course": "Mimari",
+      "title": "537"
+    },
+    {
+      "key": "legacy-10156",
+      "course": "Mimari",
+      "title": "Pisa"
+    },
+    {
+      "key": "legacy-10157",
+      "course": "Mimari",
+      "title": "savunma"
+    },
+    {
+      "key": "legacy-10158",
+      "course": "Mimari",
+      "title": "süslü"
+    },
+    {
+      "key": "legacy-10159",
+      "course": "Teknoloji",
+      "title": "1989"
+    },
+    {
+      "key": "legacy-10160",
+      "course": "Teknoloji",
+      "title": "işlemci"
+    },
+    {
+      "key": "legacy-10161",
+      "course": "Teknoloji",
+      "title": "paketler"
+    },
+    {
+      "key": "legacy-10162",
+      "course": "Teknoloji",
+      "title": "şifrelenerek"
+    },
+    {
+      "key": "legacy-10163",
+      "course": "Teknoloji",
+      "title": "öğrenmesi"
+    },
+    {
+      "key": "legacy-10164",
+      "course": "Teknoloji",
+      "title": "bayt"
+    },
+    {
+      "key": "science-astronomi-astronomik-birim",
+      "course": "Astronomi",
+      "title": "Astronomik birim"
+    },
+    {
+      "key": "science-astronomi-isik-yili",
+      "course": "Astronomi",
+      "title": "Işık yılı"
+    },
+    {
+      "key": "science-astronomi-yildiz-paralaksi",
+      "course": "Astronomi",
+      "title": "Yıldız paralaksı"
+    },
+    {
+      "key": "science-astronomi-ay-evreleri",
+      "course": "Astronomi",
+      "title": "Ay'ın evreleri"
+    },
+    {
+      "key": "science-astronomi-gunes-tutulmasi",
+      "course": "Astronomi",
+      "title": "Güneş tutulması"
+    },
+    {
+      "key": "science-astronomi-ay-tutulmasi",
+      "course": "Astronomi",
+      "title": "Ay tutulması"
+    },
+    {
+      "key": "science-astronomi-kutlecekim-kilidi",
+      "course": "Astronomi",
+      "title": "Kütleçekim kilidi"
+    },
+    {
+      "key": "science-astronomi-gelgit",
+      "course": "Astronomi",
+      "title": "Gelgitin kaynağı"
+    },
+    {
+      "key": "science-astronomi-kuyrukluyildiz",
+      "course": "Astronomi",
+      "title": "Kuyruklu yıldız kuyruğu"
+    },
+    {
+      "key": "science-astronomi-efemeris-ekliptik",
+      "course": "Astronomi",
+      "title": "Ekliptik"
+    },
+    {
+      "key": "science-astronomi-kepler-ellips",
+      "course": "Astronomi",
+      "title": "Kepler'in elips yasası"
+    },
+    {
+      "key": "science-astronomi-kepler-alan",
+      "course": "Astronomi",
+      "title": "Kepler'in alan yasası"
+    },
+    {
+      "key": "science-astronomi-kozmolojik-kirmizi",
+      "course": "Astronomi",
+      "title": "Kozmolojik kırmızıya kayma"
+    },
+    {
+      "key": "science-astronomi-yildiz-spektrum",
+      "course": "Astronomi",
+      "title": "Yıldız tayfı"
+    },
+    {
+      "key": "science-astronomi-bulutsu",
+      "course": "Astronomi",
+      "title": "Bulutsu"
+    },
+    {
+      "key": "science-astronomi-cift-yildiz",
+      "course": "Astronomi",
+      "title": "Çift yıldız sistemi"
+    },
+    {
+      "key": "science-astronomi-radyo-teleskop",
+      "course": "Astronomi",
+      "title": "Radyo teleskobu"
+    },
+    {
+      "key": "science-astronomi-uyarlamali-optik",
+      "course": "Astronomi",
+      "title": "Uyarlamalı optik"
+    },
+    {
+      "key": "science-astronomi-kozmik-mikrodalga",
+      "course": "Astronomi",
+      "title": "Kozmik mikrodalga arka plan"
+    },
+    {
+      "key": "science-astronomi-yorungede-serbest-dusus",
+      "course": "Astronomi",
+      "title": "Yörüngede serbest düşüş"
+    },
+    {
+      "key": "science-biyoloji-bitki-duvari",
+      "course": "Biyoloji",
+      "title": "Bitki hücre duvarı"
+    },
+    {
+      "key": "science-biyoloji-fosfolipit-zar",
+      "course": "Biyoloji",
+      "title": "Hücre zarı"
+    },
+    {
+      "key": "science-biyoloji-prokaryot",
+      "course": "Biyoloji",
+      "title": "Prokaryot hücre"
+    },
+    {
+      "key": "science-biyoloji-osmoz",
+      "course": "Biyoloji",
+      "title": "Osmoz"
+    },
+    {
+      "key": "science-biyoloji-aktif-tasima",
+      "course": "Biyoloji",
+      "title": "Aktif taşıma"
+    },
+    {
+      "key": "science-biyoloji-mitoz",
+      "course": "Biyoloji",
+      "title": "Mitoz"
+    },
+    {
+      "key": "science-biyoloji-mayoz",
+      "course": "Biyoloji",
+      "title": "Mayoz"
+    },
+    {
+      "key": "science-biyoloji-krossing-over",
+      "course": "Biyoloji",
+      "title": "Krossing over"
+    },
+    {
+      "key": "science-biyoloji-alel",
+      "course": "Biyoloji",
+      "title": "Alel"
+    },
+    {
+      "key": "science-biyoloji-kodon",
+      "course": "Biyoloji",
+      "title": "Kodon"
+    },
+    {
+      "key": "science-biyoloji-transkripsiyon",
+      "course": "Biyoloji",
+      "title": "Transkripsiyon"
+    },
+    {
+      "key": "science-biyoloji-enzim",
+      "course": "Biyoloji",
+      "title": "Enzim ve aktivasyon enerjisi"
+    },
+    {
+      "key": "science-biyoloji-denaturasyon",
+      "course": "Biyoloji",
+      "title": "Protein denatürasyonu"
+    },
+    {
+      "key": "science-biyoloji-homeostazi",
+      "course": "Biyoloji",
+      "title": "Homeostazi"
+    },
+    {
+      "key": "science-biyoloji-mutualizm",
+      "course": "Biyoloji",
+      "title": "Mutualizm"
+    },
+    {
+      "key": "science-biyoloji-ayristiricilar",
+      "course": "Biyoloji",
+      "title": "Ayrıştırıcılar"
+    },
+    {
+      "key": "science-biyoloji-ureticiler",
+      "course": "Biyoloji",
+      "title": "Besin ağında üreticiler"
+    },
+    {
+      "key": "science-biyoloji-enerji-akisi",
+      "course": "Biyoloji",
+      "title": "Ekosistemde enerji akışı"
+    },
+    {
+      "key": "science-biyoloji-biyocesitlilik",
+      "course": "Biyoloji",
+      "title": "Biyoçeşitlilik"
+    },
+    {
+      "key": "science-biyoloji-virus-konak",
+      "course": "Biyoloji",
+      "title": "Virüs ve konak hücre"
+    },
+    {
+      "key": "science-biyoloji-bakteri-bolunme",
+      "course": "Biyoloji",
+      "title": "Bakterilerde ikiye bölünme"
+    },
+    {
+      "key": "science-biyoloji-mantar-kitin",
+      "course": "Biyoloji",
+      "title": "Mantar hücre duvarı"
+    },
+    {
+      "key": "science-biyoloji-liken",
+      "course": "Biyoloji",
+      "title": "Liken"
+    },
+    {
+      "key": "science-biyoloji-ksilem",
+      "course": "Biyoloji",
+      "title": "Ksilem"
+    },
+    {
+      "key": "science-biyoloji-floem",
+      "course": "Biyoloji",
+      "title": "Floem"
+    },
+    {
+      "key": "science-biyoloji-stoma",
+      "course": "Biyoloji",
+      "title": "Stoma"
+    },
+    {
+      "key": "science-biyoloji-oksin-isik",
+      "course": "Biyoloji",
+      "title": "Işığa yönelme"
+    },
+    {
+      "key": "science-biyoloji-tozlasma",
+      "course": "Biyoloji",
+      "title": "Tozlaşma"
+    },
+    {
+      "key": "science-biyoloji-kurbaga-baskalasim",
+      "course": "Biyoloji",
+      "title": "Kurbağada başkalaşım"
+    },
+    {
+      "key": "science-biyoloji-eklembacakli",
+      "course": "Biyoloji",
+      "title": "Eklem bacaklılar"
+    },
+    {
+      "key": "science-biyoloji-knidosit",
+      "course": "Biyoloji",
+      "title": "Sölenterlerde yakıcı hücre"
+    },
+    {
+      "key": "science-fizik-ikinci-yasa",
+      "course": "Fizik",
+      "title": "Newton'un ikinci yasası"
+    },
+    {
+      "key": "science-fizik-vektor",
+      "course": "Fizik",
+      "title": "Vektörel büyüklük"
+    },
+    {
+      "key": "science-fizik-is",
+      "course": "Fizik",
+      "title": "Mekanik iş"
+    },
+    {
+      "key": "science-fizik-kinetik-enerji",
+      "course": "Fizik",
+      "title": "Kinetik enerji"
+    },
+    {
+      "key": "science-fizik-hooke",
+      "course": "Fizik",
+      "title": "Hooke yasası"
+    },
+    {
+      "key": "science-fizik-enerji-korunumu",
+      "course": "Fizik",
+      "title": "Enerjinin korunumu"
+    },
+    {
+      "key": "science-fizik-momentum",
+      "course": "Fizik",
+      "title": "Momentumun korunumu"
+    },
+    {
+      "key": "science-fizik-acisal-momentum",
+      "course": "Fizik",
+      "title": "Açısal momentum"
+    },
+    {
+      "key": "science-fizik-tork",
+      "course": "Fizik",
+      "title": "Tork"
+    },
+    {
+      "key": "science-fizik-basinc",
+      "course": "Fizik",
+      "title": "Basınç"
+    },
+    {
+      "key": "science-fizik-pascal",
+      "course": "Fizik",
+      "title": "Pascal ilkesi"
+    },
+    {
+      "key": "science-fizik-kaldirma-kuvveti",
+      "course": "Fizik",
+      "title": "Arşimet ilkesi"
+    },
+    {
+      "key": "science-fizik-bernoulli",
+      "course": "Fizik",
+      "title": "Bernoulli ilkesi"
+    },
+    {
+      "key": "science-fizik-isi-iletimi",
+      "course": "Fizik",
+      "title": "Isı iletimi"
+    },
+    {
+      "key": "science-fizik-isi-tasinimi",
+      "course": "Fizik",
+      "title": "Isı taşınımı"
+    },
+    {
+      "key": "science-fizik-isil-isinim",
+      "course": "Fizik",
+      "title": "Isıl ışınım"
+    },
+    {
+      "key": "science-fizik-oz-isi",
+      "course": "Fizik",
+      "title": "Öz ısı"
+    },
+    {
+      "key": "science-fizik-gizli-isi",
+      "course": "Fizik",
+      "title": "Hâl değişimi enerjisi"
+    },
+    {
+      "key": "science-fizik-doppler",
+      "course": "Fizik",
+      "title": "Doppler etkisi"
+    },
+    {
+      "key": "science-fizik-dalga-hizi",
+      "course": "Fizik",
+      "title": "Dalga hızı ilişkisi"
+    },
+    {
+      "key": "science-fizik-girisim",
+      "course": "Fizik",
+      "title": "Dalga girişimi"
+    },
+    {
+      "key": "science-fizik-kirinim",
+      "course": "Fizik",
+      "title": "Kırınım"
+    },
+    {
+      "key": "science-fizik-polarizasyon",
+      "course": "Fizik",
+      "title": "Polarizasyon"
+    },
+    {
+      "key": "science-fizik-yansima",
+      "course": "Fizik",
+      "title": "Yansıma yasası"
+    },
+    {
+      "key": "science-fizik-ince-kenarli-mercek",
+      "course": "Fizik",
+      "title": "İnce kenarlı mercek"
+    },
+    {
+      "key": "science-fizik-ohm",
+      "course": "Fizik",
+      "title": "Ohm yasası"
+    },
+    {
+      "key": "science-fizik-seri-devre",
+      "course": "Fizik",
+      "title": "Seri devrede akım"
+    },
+    {
+      "key": "science-fizik-paralel-devre",
+      "course": "Fizik",
+      "title": "Paralel devrede gerilim"
+    },
+    {
+      "key": "science-fizik-manyetik-kuvvet",
+      "course": "Fizik",
+      "title": "Yüke etki eden manyetik kuvvet"
+    },
+    {
+      "key": "science-fizik-induksiyon",
+      "course": "Fizik",
+      "title": "Elektromanyetik indüksiyon"
+    },
+    {
+      "key": "science-fizik-kondansator",
+      "course": "Fizik",
+      "title": "Kondansatör"
+    },
+    {
+      "key": "science-fizik-transformator",
+      "course": "Fizik",
+      "title": "Transformatör"
+    },
+    {
+      "key": "science-fizik-fotoelektrik",
+      "course": "Fizik",
+      "title": "Fotoelektrik etki"
+    },
+    {
+      "key": "science-fizik-yari-omur",
+      "course": "Fizik",
+      "title": "Yarı ömür"
+    },
+    {
+      "key": "science-kimya-notr-atom",
+      "course": "Kimya",
+      "title": "Nötr atom"
+    },
+    {
+      "key": "science-kimya-orbital",
+      "course": "Kimya",
+      "title": "Atomik orbital"
+    },
+    {
+      "key": "science-kimya-periyot",
+      "course": "Kimya",
+      "title": "Periyodik tabloda periyot"
+    },
+    {
+      "key": "science-kimya-grup",
+      "course": "Kimya",
+      "title": "Periyodik tabloda grup"
+    },
+    {
+      "key": "science-kimya-iyonik-bag",
+      "course": "Kimya",
+      "title": "İyonik bağ"
+    },
+    {
+      "key": "science-kimya-kovalent-bag",
+      "course": "Kimya",
+      "title": "Kovalent bağ"
+    },
+    {
+      "key": "science-kimya-metalik-bag",
+      "course": "Kimya",
+      "title": "Metalik bağ"
+    },
+    {
+      "key": "science-kimya-hidrojen-bagi",
+      "course": "Kimya",
+      "title": "Hidrojen bağı"
+    },
+    {
+      "key": "science-kimya-molar-kutle",
+      "course": "Kimya",
+      "title": "Molar kütle"
+    },
+    {
+      "key": "science-kimya-kutle-korunumu",
+      "course": "Kimya",
+      "title": "Kimyasal tepkimede kütle"
+    },
+    {
+      "key": "science-kimya-denklestirme",
+      "course": "Kimya",
+      "title": "Tepkime denkleştirme"
+    },
+    {
+      "key": "science-kimya-ekzotermik",
+      "course": "Kimya",
+      "title": "Ekzotermik tepkime"
+    },
+    {
+      "key": "science-kimya-endotermik",
+      "course": "Kimya",
+      "title": "Endotermik tepkime"
+    },
+    {
+      "key": "science-kimya-le-chatelier",
+      "course": "Kimya",
+      "title": "Le Chatelier ilkesi"
+    },
+    {
+      "key": "science-kimya-redoks",
+      "course": "Kimya",
+      "title": "Yükseltgenme ve indirgenme"
+    },
+    {
+      "key": "science-kimya-elektroliz",
+      "course": "Kimya",
+      "title": "Elektroliz"
+    },
+    {
+      "key": "science-kimya-galvanik-hucre",
+      "course": "Kimya",
+      "title": "Galvanik hücre"
+    },
+    {
+      "key": "science-kimya-elektrolit",
+      "course": "Kimya",
+      "title": "Elektrolit"
+    },
+    {
+      "key": "science-kimya-doygun-cozelti",
+      "course": "Kimya",
+      "title": "Doygun çözelti"
+    },
+    {
+      "key": "science-kimya-damitma",
+      "course": "Kimya",
+      "title": "Damıtma"
+    },
+    {
+      "key": "science-kimya-kromatografi",
+      "course": "Kimya",
+      "title": "Kromatografi"
+    },
+    {
+      "key": "science-kimya-suzme",
+      "course": "Kimya",
+      "title": "Süzme"
+    },
+    {
+      "key": "science-kimya-alasim",
+      "course": "Kimya",
+      "title": "Alaşım"
+    },
+    {
+      "key": "science-kimya-polimer",
+      "course": "Kimya",
+      "title": "Polimer"
+    },
+    {
+      "key": "science-kimya-hidrokarbon",
+      "course": "Kimya",
+      "title": "Hidrokarbon"
+    },
+    {
+      "key": "science-kimya-alkol-hidroksil",
+      "course": "Kimya",
+      "title": "Alkollerde hidroksil grubu"
+    },
+    {
+      "key": "science-kimya-izomer",
+      "course": "Kimya",
+      "title": "İzomer"
+    },
+    {
+      "key": "science-kimya-tampon",
+      "course": "Kimya",
+      "title": "Tampon çözelti"
+    },
+    {
+      "key": "science-kimya-ideal-gaz",
+      "course": "Kimya",
+      "title": "İdeal gaz denklemi"
+    },
+    {
+      "key": "science-matematik-rasyonel",
+      "course": "Matematik",
+      "title": "Rasyonel sayı"
+    },
+    {
+      "key": "science-matematik-moduler-aritmetik",
+      "course": "Matematik",
+      "title": "Modüler aritmetik"
+    },
+    {
+      "key": "science-matematik-mutlak-deger",
+      "course": "Matematik",
+      "title": "Mutlak değer"
+    },
+    {
+      "key": "science-matematik-carpma-tersi",
+      "course": "Matematik",
+      "title": "Çarpmaya göre ters"
+    },
+    {
+      "key": "science-matematik-kesir-toplama",
+      "course": "Matematik",
+      "title": "Kesir toplama"
+    },
+    {
+      "key": "science-matematik-yuzde",
+      "course": "Matematik",
+      "title": "Yüzde"
+    },
+    {
+      "key": "science-matematik-dogru-oranti",
+      "course": "Matematik",
+      "title": "Doğru orantı"
+    },
+    {
+      "key": "science-matematik-ters-oranti",
+      "course": "Matematik",
+      "title": "Ters orantı"
+    },
+    {
+      "key": "science-matematik-us-carpimi",
+      "course": "Matematik",
+      "title": "Aynı tabanlı kuvvetler"
+    },
+    {
+      "key": "science-matematik-logaritma",
+      "course": "Matematik",
+      "title": "Logaritma"
+    },
+    {
+      "key": "science-matematik-kume-kesisim",
+      "course": "Matematik",
+      "title": "Kümelerin kesişimi"
+    },
+    {
+      "key": "science-matematik-fonksiyon",
+      "course": "Matematik",
+      "title": "Fonksiyon"
+    },
+    {
+      "key": "science-matematik-birebir",
+      "course": "Matematik",
+      "title": "Bire bir fonksiyon"
+    },
+    {
+      "key": "science-matematik-diskriminant",
+      "course": "Matematik",
+      "title": "Diskriminant"
+    },
+    {
+      "key": "science-matematik-egim",
+      "course": "Matematik",
+      "title": "Doğrunun eğimi"
+    },
+    {
+      "key": "science-matematik-iki-nokta-uzaklik",
+      "course": "Matematik",
+      "title": "Koordinat düzleminde uzaklık"
+    },
+    {
+      "key": "science-matematik-ucgen-alani",
+      "course": "Matematik",
+      "title": "Üçgenin alanı"
+    },
+    {
+      "key": "science-matematik-benzerlik",
+      "course": "Matematik",
+      "title": "Benzer şekillerde alan"
+    },
+    {
+      "key": "science-matematik-daire-alani",
+      "course": "Matematik",
+      "title": "Dairenin alanı"
+    },
+    {
+      "key": "science-matematik-yay-radyan",
+      "course": "Matematik",
+      "title": "Radyan ve yay uzunluğu"
+    },
+    {
+      "key": "science-matematik-tumleyen-olasilik",
+      "course": "Matematik",
+      "title": "Tümleyen olay"
+    },
+    {
+      "key": "science-matematik-bagimsiz-olay",
+      "course": "Matematik",
+      "title": "Bağımsız olaylar"
+    },
+    {
+      "key": "science-matematik-aritmetik-ortalama",
+      "course": "Matematik",
+      "title": "Aritmetik ortalama"
+    },
+    {
+      "key": "science-matematik-medyan",
+      "course": "Matematik",
+      "title": "Medyan"
+    },
+    {
+      "key": "science-matematik-mod",
+      "course": "Matematik",
+      "title": "Mod"
+    },
+    {
+      "key": "science-matematik-varyans",
+      "course": "Matematik",
+      "title": "Varyans"
+    },
+    {
+      "key": "science-matematik-permutasyon",
+      "course": "Matematik",
+      "title": "Permütasyon"
+    },
+    {
+      "key": "science-matematik-kombinasyon",
+      "course": "Matematik",
+      "title": "Kombinasyon"
+    },
+    {
+      "key": "science-matematik-faktoriyel",
+      "course": "Matematik",
+      "title": "Faktöriyel"
+    },
+    {
+      "key": "science-matematik-asal-carpan",
+      "course": "Matematik",
+      "title": "Asal çarpanlara ayırma"
+    },
+    {
+      "key": "science-matematik-sanal-birim",
+      "course": "Matematik",
+      "title": "Sanal birim"
+    },
+    {
+      "key": "science-matematik-limit",
+      "course": "Matematik",
+      "title": "Limit"
+    },
+    {
+      "key": "science-matematik-graf-derece",
+      "course": "Matematik",
+      "title": "Graf ve düğüm derecesi"
+    },
+    {
+      "key": "science-tip-diyafram",
+      "course": "Tıp",
+      "title": "Diyafram"
+    },
+    {
+      "key": "science-tip-hemoglobin",
+      "course": "Tıp",
+      "title": "Hemoglobin"
+    },
+    {
+      "key": "science-tip-alyuvar-cekirdek",
+      "course": "Tıp",
+      "title": "Olgun alyuvar"
+    },
+    {
+      "key": "science-tip-kalp-kapaklari",
+      "course": "Tıp",
+      "title": "Kalp kapakları"
+    },
+    {
+      "key": "science-tip-atardamar",
+      "course": "Tıp",
+      "title": "Atardamarın tanımı"
+    },
+    {
+      "key": "science-tip-kucuk-dolasim",
+      "course": "Tıp",
+      "title": "Küçük dolaşım"
+    },
+    {
+      "key": "science-tip-kilcal-damar",
+      "course": "Tıp",
+      "title": "Kılcal damar"
+    },
+    {
+      "key": "science-tip-glomerulus",
+      "course": "Tıp",
+      "title": "Glomerül süzmesi"
+    },
+    {
+      "key": "science-tip-safra",
+      "course": "Tıp",
+      "title": "Safranın görevi"
+    },
+    {
+      "key": "science-tip-safra-kesesi",
+      "course": "Tıp",
+      "title": "Safra kesesi"
+    },
+    {
+      "key": "science-tip-villus",
+      "course": "Tıp",
+      "title": "İnce bağırsak villusları"
+    },
+    {
+      "key": "science-tip-peristaltizm",
+      "course": "Tıp",
+      "title": "Peristaltizm"
+    },
+    {
+      "key": "science-tip-pepsin",
+      "course": "Tıp",
+      "title": "Pepsin"
+    },
+    {
+      "key": "science-tip-tiroid-iyot",
+      "course": "Tıp",
+      "title": "Tiroid ve iyot"
+    },
+    {
+      "key": "science-tip-beyincik",
+      "course": "Tıp",
+      "title": "Beyincik"
+    },
+    {
+      "key": "science-tip-refleks-yayi",
+      "course": "Tıp",
+      "title": "Refleks yayı"
+    },
+    {
+      "key": "science-tip-miyelin",
+      "course": "Tıp",
+      "title": "Miyelin"
+    },
+    {
+      "key": "science-tip-sinaps",
+      "course": "Tıp",
+      "title": "Kimyasal sinaps"
+    },
+    {
+      "key": "science-tip-retina",
+      "course": "Tıp",
+      "title": "Retina"
+    },
+    {
+      "key": "science-tip-cubuk-koni",
+      "course": "Tıp",
+      "title": "Çubuk ve koni hücreleri"
+    },
+    {
+      "key": "science-tip-koklea",
+      "course": "Tıp",
+      "title": "Koklea"
+    },
+    {
+      "key": "science-tip-vestibuler",
+      "course": "Tıp",
+      "title": "Vestibüler sistem"
+    },
+    {
+      "key": "science-tip-kemik-iligi",
+      "course": "Tıp",
+      "title": "Kırmızı kemik iliği"
+    },
+    {
+      "key": "science-tip-eklem-kikirdagi",
+      "course": "Tıp",
+      "title": "Eklem kıkırdağı"
+    },
+    {
+      "key": "science-tip-tendon",
+      "course": "Tıp",
+      "title": "Tendon"
+    },
+    {
+      "key": "science-tip-ligament",
+      "course": "Tıp",
+      "title": "Ligament"
+    },
+    {
+      "key": "science-tip-kayan-filament",
+      "course": "Tıp",
+      "title": "Kasılmada kayan filamentler"
+    },
+    {
+      "key": "social-kronoloji",
+      "course": "Tarih",
+      "title": "Olayları sıraya koymak"
+    },
+    {
+      "key": "social-arkeoloji",
+      "course": "Tarih",
+      "title": "Kazıyla gelen bilgi"
+    },
+    {
+      "key": "social-birincil-kaynak",
+      "course": "Tarih",
+      "title": "Olayın kendi döneminden"
+    },
+    {
+      "key": "social-sozlu-tarih",
+      "course": "Tarih",
+      "title": "Tanıkların anlatıları"
+    },
+    {
+      "key": "social-paleografi",
+      "course": "Tarih",
+      "title": "Eski el yazılarını okumak"
+    },
+    {
+      "key": "social-tarih-kaynak-elestirisi",
+      "course": "Tarih",
+      "title": "Belgeyi sorgulamak"
+    },
+    {
+      "key": "social-arkeolojik-katman",
+      "course": "Tarih",
+      "title": "Toprağın zaman katmanları"
+    },
+    {
+      "key": "social-fenike-alfabesi",
+      "course": "Tarih",
+      "title": "Akdeniz'de alfabe"
+    },
+    {
+      "key": "social-polis",
+      "course": "Tarih",
+      "title": "Antik kent devleti"
+    },
+    {
+      "key": "social-roma-yollari",
+      "course": "Tarih",
+      "title": "İmparatorluğu bağlayan yollar"
+    },
+    {
+      "key": "social-roma-su-kemeri",
+      "course": "Tarih",
+      "title": "Antik kente su taşımak"
+    },
+    {
+      "key": "social-roma-senatosu",
+      "course": "Tarih",
+      "title": "Roma'da senato"
+    },
+    {
+      "key": "social-olimpia",
+      "course": "Tarih",
+      "title": "Antik Olimpiyatların yeri"
+    },
+    {
+      "key": "social-iskenderiye-kutuphanesi",
+      "course": "Tarih",
+      "title": "Antik bilgi merkezi"
+    },
+    {
+      "key": "social-medrese",
+      "course": "Tarih",
+      "title": "Tarihî eğitim kurumu"
+    },
+    {
+      "key": "social-vakif",
+      "course": "Tarih",
+      "title": "Süreklilik kazanan hayır"
+    },
+    {
+      "key": "social-lonca",
+      "course": "Tarih",
+      "title": "Esnafın meslek örgütü"
+    },
+    {
+      "key": "social-narh",
+      "course": "Tarih",
+      "title": "Tarihî fiyat düzenlemesi"
+    },
+    {
+      "key": "social-tanzimat",
+      "course": "Tarih",
+      "title": "Tanzimat'ın başlangıcı"
+    },
+    {
+      "key": "social-sanayi-devrimi",
+      "course": "Tarih",
+      "title": "Makineleşen üretim"
+    },
+    {
+      "key": "social-feodalite",
+      "course": "Tarih",
+      "title": "Toprak ve bağlılık ilişkileri"
+    },
+    {
+      "key": "social-reform",
+      "course": "Tarih",
+      "title": "Dinî düzenin değişimi"
+    },
+    {
+      "key": "social-gutenberg",
+      "course": "Tarih",
+      "title": "Matbaanın yaygın etkisi"
+    },
+    {
+      "key": "social-diplomasi",
+      "course": "Tarih",
+      "title": "Devletler arasında görüşme"
+    },
+    {
+      "key": "social-takvim-kaynak",
+      "course": "Tarih",
+      "title": "Tarihler neden çevrilir?"
+    },
+    {
+      "key": "social-izohips",
+      "course": "Coğrafya",
+      "title": "Haritada eş yükselti"
+    },
+    {
+      "key": "social-harita-lejanti",
+      "course": "Coğrafya",
+      "title": "Harita simgelerinin anahtarı"
+    },
+    {
+      "key": "social-meridyen",
+      "course": "Coğrafya",
+      "title": "Kutupları birleştiren çizgiler"
+    },
+    {
+      "key": "social-yerel-saat",
+      "course": "Coğrafya",
+      "title": "Doğuda saat ileridir"
+    },
+    {
+      "key": "social-enlem",
+      "course": "Coğrafya",
+      "title": "Kuzey veya güneye uzaklık"
+    },
+    {
+      "key": "social-projeksiyon",
+      "course": "Coğrafya",
+      "title": "Küreyi düzleme aktarmak"
+    },
+    {
+      "key": "social-levha-tektonigi",
+      "course": "Coğrafya",
+      "title": "Hareketli yerkabuğu"
+    },
+    {
+      "key": "social-deprem-episantiri",
+      "course": "Coğrafya",
+      "title": "Depremin yüzeydeki noktası"
+    },
+    {
+      "key": "social-fiziksel-ayrisma",
+      "course": "Coğrafya",
+      "title": "Kayaçların parçalanması"
+    },
+    {
+      "key": "social-erozyon",
+      "course": "Coğrafya",
+      "title": "Toprağın taşınması"
+    },
+    {
+      "key": "social-delta",
+      "course": "Coğrafya",
+      "title": "Akarsu ağzında birikme"
+    },
+    {
+      "key": "social-menderes",
+      "course": "Coğrafya",
+      "title": "Akarsuyun kıvrımları"
+    },
+    {
+      "key": "social-su-bolumu",
+      "course": "Coğrafya",
+      "title": "Havzaları ayıran sınır"
+    },
+    {
+      "key": "social-akifer",
+      "course": "Coğrafya",
+      "title": "Yeraltında su depolayan katman"
+    },
+    {
+      "key": "social-karst",
+      "course": "Coğrafya",
+      "title": "Çözünmeyle oluşan şekiller"
+    },
+    {
+      "key": "social-dolin",
+      "course": "Coğrafya",
+      "title": "Karstik çukur"
+    },
+    {
+      "key": "social-sarkit",
+      "course": "Coğrafya",
+      "title": "Mağara tavanından sarkan yapı"
+    },
+    {
+      "key": "social-buzul-vadisi",
+      "course": "Coğrafya",
+      "title": "Buzulun açtığı vadi"
+    },
+    {
+      "key": "social-moren",
+      "course": "Coğrafya",
+      "title": "Buzulun bıraktığı malzeme"
+    },
+    {
+      "key": "social-kumul",
+      "course": "Coğrafya",
+      "title": "Rüzgârın kum tepeleri"
+    },
+    {
+      "key": "social-orografik-yagis",
+      "course": "Coğrafya",
+      "title": "Dağ yamacında yağış"
+    },
+    {
+      "key": "social-yagis-golgesi",
+      "course": "Coğrafya",
+      "title": "Dağın kuru tarafı"
+    },
+    {
+      "key": "social-muson",
+      "course": "Coğrafya",
+      "title": "Mevsimle değişen rüzgâr"
+    },
+    {
+      "key": "social-deniz-meltemi",
+      "course": "Coğrafya",
+      "title": "Gündüz kıyıdaki esinti"
+    },
+    {
+      "key": "social-fon",
+      "course": "Coğrafya",
+      "title": "Yamaçtan inen sıcak hava"
+    },
+    {
+      "key": "social-troposfer",
+      "course": "Coğrafya",
+      "title": "Hava olaylarının katmanı"
+    },
+    {
+      "key": "social-hava-iklim",
+      "course": "Coğrafya",
+      "title": "Hava ile iklim farkı"
+    },
+    {
+      "key": "social-bagil-nem",
+      "course": "Coğrafya",
+      "title": "Havanın doygunluğa yakınlığı"
+    },
+    {
+      "key": "social-ciy-noktasi",
+      "course": "Coğrafya",
+      "title": "Yoğunlaşmanın başladığı sıcaklık"
+    },
+    {
+      "key": "social-okyanus-akintisi",
+      "course": "Coğrafya",
+      "title": "Denizde taşınan ısı"
+    },
+    {
+      "key": "social-kita-sahanligi",
+      "course": "Coğrafya",
+      "title": "Kıtanın deniz altındaki uzantısı"
+    },
+    {
+      "key": "social-deniz-tuzlulugu",
+      "course": "Coğrafya",
+      "title": "Tuzluluk neden değişir?"
+    },
+    {
+      "key": "social-mangrov",
+      "course": "Coğrafya",
+      "title": "Tropik kıyının ağaçları"
+    },
+    {
+      "key": "social-tundra",
+      "course": "Coğrafya",
+      "title": "Ağaçsız soğuk bölge"
+    },
+    {
+      "key": "social-savan",
+      "course": "Coğrafya",
+      "title": "Otlar ve seyrek ağaçlar"
+    },
+    {
+      "key": "social-akdeniz-iklimi",
+      "course": "Coğrafya",
+      "title": "Yaz kuraklığı"
+    },
+    {
+      "key": "social-nufus-yogunlugu",
+      "course": "Coğrafya",
+      "title": "Alan başına nüfus"
+    },
+    {
+      "key": "social-goc-etkenleri",
+      "course": "Coğrafya",
+      "title": "Göçün itici ve çekici nedenleri"
+    },
+    {
+      "key": "social-kentlesme",
+      "course": "Coğrafya",
+      "title": "Kentlerde yoğunlaşma"
+    },
+    {
+      "key": "social-kapali-havza",
+      "course": "Coğrafya",
+      "title": "Denize ulaşmayan sular"
+    },
+    {
+      "key": "social-referandum",
+      "course": "Vatandaşlık",
+      "title": "Bir konu için halkoylaması"
+    },
+    {
+      "key": "social-gizli-oy",
+      "course": "Vatandaşlık",
+      "title": "Oy tercihinin gizliliği"
+    },
+    {
+      "key": "social-esit-oy",
+      "course": "Vatandaşlık",
+      "title": "Oyların eşit ağırlığı"
+    },
+    {
+      "key": "social-kuvvetler-ayriligi",
+      "course": "Vatandaşlık",
+      "title": "Devlet görevlerinin ayrılması"
+    },
+    {
+      "key": "social-hukuk-devleti",
+      "course": "Vatandaşlık",
+      "title": "Devlet de hukukla bağlıdır"
+    },
+    {
+      "key": "social-hesap-verebilirlik",
+      "course": "Vatandaşlık",
+      "title": "Kararların gerekçesi"
+    },
+    {
+      "key": "social-seffaflik",
+      "course": "Vatandaşlık",
+      "title": "Kamusal bilgiye açıklık"
+    },
+    {
+      "key": "social-kamu-yarari",
+      "course": "Vatandaşlık",
+      "title": "Toplumun ortak yararı"
+    },
+    {
+      "key": "social-yerel-yonetim",
+      "course": "Vatandaşlık",
+      "title": "Yakındaki ortak hizmetler"
+    },
+    {
+      "key": "social-kamu-butcesi",
+      "course": "Vatandaşlık",
+      "title": "Gelir ve gider planı"
+    },
+    {
+      "key": "social-vergi-kamu",
+      "course": "Vatandaşlık",
+      "title": "Verginin işlevi"
+    },
+    {
+      "key": "social-dilekce",
+      "course": "Vatandaşlık",
+      "title": "Yazılı başvuru"
+    },
+    {
+      "key": "social-arabuluculuk",
+      "course": "Vatandaşlık",
+      "title": "Anlaşmazlıkta ortak çözüm"
+    },
+    {
+      "key": "social-erisilebilirlik",
+      "course": "Vatandaşlık",
+      "title": "Hizmete erişimde engeller"
+    },
+    {
+      "key": "social-kamusal-muzakere",
+      "course": "Vatandaşlık",
+      "title": "Karar öncesi ortak tartışma"
+    },
+    {
+      "key": "social-algoritma",
+      "course": "Teknoloji",
+      "title": "Çözümün adımları"
+    },
+    {
+      "key": "social-akis-semasi",
+      "course": "Teknoloji",
+      "title": "Adımları çizmek"
+    },
+    {
+      "key": "social-degisken",
+      "course": "Teknoloji",
+      "title": "Programda adlandırılan değer"
+    },
+    {
+      "key": "social-dongu",
+      "course": "Teknoloji",
+      "title": "Tekrarlanan işlemler"
+    },
+    {
+      "key": "social-kosullu-ifade",
+      "course": "Teknoloji",
+      "title": "Koşula göre karar"
+    },
+    {
+      "key": "social-ikili-sistem",
+      "course": "Teknoloji",
+      "title": "Sıfır ve bir"
+    },
+    {
+      "key": "social-mantik-ve",
+      "course": "Teknoloji",
+      "title": "İki koşul da doğruysa"
+    },
+    {
+      "key": "social-ram",
+      "course": "Teknoloji",
+      "title": "Çalışırken kullanılan bellek"
+    },
+    {
+      "key": "social-rom",
+      "course": "Teknoloji",
+      "title": "Kalıcı temel bellek"
+    },
+    {
+      "key": "social-ssd",
+      "course": "Teknoloji",
+      "title": "Hareketli parçasız depolama"
+    },
+    {
+      "key": "social-isletim-sistemi",
+      "course": "Teknoloji",
+      "title": "Donanım ile programlar arasında"
+    },
+    {
+      "key": "social-derleyici",
+      "course": "Teknoloji",
+      "title": "Kodu başka biçime çevirmek"
+    },
+    {
+      "key": "social-hata-ayiklama",
+      "course": "Teknoloji",
+      "title": "Yazılım hatasını bulmak"
+    },
+    {
+      "key": "social-api",
+      "course": "Teknoloji",
+      "title": "Yazılımlar arası arayüz"
+    },
+    {
+      "key": "social-dns",
+      "course": "Teknoloji",
+      "title": "Alan adını adrese çevirmek"
+    },
+    {
+      "key": "social-ip-adresi",
+      "course": "Teknoloji",
+      "title": "Ağdaki adres"
+    },
+    {
+      "key": "social-router",
+      "course": "Teknoloji",
+      "title": "Ağlar arasında yönlendirme"
+    },
+    {
+      "key": "social-lan",
+      "course": "Teknoloji",
+      "title": "Yakındaki aygıtların ağı"
+    },
+    {
+      "key": "social-gecikme",
+      "course": "Teknoloji",
+      "title": "Veri ne kadar sürede gider?"
+    },
+    {
+      "key": "social-bant-genisligi",
+      "course": "Teknoloji",
+      "title": "Bağlantının taşıma kapasitesi"
+    },
+    {
+      "key": "social-wifi",
+      "course": "Teknoloji",
+      "title": "Kablosuz ağın taşıyıcısı"
+    },
+    {
+      "key": "social-fiber",
+      "course": "Teknoloji",
+      "title": "Işıkla veri taşımak"
+    },
+    {
+      "key": "social-usb",
+      "course": "Teknoloji",
+      "title": "Ortak bağlantı arabirimi"
+    },
+    {
+      "key": "social-bluetooth",
+      "course": "Teknoloji",
+      "title": "Kısa mesafede bağlantı"
+    },
+    {
+      "key": "social-qr",
+      "course": "Teknoloji",
+      "title": "İki boyutlu kod"
+    },
+    {
+      "key": "social-piksel",
+      "course": "Teknoloji",
+      "title": "Raster görüntünün parçaları"
+    },
+    {
+      "key": "social-vektor",
+      "course": "Teknoloji",
+      "title": "Matematikle çizilen görüntü"
+    },
+    {
+      "key": "social-rgb",
+      "course": "Teknoloji",
+      "title": "Ekranın temel ışık renkleri"
+    },
+    {
+      "key": "social-kayipsiz-sikistirma",
+      "course": "Teknoloji",
+      "title": "Veriyi aynen geri getirmek"
+    },
+    {
+      "key": "social-kayipli-sikistirma",
+      "course": "Teknoloji",
+      "title": "Boyut için ayrıntı azaltmak"
+    },
+    {
+      "key": "social-yedekleme",
+      "course": "Teknoloji",
+      "title": "Verinin ayrı kopyası"
+    },
+    {
+      "key": "social-oltalama",
+      "course": "Teknoloji",
+      "title": "Sahte mesajla bilgi istemek"
+    },
+    {
+      "key": "social-mfa",
+      "course": "Teknoloji",
+      "title": "Birden fazla doğrulama türü"
+    },
+    {
+      "key": "social-hash",
+      "course": "Teknoloji",
+      "title": "Verinin özet değeri"
+    },
+    {
+      "key": "social-sifreleme",
+      "course": "Teknoloji",
+      "title": "Anahtarla korunan veri"
+    },
+    {
+      "key": "social-acik-kaynak",
+      "course": "Teknoloji",
+      "title": "Kaynak koda erişim"
+    },
+    {
+      "key": "social-surum-kontrolu",
+      "course": "Teknoloji",
+      "title": "Değişiklik geçmişini tutmak"
+    },
+    {
+      "key": "social-veritabani-anahtar",
+      "course": "Teknoloji",
+      "title": "Kaydı benzersiz tanımlamak"
+    },
+    {
+      "key": "social-gps",
+      "course": "Teknoloji",
+      "title": "Uydu sinyalleriyle konum"
+    },
+    {
+      "key": "social-uc-boyutlu-baski",
+      "course": "Teknoloji",
+      "title": "Katmanlarla nesne üretmek"
+    },
+    {
+      "key": "humanities-epik-siir",
+      "course": "Edebiyat",
+      "title": "Epik şiir"
+    },
+    {
+      "key": "humanities-lirik-siir",
+      "course": "Edebiyat",
+      "title": "Lirik şiir"
+    },
+    {
+      "key": "humanities-pastoral-siir",
+      "course": "Edebiyat",
+      "title": "Pastoral şiir"
+    },
+    {
+      "key": "humanities-didaktik-siir",
+      "course": "Edebiyat",
+      "title": "Didaktik şiir"
+    },
+    {
+      "key": "humanities-satirik-siir",
+      "course": "Edebiyat",
+      "title": "Satirik şiir"
+    },
+    {
+      "key": "humanities-sone-bicimi",
+      "course": "Edebiyat",
+      "title": "Sone"
+    },
+    {
+      "key": "humanities-haiku-gelenegi",
+      "course": "Edebiyat",
+      "title": "Haiku"
+    },
+    {
+      "key": "humanities-akrostis",
+      "course": "Edebiyat",
+      "title": "Akrostiş"
+    },
+    {
+      "key": "humanities-aliterasyon",
+      "course": "Edebiyat",
+      "title": "Aliterasyon"
+    },
+    {
+      "key": "humanities-asonans",
+      "course": "Edebiyat",
+      "title": "Asonans"
+    },
+    {
+      "key": "humanities-alegori",
+      "course": "Edebiyat",
+      "title": "Alegori"
+    },
+    {
+      "key": "humanities-ironi",
+      "course": "Edebiyat",
+      "title": "İroni"
+    },
+    {
+      "key": "humanities-tesbih",
+      "course": "Edebiyat",
+      "title": "Teşbih"
+    },
+    {
+      "key": "humanities-teshis",
+      "course": "Edebiyat",
+      "title": "Teşhis"
+    },
+    {
+      "key": "humanities-mubalaga",
+      "course": "Edebiyat",
+      "title": "Mübalağa"
+    },
+    {
+      "key": "humanities-bilinc-akisi",
+      "course": "Edebiyat",
+      "title": "Bilinç akışı"
+    },
+    {
+      "key": "humanities-ic-monolog",
+      "course": "Edebiyat",
+      "title": "İç monolog"
+    },
+    {
+      "key": "humanities-hakim-anlatici",
+      "course": "Edebiyat",
+      "title": "Hâkim anlatıcı"
+    },
+    {
+      "key": "humanities-kahraman-anlatici",
+      "course": "Edebiyat",
+      "title": "Kahraman anlatıcı"
+    },
+    {
+      "key": "humanities-cerceve-hikaye",
+      "course": "Edebiyat",
+      "title": "Çerçeve hikâye"
+    },
+    {
+      "key": "humanities-geriye-donus",
+      "course": "Edebiyat",
+      "title": "Geriye dönüş"
+    },
+    {
+      "key": "humanities-onceden-sezdirme",
+      "course": "Edebiyat",
+      "title": "Önceden sezdirme"
+    },
+    {
+      "key": "humanities-fabl",
+      "course": "Edebiyat",
+      "title": "Fabl"
+    },
+    {
+      "key": "humanities-ani-turu",
+      "course": "Edebiyat",
+      "title": "Anı"
+    },
+    {
+      "key": "humanities-biyografi",
+      "course": "Edebiyat",
+      "title": "Biyografi"
+    },
+    {
+      "key": "humanities-gezi-yazisi",
+      "course": "Edebiyat",
+      "title": "Gezi yazısı"
+    },
+    {
+      "key": "humanities-gunluk-turu",
+      "course": "Edebiyat",
+      "title": "Günlük"
+    },
+    {
+      "key": "humanities-deneme-turu",
+      "course": "Edebiyat",
+      "title": "Deneme"
+    },
+    {
+      "key": "humanities-tragedya",
+      "course": "Edebiyat",
+      "title": "Tragedya"
+    },
+    {
+      "key": "humanities-serbest-nazim",
+      "course": "Edebiyat",
+      "title": "Serbest nazım"
+    },
+    {
+      "key": "humanities-fresk",
+      "course": "Sanat",
+      "title": "Fresk"
+    },
+    {
+      "key": "humanities-mozaik",
+      "course": "Sanat",
+      "title": "Mozaik"
+    },
+    {
+      "key": "humanities-vitray",
+      "course": "Sanat",
+      "title": "Vitray"
+    },
+    {
+      "key": "humanities-suluboya",
+      "course": "Sanat",
+      "title": "Suluboya"
+    },
+    {
+      "key": "humanities-tempera",
+      "course": "Sanat",
+      "title": "Tempera"
+    },
+    {
+      "key": "humanities-lazur",
+      "course": "Sanat",
+      "title": "Lazur katmanı"
+    },
+    {
+      "key": "humanities-impasto",
+      "course": "Sanat",
+      "title": "Impasto"
+    },
+    {
+      "key": "humanities-kolaj",
+      "course": "Sanat",
+      "title": "Kolaj"
+    },
+    {
+      "key": "humanities-asamblaj",
+      "course": "Sanat",
+      "title": "Asamblaj"
+    },
+    {
+      "key": "humanities-rolyef",
+      "course": "Sanat",
+      "title": "Rölyef"
+    },
+    {
+      "key": "humanities-negatif-alan",
+      "course": "Sanat",
+      "title": "Negatif alan"
+    },
+    {
+      "key": "humanities-lineer-perspektif",
+      "course": "Sanat",
+      "title": "Çizgisel perspektif"
+    },
+    {
+      "key": "humanities-atmosferik-perspektif",
+      "course": "Sanat",
+      "title": "Atmosferik perspektif"
+    },
+    {
+      "key": "humanities-chiaroscuro",
+      "course": "Sanat",
+      "title": "Işık ve gölge"
+    },
+    {
+      "key": "humanities-sfumato",
+      "course": "Sanat",
+      "title": "Sfumato"
+    },
+    {
+      "key": "humanities-pointilizm",
+      "course": "Sanat",
+      "title": "Pointilizm"
+    },
+    {
+      "key": "humanities-tamamlayici-renk",
+      "course": "Sanat",
+      "title": "Tamamlayıcı renkler"
+    },
+    {
+      "key": "humanities-doygunluk",
+      "course": "Sanat",
+      "title": "Renk doygunluğu"
+    },
+    {
+      "key": "humanities-natürmort",
+      "course": "Sanat",
+      "title": "Natürmort"
+    },
+    {
+      "key": "humanities-peyzaj",
+      "course": "Sanat",
+      "title": "Peyzaj"
+    },
+    {
+      "key": "humanities-otoportre",
+      "course": "Sanat",
+      "title": "Otoportre"
+    },
+    {
+      "key": "humanities-kuru-kazima",
+      "course": "Sanat",
+      "title": "Kuru kazıma"
+    },
+    {
+      "key": "humanities-litografi",
+      "course": "Sanat",
+      "title": "Litografi"
+    },
+    {
+      "key": "humanities-serigrafi",
+      "course": "Sanat",
+      "title": "Serigrafi"
+    },
+    {
+      "key": "humanities-kaligrafi",
+      "course": "Sanat",
+      "title": "Kaligrafi"
+    },
+    {
+      "key": "humanities-ebru",
+      "course": "Sanat",
+      "title": "Ebru"
+    },
+    {
+      "key": "humanities-enstalasyon",
+      "course": "Sanat",
+      "title": "Enstalasyon"
+    },
+    {
+      "key": "humanities-kontrapposto",
+      "course": "Sanat",
+      "title": "Kontrapposto"
+    },
+    {
+      "key": "humanities-epistemoloji",
+      "course": "Felsefe",
+      "title": "Epistemoloji"
+    },
+    {
+      "key": "humanities-ontoloji",
+      "course": "Felsefe",
+      "title": "Ontoloji"
+    },
+    {
+      "key": "humanities-etik",
+      "course": "Felsefe",
+      "title": "Etik"
+    },
+    {
+      "key": "humanities-estetik",
+      "course": "Felsefe",
+      "title": "Estetik"
+    },
+    {
+      "key": "humanities-mantik",
+      "course": "Felsefe",
+      "title": "Mantık"
+    },
+    {
+      "key": "humanities-tumdengelim",
+      "course": "Felsefe",
+      "title": "Tümdengelim"
+    },
+    {
+      "key": "humanities-tumevarim",
+      "course": "Felsefe",
+      "title": "Tümevarım"
+    },
+    {
+      "key": "humanities-gecerli-arguman",
+      "course": "Felsefe",
+      "title": "Geçerli argüman"
+    },
+    {
+      "key": "humanities-saglam-arguman",
+      "course": "Felsefe",
+      "title": "Sağlam argüman"
+    },
+    {
+      "key": "humanities-ad-hominem",
+      "course": "Felsefe",
+      "title": "Kişiye saldırı"
+    },
+    {
+      "key": "humanities-saman-adam",
+      "course": "Felsefe",
+      "title": "Saman adam"
+    },
+    {
+      "key": "humanities-yanlis-ikilem",
+      "course": "Felsefe",
+      "title": "Yanlış ikilem"
+    },
+    {
+      "key": "humanities-dairesel-akil-yurutme",
+      "course": "Felsefe",
+      "title": "Kısır döngü"
+    },
+    {
+      "key": "humanities-kanit-yuku",
+      "course": "Felsefe",
+      "title": "Kanıt yükü"
+    },
+    {
+      "key": "humanities-ockham",
+      "course": "Felsefe",
+      "title": "Ockham usturası"
+    },
+    {
+      "key": "humanities-empirizm",
+      "course": "Felsefe",
+      "title": "Empirizm"
+    },
+    {
+      "key": "humanities-rasyonalizm",
+      "course": "Felsefe",
+      "title": "Rasyonalizm"
+    },
+    {
+      "key": "humanities-suphecilik",
+      "course": "Felsefe",
+      "title": "Şüphecilik"
+    },
+    {
+      "key": "humanities-pragmatizm",
+      "course": "Felsefe",
+      "title": "Pragmatizm"
+    },
+    {
+      "key": "humanities-faydacilik",
+      "course": "Felsefe",
+      "title": "Faydacılık"
+    },
+    {
+      "key": "humanities-odev-etigi",
+      "course": "Felsefe",
+      "title": "Ödev etiği"
+    },
+    {
+      "key": "humanities-erdem-etigi",
+      "course": "Felsefe",
+      "title": "Erdem etiği"
+    },
+    {
+      "key": "humanities-kategorik-buyruk",
+      "course": "Felsefe",
+      "title": "Kategorik buyruk"
+    },
+    {
+      "key": "humanities-determinizm",
+      "course": "Felsefe",
+      "title": "Determinizm"
+    },
+    {
+      "key": "humanities-ozgur-irade",
+      "course": "Felsefe",
+      "title": "Özgür irade"
+    },
+    {
+      "key": "humanities-dualizm",
+      "course": "Felsefe",
+      "title": "Dualizm"
+    },
+    {
+      "key": "humanities-monizm",
+      "course": "Felsefe",
+      "title": "Monizm"
+    },
+    {
+      "key": "humanities-fenomenoloji",
+      "course": "Felsefe",
+      "title": "Fenomenoloji"
+    },
+    {
+      "key": "humanities-varolusculuk",
+      "course": "Felsefe",
+      "title": "Varoluşçuluk"
+    },
+    {
+      "key": "humanities-dusunce-deneyi",
+      "course": "Felsefe",
+      "title": "Düşünce deneyi"
+    },
+    {
+      "key": "humanities-episodik-bellek",
+      "course": "Psikoloji",
+      "title": "Episodik bellek"
+    },
+    {
+      "key": "humanities-anlamsal-bellek",
+      "course": "Psikoloji",
+      "title": "Anlamsal bellek"
+    },
+    {
+      "key": "humanities-islemsel-bellek",
+      "course": "Psikoloji",
+      "title": "İşlemsel bellek"
+    },
+    {
+      "key": "humanities-gruplama",
+      "course": "Psikoloji",
+      "title": "Gruplama"
+    },
+    {
+      "key": "humanities-proaktif-girisim",
+      "course": "Psikoloji",
+      "title": "İleriye ket vurma"
+    },
+    {
+      "key": "humanities-secici-dikkat",
+      "course": "Psikoloji",
+      "title": "Seçici dikkat"
+    },
+    {
+      "key": "humanities-bolunmus-dikkat",
+      "course": "Psikoloji",
+      "title": "Bölünmüş dikkat"
+    },
+    {
+      "key": "humanities-olumlu-pekistirme",
+      "course": "Psikoloji",
+      "title": "Olumlu pekiştirme"
+    },
+    {
+      "key": "humanities-sonme",
+      "course": "Psikoloji",
+      "title": "Sönme"
+    },
+    {
+      "key": "humanities-gozlemsel-ogrenme",
+      "course": "Psikoloji",
+      "title": "Gözlemsel öğrenme"
+    },
+    {
+      "key": "humanities-icsel-gudulenme",
+      "course": "Psikoloji",
+      "title": "İçsel güdülenme"
+    },
+    {
+      "key": "humanities-ustbilis",
+      "course": "Psikoloji",
+      "title": "Üstbiliş"
+    },
+    {
+      "key": "humanities-bilissel-yuk",
+      "course": "Psikoloji",
+      "title": "Bilişsel yük"
+    },
+    {
+      "key": "humanities-dogrulama-yanliligi",
+      "course": "Psikoloji",
+      "title": "Doğrulama yanlılığı"
+    },
+    {
+      "key": "humanities-erisilebilirlik",
+      "course": "Psikoloji",
+      "title": "Erişilebilirlik kestirmesi"
+    },
+    {
+      "key": "humanities-capalama",
+      "course": "Psikoloji",
+      "title": "Çapa etkisi"
+    },
+    {
+      "key": "humanities-korelasyon",
+      "course": "Psikoloji",
+      "title": "Korelasyon"
+    },
+    {
+      "key": "humanities-rastgele-atama",
+      "course": "Psikoloji",
+      "title": "Rastgele atama"
+    },
+    {
+      "key": "humanities-kontrol-grubu",
+      "course": "Psikoloji",
+      "title": "Kontrol grubu"
+    },
+    {
+      "key": "humanities-operasyonel-tanim",
+      "course": "Psikoloji",
+      "title": "İşlemsel tanım"
+    },
+    {
+      "key": "humanities-bagimsiz-degisken",
+      "course": "Psikoloji",
+      "title": "Bağımsız değişken"
+    },
+    {
+      "key": "humanities-kurator",
+      "course": "Müzecilik",
+      "title": "Küratör"
+    },
+    {
+      "key": "humanities-koleksiyon-deposu",
+      "course": "Müzecilik",
+      "title": "Koleksiyon deposu"
+    },
+    {
+      "key": "humanities-gecici-sergi",
+      "course": "Müzecilik",
+      "title": "Geçici sergi"
+    },
+    {
+      "key": "humanities-eser-odunc",
+      "course": "Müzecilik",
+      "title": "Eser ödüncü"
+    },
+    {
+      "key": "humanities-durum-raporu",
+      "course": "Müzecilik",
+      "title": "Durum raporu"
+    },
+    {
+      "key": "humanities-dijitallestirme",
+      "course": "Müzecilik",
+      "title": "Dijitalleştirme"
+    },
+    {
+      "key": "humanities-arkeolojik-baglam",
+      "course": "Müzecilik",
+      "title": "Arkeolojik bağlam"
+    },
+    {
+      "key": "humanities-in-situ",
+      "course": "Müzecilik",
+      "title": "In situ"
+    },
+    {
+      "key": "humanities-replika",
+      "course": "Müzecilik",
+      "title": "Replika"
+    },
+    {
+      "key": "humanities-diorama",
+      "course": "Müzecilik",
+      "title": "Diorama"
+    },
+    {
+      "key": "humanities-metadata",
+      "course": "Müzecilik",
+      "title": "Üstveri"
+    },
+    {
+      "key": "humanities-eser-etiketi",
+      "course": "Müzecilik",
+      "title": "Eser etiketi"
+    },
+    {
+      "key": "humanities-zararli-izleme",
+      "course": "Müzecilik",
+      "title": "Zararlı izleme"
+    },
+    {
+      "key": "humanities-eser-destegi",
+      "course": "Müzecilik",
+      "title": "Koruyucu destek"
+    },
+    {
+      "key": "humanities-ekomuze",
+      "course": "Müzecilik",
+      "title": "Ekomüze"
+    },
+    {
+      "key": "humanities-acik-hava-muzesi",
+      "course": "Müzecilik",
+      "title": "Açık hava müzesi"
+    },
+    {
+      "key": "humanities-doga-tarihi",
+      "course": "Müzecilik",
+      "title": "Doğa tarihi müzesi"
+    },
+    {
+      "key": "humanities-etnografya",
+      "course": "Müzecilik",
+      "title": "Etnografya"
+    },
+    {
+      "key": "humanities-etkilesimli-sergi",
+      "course": "Müzecilik",
+      "title": "Etkileşimli sergi"
+    },
+    {
+      "key": "humanities-numizmatik",
+      "course": "Müzecilik",
+      "title": "Numizmatik"
+    },
+    {
+      "key": "humanities-epigrafi",
+      "course": "Müzecilik",
+      "title": "Epigrafi"
+    },
+    {
+      "key": "humanities-paleontoloji",
+      "course": "Müzecilik",
+      "title": "Paleontoloji"
+    },
+    {
+      "key": "humanities-tempo",
+      "course": "Müzik",
+      "title": "Tempo"
+    },
+    {
+      "key": "humanities-ritim",
+      "course": "Müzik",
+      "title": "Ritim"
+    },
+    {
+      "key": "humanities-olcu",
+      "course": "Müzik",
+      "title": "Ölçü"
+    },
+    {
+      "key": "humanities-melodi",
+      "course": "Müzik",
+      "title": "Melodi"
+    },
+    {
+      "key": "humanities-armoni",
+      "course": "Müzik",
+      "title": "Armoni"
+    },
+    {
+      "key": "humanities-tini",
+      "course": "Müzik",
+      "title": "Tını"
+    },
+    {
+      "key": "humanities-oktav",
+      "course": "Müzik",
+      "title": "Oktav"
+    },
+    {
+      "key": "humanities-yarim-ses",
+      "course": "Müzik",
+      "title": "Yarım ses"
+    },
+    {
+      "key": "humanities-major-dizi",
+      "course": "Müzik",
+      "title": "Majör dizi"
+    },
+    {
+      "key": "humanities-pentatonik",
+      "course": "Müzik",
+      "title": "Pentatonik dizi"
+    },
+    {
+      "key": "humanities-kromatik-dizi",
+      "course": "Müzik",
+      "title": "Kromatik dizi"
+    },
+    {
+      "key": "humanities-monofoni",
+      "course": "Müzik",
+      "title": "Monofoni"
+    },
+    {
+      "key": "humanities-polifoni",
+      "course": "Müzik",
+      "title": "Polifoni"
+    },
+    {
+      "key": "humanities-homofoni",
+      "course": "Müzik",
+      "title": "Homofoni"
+    },
+    {
+      "key": "humanities-kanon",
+      "course": "Müzik",
+      "title": "Kanon"
+    },
+    {
+      "key": "humanities-fug",
+      "course": "Müzik",
+      "title": "Füg"
+    },
+    {
+      "key": "humanities-senkop",
+      "course": "Müzik",
+      "title": "Senkop"
+    },
+    {
+      "key": "humanities-staccato",
+      "course": "Müzik",
+      "title": "Staccato"
+    },
+    {
+      "key": "humanities-legato",
+      "course": "Müzik",
+      "title": "Legato"
+    },
+    {
+      "key": "humanities-crescendo",
+      "course": "Müzik",
+      "title": "Crescendo"
+    },
+    {
+      "key": "humanities-diminuendo",
+      "course": "Müzik",
+      "title": "Diminuendo"
+    },
+    {
+      "key": "humanities-fermata",
+      "course": "Müzik",
+      "title": "Fermata"
+    },
+    {
+      "key": "humanities-sus-isareti",
+      "course": "Müzik",
+      "title": "Sus işareti"
+    },
+    {
+      "key": "humanities-anahtar",
+      "course": "Müzik",
+      "title": "Nota anahtarı"
+    },
+    {
+      "key": "humanities-transpozisyon",
+      "course": "Müzik",
+      "title": "Transpozisyon"
+    },
+    {
+      "key": "humanities-tremolo",
+      "course": "Müzik",
+      "title": "Tremolo"
+    },
+    {
+      "key": "humanities-klarnet-kamis",
+      "course": "Müzik",
+      "title": "Klarnetin kamışı"
+    },
+    {
+      "key": "humanities-makam",
+      "course": "Müzik",
+      "title": "Makam"
+    },
+    {
+      "key": "humanities-usul",
+      "course": "Müzik",
+      "title": "Usul"
+    },
+    {
+      "key": "humanities-kat-plani",
+      "course": "Mimari",
+      "title": "Kat planı"
+    },
+    {
+      "key": "humanities-cephe-cizimi",
+      "course": "Mimari",
+      "title": "Cephe çizimi"
+    },
+    {
+      "key": "humanities-mimari-kesit",
+      "course": "Mimari",
+      "title": "Mimari kesit"
+    },
+    {
+      "key": "humanities-olcek",
+      "course": "Mimari",
+      "title": "Çizim ölçeği"
+    },
+    {
+      "key": "humanities-konsol",
+      "course": "Mimari",
+      "title": "Konsol"
+    },
+    {
+      "key": "humanities-tasiyici-duvar",
+      "course": "Mimari",
+      "title": "Taşıyıcı duvar"
+    },
+    {
+      "key": "humanities-giydirme-cephe",
+      "course": "Mimari",
+      "title": "Giydirme cephe"
+    },
+    {
+      "key": "humanities-kubbe",
+      "course": "Mimari",
+      "title": "Kubbe"
+    },
+    {
+      "key": "humanities-besik-tonoz",
+      "course": "Mimari",
+      "title": "Beşik tonoz"
+    },
+    {
+      "key": "humanities-capraz-tonoz",
+      "course": "Mimari",
+      "title": "Çapraz tonoz"
+    },
+    {
+      "key": "humanities-pandantif",
+      "course": "Mimari",
+      "title": "Pandantif"
+    },
+    {
+      "key": "humanities-oculus",
+      "course": "Mimari",
+      "title": "Oculus"
+    },
+    {
+      "key": "humanities-atrium",
+      "course": "Mimari",
+      "title": "Atrium"
+    },
+    {
+      "key": "humanities-avlu",
+      "course": "Mimari",
+      "title": "Avlu"
+    },
+    {
+      "key": "humanities-revak",
+      "course": "Mimari",
+      "title": "Revak"
+    },
+    {
+      "key": "humanities-pilaster",
+      "course": "Mimari",
+      "title": "Pilaster"
+    },
+    {
+      "key": "humanities-sutun-basligi",
+      "course": "Mimari",
+      "title": "Sütun başlığı"
+    },
+    {
+      "key": "humanities-kilit-tasi",
+      "course": "Mimari",
+      "title": "Kilit taşı"
+    },
+    {
+      "key": "humanities-lento",
+      "course": "Mimari",
+      "title": "Lento"
+    },
+    {
+      "key": "humanities-rampa",
+      "course": "Mimari",
+      "title": "Rampa"
+    },
+    {
+      "key": "humanities-capraz-havalandirma",
+      "course": "Mimari",
+      "title": "Çapraz havalandırma"
+    },
+    {
+      "key": "humanities-gunes-kirici",
+      "course": "Mimari",
+      "title": "Güneş kırıcı"
+    },
+    {
+      "key": "humanities-yesil-cati",
+      "course": "Mimari",
+      "title": "Yeşil çatı"
+    },
+    {
+      "key": "humanities-yeniden-islevlendirme",
+      "course": "Mimari",
+      "title": "Yeniden işlevlendirme"
+    },
+    {
+      "key": "humanities-brutalizm",
+      "course": "Mimari",
+      "title": "Brütalizm"
+    },
+    {
+      "key": "humanities-moduler-tasarim",
+      "course": "Mimari",
+      "title": "Modüler tasarım"
+    },
+    {
+      "key": "humanities-yerel-mimari",
+      "course": "Mimari",
+      "title": "Yerel mimari"
+    }
+  ]
+}
