@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Actual account-deletion.js, mock Auth/RPC only; no real account/credentials/deletion",
+  "results": [
+    {
+      "scenario": "bad-password",
+      "passed": true
+    },
+    {
+      "scenario": "rpc-error",
+      "passed": true
+    },
+    {
+      "scenario": "success",
+      "passed": true
+    }
+  ]
+}

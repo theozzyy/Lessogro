@@ -1,0 +1,631 @@
+{
+  "date": "2026-10-20",
+  "sourceVersion": "v70",
+  "sourceFingerprint": "7e16e1e60d4ef6e6da1a856972f541d3aa17858298c0c2f49b669be5a5f8390e",
+  "allInstructionsCompleted": false,
+  "playReady": false,
+  "sourceZipSha256": "3447603fd6fb7980033ecfa9f7feca6c17c13b1808f47b6adf9d14ce46a149f6",
+  "content": {
+    "activeCards": 1585,
+    "questions": 2585,
+    "tests": 487,
+    "newCards": 0,
+    "newQuestions": 0,
+    "newTests": 0,
+    "addedInformationSources": 9,
+    "missingInformationSourceUrls": 613,
+    "editorialHolds": [
+      {
+        "key": "legacy-10022",
+        "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+        "reason": "Resmî sayfada 15 cm güneş nedeniyle tepe hareketinin çapıdır; kartta dikey uzama diye verilmiş. Metin/soru değiştirmeme sınırı nedeniyle değiştirilmedi, doğrulanmış sayılmadı."
+      }
+    ],
+    "missingMedia": 0,
+    "byteHashMismatches": 0,
+    "exactDuplicates": 0,
+    "independentLegacyLicenseReviewComplete": false,
+    "mediaSourcePages": 172,
+    "currentMuseumApiVerified": 42,
+    "contextualPersonalPropertyRightsReviewComplete": false
+  },
+  "native": {
+    "date": "2026-10-20",
+    "status": "PASS",
+    "scope": "Actual AAB ZIP, protobuf manifest, exact bundled assets and DEX token scan; not device/traffic/Console verification",
+    "sha256": "a2569c49e0ad67027e754c4f99aa5544e34afb68a39d1b003f41251d6318bbe2",
+    "bytes": 64020921,
+    "applicationId": "com.konupik.app",
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "targetSdk": 36,
+    "minSdk": 24,
+    "permissions": [
+      "android.permission.INTERNET",
+      "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "signatureBlocksPresent": false,
+    "signed": false,
+    "cryptographicSignatureVerified": false,
+    "bundledFilesVerified": 3534,
+    "allBundledAssetsMatch": true,
+    "webAdScripts": [],
+    "adSdkDexMatches": [],
+    "remoteShell": false,
+    "physicalDeviceTested": false,
+    "manifest": {
+      "name": "manifest",
+      "attributes": {
+        "package": "com.konupik.app",
+        "versionCode": "2",
+        "versionName": "1.0.1",
+        "compileSdkVersion": "36",
+        "platformBuildVersionCode": "36",
+        "compileSdkVersionCodename": "16",
+        "platformBuildVersionName": "16"
+      },
+      "children": [
+        {
+          "name": "uses-sdk",
+          "attributes": {
+            "minSdkVersion": "24",
+            "targetSdkVersion": "36"
+          },
+          "children": []
+        },
+        {
+          "name": "uses-permission",
+          "attributes": {
+            "name": "android.permission.INTERNET"
+          },
+          "children": []
+        },
+        {
+          "name": "queries",
+          "attributes": {},
+          "children": [
+            {
+              "name": "intent",
+              "attributes": {},
+              "children": [
+                {
+                  "name": "action",
+                  "attributes": {
+                    "name": "android.support.customtabs.action.CustomTabsService"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "permission",
+          "attributes": {
+            "name": "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            "protectionLevel": "signature"
+          },
+          "children": []
+        },
+        {
+          "name": "uses-permission",
+          "attributes": {
+            "name": "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          "children": []
+        },
+        {
+          "name": "application",
+          "attributes": {
+            "allowBackup": "false",
+            "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+            "extractNativeLibs": "false",
+            "icon": "@mipmap/ic_launcher",
+            "label": "@string/app_name",
+            "roundIcon": "@mipmap/ic_launcher_round",
+            "supportsRtl": "true",
+            "theme": "@style/AppTheme",
+            "usesCleartextTraffic": "false"
+          },
+          "children": [
+            {
+              "name": "activity",
+              "attributes": {
+                "configChanges": "orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation|density",
+                "exported": "true",
+                "label": "@string/title_activity_main",
+                "launchMode": "singleTask",
+                "name": "com.konupik.app.MainActivity",
+                "theme": "@style/AppTheme.NoActionBarLaunch"
+              },
+              "children": [
+                {
+                  "name": "intent-filter",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "name": "action",
+                      "attributes": {
+                        "name": "android.intent.action.MAIN"
+                      },
+                      "children": []
+                    },
+                    {
+                      "name": "category",
+                      "attributes": {
+                        "name": "android.intent.category.LAUNCHER"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "provider",
+              "attributes": {
+                "authorities": "com.konupik.app.fileprovider",
+                "exported": "false",
+                "grantUriPermissions": "true",
+                "name": "androidx.core.content.FileProvider"
+              },
+              "children": [
+                {
+                  "name": "meta-data",
+                  "attributes": {
+                    "name": "android.support.FILE_PROVIDER_PATHS",
+                    "resource": "@xml/file_paths"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "activity",
+              "attributes": {
+                "exported": "false",
+                "launchMode": "singleTask",
+                "name": "com.capacitorjs.plugins.browser.BrowserControllerActivity",
+                "theme": "@android:style/Theme.Translucent.NoTitleBar"
+              },
+              "children": []
+            },
+            {
+              "name": "provider",
+              "attributes": {
+                "authorities": "com.konupik.app.androidx-startup",
+                "exported": "false",
+                "name": "androidx.startup.InitializationProvider"
+              },
+              "children": [
+                {
+                  "name": "meta-data",
+                  "attributes": {
+                    "name": "androidx.emoji2.text.EmojiCompatInitializer",
+                    "value": "androidx.startup"
+                  },
+                  "children": []
+                },
+                {
+                  "name": "meta-data",
+                  "attributes": {
+                    "name": "androidx.lifecycle.ProcessLifecycleInitializer",
+                    "value": "androidx.startup"
+                  },
+                  "children": []
+                },
+                {
+                  "name": "meta-data",
+                  "attributes": {
+                    "name": "androidx.profileinstaller.ProfileInstallerInitializer",
+                    "value": "androidx.startup"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "receiver",
+              "attributes": {
+                "directBootAware": "false",
+                "enabled": "true",
+                "exported": "true",
+                "name": "androidx.profileinstaller.ProfileInstallReceiver",
+                "permission": "android.permission.DUMP"
+              },
+              "children": [
+                {
+                  "name": "intent-filter",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "name": "action",
+                      "attributes": {
+                        "name": "androidx.profileinstaller.action.INSTALL_PROFILE"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "intent-filter",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "name": "action",
+                      "attributes": {
+                        "name": "androidx.profileinstaller.action.SKIP_FILE"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "intent-filter",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "name": "action",
+                      "attributes": {
+                        "name": "androidx.profileinstaller.action.SAVE_PROFILE"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "intent-filter",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "name": "action",
+                      "attributes": {
+                        "name": "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "deviceConnected": false,
+    "hardwareEvidence": "ADB devices list empty 2026-10-20",
+    "signingInputsAvailable": false
+  },
+  "ui": {
+    "status": "PASS",
+    "scope": "Local Chromium actual renderer/styles. External requests blocked, no real ad, auth or server write. Not physical Android device verification.",
+    "viewports": [
+      {
+        "size": {
+          "width": 320,
+          "height": 568
+        },
+        "minFont": 9.25,
+        "touchMoved": 493,
+        "failures": 0
+      },
+      {
+        "size": {
+          "width": 320,
+          "height": 740
+        },
+        "minFont": 12,
+        "touchMoved": 660,
+        "failures": 0
+      },
+      {
+        "size": {
+          "width": 360,
+          "height": 800
+        },
+        "minFont": 12,
+        "touchMoved": 718,
+        "failures": 0
+      },
+      {
+        "size": {
+          "width": 390,
+          "height": 844
+        },
+        "minFont": 12,
+        "touchMoved": 760,
+        "failures": 0
+      },
+      {
+        "size": {
+          "width": 508,
+          "height": 907
+        },
+        "minFont": 13.75,
+        "touchMoved": 822,
+        "failures": 0
+      },
+      {
+        "size": {
+          "width": 844,
+          "height": 390
+        },
+        "minFont": 8.25,
+        "touchMoved": null,
+        "failures": 0
+      },
+      {
+        "size": {
+          "width": 1280,
+          "height": 900
+        },
+        "minFont": 13.5,
+        "touchMoved": null,
+        "failures": 0
+      }
+    ],
+    "singlePanelUnchanged": true,
+    "readingContractChanged": false,
+    "pinchZoomConfigured": true,
+    "readabilityFullyResolved": false
+  },
+  "localChecks": {
+    "progression": {
+      "status": "PASS",
+      "scope": "Actual StudyLessons/StudyBank in isolated JS; server marker independently read. No real account test submitted.",
+      "correctRange": "0–2 fail, 3–5 pass",
+      "checks": [
+        {
+          "lessonId": "psikoloji-v67-psikoloji-iki-etken-etkilesim-v67-psikoloji-iki-etken-etkilesim-q1",
+          "fiveQuestions": true,
+          "failedDoesNotComplete": true,
+          "otherLessonBlocked": true,
+          "successAtThree": true
+        },
+        {
+          "lessonId": "astronomi-v67-astronomi-ikili-yildiz-kutle-v67-astronomi-ikili-yildiz-kutle-q1",
+          "fiveQuestions": true,
+          "failedDoesNotComplete": true,
+          "otherLessonBlocked": true,
+          "successAtThree": true
+        },
+        {
+          "lessonId": "kimya-v67-kimya-tuz-hidrolizi-v67-kimya-tuz-hidrolizi-q1",
+          "fiveQuestions": true,
+          "failedDoesNotComplete": true,
+          "otherLessonBlocked": true,
+          "successAtThree": true
+        },
+        {
+          "lessonId": "matematik-v67-matematik-mutlak-deger-aralik-v67-matematik-mutlak-deger-aralik-q1",
+          "fiveQuestions": true,
+          "failedDoesNotComplete": true,
+          "otherLessonBlocked": true,
+          "successAtThree": true
+        },
+        {
+          "lessonId": "tip-v67-tip-henle-gradieni-v67-tip-henle-gradieni-q1",
+          "fiveQuestions": true,
+          "failedDoesNotComplete": true,
+          "otherLessonBlocked": true,
+          "successAtThree": true
+        },
+        {
+          "lessonId": "muzik-v67-muzik-klarnet-duyulan-yazilan-v67-muzik-klarnet-duyulan-yazilan-q1",
+          "fiveQuestions": true,
+          "failedDoesNotComplete": true,
+          "otherLessonBlocked": true,
+          "successAtThree": true
+        }
+      ]
+    },
+    "isolatedSafety": {
+      "status": "PASS",
+      "scope": "Isolated PGlite SQL fixtures; Auth HTTP, mail, real Supabase session revocation, backups and device caches not end-to-end tested.",
+      "checks": [
+        "Migration applied twice in isolated PGlite; no real account writes",
+        "Publishing rejects missing terms; account-owned acceptance succeeds",
+        "Blocking idempotent; second account does not inherit first account blocks",
+        "Direct table terms bypass and creator unhide rejected; report replay deduplicated; non-moderator queue rejected; moderator hide and restore work",
+        "Fresh password plus explicit confirmation required; own fixture user/session/history removed, other fixture account preserved, deleted token rejected"
+      ]
+    },
+    "deletionUi": {
+      "status": "PASS",
+      "scope": "Actual account-deletion.js, mock Auth/RPC only; no real account/credentials/deletion",
+      "results": [
+        {
+          "scenario": "bad-password",
+          "passed": true
+        },
+        {
+          "scenario": "rpc-error",
+          "passed": true
+        },
+        {
+          "scenario": "success",
+          "passed": true
+        }
+      ]
+    },
+    "nativeHelpers": {
+      "status": "PASS",
+      "scope": "Pure native navigation/share helpers with DOM stubs; not Android hardware",
+      "shareUsesPublicOrigin": true,
+      "externalSharePreserved": true,
+      "backClosesOverlayFirst": true,
+      "pinchZoomConfigured": true
+    },
+    "videos": {
+      "status": "PASS",
+      "scope": "All six actual MP4 files played and VTT decoded in local Chrome; not hardware or human listening review",
+      "videos": [
+        {
+          "id": "uygun-bolge",
+          "key": "v64-matematik-uygun-bolge-q1",
+          "title": "Önce uygun bölge",
+          "base": "assets/video-v64/uygun-bolge",
+          "inventoryUrl": "gorsel-lisanslari-v64.html#videolar",
+          "muted": true,
+          "controls": true,
+          "width": 540,
+          "height": 960,
+          "duration": 38.762993,
+          "autoplay": false,
+          "src": "assets/video-v64/uygun-bolge.mp4",
+          "captionsDecoded": true,
+          "playPause": true
+        },
+        {
+          "id": "sql-belirsizlik",
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "title": "Bilinmeyen yanlış değildir",
+          "base": "assets/video-v64/sql-belirsizlik",
+          "inventoryUrl": "gorsel-lisanslari-v64.html#videolar",
+          "muted": true,
+          "controls": true,
+          "width": 540,
+          "height": 960,
+          "duration": 40.157007,
+          "autoplay": false,
+          "src": "assets/video-v64/sql-belirsizlik.mp4",
+          "captionsDecoded": true,
+          "playPause": true
+        },
+        {
+          "id": "kaldirma",
+          "key": "v56-fizik-t01-q4",
+          "title": "Kaldırma kuvveti: neden yüzeriz?",
+          "base": "assets/video-v59/kaldirma",
+          "muted": true,
+          "controls": true,
+          "width": 540,
+          "height": 960,
+          "duration": 49.623991,
+          "autoplay": false,
+          "src": "assets/video-v59/kaldirma.mp4",
+          "captionsDecoded": true,
+          "playPause": true
+        },
+        {
+          "id": "pisagor",
+          "key": "legacy-10137",
+          "title": "Pisagor: önce hipotenüsü bul",
+          "muted": true,
+          "controls": true,
+          "width": 540,
+          "height": 960,
+          "duration": 53.081995,
+          "autoplay": false,
+          "src": "assets/video-v57/pisagor.mp4",
+          "captionsDecoded": true,
+          "playPause": true
+        },
+        {
+          "id": "ohm",
+          "key": "science-fizik-ohm",
+          "title": "Ohm yasası: ne sabit?",
+          "muted": true,
+          "controls": true,
+          "width": 540,
+          "height": 960,
+          "duration": 55.478005,
+          "autoplay": false,
+          "src": "assets/video-v57/ohm.mp4",
+          "captionsDecoded": true,
+          "playPause": true
+        },
+        {
+          "id": "transkripsiyon",
+          "key": "science-biyoloji-transkripsiyon",
+          "title": "DNA’dan RNA’ya bilgi aktarımı",
+          "muted": true,
+          "controls": true,
+          "width": 540,
+          "height": 960,
+          "duration": 55.525986,
+          "autoplay": false,
+          "src": "assets/video-v57/transkripsiyon.mp4",
+          "captionsDecoded": true,
+          "playPause": true
+        }
+      ],
+      "errors": []
+    }
+  },
+  "live": {
+    "projectRef": "dodrflkwjekldjipgbqd",
+    "name": "Lessogro",
+    "region": "eu-west-2",
+    "readOnly": true,
+    "safetyMigrationApplied": true,
+    "safetyMigrationVersion": "20261020115118",
+    "safetyAndDeletionRpcPresent": true,
+    "anonymousSafetyAndDeletionExecute": false,
+    "successPolicyMarker": true,
+    "moderators": 0,
+    "reports": 0,
+    "moderationActions": 0,
+    "storedObjects": 0,
+    "ownerSpecifiedModeratorIdentityVerified": true,
+    "moderatorAssigned": false,
+    "humanModerationOperating": false,
+    "realAccountDeletionTested": false,
+    "retentionVerified": false,
+    "transferDocumentsVerified": false,
+    "backupDashboard": "Sign-in required; no current backup/PITR/log setting value read",
+    "dataControllerNameOwnerConfirmed": true,
+    "publicPages": [
+      {
+        "url": "https://lessogro.vercel.app/hesap-silme",
+        "status": 200,
+        "finalUrl": "https://lessogro.vercel.app/hesap-silme",
+        "expectedContent": true,
+        "advertisingScript": false,
+        "sha256": "25a85c832b44c1f2a88478e8bd2dc4798d552ee9c12e1a67efe2e9728489f7bf",
+        "loggedIn": false
+      },
+      {
+        "url": "https://lessogro.vercel.app/gizlilik-politikasi",
+        "status": 200,
+        "finalUrl": "https://lessogro.vercel.app/gizlilik-politikasi",
+        "expectedContent": true,
+        "advertisingScript": false,
+        "sha256": "d8b2a65761a415bdbeb69a0bf946b81552797d85ddf8cf3379636b768c34991b",
+        "loggedIn": false
+      },
+      {
+        "url": "https://lessogro.vercel.app/kullanim-kosullari",
+        "status": 200,
+        "finalUrl": "https://lessogro.vercel.app/kullanim-kosullari",
+        "expectedContent": true,
+        "advertisingScript": false,
+        "sha256": "d762e0d0f5658853e7be1c9877d9f6638ca828f7dc39bb5db9c99f14b2c35e87",
+        "loggedIn": false
+      }
+    ]
+  },
+  "console": {
+    "packageAndVersionVerified": false,
+    "accountVerificationStatusVerified": false,
+    "targetAgeSelectionVerified": false,
+    "targetAgePlan": [
+      "16–17",
+      "18+"
+    ],
+    "iarcCompleted": false,
+    "access": "Official Console navigation redirected to google.play/business; authority review rejected, no workaround attempted"
+  },
+  "notPerformed": [
+    "Signing key generation",
+    "Signed release claim",
+    "Physical Android test",
+    "Real account deletion",
+    "New live SQL/migration",
+    "Moderator assignment",
+    "Play upload/submission/review",
+    "Closed-test invitation or start",
+    "Vercel deployment",
+    "GitHub push or PR merge"
+  ]
+}

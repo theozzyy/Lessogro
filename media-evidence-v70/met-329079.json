@@ -1,0 +1,94 @@
+{
+  "api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/329079",
+  "accessedAt": "2026-10-20",
+  "object": {
+    "objectID": 329079,
+    "isHighlight": true,
+    "accessionNumber": "58.29",
+    "accessionYear": "1958",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/an/original/DP-42229-001.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/an/web-large/DP-42229-001.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-009.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-008.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-007.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-006.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-005.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-004.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-003.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-42229-002.jpg"
+    ],
+    "constituents": null,
+    "department": "Ancient West Asian Art",
+    "objectName": "Relief",
+    "title": "Stele of Ushumgal and Shara-igizi-Abzu",
+    "culture": "Sumerian",
+    "period": "Early Dynastic I",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "2900–2700 BCE",
+    "objectBeginDate": -2900,
+    "objectEndDate": -2700,
+    "medium": "Gypsum alabaster",
+    "dimensions": "22.4 × 14.7 × 9.5 cm (8 13/16 × 5 13/16 × 3 3/4 in.)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 9.5,
+          "Height": 22.4,
+          "Weight": 4.53597,
+          "Width": 14.7
+        }
+      }
+    ],
+    "creditLine": "Funds from various donors, 1958",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "Mesopotamia",
+    "subregion": "probably from Umma (modern Jokha)",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-10-06T04:59:37.62Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/329079",
+    "tags": [
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29384570",
+    "isTimelineWork": false,
+    "GalleryNumber": ""
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "scope": "Actual StudyLessons/StudyBank in isolated JS; server marker independently read. No real account test submitted.",
+  "correctRange": "0–2 fail, 3–5 pass",
+  "checks": [
+    {
+      "lessonId": "psikoloji-v67-psikoloji-iki-etken-etkilesim-v67-psikoloji-iki-etken-etkilesim-q1",
+      "fiveQuestions": true,
+      "failedDoesNotComplete": true,
+      "otherLessonBlocked": true,
+      "successAtThree": true
+    },
+    {
+      "lessonId": "astronomi-v67-astronomi-ikili-yildiz-kutle-v67-astronomi-ikili-yildiz-kutle-q1",
+      "fiveQuestions": true,
+      "failedDoesNotComplete": true,
+      "otherLessonBlocked": true,
+      "successAtThree": true
+    },
+    {
+      "lessonId": "kimya-v67-kimya-tuz-hidrolizi-v67-kimya-tuz-hidrolizi-q1",
+      "fiveQuestions": true,
+      "failedDoesNotComplete": true,
+      "otherLessonBlocked": true,
+      "successAtThree": true
+    },
+    {
+      "lessonId": "matematik-v67-matematik-mutlak-deger-aralik-v67-matematik-mutlak-deger-aralik-q1",
+      "fiveQuestions": true,
+      "failedDoesNotComplete": true,
+      "otherLessonBlocked": true,
+      "successAtThree": true
+    },
+    {
+      "lessonId": "tip-v67-tip-henle-gradieni-v67-tip-henle-gradieni-q1",
+      "fiveQuestions": true,
+      "failedDoesNotComplete": true,
+      "otherLessonBlocked": true,
+      "successAtThree": true
+    },
+    {
+      "lessonId": "muzik-v67-muzik-klarnet-duyulan-yazilan-v67-muzik-klarnet-duyulan-yazilan-q1",
+      "fiveQuestions": true,
+      "failedDoesNotComplete": true,
+      "otherLessonBlocked": true,
+      "successAtThree": true
+    }
+  ]
+}

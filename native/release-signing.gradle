@@ -5,9 +5,14 @@ def values = names.collectEntries { [(it): System.getenv(it)] }
 def supplied = values.values().count { it }
 if (supplied != 0 && supplied != 4) throw new GradleException('Incomplete KonuPik signing environment')
 if (supplied == 4) {
+    def keyFile = file(values.KONUPIK_KEYSTORE).canonicalFile
+    def sourceRoot = rootProject.projectDir.parentFile.canonicalFile
+    if (!keyFile.isFile() || keyFile.toPath().startsWith(sourceRoot.toPath())) {
+        throw new GradleException('Upload keystore must be an existing file outside the source directory')
+    }
     android.signingConfigs {
         konupikRelease {
-            storeFile file(values.KONUPIK_KEYSTORE)
+            storeFile keyFile
             storePassword values.KONUPIK_STORE_PASSWORD
             keyAlias values.KONUPIK_KEY_ALIAS
             keyPassword values.KONUPIK_KEY_PASSWORD

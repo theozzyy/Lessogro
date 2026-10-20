@@ -1,0 +1,61 @@
+{
+  "playReady": false,
+  "scope": "Current local source and dated evidence; not Console acceptance, legal clearance or device verification.",
+  "activeCards": 1585,
+  "questions": 2585,
+  "tests": 487,
+  "blockers": [
+    {
+      "code": "INFORMATION_SOURCE_REVIEW",
+      "count": 613
+    },
+    {
+      "code": "EDITORIAL_REVIEW_REQUIRED",
+      "count": 1
+    },
+    {
+      "code": "SMALL_SCREEN_READABILITY_REVIEW"
+    },
+    {
+      "code": "RELEASE_SIGNATURE",
+      "status": "incomplete"
+    },
+    {
+      "code": "ANDROID_DEVICE_CHECK",
+      "status": "incomplete"
+    },
+    {
+      "code": "PLAY_PACKAGE_AND_VERSION",
+      "status": "incomplete"
+    },
+    {
+      "code": "PROVIDER_RETENTION_SETTINGS",
+      "status": "incomplete"
+    },
+    {
+      "code": "TRANSFER_DOCUMENTS",
+      "status": "incomplete"
+    },
+    {
+      "code": "MODERATOR_ASSIGNMENT_AND_OPERATION",
+      "status": "incomplete"
+    },
+    {
+      "code": "AUTH_DELETION_END_TO_END",
+      "status": "incomplete"
+    },
+    {
+      "code": "LEGACY_RIGHTS_REVIEW",
+      "status": "incomplete"
+    }
+  ],
+  "productTargets": [
+    {
+      "code": "CONTENT_TARGET",
+      "target": 10000,
+      "current": 1585,
+      "remaining": 8415,
+      "googlePlayRequirement": false
+    }
+  ]
+}

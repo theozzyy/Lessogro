@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://lessogro.vercel.app/hesap-silme",
+    "status": 200,
+    "finalUrl": "https://lessogro.vercel.app/hesap-silme",
+    "expectedContent": true,
+    "advertisingScript": false,
+    "sha256": "25a85c832b44c1f2a88478e8bd2dc4798d552ee9c12e1a67efe2e9728489f7bf",
+    "loggedIn": false
+  },
+  {
+    "url": "https://lessogro.vercel.app/gizlilik-politikasi",
+    "status": 200,
+    "finalUrl": "https://lessogro.vercel.app/gizlilik-politikasi",
+    "expectedContent": true,
+    "advertisingScript": false,
+    "sha256": "d8b2a65761a415bdbeb69a0bf946b81552797d85ddf8cf3379636b768c34991b",
+    "loggedIn": false
+  },
+  {
+    "url": "https://lessogro.vercel.app/kullanim-kosullari",
+    "status": 200,
+    "finalUrl": "https://lessogro.vercel.app/kullanim-kosullari",
+    "expectedContent": true,
+    "advertisingScript": false,
+    "sha256": "d762e0d0f5658853e7be1c9877d9f6638ca828f7dc39bb5db9c99f14b2c35e87",
+    "loggedIn": false
+  }
+]

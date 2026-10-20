@@ -214,14 +214,9 @@ function buildDatabase() {
     // Yeni konunun üç soru varyantından yalnız bir ders kartı akışa girer.
     // Mevcut kayıtlar aynı sıra ve kimliklerle korunur; test havuzu daraltılmaz.
     const source = StudyBank.facts.filter(fact => fact.feedHidden !== true);
-    const compliments = [
-        "Sınavda kesin çıkar, kaydettim.", "Gerçekten harika bir bilgi.", "Bunu bilmiyordum, aydınlandım!",
-        "Daha fazla içerik gelsin lütfen.", "Kpss için çok iyi not.", "Efsane bir detaymış.",
-        "Hemen favorilere ekledim.", "Bugün de yeni bir şey öğrendik."
-    ];
     return source.map((base, i) => ({
         id: base.id,                       // KALICI kimlik: beğeni/kayıt verisi güncellemede kaybolmaz
-        contentKey: base.key, topic: base.topic, visual: base.visual, source: base.feedCard?.source || base.source || null,
+        contentKey: base.key, topic: base.topic, visual: base.visual, source: window.KonuPikInformationSources?.get(base) || base.feedCard?.source || base.source || null,
         ...(base.feedCard ? {cardTitle:base.feedCard.title, intro:base.feedCard.intro || '', level:base.feedCard.level, exams:base.feedCard.exams} : {}),
         ...(base.language === 'en' ? { language:base.language, level:base.level, unit:base.unit,
             unitTitle:base.unitTitle, example:base.example, translation:base.translation,
@@ -233,8 +228,9 @@ function buildDatabase() {
         img: base.img || null,
         gradient: gradientFor(base.course),
         audioSeed: base.id,
-        fakeLikes: ((10000 + i) * 2654435761) % 9500 + 50,   // sabit (her açılışta değişmez)
-        comments: (i % 5 === 3) ? [{ user: 'user_' + ((i * 7919) % 9999), text: compliments[i % compliments.length] }] : []
+        // Genel sosyal sayaç servisi yok. Yalnız gerçek yerel etkileşim eklenir.
+        fakeLikes: 0,
+        comments: []
     }));
 }
 
@@ -1102,7 +1098,7 @@ async function shareNote(id) {
     const note = notesDatabase.find(n => n.id === id);
     if (!note) return;
     const text = `Bunu biliyor muydun?\n\n"${note.text}"\n\nKonuPik ile keşfet:`;
-    const url = (location.protocol.startsWith('http')) ? location.origin + location.pathname : '';
+    const url = window.LessogroNative?.isNative ? window.LessogroNative.publicOrigin + '/' : (location.protocol.startsWith('http')) ? location.origin + location.pathname : '';
     const full = url ? `${text} ${url}` : text;
 
     if (navigator.share) {

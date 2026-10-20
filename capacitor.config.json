@@ -5,7 +5,8 @@
   "backgroundColor": "#090c0e",
   "android": {
     "backgroundColor": "#090c0e",
-    "allowMixedContent": false
+    "allowMixedContent": false,
+    "zoomEnabled": true
   },
   "plugins": {
     "SplashScreen": {

@@ -116,5 +116,5 @@
  function clear(event){const next=event?.detail&&Object.prototype.hasOwnProperty.call(event.detail,'userId')?event.detail.userId:window.StudyAccount?.owner()??null;if(next===owner&&owner){refresh();return;}epoch++;owner=null;state=null;blocked.clear();job=null;const mod=document.getElementById('safety-moderation');if(mod)mod.hidden=true;emit();if(next)refresh();}
  window.addEventListener('lessogro:cloud-auth',clear);window.addEventListener('lessogro:account-ready',clear);
  window.addEventListener('online',refresh);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
- window.LessogroSafety=Object.freeze({refresh,ensureTerms,mount,showBlocks,moderation,isBlocked:note=>!!note?.ownerId&&blocked.has(note.ownerId)});
+ window.LessogroSafety=Object.freeze({refresh,ensureTerms,mount,showBlocks,moderation,dismissOptions:()=>{if(!activeMenu)return false;closeMenu(true);return true;},isBlocked:note=>!!note?.ownerId&&blocked.has(note.ownerId)});
 })();

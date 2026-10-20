@@ -18,6 +18,9 @@ const names=['KONUPIK_KEYSTORE','KONUPIK_STORE_PASSWORD','KONUPIK_KEY_ALIAS','KO
 const signing=names.filter(n=>!!process.env[n]);
 if(mode==='release'&&signing.length!==0&&signing.length!==names.length)throw Error('İmzalama için dört ortam değişkeninin tamamı gerekir; parolalar yazdırılmaz.');
 if(process.env.KONUPIK_KEYSTORE&&!fs.existsSync(process.env.KONUPIK_KEYSTORE))throw Error('Keystore file not found');
-const gradle=path.join(root,'android',process.platform==='win32'?'gradlew.bat':'gradlew');
-run(gradle,[mode==='debug'?'assembleDebug':'bundleRelease','--no-daemon'],{cwd:path.join(root,'android')});
+const java=process.env.JAVA_HOME?path.join(process.env.JAVA_HOME,'bin',process.platform==='win32'?'java.exe':'java'):'java';
+const init=process.env.KONUPIK_GRADLE_INIT;
+if(init&&!fs.existsSync(init))throw Error('Gradle init script not found');
+// Wrapper'ı doğrudan Java ile başlat: Windows shell birleştirmesi yapılmaz.
+run(java,['-Dorg.gradle.appname=gradlew','-classpath',path.join(root,'android/gradle/wrapper/gradle-wrapper.jar'),'org.gradle.wrapper.GradleWrapperMain',mode==='debug'?'assembleDebug':'bundleRelease','--no-daemon',...(process.env.KONUPIK_OFFLINE_BUILD==='1'?['--offline']:[]),...(init?['--init-script',path.resolve(init)]:[])],{cwd:path.join(root,'android')});
 console.log(mode==='debug'?'Debug APK üretildi; Play teslimi değildir.':signing.length===4?'Release AAB üretildi; imza ayrıca jarsigner ile doğrulanmalıdır.':'İmzasız release AAB üretildi; Play’e yüklenebilir imzalı paket değildir.');

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "Isolated PGlite SQL fixtures; Auth HTTP, mail, real Supabase session revocation, backups and device caches not end-to-end tested.",
+  "checks": [
+    "Migration applied twice in isolated PGlite; no real account writes",
+    "Publishing rejects missing terms; account-owned acceptance succeeds",
+    "Blocking idempotent; second account does not inherit first account blocks",
+    "Direct table terms bypass and creator unhide rejected; report replay deduplicated; non-moderator queue rejected; moderator hide and restore work",
+    "Fresh password plus explicit confirmation required; own fixture user/session/history removed, other fixture account preserved, deleted token rejected"
+  ]
+}
