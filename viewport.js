@@ -28,7 +28,8 @@
         const offset = viewport ? Math.max(0,viewport.offsetTop) : 0;
         const feed = document.getElementById('reels-container');
         const oldFeedHeight = feed ? feed.clientHeight : 0;
-        // Kartlar açık açıklama/reklam nedeniyle eşit yükseklikte olmayabilir.
+        // Hızlı test/reklam kartları farklı yükseklikte olabilir. V69 ortak
+        // okuma sözleşmesinde açıklama açmak ders kartını uzatmaz.
         // scrollTop / ekran yüksekliği hesabı bu durumda yanlış karta atlar.
         const changed = height !== previousHeight;
         // svh/media query yüksekliği resize olayından önce değişebilir; son
