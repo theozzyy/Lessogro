@@ -968,7 +968,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             </div>
         </div>`;
 
-    // Eski tam ekran medya + sağ dikey etkileşimler. Açık metni dış akış taşır.
+    // Ortak tek panel okuma; açıklama açılınca kart uzamaz (V69 sözleşmesi).
     reel.classList.add('reading-reel');
     const frame = document.createElement('div');frame.className='reel-media-frame';
     reel.prepend(frame);
@@ -1192,11 +1192,6 @@ document.addEventListener('keydown', e => {
     if (e.defaultPrevented || document.querySelector('dialog[open],.safety-options') || document.activeElement?.closest('button,a,[contenteditable=\"true\"]')) return;
     if (document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
     const h = reelsContainer.clientHeight;
-    if (reelsContainer.classList.contains('has-expanded-copy') && ['ArrowDown','PageDown','ArrowUp','PageUp'].includes(e.key)) {
-        const step = e.key.startsWith('Page') ? h * .8 : 40;
-        reelsContainer.scrollBy({top: /Down$/.test(e.key) ? step : -step, behavior:'auto'});
-        e.preventDefault(); return;
-    }
     // Değişken yüksekliğe sahip reklamda bir sonraki gerçek karta geç; reklamı kırpma.
     if (reelsContainer.querySelector('.feed-ad') && ['ArrowDown','PageDown','ArrowUp','PageUp'].includes(e.key)) {
         const items = Array.from(reelsContainer.children).filter(el => el.getBoundingClientRect().height > 0);

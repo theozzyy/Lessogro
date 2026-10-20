@@ -1,10 +1,11 @@
-/* V58: eski tam ekran akış. Yalnız açık metin uzar; tek kaydırıcı akıştır. */
+/* V69: ortak tek panel sözleşmesi: FEED-READING-CONTRACT.md. */
+:root{--feed-copy-step:.25;--feed-copy-min-size:.5rem;--feed-copy-media-min:48px;--feed-copy-bottom:48px;}
+html[data-feed-copy-open] #top-controls #category-filter-bar{display:none;}
 #reels-page .reels-container {overflow-y:auto;overflow-x:hidden;touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;scroll-snap-type:y mandatory;scroll-behavior:auto;overflow-anchor:none;}
-#reels-page .reels-container.has-expanded-copy {scroll-snap-type:none;}
-#reels-page .reels-container.has-tall-quiz:not(.has-expanded-copy) {scroll-snap-type:y proximity;}
+#reels-page .reels-container.has-tall-quiz {scroll-snap-type:y proximity;}
 #reels-page .reel-item.quiz-reel {flex:0 0 auto;height:auto;min-height:100%;scroll-snap-stop:normal;justify-content:center;padding:calc(var(--feed-top,110px) + 10px) 14px 24px;}
 #reels-page .quiz-reel .quiz-card {flex:none;max-height:none;overflow:visible;width:100%;}
-:is(#reels-page,#single-note-container) .reel-item.reading-reel {height:100%;min-height:100%;flex:0 0 100%;padding:0 0 48px;justify-content:flex-end;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:normal;--feed-panel-height:calc(var(--app-height,100svh) - var(--nav-total,66px));}
+:is(#reels-page,#single-note-container) .reel-item.reading-reel {height:100%;min-height:100%;max-height:100%;flex:0 0 100%;padding:0 0 var(--feed-copy-bottom);justify-content:flex-end;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:normal;--feed-panel-height:calc(var(--app-height,100svh) - var(--nav-total,66px));}
 :is(#reels-page,#single-note-container) .reading-reel .reel-media-frame {position:absolute;inset:0;z-index:0;height:100%;width:100%;margin:0;border:0;border-radius:0;overflow:hidden;background:transparent;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-media-frame > :is(.bg-media,.media-photo,.media-video) {width:100%;height:100%;object-position:center;max-height:none;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-overlay {background:linear-gradient(180deg,#03090d50 0%,transparent 28%,#03090d30 45%,#03090dc4 68%,#03090df5 100%);pointer-events:none;z-index:3;}
@@ -20,7 +21,7 @@
 :is(#reels-page,#single-note-container) .reading-reel .note-lesson-level {font-size:10px;line-height:1.4;margin:0 0 6px;color:#ced1d6;}
 /* Referanstaki kısa tek açıklama: ayrı başlık/etiket yığını yalnız ayrıntıda. */
 :is(#reels-page,#single-note-container) .reading-reel:not(.is-copy-expanded) :is(.note-lesson-title,.note-lesson-level) {display:none;}
-.feed-copy-preview {margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;line-clamp:5;max-height:7em;overflow:hidden;}
+.feed-copy-preview {margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--feed-copy-preview-lines,5);line-clamp:var(--feed-copy-preview-lines,5);max-height:calc(var(--feed-copy-preview-lines,5) * 1.4em);overflow:hidden;}
 .feed-copy-full p {margin:0 0 .85em;}.feed-copy-full p:last-child {margin-bottom:0;}.feed-copy-full ul {padding-left:1.25em;margin:0 0 .85em;}.feed-copy-full .feed-copy-intro {font-weight:700;}
 .feed-read-more {display:inline-flex;align-items:center;gap:7px;min-height:44px;margin:0;padding:5px 0;border:0;border-radius:3px;background:transparent;color:#f3d77d;font-family:inherit;font-size:13px;font-weight:600;line-height:1.35;cursor:pointer;text-align:left;touch-action:manipulation;}
 .feed-read-more:focus-visible {outline:2px solid #f3d77d;outline-offset:3px;}.feed-read-chevron {transition:transform .15s;}.feed-read-more[aria-expanded="true"] .feed-read-chevron {transform:rotate(180deg);}
@@ -31,6 +32,7 @@
 :is(#reels-page,#single-note-container) .reading-reel .media-tooltip {max-height:min(240px,42svh);}
 
 .feed-copy-controls {display:flex;align-items:center;flex-wrap:wrap;gap:0 12px;}
+.feed-reading-footer,.feed-copy-meta{display:contents;}
 @media(max-height:450px) and (min-width:600px){:is(#reels-page,#single-note-container) .reel-item.reading-reel>.actions{gap:4px;}:is(#reels-page,#single-note-container) .reading-reel .actions .action-label{display:none;}}
 @media(prefers-reduced-motion:reduce){.feed-read-chevron{transition:none;}}
 
@@ -39,14 +41,24 @@
 .is-copy-expanded .lesson-visual-missing{display:none;}
 @media(max-height:450px){.lesson-visual-missing{display:none;}}
 
-/* Açık metnin yüksekliği içeriğinden gelir; akış dışında kaydırıcı yoktur. */
-:is(#reels-page,#single-note-container) .reel-item.reading-reel.is-copy-expanded{height:auto;min-height:100%;flex:0 0 auto;overflow:visible;justify-content:flex-end;padding-top:calc(var(--feed-top,110px) + min(24svh,180px));padding-bottom:48px;}
-:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .note-content{font-size:clamp(.9375rem,4vw,1rem);line-height:1.6;font-weight:550;overflow:visible;}
-:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded>.actions{top:calc(var(--feed-top,110px) + 40px);bottom:auto;}
+/* Aç/kapat yalnız iç yerleşimi değiştirir. Kart yüksekliği ve snap değişmez. */
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .note-content{font-size:var(--feed-copy-size,1rem);line-height:1.35;font-weight:550;overflow:visible;}
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded>.actions{top:calc(var(--feed-copy-header,64px) + clamp(16px,7svh,64px));bottom:auto;}
 :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-full{overflow:visible;max-height:none;}
-
-:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .reel-media-frame{height:var(--feed-panel-height);bottom:auto;}
 :is(#reels-page,#single-note-container) .reel-item.reading-reel.is-copy-expanded .content-area{height:auto;max-height:none;overflow:visible;}
-:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .note-lesson-title{display:block;overflow:visible;-webkit-line-clamp:unset;font-size:1.125rem;}
-.feed-copy-full p{white-space:pre-line;}
-:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .reel-overlay{background:linear-gradient(180deg,transparent 100px,#03090de8 320px,#03090d 500px);}
+.feed-copy-full p{white-space:pre-line;margin-bottom:.35em;}
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .reel-overlay{background:linear-gradient(180deg,transparent,var(--feed-copy-image-edge,#03090d44) 25%,#03090df5 var(--feed-copy-caption-top,55%));}
+/* Fotoğraf/şemanın eski tam ekran yerleşimi korunur. Görünür üst bölgeyi
+   açıklamanın başlangıcı belirler; bitmap veya kaynak dosyası değiştirilmez. */
+:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .img-credit{max-height:none;overflow:visible;}
+@media(max-height:780px){
+    :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-reading-footer{display:flex;align-items:center;gap:10px;width:calc(100% + 52px);min-height:44px;}
+    :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-controls{flex:0 0 auto;}
+    :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-meta{display:block;flex:1;min-width:0;}
+    :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .music-info{margin-top:0;}
+}
+@media(max-height:450px) and (min-width:600px){
+    html[data-feed-copy-open] .app-container{max-width:none;width:100%;}
+    html[data-feed-copy-open] #top-controls{padding-top:calc(4px + env(safe-area-inset-top,0px));}
+}
+@media(max-height:450px){:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-reading-footer{width:100%;}}
