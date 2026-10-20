@@ -1,0 +1,3685 @@
+{
+  "date": "2026-10-20",
+  "count": 613,
+  "scope": "Missing information-source URL; no question/content rewritten",
+  "cards": [
+    {
+      "key": "legacy-10001",
+      "course": "Coğrafya",
+      "title": "Doğu",
+      "text": "Türkiye'de gerçek alanı ile izdüşüm alanı arasındaki farkın en fazla olduğu bölge Doğu Anadolu'dur."
+    },
+    {
+      "key": "legacy-10002",
+      "course": "Vatandaşlık",
+      "title": "5",
+      "text": "1982 Anayasasına göre TBMM seçimleri 5 yılda bir yapılır."
+    },
+    {
+      "key": "legacy-10004",
+      "course": "Edebiyat",
+      "title": "Şemsettin",
+      "text": "Türk edebiyatında ilk yerli roman Şemsettin Sami'nin yazdığı 'Taaşşuk-ı Talat ve Fitnat'tır."
+    },
+    {
+      "key": "legacy-10008",
+      "course": "Sanat",
+      "title": "kaşlar",
+      "text": "Mona Lisa'da kaşlar ve kirpikler belirgin değildir; bunun nedeni konusunda farklı görüşler vardır."
+    },
+    {
+      "key": "legacy-10012",
+      "course": "Fizik",
+      "title": "ışık",
+      "text": "Boşluktaki ışık saniyede yaklaşık 300.000 kilometre yol alır. Özel görelilikte bu hız, bilgi ve nedensel etkilerin yayılması için üst sınırdır."
+    },
+    {
+      "key": "legacy-10017",
+      "course": "Edebiyat",
+      "title": "Cervantes",
+      "text": "Miguel de Cervantes tarafından yazılan Don Kişot, modern romanın önemli öncülerinden kabul edilir. Eserin ilk bölümü 1605 yılında yayımlanmıştır."
+    },
+    {
+      "key": "legacy-10018",
+      "course": "Psikoloji",
+      "title": "Mandela",
+      "text": "Bir grubun bir olay ya da ayrıntıyı benzer biçimde yanlış hatırlaması, popüler kullanımda Mandela etkisi olarak adlandırılır. Bu durum ortak bir anının mutlaka doğru olduğunu göstermez."
+    },
+    {
+      "key": "legacy-10021",
+      "course": "Tarih",
+      "title": "kızaklar",
+      "text": "Mısır piramitlerinin inşasında ağır taş blokların taşınması için tekerlek yerine ağırlıklı olarak kızaklar kullanılmıştır."
+    },
+    {
+      "key": "legacy-10022",
+      "course": "Mimari",
+      "title": "genleştiği",
+      "text": "Eiffel Kulesi, yaz aylarında sıcaklığın etkisiyle metal genleştiği için 15 cm'ye kadar uzayabilir."
+    },
+    {
+      "key": "legacy-10023",
+      "course": "Felsefe",
+      "title": "Descartes",
+      "text": "Rene Descartes'in ünlü 'Düşünüyorum, öyleyse varım' sözü, modern Batı felsefesinin temel taşlarından biridir."
+    },
+    {
+      "key": "legacy-10024",
+      "course": "Biyoloji",
+      "title": "206",
+      "text": "Yetişkin insan iskeletinde tipik olarak 206 kemik bulunur. Büyüme sırasında bazı kemikler kaynaşır; kemik sayısında bireysel farklılıklar da olabilir."
+    },
+    {
+      "key": "legacy-10025",
+      "course": "Coğrafya",
+      "title": "tuzludur",
+      "text": "Lut Gölü çok tuzludur; bu nedenle suyunun yoğunluğu sıradan tatlı sudan yüksektir. Yüksek yoğunluk, insanın yüzeyde kalmasını kolaylaştırır."
+    },
+    {
+      "key": "legacy-10027",
+      "course": "Edebiyat",
+      "title": "Eylül",
+      "text": "Türk edebiyatındaki ilk psikolojik roman denemesi Mehmet Rauf'un yazdığı 'Eylül' adlı eserdir."
+    },
+    {
+      "key": "legacy-10028",
+      "course": "Sanat",
+      "title": "ölümünden",
+      "text": "Vincent Van Gogh hayattayken çok az eser satabilmiş, asıl ününe ölümünden sonra kavuşmuştur."
+    },
+    {
+      "key": "legacy-10030",
+      "course": "Tarih",
+      "title": "Sakarya",
+      "text": "Mustafa Kemal Atatürk'e 'Gazi' unvanı ve 'Mareşal' rütbesi, Sakarya Meydan Muharebesi sonrasında verilmiştir."
+    },
+    {
+      "key": "legacy-10034",
+      "course": "Coğrafya",
+      "title": "Amazon",
+      "text": "Amazon Yağmur Ormanları, dünyanın en büyük tropikal yağmur ormanıdır. Güney Amerika’da geniş bir alana yayılan bu ekosistem yüksek biyolojik çeşitlilik barındırır."
+    },
+    {
+      "key": "legacy-10036",
+      "course": "Tarih",
+      "title": "Göbeklitepe",
+      "text": "Şanlıurfa'da bulunan Göbeklitepe, Mısır Piramitlerinden ve Stonehenge'den binlerce yıl daha eskidir."
+    },
+    {
+      "key": "legacy-10037",
+      "course": "Edebiyat",
+      "title": "Prens",
+      "text": "Dünyada en çok dile çevrilen kitaplardan biri Antoine de Saint-Exupéry'nin 'Küçük Prens' adlı eseridir."
+    },
+    {
+      "key": "legacy-10038",
+      "course": "Teknoloji",
+      "title": "Lovelace",
+      "text": "İlk bilgisayar programcısı olarak, 1800'lü yıllarda yaşamış olan Ada Lovelace kabul edilir."
+    },
+    {
+      "key": "legacy-10041",
+      "course": "Fizik",
+      "title": "Dolanıklık",
+      "text": "Kuantum Dolanıklık: Dolanık iki parçacığın ölçüm sonuçları birbiriyle ilişkilidir; ancak bu yolla bilgi ışıktan hızlı iletilemez."
+    },
+    {
+      "key": "legacy-10042",
+      "course": "Tarih",
+      "title": "1215",
+      "text": "1215 yılında İngiltere’de kabul edilen Magna Carta, kralın yetkilerine sınırlar getiren tarihsel bir belgedir. Başlangıçta özellikle kral ile baronlar arasındaki anlaşmazlıklarla ilişkiliydi."
+    },
+    {
+      "key": "legacy-10043",
+      "course": "Biyoloji",
+      "title": "bağımsız",
+      "text": "Bukalemunlar sadece renk değiştirmekle kalmaz, aynı zamanda iki gözlerini birbirinden bağımsız olarak farklı yönlere hareket ettirebilirler."
+    },
+    {
+      "key": "legacy-10045",
+      "course": "Coğrafya",
+      "title": "Atacama",
+      "text": "Dünyanın en kurak yerlerinden biri olan Şili'deki Atacama Çölü'nün bazı bölgelerinde onlarca yıl boyunca ölçülebilir yağış kaydedilmemiştir."
+    },
+    {
+      "key": "legacy-10047",
+      "course": "Psikoloji",
+      "title": "Bilişsel",
+      "text": "Bilişsel Çelişki (Cognitive Dissonance), inançlarımızla eylemlerimiz uyuşmadığında hissettiğimiz yoğun zihinsel rahatsızlıktır."
+    },
+    {
+      "key": "legacy-10048",
+      "course": "Astronomi",
+      "title": "Jüpiter",
+      "text": "Jüpiter'in üzerindeki 'Büyük Kırmızı Leke', Dünya'dan bile daha büyük olan ve yüzyıllardır devam eden devasa bir fırtınadır."
+    },
+    {
+      "key": "legacy-10049",
+      "course": "Tarih",
+      "title": "330",
+      "text": "I. Konstantin, mevcut Byzantion kentini genişleterek 330 yılında Konstantinopolis adıyla Roma İmparatorluğu’nun yeni başkenti olarak açmıştır."
+    },
+    {
+      "key": "legacy-10050",
+      "course": "Coğrafya",
+      "title": "11",
+      "text": "Nil Nehri yaklaşık 6.650 km ile dünyanın en uzun nehirlerinden biridir; havzası 11 ülkeye yayılır."
+    },
+    {
+      "key": "legacy-10051",
+      "course": "Fizik",
+      "title": "suda",
+      "text": "Ses dalgaları suda, havadakine göre yaklaşık 4,5 kat daha hızlı yayılır."
+    },
+    {
+      "key": "legacy-10052",
+      "course": "Kimya",
+      "title": "Mendeleyev",
+      "text": "Periyodik tabloyu 1869'da Dmitri Mendeleyev düzenlemiş ve o dönemde henüz bulunmamış elementlerin yerlerini boş bırakmıştır."
+    },
+    {
+      "key": "legacy-10053",
+      "course": "Matematik",
+      "title": "irrasyoneldir",
+      "text": "Pi sayısı (π) irrasyoneldir: virgülden sonra sonsuza kadar tekrar etmeyen bir rakam dizisi olarak devam eder."
+    },
+    {
+      "key": "legacy-10054",
+      "course": "Biyoloji",
+      "title": "deridir",
+      "text": "İnsan vücudundaki en büyük organ deridir; yetişkin bir insanda yaklaşık 1,5-2 metrekare alan kaplar."
+    },
+    {
+      "key": "legacy-10055",
+      "course": "Astronomi",
+      "title": "Olympus",
+      "text": "Güneş Sistemi'nin en büyük volkanı Mars'taki Olympus Mons'tur; yüksekliği yaklaşık 22 kilometredir."
+    },
+    {
+      "key": "legacy-10056",
+      "course": "Psikoloji",
+      "title": "Aralıklı",
+      "text": "Aralıklı tekrar etkisi: Bir bilgiyi tek seferde ezberlemek yerine günlere yayarak tekrar etmek, kalıcılığı belirgin biçimde artırır."
+    },
+    {
+      "key": "legacy-10057",
+      "course": "Edebiyat",
+      "title": "Karabibik",
+      "text": "Nabizade Nazım’ın Karabibik adlı uzun hikâyesi, Türk edebiyatında köy yaşamını konu alan anlatıların öncülerindendir."
+    },
+    {
+      "key": "legacy-10059",
+      "course": "Felsefe",
+      "title": "Mağara",
+      "text": "Platon’un Mağara alegorisinde, yalnızca duvardaki gölgeleri gören mahkûmlar bunları gerçek sanır. Alegori, görünüş ile bilgi arasındaki ilişkiyi tartışır."
+    },
+    {
+      "key": "legacy-10061",
+      "course": "Müzik",
+      "title": "çelik",
+      "text": "Modern bir piyanoda genellikle 220'nin üzerinde çelik tel bulunur; ses, keçeyle kaplı çekiçlerin tellere vurmasıyla oluşur."
+    },
+    {
+      "key": "legacy-10063",
+      "course": "Müzecilik",
+      "title": "Hümayun",
+      "text": "Türkiye'nin ilk müzelerinden Müze-i Hümayun, 19. yüzyılda İstanbul'da kurulmuş ve bugünkü İstanbul Arkeoloji Müzeleri'nin temelini atmıştır."
+    },
+    {
+      "key": "legacy-10064",
+      "course": "Teknoloji",
+      "title": "1969",
+      "text": "ARPANET üzerinden ilk bilgisayarlar arası mesaj 1969 yılında gönderildi. LOGIN komutu iletilmek istenirken bağlantı kesildiği için ilk denemede yalnız LO harfleri ulaştı."
+    },
+    {
+      "key": "legacy-10065",
+      "course": "Mimari",
+      "title": "sivri",
+      "text": "Gotik mimaride sivri kemer, uçan payanda ve kaburga tonoz kullanılır; bu sayede duvarlar incelir, pencereler büyür."
+    },
+    {
+      "key": "legacy-10066",
+      "course": "Tarih",
+      "title": "çivi",
+      "text": "Yazının bulunuşu tarih devirlerinin başlangıcı sayılır; Sümerler çivi yazısını yaklaşık MÖ 3200'lerde geliştirmiştir."
+    },
+    {
+      "key": "legacy-10067",
+      "course": "Biyoloji",
+      "title": "haplodiploidi",
+      "text": "Arı kolonilerinde erkek arılar döllenmemiş yumurtalardan gelişir; bu sisteme haplodiploidi denir."
+    },
+    {
+      "key": "legacy-10068",
+      "course": "Psikoloji",
+      "title": "melatonin",
+      "text": "Akşam saatlerinde yoğun ışık, özellikle kısa dalga boylu ışık, melatonin salgısını baskılayabilir. Etki, ışığın şiddetine, süresine ve maruz kalınan saate bağlıdır."
+    },
+    {
+      "key": "legacy-10069",
+      "course": "Tarih",
+      "title": "1071",
+      "text": "Malazgirt Meydan Muharebesi 1071 yılında Alparslan komutasındaki Selçuklular ile Bizans arasında yapılmıştır."
+    },
+    {
+      "key": "legacy-10070",
+      "course": "Tarih",
+      "title": "1453",
+      "text": "İstanbul’un fethi 1453 yılında gerçekleşmiştir. Bu tarih, Avrupa tarihi için kullanılan yaygın dönemlendirmelerden birinde Orta Çağ’ın sonu olarak alınır."
+    },
+    {
+      "key": "legacy-10071",
+      "course": "Tarih",
+      "title": "1789",
+      "text": "Fransız İhtilali 1789'da başlamış ve özgürlük, eşitlik, kardeşlik fikirlerinin yayılmasına yol açmıştır."
+    },
+    {
+      "key": "legacy-10072",
+      "course": "Tarih",
+      "title": "Lozan",
+      "text": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalanmış ve Türkiye'nin bağımsızlığı uluslararası alanda tanınmıştır."
+    },
+    {
+      "key": "legacy-10073",
+      "course": "Tarih",
+      "title": "Osman",
+      "text": "Osmanlı Devleti'nin kurucusu kabul edilen kişi Osman Bey'dir."
+    },
+    {
+      "key": "legacy-10074",
+      "course": "Tarih",
+      "title": "Samsun",
+      "text": "Mustafa Kemal'in 19 Mayıs 1919'da Samsun'a çıkışı, Kurtuluş Savaşı'nın başlangıcı kabul edilir."
+    },
+    {
+      "key": "legacy-10075",
+      "course": "Tarih",
+      "title": "1915",
+      "text": "Çanakkale Kara Savaşları 1915 yılında yaşanmış ve Osmanlı Devleti'nin büyük bir savunma başarısıyla sonuçlanmıştır."
+    },
+    {
+      "key": "legacy-10076",
+      "course": "Coğrafya",
+      "title": "Ağrı",
+      "text": "Türkiye'nin en yüksek dağı olan Ağrı Dağı, yaklaşık 5.137 metre yüksekliğindedir."
+    },
+    {
+      "key": "legacy-10077",
+      "course": "Coğrafya",
+      "title": "Kızılırmak",
+      "text": "Sınırları içinde en uzun akan nehir olan Kızılırmak, yaklaşık 1.355 kilometre uzunluğundadır."
+    },
+    {
+      "key": "legacy-10078",
+      "course": "Coğrafya",
+      "title": "Pasifik",
+      "text": "Dünyanın en büyük okyanusu, yüzeyin yaklaşık üçte birini kaplayan Pasifik Okyanusu'dur."
+    },
+    {
+      "key": "legacy-10079",
+      "course": "Coğrafya",
+      "title": "Ekvator",
+      "text": "Ekvator çizgisi 0 derece enlemdir ve Dünya'yı Kuzey ve Güney Yarımküre olarak ikiye böler."
+    },
+    {
+      "key": "legacy-10080",
+      "course": "Coğrafya",
+      "title": "And",
+      "text": "Karalardaki en uzun dağ silsilesi olan And Dağları, Güney Amerika'nın batı kıyısı boyunca uzanır."
+    },
+    {
+      "key": "legacy-10081",
+      "course": "Coğrafya",
+      "title": "Van",
+      "text": "Türkiye'nin yüzölçümü en büyük gölü olan Van Gölü'nün suyu sodalıdır; bu yüzden yalnızca inci kefali gibi çok az balık yaşar."
+    },
+    {
+      "key": "legacy-10082",
+      "course": "Vatandaşlık",
+      "title": "1923",
+      "text": "Cumhuriyet, 29 Ekim 1923'te ilan edilmiş ve ilk Cumhurbaşkanı Mustafa Kemal Atatürk olmuştur."
+    },
+    {
+      "key": "legacy-10084",
+      "course": "Vatandaşlık",
+      "title": "600",
+      "text": "2017 Anayasa değişikliği sonrasında Türkiye Büyük Millet Meclisi'ndeki milletvekili sayısı 600 olmuştur."
+    },
+    {
+      "key": "legacy-10085",
+      "course": "Vatandaşlık",
+      "title": "Danıştay",
+      "text": "Danıştay, idari yargının en yüksek mahkemesidir."
+    },
+    {
+      "key": "legacy-10086",
+      "course": "Vatandaşlık",
+      "title": "18",
+      "text": "Milletvekili seçilebilmek için gereken yaş sınırı, 2017 değişikliğiyle 18'e indirilmiştir."
+    },
+    {
+      "key": "legacy-10087",
+      "course": "Müzecilik",
+      "title": "1924",
+      "text": "Topkapı Sarayı, Cumhuriyet'in ilk yıllarında, 1924'te müzeye dönüştürülmüştür."
+    },
+    {
+      "key": "legacy-10088",
+      "course": "Müzecilik",
+      "title": "ICOM",
+      "text": "Uluslararası Müzeler Konseyi'nin kısa adı ICOM'dur ve her yıl 18 Mayıs'ta Dünya Müzeler Günü kutlanır."
+    },
+    {
+      "key": "legacy-10089",
+      "course": "Müzecilik",
+      "title": "Louvre",
+      "text": "Dünyanın en çok ziyaret edilen müzelerinden biri, Mona Lisa'ya ev sahipliği yapan Louvre'dur."
+    },
+    {
+      "key": "legacy-10090",
+      "course": "Müzecilik",
+      "title": "önleyici",
+      "text": "Müzelerde eserleri zarardan korumak için ışık, nem ve sıcaklığı sürekli kontrol etmeye önleyici koruma denir."
+    },
+    {
+      "key": "legacy-10091",
+      "course": "Müzecilik",
+      "title": "envanter",
+      "text": "Müzelerde her eserin kimlik ve kaynak bilgilerinin düzenli biçimde kaydedildiği sisteme envanter denir."
+    },
+    {
+      "key": "legacy-10092",
+      "course": "Edebiyat",
+      "title": "gazeldir",
+      "text": "Divan edebiyatında aşk ve güzellik gibi konuları işleyen yaygın nazım biçimlerinden biri gazeldir."
+    },
+    {
+      "key": "legacy-10093",
+      "course": "Edebiyat",
+      "title": "ilahilerle",
+      "text": "Yunus Emre, halk diliyle yazdığı ilahilerle tanınan Türk mutasavvıf şairdir."
+    },
+    {
+      "key": "legacy-10094",
+      "course": "Edebiyat",
+      "title": "Göktürkler",
+      "text": "Göktürkler tarafından dikilen Orhun Yazıtları, Türkçenin bilinen ilk yazılı belgeleri arasındadır."
+    },
+    {
+      "key": "legacy-10095",
+      "course": "Edebiyat",
+      "title": "Silistre",
+      "text": "Namık Kemal'in 'Vatan yahut Silistre' adlı eseri, vatan ve özgürlük temalarını işleyen ilk tiyatro eserlerimizdendir."
+    },
+    {
+      "key": "legacy-10096",
+      "course": "Edebiyat",
+      "title": "Hugo",
+      "text": "'Sefiller' adlı romanın yazarı, Fransız edebiyatının büyük ismi Victor Hugo'dur."
+    },
+    {
+      "key": "legacy-10097",
+      "course": "Edebiyat",
+      "title": "Feride",
+      "text": "Reşat Nuri Güntekin'in 'Çalıkuşu' romanının baş kahramanı Feride'dir."
+    },
+    {
+      "key": "legacy-10098",
+      "course": "Psikoloji",
+      "title": "psikanalizin",
+      "text": "Sigmund Freud, bilinçdışının davranışları etkilediğini savunan psikanalizin kurucusudur."
+    },
+    {
+      "key": "legacy-10099",
+      "course": "Psikoloji",
+      "title": "fizyolojik",
+      "text": "Maslow’un ihtiyaçlar hiyerarşisi kuramında fizyolojik ihtiyaçlar temel basamakta yer alır. Bu tarihsel model, her bireyin ihtiyaçlarını değişmez bir sırayla karşıladığını kanıtlamaz."
+    },
+    {
+      "key": "legacy-10100",
+      "course": "Psikoloji",
+      "title": "Piaget",
+      "text": "Piaget'ye göre çocuklar bilişsel gelişimde dört evreden geçer; ilk evre duyusal-motor dönemdir."
+    },
+    {
+      "key": "legacy-10101",
+      "course": "Psikoloji",
+      "title": "Skinner",
+      "text": "Skinner, davranışların pekiştirme ve ceza yoluyla şekillendiğini savunan edimsel koşullanma kuramını geliştirmiştir."
+    },
+    {
+      "key": "legacy-10102",
+      "course": "Psikoloji",
+      "title": "Stroop",
+      "text": "Stroop Etkisi'nde kelimenin anlamı ile yazıldığı renk uyuşmadığında, rengi söyleme süresi uzar."
+    },
+    {
+      "key": "legacy-10104",
+      "course": "Astronomi",
+      "title": "Venüs",
+      "text": "Güneş'e en yakın gezegen Merkür'dür; ancak Güneş Sistemi'nin en sıcak gezegeni Venüs'tür."
+    },
+    {
+      "key": "legacy-10105",
+      "course": "Astronomi",
+      "title": "sarmal",
+      "text": "Samanyolu, içinde Güneş Sistemi'nin de bulunduğu sarmal biçimli bir gökadadır."
+    },
+    {
+      "key": "legacy-10106",
+      "course": "Astronomi",
+      "title": "8",
+      "text": "Işık, Güneş'ten Dünya'ya yaklaşık 8 dakikada ulaşır."
+    },
+    {
+      "key": "legacy-10107",
+      "course": "Astronomi",
+      "title": "demir",
+      "text": "Mars'ın kırmızı rengi, yüzeyindeki demir oksit yani pastan kaynaklanır."
+    },
+    {
+      "key": "legacy-10108",
+      "course": "Astronomi",
+      "title": "buz",
+      "text": "Satürn'ün halkaları büyük oranda buz parçacıklarından oluşur."
+    },
+    {
+      "key": "legacy-10109",
+      "course": "Biyoloji",
+      "title": "karbondioksit",
+      "text": "Fotosentezde bitkiler karbondioksit ve suyu kullanarak glikoz ve oksijen üretir."
+    },
+    {
+      "key": "legacy-10110",
+      "course": "Biyoloji",
+      "title": "mitokondridir",
+      "text": "Hücrenin enerji santrali olarak bilinen organel mitokondridir."
+    },
+    {
+      "key": "legacy-10113",
+      "course": "Biyoloji",
+      "title": "Darwin",
+      "text": "Darwin, 1859'da yayımladığı Türlerin Kökeni adlı eserinde doğal seçilim kuramını açıklamıştır."
+    },
+    {
+      "key": "legacy-10114",
+      "course": "Biyoloji",
+      "title": "bezelye",
+      "text": "Mendel, bezelye bitkileriyle yaptığı deneylerle kalıtımın temel yasalarını ortaya koymuştur."
+    },
+    {
+      "key": "legacy-10115",
+      "course": "Sanat",
+      "title": "Milano",
+      "text": "Leonardo da Vinci'nin Son Akşam Yemeği adlı duvar resmi, Milano'daki bir manastırın yemekhanesindedir."
+    },
+    {
+      "key": "legacy-10116",
+      "course": "Sanat",
+      "title": "Kübizm",
+      "text": "Pablo Picasso, Kübizm akımının öncülerinden biridir."
+    },
+    {
+      "key": "legacy-10117",
+      "course": "Sanat",
+      "title": "Empresyonizm",
+      "text": "Claude Monet'nin İzlenim, Gün Doğumu tablosu, Empresyonizm akımına adını vermiştir."
+    },
+    {
+      "key": "legacy-10118",
+      "course": "Sanat",
+      "title": "İtalya",
+      "text": "Rönesans, 14. yüzyılda İtalya'da başlayan ve antik kültüre dönüşü öne çıkaran sanat hareketidir."
+    },
+    {
+      "key": "legacy-10119",
+      "course": "Sanat",
+      "title": "Sürrealizm",
+      "text": "Salvador Dalí gibi ressamların öncülüğünü yaptığı Sürrealizm, rüyaları ve bilinçdışını resme taşır."
+    },
+    {
+      "key": "legacy-10120",
+      "course": "Felsefe",
+      "title": "İskender",
+      "text": "Aristoteles, Makedonya Kralı Büyük İskender'in hocası olmuştur."
+    },
+    {
+      "key": "legacy-10121",
+      "course": "Felsefe",
+      "title": "eleştiricilik",
+      "text": "Kant'a göre bilgi hem deneyimden hem de aklın kendi kategorilerinden doğar; bu görüşe eleştiricilik denir."
+    },
+    {
+      "key": "legacy-10122",
+      "course": "Felsefe",
+      "title": "Thales",
+      "text": "Antik Yunan düşüncesinin öncülerinden Thales, doğadaki varlıkların temel ilkesini suyla açıklamıştır."
+    },
+    {
+      "key": "legacy-10123",
+      "course": "Felsefe",
+      "title": "ebelik",
+      "text": "Sokrates'in sorularla doğruyu ortaya çıkaran yöntemine ebelik yöntemi denir."
+    },
+    {
+      "key": "legacy-10124",
+      "course": "Felsefe",
+      "title": "Nietzsche",
+      "text": "Nietzsche, 'Tanrı öldü' sözüyle geleneksel değerlerin çöküşüne dikkat çekmiştir."
+    },
+    {
+      "key": "legacy-10125",
+      "course": "Fizik",
+      "title": "eylemsizlik",
+      "text": "Newton’un birinci yasasındaki eylemsizlik ilkesine göre, bir cisme etki eden net dış kuvvet sıfırsa cisim durgunluğunu veya sabit hızlı doğrusal hareketini korur."
+    },
+    {
+      "key": "legacy-10126",
+      "course": "Fizik",
+      "title": "amperdir",
+      "text": "Elektrik akımının birimi amperdir."
+    },
+    {
+      "key": "legacy-10127",
+      "course": "Fizik",
+      "title": "boşlukta",
+      "text": "Ses dalgalarının ilerleyebilmesi için bir ortam gerekir; bu yüzden ses boşlukta yayılamaz."
+    },
+    {
+      "key": "legacy-10128",
+      "course": "Fizik",
+      "title": "Einstein",
+      "text": "Einstein'ın görelilik kuramına göre kütle ve enerji denktir; bu ilişki E=mc² ile ifade edilir."
+    },
+    {
+      "key": "legacy-10129",
+      "course": "Fizik",
+      "title": "kelvindir",
+      "text": "Sıcaklığın SI birimi kelvindir."
+    },
+    {
+      "key": "legacy-10130",
+      "course": "Fizik",
+      "title": "kırılma",
+      "text": "Işığın iki ortam arasında yayılma hızı değiştiğinde, eğik gelişte yönünün de değişmesine kırılma denir. Yüzeye dik gelen ışının doğrultusu değişmeyebilir."
+    },
+    {
+      "key": "legacy-10131",
+      "course": "Kimya",
+      "title": "hidrojendir",
+      "text": "Periyodik tabloda atom numarası 1 olan element hidrojendir."
+    },
+    {
+      "key": "legacy-10133",
+      "course": "Kimya",
+      "title": "sodyum",
+      "text": "Sofra tuzunun kimyasal adı sodyum klorürdür."
+    },
+    {
+      "key": "legacy-10134",
+      "course": "Kimya",
+      "title": "Au",
+      "text": "Altının simgesi Au, gümüşün simgesi Ag'dir."
+    },
+    {
+      "key": "legacy-10135",
+      "course": "Kimya",
+      "title": "oksijen",
+      "text": "Demirin paslanması, demirin oksijen ve nemle tepkimeye girmesi sonucu oluşur."
+    },
+    {
+      "key": "legacy-10136",
+      "course": "Kimya",
+      "title": "süblimleşme",
+      "text": "Katı bir maddenin sıvı hale geçmeden doğrudan gaz hale geçmesine süblimleşme denir."
+    },
+    {
+      "key": "legacy-10137",
+      "course": "Matematik",
+      "title": "Pisagor",
+      "text": "Dik üçgende hipotenüsün karesinin dik kenarların kareleri toplamına eşit olduğunu söyleyen teoreme Pisagor teoremi denir."
+    },
+    {
+      "key": "legacy-10138",
+      "course": "Matematik",
+      "title": "çapına",
+      "text": "Bir dairenin çevresinin çapına oranı pi sayısını verir."
+    },
+    {
+      "key": "legacy-10139",
+      "course": "Matematik",
+      "title": "2",
+      "text": "En küçük asal sayı 2'dir; 1 asal sayı kabul edilmez."
+    },
+    {
+      "key": "legacy-10140",
+      "course": "Matematik",
+      "title": "180",
+      "text": "Öklid düzleminde bir üçgenin iç açıları toplamı 180 derecedir. Eğri yüzeylerde bu toplam farklı olabilir."
+    },
+    {
+      "key": "legacy-10141",
+      "course": "Matematik",
+      "title": "Fibonacci",
+      "text": "Fibonacci dizisinde ilk iki terimden sonraki her terim, önceki iki terimin toplamıdır. Yaygın bir başlangıç 0 ve 1 ile kurulur."
+    },
+    {
+      "key": "legacy-10142",
+      "course": "Matematik",
+      "title": "sıfırıncı",
+      "text": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1'e eşittir."
+    },
+    {
+      "key": "legacy-10143",
+      "course": "Tıp",
+      "title": "femurdur",
+      "text": "İnsan vücudundaki en uzun kemik, uyluk kemiği olan femurdur."
+    },
+    {
+      "key": "legacy-10145",
+      "course": "Tıp",
+      "title": "kulakçık",
+      "text": "Kalp dört odacıktan oluşur: iki kulakçık ve iki karıncık."
+    },
+    {
+      "key": "legacy-10146",
+      "course": "Tıp",
+      "title": "Fleming",
+      "text": "Penisilin, 1928'de Alexander Fleming tarafından tesadüfen keşfedilmiş ilk antibiyotiklerdendir."
+    },
+    {
+      "key": "legacy-10147",
+      "course": "Tıp",
+      "title": "pankreasta",
+      "text": "İnsülin hormonu pankreasta üretilir ve kan şekerini düşürür."
+    },
+    {
+      "key": "legacy-10148",
+      "course": "Tıp",
+      "title": "Jenner",
+      "text": "Edward Jenner, 1796'da çiçek hastalığına karşı ilk aşıyı geliştirmiştir."
+    },
+    {
+      "key": "legacy-10149",
+      "course": "Müzik",
+      "title": "Mozart",
+      "text": "Mozart, Eine kleine Nachtmusik eseriyle tanınan Klasik dönem bestecisidir."
+    },
+    {
+      "key": "legacy-10150",
+      "course": "Müzik",
+      "title": "Vivaldi",
+      "text": "Dört Mevsim eserinin bestecisi İtalyan Vivaldi'dir."
+    },
+    {
+      "key": "legacy-10151",
+      "course": "Müzik",
+      "title": "yaylı",
+      "text": "Keman, viyola, çello ve kontrabas yaylı çalgılar ailesindendir."
+    },
+    {
+      "key": "legacy-10152",
+      "course": "Müzik",
+      "title": "forte",
+      "text": "Müzikte forte güçlü, piano ise hafif çalmayı ifade eden bir terimdir."
+    },
+    {
+      "key": "legacy-10153",
+      "course": "Müzik",
+      "title": "Bağlama",
+      "text": "Bağlama, Türk halk müziğinin en yaygın telli çalgısıdır."
+    },
+    {
+      "key": "legacy-10154",
+      "course": "Mimari",
+      "title": "Selimiye",
+      "text": "Mimar Sinan'ın kendi ifadesiyle ustalık eseri Edirne'deki Selimiye Camii'dir."
+    },
+    {
+      "key": "legacy-10155",
+      "course": "Mimari",
+      "title": "537",
+      "text": "Ayasofya, 537 yılında Bizans İmparatoru I. Justinianus döneminde tamamlanmıştır."
+    },
+    {
+      "key": "legacy-10156",
+      "course": "Mimari",
+      "title": "Pisa",
+      "text": "İtalya'daki Pisa Kulesi, zemini yumuşak olduğu için inşası sırasında eğilmeye başlamış bir çan kulesidir."
+    },
+    {
+      "key": "legacy-10157",
+      "course": "Mimari",
+      "title": "savunma",
+      "text": "Çin Seddi, kuzeyden gelebilecek saldırılara karşı yüzyıllar boyunca inşa edilmiş devasa bir savunma yapısıdır."
+    },
+    {
+      "key": "legacy-10158",
+      "course": "Mimari",
+      "title": "süslü",
+      "text": "Barok mimari, süslü ve dramatik biçimleriyle 17. yüzyıl Avrupa'sında öne çıkmıştır."
+    },
+    {
+      "key": "legacy-10159",
+      "course": "Teknoloji",
+      "title": "1989",
+      "text": "World Wide Web, 1989'da Tim Berners-Lee tarafından önerilmiştir."
+    },
+    {
+      "key": "legacy-10160",
+      "course": "Teknoloji",
+      "title": "işlemci",
+      "text": "Komutları işleyen ve bilgisayarın beyni olarak anılan donanım parçasına işlemci denir."
+    },
+    {
+      "key": "legacy-10161",
+      "course": "Teknoloji",
+      "title": "paketler",
+      "text": "İnternette veriler, küçük parçalara bölünerek paketler halinde iletilir."
+    },
+    {
+      "key": "legacy-10162",
+      "course": "Teknoloji",
+      "title": "şifrelenerek",
+      "text": "HTTPS'teki S harfi, bağlantının şifrelenerek güvenli hale getirildiğini gösterir."
+    },
+    {
+      "key": "legacy-10163",
+      "course": "Teknoloji",
+      "title": "öğrenmesi",
+      "text": "Verilerdeki örüntülerden yararlanarak bir görevi yerine getiren modeller geliştirilmesine makine öğrenmesi denir. Başarı, kullanılan veri ve öğrenme yöntemine bağlıdır."
+    },
+    {
+      "key": "legacy-10164",
+      "course": "Teknoloji",
+      "title": "bayt",
+      "text": "Bilgisayarda 8 bitlik veri bloğuna bayt denir."
+    },
+    {
+      "key": "science-astronomi-astronomik-birim",
+      "course": "Astronomi",
+      "title": "Astronomik birim",
+      "text": "Güneş Sistemi içindeki uzaklıkları anlatırken astronomik birim kullanılır. Bir astronomik birim yaklaşık 150 milyon kilometredir."
+    },
+    {
+      "key": "science-astronomi-isik-yili",
+      "course": "Astronomi",
+      "title": "Işık yılı",
+      "text": "Işık yılı bir zaman ölçüsü değil, uzaklık birimidir. Işığın boşlukta bir yılda aldığı yolu ifade eder."
+    },
+    {
+      "key": "science-astronomi-yildiz-paralaksi",
+      "course": "Astronomi",
+      "title": "Yıldız paralaksı",
+      "text": "Dünya yörüngesinin farklı noktalarından bakıldığında yakın yıldızın uzak yıldızlara göre görünen konumu değişir. Bu küçük açısal kaymaya paralaks denir."
+    },
+    {
+      "key": "science-astronomi-ay-evreleri",
+      "course": "Astronomi",
+      "title": "Ay'ın evreleri",
+      "text": "Ay'ın evreleri, Güneş'in aydınlattığı yarım kürenin Dünya'dan görülen kısmının değişmesiyle oluşur. Normal evrelerin nedeni Dünya'nın gölgesi değildir."
+    },
+    {
+      "key": "science-astronomi-gunes-tutulmasi",
+      "course": "Astronomi",
+      "title": "Güneş tutulması",
+      "text": "Güneş tutulmasında Ay, Dünya ile Güneş arasına girer. Ay'ın gölgesinin düştüğü bölgelerden Güneş'in bir kısmı ya da tamamı örtülmüş görünür."
+    },
+    {
+      "key": "science-astronomi-ay-tutulmasi",
+      "course": "Astronomi",
+      "title": "Ay tutulması",
+      "text": "Ay tutulmasında Dünya, Güneş ile Ay arasına girer. Ay, Dünya'nın gölgesinden geçerken yüzeyi kararır veya kızılımsı görünebilir."
+    },
+    {
+      "key": "science-astronomi-kutlecekim-kilidi",
+      "course": "Astronomi",
+      "title": "Kütleçekim kilidi",
+      "text": "Ay'ın kendi ekseni etrafındaki dönüş süresi, Dünya çevresindeki dolanma süresine eşittir. Kütleçekim kilidi sayesinde Ay bize yaklaşık aynı yüzünü gösterir."
+    },
+    {
+      "key": "science-astronomi-gelgit",
+      "course": "Astronomi",
+      "title": "Gelgitin kaynağı",
+      "text": "Okyanus gelgitlerinin temel nedeni Ay'ın ve Güneş'in kütleçekim etkilerinin Dünya'nın farklı noktalarında farklı olmasıdır. Dünya'ya daha yakın olan Ay'ın gelgit etkisi daha büyüktür."
+    },
+    {
+      "key": "science-astronomi-kuyrukluyildiz",
+      "course": "Astronomi",
+      "title": "Kuyruklu yıldız kuyruğu",
+      "text": "Kuyruklu yıldızın iyon kuyruğu Güneş'ten uzağa yönelir. Güneş rüzgârı bu kuyruğun yönünü belirler; kuyruk her zaman cismin gidiş yönünün tersi olmak zorunda değildir."
+    },
+    {
+      "key": "science-astronomi-efemeris-ekliptik",
+      "course": "Astronomi",
+      "title": "Ekliptik",
+      "text": "Güneş'in gökyüzünde bir yıl boyunca izlediği görünen yola ekliptik denir. Bu yol, Dünya'nın Güneş çevresindeki yörünge düzleminin gökküredeki izidir."
+    },
+    {
+      "key": "science-astronomi-kepler-ellips",
+      "course": "Astronomi",
+      "title": "Kepler'in elips yasası",
+      "text": "Kepler'in birinci yasasına göre gezegenler Güneş çevresinde elips biçimli yörüngelerde dolanır. Güneş, elipsin iki odağından birindedir."
+    },
+    {
+      "key": "science-astronomi-kepler-alan",
+      "course": "Astronomi",
+      "title": "Kepler'in alan yasası",
+      "text": "Kepler'in ikinci yasasında, gezegeni Güneş'e bağlayan çizgi eşit zaman aralıklarında eşit alanlar tarar. Bu nedenle gezegen Güneş'e yakınken daha hızlı hareket eder."
+    },
+    {
+      "key": "science-astronomi-kozmolojik-kirmizi",
+      "course": "Astronomi",
+      "title": "Kozmolojik kırmızıya kayma",
+      "text": "Evren genişlerken çok uzak gökadalardan gelen ışığın dalga boyu uzar. Bu kozmolojik kırmızıya kayma, evrenin genişlemesine ilişkin önemli gözlemlerden biridir."
+    },
+    {
+      "key": "science-astronomi-yildiz-spektrum",
+      "course": "Astronomi",
+      "title": "Yıldız tayfı",
+      "text": "Bir yıldızın ışığındaki tayf çizgileri, atmosferindeki elementleri belirlemeye yardımcı olur. Farklı elementler belirli dalga boylarında ışığı soğurur veya yayar."
+    },
+    {
+      "key": "science-astronomi-bulutsu",
+      "course": "Astronomi",
+      "title": "Bulutsu",
+      "text": "Uzaydaki büyük gaz ve toz bulutlarına bulutsu denir. Bazı bulutsularda gazın kütleçekim etkisiyle yoğunlaşması yeni yıldızların oluşmasını sağlar."
+    },
+    {
+      "key": "science-astronomi-cift-yildiz",
+      "course": "Astronomi",
+      "title": "Çift yıldız sistemi",
+      "text": "Bir çift yıldız sisteminde iki yıldız ortak kütle merkezi çevresinde dolanır. Hareketlerinin ölçülmesi, yıldızların kütlelerini hesaplamaya yardımcı olabilir."
+    },
+    {
+      "key": "science-astronomi-radyo-teleskop",
+      "course": "Astronomi",
+      "title": "Radyo teleskobu",
+      "text": "Radyo teleskopları, gökcisimlerinden gelen radyo dalgaları üzerinde gözlem yapar. Çanak biçimli anten, sinyali alıcıya yönlendirerek görünür ışık dışındaki evreni incelemeyi sağlar."
+    },
+    {
+      "key": "science-astronomi-uyarlamali-optik",
+      "course": "Astronomi",
+      "title": "Uyarlamalı optik",
+      "text": "Yeryüzündeki teleskoplarda uyarlamalı optik, atmosferin görüntüde oluşturduğu bozulmayı azaltır. Biçimi hızla ayarlanabilen aynalar bu düzeltmede kullanılır."
+    },
+    {
+      "key": "science-astronomi-kozmik-mikrodalga",
+      "course": "Astronomi",
+      "title": "Kozmik mikrodalga arka plan",
+      "text": "Kozmik mikrodalga arka plan, erken evrenden kalan ve gökyüzünün her yönünden gelen ışınımdır. Evrenin geçmişte sıcak ve yoğun olduğuna ilişkin önemli kanıtlardan biridir."
+    },
+    {
+      "key": "science-astronomi-yorungede-serbest-dusus",
+      "course": "Astronomi",
+      "title": "Yörüngede serbest düşüş",
+      "text": "Uluslararası Uzay İstasyonu'ndaki astronotlar, istasyonla birlikte sürekli serbest düşüş halinde oldukları için ağırlıksızlık hisseder. Bu yükseklikte Dünya'nın kütleçekimi hâlâ etkilidir."
+    },
+    {
+      "key": "science-biyoloji-bitki-duvari",
+      "course": "Biyoloji",
+      "title": "Bitki hücre duvarı",
+      "text": "Bitkilerin hücre duvarında selüloz önemli bir yapısal bileşendir. Hücre zarının dışındaki bu duvar, hücreye destek ve biçim sağlar."
+    },
+    {
+      "key": "science-biyoloji-fosfolipit-zar",
+      "course": "Biyoloji",
+      "title": "Hücre zarı",
+      "text": "Hücre zarının temelini fosfolipit çift tabakası oluşturur. Suyu seven başlar dışa, sudan kaçınan kuyruklar ise tabakanın içine yönelir."
+    },
+    {
+      "key": "science-biyoloji-prokaryot",
+      "course": "Biyoloji",
+      "title": "Prokaryot hücre",
+      "text": "Prokaryot hücrelerde zarla çevrili bir çekirdek bulunmaz. Bakterilerde DNA, sitoplazmanın nükleoit denilen bölgesinde yer alır."
+    },
+    {
+      "key": "science-biyoloji-osmoz",
+      "course": "Biyoloji",
+      "title": "Osmoz",
+      "text": "Suyun seçici geçirgen bir zar üzerinden net hareketine osmoz denir. Diğer koşullar eşitken su, çözünmüş madde yoğunluğunun düşük olduğu taraftan yüksek olduğu tarafa yönelir."
+    },
+    {
+      "key": "science-biyoloji-aktif-tasima",
+      "course": "Biyoloji",
+      "title": "Aktif taşıma",
+      "text": "Hücre zarında aktif taşıma, bir maddenin yoğunluk veya elektrokimyasal gradyanına karşı taşınmasını sağlar. Bu süreç enerji gerektirir ve taşıyıcı proteinler kullanır."
+    },
+    {
+      "key": "science-biyoloji-mitoz",
+      "course": "Biyoloji",
+      "title": "Mitoz",
+      "text": "Mitoz, ökaryot hücrenin eşlenmiş kromozomlarını iki yeni çekirdeğe dağıtır. Normal koşullarda oluşan çekirdekler aynı kromozom sayısını taşır."
+    },
+    {
+      "key": "science-biyoloji-mayoz",
+      "course": "Biyoloji",
+      "title": "Mayoz",
+      "text": "Mayoz, eşeyli üremede kromozom sayısını yarıya indiren bölünmedir. Böylece döllenme sırasında iki üreme hücresi birleştiğinde türün kromozom sayısı korunabilir."
+    },
+    {
+      "key": "science-biyoloji-krossing-over",
+      "course": "Biyoloji",
+      "title": "Krossing over",
+      "text": "Mayozun ilk evrelerinde homolog kromozomların kardeş olmayan kromatitleri arasında parça değişimi olabilir. Krossing over, yeni gen kombinasyonları oluşturarak kalıtsal çeşitliliğe katkıda bulunur."
+    },
+    {
+      "key": "science-biyoloji-alel",
+      "course": "Biyoloji",
+      "title": "Alel",
+      "text": "Bir genin farklı sürümlerine alel denir. Eşeyli üreyen diploit bir canlı, belirli bir gen için genellikle biri anneden ve biri babadan gelen iki alel taşır."
+    },
+    {
+      "key": "science-biyoloji-kodon",
+      "course": "Biyoloji",
+      "title": "Kodon",
+      "text": "Haberci RNA üzerindeki üç nükleotitlik gruba kodon denir. Kodonlar protein üretiminde bir amino asidi veya dur sinyalini belirtir."
+    },
+    {
+      "key": "science-biyoloji-transkripsiyon",
+      "course": "Biyoloji",
+      "title": "Transkripsiyon",
+      "text": "DNA'daki bilginin bir RNA molekülüne aktarılmasına transkripsiyon denir. RNA polimeraz enzimi, DNA'nın bir zincirini kalıp olarak kullanır."
+    },
+    {
+      "key": "science-biyoloji-enzim",
+      "course": "Biyoloji",
+      "title": "Enzim ve aktivasyon enerjisi",
+      "text": "Enzimlerin varlığında aktivasyon enerjisi düşer ve tepkimeler daha hızlı gerçekleşir. Enzimler tepkimenin sonunda tüketilmedikleri için yeniden kullanılabilir."
+    },
+    {
+      "key": "science-biyoloji-denaturasyon",
+      "course": "Biyoloji",
+      "title": "Protein denatürasyonu",
+      "text": "Yüksek sıcaklık veya uygun olmayan pH, bir proteinin üç boyutlu yapısını bozabilir. Denatürasyon denen bu değişim, proteinin görevini kaybetmesine yol açabilir."
+    },
+    {
+      "key": "science-biyoloji-homeostazi",
+      "course": "Biyoloji",
+      "title": "Homeostazi",
+      "text": "Canlıların iç ortamlarını belirli sınırlar içinde tutmasına homeostazi denir. Vücut sıcaklığı ve su dengesinin düzenlenmesi bu sürece örnektir."
+    },
+    {
+      "key": "science-biyoloji-mutualizm",
+      "course": "Biyoloji",
+      "title": "Mutualizm",
+      "text": "İki farklı türün ilişkisinden her ikisinin de yarar sağladığı etkileşime mutualizm denir. Çiçeklerin tozlaşmasına yardım eden arıların nektar alması buna örnektir."
+    },
+    {
+      "key": "science-biyoloji-ayristiricilar",
+      "course": "Biyoloji",
+      "title": "Ayrıştırıcılar",
+      "text": "Ayrıştırıcı bakteriler ve mantarlar, ölü canlılardaki organik maddeleri parçalar. Böylece bazı mineral besinler yeniden ekosistemin kullanımına döner."
+    },
+    {
+      "key": "science-biyoloji-ureticiler",
+      "course": "Biyoloji",
+      "title": "Besin ağında üreticiler",
+      "text": "Besin ağındaki üreticiler, inorganik maddelerden organik besin oluşturabilen canlılardır. Yeşil bitkiler ve algler, ışık enerjisi kullanan üreticilere örnektir."
+    },
+    {
+      "key": "science-biyoloji-enerji-akisi",
+      "course": "Biyoloji",
+      "title": "Ekosistemde enerji akışı",
+      "text": "Ekosistemlerde enerji beslenme basamakları arasında aktarılırken bir bölümü ısı olarak çevreye yayılır. Bu yüzden enerji, maddeler gibi kapalı bir döngü yapmaz."
+    },
+    {
+      "key": "science-biyoloji-biyocesitlilik",
+      "course": "Biyoloji",
+      "title": "Biyoçeşitlilik",
+      "text": "Biyoçeşitlilik yalnızca tür sayısını anlatmaz. Genetik çeşitlilik, tür çeşitliliği ve ekosistem çeşitliliği birlikte bu kavramın kapsamındadır."
+    },
+    {
+      "key": "science-biyoloji-virus-konak",
+      "course": "Biyoloji",
+      "title": "Virüs ve konak hücre",
+      "text": "Virüsün çoğalabilmesi için konak hücre ve onun moleküler düzenekleri gereklidir. Virüsler hücre dışında kendi başlarına protein üretip bağımsız olarak çoğalamazlar."
+    },
+    {
+      "key": "science-biyoloji-bakteri-bolunme",
+      "course": "Biyoloji",
+      "title": "Bakterilerde ikiye bölünme",
+      "text": "Birçok bakteri, genetik maddesini kopyaladıktan sonra ikiye bölünme yoluyla çoğalır. Bu süreçte bir hücreden iki yeni hücre oluşur."
+    },
+    {
+      "key": "science-biyoloji-mantar-kitin",
+      "course": "Biyoloji",
+      "title": "Mantar hücre duvarı",
+      "text": "Mantarların hücre duvarında kitin bulunur. Bu özellik, hücre duvarının önemli bileşeni selüloz olan bitkilerden farklıdır."
+    },
+    {
+      "key": "science-biyoloji-liken",
+      "course": "Biyoloji",
+      "title": "Liken",
+      "text": "Liken, bir mantar ile fotosentez yapan alg veya siyanobakterinin birlikteliğidir. Fotosentetik ortak besin üretirken mantar koruyucu yapı ve su tutma desteği sağlar."
+    },
+    {
+      "key": "science-biyoloji-ksilem",
+      "course": "Biyoloji",
+      "title": "Ksilem",
+      "text": "Bitkilerde ksilem, köklerden alınan su ve mineral maddelerin taşınmasında görev alır. Odunsu gövdelerde mekanik destek sağlayan dokuların da önemli bölümünü oluşturur."
+    },
+    {
+      "key": "science-biyoloji-floem",
+      "course": "Biyoloji",
+      "title": "Floem",
+      "text": "Bitkilerde floem, yapraklarda üretilen şekerleri tüketen veya depolayan bölgelere taşır. Taşımanın yönü kaynağın ve şeker kullanan bölgenin konumuna bağlıdır."
+    },
+    {
+      "key": "science-biyoloji-stoma",
+      "course": "Biyoloji",
+      "title": "Stoma",
+      "text": "Yaprak yüzeyindeki stoma açıklıkları gaz alışverişini ve su buharı kaybını düzenler. İki bekçi hücresinin biçim değiştirmesi, açıklığın büyüyüp küçülmesini sağlar."
+    },
+    {
+      "key": "science-biyoloji-oksin-isik",
+      "course": "Biyoloji",
+      "title": "Işığa yönelme",
+      "text": "Bir bitki sürgününün ışığa yönelmesinde oksin hormonunun eşit olmayan dağılımı rol oynar. Gölge taraftaki hücrelerin daha fazla uzaması sürgünü ışığa doğru büker."
+    },
+    {
+      "key": "science-biyoloji-tozlasma",
+      "course": "Biyoloji",
+      "title": "Tozlaşma",
+      "text": "Çiçekli bitkilerde polenin erkek organdan dişi organın tepeciğine taşınmasına tozlaşma denir. Bu aktarım rüzgâr, su veya hayvanlarla gerçekleşebilir."
+    },
+    {
+      "key": "science-biyoloji-kurbaga-baskalasim",
+      "course": "Biyoloji",
+      "title": "Kurbağada başkalaşım",
+      "text": "Kurbağalar gelişirken iribaş evresinden erişkin biçime geçer. Başkalaşım sırasında bacaklar gelişir, kuyruk küçülür ve solunum yapıları değişir."
+    },
+    {
+      "key": "science-biyoloji-eklembacakli",
+      "course": "Biyoloji",
+      "title": "Eklem bacaklılar",
+      "text": "Böcekler, örümcekler ve kabuklular eklem bacaklılar grubundadır. Eklemli uzantıları ve büyüme sırasında değiştirdikleri dış iskeletleri bu grubun belirgin özellikleridir."
+    },
+    {
+      "key": "science-biyoloji-knidosit",
+      "course": "Biyoloji",
+      "title": "Sölenterlerde yakıcı hücre",
+      "text": "Denizanaları ve deniz şakayıkları, knidosit adı verilen özel hücreler taşır. Bu hücrelerdeki kapsüller av yakalama ve savunmada kullanılan bir iplik fırlatabilir."
+    },
+    {
+      "key": "science-fizik-ikinci-yasa",
+      "course": "Fizik",
+      "title": "Newton'un ikinci yasası",
+      "text": "Klasik mekanikte sabit kütleli bir cisme etki eden net kuvvet, kütle ile ivmenin çarpımına eşittir. Bu ilişki F = m · a biçiminde yazılır."
+    },
+    {
+      "key": "science-fizik-vektor",
+      "course": "Fizik",
+      "title": "Vektörel büyüklük",
+      "text": "Vektörel büyüklükler hem büyüklük hem yön bilgisi taşır. Kuvvet ve hız vektöreldir; sıcaklık ve kütle ise skalerdir."
+    },
+    {
+      "key": "science-fizik-is",
+      "course": "Fizik",
+      "title": "Mekanik iş",
+      "text": "Sabit bir kuvvetin yaptığı iş, kuvvet ile yer değiştirme vektörlerinin skaler çarpımıdır. Kuvvet yer değiştirmeye dikse bu kuvvetin yaptığı mekanik iş sıfırdır."
+    },
+    {
+      "key": "science-fizik-kinetik-enerji",
+      "course": "Fizik",
+      "title": "Kinetik enerji",
+      "text": "Klasik mekanikte bir cismin kinetik enerjisi hızının karesiyle orantılıdır. Kütlesi değişmeden hızı iki katına çıkarsa kinetik enerjisi dört katına çıkar."
+    },
+    {
+      "key": "science-fizik-hooke",
+      "course": "Fizik",
+      "title": "Hooke yasası",
+      "text": "Bir yayın esneklik sınırı içinde uyguladığı geri çağırıcı kuvvet, uzama veya sıkışma miktarıyla orantılıdır. Hooke yasası bu ilişkiyi F = −k · x biçiminde ifade eder."
+    },
+    {
+      "key": "science-fizik-enerji-korunumu",
+      "course": "Fizik",
+      "title": "Enerjinin korunumu",
+      "text": "Yalıtılmış bir sistemde toplam enerji korunur. Enerji hareket, potansiyel veya iç enerji gibi farklı biçimler arasında dönüşebilir."
+    },
+    {
+      "key": "science-fizik-momentum",
+      "course": "Fizik",
+      "title": "Momentumun korunumu",
+      "text": "Bir sisteme etki eden toplam dış kuvvet sıfırsa sistemin toplam momentumu korunur. İki cismin çarpışması sırasında iç kuvvetler toplam momentumu değiştirmez."
+    },
+    {
+      "key": "science-fizik-acisal-momentum",
+      "course": "Fizik",
+      "title": "Açısal momentum",
+      "text": "Dış torkun ihmal edilebildiği durumda bir patenci kollarını içeri çekince daha hızlı döner. Eylemsizlik momenti azalırken açısal momentum korunur."
+    },
+    {
+      "key": "science-fizik-tork",
+      "course": "Fizik",
+      "title": "Tork",
+      "text": "Tork, bir kuvvetin bir eksen çevresinde döndürme etkisini ölçer. Kapıyı menteşeden daha uzakta itmek, aynı kuvvetle daha büyük tork oluşturur."
+    },
+    {
+      "key": "science-fizik-basinc",
+      "course": "Fizik",
+      "title": "Basınç",
+      "text": "Basınç, yüzeye dik kuvvetin yüzey alanına oranıdır. Aynı kuvvet daha küçük bir alana uygulanırsa basınç artar."
+    },
+    {
+      "key": "science-fizik-pascal",
+      "course": "Fizik",
+      "title": "Pascal ilkesi",
+      "text": "Kapalı bir sıvıya uygulanan basınç değişimi sıvının her noktasına iletilir. Pascal ilkesi, hidrolik kaldırıcıların farklı piston alanlarıyla kuvveti büyütmesini açıklar."
+    },
+    {
+      "key": "science-fizik-kaldirma-kuvveti",
+      "course": "Fizik",
+      "title": "Arşimet ilkesi",
+      "text": "Bir akışkana batırılan cisme etki eden kaldırma kuvveti, yer değiştiren akışkanın ağırlığına eşittir. Bu ilişki Arşimet ilkesi olarak bilinir."
+    },
+    {
+      "key": "science-fizik-bernoulli",
+      "course": "Fizik",
+      "title": "Bernoulli ilkesi",
+      "text": "İdeal ve sıkıştırılamaz bir akışkanın kararlı akışında, aynı yükseklikte hızın arttığı yerde basınç azalır. Bernoulli ilkesi enerji korunumu ile bu ilişkiyi açıklar."
+    },
+    {
+      "key": "science-fizik-isi-iletimi",
+      "course": "Fizik",
+      "title": "Isı iletimi",
+      "text": "Isı iletimi, maddenin topluca yer değiştirmesi olmadan enerjinin sıcak bölgeden soğuk bölgeye aktarılmasıdır. Sıcak çaydaki metal kaşığın sapının ısınması buna örnektir."
+    },
+    {
+      "key": "science-fizik-isi-tasinimi",
+      "course": "Fizik",
+      "title": "Isı taşınımı",
+      "text": "Isı taşınımı, enerjinin sıvı veya gazın hareketiyle aktarılmasıdır. Isınan havanın yükselmesi ve daha soğuk havanın yerini alması doğal taşınım oluşturabilir."
+    },
+    {
+      "key": "science-fizik-isil-isinim",
+      "course": "Fizik",
+      "title": "Isıl ışınım",
+      "text": "Isıl ışınımda enerji elektromanyetik dalgalar aracılığıyla taşınır. İletim ve taşınımdan farklı olarak boşlukta da gerçekleşebilir."
+    },
+    {
+      "key": "science-fizik-oz-isi",
+      "course": "Fizik",
+      "title": "Öz ısı",
+      "text": "Öz ısı, birim kütledeki maddenin sıcaklığını bir derece artırmak için gereken enerji miktarını belirtir. Aynı koşullarda öz ısısı büyük olan maddeyi ısıtmak daha fazla enerji gerektirir."
+    },
+    {
+      "key": "science-fizik-gizli-isi",
+      "course": "Fizik",
+      "title": "Hâl değişimi enerjisi",
+      "text": "Sabit basınçta saf bir madde erirken aldığı enerji sıcaklığı artırmak yerine hâl değişimi için kullanılır. Erime tamamlanana kadar sıcaklık sabit kalabilir."
+    },
+    {
+      "key": "science-fizik-doppler",
+      "course": "Fizik",
+      "title": "Doppler etkisi",
+      "text": "Kaynak ile gözlemci birbirine göre hareket edince algılanan dalga frekansı değişebilir. Yaklaşan ambulansın sireninin daha tiz duyulması Doppler etkisine örnektir."
+    },
+    {
+      "key": "science-fizik-dalga-hizi",
+      "course": "Fizik",
+      "title": "Dalga hızı ilişkisi",
+      "text": "Periyodik bir dalga için yayılma hızı, frekans ile dalga boyu değerlerinin çarpımına eşittir. Bu ilişki v = f · λ biçiminde gösterilir."
+    },
+    {
+      "key": "science-fizik-girisim",
+      "course": "Fizik",
+      "title": "Dalga girişimi",
+      "text": "İki dalga karşılaştığında yer değiştirmeleri üst üste eklenir. Faz ilişkisi sonucu belirler: aynı fazdaki dalgalar güçlenebilir, zıt fazdaki dalgalar ise birbirini azaltabilir."
+    },
+    {
+      "key": "science-fizik-kirinim",
+      "course": "Fizik",
+      "title": "Kırınım",
+      "text": "Dalgaların bir engelin kenarından veya dar bir açıklıktan geçerken yayılıp bükülmesine kırınım denir. Açıklığın boyutu dalga boyuna yaklaştığında bu etki belirginleşir."
+    },
+    {
+      "key": "science-fizik-polarizasyon",
+      "course": "Fizik",
+      "title": "Polarizasyon",
+      "text": "Polarizasyon, enine bir dalganın titreşim yönünün belirli bir düzende sınırlandırılmasıdır. Polarize filtreler, ışığın belirli titreşim doğrultularını geçirir."
+    },
+    {
+      "key": "science-fizik-yansima",
+      "course": "Fizik",
+      "title": "Yansıma yasası",
+      "text": "Düzgün bir yüzeyde ışığın gelme açısı yansıma açısına eşittir. İki açı da yüzeye dik olan normal çizgisine göre ölçülür."
+    },
+    {
+      "key": "science-fizik-ince-kenarli-mercek",
+      "course": "Fizik",
+      "title": "İnce kenarlı mercek",
+      "text": "Havada kullanılan camdan yapılmış ince kenarlı bir mercek, asal eksene paralel gelen ışınları odağa doğru toplar. Büyüteçler bu mercek türünden yararlanır."
+    },
+    {
+      "key": "science-fizik-ohm",
+      "course": "Fizik",
+      "title": "Ohm yasası",
+      "text": "Ohmik bir iletkende sıcaklık sabitken gerilim, akım ile direncin çarpımına eşittir. Ohm yasası V = I · R olarak yazılır."
+    },
+    {
+      "key": "science-fizik-seri-devre",
+      "course": "Fizik",
+      "title": "Seri devrede akım",
+      "text": "Dallanması olmayan seri bir devrede tüm dirençlerden aynı akım geçer. Dirençlerin toplamı devrenin eşdeğer direncini verir."
+    },
+    {
+      "key": "science-fizik-paralel-devre",
+      "course": "Fizik",
+      "title": "Paralel devrede gerilim",
+      "text": "Aynı iki noktaya bağlı paralel dirençlerin uçları arasında aynı gerilim bulunur. Kaynaktan gelen akım dallar arasında paylaşılır."
+    },
+    {
+      "key": "science-fizik-manyetik-kuvvet",
+      "course": "Fizik",
+      "title": "Yüke etki eden manyetik kuvvet",
+      "text": "Manyetik alanda hareket eden elektrik yüküne etki eden manyetik kuvvet, hız doğrultusuna diktir. Bu kuvvet tek başına parçacığın hız büyüklüğünü değiştirmeden yolunu bükebilir."
+    },
+    {
+      "key": "science-fizik-induksiyon",
+      "course": "Fizik",
+      "title": "Elektromanyetik indüksiyon",
+      "text": "Bir devreden geçen manyetik akının değişmesi devrede elektromotor kuvvet oluşturur. Elektromanyetik indüksiyon, elektrik jeneratörlerinin temel çalışma ilkesidir."
+    },
+    {
+      "key": "science-fizik-kondansator",
+      "course": "Fizik",
+      "title": "Kondansatör",
+      "text": "Kondansatör, birbirinden yalıtılmış iletken yüzeyler arasında elektrik alanında enerji depolar. Yüzeylerde eşit büyüklükte zıt işaretli yükler birikebilir."
+    },
+    {
+      "key": "science-fizik-transformator",
+      "course": "Fizik",
+      "title": "Transformatör",
+      "text": "Transformatörün girişinde alternatif gerilim bulunur; değişen manyetik alan yardımıyla çıkış gerilimi yükseltilebilir veya düşürülebilir. İdeal durumda gerilim oranı bobinlerin sarım sayısı oranına eşittir."
+    },
+    {
+      "key": "science-fizik-fotoelektrik",
+      "course": "Fizik",
+      "title": "Fotoelektrik etki",
+      "text": "Fotoelektrik etkide, yeterince yüksek frekanslı ışık bir yüzeyden elektron koparabilir. Foton enerjisi frekansla artar ve malzemeye bağlı bir eşik değerini aşmalıdır."
+    },
+    {
+      "key": "science-fizik-yari-omur",
+      "course": "Fizik",
+      "title": "Yarı ömür",
+      "text": "Radyoaktif bir örnekte başlangıçtaki kararsız çekirdeklerin yarısının bozunması için geçen süreye yarı ömür denir. Bu süre aynı izotop için karakteristiktir."
+    },
+    {
+      "key": "science-kimya-notr-atom",
+      "course": "Kimya",
+      "title": "Nötr atom",
+      "text": "Elektriksel olarak nötr bir atomda proton sayısı elektron sayısına eşittir. Nötron sayısının bu eşitliği sağlaması gerekmez."
+    },
+    {
+      "key": "science-kimya-orbital",
+      "course": "Kimya",
+      "title": "Atomik orbital",
+      "text": "Orbital, elektronun atom çevresindeki kuantum durumunu tanımlar. Orbitalin uzaydaki dağılımı, elektronu belirli bir bölgede bulma olasılığıyla ilişkilidir; sabit bir gezegen yolu değildir."
+    },
+    {
+      "key": "science-kimya-periyot",
+      "course": "Kimya",
+      "title": "Periyodik tabloda periyot",
+      "text": "Periyodik tablonun yatay satırlarına periyot denir. Aynı periyotta atom numarası soldan sağa artar."
+    },
+    {
+      "key": "science-kimya-grup",
+      "course": "Kimya",
+      "title": "Periyodik tabloda grup",
+      "text": "Periyodik tablonun dikey sütunlarına grup denir. Aynı ana gruptaki elementlerin değerlik elektron düzenleri benzediği için kimyasal davranışları da benzer olabilir."
+    },
+    {
+      "key": "science-kimya-iyonik-bag",
+      "course": "Kimya",
+      "title": "İyonik bağ",
+      "text": "İyonik bağ, zıt yüklü iyonlar arasındaki elektrostatik çekimdir. İyonik katılarda iyonlar düzenli bir kristal örgü içinde bulunur."
+    },
+    {
+      "key": "science-kimya-kovalent-bag",
+      "course": "Kimya",
+      "title": "Kovalent bağ",
+      "text": "Kovalent bağ, atomların elektron çiftlerini ortaklaşa kullanmasıyla oluşur. Hidrojen molekülündeki iki hidrojen atomu bu tür bir bağla bir arada tutulur."
+    },
+    {
+      "key": "science-kimya-metalik-bag",
+      "course": "Kimya",
+      "title": "Metalik bağ",
+      "text": "Metalik bağda değerlik elektronları, tek bir atoma bağlı kalmadan metal yapısı boyunca yayılabilir. Bu hareketli elektronlar metallerin elektrik iletkenliğine katkıda bulunur."
+    },
+    {
+      "key": "science-kimya-hidrojen-bagi",
+      "course": "Kimya",
+      "title": "Hidrojen bağı",
+      "text": "Hidrojen bağı, genellikle oksijen, azot veya flora bağlı hidrojenin uygun bir elektron çiftiyle etkileşimidir. Su molekülleri arasında bu etkileşim bulunur."
+    },
+    {
+      "key": "science-kimya-molar-kutle",
+      "course": "Kimya",
+      "title": "Molar kütle",
+      "text": "Bir maddenin bir molünün kütlesine molar kütle denir. Kütleyi molar kütleye bölmek, örneğin mol cinsinden madde miktarını verir."
+    },
+    {
+      "key": "science-kimya-kutle-korunumu",
+      "course": "Kimya",
+      "title": "Kimyasal tepkimede kütle",
+      "text": "Kapalı bir sistemde gerçekleşen sıradan kimyasal tepkimede toplam kütle korunur. Atomlar yeniden düzenlenir; tepkime nedeniyle birdenbire yok olmaz."
+    },
+    {
+      "key": "science-kimya-denklestirme",
+      "course": "Kimya",
+      "title": "Tepkime denkleştirme",
+      "text": "Bir kimyasal denklem denkleştirilirken her elementin atom sayısı iki tarafta eşitlenir. Bunun için formüllerin içindeki alt indisler değil, önlerindeki katsayılar değiştirilir."
+    },
+    {
+      "key": "science-kimya-ekzotermik",
+      "course": "Kimya",
+      "title": "Ekzotermik tepkime",
+      "text": "Ekzotermik bir tepkime çevresine ısı aktarır. Sabit basınçta tepkimenin entalpi değişimi negatiftir."
+    },
+    {
+      "key": "science-kimya-endotermik",
+      "course": "Kimya",
+      "title": "Endotermik tepkime",
+      "text": "Endotermik bir tepkime çevresinden ısı alır. Sabit basınçta tepkimenin entalpi değişimi pozitiftir."
+    },
+    {
+      "key": "science-kimya-le-chatelier",
+      "course": "Kimya",
+      "title": "Le Chatelier ilkesi",
+      "text": "Dengedeki bir sistemin derişimi, basıncı veya sıcaklığı değiştirilirse denge yeniden kurulabilir. Le Chatelier ilkesi, sistemin uygulanan değişimin etkisini azaltan yönde yanıtını açıklar."
+    },
+    {
+      "key": "science-kimya-redoks",
+      "course": "Kimya",
+      "title": "Yükseltgenme ve indirgenme",
+      "text": "Yükseltgenme elektron kaybı, indirgenme ise elektron kazanımıdır. Bir redoks tepkimesinde bu iki süreç birlikte gerçekleşir."
+    },
+    {
+      "key": "science-kimya-elektroliz",
+      "course": "Kimya",
+      "title": "Elektroliz",
+      "text": "Elektroliz, dışarıdan verilen elektrik enerjisiyle kimyasal tepkimeyi yürütür. Elektrotlarda gerçekleşen elektron alışverişi bazı bileşiklerin ayrıştırılmasını sağlayabilir."
+    },
+    {
+      "key": "science-kimya-galvanik-hucre",
+      "course": "Kimya",
+      "title": "Galvanik hücre",
+      "text": "Galvanik hücre, kendiliğinden ilerleyen bir redoks tepkimesinden elektrik enerjisi üretir. Elektronlar dış devrede anottan katoda doğru akar."
+    },
+    {
+      "key": "science-kimya-elektrolit",
+      "course": "Kimya",
+      "title": "Elektrolit",
+      "text": "Suda çözündüğünde veya eritildiğinde hareketli iyonlar sağlayan maddeye elektrolit denir. Bu iyonlar elektrik akımının taşınmasını sağlar."
+    },
+    {
+      "key": "science-kimya-doygun-cozelti",
+      "course": "Kimya",
+      "title": "Doygun çözelti",
+      "text": "Belirli sıcaklık ve basınçta daha fazla çözünen maddeyi dengede çözemeyen çözelti doygun olarak adlandırılır. Çözünürlük sınırı koşullara ve madde türüne bağlıdır."
+    },
+    {
+      "key": "science-kimya-damitma",
+      "course": "Kimya",
+      "title": "Damıtma",
+      "text": "Damıtma, sıvıların buharlaşma ve yeniden yoğuşma özelliklerinden yararlanarak ayırma yapar. Bileşenlerin uçuculuk farkı ayırmanın temelidir."
+    },
+    {
+      "key": "science-kimya-kromatografi",
+      "course": "Kimya",
+      "title": "Kromatografi",
+      "text": "Kromatografi, karışım bileşenlerini hareketli ve sabit fazlarla farklı etkileşimlerinden yararlanarak ayırır. Kâğıt üzerinde farklı hızla ilerleyen mürekkep renkleri bu ilkeyi gösterir."
+    },
+    {
+      "key": "science-kimya-suzme",
+      "course": "Kimya",
+      "title": "Süzme",
+      "text": "Süzme, çözünmemiş katı parçacıkları bir sıvıdan gözenekli bir engelle ayırır. Çözünmüş tuz gibi tanecikler sıradan filtre kâğıdından sıvıyla birlikte geçer."
+    },
+    {
+      "key": "science-kimya-alasim",
+      "course": "Kimya",
+      "title": "Alaşım",
+      "text": "Alaşım, en az biri metal olan iki veya daha fazla elementin oluşturduğu metalik malzemedir. Bakır ile çinkodan oluşan pirinç bir alaşımdır."
+    },
+    {
+      "key": "science-kimya-polimer",
+      "course": "Kimya",
+      "title": "Polimer",
+      "text": "Polimerler, çok sayıda küçük yapı biriminin birleşmesiyle oluşan büyük moleküllerdir. Polietilen gibi malzemelerde zincir boyunca tekrarlanan birimler bulunur."
+    },
+    {
+      "key": "science-kimya-hidrokarbon",
+      "course": "Kimya",
+      "title": "Hidrokarbon",
+      "text": "Yalnızca karbon ve hidrojen atomlarından oluşan bileşiklere hidrokarbon denir. Metan, bu grubun en basit üyelerinden biridir."
+    },
+    {
+      "key": "science-kimya-alkol-hidroksil",
+      "course": "Kimya",
+      "title": "Alkollerde hidroksil grubu",
+      "text": "Alkoller, doymuş bir karbon atomuna bağlı hidroksil grubu içeren organik bileşiklerdir. Bu grubun formülü −OH olarak gösterilir."
+    },
+    {
+      "key": "science-kimya-izomer",
+      "course": "Kimya",
+      "title": "İzomer",
+      "text": "Molekül formülü aynı olduğu halde atomların bağlanışı veya uzaydaki düzeni farklı olan bileşiklere izomer denir. Aynı atom sayıları, her zaman aynı kimyasal özellikler anlamına gelmez."
+    },
+    {
+      "key": "science-kimya-tampon",
+      "course": "Kimya",
+      "title": "Tampon çözelti",
+      "text": "Tampon çözelti, küçük miktarda asit veya baz eklendiğinde pH değişimini sınırlar. Genellikle zayıf bir asit ve eşlenik bazı ya da zayıf bir baz ve eşlenik asidi birlikte içerir."
+    },
+    {
+      "key": "science-kimya-ideal-gaz",
+      "course": "Kimya",
+      "title": "İdeal gaz denklemi",
+      "text": "İdeal gaz modeli basınç, hacim, madde miktarı ve sıcaklığı P · V = n · R · T bağıntısıyla ilişkilendirir. Bu denklemde sıcaklık kelvin cinsinden kullanılmalıdır."
+    },
+    {
+      "key": "science-matematik-rasyonel",
+      "course": "Matematik",
+      "title": "Rasyonel sayı",
+      "text": "İki tam sayının oranı olarak yazılabilen sayılara rasyonel sayı denir. Bu oranda payda sıfır olamaz."
+    },
+    {
+      "key": "science-matematik-moduler-aritmetik",
+      "course": "Matematik",
+      "title": "Modüler aritmetik",
+      "text": "Modüler aritmetik, tam sayıların belirli bir pozitif sayıya bölümünden kalanlarını temel alır. Örneğin 17 ve 5, 12 ile bölümde aynı kalanı verir."
+    },
+    {
+      "key": "science-matematik-mutlak-deger",
+      "course": "Matematik",
+      "title": "Mutlak değer",
+      "text": "Bir gerçek sayının mutlak değeri, sayı doğrusunda sıfıra olan uzaklığıdır. Bu nedenle mutlak değer hiçbir zaman negatif değildir."
+    },
+    {
+      "key": "science-matematik-carpma-tersi",
+      "course": "Matematik",
+      "title": "Çarpmaya göre ters",
+      "text": "Sıfırdan farklı bir sayının çarpmaya göre tersi, onunla çarpıldığında bir sonucunu veren sayıdır. Örneğin beşin çarpmaya göre tersi 1/5'tir."
+    },
+    {
+      "key": "science-matematik-kesir-toplama",
+      "course": "Matematik",
+      "title": "Kesir toplama",
+      "text": "Paydaları farklı kesirler toplanırken önce ortak payda oluşturulur. Eşit büyüklükte parçalar elde edildikten sonra paylar toplanır."
+    },
+    {
+      "key": "science-matematik-yuzde",
+      "course": "Matematik",
+      "title": "Yüzde",
+      "text": "Yüzde, bir oranı yüz eşit parça üzerinden ifade eder. Yüzde 25, 25/100 yani dörtte bir ile aynı değerdedir."
+    },
+    {
+      "key": "science-matematik-dogru-oranti",
+      "course": "Matematik",
+      "title": "Doğru orantı",
+      "text": "Doğru orantılı iki büyüklükte birinin diğerine oranı sabittir. Biri iki katına çıkarsa diğeri de iki katına çıkar."
+    },
+    {
+      "key": "science-matematik-ters-oranti",
+      "course": "Matematik",
+      "title": "Ters orantı",
+      "text": "Ters orantılı iki pozitif büyüklüğün çarpımı sabittir. Biri iki katına çıkarsa diğeri yarıya iner."
+    },
+    {
+      "key": "science-matematik-us-carpimi",
+      "course": "Matematik",
+      "title": "Aynı tabanlı kuvvetler",
+      "text": "Aynı tabanlı kuvvetler çarpılırken üsler toplanır. Tanımlı olduğu durumlarda aⁿ · aᵐ = aⁿ⁺ᵐ eşitliği kullanılır."
+    },
+    {
+      "key": "science-matematik-logaritma",
+      "course": "Matematik",
+      "title": "Logaritma",
+      "text": "Logaritma, bir tabanın hangi kuvvetinin belirli bir sayıyı verdiğini gösterir. 2³ = 8 olduğundan 8'in 2 tabanındaki logaritması 3'tür."
+    },
+    {
+      "key": "science-matematik-kume-kesisim",
+      "course": "Matematik",
+      "title": "Kümelerin kesişimi",
+      "text": "İki kümenin kesişimi, her iki kümeye de ait olan elemanları içerir. Kesişim işlemi ∩ simgesiyle gösterilir."
+    },
+    {
+      "key": "science-matematik-fonksiyon",
+      "course": "Matematik",
+      "title": "Fonksiyon",
+      "text": "Bir fonksiyon, tanım kümesindeki her elemana tam bir çıktı atar. Aynı girdiye iki farklı çıktı atanması fonksiyon tanımını bozar."
+    },
+    {
+      "key": "science-matematik-birebir",
+      "course": "Matematik",
+      "title": "Bire bir fonksiyon",
+      "text": "Bire bir fonksiyonda farklı girdiler farklı çıktılara eşlenir. Aynı çıktıyı veren iki girdi varsa bu girdiler aynı olmak zorundadır."
+    },
+    {
+      "key": "science-matematik-diskriminant",
+      "course": "Matematik",
+      "title": "Diskriminant",
+      "text": "a ≠ 0 olmak üzere ax² + bx + c = 0 denkleminde diskriminant b² − 4ac'dir. Gerçek katsayılarda bu değerin işareti, gerçek köklerin sayısını belirler."
+    },
+    {
+      "key": "science-matematik-egim",
+      "course": "Matematik",
+      "title": "Doğrunun eğimi",
+      "text": "Dikey olmayan bir doğrunun eğimi, iki nokta arasındaki dikey değişimin yatay değişime oranıdır. Pozitif eğimde x arttıkça y artar."
+    },
+    {
+      "key": "science-matematik-iki-nokta-uzaklik",
+      "course": "Matematik",
+      "title": "Koordinat düzleminde uzaklık",
+      "text": "Koordinat düzleminde iki nokta arasındaki uzaklık, koordinat farklarının kareleri toplamının kareköküdür. Bu formül yatay ve dikey farkların oluşturduğu dik üçgenden elde edilir."
+    },
+    {
+      "key": "science-matematik-ucgen-alani",
+      "course": "Matematik",
+      "title": "Üçgenin alanı",
+      "text": "Bir üçgenin alanı, seçilen taban uzunluğu ile o tabana ait yüksekliğin çarpımının yarısıdır. Yükseklik tabanın doğrultusuna dik ölçülür."
+    },
+    {
+      "key": "science-matematik-benzerlik",
+      "course": "Matematik",
+      "title": "Benzer şekillerde alan",
+      "text": "Benzer şekillerin karşılıklı uzunlukları k oranındaysa alanları k² oranındadır. Uzunlukların iki katına çıkması alanı dört katına çıkarır."
+    },
+    {
+      "key": "science-matematik-daire-alani",
+      "course": "Matematik",
+      "title": "Dairenin alanı",
+      "text": "Yarıçapı r olan bir dairenin alanı πr² ile hesaplanır. Yarıçap iki katına çıktığında alan dört katına çıkar."
+    },
+    {
+      "key": "science-matematik-yay-radyan",
+      "course": "Matematik",
+      "title": "Radyan ve yay uzunluğu",
+      "text": "Bir çemberde merkez açının radyan ölçüsü, gördüğü yayın uzunluğunun yarıçapa oranıdır. Yay uzunluğu yarıçapa eşitse açı bir radyandır."
+    },
+    {
+      "key": "science-matematik-tumleyen-olasilik",
+      "course": "Matematik",
+      "title": "Tümleyen olay",
+      "text": "Bir olayın gerçekleşme olasılığı ile gerçekleşmeme olasılığının toplamı birdir. Bu nedenle tümleyen olayın olasılığı 1 − P(A) ile bulunur."
+    },
+    {
+      "key": "science-matematik-bagimsiz-olay",
+      "course": "Matematik",
+      "title": "Bağımsız olaylar",
+      "text": "Bağımsız iki olayın birlikte gerçekleşme olasılığı, ayrı olasılıklarının çarpımıdır. Bir olayın gerçekleşmesi diğerinin olasılığını değiştirmez."
+    },
+    {
+      "key": "science-matematik-aritmetik-ortalama",
+      "course": "Matematik",
+      "title": "Aritmetik ortalama",
+      "text": "Aritmetik ortalama, veri değerlerinin toplamının veri sayısına bölünmesiyle bulunur. Çok büyük veya çok küçük uç değerler ortalamayı etkileyebilir."
+    },
+    {
+      "key": "science-matematik-medyan",
+      "course": "Matematik",
+      "title": "Medyan",
+      "text": "Medyan, sıralanmış verinin ortasındaki değerdir. Veri sayısı çiftse ortadaki iki değerin aritmetik ortalaması alınır."
+    },
+    {
+      "key": "science-matematik-mod",
+      "course": "Matematik",
+      "title": "Mod",
+      "text": "Bir veri kümesinde en sık görülen değere mod denir. Birden fazla değer aynı en yüksek sıklığa sahipse birden fazla mod olabilir."
+    },
+    {
+      "key": "science-matematik-varyans",
+      "course": "Matematik",
+      "title": "Varyans",
+      "text": "Varyans, verilerin ortalamadan sapmalarının kareleriyle hesaplanan bir yayılma ölçüsüdür. Tüm değerler birbirine eşitse varyans sıfırdır."
+    },
+    {
+      "key": "science-matematik-permutasyon",
+      "course": "Matematik",
+      "title": "Permütasyon",
+      "text": "Permütasyon, elemanların sırasının önemli olduğu düzenlemeleri sayar. Aynı kişilerden farklı bir oturma sırası oluşturmak farklı bir permütasyondur."
+    },
+    {
+      "key": "science-matematik-kombinasyon",
+      "course": "Matematik",
+      "title": "Kombinasyon",
+      "text": "Kombinasyon, sıranın önemli olmadığı seçimleri sayar. n farklı elemandan r eleman seçme sayısı n! / [r!(n−r)!] ile hesaplanır."
+    },
+    {
+      "key": "science-matematik-faktoriyel",
+      "course": "Matematik",
+      "title": "Faktöriyel",
+      "text": "Pozitif bir tam sayının faktöriyeli, birden o sayıya kadar tam sayıların çarpımıdır. Örneğin 4! = 4 · 3 · 2 · 1 = 24'tür; 0! ise 1 olarak tanımlanır."
+    },
+    {
+      "key": "science-matematik-asal-carpan",
+      "course": "Matematik",
+      "title": "Asal çarpanlara ayırma",
+      "text": "Birden büyük her tam sayı, asal sayıların çarpımı olarak yazılabilir. Çarpanların sırası dışında bu ayrışım tektir."
+    },
+    {
+      "key": "science-matematik-sanal-birim",
+      "course": "Matematik",
+      "title": "Sanal birim",
+      "text": "Karmaşık sayılardaki sanal birim i, karesi −1 olan sayı olarak tanımlanır. Bir karmaşık sayı a + bi biçiminde yazılabilir."
+    },
+    {
+      "key": "science-matematik-limit",
+      "course": "Matematik",
+      "title": "Limit",
+      "text": "Limit, bir girdinin belirli bir değere yaklaşması sırasında fonksiyon değerlerinin neye yaklaştığını inceler. Limitin varlığı, fonksiyonun o noktada tanımlı olmasını zorunlu kılmaz."
+    },
+    {
+      "key": "science-matematik-graf-derece",
+      "course": "Matematik",
+      "title": "Graf ve düğüm derecesi",
+      "text": "Sonlu, yönsüz bir grafta bütün düğümlerin dereceleri toplamı kenar sayısının iki katıdır. Her kenar toplam dereceye iki katkı yapar."
+    },
+    {
+      "key": "science-tip-diyafram",
+      "course": "Tıp",
+      "title": "Diyafram",
+      "text": "Diyafram, göğüs ve karın boşluklarını ayıran temel solunum kasıdır. Kasılıp aşağı doğru hareket ettiğinde göğüs boşluğunun hacmi artar ve nefes almaya yardımcı olur."
+    },
+    {
+      "key": "science-tip-hemoglobin",
+      "course": "Tıp",
+      "title": "Hemoglobin",
+      "text": "Hemoglobin, alyuvarlarda bulunan ve oksijen taşımaya yardımcı olan proteindir. Yapısındaki hem grupları demir içerir."
+    },
+    {
+      "key": "science-tip-alyuvar-cekirdek",
+      "course": "Tıp",
+      "title": "Olgun alyuvar",
+      "text": "İnsanın olgun alyuvarları çekirdek taşımaz. İki yüzü çukur disk biçimleri gaz alışverişi için geniş yüzey sağlar ve ince damarlardan geçmelerine yardımcı olur."
+    },
+    {
+      "key": "science-tip-kalp-kapaklari",
+      "course": "Tıp",
+      "title": "Kalp kapakları",
+      "text": "Kalp kapakları, basınç farklarına göre açılıp kapanarak kanın geri kaçmasını sınırlar. Böylece kanın kalp içinde tek yönlü akışına yardım ederler."
+    },
+    {
+      "key": "science-tip-atardamar",
+      "course": "Tıp",
+      "title": "Atardamarın tanımı",
+      "text": "Atardamarlar kanı kalpten uzaklaştıran damarlardır. Bir damarın atardamar sayılması, taşıdığı oksijen miktarından değil kanın akış yönünden belirlenir."
+    },
+    {
+      "key": "science-tip-kucuk-dolasim",
+      "course": "Tıp",
+      "title": "Küçük dolaşım",
+      "text": "Küçük dolaşım, kanı sağ karıncıktan akciğerlere götürüp sol kulakçığa geri getirir. Kan akciğerlerde gaz alışverişi yapar."
+    },
+    {
+      "key": "science-tip-kilcal-damar",
+      "course": "Tıp",
+      "title": "Kılcal damar",
+      "text": "Kılcal damar duvarı çok incedir ve kan ile dokular arasında madde alışverişine olanak tanır. Oksijen ve besinlerin dokulara ulaşmasında bu damarlar önemli rol oynar."
+    },
+    {
+      "key": "science-tip-glomerulus",
+      "course": "Tıp",
+      "title": "Glomerül süzmesi",
+      "text": "Böbrekte glomerül, kan plazmasının süzülmeye başladığı kılcal damar yumağıdır. Normal süzme engeli kan hücrelerini ve büyük proteinlerin çoğunu damarda tutar."
+    },
+    {
+      "key": "science-tip-safra",
+      "course": "Tıp",
+      "title": "Safranın görevi",
+      "text": "Karaciğerde üretilen safra, yağları küçük damlacıklara ayırmaya yardımcı olur. Bu fiziksel dağılım, sindirim enzimlerinin yağlara ulaşabileceği yüzeyi artırır."
+    },
+    {
+      "key": "science-tip-safra-kesesi",
+      "course": "Tıp",
+      "title": "Safra kesesi",
+      "text": "Safra kesesi, karaciğerde üretilen safrayı depolar ve yoğunlaştırır. Safra üretimi kesenin değil, karaciğerin görevidir."
+    },
+    {
+      "key": "science-tip-villus",
+      "course": "Tıp",
+      "title": "İnce bağırsak villusları",
+      "text": "İnce bağırsağın iç yüzündeki villuslar, besin emilimi için yüzey alanını artıran çıkıntılardır. Villusların içindeki damarlar emilen maddelerin taşınmasına katkı sağlar."
+    },
+    {
+      "key": "science-tip-peristaltizm",
+      "course": "Tıp",
+      "title": "Peristaltizm",
+      "text": "Sindirim kanalında içeriği ilerleten dalga biçimli kasılmalara peristaltizm denir. Bu hareketler, kanal duvarındaki düz kasların düzenli kasılıp gevşemesiyle oluşur."
+    },
+    {
+      "key": "science-tip-pepsin",
+      "course": "Tıp",
+      "title": "Pepsin",
+      "text": "Pepsin, midede proteinlerin parçalanmasına katılan bir enzimdir. Asidik mide ortamı, öncülü pepsinojenin etkinleşmesine yardımcı olur."
+    },
+    {
+      "key": "science-tip-tiroid-iyot",
+      "course": "Tıp",
+      "title": "Tiroid ve iyot",
+      "text": "Tiroid bezi, iyot içeren T3 ve T4 hormonlarını üretir. Bu hormonlar metabolizma ve gelişimin düzenlenmesinde rol oynar."
+    },
+    {
+      "key": "science-tip-beyincik",
+      "course": "Tıp",
+      "title": "Beyincik",
+      "text": "Beyincik, hareketlerin koordinasyonuna, dengeye ve motor öğrenmeye katkı sağlar. Hareketlerin daha düzgün ve zamanlamasının daha doğru olmasına yardımcı olur."
+    },
+    {
+      "key": "science-tip-refleks-yayi",
+      "course": "Tıp",
+      "title": "Refleks yayı",
+      "text": "Bir refleks yayında duyusal bilgi sinir sistemi içinde işlenerek hızlı bir motor yanıt oluşturur. Bazı reflekslerde ilk yanıtın düzenlenmesi omurilik düzeyinde gerçekleşir."
+    },
+    {
+      "key": "science-tip-miyelin",
+      "course": "Tıp",
+      "title": "Miyelin",
+      "text": "Miyelin, bazı sinir liflerini çevreleyen yalıtıcı kılıftır. Elektriksel iletinin düğümler arasında sıçrayarak ilerlemesine yardım ederek iletim hızını artırır."
+    },
+    {
+      "key": "science-tip-sinaps",
+      "course": "Tıp",
+      "title": "Kimyasal sinaps",
+      "text": "Kimyasal sinapsta bir sinir hücresi nörotransmiter salgılayarak diğer hücreye sinyal aktarır. Nörotransmiter karşı hücrenin zarındaki reseptörlere bağlanır."
+    },
+    {
+      "key": "science-tip-retina",
+      "course": "Tıp",
+      "title": "Retina",
+      "text": "Retina, gözün ışığa duyarlı hücrelerini içeren tabakasıdır. Işık burada sinirsel sinyallere dönüştürülür ve görme yollarına aktarılır."
+    },
+    {
+      "key": "science-tip-cubuk-koni",
+      "course": "Tıp",
+      "title": "Çubuk ve koni hücreleri",
+      "text": "Retinadaki çubuk hücreleri az ışıkta görmeye, koni hücreleri ise renkli ve ayrıntılı görmeye katkı sağlar. Bu iki alıcı türünün ışığa duyarlılıkları farklıdır."
+    },
+    {
+      "key": "science-tip-koklea",
+      "course": "Tıp",
+      "title": "Koklea",
+      "text": "İç kulaktaki koklea, ses titreşimlerinin sinirsel sinyallere çevrildiği spiral biçimli yapıdır. İçindeki tüylü hücreler mekanik hareketi elektriksel yanıta dönüştürür."
+    },
+    {
+      "key": "science-tip-vestibuler",
+      "course": "Tıp",
+      "title": "Vestibüler sistem",
+      "text": "İç kulaktaki vestibüler sistem, başın hareketi ve konumu hakkında bilgi sağlar. Yarım daire kanalları özellikle dönme hareketlerinin algılanmasına katkıda bulunur."
+    },
+    {
+      "key": "science-tip-kemik-iligi",
+      "course": "Tıp",
+      "title": "Kırmızı kemik iliği",
+      "text": "Kırmızı kemik iliği, kan hücrelerinin üretildiği önemli bir dokudur. Buradaki kök hücrelerden farklı kan hücresi türleri gelişir."
+    },
+    {
+      "key": "science-tip-eklem-kikirdagi",
+      "course": "Tıp",
+      "title": "Eklem kıkırdağı",
+      "text": "Birçok hareketli eklemde kemik uçlarını örten kıkırdak, sürtünmeyi azaltır ve yük dağılımına yardımcı olur. Bu doku, kemiklerin doğrudan birbirine sürtünmesini sınırlar."
+    },
+    {
+      "key": "science-tip-tendon",
+      "course": "Tıp",
+      "title": "Tendon",
+      "text": "Tendon, genellikle kası kemiğe bağlayan yoğun bağ dokusudur. Kasın oluşturduğu kuvvetin kemiğe aktarılmasına yardım eder."
+    },
+    {
+      "key": "science-tip-ligament",
+      "course": "Tıp",
+      "title": "Ligament",
+      "text": "Ligamentler, eklemlerde kemikleri birbirine bağlayan bağ dokusu bantlarıdır. Eklemin kararlılığını destekler ve aşırı hareketi sınırlar."
+    },
+    {
+      "key": "science-tip-kayan-filament",
+      "course": "Tıp",
+      "title": "Kasılmada kayan filamentler",
+      "text": "İskelet kası kasılırken aktin ve miyozin filamentleri birbirine göre kayar. Filamentlerin kendisi kısalmaz; sarkomer adı verilen birim kısalır."
+    },
+    {
+      "key": "social-kronoloji",
+      "course": "Tarih",
+      "title": "Olayları sıraya koymak",
+      "text": "Tarihî olayları gerçekleşme zamanlarına göre sıralayan yardımcı bilim dalına kronoloji denir."
+    },
+    {
+      "key": "social-arkeoloji",
+      "course": "Tarih",
+      "title": "Kazıyla gelen bilgi",
+      "text": "Arkeoloji, geçmiş toplumların yaşamını maddi kalıntılar üzerinden araştırır; bir çanak parçası da tarihî kanıt olabilir."
+    },
+    {
+      "key": "social-birincil-kaynak",
+      "course": "Tarih",
+      "title": "Olayın kendi döneminden",
+      "text": "Bir olayın yaşandığı dönemde üretilen günlük, mektup veya resmî belge, tarih araştırmasında birincil kaynak olabilir."
+    },
+    {
+      "key": "social-sozlu-tarih",
+      "course": "Tarih",
+      "title": "Tanıkların anlatıları",
+      "text": "Sözlü tarih, geçmişteki olaylara veya yaşam biçimlerine ilişkin tanıklıkları görüşmeler yoluyla kaydeden araştırma yöntemidir."
+    },
+    {
+      "key": "social-paleografi",
+      "course": "Tarih",
+      "title": "Eski el yazılarını okumak",
+      "text": "Paleografi, eski yazı biçimlerini inceler ve tarihî el yazmalarının okunmasına yardımcı olur."
+    },
+    {
+      "key": "social-tarih-kaynak-elestirisi",
+      "course": "Tarih",
+      "title": "Belgeyi sorgulamak",
+      "text": "Tarihçi bir belgenin yazarını, tarihini ve amacını sorgulayarak kaynak eleştirisi yapar; her anlatıyı doğrudan doğru kabul etmez."
+    },
+    {
+      "key": "social-arkeolojik-katman",
+      "course": "Tarih",
+      "title": "Toprağın zaman katmanları",
+      "text": "Bozulmamış bir arkeolojik alanda stratigrafi, üst üste birikmiş katmanların sırasını kullanarak buluntuların göreli yaşını değerlendirmeye yardım eder."
+    },
+    {
+      "key": "social-fenike-alfabesi",
+      "course": "Tarih",
+      "title": "Akdeniz'de alfabe",
+      "text": "Fenikelilerin kullandığı alfabe, Akdeniz'de başka alfabelerin gelişimini etkileyen önemli yazı geleneklerinden biridir."
+    },
+    {
+      "key": "social-polis",
+      "course": "Tarih",
+      "title": "Antik kent devleti",
+      "text": "Antik Yunan dünyasında kent ve çevresindeki topraklardan oluşan bağımsız siyasal topluluğa polis denirdi."
+    },
+    {
+      "key": "social-roma-yollari",
+      "course": "Tarih",
+      "title": "İmparatorluğu bağlayan yollar",
+      "text": "Roma yolları, askerî birliklerin hareketini ve kentler arasındaki ulaşımı kolaylaştırarak imparatorluğun yönetimine katkı sağladı."
+    },
+    {
+      "key": "social-roma-su-kemeri",
+      "course": "Tarih",
+      "title": "Antik kente su taşımak",
+      "text": "Romalılar su kemerleriyle kaynaklardan kentlere su taşıdı; sistemin birçok bölümünde akışı yerçekimi sağlıyordu."
+    },
+    {
+      "key": "social-roma-senatosu",
+      "course": "Tarih",
+      "title": "Roma'da senato",
+      "text": "Roma Cumhuriyeti'nin siyasal yaşamında Senato, özellikle devlet işleri ve dış politika üzerinde etkili bir kuruldu."
+    },
+    {
+      "key": "social-olimpia",
+      "course": "Tarih",
+      "title": "Antik Olimpiyatların yeri",
+      "text": "Antik Olimpiyat oyunları, Yunanistan'daki Olympia'da düzenlenirdi ve dinî törenlerle bağlantılıydı."
+    },
+    {
+      "key": "social-iskenderiye-kutuphanesi",
+      "course": "Tarih",
+      "title": "Antik bilgi merkezi",
+      "text": "Antik İskenderiye Kütüphanesi, el yazmalarının toplandığı ve bilginlerin çalıştığı önemli bir bilgi merkeziydi."
+    },
+    {
+      "key": "social-medrese",
+      "course": "Tarih",
+      "title": "Tarihî eğitim kurumu",
+      "text": "Medreseler, İslam dünyasının çeşitli dönemlerinde dinî bilimlerin ve farklı bilgi alanlarının öğretildiği eğitim kurumlarıydı."
+    },
+    {
+      "key": "social-vakif",
+      "course": "Tarih",
+      "title": "Süreklilik kazanan hayır",
+      "text": "Tarihî vakıflar, ayrılan mal ve gelirlerle okul, hastane veya çeşme gibi hizmetlerin sürdürülmesini sağlayabiliyordu."
+    },
+    {
+      "key": "social-lonca",
+      "course": "Tarih",
+      "title": "Esnafın meslek örgütü",
+      "text": "Osmanlı kentlerinde loncalar, aynı mesleği yapan esnafın üretim ve meslek ilişkilerini düzenleyen örgütlerdi."
+    },
+    {
+      "key": "social-narh",
+      "course": "Tarih",
+      "title": "Tarihî fiyat düzenlemesi",
+      "text": "Osmanlı'da narh, belirli mal ve hizmetler için yetkililerce belirlenen fiyat düzenlemesini ifade ederdi."
+    },
+    {
+      "key": "social-tanzimat",
+      "course": "Tarih",
+      "title": "Tanzimat'ın başlangıcı",
+      "text": "1839'da ilan edilen Tanzimat Fermanı, Osmanlı'da can, mal ve ırz güvenliği gibi güvenceleri ve yönetimde düzenleme hedeflerini açıkladı."
+    },
+    {
+      "key": "social-sanayi-devrimi",
+      "course": "Tarih",
+      "title": "Makineleşen üretim",
+      "text": "Sanayi Devrimi, el emeğine dayalı üretimin yanında makinelerin ve fabrika üretiminin yaygınlaştığı büyük dönüşümdür."
+    },
+    {
+      "key": "social-feodalite",
+      "course": "Tarih",
+      "title": "Toprak ve bağlılık ilişkileri",
+      "text": "Orta Çağ Avrupa'sında feodalite, toprak ilişkileri ile bağlılık ve askerî yükümlülükler çevresinde örgütlenen bir düzendi."
+    },
+    {
+      "key": "social-reform",
+      "course": "Tarih",
+      "title": "Dinî düzenin değişimi",
+      "text": "16. yüzyıldaki Reform hareketleri, Avrupa'da Katolik Kilisesi'nin uygulamalarına yönelik eleştirilerle gelişti ve Protestan geleneklerin ortaya çıkmasına yol açtı."
+    },
+    {
+      "key": "social-gutenberg",
+      "course": "Tarih",
+      "title": "Matbaanın yaygın etkisi",
+      "text": "Gutenberg'in 15. yüzyılda Avrupa'da geliştirdiği hareketli metal harfli baskı sistemi, kitapların çoğaltılmasını hızlandırdı."
+    },
+    {
+      "key": "social-diplomasi",
+      "course": "Tarih",
+      "title": "Devletler arasında görüşme",
+      "text": "Diplomasi, devletler arasındaki ilişkilerin görüşmeler, temsilciler ve anlaşmalar yoluyla yürütülmesini ifade eder."
+    },
+    {
+      "key": "social-takvim-kaynak",
+      "course": "Tarih",
+      "title": "Tarihler neden çevrilir?",
+      "text": "Farklı takvimler farklı başlangıç noktaları ve hesaplama yöntemleri kullanabilir; tarihî belgelerdeki tarihleri karşılaştırırken takvim farkı dikkate alınır."
+    },
+    {
+      "key": "social-izohips",
+      "course": "Coğrafya",
+      "title": "Haritada eş yükselti",
+      "text": "Haritada aynı yükseltideki noktaları birleştiren eğrilere izohips denir; eğrilerin sıklaşması eğimin arttığını gösterir."
+    },
+    {
+      "key": "social-harita-lejanti",
+      "course": "Coğrafya",
+      "title": "Harita simgelerinin anahtarı",
+      "text": "Haritadaki renklerin ve simgelerin ne anlama geldiğini açıklayan bölüme lejant denir."
+    },
+    {
+      "key": "social-meridyen",
+      "course": "Coğrafya",
+      "title": "Kutupları birleştiren çizgiler",
+      "text": "Meridyenler, coğrafi kutupları birleştiren hayalî yarım çemberlerdir ve boylamı belirtmek için kullanılır."
+    },
+    {
+      "key": "social-yerel-saat",
+      "course": "Coğrafya",
+      "title": "Doğuda saat ileridir",
+      "text": "Dünya batıdan doğuya döndüğü için doğudaki bir meridyenin yerel güneş saati, batıdaki meridyeninkinden ileridir."
+    },
+    {
+      "key": "social-enlem",
+      "course": "Coğrafya",
+      "title": "Kuzey veya güneye uzaklık",
+      "text": "Enlem, bir yerin Ekvator'a göre kuzey veya güney yönündeki açısal konumudur."
+    },
+    {
+      "key": "social-projeksiyon",
+      "course": "Coğrafya",
+      "title": "Küreyi düzleme aktarmak",
+      "text": "Harita projeksiyonu, Dünya'nın eğri yüzeyini düzleme aktarır; tek bir dünya haritası alanı, açıyı ve mesafeyi her yerde aynı anda kusursuz koruyamaz."
+    },
+    {
+      "key": "social-levha-tektonigi",
+      "course": "Coğrafya",
+      "title": "Hareketli yerkabuğu",
+      "text": "Levha tektoniği, yerkürenin dışındaki levhaların hareketini ve bu hareketlerin dağ oluşumu ile depremler gibi sonuçlarını açıklar."
+    },
+    {
+      "key": "social-deprem-episantiri",
+      "course": "Coğrafya",
+      "title": "Depremin yüzeydeki noktası",
+      "text": "Deprem odağının yeryüzündeki tam üstüne karşılık gelen noktaya episantır, yani merkez üssü denir."
+    },
+    {
+      "key": "social-fiziksel-ayrisma",
+      "course": "Coğrafya",
+      "title": "Kayaçların parçalanması",
+      "text": "Suyun çatlaklarda donması gibi etkilerle kayacın kimyasal yapısı değişmeden parçalanmasına fiziksel ayrışma denir."
+    },
+    {
+      "key": "social-erozyon",
+      "course": "Coğrafya",
+      "title": "Toprağın taşınması",
+      "text": "Erozyon, toprak ve kaya parçalarının su, rüzgâr veya buz gibi etkenlerle aşınıp taşınmasıdır."
+    },
+    {
+      "key": "social-delta",
+      "course": "Coğrafya",
+      "title": "Akarsu ağzında birikme",
+      "text": "Akarsuyun taşıdığı malzemeyi denize veya göle ulaştığı yerde biriktirmesi, uygun koşullarda delta oluşumuna yol açar."
+    },
+    {
+      "key": "social-menderes",
+      "course": "Coğrafya",
+      "title": "Akarsuyun kıvrımları",
+      "text": "Akarsu yatağının oluşturduğu belirgin kıvrımlara menderes denir; kıvrımların iç ve dış kıyılarında birikme ve aşınma farklı gelişir."
+    },
+    {
+      "key": "social-su-bolumu",
+      "course": "Coğrafya",
+      "title": "Havzaları ayıran sınır",
+      "text": "Komşu akarsu havzalarını birbirinden ayıran topografik sınıra su bölümü çizgisi denir."
+    },
+    {
+      "key": "social-akifer",
+      "course": "Coğrafya",
+      "title": "Yeraltında su depolayan katman",
+      "text": "Yeraltı suyunu depolayan ve iletebilen geçirgen jeolojik birime akifer denir."
+    },
+    {
+      "key": "social-karst",
+      "course": "Coğrafya",
+      "title": "Çözünmeyle oluşan şekiller",
+      "text": "Kireç taşı gibi çözünebilen kayaçların suyla aşınması sonucu gelişen yer şekilleri karstik şekiller olarak adlandırılır."
+    },
+    {
+      "key": "social-dolin",
+      "course": "Coğrafya",
+      "title": "Karstik çukur",
+      "text": "Karstik alanlarda çözünme veya çökme sonucu oluşan kapalı yüzey çukurlarına dolin denir."
+    },
+    {
+      "key": "social-sarkit",
+      "course": "Coğrafya",
+      "title": "Mağara tavanından sarkan yapı",
+      "text": "Mağara tavanından aşağı doğru uzayan mineral birikimlerine sarkıt; zeminden yukarı büyüyenlere dikit denir."
+    },
+    {
+      "key": "social-buzul-vadisi",
+      "course": "Coğrafya",
+      "title": "Buzulun açtığı vadi",
+      "text": "Buzulların aşındırdığı birçok vadi, kesitte geniş tabanlı U biçimini alır."
+    },
+    {
+      "key": "social-moren",
+      "course": "Coğrafya",
+      "title": "Buzulun bıraktığı malzeme",
+      "text": "Buzulların taşıyıp biriktirdiği karışık boyutlu kaya ve toprak malzemesine moren denir."
+    },
+    {
+      "key": "social-kumul",
+      "course": "Coğrafya",
+      "title": "Rüzgârın kum tepeleri",
+      "text": "Rüzgârın taşıdığı kumları biriktirmesiyle oluşan tepelere kumul denir; kumullar rüzgâr yönüne göre biçim değiştirebilir."
+    },
+    {
+      "key": "social-orografik-yagis",
+      "course": "Coğrafya",
+      "title": "Dağ yamacında yağış",
+      "text": "Nemli havanın bir dağ yamacında yükselip soğumasıyla oluşan yağışa orografik yağış denir."
+    },
+    {
+      "key": "social-yagis-golgesi",
+      "course": "Coğrafya",
+      "title": "Dağın kuru tarafı",
+      "text": "Dağın rüzgâr almayan tarafında, yükselen havanın nemini öteki yamaçta bırakması nedeniyle yağış gölgesi oluşabilir."
+    },
+    {
+      "key": "social-muson",
+      "course": "Coğrafya",
+      "title": "Mevsimle değişen rüzgâr",
+      "text": "Muson, kara ile denizin farklı ısınmasına bağlı olarak rüzgârların yönünün mevsimsel biçimde değiştiği dolaşım sistemidir."
+    },
+    {
+      "key": "social-deniz-meltemi",
+      "course": "Coğrafya",
+      "title": "Gündüz kıyıdaki esinti",
+      "text": "Kıyıda gündüz kara denizden daha hızlı ısındığında, yüzeyde denizden karaya doğru deniz meltemi gelişebilir."
+    },
+    {
+      "key": "social-fon",
+      "course": "Coğrafya",
+      "title": "Yamaçtan inen sıcak hava",
+      "text": "Dağın öte yamacına alçalan havanın ısınarak kurumasıyla gelişen sıcak ve kuru rüzgâra fön denir."
+    },
+    {
+      "key": "social-troposfer",
+      "course": "Coğrafya",
+      "title": "Hava olaylarının katmanı",
+      "text": "Bulutlar ve yağış gibi hava olaylarının büyük bölümü, atmosferin en alt katmanı olan troposferde gerçekleşir."
+    },
+    {
+      "key": "social-hava-iklim",
+      "course": "Coğrafya",
+      "title": "Hava ile iklim farkı",
+      "text": "Hava durumu kısa süreli atmosfer koşullarını, iklim ise bir bölgede uzun yıllar boyunca gözlenen koşulların genel özelliklerini anlatır."
+    },
+    {
+      "key": "social-bagil-nem",
+      "course": "Coğrafya",
+      "title": "Havanın doygunluğa yakınlığı",
+      "text": "Bağıl nem, havadaki su buharının o sıcaklıktaki doygunluk düzeyine oranını yüzdeyle ifade eder."
+    },
+    {
+      "key": "social-ciy-noktasi",
+      "course": "Coğrafya",
+      "title": "Yoğunlaşmanın başladığı sıcaklık",
+      "text": "Havanın mevcut su buharıyla doygunluğa ulaştığı sıcaklığa çiy noktası denir; bu düzeye soğuma yoğunlaşmayı başlatabilir."
+    },
+    {
+      "key": "social-okyanus-akintisi",
+      "course": "Coğrafya",
+      "title": "Denizde taşınan ısı",
+      "text": "Okyanus akıntıları, suyu ve ısıyı bir bölgeden başka bir bölgeye taşıyarak kıyıların iklimini etkileyebilir."
+    },
+    {
+      "key": "social-kita-sahanligi",
+      "course": "Coğrafya",
+      "title": "Kıtanın deniz altındaki uzantısı",
+      "text": "Kıta sahanlığı, kıtaların deniz altında kıyıdan açık denize doğru uzanan görece sığ bölümüdür."
+    },
+    {
+      "key": "social-deniz-tuzlulugu",
+      "course": "Coğrafya",
+      "title": "Tuzluluk neden değişir?",
+      "text": "Deniz yüzeyinde buharlaşma tuzluluğu artırabilir; yağış ve tatlı su girişi ise tuzluluğu azaltabilir."
+    },
+    {
+      "key": "social-mangrov",
+      "course": "Coğrafya",
+      "title": "Tropik kıyının ağaçları",
+      "text": "Mangrov ormanları, tropik ve subtropik kıyılarda gelgit alanlarına uyum sağlamış tuza dayanıklı ağaç topluluklarıdır."
+    },
+    {
+      "key": "social-tundra",
+      "course": "Coğrafya",
+      "title": "Ağaçsız soğuk bölge",
+      "text": "Tundra, soğuk koşullar ve kısa büyüme dönemi nedeniyle ağaçların yaygın olmadığı; yosun, liken ve alçak bitkilerin görüldüğü biyomdur."
+    },
+    {
+      "key": "social-savan",
+      "course": "Coğrafya",
+      "title": "Otlar ve seyrek ağaçlar",
+      "text": "Savan, genellikle yağışlı ve kurak mevsimlerin görüldüğü tropik bölgelerde otların ve seyrek ağaçların birlikte bulunduğu bitki topluluğudur."
+    },
+    {
+      "key": "social-akdeniz-iklimi",
+      "course": "Coğrafya",
+      "title": "Yaz kuraklığı",
+      "text": "Akdeniz ikliminin belirgin özellikleri arasında yazların sıcak ve kurak, kışların ise genellikle ılık ve yağışlı olması bulunur."
+    },
+    {
+      "key": "social-nufus-yogunlugu",
+      "course": "Coğrafya",
+      "title": "Alan başına nüfus",
+      "text": "Aritmetik nüfus yoğunluğu, toplam nüfusun toplam yüzölçümüne bölünmesiyle hesaplanır."
+    },
+    {
+      "key": "social-goc-etkenleri",
+      "course": "Coğrafya",
+      "title": "Göçün itici ve çekici nedenleri",
+      "text": "Göçte işsizlik gibi koşullar itici etken, başka bir yerdeki iş olanakları ise çekici etken olarak değerlendirilebilir."
+    },
+    {
+      "key": "social-kentlesme",
+      "course": "Coğrafya",
+      "title": "Kentlerde yoğunlaşma",
+      "text": "Kentleşme, nüfusun ve ekonomik faaliyetlerin kentlerde yoğunlaşmasıyla birlikte toplumsal ve mekânsal değişimlerin yaşandığı süreçtir."
+    },
+    {
+      "key": "social-kapali-havza",
+      "course": "Coğrafya",
+      "title": "Denize ulaşmayan sular",
+      "text": "Sularını deniz veya okyanusa ulaştıramayan akarsu sistemlerinin toplandığı alanlara kapalı havza denir."
+    },
+    {
+      "key": "social-referandum",
+      "course": "Vatandaşlık",
+      "title": "Bir konu için halkoylaması",
+      "text": "Bir düzenleme veya soru hakkında seçmenlerin doğrudan oy kullanmasına referandum, yani halkoylaması denir."
+    },
+    {
+      "key": "social-gizli-oy",
+      "course": "Vatandaşlık",
+      "title": "Oy tercihinin gizliliği",
+      "text": "Gizli oy ilkesi, seçmenin hangi tercihte bulunduğunun başkalarınca öğrenilmesini önleyerek baskıdan uzak oy kullanmasına katkı sağlar."
+    },
+    {
+      "key": "social-esit-oy",
+      "course": "Vatandaşlık",
+      "title": "Oyların eşit ağırlığı",
+      "text": "Eşit oy ilkesi, seçmenlerin oylarının aynı ağırlığa sahip olmasını ifade eder."
+    },
+    {
+      "key": "social-kuvvetler-ayriligi",
+      "course": "Vatandaşlık",
+      "title": "Devlet görevlerinin ayrılması",
+      "text": "Kuvvetler ayrılığı, yasama, yürütme ve yargı işlevlerinin ayrı organlarca yerine getirilmesine dayanan yönetim ilkesidir."
+    },
+    {
+      "key": "social-hukuk-devleti",
+      "course": "Vatandaşlık",
+      "title": "Devlet de hukukla bağlıdır",
+      "text": "Hukuk devleti, kamu gücünün hukukla bağlı olmasını ve kişilerin keyfî uygulamalara karşı korunmasını esas alır."
+    },
+    {
+      "key": "social-hesap-verebilirlik",
+      "course": "Vatandaşlık",
+      "title": "Kararların gerekçesi",
+      "text": "Hesap verebilirlik, yetki kullananların kararlarını ve yaptıkları işleri açıklamak ve denetime açık olmakla sorumlu olmasıdır."
+    },
+    {
+      "key": "social-seffaflik",
+      "course": "Vatandaşlık",
+      "title": "Kamusal bilgiye açıklık",
+      "text": "Şeffaflık, kamusal karar süreçleri ve bilgilerin anlaşılır ve erişilebilir olmasını ifade eder."
+    },
+    {
+      "key": "social-kamu-yarari",
+      "course": "Vatandaşlık",
+      "title": "Toplumun ortak yararı",
+      "text": "Kamu yararı, bir kararın yalnız belirli kişilerin çıkarlarını değil toplumun ortak ihtiyaçlarını gözetmesiyle ilgilidir."
+    },
+    {
+      "key": "social-yerel-yonetim",
+      "course": "Vatandaşlık",
+      "title": "Yakındaki ortak hizmetler",
+      "text": "Yerel yönetimler, belirli bir yerleşim veya bölgenin ortak yerel ihtiyaçlarına yönelik hizmetler sunar."
+    },
+    {
+      "key": "social-kamu-butcesi",
+      "course": "Vatandaşlık",
+      "title": "Gelir ve gider planı",
+      "text": "Kamu bütçesi, belirli bir dönem için kamunun gelir ve giderlerini planlayan mali belgedir."
+    },
+    {
+      "key": "social-vergi-kamu",
+      "course": "Vatandaşlık",
+      "title": "Verginin işlevi",
+      "text": "Vergiler, eğitim ve altyapı gibi kamu hizmetlerinin finansmanında kullanılan temel gelir kaynaklarından biridir."
+    },
+    {
+      "key": "social-dilekce",
+      "course": "Vatandaşlık",
+      "title": "Yazılı başvuru",
+      "text": "Dilekçe, kişinin bir talep veya şikâyetini ilgili kuruma yazılı olarak ilettiği başvuru aracıdır."
+    },
+    {
+      "key": "social-arabuluculuk",
+      "course": "Vatandaşlık",
+      "title": "Anlaşmazlıkta ortak çözüm",
+      "text": "Arabuluculukta tarafsız bir üçüncü kişi, tarafların anlaşmazlıklarını görüşerek kendi çözümlerine ulaşmasına yardımcı olur."
+    },
+    {
+      "key": "social-erisilebilirlik",
+      "course": "Vatandaşlık",
+      "title": "Hizmete erişimde engeller",
+      "text": "Erişilebilirlik, yapıların, hizmetlerin ve bilgilerin farklı gereksinimleri olan kişilerce kullanılabilmesini sağlamayı amaçlar."
+    },
+    {
+      "key": "social-kamusal-muzakere",
+      "course": "Vatandaşlık",
+      "title": "Karar öncesi ortak tartışma",
+      "text": "Müzakere, farklı görüşlerin gerekçelerini paylaşarak bir konu üzerinde konuşması ve ortak çözüm aramasıdır."
+    },
+    {
+      "key": "social-algoritma",
+      "course": "Teknoloji",
+      "title": "Çözümün adımları",
+      "text": "Algoritma, bir problemi çözmek veya bir işi yapmak için izlenen açık ve sıralı adımlardır."
+    },
+    {
+      "key": "social-akis-semasi",
+      "course": "Teknoloji",
+      "title": "Adımları çizmek",
+      "text": "Akış şeması, bir işlemin adımlarını ve karar noktalarını semboller ile oklar kullanarak gösterir."
+    },
+    {
+      "key": "social-degisken",
+      "course": "Teknoloji",
+      "title": "Programda adlandırılan değer",
+      "text": "Programlamada değişken, bir değeri tutmak veya bir değere başvurmak için kullanılan adlandırılmış öğedir."
+    },
+    {
+      "key": "social-dongu",
+      "course": "Teknoloji",
+      "title": "Tekrarlanan işlemler",
+      "text": "Bir işlemi belirli sayıda veya bir koşula göre yeniden çalıştıran programlama yapısına döngü denir."
+    },
+    {
+      "key": "social-kosullu-ifade",
+      "course": "Teknoloji",
+      "title": "Koşula göre karar",
+      "text": "Koşullu ifadeler, programın bir koşulun doğru ya da yanlış olmasına göre farklı işlemler yapmasını sağlar."
+    },
+    {
+      "key": "social-ikili-sistem",
+      "course": "Teknoloji",
+      "title": "Sıfır ve bir",
+      "text": "İkili sayı sistemi, sayıları yalnızca 0 ve 1 rakamlarını kullanarak gösterir."
+    },
+    {
+      "key": "social-mantik-ve",
+      "course": "Teknoloji",
+      "title": "İki koşul da doğruysa",
+      "text": "Mantıksal VE işlemi, iki koşulun ikisi de doğru olduğunda doğru sonuç verir."
+    },
+    {
+      "key": "social-ram",
+      "course": "Teknoloji",
+      "title": "Çalışırken kullanılan bellek",
+      "text": "RAM, bilgisayarın çalışırken kullandığı verilere hızlı erişim sağlar; yaygın RAM türleri elektrik kesildiğinde içeriğini kaybeder."
+    },
+    {
+      "key": "social-rom",
+      "course": "Teknoloji",
+      "title": "Kalıcı temel bellek",
+      "text": "ROM, salt okunur bellek anlamına gelir; temel aygıt yazılımını saklamak için kullanılan kalıcı bellek türleriyle ilişkilidir."
+    },
+    {
+      "key": "social-ssd",
+      "course": "Teknoloji",
+      "title": "Hareketli parçasız depolama",
+      "text": "SSD, verileri elektronik bellek üzerinde saklayan ve sabit disklerdeki gibi dönen plakalara ihtiyaç duymayan depolama aygıtıdır."
+    },
+    {
+      "key": "social-isletim-sistemi",
+      "course": "Teknoloji",
+      "title": "Donanım ile programlar arasında",
+      "text": "İşletim sistemi, donanım kaynaklarını yönetir ve uygulamaların çalışması için ortak hizmetler sunar."
+    },
+    {
+      "key": "social-derleyici",
+      "course": "Teknoloji",
+      "title": "Kodu başka biçime çevirmek",
+      "text": "Derleyici, kaynak kodunu başka bir programlama diline veya çalıştırılabilir biçime dönüştüren yazılımdır."
+    },
+    {
+      "key": "social-hata-ayiklama",
+      "course": "Teknoloji",
+      "title": "Yazılım hatasını bulmak",
+      "text": "Hata ayıklama, bir programdaki beklenmeyen davranışın nedenini bulma ve düzeltme sürecidir."
+    },
+    {
+      "key": "social-api",
+      "course": "Teknoloji",
+      "title": "Yazılımlar arası arayüz",
+      "text": "API, yazılımların belirlenmiş kurallar üzerinden birbirinin işlevlerine veya verilerine erişebilmesini sağlayan arayüzdür."
+    },
+    {
+      "key": "social-dns",
+      "course": "Teknoloji",
+      "title": "Alan adını adrese çevirmek",
+      "text": "DNS, bir alan adının ilgili IP adresi gibi kayıtlarla eşleştirilmesini sağlayan dağıtık adlandırma sistemidir."
+    },
+    {
+      "key": "social-ip-adresi",
+      "course": "Teknoloji",
+      "title": "Ağdaki adres",
+      "text": "IP adresi, internet protokolünü kullanan bir ağda bir arabirimin adreslenmesinde kullanılan sayısal tanımlayıcıdır."
+    },
+    {
+      "key": "social-router",
+      "course": "Teknoloji",
+      "title": "Ağlar arasında yönlendirme",
+      "text": "Yönlendirici, veri paketlerinin farklı ağlar arasında hangi yoldan iletileceğini belirleyen ağ aygıtıdır."
+    },
+    {
+      "key": "social-lan",
+      "course": "Teknoloji",
+      "title": "Yakındaki aygıtların ağı",
+      "text": "Yerel alan ağı, ev, okul veya ofis gibi sınırlı bir alandaki aygıtların birbirine bağlandığı ağdır."
+    },
+    {
+      "key": "social-gecikme",
+      "course": "Teknoloji",
+      "title": "Veri ne kadar sürede gider?",
+      "text": "Ağ gecikmesi, bir verinin veya isteğin ağ üzerinden iletilmesi sırasında geçen süreyle ilgilidir; genellikle milisaniye cinsinden ölçülür."
+    },
+    {
+      "key": "social-bant-genisligi",
+      "course": "Teknoloji",
+      "title": "Bağlantının taşıma kapasitesi",
+      "text": "Ağ bağlamında bant genişliği, bir bağlantının belirli sürede taşıyabileceği veri miktarıyla ilgilidir."
+    },
+    {
+      "key": "social-wifi",
+      "course": "Teknoloji",
+      "title": "Kablosuz ağın taşıyıcısı",
+      "text": "Wi-Fi, uyumlu aygıtları radyo dalgaları kullanarak yerel bir ağa bağlayan kablosuz ağ teknolojisidir."
+    },
+    {
+      "key": "social-fiber",
+      "course": "Teknoloji",
+      "title": "Işıkla veri taşımak",
+      "text": "Fiber optik kablolar, veriyi ince cam veya plastik lifler içinde ilerleyen ışık sinyalleriyle taşır."
+    },
+    {
+      "key": "social-usb",
+      "course": "Teknoloji",
+      "title": "Ortak bağlantı arabirimi",
+      "text": "USB, bilgisayarlarla çevre birimleri arasında veri aktarımı ve birçok aygıtta güç sağlanması için kullanılan bir bağlantı standardıdır."
+    },
+    {
+      "key": "social-bluetooth",
+      "course": "Teknoloji",
+      "title": "Kısa mesafede bağlantı",
+      "text": "Bluetooth, kulaklık ve telefon gibi aygıtlar arasında kısa mesafeli kablosuz iletişim için kullanılan bir teknolojidir."
+    },
+    {
+      "key": "social-qr",
+      "course": "Teknoloji",
+      "title": "İki boyutlu kod",
+      "text": "QR kodu, bilgiyi iki boyutlu bir desen içinde saklayan ve kamera gibi okuyucularla çözülebilen bir kod türüdür."
+    },
+    {
+      "key": "social-piksel",
+      "course": "Teknoloji",
+      "title": "Raster görüntünün parçaları",
+      "text": "Raster görüntüler küçük renk örneklerinden oluşur; bu örneklerin her birine piksel denir."
+    },
+    {
+      "key": "social-vektor",
+      "course": "Teknoloji",
+      "title": "Matematikle çizilen görüntü",
+      "text": "Vektör grafikler çizgi ve eğrileri matematiksel tanımlarla saklar; bu yüzden büyütülürken raster görüntüler gibi pikselleşmez."
+    },
+    {
+      "key": "social-rgb",
+      "course": "Teknoloji",
+      "title": "Ekranın temel ışık renkleri",
+      "text": "RGB renk modeli, kırmızı, yeşil ve mavi ışık bileşenlerinin birleşimiyle renkleri oluşturur."
+    },
+    {
+      "key": "social-kayipsiz-sikistirma",
+      "course": "Teknoloji",
+      "title": "Veriyi aynen geri getirmek",
+      "text": "Kayıpsız sıkıştırma, sıkıştırılmış verinin açıldığında özgün hâliyle tamamen geri elde edilmesini sağlar."
+    },
+    {
+      "key": "social-kayipli-sikistirma",
+      "course": "Teknoloji",
+      "title": "Boyut için ayrıntı azaltmak",
+      "text": "Kayıplı sıkıştırma, dosya boyutunu azaltırken bazı bilgileri çıkarır; açılan veri özgün verinin her ayrıntısını korumayabilir."
+    },
+    {
+      "key": "social-yedekleme",
+      "course": "Teknoloji",
+      "title": "Verinin ayrı kopyası",
+      "text": "Yedekleme, veri kaybından sonra geri dönebilmek için verinin ayrı bir kopyasını oluşturma işlemidir."
+    },
+    {
+      "key": "social-oltalama",
+      "course": "Teknoloji",
+      "title": "Sahte mesajla bilgi istemek",
+      "text": "Oltalama, güvenilir bir kişi veya kurum gibi davranarak kullanıcıdan parola ya da başka hassas bilgiler almaya çalışan aldatma yöntemidir."
+    },
+    {
+      "key": "social-mfa",
+      "course": "Teknoloji",
+      "title": "Birden fazla doğrulama türü",
+      "text": "Çok faktörlü kimlik doğrulama, hesaba girişte parola gibi bir bilgiyle birlikte farklı türden bir kanıt da ister."
+    },
+    {
+      "key": "social-hash",
+      "course": "Teknoloji",
+      "title": "Verinin özet değeri",
+      "text": "Kriptografik özet işlevi, girdiden sabit uzunlukta bir özet değeri üretir; şifrelemenin aksine geri çözülmek üzere tasarlanmaz."
+    },
+    {
+      "key": "social-sifreleme",
+      "course": "Teknoloji",
+      "title": "Anahtarla korunan veri",
+      "text": "Şifreleme, veriyi uygun anahtar olmadan okunması güç bir biçime dönüştürerek gizliliğini korumayı amaçlar."
+    },
+    {
+      "key": "social-acik-kaynak",
+      "course": "Teknoloji",
+      "title": "Kaynak koda erişim",
+      "text": "Açık kaynak yazılım, kaynak kodunun lisansın izin verdiği koşullarda incelenmesine, değiştirilmesine ve paylaşılmasına olanak tanır."
+    },
+    {
+      "key": "social-surum-kontrolu",
+      "course": "Teknoloji",
+      "title": "Değişiklik geçmişini tutmak",
+      "text": "Sürüm kontrolü, dosyalardaki değişiklikleri kaydederek önceki hâllere dönmeyi ve birlikte çalışmayı kolaylaştırır."
+    },
+    {
+      "key": "social-veritabani-anahtar",
+      "course": "Teknoloji",
+      "title": "Kaydı benzersiz tanımlamak",
+      "text": "İlişkisel veritabanında birincil anahtar, tablodaki her kaydı benzersiz biçimde tanımlayan sütun veya sütun birleşimidir."
+    },
+    {
+      "key": "social-gps",
+      "course": "Teknoloji",
+      "title": "Uydu sinyalleriyle konum",
+      "text": "GPS alıcıları, uydulardan gelen zaman bilgili sinyalleri kullanarak konum hesaplar."
+    },
+    {
+      "key": "social-uc-boyutlu-baski",
+      "course": "Teknoloji",
+      "title": "Katmanlarla nesne üretmek",
+      "text": "3D baskı, dijital bir modelden fiziksel nesneyi genellikle malzemeyi katman katman ekleyerek üretir."
+    },
+    {
+      "key": "humanities-epik-siir",
+      "course": "Edebiyat",
+      "title": "Epik şiir",
+      "text": "Kahramanlıkları, savaşları ve toplumu etkileyen büyük olayları anlatan şiire epik şiir denir. Destanlar bu anlatımın önemli örnekleridir."
+    },
+    {
+      "key": "humanities-lirik-siir",
+      "course": "Edebiyat",
+      "title": "Lirik şiir",
+      "text": "Sevgi, özlem ve hüzün gibi kişisel duyguları yoğun biçimde dile getiren şiire lirik şiir denir."
+    },
+    {
+      "key": "humanities-pastoral-siir",
+      "course": "Edebiyat",
+      "title": "Pastoral şiir",
+      "text": "Kır yaşamını, çobanları ve doğayı konu edinen şiir türü pastoral şiirdir."
+    },
+    {
+      "key": "humanities-didaktik-siir",
+      "course": "Edebiyat",
+      "title": "Didaktik şiir",
+      "text": "Okura bilgi vermeyi veya bir düşünceyi öğretmeyi öne çıkaran şiir didaktik şiir olarak adlandırılır."
+    },
+    {
+      "key": "humanities-satirik-siir",
+      "course": "Edebiyat",
+      "title": "Satirik şiir",
+      "text": "Kişilerin ya da toplumun kusurlarını alaycı ve eleştirel bir dille işleyen şiire satirik şiir denir."
+    },
+    {
+      "key": "humanities-sone-bicimi",
+      "course": "Edebiyat",
+      "title": "Sone",
+      "text": "Geleneksel sone, toplam on dört dizeden oluşan bir şiir biçimidir. Uyak düzeni kullanılan sone geleneğine göre değişebilir."
+    },
+    {
+      "key": "humanities-haiku-gelenegi",
+      "course": "Edebiyat",
+      "title": "Haiku",
+      "text": "Japon şiir geleneğindeki haiku, geleneksel olarak 5-7-5 ses birimi düzeninde yazılır. Bu Japonca ses birimleri Türkçedeki heceyle bütünüyle aynı değildir."
+    },
+    {
+      "key": "humanities-akrostis",
+      "course": "Edebiyat",
+      "title": "Akrostiş",
+      "text": "Dizelerin ilk harfleri yukarıdan aşağıya okunduğunda bir sözcük ya da ad oluşturan şiir düzenine akrostiş denir."
+    },
+    {
+      "key": "humanities-aliterasyon",
+      "course": "Edebiyat",
+      "title": "Aliterasyon",
+      "text": "Birbirine yakın sözcüklerde aynı ünsüzün tekrarlanmasına aliterasyon denir. Bu tekrar şiirin ses örgüsünü güçlendirebilir."
+    },
+    {
+      "key": "humanities-asonans",
+      "course": "Edebiyat",
+      "title": "Asonans",
+      "text": "Birbirine yakın sözcüklerde aynı ünlü sesin tekrarlanmasına asonans denir."
+    },
+    {
+      "key": "humanities-alegori",
+      "course": "Edebiyat",
+      "title": "Alegori",
+      "text": "Bir anlatıdaki kişiler ve olaylar sistemli biçimde başka düşünceleri temsil ediyorsa bu anlatım alegori olarak adlandırılır."
+    },
+    {
+      "key": "humanities-ironi",
+      "course": "Edebiyat",
+      "title": "İroni",
+      "text": "Bir ifadenin görünen anlamıyla bağlamda kastedilen anlamı arasında karşıtlık kurulmasına ironi denir. Bağlam, ironinin anlaşılmasında belirleyicidir."
+    },
+    {
+      "key": "humanities-tesbih",
+      "course": "Edebiyat",
+      "title": "Teşbih",
+      "text": "Aralarında benzerlik bulunan iki varlığın karşılaştırılmasına teşbih denir. “Çocuk bir kuş gibi hafifti” cümlesi buna örnektir."
+    },
+    {
+      "key": "humanities-teshis",
+      "course": "Edebiyat",
+      "title": "Teşhis",
+      "text": "İnsan dışındaki varlıklara insana ait nitelikler verilmesine teşhis denir. “Rüzgâr fısıldadı” ifadesinde kişileştirme vardır."
+    },
+    {
+      "key": "humanities-mubalaga",
+      "course": "Edebiyat",
+      "title": "Mübalağa",
+      "text": "Bir özelliği gerçek ölçüsünün çok üstünde ya da altında gösteren söz sanatına mübalağa denir."
+    },
+    {
+      "key": "humanities-bilinc-akisi",
+      "course": "Edebiyat",
+      "title": "Bilinç akışı",
+      "text": "Düşüncelerin ve çağrışımların zihinde belirdiği akışı taklit eden anlatım tekniği bilinç akışı olarak adlandırılır."
+    },
+    {
+      "key": "humanities-ic-monolog",
+      "course": "Edebiyat",
+      "title": "İç monolog",
+      "text": "Bir kişinin kendi kendine yaptığı konuşmanın okura aktarılması iç monolog tekniğidir. Sözcükler dışarıya söylenmeden zihinde oluşabilir."
+    },
+    {
+      "key": "humanities-hakim-anlatici",
+      "course": "Edebiyat",
+      "title": "Hâkim anlatıcı",
+      "text": "Kişilerin düşüncelerini ve farklı yerlerdeki olayları bilen anlatıcıya hâkim anlatıcı denir. Bu bakış açısı tanrısal anlatıcı olarak da adlandırılır."
+    },
+    {
+      "key": "humanities-kahraman-anlatici",
+      "course": "Edebiyat",
+      "title": "Kahraman anlatıcı",
+      "text": "Olayları kendi yaşadıklarından hareketle “ben” diliyle aktaran anlatıcı için kahraman anlatıcı terimi kullanılır. Bilgisi genellikle kendi deneyimleriyle sınırlıdır."
+    },
+    {
+      "key": "humanities-cerceve-hikaye",
+      "course": "Edebiyat",
+      "title": "Çerçeve hikâye",
+      "text": "Bir ana anlatının içine başka anlatıların yerleştirildiği kurguya çerçeve hikâye denir."
+    },
+    {
+      "key": "humanities-geriye-donus",
+      "course": "Edebiyat",
+      "title": "Geriye dönüş",
+      "text": "Anlatının mevcut zamanından önce yaşanmış olaylara dönmesine geriye dönüş denir. Bu teknik bir karakterin geçmişini açıklayabilir."
+    },
+    {
+      "key": "humanities-onceden-sezdirme",
+      "course": "Edebiyat",
+      "title": "Önceden sezdirme",
+      "text": "Daha sonra gerçekleşecek olaylara küçük ipuçları bırakılmasına önceden sezdirme denir."
+    },
+    {
+      "key": "humanities-fabl",
+      "course": "Edebiyat",
+      "title": "Fabl",
+      "text": "Çoğunlukla hayvanların insan özellikleriyle konuşturulduğu ve bir ders verilen kısa anlatı türü fabldır."
+    },
+    {
+      "key": "humanities-ani-turu",
+      "course": "Edebiyat",
+      "title": "Anı",
+      "text": "Bir yazarın geçmişte yaşadığı ya da tanık olduğu olayları sonradan anlattığı metin türü anıdır."
+    },
+    {
+      "key": "humanities-biyografi",
+      "course": "Edebiyat",
+      "title": "Biyografi",
+      "text": "Bir kişinin yaşamının başka bir yazar tarafından anlatıldığı metne biyografi denir. Kişinin kendi yaşamını anlatması ise otobiyografidir."
+    },
+    {
+      "key": "humanities-gezi-yazisi",
+      "course": "Edebiyat",
+      "title": "Gezi yazısı",
+      "text": "Bir yazarın gezdiği yerleri gözlemleriyle birlikte anlattığı metin türü gezi yazısıdır."
+    },
+    {
+      "key": "humanities-gunluk-turu",
+      "course": "Edebiyat",
+      "title": "Günlük",
+      "text": "Olay ve düşüncelerin yaşandıkları güne yakın bir zamanda, çoğunlukla tarih belirtilerek yazıldığı metin türü günlüktür."
+    },
+    {
+      "key": "humanities-deneme-turu",
+      "course": "Edebiyat",
+      "title": "Deneme",
+      "text": "Yazarın bir konu üzerindeki kişisel düşüncelerini serbestçe işlediği düzyazı türüne deneme denir. Kesin bir sonuç kanıtlama zorunluluğu yoktur."
+    },
+    {
+      "key": "humanities-tragedya",
+      "course": "Edebiyat",
+      "title": "Tragedya",
+      "text": "Kişinin ağır çatışmalar ve çoğunlukla yıkıcı sonuçlarla karşılaştığı tiyatro türü tragedyadır. Antik Yunan tiyatrosu bu türün önemli kaynaklarındandır."
+    },
+    {
+      "key": "humanities-serbest-nazim",
+      "course": "Edebiyat",
+      "title": "Serbest nazım",
+      "text": "Belirli bir hece ya da aruz ölçüsüne bağlı kalmadan yazılan şiire serbest nazım denir. Uyak kullanılabilir, ancak zorunlu değildir."
+    },
+    {
+      "key": "humanities-fresk",
+      "course": "Sanat",
+      "title": "Fresk",
+      "text": "Yaş sıva üzerine suyla karıştırılmış pigment uygulanarak yapılan duvar resmi fresk olarak adlandırılır. Renk, sıvanın kuruması sırasında yüzeyle bütünleşir."
+    },
+    {
+      "key": "humanities-mozaik",
+      "course": "Sanat",
+      "title": "Mozaik",
+      "text": "Küçük taş, cam veya seramik parçalarının yan yana yerleştirilmesiyle oluşturulan resim ve bezemeye mozaik denir."
+    },
+    {
+      "key": "humanities-vitray",
+      "course": "Sanat",
+      "title": "Vitray",
+      "text": "Renkli cam parçalarıyla oluşturulan pencere kompozisyonu vitraydır. Işık camdan geçerek renkleri iç mekâna taşır."
+    },
+    {
+      "key": "humanities-suluboya",
+      "course": "Sanat",
+      "title": "Suluboya",
+      "text": "Suyla seyreltilen pigmentlerle yapılan ve çoğunlukla saydam katmanlar oluşturan resim tekniği suluboyadır."
+    },
+    {
+      "key": "humanities-tempera",
+      "course": "Sanat",
+      "title": "Tempera",
+      "text": "Pigmentlerin yumurta gibi suyla karışabilen bir bağlayıcıyla kullanıldığı boya tekniğine tempera denir. Yumurta temperası bunun tarihsel örneklerindendir."
+    },
+    {
+      "key": "humanities-lazur",
+      "course": "Sanat",
+      "title": "Lazur katmanı",
+      "text": "Alttaki boya görünmeye devam edecek biçimde uygulanan ince ve saydam boya katmanına lazur denir."
+    },
+    {
+      "key": "humanities-impasto",
+      "course": "Sanat",
+      "title": "Impasto",
+      "text": "Boyanın kalın sürülerek fırça ya da palet bıçağı izlerinin belirgin bırakıldığı uygulama impasto olarak adlandırılır."
+    },
+    {
+      "key": "humanities-kolaj",
+      "course": "Sanat",
+      "title": "Kolaj",
+      "text": "Kâğıt, fotoğraf ve benzeri parçaların bir yüzeye yapıştırılarak bir araya getirildiği sanat tekniği kolajdır."
+    },
+    {
+      "key": "humanities-asamblaj",
+      "course": "Sanat",
+      "title": "Asamblaj",
+      "text": "Buluntu nesnelerin ve farklı malzemelerin üç boyutlu bir düzende birleştirilmesine asamblaj denir."
+    },
+    {
+      "key": "humanities-rolyef",
+      "course": "Sanat",
+      "title": "Rölyef",
+      "text": "Bir arka yüzeye bağlı olarak biçimlerin öne doğru yükseldiği heykel uygulamasına rölyef denir."
+    },
+    {
+      "key": "humanities-negatif-alan",
+      "course": "Sanat",
+      "title": "Negatif alan",
+      "text": "Bir kompozisyonda ana biçimlerin çevresinde ya da arasında kalan boşluğa negatif alan denir. Bu boşluk da görsel düzenin parçasıdır."
+    },
+    {
+      "key": "humanities-lineer-perspektif",
+      "course": "Sanat",
+      "title": "Çizgisel perspektif",
+      "text": "Paralel çizgilerin görüntüde bir kaçış noktasına doğru birleşmesiyle derinlik kurulmasına çizgisel perspektif denir."
+    },
+    {
+      "key": "humanities-atmosferik-perspektif",
+      "course": "Sanat",
+      "title": "Atmosferik perspektif",
+      "text": "Uzaktaki biçimlerin kontrastının azalması ve daha soluk görünmesiyle derinlik verilmesi atmosferik perspektif tekniğidir."
+    },
+    {
+      "key": "humanities-chiaroscuro",
+      "course": "Sanat",
+      "title": "Işık ve gölge",
+      "text": "Resimde güçlü açık-koyu karşıtlığıyla hacim ve etki kurulması chiaroscuro olarak adlandırılır."
+    },
+    {
+      "key": "humanities-sfumato",
+      "course": "Sanat",
+      "title": "Sfumato",
+      "text": "Renk ve tonlar arasındaki geçişleri keskin sınırlar bırakmadan yumuşatma tekniğine sfumato denir."
+    },
+    {
+      "key": "humanities-pointilizm",
+      "course": "Sanat",
+      "title": "Pointilizm",
+      "text": "Saf renklerin küçük noktalar halinde yan yana uygulanmasıyla resim oluşturulan tekniğe pointilizm denir."
+    },
+    {
+      "key": "humanities-tamamlayici-renk",
+      "course": "Sanat",
+      "title": "Tamamlayıcı renkler",
+      "text": "Geleneksel sanat renk çemberinde birbirinin karşısında bulunan renklere tamamlayıcı renkler denir. Kırmızı ve yeşil bu modele göre bir çifttir."
+    },
+    {
+      "key": "humanities-doygunluk",
+      "course": "Sanat",
+      "title": "Renk doygunluğu",
+      "text": "Bir rengin canlılık veya saflık derecesi doygunluk olarak adlandırılır. Gri eklenmesi genellikle doygunluğu azaltır."
+    },
+    {
+      "key": "humanities-natürmort",
+      "course": "Sanat",
+      "title": "Natürmort",
+      "text": "Çiçek, meyve, kap ve benzeri hareketsiz nesneleri konu alan resim türüne natürmort denir."
+    },
+    {
+      "key": "humanities-peyzaj",
+      "course": "Sanat",
+      "title": "Peyzaj",
+      "text": "Doğal ya da insan eliyle biçimlenmiş bir çevreyi konu alan manzara resmi peyzaj olarak adlandırılır."
+    },
+    {
+      "key": "humanities-otoportre",
+      "course": "Sanat",
+      "title": "Otoportre",
+      "text": "Bir sanatçının kendi görünüşünü konu aldığı portreye otoportre denir."
+    },
+    {
+      "key": "humanities-kuru-kazima",
+      "course": "Sanat",
+      "title": "Kuru kazıma",
+      "text": "Metal levhanın doğrudan sivri bir uçla çizildiği ve asit kullanılmadığı baskı tekniği kuru kazımadır."
+    },
+    {
+      "key": "humanities-litografi",
+      "course": "Sanat",
+      "title": "Litografi",
+      "text": "Litografi, yağ ve suyun birbirini itmesinden yararlanan düz baskı tekniğidir. Geleneksel yöntemde desen düz bir taş üzerine hazırlanır."
+    },
+    {
+      "key": "humanities-serigrafi",
+      "course": "Sanat",
+      "title": "Serigrafi",
+      "text": "Mürekkebin açık bırakılmış ince elek gözeneklerinden bir yüzeye geçirilmesiyle yapılan baskı serigrafidir."
+    },
+    {
+      "key": "humanities-kaligrafi",
+      "course": "Sanat",
+      "title": "Kaligrafi",
+      "text": "Harflerin çizgi, oran ve ritim açısından estetik biçimde yazılması kaligrafi sanatının konusudur."
+    },
+    {
+      "key": "humanities-ebru",
+      "course": "Sanat",
+      "title": "Ebru",
+      "text": "Yoğunlaştırılmış su yüzeyinde oluşturulan boya desenlerinin kâğıda aktarılmasıyla yapılan geleneksel sanat ebrudur."
+    },
+    {
+      "key": "humanities-enstalasyon",
+      "course": "Sanat",
+      "title": "Enstalasyon",
+      "text": "Nesnelerin ve farklı araçların bir mekânla birlikte bütüncül deneyim oluşturacak şekilde düzenlendiği sanat uygulamasına enstalasyon denir."
+    },
+    {
+      "key": "humanities-kontrapposto",
+      "course": "Sanat",
+      "title": "Kontrapposto",
+      "text": "Ayakta duran figürün ağırlığını bir bacağa vermesi ve gövdenin buna göre dengelenmesi kontrapposto duruşudur."
+    },
+    {
+      "key": "humanities-epistemoloji",
+      "course": "Felsefe",
+      "title": "Epistemoloji",
+      "text": "Bilginin kaynaklarını, sınırlarını ve nasıl gerekçelendirildiğini inceleyen felsefe alanı epistemolojidir."
+    },
+    {
+      "key": "humanities-ontoloji",
+      "course": "Felsefe",
+      "title": "Ontoloji",
+      "text": "Nelerin var olduğunu ve varlıkların temel özelliklerini sorgulayan felsefe alanı ontolojidir."
+    },
+    {
+      "key": "humanities-etik",
+      "course": "Felsefe",
+      "title": "Etik",
+      "text": "Doğru eylemin, iyi yaşamın ve ahlaki yükümlülüklerin ne olduğunu araştıran felsefe alanı etiktir."
+    },
+    {
+      "key": "humanities-estetik",
+      "course": "Felsefe",
+      "title": "Estetik",
+      "text": "Güzellik, sanat ve estetik deneyim üzerine sorular soran felsefe alanı estetiktir."
+    },
+    {
+      "key": "humanities-mantik",
+      "course": "Felsefe",
+      "title": "Mantık",
+      "text": "Öncüllerden sonuçlara geçişte doğru akıl yürütmenin kurallarını inceleyen alan mantıktır."
+    },
+    {
+      "key": "humanities-tumdengelim",
+      "course": "Felsefe",
+      "title": "Tümdengelim",
+      "text": "Öncüller doğru olduğunda sonucun zorunlu olarak doğru olmasını amaçlayan çıkarım türüne tümdengelim denir."
+    },
+    {
+      "key": "humanities-tumevarim",
+      "course": "Felsefe",
+      "title": "Tümevarım",
+      "text": "Tekil gözlemlerden daha genel sonuçlara ulaşan akıl yürütmeye tümevarım denir. Sonuç desteklenebilir, fakat yalnızca gözlemlerden mantıksal kesinlik kazanmaz."
+    },
+    {
+      "key": "humanities-gecerli-arguman",
+      "course": "Felsefe",
+      "title": "Geçerli argüman",
+      "text": "Öncüller doğruyken sonucun yanlış olamayacağı tümdengelimli argüman geçerli olarak adlandırılır. Geçerlilik, öncüllerin gerçekte doğru olduğunu tek başına göstermez."
+    },
+    {
+      "key": "humanities-saglam-arguman",
+      "course": "Felsefe",
+      "title": "Sağlam argüman",
+      "text": "Hem geçerli olan hem de öncülleri gerçekten doğru olan tümdengelimli argümana sağlam argüman denir."
+    },
+    {
+      "key": "humanities-ad-hominem",
+      "course": "Felsefe",
+      "title": "Kişiye saldırı",
+      "text": "Bir savı tartışmak yerine savı ileri süren kişinin ilgisiz özelliklerine saldırmak ad hominem safsatasıdır."
+    },
+    {
+      "key": "humanities-saman-adam",
+      "course": "Felsefe",
+      "title": "Saman adam",
+      "text": "Karşı tarafın savını çarpıtıp daha kolay çürütülebilen bir sürümüne saldırmaya saman adam safsatası denir."
+    },
+    {
+      "key": "humanities-yanlis-ikilem",
+      "course": "Felsefe",
+      "title": "Yanlış ikilem",
+      "text": "Başka seçenekler bulunduğu halde yalnızca iki seçenek varmış gibi sunmak yanlış ikilem safsatasıdır."
+    },
+    {
+      "key": "humanities-dairesel-akil-yurutme",
+      "course": "Felsefe",
+      "title": "Kısır döngü",
+      "text": "Kanıtlanması gereken sonucu öncüllerde zaten varsayan akıl yürütmeye kısır döngü denir. Böyle bir çıkarım bağımsız gerekçe sunmaz."
+    },
+    {
+      "key": "humanities-kanit-yuku",
+      "course": "Felsefe",
+      "title": "Kanıt yükü",
+      "text": "Bir iddiayı ileri süren tarafın onu gerekçelendirme sorumluluğuna kanıt yükü denir. Bir iddianın çürütülmemiş olması tek başına doğruluğunu kanıtlamaz."
+    },
+    {
+      "key": "humanities-ockham",
+      "course": "Felsefe",
+      "title": "Ockham usturası",
+      "text": "Ockham usturası, benzer açıklama gücüne sahip görüşler arasında gereksiz varsayımlar eklememeyi önerir. Bu ilke en basit açıklamanın her zaman doğru olduğunu söylemez."
+    },
+    {
+      "key": "humanities-empirizm",
+      "course": "Felsefe",
+      "title": "Empirizm",
+      "text": "Bilginin oluşumunda duyusal deneyimi temel kaynak olarak gören yaklaşım empirizm olarak adlandırılır."
+    },
+    {
+      "key": "humanities-rasyonalizm",
+      "course": "Felsefe",
+      "title": "Rasyonalizm",
+      "text": "Bilgi edinmede akla ve akıl yürütmeye merkezi rol veren felsefi yaklaşım rasyonalizmdir."
+    },
+    {
+      "key": "humanities-suphecilik",
+      "course": "Felsefe",
+      "title": "Şüphecilik",
+      "text": "Bilgi iddialarının yeterli gerekçeye sahip olup olmadığını sorgulayan felsefi tutuma şüphecilik denir. Şüpheciliğin farklı türleri vardır."
+    },
+    {
+      "key": "humanities-pragmatizm",
+      "course": "Felsefe",
+      "title": "Pragmatizm",
+      "text": "Kavramların anlamını ve düşüncelerin değerini pratik sonuçlarıyla ilişkilendiren felsefi gelenek pragmatizmdir."
+    },
+    {
+      "key": "humanities-faydacilik",
+      "course": "Felsefe",
+      "title": "Faydacılık",
+      "text": "Eylemleri sonuçlarının toplam iyi oluşa katkısı üzerinden değerlendiren etik yaklaşım faydacılıktır."
+    },
+    {
+      "key": "humanities-odev-etigi",
+      "course": "Felsefe",
+      "title": "Ödev etiği",
+      "text": "Eylemlerin ahlaki değerinde kurallara ve yükümlülüklere uymayı temel alan yaklaşım ödev etiğidir. Sonuçlar tek değerlendirme ölçütü değildir."
+    },
+    {
+      "key": "humanities-erdem-etigi",
+      "course": "Felsefe",
+      "title": "Erdem etiği",
+      "text": "Ahlaki yaşamı kişinin karakteri ve geliştirdiği iyi nitelikler üzerinden ele alan yaklaşım erdem etiğidir."
+    },
+    {
+      "key": "humanities-kategorik-buyruk",
+      "course": "Felsefe",
+      "title": "Kategorik buyruk",
+      "text": "Kant’ın koşula bağlı olmayan ahlaki yükümlülük anlayışı kategorik buyruk kavramıyla ifade edilir. Evrenselleştirilebilirlik bunun temel formüllerinden biridir."
+    },
+    {
+      "key": "humanities-determinizm",
+      "course": "Felsefe",
+      "title": "Determinizm",
+      "text": "Olayların önceki koşullar ve doğa yasaları tarafından belirlendiğini savunan görüş determinizmdir."
+    },
+    {
+      "key": "humanities-ozgur-irade",
+      "course": "Felsefe",
+      "title": "Özgür irade",
+      "text": "Bir kişinin eylemlerini hangi anlamda kendisinin seçebildiği sorusu özgür irade tartışmasının merkezindedir. Filozoflar bunun nedensellik ile ilişkisi konusunda farklı görüşler savunur."
+    },
+    {
+      "key": "humanities-dualizm",
+      "course": "Felsefe",
+      "title": "Dualizm",
+      "text": "Zihin felsefesinde zihinsel olan ile fiziksel olanın temelde farklı olduğunu savunan görüş dualizm olarak adlandırılır."
+    },
+    {
+      "key": "humanities-monizm",
+      "course": "Felsefe",
+      "title": "Monizm",
+      "text": "Gerçekliğin temelde tek tür varlık ya da tek temel ilke üzerinden açıklanabileceğini savunan görüş monizmdir."
+    },
+    {
+      "key": "humanities-fenomenoloji",
+      "course": "Felsefe",
+      "title": "Fenomenoloji",
+      "text": "Deneyimin birinci kişi açısından nasıl yaşandığını ve yapısını araştıran felsefi gelenek fenomenolojidir."
+    },
+    {
+      "key": "humanities-varolusculuk",
+      "course": "Felsefe",
+      "title": "Varoluşçuluk",
+      "text": "Bireysel varoluşu, seçimi ve sorumluluğu merkeze alan felsefi gelenek varoluşçuluktur. Bu gelenek içinde düşünürler arasında önemli farklılıklar bulunur."
+    },
+    {
+      "key": "humanities-dusunce-deneyi",
+      "course": "Felsefe",
+      "title": "Düşünce deneyi",
+      "text": "Gerçek bir deney yapmadan varsayımsal bir durumun sonuçlarını akıl yoluyla incelemeye düşünce deneyi denir."
+    },
+    {
+      "key": "humanities-episodik-bellek",
+      "course": "Psikoloji",
+      "title": "Episodik bellek",
+      "text": "Belirli yer ve zamanda yaşanan kişisel olayların belleği episodik bellek olarak adlandırılır. Bir doğum günü kutlamasını hatırlamak buna örnektir."
+    },
+    {
+      "key": "humanities-anlamsal-bellek",
+      "course": "Psikoloji",
+      "title": "Anlamsal bellek",
+      "text": "Sözcüklerin anlamları ve genel dünya bilgileri anlamsal bellek kapsamında değerlendirilir. Bir başkentin adını bilmek bu bellek türüne örnektir."
+    },
+    {
+      "key": "humanities-islemsel-bellek",
+      "course": "Psikoloji",
+      "title": "İşlemsel bellek",
+      "text": "Bisiklete binmek gibi öğrenilmiş becerilerin ve işlemlerin belleği işlemsel bellek olarak adlandırılır."
+    },
+    {
+      "key": "humanities-gruplama",
+      "course": "Psikoloji",
+      "title": "Gruplama",
+      "text": "Bilgi parçalarının daha anlamlı birimler halinde birleştirilmesine gruplama denir. Bir sayı dizisini birkaç blok halinde düşünmek buna örnektir."
+    },
+    {
+      "key": "humanities-proaktif-girisim",
+      "course": "Psikoloji",
+      "title": "İleriye ket vurma",
+      "text": "Önceden öğrenilen bilginin yeni bilginin hatırlanmasını zorlaştırmasına ileriye ket vurma denir. Eski şifrenin yeni şifreyi hatırlamayı engellemesi buna örnektir."
+    },
+    {
+      "key": "humanities-secici-dikkat",
+      "course": "Psikoloji",
+      "title": "Seçici dikkat",
+      "text": "Birçok uyaran arasından belirli bir uyaran ya da göreve odaklanmak seçici dikkat olarak adlandırılır."
+    },
+    {
+      "key": "humanities-bolunmus-dikkat",
+      "course": "Psikoloji",
+      "title": "Bölünmüş dikkat",
+      "text": "Dikkatin birden fazla görev arasında paylaştırılmasına bölünmüş dikkat denir. Özellikle dikkat gerektiren görevlerde performans düşebilir."
+    },
+    {
+      "key": "humanities-olumlu-pekistirme",
+      "course": "Psikoloji",
+      "title": "Olumlu pekiştirme",
+      "text": "Bir davranıştan sonra bir uyaranın eklenmesi, o davranışın gelecekte artmasına yol açıyorsa olumlu pekiştirme gerçekleşir."
+    },
+    {
+      "key": "humanities-sonme",
+      "course": "Psikoloji",
+      "title": "Sönme",
+      "text": "Edimsel koşullanmada bir davranışın artık pekiştirilmediği için azalmasına sönme denir."
+    },
+    {
+      "key": "humanities-gozlemsel-ogrenme",
+      "course": "Psikoloji",
+      "title": "Gözlemsel öğrenme",
+      "text": "Başka bir kişinin davranışını ve sonuçlarını izleyerek öğrenmeye gözlemsel öğrenme denir. Öğrenilen davranışın hemen sergilenmesi gerekmez."
+    },
+    {
+      "key": "humanities-icsel-gudulenme",
+      "course": "Psikoloji",
+      "title": "İçsel güdülenme",
+      "text": "Bir etkinliği dış ödülden çok etkinliğin kendisi ilgi veya doyum verdiği için yapmak içsel güdülenmedir."
+    },
+    {
+      "key": "humanities-ustbilis",
+      "course": "Psikoloji",
+      "title": "Üstbiliş",
+      "text": "Kişinin kendi düşünme ve öğrenme süreçlerini izlemesi ve düzenlemesi üstbiliş olarak adlandırılır. Bilmediği konuları fark ederek çalışma planı yapmak buna örnektir."
+    },
+    {
+      "key": "humanities-bilissel-yuk",
+      "course": "Psikoloji",
+      "title": "Bilişsel yük",
+      "text": "Bir görevin çalışma belleği üzerinde oluşturduğu işleme talebi bilişsel yük olarak adlandırılır. Gereksiz sunum ayrıntıları bu talebi artırabilir."
+    },
+    {
+      "key": "humanities-dogrulama-yanliligi",
+      "course": "Psikoloji",
+      "title": "Doğrulama yanlılığı",
+      "text": "Mevcut inancı destekleyen bilgiyi arama veya ona daha çok ağırlık verme eğilimine doğrulama yanlılığı denir."
+    },
+    {
+      "key": "humanities-erisilebilirlik",
+      "course": "Psikoloji",
+      "title": "Erişilebilirlik kestirmesi",
+      "text": "Bir olayın olasılığını, örneklerinin zihne ne kadar kolay geldiğine göre değerlendirmek erişilebilirlik kestirmesidir. Hatırlama kolaylığı gerçek sıklıkla her zaman örtüşmez."
+    },
+    {
+      "key": "humanities-capalama",
+      "course": "Psikoloji",
+      "title": "Çapa etkisi",
+      "text": "Bir yargının ilk sunulan sayı ya da bilgiye gereğinden fazla bağlanmasına çapa etkisi denir."
+    },
+    {
+      "key": "humanities-korelasyon",
+      "course": "Psikoloji",
+      "title": "Korelasyon",
+      "text": "İki değişkenin birlikte değişme ilişkisi korelasyon olarak adlandırılır. Böyle bir ilişki tek başına birinin diğerine neden olduğunu göstermez."
+    },
+    {
+      "key": "humanities-rastgele-atama",
+      "course": "Psikoloji",
+      "title": "Rastgele atama",
+      "text": "Katılımcıların deney koşullarına şansa dayalı bir süreçle yerleştirilmesine rastgele atama denir. Bu, gruplar arasındaki başlangıç farklarını azaltmaya yardımcı olur."
+    },
+    {
+      "key": "humanities-kontrol-grubu",
+      "course": "Psikoloji",
+      "title": "Kontrol grubu",
+      "text": "Deneyde araştırılan müdahaleyi almayan ya da karşılaştırma koşulunda bulunan grup kontrol grubu olarak adlandırılır."
+    },
+    {
+      "key": "humanities-operasyonel-tanim",
+      "course": "Psikoloji",
+      "title": "İşlemsel tanım",
+      "text": "Bir araştırmada kavramın nasıl ölçüleceğini veya değiştirileceğini açıkça belirten açıklama işlemsel tanımdır. Kaygıyı belirli bir ölçek puanıyla ölçmek buna örnektir."
+    },
+    {
+      "key": "humanities-bagimsiz-degisken",
+      "course": "Psikoloji",
+      "title": "Bağımsız değişken",
+      "text": "Deneyde araştırmacının etkisini incelemek için değiştirdiği koşula bağımsız değişken denir. Ölçülen sonuç ise bağımlı değişkendir."
+    },
+    {
+      "key": "humanities-kurator",
+      "course": "Müzecilik",
+      "title": "Küratör",
+      "text": "Bir koleksiyonu araştırma, yorumlama ve serginin içerik düzenini geliştirme görevlerini üstlenen uzman küratör olarak adlandırılır."
+    },
+    {
+      "key": "humanities-koleksiyon-deposu",
+      "course": "Müzecilik",
+      "title": "Koleksiyon deposu",
+      "text": "Müzelerde sergilenmeyen eserler, özelliklerine uygun koşullar sağlanan koleksiyon deposu alanlarında tutulur. Sergide görülmemeleri koleksiyona ait olmadıkları anlamına gelmez."
+    },
+    {
+      "key": "humanities-gecici-sergi",
+      "course": "Müzecilik",
+      "title": "Geçici sergi",
+      "text": "Belirli bir tarih aralığında açık kalacak şekilde düzenlenen sergi geçici sergi olarak adlandırılır."
+    },
+    {
+      "key": "humanities-eser-odunc",
+      "course": "Müzecilik",
+      "title": "Eser ödüncü",
+      "text": "Bir eserin mülkiyeti devredilmeden belirli süreyle başka bir kuruma gönderilmesine eser ödüncü denir. Taşıma ve koruma koşulları sözleşmeyle belirlenir."
+    },
+    {
+      "key": "humanities-durum-raporu",
+      "course": "Müzecilik",
+      "title": "Durum raporu",
+      "text": "Bir eserin mevcut fiziksel özelliklerini, hasarlarını ve önceki müdahalelerini belgeleyen kayıt durum raporudur. Taşıma öncesi ve sonrası karşılaştırmada kullanılabilir."
+    },
+    {
+      "key": "humanities-dijitallestirme",
+      "course": "Müzecilik",
+      "title": "Dijitalleştirme",
+      "text": "Bir eserin veya belgenin fotoğraf, tarama ya da üç boyutlu kayıtla sayısal ortama aktarılması dijitalleştirme işlemidir. Sayısal kopya, fiziksel eserin kendisi değildir."
+    },
+    {
+      "key": "humanities-arkeolojik-baglam",
+      "course": "Müzecilik",
+      "title": "Arkeolojik bağlam",
+      "text": "Bir buluntunun bulunduğu yer, tabaka ve diğer buluntularla ilişkisi arkeolojik bağlam bilgisidir. Buluntunun anlamını yorumlamak için bu ilişkiler önem taşır."
+    },
+    {
+      "key": "humanities-in-situ",
+      "course": "Müzecilik",
+      "title": "In situ",
+      "text": "Bir eserin ya da arkeolojik kalıntının bulunduğu özgün yerde korunması in situ koruma olarak adlandırılır."
+    },
+    {
+      "key": "humanities-replika",
+      "course": "Müzecilik",
+      "title": "Replika",
+      "text": "Bir özgün eserin görünüşünü yeniden üreten kopyaya replika denir. Müzelerde eğitim veya erişilebilirlik için kullanılabilir ve kopya olduğu belirtilmelidir."
+    },
+    {
+      "key": "humanities-diorama",
+      "course": "Müzecilik",
+      "title": "Diorama",
+      "text": "Bir yaşam ortamını ya da tarihsel sahneyi üç boyutlu öğeler ve arka planla canlandıran düzen dioramadır."
+    },
+    {
+      "key": "humanities-metadata",
+      "course": "Müzecilik",
+      "title": "Üstveri",
+      "text": "Bir dijital koleksiyon kaydındaki başlık, üretici, tarih ve kullanım bilgileri üstveri olarak adlandırılır. Bu bilgiler kaydın bulunmasını ve yorumlanmasını kolaylaştırır."
+    },
+    {
+      "key": "humanities-eser-etiketi",
+      "course": "Müzecilik",
+      "title": "Eser etiketi",
+      "text": "Bir sergide eserin adı, üreticisi, tarihi ve malzemesi gibi temel bilgileri veren kısa metin eser etiketidir."
+    },
+    {
+      "key": "humanities-zararli-izleme",
+      "course": "Müzecilik",
+      "title": "Zararlı izleme",
+      "text": "Koleksiyona zarar verebilen böceklerin izleme tuzakları ve düzenli kontrollerle takip edilmesi zararlı izleme uygulamasıdır. Sorunun erken fark edilmesine yardımcı olur."
+    },
+    {
+      "key": "humanities-eser-destegi",
+      "course": "Müzecilik",
+      "title": "Koruyucu destek",
+      "text": "Kırılgan bir nesnenin ağırlığını güvenli biçimde dağıtmak için hazırlanan taşıyıcı koruyucu destek olarak kullanılabilir. Destek, eserin hassas bölgelerine baskı yapmamalıdır."
+    },
+    {
+      "key": "humanities-ekomuze",
+      "course": "Müzecilik",
+      "title": "Ekomüze",
+      "text": "Yerel topluluğun yaşamını, kültürel mirasını ve çevresini birlikte ele alan müzecilik yaklaşımı ekomüze kavramıyla ilişkilidir. Tek bir binayla sınırlı olmak zorunda değildir."
+    },
+    {
+      "key": "humanities-acik-hava-muzesi",
+      "course": "Müzecilik",
+      "title": "Açık hava müzesi",
+      "text": "Yapıların ve kültürel çevrelerin açık alanda sergilendiği müze türü açık hava müzesidir. Tarihsel yapıların özgün yerinde ya da taşınarak sergilenmesi mümkündür."
+    },
+    {
+      "key": "humanities-doga-tarihi",
+      "course": "Müzecilik",
+      "title": "Doğa tarihi müzesi",
+      "text": "Fosilleri, canlı örneklerini ve mineralleri araştıran ve sergileyen kurum doğa tarihi müzesi türündedir."
+    },
+    {
+      "key": "humanities-etnografya",
+      "course": "Müzecilik",
+      "title": "Etnografya",
+      "text": "Toplulukların yaşam biçimlerini, geleneklerini ve maddi kültürünü inceleyen alan etnografyadır. Etnografya müzeleri bu kültürel birikimi yorumlayabilir."
+    },
+    {
+      "key": "humanities-etkilesimli-sergi",
+      "course": "Müzecilik",
+      "title": "Etkileşimli sergi",
+      "text": "Ziyaretçinin bir düzeneği kullanarak veya seçim yaparak içerikle etkin biçimde ilişki kurabildiği sunum etkileşimli sergidir."
+    },
+    {
+      "key": "humanities-numizmatik",
+      "course": "Müzecilik",
+      "title": "Numizmatik",
+      "text": "Sikkeleri, madalyaları ve ilgili para tarihi nesnelerini inceleyen alan numizmatiktir."
+    },
+    {
+      "key": "humanities-epigrafi",
+      "course": "Müzecilik",
+      "title": "Epigrafi",
+      "text": "Taş, metal ve benzeri dayanıklı yüzeylere yazılmış yazıtları inceleyen alan epigrafidir."
+    },
+    {
+      "key": "humanities-paleontoloji",
+      "course": "Müzecilik",
+      "title": "Paleontoloji",
+      "text": "Geçmiş jeolojik dönemlerde yaşamış canlıları fosiller aracılığıyla inceleyen bilim paleontolojidir."
+    },
+    {
+      "key": "humanities-tempo",
+      "course": "Müzik",
+      "title": "Tempo",
+      "text": "Bir müzik eserindeki temel vuruşların hızına tempo denir. Bu hız dakikadaki vuruş sayısı ile de belirtilebilir."
+    },
+    {
+      "key": "humanities-ritim",
+      "course": "Müzik",
+      "title": "Ritim",
+      "text": "Seslerin ve sessizliklerin süre bakımından düzenlenmesine ritim denir. Ritim, yalnızca parçanın çalınma hızı anlamına gelmez."
+    },
+    {
+      "key": "humanities-olcu",
+      "course": "Müzik",
+      "title": "Ölçü",
+      "text": "Müzikte vuruşların düzenli gruplara ayrılması ölçü yapısını oluşturur. Örneğin 3/4, her ölçüde üç dörtlük değerinde vuruş olduğunu belirtir."
+    },
+    {
+      "key": "humanities-melodi",
+      "course": "Müzik",
+      "title": "Melodi",
+      "text": "Ardışık seslerin algılanabilir bir bütün oluşturduğu müzikal çizgi melodi olarak adlandırılır."
+    },
+    {
+      "key": "humanities-armoni",
+      "course": "Müzik",
+      "title": "Armoni",
+      "text": "Seslerin birlikte duyuluşu ve akorlar arasındaki ilişkiler armoni alanının konusudur."
+    },
+    {
+      "key": "humanities-tini",
+      "course": "Müzik",
+      "title": "Tını",
+      "text": "Aynı perde ve benzer ses düzeyinde çalan iki çalgıyı ayırt etmemizi sağlayan ses niteliğine tını denir."
+    },
+    {
+      "key": "humanities-oktav",
+      "course": "Müzik",
+      "title": "Oktav",
+      "text": "Frekansları 2:1 oranında olan iki ses arasındaki müzikal aralık oktavdır. Üst sesin frekansı alt sesin iki katıdır."
+    },
+    {
+      "key": "humanities-yarim-ses",
+      "course": "Müzik",
+      "title": "Yarım ses",
+      "text": "On iki eşit aralıklı düzenle akort edilmiş bir sistemde oktav, on iki eşit yarım sese bölünür."
+    },
+    {
+      "key": "humanities-major-dizi",
+      "course": "Müzik",
+      "title": "Majör dizi",
+      "text": "Majör dizinin aralık düzeni tam-tam-yarım-tam-tam-tam-yarım şeklindedir. Bu düzen farklı başlangıç seslerine uygulanabilir."
+    },
+    {
+      "key": "humanities-pentatonik",
+      "course": "Müzik",
+      "title": "Pentatonik dizi",
+      "text": "Bir oktav içinde beş temel ses kullanan dizi pentatonik olarak adlandırılır. Farklı pentatonik diziler çeşitli müzik geleneklerinde bulunur."
+    },
+    {
+      "key": "humanities-kromatik-dizi",
+      "course": "Müzik",
+      "title": "Kromatik dizi",
+      "text": "Yarım ses adımlarıyla ilerleyerek on iki perdeyi içeren dizi kromatik dizi olarak adlandırılır."
+    },
+    {
+      "key": "humanities-monofoni",
+      "course": "Müzik",
+      "title": "Monofoni",
+      "text": "Tek bir melodik çizginin eşlik eden bağımsız başka ses çizgileri olmadan duyulması monofoni olarak adlandırılır. Birden fazla kişi aynı melodiyi birlikte söyleyebilir."
+    },
+    {
+      "key": "humanities-polifoni",
+      "course": "Müzik",
+      "title": "Polifoni",
+      "text": "Birden fazla bağımsız melodik çizginin aynı anda birlikte ilerlediği müzik dokusuna polifoni denir."
+    },
+    {
+      "key": "humanities-homofoni",
+      "course": "Müzik",
+      "title": "Homofoni",
+      "text": "Bir ana melodinin akor veya benzeri eşliklerle desteklendiği müzik dokusu homofoni olarak adlandırılır."
+    },
+    {
+      "key": "humanities-kanon",
+      "course": "Müzik",
+      "title": "Kanon",
+      "text": "Bir melodinin başka bir ses tarafından belirli süre sonra aynı biçimde başlatılarak taklit edilmesi kanon tekniğidir."
+    },
+    {
+      "key": "humanities-fug",
+      "course": "Müzik",
+      "title": "Füg",
+      "text": "Bir temanın farklı seslerde taklit yoluyla ele alındığı kontrpuanlı yapı füg olarak adlandırılır. Girişler ve bölümler tema etrafında gelişir."
+    },
+    {
+      "key": "humanities-senkop",
+      "course": "Müzik",
+      "title": "Senkop",
+      "text": "Beklenen güçlü vuruş yerine zayıf vuruşun veya vuruş arasının vurgulanmasına senkop denir."
+    },
+    {
+      "key": "humanities-staccato",
+      "course": "Müzik",
+      "title": "Staccato",
+      "text": "Notaların birbirinden ayrılarak kısa ve kesik çalınmasını belirten ifade staccatodur."
+    },
+    {
+      "key": "humanities-legato",
+      "course": "Müzik",
+      "title": "Legato",
+      "text": "Notaların aralarında belirgin kopukluk olmadan bağlı çalınmasını belirten ifade legatodur."
+    },
+    {
+      "key": "humanities-crescendo",
+      "course": "Müzik",
+      "title": "Crescendo",
+      "text": "Ses gürlüğünün giderek artırılmasını belirten müzik terimi crescendo olarak adlandırılır."
+    },
+    {
+      "key": "humanities-diminuendo",
+      "course": "Müzik",
+      "title": "Diminuendo",
+      "text": "Ses gürlüğünün giderek azaltılmasını belirten müzik terimi diminuendo olarak adlandırılır."
+    },
+    {
+      "key": "humanities-fermata",
+      "course": "Müzik",
+      "title": "Fermata",
+      "text": "Bir nota veya sessizliğin yazılı süresinden daha uzun tutulabileceğini belirten işaret fermatadır. Uzatma miktarı yorum bağlamına göre değişir."
+    },
+    {
+      "key": "humanities-sus-isareti",
+      "course": "Müzik",
+      "title": "Sus işareti",
+      "text": "Belirli bir süre boyunca ses çıkarılmamasını gösteren nota yazısı simgesine sus işareti denir. Sessizlik de ritmik düzenin bir parçasıdır."
+    },
+    {
+      "key": "humanities-anahtar",
+      "course": "Müzik",
+      "title": "Nota anahtarı",
+      "text": "Portedeki çizgilerin hangi perdeye karşılık geldiğini belirleyen işaret nota anahtarıdır. Sol, fa ve do anahtarları farklı konumlara referans verir."
+    },
+    {
+      "key": "humanities-transpozisyon",
+      "course": "Müzik",
+      "title": "Transpozisyon",
+      "text": "Bir melodinin aralık ilişkileri korunarak başka bir perde düzeyine taşınmasına transpozisyon denir."
+    },
+    {
+      "key": "humanities-tremolo",
+      "course": "Müzik",
+      "title": "Tremolo",
+      "text": "Bir sesin çok hızlı tekrarlanması veya iki sesin hızla dönüşümlü çalınması tremolo uygulamasıdır."
+    },
+    {
+      "key": "humanities-klarnet-kamis",
+      "course": "Müzik",
+      "title": "Klarnetin kamışı",
+      "text": "Klarnette ağızlığa bağlı tek kamışın titreşimi hava sütununu uyararak ses üretimine katkı sağlar."
+    },
+    {
+      "key": "humanities-makam",
+      "course": "Müzik",
+      "title": "Makam",
+      "text": "Türk makam müziğinde seslerin bir dizi içinde belirli seyir ve durak ilişkileriyle düzenlenmesi makam yapısını oluşturur. Makam yalnızca ses dizisinin adı değildir."
+    },
+    {
+      "key": "humanities-usul",
+      "course": "Müzik",
+      "title": "Usul",
+      "text": "Türk müziğinde belirli vuruşların süre ve vurgu düzeniyle döngü oluşturmasına usul denir."
+    },
+    {
+      "key": "humanities-kat-plani",
+      "course": "Mimari",
+      "title": "Kat planı",
+      "text": "Bir yapının belirli seviyeden yatay kesilerek yukarıdan gösterildiği mimari çizime kat planı denir. Oda ve dolaşım ilişkileri bu çizimde okunabilir."
+    },
+    {
+      "key": "humanities-cephe-cizimi",
+      "course": "Mimari",
+      "title": "Cephe çizimi",
+      "text": "Bir binanın dış yüzünün karşıdan izdüşümle gösterildiği mimari çizim cephe çizimidir. Pencere ve kapıların dış görünüş düzenini gösterir."
+    },
+    {
+      "key": "humanities-mimari-kesit",
+      "course": "Mimari",
+      "title": "Mimari kesit",
+      "text": "Bir yapının düşey bir düzlemle kesilmiş gibi gösterilmesi mimari kesit çizimini oluşturur. Kat yükseklikleri ve iç mekân ilişkileri bu çizimde görülür."
+    },
+    {
+      "key": "humanities-olcek",
+      "course": "Mimari",
+      "title": "Çizim ölçeği",
+      "text": "1:100 ölçekli bir çizimdeki 1 santimetre, gerçek yapıda 100 santimetreyi temsil eder. Ölçek, çizim uzunluğunun gerçek uzunluğa oranıdır."
+    },
+    {
+      "key": "humanities-konsol",
+      "course": "Mimari",
+      "title": "Konsol",
+      "text": "Bir ucu taşıyıcıya bağlı, diğer ucu serbest uzanan yapısal elemana konsol denir. Bazı balkon ve saçaklar bu biçimde taşınır."
+    },
+    {
+      "key": "humanities-tasiyici-duvar",
+      "course": "Mimari",
+      "title": "Taşıyıcı duvar",
+      "text": "Kendi ağırlığı dışında üstteki döşeme veya çatı yüklerini de taşıyan duvar taşıyıcı duvardır. Yapıdaki işlevi yalnızca odaları bölmek değildir."
+    },
+    {
+      "key": "humanities-giydirme-cephe",
+      "course": "Mimari",
+      "title": "Giydirme cephe",
+      "text": "Ana taşıyıcı sistemden ayrı olarak binanın dışını kaplayan ve kat yüklerini taşımayan cephe sistemi giydirme cephedir. Kendi ağırlığını ve çevresel yükleri bağlantılarıyla taşıyıcıya aktarır."
+    },
+    {
+      "key": "humanities-kubbe",
+      "course": "Mimari",
+      "title": "Kubbe",
+      "text": "Bir mekânı eğrisel, çoğunlukla yarım küreyi andıran bir örtüyle kapatan yapı öğesi kubbedir. Farklı kubbe geometrileri ve taşıma sistemleri bulunur."
+    },
+    {
+      "key": "humanities-besik-tonoz",
+      "course": "Mimari",
+      "title": "Beşik tonoz",
+      "text": "Bir kemer kesitinin tek yönde uzatılmasıyla oluşan uzun örtü biçimi beşik tonozdur."
+    },
+    {
+      "key": "humanities-capraz-tonoz",
+      "course": "Mimari",
+      "title": "Çapraz tonoz",
+      "text": "İki beşik tonozun dik açıyla kesişmesiyle oluşan örtü çapraz tonoz olarak adlandırılır."
+    },
+    {
+      "key": "humanities-pandantif",
+      "course": "Mimari",
+      "title": "Pandantif",
+      "text": "Kare planlı bir mekândan kubbenin dairesel tabanına geçişi sağlayan küresel üçgen yüzeylere pandantif denir."
+    },
+    {
+      "key": "humanities-oculus",
+      "course": "Mimari",
+      "title": "Oculus",
+      "text": "Bir kubbe ya da duvarda bulunan dairesel açıklığa oculus denir. Bu açıklık ışık veya hava girişine hizmet edebilir."
+    },
+    {
+      "key": "humanities-atrium",
+      "course": "Mimari",
+      "title": "Atrium",
+      "text": "Bir binada katların çevresinde düzenlendiği, çoğunlukla büyük ve üstü açık veya camla örtülü iç boşluk atrium olarak adlandırılır."
+    },
+    {
+      "key": "humanities-avlu",
+      "course": "Mimari",
+      "title": "Avlu",
+      "text": "Bir ya da daha fazla yapı kütlesiyle çevrili, gökyüzüne açık dış mekâna avlu denir."
+    },
+    {
+      "key": "humanities-revak",
+      "course": "Mimari",
+      "title": "Revak",
+      "text": "Bir yapının önünde ya da avlu çevresinde sütun veya ayakların taşıdığı, üstü örtülü geçit revaktır."
+    },
+    {
+      "key": "humanities-pilaster",
+      "course": "Mimari",
+      "title": "Pilaster",
+      "text": "Duvar yüzeyinden hafifçe çıkıntı yapan, sütunu andıran dikey mimari öğeye pilaster denir."
+    },
+    {
+      "key": "humanities-sutun-basligi",
+      "course": "Mimari",
+      "title": "Sütun başlığı",
+      "text": "Sütunun gövdesi ile taşıdığı üst yapı arasında bulunan üst bölüm sütun başlığıdır. Farklı mimari düzenlerde biçimi değişir."
+    },
+    {
+      "key": "humanities-kilit-tasi",
+      "course": "Mimari",
+      "title": "Kilit taşı",
+      "text": "Bir kemerin tepesindeki, iki yandaki taşların arasında yer alan kama biçimli taş kilit taşıdır."
+    },
+    {
+      "key": "humanities-lento",
+      "course": "Mimari",
+      "title": "Lento",
+      "text": "Kapı veya pencere gibi bir açıklığın üzerinde iki yana oturarak üstteki yükü taşıyan yatay elemana lento denir."
+    },
+    {
+      "key": "humanities-rampa",
+      "course": "Mimari",
+      "title": "Rampa",
+      "text": "Farklı yüksekliklerdeki iki düzeyi basamak yerine eğimli bir yüzeyle bağlayan geçiş elemanı rampadır. Eğim ve uzunluk erişilebilirlik açısından birlikte değerlendirilir."
+    },
+    {
+      "key": "humanities-capraz-havalandirma",
+      "course": "Mimari",
+      "title": "Çapraz havalandırma",
+      "text": "Farklı cephelerdeki açıklıklar arasında hava akışının sağlandığı doğal havalandırma yaklaşımı çapraz havalandırmadır. Etkisi rüzgâr ve açıklık düzenine bağlıdır."
+    },
+    {
+      "key": "humanities-gunes-kirici",
+      "course": "Mimari",
+      "title": "Güneş kırıcı",
+      "text": "Pencere veya cephe önünde güneş ışınlarını sınırlamak için düzenlenen eleman güneş kırıcıdır. Biçimi güneşin yönüne göre tasarlanabilir."
+    },
+    {
+      "key": "humanities-yesil-cati",
+      "course": "Mimari",
+      "title": "Yeşil çatı",
+      "text": "Bitki yetiştirme katmanlarıyla kaplanan çatı sistemi yeşil çatı olarak adlandırılır. Su yalıtımı, drenaj ve taşıma kapasitesi tasarımın önemli parçalarıdır."
+    },
+    {
+      "key": "humanities-yeniden-islevlendirme",
+      "course": "Mimari",
+      "title": "Yeniden işlevlendirme",
+      "text": "Mevcut bir binanın yeni bir kullanım için dönüştürülmesine yeniden işlevlendirme denir. Eski bir fabrikanın kültür merkezine çevrilmesi buna örnektir."
+    },
+    {
+      "key": "humanities-brutalizm",
+      "course": "Mimari",
+      "title": "Brütalizm",
+      "text": "İşlenmemiş malzemenin, özellikle çıplak betonun, ve belirgin yapı kütlelerinin öne çıktığı mimari eğilim brütalizmdir."
+    },
+    {
+      "key": "humanities-moduler-tasarim",
+      "course": "Mimari",
+      "title": "Modüler tasarım",
+      "text": "Tekrarlanabilen standart birimlerin birlikte kullanılmasıyla kurulan tasarım yaklaşımı modüler tasarımdır. Birimler farklı kombinasyonlarla düzenlenebilir."
+    },
+    {
+      "key": "humanities-yerel-mimari",
+      "course": "Mimari",
+      "title": "Yerel mimari",
+      "text": "Bir bölgenin iklimi, malzemeleri ve yerel yapım bilgisinden beslenen yapı geleneği yerel mimari olarak adlandırılır."
+    }
+  ]
+}

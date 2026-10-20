@@ -1,0 +1,111 @@
+{
+  "api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/464449",
+  "accessedAt": "2026-10-20",
+  "object": {
+    "objectID": 464449,
+    "isHighlight": false,
+    "accessionNumber": "17.190.475",
+    "accessionYear": "1917",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/DP371962.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/DP371962.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/md/original/DP371961.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DP371958.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DP371959.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DP371957.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DP371960.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DP371955.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DP371956.jpg"
+    ],
+    "constituents": null,
+    "department": "Medieval Art",
+    "objectName": "Prayer bead",
+    "title": "Prayer Bead with the Adoration of the Magi and the Crucifixion",
+    "culture": "Netherlandish",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "early 16th century",
+    "objectBeginDate": 1500,
+    "objectEndDate": 1525,
+    "medium": "Boxwood",
+    "dimensions": "Open: 4 7/16 × 3 3/16 × 1 1/16 in. (11.2 × 8.1 × 2.7 cm)\r\nClosed: 2 5/16 × 2 3/16 × 2 3/16 in. (5.8 × 5.5 × 5.6 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": "Open",
+        "elementMeasurements": {
+          "Depth": 2.7,
+          "Height": 11.2,
+          "Width": 8.1
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "Closed",
+        "elementMeasurements": {
+          "Depth": 5.6,
+          "Height": 5.8,
+          "Width": 5.5
+        }
+      }
+    ],
+    "creditLine": "Gift of J. Pierpont Morgan, 1917",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Sculpture-Miniature-Wood",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-07-31T04:50:42.63Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/464449",
+    "tags": [
+      {
+        "term": "Horses",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300250148",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q726"
+      },
+      {
+        "term": "Christ",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q642420"
+      },
+      {
+        "term": "Adoration of the Magi",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000083",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q488841"
+      },
+      {
+        "term": "Crucifixion",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300404300",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q3235597"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q25352136",
+    "isTimelineWork": true,
+    "GalleryNumber": "014"
+  }
+}

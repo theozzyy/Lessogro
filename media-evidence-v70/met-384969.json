@@ -1,0 +1,89 @@
+{
+  "api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/384969",
+  "accessedAt": "2026-10-20",
+  "object": {
+    "objectID": 384969,
+    "isHighlight": false,
+    "accessionNumber": "2009.124a, b",
+    "accessionYear": "2009",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP-35599-001.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-35599-001.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-35599-002.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 165231,
+        "role": "Artist",
+        "name": "August Heinrich",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500031324",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1402629",
+        "gender": ""
+      }
+    ],
+    "department": "Drawings and Prints",
+    "objectName": "Drawing",
+    "title": "The Watzmann (recto); Sketch of Sankt Bartholomä on the Königssee (verso)",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "August Heinrich",
+    "artistDisplayBio": "German, Dresden 1794–1822 Innsbruck",
+    "artistSuffix": "",
+    "artistAlphaSort": "Heinrich, August",
+    "artistNationality": "German",
+    "artistBeginDate": "1794",
+    "artistEndDate": "1822",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1402629",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500031324",
+    "objectDate": "1820–22",
+    "objectBeginDate": 1820,
+    "objectEndDate": 1822,
+    "medium": "Watercolor over charcoal on wove paper; verso, pencil on wover paper; partial framing line on the upper, left, and right edges of the recto (possibly by the artist)",
+    "dimensions": "sheet: 6 1/8 x 9 7/8 in. (15.5 x 25.1 cm)",
+    "measurements": [
+      {
+        "elementName": "Sheet",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 15.5,
+          "Width": 25.1
+        }
+      }
+    ],
+    "creditLine": "Purchase, Lila Acheson Wallace, Charles and Jessie Price, and PECO Foundation Gifts, 2009",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Drawings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-06-06T04:50:48.053Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/384969",
+    "tags": [
+      {
+        "term": "Mountains",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300008795",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8502"
+      }
+    ],
+    "objectWikidata_URL": "",
+    "isTimelineWork": false,
+    "GalleryNumber": ""
+  }
+}

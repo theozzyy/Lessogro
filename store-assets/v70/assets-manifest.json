@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-20",
+  "icon": {
+    "file": "icon-512.png",
+    "source": "Existing KonuPik original icon, unchanged"
+  },
+  "feature": {
+    "file": "feature-graphic.png",
+    "width": 1024,
+    "height": 500,
+    "source": "Original vector typography/book, no external image"
+  },
+  "screenshots": [
+    {
+      "file": "phone-1.png",
+      "key": "v53-cografya-yogunluk-payda-secimi-q1",
+      "course": "Coğrafya",
+      "width": 1080,
+      "height": 1920,
+      "source": "Actual shared feed renderer and styles; local fresh state, not physical Android capture"
+    },
+    {
+      "file": "phone-2.png",
+      "key": "v53-felsefe-yanlislanabilirlik-uygulama-q1",
+      "course": "Felsefe",
+      "width": 1080,
+      "height": 1920,
+      "source": "Actual shared feed renderer and styles; local fresh state, not physical Android capture"
+    },
+    {
+      "file": "phone-3.png",
+      "key": "v53-matematik-kosullu-olasilik-tablosu-q1",
+      "course": "Matematik",
+      "width": 1080,
+      "height": 1920,
+      "source": "Actual shared feed renderer and styles; local fresh state, not physical Android capture"
+    },
+    {
+      "file": "phone-4.png",
+      "key": "v53-biyoloji-enzim-veri-yorumlama-q1",
+      "course": "Biyoloji",
+      "width": 1080,
+      "height": 1920,
+      "source": "Actual shared feed renderer and styles; local fresh state, not physical Android capture"
+    }
+  ],
+  "status": "Draft for owner review; local browser renderer, not Android device screenshots. No real user account or fabricated achievements."
+}

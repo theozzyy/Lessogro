@@ -1,0 +1,264 @@
+{
+  "date": "2026-10-20",
+  "status": "PASS",
+  "scope": "Actual AAB ZIP, protobuf manifest, exact bundled assets and DEX token scan; not device/traffic/Console verification",
+  "sha256": "a2569c49e0ad67027e754c4f99aa5544e34afb68a39d1b003f41251d6318bbe2",
+  "bytes": 64020921,
+  "applicationId": "com.konupik.app",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "targetSdk": 36,
+  "minSdk": 24,
+  "permissions": [
+    "android.permission.INTERNET",
+    "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "signatureBlocksPresent": false,
+  "signed": false,
+  "cryptographicSignatureVerified": false,
+  "bundledFilesVerified": 3534,
+  "allBundledAssetsMatch": true,
+  "webAdScripts": [],
+  "adSdkDexMatches": [],
+  "remoteShell": false,
+  "physicalDeviceTested": false,
+  "manifest": {
+    "name": "manifest",
+    "attributes": {
+      "package": "com.konupik.app",
+      "versionCode": "2",
+      "versionName": "1.0.1",
+      "compileSdkVersion": "36",
+      "platformBuildVersionCode": "36",
+      "compileSdkVersionCodename": "16",
+      "platformBuildVersionName": "16"
+    },
+    "children": [
+      {
+        "name": "uses-sdk",
+        "attributes": {
+          "minSdkVersion": "24",
+          "targetSdkVersion": "36"
+        },
+        "children": []
+      },
+      {
+        "name": "uses-permission",
+        "attributes": {
+          "name": "android.permission.INTERNET"
+        },
+        "children": []
+      },
+      {
+        "name": "queries",
+        "attributes": {},
+        "children": [
+          {
+            "name": "intent",
+            "attributes": {},
+            "children": [
+              {
+                "name": "action",
+                "attributes": {
+                  "name": "android.support.customtabs.action.CustomTabsService"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "permission",
+        "attributes": {
+          "name": "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+          "protectionLevel": "signature"
+        },
+        "children": []
+      },
+      {
+        "name": "uses-permission",
+        "attributes": {
+          "name": "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        "children": []
+      },
+      {
+        "name": "application",
+        "attributes": {
+          "allowBackup": "false",
+          "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+          "extractNativeLibs": "false",
+          "icon": "@mipmap/ic_launcher",
+          "label": "@string/app_name",
+          "roundIcon": "@mipmap/ic_launcher_round",
+          "supportsRtl": "true",
+          "theme": "@style/AppTheme",
+          "usesCleartextTraffic": "false"
+        },
+        "children": [
+          {
+            "name": "activity",
+            "attributes": {
+              "configChanges": "orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation|density",
+              "exported": "true",
+              "label": "@string/title_activity_main",
+              "launchMode": "singleTask",
+              "name": "com.konupik.app.MainActivity",
+              "theme": "@style/AppTheme.NoActionBarLaunch"
+            },
+            "children": [
+              {
+                "name": "intent-filter",
+                "attributes": {},
+                "children": [
+                  {
+                    "name": "action",
+                    "attributes": {
+                      "name": "android.intent.action.MAIN"
+                    },
+                    "children": []
+                  },
+                  {
+                    "name": "category",
+                    "attributes": {
+                      "name": "android.intent.category.LAUNCHER"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "provider",
+            "attributes": {
+              "authorities": "com.konupik.app.fileprovider",
+              "exported": "false",
+              "grantUriPermissions": "true",
+              "name": "androidx.core.content.FileProvider"
+            },
+            "children": [
+              {
+                "name": "meta-data",
+                "attributes": {
+                  "name": "android.support.FILE_PROVIDER_PATHS",
+                  "resource": "@xml/file_paths"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "activity",
+            "attributes": {
+              "exported": "false",
+              "launchMode": "singleTask",
+              "name": "com.capacitorjs.plugins.browser.BrowserControllerActivity",
+              "theme": "@android:style/Theme.Translucent.NoTitleBar"
+            },
+            "children": []
+          },
+          {
+            "name": "provider",
+            "attributes": {
+              "authorities": "com.konupik.app.androidx-startup",
+              "exported": "false",
+              "name": "androidx.startup.InitializationProvider"
+            },
+            "children": [
+              {
+                "name": "meta-data",
+                "attributes": {
+                  "name": "androidx.emoji2.text.EmojiCompatInitializer",
+                  "value": "androidx.startup"
+                },
+                "children": []
+              },
+              {
+                "name": "meta-data",
+                "attributes": {
+                  "name": "androidx.lifecycle.ProcessLifecycleInitializer",
+                  "value": "androidx.startup"
+                },
+                "children": []
+              },
+              {
+                "name": "meta-data",
+                "attributes": {
+                  "name": "androidx.profileinstaller.ProfileInstallerInitializer",
+                  "value": "androidx.startup"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "receiver",
+            "attributes": {
+              "directBootAware": "false",
+              "enabled": "true",
+              "exported": "true",
+              "name": "androidx.profileinstaller.ProfileInstallReceiver",
+              "permission": "android.permission.DUMP"
+            },
+            "children": [
+              {
+                "name": "intent-filter",
+                "attributes": {},
+                "children": [
+                  {
+                    "name": "action",
+                    "attributes": {
+                      "name": "androidx.profileinstaller.action.INSTALL_PROFILE"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "intent-filter",
+                "attributes": {},
+                "children": [
+                  {
+                    "name": "action",
+                    "attributes": {
+                      "name": "androidx.profileinstaller.action.SKIP_FILE"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "intent-filter",
+                "attributes": {},
+                "children": [
+                  {
+                    "name": "action",
+                    "attributes": {
+                      "name": "androidx.profileinstaller.action.SAVE_PROFILE"
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "intent-filter",
+                "attributes": {},
+                "children": [
+                  {
+                    "name": "action",
+                    "attributes": {
+                      "name": "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+                    },
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

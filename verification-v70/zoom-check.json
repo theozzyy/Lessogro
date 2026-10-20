@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Chrome page magnification at 200%; not Android system font scale or device verification",
+  "normal": {
+    "height": 502,
+    "feedHeight": 502,
+    "font": 9.75,
+    "scale": 1,
+    "text": "Kalın bir kitabın dizini aranan bölümü bulmayı kolaylaştırır. Veritabanı indeksi de uygun sorgularda bütün satırları taramaya kıyasla daha az veri inceleyerek sonuca ulaşmayı sağlayabilir.Bunun karşılığında indeks ek depolama kullanır ve kayıt değişikliklerinde güncel tutulur. Çok indeks oluşturmak bütün işlemleri otomatik hızlandırmaz; ekleme, güncelleme ve silme maliyetleri artabilir. Sorgunun koşulları ve veri dağılımı hangi indeksin yararlı olacağını etkiler.Bir tablonun çoğu satırı isteniyorsa sıralı tarama daha uygun olabilir. Sorgu planlayıcısının indeks seçmemesi bu nedenle tek başına hata değildir. Performans kararında gerçek erişim örüntüsü, seçicilik ve güncelleme sıklığı birlikte değerlendirilir. İndeks bulunmasını, sonuçların ayrıca sıralama talebi olmadan kesin sırayla döneceğinin garantisi olarak yorumlamamak gerekir."
+  },
+  "zoomed": {
+    "height": 502,
+    "feedHeight": 502,
+    "font": 9.75,
+    "scale": 2,
+    "text": "Kalın bir kitabın dizini aranan bölümü bulmayı kolaylaştırır. Veritabanı indeksi de uygun sorgularda bütün satırları taramaya kıyasla daha az veri inceleyerek sonuca ulaşmayı sağlayabilir.Bunun karşılığında indeks ek depolama kullanır ve kayıt değişikliklerinde güncel tutulur. Çok indeks oluşturmak bütün işlemleri otomatik hızlandırmaz; ekleme, güncelleme ve silme maliyetleri artabilir. Sorgunun koşulları ve veri dağılımı hangi indeksin yararlı olacağını etkiler.Bir tablonun çoğu satırı isteniyorsa sıralı tarama daha uygun olabilir. Sorgu planlayıcısının indeks seçmemesi bu nedenle tek başına hata değildir. Performans kararında gerçek erişim örüntüsü, seçicilik ve güncelleme sıklığı birlikte değerlendirilir. İndeks bulunmasını, sonuçların ayrıca sıralama talebi olmadan kesin sırayla döneceğinin garantisi olarak yorumlamamak gerekir."
+  },
+  "doesNotRefitToSmallerFont": true,
+  "layoutHeightPreserved": true
+}

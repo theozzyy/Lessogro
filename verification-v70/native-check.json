@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "scope": "Pure native navigation/share helpers with DOM stubs; not Android hardware",
+  "shareUsesPublicOrigin": true,
+  "externalSharePreserved": true,
+  "backClosesOverlayFirst": true,
+  "pinchZoomConfigured": true
+}

@@ -4,7 +4,7 @@ function fixture(version){
 const root=path.resolve(__dirname,'..'),read=n=>fs.readFileSync(path.join(root,n),'utf8'),app=read('app.js'),index=read('index.html');
 const extract=(a,b)=>{const start=app.indexOf(a),end=app.indexOf(b,start);if(start<0||end<0)throw Error('Renderer markers changed; review feed fixture and contract');return app.slice(start,end);};
 const css=[...index.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/g)].map(m=>m[1]).filter(x=>!/^https?:/.test(x));
-const modules=new Set(['brand.js','icons.js','answer-policy.js','content-engine.js','media-catalog.js','media-sources.js','fallback-scenes.js','fallback-visuals.js','media-engine.js','photos.js','feed-reading.js','feed-videos.js','safety.js','ads-screen.js']);
+const modules=new Set(['brand.js','icons.js','answer-policy.js','content-engine.js','media-catalog.js','media-sources.js','fallback-scenes.js','fallback-visuals.js','media-engine.js','photos.js','feed-reading.js','feed-videos.js','safety.js','ads-screen.js','information-sources-v70.js']);
 const scripts=[...index.matchAll(/<script\b[^>]*src="([^"]+)"/g)].map(m=>m[1]).filter(x=>modules.has(x)||/^(facts|extra-facts[^/]*|answer-metadata[^/]*|licensed-media[^/]*|unique-media[^/]*)\.js$/.test(x));
 
 const header=index.slice(index.indexOf('<div id="top-controls"'),index.indexOf('<div id="reels-page"'));

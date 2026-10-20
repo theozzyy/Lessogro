@@ -5,6 +5,8 @@ android/local.properties
 android/**/build/
 .gradle/
 *.keystore
+*.p12
+*.pfx
 *.jks
 keystore.properties
 .env

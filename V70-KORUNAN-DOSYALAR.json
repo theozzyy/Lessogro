@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-20",
+  "baselineSha256": "3447603fd6fb7980033ecfa9f7feca6c17c13b1808f47b6adf9d14ce46a149f6",
+  "baselineFiles": 4039,
+  "missingBaselineFiles": [],
+  "changedExistingFiles": [
+    ".gitignore",
+    "app.js",
+    "capacitor.config.json",
+    "gizlilik-politikasi.html",
+    "index.html",
+    "native/bridge.js",
+    "native/release-signing.gradle",
+    "safety.js",
+    "tools/build-android.cjs",
+    "tools/feed-reading-fixture.cjs",
+    "tools/play-readiness.cjs"
+  ],
+  "protectedContentAndMediaFiles": 3309,
+  "protectedChanged": [],
+  "allExistingBaselineFilesRetained": true,
+  "allQuestionContentAndMediaBytesPreserved": true
+}

@@ -1,0 +1,16 @@
+{
+ "reviewedAt":"2026-10-20",
+ "scope":"Bilgi doğrulama bağlantıları; görsel kopyalama izni değildir. Mevcut soru/metin kayıtları değiştirilmez.",
+ "sources":{
+  "legacy-10000":{"url":"https://sanalmuze.tcmb.gov.tr/wps/wcm/connect/sanalmuze/tr/main%2Bmenu/emisyon%2Bgruplari/kaime","publisher":"TCMB Sanal Müze","evidence":"1840, Abdülmecit ve kaimenin faizli borçlanma senedi niteliği."},
+  "legacy-10005":{"url":"https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning","publisher":"OpenStax / Rice University","evidence":"Pavlov ve klasik koşullanma."},
+  "legacy-10006":{"url":"https://science.nasa.gov/universe/black-holes/","publisher":"NASA","evidence":"Olay ufkunun içinden ışığın kaçamaması."},
+  "legacy-10010":{"url":"https://www.mfa.gov.tr/data/dispolitika/uluslararasikuruluslar/bm/21.pdf","publisher":"T.C. Dışişleri Bakanlığı","evidence":"Kadeş antlaşmasının Hitit ve Mısır tarafları; korunmuş en eski antlaşmalardan olması."},
+  "legacy-10011":{"url":"https://oceanservice.noaa.gov/facts/oceandepth.html","publisher":"NOAA","evidence":"Challenger Deep yaklaşık 10.935 m; karttaki yaklaşık 11 km ile uyumlu."},
+  "legacy-10013":{"url":"https://www.usgs.gov/water-science-school/science/water-density","publisher":"USGS","evidence":"Buzun sıvı sudan düşük yoğunluğu ve yüzmesi."},
+  "legacy-10014":{"url":"https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html","publisher":"Natural History Museum","evidence":"Üç kalp ve bakırlı hemosiyaninden kaynaklanan mavi kan."},
+  "legacy-10031":{"url":"https://eclipse.gsfc.nasa.gov/SEhelp/ApolloLaser.html","publisher":"NASA GSFC","evidence":"Lazer ölçümlerinde Ay'ın yılda yaklaşık 3,8 cm uzaklaşması."},
+  "legacy-10033":{"url":"https://periodic-table.rsc.org/element/6/Carbon","publisher":"Royal Society of Chemistry","evidence":"Elmas ve grafitin karbonun farklı biçimleri olması."}
+ },
+ "editorialHolds":[{"key":"legacy-10022","url":"https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size","reason":"Resmî sayfada 15 cm güneş nedeniyle tepe hareketinin çapıdır; kartta dikey uzama diye verilmiş. Metin/soru değiştirmeme sınırı nedeniyle değiştirilmedi, doğrulanmış sayılmadı."}]
+}
