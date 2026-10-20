@@ -6,6 +6,9 @@
   'Lessogro_Streak_v1::','Lessogro_Sikke_v1::','Lessogro_ClozeProg_v1::','Lessogro_Streak_v3::','Lessogro_Quiz_v3::'];
  function clearAccountCache(uid,username){
   for(const prefix of prefixKeys)for(const suffix of [uid,username].filter(Boolean))StudyStorage.removeItem(prefix+suffix);
+  // Harici silme sayfasında app.js yüklü değildir; hesaba ayrılmış sosyal
+  // önbelleği burada da temizle. Diğer hesaplar ve genel cihaz ayarları kalır.
+  if(username){for(const key of ['Lessogro_Likes_v3::','Lessogro_Saves_v3::'])StudyStorage.removeItem(key+username);StudyStorage.removeItem('LessogroPP_'+username);}
   // Auth çıkışı SDK tarafından yapılır. Başka hesaplar ve genel tercihler temizlenmez.
   window.StudyAccount?.reset();window.LessogroStudio?.clear();
   window.dispatchEvent(new CustomEvent('lessogro:account-deleted',{detail:{ownerId:uid,username}}));

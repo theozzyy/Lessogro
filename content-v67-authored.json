@@ -1,0 +1,447 @@
+[
+  {
+    "course": "Tıp",
+    "id": "henle-gradieni",
+    "title": "Nefronda geçirgenlik ve karşı akım",
+    "exams": [
+      "Lise"
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+    "lessons": [
+      [
+        "Aynı kıvrımın iki kolu farklı davranır",
+        "Henle kulpunun inen kolundan su geçebilir; kalın çıkan kolunda ise tuz taşınırken suyu izleyemez. Bu asimetri böbrek özündeki yoğunluk farkının kurulmasına katkı verir.",
+        "Çıkan kolu, su ve tuzun birlikte çıktığı bir boru gibi düşünme."
+      ],
+      [
+        "Gradyanı kuranla onu kullanan aynı yapı değildir",
+        "Karşı akım düzeni öz bölgesinde yoğun bir çevre oluşturur. ADH etkisindeki toplayıcı kanal bu farktan yararlanarak suyun geri emilimini artırabilir.",
+        "Yoğun çevre tek başına yetmez; kanalın su geçirgenliği de önemlidir."
+      ]
+    ],
+    "questions": [
+      [
+        "Suya geçirgenliği düşük olan kalın çıkan kolda NaCl uzaklaştırılırsa tüp sıvısı {}.",
+        "seyrelir",
+        [
+          "yoğunlaşır",
+          "katılaşır",
+          "proteinle dolar"
+        ],
+        "Tuz azalırken su aynı oranda çıkamaz; tüp sıvısının ozmolaritesi düşer."
+      ],
+      [
+        "İnen kol yoğun öz bölgesine ilerlerken su kaybederse tüp sıvısının ozmolaritesi {}.",
+        "artar",
+        [
+          "azalır",
+          "zorunlu olarak sıfırlanır",
+          "her zaman aynı kalır"
+        ],
+        "Geçirgen duvardan suyun çıkması, kalan sıvıdaki çözünenleri yoğunlaştırır."
+      ],
+      [
+        "Kalın çıkan kolun suya serbestçe geçirgen olduğu varsayılırsa, tuz taşınmasına suyun eşlik etmesi gradyan kurmayı {}.",
+        "zorlaştırır",
+        [
+          "garanti eder",
+          "ADH’den bağımsız tamamlar",
+          "filtrasyonla özdeşleştirir"
+        ],
+        "Modeldeki su-tuz ayrımı kaybolur; gerçek kulpun seçici geçirgenliği belirleyicidir."
+      ],
+      [
+        "Yoğun öz bölgesine rağmen toplayıcı kanalın su geçirgenliği düşükse geri emilen su, yüksek geçirgenlik durumuna göre {}.",
+        "daha az olur",
+        [
+          "daha fazla olur",
+          "kesinlikle aynı olur",
+          "filtrata hiç bağlı olmaz"
+        ],
+        "Ozmotik farkın etkisi için suyun geçebileceği bir yol gerekir."
+      ],
+      [
+        "ADH’nin toplayıcı kanalda etkilediği süreç, glomerülden ilk süzüntünün oluşmasından çok {}.",
+        "su geri emilimidir",
+        [
+          "protein sentezidir",
+          "alyuvar oluşumudur",
+          "glomerüler kanın tamamının süzülmesidir"
+        ],
+        "Süzülme ilk adımdır; ADH etkisi sonraki tübüler su geri kazanımındadır."
+      ]
+    ],
+    "key": "v67-tip-henle-gradieni"
+  },
+  {
+    "course": "Psikoloji",
+    "id": "iki-etken-etkilesim",
+    "title": "Deney sonuçlarında ana etki ve etkileşim",
+    "exams": [
+      "Lise"
+    ],
+    "source": "https://www.itl.nist.gov/div898/handbook/pri/section5/pri594.htm",
+    "lessons": [
+      [
+        "Ortalama fark sıfırken etki koşula bağlı olabilir",
+        "Sessiz ortamda A yöntemi B’den iyi, gürültüde B yöntemi A’dan iyi sonuç verebilir. İki ortamı birleştiren ortalama bu ters yönlü örüntüyü gizleyebilir.",
+        "Ana etki yokluğu, her koşulda yöntemlerin eşitliği değildir."
+      ],
+      [
+        "Çizgiler ayrılıyor diye istatistiksel karar verme",
+        "Bir etkenin farkı ikinci etkenin düzeyine göre değişiyorsa etkileşim örüntüsü vardır. Paralel olmayan ortalama çizgileri bunu görünür kılar.",
+        "Grafik örüntüsü tek başına istatistiksel anlamlılık kanıtı değildir."
+      ]
+    ],
+    "questions": [
+      [
+        "A/B puanları sessizlikte 80/60, gürültüde 60/80 ise eşit büyüklükteki gruplarda yöntem ortalamaları {}.",
+        "eşittir",
+        [
+          "20 puan farklıdır",
+          "40 puan farklıdır",
+          "hesaplanamaz"
+        ],
+        "Her yöntem için iki koşul ortalaması 70’tir."
+      ],
+      [
+        "A’nın B’ye üstünlüğü bir ortamda +20, diğerinde −20 ise örüntü {} gösterir.",
+        "etkileşim",
+        [
+          "her koşulda eşitlik",
+          "ölçeksizliği",
+          "rastgele atamanın yokluğunu"
+        ],
+        "Yöntem farkının yönü ortamla değişmiştir."
+      ],
+      [
+        "Bir yöntem farkı iki ortamda da +12 puansa bu ortalamalar, ortamla yöntem arasında {} gösterir.",
+        "etkileşim yokluğu",
+        [
+          "zorunlu çaprazlaşma",
+          "ölçüm hatası olmadığını",
+          "nedensellik yokluğunu"
+        ],
+        "Farkın sabit kalması bu ortalamalarda ek etkileşim örüntüsü oluşturmaz."
+      ],
+      [
+        "Grafikte paralel olmayan çizgiler görmek, etkileşimin istatistiksel anlamlılığını {}.",
+        "tek başına kanıtlamaz",
+        [
+          "kesin kanıtlar",
+          "örneklemden bağımsızlaştırır",
+          "sıfıra indirir"
+        ],
+        "Belirsizlik, örneklem ve uygun analiz de değerlendirilmelidir."
+      ],
+      [
+        "İki ortamın katılımcı sayıları farklıysa genel yöntem ortalaması için hücre ortalamaları {}.",
+        "örneklem ağırlıklarıyla ele alınmalıdır",
+        [
+          "daima doğrudan toplanmalıdır",
+          "küçük olanla değiştirilmelidir",
+          "yalnız en yüksekten seçilmelidir"
+        ],
+        "Katılımcı ortalaması hesaplanırken hücre büyüklükleri göz ardı edilemez."
+      ]
+    ],
+    "key": "v67-psikoloji-iki-etken-etkilesim"
+  },
+  {
+    "course": "Astronomi",
+    "id": "ikili-yildiz-kutle",
+    "title": "İkili yıldızlarda yörüngeden kütle",
+    "exams": [
+      "Lise"
+    ],
+    "source": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses",
+    "lessons": [
+      [
+        "Daha geniş yörüngeyi küçük kütle izler",
+        "İki yıldız ortak kütle merkezi çevresinde dolanır. Merkeze uzaklıkları kütleleriyle ters orantılıdır: ağır bileşen merkeze daha yakın kalır.",
+        "Bir fotoğraftaki parlaklık oranı, bu kütle oranının yerine geçmez."
+      ],
+      [
+        "Toplam kütle için gerçek yörünge ölçeği gerekir",
+        "İkili sistemde bağıl yörüngenin yarı büyük ekseni ve dönem birlikte toplam kütleyi verir. Uzaklık ve yörünge eğikliği doğru ölçeği kurmak için önemlidir.",
+        "Tek fotoğraftaki izdüşüm uzaklığını doğrudan yarı büyük eksen sayma."
+      ]
+    ],
+    "questions": [
+      [
+        "A ve B’nin kütle merkezine uzaklık oranı rA/rB=3 ise MA/MB oranı {}.",
+        "1/3",
+        [
+          "3",
+          "9",
+          "1"
+        ],
+        "MA·rA=MB·rB bağıntısı uzaklıkla kütlenin ters orantısını verir."
+      ],
+      [
+        "Kütleleri 4 ve 2 birim olan ikilide merkeze daha yakın olan {}.",
+        "4 birimlik yıldızdır",
+        [
+          "2 birimlik yıldızdır",
+          "daha sönük olandır",
+          "fotoğrafta üstte olandır"
+        ],
+        "Ağır bileşenin aynı kütle merkezi koşulunu sağlaması için kolu kısadır."
+      ],
+      [
+        "a AU, P yıl birimindeyken toplam kütle Güneş biriminde a³/P²’dir. a=3 ve P=3 için toplam {}.",
+        "3",
+        [
+          "1",
+          "9",
+          "27"
+        ],
+        "3³/3²=27/9=3; a iki yıldızın bağıl yörüngesine aittir."
+      ],
+      [
+        "Dönem değişmeden gerçek yarı büyük eksen iki katına çıkarsa hesaplanan toplam kütle {} kat olur.",
+        "8",
+        [
+          "2",
+          "4",
+          "16"
+        ],
+        "Toplam kütle yarı büyük eksenin küpüyle ölçeklenir."
+      ],
+      [
+        "İkili yıldızın tek görüntüsündeki açısal ayrım, fiziksel yarı büyük ekseni bulmak için {}.",
+        "tek başına yetersizdir",
+        [
+          "her zaman yeterlidir",
+          "döneme eşittir",
+          "kütle oranını zorunlu verir"
+        ],
+        "Uzaklık, yörünge evresi ve izdüşüm geometrisi ayrıca gerekir."
+      ]
+    ],
+    "key": "v67-astronomi-ikili-yildiz-kutle"
+  },
+  {
+    "course": "Matematik",
+    "id": "mutlak-deger-aralik",
+    "title": "Mutlak değerde uzaklık ve kesişim",
+    "exams": [
+      "TYT",
+      "KPSS"
+    ],
+    "source": "https://openstax.org/books/college-algebra/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+    "lessons": [
+      [
+        "İki uzaklık koşulunda ortak bölgeyi ara",
+        "|x−a|≤r, sayı doğrusunda a merkezli kapalı aralığı anlatır. İki koşul “ve” ile bağlıysa aralıkların kesişimi gerekir.",
+        "“Ve” yerine birleşim almak çözüm kümesini gereksiz büyütür."
+      ],
+      [
+        "Dış bölgenin sınırları işarete bağlıdır",
+        "|x−a|>r, merkezden r’den daha uzak noktaları seçer; r>0 iken iki açık ışın çıkar. ≥ kullanılırsa sınırlar da alınır.",
+        "Negatif bir üst sınır için mutlak değerli eşitsizliğin çözülebilirliğini önce sorgula."
+      ]
+    ],
+    "questions": [
+      [
+        "|x−2|≤5 ve |x+1|≤3 koşullarının ortak çözümü {}.",
+        "[−3,2]",
+        [
+          "[−4,7]",
+          "[−3,7]",
+          "[2,7]"
+        ],
+        "İlk aralık [−3,7], ikincisi [−4,2]; kesişim [−3,2]."
+      ],
+      [
+        "|x−6|<2 koşulunu sağlayan tam sayıların toplamı {}.",
+        "18",
+        [
+          "12",
+          "24",
+          "30"
+        ],
+        "4<x<8 olduğundan 5,6,7 seçilir; toplamları 18’dir."
+      ],
+      [
+        "|2x−4|≥6 eşitsizliğinin çözümü {}.",
+        "x≤−1 veya x≥5",
+        [
+          "−1≤x≤5",
+          "x≤1 veya x≥3",
+          "1≤x≤3"
+        ],
+        "2x−4≤−6 veya 2x−4≥6 ayrı ayrı çözülür."
+      ],
+      [
+        "Gerçek sayılarda |x+8|≤−2 eşitsizliğinin çözüm kümesi {}.",
+        "boştur",
+        [
+          "{−8}",
+          "tüm gerçek sayılardır",
+          "[−10,−6]"
+        ],
+        "Mutlak değer negatif olamaz; negatif üst sınır sağlanamaz."
+      ],
+      [
+        "|x−1|≤4 ve x>3 koşullarını sağlayan tam sayı adedi {}.",
+        "2",
+        [
+          "1",
+          "3",
+          "4"
+        ],
+        "İlk koşul [−3,5] verir; x>3 ile yalnız 4 ve 5 kalır."
+      ]
+    ],
+    "key": "v67-matematik-mutlak-deger-aralik"
+  },
+  {
+    "course": "Kimya",
+    "id": "tuz-hidrolizi",
+    "title": "Tuz çözeltisinde asitlik ve bazlık",
+    "exams": [
+      "AYT"
+    ],
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-4-hydrolysis-of-salts",
+    "lessons": [
+      [
+        "Nötrleşmeden kalan tuz mutlaka nötr değildir",
+        "NH4Cl çözeltisinde NH4⁺ suya proton verebilir; Cl⁻ ise HCl’nin eşlenik bazı olarak belirgin bazlık göstermez. Bu nedenle çözelti asidik olabilir.",
+        "Tuz adından değil, iyonların asit-baz davranışından karar ver."
+      ],
+      [
+        "İki iyon da etkinse iki dengeyi karşılaştır",
+        "Zayıf asit ve zayıf bazdan oluşan tuzlarda hem anyon hem katyon pH’ı etkileyebilir. Aynı koşullarda ilgili Ka ve Kb karşılaştırılır.",
+        "“Tuz var” veya “anyon var” demek tek başına pH yönünü belirlemez."
+      ]
+    ],
+    "questions": [
+      [
+        "NH4Cl suda çözündüğünde belirgin asitlik sağlayabilen iyon {}.",
+        "NH4⁺",
+        [
+          "Cl⁻",
+          "Na⁺",
+          "OH⁻"
+        ],
+        "NH4⁺, zayıf baz NH3’ün eşlenik asididir."
+      ],
+      [
+        "Saf suda çözünmüş sodyum asetatta bazlık yönünde hidroliz yapan tür {}.",
+        "CH3COO⁻",
+        [
+          "Na⁺",
+          "Cl⁻",
+          "H3O⁺"
+        ],
+        "Asetat, zayıf asetik asidin eşlenik bazıdır; sudan proton alabilir."
+      ],
+      [
+        "25 °C’de NH3 için Kb=2×10⁻5 ve Kw=10⁻14 ise NH4⁺ için Ka {} olur.",
+        "5×10⁻10",
+        [
+          "2×10⁻19",
+          "2×10⁻9",
+          "5×10⁻5"
+        ],
+        "Eşlenik çiftte Ka·Kb=Kw; 10⁻14/(2×10⁻5)=5×10⁻10."
+      ],
+      [
+        "Bir tuzun katyonu için Ka=10⁻5, anyonu için Kb=10⁻9 ise çözeltide baskın eğilim {}.",
+        "asidiktir",
+        [
+          "baziktir",
+          "kesin nötrdür",
+          "iyonlaşma yoktur"
+        ],
+        "Asitlik sabiti bazlık sabitinden büyüktür."
+      ],
+      [
+        "HCl ve NaOH’nin eşdeğer miktarlarından kalan NaCl, ideal seyreltik suda 25 °C’de yaklaşık {} verir.",
+        "pH 7",
+        [
+          "pH 1",
+          "pH 13",
+          "daima pH 0"
+        ],
+        "Bu iyonların belirgin hidrolizi yoktur; sıcaklık ve ideal koşul belirtilmiştir."
+      ]
+    ],
+    "key": "v67-kimya-tuz-hidrolizi"
+  },
+  {
+    "course": "Müzik",
+    "id": "klarnet-duyulan-yazilan",
+    "title": "Klarnette yazılan ve duyulan ses",
+    "exams": [
+      "Lise"
+    ],
+    "source": "https://isfee.music.indiana.edu/clarinetRS",
+    "lessons": [
+      [
+        "Si bemol klarnette nota adı iki düzlemde okunur",
+        "Si bemol klarnette yazılan do, konser perdesinde si bemol duyulur: ses büyük ikili aşağıdadır. Piyano ile birlikte okurken önce yazılı mı duyulan mı sorulduğunu ayır.",
+        "Bu adlandırma, çalgının yalnız si bemol sesini çıkarabildiği anlamına gelmez."
+      ],
+      [
+        "Aynı konser sesi için partileri aynı yazma",
+        "Piyanonun sol sesini si bemol klarnetle birleştirmek için klarnete la yazılır. İşlem bütün ezgiye aynı aralıkla uygulanır; ritim değiştirilmez.",
+        "Sesin transpozisyonunu tempo veya nüans değişikliğiyle karıştırma."
+      ]
+    ],
+    "questions": [
+      [
+        "Si bemol klarnette yazılan re, konser perdesinde {} duyulur.",
+        "do",
+        [
+          "re",
+          "mi",
+          "fa"
+        ],
+        "Yazılı ses büyük ikili aşağı taşınır: re→do."
+      ],
+      [
+        "Piyanonun konser fa sesini si bemol klarnetle eşlemek için klarnete {} yazılır.",
+        "sol",
+        [
+          "fa",
+          "mi bemol",
+          "la"
+        ],
+        "Duyulması istenen fa için yazılı ses büyük ikili yukarı alınır."
+      ],
+      [
+        "Si bemol klarnet partisindeki do–mi–sol, konser sesleriyle {} olur.",
+        "si bemol–re–fa",
+        [
+          "do–mi–sol",
+          "re–fa diyez–la",
+          "la–do–mi"
+        ],
+        "Üç sesin tamamı aynı büyük ikili aşağı aktarılır."
+      ],
+      [
+        "Yazılı partiyi konser perdesine çevirirken notaların süreleri {}.",
+        "korunur",
+        [
+          "iki katına çıkar",
+          "yarıya iner",
+          "ses yüksekliğiyle değişir"
+        ],
+        "Transpozisyon perdeyi değiştirir; ritmik değerleri değiştirmez."
+      ],
+      [
+        "Si bemol klarnette yazılı do–mi aralığı konser perdesine çevrilince aralığın büyüklüğü {}.",
+        "büyük üçlü kalır",
+        [
+          "küçük üçlü olur",
+          "tam beşli olur",
+          "birliye iner"
+        ],
+        "İki ses aynı aralıkla taşınır; si bemol–re yine büyük üçlüdür."
+      ]
+    ],
+    "key": "v67-muzik-klarnet-duyulan-yazilan"
+  }
+]

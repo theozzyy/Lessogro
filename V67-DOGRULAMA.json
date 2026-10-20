@@ -1,0 +1,600 @@
+{
+  "date": "2026-10-20",
+  "allInstructionsCompleted": false,
+  "playReady": false,
+  "content": {
+    "activeCards": 1585,
+    "target": 10000,
+    "remaining": 8415,
+    "questions": 2585,
+    "tests": 487,
+    "newCards": 12,
+    "newQuestions": 30,
+    "newTests": 6,
+    "missingInformationSourceUrls": 622,
+    "missingMedia": 0,
+    "exactDuplicates": 0,
+    "byteHashMismatches": 0,
+    "independentLegacyLicenseReviewComplete": false,
+    "semanticUniquenessReviewComplete": false
+  },
+  "ui": {
+    "status": "PASS",
+    "scope": "Isolated actual feed renderer/media/reading modules in Chrome mobile viewport; external services blocked. Not a native device or real-account end-to-end test.",
+    "checks": [
+      {
+        "key": "v67-tip-henle-gradieni-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-tip-henle-gradieni-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-psikoloji-iki-etken-etkilesim-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-psikoloji-iki-etken-etkilesim-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-astronomi-ikili-yildiz-kutle-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-astronomi-ikili-yildiz-kutle-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-kimya-tuz-hidrolizi-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-kimya-tuz-hidrolizi-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-muzik-klarnet-duyulan-yazilan-q1",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-muzik-klarnet-duyulan-yazilan-q4",
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-tip-henle-gradieni-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-tip-henle-gradieni-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-psikoloji-iki-etken-etkilesim-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-psikoloji-iki-etken-etkilesim-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-astronomi-ikili-yildiz-kutle-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-astronomi-ikili-yildiz-kutle-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-kimya-tuz-hidrolizi-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-kimya-tuz-hidrolizi-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-muzik-klarnet-duyulan-yazilan-q1",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-muzik-klarnet-duyulan-yazilan-q4",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-tip-henle-gradieni-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-tip-henle-gradieni-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-psikoloji-iki-etken-etkilesim-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-psikoloji-iki-etken-etkilesim-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-astronomi-ikili-yildiz-kutle-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-astronomi-ikili-yildiz-kutle-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-kimya-tuz-hidrolizi-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-kimya-tuz-hidrolizi-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-muzik-klarnet-duyulan-yazilan-q1",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      },
+      {
+        "key": "v67-muzik-klarnet-duyulan-yazilan-q4",
+        "viewport": {
+          "width": 508,
+          "height": 1016
+        },
+        "mediaDecoded": true,
+        "actions": 4,
+        "inlineFullText": true
+      }
+    ],
+    "touchScroll": 776,
+    "errors": [],
+    "externalRequests": []
+  },
+  "progression": {
+    "status": "PASS",
+    "scope": "Actual StudyLessons/StudyBank in isolated JS; server marker independently read. No real account test submitted.",
+    "correctRange": "0–2 fail, 3–5 pass",
+    "checks": [
+      {
+        "lessonId": "psikoloji-v67-psikoloji-iki-etken-etkilesim-v67-psikoloji-iki-etken-etkilesim-q1",
+        "fiveQuestions": true,
+        "failedDoesNotComplete": true,
+        "otherLessonBlocked": true,
+        "successAtThree": true
+      },
+      {
+        "lessonId": "astronomi-v67-astronomi-ikili-yildiz-kutle-v67-astronomi-ikili-yildiz-kutle-q1",
+        "fiveQuestions": true,
+        "failedDoesNotComplete": true,
+        "otherLessonBlocked": true,
+        "successAtThree": true
+      },
+      {
+        "lessonId": "kimya-v67-kimya-tuz-hidrolizi-v67-kimya-tuz-hidrolizi-q1",
+        "fiveQuestions": true,
+        "failedDoesNotComplete": true,
+        "otherLessonBlocked": true,
+        "successAtThree": true
+      },
+      {
+        "lessonId": "matematik-v67-matematik-mutlak-deger-aralik-v67-matematik-mutlak-deger-aralik-q1",
+        "fiveQuestions": true,
+        "failedDoesNotComplete": true,
+        "otherLessonBlocked": true,
+        "successAtThree": true
+      },
+      {
+        "lessonId": "tip-v67-tip-henle-gradieni-v67-tip-henle-gradieni-q1",
+        "fiveQuestions": true,
+        "failedDoesNotComplete": true,
+        "otherLessonBlocked": true,
+        "successAtThree": true
+      },
+      {
+        "lessonId": "muzik-v67-muzik-klarnet-duyulan-yazilan-v67-muzik-klarnet-duyulan-yazilan-q1",
+        "fiveQuestions": true,
+        "failedDoesNotComplete": true,
+        "otherLessonBlocked": true,
+        "successAtThree": true
+      }
+    ]
+  },
+  "isolatedSafety": {
+    "status": "PASS",
+    "scope": "Isolated PGlite SQL fixtures; Auth HTTP, mail, real Supabase session revocation, backups and device caches not end-to-end tested.",
+    "checks": [
+      "Migration applied twice in isolated PGlite; no real account writes",
+      "Publishing rejects missing terms; account-owned acceptance succeeds",
+      "Blocking idempotent; second account does not inherit first account blocks",
+      "Direct table terms bypass and creator unhide rejected; report replay deduplicated; non-moderator queue rejected; moderator hide and restore work",
+      "Fresh password plus explicit confirmation required; own fixture user/session/history removed, other fixture account preserved, deleted token rejected"
+    ]
+  },
+  "live": {
+    "date": "2026-10-20",
+    "projectRef": "dodrflkwjekldjipgbqd",
+    "region": "eu-west-2",
+    "safetyMigrationApplied": true,
+    "safetyRpcInstalled": true,
+    "deleteRpcInstalled": true,
+    "postTriggerInstalled": true,
+    "newPrivateTablesRlsEnabled": true,
+    "newPrivateTablesClientReadAllowed": false,
+    "anonymousRpcExecuteAllowed": false,
+    "missingSessionRejected": true,
+    "moderators": 0,
+    "realAccountDeletionTested": false,
+    "baseline": {
+      "users": 9,
+      "posts": 0,
+      "questions": 2555,
+      "tests": 481,
+      "stateHash": "6b93402f244f9ee827fa71906b9a0f40",
+      "historyHash": "2e9a176a80128752d347878685f48163",
+      "ledgerHash": "5af385c8252ac493c04878d6146f9b5c"
+    },
+    "postSafety": {
+      "users": 9,
+      "posts": 0,
+      "questions": 2555,
+      "tests": 481,
+      "stateHash": "6b93402f244f9ee827fa71906b9a0f40",
+      "historyHash": "2e9a176a80128752d347878685f48163",
+      "ledgerHash": "5af385c8252ac493c04878d6146f9b5c"
+    },
+    "content": {
+      "applied": true,
+      "replayVerified": true,
+      "newQuestions": 30,
+      "newTests": 6,
+      "newCatalog": 36,
+      "questions": 2585,
+      "tests": 487,
+      "oldCatalogBefore": {
+        "questionHash": "eeee5ad68920f2e8f1d0b8fff17fa943",
+        "lessonHash": "99927523a4b85f79b646564036301ea6",
+        "catalogHash": "043b23b6d11b0771343bc9a3f88e017c"
+      },
+      "oldCatalogAfter": {
+        "questionHash": "eeee5ad68920f2e8f1d0b8fff17fa943",
+        "lessonHash": "99927523a4b85f79b646564036301ea6",
+        "catalogHash": "043b23b6d11b0771343bc9a3f88e017c"
+      },
+      "accountStateHashAfter": "6b93402f244f9ee827fa71906b9a0f40"
+    },
+    "backupSettingsVerified": false,
+    "logRetentionVerified": false,
+    "transferDocumentsVerified": false
+  },
+  "publicPages": [
+    {
+      "url": "https://lessogro.vercel.app/hesap-silme",
+      "status": 200,
+      "finalUrl": "https://lessogro.vercel.app/hesap-silme",
+      "expectedContent": true,
+      "advertisingScript": false,
+      "sha256": "25a85c832b44c1f2a88478e8bd2dc4798d552ee9c12e1a67efe2e9728489f7bf",
+      "loggedIn": false
+    },
+    {
+      "url": "https://lessogro.vercel.app/gizlilik-politikasi",
+      "status": 200,
+      "finalUrl": "https://lessogro.vercel.app/gizlilik-politikasi",
+      "expectedContent": true,
+      "advertisingScript": false,
+      "sha256": "719f0a2373574e6fabc36879042e535aac58e301e70fc84011a51318a2f1fec0",
+      "loggedIn": false
+    },
+    {
+      "url": "https://lessogro.vercel.app/kullanim-kosullari",
+      "status": 200,
+      "finalUrl": "https://lessogro.vercel.app/kullanim-kosullari",
+      "expectedContent": true,
+      "advertisingScript": false,
+      "sha256": "b9b55cf86f37b9b2605b422088e3d8ebb55de5657436cec71fed793727cf31b5",
+      "loggedIn": false
+    }
+  ],
+  "native": {
+    "applicationId": "com.konupik.app",
+    "targetSdk": 36,
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "deviceConnected": false,
+    "deviceTest": "User says not possible at this stage",
+    "signed": false,
+    "playPackageNameAvailabilityVerified": false,
+    "bundle": {
+      "status": "PASS",
+      "scope": "Release bundle and merged manifest inspection; no Android device test",
+      "file": "KonuPik-v67-imzasiz.aab",
+      "bytes": 64018414,
+      "sha256": "0f7b8febcd6adfca45288fb12bc5b90090eb907b49b4ad2e26fb16ac017c741e",
+      "applicationId": "com.konupik.app",
+      "targetSdk": 36,
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "permissions": [
+        "android.permission.INTERNET",
+        "com.konupik.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "bundledFilesVerified": 3533,
+      "allBundledAssetsMatch": true,
+      "containsV67ContentAndV66Ui": true,
+      "containsFinalPrivacyAndTerms": true,
+      "webAdvertisingScripts": 0,
+      "serviceWorker": false,
+      "signed": false,
+      "deviceTested": false
+    }
+  },
+  "videos": {
+    "existingRealLessons": 6,
+    "newVideosThisBatch": 0,
+    "newVideoClaimed": false
+  },
+  "notPerformed": [
+    "PR merge",
+    "Vercel deployment",
+    "Play submission",
+    "Closed-test invitation or start",
+    "Signing-key generation",
+    "Real-user deletion",
+    "Unverified legal/retention assertions"
+  ],
+  "deletionUi": {
+    "status": "PASS",
+    "scope": "Actual account-deletion.js, mock Auth/RPC only; no real account/credentials/deletion",
+    "results": [
+      {
+        "scenario": "bad-password",
+        "passed": true
+      },
+      {
+        "scenario": "rpc-error",
+        "passed": true
+      },
+      {
+        "scenario": "success",
+        "passed": true
+      }
+    ]
+  }
+}

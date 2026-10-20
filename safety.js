@@ -108,7 +108,7 @@
  }
  async function moderation(){const d=dialog('İçerik bildirimlerini incele');d.append(d.status);d.showModal();
   try{const r=await call('moderation_queue');if(!Array.isArray(r.data))throw Error('NOT_CONFIRMED');if(!r.data.length)d.status.textContent='Bekleyen bildirim yok.';
-   for(const item of r.data){const section=document.createElement('section');section.className='safety-report-row';const p=document.createElement('p');p.textContent=item.target+' · '+item.reason+'\n'+item.details;section.append(p);
+   for(const item of r.data){const section=document.createElement('section');section.className='safety-report-row';const p=document.createElement('p');p.textContent=[item.course,item.author&&('@'+item.author),item.target,item.reason,item.details,item.content_preview].filter(Boolean).join(' · ');section.append(p);
     for(const[label,decision]of[['Kapat: ihlal yok','dismiss'],['Gönderiyi gizle','hide'],['Gönderiyi geri aç','restore']])section.append(action(label,async()=>{const res=await call('moderate',{reportId:String(item.id),decision});if(res.data?.resolved!==true)throw Error('NOT_CONFIRMED');section.remove();window.syncStudioPosts?.();}));d.append(section);
    }
   }catch(e){d.status.textContent=errorMessage(e);}

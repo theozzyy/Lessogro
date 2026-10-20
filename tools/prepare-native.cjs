@@ -10,7 +10,7 @@ async function run(){
  function copyDir(from,to){fs.mkdirSync(to,{recursive:true});for(const e of fs.readdirSync(from,{withFileTypes:true})){if(e.isSymbolicLink())throw Error('Linked asset unsupported');const a=path.join(from,e.name),b=path.join(to,e.name);if(e.isDirectory())copyDir(a,b);else fs.writeFileSync(b,fs.readFileSync(a));}}
  for(const e of fs.readdirSync(root,{withFileTypes:true})){
   if(excluded.has(e.name)||e.name.startsWith('.'))continue;
-  if(e.isDirectory()&&['assets','okuma','media-evidence-v63','media-evidence-v64'].includes(e.name))copyDir(path.join(root,e.name),path.join(out,e.name));
+  if(e.isDirectory()&&['assets','okuma','media-evidence-v63','media-evidence-v64','media-evidence-v67'].includes(e.name))copyDir(path.join(root,e.name),path.join(out,e.name));
   else if(e.isFile()&&rootFiles.test(e.name))fs.copyFileSync(path.join(root,e.name),path.join(out,e.name));
  }
  // JSON hak envanterleri kullanıcı bağlantılarının çalışması için pakete alınır.

@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-20",
+  "projectRef": "dodrflkwjekldjipgbqd",
+  "region": "eu-west-2",
+  "safetyMigrationApplied": true,
+  "safetyRpcInstalled": true,
+  "deleteRpcInstalled": true,
+  "postTriggerInstalled": true,
+  "newPrivateTablesRlsEnabled": true,
+  "newPrivateTablesClientReadAllowed": false,
+  "anonymousRpcExecuteAllowed": false,
+  "missingSessionRejected": true,
+  "moderators": 0,
+  "realAccountDeletionTested": false,
+  "baseline": {
+    "users": 9,
+    "posts": 0,
+    "questions": 2555,
+    "tests": 481,
+    "stateHash": "6b93402f244f9ee827fa71906b9a0f40",
+    "historyHash": "2e9a176a80128752d347878685f48163",
+    "ledgerHash": "5af385c8252ac493c04878d6146f9b5c"
+  },
+  "postSafety": {
+    "users": 9,
+    "posts": 0,
+    "questions": 2555,
+    "tests": 481,
+    "stateHash": "6b93402f244f9ee827fa71906b9a0f40",
+    "historyHash": "2e9a176a80128752d347878685f48163",
+    "ledgerHash": "5af385c8252ac493c04878d6146f9b5c"
+  },
+  "content": {
+    "applied": true,
+    "replayVerified": true,
+    "newQuestions": 30,
+    "newTests": 6,
+    "newCatalog": 36,
+    "questions": 2585,
+    "tests": 487,
+    "oldCatalogBefore": {
+      "questionHash": "eeee5ad68920f2e8f1d0b8fff17fa943",
+      "lessonHash": "99927523a4b85f79b646564036301ea6",
+      "catalogHash": "043b23b6d11b0771343bc9a3f88e017c"
+    },
+    "oldCatalogAfter": {
+      "questionHash": "eeee5ad68920f2e8f1d0b8fff17fa943",
+      "lessonHash": "99927523a4b85f79b646564036301ea6",
+      "catalogHash": "043b23b6d11b0771343bc9a3f88e017c"
+    },
+    "accountStateHashAfter": "6b93402f244f9ee827fa71906b9a0f40"
+  },
+  "backupSettingsVerified": false,
+  "logRetentionVerified": false,
+  "transferDocumentsVerified": false
+}
