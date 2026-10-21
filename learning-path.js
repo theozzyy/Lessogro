@@ -463,6 +463,9 @@
                 action.addEventListener('click',openAction(current,sameSelectionDraft));
                 card.append(action);
             }
+            const rule = element('p','lp-test-rule','5 soruda en az 3 doğruyla geç');
+            rule.insertAdjacentHTML('afterbegin', '<span aria-hidden="true">' + (window.Ico?.html('trophy',17) || svg.completed) + '</span>');
+            card.append(rule);
             activeSection.append(card); container.append(activeSection);
         }
 
@@ -476,7 +479,13 @@
             const listSection = element('section','lp-list-section');
             listSection.append(element('h3','lp-section-title',group.title));
             const list = element('ol','lp-test-list');
+            let previousUnit = null;
             group.lessons.forEach(lesson => {
+                if (lesson.unitId !== previousUnit) {
+                    const unitHeading = element('li','lp-unit-heading');
+                    unitHeading.append(element('h4','',unitContext(lesson))); list.append(unitHeading);
+                    previousUnit = lesson.unitId;
+                }
                 const status = state(lesson,progress);
                 const row = element('li','lp-test-row lp-test-' + status);
                 row.dataset.lessonId = lesson.id; row.dataset.course = lesson.course;
