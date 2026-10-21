@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-09-01",
+  "file": "assets/lessons-v74/english-c1-09-01.svg",
+  "title": "Tek isme değil duruma gönderim",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-09-01.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Tek isme değil duruma gönderim · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · This + özetleyici isim, önceki durumu sınıflandırarak sonraki savın konusu yapabilir. Gönderim zincirini yalnız en yakın isimle çözme. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "a7db2deabf8b269e93549e63537e6f16760a28bd049e19eb6dfdb5d03d8dcca0",
+  "model": {
+    "family": "bridge",
+    "nodes": [
+      "no explanation",
+      "THIS OMISSION",
+      "weakened trust"
+    ],
+    "originalExample": "The appeal was rejected without explanation. This omission weakened trust."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Söylem bütünlüğü ve referans",
+    "unitId": "english-v74-c1-u09",
+    "lessonId": "english-v74-c1-u09-l1",
+    "cardIndex": 1,
+    "sourceTitle": "Cambridge · It, this and that in paragraphs",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

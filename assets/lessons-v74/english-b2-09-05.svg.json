@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-09-05",
+  "file": "assets/lessons-v74/english-b2-09-05.svg",
+  "title": "Sayılabilir mi, miktar mı?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-09-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Sayılabilir mi, miktar mı? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Fewer sayılabilen çoğul isimlerle, less ise sayılamayan miktarla kullanılır. Daha az veri derken data kullanımındaki bağlamı gözet; açık örneklerle başla. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "111e55545a0c1cff6cc8cb00a1619dff586f90c2009253c90e99852f6782ff2f",
+  "model": {
+    "family": "word-tiles",
+    "nodes": [
+      "fewer questions",
+      "countable items",
+      "less time"
+    ],
+    "originalExample": "The revised form has fewer questions and takes less time."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Yakın sözcükte bağlam karar verir",
+    "unitId": "english-v74-b2-u09",
+    "lessonId": "english-v74-b2-u09-l1",
+    "cardIndex": 5,
+    "sourceTitle": "Cambridge · Less or fewer",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/less-and-fewer",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

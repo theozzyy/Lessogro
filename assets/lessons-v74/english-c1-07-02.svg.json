@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-07-02",
+  "file": "assets/lessons-v74/english-c1-07-02.svg",
+  "title": "Having ile önceki eylem",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-07-02.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Having ile önceki eylem · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Having + V3, ana cümledeki işten önce tamamlanan eylemi yoğun biçimde anlatabilir. Zaman ilişkisini yalnız -ing ekinden çıkarmaya çalışma. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "1c1e649c462689a4395ccec6ec2408ca052aaf318f5a5e644452ca4173d151dc",
+  "model": {
+    "family": "timeline",
+    "nodes": [
+      "check both versions",
+      "HAVING CHECKED",
+      "approve translation"
+    ],
+    "originalExample": "Having checked both versions, Eren approved the translation."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Karmaşık cümlede bağ ve özne",
+    "unitId": "english-v74-c1-u07",
+    "lessonId": "english-v74-c1-u07-l1",
+    "cardIndex": 2,
+    "sourceTitle": "British Council · Participle clauses",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "questionsRendered": 300,
+  "svgCount": 100,
+  "svgIssues": [],
+  "quizChecks": [
+    {
+      "width": 320,
+      "grade": "B2",
+      "gradeFilter": true,
+      "unitCount": 10,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 320,
+      "grade": "C1",
+      "gradeFilter": true,
+      "unitCount": 10,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 390,
+      "grade": "B2",
+      "gradeFilter": true,
+      "unitCount": 10,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 390,
+      "grade": "C1",
+      "gradeFilter": true,
+      "unitCount": 10,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 520,
+      "grade": "B2",
+      "gradeFilter": true,
+      "unitCount": 10,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 520,
+      "grade": "C1",
+      "gradeFilter": true,
+      "unitCount": 10,
+      "fourChoices": true,
+      "stemOnly": true
+    }
+  ],
+  "feedChecks": [],
+  "errors": [],
+  "scope": "Yerel Chrome; soru UI/filtreleri gerçek kaynak işlevleriyle, hesap ve medya sağlayıcıları izole stub. Gerçek cihaz veya canlı test/ödül işlemi değildir."
+}

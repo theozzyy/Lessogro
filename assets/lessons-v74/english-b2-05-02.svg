@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" font-family="system-ui, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Olasılık kesinlik değildir</title><desc id="desc">parcel missing · uncertain explanation · might have gone. The parcel might have gone to the old address. Özgün dil öğrenme şeması; fotoğraf veya ölçümlenmiş veri değildir.</desc>
+<defs><linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#102d43"/><stop offset="1" stop-color="#071217"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="800" rx="0" fill="url(#bg)" stroke="none"/>
+<text x="48" y="52" fill="#f6c64f" font-size="17" text-anchor="start" font-weight="500">ENGLISH / B2 / 05.2</text>
+<text x="360" y="102" fill="#eaf0f3" font-size="29" text-anchor="middle" font-weight="700">Olasılık kesinlik değildir</text>
+<ellipse cx="360" cy="320" rx="270" ry="155" fill="none" stroke="#416071" stroke-width="3" stroke-dasharray="9 8"/>
+<circle cx="360" cy="298" r="83" fill="#10242e" stroke="#f6c64f" stroke-width="3"/>
+<text x="360" y="292" fill="#eaf0f3" font-size="23" text-anchor="middle" font-weight="500">uncertain</text>
+<text x="360" y="323" fill="#eaf0f3" font-size="23" text-anchor="middle" font-weight="500">explanation</text>
+<text x="168" y="432" fill="#8abaf4" font-size="22" text-anchor="middle" font-weight="500">parcel missing</text>
+<text x="556" y="432" fill="#82d4c0" font-size="22" text-anchor="middle" font-weight="500">might have gone</text>
+<text x="360" y="519" fill="#aebcca" font-size="19" text-anchor="middle" font-weight="500">iddianın kapsamını koru</text>
+<text x="360" y="586" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">The parcel might have gone to the old address.</text>
+<text x="360" y="742" fill="#aebcca" font-size="16" text-anchor="middle" font-weight="500">B2 · Modal fiilde kanıt ve zorunluluk</text>
+<text x="360" y="775" fill="#f6c64f" font-size="14" text-anchor="middle" font-weight="500">KonuPik · ÖZGÜN DİL ŞEMASI · FOTOĞRAF DEĞİL</text>
+</svg>

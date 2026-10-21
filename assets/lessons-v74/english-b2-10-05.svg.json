@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-10-05",
+  "file": "assets/lessons-v74/english-b2-10-05.svg",
+  "title": "But sonrası neden önemli?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-10-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "But sonrası neden önemli? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · But veya yet, ilk bölümün doğurduğu beklentiyi sınırlayabilir. Sadece ilk cümleye dayanarak yazarın tutumunu kesinleştirme. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "10b41e618f15967e6975f549c20751f01526e2cbc9388f35c4c43ecb3b7c59f9",
+  "model": {
+    "family": "comparison",
+    "nodes": [
+      "affordable device",
+      "YET",
+      "costly replacement"
+    ],
+    "originalExample": "The device is affordable, yet replacing its parts is costly."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Okumada kanıt, amaç ve gönderim",
+    "unitId": "english-v74-b2-u10",
+    "lessonId": "english-v74-b2-u10-l1",
+    "cardIndex": 5,
+    "sourceTitle": "Council of Europe · CEFR Companion Volume",
+    "sourceUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

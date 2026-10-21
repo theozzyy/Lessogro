@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-10-04",
+  "file": "assets/lessons-v74/english-c1-10-04.svg",
+  "title": "Analojinin görevi kanıt değildir",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-10-04.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Analojinin görevi kanıt değildir · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Bir benzetme akıl yürütmeyi görünür kılabilir; tek başına yeni ampirik veri sunmaz. Yazarın karşılaştırmayla neyi açıklamak istediğini bul. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "06b1ce8dc97560f4ec0faef020ed1df7d795d788df8539084dd8315d244f883d",
+  "model": {
+    "family": "notebook",
+    "nodes": [
+      "map: guidance",
+      "ANALOGY",
+      "not complete prediction"
+    ],
+    "originalExample": "A map may guide a journey without predicting every delay."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Örtük tutum ve kanıtın sınırı",
+    "unitId": "english-v74-c1-u10",
+    "lessonId": "english-v74-c1-u10-l1",
+    "cardIndex": 4,
+    "sourceTitle": "Council of Europe · CEFR Companion Volume",
+    "sourceUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "exactDuplicates": 0,
+  "existingEnglishRecordsCompared": 211,
+  "newItemsCompared": 200,
+  "highestPriorSimilarity": 0.51,
+  "scope": "Benzerlik aday denetimidir; anlamsal tekrar veya telif garantisi değildir. İki yakın aday taslakta çıkarıldı; iş/yurt dışı ve iki revizyon bağlamları yerine yeni filtre/güvenlik eğitimi ve örneklem dışlama bağlamları yazıldı. Önceki gramer konuları ve bütün kayıtlar korunur.",
+  "closest": [
+    {
+      "level": "C1",
+      "unit": "Inversion: vurgu ve resmî koşul",
+      "index": 2,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t01-q3",
+      "textSimilarity": 0.51
+    },
+    {
+      "level": "C1",
+      "unit": "Cleft sentences: bilgiyi odakla",
+      "index": 2,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t03-q3",
+      "textSimilarity": 0.502
+    },
+    {
+      "level": "C1",
+      "unit": "Inversion: vurgu ve resmî koşul",
+      "index": 1,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t01-q5",
+      "textSimilarity": 0.476
+    },
+    {
+      "level": "C1",
+      "unit": "Karmaşık cümlede bağ ve özne",
+      "index": 2,
+      "kind": "question",
+      "closestPriorKey": "v56-ingilizce-t04-q2",
+      "textSimilarity": 0.469
+    },
+    {
+      "level": "C1",
+      "unit": "Cleft sentences: bilgiyi odakla",
+      "index": 1,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t02-q3",
+      "textSimilarity": 0.46
+    },
+    {
+      "level": "B2",
+      "unit": "Başkasının sözünü doğru aktar",
+      "index": 4,
+      "kind": "question",
+      "closestPriorKey": "v63-ingilizce-mixed-conditions-q5",
+      "textSimilarity": 0.458
+    },
+    {
+      "level": "B2",
+      "unit": "Modal fiilde kanıt ve zorunluluk",
+      "index": 1,
+      "kind": "card",
+      "closestPriorKey": "v63-ingilizce-past-deduction-q1",
+      "textSimilarity": 0.455
+    },
+    {
+      "level": "C1",
+      "unit": "Cleft sentences: bilgiyi odakla",
+      "index": 4,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t03-q2",
+      "textSimilarity": 0.448
+    },
+    {
+      "level": "B2",
+      "unit": "Fikirler arasında doğru köprü",
+      "index": 5,
+      "kind": "card",
+      "closestPriorKey": "english-possessive-its",
+      "textSimilarity": 0.447
+    },
+    {
+      "level": "B2",
+      "unit": "Modal fiilde kanıt ve zorunluluk",
+      "index": 1,
+      "kind": "question",
+      "closestPriorKey": "v63-ingilizce-past-deduction-q2",
+      "textSimilarity": 0.444
+    },
+    {
+      "level": "B2",
+      "unit": "Relative clauses: hangi bilgi gerekli?",
+      "index": 1,
+      "kind": "question",
+      "closestPriorKey": "v56-ingilizce-t04-q2",
+      "textSimilarity": 0.442
+    },
+    {
+      "level": "B2",
+      "unit": "Koşulun zamanını ve sınırını oku",
+      "index": 3,
+      "kind": "question",
+      "closestPriorKey": "v63-ingilizce-reporting-passive-q2",
+      "textSimilarity": 0.439
+    },
+    {
+      "level": "B2",
+      "unit": "Modal fiilde kanıt ve zorunluluk",
+      "index": 3,
+      "kind": "card",
+      "closestPriorKey": "v45-english-message-dont",
+      "textSimilarity": 0.43
+    },
+    {
+      "level": "C1",
+      "unit": "Akademik collocation ile hassas anlatım",
+      "index": 3,
+      "kind": "question",
+      "closestPriorKey": "v56-ingilizce-t03-q5",
+      "textSimilarity": 0.429
+    },
+    {
+      "level": "C1",
+      "unit": "Cleft sentences: bilgiyi odakla",
+      "index": 3,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t03-q5",
+      "textSimilarity": 0.429
+    },
+    {
+      "level": "B2",
+      "unit": "Okumada kanıt, amaç ve gönderim",
+      "index": 3,
+      "kind": "question",
+      "closestPriorKey": "v57-ingilizce-t01-q5",
+      "textSimilarity": 0.428
+    },
+    {
+      "level": "B2",
+      "unit": "Fikirler arasında doğru köprü",
+      "index": 3,
+      "kind": "question",
+      "closestPriorKey": "v63-ingilizce-quantifier-nuance-q2",
+      "textSimilarity": 0.425
+    },
+    {
+      "level": "C1",
+      "unit": "Akademik collocation ile hassas anlatım",
+      "index": 1,
+      "kind": "question",
+      "closestPriorKey": "v56-ingilizce-t02-q2",
+      "textSimilarity": 0.425
+    },
+    {
+      "level": "C1",
+      "unit": "Karmaşık cümlede bağ ve özne",
+      "index": 3,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t02-q3",
+      "textSimilarity": 0.423
+    },
+    {
+      "level": "B2",
+      "unit": "İş ve öğrenmede doğal collocation",
+      "index": 2,
+      "kind": "question",
+      "closestPriorKey": "v61-ingilizce-t03-q5",
+      "textSimilarity": 0.421
+    }
+  ]
+}

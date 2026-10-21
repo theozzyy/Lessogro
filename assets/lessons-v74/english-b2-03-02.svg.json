@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-03-02",
+  "file": "assets/lessons-v74/english-b2-03-02.svg",
+  "title": "Dolaylı soruda düz sıra",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-03-02.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Dolaylı soruda düz sıra · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Dolaylı sorunun iç bölümü soru dizilişini bırakır. Özneyi fiilden önce getir; sıradan sorudaki do yardımcısını taşıma. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "33efbdefaffbec2a708e67c37024359e133751bf0511f2ceb9bc164a61f6e5f7",
+  "model": {
+    "family": "word-tiles",
+    "nodes": [
+      "Where are they staying?",
+      "asked where",
+      "they were staying"
+    ],
+    "originalExample": "The organiser asked where the speakers were staying."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Başkasının sözünü doğru aktar",
+    "unitId": "english-v74-b2-u03",
+    "lessonId": "english-v74-b2-u03-l1",
+    "cardIndex": 2,
+    "sourceTitle": "British Council · Reported questions",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

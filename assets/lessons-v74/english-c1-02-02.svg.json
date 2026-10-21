@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-02-02",
+  "file": "assets/lessons-v74/english-c1-02-02.svg",
+  "title": "Eleştiriyi kişiye yöneltme",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-02-02.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Eleştiriyi kişiye yöneltme · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Profesyonel eleştiri kişilik yerine somut sınırlamayı adlandırabilir. Temkinli dil sorunun önemini silmek zorunda değildir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "49c25233827e0433bd2de8d5e66d2037e56cf696364fa784f6a4139027b8886e",
+  "model": {
+    "family": "notebook",
+    "nodes": [
+      "proposal",
+      "specific limitation",
+      "constructive revision"
+    ],
+    "originalExample": "The proposal would benefit from a clearer account of costs."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Register: aynı mesaj, uygun ton",
+    "unitId": "english-v74-c1-u02",
+    "lessonId": "english-v74-c1-u02-l1",
+    "cardIndex": 2,
+    "sourceTitle": "Cambridge · Formal and informal language",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

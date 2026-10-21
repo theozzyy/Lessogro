@@ -153,6 +153,9 @@
             if (definition) Object.assign(lesson,{grade:group.grade,progressionTrack:group.progressionTrack,
                 assessmentKind:definition.kind,assessmentId:definition.assessmentId || null,
                 part:definition.part || null,parts:definition.parts || null,outcome:definition.outcome || null});
+            // V74 yalnız yeni B2/C1 ünitelerine ayrı seviye yolu verir.
+            // Eski İngilizce ders kimlikleri, kümeleri ve ön koşulları korunur.
+            if (!definition && group.progressionTrack) lesson.progressionTrack = group.progressionTrack;
             unit.lessons.push(lesson); byId.set(id,lesson);
         });
         unit.levels = [...new Set(unit.lessons.flatMap(lesson => lesson.levels))];
@@ -176,6 +179,8 @@
                 if(group.facts.length<5)continue;
                 group.number=units.length+1;
                 group.lessonTitles=poolsFor(group.facts).map(pool=>pool[0]?.lessonTitle);
+                const advancedEnglish = course === 'İngilizce' && group.id.match(/^v74-(b2|c1)-u(0[1-9]|10)$/);
+                if (advancedEnglish) group.progressionTrack = 'english-v74-' + advancedEnglish[1];
                 units.push(makeUnit(course,group));
             }
             if (course === 'Matematik' && window.StudyMathCurriculum) {

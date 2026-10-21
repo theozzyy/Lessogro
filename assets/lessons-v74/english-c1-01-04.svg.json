@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-01-04",
+  "file": "assets/lessons-v74/english-c1-01-04.svg",
+  "title": "Sonuçların erişimi genişse",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-01-04.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Sonuçların erişimi genişse · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Far-reaching implications bir kararın geniş ve önemli sonuçlarına işaret eder. Yakın zamanda olması değil etkisinin kapsamı vurgulanır. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "bd0c4291ac19929de9d14d0a0ce13450c7924f8878538f1a9129c14cd842dc90",
+  "model": {
+    "family": "branch",
+    "nodes": [
+      "funding rule",
+      "far-reaching",
+      "many institutes"
+    ],
+    "originalExample": "Changing the funding rule has far-reaching implications for small institutes."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Akademik collocation ile hassas anlatım",
+    "unitId": "english-v74-c1-u01",
+    "lessonId": "english-v74-c1-u01-l1",
+    "cardIndex": 4,
+    "sourceTitle": "Cambridge · Far-reaching",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/far-reaching",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

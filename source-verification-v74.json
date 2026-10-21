@@ -1,0 +1,594 @@
+{
+  "checkedAt": "2026-10-21",
+  "sources": [
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-01-01",
+        "v74-english-b2-01-02",
+        "v74-english-b2-01-03",
+        "v74-english-b2-01-04",
+        "v74-english-b2-01-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-01-01",
+        "v74-english-b2-01-02",
+        "v74-english-b2-01-03",
+        "v74-english-b2-01-04",
+        "v74-english-b2-01-05",
+        "v74-english-b2-02-01",
+        "v74-english-b2-02-02",
+        "v74-english-b2-02-03",
+        "v74-english-b2-02-04",
+        "v74-english-b2-02-05",
+        "v74-english-b2-03-01",
+        "v74-english-b2-03-02",
+        "v74-english-b2-03-03",
+        "v74-english-b2-03-04",
+        "v74-english-b2-03-05",
+        "v74-english-b2-04-01",
+        "v74-english-b2-04-02",
+        "v74-english-b2-04-03",
+        "v74-english-b2-04-04",
+        "v74-english-b2-04-05",
+        "v74-english-b2-05-01",
+        "v74-english-b2-05-02",
+        "v74-english-b2-05-03",
+        "v74-english-b2-05-04",
+        "v74-english-b2-05-05",
+        "v74-english-b2-06-01",
+        "v74-english-b2-06-02",
+        "v74-english-b2-06-03",
+        "v74-english-b2-06-04",
+        "v74-english-b2-06-05",
+        "v74-english-b2-07-01",
+        "v74-english-b2-07-02",
+        "v74-english-b2-07-03",
+        "v74-english-b2-07-04",
+        "v74-english-b2-07-05",
+        "v74-english-b2-08-01",
+        "v74-english-b2-08-02",
+        "v74-english-b2-08-03",
+        "v74-english-b2-08-04",
+        "v74-english-b2-08-05",
+        "v74-english-b2-09-01",
+        "v74-english-b2-09-02",
+        "v74-english-b2-09-03",
+        "v74-english-b2-09-04",
+        "v74-english-b2-09-05",
+        "v74-english-b2-10-01",
+        "v74-english-b2-10-02",
+        "v74-english-b2-10-03",
+        "v74-english-b2-10-04",
+        "v74-english-b2-10-05",
+        "v74-english-c1-01-01",
+        "v74-english-c1-01-02",
+        "v74-english-c1-01-03",
+        "v74-english-c1-01-04",
+        "v74-english-c1-01-05",
+        "v74-english-c1-02-01",
+        "v74-english-c1-02-02",
+        "v74-english-c1-02-03",
+        "v74-english-c1-02-04",
+        "v74-english-c1-02-05",
+        "v74-english-c1-03-01",
+        "v74-english-c1-03-02",
+        "v74-english-c1-03-03",
+        "v74-english-c1-03-04",
+        "v74-english-c1-03-05",
+        "v74-english-c1-04-01",
+        "v74-english-c1-04-02",
+        "v74-english-c1-04-03",
+        "v74-english-c1-04-04",
+        "v74-english-c1-04-05",
+        "v74-english-c1-05-01",
+        "v74-english-c1-05-02",
+        "v74-english-c1-05-03",
+        "v74-english-c1-05-04",
+        "v74-english-c1-05-05",
+        "v74-english-c1-06-01",
+        "v74-english-c1-06-02",
+        "v74-english-c1-06-03",
+        "v74-english-c1-06-04",
+        "v74-english-c1-06-05",
+        "v74-english-c1-07-01",
+        "v74-english-c1-07-02",
+        "v74-english-c1-07-03",
+        "v74-english-c1-07-04",
+        "v74-english-c1-07-05",
+        "v74-english-c1-08-01",
+        "v74-english-c1-08-02",
+        "v74-english-c1-08-03",
+        "v74-english-c1-08-04",
+        "v74-english-c1-08-05",
+        "v74-english-c1-09-01",
+        "v74-english-c1-09-02",
+        "v74-english-c1-09-03",
+        "v74-english-c1-09-04",
+        "v74-english-c1-09-05",
+        "v74-english-c1-10-01",
+        "v74-english-c1-10-02",
+        "v74-english-c1-10-03",
+        "v74-english-c1-10-04",
+        "v74-english-c1-10-05"
+      ],
+      "method": "Companion Volume PDF: okuma, çıkarım, sosyodilbilimsel uygunluk, kelime kontrolü, bağdaşıklık ve önerme hassasiyeti betimleyicileri. Dilbilgisi maddelerinin resmî seviye listesi olarak kullanılmadı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-01-01",
+        "v74-english-b2-01-02",
+        "v74-english-b2-01-03",
+        "v74-english-b2-01-04",
+        "v74-english-b2-01-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-02-01",
+        "v74-english-b2-02-02",
+        "v74-english-b2-02-03",
+        "v74-english-b2-02-04",
+        "v74-english-b2-02-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-03-01",
+        "v74-english-b2-03-02",
+        "v74-english-b2-03-03",
+        "v74-english-b2-03-04",
+        "v74-english-b2-03-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-03-01",
+        "v74-english-b2-03-02",
+        "v74-english-b2-03-03",
+        "v74-english-b2-03-04",
+        "v74-english-b2-03-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-03-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-04-01",
+        "v74-english-b2-04-02",
+        "v74-english-b2-04-03",
+        "v74-english-b2-04-04",
+        "v74-english-b2-04-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-04-01",
+        "v74-english-b2-04-02",
+        "v74-english-b2-04-03",
+        "v74-english-b2-04-04",
+        "v74-english-b2-04-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-05-01",
+        "v74-english-b2-05-02",
+        "v74-english-b2-05-03",
+        "v74-english-b2-05-04",
+        "v74-english-b2-05-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-05-01",
+        "v74-english-b2-05-02",
+        "v74-english-b2-05-03",
+        "v74-english-b2-05-04",
+        "v74-english-b2-05-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-05-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-06-01",
+        "v74-english-b2-06-02",
+        "v74-english-b2-06-03",
+        "v74-english-b2-06-04",
+        "v74-english-b2-06-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-07-01",
+        "v74-english-b2-07-02",
+        "v74-english-b2-07-03",
+        "v74-english-b2-07-04",
+        "v74-english-b2-07-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/responsibility",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-08-01"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-08-01",
+        "v74-english-b2-08-02",
+        "v74-english-b2-08-03",
+        "v74-english-b2-08-04",
+        "v74-english-b2-08-05",
+        "v74-english-c1-01-01",
+        "v74-english-c1-01-02",
+        "v74-english-c1-01-03",
+        "v74-english-c1-01-04",
+        "v74-english-c1-01-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/deadline",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-08-02"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/make-an-effort",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-08-03"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/raise_1",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-08-04"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/agreement",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-08-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/affect-or-effect",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-09-01"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-09-01",
+        "v74-english-b2-09-02",
+        "v74-english-b2-09-03",
+        "v74-english-b2-09-04",
+        "v74-english-b2-09-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/economic-or-economical",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-09-02"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-choice-sensitive-or-sensible",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-09-03"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/prevent",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-09-04"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/less-and-fewer",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-b2-09-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/pose",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-01-01"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/distinction",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-01-02"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/compelling",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-01-03"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/far-reaching",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-01-04"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/tentative",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-01-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-02-01",
+        "v74-english-c1-02-02",
+        "v74-english-c1-02-03",
+        "v74-english-c1-02-04",
+        "v74-english-c1-02-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/plausible",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-03-01",
+        "v74-english-c1-03-02",
+        "v74-english-c1-03-03",
+        "v74-english-c1-03-04",
+        "v74-english-c1-03-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/feasible",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-03-02"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/imply-or-infer",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-03-03"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/reticent",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-03-04"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/marginal",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-03-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-04-01",
+        "v74-english-c1-04-02",
+        "v74-english-c1-04-03",
+        "v74-english-c1-04-04",
+        "v74-english-c1-04-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-04-01",
+        "v74-english-c1-04-02",
+        "v74-english-c1-04-03",
+        "v74-english-c1-04-04",
+        "v74-english-c1-04-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-05-01",
+        "v74-english-c1-05-02",
+        "v74-english-c1-05-03",
+        "v74-english-c1-05-04",
+        "v74-english-c1-05-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-05-01",
+        "v74-english-c1-05-02",
+        "v74-english-c1-05-03",
+        "v74-english-c1-05-04",
+        "v74-english-c1-05-05",
+        "v74-english-c1-06-01",
+        "v74-english-c1-06-02",
+        "v74-english-c1-06-03",
+        "v74-english-c1-06-04",
+        "v74-english-c1-06-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-07-01",
+        "v74-english-c1-07-02",
+        "v74-english-c1-07-03",
+        "v74-english-c1-07-04",
+        "v74-english-c1-07-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-07-01",
+        "v74-english-c1-07-02",
+        "v74-english-c1-07-03",
+        "v74-english-c1-07-04",
+        "v74-english-c1-07-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-09-01",
+        "v74-english-c1-09-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-09-01",
+        "v74-english-c1-09-02",
+        "v74-english-c1-09-03",
+        "v74-english-c1-09-04",
+        "v74-english-c1-09-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/substitution",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-09-01",
+        "v74-english-c1-09-02",
+        "v74-english-c1-09-03",
+        "v74-english-c1-09-04",
+        "v74-english-c1-09-05"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/such",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-09-02"
+      ],
+      "method": "Doğrudan açılışlarda HTTP 403; aramanın sunduğu resmî Cambridge madde/açıklama metni üzerinden anlam ve kullanım kontrolü. Tam sayfa erişimi iddiası yok."
+    },
+    {
+      "url": "https://assets.cambridge.org/97805212/98612/excerpt/9780521298612_excerpt.pdf",
+      "checkedAt": "2026-10-21",
+      "usedBy": [
+        "v74-english-c1-10-05"
+      ],
+      "method": "Resmî kaynak açıklamasıyla kavram/kullanım kontrolü; örnek ve sorular görevde özgün yazıldı."
+    }
+  ],
+  "scope": "Doğrulama bilgi ve dil kullanımına ilişkindir; resmî CEFR sınav kalibrasyonu veya üçüncü taraf onayı değildir. İngilizce örnek/paragraflar özgün öğretim bağlamlarıdır; gerçek araştırma veya olay verisi diye sunulmaz.",
+  "knownLexicalCaveat": "C1 nüans dersindeki plausible maddesinin Cambridge sözlük etiketi C2. Kartta tanım ve Türkçe destek verilir; C1 görev düzeyinin her kelimeye ait sözlük etiketiyle aynı olduğu iddia edilmez.",
+  "supabaseChangelogAccess": "Markdown changelog bu tarayıcı aracında desteklenmeyen içerik türü nedeniyle okunamadı. Yeni SDK/API/dependency kullanılmadı; mevcut PG17 katalog ve işlev tanımları salt okunur incelendi."
+}

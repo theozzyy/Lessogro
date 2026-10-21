@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-09-03",
+  "file": "assets/lessons-v74/english-c1-09-03.svg",
+  "title": "Do so hangi eylemi taşır?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-09-03.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Do so hangi eylemi taşır? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Do so daha önce belirtilen eylemin yerine geçer. Eylemin nesnesini ve koşullarını bağlamdan geri kur; yalnız do sözcüğüne odaklanma. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "69a432586208d17343d988a3a4e69d789fabae0e12996b1ea6ee1fa245cb8027",
+  "model": {
+    "family": "argument",
+    "nodes": [
+      "disclose costs",
+      "DO SO",
+      "same action"
+    ],
+    "originalExample": "Several firms disclosed their costs; others declined to do so."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Söylem bütünlüğü ve referans",
+    "unitId": "english-v74-c1-u09",
+    "lessonId": "english-v74-c1-u09-l1",
+    "cardIndex": 3,
+    "sourceTitle": "Cambridge · Substitution",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/substitution",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

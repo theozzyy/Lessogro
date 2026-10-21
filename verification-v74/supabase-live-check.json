@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-21",
+  "project": "dodrflkwjekldjipgbqd",
+  "migration": "20261021200810",
+  "name": "english_b2_c1_v74_catalog",
+  "matches": [
+    {
+      "kind": "questions",
+      "matched": 200,
+      "mismatches": 0
+    },
+    {
+      "kind": "lessons",
+      "matched": 20,
+      "mismatches": 0
+    },
+    {
+      "kind": "tests",
+      "matched": 20,
+      "mismatches": 0
+    }
+  ],
+  "before": [
+    {
+      "kind": "questions",
+      "n": 3180,
+      "digest": "22ce4fd53142cef15f1f8e6b8babbf8a"
+    },
+    {
+      "kind": "lessons",
+      "n": 649,
+      "digest": "1e2474011e56e71e0b4a8f6b51f45012"
+    },
+    {
+      "kind": "tests",
+      "n": 3234,
+      "digest": "bf4cbcb1c7f0ae79240d30c2a563ab40"
+    },
+    {
+      "kind": "englishBaseline",
+      "n": 42,
+      "digest": "42"
+    },
+    {
+      "kind": "lessogro_account_operation",
+      "n": 0,
+      "digest": "0fd199f5ad534fd88eb08f2d22c403aa"
+    },
+    {
+      "kind": "curriculum_track_v73",
+      "n": 0,
+      "digest": "d75f25205b3bc529ef1c23fcbea601ea"
+    },
+    {
+      "kind": "league_validate_lesson_v46",
+      "n": 0,
+      "digest": "436f2d5386b2c43b6c6362ed90ea49a5"
+    }
+  ],
+  "after": [
+    {
+      "kind": "questions",
+      "n": 3180,
+      "digest": "22ce4fd53142cef15f1f8e6b8babbf8a"
+    },
+    {
+      "kind": "lessons",
+      "n": 649,
+      "digest": "1e2474011e56e71e0b4a8f6b51f45012"
+    },
+    {
+      "kind": "tests",
+      "n": 3234,
+      "digest": "bf4cbcb1c7f0ae79240d30c2a563ab40"
+    },
+    {
+      "kind": "lessogro_account_operation",
+      "n": 0,
+      "digest": "0fd199f5ad534fd88eb08f2d22c403aa"
+    },
+    {
+      "kind": "curriculum_track_v73",
+      "n": 0,
+      "digest": "e7231d8ede22508c07153a936de2fbfb"
+    },
+    {
+      "kind": "league_validate_lesson_v46",
+      "n": 0,
+      "digest": "436f2d5386b2c43b6c6362ed90ea49a5"
+    }
+  ],
+  "allOldCatalogRowsPreserved": true,
+  "accountOrRewardRpcCalled": false
+}

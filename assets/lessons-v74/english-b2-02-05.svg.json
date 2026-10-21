@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-02-05",
+  "file": "assets/lessons-v74/english-b2-02-05.svg",
+  "title": "Yapanı söylemek şart mı?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-02-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Yapanı söylemek şart mı? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · By ile yapan kişiyi eklemek bilgiye katkı sağlıyorsa yararlıdır. Yapan bilinmiyor veya önemli değilse edilgen cümlede yer almayabilir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "88b0ebb6bb0d368cf42d80e05bb06cc52fee39aa90aa7b5355a135b429459c47",
+  "model": {
+    "family": "argument",
+    "nodes": [
+      "mural",
+      "was restored",
+      "local conservator"
+    ],
+    "originalExample": "The mural was restored by a local conservator."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Edilgende zaman ve bilgi odağı",
+    "unitId": "english-v74-b2-u02",
+    "lessonId": "english-v74-b2-u02-l1",
+    "cardIndex": 5,
+    "sourceTitle": "British Council · Passives",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

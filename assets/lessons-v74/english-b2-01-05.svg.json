@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-01-05",
+  "file": "assets/lessons-v74/english-b2-01-05.svg",
+  "title": "Ek bilgi, daha güçlü gerekçe",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-01-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Ek bilgi, daha güçlü gerekçe · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Moreover aynı savı destekleyen ek bilgi getirir. Sonuç veya karşıtlık bildiren sözcüklerle birbirinin yerine geçmez. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "2dabc3558ca1050b0486283930de64e47f7490b146436a771a9a8a2cae84b051",
+  "model": {
+    "family": "branch",
+    "nodes": [
+      "saves space",
+      "MOREOVER",
+      "reduces waste"
+    ],
+    "originalExample": "The proposal saves space. Moreover, it reduces waste."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Fikirler arasında doğru köprü",
+    "unitId": "english-v74-b2-u01",
+    "lessonId": "english-v74-b2-u01-l1",
+    "cardIndex": 5,
+    "sourceTitle": "Cambridge · Discourse markers",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

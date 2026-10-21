@@ -1363,7 +1363,7 @@ function refreshSelection() {
     const levelField = g('cz-level-field'), levelSelect = g('cz-level-select');
     levelField.firstChild.textContent = mathematics ? 'Sınıf' : 'Seviye';
     levelSelect.setAttribute('aria-label',mathematics ? 'Matematik sınıfı' : 'İngilizce seviyesi');
-    const levels = (english ? ['A1','A2','B1'] : mathematics ? ['9. Sınıf','10. Sınıf','11. Sınıf','12. Sınıf'] : [])
+    const levels = (english ? ['A1','A2','B1','B2','C1'] : mathematics ? ['9. Sınıf','10. Sınıf','11. Sınıf','12. Sınıf'] : [])
         .filter(level => courseFacts.some(f => f.level === level));
     selection.level = selectOptions(levelSelect, levels.map(level => [level, level]), mathematics ? 'Tüm sınıflar / eski havuz' : 'Tüm seviyeler', selection.level);
     const units = selection.course ? eligibleUnits() : [];

@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-08-03",
+  "file": "assets/lessons-v74/english-b2-08-03.svg",
+  "title": "Çaba ile sonuç aynı değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-08-03.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Çaba ile sonuç aynı değil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Make an effort çaba göstermektir; başarıyı tek başına garanti etmez. Cümlenin sonucunu ayrıca oku. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "252fe668261c6ca38976968150c386f603a425a58cd29c1c85df503896d648e1",
+  "model": {
+    "family": "branch",
+    "nodes": [
+      "make an effort",
+      "clarify",
+      "questions remain"
+    ],
+    "originalExample": "He made an effort to clarify the diagram, but questions remained."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "İş ve öğrenmede doğal collocation",
+    "unitId": "english-v74-b2-u08",
+    "lessonId": "english-v74-b2-u08-l1",
+    "cardIndex": 3,
+    "sourceTitle": "Cambridge · Make an effort",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/make-an-effort",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

@@ -1,0 +1,1305 @@
+{
+  "date": "2026-10-21",
+  "questions": [
+    {
+      "questionKey": "v74-en-b2-u01-q01",
+      "answer": "Despite the delay, the team gave its presentation.",
+      "reason": "Despite isim grubu alır. Doğru seçenek gecikmeye karşın sunumun yapıldığını söyler.",
+      "distractorsReviewed": [
+        "Despite the permit arrived late, the team presented.",
+        "Because of the delay, the presentation was cancelled.",
+        "Although the delay, the team gave its presentation."
+      ],
+      "relatedCard": "v74-english-b2-01-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u01-q02",
+      "answer": "However",
+      "reason": "Çevrimdışı çalışmama bir sınırlamadır; however karşıt yönü işaretler.",
+      "distractorsReviewed": [
+        "Therefore",
+        "Moreover",
+        "For example"
+      ],
+      "relatedCard": "v74-english-b2-01-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u01-q03",
+      "answer": "therefore",
+      "reason": "Gece kalma gereği feribotun gitmesinin sonucudur; therefore bu bağı kurar.",
+      "distractorsReviewed": [
+        "nevertheless",
+        "moreover",
+        "similarly"
+      ],
+      "relatedCard": "v74-english-b2-01-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u01-q04",
+      "answer": "İki çalışmanın örneklem yöntemlerini karşılaştırıyor.",
+      "reason": "Cümlede iki farklı örneklem yöntemi karşılaştırılıyor; neden-sonuç iddiası yok.",
+      "distractorsReviewed": [
+        "İkinci çalışmanın ilkine neden olduğunu söylüyor.",
+        "İki yöntemin aynı olduğunu söylüyor.",
+        "Çalışmaların hangi gün yapıldığını açıklıyor."
+      ],
+      "relatedCard": "v74-english-b2-01-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u01-q05",
+      "answer": "Moreover",
+      "reason": "Ücretsiz üyelik konuma ek bir avantajdır; ilk avantajın sonucu değildir.",
+      "distractorsReviewed": [
+        "Nevertheless",
+        "Instead",
+        "Consequently"
+      ],
+      "relatedCard": "v74-english-b2-01-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u02-q01",
+      "answer": "have / been checked",
+      "reason": "Çoğul özneyle have been checked tamamlanmış kontrolün mevcut sonucunu belirtir.",
+      "distractorsReviewed": [
+        "are / checking",
+        "have / checking",
+        "were / being check"
+      ],
+      "relatedCard": "v74-english-b2-02-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u02-q02",
+      "answer": "was being repaired",
+      "reason": "Was being repaired geçmişte o sırada devam eden edilgen süreci anlatır.",
+      "distractorsReviewed": [
+        "had repairing",
+        "was been repaired",
+        "has being repaired"
+      ],
+      "relatedCard": "v74-english-b2-02-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u02-q03",
+      "answer": "Sonuçların gelecekte açıklanacağı zamanı.",
+      "reason": "Will be released gelecekte edilgen eylemdir; next Thursday zamanı belirtir.",
+      "distractorsReviewed": [
+        "Sonuçları açıklayacak kişinin adını.",
+        "Sonuçların dün açıklandığını.",
+        "Sonuçların şu anda kontrol edildiğini."
+      ],
+      "relatedCard": "v74-english-b2-02-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u02-q04",
+      "answer": "be inspected",
+      "reason": "Modal must sonrasında yalın be ve inspected gerekir.",
+      "distractorsReviewed": [
+        "being inspected",
+        "have inspecting",
+        "inspected"
+      ],
+      "relatedCard": "v74-english-b2-02-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u02-q05",
+      "answer": "The scholarship was funded by an anonymous donor.",
+      "reason": "Burs eylemden etkilenendir; edilgende özne olur, bağışçı by grubunda kalır.",
+      "distractorsReviewed": [
+        "The scholarship funded an anonymous donor.",
+        "An anonymous donor was funded by the scholarship.",
+        "The scholarship has funding an anonymous donor."
+      ],
+      "relatedCard": "v74-english-b2-02-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u03-q01",
+      "answer": "She suggested comparing both versions.",
+      "reason": "Öneri suggest + -ing ile aktarılır; deny inkâr, refuse reddetme anlamı taşır.",
+      "distractorsReviewed": [
+        "She suggested us to compare both versions.",
+        "She denied comparing both versions.",
+        "She refused comparing both versions."
+      ],
+      "relatedCard": "v74-english-b2-03-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u03-q02",
+      "answer": "He asked where I had stored the receipts.",
+      "reason": "Dolaylı soruda özne yardımcıdan önce gelir: I had stored.",
+      "distractorsReviewed": [
+        "He asked where had I stored the receipts.",
+        "He asked where did I stored the receipts.",
+        "He asked where I had store the receipts."
+      ],
+      "relatedCard": "v74-english-b2-03-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u03-q03",
+      "answer": "The inspector warned us not to remove the seal.",
+      "reason": "Warn us not to remove hem alıcıyı hem olumsuz uyarıyı doğru kurar.",
+      "distractorsReviewed": [
+        "The inspector warned us to not removing the seal.",
+        "The inspector denied removing the seal.",
+        "The inspector warned that remove not the seal."
+      ],
+      "relatedCard": "v74-english-b2-03-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u03-q04",
+      "answer": "She denied leaking the draft.",
+      "reason": "Denied leaking, sızdırma eylemini yaptığını inkâr eder; admitted bunun tersidir.",
+      "distractorsReviewed": [
+        "She refused to read the draft.",
+        "She offered to leak the draft.",
+        "She admitted leaking the draft."
+      ],
+      "relatedCard": "v74-english-b2-03-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u03-q05",
+      "answer": "Ada said she would send it the following day, Wednesday.",
+      "reason": "İlk sözdeki tomorrow çarşambadır; aktarım günündeki yarına dönüşmez.",
+      "distractorsReviewed": [
+        "Ada said she would send it tomorrow, Friday.",
+        "Ada said she sent it the previous Monday.",
+        "Ada said she will send it every Wednesday."
+      ],
+      "relatedCard": "v74-english-b2-03-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u04-q01",
+      "answer": "If they had set an alarm, they would have caught the bus.",
+      "reason": "Had set ve would have caught geçmişte gerçekleşmemiş alternatifleri eşler.",
+      "distractorsReviewed": [
+        "If they set an alarm now, they caught the bus yesterday.",
+        "If they had set an alarm, they will catch the bus yesterday.",
+        "If they have set an alarm, they would catch it last week."
+      ],
+      "relatedCard": "v74-english-b2-04-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u04-q02",
+      "answer": "If Alara had attended the briefing, she could use the equipment today.",
+      "reason": "Had attended geçmişteki varsayımı, could use today ise bugünkü varsayımsal imkânı kurar.",
+      "distractorsReviewed": [
+        "If Alara attends the briefing, she may use the equipment tomorrow.",
+        "If Alara had attended the briefing, she could have used the equipment yesterday.",
+        "If Alara were qualified now, she could have operated the machine last week."
+      ],
+      "relatedCard": "v74-english-b2-04-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u04-q03",
+      "answer": "Genel bir özellik, geçmişteki unutma olayıyla ilişkilendiriliyor.",
+      "reason": "Were less forgetful genel varsayım; would not have left geçmişe karşıt sonuçtur.",
+      "distractorsReviewed": [
+        "Konuşan dün kimliğini kesinlikle yanında taşımış.",
+        "Konuşan yarın unutkan olacağını bildiriyor.",
+        "İki bölüm de yalnız geleceği anlatıyor."
+      ],
+      "relatedCard": "v74-english-b2-04-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u04-q04",
+      "answer": "We will print the report if the figures do not change.",
+      "reason": "Unless the figures change burada if the figures do not change anlamındadır.",
+      "distractorsReviewed": [
+        "We will print the report only if the figures change.",
+        "We will never print the report.",
+        "We printed the report because the figures changed."
+      ],
+      "relatedCard": "v74-english-b2-04-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u04-q05",
+      "answer": "Kayıt cihazını en geç öğlen geri vermek.",
+      "reason": "Provided that dönüş zamanını kullanım izninin koşulu yapar.",
+      "distractorsReviewed": [
+        "Kayıt cihazını öğlenden sonra satın almak.",
+        "Cihazı ödünç almayı reddetmek.",
+        "Cihazın hiç kullanılmaması."
+      ],
+      "relatedCard": "v74-english-b2-04-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u05-q01",
+      "answer": "Eldeki duruma dayanarak geçmişe ilişkin güçlü çıkarım yapıyor.",
+      "reason": "Must have been removed mevcut kanıttan çıkarımdır; emir veya mutlak kanıt değildir.",
+      "distractorsReviewed": [
+        "Belgeleri gelecekte çıkarma izni veriyor.",
+        "Belgeleri çıkarmamayı yasaklıyor.",
+        "Geçmişte hiçbir şey olmadığını kanıtlıyor."
+      ],
+      "relatedCard": "v74-english-b2-05-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u05-q02",
+      "answer": "might have left",
+      "reason": "Might have left geçmişte mümkün görülen bir açıklamadır; konuşan emin değildir.",
+      "distractorsReviewed": [
+        "must leave",
+        "cannot have left",
+        "should leaving"
+      ],
+      "relatedCard": "v74-english-b2-05-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u05-q03",
+      "answer": "cannot have signed",
+      "reason": "Cannot have signed bu kanıta göre geçmişte imzalamanın mümkün görülmediğini anlatır.",
+      "distractorsReviewed": [
+        "must sign",
+        "has to sign",
+        "must not signing"
+      ],
+      "relatedCard": "v74-english-b2-05-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u05-q04",
+      "answer": "Bu günlerde yaka kartı takmak zorunlu değildir.",
+      "reason": "Do not have to yükümlülük olmadığını belirtir; yasak anlamına gelmez.",
+      "distractorsReviewed": [
+        "Bu günlerde yaka kartı takmak yasaktır.",
+        "Tüm ziyaretçiler yaka kartı takmak zorundadır.",
+        "Yalnız çalışanlar binaya girebilir."
+      ],
+      "relatedCard": "v74-english-b2-05-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u05-q05",
+      "answer": "Teslimat ücreti ödendi, ancak buna gerek yoktu.",
+      "reason": "Need not have paid yapılan ödemenin gereksiz olduğunu ifade eder.",
+      "distractorsReviewed": [
+        "Teslimat ücreti hiç ödenmedi.",
+        "Ücretsiz teslimat için gelecek ay ödeme gerekir.",
+        "Ücretin ödenip ödenmediği dilbilgisel olarak belirtilmiyor."
+      ],
+      "relatedCard": "v74-english-b2-05-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u06-q01",
+      "answer": "Güvenlik kursunu tamamlayan öğrencilere.",
+      "reason": "Virgülsüz who completed bölümü izin verilen öğrenci grubunu sınırlar.",
+      "distractorsReviewed": [
+        "Bütün öğrencilere koşulsuz.",
+        "Kursu tamamlamayan öğrencilere.",
+        "Yalnız kurs öğretmenlerine."
+      ],
+      "relatedCard": "v74-english-b2-06-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u06-q02",
+      "answer": "which",
+      "reason": "Virgüllü ek bilgi yapısında nesne için which kullanılır; that uygun değildir.",
+      "distractorsReviewed": [
+        "that",
+        "what",
+        "whose"
+      ],
+      "relatedCard": "v74-english-b2-06-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u06-q03",
+      "answer": "The proposal we approved is online.",
+      "reason": "İlk cümlede we approved the proposal vardır; proposal nesnedir. The map shows ... içindeki düşebilen that ise ilgi zamiri değil, içerik cümlesi bağlayıcısıdır. Diğer iki seçenekte özne ilgi zamiri eksiktir.",
+      "distractorsReviewed": [
+        "The engineer designed the device is here.",
+        "The map shows the route is missing.",
+        "The student won the prize is absent."
+      ],
+      "relatedCard": "v74-english-b2-06-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u06-q04",
+      "answer": "whose",
+      "reason": "Website isimdir; charity ile sahiplik ilişkisini whose kurar.",
+      "distractorsReviewed": [
+        "which",
+        "whom",
+        "who"
+      ],
+      "relatedCard": "v74-english-b2-06-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u06-q05",
+      "answer": "which",
+      "reason": "To öne alındığında kurum için which gelir; that edattan sonra kullanılamaz.",
+      "distractorsReviewed": [
+        "that",
+        "what",
+        "whose"
+      ],
+      "relatedCard": "v74-english-b2-06-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u07-q01",
+      "answer": "turn it down",
+      "reason": "Ayrılabilen turn down zamir nesnesini araya alır: turn it down.",
+      "distractorsReviewed": [
+        "turn down it",
+        "turn it to down",
+        "down turn it"
+      ],
+      "relatedCard": "v74-english-b2-07-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u07-q02",
+      "answer": "Gösterim daha sonraki bir güne ertelendi.",
+      "reason": "Put off until Saturday gösterimin cumartesiye ertelendiğini belirtir.",
+      "distractorsReviewed": [
+        "Gösterim kalıcı olarak yasaklandı.",
+        "Film fırtına yüzünden yeniden çekildi.",
+        "Gösterim daha erken başladı."
+      ],
+      "relatedCard": "v74-english-b2-07-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u07-q03",
+      "answer": "An independent team will perform the inspection.",
+      "reason": "Carry out bu bağlamda denetimi gerçekleştirmektir.",
+      "distractorsReviewed": [
+        "An independent team will cancel the inspection.",
+        "An independent team will forget the inspection.",
+        "An independent team will hide the inspection."
+      ],
+      "relatedCard": "v74-english-b2-07-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u07-q04",
+      "answer": "Let us come up with one.",
+      "reason": "Üç parçalı come up with ayrılmaz; one yapının sonuna gelir.",
+      "distractorsReviewed": [
+        "Let us come one up with.",
+        "Let us come up one with.",
+        "Let us come with up one."
+      ],
+      "relatedCard": "v74-english-b2-07-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u07-q05",
+      "answer": "Yazıcı mürekkebi tükendi.",
+      "reason": "Run out of ink eldeki mürekkebin tükendiğini söyler; satın alma geçmişini belirtmez.",
+      "distractorsReviewed": [
+        "Kitapçığın konusu değişti.",
+        "Yazıcıyı başka yere taşıdılar.",
+        "Mürekkep henüz satın alınmamış diye kesin bilgi verildi."
+      ],
+      "relatedCard": "v74-english-b2-07-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u08-q01",
+      "answer": "take",
+      "reason": "Sorumluluk üstlenmek take responsibility ile ifade edilir.",
+      "distractorsReviewed": [
+        "do",
+        "perform",
+        "manufacture"
+      ],
+      "relatedCard": "v74-english-b2-08-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u08-q02",
+      "answer": "They met the deadline.",
+      "reason": "Son tarihten önce teslim etmek meet the deadline kapsamındadır.",
+      "distractorsReviewed": [
+        "They missed the deadline.",
+        "They cancelled the deadline.",
+        "They postponed the submission until after the deadline."
+      ],
+      "relatedCard": "v74-english-b2-08-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u08-q03",
+      "answer": "Çaba gösterildi, ancak açıklama dinleyicilerin anlamasını sağlamadı.",
+      "reason": "Make an effort çabadır; but sonrası beklenen sonucun gelmediğini belirtir.",
+      "distractorsReviewed": [
+        "Hiç açıklama yapılmadı.",
+        "Dinleyicilerin tümü kesin olarak ikna oldu.",
+        "Rakamlar açıklamadan önce değiştirildi."
+      ],
+      "relatedCard": "v74-english-b2-08-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u08-q04",
+      "answer": "raise",
+      "reason": "Raise funds para toplamak için kullanılan geçişli birlikteliktir; rise nesne almaz.",
+      "distractorsReviewed": [
+        "rise",
+        "arise",
+        "grow up"
+      ],
+      "relatedCard": "v74-english-b2-08-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u08-q05",
+      "answer": "İki yayınevi sonunda uzlaşmaya vardı.",
+      "reason": "Reach an agreement uzlaşıya varmayı söyler; satın alma veya ihlal bilgisi vermez.",
+      "distractorsReviewed": [
+        "İki yayınevi anlaşmayı kesin olarak ihlal etti.",
+        "İki yayınevi müzakereyi hiç başlatmadı.",
+        "Yayınevlerinden biri ötekini satın aldı."
+      ],
+      "relatedCard": "v74-english-b2-08-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u09-q01",
+      "answer": "affect / effect",
+      "reason": "May ardından affect fiili; its ardından bu anlamda effect ismi gelir.",
+      "distractorsReviewed": [
+        "effect / affect",
+        "affection / effective",
+        "effective / affect"
+      ],
+      "relatedCard": "v74-english-b2-09-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u09-q02",
+      "answer": "economical",
+      "reason": "Az enerjiyle çalışması tasarrufluluk, yani economical özelliğidir.",
+      "distractorsReviewed": [
+        "economic",
+        "economics",
+        "economy"
+      ],
+      "relatedCard": "v74-english-b2-09-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u09-q03",
+      "answer": "sensible",
+      "reason": "Sensible iyi muhakemeye dayalı makul kararı niteler; sensitive duyarlılıktır.",
+      "distractorsReviewed": [
+        "sensitive",
+        "sensory",
+        "senseless"
+      ],
+      "relatedCard": "v74-english-b2-09-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u09-q04",
+      "answer": "Kutu nemin alete ulaşmasını engeller.",
+      "reason": "Prevent ... from reaching ulaşmayı önlemek anlamındadır.",
+      "distractorsReviewed": [
+        "Kutu nemin alete ulaşmasını hızlandırır.",
+        "Kutu nemin geçmişte ulaştığını doğrular.",
+        "Kutu aletin kullanılmasını zorunlu kılar."
+      ],
+      "relatedCard": "v74-english-b2-09-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u09-q05",
+      "answer": "fewer / less",
+      "reason": "Steps sayılabilen çoğul isimdir; waste bu bağlamda sayılamayan miktardır.",
+      "distractorsReviewed": [
+        "less / fewer",
+        "few / fewer",
+        "fewer / fewer"
+      ],
+      "relatedCard": "v74-english-b2-09-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u10-q01",
+      "answer": "Katılım arttı; kişiye özel geri bildirim zorlaştı.",
+      "reason": "Özet iki açık bulguyu korur; tamamen başarı veya başarısızlık iddiası eklemez.",
+      "distractorsReviewed": [
+        "Çevrimiçi atölyeler her bakımdan başarısız oldu.",
+        "Öğretmenler artık geri bildirim vermiyor.",
+        "Katılım azaldı ve dersler iptal edildi."
+      ],
+      "relatedCard": "v74-english-b2-10-01",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u10-q02",
+      "answer": "Ek saatler, akşam ziyaretlerinin artmasıyla birlikte görülüyor.",
+      "reason": "Akşam artışı açıkça belirtilir; fiyat veya kesin nedensellik kanıtı yoktur.",
+      "distractorsReviewed": [
+        "Ziyaretçilerin hepsi gündüz gelmeyi bıraktı.",
+        "Bilet fiyatları düştüğü için ziyaretler arttı.",
+        "Müze yalnız cuma günleri açıktır."
+      ],
+      "relatedCard": "v74-english-b2-10-02",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u10-q03",
+      "answer": "Yanlış parçaların gönderilmesine.",
+      "reason": "This önceki cümlede anlatılan durumu, yani yanlış parça gönderimini kapsar.",
+      "distractorsReviewed": [
+        "Tamirlerin önceden bitirilmesine.",
+        "Atölyenin yeni işçi almasına.",
+        "Parçaların mutlaka ücretsiz olmasına."
+      ],
+      "relatedCard": "v74-english-b2-10-03",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u10-q04",
+      "answer": "Ortak kullanımın kaynak israfını azaltabileceğini somutlaştırmak.",
+      "reason": "For instance önceki genel yargıya somut destek getirir.",
+      "distractorsReviewed": [
+        "Her bölümün ayrı tarayıcı almasını önermek.",
+        "Tarayıcının teknik arızasını açıklamak.",
+        "Üç bölümün kapandığını duyurmak."
+      ],
+      "relatedCard": "v74-english-b2-10-04",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-b2-u10-q05",
+      "answer": "Hız avantajı var; erişim açısından bir sınırlama sürüyor.",
+      "reason": "But hız avantajını iptal etmeden erişimdeki sorunu ekler; son seçenek metinde yoktur.",
+      "distractorsReviewed": [
+        "Rota bütün hastalar için kusursuz.",
+        "Otobüs eskisinden her zaman yavaş.",
+        "Hastane taşınmalıdır."
+      ],
+      "relatedCard": "v74-english-b2-10-05",
+      "level": "B2",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u01-q01",
+      "answer": "pose",
+      "reason": "Pose a threat tehdit oluşturmak için yerleşik birlikteliktir.",
+      "distractorsReviewed": [
+        "perform",
+        "manufacture",
+        "undertake"
+      ],
+      "relatedCard": "v74-english-c1-01-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u01-q02",
+      "answer": "Bir hizmetin var olmasıyla bedelinin karşılanabilmesini ayırıyor.",
+      "reason": "Distinction iki kavram arasındaki farkı ortaya koyar; ayrı bir politika önerisi eklenmez.",
+      "distractorsReviewed": [
+        "İki kavramı bütünüyle eş anlamlı ilan ediyor.",
+        "Hizmetin kaldırılmasını talep ediyor.",
+        "Her ücretli hizmetin erişilebilir olduğunu kanıtlıyor."
+      ],
+      "relatedCard": "v74-english-c1-01-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u01-q03",
+      "answer": "Erişim için güçlü kanıt var; failin kimliği yine de belirsiz.",
+      "reason": "Güçlü kanıt olayla ilgilidir; although sonrası kimlik konusundaki sınırı açıklar.",
+      "distractorsReviewed": [
+        "Failin kimliği kesinleşmiş.",
+        "Yetkisiz erişimin olmadığı kanıtlanmış.",
+        "Compelling sözcüğü bütün belirsizlikleri kaldırıyor."
+      ],
+      "relatedCard": "v74-english-c1-01-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u01-q04",
+      "answer": "Sonuçların kapsamının geniş olmasını.",
+      "reason": "Far-reaching coğrafi uzaklık değil geniş etki alanı belirtir.",
+      "distractorsReviewed": [
+        "Sonuçların yalnız uzak bir ülkede görülmesini.",
+        "Kararın henüz alınmamış olmasını.",
+        "Sonuçların önemsiz olmasını."
+      ],
+      "relatedCard": "v74-english-c1-01-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u01-q05",
+      "answer": "The conclusion is provisional until it is independently tested again.",
+      "reason": "Tentative geçici ve ihtiyatlıdır; pending doğrulamanın beklendiğini gösterir.",
+      "distractorsReviewed": [
+        "The conclusion is final and cannot be revised.",
+        "Independent testing has already disproved the conclusion.",
+        "There is no conclusion of any kind."
+      ],
+      "relatedCard": "v74-english-c1-01-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u02-q01",
+      "answer": "Would you be able to clarify how the sample was selected?",
+      "reason": "Dolaylı soru, açık bir yöntem talebini saygılı bir tonla birleştirir.",
+      "distractorsReviewed": [
+        "Tell me now. Your methods make no sense.",
+        "Hey, send stuff about your thing.",
+        "You must answer me immediately, no excuses."
+      ],
+      "relatedCard": "v74-english-c1-02-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u02-q02",
+      "answer": "The analysis would benefit from a clearer explanation of the exclusions.",
+      "reason": "İlk seçenek analizdeki somut eksikliği belirtir; kişiliğe saldırmaz.",
+      "distractorsReviewed": [
+        "The analyst is obviously incapable of thinking.",
+        "Anyone who wrote this must be lazy.",
+        "This is rubbish and the author knows nothing."
+      ],
+      "relatedCard": "v74-english-c1-02-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u02-q03",
+      "answer": "İşlem, istenen kanıt sunulana kadar yapılamayacak.",
+      "reason": "Until geçici koşulu açıklar; kalıcı ret veya onay anlamı eklenmez.",
+      "distractorsReviewed": [
+        "Başvuru sahibi kalıcı olarak yasaklanmış.",
+        "Başvuru zaten onaylanmış.",
+        "Belgeler sunulsa da işlem asla yapılamaz."
+      ],
+      "relatedCard": "v74-english-c1-02-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u02-q04",
+      "answer": "İfade dilbilgisel olabilir; ilişkiye göre daha açık ve resmî ton tercih edilir.",
+      "reason": "Register uygunluğu, dilbilgisel doğruluktan ayrı bir seçimdir.",
+      "distractorsReviewed": [
+        "İngilizcede send fiili hiçbir zaman kullanılamaz.",
+        "Gündelik ifadelerin tamamı yanlış İngilizcedir.",
+        "Resmî mesajlar mutlaka edilgen olmak zorundadır."
+      ],
+      "relatedCard": "v74-english-c1-02-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u02-q05",
+      "answer": "Betimsel bulguları kabul ederken nedensellik savını sorguluyor.",
+      "reason": "Eleştirinin hedefi nedensellik iddiasıdır; although yararlı kısmı ayrıca teslim eder.",
+      "distractorsReviewed": [
+        "Araştırmacıların dürüst olmadığını açıkça ilan ediyor.",
+        "Çalışmadaki bütün bulguları değersiz sayıyor.",
+        "Nedenselliği koşulsuz onaylıyor."
+      ],
+      "relatedCard": "v74-english-c1-02-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u03-q01",
+      "answer": "The account seems believable but remains unverified.",
+      "reason": "Plausible görünürde inandırıcıdır; though sonrası doğrulama sınırını korur.",
+      "distractorsReviewed": [
+        "The account has been conclusively established.",
+        "The account has been proved impossible.",
+        "Independent evidence has already confirmed every detail."
+      ],
+      "relatedCard": "v74-english-c1-03-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u03-q02",
+      "answer": "Plan mevcut kaynaklarla uygulanabilir mi?",
+      "reason": "Feasible mevcut koşullarda gerçekleştirilebilirliği değerlendirir.",
+      "distractorsReviewed": [
+        "Planın yazarı ne kadar tanınmış?",
+        "Planın başlığı mecaz mı?",
+        "Plan geçmişte kimin tarafından eleştirilmiş?"
+      ],
+      "relatedCard": "v74-english-c1-03-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u03-q03",
+      "answer": "Bazı okurlar, açıkça yazılmayan bir sonuç çıkarmış.",
+      "reason": "Infer okurun çıkarımını anlatır; çıkarımın mutlaka doğru olduğunu garanti etmez.",
+      "distractorsReviewed": [
+        "Rapor fonun biteceğini kelimesi kelimesine söylemiş.",
+        "Inferred, yazarların raporu yayımladığını belirtir.",
+        "Fonun kesin olarak bittiği kanıtlanmış."
+      ],
+      "relatedCard": "v74-english-c1-03-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u03-q04",
+      "answer": "Kendi rolü hakkında pek açıklama yapmıyordu.",
+      "reason": "Reticent açıklama yapma konusundaki çekingenliktir; yardım isteksizliği değildir.",
+      "distractorsReviewed": [
+        "Bir daha yardım etmeyi kesinlikle reddediyordu.",
+        "Rolü hakkında sürekli ayrıntılı konuşuyordu.",
+        "Yardım etmek için fiziksel olarak yetersizdi."
+      ],
+      "relatedCard": "v74-english-c1-03-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u03-q05",
+      "answer": "İyileşme sınırlıydı ve değiştirme için yeterli sayılmadı.",
+      "reason": "Küçük iyileşme, karardaki yeterlilik eşiğine ulaşmamış; sıfır olduğu söylenmiyor.",
+      "distractorsReviewed": [
+        "Hiçbir ölçüm yapılmadı.",
+        "Komite çok büyük bir ilerleme saptadı.",
+        "Marginal her bağlamda tam sıfır demektir."
+      ],
+      "relatedCard": "v74-english-c1-03-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u04-q01",
+      "answer": "The data point towards a connection without establishing it conclusively.",
+      "reason": "Suggest destekleyici fakat kesin olmayan yönü belirtir; küçük örneklem mutlak ret de değildir.",
+      "distractorsReviewed": [
+        "The findings prove a universal law.",
+        "The researchers found no information at all.",
+        "The small sample guarantees that the link is false."
+      ],
+      "relatedCard": "v74-english-c1-04-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u04-q02",
+      "answer": "The revision appears to help this pilot group.",
+      "reason": "Appears ve this pilot group gözlem ile genelleme arasındaki sınırı korur.",
+      "distractorsReviewed": [
+        "The revision will help every learner in every setting.",
+        "The revision can never fail.",
+        "The revision has eliminated all learning difficulties."
+      ],
+      "relatedCard": "v74-english-c1-04-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u04-q03",
+      "answer": "Bazı katılımcıların tahminini değiştirmemiş olmasına.",
+      "reason": "Tend to eğilimdir; tek tek bütün katılımcılar için zorunlu sonuç değildir.",
+      "distractorsReviewed": [
+        "Hiçbir katılımcının tahminini değiştirmemiş olmasının kesinleşmesine.",
+        "Bütün katılımcıların her zaman aynı sayıyı seçmesine.",
+        "Tend to ifadesinin istisnasız bir kural olmasına."
+      ],
+      "relatedCard": "v74-english-c1-04-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u04-q04",
+      "answer": "The coating always prevents corrosion in all environments.",
+      "reason": "Always ve all environments koşullu olasılığı evrensel kesinliğe çevirir; prevent ayrıca slow’dan güçlüdür.",
+      "distractorsReviewed": [
+        "The coating might slow corrosion under these conditions.",
+        "The tests suggest a possible benefit in this setting.",
+        "The result may not generalise beyond the tested conditions."
+      ],
+      "relatedCard": "v74-english-c1-04-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u04-q05",
+      "answer": "İlişki gözlendi; bu bulgu tek başına nedenselliği kurmaz.",
+      "reason": "Associated with ilişki bildirir; kontrol edilmeyen başka etkenler varken nedensellik ileri sürülmez.",
+      "distractorsReviewed": [
+        "Kütüphane kullanımı notları kesinlikle yükseltir.",
+        "Aile geçmişinin etkisiz olduğu kanıtlandı.",
+        "Notlarla kullanım arasında hiçbir ilişki yok."
+      ],
+      "relatedCard": "v74-english-c1-04-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u05-q01",
+      "answer": "did the curator",
+      "reason": "Only after ile başlayan yapı ana cümlede yardımcı-özne sırasını gerektirir: did the curator publish.",
+      "distractorsReviewed": [
+        "the curator did",
+        "had the curator to",
+        "the curator was to did"
+      ],
+      "relatedCard": "v74-english-c1-05-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u05-q02",
+      "answer": "Cihazın güvenilir çalışması ancak ikinci denemede gerçekleşti.",
+      "reason": "Not until zaman sınırını vurgular; operate geçmişte ikinci denemede gerçekleşmiştir.",
+      "distractorsReviewed": [
+        "Cihaz ikinci denemede de hiç çalışmadı.",
+        "İlk denemenin kusursuz olduğu açıkça söyleniyor.",
+        "İkinci deneme gelecekte yapılacak."
+      ],
+      "relatedCard": "v74-english-c1-05-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u05-q03",
+      "answer": "Had the notice reached us, we would have attended.",
+      "reason": "Üçüncü koşulda if kaldırılır; had öznenin önüne gelir.",
+      "distractorsReviewed": [
+        "Were the notice reached us, we would attend yesterday.",
+        "Should the notice had reached us, we would have attended.",
+        "Had reached the notice us, we will attend."
+      ],
+      "relatedCard": "v74-english-c1-05-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u05-q04",
+      "answer": "If the venue became unavailable, we would meet online.",
+      "reason": "Were ... to varsayımsal koşuldur; olayın gerçekleştiğini bildirmez.",
+      "distractorsReviewed": [
+        "The venue became unavailable and we met online.",
+        "The venue can never become unavailable.",
+        "We have already met online because the venue closed."
+      ],
+      "relatedCard": "v74-english-c1-05-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u05-q05",
+      "answer": "Resmî bir olası koşul sunar.",
+      "reason": "Should + özne + yalın fiil, if anlamlı resmî koşulu kurar.",
+      "distractorsReviewed": [
+        "Komiteye kanıt üretmesini emreder.",
+        "Yeni kanıtın zaten bulunduğunu bildirir.",
+        "Geçmişteki bir pişmanlığı anlatır."
+      ],
+      "relatedCard": "v74-english-c1-05-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u06-q01",
+      "answer": "Değişimin itirazdan sonra olması.",
+      "reason": "Cleft yapısında öne alınan after the appeal zaman ilişkisidir.",
+      "distractorsReviewed": [
+        "Politikayı kimin yazdığı.",
+        "Politikanın hiç değişmemesi.",
+        "İtirazın neden yapılmadığı."
+      ],
+      "relatedCard": "v74-english-c1-06-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u06-q02",
+      "answer": "Who noticed the duplicate?",
+      "reason": "The archivist yapan kişi odağıdır; zaman ve neden bilgileri verilmez.",
+      "distractorsReviewed": [
+        "When was the duplicate printed?",
+        "Where is the archive located?",
+        "Why was the duplicate valuable?"
+      ],
+      "relatedCard": "v74-english-c1-06-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u06-q03",
+      "answer": "Görüşlerinin alınmamış olması.",
+      "reason": "What-clause itirazı tanıtır; was sonrası danışılmaması odağını verir.",
+      "distractorsReviewed": [
+        "Projenin kesinlikle hiç başlamaması.",
+        "Danışmanlığın ücretsiz olması.",
+        "Bütün sakinlerin taşınmış olması."
+      ],
+      "relatedCard": "v74-english-c1-06-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u06-q04",
+      "answer": "The delay rather than the price made the offer unacceptable.",
+      "reason": "Not the price reddedilen açıklamadır; asıl neden the delay olarak vurgulanır.",
+      "distractorsReviewed": [
+        "The price rather than the delay made the offer unacceptable.",
+        "Neither the delay nor the price mattered.",
+        "The offer was accepted because of its low price."
+      ],
+      "relatedCard": "v74-english-c1-06-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u06-q05",
+      "answer": "What the committee requires is independent verification.",
+      "reason": "Ters what-cleft, what-clause başa alınarak anlam korunacak biçimde kurulabilir.",
+      "distractorsReviewed": [
+        "What requires the committee is independent verification.",
+        "The committee requires independence from all verification.",
+        "Independent verification requires the committee to resign."
+      ],
+      "relatedCard": "v74-english-c1-06-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u07-q01",
+      "answer": "Comparing the estimates, the engineer found an inconsistency.",
+      "reason": "İlk seçenekte karşılaştıran da fark eden de engineer’dır; diğerlerinde örtük özne yanlış nesneye bağlanır.",
+      "distractorsReviewed": [
+        "Comparing the estimates, an inconsistency was obvious.",
+        "Comparing the estimates, the spreadsheet disappeared.",
+        "Comparing the estimates, the deadline was tomorrow."
+      ],
+      "relatedCard": "v74-english-c1-07-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u07-q02",
+      "answer": "Önce izin alındı, ardından alana girildi.",
+      "reason": "Perfect participle having obtained, girişten önce tamamlanan izin alma sürecini belirtir.",
+      "distractorsReviewed": [
+        "Önce alana girildi, sonra izin talebi reddedildi.",
+        "İzin alınmadan alana girildiği kesin.",
+        "İki eylem de henüz yalnız gelecekte olabilir."
+      ],
+      "relatedCard": "v74-english-c1-07-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u07-q03",
+      "answer": "The documents",
+      "reason": "Ana cümle öznesi documents, ışıktan korunan nesnelerdir; yapı edilgen anlamlıdır.",
+      "distractorsReviewed": [
+        "Direct light",
+        "Their colour as a person",
+        "An unnamed researcher who is the main subject"
+      ],
+      "relatedCard": "v74-english-c1-07-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u07-q04",
+      "answer": "Rural households had been left out of the first sample and were then contacted separately.",
+      "reason": "Haneler önce örneklem dışında bırakılan, sonra iletişim kurulan gruptur. Yapı kimin dışladığını veya hanelerin isteksizliğini söylemez.",
+      "distractorsReviewed": [
+        "Rural households selected the sample before contacting the researchers.",
+        "Researchers excluded rural households only after contacting them separately.",
+        "Rural households refused to take part after being contacted separately."
+      ],
+      "relatedCard": "v74-english-c1-07-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u07-q05",
+      "answer": "Öneriyi kimin reddettiği.",
+      "reason": "The rejection eylemi isimleştirir; yapan kişi cümlede belirtilmemiştir.",
+      "distractorsReviewed": [
+        "Komitenin şaşırdığı.",
+        "Önerinin reddedildiği.",
+        "Bir önerinin söz konusu olduğu."
+      ],
+      "relatedCard": "v74-english-c1-07-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u08-q01",
+      "answer": "Çalışma saatlerini uzatma önerisine gerekçe sunmak.",
+      "reason": "Bekleme ve doluluk verileri should extend savına destek olarak verilmiştir.",
+      "distractorsReviewed": [
+        "Saatlerin zaten uzatıldığını ilan etmek.",
+        "Kliniğin taşınmasını zorunlu kılmak.",
+        "Yazarın önerisine itiraz etmek."
+      ],
+      "relatedCard": "v74-english-c1-08-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u08-q02",
+      "answer": "Maliyeti kabul ediyor, fakat terk etmeye karşı gerekçe sunuyor.",
+      "reason": "Admittedly bir itirazı teslim eder; nevertheless ana savı farklı yönde sürdürür.",
+      "distractorsReviewed": [
+        "Maliyetin hiç önemli olmadığını iddia ediyor.",
+        "Denemenin kesin olarak durdurulmasını savunuyor.",
+        "Şimdiye kadar hiçbir şey öğrenilmediğini söylüyor."
+      ],
+      "relatedCard": "v74-english-c1-08-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u08-q03",
+      "answer": "Offer a means-tested fee waiver for applicants who cannot afford it.",
+      "reason": "Ücret muafiyeti mali dışlanma engelini hedefler; diğerleri ücret sorununa yanıt değildir.",
+      "distractorsReviewed": [
+        "Use a brighter colour for the registration page.",
+        "Publish the rules in a larger font only.",
+        "Describe the organisers’ awards in more detail."
+      ],
+      "relatedCard": "v74-english-c1-08-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u08-q04",
+      "answer": "Sınırlı gönüllü bulgusundan herkese zorunluluk sonucuna sıçranması.",
+      "reason": "Küçük ve gönüllü örneklem, tek başına bütün çalışanlara zorunluluğu gerekçelendirmez.",
+      "distractorsReviewed": [
+        "Hiç katılımcı bulunmaması.",
+        "Güven artışının hiçbir biçimde bildirilmemesi.",
+        "Zorunluluğun açıkça reddedilmesi."
+      ],
+      "relatedCard": "v74-english-c1-08-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u08-q05",
+      "answer": "Yazar, bağımsız etki değerlendirmesi koşuluyla uzatmayı destekliyor.",
+      "reason": "Provided that ile getirilen koşul, önerinin ayrılmaz bir parçasıdır.",
+      "distractorsReviewed": [
+        "Yazar koşulsuz ve süresiz uzatmayı destekliyor.",
+        "Yazar değerlendirmeyi yasaklıyor.",
+        "Yazar projenin hemen bitirilmesini talep ediyor."
+      ],
+      "relatedCard": "v74-english-c1-08-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u09-q01",
+      "answer": "Ret kararının gerekçelendirilmemesini.",
+      "reason": "Omission önceki cümlede atlanan açıklamayı özetler; kararın yokluğu değildir.",
+      "distractorsReviewed": [
+        "İtirazın hiç yapılmamasını.",
+        "Kurulun hiç toplanmamasını.",
+        "İnceleme talebinin geri alınmasını."
+      ],
+      "relatedCard": "v74-english-c1-09-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u09-q02",
+      "answer": "Esnek teslim tarihleri ile isimsiz değerlendirmeyi.",
+      "reason": "Such measures hemen önce türü belirtilen iki uygulamaya gönderir.",
+      "distractorsReviewed": [
+        "Kurumun bütün geçmiş politikalarını kesin olarak.",
+        "Yalnız adı verilmeyen bütçe kesintilerini.",
+        "Daha önce reddedilmiş bütün önerileri."
+      ],
+      "relatedCard": "v74-english-c1-09-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u09-q03",
+      "answer": "Publish their methods",
+      "reason": "Yerine koyma ifadesi önceki publish their methods eylemini taşır.",
+      "distractorsReviewed": [
+        "Ask all teams",
+        "Create two teams",
+        "Agree to withdraw"
+      ],
+      "relatedCard": "v74-english-c1-09-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u09-q04",
+      "answer": "The second model did not account for seasonal change.",
+      "reason": "Did not önceki account for seasonal change fiil grubunu olumsuz olarak tekrar eder.",
+      "distractorsReviewed": [
+        "The second model did not exist.",
+        "The second model did not change the season.",
+        "The first model did not account for seasonal change."
+      ],
+      "relatedCard": "v74-english-c1-09-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u09-q05",
+      "answer": "That constraint",
+      "reason": "That constraint önceki yeni bilgiyi sonraki cümlenin konusu yapar; diğerleri desteksiz bilgi ekler.",
+      "distractorsReviewed": [
+        "Those interviewers’ holidays",
+        "An unrelated achievement",
+        "The plan’s previous title"
+      ],
+      "relatedCard": "v74-english-c1-09-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u10-q01",
+      "answer": "Kayıt sayısının kalıcı katılımı gösterip göstermemesi.",
+      "reason": "Yazar sayıyı reddetmiyor; ölçütün uzun süreli katılımı temsil etme sınırını sorguluyor.",
+      "distractorsReviewed": [
+        "Kayıt sayısının mutlaka sahte olması.",
+        "Platforma hiç kimsenin kaydolmamış olması.",
+        "Başlıkta sayısal bilgiye hiçbir zaman yer verilememesi."
+      ],
+      "relatedCard": "v74-english-c1-10-01",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u10-q02",
+      "answer": "Gözlenen farkın eğitimden mi seçilimden mi kaynaklandığını ayırmak.",
+      "reason": "Gönüllü katılım başka açıklama yaratır; kontrollü karşılaştırma bu belirsizliği sınamak için öneriliyor.",
+      "distractorsReviewed": [
+        "Eğitimin etkisinin zaten kesin olarak çürütülmesi.",
+        "Katılımcıların hiçbir seçeneğinin bulunmaması.",
+        "Yeni karşılaştırmanın çoktan tamamlanmış olması."
+      ],
+      "relatedCard": "v74-english-c1-10-02",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u10-q03",
+      "answer": "Tam çözüm yoksa hiçbir iyileşme yok sayılmasını.",
+      "reason": "Yazar başarısızlık yargısındaki kusursuzluk beklentisini eleştirir; tam başarıyı da iddia etmez.",
+      "distractorsReviewed": [
+        "Politikaların herhangi bir sonuçla değerlendirilmesini.",
+        "Kısmi iyileşmenin maliyet hiç tartılmadan yeterli sayılmasını.",
+        "Politikanın kesin ve kusursuz başarı ilan edilmesini."
+      ],
+      "relatedCard": "v74-english-c1-10-03",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u10-q04",
+      "answer": "Tahminin yararını kesin zaman vermekten ayırıp yön göstermesiyle açıklamak.",
+      "reason": "Compass benzetmesi yönlendirmeyi açıklar; deneysel doğruluk kanıtı veya tam yararsızlık iddiası değildir.",
+      "distractorsReviewed": [
+        "Tahminlerin hiçbir işlevinin olmadığını söylemek.",
+        "Gerçek bir tren tarifesindeki saati hesaplamak.",
+        "Pusulaların bütün gecikmeleri ölçtüğünü kanıtlamak."
+      ],
+      "relatedCard": "v74-english-c1-10-04",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    },
+    {
+      "questionKey": "v74-en-c1-u10-q05",
+      "answer": "Başlangıçtaki karşılaştırılabilirlik, sonucun savı desteklemesi için gerekli koşuldur.",
+      "reason": "Only if gerekli koşulu bildirir; bu koşulun tek başına yeterli olduğunu söylemez.",
+      "distractorsReviewed": [
+        "Gruplar karşılaştırılabilirse sonuç savı zorunlu olarak kanıtlar.",
+        "Sonuç bütün koşullarda savı destekler.",
+        "Grupların başlangıç özellikleri önemsizdir."
+      ],
+      "relatedCard": "v74-english-c1-10-05",
+      "level": "C1",
+      "reviewMethod": "Ayrı ikinci editoryal okuma + gerçek cevap eşleştiricisiyle yerel kontrol; bağımsız dil uzmanı/sınav kalibrasyonu değildir."
+    }
+  ]
+}

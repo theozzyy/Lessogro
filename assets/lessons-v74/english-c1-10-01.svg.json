@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-10-01",
+  "file": "assets/lessons-v74/english-c1-10-01.svg",
+  "title": "Övgünün ardındaki sınır",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-10-01.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Övgünün ardındaki sınır · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Yazar bir başarıyı kabul ederken still veya yet ile temel itirazını koruyabilir. Tonu tek olumlu sıfata bakarak belirleme. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "f8fa3938921433f60c5879bfb7479a39a0441523067f21db051eb47f1d7fef5e",
+  "model": {
+    "family": "reading-lens",
+    "nodes": [
+      "thorough report",
+      "YET",
+      "untested assumption"
+    ],
+    "originalExample": "The report is impressively thorough, yet its central assumption remains untested."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Örtük tutum ve kanıtın sınırı",
+    "unitId": "english-v74-c1-u10",
+    "lessonId": "english-v74-c1-u10-l1",
+    "cardIndex": 1,
+    "sourceTitle": "Council of Europe · CEFR Companion Volume",
+    "sourceUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

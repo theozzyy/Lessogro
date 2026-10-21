@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-07-02",
+  "file": "assets/lessons-v74/english-b2-07-02.svg",
+  "title": "Put off: zamanı ileri taşı",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-07-02.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Put off: zamanı ileri taşı · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Put off bir işi ertelemek anlamına gelebilir. Bağlama bak; birini bir şeyden soğutmak gibi başka anlamları da vardır. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "1b8ea4adf09ec46b71b5d1b89fba08dc18ddb2f7fb2485bd562962ffdb8da743",
+  "model": {
+    "family": "timeline",
+    "nodes": [
+      "planned launch",
+      "put off",
+      "later launch"
+    ],
+    "originalExample": "They put off the launch until the tests were complete."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Phrasal verbs: sözcük değil bağlam",
+    "unitId": "english-v74-b2-u07",
+    "lessonId": "english-v74-b2-u07-l1",
+    "cardIndex": 2,
+    "sourceTitle": "British Council · Phrasal verbs",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

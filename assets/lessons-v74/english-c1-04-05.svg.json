@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-04-05",
+  "file": "assets/lessons-v74/english-c1-04-05.svg",
+  "title": "Birlikte değişmek, neden olmak değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-04-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Birlikte değişmek, neden olmak değil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Associated with birlikte değişim ilişkisi bildirir. Başka kanıt yokken causes ile değiştirmen iddiayı gereğinden fazla güçlendirir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "da1e6daf8741851f15d2541ba14fc8535bb6331b6beb09a2dd3d2e330224ae70",
+  "model": {
+    "family": "bridge",
+    "nodes": [
+      "study time",
+      "association",
+      "scores; cause uncertain"
+    ],
+    "originalExample": "Longer study time was associated with higher scores in the survey."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Hedging: iddiayı kanıtına göre ayarla",
+    "unitId": "english-v74-c1-u04",
+    "lessonId": "english-v74-c1-u04-l1",
+    "cardIndex": 5,
+    "sourceTitle": "University of Manchester · Being cautious",
+    "sourceUrl": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

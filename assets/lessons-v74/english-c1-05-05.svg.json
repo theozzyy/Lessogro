@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-05-05",
+  "file": "assets/lessons-v74/english-c1-05-05.svg",
+  "title": "Should ile resmî ihtimal",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-05-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Should ile resmî ihtimal · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Should + özne + yalın fiil, resmî bir olası koşul sunar. Buradaki should öğüt vermek zorunda değildir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "53942a3b9915a5577b9cb52f409090b9fe376ef58808657272800ae1315db00c",
+  "model": {
+    "family": "notebook",
+    "nodes": [
+      "possible questions",
+      "Should ... arise",
+      "contact coordinator"
+    ],
+    "originalExample": "Should any questions arise, please contact the coordinator."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Inversion: vurgu ve resmî koşul",
+    "unitId": "english-v74-c1-u05",
+    "lessonId": "english-v74-c1-u05-l1",
+    "cardIndex": 5,
+    "sourceTitle": "British Council · Inversion and conditionals",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

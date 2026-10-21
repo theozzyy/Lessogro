@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-06-05",
+  "file": "assets/lessons-v74/english-c1-06-05.svg",
+  "title": "Ters what-cleft de vurgu kurar",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-06-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Ters what-cleft de vurgu kurar · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · What-clause sonda da bulunabilir. Öne alınan bilgi, önceki soruya doğrudan yanıt verirken açıklayıcı bölüm arkadan gelir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "c6b8ff446777c132b0e28a065466db3303af744f195d788d7f2e4162f54a8a7e",
+  "model": {
+    "family": "clause-frame",
+    "nodes": [
+      "a consistent method",
+      "IS WHAT",
+      "reviewers requested"
+    ],
+    "originalExample": "A consistent method is what the reviewers requested."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Cleft sentences: bilgiyi odakla",
+    "unitId": "english-v74-c1-u06",
+    "lessonId": "english-v74-c1-u06-l1",
+    "cardIndex": 5,
+    "sourceTitle": "British Council · Emphasis: cleft sentences",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

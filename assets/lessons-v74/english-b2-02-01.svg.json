@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-02-01",
+  "file": "assets/lessons-v74/english-b2-02-01.svg",
+  "title": "Tamamlandı mı, sürüyor mu?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-02-01.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Tamamlandı mı, sürüyor mu? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Has been repaired tamamlanmış onarımı, is being repaired süren onarımı öne çıkarır. Edilgende de zaman ve görünüş anlam taşır. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "1aa447a0afd22bd0b4c201e6cd6cfbd170c6cb2e68b5108bd8764ab922473f36",
+  "model": {
+    "family": "timeline",
+    "nodes": [
+      "scanner unavailable",
+      "has been repaired",
+      "usable again"
+    ],
+    "originalExample": "The scanner has been repaired, so we can use it again."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Edilgende zaman ve bilgi odağı",
+    "unitId": "english-v74-b2-u02",
+    "lessonId": "english-v74-b2-u02-l1",
+    "cardIndex": 1,
+    "sourceTitle": "British Council · Passives",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

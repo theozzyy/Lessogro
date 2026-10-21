@@ -1,0 +1,13 @@
+{
+  "productionApplied": false,
+  "questionsIncludingFeed": 200,
+  "lessons": 20,
+  "tests": 20,
+  "migration": "supabase\\migrations\\20261021194507_english_b2_c1_v74_catalog.sql",
+  "helperBeforeMd5Lf": "d75f25205b3bc529ef1c23fcbea601ea",
+  "helperAfterMd5Lf": "e7231d8ede22508c07153a936de2fbfb",
+  "unchangedRpcHashes": {
+    "lessogro_account_operation": "0fd199f5ad534fd88eb08f2d22c403aa",
+    "league_validate_lesson_v46": "436f2d5386b2c43b6c6362ed90ea49a5"
+  }
+}

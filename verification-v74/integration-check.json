@@ -1,0 +1,31 @@
+{
+  "oldFactsPreserved": 3198,
+  "oldTestsPreserved": 649,
+  "newCards": 100,
+  "newQuestions": 100,
+  "newTests": 20,
+  "byLevel": {
+    "B2": {
+      "cards": 50,
+      "questions": 50,
+      "tests": 10
+    },
+    "C1": {
+      "cards": 50,
+      "questions": 50,
+      "tests": 10
+    }
+  },
+  "oldEnglishLessons": 42,
+  "newEnglishOrdinals": [
+    43,
+    62
+  ],
+  "passThreshold": "3/5",
+  "independentLevelEntry": true,
+  "previousLessonLock": true,
+  "failureBarrier": true,
+  "sameFiveQuestionRetry": true,
+  "canonicalAnswerAndDistractorChecks": 100,
+  "productionWrites": 0
+}

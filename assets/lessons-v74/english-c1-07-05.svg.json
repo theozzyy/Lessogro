@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-07-05",
+  "file": "assets/lessons-v74/english-c1-07-05.svg",
+  "title": "İsimleşme bağı görünmez kılmasın",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-07-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "İsimleşme bağı görünmez kılmasın · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Bir eylemi isim grubuna dönüştürmek metni yoğunlaştırabilir. Kimin ne yaptığı belirsizleşiyorsa açık cümleyi tercih et. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "7d2e4076e4b3cfed948d9d345a5f8be895cc1b5f411e2a9497e9180860b28e27",
+  "model": {
+    "family": "word-tiles",
+    "nodes": [
+      "reject the proposal",
+      "nominalisation",
+      "rejection of the proposal"
+    ],
+    "originalExample": "The rejection of the proposal surprised the panel."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Karmaşık cümlede bağ ve özne",
+    "unitId": "english-v74-c1-u07",
+    "lessonId": "english-v74-c1-u07-l1",
+    "cardIndex": 5,
+    "sourceTitle": "University of Wisconsin–Madison · Nominalisations",
+    "sourceUrl": "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

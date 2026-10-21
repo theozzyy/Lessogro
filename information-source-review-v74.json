@@ -1,0 +1,1456 @@
+{
+  "date": "2026-10-21",
+  "reviews": [
+    {
+      "slug": "english-b2-01-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Although bir yan cümle alır; despite ise isim veya -ing yapısıyla bağlanır. Aynı karşıtlık farklı dilbilgisi ister.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay"
+      ],
+      "sourceTitle": "British Council · Contrasting ideas",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-01-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "However önceki cümleye karşı bir yön değişikliği getirir. İki bağımsız cümleyi yalnız virgülle birleştirmek yerine nokta veya noktalı virgül kullan.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Discourse markers",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-01-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Therefore bir sonuç çıkarır; moreover aynı yönde yeni gerekçe ekler. Bağlayıcıyı kelimeye değil fikirler arasındaki ilişkiye göre seç.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Discourse markers",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-01-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Whereas iki durumu karşılaştırabilir; mutlaka bir olayın şaşırtıcı sonucunu anlatmaz. Karşılaştırılan özellikleri paralel kur.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay"
+      ],
+      "sourceTitle": "British Council · Contrasting ideas",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-01-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Moreover aynı savı destekleyen ek bilgi getirir. Sonuç veya karşıtlık bildiren sözcüklerle birbirinin yerine geçmez.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Discourse markers",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-02-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Has been repaired tamamlanmış onarımı, is being repaired süren onarımı öne çıkarır. Edilgende de zaman ve görünüş anlam taşır.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Passives",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-02-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Being + üçüncü fiil biçimi, devam eden edilgen eylemi kurar. Was being geçmişte belirli bir anda süren işi anlatabilir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Passives",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-02-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Will be + üçüncü fiil biçimi gelecekteki edilgen eylemi anlatır. Kimin yapacağını değil hangi işin yapılacağını vurgulayabilirsin.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Passives",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-02-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Modal + be + üçüncü fiil biçimi gerekliliği veya olasılığı edilgen kurar. Modal sonrasında fiilin yalın biçimi kullanılır.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Passives",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-02-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "By ile yapan kişiyi eklemek bilgiye katkı sağlıyorsa yararlıdır. Yapan bilinmiyor veya önemli değilse edilgen cümlede yer almayabilir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Passives",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-03-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir öneriyi aktarırken suggest + -ing kullanabilirsin. Suggest someone to kalıbını bu anlamda kullanma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      ],
+      "sourceTitle": "British Council · Reported speech: reporting verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-03-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Dolaylı sorunun iç bölümü soru dizilişini bırakır. Özneyi fiilden önce getir; sıradan sorudaki do yardımcısını taşıma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Reported questions",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-03-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Warn someone not to + fiil, birine bir eylemi yapmamasını söyleyen uyarıyı aktarır. Olumsuzluk to önüne gelir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      ],
+      "sourceTitle": "British Council · Reported speech: reporting verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-03-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Deny + -ing bir eylemi yaptığını inkâr etmektir; refuse to ise istenen işi yapmayı reddetmektir. Konuşanın amacını koru.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      ],
+      "sourceTitle": "British Council · Reported speech: reporting verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-03-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tomorrow gibi ifadeleri aktarırken konuşmanın ne zaman yapıldığını düşün. Ertesi gün aktarılan bir plan için the following day açıklık sağlar.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      ],
+      "sourceTitle": "British Council · Reported statements",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-04-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Üçüncü koşul, değiştirilemeyen geçmişe alternatif kurar. If + had + V3 ile would have + V3 birlikte geçmiş sonucu tasarlar.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-"
+      ],
+      "sourceTitle": "British Council · Conditionals: third and mixed",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: gerçekleşmemiş geçmiş ile bugünkü sonuçları ve koşulun kapsamını bağlamdan ayırma; önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-04-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Karışık koşulda geçmişteki bir değişim bugünün farklı olmasına bağlanabilir. Sonuç bölümünü zaman anlamına göre seç.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-"
+      ],
+      "sourceTitle": "British Council · Conditionals: third and mixed",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: gerçekleşmemiş geçmiş ile bugünkü sonuçları ve koşulun kapsamını bağlamdan ayırma; önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-04-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Genel bir özellik geçmiş olayı etkileyebilir. If + geçmiş biçim bugünkü varsayımı, would have + V3 geçmiş sonucu gösterebilir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-"
+      ],
+      "sourceTitle": "British Council · Conditionals: third and mixed",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: gerçekleşmemiş geçmiş ile bugünkü sonuçları ve koşulun kapsamını bağlamdan ayırma; önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-04-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Unless çoğunlukla if not anlamı verir. Zaten olumsuz koşulu yeniden not ile tersine çevirmemeye dikkat et.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Unless and other conditional expressions",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: gerçekleşmemiş geçmiş ile bugünkü sonuçları ve koşulun kapsamını bağlamdan ayırma; önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-04-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Provided that ve as long as, bu koşul sağlanırsa anlamında sınır koyabilir. As long as bazı bağlamlarda süre de anlatabilir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Unless and other conditional expressions",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: gerçekleşmemiş geçmiş ile bugünkü sonuçları ve koşulun kapsamını bağlamdan ayırma; önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-05-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Must have + V3 geçmiş hakkında güçlü çıkarım yapar. Bu kullanım geçmişte yapılması gereken bir emir anlamına gelmez.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      ],
+      "sourceTitle": "British Council · Modals: deductions about the past",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-05-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Might have + V3 geçmişte mümkün görülen olayı belirtir. Kanıt yetersizken kesin sonuç gibi aktarma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      ],
+      "sourceTitle": "British Council · Modals: deductions about the past",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-05-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Can’t have + V3 konuşanın geçmiş olayı mümkün görmediğini anlatır. Bir yasağı bildiren mustn’t ile karıştırma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      ],
+      "sourceTitle": "British Council · Modals: deductions about the past",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-05-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Mustn’t yapmama zorunluluğu getirir; don’t have to yapmanın zorunlu olmadığını söyler. Serbest olan bir iş yasak değildir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Permission and obligation",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-05-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Needn’t have + V3, gerçekleşmiş bir işin gerekli olmadığını söyler. İşin yapıldığı anlamı, sıradan zorunluluk yokluğundan ayrılır.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/need",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      ],
+      "sourceTitle": "Cambridge · Need",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-06-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tanımlayıcı ilgi cümlesi hangi kişi veya nesnelerin kastedildiğini sınırlar. Virgülsüz ifade bütün gruba genellenmez.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Relative pronouns and relative clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-06-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Ek bilgi veren ilgi cümlesi virgülle ayrılır. Which nesneye ek bilgi getirir; bu yapıda that kullanma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Relative pronouns and relative clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-06-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tanımlayıcı ilgi cümlesinde nesne zamiri düşebilir; özne zamiri aynı şekilde düşürülemez. Önce yan cümlenin öznesini bul.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Relative pronouns and relative clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-06-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Whose ardından isim gelir ve sahiplik ilişkisi kurar. Kişilere ek olarak kurum veya nesnelerle de kullanılabilir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Relative pronouns and relative clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-06-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Daha resmî ilgi cümlesinde edat zamirin önüne gelebilir. Kişiler için whom, nesneler için which kullanılır; bu konumda that gelmez.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Relative pronouns and relative clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-07-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Ayrılabilen phrasal verb nesnesi it gibi bir zamirse fiille parçacık arasına gelir. İsim nesnesindeki iki sıra zamirde mümkün değildir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Phrasal verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-07-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Put off bir işi ertelemek anlamına gelebilir. Bağlama bak; birini bir şeyden soğutmak gibi başka anlamları da vardır.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Phrasal verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-07-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Carry out bir araştırma, görev veya işlemi gerçekleştirmektir. Fiziksel olarak dışarı taşımak anlamını her bağlama yükleme.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Phrasal verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-07-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Come up with bir fikir veya çözüm üretmektir. Nesne bütün yapının ardından gelir; zamiri parçaların arasına koyma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Phrasal verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-07-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Run out of eldeki bir şeyin tükenmesini anlatır. Stok adı of sonrasında gelir; çözüm üretmek veya iptal etmekle karıştırma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Phrasal verbs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-08-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Take responsibility for bir işin sorumluluğunu üstlenmektir. Fiili Türkçeden kelimesi kelimesine çevirmek doğal birlikteliği bozabilir.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/responsibility",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Oxford · Responsibility",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-08-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Meet a deadline işi belirlenen son tarihe kadar bitirmektir. Miss a deadline ise bu tarihe yetişememeyi anlatır.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/deadline",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Oxford · Deadline",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-08-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Make an effort çaba göstermektir; başarıyı tek başına garanti etmez. Cümlenin sonucunu ayrıca oku.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/make-an-effort",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Make an effort",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-08-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Raise funds bir amaç için para toplamaktır. Fund sözcüğünü tek başına ezberlemek yerine doğal fiil birlikteliğini öğren.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/raise_1",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Oxford · Raise",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-08-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Reach an agreement bir müzakerenin uzlaşıya varmasını anlatır. Agreement öncesinde ortak karara varma süreci bulunabilir.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/agreement",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Oxford · Agreement",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-09-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Affect etkilemek fiili; effect etki veya sonuç ismidir. Effect fiil de olabilir, fakat bu karttaki sıradan kullanım isimdir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/affect-or-effect",
+        "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Affect or effect",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-09-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Economic ekonomiyle ilişkili demektir; economical ise az kaynak harcayan veya tasarruflu anlamına gelir. Konu ile verimliliği ayır.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/economic-or-economical",
+        "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Economic or economical",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-09-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Sensible makul ve sağduyulu; sensitive ise duyarlı veya kolay etkilenen anlamındadır. Aynı Türkçe çağrışım doğru seçimi sağlamaz.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/word-choice-sensitive-or-sensible",
+        "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Sensible or sensitive",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-09-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Prevent bir olayın gerçekleşmesini engeller; preserve var olan bir şeyi korur. Prevent someone from + -ing yapısını ayrıca tanı.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/prevent",
+        "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Prevent",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-09-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Fewer sayılabilen çoğul isimlerle, less ise sayılamayan miktarla kullanılır. Daha az veri derken data kullanımındaki bağlamı gözet; açık örneklerle başla.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/less-and-fewer",
+        "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Less or fewer",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-10-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Ana fikir, metnin ayrıntılarını bir arada açıklayan yargıdır. Tek örneği bütün metnin amacı sanma; tekrar eden ilişkiyi izle.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-10-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Çıkarım metinde aynen yazmayabilir; yine de dayanağı olmalı. Olası bir ayrıntıyı kesin gerçekleşmiş olay gibi seçme.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-10-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "This bazen tek bir isme değil önceki cümlenin tamamındaki duruma gönderir. Bağlantıyı çevredeki fiil ve sonuçtan bul.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-10-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir örnek, yazarın genel savını destekleyebilir. Örnekteki nesneyi değil o örneğin neyi gösterdiğini sorgula.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-b2-10-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "But veya yet, ilk bölümün doğurduğu beklentiyi sınırlayabilir. Sadece ilk cümleye dayanarak yazarın tutumunu kesinleştirme.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-01-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Pose a threat bir risk oluşturmayı anlatır; tehdit edilen şey to ile eklenebilir. Sözcük birlikteliğini savın kapsamıyla birlikte öğren.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/pose",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Pose",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-01-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Draw a distinction between iki kavramın farkını açıkça ortaya koyar. Ayrım yapmak, taraflardan birini bütünüyle reddetmek değildir.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/distinction",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Oxford · Distinction",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-01-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Compelling evidence ikna edici güçlü kanıttır. Bu niteleme bir çalışmanın bütün sınırlılıklarını otomatik olarak kaldırmaz.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/compelling",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Compelling",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-01-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Far-reaching implications bir kararın geniş ve önemli sonuçlarına işaret eder. Yakın zamanda olması değil etkisinin kapsamı vurgulanır.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/far-reaching",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Far-reaching",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-01-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tentative conclusion henüz kesinleşmemiş, yeniden değerlendirilebilecek sonuçtur. Temkinli niteleme, hiç kanıt olmadığı demek değildir.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/tentative",
+        "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Tentative",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-02-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Resmî bir talepte dolaylı soru baskıyı azaltabilir. Uzun sözcük eklemek tek başına nezaket sağlamaz; alıcı ve bağlam belirleyicidir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Formal and informal language",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-02-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Profesyonel eleştiri kişilik yerine somut sınırlamayı adlandırabilir. Temkinli dil sorunun önemini silmek zorunda değildir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Formal and informal language",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-02-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Resmî bir ret kısa gerekçe ve uygun bir tonla verilebilir. Unable to bu bağlamda yetersizlikten çok talebi karşılayamamayı bildirir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Formal and informal language",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-02-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir arkadaşla doğal olan kısa ifade resmî başvuruda fazla gündelik kalabilir. Register seçimi doğruluk hatasıyla aynı şey değildir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Formal and informal language",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-02-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "I am not convinced by the evidence bir iddianın dayanağını sorgular. Konuşanın niyetine saldırmakla aynı değerlendirme değildir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Formal and informal language",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-03-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Plausible bir açıklamanın akla yatkın görünmesidir; doğru olduğunun kanıtlanması değildir. Görünürdeki inandırıcılıkla doğruluğu ayır.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/plausible",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Plausible",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-03-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Feasible bir planın mevcut koşullarda yapılabilirliğini anlatır. Bir hikâyenin inandırıcı olmasıyla projenin kaynaklara sığması farklı değerlendirmelerdir.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/feasible",
+        "https://dictionary.cambridge.org/dictionary/english/plausible",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Feasible",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-03-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Imply sözüyle dolaylı anlam vermektir; infer ise ipuçlarından anlam çıkarmaktır. Aynı iletişimde iki farklı bakış bulunur.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/imply-or-infer",
+        "https://dictionary.cambridge.org/dictionary/english/plausible",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Imply or infer",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-03-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Reluctant bir işi yapmaya isteksizliktir. Reticent ise duygu veya düşüncelerini açığa vurmada çekingenliği anlatır; her isteksizliğe uygulanmaz.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/reticent",
+        "https://dictionary.cambridge.org/dictionary/english/plausible",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Reticent",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-03-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Negligible dikkate alınmayacak kadar küçük anlamını taşır; marginal yalnız küçük veya sınırlı bir farkı anlatabilir. Bağlamdaki ölçütü oku.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/marginal",
+        "https://dictionary.cambridge.org/dictionary/english/plausible",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Marginal",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-04-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Evidence suggests bir yorumu desteklerken ihtiyat payı bırakır. Proves daha güçlü bir kanıt iddiasıdır; ikisini otomatik eşitleme.",
+      "sources": [
+        "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+        "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "University of Manchester · Being cautious",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-04-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Seem veya appear görünürdeki değerlendirmeyi belirtir. Bir gözlemden bütün koşullara geçerken bu ihtiyatı kaybetme.",
+      "sources": [
+        "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+        "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "University of Manchester · Being cautious",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-04-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tend to bir eğilimi anlatır; her birey veya her olay için istisnasız sonuç bildirmez. Always ile aynı kesinlikte değildir.",
+      "sources": [
+        "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+        "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "University of Manchester · Being cautious",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-04-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "In this sample veya under these conditions gibi sınırlayıcılar savın nerede geçerli olduğunu belirtir. Dar kapsam anlamsız sonuç demek değildir.",
+      "sources": [
+        "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+        "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "University of Manchester · Being cautious",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-04-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Associated with birlikte değişim ilişkisi bildirir. Başka kanıt yokken causes ile değiştirmen iddiayı gereğinden fazla güçlendirir.",
+      "sources": [
+        "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+        "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "University of Manchester · Being cautious",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-05-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Only after başlangıca alındığında ana cümlenin yardımcı fiili öznenin önüne gelir. After yan cümlesini ayrıca soru sırasına çevirme.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      ],
+      "sourceTitle": "British Council · Inversion and conditionals",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-05-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Not until baştaysa devrik sıra ana cümlede kurulur. Olumsuz öge zaman sınırını vurgular; olayın hiç olmadığını söylemez.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      ],
+      "sourceTitle": "British Council · Inversion and conditionals",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-05-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Had + özne + V3, if içermeyen resmî üçüncü koşul olabilir. Geçmişe karşıt anlamı would have + V3 ile koru.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      ],
+      "sourceTitle": "British Council · Inversion and conditionals",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-05-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Were + özne + to + fiil, olasılığı düşük veya varsayımsal durum için resmî koşul kurabilir. Gerçekleşmiş olay ilan etmez.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      ],
+      "sourceTitle": "British Council · Inversion and conditionals",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-05-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Should + özne + yalın fiil, resmî bir olası koşul sunar. Buradaki should öğüt vermek zorunda değildir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      ],
+      "sourceTitle": "British Council · Inversion and conditionals",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-06-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "It-cleft hangi ögeyi öne alırsa karşıtlık oraya yönelir. It was Monday that yapısında vurgu yapan kişide değil zamandadır.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Emphasis: cleft sentences",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-06-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "It was + kişi + who/that, işi yapan kişiyi öne çıkarır. Başka bir kişiye karşı düzeltme bağlamında yararlı olabilir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Emphasis: cleft sentences",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-06-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "What-clause + be, asıl vurguyu be sonrasındaki bilgiye yöneltebilir. Vurgu yalnızca cümlenin ilk sözcüğünde aranmaz.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Emphasis: cleft sentences",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-06-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Not X but Y ile birlikte cleft, yanlış varsayımı düzeltebilir. Yargının hangi kısmının reddedildiğini dikkatle izle.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Emphasis: cleft sentences",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-06-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "What-clause sonda da bulunabilir. Öne alınan bilgi, önceki soruya doğrudan yanıt verirken açıklayıcı bölüm arkadan gelir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "British Council · Emphasis: cleft sentences",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-07-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Başlangıçtaki -ing yan yapısının örtük öznesi ana cümle öznesiyle uyuşmalıdır. Yanlış eşleştirme eylemi cansız bir nesne yapıyormuş gibi gösterebilir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/"
+      ],
+      "sourceTitle": "British Council · Participle clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-07-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Having + V3, ana cümledeki işten önce tamamlanan eylemi yoğun biçimde anlatabilir. Zaman ilişkisini yalnız -ing ekinden çıkarmaya çalışma.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/"
+      ],
+      "sourceTitle": "British Council · Participle clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-07-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Geçmiş participle başlangıcı edilgen anlam taşıyabilir. Etkilenen nesneyi ana cümlenin öznesiyle doğru eşleştir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/"
+      ],
+      "sourceTitle": "British Council · Participle clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-07-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Having been + V3 ana olaydan önce tamamlanan edilgen durumu gösterebilir. Yapanı gizlemekle zaman ilişkisini silmek aynı şey değildir.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/"
+      ],
+      "sourceTitle": "British Council · Participle clauses",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-07-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir eylemi isim grubuna dönüştürmek metni yoğunlaştırabilir. Kimin ne yaptığı belirsizleşiyorsa açık cümleyi tercih et.",
+      "sources": [
+        "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "University of Wisconsin–Madison · Nominalisations",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-08-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir argümanda claim ileri sürülen yargı, evidence ise dayanak işlevindedir. Yargının güçlü söylenmesi onu kendi başına kanıt yapmaz.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: ayrıntılı bir savı alt gerekçelerle izleme, karşı savı tartma ve sınırlandırılmış sonuç çıkarma; tematik gelişim ve okuma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-08-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Granted veya admittedly karşı savın bir kısmını teslim edebilir. Ardından gelen however ana konumu koruyabilir; ilk kabul tümden onay değildir.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: ayrıntılı bir savı alt gerekçelerle izleme, karşı savı tartma ve sınırlandırılmış sonuç çıkarma; tematik gelişim ve okuma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-08-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir karşı savı çürütmek için aynı konudaki gerekçesine yanıt ver. Başka bir avantaj saymak, hedeflenen itirazı çözmeyebilir.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: ayrıntılı bir savı alt gerekçelerle izleme, karşı savı tartma ve sınırlandırılmış sonuç çıkarma; tematik gelişim ve okuma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-08-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Sonuç dayanağın kapsadığı gruptan daha genişse ek gerekçe gerekir. Küçük bir pilotu bütün nüfusa otomatik genelleme.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: ayrıntılı bir savı alt gerekçelerle izleme, karşı savı tartma ve sınırlandırılmış sonuç çıkarma; tematik gelişim ve okuma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-08-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "A conditional recommendation uygulanmanın neye bağlı olduğunu açıklar. Koşulu özetten atmak yazarın savını gereğinden güçlü gösterebilir.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: ayrıntılı bir savı alt gerekçelerle izleme, karşı savı tartma ve sınırlandırılmış sonuç çıkarma; tematik gelişim ve okuma.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-09-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "This + özetleyici isim, önceki durumu sınıflandırarak sonraki savın konusu yapabilir. Gönderim zincirini yalnız en yakın isimle çözme.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+        "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/substitution"
+      ],
+      "sourceTitle": "Cambridge · It, this and that in paragraphs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-09-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Such measures daha önce anlatılan türdeki önlemlere dönebilir. Hangi ortak özelliğin kastedildiğini önceki cümleden çıkar.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/such",
+        "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/substitution"
+      ],
+      "sourceTitle": "Cambridge · Such",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-09-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Do so daha önce belirtilen eylemin yerine geçer. Eylemin nesnesini ve koşullarını bağlamdan geri kur; yalnız do sözcüğüne odaklanma.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/substitution",
+        "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge · Substitution",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-09-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "İki bölümde ortak yapı tekrar edilmeyebilir. Eksik kısmı tamamlamak, ikinci bölümün olumlu veya olumsuz yönünü izlemeyi gerektirir.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/substitution"
+      ],
+      "sourceTitle": "Cambridge · Ellipsis",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-09-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Önceki sonucu sonraki cümlenin konusu yapmak metni bağlar. Bağlantı sözcüğü eklemek tek başına mantıksal boşluğu gidermez.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+        "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+        "https://dictionary.cambridge.org/grammar/british-grammar/substitution"
+      ],
+      "sourceTitle": "Cambridge · It, this and that in paragraphs",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-10-01",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Yazar bir başarıyı kabul ederken still veya yet ile temel itirazını koruyabilir. Tonu tek olumlu sıfata bakarak belirleme.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-10-02",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir sonraki araştırma önerisi, mevcut kanıtın neyi çözmediğini dolaylı gösterebilir. Önerilen işlemi yapılmış gibi okuma.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-10-03",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Yazar sayısal artışı kabul edip bunun anlamını tartışabilir. Ölçülen çıktıyla asıl hedefin aynı olup olmadığını kontrol et.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-10-04",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Bir benzetme akıl yürütmeyi görünür kılabilir; tek başına yeni ampirik veri sunmaz. Yazarın karşılaştırmayla neyi açıklamak istediğini bul.",
+      "sources": [
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Council of Europe · CEFR Companion Volume",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "slug": "english-c1-10-05",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Only if zorunlu koşulu, if ise koşul gerçekleşirse beklenen sonucu kurar. Bu yönü ters çevirmek metnin savını değiştirir.",
+      "sources": [
+        "https://assets.cambridge.org/97805212/98612/excerpt/9780521298612_excerpt.pdf",
+        "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+      ],
+      "sourceTitle": "Cambridge University Press · Necessary and sufficient conditions",
+      "verification": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+      "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "accessNote": "British Council ve Council of Europe tam açıklamaları; Cambridge/Oxford resmî açıklama ve sözlük maddeleri kontrol edildi. Cambridge doğrudan açılışları 403 verdiğinde aramada sunulan resmî madde içeriği kullanıldı; tam site erişimi sağlandı iddiası yok."
+}

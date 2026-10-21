@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-06-05",
+  "file": "assets/lessons-v74/english-b2-06-05.svg",
+  "title": "Edat öne gelirse",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-06-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Edat öne gelirse · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Daha resmî ilgi cümlesinde edat zamirin önüne gelebilir. Kişiler için whom, nesneler için which kullanılır; bu konumda that gelmez. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "ad29145ca48a094656db6ca529d388aba3da3e513817c6ff34347278162ffbc8",
+  "model": {
+    "family": "word-tiles",
+    "nodes": [
+      "apply to the fund",
+      "to which",
+      "we applied"
+    ],
+    "originalExample": "The fund to which we applied supports local research."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Relative clauses: hangi bilgi gerekli?",
+    "unitId": "english-v74-b2-u06",
+    "lessonId": "english-v74-b2-u06-l1",
+    "cardIndex": 5,
+    "sourceTitle": "British Council · Relative pronouns and relative clauses",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

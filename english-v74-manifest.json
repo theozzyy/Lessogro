@@ -1,0 +1,364 @@
+{
+  "version": 74,
+  "baseGithubCommit": "b922d324cb5964ece1ee78c5431e4b6b402fb981",
+  "cards": 100,
+  "questions": 100,
+  "units": 20,
+  "fiveQuestionLessons": 20,
+  "byLevel": {
+    "B2": {
+      "cards": 50,
+      "questions": 50,
+      "lessons": 10
+    },
+    "C1": {
+      "cards": 50,
+      "questions": 50,
+      "lessons": 10
+    }
+  },
+  "passingScore": "3/5",
+  "media": {
+    "originalSvg": 100,
+    "realPhotos": 0,
+    "aiGeneratedBitmaps": 0,
+    "layoutFamilies": {
+      "bridge": 7,
+      "comparison": 16,
+      "argument": 12,
+      "branch": 14,
+      "timeline": 10,
+      "word-tiles": 14,
+      "notebook": 6,
+      "dialogue": 3,
+      "reading-lens": 8,
+      "scope-boundary": 4,
+      "clause-frame": 4,
+      "spotlight": 2
+    }
+  },
+  "lessons": [
+    {
+      "lesson_id": "english-v74-b2-u01-l1",
+      "test_id": "lesson:english-v74-b2-u01-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u01",
+      "unit_title": "B2 · Fikirler arasında doğru köprü",
+      "title": "B2 · Fikirler arasında doğru köprü",
+      "ordinal": 43,
+      "fact_keys": [
+        "v74-en-b2-u01-q01",
+        "v74-en-b2-u01-q02",
+        "v74-en-b2-u01-q03",
+        "v74-en-b2-u01-q04",
+        "v74-en-b2-u01-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u02-l1",
+      "test_id": "lesson:english-v74-b2-u02-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u02",
+      "unit_title": "B2 · Edilgende zaman ve bilgi odağı",
+      "title": "B2 · Edilgende zaman ve bilgi odağı",
+      "ordinal": 44,
+      "fact_keys": [
+        "v74-en-b2-u02-q01",
+        "v74-en-b2-u02-q02",
+        "v74-en-b2-u02-q03",
+        "v74-en-b2-u02-q04",
+        "v74-en-b2-u02-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u03-l1",
+      "test_id": "lesson:english-v74-b2-u03-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u03",
+      "unit_title": "B2 · Başkasının sözünü doğru aktar",
+      "title": "B2 · Başkasının sözünü doğru aktar",
+      "ordinal": 45,
+      "fact_keys": [
+        "v74-en-b2-u03-q01",
+        "v74-en-b2-u03-q02",
+        "v74-en-b2-u03-q03",
+        "v74-en-b2-u03-q04",
+        "v74-en-b2-u03-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u04-l1",
+      "test_id": "lesson:english-v74-b2-u04-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u04",
+      "unit_title": "B2 · Koşulun zamanını ve sınırını oku",
+      "title": "B2 · Koşulun zamanını ve sınırını oku",
+      "ordinal": 46,
+      "fact_keys": [
+        "v74-en-b2-u04-q01",
+        "v74-en-b2-u04-q02",
+        "v74-en-b2-u04-q03",
+        "v74-en-b2-u04-q04",
+        "v74-en-b2-u04-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u05-l1",
+      "test_id": "lesson:english-v74-b2-u05-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u05",
+      "unit_title": "B2 · Modal fiilde kanıt ve zorunluluk",
+      "title": "B2 · Modal fiilde kanıt ve zorunluluk",
+      "ordinal": 47,
+      "fact_keys": [
+        "v74-en-b2-u05-q01",
+        "v74-en-b2-u05-q02",
+        "v74-en-b2-u05-q03",
+        "v74-en-b2-u05-q04",
+        "v74-en-b2-u05-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u06-l1",
+      "test_id": "lesson:english-v74-b2-u06-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u06",
+      "unit_title": "B2 · Relative clauses: hangi bilgi gerekli?",
+      "title": "B2 · Relative clauses: hangi bilgi gerekli?",
+      "ordinal": 48,
+      "fact_keys": [
+        "v74-en-b2-u06-q01",
+        "v74-en-b2-u06-q02",
+        "v74-en-b2-u06-q03",
+        "v74-en-b2-u06-q04",
+        "v74-en-b2-u06-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u07-l1",
+      "test_id": "lesson:english-v74-b2-u07-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u07",
+      "unit_title": "B2 · Phrasal verbs: sözcük değil bağlam",
+      "title": "B2 · Phrasal verbs: sözcük değil bağlam",
+      "ordinal": 49,
+      "fact_keys": [
+        "v74-en-b2-u07-q01",
+        "v74-en-b2-u07-q02",
+        "v74-en-b2-u07-q03",
+        "v74-en-b2-u07-q04",
+        "v74-en-b2-u07-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u08-l1",
+      "test_id": "lesson:english-v74-b2-u08-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u08",
+      "unit_title": "B2 · İş ve öğrenmede doğal collocation",
+      "title": "B2 · İş ve öğrenmede doğal collocation",
+      "ordinal": 50,
+      "fact_keys": [
+        "v74-en-b2-u08-q01",
+        "v74-en-b2-u08-q02",
+        "v74-en-b2-u08-q03",
+        "v74-en-b2-u08-q04",
+        "v74-en-b2-u08-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u09-l1",
+      "test_id": "lesson:english-v74-b2-u09-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u09",
+      "unit_title": "B2 · Yakın sözcükte bağlam karar verir",
+      "title": "B2 · Yakın sözcükte bağlam karar verir",
+      "ordinal": 51,
+      "fact_keys": [
+        "v74-en-b2-u09-q01",
+        "v74-en-b2-u09-q02",
+        "v74-en-b2-u09-q03",
+        "v74-en-b2-u09-q04",
+        "v74-en-b2-u09-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-b2-u10-l1",
+      "test_id": "lesson:english-v74-b2-u10-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-b2-u10",
+      "unit_title": "B2 · Okumada kanıt, amaç ve gönderim",
+      "title": "B2 · Okumada kanıt, amaç ve gönderim",
+      "ordinal": 52,
+      "fact_keys": [
+        "v74-en-b2-u10-q01",
+        "v74-en-b2-u10-q02",
+        "v74-en-b2-u10-q03",
+        "v74-en-b2-u10-q04",
+        "v74-en-b2-u10-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u01-l1",
+      "test_id": "lesson:english-v74-c1-u01-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u01",
+      "unit_title": "C1 · Akademik collocation ile hassas anlatım",
+      "title": "C1 · Akademik collocation ile hassas anlatım",
+      "ordinal": 53,
+      "fact_keys": [
+        "v74-en-c1-u01-q01",
+        "v74-en-c1-u01-q02",
+        "v74-en-c1-u01-q03",
+        "v74-en-c1-u01-q04",
+        "v74-en-c1-u01-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u02-l1",
+      "test_id": "lesson:english-v74-c1-u02-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u02",
+      "unit_title": "C1 · Register: aynı mesaj, uygun ton",
+      "title": "C1 · Register: aynı mesaj, uygun ton",
+      "ordinal": 54,
+      "fact_keys": [
+        "v74-en-c1-u02-q01",
+        "v74-en-c1-u02-q02",
+        "v74-en-c1-u02-q03",
+        "v74-en-c1-u02-q04",
+        "v74-en-c1-u02-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u03-l1",
+      "test_id": "lesson:english-v74-c1-u03-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u03",
+      "unit_title": "C1 · Nüans: inanılır, mümkün, söylenen",
+      "title": "C1 · Nüans: inanılır, mümkün, söylenen",
+      "ordinal": 55,
+      "fact_keys": [
+        "v74-en-c1-u03-q01",
+        "v74-en-c1-u03-q02",
+        "v74-en-c1-u03-q03",
+        "v74-en-c1-u03-q04",
+        "v74-en-c1-u03-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u04-l1",
+      "test_id": "lesson:english-v74-c1-u04-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u04",
+      "unit_title": "C1 · Hedging: iddiayı kanıtına göre ayarla",
+      "title": "C1 · Hedging: iddiayı kanıtına göre ayarla",
+      "ordinal": 56,
+      "fact_keys": [
+        "v74-en-c1-u04-q01",
+        "v74-en-c1-u04-q02",
+        "v74-en-c1-u04-q03",
+        "v74-en-c1-u04-q04",
+        "v74-en-c1-u04-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u05-l1",
+      "test_id": "lesson:english-v74-c1-u05-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u05",
+      "unit_title": "C1 · Inversion: vurgu ve resmî koşul",
+      "title": "C1 · Inversion: vurgu ve resmî koşul",
+      "ordinal": 57,
+      "fact_keys": [
+        "v74-en-c1-u05-q01",
+        "v74-en-c1-u05-q02",
+        "v74-en-c1-u05-q03",
+        "v74-en-c1-u05-q04",
+        "v74-en-c1-u05-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u06-l1",
+      "test_id": "lesson:english-v74-c1-u06-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u06",
+      "unit_title": "C1 · Cleft sentences: bilgiyi odakla",
+      "title": "C1 · Cleft sentences: bilgiyi odakla",
+      "ordinal": 58,
+      "fact_keys": [
+        "v74-en-c1-u06-q01",
+        "v74-en-c1-u06-q02",
+        "v74-en-c1-u06-q03",
+        "v74-en-c1-u06-q04",
+        "v74-en-c1-u06-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u07-l1",
+      "test_id": "lesson:english-v74-c1-u07-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u07",
+      "unit_title": "C1 · Karmaşık cümlede bağ ve özne",
+      "title": "C1 · Karmaşık cümlede bağ ve özne",
+      "ordinal": 59,
+      "fact_keys": [
+        "v74-en-c1-u07-q01",
+        "v74-en-c1-u07-q02",
+        "v74-en-c1-u07-q03",
+        "v74-en-c1-u07-q04",
+        "v74-en-c1-u07-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u08-l1",
+      "test_id": "lesson:english-v74-c1-u08-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u08",
+      "unit_title": "C1 · Argüman: kabul, itiraz ve sınır",
+      "title": "C1 · Argüman: kabul, itiraz ve sınır",
+      "ordinal": 60,
+      "fact_keys": [
+        "v74-en-c1-u08-q01",
+        "v74-en-c1-u08-q02",
+        "v74-en-c1-u08-q03",
+        "v74-en-c1-u08-q04",
+        "v74-en-c1-u08-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u09-l1",
+      "test_id": "lesson:english-v74-c1-u09-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u09",
+      "unit_title": "C1 · Söylem bütünlüğü ve referans",
+      "title": "C1 · Söylem bütünlüğü ve referans",
+      "ordinal": 61,
+      "fact_keys": [
+        "v74-en-c1-u09-q01",
+        "v74-en-c1-u09-q02",
+        "v74-en-c1-u09-q03",
+        "v74-en-c1-u09-q04",
+        "v74-en-c1-u09-q05"
+      ]
+    },
+    {
+      "lesson_id": "english-v74-c1-u10-l1",
+      "test_id": "lesson:english-v74-c1-u10-l1",
+      "course": "İngilizce",
+      "unit_id": "english-v74-c1-u10",
+      "unit_title": "C1 · Örtük tutum ve kanıtın sınırı",
+      "title": "C1 · Örtük tutum ve kanıtın sınırı",
+      "ordinal": 62,
+      "fact_keys": [
+        "v74-en-c1-u10-q01",
+        "v74-en-c1-u10-q02",
+        "v74-en-c1-u10-q03",
+        "v74-en-c1-u10-q04",
+        "v74-en-c1-u10-q05"
+      ]
+    }
+  ],
+  "productionSqlApplied": false,
+  "migration": "supabase\\migrations\\20261021194507_english_b2_c1_v74_catalog.sql"
+}
