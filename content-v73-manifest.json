@@ -1,0 +1,1749 @@
+{
+  "version": 73,
+  "date": "2026-10-21",
+  "authoredSha256": "3293765732d74f7971d1643a1b25a9c1358301f67e4da597768a4509adc19856",
+  "cards": 90,
+  "questions": 0,
+  "tests": 0,
+  "feedOnly": true,
+  "byCourse": {
+    "Tarih": 0,
+    "Coğrafya": 0,
+    "Vatandaşlık": 0,
+    "Müzecilik": 0,
+    "Edebiyat": 0,
+    "Psikoloji": 0,
+    "Astronomi": 0,
+    "Biyoloji": 0,
+    "Sanat": 0,
+    "Felsefe": 0,
+    "Fizik": 0,
+    "Kimya": 0,
+    "Matematik": 90,
+    "Tıp": 0,
+    "Müzik": 0,
+    "Mimari": 0,
+    "Teknoloji": 0,
+    "İngilizce": 0
+  },
+  "media": {
+    "realPhotos": 0,
+    "satelliteImages": 0,
+    "originalSvg": 90
+  },
+  "cardsData": [
+    {
+      "key": "v73-math-mat-9-1-1",
+      "id": 319485709,
+      "course": "Matematik",
+      "title": "Karekökte işaret kaybolur mu?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/21",
+      "file": "assets/lessons-v73/math-mat-9-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "19897e452c43ce975ecedcdd4defca98157605d89892ee6ac1ee58184517d54c"
+    },
+    {
+      "key": "v73-math-mat-9-1-2",
+      "id": 269152852,
+      "course": "Matematik",
+      "title": "Bir uç nokta iki aralıkta birden mi?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/21",
+      "file": "assets/lessons-v73/math-mat-9-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "42bb7bb7b2b1e3d1b4ceb50319a015a17ab29c24cfc47cf4ba17d47b0ae54e91"
+    },
+    {
+      "key": "v73-math-mat-9-1-3",
+      "id": 285930471,
+      "course": "Matematik",
+      "title": "İki irrasyonelin toplamı neden şaşırtır?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/21",
+      "file": "assets/lessons-v73/math-mat-9-1-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "37b43775c8d7a71800d5dbc8964012d7a74e08a95255f08ae0fd06fe553237a9"
+    },
+    {
+      "key": "v73-math-mat-9-1-4",
+      "id": 235597614,
+      "course": "Matematik",
+      "title": "Özdeşlikte terimler nereye yerleşir?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/21",
+      "file": "assets/lessons-v73/math-mat-9-1-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "07f919c61b10d69d55f00abdb16bc483dd53c3a9ad814dc40f7fb83c95d696e5"
+    },
+    {
+      "key": "v73-math-mat-9-2-1",
+      "id": 3967902460,
+      "course": "Matematik",
+      "title": "Eğim ile başlangıç değeri aynı şey değil",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/23",
+      "file": "assets/lessons-v73/math-mat-9-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e23ebc47cd68e67ef0eccbb9de6591bc865713fd7861b4145e0c90643539ee57"
+    },
+    {
+      "key": "v73-math-mat-9-2-2",
+      "id": 4018235317,
+      "course": "Matematik",
+      "title": "Mutlak değer grafiğinin köşesi ipucu verir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/23",
+      "file": "assets/lessons-v73/math-mat-9-2-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e2517de7e7f2db478a77be33d2833078b2c34dee0dfddab416ce7f998d8c0999"
+    },
+    {
+      "key": "v73-math-mat-9-2-3",
+      "id": 4001457698,
+      "course": "Matematik",
+      "title": "İki tarifenin eşitliği tek başına seçim değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/23",
+      "file": "assets/lessons-v73/math-mat-9-2-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4b472c375884e852b9e5f27c2232cdc0d67729510c06150eeb620a5c8dc265b0"
+    },
+    {
+      "key": "v73-math-mat-9-3-1",
+      "id": 3511649203,
+      "course": "Matematik",
+      "title": "Üç kenar verilmesi üçgeni garanti etmez",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/25",
+      "file": "assets/lessons-v73/math-mat-9-3-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3cb71fbeb93400dbfef3e4ab4db5938f0da0acefa19543d8e618a6dbb6659ca0"
+    },
+    {
+      "key": "v73-math-mat-9-4-1",
+      "id": 1931030330,
+      "course": "Matematik",
+      "title": "Öteleme ile yansıma aynı izi bırakmaz",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/83",
+      "file": "assets/lessons-v73/math-mat-9-4-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1277ac2e31f3d544ef4a9f33eec5b3bd1be399dd02a7f515588942855b6a7bb8"
+    },
+    {
+      "key": "v73-math-mat-9-4-2",
+      "id": 1914252711,
+      "course": "Matematik",
+      "title": "Açıların eşitliği, kenarların eşitliği değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/83",
+      "file": "assets/lessons-v73/math-mat-9-4-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "715dd2fc5f4b145cb06a8ec9757c645e0f0a6a4867e0951c9c4470604be33de9"
+    },
+    {
+      "key": "v73-math-mat-9-4-3",
+      "id": 1897475092,
+      "course": "Matematik",
+      "title": "Benzerini kurarken alanı aynı oranla büyütme",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/83",
+      "file": "assets/lessons-v73/math-mat-9-4-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4b9727ea59751ae1148d23de2d2fbced3dc13344c56b83de56314c1bdbe8de10"
+    },
+    {
+      "key": "v73-math-mat-9-4-4",
+      "id": 1880697473,
+      "course": "Matematik",
+      "title": "Dik üçgende yükseklik bir çarpımı gösterir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/83",
+      "file": "assets/lessons-v73/math-mat-9-4-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a57e71119feb68cf6a6e1191725ed9977651072780cc543660725b13170e6446"
+    },
+    {
+      "key": "v73-math-mat-9-4-5",
+      "id": 1863919854,
+      "course": "Matematik",
+      "title": "Gölge oranının bir koşulu var",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/83",
+      "file": "assets/lessons-v73/math-mat-9-4-5.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8a3a5a19c543c2a681a88eec362f6ecd7797bd1c63b55165facfcccda8f74d83"
+    },
+    {
+      "key": "v73-math-mat-9-5-1",
+      "id": 3344704569,
+      "course": "Matematik",
+      "title": "Döngüde işlem sırası sonucu değiştirir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/24",
+      "file": "assets/lessons-v73/math-mat-9-5-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "114d23ed70e52461fd292378c5d1684b8e41bd44b985598213ede835e9f98ef2"
+    },
+    {
+      "key": "v73-math-mat-9-5-2",
+      "id": 3294371712,
+      "course": "Matematik",
+      "title": "“Her” ile “bazı”nın değili farklıdır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/24",
+      "file": "assets/lessons-v73/math-mat-9-5-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "65d7723978dd681cdf515b2da0c102e743bfa6ed48b5912744404c369f7367d2"
+    },
+    {
+      "key": "v73-math-mat-9-5-3",
+      "id": 3311149331,
+      "course": "Matematik",
+      "title": "Koşulda sınır değeri unutulmasın",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/24",
+      "file": "assets/lessons-v73/math-mat-9-5-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6480e875a3b214c6355ecd1b555924362d698148e735662ffe52cbccd51add60"
+    },
+    {
+      "key": "v73-math-mat-9-6-1",
+      "id": 1077160008,
+      "course": "Matematik",
+      "title": "Ortalama tek başına dağılımı anlatmaz",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/91",
+      "file": "assets/lessons-v73/math-mat-9-6-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "05bc2348aad47485afc4efc44ba8819811f6f89be170267da528063bf572d4b2"
+    },
+    {
+      "key": "v73-math-mat-9-6-2",
+      "id": 1127492865,
+      "course": "Matematik",
+      "title": "Grafiğin ekseni yorumunu büyütebilir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/91",
+      "file": "assets/lessons-v73/math-mat-9-6-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "606b46fd85648f8ddaa63ce4e6a8a6187445d1e4df09846874afd93efbc5f247"
+    },
+    {
+      "key": "v73-math-mat-9-7-1",
+      "id": 636472223,
+      "course": "Matematik",
+      "title": "Deneysel oran kesin bir gelecek sonucu değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/97",
+      "file": "assets/lessons-v73/math-mat-9-7-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "2782a96f6c68f6eca45e500aff492e81935adea3a39fbbd44f6612be47fab1d7"
+    },
+    {
+      "key": "v73-math-mat-9-7-2",
+      "id": 653249842,
+      "course": "Matematik",
+      "title": "Eş olasılıklı demeden oran kurma",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/97",
+      "file": "assets/lessons-v73/math-mat-9-7-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e520970c71d3d26745620a48accf24ff653d8f070a2710bf0459367f864563b3"
+    },
+    {
+      "key": "v73-math-mat-10-1-1",
+      "id": 1805579359,
+      "course": "Matematik",
+      "title": "Oranlar üçgenin boyundan bağımsızdır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/260",
+      "file": "assets/lessons-v73/math-mat-10-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "5a7f3ffd4e944e449b88787ce03d9604115b1145acb3b20f8ac80d8323e153ee"
+    },
+    {
+      "key": "v73-math-mat-10-1-2",
+      "id": 1822356978,
+      "course": "Matematik",
+      "title": "Kenarortay ile açıortay aynı görevde değil",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/260",
+      "file": "assets/lessons-v73/math-mat-10-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e1e608cbc8df574ca14b26440ff073b99df2976e3ae3bb1b10db47c03575cc8b"
+    },
+    {
+      "key": "v73-math-mat-10-1-3",
+      "id": 1839134597,
+      "course": "Matematik",
+      "title": "Alanda taban değişirse yükseklik de izlenir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/260",
+      "file": "assets/lessons-v73/math-mat-10-1-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "55f644bfc6abfc80f54669641e2fad893b0dc973077d2f9f01b57c64da4d34ce"
+    },
+    {
+      "key": "v73-math-mat-10-1-4",
+      "id": 1721691264,
+      "course": "Matematik",
+      "title": "İki kenar ve aradaki açı hangi teoremi ister?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/260",
+      "file": "assets/lessons-v73/math-mat-10-1-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "305911a38d923d9a2f5972aa6307512039638a370125737de76d8cbf48034118"
+    },
+    {
+      "key": "v73-math-mat-10-2-1",
+      "id": 3100137466,
+      "course": "Matematik",
+      "title": "İki kategoriyi karşılaştırırken payda değişir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/271",
+      "file": "assets/lessons-v73/math-mat-10-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "344552559432a9adcbfb6ac054cbee0c1a51e45c64d30c4ad2faea8b4ccd07b6"
+    },
+    {
+      "key": "v73-math-mat-10-2-2",
+      "id": 3083359847,
+      "course": "Matematik",
+      "title": "Birlikte görülmek neden olmak değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/271",
+      "file": "assets/lessons-v73/math-mat-10-2-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "443ffc0fb5e8c438cf2f28e7eac0f3316054a149afb69b5ad34effb6d1fddb1e"
+    },
+    {
+      "key": "v73-math-mat-10-3-1",
+      "id": 218844409,
+      "course": "Matematik",
+      "title": "Bölen sayısında üsler neden bir artar?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/244",
+      "file": "assets/lessons-v73/math-mat-10-3-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f9f19aa0a9d98ad1b8f978191d0c1a2dcdcf8ac8fbb17681412ef63f4130fcac"
+    },
+    {
+      "key": "v73-math-mat-10-3-2",
+      "id": 168511552,
+      "course": "Matematik",
+      "title": "Ortak bölen ve ortak katın yönleri farklıdır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/244",
+      "file": "assets/lessons-v73/math-mat-10-3-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6e04e006f3d51d05ccd77ea98f26e0efdde874fc33c2c97d9beaa811bbd8dbfa"
+    },
+    {
+      "key": "v73-math-mat-10-3-3",
+      "id": 185289171,
+      "course": "Matematik",
+      "title": "Kalan hesabında sayının tamamına ihtiyaç yok",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/244",
+      "file": "assets/lessons-v73/math-mat-10-3-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b42a1a950de61244de2039b1a83227f5a2d58240310e294b07066f477064a357"
+    },
+    {
+      "key": "v73-math-mat-10-4-1",
+      "id": 842042300,
+      "course": "Matematik",
+      "title": "Her çizgi bir fonksiyon grafiği değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "assets/lessons-v73/math-mat-10-4-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "13c8dd483ca43eb0ad0bdae19a12a66f5979d6c252e1dcb07311bfa1febc00cc"
+    },
+    {
+      "key": "v73-math-mat-10-4-2",
+      "id": 892375157,
+      "course": "Matematik",
+      "title": "Parabolün tepe noktası en küçük değeri söyler",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "assets/lessons-v73/math-mat-10-4-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c87b0a14f3828c05d7bb3780fadd8e507cfcce56bb1d5c811e06bc12b691d246"
+    },
+    {
+      "key": "v73-math-mat-10-4-3",
+      "id": 875597538,
+      "course": "Matematik",
+      "title": "Karekök grafiği tanım sınırında başlar",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "assets/lessons-v73/math-mat-10-4-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f45fe8ba35eb32459878e3abb5843ded731fbd8473888b02a2c10ea4fdf9d031"
+    },
+    {
+      "key": "v73-math-mat-10-4-4",
+      "id": 791709443,
+      "course": "Matematik",
+      "title": "Paydadaki sıfır, grafikte bir sınır bırakır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "assets/lessons-v73/math-mat-10-4-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bb85e2ce47193c807019991b30d72353c6023612d450ea11bafa360aea725d6e"
+    },
+    {
+      "key": "v73-math-mat-10-4-5",
+      "id": 774931824,
+      "course": "Matematik",
+      "title": "Ters fonksiyon için bir dal seçmek gerekebilir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "assets/lessons-v73/math-mat-10-4-5.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a6b9baa94a76d5299b118e1d81745fa991bee38fac0fbaa263a41d8cd6be5318"
+    },
+    {
+      "key": "v73-math-mat-10-4-6",
+      "id": 825264681,
+      "course": "Matematik",
+      "title": "Modelin kökü bağlama da uymalı",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "assets/lessons-v73/math-mat-10-4-6.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "cb7bb705c27dd1f8be70dfcad548ae59c2f1e222c00f8342dc9a35c5a593d98e"
+    },
+    {
+      "key": "v73-math-mat-10-5-1",
+      "id": 385789043,
+      "course": "Matematik",
+      "title": "Sıra önemliyse seçim sayısı değişir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/251",
+      "file": "assets/lessons-v73/math-mat-10-5-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8f48fb84b1e3a5eca798ab31f4b568294e8c99dcdf4e7e0a5d23fd135974c3a0"
+    },
+    {
+      "key": "v73-math-mat-10-5-2",
+      "id": 402566662,
+      "course": "Matematik",
+      "title": "Fonksiyon işlemi bir algoritma olabilir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/251",
+      "file": "assets/lessons-v73/math-mat-10-5-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "5fec44abdec169322e70c3b472dbfa522308c0dfe19382eebaeb06800688f481"
+    },
+    {
+      "key": "v73-math-mat-10-6-1",
+      "id": 1675124270,
+      "course": "Matematik",
+      "title": "İçten bölme noktası ağır tarafa yaklaşır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/263",
+      "file": "assets/lessons-v73/math-mat-10-6-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "05f9fce95037548c63a2e594462da969d9cc39428029dd864e852e3277ecc229"
+    },
+    {
+      "key": "v73-math-mat-10-6-2",
+      "id": 1658346651,
+      "course": "Matematik",
+      "title": "Dikey doğrunun eğimi sıfır değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/263",
+      "file": "assets/lessons-v73/math-mat-10-6-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "7980d75be8b03f923b39e792463e7f1f86125375941875729b1525285640a5db"
+    },
+    {
+      "key": "v73-math-mat-10-7-1",
+      "id": 1488592845,
+      "course": "Matematik",
+      "title": "Koşullu olasılıkta yeni evren hangisi?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/274",
+      "file": "assets/lessons-v73/math-mat-10-7-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "43f4a9dc867eb4893c3abd7ed6b1d5cac2bbf18addef476591604a56796cb3da"
+    },
+    {
+      "key": "v73-math-mat-10-7-2",
+      "id": 1438259988,
+      "course": "Matematik",
+      "title": "Yeni bilgiyle olasılığı güncelle",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/274",
+      "file": "assets/lessons-v73/math-mat-10-7-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "395d1983f46777ad6cd0795e0f53f57968328bc07a9b2506c1eceda74be42fff"
+    },
+    {
+      "key": "v73-math-mat-11-1-1",
+      "id": 1894363828,
+      "course": "Matematik",
+      "title": "Birlikte değişimi nokta çiftleriyle oku",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/298",
+      "file": "assets/lessons-v73/math-mat-11-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "374017455f96c076f2cedd44ef7f82bb6ea50cea9ac549b53b07a224eafaed4e"
+    },
+    {
+      "key": "v73-math-mat-11-1-2",
+      "id": 1944696685,
+      "course": "Matematik",
+      "title": "Çizgi eğilimi, güvenilir tahminin tümü değildir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/298",
+      "file": "assets/lessons-v73/math-mat-11-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "976d2c5c1234e899179859f1d38bb2d21d2ab53a474f84c29418e2c8e980f3b1"
+    },
+    {
+      "key": "v73-math-mat-11-2-1",
+      "id": 2019596037,
+      "course": "Matematik",
+      "title": "Köşegen dörtgenin alanını ikiye ayırır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/297",
+      "file": "assets/lessons-v73/math-mat-11-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6c75d973fef38ce8a26b764bf6459c7722bfbe59b6014f04bcea3df0e6874cae"
+    },
+    {
+      "key": "v73-math-mat-11-2-2",
+      "id": 1969263180,
+      "course": "Matematik",
+      "title": "Kare neden aynı zamanda bir dikdörtgendir?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/297",
+      "file": "assets/lessons-v73/math-mat-11-2-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c0268e535766aa6fabf40016130a3965b1dc7773c62ac76c97f689c930d50821"
+    },
+    {
+      "key": "v73-math-mat-11-2-3",
+      "id": 1986040799,
+      "course": "Matematik",
+      "title": "Bir içbükey köşe şeklin yönünü değiştirir",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/297",
+      "file": "assets/lessons-v73/math-mat-11-2-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "be4aef1b8a2d6c1ba7db247330d0b02f5d792c9cf9913509882aa9f51ae25a5c"
+    },
+    {
+      "key": "v73-math-mat-11-2-4",
+      "id": 1935707942,
+      "course": "Matematik",
+      "title": "Köşegen sayısında neden ikiye bölünür?",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/297",
+      "file": "assets/lessons-v73/math-mat-11-2-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "22e7363a33149f34a76de6908e8cde7ae1317d71079f4b3592f1fb787519ac12"
+    },
+    {
+      "key": "v73-math-mat-11-2-5",
+      "id": 1952485561,
+      "course": "Matematik",
+      "title": "Alan hesabında boşluğu da sayma",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/297",
+      "file": "assets/lessons-v73/math-mat-11-2-5.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "eec561b67ab43b772c912bb454aefc9eebcd8aa5a11b1b875a67d9aea4045ab4"
+    },
+    {
+      "key": "v73-math-mat-11-3-1",
+      "id": 2206127462,
+      "course": "Matematik",
+      "title": "Periyot ile genlik farklı yönde çalışır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/281",
+      "file": "assets/lessons-v73/math-mat-11-3-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b96ef399b38e556b81c16d4d5d414def97d075af8c121c89e5a5ecfc73af40f3"
+    },
+    {
+      "key": "v73-math-mat-11-3-2",
+      "id": 2189349843,
+      "course": "Matematik",
+      "title": "Trigonometrik denklemde aralığı unutma",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/281",
+      "file": "assets/lessons-v73/math-mat-11-3-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "82a7ae44fcab4ae45c2b780a1ed2cfb3e271814c4e3ad848315cb4ab8585b454"
+    },
+    {
+      "key": "v73-math-mat-11-3-3",
+      "id": 2172572224,
+      "course": "Matematik",
+      "title": "Üstel modelde taban ve öteleme ayrı okunur",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/295",
+      "file": "assets/lessons-v73/math-mat-11-3-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "2bf21a6c6ebe5e8548a0bd51c797a02015c25c4307067ee955025551823708bc"
+    },
+    {
+      "key": "v73-math-mat-11-3-4",
+      "id": 2290015557,
+      "course": "Matematik",
+      "title": "Üstel fonksiyonun tersi tabanı açıklar",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/295",
+      "file": "assets/lessons-v73/math-mat-11-3-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9f554cb82f4f30ead0af27f1164e0e74bed81cba020a9c7979915cae3a175a32"
+    },
+    {
+      "key": "v73-math-mat-11-3-5",
+      "id": 2273237938,
+      "course": "Matematik",
+      "title": "Logaritmada içeriğin işareti sınır koyar",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/295",
+      "file": "assets/lessons-v73/math-mat-11-3-5.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "27e6461feee41caf8f6e943a80a6d17835cac0b12e1aca4f19dca17accbd724a"
+    },
+    {
+      "key": "v73-math-mat-11-3-6",
+      "id": 2256460319,
+      "course": "Matematik",
+      "title": "Yüzde artışta aynı fark değil aynı çarpan var",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/295",
+      "file": "assets/lessons-v73/math-mat-11-3-6.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ab01fa29cc695aae3202362aa4e3c88f6db5ad9fc2d7c1eede524cc2ef54a2ef"
+    },
+    {
+      "key": "v73-math-mat-11-3-7",
+      "id": 2239682700,
+      "course": "Matematik",
+      "title": "Bileşkede içteki fonksiyon önce çalışır",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/296",
+      "file": "assets/lessons-v73/math-mat-11-3-7.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "57602f1d5fe1443cdc2e3ec26480895090afe3d27fbd20913c50c1b94b659997"
+    },
+    {
+      "key": "v73-math-mat-11-3-8",
+      "id": 2357126033,
+      "course": "Matematik",
+      "title": "Fonksiyonları bölerken ortak tanım yetmez",
+      "source": "https://tymm.meb.gov.tr/matematik-dersi/unite/296",
+      "file": "assets/lessons-v73/math-mat-11-3-8.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6479421bb53f632fbd41cc7de2e8dbe80ab754336bfa54107f92ef0fbd68a460"
+    },
+    {
+      "key": "v73-math-12-1-1-1",
+      "id": 201403734,
+      "course": "Matematik",
+      "title": "Üstel fonksiyonun çıktısı neden pozitif?",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-1-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "24358ebba389d60766f97f29bbd17587b56cebcae93574ac49ec6acbd4a98227"
+    },
+    {
+      "key": "v73-math-12-1-2-1",
+      "id": 3738696731,
+      "course": "Matematik",
+      "title": "Üs sorusu ile logaritma sorusu aynı eşleşmedir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-1-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "905f3d352fce203a07f36abe862be65e9c17aaf199f87c8b8344de8a21d04d17"
+    },
+    {
+      "key": "v73-math-12-1-2-2",
+      "id": 3755474350,
+      "course": "Matematik",
+      "title": "ln ile log farklı tabanları kısaltır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-1-2-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b08a72a4b34c4640665d2c224b851adcf7ba94a4cbf9e3613c759c9860abfee3"
+    },
+    {
+      "key": "v73-math-12-1-2-3",
+      "id": 3772251969,
+      "course": "Matematik",
+      "title": "Çarpımın logaritması, logaritmaların toplamıdır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-1-2-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "83834ff15de5f04ccb041dbc0d6d4f3d5cd0f12064015977243c9d8d5d78a0c8"
+    },
+    {
+      "key": "v73-math-12-1-3-1",
+      "id": 4194949988,
+      "course": "Matematik",
+      "title": "Logaritmik denklemin kökünü geri kontrol et",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-1-3-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "7a241ac29762b5574f50e77be498bf9fd13957cb024b86ab4272ed5035918180"
+    },
+    {
+      "key": "v73-math-12-1-3-2",
+      "id": 4245282845,
+      "course": "Matematik",
+      "title": "Yarı ömür doğrusal azalma değildir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-1-3-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8b65a9b1efa927f7f6bab3252ac1569d6f1f7a9a371ed076082d1527eb85e14c"
+    },
+    {
+      "key": "v73-math-12-2-1-1",
+      "id": 2761778083,
+      "course": "Matematik",
+      "title": "Dizi, her pozitif tam sayıya bir değer atar",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-2-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "11989b11e292d076e8ba2fed33e69ac1bb746240d1bd67da23c76f8f3745ebbc"
+    },
+    {
+      "key": "v73-math-12-2-1-2",
+      "id": 2778555702,
+      "course": "Matematik",
+      "title": "Yineleme bağıntısı başlangıçsız yeterli değil",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-2-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3248d98786fd357e3f0353b440589489bb6be8ee303cd80502382126a4717eb2"
+    },
+    {
+      "key": "v73-math-12-2-1-3",
+      "id": 2795333321,
+      "course": "Matematik",
+      "title": "Aritmetik fark ile geometrik oranı ayır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-2-1-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3a2ea932c5bb447343c69fb99c5150816de84838ce6e6dfae4315e8d713749f6"
+    },
+    {
+      "key": "v73-math-12-2-1-4",
+      "id": 2812110940,
+      "course": "Matematik",
+      "title": "Toplam birikim ile son taksiti karıştırma",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-2-1-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "79647ccad3b62b870586ee80f2074ee849bd7300574feee1a62a2eb0f6ae39e4"
+    },
+    {
+      "key": "v73-math-12-3-1-1",
+      "id": 723815672,
+      "course": "Matematik",
+      "title": "Toplamın sinüsü, sinüslerin toplamı değildir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-3-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1b9b8e6615296b75b88523bf35023c8dca939560194200ba397b3b1ab21785ae"
+    },
+    {
+      "key": "v73-math-12-3-1-2",
+      "id": 774148529,
+      "course": "Matematik",
+      "title": "İki kat açıda iki eşdeğer kosinüs var",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-3-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "78710ed7e6b12c6671119b5c9b573ac9b3ec728b02aac24b4d4ef980a29614ec"
+    },
+    {
+      "key": "v73-math-12-3-2-1",
+      "id": 833482409,
+      "course": "Matematik",
+      "title": "Denklemde çarpana bölmek kök kaybettirebilir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-3-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "330df452444cf7f07bb7560f4ad46c9d4d95f1229ac7b7a8d57db2f827c84dfa"
+    },
+    {
+      "key": "v73-math-12-4-1-1",
+      "id": 2429185189,
+      "course": "Matematik",
+      "title": "Noktanın dönüşümünü koordinatla izle",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-4-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bedb31004ed9b0dfdf7408d3ce5d556cfd10e4340b8633c357e8abc37d3abf57"
+    },
+    {
+      "key": "v73-math-12-4-1-2",
+      "id": 2378852332,
+      "course": "Matematik",
+      "title": "Dönüşümlerin sırası yer değiştirilebilir mi?",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-4-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "47cb8c280b31b6a7b2fc1575bd656272adf12c0860407574f13058cc6a07bc73"
+    },
+    {
+      "key": "v73-math-12-5-1-1",
+      "id": 1250379114,
+      "course": "Matematik",
+      "title": "Limit, noktanın kendi değerinden farklı olabilir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "244915e3edd3911cd11e9290f7572cefdad2fec9b73e9b65ae01d6a7cf279eb9"
+    },
+    {
+      "key": "v73-math-12-5-1-2",
+      "id": 1233601495,
+      "course": "Matematik",
+      "title": "0/0 sonucu cevap değil, sadeleştirme işaretidir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c0d32a10959161316f6cfa7e79092acbd2812d8c314be0dc9f0ebd7392a5f3cc"
+    },
+    {
+      "key": "v73-math-12-5-1-3",
+      "id": 1216823876,
+      "course": "Matematik",
+      "title": "Süreklilik üç koşulun buluşmasıdır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-1-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "eddbd9338f91d8dd27bf1985b895cfe2fb5417b0de170ab2a88f9e0697896059"
+    },
+    {
+      "key": "v73-math-12-5-2-1",
+      "id": 4250788303,
+      "course": "Matematik",
+      "title": "Türev, küçük aralıktaki ortalama değişimin limitidir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c1a27c0f7e5c01718df1e0d14f75bae1aed7b5f7d41176144b76d88763eac03c"
+    },
+    {
+      "key": "v73-math-12-5-2-2",
+      "id": 4267565922,
+      "course": "Matematik",
+      "title": "Süreklilik, türev için tek başına yeterli değil",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-2-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e3fb6be12696532b10040235f4b4e5f73278eabbc49f6535e459efc67e92ef30"
+    },
+    {
+      "key": "v73-math-12-5-2-3",
+      "id": 4284343541,
+      "course": "Matematik",
+      "title": "Çarpımın türevi iki katkı içerir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-2-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "5eb464eb2a195e25a7f0ba5b71661436982d32ec951aa822e4dc7adcca48c03e"
+    },
+    {
+      "key": "v73-math-12-5-2-4",
+      "id": 4166900208,
+      "course": "Matematik",
+      "title": "Zincir kuralında iç türev kaybolmaz",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-2-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "234c9bf0975577875f4b2632adf9b864fdae116d45d63e2efebe5cd94067d2c1"
+    },
+    {
+      "key": "v73-math-12-5-3-1",
+      "id": 417297144,
+      "course": "Matematik",
+      "title": "Türev işareti, fonksiyon işareti değildir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-3-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1c667ca7518fd8100add5f39113be32f3699f933d707ac4acf448509b03d7a0e"
+    },
+    {
+      "key": "v73-math-12-5-3-2",
+      "id": 467630001,
+      "course": "Matematik",
+      "title": "Kapalı aralıkta uç noktalar da adaydır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-3-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f69e4fde4ecb1e82d940de33d2d30dfd841230fe389908cd0bc50a4bac2e0f66"
+    },
+    {
+      "key": "v73-math-12-5-3-3",
+      "id": 450852382,
+      "course": "Matematik",
+      "title": "Grafiği çizmeden bir işaret iskeleti kur",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-3-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "fa08dfc961171a22b0e1638bdbfc486074590b0b42865cf4c93657a3a911014f"
+    },
+    {
+      "key": "v73-math-12-5-3-4",
+      "id": 501185239,
+      "course": "Matematik",
+      "title": "En iyi değeri aramadan uygun aralığı yaz",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-5-3-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "609606cf8ccfafd5fdf3e2ecf139b66da79548eca9cf7b8f9a75dcdd07938fb7"
+    },
+    {
+      "key": "v73-math-12-6-1-1",
+      "id": 3162119639,
+      "course": "Matematik",
+      "title": "Belirsiz integralin tek bir cevabı yok",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-6-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "84e1acce6c4d4e991d4281b4b98b79b5a3a46ab423b7b8c690d22d6a1246d5f1"
+    },
+    {
+      "key": "v73-math-12-6-1-2",
+      "id": 3178897258,
+      "course": "Matematik",
+      "title": "Değişken değiştirirken diferansiyeli de dönüştür",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-6-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e5d4ac400f86395a2937b59c6817fcdd9eb14316f36e54cb387bfd1f0408b3da"
+    },
+    {
+      "key": "v73-math-12-6-2-1",
+      "id": 3914571058,
+      "course": "Matematik",
+      "title": "Dikdörtgen toplamı alanı yaklaşık kurar",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-6-2-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "920c6b5351f1810f548deefbdc34dfa9a5013c6b556e2b7158d470e385c13143"
+    },
+    {
+      "key": "v73-math-12-6-2-2",
+      "id": 3897793439,
+      "course": "Matematik",
+      "title": "Belirli integralde sabit neden kaybolur?",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-6-2-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e3dd91f826bb31d6065cc2bab041b81d90260c0a494fd0173717acafc643e294"
+    },
+    {
+      "key": "v73-math-12-6-2-3",
+      "id": 3881015820,
+      "course": "Matematik",
+      "title": "İntegralin yönü işareti değiştirir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-6-2-3.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "53d098cea0d8d743f3c2f2c7a340387d62943178f21b6881fb79d19c974cc824"
+    },
+    {
+      "key": "v73-math-12-6-2-4",
+      "id": 3864238201,
+      "course": "Matematik",
+      "title": "Yönlü integral ile geometrik alanı ayır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-6-2-4.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "2102eb96de6e43f3ebe57a148590682d3132695715b859dc9b4eb45bd317db71"
+    },
+    {
+      "key": "v73-math-12-7-1-1",
+      "id": 3022619756,
+      "course": "Matematik",
+      "title": "Çemberde merkez işareti parantezin tersindedir",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-7-1-1.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "18c69dd83290423d3ec26aff07ae4d5da2a8d1ea1fc529ded4f29048a2141676"
+    },
+    {
+      "key": "v73-math-12-7-1-2",
+      "id": 3072952613,
+      "course": "Matematik",
+      "title": "Doğruyu çembere uzaklığıyla sınıflandır",
+      "source": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "assets/lessons-v73/math-12-7-1-2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "54647c8b00c4a9102b0f9f932728e53295e6e07cec9f027a365bc9b086c9d38e"
+    }
+  ],
+  "reportingCatalog": [
+    {
+      "question_key": "v73-math-mat-9-1-1",
+      "note_id": 319485709,
+      "course": "Matematik",
+      "topic": "Karekökte işaret kaybolur mu?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-1-2",
+      "note_id": 269152852,
+      "course": "Matematik",
+      "topic": "Bir uç nokta iki aralıkta birden mi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-1-3",
+      "note_id": 285930471,
+      "course": "Matematik",
+      "topic": "İki irrasyonelin toplamı neden şaşırtır?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-1-4",
+      "note_id": 235597614,
+      "course": "Matematik",
+      "topic": "Özdeşlikte terimler nereye yerleşir?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-2-1",
+      "note_id": 3967902460,
+      "course": "Matematik",
+      "topic": "Eğim ile başlangıç değeri aynı şey değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-2-2",
+      "note_id": 4018235317,
+      "course": "Matematik",
+      "topic": "Mutlak değer grafiğinin köşesi ipucu verir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-2-3",
+      "note_id": 4001457698,
+      "course": "Matematik",
+      "topic": "İki tarifenin eşitliği tek başına seçim değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-3-1",
+      "note_id": 3511649203,
+      "course": "Matematik",
+      "topic": "Üç kenar verilmesi üçgeni garanti etmez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-4-1",
+      "note_id": 1931030330,
+      "course": "Matematik",
+      "topic": "Öteleme ile yansıma aynı izi bırakmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-4-2",
+      "note_id": 1914252711,
+      "course": "Matematik",
+      "topic": "Açıların eşitliği, kenarların eşitliği değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-4-3",
+      "note_id": 1897475092,
+      "course": "Matematik",
+      "topic": "Benzerini kurarken alanı aynı oranla büyütme",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-4-4",
+      "note_id": 1880697473,
+      "course": "Matematik",
+      "topic": "Dik üçgende yükseklik bir çarpımı gösterir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-4-5",
+      "note_id": 1863919854,
+      "course": "Matematik",
+      "topic": "Gölge oranının bir koşulu var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-5-1",
+      "note_id": 3344704569,
+      "course": "Matematik",
+      "topic": "Döngüde işlem sırası sonucu değiştirir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-5-2",
+      "note_id": 3294371712,
+      "course": "Matematik",
+      "topic": "“Her” ile “bazı”nın değili farklıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-5-3",
+      "note_id": 3311149331,
+      "course": "Matematik",
+      "topic": "Koşulda sınır değeri unutulmasın",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-6-1",
+      "note_id": 1077160008,
+      "course": "Matematik",
+      "topic": "Ortalama tek başına dağılımı anlatmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-6-2",
+      "note_id": 1127492865,
+      "course": "Matematik",
+      "topic": "Grafiğin ekseni yorumunu büyütebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-7-1",
+      "note_id": 636472223,
+      "course": "Matematik",
+      "topic": "Deneysel oran kesin bir gelecek sonucu değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-9-7-2",
+      "note_id": 653249842,
+      "course": "Matematik",
+      "topic": "Eş olasılıklı demeden oran kurma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-1-1",
+      "note_id": 1805579359,
+      "course": "Matematik",
+      "topic": "Oranlar üçgenin boyundan bağımsızdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-1-2",
+      "note_id": 1822356978,
+      "course": "Matematik",
+      "topic": "Kenarortay ile açıortay aynı görevde değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-1-3",
+      "note_id": 1839134597,
+      "course": "Matematik",
+      "topic": "Alanda taban değişirse yükseklik de izlenir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-1-4",
+      "note_id": 1721691264,
+      "course": "Matematik",
+      "topic": "İki kenar ve aradaki açı hangi teoremi ister?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-2-1",
+      "note_id": 3100137466,
+      "course": "Matematik",
+      "topic": "İki kategoriyi karşılaştırırken payda değişir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-2-2",
+      "note_id": 3083359847,
+      "course": "Matematik",
+      "topic": "Birlikte görülmek neden olmak değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-3-1",
+      "note_id": 218844409,
+      "course": "Matematik",
+      "topic": "Bölen sayısında üsler neden bir artar?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-3-2",
+      "note_id": 168511552,
+      "course": "Matematik",
+      "topic": "Ortak bölen ve ortak katın yönleri farklıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-3-3",
+      "note_id": 185289171,
+      "course": "Matematik",
+      "topic": "Kalan hesabında sayının tamamına ihtiyaç yok",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-4-1",
+      "note_id": 842042300,
+      "course": "Matematik",
+      "topic": "Her çizgi bir fonksiyon grafiği değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-4-2",
+      "note_id": 892375157,
+      "course": "Matematik",
+      "topic": "Parabolün tepe noktası en küçük değeri söyler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-4-3",
+      "note_id": 875597538,
+      "course": "Matematik",
+      "topic": "Karekök grafiği tanım sınırında başlar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-4-4",
+      "note_id": 791709443,
+      "course": "Matematik",
+      "topic": "Paydadaki sıfır, grafikte bir sınır bırakır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-4-5",
+      "note_id": 774931824,
+      "course": "Matematik",
+      "topic": "Ters fonksiyon için bir dal seçmek gerekebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-4-6",
+      "note_id": 825264681,
+      "course": "Matematik",
+      "topic": "Modelin kökü bağlama da uymalı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-5-1",
+      "note_id": 385789043,
+      "course": "Matematik",
+      "topic": "Sıra önemliyse seçim sayısı değişir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-5-2",
+      "note_id": 402566662,
+      "course": "Matematik",
+      "topic": "Fonksiyon işlemi bir algoritma olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-6-1",
+      "note_id": 1675124270,
+      "course": "Matematik",
+      "topic": "İçten bölme noktası ağır tarafa yaklaşır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-6-2",
+      "note_id": 1658346651,
+      "course": "Matematik",
+      "topic": "Dikey doğrunun eğimi sıfır değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-7-1",
+      "note_id": 1488592845,
+      "course": "Matematik",
+      "topic": "Koşullu olasılıkta yeni evren hangisi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-10-7-2",
+      "note_id": 1438259988,
+      "course": "Matematik",
+      "topic": "Yeni bilgiyle olasılığı güncelle",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-1-1",
+      "note_id": 1894363828,
+      "course": "Matematik",
+      "topic": "Birlikte değişimi nokta çiftleriyle oku",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-1-2",
+      "note_id": 1944696685,
+      "course": "Matematik",
+      "topic": "Çizgi eğilimi, güvenilir tahminin tümü değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-2-1",
+      "note_id": 2019596037,
+      "course": "Matematik",
+      "topic": "Köşegen dörtgenin alanını ikiye ayırır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-2-2",
+      "note_id": 1969263180,
+      "course": "Matematik",
+      "topic": "Kare neden aynı zamanda bir dikdörtgendir?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-2-3",
+      "note_id": 1986040799,
+      "course": "Matematik",
+      "topic": "Bir içbükey köşe şeklin yönünü değiştirir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-2-4",
+      "note_id": 1935707942,
+      "course": "Matematik",
+      "topic": "Köşegen sayısında neden ikiye bölünür?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-2-5",
+      "note_id": 1952485561,
+      "course": "Matematik",
+      "topic": "Alan hesabında boşluğu da sayma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-1",
+      "note_id": 2206127462,
+      "course": "Matematik",
+      "topic": "Periyot ile genlik farklı yönde çalışır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-2",
+      "note_id": 2189349843,
+      "course": "Matematik",
+      "topic": "Trigonometrik denklemde aralığı unutma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-3",
+      "note_id": 2172572224,
+      "course": "Matematik",
+      "topic": "Üstel modelde taban ve öteleme ayrı okunur",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-4",
+      "note_id": 2290015557,
+      "course": "Matematik",
+      "topic": "Üstel fonksiyonun tersi tabanı açıklar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-5",
+      "note_id": 2273237938,
+      "course": "Matematik",
+      "topic": "Logaritmada içeriğin işareti sınır koyar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-6",
+      "note_id": 2256460319,
+      "course": "Matematik",
+      "topic": "Yüzde artışta aynı fark değil aynı çarpan var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-7",
+      "note_id": 2239682700,
+      "course": "Matematik",
+      "topic": "Bileşkede içteki fonksiyon önce çalışır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-mat-11-3-8",
+      "note_id": 2357126033,
+      "course": "Matematik",
+      "topic": "Fonksiyonları bölerken ortak tanım yetmez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-1-1-1",
+      "note_id": 201403734,
+      "course": "Matematik",
+      "topic": "Üstel fonksiyonun çıktısı neden pozitif?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-1-2-1",
+      "note_id": 3738696731,
+      "course": "Matematik",
+      "topic": "Üs sorusu ile logaritma sorusu aynı eşleşmedir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-1-2-2",
+      "note_id": 3755474350,
+      "course": "Matematik",
+      "topic": "ln ile log farklı tabanları kısaltır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-1-2-3",
+      "note_id": 3772251969,
+      "course": "Matematik",
+      "topic": "Çarpımın logaritması, logaritmaların toplamıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-1-3-1",
+      "note_id": 4194949988,
+      "course": "Matematik",
+      "topic": "Logaritmik denklemin kökünü geri kontrol et",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-1-3-2",
+      "note_id": 4245282845,
+      "course": "Matematik",
+      "topic": "Yarı ömür doğrusal azalma değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-2-1-1",
+      "note_id": 2761778083,
+      "course": "Matematik",
+      "topic": "Dizi, her pozitif tam sayıya bir değer atar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-2-1-2",
+      "note_id": 2778555702,
+      "course": "Matematik",
+      "topic": "Yineleme bağıntısı başlangıçsız yeterli değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-2-1-3",
+      "note_id": 2795333321,
+      "course": "Matematik",
+      "topic": "Aritmetik fark ile geometrik oranı ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-2-1-4",
+      "note_id": 2812110940,
+      "course": "Matematik",
+      "topic": "Toplam birikim ile son taksiti karıştırma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-3-1-1",
+      "note_id": 723815672,
+      "course": "Matematik",
+      "topic": "Toplamın sinüsü, sinüslerin toplamı değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-3-1-2",
+      "note_id": 774148529,
+      "course": "Matematik",
+      "topic": "İki kat açıda iki eşdeğer kosinüs var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-3-2-1",
+      "note_id": 833482409,
+      "course": "Matematik",
+      "topic": "Denklemde çarpana bölmek kök kaybettirebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-4-1-1",
+      "note_id": 2429185189,
+      "course": "Matematik",
+      "topic": "Noktanın dönüşümünü koordinatla izle",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-4-1-2",
+      "note_id": 2378852332,
+      "course": "Matematik",
+      "topic": "Dönüşümlerin sırası yer değiştirilebilir mi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-1-1",
+      "note_id": 1250379114,
+      "course": "Matematik",
+      "topic": "Limit, noktanın kendi değerinden farklı olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-1-2",
+      "note_id": 1233601495,
+      "course": "Matematik",
+      "topic": "0/0 sonucu cevap değil, sadeleştirme işaretidir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-1-3",
+      "note_id": 1216823876,
+      "course": "Matematik",
+      "topic": "Süreklilik üç koşulun buluşmasıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-2-1",
+      "note_id": 4250788303,
+      "course": "Matematik",
+      "topic": "Türev, küçük aralıktaki ortalama değişimin limitidir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-2-2",
+      "note_id": 4267565922,
+      "course": "Matematik",
+      "topic": "Süreklilik, türev için tek başına yeterli değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-2-3",
+      "note_id": 4284343541,
+      "course": "Matematik",
+      "topic": "Çarpımın türevi iki katkı içerir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-2-4",
+      "note_id": 4166900208,
+      "course": "Matematik",
+      "topic": "Zincir kuralında iç türev kaybolmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-3-1",
+      "note_id": 417297144,
+      "course": "Matematik",
+      "topic": "Türev işareti, fonksiyon işareti değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-3-2",
+      "note_id": 467630001,
+      "course": "Matematik",
+      "topic": "Kapalı aralıkta uç noktalar da adaydır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-3-3",
+      "note_id": 450852382,
+      "course": "Matematik",
+      "topic": "Grafiği çizmeden bir işaret iskeleti kur",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-5-3-4",
+      "note_id": 501185239,
+      "course": "Matematik",
+      "topic": "En iyi değeri aramadan uygun aralığı yaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-6-1-1",
+      "note_id": 3162119639,
+      "course": "Matematik",
+      "topic": "Belirsiz integralin tek bir cevabı yok",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-6-1-2",
+      "note_id": 3178897258,
+      "course": "Matematik",
+      "topic": "Değişken değiştirirken diferansiyeli de dönüştür",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-6-2-1",
+      "note_id": 3914571058,
+      "course": "Matematik",
+      "topic": "Dikdörtgen toplamı alanı yaklaşık kurar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-6-2-2",
+      "note_id": 3897793439,
+      "course": "Matematik",
+      "topic": "Belirli integralde sabit neden kaybolur?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-6-2-3",
+      "note_id": 3881015820,
+      "course": "Matematik",
+      "topic": "İntegralin yönü işareti değiştirir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-6-2-4",
+      "note_id": 3864238201,
+      "course": "Matematik",
+      "topic": "Yönlü integral ile geometrik alanı ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-7-1-1",
+      "note_id": 3022619756,
+      "course": "Matematik",
+      "topic": "Çemberde merkez işareti parantezin tersindedir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v73-math-12-7-1-2",
+      "note_id": 3072952613,
+      "course": "Matematik",
+      "topic": "Doğruyu çembere uzaklığıyla sınıflandır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    }
+  ],
+  "productionSqlApplied": false
+}

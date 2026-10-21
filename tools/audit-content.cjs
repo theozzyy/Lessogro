@@ -5,7 +5,7 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const scripts=[...html.matchAll(/<script\b[^>]*src="([^"]+)"/g)].map(m=>m[1]);
 const context=vm.createContext({window:{},document:{baseURI:'https://lessogro.local/'},URL,StudyStorage:{getItem:()=>null,setItem:()=>true}});
 function run(f){context.StudyBank=context.window.StudyBank;vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),context,{filename:f});}
-for(const f of scripts.filter(f=>/^(facts\.js|extra-facts[^/]*\.js|content-engine\.js|learning-path\.js|licensed-media[^/]*\.js|unique-media[^/]*\.js)$/.test(f)))run(f);
+for(const f of scripts.filter(f=>/^(facts\.js|extra-facts[^/]*\.js|content-engine\.js|math-curriculum[^/]*\.js|learning-path\.js|licensed-media[^/]*\.js|unique-media[^/]*\.js)$/.test(f)))run(f);
 const bank=context.window.StudyBank,registry=context.window.LessogroLicensedMedia;
 const facts=bank.facts.filter(f=>f.feedHidden!==true),missing=[],incomplete=[],wrongHash=[],repeated=[],texts=new Map(),files=new Map(),sources=new Map(),hashes=new Map(),byCourse={};
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');

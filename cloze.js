@@ -1301,6 +1301,7 @@ function locate(text, word, fact) {
     return StudyBank.locate(text, word, lang(fact));
 }
 function makeQ(x, kind) {
+    if (x.f.questionKind === 'mc') kind = 'mc';
     const f = x.f, i = locate(f.text, f.blank, f), word = f.text.slice(i, i + f.blank.length);
     const aliases = StudyAnswers.aliases(f, word);
     const candidates = [...f.wrong, ...StudyBank.facts.filter(item => item.course === f.course).flatMap(item => item.wrong || [])];
@@ -1357,9 +1358,14 @@ function refreshSelection() {
     selection.course = selectOptions(g('cz-course-select'), courses.map(course => [course, course]), 'Tüm dersler', selection.course || '') || null;
     const courseFacts = facts.filter(f => f.course === selection.course);
     const english = courseFacts.some(f => f.language === 'en');
-    g('cz-unit-field').hidden = !selection.course; g('cz-level-field').hidden = !english;
-    const levels = english ? ['A1','A2','B1'].filter(level => courseFacts.some(f => f.level === level)) : [];
-    selection.level = selectOptions(g('cz-level-select'), levels.map(level => [level, level]), 'Tüm seviyeler', selection.level);
+    const mathematics = selection.course === 'Matematik';
+    g('cz-unit-field').hidden = !selection.course; g('cz-level-field').hidden = !(english || mathematics);
+    const levelField = g('cz-level-field'), levelSelect = g('cz-level-select');
+    levelField.firstChild.textContent = mathematics ? 'Sınıf' : 'Seviye';
+    levelSelect.setAttribute('aria-label',mathematics ? 'Matematik sınıfı' : 'İngilizce seviyesi');
+    const levels = (english ? ['A1','A2','B1'] : mathematics ? ['9. Sınıf','10. Sınıf','11. Sınıf','12. Sınıf'] : [])
+        .filter(level => courseFacts.some(f => f.level === level));
+    selection.level = selectOptions(levelSelect, levels.map(level => [level, level]), mathematics ? 'Tüm sınıflar / eski havuz' : 'Tüm seviyeler', selection.level);
     const units = selection.course ? eligibleUnits() : [];
     selection.unit = selectOptions(g('cz-unit-select'), units.map(unit => [unit.id, unit.title]), 'Tüm üniteler', selection.unit);
     const topicLessons = units.filter(unit => !selection.unit || unit.id === selection.unit).flatMap(unit => unit.lessons);
@@ -1702,7 +1708,8 @@ function drawQuestion(q, restoring = false) {
         });
         restoreHint(q);
     }
-    el.append(hideOtherAnswers(q.f.text.slice(0,q.i),q.word,q.f), w, hideOtherAnswers(q.f.text.slice(q.i+q.word.length),q.word,q.f));
+    if (q.f.questionStem && q.kind === 'mc') el.textContent = q.f.questionStem;
+    else el.append(hideOtherAnswers(q.f.text.slice(0,q.i),q.word,q.f), w, hideOtherAnswers(q.f.text.slice(q.i+q.word.length),q.word,q.f));
     if (cloze) paint(false); else {syncChoiceSelection();updateCheckButton();updateHint();}
     if (restoring && q.feedback) {
         S.locked = true;

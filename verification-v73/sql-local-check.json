@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "İzole PGlite. Canlıya uygulanmadı. Gerçek iki işlev gövdesinin sürüm koruması ve önceki-ders koşulu; yanıt statüsü bu testte stub, gerçek ödül/hesap tamamlama çağrısı yapılmadı.",
+  "catalogQuestions": 595,
+  "newLessons": 162,
+  "newTests": 162,
+  "idempotent": true,
+  "conflictRollback": true,
+  "gradePaths": true,
+  "failedSameQuestionsGuard": true,
+  "existingUserProgressWritten": false
+}

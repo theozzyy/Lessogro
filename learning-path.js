@@ -133,19 +133,26 @@
     function makeUnit(course, group) {
         const unit = {id:courseCodes[course] + '-' + group.id, title:group.title,
             level:group.level || '', number:group.number || null, lessons:[]};
-        poolsFor(group.facts).forEach((facts, index) => {
+        const definitions = group.lessonDefinitions;
+        const pools = definitions ? definitions.map(d => d.keys.map(key => group.factMap.get(key))) : poolsFor(group.facts);
+        pools.forEach((facts, index) => {
+            if ((definitions && facts.length !== 5) || facts.some(f => !f)) throw Error('INVALID_CURRICULUM_LESSON');
+            const definition = definitions?.[index];
             const topics = [...new Set(facts.map(f => f.topic))];
             // Eski kartlarda topic bazen yalnızca cevap ("5", "yoğun" vb.) idi.
             // Ders başlığında bu cevapları kullanmak yerine gerçek konu kümesini göster.
             const authoredTopics = [...new Set(facts.filter(f => !f.key.startsWith('legacy-')).map(f => f.topic))];
-            const title = group.lessonTitles?.[index]
+            const title = definition?.title || group.lessonTitles?.[index]
                 || (authoredTopics.length ? authoredTopics.slice(0,2).join(' ve ') : group.title + ' · Temel bilgiler');
             const levels = [...new Set(facts.map(f => f.level).filter(Boolean))].sort();
-            const id = course === 'İngilizce' ? unit.id + '-l' + (index + 1)
+            const id = definition ? unit.id + '-' + definition.id : course === 'İngilizce' ? unit.id + '-l' + (index + 1)
                 : unit.id + '-' + keyOf(facts[0]);
             const lesson = {id,course,unitId:unit.id,unitTitle:unit.title,title,topics,
                 level:levels.join(' / '),levels,factKeys:facts.map(keyOf),facts:[...facts],
                 index:index + 1};
+            if (definition) Object.assign(lesson,{grade:group.grade,progressionTrack:group.progressionTrack,
+                assessmentKind:definition.kind,assessmentId:definition.assessmentId || null,
+                part:definition.part || null,parts:definition.parts || null,outcome:definition.outcome || null});
             unit.lessons.push(lesson); byId.set(id,lesson);
         });
         unit.levels = [...new Set(unit.lessons.flatMap(lesson => lesson.levels))];
@@ -159,7 +166,7 @@
         const facts = allFacts.filter(f => !f.expansionUnit);
         const appendUnits = units => {
             const additions=new Map();
-            allFacts.filter(f=>f.expansionUnit).forEach(f=>{
+            allFacts.filter(f=>f.expansionUnit && !f.curriculumManaged).forEach(f=>{
                 const info=f.expansionUnit;
                 if(!info || !/^[a-z0-9-]+$/.test(info.id) || !info.title)return;
                 if(!additions.has(info.id))additions.set(info.id,{id:info.id,title:info.title,facts:[]});
@@ -170,6 +177,12 @@
                 group.number=units.length+1;
                 group.lessonTitles=poolsFor(group.facts).map(pool=>pool[0]?.lessonTitle);
                 units.push(makeUnit(course,group));
+            }
+            if (course === 'Matematik' && window.StudyMathCurriculum) {
+                const factMap = new Map(allFacts.filter(f => f.curriculumManaged).map(f => [f.key,f]));
+                for (const info of window.StudyMathCurriculum.units) {
+                    units.push(makeUnit(course,{...info,number:units.length+1,factMap}));
+                }
             }
             return units;
         };
@@ -209,6 +222,10 @@
     const unitsFor = course => byCourse.get(course) || [];
     const getLesson = id => byId.get(String(id)) || null;
     const lessonsFor = course => unitsFor(course).flatMap(unit => unit.lessons);
+    // Yeni sınıf yolları birbirinden ve eski yol kayıtlarından bağımsızdır.
+    // Başarısız oturumun aynı beş soruyla tekrarı aşağıdaki ortak engelde kalır.
+    const trailFor = lesson => lessonsFor(lesson.course).filter(item =>
+        (item.progressionTrack || '') === (lesson.progressionTrack || ''));
     // A question corrected on its existing second attempt still counts as one
     // correct question. The score formula keeps its existing retry discount.
     const passes = round => round?.total === 5 && round?.done === 5
@@ -232,12 +249,12 @@
         if (completed(lesson,progress)) return 'completed';
         const failure = pendingFailure(progress);
         if (failure && failure.lessonId !== lesson.id) return 'locked';
-        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
+        const lessons = trailFor(lesson), index = lessons.findIndex(l => l.id === lesson.id);
         return index >= 0 && lessons.slice(0,index).every(l => completed(l,progress)) ? 'next' : 'locked';
     }
     function nextLesson(lesson,progress) {
         if (!lesson) return null;
-        const lessons = lessonsFor(lesson.course), index = lessons.findIndex(l => l.id === lesson.id);
+        const lessons = trailFor(lesson), index = lessons.findIndex(l => l.id === lesson.id);
         return lessons.slice(index + 1).find(l => state(l,progress) === 'next') || null;
     }
     function complete(progress,lesson,round) {
@@ -381,11 +398,12 @@
         function requirement(lesson) {
             const failure = pendingFailure(progress);
             if (failure && failure.lessonId !== lesson.id) return 'Önce başarısız testi yeniden çöz: ' + getLesson(failure.lessonId).title;
-            const previous = all[all.findIndex(item => item.id === lesson.id) - 1];
+            const trail = trailFor(lesson), previous = trail[trail.findIndex(item => item.id === lesson.id) - 1];
             return previous ? 'Ön koşul: ' + previous.title : 'Önce önceki dersleri tamamla.';
         }
         function lessonMeta(lesson) {
-            return 'Ders ' + lesson.index + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '');
+            return (lesson.assessmentKind === 'unit' ? 'Ünite testi · Bölüm ' + lesson.part + '/' + lesson.parts : 'Ders ' + lesson.index)
+                + ' · 5 soru' + (lesson.level ? ' · ' + lesson.level : '');
         }
         function openAction(lesson,isDraft) {
             return () => {
@@ -484,7 +502,8 @@
             && info.lessons.some(lesson => lesson.levels.length > 1 && lesson.levels.includes(level)))) {
             container.append(element('p','lp-next-hint','Birden fazla düzey içeren dersleri görmek için seviye filtresinde Tüm seviyeleri seç.'));
         }
-        const available = all.find(lesson => state(lesson,progress) === 'next');
+        const tracks = new Set(visibleLessons.map(lesson => lesson.progressionTrack || ''));
+        const available = all.find(lesson => tracks.has(lesson.progressionTrack || '') && state(lesson,progress) === 'next');
         if (available && !visibleLessons.some(lesson => lesson.id === available.id)) {
             container.append(element('p','lp-next-hint','Sıradaki ders: ' + available.title
                 + '. Bu ders seçili filtrelerin dışında; kilit açmak için önce onu tamamla. Filtreleri değiştirerek görebilirsin.'));

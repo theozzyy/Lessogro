@@ -1,0 +1,222 @@
+{
+  "sources": [
+    {
+      "url": "https://tymm.meb.gov.tr/ogretim-programlari/matematik-dersi/11",
+      "file": "grade-9.html",
+      "bytes": 17403,
+      "sha256": "8faca619c49f91a5b187b3dbe63fdf580cd583983d5660da87fea13ffa151aea",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/ogretim-programlari/matematik-dersi/12",
+      "file": "grade-10.html",
+      "bytes": 17419,
+      "sha256": "eaa6faa1e7f279cf80b386e683b3128d791d1041dafd80f0ce53dba44783b560",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/ogretim-programlari/matematik-dersi/13",
+      "file": "grade-11.html",
+      "bytes": 16391,
+      "sha256": "9bdc561e293c079e8adac27d77e6de7252805ab9829cc5ad783de29e7670df0b",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/25",
+      "file": "theme-25.html",
+      "bytes": 42992,
+      "sha256": "1cb5b96ed6516c7980e44908bf8536c2fab4c879cae1e1bd2e164983cb63fa3e",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/83",
+      "file": "theme-83.html",
+      "bytes": 59183,
+      "sha256": "17ecfd97efac75ed07e58494263b56d998fc0caae9d1d8dbc5da6d9867e1280f",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/21",
+      "file": "theme-21.html",
+      "bytes": 50546,
+      "sha256": "b6162f5d32ba63b005eb141ab0799f72998928684b22655acc4d732173124e41",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/23",
+      "file": "theme-23.html",
+      "bytes": 63671,
+      "sha256": "5e98915ac4d4cd0a58a56f3ae98bf3be7172c646efd230e68c09f61eeca189ee",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/24",
+      "file": "theme-24.html",
+      "bytes": 51109,
+      "sha256": "c065c78b5e5c9e817e91674bcd23d4c5a67628b1f615a867cc7cda52d9bf3467",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/91",
+      "file": "theme-91.html",
+      "bytes": 51991,
+      "sha256": "1a9637c91425ad3bec5edc3d29e0c9c6bce7f296495864854944f323b92935c6",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/97",
+      "file": "theme-97.html",
+      "bytes": 54289,
+      "sha256": "f6c27aa3765378fae9375c5553246be8aa77fcb8174bae0ec6675db23d70baea",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/260",
+      "file": "theme-260.html",
+      "bytes": 51826,
+      "sha256": "e36aa4a394e44f2ef93e9f561dd8a03c9203ed39206865bd56bbd19e5af1d748",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/271",
+      "file": "theme-271.html",
+      "bytes": 53483,
+      "sha256": "bb5df8cf1f6b4f85b34e7111becd30babe45d3bd841e68845f512cb3dd32ece6",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/244",
+      "file": "theme-244.html",
+      "bytes": 49101,
+      "sha256": "3862f4a85a05208ebca1c8397d75f0c2909914ef24ba147755c3f96de7db430d",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/250",
+      "file": "theme-250.html",
+      "bytes": 77220,
+      "sha256": "a511d9fcdeccb12a064da21f1f8e23c245b6335894139e49ddc8fb5860179cbd",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/251",
+      "file": "theme-251.html",
+      "bytes": 51397,
+      "sha256": "4057e664399b241ef1b49d158eeabc85376c5025d65578826257c308dd20603a",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/263",
+      "file": "theme-263.html",
+      "bytes": 44720,
+      "sha256": "6d76ca9ed165cf9a1a2fa8ac32209f12b0dc634769bebe4b913395c5d56c1c68",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/274",
+      "file": "theme-274.html",
+      "bytes": 49889,
+      "sha256": "f641447cad182d4a7edf66fc24db85442239b36fca91b8cd626f1083ef91bee1",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/297",
+      "file": "theme-297.html",
+      "bytes": 59167,
+      "sha256": "9e08c0f377f86b76eac1f878780d7e5f1f92f138a57083a11829dba53ef964a2",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/298",
+      "file": "theme-298.html",
+      "bytes": 54092,
+      "sha256": "dd39f10d9de976f331e0c75d3b4ed928309377ff8dbd6421c3af9f0d1ec7e77a",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/281",
+      "file": "theme-281.html",
+      "bytes": 54849,
+      "sha256": "fe5889c2cf29a116804c7ced3d3a87d270ef74ca734d49afd32d28448f06961b",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/296",
+      "file": "theme-296.html",
+      "bytes": 53732,
+      "sha256": "998b8146ac68c55e9303435f109ce7a4dd1963f0cafe9ccece69b5e6db97cb23",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/matematik-dersi/unite/295",
+      "file": "theme-295.html",
+      "bytes": 72793,
+      "sha256": "6bca948f5043c7b1e8d927c677587fdc7f06382ebc4f585411f7cb85947eb2c8",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/taslak-cerceve-planlari/ortaogretim",
+      "file": "plans.html",
+      "bytes": 32334,
+      "sha256": "3d987cf701e29dfe958734e5af935eb7d16e41837c869770b7d7c40cf704aa18",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+      "file": "matematik-planlar.zip",
+      "bytes": 183948,
+      "sha256": "cba8b2d44e6f8bb6f130351ceb6e82c72f7050de4d687d565360cd7fd10860b8",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+      "file": "tymm-2026.pdf",
+      "bytes": 5297488,
+      "sha256": "8e1b0c98f0e42b08b7ed1c01ffd03d95111153c16176a749f9e0100942f1dda1",
+      "status": 200,
+      "checked": "2026-10-21"
+    },
+    {
+      "url": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+      "file": "program-2018.pdf",
+      "bytes": 1097267,
+      "sha256": "43f68f4e03e61ab677cac24400d3e89f18f364c72291577b4ebac603de4afbe7",
+      "status": 200,
+      "checked": "2026-10-21"
+    }
+  ],
+  "planLinks": [
+    [
+      "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+      "Matematik Dersi Taslak Yıllık Planlar ZIP dosyası · İndirmek için tıklayın İndir"
+    ]
+  ],
+  "planFiles": [
+    "2026-2027 ANADOLU LİSESİ 9,10,11, 12. SINIF TASLAK YILLIK PLAN en son.xlsx",
+    "2026-2027 FEN LİSESİ 9,10,11, 12. SINIF TASLAK YILLIK PLAN en son.xlsx"
+  ]
+}

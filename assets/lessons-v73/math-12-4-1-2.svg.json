@@ -1,0 +1,47 @@
+{
+  "key": "v73-math-12-4-1-2",
+  "file": "assets/lessons-v73/math-12-4-1-2.svg",
+  "title": "Dönüşümlerin sırası yer değiştirilebilir mi?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-12-4-1-2.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Dönüşümlerin sırası yer değiştirilebilir mi? · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "12. sınıf · 12.4.1.2: Temel dönüşümlerin bileşkesini sırayla çöz. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "47cb8c280b31b6a7b2fc1575bd656272adf12c0860407574f13058cc6a07bc73",
+  "model": {
+    "kind": "transform-order",
+    "point": [
+      1,
+      2
+    ],
+    "translation": [
+      3,
+      0
+    ],
+    "reflection": "y"
+  },
+  "curriculum": {
+    "grade": 12,
+    "themeNumber": 4,
+    "theme": "Dönüşümler",
+    "subtopic": "Dönüşümlerin sırası yer değiştirilebilir mi?",
+    "outcome": "12.4.1.2",
+    "learningAim": "Temel dönüşümlerin bileşkesini sırayla çöz",
+    "schoolYear": "2026–2027",
+    "program": "MEB 2018 · önceki genel ortaöğretim programı",
+    "programUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "sourceUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "12. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "oldFactsPreserved": 2603,
+  "oldTestsPreserved": 487,
+  "newCards": 90,
+  "newQuestions": 505,
+  "newFiveQuestionTests": 162,
+  "newUnitAssessments": 24,
+  "passThreshold": "3/5",
+  "failureBarrier": true,
+  "sameFiveQuestionRetry": true,
+  "separateGradeTracks": true,
+  "allQuestionsUsed": 505,
+  "answerAndDistractorChecks": 505,
+  "productionWrites": 0
+}

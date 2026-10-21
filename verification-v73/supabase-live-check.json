@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-21",
+  "projectId": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "region": "eu-west-2",
+  "applied": true,
+  "migration": {
+    "version": "20261021190630",
+    "name": "mathematics_v73_catalog"
+  },
+  "appliedSqlSha256": "33dff9bc755304f4abf592d15bbc6e04d4aa65b4a715848e2ce53d3e8b7345ce",
+  "counts": {
+    "v73_catalog": 595,
+    "scored_questions": 505,
+    "feed_cards": 90,
+    "lessons": 162,
+    "tests": 162,
+    "validator_md5": "436f2d5386b2c43b6c6362ed90ea49a5",
+    "operation_md5": "0fd199f5ad534fd88eb08f2d22c403aa",
+    "marked": true
+  },
+  "exactMatchChecks": [
+    {
+      "catalog": "questions",
+      "expected": 595,
+      "found": 595,
+      "mismatches": 0
+    },
+    {
+      "catalog": "lessons",
+      "expected": 162,
+      "found": 162,
+      "mismatches": 0
+    },
+    {
+      "catalog": "tests",
+      "expected": 162,
+      "found": 162,
+      "mismatches": 0
+    }
+  ],
+  "oldCatalogBefore": [
+    {
+      "catalog": "questions",
+      "n": 2585,
+      "digest": "19c99fc1dda803c2f264379e93ba90f0"
+    },
+    {
+      "catalog": "lessons",
+      "n": 487,
+      "digest": "3f4aceb3d2280fd57842d508b440dd60"
+    },
+    {
+      "catalog": "tests",
+      "n": 3072,
+      "digest": "191e3fd1af6ac8c37a150bdd3032ee08"
+    }
+  ],
+  "oldCatalogAfter": [
+    {
+      "catalog": "questions",
+      "n": 2585,
+      "digest": "19c99fc1dda803c2f264379e93ba90f0"
+    },
+    {
+      "catalog": "lessons",
+      "n": 487,
+      "digest": "3f4aceb3d2280fd57842d508b440dd60"
+    },
+    {
+      "catalog": "tests",
+      "n": 3072,
+      "digest": "191e3fd1af6ac8c37a150bdd3032ee08"
+    }
+  ],
+  "oldCatalogUnchanged": true,
+  "scope": "V73 migration applied once after explicit user authorization. Subsequent queries read only; no test completion, reward or account mutation RPC called. Historical V71 feed-only catalog was outside this migration."
+}

@@ -1,0 +1,740 @@
+{
+  "feedCards": 85,
+  "questions": 148,
+  "tests": 28,
+  "grades": {
+    "Tanımsız": 84,
+    "Lise": 1
+  },
+  "topics": {
+    "2": 1,
+    "180": 1,
+    "Hintli": 1,
+    "irrasyoneldir": 1,
+    "Pisagor": 1,
+    "çapına": 1,
+    "Fibonacci": 1,
+    "sıfırıncı": 1,
+    "Rasyonel sayı": 1,
+    "Modüler aritmetik": 1,
+    "Mutlak değer": 1,
+    "Çarpmaya göre ters": 1,
+    "Kesir toplama": 1,
+    "Yüzde": 1,
+    "Doğru orantı": 1,
+    "Ters orantı": 1,
+    "Aynı tabanlı kuvvetler": 1,
+    "Logaritma": 1,
+    "Kümelerin kesişimi": 1,
+    "Fonksiyon": 1,
+    "Bire bir fonksiyon": 1,
+    "Diskriminant": 1,
+    "Doğrunun eğimi": 1,
+    "Koordinat düzleminde uzaklık": 1,
+    "Üçgenin alanı": 1,
+    "Benzer şekillerde alan": 1,
+    "Dairenin alanı": 1,
+    "Radyan ve yay uzunluğu": 1,
+    "Tümleyen olay": 1,
+    "Bağımsız olaylar": 1,
+    "Aritmetik ortalama": 1,
+    "Medyan": 1,
+    "Mod": 1,
+    "Varyans": 1,
+    "Permütasyon": 1,
+    "Kombinasyon": 1,
+    "Faktöriyel": 1,
+    "Asal çarpanlara ayırma": 1,
+    "Sanal birim": 1,
+    "Türev": 1,
+    "Belirli integral": 1,
+    "Limit": 1,
+    "Graf ve düğüm derecesi": 1,
+    "Matematik · Kavramlar ve uygulama": 5,
+    "Fonksiyonlarda işlem sırası ve ters görüntü": 2,
+    "Logaritmada kısıt ve denklem çözümü": 2,
+    "Trigonometrik bağıntı ve üçgen yorumu": 2,
+    "Saymada kısıt ve binom katsayıları": 2,
+    "Polinomda kalan ile çarpanın bağlantısı": 2,
+    "Köklerden katsayılara ve yeni denkleme": 2,
+    "Kanıtın başlangıcı ve iddiayı çürüten örnek": 2,
+    "Vektörde skaler çarpım ve izdüşüm": 2,
+    "Çemberde analitik uzaklık ve kuvvet": 2,
+    "Parçalı fonksiyonda limit ve süreklilik": 2,
+    "İşaretli integral ve sınırlı bölgelerin alanı": 2,
+    "Rastgele değişkende beklenen değer ve varyans": 2,
+    "Trigonometrik grafikte periyot ve orta çizgi": 2,
+    "Matrislerde boyut ve işlem sırası": 2,
+    "Aritmetik dizide aralık sayısını doğru saymak": 2,
+    "Binomda terim, katsayı ve sabit terim": 2,
+    "Doğrusal optimizasyonda uygun bölge": 2,
+    "Mutlak değerde uzaklık ve kesişim": 2,
+    "Eşit yolların hızları neden doğrudan ortalanmaz?": 1
+  },
+  "units": [
+    {
+      "id": "matematik-numbers",
+      "title": "Sayılar, işlemler ve cebir",
+      "tests": 4
+    },
+    {
+      "id": "matematik-geometry",
+      "title": "Geometri ve değişim",
+      "tests": 2
+    },
+    {
+      "id": "matematik-probability",
+      "title": "Olasılık ve istatistik",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v53-matematik-uygulama",
+      "title": "Matematik · Kavramlar ve uygulama",
+      "tests": 3
+    },
+    {
+      "id": "matematik-v56-matematik-01",
+      "title": "Fonksiyonlarda işlem sırası ve ters görüntü",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v56-matematik-02",
+      "title": "Logaritmada kısıt ve denklem çözümü",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v56-matematik-03",
+      "title": "Trigonometrik bağıntı ve üçgen yorumu",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v56-matematik-04",
+      "title": "Saymada kısıt ve binom katsayıları",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v57-matematik-01",
+      "title": "Polinomda kalan ile çarpanın bağlantısı",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v57-matematik-02",
+      "title": "Köklerden katsayılara ve yeni denkleme",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v57-matematik-03",
+      "title": "Kanıtın başlangıcı ve iddiayı çürüten örnek",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v57-matematik-04",
+      "title": "Vektörde skaler çarpım ve izdüşüm",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v61-matematik-01",
+      "title": "Çemberde analitik uzaklık ve kuvvet",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v61-matematik-02",
+      "title": "Parçalı fonksiyonda limit ve süreklilik",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v61-matematik-03",
+      "title": "İşaretli integral ve sınırlı bölgelerin alanı",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v61-matematik-04",
+      "title": "Rastgele değişkende beklenen değer ve varyans",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v63-matematik-trig-donusum",
+      "title": "Trigonometrik grafikte periyot ve orta çizgi",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v63-matematik-matris-boyut",
+      "title": "Matrislerde boyut ve işlem sırası",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v63-matematik-aritmetik-terimler",
+      "title": "Aritmetik dizide aralık sayısını doğru saymak",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v63-matematik-binom-katsayi",
+      "title": "Binomda terim, katsayı ve sabit terim",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v64-matematik-uygun-bolge",
+      "title": "Doğrusal optimizasyonda uygun bölge",
+      "tests": 1
+    },
+    {
+      "id": "matematik-v67-matematik-mutlak-deger-aralik",
+      "title": "Mutlak değerde uzaklık ve kesişim",
+      "tests": 1
+    }
+  ],
+  "cards": [
+    {
+      "key": "legacy-10016",
+      "title": "Hintli",
+      "text": "Sıfırın bir sayı olarak ele alınması ve işlem kurallarının geliştirilmesinde Hintli matematikçiler önemli rol oynamıştır. Brahmagupta, 7. yüzyılda sıfırla işlem kurallarını açıklamıştır.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10053",
+      "title": "irrasyoneldir",
+      "text": "Pi sayısı (π) irrasyoneldir: virgülden sonra sonsuza kadar tekrar etmeyen bir rakam dizisi olarak devam eder.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10137",
+      "title": "Pisagor",
+      "text": "Dik üçgende hipotenüsün karesinin dik kenarların kareleri toplamına eşit olduğunu söyleyen teoreme Pisagor teoremi denir.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10138",
+      "title": "çapına",
+      "text": "Bir dairenin çevresinin çapına oranı pi sayısını verir.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10139",
+      "title": "2",
+      "text": "En küçük asal sayı 2'dir; 1 asal sayı kabul edilmez.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10140",
+      "title": "180",
+      "text": "Öklid düzleminde bir üçgenin iç açıları toplamı 180 derecedir. Eğri yüzeylerde bu toplam farklı olabilir.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10141",
+      "title": "Fibonacci",
+      "text": "Fibonacci dizisinde ilk iki terimden sonraki her terim, önceki iki terimin toplamıdır. Yaygın bir başlangıç 0 ve 1 ile kurulur.",
+      "grade": null
+    },
+    {
+      "key": "legacy-10142",
+      "title": "sıfırıncı",
+      "text": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1'e eşittir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-rasyonel",
+      "title": "Rasyonel sayı",
+      "text": "İki tam sayının oranı olarak yazılabilen sayılara rasyonel sayı denir. Bu oranda payda sıfır olamaz.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-moduler-aritmetik",
+      "title": "Modüler aritmetik",
+      "text": "Modüler aritmetik, tam sayıların belirli bir pozitif sayıya bölümünden kalanlarını temel alır. Örneğin 17 ve 5, 12 ile bölümde aynı kalanı verir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-mutlak-deger",
+      "title": "Mutlak değer",
+      "text": "Bir gerçek sayının mutlak değeri, sayı doğrusunda sıfıra olan uzaklığıdır. Bu nedenle mutlak değer hiçbir zaman negatif değildir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-carpma-tersi",
+      "title": "Çarpmaya göre ters",
+      "text": "Sıfırdan farklı bir sayının çarpmaya göre tersi, onunla çarpıldığında bir sonucunu veren sayıdır. Örneğin beşin çarpmaya göre tersi 1/5'tir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-kesir-toplama",
+      "title": "Kesir toplama",
+      "text": "Paydaları farklı kesirler toplanırken önce ortak payda oluşturulur. Eşit büyüklükte parçalar elde edildikten sonra paylar toplanır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-yuzde",
+      "title": "Yüzde",
+      "text": "Yüzde, bir oranı yüz eşit parça üzerinden ifade eder. Yüzde 25, 25/100 yani dörtte bir ile aynı değerdedir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-dogru-oranti",
+      "title": "Doğru orantı",
+      "text": "Doğru orantılı iki büyüklükte birinin diğerine oranı sabittir. Biri iki katına çıkarsa diğeri de iki katına çıkar.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-ters-oranti",
+      "title": "Ters orantı",
+      "text": "Ters orantılı iki pozitif büyüklüğün çarpımı sabittir. Biri iki katına çıkarsa diğeri yarıya iner.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-us-carpimi",
+      "title": "Aynı tabanlı kuvvetler",
+      "text": "Aynı tabanlı kuvvetler çarpılırken üsler toplanır. Tanımlı olduğu durumlarda aⁿ · aᵐ = aⁿ⁺ᵐ eşitliği kullanılır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-logaritma",
+      "title": "Logaritma",
+      "text": "Logaritma, bir tabanın hangi kuvvetinin belirli bir sayıyı verdiğini gösterir. 2³ = 8 olduğundan 8'in 2 tabanındaki logaritması 3'tür.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-kume-kesisim",
+      "title": "Kümelerin kesişimi",
+      "text": "İki kümenin kesişimi, her iki kümeye de ait olan elemanları içerir. Kesişim işlemi ∩ simgesiyle gösterilir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-fonksiyon",
+      "title": "Fonksiyon",
+      "text": "Bir fonksiyon, tanım kümesindeki her elemana tam bir çıktı atar. Aynı girdiye iki farklı çıktı atanması fonksiyon tanımını bozar.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-birebir",
+      "title": "Bire bir fonksiyon",
+      "text": "Bire bir fonksiyonda farklı girdiler farklı çıktılara eşlenir. Aynı çıktıyı veren iki girdi varsa bu girdiler aynı olmak zorundadır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-diskriminant",
+      "title": "Diskriminant",
+      "text": "a ≠ 0 olmak üzere ax² + bx + c = 0 denkleminde diskriminant b² − 4ac'dir. Gerçek katsayılarda bu değerin işareti, gerçek köklerin sayısını belirler.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-egim",
+      "title": "Doğrunun eğimi",
+      "text": "Dikey olmayan bir doğrunun eğimi, iki nokta arasındaki dikey değişimin yatay değişime oranıdır. Pozitif eğimde x arttıkça y artar.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-iki-nokta-uzaklik",
+      "title": "Koordinat düzleminde uzaklık",
+      "text": "Koordinat düzleminde iki nokta arasındaki uzaklık, koordinat farklarının kareleri toplamının kareköküdür. Bu formül yatay ve dikey farkların oluşturduğu dik üçgenden elde edilir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-ucgen-alani",
+      "title": "Üçgenin alanı",
+      "text": "Bir üçgenin alanı, seçilen taban uzunluğu ile o tabana ait yüksekliğin çarpımının yarısıdır. Yükseklik tabanın doğrultusuna dik ölçülür.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-benzerlik",
+      "title": "Benzer şekillerde alan",
+      "text": "Benzer şekillerin karşılıklı uzunlukları k oranındaysa alanları k² oranındadır. Uzunlukların iki katına çıkması alanı dört katına çıkarır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-daire-alani",
+      "title": "Dairenin alanı",
+      "text": "Yarıçapı r olan bir dairenin alanı πr² ile hesaplanır. Yarıçap iki katına çıktığında alan dört katına çıkar.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-yay-radyan",
+      "title": "Radyan ve yay uzunluğu",
+      "text": "Bir çemberde merkez açının radyan ölçüsü, gördüğü yayın uzunluğunun yarıçapa oranıdır. Yay uzunluğu yarıçapa eşitse açı bir radyandır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-tumleyen-olasilik",
+      "title": "Tümleyen olay",
+      "text": "Bir olayın gerçekleşme olasılığı ile gerçekleşmeme olasılığının toplamı birdir. Bu nedenle tümleyen olayın olasılığı 1 − P(A) ile bulunur.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-bagimsiz-olay",
+      "title": "Bağımsız olaylar",
+      "text": "Bağımsız iki olayın birlikte gerçekleşme olasılığı, ayrı olasılıklarının çarpımıdır. Bir olayın gerçekleşmesi diğerinin olasılığını değiştirmez.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-aritmetik-ortalama",
+      "title": "Aritmetik ortalama",
+      "text": "Aritmetik ortalama, veri değerlerinin toplamının veri sayısına bölünmesiyle bulunur. Çok büyük veya çok küçük uç değerler ortalamayı etkileyebilir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-medyan",
+      "title": "Medyan",
+      "text": "Medyan, sıralanmış verinin ortasındaki değerdir. Veri sayısı çiftse ortadaki iki değerin aritmetik ortalaması alınır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-mod",
+      "title": "Mod",
+      "text": "Bir veri kümesinde en sık görülen değere mod denir. Birden fazla değer aynı en yüksek sıklığa sahipse birden fazla mod olabilir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-varyans",
+      "title": "Varyans",
+      "text": "Varyans, verilerin ortalamadan sapmalarının kareleriyle hesaplanan bir yayılma ölçüsüdür. Tüm değerler birbirine eşitse varyans sıfırdır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-permutasyon",
+      "title": "Permütasyon",
+      "text": "Permütasyon, elemanların sırasının önemli olduğu düzenlemeleri sayar. Aynı kişilerden farklı bir oturma sırası oluşturmak farklı bir permütasyondur.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-kombinasyon",
+      "title": "Kombinasyon",
+      "text": "Kombinasyon, sıranın önemli olmadığı seçimleri sayar. n farklı elemandan r eleman seçme sayısı n! / [r!(n−r)!] ile hesaplanır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-faktoriyel",
+      "title": "Faktöriyel",
+      "text": "Pozitif bir tam sayının faktöriyeli, birden o sayıya kadar tam sayıların çarpımıdır. Örneğin 4! = 4 · 3 · 2 · 1 = 24'tür; 0! ise 1 olarak tanımlanır.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-asal-carpan",
+      "title": "Asal çarpanlara ayırma",
+      "text": "Birden büyük her tam sayı, asal sayıların çarpımı olarak yazılabilir. Çarpanların sırası dışında bu ayrışım tektir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-sanal-birim",
+      "title": "Sanal birim",
+      "text": "Karmaşık sayılardaki sanal birim i, karesi −1 olan sayı olarak tanımlanır. Bir karmaşık sayı a + bi biçiminde yazılabilir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-turev",
+      "title": "Türev",
+      "text": "Türev, bir fonksiyonun bir noktadaki anlık değişim hızını gösterir. Türev varsa grafiğin o noktadaki teğetinin eğimine eşittir.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-integral",
+      "title": "Belirli integral",
+      "text": "Bir fonksiyonun belirli integrali, uygun koşullarda grafik ile yatay eksen arasındaki net alanı verir. Bu işaretli alan hesabında eksenin altındaki bölgeler toplama negatif katkı yapar.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-limit",
+      "title": "Limit",
+      "text": "Limit, bir girdinin belirli bir değere yaklaşması sırasında fonksiyon değerlerinin neye yaklaştığını inceler. Limitin varlığı, fonksiyonun o noktada tanımlı olmasını zorunlu kılmaz.",
+      "grade": null
+    },
+    {
+      "key": "science-matematik-graf-derece",
+      "title": "Graf ve düğüm derecesi",
+      "text": "Sonlu, yönsüz bir grafta bütün düğümlerin dereceleri toplamı kenar sayısının iki katıdır. Her kenar toplam dereceye iki katkı yapar.",
+      "grade": null
+    },
+    {
+      "key": "v53-matematik-kosullu-olasilik-tablosu-q1",
+      "title": "Koşul değişince örnek uzay da değişir",
+      "text": "Koşullu olasılıkta payda bütün evren değil, verilen koşulu sağlayan gruptur: P(A|B)=P(A∩B)/P(B), P(B)>0. Bir tabloyu önce koşula göre daralt, sonra istenen kişileri say. P(A|B) ile P(B|A) genellikle farklıdır. Yerine koymadan seçimlerde ilk sonuç ikinci seçimin olasılığını değiştirebilir; olayları otomatik olarak bağımsız kabul etme.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v53-matematik-diziler-modelleme-q1",
+      "title": "Sabit artış ile sabit oranı ayırt et",
+      "text": "Her adımda aynı miktarın eklenmesi aritmetik, aynı çarpanla değişim geometrik dizi modeli verir. Aritmetikte aₙ=a₁+(n−1)d; geometrikte aₙ=a₁rⁿ⁻¹ kullanılır. Yüzde artışlar başlangıca sürekli uygulanmaz, bir önceki değere uygulanır. Azalan bir dizinin geometrik olması için yalnızca azalması yetmez; ardışık oranların da sabit olması gerekir.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v53-matematik-rasyonel-esitsizlik-sinir-q1",
+      "title": "İşaret tablosunda yasak değerleri unutma",
+      "text": "Rasyonel eşitsizlikte ifade tek tarafta ve tek kesirde toplanır; pay ile paydanın kökleri sayı doğrusunu aralıklara ayırır. Paydanın sıfır olduğu değerler her zaman dışlanır. Sadeleşen bir çarpan, ilk ifadenin tanım kısıtını ortadan kaldırmaz. İşareti bilinmeyen payda ile doğrudan çarpmak yerine işaret tablosu kullanmak eşitsizliğin yönünü korur.",
+      "level": "Zor",
+      "grade": null
+    },
+    {
+      "key": "v53-matematik-agirlikli-karisim-q1",
+      "title": "Karışım oranında miktarların ağırlığı",
+      "text": "Karışımın oranını bulurken bileşen oranlarının basit ortalaması ancak eşit miktarlar karıştırıldığında geçerlidir. Önce her bölümdeki saf madde miktarını hesapla; bunları toplam karışım miktarına böl. Su eklenmesi saf maddeyi artırmaz. Su buharlaştırıldığı ve çözünenin kaybolmadığı kabulünde ise pay aynı kalır, toplam kütle azalır ve derişim yükselir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v53-matematik-parabol-kisitli-minimum-q1",
+      "title": "Tepe noktası her zaman kullanılabilir mi?",
+      "text": "a>0 olan ikinci derece fonksiyonun tüm gerçek sayılardaki minimumu tepe noktasındadır. Ancak uygulama değişkeni bir aralıkla kısıtlıysa tepe noktasının bu aralığa girip girmediğini denetle; uç değerleri de karşılaştır. Tam sayılı üretim gibi koşullarda gerçek sayılarda bulunan sonuç doğrudan alınamaz. Kareye tamamlama, hem minimumu hem simetriyi görünür kılar.",
+      "level": "Zor",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t01-q1",
+      "title": "Bileşkede tanım kümesini izlemek",
+      "text": "Bileşke, iki fonksiyonu çarpmak değil, birinin sonucunu diğerinin girdisi yapmaktır. Bu yüzden işlem sırası genellikle sonucu değiştirir. Önce içteki fonksiyonun tanımlı olduğu değerleri seç; sonra elde edilen çıktının dıştaki fonksiyonun tanım kümesine uyduğunu denetle. Örneğin f(x)=√x ve g(x)=x−5 için f(g(x)) ancak x≥5 olduğunda gerçektir. Buna karşılık g(f(x)) için x≥0 yeterlidir. Bir makine önce indirim, sonra sabit taşıma bedeli uyguluyorsa bu işlemlerin sırası da önem taşır. Sorularda yalnız cebirsel ifadeyi bulmakla yetinme: sadeleştirme sırasında kaybolan başlangıç kısıtlarını ayrıca koru. Bir bileşkenin aynı noktadaki iki farklı sıralamasını hesaplamak, değişme özelliğinin bulunmadığını göstermek için yeterlidir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t01-q4",
+      "title": "Ters fonksiyonda aralıkları değiştirmek",
+      "text": "Bir fonksiyonun tersi, girdiyi çıktıdan geri bulur; bu işlem sayının çarpmaya göre tersiyle karıştırılmamalıdır. f⁻¹(x), 1/f(x) demek değildir. Tersin fonksiyon olabilmesi için her çıktı yalnız bir girdiye karşılık gelmelidir. Örneğin x² bütün gerçek sayılarda bire bir değildir; tanım kümesini x≥0 ile sınırlayınca tersi √x olur. Tanım ve görüntü kümeleri ters alınırken yer değiştirir. Ücretin kilogram başına bedel ve sabit ücretten oluştuğu doğrusal bir modelde, ters fonksiyon toplam ücretten miktara ulaşır. Ters ifadeyi yazdıktan sonra hem f(f⁻¹(x)) hem f⁻¹(f(x)) bileşkelerini ilgili aralıklarda denetlemek, yanlış işaret veya eksik küme kısıtını ortaya çıkarır.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t02-q1",
+      "title": "Logaritmada argüman koşullarını korumak",
+      "text": "Gerçek sayılarda logaritmanın içi pozitif, tabanı pozitif ve birden farklı olmalıdır. Bu şartlar cebirsel işlemlerin sonunda kontrol edilecek bir ayrıntı değil, çözümün başlangıç parçasıdır. log₂(x−1)+log₂(x−3) ifadesinde ortak koşul x>3 olur. Çarpım kuralı uygulandığında (x−1)(x−3) pozitif görünse bile x<1 aralığı ilk ifadeye geri getirilemez. Çünkü iki negatif sayının çarpımının pozitif olması, ayrı ayrı logaritmalarını gerçek yapmaz. Bir eşitliğin karesini almak veya paydaları kaldırmak da aday kök üretebilir; adayları başlangıç koşullarından geçirmek gerekir. Bu yaklaşım, sınavda doğru cebir işlemi yapıp geçersiz kökü cevap olarak seçme hatasını önler ve çözüm kümesini açık tutar.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t02-q4",
+      "title": "Logaritmanın çarpım ve kuvvet ilişkisi",
+      "text": "Logaritma, çarpımı toplama ve pozitif niceliklerin kuvvetini katsayıya dönüştürür. Fakat toplama işlemini terimlere ayıran benzer bir kural yoktur: log(a+b), log a+log b değildir. Örneğin log₂(8·4), 3+2=5 değerini verir; aynı gerekçe log₂(8+4) için kullanılamaz. Birim değişiminde de taban değiştirme ilişkisi kullanılabilir; logₐb ile log_ba birbirinin çarpmaya göre tersidir. Bu ifadelerde taban ve argüman şartları korunmalıdır. Bilinmeyen değerleri tek tek yaklaşık hesaplamak yerine uygun çarpım veya oranı oluşturmak çoğu kez daha etkilidir. Örneğin log₃u=2 ve log₃v=4 bilgileri, log₃(u²/v) değerini sayıları büyütmeden 2·2−4=0 olarak verir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t03-q1",
+      "title": "Açı toplamında bileşenleri birlikte kullanmak",
+      "text": "Bir açının sinüsü veya kosinüsü, toplam açının aynı fonksiyonuna tek başına dönüşmez. sin(a+b)=sin a·cos b+cos a·sin b bağıntısı iki bileşeni birlikte kullanır. cos(a+b) içinse çarpımlar arasında eksi işareti vardır. Dar açılarda bilinen bir sinüs değerinden kosinüs pozitif kökle bulunabilir; geniş veya diğer bölgelerde işareti ayrıca belirlemek gerekir. Örneğin sin a=3/5 ve a dar açıysa cos a=4/5 olur. Bu bilgi, sin(a+30°) değerini 3√3/10+2/5 olarak verir. Çift açı sorularında da aynı toplam formülünü a=b seçerek türetmek, ezberlenen ifadeleri karıştırmayı azaltır. Önce açının bölgesini, sonra işaretleri, en son sayısal işlemi belirle.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t03-q4",
+      "title": "Sinüs teoreminde karşılıklı eşleşme",
+      "text": "Sinüs teoreminde her kenar, karşısındaki açının sinüsüyle eşleştirilir; çizimde yan yana duran kenar ve açıyı eşlemek hatalıdır. a/sin A=b/sin B=2R ilişkisi, çevrel çemberin yarıçapını da verir. Örneğin 30° karşısındaki kenar 6 ise ortak oran 12, çevrel yarıçap 6 olur. Sinüsün dar ve geniş iki açıda aynı değeri alabilmesi, iki kenar ve karşı açı verilen bazı problemlerde iki farklı üçgen olasılığı doğurur. Bu nedenle yalnız ters sinüs hesabına bakarak tek çözüm bulunduğu varsayılmaz. Üçgenin açı toplamı ve kenar sıralaması da kontrol edilmelidir. Büyük açının karşısındaki kenarın büyük olması, sonuçların tutarlılığını hızla sınayan ek bir ölçüttür.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t04-q1",
+      "title": "Sayma problemlerinde yasak durumu çıkarmak",
+      "text": "Bir sayma sorusunda her koşulu doğrudan sağlayan düzenleri kurmak yerine bütün durumları sayıp istenmeyenleri çıkarmak daha kısa olabilir. Beş farklı kişi sıralanırken iki belirli kişinin yan yana olmaması isteniyorsa tüm 5! düzenlerden bu ikiliyi bir blok sayan 2·4! düzen çıkarılır. Sonuç 72 olur. Burada blok içindeki iki sırayı unutmak eksik saymaya yol açar. Seçim sorularında ise sıra önem taşımıyorsa permütasyon yerine kombinasyon gerekir. Bir kurulda en az bir belirli grup üyesi bulunması koşulu, hiç bulunmaması durumunun tüm seçimlerden çıkarılmasıyla çözülebilir. Birden fazla yasak koşul varsa ortak yasakların iki kez çıkarılmamasına dikkat ederek kümeler mantığını uygula.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v56-matematik-t04-q4",
+      "title": "Binomda terim ile katsayıyı ayırmak",
+      "text": "(a+b)ⁿ açılımında katsayıların kaynağı, n çarpandan hangilerinden b seçildiğidir. Bu nedenle aⁿ⁻ᵏbᵏ teriminin katsayısı C(n,k) olur. Ancak parantez içinde 2x veya −y bulunuyorsa bu niceliklerin kuvvetleri de katsayıya katılır. Örneğin (2+x)⁴ içinde x² katsayısı C(4,2)·2²=24 olur; yalnız C(4,2)=6 yazmak eksiktir. Tüm katsayıların toplamı için x=1, işaretli katsayı farkı için x=−1 yerine koymak kullanılabilir. Terim sayısı ile katsayı toplamı aynı büyüklük değildir. Üs negatif olmayan bir tam sayı olduğunda standart sonlu binom açılımı uygulanır; başka üslerde aynı terim sayısı varsayılmaz.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t01-q1",
+      "title": "Uzun bölme yapmadan kalanı bulmak",
+      "text": "Uzun bir polinomu bölmeden kalanını öğrenmek mümkün mü? Bölen x−a biçimindeyse polinomda x yerine a yazmak yeterlidir. Kalan teoremi bu kısa yolu tam olarak gerekçelendirir.\n\nP(x)=(x−a)Q(x)+r eşitliğinde x=a seçildiğinde çarpımlı terim sıfırlanır ve P(a)=r kalır. Bölen doğrusal olduğundan kalan sabittir; ikinci dereceli bir bölen için aynı sonuca doğrudan geçilemez.\n\nÖrneğin bir üretim modeli P(x)=x³+2x+5 ise x−2 ile bölümün kalanı P(2)=17 olur. Katsayıları tek tek bölmek gerekmez. Soruda bölen x+3 olduğunda yerine konacak değer −3 seçilmelidir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t01-q4",
+      "title": "Bir kök, hangi çarpanı haber verir?",
+      "text": "Bir sayı polinomu sıfırlıyorsa cebirsel yapıda iz bırakır. P(a)=0 eşitliği, x−a ifadesinin o polinomun bir çarpanı olduğunu söyler; buna çarpan teoremi denir.\n\nBu ilişki iki yönde de geçerlidir. Bölme kalanı sıfır olduğunda tam bölünme vardır; x−a çarpanı varsa x=a yazılması polinomun değerini sıfırlar. Bir adayın gerçekten kök olup olmadığı böyle denetlenebilir.\n\nKökün bulunması bütün köklerin bulunduğu anlamına gelmez. P(x)=(x−a)Q(x) yazdıktan sonra kalan çarpan ayrıca incelenir. Tekrarlı köklerde aynı doğrusal çarpan birden fazla kez bulunabilir; farklı kök sayısı ile dereceyi bu nedenle ayırmak gerekir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t02-q1",
+      "title": "Kökleri çözmeden toplamlarını okumak",
+      "text": "Kökleri tek tek bulmadan onlar hakkında bilgi toplanabilir. ax²+bx+c=0 denkleminin kökleri r ve s ise toplamları −b/a, çarpımları c/a değerindedir; burada a sıfır değildir.\n\nBu bağıntılar a(x−r)(x−s) çarpımını açarak görülür. Katsayı karşılaştırması, iki bilinmeyeni ayrı ayrı çözmekten daha kısa olabilir. Özellikle r²+s² ifadesi, (r+s)²−2rs biçiminde düzenlenebilir.\n\nKökler için gerçek sayı koşulu ayrıca gözetilmelidir. Toplam ve çarpım bağıntıları karmaşık köklerde de çalışır; bunların bilinmesi tek başına gerçek kök bulunduğunu kanıtlamaz. Bir soruda istenen simetrik ifadeyi önce toplam ve çarpım cinsinden yazmak işlem yükünü azaltır.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t02-q4",
+      "title": "Kökler kaydırılınca denklem nasıl değişir?",
+      "text": "Bir denklemin köklerini aynı miktarda kaydırmak, kökleri yeniden hesaplamayı gerektirmez. Eski kök r ise yeni kökün r+k olması için eski polinomda x yerine x−k yazılır.\n\nBu işaret seçimi grafik ötelemesiyle aynıdır. Yeni değişkenin eski köke karşılık gelmesi gerekir: x=r+k seçildiğinde x−k=r olur. Böylece P(x−k) yeni kökü sıfırlar.\n\nKöklerin her birini iki katına çıkarmak için P(x/2) kullanılabilir; paydalardan kurtulmak amacıyla sıfır olmayan bir sabitle çarpmak kökleri değiştirmez. Denklem kurarken önce dönüşümü tarif et, ardından yerine koy. Çarpan biçimi çoğu zaman açılmış polinomdan daha açık bir kontrol sağlar.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t03-q1",
+      "title": "Tümevarımda ilk basamak niçin gerekir?",
+      "text": "Bir merdivende her basamaktan sonrakine çıkabilmek, ilk basamağa hiç erişemiyorsan yeterli değildir. Matematiksel tümevarımda başlangıç durumunun ayrı doğrulanması tam bu nedenle zorunludur.\n\nÖnce iddia başlangıç doğal sayısı için gösterilir. Sonra keyfî bir k için doğru olduğu varsayılarak k+1 durumu kanıtlanır. Varsayım, bütün durumları peşinen doğru saymak anlamına gelmez; koşullu geçişin parçasıdır.\n\nÖrneğin ilk n tek sayının toplamı n² iddiasında sonraki terim 2n+1 olur. n² üzerine bu terim eklendiğinde (n+1)² elde edilir. Başlangıç ve geçiş birlikte, belirlenen başlangıçtan itibaren bütün doğal sayıları kapsar. Yalnız birkaç sayısal deneme aynı kanıtı sağlamaz.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t03-q4",
+      "title": "Tek karşı örnek neden yeterlidir?",
+      "text": "Binlerce uygun örnek bulmak, bütün sayılarla ilgili bir iddiayı kanıtlamaz. Buna karşılık koşulları sağlayıp sonucu bozan tek bir örnek, evrensel iddiayı çürütmek için yeterlidir.\n\nHer n için doğru olduğu söylenen bir önermede karşı örnek de belirtilen tanım kümesinden seçilmelidir. Pozitif tam sayılarla ilgili bir iddiaya negatif sayı vermek, iddianın kapsamına girmediğinden karşı örnek oluşturmaz.\n\nİki yönlü ifadelerde her yön ayrı düşünülür. Bir sayı özelliğinin gerekli olması yeterli olmasını garanti etmez. Örneğin iki sayının çarpımının çift olması, ikisinin de çift olmasını gerektirmez. İddiayı sınarken koşul ile sonucu açıkça yazmak, uygun bir karşı örnek seçmeyi kolaylaştırır.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t04-q1",
+      "title": "Diklik bilgisini bileşenlerden çıkarmak",
+      "text": "Çizim yapmadan iki yönün dik olup olmadığı bulunabilir. Düzlemde u=(a,b) ve v=(c,d) vektörlerinin skaler çarpımı ac+bd olarak hesaplanır; sonuç bir sayıdır.\n\nSıfır olmayan iki vektör için aynı çarpım |u||v|cosθ değerine eşittir. Bu nedenle sonuç sıfırsa aradaki açı diktir. Pozitif değer dar, negatif değer geniş açıya karşılık gelir; açı sıfır ile 180 derece arasında alınır.\n\nSkaler çarpımı bileşenleri çarparak yeni bir vektör üretmekle karıştırma. Örneğin (2,3) ile (3,−2) çarpımı sıfırdır. Uzunluklar değişse bile yönler aynı kalıyorsa diklik korunur. Sıfır vektörünün belirli bir yönü bulunmadığından açı yorumunda ayrıca dışarıda tutulması gerekir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v57-matematik-t04-q4",
+      "title": "Bir vektörün tek yöndeki payını bulmak",
+      "text": "Bir kuvvetin tamamı, seçilen doğrultuda etkili olmayabilir. İzdüşüm, bir vektörün belirli bir yön boyunca ne kadar uzandığını ölçer; kalan bileşen bu doğrultuya dik kalır.\n\nu vektörünün sıfır olmayan v doğrultusundaki vektörel izdüşümü [(u·v)/(v·v)]v biçimindedir. Skaler bileşen ise (u·v)/|v| olur. Biri yönlü bir vektör, diğeri işaretli bir sayıdır.\n\nÖrneğin yatay doğrultuya izdüşüm alındığında düşey bileşen katkı yapmaz. Seçilen yön ters çevrilirse skaler bileşenin işareti değişebilir. Vektörel izdüşümün doğru üzerinde aynı kalması mümkündür. Soruda uzunluk mu, işaretli bileşen mi, vektör mü istendiğini ayırmak sonucu doğru biçimde yazmayı sağlar.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t01-q1",
+      "title": "Merkezi denklemden ayırmak",
+      "text": "Çember denklemi önce tam kareye tamamlanır. x² ve y² katsayılarının eşit olması tek başına gerçek bir çemberi garanti etmez: kareler toplamının sağında kalan sayı yarıçapın karesi olmalı ve pozitif olmalıdır. Merkezin koordinatları parantez içindeki sabitlerin ters işaretlisidir.\n\nÇalışılmış örnek: x²+y²−6x+8y−11=0 çemberinin yarıçapı 6 birimdir.\n(x−3)²+(y+4)²=36 elde edilir; merkez (3,−4), yarıçap 6’dır.\n\nDikkat: Yarıçapı sağ taraftaki sayının kendisi sanma; karekökünü al.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t01-q4",
+      "title": "Doğru çembere ne zaman teğettir?",
+      "text": "Merkezden doğruya dik uzaklık yarıçapla karşılaştırılır. Uzaklık büyükse kesişme yok, eşitse tek teğet noktası, küçükse iki kesişme vardır. Çemberin kuvveti ise noktanın merkeze uzaklığının karesinden yarıçapın karesinin çıkarılmasıyla bulunur.\n\nÇalışılmış örnek: Merkezi (1,2), yarıçapı 3 olan çembere 3x+4y+c=0 doğrusunun teğet olabilmesi için c değerleri toplamı −22 olur.\nMerkez uzaklığı |11+c|/5=3 verir. c=4 veya −26; toplam −22’dir.\n\nDikkat: Negatif kuvvet noktanın içeride olduğunu gösterir; uzaklık negatif olmaz.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t02-q1",
+      "title": "Limit ile noktadaki değeri ayırmak",
+      "text": "Bir fonksiyonun bir noktada tanımlı olması, o noktada sürekli olmasına yetmez. Soldan ve sağdan limitler aynı sonlu sayıya yaklaşmalı, ardından bu ortak değer fonksiyonun o noktadaki değerine eşit olmalıdır. Sadeleştirilen ifade, ilk tanımda yasak olan noktayı otomatik olarak tanımlamaz.\n\nÇalışılmış örnek: x≠2 için f(x)=(x²−4)/(x−2) ve f(2)=a veriliyor. Süreklilik için a=dört seçilir.\nx≠2 iken ifade x+2’ye eşittir. Limit 4 olduğundan nokta değeri de 4 olmalıdır.\n\nDikkat: Cebirsel sadeleştirme, tanım kümesinden çıkarılmış noktayı kendiliğinden geri getirmez.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t02-q4",
+      "title": "Birleşme noktasında türev eşleştirmek",
+      "text": "Parçalı bir fonksiyonun birleşme noktasında türevlenebilmesi önce süreklilik, sonra sol ve sağ türevlerin eşitliğini gerektirir. Eğimler aynı değilse grafikte köşe oluşabilir. Sürekli bir grafik mutlaka türevlenebilir değildir; mutlak değer bu ayrımın temel örneğidir.\n\nÇalışılmış örnek: f(x), x<2 için x², x≥2 için ax+b olarak tanımlanıyor. x=2’de türevlenebilmesi için b=−4 olmalıdır.\nTürev eşitliği a=4 verir. Süreklilikten 4=2a+b=8+b, dolayısıyla b=−4’tür.\n\nDikkat: Yalnız türev ifadelerini eşitleyip fonksiyon değerlerini denetlememek eksik çözümdür.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t03-q1",
+      "title": "İntegralde birbirini götüren bölgeler",
+      "text": "Belirli integral işaretli bir toplamdır. Eğri x ekseninin altında kalıyorsa katkı negatiftir; geometrik alan ise negatif olamaz. Bu yüzden toplam alan hesabında önce köklerle aralıklar ayrılır ve her parçanın mutlak katkısı alınır.\n\nÇalışılmış örnek: y=x−1 doğrusu ile x ekseni arasında 0≤x≤3 aralığındaki toplam alan 5/2 birimkaredir.\n[0,1] üçgeninin alanı 1/2, [1,3] üçgeninin alanı 2’dir. Toplam 5/2 olur.\n\nDikkat: İntegralin sıfır olması, eğriyle eksen arasında hiç alan bulunmadığı anlamına gelmez.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t03-q4",
+      "title": "İki eğri arasında üstte olanı seçmek",
+      "text": "İki grafik arasındaki alan, kesişme sınırları belirlendikten sonra üstteki fonksiyon eksi alttaki fonksiyon integraliyle bulunur. Üstlük sırası değişiyorsa integral bölünür. Sınırların ters yazılması işaret değiştirir; fiziksel alan yorumunu ayrıca korumak gerekir.\n\nÇalışılmış örnek: y=2x ve y=x² eğrileri arasında kalan sınırlı bölgenin alanı 4/3 olur.\nKesişimler 0 ve 2’dir. [0,2] aralığında 2x üstte; ∫(2x−x²)dx=4/3 bulunur.\n\nDikkat: Kesişme noktalarını varsayma; eşitlikten çöz ve aradaki bir noktada sırayı denetle.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t04-q1",
+      "title": "Olasılıkla ağırlıklandırılmış kazanç",
+      "text": "Beklenen değer, olası sonuçların eşit ağırlıklı ortalaması değil, her sonucun olasılığıyla çarpılıp toplanmasıdır. Bir oyunun adil giriş bedeli, net kazancın beklenen değerini sıfıra getiren bedeldir. Beklenen sonuç tek bir denemede gerçekleşmek zorunda değildir.\n\nÇalışılmış örnek: X, 0 değerini 1/2, 4 değerini 1/4 ve 8 değerini 1/4 olasılıkla alıyor. E(X)=3 olur.\n0·1/2+4·1/4+8·1/4=3 bulunur. Sonuçların yalın ortalaması kullanılamaz.\n\nDikkat: Brüt ödül ile giriş bedeli çıkarılmış net kazancı karıştırma.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v61-matematik-t04-q4",
+      "title": "Doğrusal dönüşümde saçılma",
+      "text": "Y=aX+b dönüşümünde ortalama a ile ölçeklenip b kadar kayar. Varyans ise a² ile çarpılır; sabit kaydırma saçılmayı değiştirmez. Bağımsız toplamların varyansları toplanır, ancak bağımsızlık verilmeden kovaryans terimi yok sayılamaz.\n\nÇalışılmış örnek: Var(X)=4 iken Y=3X−7 için Var(Y)=36 olur.\nSabit kaydırma etkisizdir. Var(3X−7)=9Var(X)=36’dır.\n\nDikkat: Varyansın birimi kareseldir; standart sapmayı bulmak için karekök alınır.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-trig-donusum-q1",
+      "title": "Genlik ile yukarı öteleme farklıdır",
+      "text": "y=A sin(Bx)+D grafiğinde genlik mutlak A, orta çizgi y=D olur. En büyük ve en küçük değerler bu orta çizgiden eşit uzaklıktadır. Katsayının negatifliği genliği negatif yapmaz; grafiği orta çizgiye göre yansıtır.\n\nDikkat: Genlik, maksimum değer değildir; maksimumla minimum arasındaki farkın yarısıdır.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-trig-donusum-q4",
+      "title": "İçerideki katsayı yatay ölçeği değiştirir",
+      "text": "Radyanla çalışan sinüs ve kosinüste periyot 2π/|B| olur. B büyürken grafik yatayda sıkışır. İçeriye eklenen sabit yatay öteleme oluşturur; işaret, ifadenin çarpanlarına ayrılmasından sonra okunur.\n\nDikkat: Derece ve radyan birimlerini aynı formülde karıştırma.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-matris-boyut-q1",
+      "title": "Çarpımın iç boyutları eşleşir",
+      "text": "A matrisi m×n, B matrisi n×p ise AB tanımlıdır ve m×p boyutludur. Elemanlar karşılıklı konumdakileri çarpmakla değil, satır-sütun iç çarpımıyla bulunur.\n\nDikkat: AB tanımlı olsa bile BA tanımlı olmayabilir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-matris-boyut-q4",
+      "title": "İşlem sırası sonucu değiştirebilir",
+      "text": "Matris toplamı aynı boyut ister; çarpım farklı bir koşula bağlıdır. Matris çarpması genelde değişmeli değildir. Birim matris uygun boyutta çarpanı değiştirmez; sıfır matrisiyle aynı nesne değildir.\n\nDikkat: Boyut kontrolünü sayısal işlemlerden önce yaparak tanımsız işlemi erken fark et.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-aritmetik-terimler-q1",
+      "title": "Terim sayısı ile adım sayısı bir eksik farklıdır",
+      "text": "Aritmetik dizide aₙ=a₁+(n−1)d kullanılır. Birinci terimden n’inciye n−1 eşit adım vardır. Ortak fark negatif olabilir; dizi bu durumda azalır.\n\nDikkat: İki terim arasındaki farkı bulurken sıra numaralarının farkına böl.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-aritmetik-terimler-q4",
+      "title": "Sabit fark ile sabit oran aynı model değildir",
+      "text": "Ardışık terimler arasında eklenen miktar sabitse aritmetik model kurulur. Oranın sabit olması başka bir diziyi, geometrik modeli gösterir. Model seçimi birkaç terimin biçimine değil, verilen üretim kuralına dayanmalıdır.\n\nDikkat: Eşit zaman aralıklarında eşit miktar artışı, yüzde artışıyla aynı değildir.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-binom-katsayi-q1",
+      "title": "Terimin kuvvetleri toplamı sabittir",
+      "text": "(a+b)ⁿ açılımında genel terim C(n,k)aⁿ⁻ᵏbᵏ olur. Kombinasyon katsayısı aynı çarpımın kaç seçimle oluştuğunu sayar. İşaretler b’nin eksi olmasına göre ayrıca taşınır.\n\nDikkat: Terim sırası ile k aynı değildir: k=0 ilk terimi verir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v63-matematik-binom-katsayi-q4",
+      "title": "Katsayı toplamı için değişkene bir verilir",
+      "text": "Bir polinomda x=1 değeri katsayıların toplamıdır. x=0 ise sabit terimi seçer. Bu kestirme, belirli bir kuvvetin katsayısını bulmakla aynı işlem değildir.\n\nDikkat: Çok değişkenli açılımlarda hangi değişkene göre katsayı arandığını açık tut.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v64-matematik-uygun-bolge-q1",
+      "title": "En iyi nokta önce izin verilen bölgede olmalı",
+      "text": "Doğrusal bir amaç fonksiyonunu büyütürken yalnızca yüksek değer veren noktayı seçmek yetmez. Nokta bütün eşitsizlikleri aynı anda sağlamalıdır. Boş olmayan, kapalı ve sınırlı çokgensel bölgede en az bir en iyi köşe vardır.\n\nDikkat: Bir doğru kenara paralelse aynı en iyi değeri veren birden fazla nokta bulunabilir.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v64-matematik-uygun-bolge-q4",
+      "title": "Sınırsız bölge, sınırsız amaç değeri demek değildir",
+      "text": "x≥0 ve y≥0 bölgesi sonsuza uzanır; buna rağmen x+y ifadesinin en küçük değeri sıfırdır. En büyük değer ise üst sınır olmadan artabilir. Uygun bölgeyi ve amaç fonksiyonunun hangi yönde iyileştiğini birlikte incele.\n\nDikkat: Sürekli modelin köşe çözümü kesirliyse tam sayı koşulu ayrıca denetlenmelidir.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v67-matematik-mutlak-deger-aralik-q1",
+      "title": "İki uzaklık koşulunda ortak bölgeyi ara",
+      "text": "|x−a|≤r, sayı doğrusunda a merkezli kapalı aralığı anlatır. İki koşul “ve” ile bağlıysa aralıkların kesişimi gerekir.\n\nDikkat: “Ve” yerine birleşim almak çözüm kümesini gereksiz büyütür.",
+      "level": "Orta",
+      "grade": null
+    },
+    {
+      "key": "v67-matematik-mutlak-deger-aralik-q4",
+      "title": "Dış bölgenin sınırları işarete bağlıdır",
+      "text": "|x−a|>r, merkezden r’den daha uzak noktaları seçer; r>0 iken iki açık ışın çıkar. ≥ kullanılırsa sınırlar da alınır.\n\nDikkat: Negatif bir üst sınır için mutlak değerli eşitsizliğin çözülebilirliğini önce sorgula.",
+      "level": "Orta-zor",
+      "grade": null
+    },
+    {
+      "key": "v71-matematik-esit-yol-ortalama",
+      "title": "Eşit yolların hızları neden doğrudan ortalanmaz?",
+      "text": "Bir araç 60 km’yi 30 km/sa ile, sonraki 60 km’yi 60 km/sa ile giderse süreler 2 ve 1 saattir. Ortalama sürat, 120 km / 3 sa = 40 km/sa olur.\n\n45 km/sa sonucunu veren aritmetik ortalama burada yanlıştır: eşit olan süreler değil, alınan yollardır. Bekleme olmadığı varsayılmıştır.",
+      "level": "Orta-zor",
+      "grade": null
+    }
+  ]
+}

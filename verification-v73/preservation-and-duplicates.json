@@ -1,0 +1,17 @@
+{
+  "oldFileCount": 4181,
+  "removedOldFiles": [],
+  "changedOldFiles": [
+    "app.js",
+    "cloze.js",
+    "index.html",
+    "learning-path.js",
+    "sw.js",
+    "tools/audit-content.cjs",
+    "tools/build-feed-batch.cjs"
+  ],
+  "oldDataFilesUnchanged": true,
+  "feedReadingAndStylesUnchanged": true,
+  "numberNormalizedNewStemDuplicates": [],
+  "syntaxChecksPassed": 10
+}

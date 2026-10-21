@@ -1,0 +1,41 @@
+{
+  "key": "v73-math-12-6-1-2",
+  "file": "assets/lessons-v73/math-12-6-1-2.svg",
+  "title": "Değişken değiştirirken diferansiyeli de dönüştür",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-12-6-1-2.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Değişken değiştirirken diferansiyeli de dönüştür · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "12. sınıf · 12.6.1.2: Değişken dönüşümünü diferansiyelle tamamla. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "e5d4ac400f86395a2937b59c6817fcdd9eb14316f36e54cb387bfd1f0408b3da",
+  "model": {
+    "kind": "substitution",
+    "u": "x²+1",
+    "du": "2x dx",
+    "outer": "u³"
+  },
+  "curriculum": {
+    "grade": 12,
+    "themeNumber": 6,
+    "theme": "İntegral",
+    "subtopic": "Değişken değiştirirken diferansiyeli de dönüştür",
+    "outcome": "12.6.1.2",
+    "learningAim": "Değişken dönüşümünü diferansiyelle tamamla",
+    "schoolYear": "2026–2027",
+    "program": "MEB 2018 · önceki genel ortaöğretim programı",
+    "programUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "sourceUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "12. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "key": "v73-math-12-2-1-3",
+  "file": "assets/lessons-v73/math-12-2-1-3.svg",
+  "title": "Aritmetik fark ile geometrik oranı ayır",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-12-2-1-3.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Aritmetik fark ile geometrik oranı ayır · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "12. sınıf · 12.2.1.3: Dizilerde sabit fark ve oranla işlem yap. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "3a2ea932c5bb447343c69fb99c5150816de84838ce6e6dfae4315e8d713749f6",
+  "model": {
+    "kind": "sequence-compare",
+    "arithmetic": [
+      5,
+      8,
+      11,
+      14
+    ],
+    "geometric": [
+      5,
+      10,
+      20,
+      40
+    ]
+  },
+  "curriculum": {
+    "grade": 12,
+    "themeNumber": 2,
+    "theme": "Diziler",
+    "subtopic": "Aritmetik fark ile geometrik oranı ayır",
+    "outcome": "12.2.1.3",
+    "learningAim": "Dizilerde sabit fark ve oranla işlem yap",
+    "schoolYear": "2026–2027",
+    "program": "MEB 2018 · önceki genel ortaöğretim programı",
+    "programUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "sourceUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "12. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}
