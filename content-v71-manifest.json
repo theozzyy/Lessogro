@@ -1,0 +1,381 @@
+{
+  "version": 71,
+  "date": "2026-10-21",
+  "authoredSha256": "7d50328ae472b4af6b7ac26ffaca179a307713861da08ecc696983aad27e1cba",
+  "cards": 18,
+  "questions": 0,
+  "tests": 0,
+  "feedOnly": true,
+  "byCourse": {
+    "Tarih": 1,
+    "Coğrafya": 1,
+    "Vatandaşlık": 1,
+    "Müzecilik": 1,
+    "Edebiyat": 1,
+    "Psikoloji": 1,
+    "Astronomi": 1,
+    "Biyoloji": 1,
+    "Sanat": 1,
+    "Felsefe": 1,
+    "Fizik": 1,
+    "Kimya": 1,
+    "Matematik": 1,
+    "Tıp": 1,
+    "Müzik": 1,
+    "Mimari": 1,
+    "Teknoloji": 1,
+    "İngilizce": 1
+  },
+  "media": {
+    "realPhotos": 7,
+    "satelliteImages": 1,
+    "originalSvg": 10
+  },
+  "cardsData": [
+    {
+      "key": "v71-tarih-ostrakon-mektup",
+      "id": 1512831703,
+      "course": "Tarih",
+      "title": "Çömlek parçası da mektup taşıyabilir",
+      "source": "https://www.metmuseum.org/art/collection/search/474850",
+      "file": "assets/lessons-v71/tarih-ostrakon-mektup.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "74c3d310b6538f4d2a5bd812ede2a5d3623bf06caca08082205e544e26084b68"
+    },
+    {
+      "key": "v71-cografya-dagitici-kollar",
+      "id": 2043878913,
+      "course": "Coğrafya",
+      "title": "Deltada akarsu ağı kollara ayrılabilir",
+      "source": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+      "file": "assets/lessons-v71/cografya-dagitici-kollar.webp",
+      "kind": "satellite-image",
+      "mediaSha256": "f699c6127b75c78f6ed44f0c699a6782af05c4ef8e8a53378090079067ba1293"
+    },
+    {
+      "key": "v71-vatandaslik-yasama-guvenceleri",
+      "id": 1157686977,
+      "course": "Vatandaşlık",
+      "title": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir",
+      "source": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "file": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "41318c749c97796b0080235c513700ad1a2dff6e792a93d6caf4af528d5c5129"
+    },
+    {
+      "key": "v71-muzecilik-renk-hedefi",
+      "id": 1743654232,
+      "course": "Müzecilik",
+      "title": "Ekrandaki güzel renk, doğru kayıt demek değildir",
+      "source": "https://www.digitizationguidelines.gov/guidelines/digitize-technical.html",
+      "file": "assets/lessons-v71/muzecilik-renk-hedefi.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "27e194bd87aff529a7100db23b55aea4d5e05b5813ddbcfc61776296f19f38b0"
+    },
+    {
+      "key": "v71-edebiyat-kolofon-mustensih",
+      "id": 691248137,
+      "course": "Edebiyat",
+      "title": "Nüshayı yazan kişi, eserin yazarı olmayabilir",
+      "source": "https://www.metmuseum.org/art/collection/search/453391",
+      "file": "assets/lessons-v71/edebiyat-kolofon-mustensih.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "9467fee5729ae8ec0f73dd0d748b83a874288254a31507d948d361f5fd53ca34"
+    },
+    {
+      "key": "v71-psikoloji-batik-maliyet",
+      "id": 3854696784,
+      "course": "Psikoloji",
+      "title": "Geçmiş emek, gelecekteki seçimi tek başına haklı çıkarmaz",
+      "source": "https://www.sciencedirect.com/science/article/pii/0749597885900494",
+      "file": "assets/lessons-v71/psikoloji-batik-maliyet.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "476173812302ada3acb341b7267a5bd0faf453cb0d666b327192654bdfb9ff09"
+    },
+    {
+      "key": "v71-astronomi-hadley-lav-kanali",
+      "id": 3220583263,
+      "course": "Astronomi",
+      "title": "Ay’daki her kıvrımlı kanal bir nehir yatağı değildir",
+      "source": "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/",
+      "file": "assets/lessons-v71/astronomi-hadley-lav-kanali.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ddb367ad7b4d0c608af23b7c39b375ccdd9a40be6ba833eacc9a74ab1ac2666e"
+    },
+    {
+      "key": "v71-biyoloji-pnomatofor",
+      "id": 3330406855,
+      "course": "Biyoloji",
+      "title": "Yukarı uzanan kökler oksijen alımına yardım eder",
+      "source": "https://sanctuaries.noaa.gov/pgallery/pgflorida/habitats/habitats_4.html",
+      "file": "assets/lessons-v71/biyoloji-pnomatofor.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "07a51f92c6d054d692ef6b7a1e7fd5bfb0afafcb80e1dc00d7f74f64e42072f3"
+    },
+    {
+      "key": "v71-sanat-cok-kalipli-agac-baski",
+      "id": 2015480222,
+      "course": "Sanat",
+      "title": "Üç ton, birden fazla baskı kalıbından gelebilir",
+      "source": "https://www.metmuseum.org/art/collection/search/360243",
+      "file": "assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "50aa1ed35b52d94dbd7022f59df7bab4064ed8c77bf365343d9a04aaada4a87b"
+    },
+    {
+      "key": "v71-felsefe-olan-olmasi-gereken",
+      "id": 3936689653,
+      "course": "Felsefe",
+      "title": "Olanı anlatmak, olması gerekeni tek başına kanıtlamaz",
+      "source": "https://plato.stanford.edu/entries/hume-moral/#IsOug",
+      "file": "assets/lessons-v71/felsefe-olan-olmasi-gereken.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "cca91145c8161fb58cb8caedc0e4857ff32bf9ea07799ac9ca0eb4dfc227f45b"
+    },
+    {
+      "key": "v71-fizik-ince-film-renkleri",
+      "id": 819700483,
+      "course": "Fizik",
+      "title": "Sabun filmindeki renklerin nedeni yalnız boya değildir",
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films",
+      "file": "assets/lessons-v71/fizik-ince-film-renkleri.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "f16bef3a426642d07ff90b98761b073d5db3160e5c00e3b6be1f95814b914ade"
+    },
+    {
+      "key": "v71-kimya-adsorpsiyon-yuzey",
+      "id": 952451606,
+      "course": "Kimya",
+      "title": "Yüzeyde tutulma ile hacme alınma farklıdır",
+      "source": "https://goldbook.iupac.org/terms/view/S05769",
+      "file": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8e90c9328453096a4cb2dbbc4f264375b49c9c2d7fcb305a6b96bff947e533d9"
+    },
+    {
+      "key": "v71-matematik-esit-yol-ortalama",
+      "id": 841515528,
+      "course": "Matematik",
+      "title": "Eşit yolların hızları neden doğrudan ortalanmaz?",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "file": "assets/lessons-v71/matematik-esit-yol-ortalama.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "522f2574a4356fc4be75ffe42cc86da93d1d84209353af6c3be54082eb706504"
+    },
+    {
+      "key": "v71-tip-saturasyon-kapasite",
+      "id": 378890718,
+      "course": "Tıp",
+      "title": "Dolu bağlanma oranı, toplam taşıma miktarı değildir",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "file": "assets/lessons-v71/tip-saturasyon-kapasite.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "20c0d04b3677a40dbe711849367cdf36ccd5125884b0358f9bbfda5b676accab"
+    },
+    {
+      "key": "v71-muzik-sarangi-ornek-istisna",
+      "id": 717880932,
+      "course": "Müzik",
+      "title": "Bir çalgı ailesinin her örneği aynı tel düzeninde değildir",
+      "source": "https://www.metmuseum.org/art/collection/search/500769",
+      "file": "assets/lessons-v71/muzik-sarangi-ornek-istisna.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "15c6b9604bf228d4c62230a44e68ad675baa1d4216c9d66e5b6b2065faa9c53d"
+    },
+    {
+      "key": "v71-mimari-jali-gecirgen-yuzey",
+      "id": 2380399918,
+      "course": "Mimari",
+      "title": "Duvarın açıklıkları da mekânı biçimlendirir",
+      "source": "https://www.metmuseum.org/art/collection/search/453261",
+      "file": "assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp",
+      "kind": "licensed-image",
+      "mediaSha256": "91ad9950f413727099d2d3188b86dd7949cb4f71596080d45b54a3fecafc83df"
+    },
+    {
+      "key": "v71-teknoloji-hamming-uzakligi",
+      "id": 1756377000,
+      "course": "Teknoloji",
+      "title": "Bir bit hatasını düzeltmek için kodlar arasında boşluk gerekir",
+      "source": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/1cc286051b660feded4d17650bd21d61_MIT6_02F12_chap05.pdf",
+      "file": "assets/lessons-v71/teknoloji-hamming-uzakligi.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c37ebaddf2c034a2b2192d292d4f4aeff20bf7b8120eafed8e8ca84f0d8503f8"
+    },
+    {
+      "key": "v71-ingilizce-even-if-though",
+      "id": 819146873,
+      "course": "İngilizce",
+      "title": "Even if: olasılık; even though: kabul edilen durum",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/even",
+      "file": "assets/lessons-v71/ingilizce-even-if-though.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "84e457b69cbd63add7fc8af927763714b9d8e4210286d42058987499f67b00ae"
+    }
+  ],
+  "reportingCatalog": [
+    {
+      "question_key": "v71-tarih-ostrakon-mektup",
+      "note_id": 1512831703,
+      "course": "Tarih",
+      "topic": "Çömlek parçası da mektup taşıyabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-cografya-dagitici-kollar",
+      "note_id": 2043878913,
+      "course": "Coğrafya",
+      "topic": "Deltada akarsu ağı kollara ayrılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-vatandaslik-yasama-guvenceleri",
+      "note_id": 1157686977,
+      "course": "Vatandaşlık",
+      "topic": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-muzecilik-renk-hedefi",
+      "note_id": 1743654232,
+      "course": "Müzecilik",
+      "topic": "Ekrandaki güzel renk, doğru kayıt demek değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-edebiyat-kolofon-mustensih",
+      "note_id": 691248137,
+      "course": "Edebiyat",
+      "topic": "Nüshayı yazan kişi, eserin yazarı olmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-psikoloji-batik-maliyet",
+      "note_id": 3854696784,
+      "course": "Psikoloji",
+      "topic": "Geçmiş emek, gelecekteki seçimi tek başına haklı çıkarmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-astronomi-hadley-lav-kanali",
+      "note_id": 3220583263,
+      "course": "Astronomi",
+      "topic": "Ay’daki her kıvrımlı kanal bir nehir yatağı değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-biyoloji-pnomatofor",
+      "note_id": 3330406855,
+      "course": "Biyoloji",
+      "topic": "Yukarı uzanan kökler oksijen alımına yardım eder",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-sanat-cok-kalipli-agac-baski",
+      "note_id": 2015480222,
+      "course": "Sanat",
+      "topic": "Üç ton, birden fazla baskı kalıbından gelebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-felsefe-olan-olmasi-gereken",
+      "note_id": 3936689653,
+      "course": "Felsefe",
+      "topic": "Olanı anlatmak, olması gerekeni tek başına kanıtlamaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-fizik-ince-film-renkleri",
+      "note_id": 819700483,
+      "course": "Fizik",
+      "topic": "Sabun filmindeki renklerin nedeni yalnız boya değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-kimya-adsorpsiyon-yuzey",
+      "note_id": 952451606,
+      "course": "Kimya",
+      "topic": "Yüzeyde tutulma ile hacme alınma farklıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-matematik-esit-yol-ortalama",
+      "note_id": 841515528,
+      "course": "Matematik",
+      "topic": "Eşit yolların hızları neden doğrudan ortalanmaz?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-tip-saturasyon-kapasite",
+      "note_id": 378890718,
+      "course": "Tıp",
+      "topic": "Dolu bağlanma oranı, toplam taşıma miktarı değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-muzik-sarangi-ornek-istisna",
+      "note_id": 717880932,
+      "course": "Müzik",
+      "topic": "Bir çalgı ailesinin her örneği aynı tel düzeninde değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-mimari-jali-gecirgen-yuzey",
+      "note_id": 2380399918,
+      "course": "Mimari",
+      "topic": "Duvarın açıklıkları da mekânı biçimlendirir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-teknoloji-hamming-uzakligi",
+      "note_id": 1756377000,
+      "course": "Teknoloji",
+      "topic": "Bir bit hatasını düzeltmek için kodlar arasında boşluk gerekir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v71-ingilizce-even-if-though",
+      "note_id": 819146873,
+      "course": "İngilizce",
+      "topic": "Even if: olasılık; even though: kabul edilen durum",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    }
+  ],
+  "productionSqlApplied": false
+}

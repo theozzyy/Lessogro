@@ -1,0 +1,858 @@
+[
+  {
+    "key": "v71-tarih-ostrakon-mektup",
+    "file": "assets/lessons-v71/tarih-ostrakon-mektup.webp",
+    "title": "Ostrakon with a Letter from Ananias to Priests",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Coptic; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/474850",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Coptic; dijital görüntü: The Metropolitan Museum of Art · Ostrakon with a Letter from Ananias to Priests · Rogers Fund, 1914 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1920,
+      2560
+    ],
+    "localSize": [
+      1200,
+      1600
+    ],
+    "originalSha256": "f3c0d9daa34ea585d75db5c89d6c56ea2cdd423a4fe30decc3548b0c05f73893",
+    "sha256": "74c3d310b6538f4d2a5bd812ede2a5d3623bf06caca08082205e544e26084b68",
+    "context": "Gerçek tarihî nesnenin müze fotoğrafı. Yazıtın Türkçe çevirisi görsele eklenmedi.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/474850",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/474850",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "abe6d17e1f6d6c2737420a0878956cf48c650c573cd3ba68dc38f74b17ecc4cc",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "f3c0d9daa34ea585d75db5c89d6c56ea2cdd423a4fe30decc3548b0c05f73893",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 1512831703,
+    "lessonTitle": "Çömlek parçası da mektup taşıyabilir",
+    "course": "Tarih",
+    "informationSource": "https://www.metmuseum.org/art/collection/search/474850",
+    "informationSources": [
+      "https://www.metmuseum.org/art/collection/search/474850"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-tarih-ostrakon-mektup"
+  },
+  {
+    "key": "v71-cografya-dagitici-kollar",
+    "file": "assets/lessons-v71/cografya-dagitici-kollar.webp",
+    "title": "Lena River Delta · Landsat 7 ETM+, 27 July 2000",
+    "provider": "NASA Earth Observatory / USGS",
+    "author": "USGS EROS Data Center Satellite Systems Branch",
+    "source": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+    "originalFileUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+    "license": "Public domain (USGS / U.S. government)",
+    "licenseUrl": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+    "credit": "USGS EROS Data Center Satellite Systems Branch · Lena River Delta · Landsat 7 ETM+, 27 July 2000 · Public domain (USGS / U.S. government)",
+    "usageTerms": "Kaynağın kendi kredi satırı USGS EROS’u belirtir. USGS kamu malı veri ve görsellerinin eğitim/ticari yayında çoğaltılmasına ilişkin koşullar ile NASA’nın editoryal kullanım şartları geçerlidir. Logo, kişi, reklam onayı veya kurum desteği gösterilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "satellite-image",
+    "fit": "contain",
+    "originalSize": [
+      3100,
+      3100
+    ],
+    "localSize": [
+      1600,
+      1600
+    ],
+    "originalSha256": "b61f361bf9f1dc64ed1664a498c68223d23b85b8a5d1dc899143598d48af59ce",
+    "sha256": "f699c6127b75c78f6ed44f0c699a6782af05c4ef8e8a53378090079067ba1293",
+    "context": "27 Temmuz 2000 Landsat 7 ETM+ verisi; kısa dalga kızılötesi, kızılötesi ve kırmızı bantlarla hazırlanmış yalancı renkli uydu görüntüsü.",
+    "evidence": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+        "checkedAt": "2026-10-21",
+        "basis": "İndirme bağlantısı, USGS EROS kredisi ve yalancı renkli ETM+ açıklaması resmî sayfada okundu."
+      },
+      {
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "checkedAt": "2026-10-21",
+        "basis": "Ticari yayınlarda editoryal kullanım, kaynak kredisi ve destek ima etmeme koşulları okundu."
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+        "finalUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "b61f361bf9f1dc64ed1664a498c68223d23b85b8a5d1dc899143598d48af59ce",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+        "checkedAt": "2026-10-21",
+        "basis": "Resmî USGS açıklaması, USGS üretimi bilgi/verilerin kamu malı ve izinsiz kullanılabilir olduğunu belirtir; üçüncü taraf eserlerdeki istisnalar korunur."
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 2043878913,
+    "lessonTitle": "Deltada akarsu ağı kollara ayrılabilir",
+    "course": "Coğrafya",
+    "informationSource": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+    "informationSources": [
+      "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-cografya-dagitici-kollar"
+  },
+  {
+    "key": "v71-vatandaslik-yasama-guvenceleri",
+    "file": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg",
+    "title": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "41318c749c97796b0080235c513700ad1a2dff6e792a93d6caf4af528d5c5129",
+    "context": "Madde 83’teki iki güvenceyi ayıran özgün kavram şeması; hukukî danışmanlık değildir.",
+    "informationSource": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 1157686977,
+    "lessonTitle": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir",
+    "course": "Vatandaşlık",
+    "informationSources": [
+      "https://anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-vatandaslik-yasama-guvenceleri"
+  },
+  {
+    "key": "v71-muzecilik-renk-hedefi",
+    "file": "assets/lessons-v71/muzecilik-renk-hedefi.svg",
+    "title": "Ekrandaki güzel renk, doğru kayıt demek değildir",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/muzecilik-renk-hedefi.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Ekrandaki güzel renk, doğru kayıt demek değildir · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "27e194bd87aff529a7100db23b55aea4d5e05b5813ddbcfc61776296f19f38b0",
+    "context": "Özgün açıklayıcı çizim. Ticari bir renk kartelasının kopyası veya ölçüm standardı değildir.",
+    "informationSource": "https://www.digitizationguidelines.gov/guidelines/digitize-technical.html",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://www.digitizationguidelines.gov/guidelines/digitize-technical.html",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 1743654232,
+    "lessonTitle": "Ekrandaki güzel renk, doğru kayıt demek değildir",
+    "course": "Müzecilik",
+    "informationSources": [
+      "https://www.digitizationguidelines.gov/guidelines/digitize-technical.html",
+      "https://www.digitizationguidelines.gov/guidelines/digitize-technical-resources.html"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-muzecilik-renk-hedefi"
+  },
+  {
+    "key": "v71-edebiyat-kolofon-mustensih",
+    "file": "assets/lessons-v71/edebiyat-kolofon-mustensih.webp",
+    "title": "Colophon Page from Iskandarnama Manuscript",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Abu Turab Mun'im al-Din; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/453391",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Abu Turab Mun'im al-Din; dijital görüntü: The Metropolitan Museum of Art · Colophon Page from Iskandarnama Manuscript · Bequest of Adrienne Minassian, 1994 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1650,
+      1703
+    ],
+    "localSize": [
+      1550,
+      1600
+    ],
+    "originalSha256": "8e167cfc7ae39f7988dd55afd6c071b21962020badef9e2f39945ee516b47c3c",
+    "sha256": "9467fee5729ae8ec0f73dd0d748b83a874288254a31507d948d361f5fd53ca34",
+    "context": "Gerçek yazma sayfasının müze fotoğrafı. Katalog: hattat Abu Turab Mun’im al-Din, 912 H / 1507.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453391",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453391",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "bccdf780d9d22d23a0e7f456eeeaca5d83f2abeec8dc55857101a7256eeaab34",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "8e167cfc7ae39f7988dd55afd6c071b21962020badef9e2f39945ee516b47c3c",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 691248137,
+    "lessonTitle": "Nüshayı yazan kişi, eserin yazarı olmayabilir",
+    "course": "Edebiyat",
+    "informationSource": "https://www.metmuseum.org/art/collection/search/453391",
+    "informationSources": [
+      "https://www.metmuseum.org/art/collection/search/453391",
+      "https://assets.press.princeton.edu/chapters/s10430.pdf"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-edebiyat-kolofon-mustensih"
+  },
+  {
+    "key": "v71-psikoloji-batik-maliyet",
+    "file": "assets/lessons-v71/psikoloji-batik-maliyet.svg",
+    "title": "Geçmiş emek, gelecekteki seçimi tek başına haklı çıkarmaz",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/psikoloji-batik-maliyet.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Geçmiş emek, gelecekteki seçimi tek başına haklı çıkarmaz · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "476173812302ada3acb341b7267a5bd0faf453cb0d666b327192654bdfb9ff09",
+    "context": "Kurgusal karar örneğini gösteren özgün şema; bir deneyin verisi değildir.",
+    "informationSource": "https://www.sciencedirect.com/science/article/pii/0749597885900494",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/0749597885900494",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 3854696784,
+    "lessonTitle": "Geçmiş emek, gelecekteki seçimi tek başına haklı çıkarmaz",
+    "course": "Psikoloji",
+    "informationSources": [
+      "https://www.sciencedirect.com/science/article/pii/0749597885900494",
+      "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-psikoloji-batik-maliyet"
+  },
+  {
+    "key": "v71-astronomi-hadley-lav-kanali",
+    "file": "assets/lessons-v71/astronomi-hadley-lav-kanali.svg",
+    "title": "Ay’daki her kıvrımlı kanal bir nehir yatağı değildir",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/astronomi-hadley-lav-kanali.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Ay’daki her kıvrımlı kanal bir nehir yatağı değildir · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "ddb367ad7b4d0c608af23b7c39b375ccdd9a40be6ba833eacc9a74ab1ac2666e",
+    "context": "Lav akışı ve kanal ilişkisini anlatan özgün, ölçekli olmayan şema; Hadley Rille’in topografik ölçümü değildir.",
+    "informationSource": "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 3220583263,
+    "lessonTitle": "Ay’daki her kıvrımlı kanal bir nehir yatağı değildir",
+    "course": "Astronomi",
+    "informationSources": [
+      "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-astronomi-hadley-lav-kanali"
+  },
+  {
+    "key": "v71-biyoloji-pnomatofor",
+    "file": "assets/lessons-v71/biyoloji-pnomatofor.webp",
+    "title": "Black Mangrove Pneumatophores - Flickr - treegrow.jpg",
+    "provider": "Wikimedia Commons",
+    "author": "Katja Schulz from Washington, D. C., USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+    "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Katja Schulz from Washington, D. C., USA · Black Mangrove Pneumatophores - Flickr - treegrow.jpg · CC BY 2.0",
+    "usageTerms": "CC BY, ticari uygulamada çoğaltma ve dağıtıma izin verir. Yazar, eser adı, kaynak ve lisans bağlantısı gösterilir; dosya dönüşümü belirtilir. Ek DRM/lisans kısıtlaması uygulanmaz, yazar desteği ima edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      4000,
+      3000
+    ],
+    "localSize": [
+      1600,
+      1200
+    ],
+    "originalSha256": "efcefafaf17af0dfe3563c328046ab0d10ddd6b7df4c85cdcf92faaae6b44018",
+    "sha256": "07a51f92c6d054d692ef6b7a1e7fd5bfb0afafcb80e1dc00d7f74f64e42072f3",
+    "context": "Gerçek fotoğraf: Avicennia germinans pnömatoforları, Celestún, Meksika. Fotoğraf: Katja Schulz.",
+    "evidence": [
+      {
+        "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ABlack+Mangrove+Pneumatophores+-+Flickr+-+treegrow.jpg",
+        "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ABlack+Mangrove+Pneumatophores+-+Flickr+-+treegrow.jpg",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "sha256": "41334da72201b14033dd1dc20157321597b5777f9820c160012e7a7bc5f8bace",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+        "checkedAt": "2026-10-21",
+        "basis": "Dosyanın kendi sayfasındaki lisans, yazar, kaynak ve değişiklik şartları ayrıca okundu."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "efcefafaf17af0dfe3563c328046ab0d10ddd6b7df4c85cdcf92faaae6b44018",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 3330406855,
+    "lessonTitle": "Yukarı uzanan kökler oksijen alımına yardım eder",
+    "course": "Biyoloji",
+    "informationSource": "https://sanctuaries.noaa.gov/pgallery/pgflorida/habitats/habitats_4.html",
+    "informationSources": [
+      "https://sanctuaries.noaa.gov/pgallery/pgflorida/habitats/habitats_4.html",
+      "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-biyoloji-pnomatofor"
+  },
+  {
+    "key": "v71-sanat-cok-kalipli-agac-baski",
+    "file": "assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp",
+    "title": "Landscape with Seated Couple",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Hendrick Goltzius; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/360243",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Hendrick Goltzius; dijital görüntü: The Metropolitan Museum of Art · Landscape with Seated Couple · Rogers Fund, 1922 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1648,
+      1276
+    ],
+    "localSize": [
+      1600,
+      1239
+    ],
+    "originalSha256": "0684f12ea0d69428ceaa4ff934a6e6112cdc3d5e4c47d7e10bbaa87d7ede2f3e",
+    "sha256": "50aa1ed35b52d94dbd7022f59df7bab4064ed8c77bf365343d9a04aaada4a87b",
+    "context": "Gerçek tarihî baskının müze görüntüsü. Hendrick Goltzius, Landscape with Seated Couple, 1595 sonrası; üç ahşap kalıp.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/360243",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/360243",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "0ab21bd11f0145b7c384d654fafdfe47785a5b9f9379fd354b2ff91a5a71e833",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "0684f12ea0d69428ceaa4ff934a6e6112cdc3d5e4c47d7e10bbaa87d7ede2f3e",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 2015480222,
+    "lessonTitle": "Üç ton, birden fazla baskı kalıbından gelebilir",
+    "course": "Sanat",
+    "informationSource": "https://www.metmuseum.org/art/collection/search/360243",
+    "informationSources": [
+      "https://www.metmuseum.org/art/collection/search/360243"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-sanat-cok-kalipli-agac-baski"
+  },
+  {
+    "key": "v71-felsefe-olan-olmasi-gereken",
+    "file": "assets/lessons-v71/felsefe-olan-olmasi-gereken.svg",
+    "title": "Olanı anlatmak, olması gerekeni tek başına kanıtlamaz",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/felsefe-olan-olmasi-gereken.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Olanı anlatmak, olması gerekeni tek başına kanıtlamaz · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "cca91145c8161fb58cb8caedc0e4857ff32bf9ea07799ac9ca0eb4dfc227f45b",
+    "context": "Betimleyici öncül ile normatif sonuç arasındaki gerekçe boşluğunu gösteren özgün mantık şeması.",
+    "informationSource": "https://plato.stanford.edu/entries/hume-moral/#IsOug",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://plato.stanford.edu/entries/hume-moral/#IsOug",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 3936689653,
+    "lessonTitle": "Olanı anlatmak, olması gerekeni tek başına kanıtlamaz",
+    "course": "Felsefe",
+    "informationSources": [
+      "https://plato.stanford.edu/entries/hume-moral/#IsOug"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-felsefe-olan-olmasi-gereken"
+  },
+  {
+    "key": "v71-fizik-ince-film-renkleri",
+    "file": "assets/lessons-v71/fizik-ince-film-renkleri.webp",
+    "title": "Soap Film.jpg",
+    "provider": "Wikimedia Commons",
+    "author": "KarlGaff",
+    "source": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+    "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "KarlGaff · Soap Film.jpg · CC BY 4.0",
+    "usageTerms": "CC BY, ticari uygulamada çoğaltma ve dağıtıma izin verir. Yazar, eser adı, kaynak ve lisans bağlantısı gösterilir; dosya dönüşümü belirtilir. Ek DRM/lisans kısıtlaması uygulanmaz, yazar desteği ima edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      3976,
+      2652
+    ],
+    "localSize": [
+      1600,
+      1067
+    ],
+    "originalSha256": "4270a2ac7081aec0489e540e30073466667b1a5df71b9a53977d786afe0040d0",
+    "sha256": "f16bef3a426642d07ff90b98761b073d5db3160e5c00e3b6be1f95814b914ade",
+    "context": "Gerçek sabun filmi fotoğrafı: KarlGaff, 2025. Bir simülasyon veya yapay zekâ görseli değildir.",
+    "evidence": [
+      {
+        "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ASoap+Film.jpg",
+        "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ASoap+Film.jpg",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "sha256": "0fe63b21ea6438b7bc442eca5302fbdb32ec9df35aafedb9aa6e1e135627f23b",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+        "checkedAt": "2026-10-21",
+        "basis": "Dosyanın kendi sayfasındaki lisans, yazar, kaynak ve değişiklik şartları ayrıca okundu."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "4270a2ac7081aec0489e540e30073466667b1a5df71b9a53977d786afe0040d0",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 819700483,
+    "lessonTitle": "Sabun filmindeki renklerin nedeni yalnız boya değildir",
+    "course": "Fizik",
+    "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films",
+    "informationSources": [
+      "https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films",
+      "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-fizik-ince-film-renkleri"
+  },
+  {
+    "key": "v71-kimya-adsorpsiyon-yuzey",
+    "file": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg",
+    "title": "Yüzeyde tutulma ile hacme alınma farklıdır",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Yüzeyde tutulma ile hacme alınma farklıdır · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "8e90c9328453096a4cb2dbbc4f264375b49c9c2d7fcb305a6b96bff947e533d9",
+    "context": "Ara yüzey ve hacim ayrımını gösteren özgün tanecik şeması; gerçek mikroskop görüntüsü değildir.",
+    "informationSource": "https://goldbook.iupac.org/terms/view/S05769",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://goldbook.iupac.org/terms/view/S05769",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 952451606,
+    "lessonTitle": "Yüzeyde tutulma ile hacme alınma farklıdır",
+    "course": "Kimya",
+    "informationSources": [
+      "https://goldbook.iupac.org/terms/view/S05769",
+      "https://goldbook.iupac.org/terms/view/A00155"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-kimya-adsorpsiyon-yuzey"
+  },
+  {
+    "key": "v71-matematik-esit-yol-ortalama",
+    "file": "assets/lessons-v71/matematik-esit-yol-ortalama.svg",
+    "title": "Eşit yolların hızları neden doğrudan ortalanmaz?",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/matematik-esit-yol-ortalama.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Eşit yolların hızları neden doğrudan ortalanmaz? · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "522f2574a4356fc4be75ffe42cc86da93d1d84209353af6c3be54082eb706504",
+    "context": "Özgün sayısal örnek; eşit yol parçaları farklı sürelerle eşleştirilir. Gerçek araç ölçümü değildir.",
+    "informationSource": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 841515528,
+    "lessonTitle": "Eşit yolların hızları neden doğrudan ortalanmaz?",
+    "course": "Matematik",
+    "informationSources": [
+      "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-matematik-esit-yol-ortalama"
+  },
+  {
+    "key": "v71-tip-saturasyon-kapasite",
+    "file": "assets/lessons-v71/tip-saturasyon-kapasite.svg",
+    "title": "Dolu bağlanma oranı, toplam taşıma miktarı değildir",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/tip-saturasyon-kapasite.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Dolu bağlanma oranı, toplam taşıma miktarı değildir · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "20c0d04b3677a40dbe711849367cdf36ccd5125884b0358f9bbfda5b676accab",
+    "context": "Şematik bağlanma yerleri: iki grupta aynı yüzde, farklı toplam. Kan tahlili veya klinik eşik gösterilmez.",
+    "informationSource": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 378890718,
+    "lessonTitle": "Dolu bağlanma oranı, toplam taşıma miktarı değildir",
+    "course": "Tıp",
+    "informationSources": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-tip-saturasyon-kapasite"
+  },
+  {
+    "key": "v71-muzik-sarangi-ornek-istisna",
+    "file": "assets/lessons-v71/muzik-sarangi-ornek-istisna.webp",
+    "title": "Sarangi",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Indian (Gujarat); dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/500769",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Indian (Gujarat); dijital görüntü: The Metropolitan Museum of Art · Sarangi · The Crosby Brown Collection of Musical Instruments, 1889 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1500,
+      1872
+    ],
+    "localSize": [
+      1282,
+      1600
+    ],
+    "originalSha256": "63c259d1ec228cccf11c51acfb1a95bcfd46a3ff52b5bfcbb729d934d3774ddd",
+    "sha256": "15c6b9604bf228d4c62230a44e68ad675baa1d4216c9d66e5b6b2065faa9c53d",
+    "context": "Gerçek tarihî çalgının müze fotoğrafı. Katalog, bu örnekte sempatik tellerin bulunmadığını açıkça belirtir.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/500769",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/500769",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "ebeac63593a3e9ef445a52e2585a46f6d8c3b3bbd2da76a2b83dfe31c560cb10",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "63c259d1ec228cccf11c51acfb1a95bcfd46a3ff52b5bfcbb729d934d3774ddd",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 717880932,
+    "lessonTitle": "Bir çalgı ailesinin her örneği aynı tel düzeninde değildir",
+    "course": "Müzik",
+    "informationSource": "https://www.metmuseum.org/art/collection/search/500769",
+    "informationSources": [
+      "https://www.metmuseum.org/art/collection/search/500769"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-muzik-sarangi-ornek-istisna"
+  },
+  {
+    "key": "v71-mimari-jali-gecirgen-yuzey",
+    "file": "assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp",
+    "title": "Pierced Window Screen (Jali)",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Üretici kayıtta belirtilmemiş; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/453261",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Üretici kayıtta belirtilmemiş; dijital görüntü: The Metropolitan Museum of Art · Pierced Window Screen (Jali) · Edward Pearce Casey Fund, 1985 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      2511,
+      4000
+    ],
+    "localSize": [
+      1004,
+      1600
+    ],
+    "originalSha256": "84172b5ff89881f3eefcaa5ec3fe2af0870c8d850260dc679ae47f6ff1d5cd72",
+    "sha256": "91ad9950f413727099d2d3188b86dd7949cb4f71596080d45b54a3fecafc83df",
+    "context": "Gerçek oyma mermer mimari elemanın müze fotoğrafı; erken 17. yüzyıl, Hindistan’a atfedilir.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453261",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453261",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "abe5b8f616d012f92c14fe6a024d689337789c3b0d107fc485c96d13d8cfabdb",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "84172b5ff89881f3eefcaa5ec3fe2af0870c8d850260dc679ae47f6ff1d5cd72",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı.",
+    "lessonId": 2380399918,
+    "lessonTitle": "Duvarın açıklıkları da mekânı biçimlendirir",
+    "course": "Mimari",
+    "informationSource": "https://www.metmuseum.org/art/collection/search/453261",
+    "informationSources": [
+      "https://www.metmuseum.org/art/collection/search/453261"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-mimari-jali-gecirgen-yuzey"
+  },
+  {
+    "key": "v71-teknoloji-hamming-uzakligi",
+    "file": "assets/lessons-v71/teknoloji-hamming-uzakligi.svg",
+    "title": "Bir bit hatasını düzeltmek için kodlar arasında boşluk gerekir",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/teknoloji-hamming-uzakligi.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Bir bit hatasını düzeltmek için kodlar arasında boşluk gerekir · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "c37ebaddf2c034a2b2192d292d4f4aeff20bf7b8120eafed8e8ca84f0d8503f8",
+    "context": "Özgün 3 bit tekrar kodu örneği: 000 ve 111, tek bit hata komşulukları çakışmaz. Genel kodlar yalnız bu iki sözcükten oluşmak zorunda değildir.",
+    "informationSource": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/1cc286051b660feded4d17650bd21d61_MIT6_02F12_chap05.pdf",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/1cc286051b660feded4d17650bd21d61_MIT6_02F12_chap05.pdf",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 1756377000,
+    "lessonTitle": "Bir bit hatasını düzeltmek için kodlar arasında boşluk gerekir",
+    "course": "Teknoloji",
+    "informationSources": [
+      "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/1cc286051b660feded4d17650bd21d61_MIT6_02F12_chap05.pdf"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-teknoloji-hamming-uzakligi"
+  },
+  {
+    "key": "v71-ingilizce-even-if-though",
+    "file": "assets/lessons-v71/ingilizce-even-if-though.svg",
+    "title": "Even if: olasılık; even though: kabul edilen durum",
+    "provider": "KonuPik özgün kod çizimi",
+    "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+    "source": "assets/lessons-v71/ingilizce-even-if-though.svg",
+    "originalFileUrl": null,
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+    "credit": "Even if: olasılık; even though: kabul edilen durum · KonuPik özgün SVG çizimi",
+    "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+    "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "original-diagram",
+    "fit": "contain",
+    "sha256": "84e457b69cbd63add7fc8af927763714b9d8e4210286d42058987499f67b00ae",
+    "context": "Özgün dilbilgisi şeması ve özgün İngilizce örnekler; üçüncü taraf ders görseli kopyalanmadı.",
+    "informationSource": "https://dictionary.cambridge.org/grammar/british-grammar/even",
+    "realPhoto": false,
+    "evidence": [
+      {
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/even",
+        "checkedAt": "2026-10-21",
+        "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+      }
+    ],
+    "lessonId": 819146873,
+    "lessonTitle": "Even if: olasılık; even though: kabul edilen durum",
+    "course": "İngilizce",
+    "informationSources": [
+      "https://dictionary.cambridge.org/grammar/british-grammar/even"
+    ],
+    "inventoryUrl": "gorsel-lisanslari-v71.html#v71-ingilizce-even-if-though"
+  }
+]

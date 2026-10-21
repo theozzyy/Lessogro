@@ -1,0 +1,89 @@
+{
+  "objectID": 453391,
+  "isHighlight": false,
+  "accessionNumber": "1997.296a, b",
+  "accessionYear": "1997",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/sf1997-296ab.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/is/original/264447_1997.296.A,B.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/sf1997-296a.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/sf1997-296b.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 132763,
+      "role": "Calligrapher",
+      "name": "Abu Turab Mun&#39;im al-Din",
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": ""
+    }
+  ],
+  "department": "Islamic Art",
+  "objectName": "Folio from a non-illustrated manuscript",
+  "title": "Colophon Page from Iskandarnama Manuscript",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Calligrapher",
+  "artistPrefix": "",
+  "artistDisplayName": "Abu Turab Mun'im al-Din",
+  "artistDisplayBio": "Iranian",
+  "artistSuffix": "",
+  "artistAlphaSort": "Mun'im al-Din Abu Turab",
+  "artistNationality": "Iranian",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "dated 912 AH/1507 CE",
+  "objectBeginDate": 1506,
+  "objectEndDate": 1508,
+  "medium": "Ink, opaque watercolor, and gold on paper",
+  "dimensions": "",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "b",
+      "elementMeasurements": {
+        "Height": 28.2,
+        "Width": 15.5
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "a",
+      "elementMeasurements": {
+        "Height": 28.2,
+        "Width": 15.2
+      }
+    }
+  ],
+  "creditLine": "Bequest of Adrienne Minassian, 1994",
+  "geographyType": "Attributed to",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Iran",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Codices",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-01-21T04:52:24.343Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/453391",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

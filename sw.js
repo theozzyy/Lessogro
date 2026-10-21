@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'konupik-v69';
+const CACHE = 'konupik-v71';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -206,6 +206,9 @@ SHELL.push('unique-media-v62.js','unique-media-v63.js','unique-media-v64.js','sa
 SHELL.push('unique-media-v60.js','gorsel-lisanslari-v60.html','ORIGINAL-DIAGRAMS-V60.html','media-unique-v60.json');
 SHELL.push('licensed-media-v59.js','gorsel-lisanslari-v59.html','media-license-inventory-v59.json','assets/video-v59/inventory.json');
 
+// FEED_V71_ASSETS: yalnız bu grubun yerel, sürümlü varlıkları.
+SHELL.push(...["extra-facts-v71.js","unique-media-v71.js","media-license-inventory-v71.json","gorsel-lisanslari-v71.html","ORIGINAL-DIAGRAMS-V71.html","assets/lessons-v71/tarih-ostrakon-mektup.webp","assets/lessons-v71/cografya-dagitici-kollar.webp","assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg","assets/lessons-v71/muzecilik-renk-hedefi.svg","assets/lessons-v71/edebiyat-kolofon-mustensih.webp","assets/lessons-v71/psikoloji-batik-maliyet.svg","assets/lessons-v71/astronomi-hadley-lav-kanali.svg","assets/lessons-v71/biyoloji-pnomatofor.webp","assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp","assets/lessons-v71/felsefe-olan-olmasi-gereken.svg","assets/lessons-v71/fizik-ince-film-renkleri.webp","assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg","assets/lessons-v71/matematik-esit-yol-ortalama.svg","assets/lessons-v71/tip-saturasyon-kapasite.svg","assets/lessons-v71/muzik-sarangi-ornek-istisna.webp","assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp","assets/lessons-v71/teknoloji-hamming-uzakligi.svg","assets/lessons-v71/ingilizce-even-if-though.svg"]);
+
 self.addEventListener('install', event => {
     self.skipWaiting();
     event.waitUntil(
@@ -267,6 +270,20 @@ self.addEventListener('fetch', event => {
                 return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>KonuPik</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>KonuPik</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
             } finally {clearTimeout(timer);}
         })());
+        return;
+    }
+    // Yerel V71 dosyaları önbellekten de okunabilir; uzak görsel isteklerine dokunma.
+    if (url.origin === self.location.origin && url.pathname.startsWith(new URL('assets/lessons-v71/', self.registration.scope).pathname)) {
+        event.respondWith(caches.open(CACHE).then(async cache => {
+            const stored = await cache.match(req);
+            if (stored) return stored;
+            const response = await fetch(req);
+            if (response.ok && response.type === 'basic') {
+                const copy = response.clone();
+                event.waitUntil(cache.put(req, copy).catch(() => {}));
+            }
+            return response;
+        }));
         return;
     }
     const shellImage = /\/(?:mascot-owl|inkwell-pair|apple-touch-icon|icon-192|icon-512|maskable-192|maskable-512|favicon-16|favicon-32)\.png$/i.test(url.pathname);

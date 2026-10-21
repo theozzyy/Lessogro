@@ -1,0 +1,29 @@
+{
+  "key": "v71-vatandaslik-yasama-guvenceleri",
+  "file": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg",
+  "title": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir",
+  "provider": "KonuPik özgün kod çizimi",
+  "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+  "source": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg",
+  "originalFileUrl": null,
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+  "credit": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+  "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "original-diagram",
+  "fit": "contain",
+  "sha256": "41318c749c97796b0080235c513700ad1a2dff6e792a93d6caf4af528d5c5129",
+  "context": "Madde 83’teki iki güvenceyi ayıran özgün kavram şeması; hukukî danışmanlık değildir.",
+  "informationSource": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+  "realPhoto": false,
+  "evidence": [
+    {
+      "url": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "checkedAt": "2026-10-21",
+      "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+    }
+  ]
+}

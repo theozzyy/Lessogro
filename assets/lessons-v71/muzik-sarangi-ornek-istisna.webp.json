@@ -1,0 +1,53 @@
+{
+  "key": "v71-muzik-sarangi-ornek-istisna",
+  "file": "assets/lessons-v71/muzik-sarangi-ornek-istisna.webp",
+  "title": "Sarangi",
+  "provider": "The Metropolitan Museum of Art",
+  "author": "Indian (Gujarat); dijital görüntü: The Metropolitan Museum of Art",
+  "source": "https://www.metmuseum.org/art/collection/search/500769",
+  "originalFileUrl": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+  "license": "CC0 1.0 / Public Domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Indian (Gujarat); dijital görüntü: The Metropolitan Museum of Art · Sarangi · The Crosby Brown Collection of Musical Instruments, 1889 · CC0 1.0 / Public Domain",
+  "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    1500,
+    1872
+  ],
+  "localSize": [
+    1282,
+    1600
+  ],
+  "originalSha256": "63c259d1ec228cccf11c51acfb1a95bcfd46a3ff52b5bfcbb729d934d3774ddd",
+  "sha256": "15c6b9604bf228d4c62230a44e68ad675baa1d4216c9d66e5b6b2065faa9c53d",
+  "context": "Gerçek tarihî çalgının müze fotoğrafı. Katalog, bu örnekte sempatik tellerin bulunmadığını açıkça belirtir.",
+  "evidence": [
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/500769",
+      "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/500769",
+      "status": 200,
+      "contentType": "application/json",
+      "sha256": "ebeac63593a3e9ef445a52e2585a46f6d8c3b3bbd2da76a2b83dfe31c560cb10",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "checkedAt": "2026-10-21",
+      "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+      "finalUrl": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "63c259d1ec228cccf11c51acfb1a95bcfd46a3ff52b5bfcbb729d934d3774ddd",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

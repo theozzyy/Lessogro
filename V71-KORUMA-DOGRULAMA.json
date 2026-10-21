@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-21",
+  "baseline": "V70 / GitHub main b26ec4a45aac0c52f61f4213003eff8b92f9df29",
+  "oldFactsPreserved": 2585,
+  "oldAssessableQuestionsPreserved": 2585,
+  "newFeedOnlyRecords": 18,
+  "newAssessableQuestions": 0,
+  "newTests": 0,
+  "oldTestUnitsPreserved": true,
+  "oldQuizPoolAndOrderPreserved": true,
+  "oldCardTextAndIdsPreserved": true,
+  "changedExistingSourceFiles": [
+    "AGENTS.md",
+    "index.html",
+    "sw.js",
+    "tools/audit-content.cjs"
+  ],
+  "unchangedBehaviorFiles": [
+    "app.js",
+    "feed-reading.js",
+    "feed-reading.css",
+    "FEED-READING-CONTRACT.md",
+    "style.css",
+    "responsive.css",
+    "cloze.js",
+    "learning-path.js",
+    "account-sync.js",
+    "backend-league.js",
+    "league.js"
+  ],
+  "assetReview": {
+    "date": "2026-10-21",
+    "baselineFilesDecodedOrParsed": 1585,
+    "baselineUnreadableOrPlaceholder": [],
+    "oldPhotosCompared": 216,
+    "newPhotosCompared": 8,
+    "perceptualNearDuplicateCandidates": [],
+    "scope": "File decoding/XML parsing and dHash at full image plus 90/80/70 percent centre crops. Candidate screen, not a guarantee of visual uniqueness, semantic match, or historical rights."
+  },
+  "production": {
+    "supabaseWrites": 0,
+    "newCatalogRowsApplied": 0,
+    "existingCatalogRowsRead": 2585,
+    "sqlPrepared": "V71-KESFET-KATALOG.sql",
+    "note": "Yeni Keşfet kartları kaynak modüllerinden gösterilir; gösterim için SQL gerekmez. Mevcut V67 bildirim hedefi ve hesap etkinliği/günlük seri kaydı yeni kimlikleri mevcut account_questions tablosundan doğrular. Hazırlanan SQL uygulanmadan yeni kartların bu sunucu işlemleri INVALID_TARGET/INVALID_ACTIVITY dönebilir. Test/ödül kataloglarına yeni kayıt eklenmez.",
+    "schemaReadOnlyVerifiedAt": "2026-10-21",
+    "feedOnlyEmptyAnswersAllowed": true
+  },
+  "limits": [
+    "Kaynak dosyası ve kayıt denetimi, bütün tarihsel teliflerin bağımsız onayı değildir.",
+    "Akışın ortak davranış dosyaları aynı kaldı; bu görevde yeni UI test çerçevesi veya yeni test eklenmedi.",
+    "Canlı siteye dağıtım, GitHub aktarımı, AAB üretimi veya fiziksel Android cihaz kontrolü yapılmadı.",
+    "Yeni mobil etkileşim testi veya tam test takımı çalıştırılmadı; bu görevde istenen içerik/görsel denetimi ve JS sözdizimi kontrolü yapıldı.",
+    "Yeni mobil etkileşim testi veya tam test takımı çalıştırılmadı; bu görevde istenen içerik/görsel denetimi ve JS sözdizimi kontrolü yapıldı."
+  ]
+}

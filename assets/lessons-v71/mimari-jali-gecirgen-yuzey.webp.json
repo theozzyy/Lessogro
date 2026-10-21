@@ -1,0 +1,53 @@
+{
+  "key": "v71-mimari-jali-gecirgen-yuzey",
+  "file": "assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp",
+  "title": "Pierced Window Screen (Jali)",
+  "provider": "The Metropolitan Museum of Art",
+  "author": "Üretici kayıtta belirtilmemiş; dijital görüntü: The Metropolitan Museum of Art",
+  "source": "https://www.metmuseum.org/art/collection/search/453261",
+  "originalFileUrl": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+  "license": "CC0 1.0 / Public Domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Üretici kayıtta belirtilmemiş; dijital görüntü: The Metropolitan Museum of Art · Pierced Window Screen (Jali) · Edward Pearce Casey Fund, 1985 · CC0 1.0 / Public Domain",
+  "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    2511,
+    4000
+  ],
+  "localSize": [
+    1004,
+    1600
+  ],
+  "originalSha256": "84172b5ff89881f3eefcaa5ec3fe2af0870c8d850260dc679ae47f6ff1d5cd72",
+  "sha256": "91ad9950f413727099d2d3188b86dd7949cb4f71596080d45b54a3fecafc83df",
+  "context": "Gerçek oyma mermer mimari elemanın müze fotoğrafı; erken 17. yüzyıl, Hindistan’a atfedilir.",
+  "evidence": [
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453261",
+      "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453261",
+      "status": 200,
+      "contentType": "application/json",
+      "sha256": "abe5b8f616d012f92c14fe6a024d689337789c3b0d107fc485c96d13d8cfabdb",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "checkedAt": "2026-10-21",
+      "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+      "finalUrl": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "84172b5ff89881f3eefcaa5ec3fe2af0870c8d850260dc679ae47f6ff1d5cd72",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

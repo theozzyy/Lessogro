@@ -1,0 +1,55 @@
+{
+  "key": "v71-cografya-dagitici-kollar",
+  "file": "assets/lessons-v71/cografya-dagitici-kollar.webp",
+  "title": "Lena River Delta · Landsat 7 ETM+, 27 July 2000",
+  "provider": "NASA Earth Observatory / USGS",
+  "author": "USGS EROS Data Center Satellite Systems Branch",
+  "source": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+  "originalFileUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+  "license": "Public domain (USGS / U.S. government)",
+  "licenseUrl": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+  "credit": "USGS EROS Data Center Satellite Systems Branch · Lena River Delta · Landsat 7 ETM+, 27 July 2000 · Public domain (USGS / U.S. government)",
+  "usageTerms": "Kaynağın kendi kredi satırı USGS EROS’u belirtir. USGS kamu malı veri ve görsellerinin eğitim/ticari yayında çoğaltılmasına ilişkin koşullar ile NASA’nın editoryal kullanım şartları geçerlidir. Logo, kişi, reklam onayı veya kurum desteği gösterilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "satellite-image",
+  "fit": "contain",
+  "originalSize": [
+    3100,
+    3100
+  ],
+  "localSize": [
+    1600,
+    1600
+  ],
+  "originalSha256": "b61f361bf9f1dc64ed1664a498c68223d23b85b8a5d1dc899143598d48af59ce",
+  "sha256": "f699c6127b75c78f6ed44f0c699a6782af05c4ef8e8a53378090079067ba1293",
+  "context": "27 Temmuz 2000 Landsat 7 ETM+ verisi; kısa dalga kızılötesi, kızılötesi ve kırmızı bantlarla hazırlanmış yalancı renkli uydu görüntüsü.",
+  "evidence": [
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+      "checkedAt": "2026-10-21",
+      "basis": "İndirme bağlantısı, USGS EROS kredisi ve yalancı renkli ETM+ açıklaması resmî sayfada okundu."
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "checkedAt": "2026-10-21",
+      "basis": "Ticari yayınlarda editoryal kullanım, kaynak kredisi ve destek ima etmeme koşulları okundu."
+    },
+    {
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+      "finalUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "b61f361bf9f1dc64ed1664a498c68223d23b85b8a5d1dc899143598d48af59ce",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+      "checkedAt": "2026-10-21",
+      "basis": "Resmî USGS açıklaması, USGS üretimi bilgi/verilerin kamu malı ve izinsiz kullanılabilir olduğunu belirtir; üçüncü taraf eserlerdeki istisnalar korunur."
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

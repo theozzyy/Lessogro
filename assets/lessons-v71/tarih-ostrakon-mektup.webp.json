@@ -1,0 +1,53 @@
+{
+  "key": "v71-tarih-ostrakon-mektup",
+  "file": "assets/lessons-v71/tarih-ostrakon-mektup.webp",
+  "title": "Ostrakon with a Letter from Ananias to Priests",
+  "provider": "The Metropolitan Museum of Art",
+  "author": "Coptic; dijital görüntü: The Metropolitan Museum of Art",
+  "source": "https://www.metmuseum.org/art/collection/search/474850",
+  "originalFileUrl": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+  "license": "CC0 1.0 / Public Domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Coptic; dijital görüntü: The Metropolitan Museum of Art · Ostrakon with a Letter from Ananias to Priests · Rogers Fund, 1914 · CC0 1.0 / Public Domain",
+  "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    1920,
+    2560
+  ],
+  "localSize": [
+    1200,
+    1600
+  ],
+  "originalSha256": "f3c0d9daa34ea585d75db5c89d6c56ea2cdd423a4fe30decc3548b0c05f73893",
+  "sha256": "74c3d310b6538f4d2a5bd812ede2a5d3623bf06caca08082205e544e26084b68",
+  "context": "Gerçek tarihî nesnenin müze fotoğrafı. Yazıtın Türkçe çevirisi görsele eklenmedi.",
+  "evidence": [
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/474850",
+      "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/474850",
+      "status": 200,
+      "contentType": "application/json",
+      "sha256": "abe6d17e1f6d6c2737420a0878956cf48c650c573cd3ba68dc38f74b17ecc4cc",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "checkedAt": "2026-10-21",
+      "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+      "finalUrl": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "f3c0d9daa34ea585d75db5c89d6c56ea2cdd423a4fe30decc3548b0c05f73893",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

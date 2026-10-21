@@ -1,0 +1,53 @@
+{
+  "key": "v71-biyoloji-pnomatofor",
+  "file": "assets/lessons-v71/biyoloji-pnomatofor.webp",
+  "title": "Black Mangrove Pneumatophores - Flickr - treegrow.jpg",
+  "provider": "Wikimedia Commons",
+  "author": "Katja Schulz from Washington, D. C., USA",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+  "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "credit": "Katja Schulz from Washington, D. C., USA · Black Mangrove Pneumatophores - Flickr - treegrow.jpg · CC BY 2.0",
+  "usageTerms": "CC BY, ticari uygulamada çoğaltma ve dağıtıma izin verir. Yazar, eser adı, kaynak ve lisans bağlantısı gösterilir; dosya dönüşümü belirtilir. Ek DRM/lisans kısıtlaması uygulanmaz, yazar desteği ima edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    4000,
+    3000
+  ],
+  "localSize": [
+    1600,
+    1200
+  ],
+  "originalSha256": "efcefafaf17af0dfe3563c328046ab0d10ddd6b7df4c85cdcf92faaae6b44018",
+  "sha256": "07a51f92c6d054d692ef6b7a1e7fd5bfb0afafcb80e1dc00d7f74f64e42072f3",
+  "context": "Gerçek fotoğraf: Avicennia germinans pnömatoforları, Celestún, Meksika. Fotoğraf: Katja Schulz.",
+  "evidence": [
+    {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ABlack+Mangrove+Pneumatophores+-+Flickr+-+treegrow.jpg",
+      "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ABlack+Mangrove+Pneumatophores+-+Flickr+-+treegrow.jpg",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "sha256": "41334da72201b14033dd1dc20157321597b5777f9820c160012e7a7bc5f8bace",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+      "checkedAt": "2026-10-21",
+      "basis": "Dosyanın kendi sayfasındaki lisans, yazar, kaynak ve değişiklik şartları ayrıca okundu."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "efcefafaf17af0dfe3563c328046ab0d10ddd6b7df4c85cdcf92faaae6b44018",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

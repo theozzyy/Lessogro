@@ -1,0 +1,403 @@
+{
+  "date": "2026-10-21",
+  "baseline": "KonuPik V70 / main b26ec4a45aac0c52f61f4213003eff8b92f9df29",
+  "existingFilesModified": [
+    "AGENTS.md",
+    "index.html",
+    "sw.js",
+    "tools/audit-content.cjs"
+  ],
+  "newFileCount": 61,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "83508e14df85f811342fa63727af02b141f67db3a0a0aab6e8881b0f064b7087",
+      "bytes": 2027,
+      "new": false
+    },
+    {
+      "path": "KESFET-ICERIK-SOZLESMESI.md",
+      "sha256": "4c47dbef8543349874b372086d390d09f88eea059eb5df32d592221b3d97f0f1",
+      "bytes": 4722,
+      "new": true
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V71.html",
+      "sha256": "0802882d634c6b929d489ff577f2196a54d33d94e6ced765bd58684d4d4ce7b4",
+      "bytes": 1403,
+      "new": true
+    },
+    {
+      "path": "V71-GORSEL-DENETIMI.json",
+      "sha256": "5150612420dbbd7ff9577fd194b3e0628c62b06672413eb599d048b2fda47ad2",
+      "bytes": 399,
+      "new": true
+    },
+    {
+      "path": "V71-ICERIK-DENETIMI.json",
+      "sha256": "824e3061da6ac7856d502bea2ef720833bf66b7feb8be7603045d5f12051d1fb",
+      "bytes": 27848,
+      "new": true
+    },
+    {
+      "path": "V71-KESFET-KATALOG.sql",
+      "sha256": "4ceed369becdc83c169f5d7ab3b77c391090cc5c57e10fe2f75a629e473f2613",
+      "bytes": 6071,
+      "new": true
+    },
+    {
+      "path": "V71-KORUMA-DOGRULAMA.json",
+      "sha256": "55eea00a48efe2486311aedab783165a564151841286ae3b59f45732c6a2e796",
+      "bytes": 2508,
+      "new": true
+    },
+    {
+      "path": "V71-TESLIM.md",
+      "sha256": "36c92d61fba6b6b0f63fb8e4a9d653c1d66ab252f6883f0f60d79e52cc17e498",
+      "bytes": 11193,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/astronomi-hadley-lav-kanali.svg",
+      "sha256": "ddb367ad7b4d0c608af23b7c39b375ccdd9a40be6ba833eacc9a74ab1ac2666e",
+      "bytes": 1818,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/astronomi-hadley-lav-kanali.svg.json",
+      "sha256": "749068feac1d3005f62e4901cd67d6a9e24e0013baf93eae6cd0680a6d764dcc",
+      "bytes": 1745,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/biyoloji-pnomatofor.webp",
+      "sha256": "07a51f92c6d054d692ef6b7a1e7fd5bfb0afafcb80e1dc00d7f74f64e42072f3",
+      "bytes": 600340,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/biyoloji-pnomatofor.webp.json",
+      "sha256": "3aeb33dd3120773cb342a080cf627c06b50d8f748832fca29a265df347bdfeaf",
+      "bytes": 3515,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/cografya-dagitici-kollar.webp",
+      "sha256": "f699c6127b75c78f6ed44f0c699a6782af05c4ef8e8a53378090079067ba1293",
+      "bytes": 1128806,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/cografya-dagitici-kollar.webp.json",
+      "sha256": "20b13cfc45b5226b5c8f6e14619c53d6360218a914b03085946d0b4d42069c5a",
+      "bytes": 3344,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/edebiyat-kolofon-mustensih.webp",
+      "sha256": "9467fee5729ae8ec0f73dd0d748b83a874288254a31507d948d361f5fd53ca34",
+      "bytes": 525410,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/edebiyat-kolofon-mustensih.webp.json",
+      "sha256": "77bc41761fa4fcb2e0fd6591392dbb90f9c6df64395fe412dcd4d9914e77b4ee",
+      "bytes": 3005,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/felsefe-olan-olmasi-gereken.svg",
+      "sha256": "cca91145c8161fb58cb8caedc0e4857ff32bf9ea07799ac9ca0eb4dfc227f45b",
+      "bytes": 2015,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/felsefe-olan-olmasi-gereken.svg.json",
+      "sha256": "744bd0cde9c1e00a5f6c57acf3a0a9016580249d8e063fb8b42241a3ac0a64ec",
+      "bytes": 1683,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/fizik-ince-film-renkleri.webp",
+      "sha256": "f16bef3a426642d07ff90b98761b073d5db3160e5c00e3b6be1f95814b914ade",
+      "bytes": 291718,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/fizik-ince-film-renkleri.webp.json",
+      "sha256": "7802576afc58f4e195126111631a782c041f34cff1bbaff81c42da62723368cf",
+      "bytes": 3101,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/ingilizce-even-if-though.svg",
+      "sha256": "84e457b69cbd63add7fc8af927763714b9d8e4210286d42058987499f67b00ae",
+      "bytes": 1895,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/ingilizce-even-if-though.svg.json",
+      "sha256": "38609667704bd3feda3ae49d0b812a7984f7894d00a416d055057b557d82a8e5",
+      "bytes": 1678,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg",
+      "sha256": "8e90c9328453096a4cb2dbbc4f264375b49c9c2d7fcb305a6b96bff947e533d9",
+      "bytes": 3123,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg.json",
+      "sha256": "9e9a2076204bf5731df5afa5c0aefa1e2ce582f4a84185ea452d80af4db413c9",
+      "bytes": 1633,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/matematik-esit-yol-ortalama.svg",
+      "sha256": "522f2574a4356fc4be75ffe42cc86da93d1d84209353af6c3be54082eb706504",
+      "bytes": 1915,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/matematik-esit-yol-ortalama.svg.json",
+      "sha256": "1cb4c24661daff2b2bf6690c16e49e4470a1fe20a9c1d14c48e98ccd37be42c6",
+      "bytes": 1772,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp",
+      "sha256": "91ad9950f413727099d2d3188b86dd7949cb4f71596080d45b54a3fecafc83df",
+      "bytes": 236862,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp.json",
+      "sha256": "b3b4d91e82b2c20f8250e4b399bc458570f6ee54089d55fbcc004777381a866a",
+      "bytes": 2988,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/muzecilik-renk-hedefi.svg",
+      "sha256": "27e194bd87aff529a7100db23b55aea4d5e05b5813ddbcfc61776296f19f38b0",
+      "bytes": 2015,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/muzecilik-renk-hedefi.svg.json",
+      "sha256": "85ab663eb9cecd20759de40df848b99b74c09357765bc7d0c1bfb0de4e139323",
+      "bytes": 1693,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/muzik-sarangi-ornek-istisna.webp",
+      "sha256": "15c6b9604bf228d4c62230a44e68ad675baa1d4216c9d66e5b6b2065faa9c53d",
+      "bytes": 65196,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/muzik-sarangi-ornek-istisna.webp.json",
+      "sha256": "3cd41ea22c50340a2dc69dc3b0a0fc1adaa0ede17f3552a8746b03900cfdeb75",
+      "bytes": 2953,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/psikoloji-batik-maliyet.svg",
+      "sha256": "476173812302ada3acb341b7267a5bd0faf453cb0d666b327192654bdfb9ff09",
+      "bytes": 2130,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/psikoloji-batik-maliyet.svg.json",
+      "sha256": "cdbd361138f26db02d59b16563783f1e3623d6179d77a2974cc0b788eb2c6081",
+      "bytes": 1685,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp",
+      "sha256": "50aa1ed35b52d94dbd7022f59df7bab4064ed8c77bf365343d9a04aaada4a87b",
+      "bytes": 747130,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp.json",
+      "sha256": "1c54894292e21a221610bac58a97360d67c2724ea56fc56d6187cfde17e99a2b",
+      "bytes": 2968,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/tarih-ostrakon-mektup.webp",
+      "sha256": "74c3d310b6538f4d2a5bd812ede2a5d3623bf06caca08082205e544e26084b68",
+      "bytes": 262318,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/tarih-ostrakon-mektup.webp.json",
+      "sha256": "056fad947729d804b20deda4ff56b64ab7b760ca0277fe9cf58db84d9c545421",
+      "bytes": 2941,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/teknoloji-hamming-uzakligi.svg",
+      "sha256": "c37ebaddf2c034a2b2192d292d4f4aeff20bf7b8120eafed8e8ca84f0d8503f8",
+      "bytes": 2398,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/teknoloji-hamming-uzakligi.svg.json",
+      "sha256": "02aab0db1e0ac7c989a265b90fdb20d70bae10a684edda549acfb0b0de9284aa",
+      "bytes": 1946,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/tip-saturasyon-kapasite.svg",
+      "sha256": "20c0d04b3677a40dbe711849367cdf36ccd5125884b0358f9bbfda5b676accab",
+      "bytes": 2805,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/tip-saturasyon-kapasite.svg.json",
+      "sha256": "e2f16e8ef5a181da755fefb8309311def16d516fb5b5b7e962aede32277bb9a4",
+      "bytes": 1733,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg",
+      "sha256": "41318c749c97796b0080235c513700ad1a2dff6e792a93d6caf4af528d5c5129",
+      "bytes": 1823,
+      "new": true
+    },
+    {
+      "path": "assets/lessons-v71/vatandaslik-yasama-guvenceleri.svg.json",
+      "sha256": "4631cb6156ce091a1e97319e04b637754b812dcc28bc51339f3480a894c86b80",
+      "bytes": 1655,
+      "new": true
+    },
+    {
+      "path": "content-v71-authored.json",
+      "sha256": "7d50328ae472b4af6b7ac26ffaca179a307713861da08ecc696983aad27e1cba",
+      "bytes": 16828,
+      "new": true
+    },
+    {
+      "path": "content-v71-manifest.json",
+      "sha256": "beb1b616b3acbe8852e23c3dbdea031128eeb8cd0bbc36acac2061a90b356a86",
+      "bytes": 14112,
+      "new": true
+    },
+    {
+      "path": "extra-facts-v71.js",
+      "sha256": "7c62c846a6305cefbd8fefd8eb7e0325b126c9bb0efcf3d8fac313d94c530f61",
+      "bytes": 33010,
+      "new": true
+    },
+    {
+      "path": "gorsel-lisanslari-v71.html",
+      "sha256": "bd7571593fe6516f9dee0b67978c9c224301973554d091d72e32314405a03f1a",
+      "bytes": 38941,
+      "new": true
+    },
+    {
+      "path": "index.html",
+      "sha256": "721e3c1e5c46937ad4ff339f719ff18f021279cd07d727802d5c9af3964dd8fb",
+      "bytes": 48389,
+      "new": false
+    },
+    {
+      "path": "information-source-review-v71.json",
+      "sha256": "5e3be4277df83f7388af62c02c857f5166221d711f29be86f89283c6b68b3bb2",
+      "bytes": 11009,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/commons-biyoloji-pnomatofor.json",
+      "sha256": "2e43c8490375568bcc3957b98497d19f768bff4eaaab1d334b236fe4bb974292",
+      "bytes": 4424,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/commons-fizik-ince-film-renkleri.json",
+      "sha256": "81aff958e6313213876a882e6e5a5afbbce64cc217b36120095e1cc215964c5c",
+      "bytes": 3919,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/downloaded-assets.json",
+      "sha256": "036cebcb1140e5985363e04e42f68f832a834d5db953aa61ed025e2f57752e20",
+      "bytes": 25307,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/drawn-assets.json",
+      "sha256": "adf022910d4a1e5433f9bcc904e247430f8704ba4a692975f821f943b87cc605",
+      "bytes": 17818,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/met-360243.json",
+      "sha256": "64fc310e1ae8f95c254c27519aa5b0febddaa7bc3190da28d1784a2b20e3fe20",
+      "bytes": 2803,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/met-453261.json",
+      "sha256": "aca6c7acc0c2221ba3b087f1482938be8944a4e955c88d310fd7c6f1bb0d7c36",
+      "bytes": 2213,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/met-453391.json",
+      "sha256": "b332664f4a917ec93d439c588e7981a78bc4a3c608884d69fa8c082e2f663c31",
+      "bytes": 2626,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/met-474850.json",
+      "sha256": "98fa0256a358abcf7eb96edce4623b30e495eeea54b3f8fb3fd7caabbec8330d",
+      "bytes": 1996,
+      "new": true
+    },
+    {
+      "path": "media-evidence-v71/met-500769.json",
+      "sha256": "112eadcf5d9095c0bd220b84c4fbbe727c8c4f890fb2dcaeea106d7eb08f6169",
+      "bytes": 2211,
+      "new": true
+    },
+    {
+      "path": "media-license-inventory-v71.json",
+      "sha256": "a099880768482232d24b486acb4858cf5a7f610f00464aea1313118948db65f6",
+      "bytes": 49894,
+      "new": true
+    },
+    {
+      "path": "sw.js",
+      "sha256": "e4bac0f180326ceced76f15367796647541bf98d43f186f7534f98a7f638d4a1",
+      "bytes": 23693,
+      "new": false
+    },
+    {
+      "path": "tools/audit-content.cjs",
+      "sha256": "9bed910d50483800ae3e10d699aaaf642e9b02a59c18bcdbddb3e7acbdbff8c6",
+      "bytes": 3670,
+      "new": false
+    },
+    {
+      "path": "tools/build-feed-batch.cjs",
+      "sha256": "b40d2efd69e06576dc27a0a52714b1959c1e659c686909f9e2e0bb781de5c17b",
+      "bytes": 13439,
+      "new": true
+    },
+    {
+      "path": "unique-media-v71.js",
+      "sha256": "213b3fd9dad0f9c713b47b04315be126e2b0e871e3cc602eafb0af64749b5b9d",
+      "bytes": 35786,
+      "new": true
+    }
+  ],
+  "supabaseApplied": false,
+  "deploymentPerformed": false,
+  "githubUploaded": false,
+  "packageFileCount": 65,
+  "selfExcludedFromHashList": "DEGISEN-DOSYALAR-V71.json",
+  "countNote": "Paket toplamı bu manifest dosyasını da içerir; kendi SHA-256 değeri öz başvuru nedeniyle dosya listesinde yer almaz. ZIP SHA-256 teslim makbuzundadır."
+}

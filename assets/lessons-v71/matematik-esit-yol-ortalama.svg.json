@@ -1,0 +1,29 @@
+{
+  "key": "v71-matematik-esit-yol-ortalama",
+  "file": "assets/lessons-v71/matematik-esit-yol-ortalama.svg",
+  "title": "Eşit yolların hızları neden doğrudan ortalanmaz?",
+  "provider": "KonuPik özgün kod çizimi",
+  "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+  "source": "assets/lessons-v71/matematik-esit-yol-ortalama.svg",
+  "originalFileUrl": null,
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+  "credit": "Eşit yolların hızları neden doğrudan ortalanmaz? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+  "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "original-diagram",
+  "fit": "contain",
+  "sha256": "522f2574a4356fc4be75ffe42cc86da93d1d84209353af6c3be54082eb706504",
+  "context": "Özgün sayısal örnek; eşit yol parçaları farklı sürelerle eşleştirilir. Gerçek araç ölçümü değildir.",
+  "informationSource": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+  "realPhoto": false,
+  "evidence": [
+    {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+      "checkedAt": "2026-10-21",
+      "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+    }
+  ]
+}
