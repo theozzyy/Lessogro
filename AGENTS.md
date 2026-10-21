@@ -31,3 +31,19 @@ Yeni kartlarda `KESFET-ICERIK-SOZLESMESI.md` kurallarına uyun. V71'in
 `feedOnly` kayıtları soru veya test değildir; bu kayıtları ödül/ilerleme
 havuzlarına katmayın. Yeni görsel için dosya bazında hak kaydı ve yeni bilgi
 için kaynak/tekrar incelemesi olmadan içerik üreticisini çalıştırmayın.
+
+## Soru kökeni ve özgün yazım
+
+- Yeni soru kökü, bağlam, örnek, seçenek ve çözüm uygulama için özgün yazılır.
+  MEB/ÖSYM, yayınevi veya başka uygulamadan soru alınmaz; yalnız sayıları veya
+  birkaç kelimeyi değiştirerek soru türetilmez.
+- MEB programları müfredat eşleştirmesi, diğer başvuru kaynakları bilgi ve dil
+  doğrulaması içindir. Kaynak URL'si metin/soru kopyalama izni değildir.
+- Yeni sorunun yazım dosyasını, kalıcı kimliğini, kaynak rolünü ve inceleme
+  kaydını koruyun. Kısa yerleşik ifade ile özgün soru senaryosunu ayırın.
+- `SORU-KOKEN-DENETIMI-V74.md` ve `question-origin-audit-v74/` eski havuzdaki
+  açık noktaları kaydeder. Eksik kaydı veya eşleşme bulunamamasını otomatik
+  “özgündür/telif onaylıdır” beyanına dönüştürmeyin.
+- Köken incelemesi için mevcut soruları, kaynaklarını, kimliklerini veya
+  kullanıcı ilerlemesini sessizce değiştirmeyin/silmeyin. Somut şüpheyi anahtar
+  ve kaynakla raporlayın; içerik değişikliği gerekiyorsa ayrıca kararlaştırın.

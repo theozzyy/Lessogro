@@ -1,0 +1,18 @@
+{
+  "checkedOnIstanbul": "2026-10-22",
+  "project": "dodrflkwjekldjipgbqd",
+  "mode": "read_only",
+  "clientQuestions": 3190,
+  "liveLessonDistinctKeys": 3190,
+  "missingClientKeysInServer": 0,
+  "extraLiveLessonKeys": 0,
+  "serverCatalogRows": 3380,
+  "serverRowsOutsideLessons": 190,
+  "serverRowsOutsideLessonsAllFeedOnly": true,
+  "webFrontendVersionVerified": false,
+  "sqlQueries": [
+    "select question_key,note_id,course from lessogro_private.account_questions order by question_key;",
+    "select distinct jsonb_array_elements_text(fact_keys) as question_key from lessogro_private.account_lessons order by 1;"
+  ],
+  "writesDuringOriginAudit": false
+}

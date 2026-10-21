@@ -1,41 +1,14 @@
 {
   "version": 74,
+  "date": "2026-10-22",
   "oldFilesRemoved": 0,
   "files": [
     {
-      "file": "GITHUB-SUPABASE-AKTARIM-V74.md",
-      "kind": "added",
-      "sha256": "ddb484b1941490fabc3fbb0b9577a89f4c4d4e01c3fb726be9a64a82c18c1eba",
-      "gitSha": "4eb961c0705ce8ad61b97d41ffa418db9773430b",
-      "bytes": 3333
-    },
-    {
-      "file": "INGILIZCE-V74-KILAVUZU.md",
-      "kind": "added",
-      "sha256": "97f3e370b36d42a23beac31f5e64812fd3e657cd494a786108acdb46f69ad8f6",
-      "gitSha": "964beaaf52200c5289a0b9d5d7a9f77f266da2ee",
-      "bytes": 12567
-    },
-    {
-      "file": "ORIGINAL-DIAGRAMS-V74.html",
-      "kind": "added",
-      "sha256": "25ce02ca95b5e776c4501e72e08c9ea7becba2547eca1adf500a123a62ad8ff1",
-      "gitSha": "895470ea165dbab2353af8b6dfd6a13df6cadaba",
-      "bytes": 1403
-    },
-    {
-      "file": "V74-INGILIZCE-KATALOG.sql",
-      "kind": "added",
-      "sha256": "260ae524fae2f8cc674cfce41b667c5518e93439b358afae2f25cb62dc5851fd",
-      "gitSha": "f80831ba813364ce7d635543c579ccb1b08f199a",
-      "bytes": 59429
-    },
-    {
-      "file": "V74-KESFET-KATALOG.sql",
-      "kind": "added",
-      "sha256": "e0783e05732f666262534487bc42880c39a0b9dc6981ded85bec01449777f89c",
-      "gitSha": "da8376ac251ba1af44ff74341ea77db821d80d20",
-      "bytes": 21021
+      "file": "AGENTS.md",
+      "kind": "modified",
+      "sha256": "f08aac106a62aa9954ea2bc882d2a96b7df2398e4724545d32e750289ec1608d",
+      "gitSha": "7e51e2d87c5fd9d9383fb99b464c40cacf0cd6cc",
+      "bytes": 3103
     },
     {
       "file": "assets/lessons-v74/english-b2-01-01.svg",
@@ -1494,6 +1467,13 @@
       "bytes": 265354
     },
     {
+      "file": "GITHUB-SUPABASE-AKTARIM-V74.md",
+      "kind": "added",
+      "sha256": "077b278c25b8a5db37735177151baeb3d53ed22c70de169f329193f09d9c6831",
+      "gitSha": "cead6c7c68c3d29fa12d10e465e00bfd443644ad",
+      "bytes": 4350
+    },
+    {
       "file": "gorsel-lisanslari-v74.html",
       "kind": "added",
       "sha256": "e985d60b0b349df54b729dddd6b9774285edee9ea39cfdbfe9a6716aab75a131",
@@ -1515,6 +1495,13 @@
       "bytes": 103247
     },
     {
+      "file": "INGILIZCE-V74-KILAVUZU.md",
+      "kind": "added",
+      "sha256": "97f3e370b36d42a23beac31f5e64812fd3e657cd494a786108acdb46f69ad8f6",
+      "gitSha": "964beaaf52200c5289a0b9d5d7a9f77f266da2ee",
+      "bytes": 12567
+    },
+    {
       "file": "learning-path.js",
       "kind": "modified",
       "sha256": "a4dfcad6de9ac2d097c0963525cb559d958e4a19a829fab44e1d53409082f9c9",
@@ -1529,11 +1516,81 @@
       "bytes": 331309
     },
     {
+      "file": "ORIGINAL-DIAGRAMS-V74.html",
+      "kind": "added",
+      "sha256": "25ce02ca95b5e776c4501e72e08c9ea7becba2547eca1adf500a123a62ad8ff1",
+      "gitSha": "895470ea165dbab2353af8b6dfd6a13df6cadaba",
+      "bytes": 1403
+    },
+    {
       "file": "question-editorial-review-v74.json",
       "kind": "added",
       "sha256": "66fb39640d9b408d15e6d2b25b8bcd6bd4f8b3d82618b6c1251d16ad720eebda",
       "gitSha": "ab37287bdbc9aef048cc1a970752ea4a4235b094",
       "bytes": 64982
+    },
+    {
+      "file": "question-origin-audit-v74/authoring-evidence.json",
+      "kind": "added",
+      "sha256": "61e9c3c4bfd888f072b04a780f50e62578c8d0c273affe01ad3f4e5154610674",
+      "gitSha": "872227c5ff26eb666d0a6d14d0bf8d40edbd3be3",
+      "bytes": 5392
+    },
+    {
+      "file": "question-origin-audit-v74/meb-material-review.json",
+      "kind": "added",
+      "sha256": "f4bb674a73575b415df7e5da416adfdea7cd071e2044fa917328e0c9f04032ed",
+      "gitSha": "ddec0ab676802f2785ad60651ad6abdd6dd1bb60",
+      "bytes": 7646
+    },
+    {
+      "file": "question-origin-audit-v74/question-ledger.csv",
+      "kind": "added",
+      "sha256": "7be51e7032dc3aa4456662c6a8e0dc28e5d6a02d5e9dd32f39e558964b205991",
+      "gitSha": "2417cfacbeab33d7c3663d593326b64cba362118",
+      "bytes": 1519293
+    },
+    {
+      "file": "question-origin-audit-v74/server-scope-check.json",
+      "kind": "added",
+      "sha256": "8673d1d3cce5a333c3fd4b62eceac5f8cf930fe4920a495e37edca35cb27225e",
+      "gitSha": "16ef3c675cb9a44562fc3b8dac161b9c6a247341",
+      "bytes": 662
+    },
+    {
+      "file": "question-origin-audit-v74/short-language-overlaps.json",
+      "kind": "added",
+      "sha256": "4a9d3544c19a72343391e21a24acafd7d3ecdeee50df7a0daf4d5200a2ec901a",
+      "gitSha": "73340d4fc0399598926f1274f30fdbd674d45b9e",
+      "bytes": 1702
+    },
+    {
+      "file": "question-origin-audit-v74/source-access.json",
+      "kind": "added",
+      "sha256": "03db8e76ac975a0a5d16c25052a4401436d55d8e5d6c3b8b359e51e39d2457b9",
+      "gitSha": "06738ad84838ff3d53af23a752639518f094663c",
+      "bytes": 263192
+    },
+    {
+      "file": "question-origin-audit-v74/source-file-hashes.json",
+      "kind": "added",
+      "sha256": "877697ded40eeeace673521262648db4afffda6f5588287f1ef3e32f4c7728ea",
+      "gitSha": "f6ccce2d1728cc2bdb379f12befedc7ee9f936f1",
+      "bytes": 1420
+    },
+    {
+      "file": "question-origin-audit-v74/summary.json",
+      "kind": "added",
+      "sha256": "f5754116b37a029efff2b16f420402d0b7e18e87d71ae6513a03e1089b39187f",
+      "gitSha": "1d442ff2ab4753176e0c5ff2a9235cdf31d570ff",
+      "bytes": 7516
+    },
+    {
+      "file": "SORU-KOKEN-DENETIMI-V74.md",
+      "kind": "added",
+      "sha256": "d0b29649c3ced232ad44a670f801a873e682d741490bfc95aae08d2e7604a60f",
+      "gitSha": "0eb0cc45e29656af13bc0cd92c87c4edc72839d7",
+      "bytes": 8015
     },
     {
       "file": "source-verification-v74.json",
@@ -1571,6 +1628,20 @@
       "bytes": 183308
     },
     {
+      "file": "V74-INGILIZCE-KATALOG.sql",
+      "kind": "added",
+      "sha256": "260ae524fae2f8cc674cfce41b667c5518e93439b358afae2f25cb62dc5851fd",
+      "gitSha": "f80831ba813364ce7d635543c579ccb1b08f199a",
+      "bytes": 59429
+    },
+    {
+      "file": "V74-KESFET-KATALOG.sql",
+      "kind": "added",
+      "sha256": "e0783e05732f666262534487bc42880c39a0b9dc6981ded85bec01449777f89c",
+      "gitSha": "da8376ac251ba1af44ff74341ea77db821d80d20",
+      "bytes": 21021
+    },
+    {
       "file": "vercel.json",
       "kind": "modified",
       "sha256": "c1c34b45992ee4dce8b68aac7a578bf1951ffcc92544ad29a75cd354706bf6c9",
@@ -1597,6 +1668,13 @@
       "sha256": "2e9d05e73b98a7524ef15c481a1d381fea59e14ecbd53c3bf6a4256a6e4cd25d",
       "gitSha": "638476be061cd1692641bb5b3b390257b45d9061",
       "bytes": 16507
+    },
+    {
+      "file": "verification-v74/github-transfer-check.json",
+      "kind": "added",
+      "sha256": "5eeff0b55e279e309a688b7cd4b030de133851d47b59506283d63475bfb9a114",
+      "gitSha": "847f78829a20d09e5a5b3feabcc37ea64a7e7d23",
+      "bytes": 624
     },
     {
       "file": "verification-v74/integration-check.json",
@@ -1644,7 +1722,9 @@
   "supabaseApplied": true,
   "supabaseMigration": "20261021200810",
   "githubBranch": "codex/konupik-v74",
+  "githubPullRequest": "https://github.com/theozzyy/Lessogro/pull/18",
   "githubMainMerged": false,
   "deployed": false,
-  "selfExcludedFromHashList": true
+  "selfExcludedFromHashList": true,
+  "allQuestionsIndependentlyCleared": false
 }
