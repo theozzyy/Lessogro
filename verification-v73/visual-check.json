@@ -1,0 +1,138 @@
+{
+  "svgCount": 90,
+  "svgIssues": [],
+  "quizChecks": [
+    {
+      "width": 320,
+      "grade": 9,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 320,
+      "grade": 10,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 320,
+      "grade": 11,
+      "gradeFilter": true,
+      "unitCount": 3,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 320,
+      "grade": 12,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 390,
+      "grade": 9,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 390,
+      "grade": 10,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 390,
+      "grade": 11,
+      "gradeFilter": true,
+      "unitCount": 3,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 390,
+      "grade": 12,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 520,
+      "grade": 9,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 520,
+      "grade": 10,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 520,
+      "grade": 11,
+      "gradeFilter": true,
+      "unitCount": 3,
+      "fourChoices": true,
+      "stemOnly": true
+    },
+    {
+      "width": 520,
+      "grade": 12,
+      "gradeFilter": true,
+      "unitCount": 7,
+      "fourChoices": true,
+      "stemOnly": true
+    }
+  ],
+  "feedChecks": [
+    {
+      "width": 320,
+      "height": 568,
+      "cards": 90,
+      "issues": [],
+      "minFont": 12.25,
+      "expanded": 90
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "cards": 90,
+      "issues": [],
+      "minFont": 17,
+      "expanded": 90
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cards": 90,
+      "issues": [],
+      "minFont": 18.25,
+      "expanded": 90
+    },
+    {
+      "width": 520,
+      "height": 907,
+      "cards": 90,
+      "issues": [],
+      "minFont": 19.75,
+      "expanded": 90
+    }
+  ],
+  "errors": [],
+  "scope": "Yerel Chrome; soru UI/filtreleri gerçek kaynak işlevleriyle, hesap ve medya sağlayıcıları izole stub. Gerçek cihaz veya canlı test/ödül işlemi değildir."
+}

@@ -1,0 +1,430 @@
+{
+  "version": 73,
+  "date": "2026-10-21",
+  "authoredSha256": "ca029818bf1c35a234581a64a07c47c2c17f048c8295159c3ded750956454a85",
+  "cards": 90,
+  "questions": 505,
+  "topicTests": 90,
+  "unitAssessments": 24,
+  "unitSections": 72,
+  "fiveQuestionSessions": 162,
+  "uniqueUnitQuestions": false,
+  "unitQuestionPolicy": "15 farklı soru, aynı yeni havuzdan tekrar değerlendirmesi; üç ardışık beş soruluk oturum. Her bölüm en az 3/5 ile açılır.",
+  "difficulty": {
+    "Kolay": 165,
+    "Orta": 202,
+    "Zor": 138
+  },
+  "difficultyBasis": "Editoryal tahmin; ölçülmüş sınav güçlüğü değildir.",
+  "byTheme": [
+    {
+      "grade": 9,
+      "theme": "Sayılar",
+      "themeNumber": 1,
+      "cards": 4,
+      "topicTests": 4,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 7,
+      "uniqueQuestions": 20,
+      "outcomes": [
+        "MAT.9.1.1",
+        "MAT.9.1.2",
+        "MAT.9.1.3",
+        "MAT.9.1.4"
+      ]
+    },
+    {
+      "grade": 9,
+      "theme": "Nicelikler ve Değişimler",
+      "themeNumber": 2,
+      "cards": 3,
+      "topicTests": 3,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 6,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.9.2.1",
+        "MAT.9.2.2",
+        "MAT.9.2.3"
+      ]
+    },
+    {
+      "grade": 9,
+      "theme": "Geometrik Şekiller",
+      "themeNumber": 3,
+      "cards": 1,
+      "topicTests": 1,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 4,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.9.3.1"
+      ]
+    },
+    {
+      "grade": 9,
+      "theme": "Eşlik ve Benzerlik",
+      "themeNumber": 4,
+      "cards": 5,
+      "topicTests": 5,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 8,
+      "uniqueQuestions": 25,
+      "outcomes": [
+        "MAT.9.4.1",
+        "MAT.9.4.2",
+        "MAT.9.4.3",
+        "MAT.9.4.4",
+        "MAT.9.4.5"
+      ]
+    },
+    {
+      "grade": 9,
+      "theme": "Algoritma ve Bilişim",
+      "themeNumber": 5,
+      "cards": 3,
+      "topicTests": 3,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 6,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.9.5.1",
+        "MAT.9.5.2",
+        "MAT.9.5.3"
+      ]
+    },
+    {
+      "grade": 9,
+      "theme": "İstatistiksel Araştırma Süreci",
+      "themeNumber": 6,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.9.6.1",
+        "MAT.9.6.2"
+      ]
+    },
+    {
+      "grade": 9,
+      "theme": "Veriden Olasılığa",
+      "themeNumber": 7,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.9.7.1",
+        "MAT.9.7.2"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "Geometrik Şekiller",
+      "themeNumber": 1,
+      "cards": 4,
+      "topicTests": 4,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 7,
+      "uniqueQuestions": 20,
+      "outcomes": [
+        "MAT.10.1.1",
+        "MAT.10.1.2",
+        "MAT.10.1.3",
+        "MAT.10.1.4"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "İstatistiksel Araştırma Süreci",
+      "themeNumber": 2,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.10.2.1",
+        "MAT.10.2.2"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "Sayılar",
+      "themeNumber": 3,
+      "cards": 3,
+      "topicTests": 3,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 6,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.10.3.1",
+        "MAT.10.3.2",
+        "MAT.10.3.3"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "Nicelikler ve Değişimler",
+      "themeNumber": 4,
+      "cards": 6,
+      "topicTests": 6,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 9,
+      "uniqueQuestions": 30,
+      "outcomes": [
+        "MAT.10.4.1",
+        "MAT.10.4.2",
+        "MAT.10.4.3",
+        "MAT.10.4.4",
+        "MAT.10.4.5",
+        "MAT.10.4.6"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "Sayma, Algoritma ve Bilişim",
+      "themeNumber": 5,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.10.5.1",
+        "MAT.10.5.2"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "Analitik İnceleme",
+      "themeNumber": 6,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.10.6.1",
+        "MAT.10.6.2"
+      ]
+    },
+    {
+      "grade": 10,
+      "theme": "Veriden Olasılığa",
+      "themeNumber": 7,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.10.7.1",
+        "MAT.10.7.2"
+      ]
+    },
+    {
+      "grade": 11,
+      "theme": "İstatistiksel Araştırma Süreci",
+      "themeNumber": 1,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "MAT.11.1.1",
+        "MAT.11.1.2"
+      ]
+    },
+    {
+      "grade": 11,
+      "theme": "Geometrik Şekiller",
+      "themeNumber": 2,
+      "cards": 5,
+      "topicTests": 5,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 8,
+      "uniqueQuestions": 25,
+      "outcomes": [
+        "MAT.11.2.1",
+        "MAT.11.2.2",
+        "MAT.11.2.3",
+        "MAT.11.2.4",
+        "MAT.11.2.5"
+      ]
+    },
+    {
+      "grade": 11,
+      "theme": "Nicelikler ve Değişimler",
+      "themeNumber": 3,
+      "cards": 8,
+      "topicTests": 8,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 11,
+      "uniqueQuestions": 40,
+      "outcomes": [
+        "MAT.11.3.1",
+        "MAT.11.3.2",
+        "MAT.11.3.3",
+        "MAT.11.3.4",
+        "MAT.11.3.5",
+        "MAT.11.3.6",
+        "MAT.11.3.7",
+        "MAT.11.3.8"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "Üstel ve Logaritmik Fonksiyonlar",
+      "themeNumber": 1,
+      "cards": 6,
+      "topicTests": 6,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 9,
+      "uniqueQuestions": 30,
+      "outcomes": [
+        "12.1.1.1",
+        "12.1.2.1",
+        "12.1.2.2",
+        "12.1.2.3",
+        "12.1.3.1",
+        "12.1.3.2"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "Diziler",
+      "themeNumber": 2,
+      "cards": 4,
+      "topicTests": 4,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 7,
+      "uniqueQuestions": 20,
+      "outcomes": [
+        "12.2.1.1",
+        "12.2.1.2",
+        "12.2.1.3",
+        "12.2.1.4"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "Trigonometri",
+      "themeNumber": 3,
+      "cards": 3,
+      "topicTests": 3,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 6,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "12.3.1.1",
+        "12.3.1.2",
+        "12.3.2.1"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "Dönüşümler",
+      "themeNumber": 4,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "12.4.1.1",
+        "12.4.1.2"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "Türev",
+      "themeNumber": 5,
+      "cards": 11,
+      "topicTests": 11,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 14,
+      "uniqueQuestions": 55,
+      "outcomes": [
+        "12.5.1.1",
+        "12.5.1.2",
+        "12.5.1.3",
+        "12.5.2.1",
+        "12.5.2.2",
+        "12.5.2.3",
+        "12.5.2.4",
+        "12.5.3.1",
+        "12.5.3.2",
+        "12.5.3.3",
+        "12.5.3.4"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "İntegral",
+      "themeNumber": 6,
+      "cards": 6,
+      "topicTests": 6,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 9,
+      "uniqueQuestions": 30,
+      "outcomes": [
+        "12.6.1.1",
+        "12.6.1.2",
+        "12.6.2.1",
+        "12.6.2.2",
+        "12.6.2.3",
+        "12.6.2.4"
+      ]
+    },
+    {
+      "grade": 12,
+      "theme": "Analitik Geometri",
+      "themeNumber": 7,
+      "cards": 2,
+      "topicTests": 2,
+      "unitAssessments": 1,
+      "unitSections": 3,
+      "fiveQuestionSessions": 5,
+      "uniqueQuestions": 15,
+      "outcomes": [
+        "12.7.1.1",
+        "12.7.1.2"
+      ]
+    }
+  ],
+  "productionSqlApplied": false,
+  "missingImages": [],
+  "media": {
+    "originalCodeSvg": 90,
+    "photos": 0,
+    "aiGeneratedImages": 0
+  }
+}

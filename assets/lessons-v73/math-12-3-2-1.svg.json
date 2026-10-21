@@ -1,0 +1,42 @@
+{
+  "key": "v73-math-12-3-2-1",
+  "file": "assets/lessons-v73/math-12-3-2-1.svg",
+  "title": "Denklemde çarpana bölmek kök kaybettirebilir",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-12-3-2-1.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Denklemde çarpana bölmek kök kaybettirebilir · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "12. sınıf · 12.3.2.1: Trigonometrik denklemin bütün dallarını çöz. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "330df452444cf7f07bb7560f4ad46c9d4d95f1229ac7b7a8d57db2f827c84dfa",
+  "model": {
+    "kind": "trig-factor",
+    "branches": [
+      "sinx=0",
+      "cosx=1/2"
+    ]
+  },
+  "curriculum": {
+    "grade": 12,
+    "themeNumber": 3,
+    "theme": "Trigonometri",
+    "subtopic": "Denklemde çarpana bölmek kök kaybettirebilir",
+    "outcome": "12.3.2.1",
+    "learningAim": "Trigonometrik denklemin bütün dallarını çöz",
+    "schoolYear": "2026–2027",
+    "program": "MEB 2018 · önceki genel ortaöğretim programı",
+    "programUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "sourceUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "12. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

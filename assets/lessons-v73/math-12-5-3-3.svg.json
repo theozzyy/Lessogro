@@ -1,0 +1,53 @@
+{
+  "key": "v73-math-12-5-3-3",
+  "file": "assets/lessons-v73/math-12-5-3-3.svg",
+  "title": "Grafiği çizmeden bir işaret iskeleti kur",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-12-5-3-3.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Grafiği çizmeden bir işaret iskeleti kur · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "12. sınıf · 12.5.3.3: Polinom grafiğini kök ve türevle birlikte kur. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "fa08dfc961171a22b0e1638bdbfc486074590b0b42865cf4c93657a3a911014f",
+  "model": {
+    "kind": "cubic-skeleton",
+    "coefficients": [
+      0,
+      -3,
+      0,
+      1
+    ],
+    "critical": [
+      -1,
+      1
+    ],
+    "zeros": [
+      -1.7320508075688772,
+      0,
+      1.7320508075688772
+    ]
+  },
+  "curriculum": {
+    "grade": 12,
+    "themeNumber": 5,
+    "theme": "Türev",
+    "subtopic": "Grafiği çizmeden bir işaret iskeleti kur",
+    "outcome": "12.5.3.3",
+    "learningAim": "Polinom grafiğini kök ve türevle birlikte kur",
+    "schoolYear": "2026–2027",
+    "program": "MEB 2018 · önceki genel ortaöğretim programı",
+    "programUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "sourceUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "12. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

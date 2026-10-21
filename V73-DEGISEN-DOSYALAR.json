@@ -1,0 +1,1321 @@
+{
+  "version": 73,
+  "date": "2026-10-21",
+  "files": [
+    {
+      "path": "GITHUB-SUPABASE-AKTARIM-V73.md",
+      "sha256": "b7c7c28b3f6b5046ee0fac8d7d43a4056b76ccd1c76e03d36854d9036bc525b5",
+      "gitSha": "bae75a37601112bff7849d8b66c8c789fa4a52a4",
+      "status": "new"
+    },
+    {
+      "path": "MATEMATIK-V73-KILAVUZU.md",
+      "sha256": "2d6f48877bb989f5d35a4075341ef63d3b807046e1e4719e410956b83ea95f4a",
+      "gitSha": "447b89de5fb74fb7d5fe612dc9f55c46d668b6fc",
+      "status": "new"
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V73.html",
+      "sha256": "b02f9e26ef90d01e432c665f05aa4ab4652c6579f1d25da5de3b8b99573329a1",
+      "gitSha": "836fedfb691c83964b25a52d636f08b6a48c1793",
+      "status": "new"
+    },
+    {
+      "path": "V73-MATEMATIK-KATALOG.sql",
+      "sha256": "33dff9bc755304f4abf592d15bbc6e04d4aa65b4a715848e2ce53d3e8b7345ce",
+      "gitSha": "ee8c2c8e67c950cc574397e3f394ef9e724c9e05",
+      "status": "new"
+    },
+    {
+      "path": "app.js",
+      "sha256": "61104e3c52202dcbd6bd143bc552aaf81df2648c0b4767144bcfae8e95fd7844",
+      "gitSha": "01df7901fd5fdb0f5b56f7f7ec07b219274ec2bc",
+      "status": "modified"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-1-1.svg",
+      "sha256": "24358ebba389d60766f97f29bbd17587b56cebcae93574ac49ec6acbd4a98227",
+      "gitSha": "3acf118f88fdf68d4702456cd447ae1b0a7124ad",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-1-1.svg.json",
+      "sha256": "ee80f9c3a2ed64564ee9192ffb884c38dc22749de413cafe68eae74bb19078ef",
+      "gitSha": "2b1eb656fe628899925174c30ac0d5c984275ce5",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-2-1.svg",
+      "sha256": "905f3d352fce203a07f36abe862be65e9c17aaf199f87c8b8344de8a21d04d17",
+      "gitSha": "01d53b222fb25246d06a204770b515529ca185ca",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-2-1.svg.json",
+      "sha256": "2127adcbe71ad6c5c684d847317802dcc65fbd7a2b353e1e1967e7676cf74d26",
+      "gitSha": "0f3efcd3f233ecdba696cf9adde34c6dc61c53c5",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-2-2.svg",
+      "sha256": "b08a72a4b34c4640665d2c224b851adcf7ba94a4cbf9e3613c759c9860abfee3",
+      "gitSha": "0ee37e91539df52d65777d7d60aae9e7f1d907ac",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-2-2.svg.json",
+      "sha256": "f86ea32ae802351d39a82462719b6f9f08f93a22b046c5ca9614450bae8ef74f",
+      "gitSha": "713a726db675141afccb5520d63af0d6f24f5e05",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-2-3.svg",
+      "sha256": "83834ff15de5f04ccb041dbc0d6d4f3d5cd0f12064015977243c9d8d5d78a0c8",
+      "gitSha": "063b73d16937129c41de40a174efda9f1e0bc4bd",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-2-3.svg.json",
+      "sha256": "0bb9a7a6c9a15ae6374f86b2359af54c7e608ba73cde0d11cc36db1adc3eb175",
+      "gitSha": "9a70d4593d1c0ce52530c438def00afb1343735c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-3-1.svg",
+      "sha256": "7a241ac29762b5574f50e77be498bf9fd13957cb024b86ab4272ed5035918180",
+      "gitSha": "b01ac30c615df150a23558b6073e4c88ea49c581",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-3-1.svg.json",
+      "sha256": "cfff5a415af38bf91eb89f9c8ec6652a37a5662b5fbc079b0357ac7467dbc5de",
+      "gitSha": "38cab60ac03faee2af9893a1f175532e8767590a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-3-2.svg",
+      "sha256": "8b65a9b1efa927f7f6bab3252ac1569d6f1f7a9a371ed076082d1527eb85e14c",
+      "gitSha": "d315336b6b4ef700dc213825146441a7be0ef854",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-1-3-2.svg.json",
+      "sha256": "be8ef2a014cf0e48af9fb162e0b5657d57dca5d0138e7ecb497992201f4fe2a6",
+      "gitSha": "16e441b7e955a6800eb6786e11e90dcf409b68a0",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-1.svg",
+      "sha256": "11989b11e292d076e8ba2fed33e69ac1bb746240d1bd67da23c76f8f3745ebbc",
+      "gitSha": "fa2e9b540a1bae1e6e791a899939030883ee8516",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-1.svg.json",
+      "sha256": "7a953c3eb5d0c7b87032da42610bbea911051fdedd3e31f1ffa155e006cc4a9c",
+      "gitSha": "4fada323278c045893e86e6a8f26295d5e6995a7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-2.svg",
+      "sha256": "3248d98786fd357e3f0353b440589489bb6be8ee303cd80502382126a4717eb2",
+      "gitSha": "a5bd8608fe1ccbc35052f103f3458b72b335f33b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-2.svg.json",
+      "sha256": "83b6748f9584ea849869353133872e914cb9b76953da7028e9551a5ac8408695",
+      "gitSha": "e0092ea18842c007748594dcb651528c4af6f19a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-3.svg",
+      "sha256": "3a2ea932c5bb447343c69fb99c5150816de84838ce6e6dfae4315e8d713749f6",
+      "gitSha": "0e341b7e65cbe530514ec1bb8dd5b12e3adf103c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-3.svg.json",
+      "sha256": "03d17815da3bebcf415cf4868e638578acce3692fe47e53b3e33e0a05e8583bf",
+      "gitSha": "e58e021909575f15a0ece1bfbac742d550fb8751",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-4.svg",
+      "sha256": "79647ccad3b62b870586ee80f2074ee849bd7300574feee1a62a2eb0f6ae39e4",
+      "gitSha": "8af5c73f822cfbda8fad00679fe7135fc2531756",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-2-1-4.svg.json",
+      "sha256": "b3530a6ce67f8ddf31a91bbb18aac7fc5e34c6702623040f8b975d57762c3b81",
+      "gitSha": "c9ba3abc3cb575c27650e90399447ece602ddd45",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-3-1-1.svg",
+      "sha256": "1b9b8e6615296b75b88523bf35023c8dca939560194200ba397b3b1ab21785ae",
+      "gitSha": "ea557f1ff1c004b5358909c3e8c3d5b15c936ba0",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-3-1-1.svg.json",
+      "sha256": "9ec037d474a66ed3f2838be38eae1b4357c9ccf48b70ba9ffcca01d8887299da",
+      "gitSha": "609333d946e68817c5e61e649f0827b5b5ac7f59",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-3-1-2.svg",
+      "sha256": "78710ed7e6b12c6671119b5c9b573ac9b3ec728b02aac24b4d4ef980a29614ec",
+      "gitSha": "78c427b94109513c795d5161ce5a96fc20f025ef",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-3-1-2.svg.json",
+      "sha256": "1f9dfa20c24826d3ff0c64d0e0f6ee34079bf5f77d4d39ddc95677312010cb86",
+      "gitSha": "afe88769e84f4aa664c58db57c731a2032792f1a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-3-2-1.svg",
+      "sha256": "330df452444cf7f07bb7560f4ad46c9d4d95f1229ac7b7a8d57db2f827c84dfa",
+      "gitSha": "2274834c501c2bb4d43fa33fd96f43efb5c4bcbe",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-3-2-1.svg.json",
+      "sha256": "cfd514c925a67fe7fb0f65c49fbbc7ce22d46392e8f599ea46b3d2e9e83baafe",
+      "gitSha": "76c7c6529feda7637a63200728f7934419bef82b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-4-1-1.svg",
+      "sha256": "bedb31004ed9b0dfdf7408d3ce5d556cfd10e4340b8633c357e8abc37d3abf57",
+      "gitSha": "088441798a10ca3fa7bdc4e37c413f2c23a99357",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-4-1-1.svg.json",
+      "sha256": "75807799424229b23a3d53ea677b0455e486be3c2689a6e15035b6d3da6a7b0f",
+      "gitSha": "3733755b46b2aff7fc23b096147e7a4c1e56e4d3",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-4-1-2.svg",
+      "sha256": "47cb8c280b31b6a7b2fc1575bd656272adf12c0860407574f13058cc6a07bc73",
+      "gitSha": "e2628bb94b8c86b0de554ac303ad01f5a333869a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-4-1-2.svg.json",
+      "sha256": "d3565756b4d0c7afa84c11538befc3fa248df5c82afe6308b2ff8e5a049bbf38",
+      "gitSha": "2db54725337008c1366de41b180c3d7ae73d4767",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-1-1.svg",
+      "sha256": "244915e3edd3911cd11e9290f7572cefdad2fec9b73e9b65ae01d6a7cf279eb9",
+      "gitSha": "5f834334c3fa04dd096eaf9285863fa81d20d22a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-1-1.svg.json",
+      "sha256": "762443f455a0cf4386ae748593952302b9ada0413e39d23eba091c924df54a28",
+      "gitSha": "84b0a007500b747a7168788b32d0a7f489deee00",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-1-2.svg",
+      "sha256": "c0d32a10959161316f6cfa7e79092acbd2812d8c314be0dc9f0ebd7392a5f3cc",
+      "gitSha": "a41afe869213ca6118997887090c2336b77ef872",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-1-2.svg.json",
+      "sha256": "872e5bd8154bf3da5882f435823477bc2af485dc64b598698abdb36139022334",
+      "gitSha": "1f0bbe6ad928c8c6770ddd12dac38306188c66c4",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-1-3.svg",
+      "sha256": "eddbd9338f91d8dd27bf1985b895cfe2fb5417b0de170ab2a88f9e0697896059",
+      "gitSha": "23195aed8893e5832dbe7b226f1faf2337fb8327",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-1-3.svg.json",
+      "sha256": "82802081046a5fc77fcc715601ed9812b51db9ff0a19fc6d6ed19a973757fe40",
+      "gitSha": "e9c120082c86b55d00a48b4e66230b7c0818d46f",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-1.svg",
+      "sha256": "c1a27c0f7e5c01718df1e0d14f75bae1aed7b5f7d41176144b76d88763eac03c",
+      "gitSha": "4a761f16b2d48cdf0f20de041f08a8ba0d6df02b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-1.svg.json",
+      "sha256": "6cdb4733cc017f18519614d3b67329a9290e9a3a8b3752b9dea3fd7fd2a5f8cc",
+      "gitSha": "f5a170a9a8465a5146273e2bedd2f1d4809f9648",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-2.svg",
+      "sha256": "e3fb6be12696532b10040235f4b4e5f73278eabbc49f6535e459efc67e92ef30",
+      "gitSha": "cb7b60257708aa7e99c9a586f9f52c82f3f576c2",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-2.svg.json",
+      "sha256": "e5e391bef18378f7c1280b9eabdd80700f99460a1cb74c56cb417475279bf9bc",
+      "gitSha": "96b4575a32649fc9b88e3f85ea56bbb56d4f594b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-3.svg",
+      "sha256": "5eb464eb2a195e25a7f0ba5b71661436982d32ec951aa822e4dc7adcca48c03e",
+      "gitSha": "2c2ecb69c376d59e61f450ad49b2aa2cea899dd1",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-3.svg.json",
+      "sha256": "5589fc6a765d9615e2612581cfb5d4e7640b480c17ac997b43b241e16adf3df2",
+      "gitSha": "3a0ccd838fe0244a13e6f6acbf1336301a2b8a7d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-4.svg",
+      "sha256": "234c9bf0975577875f4b2632adf9b864fdae116d45d63e2efebe5cd94067d2c1",
+      "gitSha": "95d9a817fa92967d429991658911e98b5bb218d8",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-2-4.svg.json",
+      "sha256": "c324cd642a053d27b5bee648a83bd76a49ddff679f0b464db6bc8eb0612186d4",
+      "gitSha": "030f38d2bf014e1dc8dbca55ac2f423d934edf74",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-1.svg",
+      "sha256": "1c667ca7518fd8100add5f39113be32f3699f933d707ac4acf448509b03d7a0e",
+      "gitSha": "eda5cb8876c4f9e1f801ed1ea1d3c56804c07b8d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-1.svg.json",
+      "sha256": "be2540e83af82ba8b12ddc4c171eba74acef662424365bfd897d79d0114c3f7f",
+      "gitSha": "0d03699c712994e57937352e6da366f39909face",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-2.svg",
+      "sha256": "f69e4fde4ecb1e82d940de33d2d30dfd841230fe389908cd0bc50a4bac2e0f66",
+      "gitSha": "f73d509d9ef95b4b313f99cfa1d3bc6302a5b696",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-2.svg.json",
+      "sha256": "664aae0f27f509146858c8ee534f621d84cab1a87a70b5bb0fcf370197388fcd",
+      "gitSha": "4d3f46238849771810164263c186e6c7c061c00a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-3.svg",
+      "sha256": "fa08dfc961171a22b0e1638bdbfc486074590b0b42865cf4c93657a3a911014f",
+      "gitSha": "590d3e1225b52282459884cf72e4dc9f4720d593",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-3.svg.json",
+      "sha256": "56372cc6aec84d892cddbc8d0d62670400504c7758813ffc65b3020b27dfab0a",
+      "gitSha": "362e9d115242926bad91a6db90ffa4e08f87d598",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-4.svg",
+      "sha256": "609606cf8ccfafd5fdf3e2ecf139b66da79548eca9cf7b8f9a75dcdd07938fb7",
+      "gitSha": "358f402dd8d5bbd50689af5d7ab6b01b77d7b8fa",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-5-3-4.svg.json",
+      "sha256": "f299e247a08411ca23404126cb123dbdf5b68fd242c48b32ecdd07293d5f70eb",
+      "gitSha": "a030e57170dac9440bd8e6d121e8b6131e10599d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-1-1.svg",
+      "sha256": "84e1acce6c4d4e991d4281b4b98b79b5a3a46ab423b7b8c690d22d6a1246d5f1",
+      "gitSha": "4174c10f6efa77610e71c4a0523dae8ae7894519",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-1-1.svg.json",
+      "sha256": "fb1d3856757635ff6480a15b4f96af3d50a0b64379e2c6077b57114df2f9873c",
+      "gitSha": "91c164ff211ac0c4f7dd4c87de4e194b52384acc",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-1-2.svg",
+      "sha256": "e5d4ac400f86395a2937b59c6817fcdd9eb14316f36e54cb387bfd1f0408b3da",
+      "gitSha": "ab5979af867b5e96764a7fee17cd8c03589dab22",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-1-2.svg.json",
+      "sha256": "806169ffa5e1cacf4642466e4276869177cfd6e74c96fd4d948076949c896a17",
+      "gitSha": "08ff203b319eec6664e95d08d994f5b78a348a0b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-1.svg",
+      "sha256": "920c6b5351f1810f548deefbdc34dfa9a5013c6b556e2b7158d470e385c13143",
+      "gitSha": "67d226498ee5efec0f4ecce0ffc35320fe783d49",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-1.svg.json",
+      "sha256": "ba793da4b0a0d8686bbd2399c980a589282bfe783693950599614c2f2c24fb14",
+      "gitSha": "14331333e5214a19dfffd4e0928dae4dc68b42ba",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-2.svg",
+      "sha256": "e3dd91f826bb31d6065cc2bab041b81d90260c0a494fd0173717acafc643e294",
+      "gitSha": "565de9c5719f9bada279fafbdebd322cf0b119cc",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-2.svg.json",
+      "sha256": "bd2d5729c067778aeff7255382ad929b5ab89034c2df2dfbead0e6f450f8fdea",
+      "gitSha": "6e02a83dd2afe9392fb6c0de07a799b4f41fd1af",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-3.svg",
+      "sha256": "53d098cea0d8d743f3c2f2c7a340387d62943178f21b6881fb79d19c974cc824",
+      "gitSha": "824e011f01d2f31a83d2d760dc62273d3704ca30",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-3.svg.json",
+      "sha256": "742f89c74a271cfad6bfc2c7e8658e2a15d676e01e636d9aeefe04fb7f70d985",
+      "gitSha": "3c2809e6cb7420dbf81f1db1e80e75968b7d1d5a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-4.svg",
+      "sha256": "2102eb96de6e43f3ebe57a148590682d3132695715b859dc9b4eb45bd317db71",
+      "gitSha": "d9a4e01fba28b82ee06b035ee778f545a42bc7a4",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-6-2-4.svg.json",
+      "sha256": "dd8544201e58d16656c870dbbe567ba2097d86c5eccde34035e84f89b0de8066",
+      "gitSha": "0965ff1bb2f40ee0231844e580c9e27e46502f7f",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-7-1-1.svg",
+      "sha256": "18c69dd83290423d3ec26aff07ae4d5da2a8d1ea1fc529ded4f29048a2141676",
+      "gitSha": "9abcffb81ee352c77c77ab2ba84d5da426406358",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-7-1-1.svg.json",
+      "sha256": "3d60693bf544257b1d5d20bc0f4972504a6874442b80977189463a37176592f2",
+      "gitSha": "0b728607040c7f6f9c1ef5b8f5a20b3492285067",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-7-1-2.svg",
+      "sha256": "54647c8b00c4a9102b0f9f932728e53295e6e07cec9f027a365bc9b086c9d38e",
+      "gitSha": "3cca55eb80c474f33e4176b63f8e09c662343312",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-12-7-1-2.svg.json",
+      "sha256": "de8a5ebfbacbae59c64709fe205b12cb01186e5353ea23d62063d2ae892e5331",
+      "gitSha": "7d5ad5d91d6320de8aff08ece5ac6f8e824ba41d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-1.svg",
+      "sha256": "5a7f3ffd4e944e449b88787ce03d9604115b1145acb3b20f8ac80d8323e153ee",
+      "gitSha": "60e4b7362e629d8f9299b2c4dd6377c46d31ae82",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-1.svg.json",
+      "sha256": "90ca0fc422264c65955db5a2c4f05f04d021fe6a081a8431a8f2a41b8cb65e1c",
+      "gitSha": "bc5b5945dbf819c2b6637ca259303a4b4805fa0c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-2.svg",
+      "sha256": "e1e608cbc8df574ca14b26440ff073b99df2976e3ae3bb1b10db47c03575cc8b",
+      "gitSha": "593c215c9c1c557c74417808e8456a38e9c1f6ce",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-2.svg.json",
+      "sha256": "7ff526197051f4627167e6bcecec2578635f08c5aca413d17549dcbaa183aad9",
+      "gitSha": "62126f60f2b7aac4d3fefb6a948e0ae20546f035",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-3.svg",
+      "sha256": "55f644bfc6abfc80f54669641e2fad893b0dc973077d2f9f01b57c64da4d34ce",
+      "gitSha": "50657ec0fa8c74a8a2701100b485a38e72eb87a7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-3.svg.json",
+      "sha256": "45a83b56271445d7781bd4b1f161c1ce33913e5ced03fdc96054c95b45454d1c",
+      "gitSha": "13e24c800a39b8da61e356d98962c3c3ccb5b978",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-4.svg",
+      "sha256": "305911a38d923d9a2f5972aa6307512039638a370125737de76d8cbf48034118",
+      "gitSha": "a74057a74dd2f9cc25009c926a354b849f267ccd",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-1-4.svg.json",
+      "sha256": "19e54fbebe3f9fcc7383be11959885c922dd3fe62fd1394367208a50dacf8e4f",
+      "gitSha": "8da674963638f2ccd8f15f838b37bbf42018ae17",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-2-1.svg",
+      "sha256": "344552559432a9adcbfb6ac054cbee0c1a51e45c64d30c4ad2faea8b4ccd07b6",
+      "gitSha": "770247334f654d45dd5a4f95229bdcf58819b83b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-2-1.svg.json",
+      "sha256": "3a8d294d9d3530f27f873ef75c7978979d408f7140907fcc41379cc66d4eec1d",
+      "gitSha": "e27e5194764ca9280eab36c085b2b5e75eef32c5",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-2-2.svg",
+      "sha256": "443ffc0fb5e8c438cf2f28e7eac0f3316054a149afb69b5ad34effb6d1fddb1e",
+      "gitSha": "e90089113f189521158945a3e086670531d9350a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-2-2.svg.json",
+      "sha256": "44c248a4d42decf5ea87b3742663caf679d74ee3d061dc6a754863099c4feda0",
+      "gitSha": "d361cc81647c0b3f0721dbc3d5a2b4d9b9e0633c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-3-1.svg",
+      "sha256": "f9f19aa0a9d98ad1b8f978191d0c1a2dcdcf8ac8fbb17681412ef63f4130fcac",
+      "gitSha": "11902eba2b89602f949025236fa01494001d3208",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-3-1.svg.json",
+      "sha256": "3847d6064c23a6129eed6d9b2590ca7bf3fc1a68e0ce2bfe186262b089a4c289",
+      "gitSha": "d41df61e4c0d2b3844bd2d4bd0bc49ccd41b5ebc",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-3-2.svg",
+      "sha256": "6e04e006f3d51d05ccd77ea98f26e0efdde874fc33c2c97d9beaa811bbd8dbfa",
+      "gitSha": "0c31dea10f2ccce723124d4b9e0e5bef0d3dd3cc",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-3-2.svg.json",
+      "sha256": "96cfd243c8c2a20fd38c44c1622137e46c8bb0fa097a07312acb1e82fe5dd93a",
+      "gitSha": "bc2f6b4abe3b8c9cf0cace153f74fb56a58fe1e8",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-3-3.svg",
+      "sha256": "b42a1a950de61244de2039b1a83227f5a2d58240310e294b07066f477064a357",
+      "gitSha": "f31fb8757cdfad79ae49e9b1a82eaee97232e325",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-3-3.svg.json",
+      "sha256": "1ec9bb63cdcd5ad293714b12acbd4d8da3324267cfe51ee79afe0d9aba90c250",
+      "gitSha": "9a0a3785400070172f9988f0bbfe3a289082d890",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-1.svg",
+      "sha256": "13c8dd483ca43eb0ad0bdae19a12a66f5979d6c252e1dcb07311bfa1febc00cc",
+      "gitSha": "050c15dfef210c07494cbc3f4d765e1fc5308bca",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-1.svg.json",
+      "sha256": "0d98dac44060ee14e1df9420fb96a163b2fd8dbebd5ad8e63e624b7b9d2381c8",
+      "gitSha": "5794f90fed587d82c95b45aa4ed84331b9b2f06f",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-2.svg",
+      "sha256": "c87b0a14f3828c05d7bb3780fadd8e507cfcce56bb1d5c811e06bc12b691d246",
+      "gitSha": "2c8972c710b52063ac8938c48b611c2eb15c8829",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-2.svg.json",
+      "sha256": "0b7e53e01790755e7e1279dee88f51b0b1434d6cfe647ca619980ec207cfed5a",
+      "gitSha": "19143ce9d8aea8284acdc48d6ec60d496257e2f7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-3.svg",
+      "sha256": "f45fe8ba35eb32459878e3abb5843ded731fbd8473888b02a2c10ea4fdf9d031",
+      "gitSha": "7df9f0c7a23d5eec4f4a76928508a19d48060da5",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-3.svg.json",
+      "sha256": "e41cf5890fc51a5102da7953e30a10805d8765125f07a716b155a87df6d2c220",
+      "gitSha": "d17ad672496fcbf8362076f32f823f6fad28352a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-4.svg",
+      "sha256": "bb85e2ce47193c807019991b30d72353c6023612d450ea11bafa360aea725d6e",
+      "gitSha": "1c4c61b268a83c779b42f6f64e391771ccf10e60",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-4.svg.json",
+      "sha256": "391f97befa65bc19ed1315f44ee33387a4331ccbeee247a9a0333fc9a17f2a53",
+      "gitSha": "7383dbdb5aa2649541a395138c98575ae436587b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-5.svg",
+      "sha256": "a6b9baa94a76d5299b118e1d81745fa991bee38fac0fbaa263a41d8cd6be5318",
+      "gitSha": "3e717ec79948b29eb594565afd5e0384c5e70726",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-5.svg.json",
+      "sha256": "cddb3ebecc22e1e3a32ae31c5ba96301a0b0e8b0ca24037694d49a587b8aaa3f",
+      "gitSha": "1360fc29573f8be8b7575f46b50d7dd7069a3af9",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-6.svg",
+      "sha256": "cb7bb705c27dd1f8be70dfcad548ae59c2f1e222c00f8342dc9a35c5a593d98e",
+      "gitSha": "15c5f3371bbbfdd51ddbb24d36900c0379724004",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-4-6.svg.json",
+      "sha256": "afdbbe3f06a8dbc099253dedf49817aac35e5407ec4f3c47c734366dde3297d1",
+      "gitSha": "1046ae0efb72919f164cd35a3d4326a1c01d0c7c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-5-1.svg",
+      "sha256": "8f48fb84b1e3a5eca798ab31f4b568294e8c99dcdf4e7e0a5d23fd135974c3a0",
+      "gitSha": "e1be81878a851d26de06dc1aa00d53d0ecb23a41",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-5-1.svg.json",
+      "sha256": "6ce53f9729527c2da6d13a80c1a63f4c5051f8dd3c10bd154d55888da8f90197",
+      "gitSha": "ed84ea977bd1c47556da5433bfd860cf7684a3e7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-5-2.svg",
+      "sha256": "5fec44abdec169322e70c3b472dbfa522308c0dfe19382eebaeb06800688f481",
+      "gitSha": "79efefbbde383c3faa990473ad763b1b9b156d95",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-5-2.svg.json",
+      "sha256": "e91e264f4d7cc97f399b1ef845fd16f961dba075c7144c9aa14c7343dc2012e5",
+      "gitSha": "7dfd5b8ca49ea3513e73352624aea9888d9bf603",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-6-1.svg",
+      "sha256": "05f9fce95037548c63a2e594462da969d9cc39428029dd864e852e3277ecc229",
+      "gitSha": "f55338702bd80b435839b13f970a716ca37d9d1c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-6-1.svg.json",
+      "sha256": "2f4933d15af89a2f4723011fc206ecb079c83eac7cc0121b2673a2d14ff18a76",
+      "gitSha": "7af683051b1d8ff5db212120eb94bcf45e197b27",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-6-2.svg",
+      "sha256": "7980d75be8b03f923b39e792463e7f1f86125375941875729b1525285640a5db",
+      "gitSha": "2e235cb5a4d7aeadaa6c6f1ffd5b90e186801307",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-6-2.svg.json",
+      "sha256": "22c5bad1c72bb939c2a41e6ded198f1915369fefaecec125a16820b5cf989040",
+      "gitSha": "a7cebe6a30bfa9d5bfbb3f62cb88ee66549980ed",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-7-1.svg",
+      "sha256": "43f4a9dc867eb4893c3abd7ed6b1d5cac2bbf18addef476591604a56796cb3da",
+      "gitSha": "af623ccf3cee588e733952809af14479fa18a764",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-7-1.svg.json",
+      "sha256": "cfb5455bc028d4030f6b2a4c2561e9e7492d82178025735e9b9117aaaad678de",
+      "gitSha": "b94af88ef25661cf51ccbf82c8021556e944111d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-7-2.svg",
+      "sha256": "395d1983f46777ad6cd0795e0f53f57968328bc07a9b2506c1eceda74be42fff",
+      "gitSha": "0dc9b8a665d06f2af8914ee0789e3b473e7a8660",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-10-7-2.svg.json",
+      "sha256": "52ce5dc54ddb91c182612f36bf9066f1e939cd9be0c6d70c56ee3a2c0ddc4184",
+      "gitSha": "df5441ce7a32b468f88e2f3b1fc37753274b91a3",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-1-1.svg",
+      "sha256": "374017455f96c076f2cedd44ef7f82bb6ea50cea9ac549b53b07a224eafaed4e",
+      "gitSha": "1786069030e52bae7ff7d237c0ef14995ab2d039",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-1-1.svg.json",
+      "sha256": "bc15cf64d9e0d4aa2934a37c4722f6c8051f61afd68dfeabbd1a10d1f5d2115a",
+      "gitSha": "f15ec0b50d34a6350eaea85b7003ec50b0ccc822",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-1-2.svg",
+      "sha256": "976d2c5c1234e899179859f1d38bb2d21d2ab53a474f84c29418e2c8e980f3b1",
+      "gitSha": "394250877b2ea31107fec9b9fb2843857258b0c0",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-1-2.svg.json",
+      "sha256": "4f3b20ed7861585060c7123dc02474e4afd0e5dc07defacb6aeb5bf0e334e823",
+      "gitSha": "7e355532b219c5d7c8d2804ed65f919f79c6f518",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-1.svg",
+      "sha256": "6c75d973fef38ce8a26b764bf6459c7722bfbe59b6014f04bcea3df0e6874cae",
+      "gitSha": "78c210c18a6703c3bf8129b893b58ae9c2cad517",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-1.svg.json",
+      "sha256": "f34a3d9ded4566c3d9a00adddb3586d580a2d91baa853768666ee1faa76acd6a",
+      "gitSha": "6b34c06ff3f019545662929f18c1fe58c3516259",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-2.svg",
+      "sha256": "c0268e535766aa6fabf40016130a3965b1dc7773c62ac76c97f689c930d50821",
+      "gitSha": "0dbb15b3765548745c6a9ae70a54e2b011e97cec",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-2.svg.json",
+      "sha256": "605085dd4544de124572b9031d87422c28258156e876d00a8035dafae7448e70",
+      "gitSha": "8620cdddd04fd35d0a2920b1625542ea44f03879",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-3.svg",
+      "sha256": "be4aef1b8a2d6c1ba7db247330d0b02f5d792c9cf9913509882aa9f51ae25a5c",
+      "gitSha": "0900e1cac9d1c5991f573cc6801d0b87bf3bcee7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-3.svg.json",
+      "sha256": "f237f80825bc8d5e1394c5c21cff750e67ef7abde9147a9ecbc83784ce3451c5",
+      "gitSha": "86ee018973aabef79b31235ecd71e7d9fe45e10a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-4.svg",
+      "sha256": "22e7363a33149f34a76de6908e8cde7ae1317d71079f4b3592f1fb787519ac12",
+      "gitSha": "ff44e4be88fd435c2ae8c66a2aa3f63f7d21291b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-4.svg.json",
+      "sha256": "8700fb470fea64244d0267de6c6ee4b65b523e53bfb9868bddb6ff7aa8b5b119",
+      "gitSha": "495e4884ec653083ca3ea5c4d7ef567e535ee3a7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-5.svg",
+      "sha256": "eec561b67ab43b772c912bb454aefc9eebcd8aa5a11b1b875a67d9aea4045ab4",
+      "gitSha": "1e3518008e66a403b42f37d5160d42268bad05c4",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-2-5.svg.json",
+      "sha256": "977696427b1e329a341ab3f9291ba601da01920135e9e8c845af5e4c705c079b",
+      "gitSha": "8d792480fdadb50cc8c50fd76c8ced560bc33f3d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-1.svg",
+      "sha256": "b96ef399b38e556b81c16d4d5d414def97d075af8c121c89e5a5ecfc73af40f3",
+      "gitSha": "82f375c2916defdc8b64ed8dc40f614e35a15b79",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-1.svg.json",
+      "sha256": "0ccd99b472496bf637ca9ee2282eb9cb15907e7e6cf8b5c5835ed6d07074cd37",
+      "gitSha": "4d6700327211c7723eee72713edd1f747d20d0f7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-2.svg",
+      "sha256": "82a7ae44fcab4ae45c2b780a1ed2cfb3e271814c4e3ad848315cb4ab8585b454",
+      "gitSha": "6bf09cbc4c9238466a342e88881ed4f627564002",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-2.svg.json",
+      "sha256": "651dd2c05b9b62c9ca0438204d0907e1852daccb53ae0d6cf039fda64f36fffd",
+      "gitSha": "089c455172ce46da8b6a6be894d291112096f549",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-3.svg",
+      "sha256": "2bf21a6c6ebe5e8548a0bd51c797a02015c25c4307067ee955025551823708bc",
+      "gitSha": "61bd5102299910e7a1cdfa26a5e440d4cd42de38",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-3.svg.json",
+      "sha256": "bb4478826b227e14d7170bd49878e9916b9da7c62a59416b42a09e791080728e",
+      "gitSha": "c91aa2b278fc1383cf01281bd74c52cf5de703bf",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-4.svg",
+      "sha256": "9f554cb82f4f30ead0af27f1164e0e74bed81cba020a9c7979915cae3a175a32",
+      "gitSha": "beedbe946b48f47307cf7373329ebc7c00fc6269",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-4.svg.json",
+      "sha256": "32ffeb579a61182904bf7512d85c2e6302b0fc90b76be9a146c9a3451bd79370",
+      "gitSha": "cdd8d5d1df647634e366dd624d71a1db99edb18a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-5.svg",
+      "sha256": "27e6461feee41caf8f6e943a80a6d17835cac0b12e1aca4f19dca17accbd724a",
+      "gitSha": "329157b84c920115c131ca4ad04fd3c8438d4026",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-5.svg.json",
+      "sha256": "73f72772de1066d431bca26c5429e5f2366727bd68bf4dfc863b4555f72f73e4",
+      "gitSha": "5e5897907ec2c3d9a401f7953008000276099e96",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-6.svg",
+      "sha256": "ab01fa29cc695aae3202362aa4e3c88f6db5ad9fc2d7c1eede524cc2ef54a2ef",
+      "gitSha": "7ab8774550254eceba0b174919a689e77b499ca8",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-6.svg.json",
+      "sha256": "fc03ad33971c69a429e56a2b8dfa85b091f73b5ada2cb3fd39e068c3711dc293",
+      "gitSha": "719fd0cb97932468d2b4d855d8a5af2510ba488d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-7.svg",
+      "sha256": "57602f1d5fe1443cdc2e3ec26480895090afe3d27fbd20913c50c1b94b659997",
+      "gitSha": "777d003dbf6c9bd08b51d14b4b00524d50784335",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-7.svg.json",
+      "sha256": "72364bbfa56e616092159cb457da852842f79d1809fe87d0e435639af11c8c1d",
+      "gitSha": "441ad2bb43dda347d4f0eb888dbf9bae03824bc2",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-8.svg",
+      "sha256": "6479421bb53f632fbd41cc7de2e8dbe80ab754336bfa54107f92ef0fbd68a460",
+      "gitSha": "7b40aefaee8cd634b71e9e41efd06f7379ee56e0",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-11-3-8.svg.json",
+      "sha256": "11918b349f09144c95f00d5465637a09d365a9a3b4657b48e9ae4bde69a98b56",
+      "gitSha": "bb2517325e483256ad6b810e87c32cd2700fc3eb",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-1.svg",
+      "sha256": "19897e452c43ce975ecedcdd4defca98157605d89892ee6ac1ee58184517d54c",
+      "gitSha": "5304253975f60a9cca1cf292065224132952a959",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-1.svg.json",
+      "sha256": "e754ae0f708cbde2d02d71a81d4913559f2df8a4645bdb54b1f051b3dcce5e2c",
+      "gitSha": "f54a9ef44dd6ef52e564ab5d6a3720cf2cc61f50",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-2.svg",
+      "sha256": "42bb7bb7b2b1e3d1b4ceb50319a015a17ab29c24cfc47cf4ba17d47b0ae54e91",
+      "gitSha": "0829fd8c26965236693ec52bc6768735afe2adb7",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-2.svg.json",
+      "sha256": "e3de633cc62945ac2ead8cbcd27b7db83b197d805fbbf97a7d98b589a3cd7780",
+      "gitSha": "b016b478e182c9dcc5a9159f05712bb122ca8f81",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-3.svg",
+      "sha256": "37b43775c8d7a71800d5dbc8964012d7a74e08a95255f08ae0fd06fe553237a9",
+      "gitSha": "9127dd53a5d0b7635f0b1f09ec19f0903406a2d6",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-3.svg.json",
+      "sha256": "02b71b1d3700e0d9afcb3772d0d7e389cffcd07674b681e663db770881cd124d",
+      "gitSha": "e8abfb103dbbd12a842d2f114f2ff8f1b138dd24",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-4.svg",
+      "sha256": "07f919c61b10d69d55f00abdb16bc483dd53c3a9ad814dc40f7fb83c95d696e5",
+      "gitSha": "9752d1cf34c6d2be684cd955ec740fbbdc4f790d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-1-4.svg.json",
+      "sha256": "6ccae4bd64efe41d07b7f75e98c10914b4ff4a978801a727b44678c9f4e4a69a",
+      "gitSha": "640a987ac49d65728899e2c89e9c459848c82dbf",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-2-1.svg",
+      "sha256": "e23ebc47cd68e67ef0eccbb9de6591bc865713fd7861b4145e0c90643539ee57",
+      "gitSha": "3d50b59fa668d514547129a5a6428fa9d0fa74b4",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-2-1.svg.json",
+      "sha256": "65743aa3e295a1395182c239e8ca4332fe9fc64c1d26e925e0a70ed3cb09c78f",
+      "gitSha": "4a6fc4477ae10fd3677565b250f89d149176d52e",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-2-2.svg",
+      "sha256": "e2517de7e7f2db478a77be33d2833078b2c34dee0dfddab416ce7f998d8c0999",
+      "gitSha": "945fef9f39b2c4e2cf565a207dbeed8d224992f8",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-2-2.svg.json",
+      "sha256": "fa447426174fd2e52d0406b25d1b46a6773784731309d6b1a93964ce828ab1eb",
+      "gitSha": "67b9078a807fd6e0a30f5774ccc34c71643f19c9",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-2-3.svg",
+      "sha256": "4b472c375884e852b9e5f27c2232cdc0d67729510c06150eeb620a5c8dc265b0",
+      "gitSha": "7248cd1c66439dd64f06c043f9bad75f09f2794c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-2-3.svg.json",
+      "sha256": "2fe0105ac1380e0dc5bcbeff340d3daeeefe19487ef10afed607811902b7cff6",
+      "gitSha": "bbeb5ca460d20e578c61ddd71790cf7636ed9013",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-3-1.svg",
+      "sha256": "3cb71fbeb93400dbfef3e4ab4db5938f0da0acefa19543d8e618a6dbb6659ca0",
+      "gitSha": "90b75557fbd7677e03097e75c874a99e77025f53",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-3-1.svg.json",
+      "sha256": "a774abf0c34520f39efa4fb00d685119724abae28608f6169e69f35655879038",
+      "gitSha": "29efe176675779f0fbca4cddf753daccf5bac9af",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-1.svg",
+      "sha256": "1277ac2e31f3d544ef4a9f33eec5b3bd1be399dd02a7f515588942855b6a7bb8",
+      "gitSha": "3741f619c0eda1d4202bba0858a76b4754176132",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-1.svg.json",
+      "sha256": "c122b8dd1254db11d48112b4ac4310bd79265693982c387150d6d9f7e2bb9ea9",
+      "gitSha": "f5502be3ddb615a337bda9c9bda96cda08357faf",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-2.svg",
+      "sha256": "715dd2fc5f4b145cb06a8ec9757c645e0f0a6a4867e0951c9c4470604be33de9",
+      "gitSha": "e8cab0041f24575896fd1a996fba1770d3cf15a9",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-2.svg.json",
+      "sha256": "c7480b923a62a5c71b278c960c17940714bb35baa75e12a2db4860fd09accce3",
+      "gitSha": "3ca3f2fdf16d1d9df070d50290b9bfb8cc66e130",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-3.svg",
+      "sha256": "4b9727ea59751ae1148d23de2d2fbced3dc13344c56b83de56314c1bdbe8de10",
+      "gitSha": "d82ddade1529318a663c0fc3cce319f94a5679c1",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-3.svg.json",
+      "sha256": "165ed4a56e87f65f00845decc9a22e6211ba3f5acb3f35274b24faa600184959",
+      "gitSha": "8318ed532697550c590ddc957e57260a6e77eaaf",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-4.svg",
+      "sha256": "a57e71119feb68cf6a6e1191725ed9977651072780cc543660725b13170e6446",
+      "gitSha": "e39ec9b15c624d9b3713b760edc20968bd929dc2",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-4.svg.json",
+      "sha256": "d9750eb48e754975bbdf35eda00e433c4609993312549891792d8139628ce977",
+      "gitSha": "7ce2b2f43946f831ed22cd6c82931db8c3f5454f",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-5.svg",
+      "sha256": "8a3a5a19c543c2a681a88eec362f6ecd7797bd1c63b55165facfcccda8f74d83",
+      "gitSha": "be295d997b6c9c0358cd70b97f979d3215de2fdb",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-4-5.svg.json",
+      "sha256": "afef446cc0e4d1a57f3bfba34c0f3b4eb97287564ea74785c7ce1cb05e34359b",
+      "gitSha": "cfc8345411ca934733c08a869361f259d1eb5823",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-5-1.svg",
+      "sha256": "114d23ed70e52461fd292378c5d1684b8e41bd44b985598213ede835e9f98ef2",
+      "gitSha": "599f59c795ebc60f369b0ac70082994ef159f5ff",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-5-1.svg.json",
+      "sha256": "9e6a524b2c359b147860a115cad7385f16b4b31a237249fd3475e211b291c5ab",
+      "gitSha": "0d70872fffd9974a2770ed50cda3c42dc3bcea2c",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-5-2.svg",
+      "sha256": "65d7723978dd681cdf515b2da0c102e743bfa6ed48b5912744404c369f7367d2",
+      "gitSha": "860fa0d6c80cc5228472d71f0ffd8c52eb7e991a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-5-2.svg.json",
+      "sha256": "94f53594c1849019529b80240ed5e2883077a395628d5e730bd01c09b4fb897f",
+      "gitSha": "15793b67c6f33252671791588963fdb477eb7106",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-5-3.svg",
+      "sha256": "6480e875a3b214c6355ecd1b555924362d698148e735662ffe52cbccd51add60",
+      "gitSha": "eef47f7cf04ee811f3380e013732074912f7286b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-5-3.svg.json",
+      "sha256": "1504cc75c890f67f24f8d55b997119daaccf48891f11d8248c98dcb8c55156de",
+      "gitSha": "0e349b209e07affb9de4285181f23ca1ee9568a3",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-6-1.svg",
+      "sha256": "05bc2348aad47485afc4efc44ba8819811f6f89be170267da528063bf572d4b2",
+      "gitSha": "b51b4552d4b62ad83bc0d407cac7a88be3bbb569",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-6-1.svg.json",
+      "sha256": "09995757b81d729409b02d64f24617511fbdb0519f2c10486f70f322a7d004fb",
+      "gitSha": "9c007eb9351971dcd13edf168e22ca4b78366b8b",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-6-2.svg",
+      "sha256": "606b46fd85648f8ddaa63ce4e6a8a6187445d1e4df09846874afd93efbc5f247",
+      "gitSha": "3a5b93c6581f9b2fcf017b673d4b5a3dbe2ce40a",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-6-2.svg.json",
+      "sha256": "ea8f82ae599fea3c8caeb61fdcd5e472f9e8b763e50223dfd7963ee2e745b596",
+      "gitSha": "641d8fe3e31f4941ea9efa0b51bba88180aea92d",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-7-1.svg",
+      "sha256": "2782a96f6c68f6eca45e500aff492e81935adea3a39fbbd44f6612be47fab1d7",
+      "gitSha": "3c1592062fd99dd51ccbfd3dde6eda26795e6fa8",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-7-1.svg.json",
+      "sha256": "3eb3c35ad293472551f9b21f4e35deba66aa3360fa061702cb749382b5779d7c",
+      "gitSha": "8ec33b0e668d62ba929037725f0e93808e8691b8",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-7-2.svg",
+      "sha256": "e520970c71d3d26745620a48accf24ff653d8f070a2710bf0459367f864563b3",
+      "gitSha": "d9822a806e21161ff4a8344ae13ba4e9afa2005f",
+      "status": "new"
+    },
+    {
+      "path": "assets/lessons-v73/math-mat-9-7-2.svg.json",
+      "sha256": "8d20d3bc4a05e9c6a2253b134b7ee7e0f385100d51c15e8eb88f82fceff14037",
+      "gitSha": "128d51b21f9bd3f33bb8c79109144b2d09c7834d",
+      "status": "new"
+    },
+    {
+      "path": "cloze.js",
+      "sha256": "38d58104d9a06e79d4327c4ecb1e7b281732b7adafa55b0b7fb4f6a89f18b38c",
+      "gitSha": "6dff257e7b48bb45537f50f63033fb8ccc817df1",
+      "status": "modified"
+    },
+    {
+      "path": "content-mathematics-v73-authored.json",
+      "sha256": "ca029818bf1c35a234581a64a07c47c2c17f048c8295159c3ded750956454a85",
+      "gitSha": "b52a2ffc23cc8fb6ede5d7440801ebdfb4bd7272",
+      "status": "new"
+    },
+    {
+      "path": "content-v73-authored.json",
+      "sha256": "3293765732d74f7971d1643a1b25a9c1358301f67e4da597768a4509adc19856",
+      "gitSha": "33c65194c504804b99473ab0913f19902933fa16",
+      "status": "new"
+    },
+    {
+      "path": "content-v73-manifest.json",
+      "sha256": "72e829823ea9d3de96007cf4b0a213be2e5154638054e8750dc39ac724538625",
+      "gitSha": "bbaf67f7a5fd42f4345e930f8564fdd5c9dd34c6",
+      "status": "new"
+    },
+    {
+      "path": "curriculum-map-v73.json",
+      "sha256": "b12c5e547ecad0174a8bbf724f99ad81d089eb8b59f004388e866b607113148f",
+      "gitSha": "5bcd75dec07ff003e1390403278029031ad6efdb",
+      "status": "new"
+    },
+    {
+      "path": "curriculum-source-evidence-v73.json",
+      "sha256": "9e02ec4ebb5e0930490bec2714bae224a5be820ded83da4b83c05dd3fadb8abc",
+      "gitSha": "5bfb03cc3c57ef6a00c3177e03d807f9408e130c",
+      "status": "new"
+    },
+    {
+      "path": "extra-facts-v73-tests.js",
+      "sha256": "dcb43ad6999c50f0252b055eb4ae0910bfa4e902babc291a7bcee500b4972308",
+      "gitSha": "7eed78fe845b5d167b87e1dc0600c1ef3d53aef2",
+      "status": "new"
+    },
+    {
+      "path": "extra-facts-v73.js",
+      "sha256": "d93b33da62048eb081b898802c7b7b640e28518c3b1e3e6f0feb6e8b8c2a19f7",
+      "gitSha": "1d5401764b4f4805213b91d1dc238860da8ac8d9",
+      "status": "new"
+    },
+    {
+      "path": "gorsel-lisanslari-v73.html",
+      "sha256": "24261793c27aabd68c6eafc50da23e1b965c0451ae90d51822556402faac70ba",
+      "gitSha": "00ebd74ef077160ae2a69be46549684d0b31f777",
+      "status": "new"
+    },
+    {
+      "path": "index.html",
+      "sha256": "a00c70326f43111423716191297dc799624d9a0286aeb020c6b5cd8b7e4afb40",
+      "gitSha": "29503a8979f7f5e8a85ff2977aa4ed8d1612fd41",
+      "status": "modified"
+    },
+    {
+      "path": "information-source-review-v73.json",
+      "sha256": "bfefb8c8b6468399e36edb2fa8a2380561b89086ed6f1e3763133d2ceb6e3884",
+      "gitSha": "71996c468137e7589a2bd79c68ebf9426642ab49",
+      "status": "new"
+    },
+    {
+      "path": "learning-path.js",
+      "sha256": "6d5f59f87fcc117cc5ef930e2d242847241b153815befc0b6a64ac37319c7e86",
+      "gitSha": "e3e4eea57ac10b19cb26ec6fb582a18b9b092ff0",
+      "status": "modified"
+    },
+    {
+      "path": "math-curriculum-v73.js",
+      "sha256": "e33c12283a139e2a9c1e0efeded355a66188b5a835f62eaef6384bcffe115f8b",
+      "gitSha": "9f26b601cdfabc6629fbccaf42439117d0d94bee",
+      "status": "new"
+    },
+    {
+      "path": "mathematics-v73-manifest.json",
+      "sha256": "ced898cc038e36a61b13209d1588454c8d9bcbe7d3db1ca21ab866dfe7c80ecf",
+      "gitSha": "a8c0010a678655a3de38ad9b37c80c5f88d2656f",
+      "status": "new"
+    },
+    {
+      "path": "media-license-inventory-v73.json",
+      "sha256": "ebbfabb35d975b8f4ee3156d22be010022dddc71b66ba3768428faf8bc922604",
+      "gitSha": "074845a760099798623ff9d9311a65584abdf153",
+      "status": "new"
+    },
+    {
+      "path": "supabase/migrations/20261021190630_mathematics_v73_catalog.sql",
+      "sha256": "33dff9bc755304f4abf592d15bbc6e04d4aa65b4a715848e2ce53d3e8b7345ce",
+      "gitSha": "ee8c2c8e67c950cc574397e3f394ef9e724c9e05",
+      "status": "new"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "e2901f712baf424a0eb802495243568adb4db9f5bcdcc31172e183ba596dee93",
+      "gitSha": "fb540ef7e3f6f1007406a71dc9d915c7984cec57",
+      "status": "modified"
+    },
+    {
+      "path": "tools/audit-content.cjs",
+      "sha256": "dd8b7220aac21780122b4721c4fdc299631522528ea71757462b94ac13778422",
+      "gitSha": "e2f51893161574fa6f47cdfdd9eb9f8526ad1a84",
+      "status": "modified"
+    },
+    {
+      "path": "tools/build-feed-batch.cjs",
+      "sha256": "5168cf3d15f60bac749ac8fb73f0bdd911249cfe7423a59e2147f5d2ea22bf2a",
+      "gitSha": "814bebc5107edf4bae07ecbb7bd4d25c3658171b",
+      "status": "modified"
+    },
+    {
+      "path": "tools/build-math-v73.py",
+      "sha256": "59b98e3d1dea69206354b344926a9851c37dd71f087ab89580b86c2a5ae25c0d",
+      "gitSha": "7d3be6411c09b8a614e219f349ad8686e38b13dc",
+      "status": "new"
+    },
+    {
+      "path": "tools/math_v73_svg.py",
+      "sha256": "7f23bd5ecbf5dee4f874a4409d3586e2e8f54307483ff497eb69db3a25323d20",
+      "gitSha": "9b75eb287d5dae41b6ec512cc6d831552645547a",
+      "status": "new"
+    },
+    {
+      "path": "unique-media-v73.js",
+      "sha256": "e302b5c3711c4f077aad55fbdefb3fc9685de7d9cc3fb3537c1770adb4c0e803",
+      "gitSha": "5082e5d429e39d8b9bd9c2541938546aa05c9c41",
+      "status": "new"
+    },
+    {
+      "path": "vercel.json",
+      "sha256": "8d9a7d0b2d93969c91fe6a43647863e1d8d69b9d1c0dc72e29c34543b66d50f2",
+      "gitSha": "f7e7e4ca22e4aa5576d100e18b7360cdbf66909a",
+      "status": "modified"
+    },
+    {
+      "path": "verification-v73/annual-plan-check.json",
+      "sha256": "d2bbe6bc39e2fce83aa512a2b76a2b45b7ace5e8340f0c7fa5765b9d885be5f9",
+      "gitSha": "0739cb630c42d64737ae23add0ef5b9511ba2d17",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/content-audit-summary.json",
+      "sha256": "477a854316556655b29e2ecbda0041fff37aa908754f3ae611c45cdd739a7910",
+      "gitSha": "4a596f6b3a01b90daed6b17dd8ca17b26472ac7c",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/feed-reading-check.json",
+      "sha256": "7505310c7c64fd238442fe4d0868534df0455115eeba6bcbbca447b015fdb37f",
+      "gitSha": "a447d30f72c341e275c54ceeda3be96330b0f535",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/integration-check.json",
+      "sha256": "402571867e72e2dc624376772c03836c2db2983dfc906258bffdde37e94d3ee5",
+      "gitSha": "a91755899c399bb752277046ad18896981231175",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/math-solution-review.json",
+      "sha256": "eae46fd898d774b3b62a0d1f90632598043f9cf2493e53f0f2819a8cdc9ab14d",
+      "gitSha": "95152255adaa9e01d684f8becdb840c172cc513f",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/mathematics-before.json",
+      "sha256": "8425b77d6930b73e5f44ab1d256ed5c0b0607050bcc45466a0c9e39d17264500",
+      "gitSha": "b24c4efb8cf8ea4d1b113c00e4bec244ce021787",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/preservation-and-duplicates.json",
+      "sha256": "e19680e689724a616c5fca257e5a5f97a9bfd0f82a56551305c61b1ac6f1a871",
+      "gitSha": "f2fead969b8d2037b661aec9986fd2d148068c6b",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/sql-local-check.json",
+      "sha256": "d8acc93f43112e18211fb86a7523880230c51f9c10dda5d38163a88722858873",
+      "gitSha": "05813bd99b6379c3ea6685feabb6f79de2855cfd",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/supabase-live-check.json",
+      "sha256": "d025b5bfb1d7468df0c0564bebf6e25180d3b18452c14fd4d92273773fe3e47c",
+      "gitSha": "a47dd50e892df2de68adeaa031c6db03138377e2",
+      "status": "new"
+    },
+    {
+      "path": "verification-v73/visual-check.json",
+      "sha256": "839d662056a8ff6820a2faacb87441a37dbb5cb7b6ef41d7245911569f1b96a3",
+      "gitSha": "5f82c33194d9f7a63c2bd347adb9e4044eb54b46",
+      "status": "new"
+    }
+  ],
+  "removedFiles": [],
+  "supabaseApplied": true,
+  "supabaseMigration": "20261021190630",
+  "githubBranch": "codex/konupik-v73",
+  "githubMainMerged": false,
+  "deployed": false,
+  "selfExcludedFromHashList": true
+}

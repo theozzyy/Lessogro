@@ -1,0 +1,40 @@
+{
+  "key": "v73-math-mat-9-1-4",
+  "file": "assets/lessons-v73/math-mat-9-1-4.svg",
+  "title": "Özdeşlikte terimler nereye yerleşir?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-mat-9-1-4.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Özdeşlikte terimler nereye yerleşir? · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "9. sınıf · MAT.9.1.4: İşlem özelliklerini cebirsel kimliklere dönüştür. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "07f919c61b10d69d55f00abdb16bc483dd53c3a9ad814dc40f7fb83c95d696e5",
+  "model": {
+    "kind": "area-square",
+    "a": 3,
+    "b": 4
+  },
+  "curriculum": {
+    "grade": 9,
+    "themeNumber": 1,
+    "theme": "Sayılar",
+    "subtopic": "Özdeşlikte terimler nereye yerleşir?",
+    "outcome": "MAT.9.1.4",
+    "learningAim": "İşlem özelliklerini cebirsel kimliklere dönüştür",
+    "schoolYear": "2026–2027",
+    "program": "TYMM 2026",
+    "programUrl": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/21",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "9. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

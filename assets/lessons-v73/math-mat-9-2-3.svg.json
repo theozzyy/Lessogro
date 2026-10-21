@@ -1,0 +1,52 @@
+{
+  "key": "v73-math-mat-9-2-3",
+  "file": "assets/lessons-v73/math-mat-9-2-3.svg",
+  "title": "İki tarifenin eşitliği tek başına seçim değildir",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-mat-9-2-3.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "İki tarifenin eşitliği tek başına seçim değildir · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "9. sınıf · MAT.9.2.3: Doğrusal denklem ve eşitsizlikle bağlam çöz. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "4b472c375884e852b9e5f27c2232cdc0d67729510c06150eeb620a5c8dc265b0",
+  "model": {
+    "kind": "tariffs",
+    "lines": [
+      [
+        3,
+        40
+      ],
+      [
+        5,
+        16
+      ]
+    ],
+    "intersection": [
+      12,
+      76
+    ]
+  },
+  "curriculum": {
+    "grade": 9,
+    "themeNumber": 2,
+    "theme": "Nicelikler ve Değişimler",
+    "subtopic": "İki tarifenin eşitliği tek başına seçim değildir",
+    "outcome": "MAT.9.2.3",
+    "learningAim": "Doğrusal denklem ve eşitsizlikle bağlam çöz",
+    "schoolYear": "2026–2027",
+    "program": "TYMM 2026",
+    "programUrl": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/23",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "9. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

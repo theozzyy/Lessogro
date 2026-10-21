@@ -1,0 +1,44 @@
+{
+  "key": "v73-math-mat-10-3-2",
+  "file": "assets/lessons-v73/math-mat-10-3-2.svg",
+  "title": "Ortak bölen ve ortak katın yönleri farklıdır",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-mat-10-3-2.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Ortak bölen ve ortak katın yönleri farklıdır · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "10. sınıf · MAT.10.3.2: EBOB ve EKOK’u problem bağlamına göre kullan. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "6e04e006f3d51d05ccd77ea98f26e0efdde874fc33c2c97d9beaa811bbd8dbfa",
+  "model": {
+    "kind": "gcd-lcm",
+    "numbers": [
+      24,
+      36
+    ],
+    "gcd": 12,
+    "lcm": 72
+  },
+  "curriculum": {
+    "grade": 10,
+    "themeNumber": 3,
+    "theme": "Sayılar",
+    "subtopic": "Ortak bölen ve ortak katın yönleri farklıdır",
+    "outcome": "MAT.10.3.2",
+    "learningAim": "EBOB ve EKOK’u problem bağlamına göre kullan",
+    "schoolYear": "2026–2027",
+    "program": "TYMM 2026",
+    "programUrl": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/244",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "10. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

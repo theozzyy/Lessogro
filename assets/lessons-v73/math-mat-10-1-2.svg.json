@@ -1,0 +1,42 @@
+{
+  "key": "v73-math-mat-10-1-2",
+  "file": "assets/lessons-v73/math-mat-10-1-2.svg",
+  "title": "Kenarortay ile açıortay aynı görevde değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-mat-10-1-2.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "Kenarortay ile açıortay aynı görevde değil · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "10. sınıf · MAT.10.1.2: Üçgende yardımcı elemanların rollerini ayır. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "e1e608cbc8df574ca14b26440ff073b99df2976e3ae3bb1b10db47c03575cc8b",
+  "model": {
+    "kind": "angle-bisector",
+    "ab": 6,
+    "ac": 9,
+    "bd": 4,
+    "dc": 6
+  },
+  "curriculum": {
+    "grade": 10,
+    "themeNumber": 1,
+    "theme": "Geometrik Şekiller",
+    "subtopic": "Kenarortay ile açıortay aynı görevde değil",
+    "outcome": "MAT.10.1.2",
+    "learningAim": "Üçgende yardımcı elemanların rollerini ayır",
+    "schoolYear": "2026–2027",
+    "program": "TYMM 2026",
+    "programUrl": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/260",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "10. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}

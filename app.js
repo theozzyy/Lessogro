@@ -362,7 +362,9 @@ function getNextNote() {
 
 // ---------- Quiz ----------
 // Bilgi havuzundaki her konu, hızlı testte aynı kimliği taşır.
-const quizPool = StudyBank.facts.filter(StudyBank.valid);
+// Ayrı kökü/seçenekleri olan yeni konu soruları mevcut doğru/yanlış akış
+// şablonuna çevrilmez; beş soruluk ders yolunda kendi MC köküyle çözülür.
+const quizPool = StudyBank.facts.filter(f => StudyBank.valid(f) && !f.questionStem);
 let quizQueue = [];
 const newQuizStats = () => ({ correct:0, wrong:0, answered:[] });
 let quizStats = newQuizStats();

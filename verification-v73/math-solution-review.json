@@ -1,0 +1,2764 @@
+{
+  "outputs": 90,
+  "questions": 505,
+  "machineCalculated": 220,
+  "reasonedReviews": 285,
+  "errors": [],
+  "equivalentNumericOptions": [],
+  "oldNearCandidates": [],
+  "difficulty": {
+    "Kolay": 165,
+    "Orta": 202,
+    "Zor": 138
+  },
+  "calculationEvidence": [
+    {
+      "id": "MAT.9.1.1-q1",
+      "expression": "sqrt((-9)**2)",
+      "calculated": "9.0",
+      "answer": "9"
+    },
+    {
+      "id": "MAT.9.1.1-q3",
+      "expression": "sqrt(12*27)",
+      "calculated": "18.0",
+      "answer": "18"
+    },
+    {
+      "id": "MAT.9.1.1-q4",
+      "expression": "1/(3**3)",
+      "calculated": "0.037037037037037035",
+      "answer": "1/27"
+    },
+    {
+      "id": "MAT.9.1.3-q3",
+      "expression": "Fraction(1,3)<Fraction(5,12)<Fraction(1,2)",
+      "calculated": "True",
+      "answer": "5/12"
+    },
+    {
+      "id": "MAT.9.1.4-q4",
+      "expression": "11**2-2*18",
+      "calculated": "85",
+      "answer": "85"
+    },
+    {
+      "id": "MAT.9.2.1-q3",
+      "expression": "(15-6)/(4-1)",
+      "calculated": "3.0",
+      "answer": "3"
+    },
+    {
+      "id": "MAT.9.2.1-q4",
+      "expression": "8-(8-(-1))/(2-(-1))",
+      "calculated": "5.0",
+      "answer": "5"
+    },
+    {
+      "id": "MAT.9.2.2-q2",
+      "expression": "-abs(1-1)+6",
+      "calculated": "6",
+      "answer": "6"
+    },
+    {
+      "id": "MAT.9.2.2-q3",
+      "expression": "3*abs(-2)==3*abs(2)",
+      "calculated": "True",
+      "answer": "g(−2)=g(2)"
+    },
+    {
+      "id": "MAT.9.2.3-q1",
+      "expression": "90+6*12",
+      "calculated": "162",
+      "answer": "162"
+    },
+    {
+      "id": "MAT.9.2.3-q3",
+      "expression": "(49-25)/(8-5)",
+      "calculated": "8.0",
+      "answer": "8"
+    },
+    {
+      "id": "MAT.9.2.3-q4",
+      "expression": "(230-140)/9",
+      "calculated": "10.0",
+      "answer": "10"
+    },
+    {
+      "id": "MAT.9.3.1-q2",
+      "expression": "180-47-68",
+      "calculated": "65",
+      "answer": "65°"
+    },
+    {
+      "id": "MAT.9.3.1-q4",
+      "expression": "124-51",
+      "calculated": "73",
+      "answer": "73°"
+    },
+    {
+      "id": "MAT.9.3.1-q5",
+      "expression": "len(range(5,16))",
+      "calculated": "11",
+      "answer": "11"
+    },
+    {
+      "id": "MAT.9.3.1-q6",
+      "expression": "(180-34)/2",
+      "calculated": "73.0",
+      "answer": "73°"
+    },
+    {
+      "id": "MAT.9.3.1-q7",
+      "expression": "(180-80)/5",
+      "calculated": "20.0",
+      "answer": "20°"
+    },
+    {
+      "id": "MAT.9.3.1-q10",
+      "expression": "180-2*(70-10)",
+      "calculated": "60",
+      "answer": "60°"
+    },
+    {
+      "id": "MAT.9.3.1-q11",
+      "expression": "180/5",
+      "calculated": "36.0",
+      "answer": "36°"
+    },
+    {
+      "id": "MAT.9.3.1-q12",
+      "expression": "len([x for x in range(1,12) if 4<x<10 and x>7])",
+      "calculated": "2",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.9.3.1-q14",
+      "expression": "2*((180-20)/4)",
+      "calculated": "80.0",
+      "answer": "80°"
+    },
+    {
+      "id": "MAT.9.4.2-q3",
+      "expression": "10/5",
+      "calculated": "2.0",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.9.4.2-q4",
+      "expression": "8*15/6",
+      "calculated": "20.0",
+      "answer": "20"
+    },
+    {
+      "id": "MAT.9.4.3-q1",
+      "expression": "4**2",
+      "calculated": "16",
+      "answer": "16"
+    },
+    {
+      "id": "MAT.9.4.3-q2",
+      "expression": "2*7",
+      "calculated": "14",
+      "answer": "14"
+    },
+    {
+      "id": "MAT.9.4.3-q4",
+      "expression": "30*3/5",
+      "calculated": "18.0",
+      "answer": "18"
+    },
+    {
+      "id": "MAT.9.4.3-q5",
+      "expression": "sqrt(75/27)",
+      "calculated": "1.6666666666666667",
+      "answer": "5/3"
+    },
+    {
+      "id": "MAT.9.4.4-q1",
+      "expression": "sqrt(2*8)",
+      "calculated": "4.0",
+      "answer": "4"
+    },
+    {
+      "id": "MAT.9.4.4-q2",
+      "expression": "sqrt(9**2+12**2)",
+      "calculated": "15.0",
+      "answer": "15"
+    },
+    {
+      "id": "MAT.9.4.4-q3",
+      "expression": "15*2/5",
+      "calculated": "6.0",
+      "answer": "6"
+    },
+    {
+      "id": "MAT.9.4.4-q4",
+      "expression": "sqrt(20*5)",
+      "calculated": "10.0",
+      "answer": "10"
+    },
+    {
+      "id": "MAT.9.4.5-q1",
+      "expression": "12*2/3",
+      "calculated": "8.0",
+      "answer": "8"
+    },
+    {
+      "id": "MAT.9.4.5-q2",
+      "expression": "Fraction(3,4)**2",
+      "calculated": "9/16",
+      "answer": "9/16"
+    },
+    {
+      "id": "MAT.9.4.5-q3",
+      "expression": "6*10/4",
+      "calculated": "15.0",
+      "answer": "15"
+    },
+    {
+      "id": "MAT.9.4.5-q4",
+      "expression": "sqrt(5**2+12**2)",
+      "calculated": "13.0",
+      "answer": "13"
+    },
+    {
+      "id": "MAT.9.4.5-q5",
+      "expression": "3*200**2/10000",
+      "calculated": "12.0",
+      "answer": "12"
+    },
+    {
+      "id": "MAT.9.5.1-q1",
+      "expression": "sum([2,4,6])",
+      "calculated": "12",
+      "answer": "12"
+    },
+    {
+      "id": "MAT.9.5.1-q2",
+      "expression": "2*3-5",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "MAT.9.5.1-q4",
+      "expression": "len([20,16,12,8,4])",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "MAT.9.6.1-q1",
+      "expression": "sum([3,5,7,9,11])/5",
+      "calculated": "7.0",
+      "answer": "7"
+    },
+    {
+      "id": "MAT.9.6.1-q3",
+      "expression": "17-8",
+      "calculated": "9",
+      "answer": "9"
+    },
+    {
+      "id": "MAT.9.6.1-q7",
+      "expression": "(7+9)/2",
+      "calculated": "8.0",
+      "answer": "8"
+    },
+    {
+      "id": "MAT.9.6.1-q8",
+      "expression": "0",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "MAT.9.6.2-q2",
+      "expression": "100*(88-80)/80",
+      "calculated": "10.0",
+      "answer": "%10"
+    },
+    {
+      "id": "MAT.9.6.2-q7",
+      "expression": "100*(24-20)/20",
+      "calculated": "20.0",
+      "answer": "%20"
+    },
+    {
+      "id": "MAT.9.7.1-q1",
+      "expression": "28/80",
+      "calculated": "0.35",
+      "answer": "0,35"
+    },
+    {
+      "id": "MAT.9.7.1-q2",
+      "expression": "(10+24)/(40+60)",
+      "calculated": "0.34",
+      "answer": "0,34"
+    },
+    {
+      "id": "MAT.9.7.1-q4",
+      "expression": "1000*15/250",
+      "calculated": "60.0",
+      "answer": "60"
+    },
+    {
+      "id": "MAT.9.7.1-q6",
+      "expression": "100*9/30",
+      "calculated": "30.0",
+      "answer": "%30"
+    },
+    {
+      "id": "MAT.9.7.1-q7",
+      "expression": "(45-20)/(150-50)",
+      "calculated": "0.25",
+      "answer": "0,25"
+    },
+    {
+      "id": "MAT.9.7.2-q1",
+      "expression": "Fraction(3,6)",
+      "calculated": "1/2",
+      "answer": "1/2"
+    },
+    {
+      "id": "MAT.9.7.2-q2",
+      "expression": "Fraction(2,4)",
+      "calculated": "1/2",
+      "answer": "1/2"
+    },
+    {
+      "id": "MAT.9.7.2-q3",
+      "expression": "Fraction(12-5,12)",
+      "calculated": "7/12",
+      "answer": "7/12"
+    },
+    {
+      "id": "MAT.9.7.2-q6",
+      "expression": "Fraction(2,5)",
+      "calculated": "2/5",
+      "answer": "2/5"
+    },
+    {
+      "id": "MAT.10.1.1-q1",
+      "expression": "Fraction(8,17)",
+      "calculated": "8/17",
+      "answer": "8/17"
+    },
+    {
+      "id": "MAT.10.1.1-q2",
+      "expression": "sqrt(1-(3/5)**2)",
+      "calculated": "0.8",
+      "answer": "4/5"
+    },
+    {
+      "id": "MAT.10.1.1-q4",
+      "expression": "Fraction(2**2,2**2+1)",
+      "calculated": "4/5",
+      "answer": "4/5"
+    },
+    {
+      "id": "MAT.10.1.2-q2",
+      "expression": "15*8/(8+12)",
+      "calculated": "6.0",
+      "answer": "6"
+    },
+    {
+      "id": "MAT.10.1.3-q1",
+      "expression": "14*9/2",
+      "calculated": "63.0",
+      "answer": "63"
+    },
+    {
+      "id": "MAT.10.1.3-q3",
+      "expression": "Fraction(6,10)",
+      "calculated": "3/5",
+      "answer": "3/5"
+    },
+    {
+      "id": "MAT.10.1.3-q4",
+      "expression": "3*Fraction(2,3)",
+      "calculated": "2",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.10.1.4-q1",
+      "expression": "6**2+10**2-2*6*10*.5",
+      "calculated": "76.0",
+      "answer": "76"
+    },
+    {
+      "id": "MAT.10.1.4-q3",
+      "expression": "7/.5",
+      "calculated": "14.0",
+      "answer": "14"
+    },
+    {
+      "id": "MAT.10.1.4-q4",
+      "expression": "Fraction(5**2+6**2-7**2,2*5*6)",
+      "calculated": "1/5",
+      "answer": "1/5"
+    },
+    {
+      "id": "MAT.10.2.1-q2",
+      "expression": "100*18/40",
+      "calculated": "45.0",
+      "answer": "%45"
+    },
+    {
+      "id": "MAT.10.2.1-q4",
+      "expression": "Fraction(14,35)",
+      "calculated": "2/5",
+      "answer": "14/35"
+    },
+    {
+      "id": "MAT.10.2.1-q7",
+      "expression": "100*33/50",
+      "calculated": "66.0",
+      "answer": "%66"
+    },
+    {
+      "id": "MAT.10.2.1-q8",
+      "expression": "100*30/75",
+      "calculated": "40.0",
+      "answer": "%40"
+    },
+    {
+      "id": "MAT.10.3.1-q1",
+      "expression": "(2+1)*(2+1)*(1+1)",
+      "calculated": "18",
+      "answer": "18"
+    },
+    {
+      "id": "MAT.10.3.1-q2",
+      "expression": "2",
+      "calculated": "2",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.10.3.1-q3",
+      "expression": "2+1",
+      "calculated": "3",
+      "answer": "3"
+    },
+    {
+      "id": "MAT.10.3.1-q5",
+      "expression": "10/2-1",
+      "calculated": "4.0",
+      "answer": "4"
+    },
+    {
+      "id": "MAT.10.3.2-q1",
+      "expression": "gcd(42,70)",
+      "calculated": "14",
+      "answer": "14"
+    },
+    {
+      "id": "MAT.10.3.2-q2",
+      "expression": "lcm(12,18)",
+      "calculated": "36",
+      "answer": "36"
+    },
+    {
+      "id": "MAT.10.3.2-q3",
+      "expression": "6*90",
+      "calculated": "540",
+      "answer": "540"
+    },
+    {
+      "id": "MAT.10.3.2-q4",
+      "expression": "gcd(84,126)",
+      "calculated": "42",
+      "answer": "42"
+    },
+    {
+      "id": "MAT.10.3.2-q5",
+      "expression": "lcm(8,15)",
+      "calculated": "120",
+      "answer": "120"
+    },
+    {
+      "id": "MAT.10.3.3-q1",
+      "expression": "(2*5)%9",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "MAT.10.3.3-q4",
+      "expression": "(3**2+2*3)%5",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "MAT.10.3.3-q5",
+      "expression": "4%3",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "MAT.10.4.2-q2",
+      "expression": "7",
+      "calculated": "7",
+      "answer": "7"
+    },
+    {
+      "id": "MAT.10.4.2-q5",
+      "expression": "(2-4)**2",
+      "calculated": "4",
+      "answer": "4"
+    },
+    {
+      "id": "MAT.10.4.3-q4",
+      "expression": "(5**2+3)/2",
+      "calculated": "14.0",
+      "answer": "14"
+    },
+    {
+      "id": "MAT.10.4.4-q3",
+      "expression": "2/(3-1)",
+      "calculated": "1.0",
+      "answer": "1"
+    },
+    {
+      "id": "MAT.10.4.5-q2",
+      "expression": "sqrt(16)",
+      "calculated": "4.0",
+      "answer": "4"
+    },
+    {
+      "id": "MAT.10.4.6-q2",
+      "expression": "sqrt(81)",
+      "calculated": "9.0",
+      "answer": "9 cm"
+    },
+    {
+      "id": "MAT.10.5.1-q1",
+      "expression": "5*4",
+      "calculated": "20",
+      "answer": "20"
+    },
+    {
+      "id": "MAT.10.5.1-q2",
+      "expression": "comb(8,2)",
+      "calculated": "28",
+      "answer": "28"
+    },
+    {
+      "id": "MAT.10.5.1-q3",
+      "expression": "3*4",
+      "calculated": "12",
+      "answer": "12"
+    },
+    {
+      "id": "MAT.10.5.1-q4",
+      "expression": "3*3*2",
+      "calculated": "18",
+      "answer": "18"
+    },
+    {
+      "id": "MAT.10.5.1-q5",
+      "expression": "comb(5,2)",
+      "calculated": "10",
+      "answer": "10"
+    },
+    {
+      "id": "MAT.10.5.1-q6",
+      "expression": "2*5",
+      "calculated": "10",
+      "answer": "10"
+    },
+    {
+      "id": "MAT.10.5.1-q7",
+      "expression": "7*6",
+      "calculated": "42",
+      "answer": "42"
+    },
+    {
+      "id": "MAT.10.5.1-q8",
+      "expression": "4*3",
+      "calculated": "12",
+      "answer": "12"
+    },
+    {
+      "id": "MAT.10.5.2-q3",
+      "expression": "2*(4+1)-4",
+      "calculated": "6",
+      "answer": "6"
+    },
+    {
+      "id": "MAT.10.5.2-q4",
+      "expression": "-(-9)",
+      "calculated": "9",
+      "answer": "9"
+    },
+    {
+      "id": "MAT.10.6.1-q1",
+      "expression": "sqrt((5+1)**2+(10-2)**2)",
+      "calculated": "10.0",
+      "answer": "10"
+    },
+    {
+      "id": "MAT.10.6.1-q5",
+      "expression": "(-2+2*4)/3+(1+2*7)/3",
+      "calculated": "7.0",
+      "answer": "7"
+    },
+    {
+      "id": "MAT.10.6.1-q6",
+      "expression": "sqrt(3**2+4**2)",
+      "calculated": "5.0",
+      "answer": "5"
+    },
+    {
+      "id": "MAT.10.6.1-q8",
+      "expression": "1+(9-1)*3/4",
+      "calculated": "7.0",
+      "answer": "7"
+    },
+    {
+      "id": "MAT.10.6.2-q1",
+      "expression": "(6-(-2))/(5-1)",
+      "calculated": "2.0",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.10.6.2-q4",
+      "expression": "Fraction(-2,3)",
+      "calculated": "-2/3",
+      "answer": "−2/3"
+    },
+    {
+      "id": "MAT.10.7.1-q1",
+      "expression": "Fraction(1,3)",
+      "calculated": "1/3",
+      "answer": "1/3"
+    },
+    {
+      "id": "MAT.10.7.1-q2",
+      "expression": ".18/.30",
+      "calculated": "0.6",
+      "answer": "0,6"
+    },
+    {
+      "id": "MAT.10.7.1-q5",
+      "expression": "Fraction(12,20)",
+      "calculated": "3/5",
+      "answer": "3/5"
+    },
+    {
+      "id": "MAT.10.7.1-q6",
+      "expression": "1",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "MAT.10.7.2-q1",
+      "expression": "Fraction(3,8)/Fraction(4,8)",
+      "calculated": "3/4",
+      "answer": "3/4"
+    },
+    {
+      "id": "MAT.10.7.2-q3",
+      "expression": "Fraction(5,8)*Fraction(4,7)",
+      "calculated": "5/14",
+      "answer": "5/14"
+    },
+    {
+      "id": "MAT.10.7.2-q4",
+      "expression": "100*(.7*.02+.3*.06)",
+      "calculated": "3.2",
+      "answer": "%3,2"
+    },
+    {
+      "id": "MAT.10.7.2-q5",
+      "expression": "Fraction(18,1000)/Fraction(32,1000)",
+      "calculated": "9/16",
+      "answer": "9/16"
+    },
+    {
+      "id": "MAT.10.7.2-q7",
+      "expression": "Fraction(4,9)",
+      "calculated": "4/9",
+      "answer": "4/9"
+    },
+    {
+      "id": "MAT.11.1.1-q3",
+      "expression": "2*5+1",
+      "calculated": "11",
+      "answer": "11"
+    },
+    {
+      "id": "MAT.11.1.1-q6",
+      "expression": "2*1.5+3",
+      "calculated": "6.0",
+      "answer": "6"
+    },
+    {
+      "id": "MAT.11.2.1-q1",
+      "expression": "2*180",
+      "calculated": "360",
+      "answer": "360°"
+    },
+    {
+      "id": "MAT.11.2.1-q2",
+      "expression": "180-68",
+      "calculated": "112",
+      "answer": "112°"
+    },
+    {
+      "id": "MAT.11.2.1-q3",
+      "expression": "2*24",
+      "calculated": "48",
+      "answer": "48"
+    },
+    {
+      "id": "MAT.11.2.1-q4",
+      "expression": "2*7",
+      "calculated": "14",
+      "answer": "14"
+    },
+    {
+      "id": "MAT.11.2.1-q5",
+      "expression": "13*4",
+      "calculated": "52",
+      "answer": "52"
+    },
+    {
+      "id": "MAT.11.2.4-q1",
+      "expression": "(6-2)*180",
+      "calculated": "720",
+      "answer": "720°"
+    },
+    {
+      "id": "MAT.11.2.4-q2",
+      "expression": "360/9",
+      "calculated": "40.0",
+      "answer": "40°"
+    },
+    {
+      "id": "MAT.11.2.4-q3",
+      "expression": "7*(7-3)/2",
+      "calculated": "14.0",
+      "answer": "14"
+    },
+    {
+      "id": "MAT.11.2.4-q4",
+      "expression": "360/(180-150)",
+      "calculated": "12.0",
+      "answer": "12"
+    },
+    {
+      "id": "MAT.11.2.4-q5",
+      "expression": "5",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "MAT.11.2.5-q1",
+      "expression": "10*7-2*3",
+      "calculated": "64",
+      "answer": "64"
+    },
+    {
+      "id": "MAT.11.2.5-q2",
+      "expression": "(8+14)*5/2",
+      "calculated": "55.0",
+      "answer": "55"
+    },
+    {
+      "id": "MAT.11.2.5-q3",
+      "expression": "10*24/2",
+      "calculated": "120.0",
+      "answer": "120"
+    },
+    {
+      "id": "MAT.11.2.5-q5",
+      "expression": "18*10000/100**2",
+      "calculated": "18.0",
+      "answer": "18"
+    },
+    {
+      "id": "MAT.11.3.1-q1",
+      "expression": "(5-(-1))/2",
+      "calculated": "3.0",
+      "answer": "3"
+    },
+    {
+      "id": "MAT.11.3.2-q4",
+      "expression": "2",
+      "calculated": "2",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.11.3.3-q4",
+      "expression": "2",
+      "calculated": "2",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.11.3.4-q3",
+      "expression": "0",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "MAT.11.3.5-q5",
+      "expression": "2",
+      "calculated": "2",
+      "answer": "2"
+    },
+    {
+      "id": "MAT.11.3.6-q1",
+      "expression": "800*1.25",
+      "calculated": "1000.0",
+      "answer": "1000"
+    },
+    {
+      "id": "MAT.11.3.6-q2",
+      "expression": "96*(.5**3)",
+      "calculated": "12.0",
+      "answer": "12"
+    },
+    {
+      "id": "MAT.11.3.6-q3",
+      "expression": "3",
+      "calculated": "3",
+      "answer": "3"
+    },
+    {
+      "id": "MAT.11.3.7-q1",
+      "expression": "2*(3**2)-1",
+      "calculated": "17",
+      "answer": "17"
+    },
+    {
+      "id": "12.1.1.1-q2",
+      "expression": "Fraction(1,6**2)",
+      "calculated": "1/36",
+      "answer": "1/36"
+    },
+    {
+      "id": "12.1.2.1-q1",
+      "expression": "1<log(8,4)<2",
+      "calculated": "True",
+      "answer": "(1,2)"
+    },
+    {
+      "id": "12.1.2.1-q3",
+      "expression": "3",
+      "calculated": "3",
+      "answer": "3"
+    },
+    {
+      "id": "12.1.2.1-q5",
+      "expression": "Fraction(1,2**4)",
+      "calculated": "1/16",
+      "answer": "1/16"
+    },
+    {
+      "id": "12.1.2.2-q1",
+      "expression": "5",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "12.1.2.2-q2",
+      "expression": "-3",
+      "calculated": "-3",
+      "answer": "−3"
+    },
+    {
+      "id": "12.1.2.2-q5",
+      "expression": "100*10**(-2)",
+      "calculated": "1.0",
+      "answer": "1"
+    },
+    {
+      "id": "12.1.2.3-q1",
+      "expression": "2+3",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "12.1.2.3-q3",
+      "expression": "3*3",
+      "calculated": "9",
+      "answer": "9"
+    },
+    {
+      "id": "12.1.2.3-q4",
+      "expression": "3",
+      "calculated": "3",
+      "answer": "3"
+    },
+    {
+      "id": "12.1.3.1-q1",
+      "expression": "3**2+2",
+      "calculated": "11",
+      "answer": "11"
+    },
+    {
+      "id": "12.1.3.1-q2",
+      "expression": "5-1",
+      "calculated": "4",
+      "answer": "4"
+    },
+    {
+      "id": "12.1.3.2-q1",
+      "expression": "40*2**(9//3)",
+      "calculated": "320",
+      "answer": "320"
+    },
+    {
+      "id": "12.1.3.2-q3",
+      "expression": "3*5",
+      "calculated": "15",
+      "answer": "15"
+    },
+    {
+      "id": "12.1.3.2-q4",
+      "expression": "sqrt(405/45)",
+      "calculated": "3.0",
+      "answer": "3"
+    },
+    {
+      "id": "12.2.1.1-q1",
+      "expression": "3*1-2",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "12.2.1.1-q2",
+      "expression": "7",
+      "calculated": "7",
+      "answer": "7."
+    },
+    {
+      "id": "12.2.1.2-q1",
+      "expression": "3+3*4",
+      "calculated": "15",
+      "answer": "15"
+    },
+    {
+      "id": "12.2.1.2-q2",
+      "expression": "2*3**2-1",
+      "calculated": "17",
+      "answer": "17"
+    },
+    {
+      "id": "12.2.1.2-q3",
+      "expression": "8",
+      "calculated": "8",
+      "answer": "8"
+    },
+    {
+      "id": "12.2.1.3-q2",
+      "expression": "6/2",
+      "calculated": "3.0",
+      "answer": "3"
+    },
+    {
+      "id": "12.2.1.3-q3",
+      "expression": "10*(4+(4+9*5))/2",
+      "calculated": "265.0",
+      "answer": "265"
+    },
+    {
+      "id": "12.2.1.3-q4",
+      "expression": "3+6+12+24",
+      "calculated": "45",
+      "answer": "45"
+    },
+    {
+      "id": "12.2.1.3-q5",
+      "expression": "10-2*(26-10)/(7-3)",
+      "calculated": "2.0",
+      "answer": "2"
+    },
+    {
+      "id": "12.2.1.4-q1",
+      "expression": "12+4*3",
+      "calculated": "24",
+      "answer": "24"
+    },
+    {
+      "id": "12.2.1.4-q2",
+      "expression": "8*(10+(10+7*2))/2",
+      "calculated": "136.0",
+      "answer": "136"
+    },
+    {
+      "id": "12.2.1.4-q3",
+      "expression": "6*2**3",
+      "calculated": "48",
+      "answer": "48"
+    },
+    {
+      "id": "12.2.1.4-q4",
+      "expression": "12*100",
+      "calculated": "1200",
+      "answer": "1200 TL"
+    },
+    {
+      "id": "12.2.1.4-q5",
+      "expression": "500*.8**2",
+      "calculated": "320.00000000000006",
+      "answer": "320"
+    },
+    {
+      "id": "12.3.1.1-q4",
+      "expression": "Fraction(3*5+4*12,5*13)",
+      "calculated": "63/65",
+      "answer": "63/65"
+    },
+    {
+      "id": "12.3.1.1-q5",
+      "expression": "(Fraction(1,2)+Fraction(1,3))/(1-Fraction(1,6))",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "12.3.1.2-q2",
+      "expression": "1-2*Fraction(1,3)**2",
+      "calculated": "7/9",
+      "answer": "7/9"
+    },
+    {
+      "id": "12.3.1.2-q3",
+      "expression": "2*Fraction(2,3)**2-1",
+      "calculated": "-1/9",
+      "answer": "−1/9"
+    },
+    {
+      "id": "12.3.1.2-q4",
+      "expression": "2*Fraction(5,13)*Fraction(12,13)",
+      "calculated": "120/169",
+      "answer": "120/169"
+    },
+    {
+      "id": "12.3.1.2-q5",
+      "expression": "Fraction(2*2,1-2**2)",
+      "calculated": "-4/3",
+      "answer": "−4/3"
+    },
+    {
+      "id": "12.3.2.1-q1",
+      "expression": "4",
+      "calculated": "4",
+      "answer": "4"
+    },
+    {
+      "id": "12.5.1.1-q1",
+      "expression": "2*1+3",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "12.5.1.1-q4",
+      "expression": "0",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "12.5.1.2-q1",
+      "expression": "4+4",
+      "calculated": "8",
+      "answer": "8"
+    },
+    {
+      "id": "12.5.1.2-q2",
+      "expression": "4*2-(-3)",
+      "calculated": "11",
+      "answer": "11"
+    },
+    {
+      "id": "12.5.1.2-q3",
+      "expression": "2-3",
+      "calculated": "-1",
+      "answer": "−1"
+    },
+    {
+      "id": "12.5.1.2-q4",
+      "expression": "Fraction(1,3+3)",
+      "calculated": "1/6",
+      "answer": "1/6"
+    },
+    {
+      "id": "12.5.1.2-q5",
+      "expression": "12/4==3",
+      "calculated": "True",
+      "answer": "Bölüm limiti 12/4=3’tür"
+    },
+    {
+      "id": "12.5.1.3-q2",
+      "expression": "3+2",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "12.5.1.3-q5",
+      "expression": "1",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "12.5.2.1-q1",
+      "expression": "3*2**2",
+      "calculated": "12",
+      "answer": "12"
+    },
+    {
+      "id": "12.5.2.1-q2",
+      "expression": "0",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "12.5.2.1-q3",
+      "expression": "2*3+2",
+      "calculated": "8",
+      "answer": "8 m/s"
+    },
+    {
+      "id": "12.5.2.2-q3",
+      "expression": "5",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "12.5.2.2-q4",
+      "expression": "0",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "12.5.2.3-q2",
+      "expression": "2*1*(1+3)+1**2",
+      "calculated": "9",
+      "answer": "9"
+    },
+    {
+      "id": "12.5.2.3-q4",
+      "expression": "4*5+3*(-1)",
+      "calculated": "17",
+      "answer": "17"
+    },
+    {
+      "id": "12.5.2.3-q5",
+      "expression": "Fraction(3*4-2*1,4**2)",
+      "calculated": "5/8",
+      "answer": "5/8"
+    },
+    {
+      "id": "12.5.2.4-q2",
+      "expression": "2*(2**2+1)*2*2",
+      "calculated": "40",
+      "answer": "40"
+    },
+    {
+      "id": "12.5.2.4-q4",
+      "expression": "7*(-2)",
+      "calculated": "-14",
+      "answer": "−14"
+    },
+    {
+      "id": "12.5.3.1-q5",
+      "expression": "8/2==4",
+      "calculated": "True",
+      "answer": "x=4’e kadar"
+    },
+    {
+      "id": "12.5.3.2-q1",
+      "expression": "2**2-4*2",
+      "calculated": "-4",
+      "answer": "−4"
+    },
+    {
+      "id": "12.5.3.2-q3",
+      "expression": "2*4+1",
+      "calculated": "9",
+      "answer": "9"
+    },
+    {
+      "id": "12.5.3.4-q1",
+      "expression": "(28/4)**2",
+      "calculated": "49.0",
+      "answer": "49"
+    },
+    {
+      "id": "12.5.3.4-q3",
+      "expression": "18/2",
+      "calculated": "9.0",
+      "answer": "9"
+    },
+    {
+      "id": "12.5.3.4-q4",
+      "expression": "15*15",
+      "calculated": "225",
+      "answer": "225"
+    },
+    {
+      "id": "12.5.3.4-q5",
+      "expression": "4*(16-2*4)",
+      "calculated": "32",
+      "answer": "32"
+    },
+    {
+      "id": "12.6.2.1-q1",
+      "expression": "2*0+2*2",
+      "calculated": "4",
+      "answer": "4"
+    },
+    {
+      "id": "12.6.2.1-q2",
+      "expression": "2*2+2*4",
+      "calculated": "12",
+      "answer": "12"
+    },
+    {
+      "id": "12.6.2.1-q4",
+      "expression": "Fraction(5-1,8)",
+      "calculated": "1/2",
+      "answer": "1/2"
+    },
+    {
+      "id": "12.6.2.1-q5",
+      "expression": "Fraction(1,2)*(Fraction(1,4)**2+Fraction(3,4)**2)",
+      "calculated": "5/16",
+      "answer": "5/16"
+    },
+    {
+      "id": "12.6.2.2-q1",
+      "expression": "2**3-0**3",
+      "calculated": "8",
+      "answer": "8"
+    },
+    {
+      "id": "12.6.2.2-q2",
+      "expression": "17-6",
+      "calculated": "11",
+      "answer": "11"
+    },
+    {
+      "id": "12.6.2.2-q4",
+      "expression": "(2*2**2-2)-(2*1**2-1)",
+      "calculated": "5",
+      "answer": "5"
+    },
+    {
+      "id": "12.6.2.2-q5",
+      "expression": "(1**4+9)-(0**4+9)",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "12.6.2.3-q1",
+      "expression": "-9",
+      "calculated": "-9",
+      "answer": "−9"
+    },
+    {
+      "id": "12.6.2.3-q2",
+      "expression": "3+8",
+      "calculated": "11",
+      "answer": "11"
+    },
+    {
+      "id": "12.6.2.3-q3",
+      "expression": "0",
+      "calculated": "0",
+      "answer": "0"
+    },
+    {
+      "id": "12.6.2.3-q4",
+      "expression": "1*2+3*2",
+      "calculated": "8",
+      "answer": "8"
+    },
+    {
+      "id": "12.6.2.3-q5",
+      "expression": "2*2-3",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "12.6.2.4-q1",
+      "expression": "abs(-2)*3",
+      "calculated": "6",
+      "answer": "6"
+    },
+    {
+      "id": "12.6.2.4-q4",
+      "expression": "Fraction(2**2)-Fraction(2**3,3)",
+      "calculated": "4/3",
+      "answer": "4/3"
+    },
+    {
+      "id": "12.6.2.4-q5",
+      "expression": "4**2/2",
+      "calculated": "8.0",
+      "answer": "8"
+    },
+    {
+      "id": "12.7.1.1-q3",
+      "expression": "(8-3)**2+(-2+2)**2==5**2",
+      "calculated": "True",
+      "answer": "(8,−2)"
+    },
+    {
+      "id": "12.7.1.1-q4",
+      "expression": "sqrt((-6)**2+8**2)",
+      "calculated": "10.0",
+      "answer": "10"
+    },
+    {
+      "id": "12.7.1.1-q6",
+      "expression": "(18/2)**2",
+      "calculated": "81.0",
+      "answer": "81"
+    },
+    {
+      "id": "12.7.1.2-q1",
+      "expression": "1",
+      "calculated": "1",
+      "answer": "1"
+    },
+    {
+      "id": "12.7.1.2-q4",
+      "expression": "25/sqrt(3**2+4**2)==5",
+      "calculated": "True",
+      "answer": "Teğettir"
+    },
+    {
+      "id": "12.7.1.2-q7",
+      "expression": "2*6",
+      "calculated": "12",
+      "answer": "12"
+    }
+  ],
+  "reasoningEvidence": [
+    {
+      "id": "MAT.9.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "27’nin küpkökü 3’tür; karesi 9 olur. Payda kökün derecesini, pay kuvveti belirtir."
+    },
+    {
+      "id": "MAT.9.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "u=v=1 için sol taraf √2, sağ taraf 2’dir. Diğer üç çiftte eşitlik tesadüfen sağlanır."
+    },
+    {
+      "id": "MAT.9.1.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "2 her iki aralıkta da vardır; diğer değerler aynı anda iki aralıkta bulunmaz."
+    },
+    {
+      "id": "MAT.9.1.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Aralıklar örtüşür; −1 ve 5 dâhil arada boşluk kalmaz."
+    },
+    {
+      "id": "MAT.9.1.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "0 asıl aralıktadır, 4 değildir; tümleyende 0 dışarıda, 4 içeridedir."
+    },
+    {
+      "id": "MAT.9.1.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "B’deki noktalar A’dan çıkarılır; −1 B’de olmadığı için kalır, 2 çıkarılır."
+    },
+    {
+      "id": "MAT.9.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "6’ya uzaklığı 2’den küçük sayılar (4,8) aralığıdır; sınırların açık olması < gerektirir."
+    },
+    {
+      "id": "MAT.9.1.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Toplam 0’dır; 0 bir tam sayıdır. İrrasyonellerin toplamı zorunlu olarak irrasyonel değildir."
+    },
+    {
+      "id": "MAT.9.1.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki tam sayının farkı tam sayıdır. Diğer kümelerde küçük sayıdan büyük sayı çıkarılırsa küme dışına çıkılır."
+    },
+    {
+      "id": "MAT.9.1.3-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "2’nin çarpmaya göre tersi 1/2’dir ve tam sayı değildir; tek karşı örnek evrensel iddiayı çürütür."
+    },
+    {
+      "id": "MAT.9.1.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "a·b rasyonel olsaydı a’ya bölerek b’yi rasyonel bulurduk; bu, verilenle çelişir."
+    },
+    {
+      "id": "MAT.9.1.4-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dağılma ile iki çapraz çarpımın toplamı 12t olur; sabit terim 6²=36’dır."
+    },
+    {
+      "id": "MAT.9.1.4-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki kare farkı a²−b²=(a−b)(a+b) biçiminde ayrılır."
+    },
+    {
+      "id": "MAT.9.1.4-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bir sayının sıfırla çarpımı sıfırdır; çarpmanın birim elemanı ise 1’dir."
+    },
+    {
+      "id": "MAT.9.1.4-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Açıp sadeleştirince 2q(q−p)=0 bulunur; çarpım sıfırsa q=0 veya p=q olur."
+    },
+    {
+      "id": "MAT.9.2.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "h(x+1)−h(x)=−4 olduğundan fonksiyon değeri her birimlik artışta 4 azalır."
+    },
+    {
+      "id": "MAT.9.2.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Düşey öteleme her çıktı değerine 5 ekler; eğim değişmez."
+    },
+    {
+      "id": "MAT.9.2.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Eğim pozitif olduğundan en küçük değer f(−2)=−3, en büyük değer f(3)=7’dir; uçlar dâhildir."
+    },
+    {
+      "id": "MAT.9.2.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Mutlak değerin içi x=−5’te sıfır olur; o noktada y=−2’dir."
+    },
+    {
+      "id": "MAT.9.2.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "8=a·|6−4|+2 eşitliğinden 2a=6, a=3 bulunur."
+    },
+    {
+      "id": "MAT.9.2.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "|2(x−4)|=|2|·|x−4|=2|x−4| olduğundan iki gösterim aynı fonksiyonu verir."
+    },
+    {
+      "id": "MAT.9.2.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "72−4t≥0 ve t≥0 koşullarını birlikte çözünce 0≤t≤18 bulunur."
+    },
+    {
+      "id": "MAT.9.2.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "60+2x<15+5x eşitsizliği 45<3x, yani x>15 verir; eşitlikte ucuzluk yoktur."
+    },
+    {
+      "id": "MAT.9.3.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Üçgen eşitsizliği |8−5|<x<8+5, yani 3<x<13 verir."
+    },
+    {
+      "id": "MAT.9.3.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "En büyük açı B açısıdır; onun karşısında AC kenarı bulunur."
+    },
+    {
+      "id": "MAT.9.3.1-q8",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "4+6=10 eşitliği üçgeni düzleştirir; toplamın üçüncü kenardan büyük olması gerekir."
+    },
+    {
+      "id": "MAT.9.3.1-q9",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "En kısa kenar AB=9 olduğundan en küçük açı AB’nin karşısındaki C açısıdır."
+    },
+    {
+      "id": "MAT.9.3.1-q13",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Diğer iki açının toplamı 90°’den küçüktür; A en büyük açıdır ve karşı kenar en uzundur."
+    },
+    {
+      "id": "MAT.9.3.1-q15",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "5,12,10 üçgen eşitsizliğini sağlar fakat 5²+10²≠12²’dir. Diğer üçlüler Pisagor bağıntısını sağlar."
+    },
+    {
+      "id": "MAT.9.4.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "y eksenine göre yansımada x’in işareti değişir, y aynı kalır."
+    },
+    {
+      "id": "MAT.9.4.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ötelemede koordinatlara vektör bileşenleri eklenir: (−1+4,2+3)=(3,5)."
+    },
+    {
+      "id": "MAT.9.4.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yansıma uzaklıkları korur, fakat yönelimi tersine çevirir."
+    },
+    {
+      "id": "MAT.9.4.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Pozitif 90° dönmede (x,y)→(−y,x) kuralı kullanılır."
+    },
+    {
+      "id": "MAT.9.4.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Öteleme vektörleri bileşen bileşen toplanır: (2−5,−3+7)=(−3,4)."
+    },
+    {
+      "id": "MAT.9.4.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Üç eş açı benzerlik sağlar; kenar uzunluklarının aynı olması gerekmez."
+    },
+    {
+      "id": "MAT.9.4.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki kenar ve aralarındaki açının eşitliği KAK eşlik koşuludur."
+    },
+    {
+      "id": "MAT.9.4.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki kenar oranı tek başına yetmez; aradaki açının eşitliği KAK benzerliğini tamamlar."
+    },
+    {
+      "id": "MAT.9.4.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki açı korunduğunda üçüncü de korunur; yeni boyutta benzer bir üçgen elde edilir."
+    },
+    {
+      "id": "MAT.9.4.4-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "a²+b²=c² bağıntısı kare alanlarını karşılaştırır; bu bir çevre eşitliği değildir."
+    },
+    {
+      "id": "MAT.9.5.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her sayıyı bir kez eklemek için toplam 0’dan, sayaç 1’den başlatılır."
+    },
+    {
+      "id": "MAT.9.5.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Eşitlikte b seçilir; a=b olduğundan seçilen sayı yine en büyük değerdir."
+    },
+    {
+      "id": "MAT.9.5.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Evrensel önermenin değili, koşulu sağlamayan en az bir öğrenci bulunmasıdır."
+    },
+    {
+      "id": "MAT.9.5.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ve bağlacı ancak iki bileşeni de doğru olduğunda doğrudur."
+    },
+    {
+      "id": "MAT.9.5.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kapsayıcı veya bağlacında en az bir bileşenin doğruluğu yeterlidir."
+    },
+    {
+      "id": "MAT.9.5.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ve koşulunun iki parçası da sağlanmalıdır; yanlış şifre bütün koşulu yanlış yapar."
+    },
+    {
+      "id": "MAT.9.5.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Varoluş niceleyicisinin değili evrensel niceleyiciyle, < koşulunun değili ≥ ile yazılır."
+    },
+    {
+      "id": "MAT.9.5.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Alt sınır dâhil, üst sınır hariçtir; 4 koşulu sağlar."
+    },
+    {
+      "id": "MAT.9.5.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "100 ne 0’dan küçük ne 100’den büyüktür; eşitlik üst koşula eklenmemiştir."
+    },
+    {
+      "id": "MAT.9.5.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "De Morgan kuralıyla ve bağlacı veya olur; her iki eşitsizliğin de değili alınır."
+    },
+    {
+      "id": "MAT.9.5.3-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Çiftlik işaret veya büyüklükle değil 2 ile bölünebilme ile belirlenir; negatif çiftler de vardır."
+    },
+    {
+      "id": "MAT.9.5.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Evrensel koşulu çürüten bir eleman tüm sonucu belirler; tek pozitif sayı koşulu kanıtlamaz."
+    },
+    {
+      "id": "MAT.9.6.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ortanca sıralamadaki orta gözlemdir; büyük değerin daha da büyümesi ortancayı değiştirmez."
+    },
+    {
+      "id": "MAT.9.6.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Standart sapma merkez çevresindeki yayılmayı ölçer; ortalamanın büyüklüğünü tek başına belirlemez."
+    },
+    {
+      "id": "MAT.9.6.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Süre sayısal bir ölçümdür; diğer seçenekler kategori adlarıdır."
+    },
+    {
+      "id": "MAT.9.6.1-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her gözleme aynı sabit eklenince toplam 4·3, gözlem sayısı değişmeden ortalama 3 artar."
+    },
+    {
+      "id": "MAT.9.6.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kulüp üyeleri bütün okulu temsil etmeyebilir; sonuç tüm öğrencilere doğrudan genellenemez."
+    },
+    {
+      "id": "MAT.9.6.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tek bir merkez ölçüsü bireylerin tümünü ve yayılmayı açıklamaz; eşit gelir sonucu çıkarılamaz."
+    },
+    {
+      "id": "MAT.9.6.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ortak birim olmadan çizim yükseklikleri anlamlı bir karşılaştırma sağlamaz."
+    },
+    {
+      "id": "MAT.9.6.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bir örneklemin dar yayılması, ülke dağılımı hakkında temsil ve örnekleme bilgisi olmadan kesin hüküm vermez."
+    },
+    {
+      "id": "MAT.9.6.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Eksik örneklem bilgisi değerlendirmeyi sınırlar; sonuç ne doğrudan evrensel ne otomatik yanlış kabul edilir."
+    },
+    {
+      "id": "MAT.9.7.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bağımsız adil atışlarda geçmiş seri, sonraki atışın olasılığını değiştirmez."
+    },
+    {
+      "id": "MAT.9.7.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Büyük örneklem kararlılığı artırabilir; tek tek her yeni adımın hatayı azaltması garanti değildir."
+    },
+    {
+      "id": "MAT.9.7.1-q8",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Hem toplam tekrar hem koşulların korunması, göreli sıklık karşılaştırmasını anlamlı kılar."
+    },
+    {
+      "id": "MAT.9.7.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Eş açılı dilimler verilmediği için renk sayısını payda yapmak yanlıştır; alan/açı payı önemlidir."
+    },
+    {
+      "id": "MAT.9.7.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Teorik model temel sonuçları, deneysel oran gözlemi kullanır; sonlu tekrar rastgele dalgalanma içerir."
+    },
+    {
+      "id": "MAT.9.7.2-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "2 yalnız (1,1) ile, 7 ise altı sıralı çiftle oluşur; toplam etiketleri eş olasılıklı değildir."
+    },
+    {
+      "id": "MAT.10.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tanjanttaki iki uzunluk da aynı ölçekle çarpılır; oran sabit kalır."
+    },
+    {
+      "id": "MAT.10.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sinüs ve kosinüsün hipotenüs paydaları sadeleşir; karşı/komşu oranı tanjanttır."
+    },
+    {
+      "id": "MAT.10.1.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kenarortay köşeyi karşı kenarın orta noktasına bağlar; dik olmak zorunda değildir."
+    },
+    {
+      "id": "MAT.10.1.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ağırlık merkezi kenarortayı köşeden itibaren 2:1 oranında böler."
+    },
+    {
+      "id": "MAT.10.1.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İkizkenar üçgende tepe köşesinden taban ortasına giden doğru, eşlikten hem dik hem açıortaydır."
+    },
+    {
+      "id": "MAT.10.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kenar orta dikmeler üzerindeki noktalar uçlara eşit uzaklıktadır; kesişimleri üç köşeye eşit uzaklıktadır."
+    },
+    {
+      "id": "MAT.10.1.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Taban sabitken alan yükseklikle doğru orantılıdır."
+    },
+    {
+      "id": "MAT.10.1.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Paraleller arası dik uzaklık aynı yüksekliktir; taban da ortak olduğundan alanlar eşittir."
+    },
+    {
+      "id": "MAT.10.1.4-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kenarlar karşılarındaki açıların sinüsleriyle oranlanır; eşleşme sırası korunur."
+    },
+    {
+      "id": "MAT.10.1.4-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "A=90° iken cosA=0 olur; çapraz terim kaybolur ve a²=b²+c² kalır."
+    },
+    {
+      "id": "MAT.10.2.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki değişken de sayısal ölçüm yerine kategori adları alır."
+    },
+    {
+      "id": "MAT.10.2.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "X’te %50, Y’de %30’dur; toplam sayılar yerine uygun paydalarla oranlar karşılaştırılır."
+    },
+    {
+      "id": "MAT.10.2.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki değişkenin birlikte dağılımını koruyan çapraz tablo, gruplara göre karşılaştırma yapmayı sağlar."
+    },
+    {
+      "id": "MAT.10.2.1-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yüzdeler oranı karşılaştırır; kişi sayısına geçmek için grup büyüklükleri gerekir."
+    },
+    {
+      "id": "MAT.10.2.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Gözlenen ilişki başka değişkenlerden veya örnekleme biçiminden etkilenebilir."
+    },
+    {
+      "id": "MAT.10.2.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Pozitif aynı pay farklı paydalara bölününce oranlar farklı olur; yalnız payları karşılaştırmak yeterli değildir."
+    },
+    {
+      "id": "MAT.10.2.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Seçim çerçevesi uygulamayı kullanmayanları dışlar; genellemenin kapsamı bu nedenle sınırlıdır."
+    },
+    {
+      "id": "MAT.10.2.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Belirtilen iki oran için fark yoktur; bu durum tüm özellikler veya nedensellik hakkında genel hüküm vermez."
+    },
+    {
+      "id": "MAT.10.2.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Grup büyüklükleri bilinmeden aynı seçeneğin gruplar içindeki oranı karşılaştırılamaz."
+    },
+    {
+      "id": "MAT.10.2.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bir okulun oranı, örnekleme ve temsil bilgisi olmadan bütün okullara aynen taşınamaz."
+    },
+    {
+      "id": "MAT.10.2.2-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Koşullu oranları anlamak için yüzdelerin ait olduğu gruplar açık olmalıdır."
+    },
+    {
+      "id": "MAT.10.3.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bölenler çarpım çiftleri oluşturur; tek başına kalan orta bölen ancak √n tam sayıysa vardır."
+    },
+    {
+      "id": "MAT.10.3.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Rakam toplamı 15+a’dır; 3’e bölünmesi için a’nın 3’ün katı olması gerekir."
+    },
+    {
+      "id": "MAT.10.3.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "100, 4’ün katıdır; son iki basamak 36 da 4’e bölündüğünden sayı 4’e bölünür."
+    },
+    {
+      "id": "MAT.10.4.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki girdinin de tam bir çıktısı vardır; çıktıların eşit olması fonksiyonluğa engel değildir."
+    },
+    {
+      "id": "MAT.10.4.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Görüntü kümesi gerçekten alınan çıktıların kümesidir; tekrarlar yeni eleman oluşturmaz."
+    },
+    {
+      "id": "MAT.10.4.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bir düşey doğru grafiği iki noktada keserse aynı girdiye iki farklı çıktı atanmıştır."
+    },
+    {
+      "id": "MAT.10.4.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "f(−2)=f(2)=4 olduğundan farklı girdiler aynı çıktıyı verir; bire birlik bozulur."
+    },
+    {
+      "id": "MAT.10.4.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "2 girdisi iki farklı çıktıya bağlı kaldığı sürece fonksiyonun tek çıktı koşulu sağlanmaz."
+    },
+    {
+      "id": "MAT.10.4.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kare terimi x=5’te sıfır olur; o noktada fonksiyon değeri 4’tür."
+    },
+    {
+      "id": "MAT.10.4.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "(x−2)²=9’dan x−2=±3; x=−1 veya 5 bulunur."
+    },
+    {
+      "id": "MAT.10.4.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kare tamamlama g(x)=(x−3)²+4 verir. Tepeye kadar azalır, sonra artar."
+    },
+    {
+      "id": "MAT.10.4.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kök içi x+6≥0 olmalıdır; eşitlikte kök 0 olduğu için −6 dâhildir."
+    },
+    {
+      "id": "MAT.10.4.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kök dışındaki −5 bütün çıktı değerlerinden 5 çıkarır."
+    },
+    {
+      "id": "MAT.10.4.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Karekök negatif değildir; negatif işaretle en fazla 0 olur, 3 eklenince üst sınır 3’tür."
+    },
+    {
+      "id": "MAT.10.4.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Karekök artandır ancak eşit girdi aralıklarındaki çıktı farkları küçülür; örneğin 0,1,√2 değerleri karşılaştırılabilir."
+    },
+    {
+      "id": "MAT.10.4.4-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Payda x=−4’te sıfır olur; sıfıra bölme tanımsızdır."
+    },
+    {
+      "id": "MAT.10.4.4-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x’in mutlak değeri büyürken 3/(x−2) sıfıra yaklaşır; çıktı −5’e yaklaşır."
+    },
+    {
+      "id": "MAT.10.4.4-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "1/(x−2) hiçbir tanımlı girdide 0 olamaz; bu nedenle toplam 4 olamaz."
+    },
+    {
+      "id": "MAT.10.4.4-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sola öteleme girdide x+2, yukarı öteleme çıktıda +3 ile temsil edilir."
+    },
+    {
+      "id": "MAT.10.4.5-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "y=4x−7 eşitliğinde x=(y+7)/4 çözülür; değişken adı x yapılarak ters kural yazılır."
+    },
+    {
+      "id": "MAT.10.4.5-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "(a,b) eşleşmesi terste (b,a) olur; bu koordinat değişimi y=x’e göre yansımadır."
+    },
+    {
+      "id": "MAT.10.4.5-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tersin tanım kümesi, özgün fonksiyonun görüntü kümesidir; √(x−3)+2 en az 2’dir."
+    },
+    {
+      "id": "MAT.10.4.5-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "y=1/(x−5) denkleminden x=5+1/y gelir; ters fonksiyonda payda 0 olamaz."
+    },
+    {
+      "id": "MAT.10.4.6-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x(10−x)=21 denkleminden x²−10x+21=(x−3)(x−7)=0; iki değer de pozitif kenar verir."
+    },
+    {
+      "id": "MAT.10.4.6-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Doldurma hızı pozitif olmalı, payda da sıfır olmamalıdır."
+    },
+    {
+      "id": "MAT.10.4.6-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sağ taraf için x≥2 gerekir. Kare alınca x²−5x=0; 0 koşula uymaz, x=5 doğrulanır."
+    },
+    {
+      "id": "MAT.10.4.6-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x(x−4) çarpımı kökler arasında negatif, uçlarda sıfırdır; ≤ işareti uçları içerir."
+    },
+    {
+      "id": "MAT.10.5.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Parantez içindeki doğrusal ifade önce tamamlanır, ardından karesi alınır."
+    },
+    {
+      "id": "MAT.10.5.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x+2=0 olan −2 girdisi sıfıra bölmeye yol açar."
+    },
+    {
+      "id": "MAT.10.5.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Atama özgün x’i değiştirir; sonraki işlemler özgün girdi gerektiriyorsa ayrı saklama gerekir."
+    },
+    {
+      "id": "MAT.10.5.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İşlemlerin bileşkesi farkın karesidir; parantez korunmalıdır."
+    },
+    {
+      "id": "MAT.10.5.2-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Toplama ve ardından aynı sayıyı çıkarma birbirini götürür; çıktı özgün girdidir."
+    },
+    {
+      "id": "MAT.10.6.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Orta nokta koordinatların aritmetik ortalamasıdır: ((2+8)/2,(−3+5)/2)=(5,1)."
+    },
+    {
+      "id": "MAT.10.6.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "P, A’dan B’ye doğru yolun 1/3’ündedir; (12/3,6/3)=(4,2)."
+    },
+    {
+      "id": "MAT.10.6.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "B−A=(6,8); dörtte biri (3/2,2)’dir. A’ya eklenince (5/2,6) bulunur."
+    },
+    {
+      "id": "MAT.10.6.1-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "AP=6 ve PB=6’dır; P orta noktadır."
+    },
+    {
+      "id": "MAT.10.6.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Doğru dikeydir; iki noktasında x farkı 0 olduğundan eğim oranı tanımlanamaz."
+    },
+    {
+      "id": "MAT.10.6.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "y=3x+b’de (2,7) kullanılır: 7=6+b, b=1."
+    },
+    {
+      "id": "MAT.10.6.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dik iki dikey olmayan doğrunun eğim çarpımı −1’dir; m=−1/2 ve başlangıç değeri 0 olur."
+    },
+    {
+      "id": "MAT.10.6.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sabit y değeri yatay doğru verir; x ekseni de yataydır ve farklı yüksekliktedir."
+    },
+    {
+      "id": "MAT.10.6.2-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x+2=−x+8’den x=3, ardından y=5 bulunur."
+    },
+    {
+      "id": "MAT.10.7.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bu formül koşul olayının pozitif olasılığını gerektirir; sıfıra bölme tanımsızdır."
+    },
+    {
+      "id": "MAT.10.7.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bağımsızlıkta B bilgisi A’nın olasılığını değiştirmez; P(A∩B)=P(A)P(B) sadeleşir."
+    },
+    {
+      "id": "MAT.10.7.1-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bağımsızlık için kesişimin olasılığı çarpıma eşit olmalıydı; 0,1 ile 0,2 farklıdır."
+    },
+    {
+      "id": "MAT.10.7.1-q8",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Koşullu ifade B içindeki A payının 1 olduğunu söyler; ters koşulu tek başına belirlemez."
+    },
+    {
+      "id": "MAT.10.7.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Geri koymama hem istenen renk sayısını hem kalan toplamı etkiler."
+    },
+    {
+      "id": "MAT.10.7.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "B’de siyah top yoktur; siyah sonucunu üretebilen tek kaynak A’dır."
+    },
+    {
+      "id": "MAT.11.1.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Serpilme diyagramında her gözlem iki nicel değeriyle bir nokta olarak yer alır."
+    },
+    {
+      "id": "MAT.11.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x arttıkça y düzenli azalır; bu negatif doğrusal ilişki örneğidir."
+    },
+    {
+      "id": "MAT.11.1.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Aynı bireye ait x,y eşleşmeleri kaybolur; sıralama yapay bir birlikte artış görüntüsü yaratabilir."
+    },
+    {
+      "id": "MAT.11.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Aykırı gözlem hata da gerçek durum da olabilir; etkisi ve kaynağı incelenmeden keyfî silinmez."
+    },
+    {
+      "id": "MAT.11.1.1-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Düz bir doğru eğilimi zayıf olsa da U biçimli sistematik bir ilişki olabilir; yalnız doğrusal ölçüyle yetinilmez."
+    },
+    {
+      "id": "MAT.11.1.1-q8",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Pozitif birim dönüşümü x değerlerini 100 ile çarpar; sıralama ve ilişkinin yönü korunur."
+    },
+    {
+      "id": "MAT.11.1.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İlişkinin 100 saate kadar aynı biçimde süreceği veriyle doğrulanmamıştır."
+    },
+    {
+      "id": "MAT.11.1.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Katsayı doğrusal ilişkiyi özetler; eğrisel bir ilişki varken de sıfıra yakın olabilir."
+    },
+    {
+      "id": "MAT.11.1.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ön hazırlık, seçilim ve başka etkenler ilişkiye katkı verebilir; gözlem tek başına nedensellik kurmaz."
+    },
+    {
+      "id": "MAT.11.1.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dar zaman aralığı mevsimsellik veya olağan dışı etki içerebilir; uzun döneme taşınmadan kapsam incelenir."
+    },
+    {
+      "id": "MAT.11.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sonucun seçime duyarlılığı belirtilmeli; gözlem dışlama keyfî ve gizli olmamalıdır."
+    },
+    {
+      "id": "MAT.11.1.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Toplamlar nüfus büyüklüğünden etkilenebilir; uygun payda ve bağlam farklı bir açıklama sunabilir."
+    },
+    {
+      "id": "MAT.11.1.2-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki nicel değer aynı gözleme ait değilse çizilen çiftler gerçek birlikte değişimi temsil etmez."
+    },
+    {
+      "id": "MAT.11.2.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kare dört dik açıyı sağlar; dikdörtgenin bütün kenarlarının eşit olması ise şart değildir."
+    },
+    {
+      "id": "MAT.11.2.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Birbirini ortalama paralelkenarı; eşitlik dikdörtgeni, diklik eşkenar dörtgeni verir. İki özellik birleşince kare oluşur."
+    },
+    {
+      "id": "MAT.11.2.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Eşkenar dörtgenin tanımı kenar eşitliğidir; açıların dik, köşegenlerin eş olması zorunlu değildir."
+    },
+    {
+      "id": "MAT.11.2.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Komşu açılar bütünler, karşı açılar eşit olduğundan dört açı da 90° olur."
+    },
+    {
+      "id": "MAT.11.2.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "60°/120° açılı eşkenar dörtgenin kenarları eşittir ama dik açı koşulu sağlanmaz; kare değildir."
+    },
+    {
+      "id": "MAT.11.2.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "180°’den büyük iç açı içbükey bir köşe oluşturur; dışbükey çokgende böyle bir açı bulunmaz."
+    },
+    {
+      "id": "MAT.11.2.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dışbükeylik eşit kenar veya eşit açı gerektirmez; bütün köşeler içeri çökmeden döner."
+    },
+    {
+      "id": "MAT.11.2.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dönme açı ölçülerini ve kenarların göreli konumunu korur; içbükeylik değişmez."
+    },
+    {
+      "id": "MAT.11.2.3-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dışbükey bölgede içteki iki noktanın bütün birleştirme parçası içeride kalır; verilen bu koşulu bozar."
+    },
+    {
+      "id": "MAT.11.2.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Aynı kenar sayısında hem içbükey hem dışbükey örnekler kurulabilir."
+    },
+    {
+      "id": "MAT.11.2.5-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bir eşkenar üçgenin alanı 4²√3/4=4√3; altı tanesi 24√3 yapar."
+    },
+    {
+      "id": "MAT.11.3.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sinüsün 2π periyodu yatay çarpanın mutlak değerine bölünür: 2π/4=π/2."
+    },
+    {
+      "id": "MAT.11.3.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "cosx∈[−1,1]; 2 ile çarpıp 3 çıkarınca [−5,−1] elde edilir."
+    },
+    {
+      "id": "MAT.11.3.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "tanx=sinx/cosx ve cos(π/2)=0 olduğundan bu noktada tanımlı değildir."
+    },
+    {
+      "id": "MAT.11.3.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Girdide x−r kullanımı grafiği r kadar sağa taşır; düşey değer eklenmemiştir."
+    },
+    {
+      "id": "MAT.11.3.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Birim çemberde yatay koordinatın sıfır olduğu iki nokta üst ve alt noktalardır."
+    },
+    {
+      "id": "MAT.11.3.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sinüs birim çemberin düşey koordinatıdır; −1 değeri alt noktada alınır."
+    },
+    {
+      "id": "MAT.11.3.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tanjant ilk bölgede 45°’de 1’dir; π periyoduyla sonraki kök aralık dışındadır."
+    },
+    {
+      "id": "MAT.11.3.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "cosθ=1 için θ=2kπ; 2x=2kπ’den x=kπ gelir. 2π uç noktası dışarıdadır."
+    },
+    {
+      "id": "MAT.11.3.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "0<a<1 tabanlı üstel fonksiyon girdisi arttıkça küçülür; değerleri pozitiftir."
+    },
+    {
+      "id": "MAT.11.3.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "5ˣ, x sola gittikçe sıfıra yaklaşır; düşey öteleme y=−7 çizgisini verir."
+    },
+    {
+      "id": "MAT.11.3.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "2ˣ>0 olduğundan −3·2ˣ<0, dolayısıyla f(x)<1; 1’e ulaşılmaz."
+    },
+    {
+      "id": "MAT.11.3.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Girdinin x yerine −x alınması y eksenine göre yansımadır; a sabit kalır."
+    },
+    {
+      "id": "MAT.11.3.4-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Taban aynı kalır; üs, logaritmanın sonucu olur."
+    },
+    {
+      "id": "MAT.11.3.4-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Üstel fonksiyonun görüntüsü pozitif gerçeklerdir; sıfır dâhil değildir."
+    },
+    {
+      "id": "MAT.11.3.4-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ters eşleşmede girdi ve çıktı yer değiştirir; koordinatlar aynen korunur."
+    },
+    {
+      "id": "MAT.11.3.4-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bütün x değerleri 1’e gider; tek çıktıdan özgün girdiyi tek olarak belirlemek mümkün değildir."
+    },
+    {
+      "id": "MAT.11.3.5-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Logaritmanın içi pozitif olmalıdır: 2x−6>0, x>3."
+    },
+    {
+      "id": "MAT.11.3.5-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Taban 0 ile 1 arasında olduğunda logaritmik fonksiyon azalandır."
+    },
+    {
+      "id": "MAT.11.3.5-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İçteki x+3 ifadesi sıfıra yaklaşırken asimptot x=−3 olur; bu nokta tanımda değildir."
+    },
+    {
+      "id": "MAT.11.3.5-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Logaritmanın dışındaki +2 her çıktı değerine 2 ekler."
+    },
+    {
+      "id": "MAT.11.3.6-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her yıl aynı yüzde bileşik çarpanla etkir; süre üs olarak yer alır."
+    },
+    {
+      "id": "MAT.11.3.6-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "180·3^(t−1)=180·3ᵗ/3=60·3ᵗ olduğundan kurallar özdeştir."
+    },
+    {
+      "id": "MAT.11.3.7-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dış fonksiyon g, f(x)=x+4 çıktısını 3 ile çarpar: 3(x+4)=3x+12."
+    },
+    {
+      "id": "MAT.11.3.7-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bileşke √(x−5) olduğundan iç ifade x−5≥0 olmalıdır."
+    },
+    {
+      "id": "MAT.11.3.7-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her iki tarafta da h, sonra g, sonra f uygulanır; uygun tanım kümelerinde işlem sırası aynıdır."
+    },
+    {
+      "id": "MAT.11.3.7-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bir fonksiyonu kendi tersi izlediğinde özgün girdiye dönülür; g(x)=x+2’dir."
+    },
+    {
+      "id": "MAT.11.3.8-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Aynı girdideki çıktılar toplanır: (x+2)+2x=3x+2."
+    },
+    {
+      "id": "MAT.11.3.8-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Çarpım iki kare farkıdır: (x−1)(x+1)=x²−1."
+    },
+    {
+      "id": "MAT.11.3.8-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki tanım koşulu birlikte gerekir: x≥0 ve x≠2."
+    },
+    {
+      "id": "MAT.11.3.8-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sadeleşmiş kural x+2 olsa da özgün payda x=2’de sıfırdır; girdi geri alınamaz."
+    },
+    {
+      "id": "MAT.11.3.8-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Payda x²−9=(x−3)(x+3) olduğundan iki sıfır da dışarıda tutulur."
+    },
+    {
+      "id": "12.1.1.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Taban pozitif ve 1’den farklı olmalıdır; 7 bu koşulları sağlar. 1ˣ sabit fonksiyondur."
+    },
+    {
+      "id": "12.1.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her pozitif tabanın sıfırıncı kuvveti 1’dir; bu ortak nokta tabandan bağımsızdır."
+    },
+    {
+      "id": "12.1.1.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Değerler 3/2,1,2/3’tür. Taban 0 ile 1 arasında olduğundan fonksiyon azalandır."
+    },
+    {
+      "id": "12.1.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "aˣ bütün gerçek girdilerde pozitiftir; sıfıra yaklaşabilmesi sıfır olması demek değildir."
+    },
+    {
+      "id": "12.1.2.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Logaritmanın sonucu üs, logaritmanın içi ise kuvvet işleminin sonucudur."
+    },
+    {
+      "id": "12.1.2.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "aˣ artandır; pozitif gerçeklerdeki ters eşleşme de artandır."
+    },
+    {
+      "id": "12.1.2.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "e⁰=1 ve 10⁰=1 olduğundan her iki tabanda da logaritma 0’dır."
+    },
+    {
+      "id": "12.1.2.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "e tabanında üstel biçime geçince x=e² bulunur; 2 ile e’nin çarpımı değildir."
+    },
+    {
+      "id": "12.1.2.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bölüm kuralı, aynı tabanlı logaritmaların farkını verir; taban koşulları da korunur."
+    },
+    {
+      "id": "12.1.2.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "1+1=2 olduğundan sol log2’dir; sağ log1+log1=0+0=0’dır. Toplama kuralı yoktur."
+    },
+    {
+      "id": "12.1.3.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tanım x>2’dir. x(x−2)=8’den x=4 veya −2 çıkar; yalnız 4 uygundur."
+    },
+    {
+      "id": "12.1.3.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sağ taraf (1/3)³’tür. Taban 0 ile 1 arasında olduğundan azalanlık eşitsizlik yönünü ters çevirir."
+    },
+    {
+      "id": "12.1.3.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tanım x>−1; artanlıkla x+1≤5, yani x≤4. İki koşulun kesişimi (−1,4] olur."
+    },
+    {
+      "id": "12.1.3.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her yıl kalan pay 0,85’tir; iki yıl için çarpan iki kez uygulanır."
+    },
+    {
+      "id": "12.1.3.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Çarpan 0,8 sabittir fakat kalan taban küçülür; mutlak kayıp da küçülür."
+    },
+    {
+      "id": "12.2.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Alt indis terim sırasını, eşitliğin sağ tarafı o terimin değerini gösterir."
+    },
+    {
+      "id": "12.2.1.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Pozitif tam sayı n için 1/n pozitiftir ve n sonlu olduğu sürece sıfır olmaz."
+    },
+    {
+      "id": "12.2.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dizi bir fonksiyon türü olarak her tanımlı indeks için tek bir terim değerini gerektirir."
+    },
+    {
+      "id": "12.2.1.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İlk terim 2, her adım çarpan 3’tür; n’inci terime gelene kadar n−1 çarpma yapılır."
+    },
+    {
+      "id": "12.2.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bağıntı her adımda 2 artış olduğunu belirler; mutlak terim değerleri başlangıca bağlıdır."
+    },
+    {
+      "id": "12.2.1.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "a,ar,ar² terimlerinin farkları eşitse a(r−1)=ar(r−1), yani a(r−1)²=0 olur. a≠0 olduğundan r=1 ve d=0’dır."
+    },
+    {
+      "id": "12.3.1.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Fark 30° olduğundan cos30°=√3/2; fark formülü de aynı sonucu verir."
+    },
+    {
+      "id": "12.3.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Toplam açı sinüsünde karışık çarpımlar toplanır; doğrudan sinüs toplamı alınmaz."
+    },
+    {
+      "id": "12.3.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "cos(45°+30°)=cos45°cos30°−sin45°sin30°=(√6−√2)/4."
+    },
+    {
+      "id": "12.3.1.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki kat açı bağıntısı sin(2x)=2sinxcosx biçimindedir."
+    },
+    {
+      "id": "12.3.2.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "cos²x=1/2 olduğundan kosinüs hem pozitif hem negatif olabilir; iki kök korunur."
+    },
+    {
+      "id": "12.3.2.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "sin2x=2sinxcosx yazılırsa sinx(2cosx−1)=0; sinx’e bölmek ilk dalı dışlar."
+    },
+    {
+      "id": "12.3.2.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tanjant ikinci bölgede negatiftir; referans açı π/3 olduğundan kök π−π/3=2π/3 olur."
+    },
+    {
+      "id": "12.3.2.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "c=cosx için 2c²−1=c, yani (2c+1)(c−1)=0. c=1 veya −1/2 üç kök verir."
+    },
+    {
+      "id": "12.4.1.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x ekseni yansımada x korunur, y’nin işareti değişir."
+    },
+    {
+      "id": "12.4.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Orijine göre simetri her iki koordinatın işaretini değiştirir."
+    },
+    {
+      "id": "12.4.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Görüntüden öteleme vektörü çıkarılır: P=(−2+3,−2−4)=(1,−6)."
+    },
+    {
+      "id": "12.4.1.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Saat yönünde 90° için (x,y)→(y,−x) uygulanır; (3,2) bulunur."
+    },
+    {
+      "id": "12.4.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "y=x’e göre yansımada koordinatlar yer değiştirir; işaretler ayrıca değiştirilmez."
+    },
+    {
+      "id": "12.4.1.1-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yatay uzaklık eksenin öbür tarafına taşınır: x′=2·2−6=−2, y aynı kalır."
+    },
+    {
+      "id": "12.4.1.1-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "180° dönme orijine göre simetriye eşittir; iki işaret de değişir."
+    },
+    {
+      "id": "12.4.1.1-q8",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yansıma ekseni üzerindeki noktalar sabit kalır; y=0’ın işaret değişimi yine 0’dır."
+    },
+    {
+      "id": "12.4.1.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Önce (6,1), sonra x işareti değişerek (−6,1) elde edilir."
+    },
+    {
+      "id": "12.4.1.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Önce (−2,1), sonra (−2+4,1)=(2,1) bulunur; dönüşüm sırası ara noktayı belirler."
+    },
+    {
+      "id": "12.4.1.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İlk yansımanın değiştirdiği işaret/konum ikinciyle geri döner; her nokta ilk yerine gelir."
+    },
+    {
+      "id": "12.4.1.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Ötelemelerde koordinatlara eklenen vektörler toplanır; sıra bu özel durumda sonucu değiştirmez."
+    },
+    {
+      "id": "12.4.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Aynı merkezde açıların toplamı 360° olur; her nokta başlangıç konumuna döner."
+    },
+    {
+      "id": "12.4.1.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Sonuç (−1,−3)’tür; iki işaretin değişmesi 180° dönmeye eşittir."
+    },
+    {
+      "id": "12.4.1.2-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Toplam vektör (−4,10)’dur; P’ye eklenince (0,9) olur."
+    },
+    {
+      "id": "12.5.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki yönlü limitin varlığı için sağ ve sol limitlerin aynı sonlu değere gitmesi gerekir."
+    },
+    {
+      "id": "12.5.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Girdiler 3’ten küçüktür ve ona yaklaşır; çıktılar 6’ya yaklaşır. Noktanın tanımlılığı tabloyla kesinleşmez."
+    },
+    {
+      "id": "12.5.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "f(a) ayrı tanımlanabilir veya tanımsız olabilir; eşitlik süreklilik için ayrıca gereklidir."
+    },
+    {
+      "id": "12.5.1.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Süreklilik için fonksiyonun o noktada tanımlı olması da gerekir."
+    },
+    {
+      "id": "12.5.1.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "İki yönlü limit 2 olsa da fonksiyon değeri 7 ile eşit değildir."
+    },
+    {
+      "id": "12.5.1.3-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Polinomlar bütün gerçek girdilerde süreklidir; sıfır değer almak süreksizlik değildir."
+    },
+    {
+      "id": "12.5.2.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "[(1+h)²−1]/h=(2h+h²)/h=2+h; bu h≠0 oranının limiti 2’dir."
+    },
+    {
+      "id": "12.5.2.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Türev noktadaki yerel değişim oranını verir; tek değerle küresel azalış veya fonksiyon değeri belirlenmez."
+    },
+    {
+      "id": "12.5.2.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Köşede sağ eğim 1, sol eğim −1’dir; değer ve limit ise 0’da buluşur."
+    },
+    {
+      "id": "12.5.2.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Türevlenebilirlik yerel sürekliliği gerektirir; işaret veya başka noktalar hakkında tek başına sonuç vermez."
+    },
+    {
+      "id": "12.5.2.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Örneğin f(x)=x için f(0)=0 ama f′(0)=1’dir; kök ile yatay teğet ayrıdır."
+    },
+    {
+      "id": "12.5.2.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her terimin türevi ayrı alınır; sabitin türevi 0’dır."
+    },
+    {
+      "id": "12.5.2.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bölüm kuralında pay (x−1)−(x+1)=−2, payda (x−1)²’dir."
+    },
+    {
+      "id": "12.5.2.4-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Dış türev 3u², iç türev 2’dir; çarpım 6(2x+5)² olur."
+    },
+    {
+      "id": "12.5.2.4-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Karekökün dış türevi 1/(2√u), iç türev 4 olduğundan 2/√(4x+1) elde edilir."
+    },
+    {
+      "id": "12.5.2.4-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "(x²+2)⁻¹’in türevi −(x²+2)⁻²·2x’tir; iç türev 2x unutulmaz."
+    },
+    {
+      "id": "12.5.3.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Azalış için 3x−6<0 çözülür; x<2 bulunur."
+    },
+    {
+      "id": "12.5.3.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Konumun işareti ile değişim yönü farklı niceliklerdir; örneğin x−10, x<10’da artan ve negatiftir."
+    },
+    {
+      "id": "12.5.3.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "f′=3(x−1)(x+1) dış aralıklarda pozitiftir; içte negatiftir."
+    },
+    {
+      "id": "12.5.3.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kare ifade sıfır veya pozitiftir; x=1’de işaret değişmemesi tek başına ekstremum vermez."
+    },
+    {
+      "id": "12.5.3.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "f′=3x² iki tarafta da pozitiftir; yalnız yatay teğet olması ekstremum için yeterli değildir."
+    },
+    {
+      "id": "12.5.3.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Noktaya kadar artıp sonrasında azalma ve a’da süreklilik, a’da yerel tepeyi verir."
+    },
+    {
+      "id": "12.5.3.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x=1 aralık dışında olduğundan 0 alınmaz. Her pozitif çıktıdan daha küçüğü uygun x ile bulunabilir."
+    },
+    {
+      "id": "12.5.3.3-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "y ekseninde x=0’dır; f(0)=0 verir."
+    },
+    {
+      "id": "12.5.3.3-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "f′(x)=3x²−3=0 denklemi x²=1’den ±1 verir; bunlar köklerle karıştırılmaz."
+    },
+    {
+      "id": "12.5.3.3-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Türev x<−1’de pozitif, −1<x<1’de negatiftir; artış azalışa döner."
+    },
+    {
+      "id": "12.5.3.3-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yalnız çift kuvvetler bulunduğundan f(−x)=f(x); grafik düşey eksene göre simetriktir."
+    },
+    {
+      "id": "12.5.3.3-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "(−1,2) yerel tepedir; polinom sağa gidildikçe daha büyük değerler aldığı için mutlak maksimum değildir."
+    },
+    {
+      "id": "12.5.3.4-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kritik aday uygunsuz aralıkta olabilir veya farklı tür ekstremum verebilir; uçlar ve koşullar incelenir."
+    },
+    {
+      "id": "12.6.1.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kuvvet bir artırılıp yeni kuvvete bölünür: 8x⁴/4=2x⁴; sabit aile +C ile gösterilir."
+    },
+    {
+      "id": "12.6.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Türevi 5 olan fonksiyon 5x’tir; bütün ters türevler sabit farkla ayrılır."
+    },
+    {
+      "id": "12.6.1.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x³+x’in türevi 3x²+1’dir; eklenen terim sabit olmadığı için verilen türevi sağlamaz."
+    },
+    {
+      "id": "12.6.1.1-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her terim ayrı integre edilir: 3x²→x³, −4x→−2x², 2→2x; sonuç türevle kontrol edilir."
+    },
+    {
+      "id": "12.6.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x^(n+1)/(n+1) ifadesi n=−1’de sıfıra bölme içerir; bu kural o durumu kapsamaz."
+    },
+    {
+      "id": "12.6.1.2-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "du=2xdx seçimi, köklü olmayan dış kuvvetin önündeki çarpanla tam eşleşir."
+    },
+    {
+      "id": "12.6.1.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "u=3x+1, du=3dx ile ∫u²du=u³/3+C bulunur; türev geri 3(3x+1)² verir."
+    },
+    {
+      "id": "12.6.1.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "du=5dx olduğundan her iki taraf 5’e bölünür."
+    },
+    {
+      "id": "12.6.1.2-q4",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "u=x²+2 ile du=2xdx; integral (1/2)∫u⁴du=u⁵/10+C olur."
+    },
+    {
+      "id": "12.6.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yazılan sonucun türevi 2(2x+3)⁵ olur. Doğru katsayı 1/12 olmalıdır."
+    },
+    {
+      "id": "12.6.2.1-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Her alt aralıkta sol uç yüksekliği diğer değerlere göre daha küçüktür; dikdörtgenler eğrinin altında kalır."
+    },
+    {
+      "id": "12.6.2.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Belirsiz integral fonksiyon ailesi, belirli integral sınırlarla hesaplanan sayıdır; sabitler farkta yok olur."
+    },
+    {
+      "id": "12.6.2.4-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Tek fonksiyonun simetrik integrali 0’dır; iki dik üçgenin her biri 2 alanlıdır, toplam 4 eder."
+    },
+    {
+      "id": "12.6.2.4-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Bu aralıkta x²≤4 olduğundan y=4 üstte, y=x² alttadır."
+    },
+    {
+      "id": "12.7.1.1-q1",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Standart biçimde merkez parantezde çıkarılan değerlerdir; y+1=y−(−1)."
+    },
+    {
+      "id": "12.7.1.1-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Merkez koordinatları çıkarılır ve yarıçapın karesi sağ tarafa yazılır."
+    },
+    {
+      "id": "12.7.1.1-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kareler toplamı 0 ancak her iki kare de 0 ise mümkündür; yarıçap 0’dır."
+    },
+    {
+      "id": "12.7.1.1-q7",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Yansımada merkez de aynı dönüşümü izler; x korunur, y işareti değişir; yarıçap sabit kalır."
+    },
+    {
+      "id": "12.7.1.1-q8",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Kare tamamlama (x+4)²+(y−5)²=9 verir; merkez (−4,5), r=3’tür."
+    },
+    {
+      "id": "12.7.1.2-q2",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "d>r olduğundan doğru çemberin dışındadır ve ortak nokta yoktur."
+    },
+    {
+      "id": "12.7.1.2-q3",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x=3 yerine yazınca y²=25−9=16; y=±4 bulunur."
+    },
+    {
+      "id": "12.7.1.2-q5",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "Merkezin uzaklığı |k| yarıçap 3’ten küçük olmalıdır; eşitlikte yalnız teğetlik olur."
+    },
+    {
+      "id": "12.7.1.2-q6",
+      "method": "Matematiksel tanım/koşul veya sembolik adımlar üzerinden editoryal çözüm incelemesi",
+      "rationale": "x²+(2x)²=13 denklemi 5x²=13 verir; iki zıt işaretli kök bulunur."
+    }
+  ],
+  "scope": "Original authored content; program/annual plan used for scope only. Arithmetic checks are executable; symbolic/conceptual checks are editorial, not claimed as formal proof or third-party legal clearance."
+}

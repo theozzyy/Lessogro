@@ -1,0 +1,46 @@
+{
+  "key": "v73-math-12-1-2-2",
+  "file": "assets/lessons-v73/math-12-1-2-2.svg",
+  "title": "ln ile log farklı tabanları kısaltır",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün matematik çizimi",
+  "source": "assets/lessons-v73/math-12-1-2-2.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V73.html",
+  "credit": "ln ile log farklı tabanları kısaltır · KonuPik özgün matematiksel SVG çizimi",
+  "usageTerms": "Sıfırdan kodlanan matematiksel model. Dış fotoğraf, kitap çizimi, ikon, logo veya font dosyası kopyalanmadı. Ticari KonuPik uygulamasında kullanma, dağıtma ve düzenleme amacıyla teslim edildi; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu derse özel kod çizimi; başka kartın kırpımı, renk veya başlık varyasyonu değil. Görsel üretim modeli kullanılmadı.",
+  "context": "12. sınıf · 12.1.2.2: 10 ve e tabanlı logaritmayı doğru kullan. Özgün açıklayıcı matematik çizimi; fotoğraf değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "sha256": "b08a72a4b34c4640665d2c224b851adcf7ba94a4cbf9e3613c759c9860abfee3",
+  "model": {
+    "kind": "log-bases",
+    "bases": [
+      "10",
+      "e"
+    ],
+    "values": [
+      "0,001 → −3",
+      "e² → 2"
+    ]
+  },
+  "curriculum": {
+    "grade": 12,
+    "themeNumber": 1,
+    "theme": "Üstel ve Logaritmik Fonksiyonlar",
+    "subtopic": "ln ile log farklı tabanları kısaltır",
+    "outcome": "12.1.2.2",
+    "learningAim": "10 ve e tabanlı logaritmayı doğru kullan",
+    "schoolYear": "2026–2027",
+    "program": "MEB 2018 · önceki genel ortaöğretim programı",
+    "programUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "sourceUrl": "https://mufredat.meb.gov.tr/Dosyalar/201821102727101-OGM%20MATEMAT%C4%B0K%20PRG%2020.01.2018.pdf",
+    "annualPlanUrl": "https://tymm.meb.gov.tr/assets/file/matematik-dersi-taslak-yillik-planlar_20260827_083834_941.zip",
+    "annualPlanSheet": "12. SINIF",
+    "annualPlanType": "Anadolu Lisesi",
+    "sourceUse": "Yalnız kapsam ve öğrenme çıktısı eşleştirmesi; anlatım, örnek ve sorular özgün yazıldı."
+  }
+}
