@@ -10,7 +10,7 @@
     const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
     let owner = null, epoch = 0, revision = 0, state = 'idle', inventory = null;
     let fetchJob = null, saveJob = null, refreshTimer = 0, lastFetch = 0;
-    let launcher = null, caption = null, overlay = null, dialog = null, returnFocus = null;
+    let launcher = null, caption = null, overlay = null, dialog = null, returnFocus = null, preview = null;
     const currentOwner = () => {
         const account = window.StudyAccount;
         const id = account?.isCloud?.() ? account.owner?.() : null;
@@ -83,6 +83,16 @@
             launcher.hidden=!owner;
             launcher.textContent='Profil çerçeveleri';
             launcher.disabled=state === 'loading' && !inventory;
+        }
+        if(preview) {
+            preview.hidden=!owner || !inventory?.frames.length;
+            const list=preview.querySelector('.profile-earned-list');list.replaceChildren();
+            for(const earned of (inventory?.frames || []).slice(0,3)) {
+                const card=node('button','profile-earned-card');card.type='button';
+                card.setAttribute('aria-label',label(earned)+' · çerçeveleri aç');
+                const image=node('img');image.src=ROOT+RANKS[earned.rank].asset;image.alt='';image.width=64;image.height=64;
+                card.append(image,node('span','',label(earned)));card.addEventListener('click',open);list.append(card);
+            }
         }
     }
     function renderDialog() {
@@ -223,6 +233,12 @@
             launcher=node('button','profile-frames-launch','Profil çerçeveleri');launcher.type='button';
             launcher.setAttribute('aria-haspopup','dialog');launcher.setAttribute('aria-controls','profile-frames-dialog');
             launcher.addEventListener('click',open);control.append(caption,launcher);username.after(control);
+        }
+        if(!preview) {
+            preview=node('section','profile-earned');preview.hidden=true;preview.setAttribute('aria-label','Kazanılmış profil çerçeveleri');
+            const head=node('div','profile-earned-heading');head.append(node('h3','','Kazanılmış çerçeveler'));
+            const all=node('button','','Tümünü gör');all.type='button';all.addEventListener('click',open);head.append(all);
+            preview.append(head,node('div','profile-earned-list'));document.querySelector('#profile-page .profile-tabs').after(preview);
         }
         render();
         if(owner && StudyAccount.isReady?.() && (!inventory || Date.now()-lastFetch > 60000))refresh();

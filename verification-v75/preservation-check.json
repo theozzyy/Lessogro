@@ -1,0 +1,35 @@
+{
+  "bankRecords": 3398,
+  "questionCount": 3190,
+  "lessons": 669,
+  "contentAndLessonDataDeepEqual": true,
+  "progressionFunctionsUnchanged": [
+    "state",
+    "passes",
+    "pendingFailure",
+    "complete",
+    "nextLesson"
+  ],
+  "protectedModulesUnchanged": [
+    "feed-reading.js",
+    "feed-reading.css",
+    "feed-videos.js",
+    "feed-videos.css",
+    "preferences.js",
+    "supabase.js",
+    "backend-league.js",
+    "account-sync.js",
+    "answer-policy.js",
+    "test-image-policy.js",
+    "rewarded-ad-config.js",
+    "rewarded-ads.js",
+    "ads-config.js",
+    "ads-consent.js",
+    "ads-screen.js",
+    "ads-site.js",
+    "feed-ads.js",
+    "media-catalog.js"
+  ],
+  "profileRpcNamesUnchanged": true,
+  "backendOrSchemaChanged": false
+}

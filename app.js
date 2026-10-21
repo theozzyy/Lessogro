@@ -1575,13 +1575,13 @@ function updateQuizStatUI() {
         if (!stats) return;
         const wrap = document.createElement('div');
         wrap.className = 'stat';
-        wrap.innerHTML = `<strong id="stat-quiz">0/0</strong><span>Test</span>`;
+        wrap.innerHTML = `<strong id="stat-quiz">0/0</strong><span>Doğru / soru</span>`;
         stats.appendChild(wrap);
         el = $('stat-quiz');
     }
     const t = quizStats.correct + quizStats.wrong;
     el.textContent = t ? `${quizStats.correct}/${t}` : '0/0';
-    el.title = 'Doğru cevap / toplam test';
+    el.title = 'Doğru cevap / toplam cevaplanan soru';
 }
 
 function updateProfileUI() {
@@ -1595,6 +1595,14 @@ function updateProfileUI() {
     fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz bir not paylaşmadın.', true);
     fillGrid('liked-tab', 'liked', byIds(likedNoteIds), 'Beğendiğin notlar burada görünür.', false);
     fillGrid('saved-tab', 'saved', byIds(savedNoteIds), 'Kaydettiğin notlar burada görünür.', false);
+    const emptyPosts = $('my-posts-tab').querySelector('.empty-state');
+    if (emptyPosts) {
+        const hint = document.createElement('span'); hint.className = 'profile-empty-hint';
+        hint.textContent = 'Öğrendiklerini paylaşarak kendi not arşivini oluştur.';
+        const action = document.createElement('button'); action.type = 'button'; action.className = 'profile-empty-action';
+        action.textContent = 'İlk notunu paylaş'; action.onclick = () => switchTab('add');
+        emptyPosts.append(hint,action);
+    }
     window.ProfileFrames?.mount?.();
 }
 

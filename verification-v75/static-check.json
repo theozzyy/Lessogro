@@ -1,0 +1,45 @@
+{
+  "testedAtUTC": "2026-10-21T22:40:52.074660+00:00",
+  "baseline": "KonuPik-english-v74/dersreels",
+  "modifiedSource": [
+    "app.js",
+    "cloze.js",
+    "icons.js",
+    "index.html",
+    "league.js",
+    "learning-path.js",
+    "profile-frames.js",
+    "sw.js"
+  ],
+  "newSource": [
+    "design-system.css",
+    "tools/check-ui-layout.cjs"
+  ],
+  "removedSourceFiles": [],
+  "javascriptSyntaxChecked": [
+    "app.js",
+    "cloze.js",
+    "icons.js",
+    "league.js",
+    "learning-path.js",
+    "profile-frames.js",
+    "sw.js",
+    "tools/check-ui-layout.cjs"
+  ],
+  "uniqueStaticHtmlIds": 95,
+  "allExistingStaticIdsPreserved": true,
+  "allTwelveSettingsTargetsAndHandlersPreserved": true,
+  "sharedStylesheetLoadedAndCached": true,
+  "contentAudit": {
+    "version": 74,
+    "activeCards": 1793,
+    "bankRecords": 3398,
+    "questionCount": 3190,
+    "tests": 669,
+    "missingMedia": [],
+    "incompleteAttribution": [],
+    "hashMismatches": [],
+    "duplicates": []
+  },
+  "scope": "Local source comparison and isolated Chrome checks only. No deployment, live user write, SQL or Android build."
+}

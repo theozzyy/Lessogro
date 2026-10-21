@@ -1,0 +1,187 @@
+{
+  "version": 75,
+  "kind": "V74 üzerine UI delta",
+  "createdAtUTC": "2026-10-21T22:40:52.074660+00:00",
+  "baseline": "KonuPik-english-v74/dersreels",
+  "removedSourceFiles": [],
+  "sqlRequired": false,
+  "newThirdPartyMedia": false,
+  "files": [
+    {
+      "path": "UI-V75-KILAVUZU.md",
+      "sha256": "364e038dc73f43b7543b69c60b348f89eb9eccc58cb16406af52bc5a91ff9d6f",
+      "bytes": 8406
+    },
+    {
+      "path": "app.js",
+      "sha256": "0ccd43631d0a25ea0e59727bde5c025a8282c6a5c24615b0393d36b7443ce3ac",
+      "bytes": 121814
+    },
+    {
+      "path": "cloze.js",
+      "sha256": "75ec318c62776c5d532df661f8f5992217af7e1d514dfe1084b0373bc0a99c1a",
+      "bytes": 179888
+    },
+    {
+      "path": "design-system.css",
+      "sha256": "4d0e00cb43f455c169cdc2ef754bcf5c1a64a04a3100e73fb92b98021bcc72eb",
+      "bytes": 25489
+    },
+    {
+      "path": "icons.js",
+      "sha256": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29",
+      "bytes": 5722
+    },
+    {
+      "path": "index.html",
+      "sha256": "0fe89a174fd2cd48231a361abe5677b4ac02c5b491861e51020bf7630aa0e9ce",
+      "bytes": 49748
+    },
+    {
+      "path": "league.js",
+      "sha256": "cfd51ca8b2459be2b4801a9c50179964b1fb5bab42aec2d36b2b1043ff30233d",
+      "bytes": 15587
+    },
+    {
+      "path": "learning-path.js",
+      "sha256": "904bbd75ddc31d24486f58463565403561f8beb268dce464a450a05ef2d6dc6e",
+      "bytes": 39131
+    },
+    {
+      "path": "profile-frames.js",
+      "sha256": "687da1d310d67be4ed437006e7f7dcb67ef5e99ab47375c9ce1b426a05e7dd9c",
+      "bytes": 15674
+    },
+    {
+      "path": "sw.js",
+      "sha256": "593f225482ea81eb4937e7f86225e73551896e94d9618c5e996bc056aa180277",
+      "bytes": 32252
+    },
+    {
+      "path": "tools/check-ui-layout.cjs",
+      "sha256": "4f97213acbf17ee18cbda438438d2c66ce509acccee43da5ff20458de4f4a05c",
+      "bytes": 13732
+    },
+    {
+      "path": "verification-v75/feed/feed-reading-check.json",
+      "sha256": "b8788fa7f0055df3402c83614622dd52f64bb23e320765c24bd05d5942ad2618",
+      "bytes": 16512
+    },
+    {
+      "path": "verification-v75/feed/reading-320-568.png",
+      "sha256": "1a5cca8662df533ee04e910abe3f3876a524492040084c30c40524e925f4ea21",
+      "bytes": 91395
+    },
+    {
+      "path": "verification-v75/feed/reading-390-844.png",
+      "sha256": "64430cb08a42e0378b59a9e0a6e6632085aa8b03bbbc2647e3972fcb2fe7281c",
+      "bytes": 142886
+    },
+    {
+      "path": "verification-v75/feed/reading-844-390.png",
+      "sha256": "f7a4245e8172c8a05d40c08bbf2ac2043076bfb186bdd15dd8c55ad2004af430",
+      "bytes": 96342
+    },
+    {
+      "path": "verification-v75/preservation-check.json",
+      "sha256": "3031a67668300d0fa10722c63855dca1dc1d1b64c77b3fe01a9e63bdf2e87779",
+      "bytes": 752
+    },
+    {
+      "path": "verification-v75/preview.html",
+      "sha256": "07ff8172b916fce5f17cd3e6ddbf72f49e79d817ae3c54c5f8044a15b01e5889",
+      "bytes": 3551
+    },
+    {
+      "path": "verification-v75/screens/feed-390-dark.png",
+      "sha256": "31125d5fde1373e5dc3c5a8a5d4d16065ac282a4456a8d6c889a3cdd9820d129",
+      "bytes": 172202
+    },
+    {
+      "path": "verification-v75/screens/feed-390-light.png",
+      "sha256": "1cc8589ced0a2770d880425dcb308a3c35112a2cafe1070ac80831e13beef4e5",
+      "bytes": 171541
+    },
+    {
+      "path": "verification-v75/screens/league-fixture-390-dark.png",
+      "sha256": "76002a0ce6237ac8f0e9cc83a72cad8d55d42bb903bb4522fb9469499816e094",
+      "bytes": 56067
+    },
+    {
+      "path": "verification-v75/screens/league-fixture-390-light.png",
+      "sha256": "c9e75ad9105d1d79c3c8dc1c7ac88b8107c1a4c334c5cfa1cebfd443fd2ec72b",
+      "bytes": 54979
+    },
+    {
+      "path": "verification-v75/screens/learn-390-dark.png",
+      "sha256": "e3dc440a2e2639c9567558b2daea7b5308d8d065ac7c0d22e8d6b98ed1f5a113",
+      "bytes": 95129
+    },
+    {
+      "path": "verification-v75/screens/learn-390-light.png",
+      "sha256": "38fc51c1ab7a91cf624f9409793c498fb98097dac0f3fd703ca5fc7b9880fe0d",
+      "bytes": 102607
+    },
+    {
+      "path": "verification-v75/screens/profile-390-dark.png",
+      "sha256": "98f555143808940053d855e8f5898997025741ef419d8189e0d35900ba0c5bda",
+      "bytes": 37595
+    },
+    {
+      "path": "verification-v75/screens/profile-390-light.png",
+      "sha256": "306167bd78c721bf3de2a87721cc717ae155e118e0dd2a6754dcb44e54f5e7c0",
+      "bytes": 38124
+    },
+    {
+      "path": "verification-v75/screens/profile-earned-fixture-320-light.png",
+      "sha256": "7c9cc029ee4ad58da0c1408d4bb9c1a6c1c2b21b68fc68be3d4524c693876711",
+      "bytes": 34065
+    },
+    {
+      "path": "verification-v75/screens/settings-390-dark.png",
+      "sha256": "d33422ab0eb782db11c892359a02e03e10a676b0febc7b8e2c02ed3f78ce7476",
+      "bytes": 39186
+    },
+    {
+      "path": "verification-v75/screens/settings-390-light.png",
+      "sha256": "1fe27faa8c13c6d4b65a6f08d82aaf2a5a63451a5b1d99f29f9de3e0b06db104",
+      "bytes": 41503
+    },
+    {
+      "path": "verification-v75/screens/settings-large-text-24-320-light.png",
+      "sha256": "212c8ed79155739b85a6cee6293a2e7bff9d42142128d952001cd41a413a2052",
+      "bytes": 41013
+    },
+    {
+      "path": "verification-v75/screens/settings-large-text-32-320-light.png",
+      "sha256": "e8dc4d627e631b7077592f2a2725d124527e744f3d32eef5c5854a52be1cdbc6",
+      "bytes": 40582
+    },
+    {
+      "path": "verification-v75/screens/test-320-light.png",
+      "sha256": "ecc31e86881f7777da968e4db63d4396f9ebb38d40e2f3df83010936ffcb631f",
+      "bytes": 42582
+    },
+    {
+      "path": "verification-v75/screens/test-390-dark.png",
+      "sha256": "8a12aa8cda0fc8c9979c37e2d2bb12072ee2c2420c52e3339bcb99e9bd2f45b6",
+      "bytes": 64993
+    },
+    {
+      "path": "verification-v75/screens/test-390-light.png",
+      "sha256": "ad91eb3a20c029b5bfd3d5e343c294bbc527da48c39f8247d39f1df8d0148de5",
+      "bytes": 61429
+    },
+    {
+      "path": "verification-v75/static-check.json",
+      "sha256": "25bf07e25854139e70455f7db53152f2a5889796c676ee6f96b1939cfac97e78",
+      "bytes": 1154
+    },
+    {
+      "path": "verification-v75/ui-check.json",
+      "sha256": "d362aa80818e356ce8728e73535572956273a03a8f1a1d0748027e5b0cc49ffd",
+      "bytes": 12639
+    }
+  ],
+  "note": "Bu manifest kendisinin hash değerini içermez; arşive ayrıca eklenir. Gerçek hesap veya fiziksel cihaz doğrulaması değildir."
+}

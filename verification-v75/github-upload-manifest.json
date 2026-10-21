@@ -1,0 +1,283 @@
+{
+  "version": 75,
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/konupik-v75",
+  "baseCommit": "e58e05a68230560f6f217538341c992a5b629023",
+  "baseTree": "ebdf1fb2c21bba8345266e56aea7427ec49f7c24",
+  "files": [
+    {
+      "path": "UI-V75-KILAVUZU.md",
+      "gitBlobSha": "53e7bca165984bfb740c3cb6d3aab0275ccf193e",
+      "sha256": "364e038dc73f43b7543b69c60b348f89eb9eccc58cb16406af52bc5a91ff9d6f",
+      "bytes": 8406
+    },
+    {
+      "path": "app.js",
+      "gitBlobSha": "698c045cf309729632f60a22c10a0e8581dca6dd",
+      "sha256": "0ccd43631d0a25ea0e59727bde5c025a8282c6a5c24615b0393d36b7443ce3ac",
+      "bytes": 121814
+    },
+    {
+      "path": "cloze.js",
+      "gitBlobSha": "e59bd974400b73b937167c5c1c60176756f1dd38",
+      "sha256": "75ec318c62776c5d532df661f8f5992217af7e1d514dfe1084b0373bc0a99c1a",
+      "bytes": 179888
+    },
+    {
+      "path": "design-system.css",
+      "gitBlobSha": "cba4cbd2a1ba7bcea45b44eb7b4edca997d80267",
+      "sha256": "4d0e00cb43f455c169cdc2ef754bcf5c1a64a04a3100e73fb92b98021bcc72eb",
+      "bytes": 25489
+    },
+    {
+      "path": "icons.js",
+      "gitBlobSha": "454beb94954186d9978f132f0e75f81e10207bcc",
+      "sha256": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29",
+      "bytes": 5722
+    },
+    {
+      "path": "index.html",
+      "gitBlobSha": "63e72599e524905a5c3b2cf97313846e92749974",
+      "sha256": "0fe89a174fd2cd48231a361abe5677b4ac02c5b491861e51020bf7630aa0e9ce",
+      "bytes": 49748
+    },
+    {
+      "path": "league.js",
+      "gitBlobSha": "e7a84001288f7bcff6ed195a3dcdfd944f2d8496",
+      "sha256": "cfd51ca8b2459be2b4801a9c50179964b1fb5bab42aec2d36b2b1043ff30233d",
+      "bytes": 15587
+    },
+    {
+      "path": "learning-path.js",
+      "gitBlobSha": "42e01b6ae5c5e0530d3f72670a864c8e66da13a2",
+      "sha256": "904bbd75ddc31d24486f58463565403561f8beb268dce464a450a05ef2d6dc6e",
+      "bytes": 39131
+    },
+    {
+      "path": "profile-frames.js",
+      "gitBlobSha": "c89c9d0196c52a3479a976b905011da2b74c4aef",
+      "sha256": "687da1d310d67be4ed437006e7f7dcb67ef5e99ab47375c9ce1b426a05e7dd9c",
+      "bytes": 15674
+    },
+    {
+      "path": "sw.js",
+      "gitBlobSha": "69ce0b364baaf5365db9aa388dd98c1959fb39d1",
+      "sha256": "593f225482ea81eb4937e7f86225e73551896e94d9618c5e996bc056aa180277",
+      "bytes": 32252
+    },
+    {
+      "path": "tools/check-ui-layout.cjs",
+      "gitBlobSha": "ddf000a8c687305cb558515e7d712c0a020fd5da",
+      "sha256": "4f97213acbf17ee18cbda438438d2c66ce509acccee43da5ff20458de4f4a05c",
+      "bytes": 13732
+    },
+    {
+      "path": "verification-v75/feed/feed-reading-check.json",
+      "gitBlobSha": "c3ce0bf977092f8b5c74bb89767513768a55e5d6",
+      "sha256": "b8788fa7f0055df3402c83614622dd52f64bb23e320765c24bd05d5942ad2618",
+      "bytes": 16512
+    },
+    {
+      "path": "verification-v75/feed/reading-320-568.png",
+      "gitBlobSha": "f95bb086d5dcf5dfb0efe6d9efe5c9b1a4e9aca0",
+      "sha256": "1a5cca8662df533ee04e910abe3f3876a524492040084c30c40524e925f4ea21",
+      "bytes": 91395
+    },
+    {
+      "path": "verification-v75/feed/reading-390-844.png",
+      "gitBlobSha": "a8a15901bad1abdd892db3869fc5a12faf003910",
+      "sha256": "64430cb08a42e0378b59a9e0a6e6632085aa8b03bbbc2647e3972fcb2fe7281c",
+      "bytes": 142886
+    },
+    {
+      "path": "verification-v75/feed/reading-844-390.png",
+      "gitBlobSha": "314c9915b1dc8944c794b6ce1bc81e65eae427bd",
+      "sha256": "f7a4245e8172c8a05d40c08bbf2ac2043076bfb186bdd15dd8c55ad2004af430",
+      "bytes": 96342
+    },
+    {
+      "path": "verification-v75/preservation-check.json",
+      "gitBlobSha": "d77e28b733e754ac2ca0032ac0bc3ad8d01e16cb",
+      "sha256": "3031a67668300d0fa10722c63855dca1dc1d1b64c77b3fe01a9e63bdf2e87779",
+      "bytes": 752
+    },
+    {
+      "path": "verification-v75/preview.html",
+      "gitBlobSha": "6d857d082b0be3489bb36b5d5a2f229667f99b89",
+      "sha256": "07ff8172b916fce5f17cd3e6ddbf72f49e79d817ae3c54c5f8044a15b01e5889",
+      "bytes": 3551
+    },
+    {
+      "path": "verification-v75/screens/feed-390-dark.png",
+      "gitBlobSha": "594e7b2bb14eba1741624ede40e669ac48564718",
+      "sha256": "31125d5fde1373e5dc3c5a8a5d4d16065ac282a4456a8d6c889a3cdd9820d129",
+      "bytes": 172202
+    },
+    {
+      "path": "verification-v75/screens/feed-390-light.png",
+      "gitBlobSha": "ebfd0526d2e3d132a921aea91432da3b76e71cd9",
+      "sha256": "1cc8589ced0a2770d880425dcb308a3c35112a2cafe1070ac80831e13beef4e5",
+      "bytes": 171541
+    },
+    {
+      "path": "verification-v75/screens/league-fixture-390-dark.png",
+      "gitBlobSha": "6c505d408d00acadfe50630f596b2e985bad267d",
+      "sha256": "76002a0ce6237ac8f0e9cc83a72cad8d55d42bb903bb4522fb9469499816e094",
+      "bytes": 56067
+    },
+    {
+      "path": "verification-v75/screens/league-fixture-390-light.png",
+      "gitBlobSha": "e28eed12aabb3a1ab531366a2bc5d596deb28195",
+      "sha256": "c9e75ad9105d1d79c3c8dc1c7ac88b8107c1a4c334c5cfa1cebfd443fd2ec72b",
+      "bytes": 54979
+    },
+    {
+      "path": "verification-v75/screens/learn-390-dark.png",
+      "gitBlobSha": "4abc1243e99e0d1f74bf31cb04f25677dc608c95",
+      "sha256": "e3dc440a2e2639c9567558b2daea7b5308d8d065ac7c0d22e8d6b98ed1f5a113",
+      "bytes": 95129
+    },
+    {
+      "path": "verification-v75/screens/learn-390-light.png",
+      "gitBlobSha": "42927dd7e888fba7e5ee84e3ea7c2b14d926726f",
+      "sha256": "38fc51c1ab7a91cf624f9409793c498fb98097dac0f3fd703ca5fc7b9880fe0d",
+      "bytes": 102607
+    },
+    {
+      "path": "verification-v75/screens/profile-390-dark.png",
+      "gitBlobSha": "d74737d6b3e59de5585aa296d0047a93b5b7384c",
+      "sha256": "98f555143808940053d855e8f5898997025741ef419d8189e0d35900ba0c5bda",
+      "bytes": 37595
+    },
+    {
+      "path": "verification-v75/screens/profile-390-light.png",
+      "gitBlobSha": "aeb9d8f9a712cbc0591dd4c8ec5cced9a5096ebd",
+      "sha256": "306167bd78c721bf3de2a87721cc717ae155e118e0dd2a6754dcb44e54f5e7c0",
+      "bytes": 38124
+    },
+    {
+      "path": "verification-v75/screens/profile-earned-fixture-320-light.png",
+      "gitBlobSha": "44d4989bc6dfcf6c16979b86d43f0750cc2be1a7",
+      "sha256": "7c9cc029ee4ad58da0c1408d4bb9c1a6c1c2b21b68fc68be3d4524c693876711",
+      "bytes": 34065
+    },
+    {
+      "path": "verification-v75/screens/settings-390-dark.png",
+      "gitBlobSha": "40683d61c19be4b1298cd8f724b34312a257aab2",
+      "sha256": "d33422ab0eb782db11c892359a02e03e10a676b0febc7b8e2c02ed3f78ce7476",
+      "bytes": 39186
+    },
+    {
+      "path": "verification-v75/screens/settings-390-light.png",
+      "gitBlobSha": "0b796e4e39a046197635b7d083b2c7555d4a3e3b",
+      "sha256": "1fe27faa8c13c6d4b65a6f08d82aaf2a5a63451a5b1d99f29f9de3e0b06db104",
+      "bytes": 41503
+    },
+    {
+      "path": "verification-v75/screens/settings-large-text-24-320-light.png",
+      "gitBlobSha": "317cab240d2dc132cac651f3564ef0897440dc6a",
+      "sha256": "212c8ed79155739b85a6cee6293a2e7bff9d42142128d952001cd41a413a2052",
+      "bytes": 41013
+    },
+    {
+      "path": "verification-v75/screens/settings-large-text-32-320-light.png",
+      "gitBlobSha": "feb7b8b07b1694385d97dbcc4c2d5af1903efd18",
+      "sha256": "e8dc4d627e631b7077592f2a2725d124527e744f3d32eef5c5854a52be1cdbc6",
+      "bytes": 40582
+    },
+    {
+      "path": "verification-v75/screens/test-320-light.png",
+      "gitBlobSha": "f7827d81a58dc73870452a9227a5dfea06973bb0",
+      "sha256": "ecc31e86881f7777da968e4db63d4396f9ebb38d40e2f3df83010936ffcb631f",
+      "bytes": 42582
+    },
+    {
+      "path": "verification-v75/screens/test-390-dark.png",
+      "gitBlobSha": "9077dd189a9bdc6e57870eda4f1b09b23a520d68",
+      "sha256": "8a12aa8cda0fc8c9979c37e2d2bb12072ee2c2420c52e3339bcb99e9bd2f45b6",
+      "bytes": 64993
+    },
+    {
+      "path": "verification-v75/screens/test-390-light.png",
+      "gitBlobSha": "0c6742714f8673973c3100988a27e1a47e3270c5",
+      "sha256": "ad91eb3a20c029b5bfd3d5e343c294bbc527da48c39f8247d39f1df8d0148de5",
+      "bytes": 61429
+    },
+    {
+      "path": "verification-v75/static-check.json",
+      "gitBlobSha": "7f67e693236f04e346ebd03a2ce830d433a4d603",
+      "sha256": "25bf07e25854139e70455f7db53152f2a5889796c676ee6f96b1939cfac97e78",
+      "bytes": 1154
+    },
+    {
+      "path": "verification-v75/ui-check.json",
+      "gitBlobSha": "25ebf533a31edbf77218e0132d857b4e090778b0",
+      "sha256": "d362aa80818e356ce8728e73535572956273a03a8f1a1d0748027e5b0cc49ffd",
+      "bytes": 12639
+    },
+    {
+      "path": "changed-files-v75.json",
+      "gitBlobSha": "52bd7f250531fbbdeb3781bdf16689325edeee5d",
+      "sha256": "7ddfa459e6fa89ad86de1a7e415690203216855ccaa0190073d6eab03958fe35",
+      "bytes": 6560
+    },
+    {
+      "path": "vercel.json",
+      "gitBlobSha": "3e23f50f46daa446eb86aa410372429a30daf019",
+      "sha256": "6e76314958e30daa477e387e6b6386f34cfb715f07e34f6e038e8701624225e9",
+      "bytes": 11133
+    },
+    {
+      "path": "GITHUB-AKTARIM-V75.md",
+      "gitBlobSha": "b5cb6b371c5571ee19f256249a71ac8a6dcaa431",
+      "sha256": "5e66f8ae7e7e96ca21fb154f2df326cc7f628666a9cb7913a415880e05aafc18",
+      "bytes": 1764
+    }
+  ],
+  "noSourceFilesDeleted": true,
+  "sourceBaselineComparison": [
+    {
+      "path": "app.js",
+      "remote": "01df7901fd5fdb0f5b56f7f7ec07b219274ec2bc",
+      "baseline": "01df7901fd5fdb0f5b56f7f7ec07b219274ec2bc"
+    },
+    {
+      "path": "cloze.js",
+      "remote": "1a0f20bdb20b36ee0ca5eb125027f43085b58e94",
+      "baseline": "1a0f20bdb20b36ee0ca5eb125027f43085b58e94"
+    },
+    {
+      "path": "icons.js",
+      "remote": "7bef7064cda7498782567a5511c19d0141b23b09",
+      "baseline": "7bef7064cda7498782567a5511c19d0141b23b09"
+    },
+    {
+      "path": "index.html",
+      "remote": "23fc1d8178ec6e50549545304e4b0d143f33a2bc",
+      "baseline": "23fc1d8178ec6e50549545304e4b0d143f33a2bc"
+    },
+    {
+      "path": "league.js",
+      "remote": "e894ccb13930a9b8aeda6342a9f5eca069669d1b",
+      "baseline": "e894ccb13930a9b8aeda6342a9f5eca069669d1b"
+    },
+    {
+      "path": "learning-path.js",
+      "remote": "4b416f1bbdf166ac6a2c434a0622b300047a7652",
+      "baseline": "4b416f1bbdf166ac6a2c434a0622b300047a7652"
+    },
+    {
+      "path": "profile-frames.js",
+      "remote": "497ddf0aa263927d2aed22c3816f84a720bbe02a",
+      "baseline": "497ddf0aa263927d2aed22c3816f84a720bbe02a"
+    },
+    {
+      "path": "sw.js",
+      "remote": "ed32a78bd4130bae57ed3280f6f5fe088ad8f667",
+      "baseline": "ed32a78bd4130bae57ed3280f6f5fe088ad8f667"
+    }
+  ],
+  "branchAutomaticDeploymentEnabled": false,
+  "sqlRequired": false,
+  "notes": "Manifest kendisinin hash değerini içermez. V75 kaynakları ve mevcut kontrol çıktıları; gerçek cihaz kontrolü değildir."
+}
