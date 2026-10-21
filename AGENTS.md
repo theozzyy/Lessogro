@@ -24,3 +24,10 @@ tanımlamaz.
   ortak renderer ile bütün dersleri ve videoları kontrol eder. Yeni içerik
   veya stil nedeniyle taşma varsa bunu başarılı saymayın. Küçük puntoları
   sonuç raporunda saklamayın; gerçek cihaz doğrulamasıyla karıştırmayın.
+
+## Keşfet içerik grupları
+
+Yeni kartlarda `KESFET-ICERIK-SOZLESMESI.md` kurallarına uyun. V71'in
+`feedOnly` kayıtları soru veya test değildir; bu kayıtları ödül/ilerleme
+havuzlarına katmayın. Yeni görsel için dosya bazında hak kaydı ve yeni bilgi
+için kaynak/tekrar incelemesi olmadan içerik üreticisini çalıştırmayın.

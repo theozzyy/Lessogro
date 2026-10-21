@@ -1,0 +1,428 @@
+[
+  {
+    "key": "v71-tarih-ostrakon-mektup",
+    "file": "assets/lessons-v71/tarih-ostrakon-mektup.webp",
+    "title": "Ostrakon with a Letter from Ananias to Priests",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Coptic; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/474850",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Coptic; dijital görüntü: The Metropolitan Museum of Art · Ostrakon with a Letter from Ananias to Priests · Rogers Fund, 1914 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1920,
+      2560
+    ],
+    "localSize": [
+      1200,
+      1600
+    ],
+    "originalSha256": "f3c0d9daa34ea585d75db5c89d6c56ea2cdd423a4fe30decc3548b0c05f73893",
+    "sha256": "74c3d310b6538f4d2a5bd812ede2a5d3623bf06caca08082205e544e26084b68",
+    "context": "Gerçek tarihî nesnenin müze fotoğrafı. Yazıtın Türkçe çevirisi görsele eklenmedi.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/474850",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/474850",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "abe6d17e1f6d6c2737420a0878956cf48c650c573cd3ba68dc38f74b17ecc4cc",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/md/original/sf14-1-159s1.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "f3c0d9daa34ea585d75db5c89d6c56ea2cdd423a4fe30decc3548b0c05f73893",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-cografya-dagitici-kollar",
+    "file": "assets/lessons-v71/cografya-dagitici-kollar.webp",
+    "title": "Lena River Delta · Landsat 7 ETM+, 27 July 2000",
+    "provider": "NASA Earth Observatory / USGS",
+    "author": "USGS EROS Data Center Satellite Systems Branch",
+    "source": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+    "originalFileUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+    "license": "Public domain (USGS / U.S. government)",
+    "licenseUrl": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+    "credit": "USGS EROS Data Center Satellite Systems Branch · Lena River Delta · Landsat 7 ETM+, 27 July 2000 · Public domain (USGS / U.S. government)",
+    "usageTerms": "Kaynağın kendi kredi satırı USGS EROS’u belirtir. USGS kamu malı veri ve görsellerinin eğitim/ticari yayında çoğaltılmasına ilişkin koşullar ile NASA’nın editoryal kullanım şartları geçerlidir. Logo, kişi, reklam onayı veya kurum desteği gösterilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "satellite-image",
+    "fit": "contain",
+    "originalSize": [
+      3100,
+      3100
+    ],
+    "localSize": [
+      1600,
+      1600
+    ],
+    "originalSha256": "b61f361bf9f1dc64ed1664a498c68223d23b85b8a5d1dc899143598d48af59ce",
+    "sha256": "f699c6127b75c78f6ed44f0c699a6782af05c4ef8e8a53378090079067ba1293",
+    "context": "27 Temmuz 2000 Landsat 7 ETM+ verisi; kısa dalga kızılötesi, kızılötesi ve kırmızı bantlarla hazırlanmış yalancı renkli uydu görüntüsü.",
+    "evidence": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/lena-river-delta-2704/",
+        "checkedAt": "2026-10-21",
+        "basis": "İndirme bağlantısı, USGS EROS kredisi ve yalancı renkli ETM+ açıklaması resmî sayfada okundu."
+      },
+      {
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "checkedAt": "2026-10-21",
+        "basis": "Ticari yayınlarda editoryal kullanım, kaynak kredisi ve destek ima etmeme koşulları okundu."
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+        "finalUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/2000/2704/landsat_art_lena_lrg.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "b61f361bf9f1dc64ed1664a498c68223d23b85b8a5d1dc899143598d48af59ce",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+        "checkedAt": "2026-10-21",
+        "basis": "Resmî USGS açıklaması, USGS üretimi bilgi/verilerin kamu malı ve izinsiz kullanılabilir olduğunu belirtir; üçüncü taraf eserlerdeki istisnalar korunur."
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-edebiyat-kolofon-mustensih",
+    "file": "assets/lessons-v71/edebiyat-kolofon-mustensih.webp",
+    "title": "Colophon Page from Iskandarnama Manuscript",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Abu Turab Mun'im al-Din; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/453391",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Abu Turab Mun'im al-Din; dijital görüntü: The Metropolitan Museum of Art · Colophon Page from Iskandarnama Manuscript · Bequest of Adrienne Minassian, 1994 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1650,
+      1703
+    ],
+    "localSize": [
+      1550,
+      1600
+    ],
+    "originalSha256": "8e167cfc7ae39f7988dd55afd6c071b21962020badef9e2f39945ee516b47c3c",
+    "sha256": "9467fee5729ae8ec0f73dd0d748b83a874288254a31507d948d361f5fd53ca34",
+    "context": "Gerçek yazma sayfasının müze fotoğrafı. Katalog: hattat Abu Turab Mun’im al-Din, 912 H / 1507.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453391",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453391",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "bccdf780d9d22d23a0e7f456eeeaca5d83f2abeec8dc55857101a7256eeaab34",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "8e167cfc7ae39f7988dd55afd6c071b21962020badef9e2f39945ee516b47c3c",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-biyoloji-pnomatofor",
+    "file": "assets/lessons-v71/biyoloji-pnomatofor.webp",
+    "title": "Black Mangrove Pneumatophores - Flickr - treegrow.jpg",
+    "provider": "Wikimedia Commons",
+    "author": "Katja Schulz from Washington, D. C., USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+    "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Katja Schulz from Washington, D. C., USA · Black Mangrove Pneumatophores - Flickr - treegrow.jpg · CC BY 2.0",
+    "usageTerms": "CC BY, ticari uygulamada çoğaltma ve dağıtıma izin verir. Yazar, eser adı, kaynak ve lisans bağlantısı gösterilir; dosya dönüşümü belirtilir. Ek DRM/lisans kısıtlaması uygulanmaz, yazar desteği ima edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      4000,
+      3000
+    ],
+    "localSize": [
+      1600,
+      1200
+    ],
+    "originalSha256": "efcefafaf17af0dfe3563c328046ab0d10ddd6b7df4c85cdcf92faaae6b44018",
+    "sha256": "07a51f92c6d054d692ef6b7a1e7fd5bfb0afafcb80e1dc00d7f74f64e42072f3",
+    "context": "Gerçek fotoğraf: Avicennia germinans pnömatoforları, Celestún, Meksika. Fotoğraf: Katja Schulz.",
+    "evidence": [
+      {
+        "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ABlack+Mangrove+Pneumatophores+-+Flickr+-+treegrow.jpg",
+        "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ABlack+Mangrove+Pneumatophores+-+Flickr+-+treegrow.jpg",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "sha256": "41334da72201b14033dd1dc20157321597b5777f9820c160012e7a7bc5f8bace",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+        "checkedAt": "2026-10-21",
+        "basis": "Dosyanın kendi sayfasındaki lisans, yazar, kaynak ve değişiklik şartları ayrıca okundu."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "efcefafaf17af0dfe3563c328046ab0d10ddd6b7df4c85cdcf92faaae6b44018",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-sanat-cok-kalipli-agac-baski",
+    "file": "assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp",
+    "title": "Landscape with Seated Couple",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Hendrick Goltzius; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/360243",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Hendrick Goltzius; dijital görüntü: The Metropolitan Museum of Art · Landscape with Seated Couple · Rogers Fund, 1922 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1648,
+      1276
+    ],
+    "localSize": [
+      1600,
+      1239
+    ],
+    "originalSha256": "0684f12ea0d69428ceaa4ff934a6e6112cdc3d5e4c47d7e10bbaa87d7ede2f3e",
+    "sha256": "50aa1ed35b52d94dbd7022f59df7bab4064ed8c77bf365343d9a04aaada4a87b",
+    "context": "Gerçek tarihî baskının müze görüntüsü. Hendrick Goltzius, Landscape with Seated Couple, 1595 sonrası; üç ahşap kalıp.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/360243",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/360243",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "0ab21bd11f0145b7c384d654fafdfe47785a5b9f9379fd354b2ff91a5a71e833",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "0684f12ea0d69428ceaa4ff934a6e6112cdc3d5e4c47d7e10bbaa87d7ede2f3e",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-fizik-ince-film-renkleri",
+    "file": "assets/lessons-v71/fizik-ince-film-renkleri.webp",
+    "title": "Soap Film.jpg",
+    "provider": "Wikimedia Commons",
+    "author": "KarlGaff",
+    "source": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+    "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "KarlGaff · Soap Film.jpg · CC BY 4.0",
+    "usageTerms": "CC BY, ticari uygulamada çoğaltma ve dağıtıma izin verir. Yazar, eser adı, kaynak ve lisans bağlantısı gösterilir; dosya dönüşümü belirtilir. Ek DRM/lisans kısıtlaması uygulanmaz, yazar desteği ima edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      3976,
+      2652
+    ],
+    "localSize": [
+      1600,
+      1067
+    ],
+    "originalSha256": "4270a2ac7081aec0489e540e30073466667b1a5df71b9a53977d786afe0040d0",
+    "sha256": "f16bef3a426642d07ff90b98761b073d5db3160e5c00e3b6be1f95814b914ade",
+    "context": "Gerçek sabun filmi fotoğrafı: KarlGaff, 2025. Bir simülasyon veya yapay zekâ görseli değildir.",
+    "evidence": [
+      {
+        "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ASoap+Film.jpg",
+        "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ASoap+Film.jpg",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "sha256": "0fe63b21ea6438b7bc442eca5302fbdb32ec9df35aafedb9aa6e1e135627f23b",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+        "checkedAt": "2026-10-21",
+        "basis": "Dosyanın kendi sayfasındaki lisans, yazar, kaynak ve değişiklik şartları ayrıca okundu."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "4270a2ac7081aec0489e540e30073466667b1a5df71b9a53977d786afe0040d0",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-muzik-sarangi-ornek-istisna",
+    "file": "assets/lessons-v71/muzik-sarangi-ornek-istisna.webp",
+    "title": "Sarangi",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Indian (Gujarat); dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/500769",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Indian (Gujarat); dijital görüntü: The Metropolitan Museum of Art · Sarangi · The Crosby Brown Collection of Musical Instruments, 1889 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      1500,
+      1872
+    ],
+    "localSize": [
+      1282,
+      1600
+    ],
+    "originalSha256": "63c259d1ec228cccf11c51acfb1a95bcfd46a3ff52b5bfcbb729d934d3774ddd",
+    "sha256": "15c6b9604bf228d4c62230a44e68ad675baa1d4216c9d66e5b6b2065faa9c53d",
+    "context": "Gerçek tarihî çalgının müze fotoğrafı. Katalog, bu örnekte sempatik tellerin bulunmadığını açıkça belirtir.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/500769",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/500769",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "ebeac63593a3e9ef445a52e2585a46f6d8c3b3bbd2da76a2b83dfe31c560cb10",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/mi/original/DP101375.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "63c259d1ec228cccf11c51acfb1a95bcfd46a3ff52b5bfcbb729d934d3774ddd",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  },
+  {
+    "key": "v71-mimari-jali-gecirgen-yuzey",
+    "file": "assets/lessons-v71/mimari-jali-gecirgen-yuzey.webp",
+    "title": "Pierced Window Screen (Jali)",
+    "provider": "The Metropolitan Museum of Art",
+    "author": "Üretici kayıtta belirtilmemiş; dijital görüntü: The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/453261",
+    "originalFileUrl": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+    "license": "CC0 1.0 / Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Üretici kayıtta belirtilmemiş; dijital görüntü: The Metropolitan Museum of Art · Pierced Window Screen (Jali) · Edward Pearce Casey Fund, 1985 · CC0 1.0 / Public Domain",
+    "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+    "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+    "checkedAt": "2026-10-21",
+    "addedAt": "2026-10-21",
+    "kind": "licensed-image",
+    "fit": "contain",
+    "originalSize": [
+      2511,
+      4000
+    ],
+    "localSize": [
+      1004,
+      1600
+    ],
+    "originalSha256": "84172b5ff89881f3eefcaa5ec3fe2af0870c8d850260dc679ae47f6ff1d5cd72",
+    "sha256": "91ad9950f413727099d2d3188b86dd7949cb4f71596080d45b54a3fecafc83df",
+    "context": "Gerçek oyma mermer mimari elemanın müze fotoğrafı; erken 17. yüzyıl, Hindistan’a atfedilir.",
+    "evidence": [
+      {
+        "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453261",
+        "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453261",
+        "status": 200,
+        "contentType": "application/json",
+        "sha256": "abe5b8f616d012f92c14fe6a024d689337789c3b0d107fc485c96d13d8cfabdb",
+        "checkedAt": "2026-10-21"
+      },
+      {
+        "url": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-10-21",
+        "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+      },
+      {
+        "url": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+        "finalUrl": "https://images.metmuseum.org/CRDImages/is/original/DP-19479-001.jpg",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "sha256": "84172b5ff89881f3eefcaa5ec3fe2af0870c8d850260dc679ae47f6ff1d5cd72",
+        "checkedAt": "2026-10-21"
+      }
+    ],
+    "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+  }
+]

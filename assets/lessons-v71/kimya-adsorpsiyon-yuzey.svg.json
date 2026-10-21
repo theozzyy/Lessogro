@@ -1,0 +1,29 @@
+{
+  "key": "v71-kimya-adsorpsiyon-yuzey",
+  "file": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg",
+  "title": "Yüzeyde tutulma ile hacme alınma farklıdır",
+  "provider": "KonuPik özgün kod çizimi",
+  "author": "KonuPik için bu görevde özgün SVG koduyla çizildi",
+  "source": "assets/lessons-v71/kimya-adsorpsiyon-yuzey.svg",
+  "originalFileUrl": null,
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V71.html",
+  "credit": "Yüzeyde tutulma ile hacme alınma farklıdır · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde dış fotoğraf, ikon, logo veya font dosyası kopyalanmadan kodlandı; ticari KonuPik uygulamasında kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edildi. Üçüncü taraf kullanım hakkı varsayılmadı. Hukukî/tescil garantisi değildir.",
+  "changes": "Bu karta özel sıfırdan kodlanan konu geometrisi; başka kartın kırpımı, renk veya başlık varyasyonu değildir.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "original-diagram",
+  "fit": "contain",
+  "sha256": "8e90c9328453096a4cb2dbbc4f264375b49c9c2d7fcb305a6b96bff947e533d9",
+  "context": "Ara yüzey ve hacim ayrımını gösteren özgün tanecik şeması; gerçek mikroskop görüntüsü değildir.",
+  "informationSource": "https://goldbook.iupac.org/terms/view/S05769",
+  "realPhoto": false,
+  "evidence": [
+    {
+      "url": "https://goldbook.iupac.org/terms/view/S05769",
+      "checkedAt": "2026-10-21",
+      "basis": "Kavramsal doğruluk kaynağı; çizim kaynak görselin kopyası değildir."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "key": "v71-edebiyat-kolofon-mustensih",
+  "file": "assets/lessons-v71/edebiyat-kolofon-mustensih.webp",
+  "title": "Colophon Page from Iskandarnama Manuscript",
+  "provider": "The Metropolitan Museum of Art",
+  "author": "Abu Turab Mun'im al-Din; dijital görüntü: The Metropolitan Museum of Art",
+  "source": "https://www.metmuseum.org/art/collection/search/453391",
+  "originalFileUrl": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+  "license": "CC0 1.0 / Public Domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Abu Turab Mun'im al-Din; dijital görüntü: The Metropolitan Museum of Art · Colophon Page from Iskandarnama Manuscript · Bequest of Adrienne Minassian, 1994 · CC0 1.0 / Public Domain",
+  "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    1650,
+    1703
+  ],
+  "localSize": [
+    1550,
+    1600
+  ],
+  "originalSha256": "8e167cfc7ae39f7988dd55afd6c071b21962020badef9e2f39945ee516b47c3c",
+  "sha256": "9467fee5729ae8ec0f73dd0d748b83a874288254a31507d948d361f5fd53ca34",
+  "context": "Gerçek yazma sayfasının müze fotoğrafı. Katalog: hattat Abu Turab Mun’im al-Din, 912 H / 1507.",
+  "evidence": [
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453391",
+      "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/453391",
+      "status": 200,
+      "contentType": "application/json",
+      "sha256": "bccdf780d9d22d23a0e7f456eeeaca5d83f2abeec8dc55857101a7256eeaab34",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "checkedAt": "2026-10-21",
+      "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+      "finalUrl": "https://images.metmuseum.org/CRDImages/is/original/sf1997-296ab.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "8e167cfc7ae39f7988dd55afd6c071b21962020badef9e2f39945ee516b47c3c",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

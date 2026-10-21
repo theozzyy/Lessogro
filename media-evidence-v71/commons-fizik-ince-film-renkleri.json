@@ -1,0 +1,97 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "177874345": {
+        "pageid": 177874345,
+        "ns": 6,
+        "title": "File:Soap Film.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2025-11-05T12:51:40Z",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=177874345",
+            "sha1": "557156e6dac9529b81d161906802e303f92ced03",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-11-05 12:51:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Soap Film",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Surfactants|Interference|Soap films|Micelles|Thin-film interference|Self-published work|Interference (film)|Uploaded via Campaign:wsc-ie|Images from Wiki Science Competition 2025 in Ireland|General category images from Wiki Science Competition 2025|National finalists for the Microscopy category from Wiki Science Competition 2025|Featured pictures of mixtures",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|featured",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Draining in a horizontal soap film breaking up",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-02-03 14:18:24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:KarlGaff&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:KarlGaff (page does not exist)\">KarlGaff</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

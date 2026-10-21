@@ -1,0 +1,110 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "49965436": {
+        "pageid": 49965436,
+        "ns": 6,
+        "title": "File:Black Mangrove Pneumatophores - Flickr - treegrow.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2016-07-06T23:42:49Z",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=49965436",
+            "sha1": "0d4b88d0283b43024b9fc741f869baaa21a11e45",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-07-06 23:42:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Black Mangrove Pneumatophores - Flickr - treegrow",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Avicennia germinans|Celestun Biosphere Reserve|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|Mexico photographs taken on 2015-02-13|Photographs by Katja Schulz",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "21.008720",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-90.316028",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<i>Avicennia germinans</i>. Celestún Biosphere Reserve, Yucatán, México.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-02-13 14:55",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/treegrow/21505068911/\">Black Mangrove Pneumatophores</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/86548370@N00\">Katja Schulz</a> from Washington, D. C., USA",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

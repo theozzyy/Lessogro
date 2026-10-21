@@ -1,0 +1,53 @@
+{
+  "key": "v71-sanat-cok-kalipli-agac-baski",
+  "file": "assets/lessons-v71/sanat-cok-kalipli-agac-baski.webp",
+  "title": "Landscape with Seated Couple",
+  "provider": "The Metropolitan Museum of Art",
+  "author": "Hendrick Goltzius; dijital görüntü: The Metropolitan Museum of Art",
+  "source": "https://www.metmuseum.org/art/collection/search/360243",
+  "originalFileUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+  "license": "CC0 1.0 / Public Domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Hendrick Goltzius; dijital görüntü: The Metropolitan Museum of Art · Landscape with Seated Couple · Rogers Fund, 1922 · CC0 1.0 / Public Domain",
+  "usageTerms": "Dosyanın kendi müze kaydı Public Domain, resmî API isPublicDomain=true. Met Open Access CC0, ticari çoğaltma ve uygulama içinde dağıtıma izin verir. Kaynak ve koleksiyon kredisi korunur; kurum desteği iddia edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    1648,
+    1276
+  ],
+  "localSize": [
+    1600,
+    1239
+  ],
+  "originalSha256": "0684f12ea0d69428ceaa4ff934a6e6112cdc3d5e4c47d7e10bbaa87d7ede2f3e",
+  "sha256": "50aa1ed35b52d94dbd7022f59df7bab4064ed8c77bf365343d9a04aaada4a87b",
+  "context": "Gerçek tarihî baskının müze görüntüsü. Hendrick Goltzius, Landscape with Seated Couple, 1595 sonrası; üç ahşap kalıp.",
+  "evidence": [
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/360243",
+      "finalUrl": "https://collectionapi.metmuseum.org/public/collection/v1/objects/360243",
+      "status": 200,
+      "contentType": "application/json",
+      "sha256": "0ab21bd11f0145b7c384d654fafdfe47785a5b9f9379fd354b2ff91a5a71e833",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "checkedAt": "2026-10-21",
+      "basis": "Met Open Access: kamu malı görseller CC0 kapsamında; dosyanın kendi sayfasındaki Public Domain etiketi ayrıca okundu."
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+      "finalUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP821110.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "0684f12ea0d69428ceaa4ff934a6e6112cdc3d5e4c47d7e10bbaa87d7ede2f3e",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}

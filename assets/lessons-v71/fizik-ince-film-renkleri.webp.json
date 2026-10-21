@@ -1,0 +1,53 @@
+{
+  "key": "v71-fizik-ince-film-renkleri",
+  "file": "assets/lessons-v71/fizik-ince-film-renkleri.webp",
+  "title": "Soap Film.jpg",
+  "provider": "Wikimedia Commons",
+  "author": "KarlGaff",
+  "source": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+  "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "credit": "KarlGaff · Soap Film.jpg · CC BY 4.0",
+  "usageTerms": "CC BY, ticari uygulamada çoğaltma ve dağıtıma izin verir. Yazar, eser adı, kaynak ve lisans bağlantısı gösterilir; dosya dönüşümü belirtilir. Ek DRM/lisans kısıtlaması uygulanmaz, yazar desteği ima edilmez.",
+  "changes": "Yalnız EXIF yönü uygulandı, uzun kenar en çok 1600 px olacak şekilde orantılı küçültüldü ve WebP olarak kodlandı; kırpma, renk değiştirme veya AI üretimi yok.",
+  "checkedAt": "2026-10-21",
+  "addedAt": "2026-10-21",
+  "kind": "licensed-image",
+  "fit": "contain",
+  "originalSize": [
+    3976,
+    2652
+  ],
+  "localSize": [
+    1600,
+    1067
+  ],
+  "originalSha256": "4270a2ac7081aec0489e540e30073466667b1a5df71b9a53977d786afe0040d0",
+  "sha256": "f16bef3a426642d07ff90b98761b073d5db3160e5c00e3b6be1f95814b914ade",
+  "context": "Gerçek sabun filmi fotoğrafı: KarlGaff, 2025. Bir simülasyon veya yapay zekâ görseli değildir.",
+  "evidence": [
+    {
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ASoap+Film.jpg",
+      "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata%7Ctimestamp%7Csha1&titles=File%3ASoap+Film.jpg",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "sha256": "0fe63b21ea6438b7bc442eca5302fbdb32ec9df35aafedb9aa6e1e135627f23b",
+      "checkedAt": "2026-10-21"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Soap_Film.jpg",
+      "checkedAt": "2026-10-21",
+      "basis": "Dosyanın kendi sayfasındaki lisans, yazar, kaynak ve değişiklik şartları ayrıca okundu."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "finalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Soap_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "sha256": "4270a2ac7081aec0489e540e30073466667b1a5df71b9a53977d786afe0040d0",
+      "checkedAt": "2026-10-21"
+    }
+  ],
+  "thirdPartyRightsReview": "Görselde yaşayan tanınabilir kişi, marka logosu veya özel mülk iç mekânı saptanmadı. Tarihî sanat nesneleri müze tarafından kamu malı olarak işaretli; belirsiz kişilik/mülkiyet izni varmış gibi varsayılmadı."
+}
