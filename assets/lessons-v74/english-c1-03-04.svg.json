@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-03-04",
+  "file": "assets/lessons-v74/english-c1-03-04.svg",
+  "title": "Reluctant ile reticent aynı değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-03-04.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Reluctant ile reticent aynı değil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Reluctant bir işi yapmaya isteksizliktir. Reticent ise duygu veya düşüncelerini açığa vurmada çekingenliği anlatır; her isteksizliğe uygulanmaz. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "8e816dcb62ec662670688a04824c12b0b723799d4a90c28f0491b98b3469294f",
+  "model": {
+    "family": "comparison",
+    "nodes": [
+      "reticent: little said",
+      "reluctant: unwilling",
+      "different attitudes"
+    ],
+    "originalExample": "The witness was reticent about the meeting but willing to attend."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Nüans: inanılır, mümkün, söylenen",
+    "unitId": "english-v74-c1-u03",
+    "lessonId": "english-v74-c1-u03-l1",
+    "cardIndex": 4,
+    "sourceTitle": "Cambridge · Reticent",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/reticent",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

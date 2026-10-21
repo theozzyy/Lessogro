@@ -1,0 +1,1939 @@
+{
+  "version": 74,
+  "date": "2026-10-21",
+  "authoredSha256": "34193a76b67652102808a916791bc1fdab82f4c55a9fc8fcc470fc822d6311ea",
+  "cards": 100,
+  "questions": 0,
+  "tests": 0,
+  "feedOnly": true,
+  "byCourse": {
+    "Tarih": 0,
+    "Coğrafya": 0,
+    "Vatandaşlık": 0,
+    "Müzecilik": 0,
+    "Edebiyat": 0,
+    "Psikoloji": 0,
+    "Astronomi": 0,
+    "Biyoloji": 0,
+    "Sanat": 0,
+    "Felsefe": 0,
+    "Fizik": 0,
+    "Kimya": 0,
+    "Matematik": 0,
+    "Tıp": 0,
+    "Müzik": 0,
+    "Mimari": 0,
+    "Teknoloji": 0,
+    "İngilizce": 100
+  },
+  "media": {
+    "realPhotos": 0,
+    "satelliteImages": 0,
+    "originalSvg": 100
+  },
+  "cardsData": [
+    {
+      "key": "v74-english-b2-01-01",
+      "id": 1083425686,
+      "course": "İngilizce",
+      "title": "Güçlük var, sonuç beklenmedik",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+      "file": "assets/lessons-v74/english-b2-01-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bfefd5e6b0f32014dde47809cdb4296a242ccf6ae9b73bbae28dc28296112501"
+    },
+    {
+      "key": "v74-english-b2-01-02",
+      "id": 1066648067,
+      "course": "İngilizce",
+      "title": "However hangi kapıyı açıyor?",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+      "file": "assets/lessons-v74/english-b2-01-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "99c90183cfdf1b2f6ba3bf57217320b7c08676c8a5c3a491affa5c0e8a2fe369"
+    },
+    {
+      "key": "v74-english-b2-01-03",
+      "id": 1049870448,
+      "course": "İngilizce",
+      "title": "Sonuç mu, ek bilgi mi?",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+      "file": "assets/lessons-v74/english-b2-01-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a940618664276476ed3439a0d6c1b1d512bca339f2d3f18dabd9ad5648ac845a"
+    },
+    {
+      "key": "v74-english-b2-01-04",
+      "id": 1167313781,
+      "course": "İngilizce",
+      "title": "İki durumu yan yana koy",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+      "file": "assets/lessons-v74/english-b2-01-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f2f8944ec503de23e85838ec898e48b545c406cfd30a9323a600e4c66d959a3b"
+    },
+    {
+      "key": "v74-english-b2-01-05",
+      "id": 1150536162,
+      "course": "İngilizce",
+      "title": "Ek bilgi, daha güçlü gerekçe",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay",
+      "file": "assets/lessons-v74/english-b2-01-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "2dabc3558ca1050b0486283930de64e47f7490b146436a771a9a8a2cae84b051"
+    },
+    {
+      "key": "v74-english-b2-02-01",
+      "id": 2882543661,
+      "course": "İngilizce",
+      "title": "Tamamlandı mı, sürüyor mu?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "file": "assets/lessons-v74/english-b2-02-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1aa447a0afd22bd0b4c201e6cd6cfbd170c6cb2e68b5108bd8764ab922473f36"
+    },
+    {
+      "key": "v74-english-b2-02-02",
+      "id": 2832210804,
+      "course": "İngilizce",
+      "title": "Edilgende devam eden iş",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "file": "assets/lessons-v74/english-b2-02-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "af793f2dc39e3c6a964a4765bfd57e08fd028f1faf2af2b1a1c811cfde084ed3"
+    },
+    {
+      "key": "v74-english-b2-02-03",
+      "id": 2848988423,
+      "course": "İngilizce",
+      "title": "Gelecekte sonuç odağı",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "file": "assets/lessons-v74/english-b2-02-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "293700e2df329f4af3a776a452165e13728a9411c4ebde5454f48e2a40eec831"
+    },
+    {
+      "key": "v74-english-b2-02-04",
+      "id": 2798655566,
+      "course": "İngilizce",
+      "title": "Gereklilik edilgende de var",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "file": "assets/lessons-v74/english-b2-02-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d4ce619eb9aa396d94dd74761de8cf1dcb3ae80499b1f7f790b8610c5be3c570"
+    },
+    {
+      "key": "v74-english-b2-02-05",
+      "id": 2815433185,
+      "course": "İngilizce",
+      "title": "Yapanı söylemek şart mı?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "file": "assets/lessons-v74/english-b2-02-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "88b0ebb6bb0d368cf42d80e05bb06cc52fee39aa90aa7b5355a135b429459c47"
+    },
+    {
+      "key": "v74-english-b2-03-01",
+      "id": 1897784556,
+      "course": "İngilizce",
+      "title": "Öneriyi soru gibi aktarma",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+      "file": "assets/lessons-v74/english-b2-03-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "31330c8ab22421326996911aa9446e8868cfbdbbad39ff564d7237284d48bf5e"
+    },
+    {
+      "key": "v74-english-b2-03-02",
+      "id": 1948117413,
+      "course": "İngilizce",
+      "title": "Dolaylı soruda düz sıra",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions",
+      "file": "assets/lessons-v74/english-b2-03-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "33efbdefaffbec2a708e67c37024359e133751bf0511f2ceb9bc164a61f6e5f7"
+    },
+    {
+      "key": "v74-english-b2-03-03",
+      "id": 1931339794,
+      "course": "İngilizce",
+      "title": "Uyarıda olumsuzluk nerede?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+      "file": "assets/lessons-v74/english-b2-03-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a5f356a4e4c68a91ce3fec49f64b4ccedd0495834ae233b66c1bc5a9b2a0a6a5"
+    },
+    {
+      "key": "v74-english-b2-03-04",
+      "id": 1847451699,
+      "course": "İngilizce",
+      "title": "İnkâr ile reddetmeyi ayır",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+      "file": "assets/lessons-v74/english-b2-03-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bc762a3ba23f1f8d6cd93ff9db30d0f0e5430b9397bd7dfa42f9c890abffc81e"
+    },
+    {
+      "key": "v74-english-b2-03-05",
+      "id": 1830674080,
+      "course": "İngilizce",
+      "title": "Zaman sözcükleri bağlama bağlı",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements",
+      "file": "assets/lessons-v74/english-b2-03-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "29e03f4906bb92256cb6812ea2512824270314501d04ae3e56d1b6bea7294d4d"
+    },
+    {
+      "key": "v74-english-b2-04-01",
+      "id": 3467786427,
+      "course": "İngilizce",
+      "title": "Geçmişte başka seçim olsaydı",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "file": "assets/lessons-v74/english-b2-04-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4098517cf395939cb60b38cd767413357ac9875f5a38b6492ffeb455d945b5a8"
+    },
+    {
+      "key": "v74-english-b2-04-02",
+      "id": 3484564046,
+      "course": "İngilizce",
+      "title": "Geçmiş neden, bugünkü durum",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "file": "assets/lessons-v74/english-b2-04-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3e7500c376764411d91f01aa1febc0d60528b606f342eb068a85486a913dac5b"
+    },
+    {
+      "key": "v74-english-b2-04-03",
+      "id": 3501341665,
+      "course": "İngilizce",
+      "title": "Bugünkü özellik, geçmiş sonuç",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "file": "assets/lessons-v74/english-b2-04-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "cbb9739187a11b52d1069a7c85c7a3d06064a8fcd832ea43a428b53ae72fe6a9"
+    },
+    {
+      "key": "v74-english-b2-04-04",
+      "id": 3518119284,
+      "course": "İngilizce",
+      "title": "Unless koşulu tersinden kurar",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-",
+      "file": "assets/lessons-v74/english-b2-04-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "7ec09ef76b93d9d700e16a7915a917a74cdde0e7f6ecdb856be9a53c355edde1"
+    },
+    {
+      "key": "v74-english-b2-04-05",
+      "id": 3534896903,
+      "course": "İngilizce",
+      "title": "Provided that: açık şart",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-",
+      "file": "assets/lessons-v74/english-b2-04-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "05c0df85d4d6285e32a0e5b693a6204a2547fb5616a77fb998b933eab09df535"
+    },
+    {
+      "key": "v74-english-b2-05-01",
+      "id": 3510178610,
+      "course": "İngilizce",
+      "title": "Çıkarım, emir değildir",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+      "file": "assets/lessons-v74/english-b2-05-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "057aa797f39a629def1bffd5c17bce57db7d67ac9117b18a27aa7a0a55427711"
+    },
+    {
+      "key": "v74-english-b2-05-02",
+      "id": 3493400991,
+      "course": "İngilizce",
+      "title": "Olasılık kesinlik değildir",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+      "file": "assets/lessons-v74/english-b2-05-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "964082352e7c885ce0007f4cbf7265c83d45a0e7e221237b37460c39314865be"
+    },
+    {
+      "key": "v74-english-b2-05-03",
+      "id": 3476623372,
+      "course": "İngilizce",
+      "title": "İmkânsızlık çıkarımı",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+      "file": "assets/lessons-v74/english-b2-05-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "70db9f5b1a36d10a4dcd3a4681ab4700a1b00923c4c09bf6ff27b6383cf6e0eb"
+    },
+    {
+      "key": "v74-english-b2-05-04",
+      "id": 3459845753,
+      "course": "İngilizce",
+      "title": "Yasak mı, gereksiz mi?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+      "file": "assets/lessons-v74/english-b2-05-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b953d2df696ff53a2f2d1d139d6e58056987aa50825083c614a63d4e752028fb"
+    },
+    {
+      "key": "v74-english-b2-05-05",
+      "id": 3443068134,
+      "course": "İngilizce",
+      "title": "Gereksiz ama yapılmış",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+      "file": "assets/lessons-v74/english-b2-05-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f078ab16f2a976bc836caf075110a6828d047dab30b0b94232729653847ff0d6"
+    },
+    {
+      "key": "v74-english-b2-06-01",
+      "id": 1178685033,
+      "course": "İngilizce",
+      "title": "Hangi üyelerden söz ediyoruz?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "file": "assets/lessons-v74/english-b2-06-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "111d69a5ee2ef7a9b1fa1f42c8bdb03c41979508c3a7a965ee0c6591ff8cbf57"
+    },
+    {
+      "key": "v74-english-b2-06-02",
+      "id": 1128352176,
+      "course": "İngilizce",
+      "title": "Virgül bilgiyi ekler",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "file": "assets/lessons-v74/english-b2-06-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c2aad01c6d7fe26d8754fd07492525f4235cf7553bf8e24e5e50647fd3e64f44"
+    },
+    {
+      "key": "v74-english-b2-06-03",
+      "id": 1145129795,
+      "course": "İngilizce",
+      "title": "Zamir özne mi, nesne mi?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "file": "assets/lessons-v74/english-b2-06-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "89fe4ee64fcaf3a34c47f5045eba61f8d5c66fe021ea439872a6b71ed8699d7d"
+    },
+    {
+      "key": "v74-english-b2-06-04",
+      "id": 1229017890,
+      "course": "İngilizce",
+      "title": "Whose yalnız kişiler için değil",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "file": "assets/lessons-v74/english-b2-06-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "20008ca03258ae3d6bad3dddfc6c11e4ef14899a57d35203a53be0477cacbee4"
+    },
+    {
+      "key": "v74-english-b2-06-05",
+      "id": 1245795509,
+      "course": "İngilizce",
+      "title": "Edat öne gelirse",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "file": "assets/lessons-v74/english-b2-06-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ad29145ca48a094656db6ca529d388aba3da3e513817c6ff34347278162ffbc8"
+    },
+    {
+      "key": "v74-english-b2-07-01",
+      "id": 730809736,
+      "course": "İngilizce",
+      "title": "Zamir araya girer",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+      "file": "assets/lessons-v74/english-b2-07-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "80f61bdba8bd0300b277d23a48732f9e12245c3d05cbd528f648391965ec512d"
+    },
+    {
+      "key": "v74-english-b2-07-02",
+      "id": 781142593,
+      "course": "İngilizce",
+      "title": "Put off: zamanı ileri taşı",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+      "file": "assets/lessons-v74/english-b2-07-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1b8ea4adf09ec46b71b5d1b89fba08dc18ddb2f7fb2485bd562962ffdb8da743"
+    },
+    {
+      "key": "v74-english-b2-07-03",
+      "id": 764364974,
+      "course": "İngilizce",
+      "title": "Carry out: planı uygula",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+      "file": "assets/lessons-v74/english-b2-07-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "0204faf781557d9412f97f898b04292df522a9de8fc7cd93b4dc963b264abaf8"
+    },
+    {
+      "key": "v74-english-b2-07-04",
+      "id": 814697831,
+      "course": "İngilizce",
+      "title": "Come up with bir bütün",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+      "file": "assets/lessons-v74/english-b2-07-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3a69bbe0e310c2b82663ab61830b828f7e5e356e1eb37b54badf8cc26af89034"
+    },
+    {
+      "key": "v74-english-b2-07-05",
+      "id": 797920212,
+      "course": "İngilizce",
+      "title": "Run out of: stok sona erer",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+      "file": "assets/lessons-v74/english-b2-07-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a7d8586a781c205d9cf3847d52dde136fbb44faa0daeb8bbb1a093894de70a0c"
+    },
+    {
+      "key": "v74-english-b2-08-01",
+      "id": 3974849911,
+      "course": "İngilizce",
+      "title": "Sorumluluk alınır",
+      "source": "https://www.oxfordlearnersdictionaries.com/definition/english/responsibility",
+      "file": "assets/lessons-v74/english-b2-08-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f33a3f32fd077e8aba43c32c15b25977d7208c0a37cb211c637b42ecde02eead"
+    },
+    {
+      "key": "v74-english-b2-08-02",
+      "id": 3991627530,
+      "course": "İngilizce",
+      "title": "Son tarihe yetişmek",
+      "source": "https://www.oxfordlearnersdictionaries.com/definition/english/deadline",
+      "file": "assets/lessons-v74/english-b2-08-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9dd9bfe56cca0a7e65b1c973bad99f4302b1248f7a3a94dccf54ad6d17855b00"
+    },
+    {
+      "key": "v74-english-b2-08-03",
+      "id": 4008405149,
+      "course": "İngilizce",
+      "title": "Çaba ile sonuç aynı değil",
+      "source": "https://dictionary.cambridge.org/dictionary/english/make-an-effort",
+      "file": "assets/lessons-v74/english-b2-08-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "252fe668261c6ca38976968150c386f603a425a58cd29c1c85df503896d648e1"
+    },
+    {
+      "key": "v74-english-b2-08-04",
+      "id": 3890961816,
+      "course": "İngilizce",
+      "title": "Raise funds: kaynak toplamak",
+      "source": "https://www.oxfordlearnersdictionaries.com/definition/english/raise_1",
+      "file": "assets/lessons-v74/english-b2-08-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a36f4ca4b02cb4b967ab122b48c0607ed0329f668c03e8439cfcb5195a4c3183"
+    },
+    {
+      "key": "v74-english-b2-08-05",
+      "id": 3907739435,
+      "course": "İngilizce",
+      "title": "Reach an agreement: uzlaşı",
+      "source": "https://www.oxfordlearnersdictionaries.com/definition/english/agreement",
+      "file": "assets/lessons-v74/english-b2-08-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "2ac0b48115ac513a8299a5938e3300a0a415939b6a8b0aebdbd5f22339e4eac5"
+    },
+    {
+      "key": "v74-english-b2-09-01",
+      "id": 216560078,
+      "course": "İngilizce",
+      "title": "Affect fiil, effect burada isim",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/affect-or-effect",
+      "file": "assets/lessons-v74/english-b2-09-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "94114e289244174d3ce09063772ad1f0b5660828fac4027b25ea57336d42510a"
+    },
+    {
+      "key": "v74-english-b2-09-02",
+      "id": 199782459,
+      "course": "İngilizce",
+      "title": "Economic ile economical farklı",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/economic-or-economical",
+      "file": "assets/lessons-v74/english-b2-09-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f509454c29f9339f164f58a8a598107d0db7a19f36561f933410b8ed2883cdd4"
+    },
+    {
+      "key": "v74-english-b2-09-03",
+      "id": 183004840,
+      "course": "İngilizce",
+      "title": "Sensible, sensitive demek değil",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/word-choice-sensitive-or-sensible",
+      "file": "assets/lessons-v74/english-b2-09-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ce5dee63b2d40cd85a0bd5f77a8fe241f5b2681ff7c42289049da49a69106641"
+    },
+    {
+      "key": "v74-english-b2-09-04",
+      "id": 300448173,
+      "course": "İngilizce",
+      "title": "Önlemek mi, korumak mı?",
+      "source": "https://dictionary.cambridge.org/dictionary/english/prevent",
+      "file": "assets/lessons-v74/english-b2-09-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e1a107a3a665e94a857a60ec4982a6d89c370863ff3be2f76f5d4f7554a000d4"
+    },
+    {
+      "key": "v74-english-b2-09-05",
+      "id": 283670554,
+      "course": "İngilizce",
+      "title": "Sayılabilir mi, miktar mı?",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/less-and-fewer",
+      "file": "assets/lessons-v74/english-b2-09-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "111e55545a0c1cff6cc8cb00a1619dff586f90c2009253c90e99852f6782ff2f"
+    },
+    {
+      "key": "v74-english-b2-10-01",
+      "id": 705967228,
+      "course": "İngilizce",
+      "title": "Her doğru bilgi ana fikir değil",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-b2-10-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "edbcb3295a84cfaa94b6a6ccdfa9adeb24a12381a8c7a117cae79efd3226dfeb"
+    },
+    {
+      "key": "v74-english-b2-10-02",
+      "id": 756300085,
+      "course": "İngilizce",
+      "title": "Çıkarımı kanıta bağla",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-b2-10-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "594b6bc399efecbdb0b4717803d3074d23fba93b9298a6e2ddd5bf140fd469ec"
+    },
+    {
+      "key": "v74-english-b2-10-03",
+      "id": 739522466,
+      "course": "İngilizce",
+      "title": "This hangi fikre dönüyor?",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-b2-10-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "5de6be9fd288b3d84936d50e97abc600ccaf1d72047ef2c83602c0252bf732ff"
+    },
+    {
+      "key": "v74-english-b2-10-04",
+      "id": 655634371,
+      "course": "İngilizce",
+      "title": "Örneğin görevi nedir?",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-b2-10-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "99ad7a628ad9166004d986b8ab339578a0ea8f3384a15ac9574ae1ceaa502f65"
+    },
+    {
+      "key": "v74-english-b2-10-05",
+      "id": 638856752,
+      "course": "İngilizce",
+      "title": "But sonrası neden önemli?",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-b2-10-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "10b41e618f15967e6975f549c20751f01526e2cbc9388f35c4c43ecb3b7c59f9"
+    },
+    {
+      "key": "v74-english-c1-01-01",
+      "id": 1154302118,
+      "course": "İngilizce",
+      "title": "Tehdit oluşturmak",
+      "source": "https://dictionary.cambridge.org/dictionary/english/pose",
+      "file": "assets/lessons-v74/english-c1-01-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1afe172d4e54cdf50190d3f449c5fb4aea627c9de432201f006f46bcb63f7472"
+    },
+    {
+      "key": "v74-english-c1-01-02",
+      "id": 1137524499,
+      "course": "İngilizce",
+      "title": "Bir ayrımı görünür kıl",
+      "source": "https://www.oxfordlearnersdictionaries.com/definition/english/distinction",
+      "file": "assets/lessons-v74/english-c1-01-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bd03286b9a310b477d03722fdd36c886e08a2a7f2557ecad5dc122dce4941b42"
+    },
+    {
+      "key": "v74-english-c1-01-03",
+      "id": 1120746880,
+      "course": "İngilizce",
+      "title": "Güçlü kanıt, mutlak kanıt değil",
+      "source": "https://dictionary.cambridge.org/dictionary/english/compelling",
+      "file": "assets/lessons-v74/english-c1-01-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6ca475b7fa3485cb8e29f4a5cf7978d6da1c41edf7486af41cad9a471e3754c0"
+    },
+    {
+      "key": "v74-english-c1-01-04",
+      "id": 1238190213,
+      "course": "İngilizce",
+      "title": "Sonuçların erişimi genişse",
+      "source": "https://dictionary.cambridge.org/dictionary/english/far-reaching",
+      "file": "assets/lessons-v74/english-c1-01-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bd0c4291ac19929de9d14d0a0ce13450c7924f8878538f1a9129c14cd842dc90"
+    },
+    {
+      "key": "v74-english-c1-01-05",
+      "id": 1221412594,
+      "course": "İngilizce",
+      "title": "Geçici sonuç bildirmek",
+      "source": "https://dictionary.cambridge.org/dictionary/english/tentative",
+      "file": "assets/lessons-v74/english-c1-01-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "7adf18a1cf5e507acf1b38b21de27d5904ea8b09c3e8eed044b540678bf29fee"
+    },
+    {
+      "key": "v74-english-c1-02-01",
+      "id": 1773563901,
+      "course": "İngilizce",
+      "title": "Talebi yumuşat, amacı koru",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "file": "assets/lessons-v74/english-c1-02-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "051198f77c8f9bfe1e245554c3c87d71779b08f0ed991bc1a0fd1a659c4ffe4b"
+    },
+    {
+      "key": "v74-english-c1-02-02",
+      "id": 1723231044,
+      "course": "İngilizce",
+      "title": "Eleştiriyi kişiye yöneltme",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "file": "assets/lessons-v74/english-c1-02-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "49c25233827e0433bd2de8d5e66d2037e56cf696364fa784f6a4139027b8886e"
+    },
+    {
+      "key": "v74-english-c1-02-03",
+      "id": 1740008663,
+      "course": "İngilizce",
+      "title": "Reddetmek, küçümsemek değildir",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "file": "assets/lessons-v74/english-c1-02-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "97ba53b8aaa9254490393b57c39f1829169077cbcc12c2df532967406222d57a"
+    },
+    {
+      "key": "v74-english-c1-02-04",
+      "id": 1689675806,
+      "course": "İngilizce",
+      "title": "Samimi ifade her yere uymaz",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "file": "assets/lessons-v74/english-c1-02-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e516b2871991b2bae782ce28e12d673d270304d3ea731735dd0c84f4fed7ba07"
+    },
+    {
+      "key": "v74-english-c1-02-05",
+      "id": 1706453425,
+      "course": "İngilizce",
+      "title": "İddia ile kişisel saldırıyı ayır",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "file": "assets/lessons-v74/english-c1-02-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "2242c761b33a60e0309b896b258463344c0baf1fa56e6886d95be234c317f026"
+    },
+    {
+      "key": "v74-english-c1-03-01",
+      "id": 1968660988,
+      "course": "İngilizce",
+      "title": "Plausible henüz kanıtlanmış değil",
+      "source": "https://dictionary.cambridge.org/dictionary/english/plausible",
+      "file": "assets/lessons-v74/english-c1-03-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "04e9dcbb633ebffc66f6ec97206405c774189932558601ffcb9e06ec56e10e8c"
+    },
+    {
+      "key": "v74-english-c1-03-02",
+      "id": 2018993845,
+      "course": "İngilizce",
+      "title": "Feasible: uygulanabilirlik sorusu",
+      "source": "https://dictionary.cambridge.org/dictionary/english/feasible",
+      "file": "assets/lessons-v74/english-c1-03-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "873be48a4c0790c4891b1af61b92adc20f97f1640a92ca286fc6c4c02236c747"
+    },
+    {
+      "key": "v74-english-c1-03-03",
+      "id": 2002216226,
+      "course": "İngilizce",
+      "title": "İma eden kim, çıkaran kim?",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/imply-or-infer",
+      "file": "assets/lessons-v74/english-c1-03-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "fed9dd81f5b56725feef35ec4b4097bce32ac050853d8bf99e13fd87d0b3ebd0"
+    },
+    {
+      "key": "v74-english-c1-03-04",
+      "id": 1918328131,
+      "course": "İngilizce",
+      "title": "Reluctant ile reticent aynı değil",
+      "source": "https://dictionary.cambridge.org/dictionary/english/reticent",
+      "file": "assets/lessons-v74/english-c1-03-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8e816dcb62ec662670688a04824c12b0b723799d4a90c28f0491b98b3469294f"
+    },
+    {
+      "key": "v74-english-c1-03-05",
+      "id": 1901550512,
+      "course": "İngilizce",
+      "title": "Küçük etki ne kadar küçük?",
+      "source": "https://dictionary.cambridge.org/dictionary/english/marginal",
+      "file": "assets/lessons-v74/english-c1-03-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b8d9b492ed123a99c535002afa2fb44ef1762b535eafcb69e63e2454aad185d6"
+    },
+    {
+      "key": "v74-english-c1-04-01",
+      "id": 3538662859,
+      "course": "İngilizce",
+      "title": "Suggest, prove kadar güçlü değil",
+      "source": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+      "file": "assets/lessons-v74/english-c1-04-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "adcbf931e513e5f7a20dc13d3c1f2e40d6d3ffec81c1c3bd15edb6cdbe6b0e82"
+    },
+    {
+      "key": "v74-english-c1-04-02",
+      "id": 3555440478,
+      "course": "İngilizce",
+      "title": "Seem ile görünümü işaretle",
+      "source": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+      "file": "assets/lessons-v74/english-c1-04-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "276c27728c83864ec95a41bcf9b75b15b1d1ad817ff412e38d09c25409602086"
+    },
+    {
+      "key": "v74-english-c1-04-03",
+      "id": 3572218097,
+      "course": "İngilizce",
+      "title": "Tend to: eğilim, kural değil",
+      "source": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+      "file": "assets/lessons-v74/english-c1-04-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b05e167e80e348ca40437e0dbd002c9a168b64d2652482b4c38b58d023e859b8"
+    },
+    {
+      "key": "v74-english-c1-04-04",
+      "id": 3588995716,
+      "course": "İngilizce",
+      "title": "Kapsamı daralt, doğruluğu artır",
+      "source": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+      "file": "assets/lessons-v74/english-c1-04-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "603aa0e2b411e2fe8b4ba39735c4e5e66dc94227f3bed0d2c03d3552d5a421c7"
+    },
+    {
+      "key": "v74-english-c1-04-05",
+      "id": 3605773335,
+      "course": "İngilizce",
+      "title": "Birlikte değişmek, neden olmak değil",
+      "source": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+      "file": "assets/lessons-v74/english-c1-04-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "da1e6daf8741851f15d2541ba14fc8535bb6331b6beb09a2dd3d2e330224ae70"
+    },
+    {
+      "key": "v74-english-c1-05-01",
+      "id": 2634267522,
+      "course": "İngilizce",
+      "title": "Only after, ana cümleyi etkiler",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "file": "assets/lessons-v74/english-c1-05-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "776e4475b08e80a45bf82d95b6df18b872239a0fe30762c8cd8baf37197de123"
+    },
+    {
+      "key": "v74-english-c1-05-02",
+      "id": 2617489903,
+      "course": "İngilizce",
+      "title": "Not until ile gecikmiş başlangıç",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "file": "assets/lessons-v74/english-c1-05-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "fc2f3564ecd9fc5d8e2acdbbc750300b6abc113004311fa61f8d0daa4651ff55"
+    },
+    {
+      "key": "v74-english-c1-05-03",
+      "id": 2600712284,
+      "course": "İngilizce",
+      "title": "Had ile geçmiş alternatif",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "file": "assets/lessons-v74/english-c1-05-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a12c1e5cd359f02ca5c9cdc5dc532a84bbbca7c485f3b4f8bd8b0af3595a0991"
+    },
+    {
+      "key": "v74-english-c1-05-04",
+      "id": 2583934665,
+      "course": "İngilizce",
+      "title": "Were ile varsayımsal plan",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "file": "assets/lessons-v74/english-c1-05-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "cf891c5e2dccba9274746fb8df06d769a030bcb8b3f3dfcc45442337f4c95b3c"
+    },
+    {
+      "key": "v74-english-c1-05-05",
+      "id": 2567157046,
+      "course": "İngilizce",
+      "title": "Should ile resmî ihtimal",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "file": "assets/lessons-v74/english-c1-05-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "53942a3b9915a5577b9cb52f409090b9fe376ef58808657272800ae1315db00c"
+    },
+    {
+      "key": "v74-english-c1-06-01",
+      "id": 69705273,
+      "course": "İngilizce",
+      "title": "Yapanı değil zamanı vurgula",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "file": "assets/lessons-v74/english-c1-06-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4b9ce312198148f6167ec45a1243cb7181579e845ec1cbc6e3a2dc6e0349e494"
+    },
+    {
+      "key": "v74-english-c1-06-02",
+      "id": 19372416,
+      "course": "İngilizce",
+      "title": "Kişiyi odağa al",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "file": "assets/lessons-v74/english-c1-06-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "950c3725c37661843cd650311149967c5e07fb08b9ee30ddb41aa2a3b24bcd73"
+    },
+    {
+      "key": "v74-english-c1-06-03",
+      "id": 36150035,
+      "course": "İngilizce",
+      "title": "What bölümü konuyu hazırlar",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "file": "assets/lessons-v74/english-c1-06-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d8a9ee9418fffe2153397af931012f66cdb7f2c1d705233a227e3d1181075e52"
+    },
+    {
+      "key": "v74-english-c1-06-04",
+      "id": 120038130,
+      "course": "İngilizce",
+      "title": "Karşıt iki bilgi tek odakta",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "file": "assets/lessons-v74/english-c1-06-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1f0d1adf99d8903512d609fd7a9eb7724fdcf83b33196bcb79e8c841c80e3bfd"
+    },
+    {
+      "key": "v74-english-c1-06-05",
+      "id": 136815749,
+      "course": "İngilizce",
+      "title": "Ters what-cleft de vurgu kurar",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "file": "assets/lessons-v74/english-c1-06-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c6b8ff446777c132b0e28a065466db3303af744f195d788d7f2e4162f54a8a7e"
+    },
+    {
+      "key": "v74-english-c1-07-01",
+      "id": 801686168,
+      "course": "İngilizce",
+      "title": "Eşzamanlı eylemde özneyi koru",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "file": "assets/lessons-v74/english-c1-07-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d94f55e0e4589b3384814f4c13a685e39776bb5f6a291ba4c4fd856ac5985fa2"
+    },
+    {
+      "key": "v74-english-c1-07-02",
+      "id": 852019025,
+      "course": "İngilizce",
+      "title": "Having ile önceki eylem",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "file": "assets/lessons-v74/english-c1-07-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1c1e649c462689a4395ccec6ec2408ca052aaf318f5a5e644452ca4173d151dc"
+    },
+    {
+      "key": "v74-english-c1-07-03",
+      "id": 835241406,
+      "course": "İngilizce",
+      "title": "Edilgen participle hangi özneye?",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "file": "assets/lessons-v74/english-c1-07-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "13882a44d394657974b4387993f4fea7f0556080ef58534a0bd0eb5fa2efcbbb"
+    },
+    {
+      "key": "v74-english-c1-07-04",
+      "id": 885574263,
+      "course": "İngilizce",
+      "title": "Önce tamamlanan edilgen süreç",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "file": "assets/lessons-v74/english-c1-07-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9fe253c22aa987ff8c3da44a980b49abb6645c0a40ecfdbd570bf59f9dc3660d"
+    },
+    {
+      "key": "v74-english-c1-07-05",
+      "id": 868796644,
+      "course": "İngilizce",
+      "title": "İsimleşme bağı görünmez kılmasın",
+      "source": "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/",
+      "file": "assets/lessons-v74/english-c1-07-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "7d2e4076e4b3cfed948d9d345a5f8be895cc1b5f411e2a9497e9180860b28e27"
+    },
+    {
+      "key": "v74-english-c1-08-01",
+      "id": 718438087,
+      "course": "İngilizce",
+      "title": "Önce sav, sonra gerekçe",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-08-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a5087f74cb67cb1656e3ba81949d018ad11b92242efdc3881c09f257aa8616f8"
+    },
+    {
+      "key": "v74-english-c1-08-02",
+      "id": 735215706,
+      "course": "İngilizce",
+      "title": "Karşı tarafı kabul etmek",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-08-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bdda296d3e8e635a68d48e7cdec262834147f3b03583f0b0259d7880a6f2eb89"
+    },
+    {
+      "key": "v74-english-c1-08-03",
+      "id": 751993325,
+      "course": "İngilizce",
+      "title": "İtirazı gerçekten yanıtla",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-08-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "49674218934671a0bc9572269f753e2985e07321c7addf85e0513775aafe2acd"
+    },
+    {
+      "key": "v74-english-c1-08-04",
+      "id": 634549992,
+      "course": "İngilizce",
+      "title": "Ölçeği aşan sonuçtan kaçın",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-08-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "0b1bce75daca1c9774278a1a2cd8c824a305849ae79748438814bd32196e3b68"
+    },
+    {
+      "key": "v74-english-c1-08-05",
+      "id": 651327611,
+      "course": "İngilizce",
+      "title": "Öneride koşulu görünür tut",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-08-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3b7a1199649eda6cef596d94823c3b331b971970595b6dc8b1c9f91fb934c4b7"
+    },
+    {
+      "key": "v74-english-c1-09-01",
+      "id": 1467292702,
+      "course": "İngilizce",
+      "title": "Tek isme değil duruma gönderim",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+      "file": "assets/lessons-v74/english-c1-09-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a7db2deabf8b269e93549e63537e6f16760a28bd049e19eb6dfdb5d03d8dcca0"
+    },
+    {
+      "key": "v74-english-c1-09-02",
+      "id": 1450515083,
+      "course": "İngilizce",
+      "title": "Such bir türü geri çağırır",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/such",
+      "file": "assets/lessons-v74/english-c1-09-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "afd5fceea396174278b1f4ab6d23ebc45730c6212e9bbedf1ad7de6b2a4a190f"
+    },
+    {
+      "key": "v74-english-c1-09-03",
+      "id": 1433737464,
+      "course": "İngilizce",
+      "title": "Do so hangi eylemi taşır?",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/substitution",
+      "file": "assets/lessons-v74/english-c1-09-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "69a432586208d17343d988a3a4e69d789fabae0e12996b1ea6ee1fa245cb8027"
+    },
+    {
+      "key": "v74-english-c1-09-04",
+      "id": 1551180797,
+      "course": "İngilizce",
+      "title": "Eksiltide görünmeyen ortak fiil",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+      "file": "assets/lessons-v74/english-c1-09-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b4cd286dafb1c3d06b956b76322de0d03ed51e2e0a64afe9251d7e22dc29149b"
+    },
+    {
+      "key": "v74-english-c1-09-05",
+      "id": 1534403178,
+      "course": "İngilizce",
+      "title": "Eski bilgiden yeni bilgiye",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+      "file": "assets/lessons-v74/english-c1-09-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "48a5b9120a1e5cb1289596a7cdd065734e278280321b1a73d567958c040493f1"
+    },
+    {
+      "key": "v74-english-c1-10-01",
+      "id": 2327865164,
+      "course": "İngilizce",
+      "title": "Övgünün ardındaki sınır",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-10-01.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f8fa3938921433f60c5879bfb7479a39a0441523067f21db051eb47f1d7fef5e"
+    },
+    {
+      "key": "v74-english-c1-10-02",
+      "id": 2378198021,
+      "course": "İngilizce",
+      "title": "Öneri hangi boşluğu yanıtlıyor?",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-10-02.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d031d9d366a25677f7d47f95e2192bd6f87f4d9413886bb4cd058d2fba2ed095"
+    },
+    {
+      "key": "v74-english-c1-10-03",
+      "id": 2361420402,
+      "course": "İngilizce",
+      "title": "Başarı ölçütünü sorgulamak",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-10-03.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9e38a9b064a4eb9eaff4dd8607276d7cb7b5c6e2e12b9c426166fc630ac93d4d"
+    },
+    {
+      "key": "v74-english-c1-10-04",
+      "id": 2277532307,
+      "course": "İngilizce",
+      "title": "Analojinin görevi kanıt değildir",
+      "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+      "file": "assets/lessons-v74/english-c1-10-04.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "06b1ce8dc97560f4ec0faef020ed1df7d795d788df8539084dd8315d244f883d"
+    },
+    {
+      "key": "v74-english-c1-10-05",
+      "id": 2260754688,
+      "course": "İngilizce",
+      "title": "Only sözcüğü kapsamı değiştirir",
+      "source": "https://assets.cambridge.org/97805212/98612/excerpt/9780521298612_excerpt.pdf",
+      "file": "assets/lessons-v74/english-c1-10-05.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "13892c0905c16bc2c0bc3f1e50d3bf4e4a75a6e324328571c93fbf2d2361bb82"
+    }
+  ],
+  "reportingCatalog": [
+    {
+      "question_key": "v74-english-b2-01-01",
+      "note_id": 1083425686,
+      "course": "İngilizce",
+      "topic": "Güçlük var, sonuç beklenmedik",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-01-02",
+      "note_id": 1066648067,
+      "course": "İngilizce",
+      "topic": "However hangi kapıyı açıyor?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-01-03",
+      "note_id": 1049870448,
+      "course": "İngilizce",
+      "topic": "Sonuç mu, ek bilgi mi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-01-04",
+      "note_id": 1167313781,
+      "course": "İngilizce",
+      "topic": "İki durumu yan yana koy",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-01-05",
+      "note_id": 1150536162,
+      "course": "İngilizce",
+      "topic": "Ek bilgi, daha güçlü gerekçe",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-02-01",
+      "note_id": 2882543661,
+      "course": "İngilizce",
+      "topic": "Tamamlandı mı, sürüyor mu?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-02-02",
+      "note_id": 2832210804,
+      "course": "İngilizce",
+      "topic": "Edilgende devam eden iş",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-02-03",
+      "note_id": 2848988423,
+      "course": "İngilizce",
+      "topic": "Gelecekte sonuç odağı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-02-04",
+      "note_id": 2798655566,
+      "course": "İngilizce",
+      "topic": "Gereklilik edilgende de var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-02-05",
+      "note_id": 2815433185,
+      "course": "İngilizce",
+      "topic": "Yapanı söylemek şart mı?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-03-01",
+      "note_id": 1897784556,
+      "course": "İngilizce",
+      "topic": "Öneriyi soru gibi aktarma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-03-02",
+      "note_id": 1948117413,
+      "course": "İngilizce",
+      "topic": "Dolaylı soruda düz sıra",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-03-03",
+      "note_id": 1931339794,
+      "course": "İngilizce",
+      "topic": "Uyarıda olumsuzluk nerede?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-03-04",
+      "note_id": 1847451699,
+      "course": "İngilizce",
+      "topic": "İnkâr ile reddetmeyi ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-03-05",
+      "note_id": 1830674080,
+      "course": "İngilizce",
+      "topic": "Zaman sözcükleri bağlama bağlı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-04-01",
+      "note_id": 3467786427,
+      "course": "İngilizce",
+      "topic": "Geçmişte başka seçim olsaydı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-04-02",
+      "note_id": 3484564046,
+      "course": "İngilizce",
+      "topic": "Geçmiş neden, bugünkü durum",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-04-03",
+      "note_id": 3501341665,
+      "course": "İngilizce",
+      "topic": "Bugünkü özellik, geçmiş sonuç",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-04-04",
+      "note_id": 3518119284,
+      "course": "İngilizce",
+      "topic": "Unless koşulu tersinden kurar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-04-05",
+      "note_id": 3534896903,
+      "course": "İngilizce",
+      "topic": "Provided that: açık şart",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-05-01",
+      "note_id": 3510178610,
+      "course": "İngilizce",
+      "topic": "Çıkarım, emir değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-05-02",
+      "note_id": 3493400991,
+      "course": "İngilizce",
+      "topic": "Olasılık kesinlik değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-05-03",
+      "note_id": 3476623372,
+      "course": "İngilizce",
+      "topic": "İmkânsızlık çıkarımı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-05-04",
+      "note_id": 3459845753,
+      "course": "İngilizce",
+      "topic": "Yasak mı, gereksiz mi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-05-05",
+      "note_id": 3443068134,
+      "course": "İngilizce",
+      "topic": "Gereksiz ama yapılmış",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-06-01",
+      "note_id": 1178685033,
+      "course": "İngilizce",
+      "topic": "Hangi üyelerden söz ediyoruz?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-06-02",
+      "note_id": 1128352176,
+      "course": "İngilizce",
+      "topic": "Virgül bilgiyi ekler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-06-03",
+      "note_id": 1145129795,
+      "course": "İngilizce",
+      "topic": "Zamir özne mi, nesne mi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-06-04",
+      "note_id": 1229017890,
+      "course": "İngilizce",
+      "topic": "Whose yalnız kişiler için değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-06-05",
+      "note_id": 1245795509,
+      "course": "İngilizce",
+      "topic": "Edat öne gelirse",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-07-01",
+      "note_id": 730809736,
+      "course": "İngilizce",
+      "topic": "Zamir araya girer",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-07-02",
+      "note_id": 781142593,
+      "course": "İngilizce",
+      "topic": "Put off: zamanı ileri taşı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-07-03",
+      "note_id": 764364974,
+      "course": "İngilizce",
+      "topic": "Carry out: planı uygula",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-07-04",
+      "note_id": 814697831,
+      "course": "İngilizce",
+      "topic": "Come up with bir bütün",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-07-05",
+      "note_id": 797920212,
+      "course": "İngilizce",
+      "topic": "Run out of: stok sona erer",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-08-01",
+      "note_id": 3974849911,
+      "course": "İngilizce",
+      "topic": "Sorumluluk alınır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-08-02",
+      "note_id": 3991627530,
+      "course": "İngilizce",
+      "topic": "Son tarihe yetişmek",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-08-03",
+      "note_id": 4008405149,
+      "course": "İngilizce",
+      "topic": "Çaba ile sonuç aynı değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-08-04",
+      "note_id": 3890961816,
+      "course": "İngilizce",
+      "topic": "Raise funds: kaynak toplamak",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-08-05",
+      "note_id": 3907739435,
+      "course": "İngilizce",
+      "topic": "Reach an agreement: uzlaşı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-09-01",
+      "note_id": 216560078,
+      "course": "İngilizce",
+      "topic": "Affect fiil, effect burada isim",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-09-02",
+      "note_id": 199782459,
+      "course": "İngilizce",
+      "topic": "Economic ile economical farklı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-09-03",
+      "note_id": 183004840,
+      "course": "İngilizce",
+      "topic": "Sensible, sensitive demek değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-09-04",
+      "note_id": 300448173,
+      "course": "İngilizce",
+      "topic": "Önlemek mi, korumak mı?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-09-05",
+      "note_id": 283670554,
+      "course": "İngilizce",
+      "topic": "Sayılabilir mi, miktar mı?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-10-01",
+      "note_id": 705967228,
+      "course": "İngilizce",
+      "topic": "Her doğru bilgi ana fikir değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-10-02",
+      "note_id": 756300085,
+      "course": "İngilizce",
+      "topic": "Çıkarımı kanıta bağla",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-10-03",
+      "note_id": 739522466,
+      "course": "İngilizce",
+      "topic": "This hangi fikre dönüyor?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-10-04",
+      "note_id": 655634371,
+      "course": "İngilizce",
+      "topic": "Örneğin görevi nedir?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-b2-10-05",
+      "note_id": 638856752,
+      "course": "İngilizce",
+      "topic": "But sonrası neden önemli?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-01-01",
+      "note_id": 1154302118,
+      "course": "İngilizce",
+      "topic": "Tehdit oluşturmak",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-01-02",
+      "note_id": 1137524499,
+      "course": "İngilizce",
+      "topic": "Bir ayrımı görünür kıl",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-01-03",
+      "note_id": 1120746880,
+      "course": "İngilizce",
+      "topic": "Güçlü kanıt, mutlak kanıt değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-01-04",
+      "note_id": 1238190213,
+      "course": "İngilizce",
+      "topic": "Sonuçların erişimi genişse",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-01-05",
+      "note_id": 1221412594,
+      "course": "İngilizce",
+      "topic": "Geçici sonuç bildirmek",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-02-01",
+      "note_id": 1773563901,
+      "course": "İngilizce",
+      "topic": "Talebi yumuşat, amacı koru",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-02-02",
+      "note_id": 1723231044,
+      "course": "İngilizce",
+      "topic": "Eleştiriyi kişiye yöneltme",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-02-03",
+      "note_id": 1740008663,
+      "course": "İngilizce",
+      "topic": "Reddetmek, küçümsemek değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-02-04",
+      "note_id": 1689675806,
+      "course": "İngilizce",
+      "topic": "Samimi ifade her yere uymaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-02-05",
+      "note_id": 1706453425,
+      "course": "İngilizce",
+      "topic": "İddia ile kişisel saldırıyı ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-03-01",
+      "note_id": 1968660988,
+      "course": "İngilizce",
+      "topic": "Plausible henüz kanıtlanmış değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-03-02",
+      "note_id": 2018993845,
+      "course": "İngilizce",
+      "topic": "Feasible: uygulanabilirlik sorusu",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-03-03",
+      "note_id": 2002216226,
+      "course": "İngilizce",
+      "topic": "İma eden kim, çıkaran kim?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-03-04",
+      "note_id": 1918328131,
+      "course": "İngilizce",
+      "topic": "Reluctant ile reticent aynı değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-03-05",
+      "note_id": 1901550512,
+      "course": "İngilizce",
+      "topic": "Küçük etki ne kadar küçük?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-04-01",
+      "note_id": 3538662859,
+      "course": "İngilizce",
+      "topic": "Suggest, prove kadar güçlü değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-04-02",
+      "note_id": 3555440478,
+      "course": "İngilizce",
+      "topic": "Seem ile görünümü işaretle",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-04-03",
+      "note_id": 3572218097,
+      "course": "İngilizce",
+      "topic": "Tend to: eğilim, kural değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-04-04",
+      "note_id": 3588995716,
+      "course": "İngilizce",
+      "topic": "Kapsamı daralt, doğruluğu artır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-04-05",
+      "note_id": 3605773335,
+      "course": "İngilizce",
+      "topic": "Birlikte değişmek, neden olmak değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-05-01",
+      "note_id": 2634267522,
+      "course": "İngilizce",
+      "topic": "Only after, ana cümleyi etkiler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-05-02",
+      "note_id": 2617489903,
+      "course": "İngilizce",
+      "topic": "Not until ile gecikmiş başlangıç",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-05-03",
+      "note_id": 2600712284,
+      "course": "İngilizce",
+      "topic": "Had ile geçmiş alternatif",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-05-04",
+      "note_id": 2583934665,
+      "course": "İngilizce",
+      "topic": "Were ile varsayımsal plan",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-05-05",
+      "note_id": 2567157046,
+      "course": "İngilizce",
+      "topic": "Should ile resmî ihtimal",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-06-01",
+      "note_id": 69705273,
+      "course": "İngilizce",
+      "topic": "Yapanı değil zamanı vurgula",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-06-02",
+      "note_id": 19372416,
+      "course": "İngilizce",
+      "topic": "Kişiyi odağa al",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-06-03",
+      "note_id": 36150035,
+      "course": "İngilizce",
+      "topic": "What bölümü konuyu hazırlar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-06-04",
+      "note_id": 120038130,
+      "course": "İngilizce",
+      "topic": "Karşıt iki bilgi tek odakta",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-06-05",
+      "note_id": 136815749,
+      "course": "İngilizce",
+      "topic": "Ters what-cleft de vurgu kurar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-07-01",
+      "note_id": 801686168,
+      "course": "İngilizce",
+      "topic": "Eşzamanlı eylemde özneyi koru",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-07-02",
+      "note_id": 852019025,
+      "course": "İngilizce",
+      "topic": "Having ile önceki eylem",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-07-03",
+      "note_id": 835241406,
+      "course": "İngilizce",
+      "topic": "Edilgen participle hangi özneye?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-07-04",
+      "note_id": 885574263,
+      "course": "İngilizce",
+      "topic": "Önce tamamlanan edilgen süreç",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-07-05",
+      "note_id": 868796644,
+      "course": "İngilizce",
+      "topic": "İsimleşme bağı görünmez kılmasın",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-08-01",
+      "note_id": 718438087,
+      "course": "İngilizce",
+      "topic": "Önce sav, sonra gerekçe",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-08-02",
+      "note_id": 735215706,
+      "course": "İngilizce",
+      "topic": "Karşı tarafı kabul etmek",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-08-03",
+      "note_id": 751993325,
+      "course": "İngilizce",
+      "topic": "İtirazı gerçekten yanıtla",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-08-04",
+      "note_id": 634549992,
+      "course": "İngilizce",
+      "topic": "Ölçeği aşan sonuçtan kaçın",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-08-05",
+      "note_id": 651327611,
+      "course": "İngilizce",
+      "topic": "Öneride koşulu görünür tut",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-09-01",
+      "note_id": 1467292702,
+      "course": "İngilizce",
+      "topic": "Tek isme değil duruma gönderim",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-09-02",
+      "note_id": 1450515083,
+      "course": "İngilizce",
+      "topic": "Such bir türü geri çağırır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-09-03",
+      "note_id": 1433737464,
+      "course": "İngilizce",
+      "topic": "Do so hangi eylemi taşır?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-09-04",
+      "note_id": 1551180797,
+      "course": "İngilizce",
+      "topic": "Eksiltide görünmeyen ortak fiil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-09-05",
+      "note_id": 1534403178,
+      "course": "İngilizce",
+      "topic": "Eski bilgiden yeni bilgiye",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-10-01",
+      "note_id": 2327865164,
+      "course": "İngilizce",
+      "topic": "Övgünün ardındaki sınır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-10-02",
+      "note_id": 2378198021,
+      "course": "İngilizce",
+      "topic": "Öneri hangi boşluğu yanıtlıyor?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-10-03",
+      "note_id": 2361420402,
+      "course": "İngilizce",
+      "topic": "Başarı ölçütünü sorgulamak",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-10-04",
+      "note_id": 2277532307,
+      "course": "İngilizce",
+      "topic": "Analojinin görevi kanıt değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v74-english-c1-10-05",
+      "note_id": 2260754688,
+      "course": "İngilizce",
+      "topic": "Only sözcüğü kapsamı değiştirir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    }
+  ],
+  "productionSqlApplied": false
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" font-family="system-ui, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Eşzamanlı eylemde özneyi koru</title><desc id="desc">analyst reviews · same subject · analyst notices. Reviewing the figures, the analyst noticed a missing entry. Özgün dil öğrenme şeması; fotoğraf veya ölçümlenmiş veri değildir.</desc>
+<defs><linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#102d43"/><stop offset="1" stop-color="#071217"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="800" rx="0" fill="url(#bg)" stroke="none"/>
+<text x="48" y="52" fill="#f6c64f" font-size="17" text-anchor="start" font-weight="500">ENGLISH / C1 / 07.1</text>
+<text x="360" y="102" fill="#eaf0f3" font-size="29" text-anchor="middle" font-weight="700">Eşzamanlı eylemde özneyi koru</text>
+<rect x="38" y="187" width="263" height="120" rx="18" fill="#152b37" stroke="#8abaf4"/>
+<text x="169.5" y="226" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">analyst reviews</text>
+<rect x="419" y="187" width="263" height="120" rx="18" fill="#152b37" stroke="#82d4c0"/>
+<text x="550.5" y="226" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">analyst notices</text>
+<path d="M290 222 Q360 132 430 222" fill="none" stroke="#f6c64f" stroke-width="4"/>
+<text x="360" y="367" fill="#f6c64f" font-size="29" text-anchor="middle" font-weight="700">same subject</text>
+<path d="M360 310 L360 338" stroke="#f6c64f" stroke-width="3" fill="none"/>
+<text x="360" y="421" fill="#aebcca" font-size="19" text-anchor="middle" font-weight="500">fikirler arasındaki ilişki</text>
+<text x="360" y="586" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">Reviewing the figures, the analyst noticed a</text>
+<text x="360" y="619" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">missing entry.</text>
+<text x="360" y="742" fill="#aebcca" font-size="16" text-anchor="middle" font-weight="500">C1 · Karmaşık cümlede bağ ve özne</text>
+<text x="360" y="775" fill="#f6c64f" font-size="14" text-anchor="middle" font-weight="500">KonuPik · ÖZGÜN DİL ŞEMASI · FOTOĞRAF DEĞİL</text>
+</svg>

@@ -1,0 +1,37 @@
+[
+  {
+    "key": "english-vocab-receipt",
+    "source": "https://dictionary.cambridge.org/dictionary/english/receipt",
+    "matchingTokenCount": 5,
+    "overlap": "can i have a receipt",
+    "decision": "Kısa yerleşik dil kalıbı örtüşmesi; soru kopyası olduğu kanıtlanmadı, benzersizlik onayı verilmedi."
+  },
+  {
+    "key": "english-vocab-appointment",
+    "source": "https://dictionary.cambridge.org/dictionary/english/appointment",
+    "matchingTokenCount": 6,
+    "overlap": "i have a doctor s appointment",
+    "decision": "Kısa yerleşik dil kalıbı örtüşmesi; soru kopyası olduğu kanıtlanmadı, benzersizlik onayı verilmedi."
+  },
+  {
+    "key": "english-vocab-turn-left",
+    "source": "https://dictionary.cambridge.org/dictionary/english/left",
+    "matchingTokenCount": 6,
+    "overlap": "turn left at the traffic lights",
+    "decision": "Kısa yerleşik dil kalıbı örtüşmesi; soru kopyası olduğu kanıtlanmadı, benzersizlik onayı verilmedi."
+  },
+  {
+    "key": "english-vocab-excuse-me",
+    "source": "https://dictionary.cambridge.org/dictionary/english/excuse-me",
+    "matchingTokenCount": 5,
+    "overlap": "excuse me where is the",
+    "decision": "Kısa yerleşik dil kalıbı örtüşmesi; soru kopyası olduğu kanıtlanmadı, benzersizlik onayı verilmedi."
+  },
+  {
+    "key": "v57-ingilizce-t03-q5",
+    "source": "https://dictionary.cambridge.org/dictionary/learner-english/regret?q=regret_1",
+    "matchingTokenCount": 7,
+    "overlap": "we regret to inform you that the",
+    "decision": "Kısa yerleşik dil kalıbı örtüşmesi; soru kopyası olduğu kanıtlanmadı, benzersizlik onayı verilmedi."
+  }
+]

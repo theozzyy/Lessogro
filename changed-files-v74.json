@@ -1,0 +1,1730 @@
+{
+  "version": 74,
+  "date": "2026-10-22",
+  "oldFilesRemoved": 0,
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "kind": "modified",
+      "sha256": "f08aac106a62aa9954ea2bc882d2a96b7df2398e4724545d32e750289ec1608d",
+      "gitSha": "7e51e2d87c5fd9d9383fb99b464c40cacf0cd6cc",
+      "bytes": 3103
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-01.svg",
+      "kind": "added",
+      "sha256": "bfefd5e6b0f32014dde47809cdb4296a242ccf6ae9b73bbae28dc28296112501",
+      "gitSha": "96d48861bf2f939e730f8555b4661819937afe42",
+      "bytes": 2243
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-01.svg.json",
+      "kind": "added",
+      "sha256": "5ce0383351f25c7a48f1b0951a35df984553c2e8312bab97f8b0c0b092d9a545",
+      "gitSha": "f938f4947c5474787a12b7307c5b29fa93aad6d5",
+      "bytes": 2749
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-02.svg",
+      "kind": "added",
+      "sha256": "99c90183cfdf1b2f6ba3bf57217320b7c08676c8a5c3a491affa5c0e8a2fe369",
+      "gitSha": "0d565dc12ea8c43328eb4acfebfa5f76c53d07dc",
+      "bytes": 2032
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-02.svg.json",
+      "kind": "added",
+      "sha256": "55d9b9b17587e2d6a030aad4a979970933b358207f432f67d80aac12591cf243",
+      "gitSha": "571371bda6f1bc7bed62afec932bff29517154d3",
+      "bytes": 2752
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-03.svg",
+      "kind": "added",
+      "sha256": "a940618664276476ed3439a0d6c1b1d512bca339f2d3f18dabd9ad5648ac845a",
+      "gitSha": "aabe77e3fb0584ec260d585cf35d6eead222d56b",
+      "bytes": 2311
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-03.svg.json",
+      "kind": "added",
+      "sha256": "5669925dca0599f734ea81a68e72edbb4976579519858911d7ec26f1140079fc",
+      "gitSha": "beb17e7d00e0e7a44a89236c9d14f900bfe8d550",
+      "bytes": 2726
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-04.svg",
+      "kind": "added",
+      "sha256": "f2f8944ec503de23e85838ec898e48b545c406cfd30a9323a600e4c66d959a3b",
+      "gitSha": "137b8a69b63c7e61499cf516f903136047cf6bd6",
+      "bytes": 2062
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-04.svg.json",
+      "kind": "added",
+      "sha256": "6b81a4cd7b5d10b4178cd030e8490a78af9e25f798e03c653505d61425dd529b",
+      "gitSha": "fa2b1494a3239b7413997438a47df700bded3807",
+      "bytes": 2763
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-05.svg",
+      "kind": "added",
+      "sha256": "2dabc3558ca1050b0486283930de64e47f7490b146436a771a9a8a2cae84b051",
+      "gitSha": "9f0ffdf18f9650efdc84afb83cb68d738f7c157c",
+      "bytes": 2600
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-01-05.svg.json",
+      "kind": "added",
+      "sha256": "a7c9504dda6d8e29ac1e9fb48266b552da2c0aa8ada105f3067cb3a3004a62f0",
+      "gitSha": "5743e05a768e139c172adafbed753285cd01ff94",
+      "bytes": 2708
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-01.svg",
+      "kind": "added",
+      "sha256": "1aa447a0afd22bd0b4c201e6cd6cfbd170c6cb2e68b5108bd8764ab922473f36",
+      "gitSha": "d5d4d70d4da0c78c095d6eec1ed3d495db24588d",
+      "bytes": 2323
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-01.svg.json",
+      "kind": "added",
+      "sha256": "ee022d3a4d91501861a7c9b63ff7f10bd0fb6c480202c00888176f8861f5cdc3",
+      "gitSha": "1aa67ff7817f8167b3e0c7e60727c32b3f1072b8",
+      "bytes": 2718
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-02.svg",
+      "kind": "added",
+      "sha256": "af793f2dc39e3c6a964a4765bfd57e08fd028f1faf2af2b1a1c811cfde084ed3",
+      "gitSha": "4a4cf0740141bc61a23095c493fc48f1723af7fa",
+      "bytes": 2464
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-02.svg.json",
+      "kind": "added",
+      "sha256": "6eef6feb14413c96861f6ca0793bedfc07fa28e362181b193314932f3ca3a31c",
+      "gitSha": "ac8428526a1fe20290c1264666c1c866665a9c7d",
+      "bytes": 2693
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-03.svg",
+      "kind": "added",
+      "sha256": "293700e2df329f4af3a776a452165e13728a9411c4ebde5454f48e2a40eec831",
+      "gitSha": "ae7baa10062e072aef0e0de1c30b5271c6d26bbe",
+      "bytes": 2662
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-03.svg.json",
+      "kind": "added",
+      "sha256": "6f4433c0d591c82f28c7f62c2869e159337f96e95d4c619cebbd67775e0a9035",
+      "gitSha": "c01c0d7c8acf6270392497d343764637ccb9b2d1",
+      "bytes": 2692
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-04.svg",
+      "kind": "added",
+      "sha256": "d4ce619eb9aa396d94dd74761de8cf1dcb3ae80499b1f7f790b8610c5be3c570",
+      "gitSha": "64dcbf2c79a4b05487100e3cd8bc3f7580b3589a",
+      "bytes": 2333
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-04.svg.json",
+      "kind": "added",
+      "sha256": "5c33bbf67e519b28b39028ebf8ce3656683c873a493b5462207487073eaa4104",
+      "gitSha": "77a75a327e8c7c34e29d357fcdf6d50436992386",
+      "bytes": 2689
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-05.svg",
+      "kind": "added",
+      "sha256": "88b0ebb6bb0d368cf42d80e05bb06cc52fee39aa90aa7b5355a135b429459c47",
+      "gitSha": "120d30df6855942946b4bc8de92ad2aae28d9f5f",
+      "bytes": 2193
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-02-05.svg.json",
+      "kind": "added",
+      "sha256": "6e9a3751ea6581d0596ebdb74f9d77ef7ea66e6c6d4a291673d97e57c80f7d46",
+      "gitSha": "2d9cd0539ffe6c3607f5e373199f1cd3725cac0e",
+      "bytes": 2692
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-01.svg",
+      "kind": "added",
+      "sha256": "31330c8ab22421326996911aa9446e8868cfbdbbad39ff564d7237284d48bf5e",
+      "gitSha": "73f6bf5dacfe7758b0d7db13d3763898b39ecf4a",
+      "bytes": 1943
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-01.svg.json",
+      "kind": "added",
+      "sha256": "6550df4192f18fa7708d874b14fa2691bd94b6d055e2065dc37fa605c74a71e8",
+      "gitSha": "0cc49dba0300e4baf2faf2c56be2a8754e0dcffa",
+      "bytes": 2671
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-02.svg",
+      "kind": "added",
+      "sha256": "33efbdefaffbec2a708e67c37024359e133751bf0511f2ceb9bc164a61f6e5f7",
+      "gitSha": "a6e39f1c9c79bdac5832a99eab458ebbddfdcca6",
+      "bytes": 2573
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-02.svg.json",
+      "kind": "added",
+      "sha256": "11422d25941b58991681ad80593f57cf3f8b005fe8c9e104d7e6172fe1f154c7",
+      "gitSha": "8b2e915a36423492d5697f9396ea50c2c20f7161",
+      "bytes": 2701
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-03.svg",
+      "kind": "added",
+      "sha256": "a5f356a4e4c68a91ce3fec49f64b4ccedd0495834ae233b66c1bc5a9b2a0a6a5",
+      "gitSha": "b93f391275a53b29350bd662811dc125a42348b2",
+      "bytes": 2652
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-03.svg.json",
+      "kind": "added",
+      "sha256": "15d957d804ca5327a61de5a0cc04840c26c5e874a08e6a7a6a0324a4b6c52734",
+      "gitSha": "6fa96a6d6e947d176ebc0655dd9642b193f521f0",
+      "bytes": 2677
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-04.svg",
+      "kind": "added",
+      "sha256": "bc762a3ba23f1f8d6cd93ff9db30d0f0e5430b9397bd7dfa42f9c890abffc81e",
+      "gitSha": "14a3332a446930730d80e73a92a352ef270a6883",
+      "bytes": 1918
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-04.svg.json",
+      "kind": "added",
+      "sha256": "38194f521f74ede220e66a93874d9f2d052b755383acdfca5d583444c3fe5dea",
+      "gitSha": "3149c7114c47ec53ec61de74572809aedad833d1",
+      "bytes": 2697
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-05.svg",
+      "kind": "added",
+      "sha256": "29e03f4906bb92256cb6812ea2512824270314501d04ae3e56d1b6bea7294d4d",
+      "gitSha": "e25d02f272ae6711f7e9103fe062bef628c03933",
+      "bytes": 2456
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-03-05.svg.json",
+      "kind": "added",
+      "sha256": "5d0015b42f7d3650c979bbe609e2b175ee88ec88bb9932b218d5cddb94e704fb",
+      "gitSha": "bc8d144d07e07e8c2ddc6504b70cb53421d0c775",
+      "bytes": 2753
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-01.svg",
+      "kind": "added",
+      "sha256": "4098517cf395939cb60b38cd767413357ac9875f5a38b6492ffeb455d945b5a8",
+      "gitSha": "776dd852675a3008665a33acc3eb530c9a44fa7b",
+      "bytes": 2658
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-01.svg.json",
+      "kind": "added",
+      "sha256": "a19334e0fb4027f18d9193c2086211b3cdd34a2e0642ff7bf3a1b9fc11aa573d",
+      "gitSha": "f33748dec27ae880c024afab55834949f98ad753",
+      "bytes": 2745
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-02.svg",
+      "kind": "added",
+      "sha256": "3e7500c376764411d91f01aa1febc0d60528b606f342eb068a85486a913dac5b",
+      "gitSha": "79d7bde8a1a8eeb4df7449055fb23701b9ee1084",
+      "bytes": 2477
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-02.svg.json",
+      "kind": "added",
+      "sha256": "dcf7e3a9e1f41b73604dbd3a39906d1bd9b16a5852e3adadfa89ba38b0d0bed8",
+      "gitSha": "4569336769266ac8c0a7c376b517d5731e91948f",
+      "bytes": 2761
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-03.svg",
+      "kind": "added",
+      "sha256": "cbb9739187a11b52d1069a7c85c7a3d06064a8fcd832ea43a428b53ae72fe6a9",
+      "gitSha": "56d10e5eb8ded37d861216cec83be4526aa616dc",
+      "bytes": 2654
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-03.svg.json",
+      "kind": "added",
+      "sha256": "8e24995a3d5cdbf1d87307c9e785363797ef3b15fb53bfa7e7b52379d193bda7",
+      "gitSha": "04fc2b406e06ae4ed4d284092aa93aaf9830a19d",
+      "bytes": 2751
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-04.svg",
+      "kind": "added",
+      "sha256": "7ec09ef76b93d9d700e16a7915a917a74cdde0e7f6ecdb856be9a53c355edde1",
+      "gitSha": "c962777cbb32ac057e810bb0ac92bf74d15d8e55",
+      "bytes": 2640
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-04.svg.json",
+      "kind": "added",
+      "sha256": "c722a5839f11896f0c83fdcb92feb1e63105364a439395b6815e5e9017edfc64",
+      "gitSha": "5d1696b4d2b50b2cd71100be91f7e7d3b71dd0f1",
+      "bytes": 2727
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-05.svg",
+      "kind": "added",
+      "sha256": "05c0df85d4d6285e32a0e5b693a6204a2547fb5616a77fb998b933eab09df535",
+      "gitSha": "af9423540fb062af3491a7a108209682d584f837",
+      "bytes": 2608
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-04-05.svg.json",
+      "kind": "added",
+      "sha256": "e876a12fbbff06769f8945c676f936b8a7bcef64c6c6a76a794db1e7e9c03e0f",
+      "gitSha": "246490d9e683b8fbe7206924d99c46854da6ede7",
+      "bytes": 2730
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-01.svg",
+      "kind": "added",
+      "sha256": "057aa797f39a629def1bffd5c17bce57db7d67ac9117b18a27aa7a0a55427711",
+      "gitSha": "584969807b6f39225185836071ec859b3da537c6",
+      "bytes": 2355
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-01.svg.json",
+      "kind": "added",
+      "sha256": "d7ab9f89f8065f38461c6dd1622f95bda6607b53f108693a3df6b4bc568b336d",
+      "gitSha": "c770995273f38706378e9db192d689bf18944aee",
+      "bytes": 2705
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-02.svg",
+      "kind": "added",
+      "sha256": "964082352e7c885ce0007f4cbf7265c83d45a0e7e221237b37460c39314865be",
+      "gitSha": "b98ff66a798cd37ee3f1d8545b34c2e4859afbbc",
+      "bytes": 2092
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-02.svg.json",
+      "kind": "added",
+      "sha256": "5da32d5e4ef1845efd0fe2ab6f7b8e6d5d0b8ae962911dc7f9e3762cb2c0ce35",
+      "gitSha": "6bc45f6337fc8afa0383630a6bb1c07c1f732515",
+      "bytes": 2697
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-03.svg",
+      "kind": "added",
+      "sha256": "70db9f5b1a36d10a4dcd3a4681ab4700a1b00923c4c09bf6ff27b6383cf6e0eb",
+      "gitSha": "07c4e5fec68d30f827078c9f13264de17e7c0076",
+      "bytes": 2345
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-03.svg.json",
+      "kind": "added",
+      "sha256": "c32049d6982a288ffe82e5d210e2230f9da3a4793d3a27414cb2e8835e066f03",
+      "gitSha": "b21f261bb85010348a6b5951af98095ac49740a7",
+      "bytes": 2720
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-04.svg",
+      "kind": "added",
+      "sha256": "b953d2df696ff53a2f2d1d139d6e58056987aa50825083c614a63d4e752028fb",
+      "gitSha": "1daf078f28a643fbb3c9b00b29b4765dd274e771",
+      "bytes": 2074
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-04.svg.json",
+      "kind": "added",
+      "sha256": "928a7b39e312ca5943e538682ea6caa8f74e4e76625c9c938ec838739dc67734",
+      "gitSha": "3c5d2e74a779beb90d46294bd87554981ed0e81e",
+      "bytes": 2718
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-05.svg",
+      "kind": "added",
+      "sha256": "f078ab16f2a976bc836caf075110a6828d047dab30b0b94232729653847ff0d6",
+      "gitSha": "73ca58095f70ff788c95eec38c9ffcf7910247cd",
+      "bytes": 2329
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-05-05.svg.json",
+      "kind": "added",
+      "sha256": "cc27d7fd716d5fc040b5cb4f08fa72469662bd4f43c422dd0aab77d42a375887",
+      "gitSha": "2b79021a675ae9caa3ef20e405739fd79ac8253b",
+      "bytes": 2668
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-01.svg",
+      "kind": "added",
+      "sha256": "111d69a5ee2ef7a9b1fa1f42c8bdb03c41979508c3a7a965ee0c6591ff8cbf57",
+      "gitSha": "8c8624a4f23b47e25bac92b262b1201fead1e527",
+      "bytes": 2496
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-01.svg.json",
+      "kind": "added",
+      "sha256": "f2e4bf87969828822261a950148f691c1989e46cb27bb11e0e4ddd764ba78fa0",
+      "gitSha": "c7de7292aced0864f79294e485ecc8be45df0a4a",
+      "bytes": 2729
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-02.svg",
+      "kind": "added",
+      "sha256": "c2aad01c6d7fe26d8754fd07492525f4235cf7553bf8e24e5e50647fd3e64f44",
+      "gitSha": "2df1a32131cf970bf59359594ca537b1f258b910",
+      "bytes": 2065
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-02.svg.json",
+      "kind": "added",
+      "sha256": "f69fb3db5f1654e32c18bfc415d0c6465b0e9e50d8aa139362b818b2daefdc41",
+      "gitSha": "e3e49e2b69af026f11e935bd2abc53baec42965d",
+      "bytes": 2727
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-03.svg",
+      "kind": "added",
+      "sha256": "89fe4ee64fcaf3a34c47f5045eba61f8d5c66fe021ea439872a6b71ed8699d7d",
+      "gitSha": "3780bfbaa79c905b6162db67a05cdc2ceb2f1a47",
+      "bytes": 2351
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-03.svg.json",
+      "kind": "added",
+      "sha256": "9e7275176628eedaaa82681165ba98aed5a96cd002d192576aeae05318a598ed",
+      "gitSha": "59250b5e56e922704daf00416fc1a9aa60d037d5",
+      "bytes": 2739
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-04.svg",
+      "kind": "added",
+      "sha256": "20008ca03258ae3d6bad3dddfc6c11e4ef14899a57d35203a53be0477cacbee4",
+      "gitSha": "2604177b3e47b00a04cc96d79800206b99d6989e",
+      "bytes": 2250
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-04.svg.json",
+      "kind": "added",
+      "sha256": "c3edfb5a22fa9d736848baa5824ac34cea266e338ead75bee9d1d9417fc2446c",
+      "gitSha": "b2d8466acfc8a699670115d14015e9b3b780cdbb",
+      "bytes": 2738
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-05.svg",
+      "kind": "added",
+      "sha256": "ad29145ca48a094656db6ca529d388aba3da3e513817c6ff34347278162ffbc8",
+      "gitSha": "ee42e6ae06a502ea3e318b77f163449ea483ca6a",
+      "bytes": 2329
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-06-05.svg.json",
+      "kind": "added",
+      "sha256": "c87ef6f8b84733adf849914162be1140cdd143c9bdbc9add301ed71ae3f03f23",
+      "gitSha": "cfd4ec6a43368753d3b0e767c089935da1d467cc",
+      "bytes": 2723
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-01.svg",
+      "kind": "added",
+      "sha256": "80f61bdba8bd0300b277d23a48732f9e12245c3d05cbd528f648391965ec512d",
+      "gitSha": "1c76b19ce78f3b6ed37a07254e4db4cd332b9c91",
+      "bytes": 2067
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-01.svg.json",
+      "kind": "added",
+      "sha256": "b041b6f9f51f93a9737cf07941c93372a6342319993dbb47da16ec444739d9e7",
+      "gitSha": "88cf017fb6e839ae79e12bf22e87368619b90849",
+      "bytes": 2640
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-02.svg",
+      "kind": "added",
+      "sha256": "1b8ea4adf09ec46b71b5d1b89fba08dc18ddb2f7fb2485bd562962ffdb8da743",
+      "gitSha": "95117daf678de83e1a05f12d5d79758a2cffdd54",
+      "bytes": 2198
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-02.svg.json",
+      "kind": "added",
+      "sha256": "13c5623bc32bd3f3c2ed5d21bca9e2838c830ef8e2e26fe7d5457b19d305662d",
+      "gitSha": "9a735458931b483a513f965bd989c141b6d4c9b1",
+      "bytes": 2674
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-03.svg",
+      "kind": "added",
+      "sha256": "0204faf781557d9412f97f898b04292df522a9de8fc7cd93b4dc963b264abaf8",
+      "gitSha": "0675c0b1df0a18fa85bc9523083ef57ce58fbda1",
+      "bytes": 2310
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-03.svg.json",
+      "kind": "added",
+      "sha256": "8dc7c2d33c61b675981ec50974ac2c32169b1120114bccdfa8dc84cb4e47da7d",
+      "gitSha": "bfc1365a199e43bc4ae67e854ec27b7ea24e248b",
+      "bytes": 2680
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-04.svg",
+      "kind": "added",
+      "sha256": "3a69bbe0e310c2b82663ab61830b828f7e5e356e1eb37b54badf8cc26af89034",
+      "gitSha": "01d333d79afde03a488ce619f803aa4fd0423079",
+      "bytes": 2224
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-04.svg.json",
+      "kind": "added",
+      "sha256": "de375e59455b18571ed306cf0ccb9f2f94ddadd30ca8ba37ac3f0e60546991fa",
+      "gitSha": "67f5c8a908f60b12780b283ddd26a2df9783db24",
+      "bytes": 2658
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-05.svg",
+      "kind": "added",
+      "sha256": "a7d8586a781c205d9cf3847d52dde136fbb44faa0daeb8bbb1a093894de70a0c",
+      "gitSha": "60054f08fb6182b1d6952b7a9246b675ebf2f247",
+      "bytes": 2565
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-07-05.svg.json",
+      "kind": "added",
+      "sha256": "61666df4bdce70a17123925e18a9f79c3acb06e28e06af93634d2ecca7fae93e",
+      "gitSha": "ed03612aca19f00e4f3d8187a650921b8887071d",
+      "bytes": 2673
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-01.svg",
+      "kind": "added",
+      "sha256": "f33a3f32fd077e8aba43c32c15b25977d7208c0a37cb211c637b42ecde02eead",
+      "gitSha": "252f7e824a946a374cec2689cea9ef54e1424757",
+      "bytes": 2343
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-01.svg.json",
+      "kind": "added",
+      "sha256": "66fa39b74fc5eb3229d849ef125d20f78ae1ef6a591b5a055322c10bb70ac418",
+      "gitSha": "22c5eb7a22a4f7c3dbd613ac0dfe812c39f74a93",
+      "bytes": 2667
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-02.svg",
+      "kind": "added",
+      "sha256": "9dd9bfe56cca0a7e65b1c973bad99f4302b1248f7a3a94dccf54ad6d17855b00",
+      "gitSha": "07c5131a9836e505f9bfb524a475b110a6be873d",
+      "bytes": 2410
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-02.svg.json",
+      "kind": "added",
+      "sha256": "bf8b6d1dbcf831262f29774527d98ff4558eccbd0833b5824ba464dd035a628a",
+      "gitSha": "d7489eb00063020cf9d39836514fe371332cdc93",
+      "bytes": 2637
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-03.svg",
+      "kind": "added",
+      "sha256": "252fe668261c6ca38976968150c386f603a425a58cd29c1c85df503896d648e1",
+      "gitSha": "ddd10435c3d87ba38ae453dea04ad72038ec0fd6",
+      "bytes": 2633
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-03.svg.json",
+      "kind": "added",
+      "sha256": "ea5b9cff3193b20c95faf0bc3efdff8ef1a8aea49fdace66025667cabf42bc11",
+      "gitSha": "2c663f67bbddc92fa6954c7882027ab8fb0a8db6",
+      "bytes": 2649
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-04.svg",
+      "kind": "added",
+      "sha256": "a36f4ca4b02cb4b967ab122b48c0607ed0329f668c03e8439cfcb5195a4c3183",
+      "gitSha": "83a0dcb273e3dff77f91f56465e3bfb67a9556dc",
+      "bytes": 2324
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-04.svg.json",
+      "kind": "added",
+      "sha256": "934ff672ac4401a1cb1a9bd4fb0f2fd243dc4dee64eea5bfaacae1c831ceb6b2",
+      "gitSha": "3d8a48588a9ecefce9cc3165923b06bf523ebf10",
+      "bytes": 2658
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-05.svg",
+      "kind": "added",
+      "sha256": "2ac0b48115ac513a8299a5938e3300a0a415939b6a8b0aebdbd5f22339e4eac5",
+      "gitSha": "662cda9c333fa500fa8262df6381cfddbb2f6f02",
+      "bytes": 2240
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-08-05.svg.json",
+      "kind": "added",
+      "sha256": "d0d4973aed291b4cf3fda73b1e01ddddfbc0e11dcc1a055dbe98d97495906075",
+      "gitSha": "dadead4fdc265744b8c52f75d40f209a3de4ad05",
+      "bytes": 2660
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-01.svg",
+      "kind": "added",
+      "sha256": "94114e289244174d3ce09063772ad1f0b5660828fac4027b25ea57336d42510a",
+      "gitSha": "cf176596c94dfe057283116f1c2e2e3a503ec316",
+      "bytes": 2024
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-01.svg.json",
+      "kind": "added",
+      "sha256": "de797db6601f6c747c1b239a1b4ae224c852aae34fcc976355344fa7940c4c90",
+      "gitSha": "dee808078e53e853ddbe2237d845985d8975a7b5",
+      "bytes": 2659
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-02.svg",
+      "kind": "added",
+      "sha256": "f509454c29f9339f164f58a8a598107d0db7a19f36561f933410b8ed2883cdd4",
+      "gitSha": "a73d85f809a403a0161dd3dccfc297f16809e422",
+      "bytes": 2086
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-02.svg.json",
+      "kind": "added",
+      "sha256": "05b6c79988094a69d42c9808d4040c46f30977558ae838ffb9f2773ccd1de7c5",
+      "gitSha": "592b890ddfc7e587a6eb27c027c3e911199be1b4",
+      "bytes": 2710
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-03.svg",
+      "kind": "added",
+      "sha256": "ce5dee63b2d40cd85a0bd5f77a8fe241f5b2681ff7c42289049da49a69106641",
+      "gitSha": "6a4c64625e9f1b022184cd229f35ede9ad13d7e3",
+      "bytes": 2070
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-03.svg.json",
+      "kind": "added",
+      "sha256": "9aeb9fa622e02f8f00d156a6c6fd672446399fff4133cc6acaa97764120a4a0c",
+      "gitSha": "1a167ffde470633c6b3c4f8156f8077f603fb9cb",
+      "bytes": 2722
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-04.svg",
+      "kind": "added",
+      "sha256": "e1a107a3a665e94a857a60ec4982a6d89c370863ff3be2f76f5d4f7554a000d4",
+      "gitSha": "3bba7a09bc22cd72cce982ba786c17fe37e01d41",
+      "bytes": 2664
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-04.svg.json",
+      "kind": "added",
+      "sha256": "401dd2afc4d7da4fb7a428ca769edbd28458f817a4b33801a528ed44fdbeb34d",
+      "gitSha": "b608a451601d5195af21beefaaafd818e6bacc1c",
+      "bytes": 2673
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-05.svg",
+      "kind": "added",
+      "sha256": "111e55545a0c1cff6cc8cb00a1619dff586f90c2009253c90e99852f6782ff2f",
+      "gitSha": "63309da54d88deb4d8d5e4baaffa644ea0fd00fa",
+      "bytes": 2465
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-09-05.svg.json",
+      "kind": "added",
+      "sha256": "4c1f7a23a10553e8b63070ce833ddc333f1bc7c0f8209de258298b1733a5f773",
+      "gitSha": "21c12a07fdf432427922c6eab46cbca7c1029ae1",
+      "bytes": 2707
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-01.svg",
+      "kind": "added",
+      "sha256": "edbcb3295a84cfaa94b6a6ccdfa9adeb24a12381a8c7a117cae79efd3226dfeb",
+      "gitSha": "2df41ff845e72e273b347d74c00e09bd610b6d55",
+      "bytes": 2330
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-01.svg.json",
+      "kind": "added",
+      "sha256": "3a30aef83710c39ff77a76e0beb7fa1bcbec0a15d9266e98d2b9da86f669c7a0",
+      "gitSha": "941415658af4cd19d99ae9fdac5af105d311471d",
+      "bytes": 2748
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-02.svg",
+      "kind": "added",
+      "sha256": "594b6bc399efecbdb0b4717803d3074d23fba93b9298a6e2ddd5bf140fd469ec",
+      "gitSha": "bc36aa332966ff791b589cc7a99cbb168471308c",
+      "bytes": 2364
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-02.svg.json",
+      "kind": "added",
+      "sha256": "fdf4fed8fa48adaeea59918f96b84d12a6d5f2aad6707431197e58cbe33fa5ba",
+      "gitSha": "063c7f68a117fce50d605b17bb336b7b81547735",
+      "bytes": 2730
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-03.svg",
+      "kind": "added",
+      "sha256": "5de6be9fd288b3d84936d50e97abc600ccaf1d72047ef2c83602c0252bf732ff",
+      "gitSha": "478fcefb38d40e81c3a24a1df0fe44b3f6573bf4",
+      "bytes": 2216
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-03.svg.json",
+      "kind": "added",
+      "sha256": "58f3b81fb52d2b2b729571f9e7003c6b3536d6d55b8db8553fb38a5873f4c5e4",
+      "gitSha": "b1735a5de5e9bff7b1b04b7b7956d5f1071a6b61",
+      "bytes": 2716
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-04.svg",
+      "kind": "added",
+      "sha256": "99ad7a628ad9166004d986b8ab339578a0ea8f3384a15ac9574ae1ceaa502f65",
+      "gitSha": "95226f57460567de2ad35023cfb6da97155f3eab",
+      "bytes": 2360
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-04.svg.json",
+      "kind": "added",
+      "sha256": "45ad42e8075115b6e69226837cb5db7c05c86d4732dcc8ce5a8e9140f14874a7",
+      "gitSha": "2b974591257021dad5f193136776c3368d2cadb8",
+      "bytes": 2734
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-05.svg",
+      "kind": "added",
+      "sha256": "10b41e618f15967e6975f549c20751f01526e2cbc9388f35c4c43ecb3b7c59f9",
+      "gitSha": "fd379387d7d5b63787cc7a36fd33516876a58540",
+      "bytes": 2051
+    },
+    {
+      "file": "assets/lessons-v74/english-b2-10-05.svg.json",
+      "kind": "added",
+      "sha256": "baf5ac2d8bd56c37d876c02e9f5e22e6fbfd69b14c9b5c45703e27d4204fd485",
+      "gitSha": "532e398ff86b258039c09dc12d4a6f77f2f2aac1",
+      "bytes": 2737
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-01.svg",
+      "kind": "added",
+      "sha256": "1afe172d4e54cdf50190d3f449c5fb4aea627c9de432201f006f46bcb63f7472",
+      "gitSha": "19e6a64d83e03aa6b71f6d3a6656d8d6fbec6fdc",
+      "bytes": 2306
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-01.svg.json",
+      "kind": "added",
+      "sha256": "f4c16437840db342276eebd270ffb8c40a6f1a34491c7b71302e169fc465cbaa",
+      "gitSha": "09c5bf7292b6f771a7cf8fdb47e15040380ae9ec",
+      "bytes": 2659
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-02.svg",
+      "kind": "added",
+      "sha256": "bd03286b9a310b477d03722fdd36c886e08a2a7f2557ecad5dc122dce4941b42",
+      "gitSha": "5a21315ae3852e1bed29c6c96875aa96eac23815",
+      "bytes": 2087
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-02.svg.json",
+      "kind": "added",
+      "sha256": "dbd6e075b3a2e9897fa030441238aa0eea33d5851d857a77f4c2df82ef8b941c",
+      "gitSha": "47a57925ed18106dba341a5e9566c67097bf21a4",
+      "bytes": 2716
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-03.svg",
+      "kind": "added",
+      "sha256": "6ca475b7fa3485cb8e29f4a5cf7978d6da1c41edf7486af41cad9a471e3754c0",
+      "gitSha": "d29386b58edd67b8767e8d15bf8e2c1fc2748d0d",
+      "bytes": 2505
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-03.svg.json",
+      "kind": "added",
+      "sha256": "85cc0877913c04cad031d0e4319d131c481cdcd199ebf2ac908cdb5df8fac87b",
+      "gitSha": "7a2641d8473f243e81f838ef5c7e87b80997487f",
+      "bytes": 2714
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-04.svg",
+      "kind": "added",
+      "sha256": "bd0c4291ac19929de9d14d0a0ce13450c7924f8878538f1a9129c14cd842dc90",
+      "gitSha": "00afc9fc4a2c7d4834c3343f782562d3dd9e3db3",
+      "bytes": 2665
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-04.svg.json",
+      "kind": "added",
+      "sha256": "dbedc073b88cef38f8c9ee7215685a2316e3024f7bade556868b3ee3ce725571",
+      "gitSha": "5a4df461737524ec3010c69285ec563a4ae919ff",
+      "bytes": 2719
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-05.svg",
+      "kind": "added",
+      "sha256": "7adf18a1cf5e507acf1b38b21de27d5904ea8b09c3e8eed044b540678bf29fee",
+      "gitSha": "7e470d8944a1b8db778e9d85e2619698066e5b87",
+      "bytes": 2230
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-01-05.svg.json",
+      "kind": "added",
+      "sha256": "21dc1d21a8a3fba31054acf5b0a8f039baf713a52f02d026a77dfd03910a1116",
+      "gitSha": "e579118e2703966d28418fb4d98c70b642ae4cf5",
+      "bytes": 2710
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-01.svg",
+      "kind": "added",
+      "sha256": "051198f77c8f9bfe1e245554c3c87d71779b08f0ed991bc1a0fd1a659c4ffe4b",
+      "gitSha": "ee9617aff48ae3c1f76b078ddce93168a0b3f1b3",
+      "bytes": 2066
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-01.svg.json",
+      "kind": "added",
+      "sha256": "0ffdedea115b3df52648bdd23e7c4f7563b710a2d958c6f8d0e080fafbbbd0cb",
+      "gitSha": "7df4fc9cef0b2d8375c08991a9d4421b35092b39",
+      "bytes": 2685
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-02.svg",
+      "kind": "added",
+      "sha256": "49c25233827e0433bd2de8d5e66d2037e56cf696364fa784f6a4139027b8886e",
+      "gitSha": "f986e3dbc8257c56a8f4be9c365267f7c4aa3d7c",
+      "bytes": 2714
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-02.svg.json",
+      "kind": "added",
+      "sha256": "79091014ca3c48c00ab81f577278bed59f23c318912c749f8ea4df52ef4cb0d1",
+      "gitSha": "0bba2b44d1b9a49196117975c602dfe314e7e53c",
+      "bytes": 2687
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-03.svg",
+      "kind": "added",
+      "sha256": "97ba53b8aaa9254490393b57c39f1829169077cbcc12c2df532967406222d57a",
+      "gitSha": "38c4fc11af1eb8f41068f0ad9294b8ce649d62c0",
+      "bytes": 2358
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-03.svg.json",
+      "kind": "added",
+      "sha256": "ef4ed0c4aa1b8e88ded4cdcf6a6cf7b2f19287652c77ccd5d6e7047b2602384c",
+      "gitSha": "809ad43dd94dcfce77514dab33fb6f9b41d78738",
+      "bytes": 2706
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-04.svg",
+      "kind": "added",
+      "sha256": "e516b2871991b2bae782ce28e12d673d270304d3ea731735dd0c84f4fed7ba07",
+      "gitSha": "90be4ce89acee01343bfdb24de229fb2a3339a77",
+      "bytes": 2230
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-04.svg.json",
+      "kind": "added",
+      "sha256": "c93ec8f168a8b839c3cbb2192fb4720208cc723526d561ee65960af10f912dc8",
+      "gitSha": "c2160410abbccc46ffb1a63f7788105c581aa43a",
+      "bytes": 2728
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-05.svg",
+      "kind": "added",
+      "sha256": "2242c761b33a60e0309b896b258463344c0baf1fa56e6886d95be234c317f026",
+      "gitSha": "db6852183cc138b3450f2cd89822145573e8a8af",
+      "bytes": 2531
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-02-05.svg.json",
+      "kind": "added",
+      "sha256": "24f26627e94efb48c6e4b34830c75f99ac0af87579fb5b90954f5fa515b17346",
+      "gitSha": "4ea166939fdc69f27e2ccb2e56d57dad6834368a",
+      "bytes": 2725
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-01.svg",
+      "kind": "added",
+      "sha256": "04e9dcbb633ebffc66f6ec97206405c774189932558601ffcb9e06ec56e10e8c",
+      "gitSha": "3517e5f9b4cdc908c3d5ddda87badd5f16038e8f",
+      "bytes": 2421
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-01.svg.json",
+      "kind": "added",
+      "sha256": "9c129bbdc62eb6bb764fefb9b56a1db7daea9c23713282c01e93402b7c5b884f",
+      "gitSha": "6e78e4354c043ce54539b2c8ef51d736abf6d03f",
+      "bytes": 2960
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-02.svg",
+      "kind": "added",
+      "sha256": "873be48a4c0790c4891b1af61b92adc20f97f1640a92ca286fc6c4c02236c747",
+      "gitSha": "4da00c53644b0a5c90ea55e6ea5783f0246b4ba6",
+      "bytes": 2110
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-02.svg.json",
+      "kind": "added",
+      "sha256": "9ec54e3cb85a938a25baaaaf189324a1e670090e0b77a4c5932b381e927a0ade",
+      "gitSha": "50e3725935fa85c66c3fbebde636e6dd01c392ac",
+      "bytes": 2733
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-03.svg",
+      "kind": "added",
+      "sha256": "fed9dd81f5b56725feef35ec4b4097bce32ac050853d8bf99e13fd87d0b3ebd0",
+      "gitSha": "ea34ae05211fb5ce146e8a4e59267e034ec46f3b",
+      "bytes": 2107
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-03.svg.json",
+      "kind": "added",
+      "sha256": "c5cc86aaa1be6a039fed393f136fed0c9cbfc846e18a6d63a7261606dd041839",
+      "gitSha": "8bf21c6667fa0a163a09083ed6eb67c4d4dbc79f",
+      "bytes": 2696
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-04.svg",
+      "kind": "added",
+      "sha256": "8e816dcb62ec662670688a04824c12b0b723799d4a90c28f0491b98b3469294f",
+      "gitSha": "8c6ea5c51f20844f4f5b88c02c11d9569eb1d584",
+      "bytes": 2126
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-04.svg.json",
+      "kind": "added",
+      "sha256": "53c6de634d753e8de00ad16c11fec96c2dc88843476c7c0bbd45a8f1f9039c5a",
+      "gitSha": "4510147cfc3618aff2e9515d72f349702079c90c",
+      "bytes": 2728
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-05.svg",
+      "kind": "added",
+      "sha256": "b8d9b492ed123a99c535002afa2fb44ef1762b535eafcb69e63e2454aad185d6",
+      "gitSha": "b3c01a6e83f030cc050999b2d9ccf48d1f3c1557",
+      "bytes": 2648
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-03-05.svg.json",
+      "kind": "added",
+      "sha256": "2f2ea4743ae6ca1724fb006a28e14c39a23a1661a8dea085b3ee7fe53d57b6ce",
+      "gitSha": "04730087318f112441eba66b2773c16839786b51",
+      "bytes": 2704
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-01.svg",
+      "kind": "added",
+      "sha256": "adcbf931e513e5f7a20dc13d3c1f2e40d6d3ffec81c1c3bd15edb6cdbe6b0e82",
+      "gitSha": "b80a4c60b3b8be0ef6777f1a27e2fb8c6719b362",
+      "bytes": 2233
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-01.svg.json",
+      "kind": "added",
+      "sha256": "c01eabb4d0cb63ee43288e708421600d6cc4ded872406f2bdc98c61c2edf9d4d",
+      "gitSha": "e47e27a5f1a9ce2f4f53ae649d3769f99afcf3b2",
+      "bytes": 2719
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-02.svg",
+      "kind": "added",
+      "sha256": "276c27728c83864ec95a41bcf9b75b15b1d1ad817ff412e38d09c25409602086",
+      "gitSha": "0c45ef023e413eb2375f712f57d500168a23c5e5",
+      "bytes": 2377
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-02.svg.json",
+      "kind": "added",
+      "sha256": "df7c035e198acc581fb1bd4319c4d8030a6837da322a63209ae2f2d9c53ba13d",
+      "gitSha": "b504cb9e57adef08bb6e508a3611062d995da53d",
+      "bytes": 2677
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-03.svg",
+      "kind": "added",
+      "sha256": "b05e167e80e348ca40437e0dbd002c9a168b64d2652482b4c38b58d023e859b8",
+      "gitSha": "f39d8be3f4e69b8a61ad1bfd53eb3860bb5d8e19",
+      "bytes": 2312
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-03.svg.json",
+      "kind": "added",
+      "sha256": "7a5a64b2f65588b3a0e4bf8a3afc81574a1cf3f6d7411e852e8b38bea21f9aa1",
+      "gitSha": "758d4ce8a6aa562b00b36174ffe5d6fcfd455270",
+      "bytes": 2692
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-04.svg",
+      "kind": "added",
+      "sha256": "603aa0e2b411e2fe8b4ba39735c4e5e66dc94227f3bed0d2c03d3552d5a421c7",
+      "gitSha": "637dddca59fd2173c17ba27274391684c027a1e4",
+      "bytes": 2032
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-04.svg.json",
+      "kind": "added",
+      "sha256": "891deba21388e5ac2a1a453e5e6624b573645e0b067a2937803462cd6fa3022a",
+      "gitSha": "09002f6e394a065db8742b3d0a9503ffb7acf6f2",
+      "bytes": 2706
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-05.svg",
+      "kind": "added",
+      "sha256": "da1e6daf8741851f15d2541ba14fc8535bb6331b6beb09a2dd3d2e330224ae70",
+      "gitSha": "1e1ee25624a84e80901b038778d5ec7b39d36dc9",
+      "bytes": 2394
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-04-05.svg.json",
+      "kind": "added",
+      "sha256": "b712fd43cd90bad8c640a168b384161f0fbd7723aa8dc6db2df9448eefe2f0e6",
+      "gitSha": "3d2b3794c0086df7a007c96016ba16a02b6a74c7",
+      "bytes": 2723
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-01.svg",
+      "kind": "added",
+      "sha256": "776e4475b08e80a45bf82d95b6df18b872239a0fe30762c8cd8baf37197de123",
+      "gitSha": "5bb77c95991fe3ec6a7f3432e7b0f42d54413ff5",
+      "bytes": 2592
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-01.svg.json",
+      "kind": "added",
+      "sha256": "9aa1d3ab782082ea87fe9149bc3b12819785dab9872a95d33ae7f766e8457530",
+      "gitSha": "908c316db33d453b1c028323d5b076a5cfcb0e95",
+      "bytes": 2768
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-02.svg",
+      "kind": "added",
+      "sha256": "fc2f3564ecd9fc5d8e2acdbbc750300b6abc113004311fa61f8d0daa4651ff55",
+      "gitSha": "45f5b67a663752a3c98516c765c5da4343ba6173",
+      "bytes": 2483
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-02.svg.json",
+      "kind": "added",
+      "sha256": "946f6fa266c422e15bc4f20e07d9295265885c9c53346dcd9f25015931954407",
+      "gitSha": "5eeaf1760b34b1df463842783be815401d84ae79",
+      "bytes": 2753
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-03.svg",
+      "kind": "added",
+      "sha256": "a12c1e5cd359f02ca5c9cdc5dc532a84bbbca7c485f3b4f8bd8b0af3595a0991",
+      "gitSha": "1cce6749689de83b792c1efc926a5b1ce27d7687",
+      "bytes": 2449
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-03.svg.json",
+      "kind": "added",
+      "sha256": "5b502fe39ecce3223903c9ee2bb9898373511222eeab8981d1a5d2d24717b3b6",
+      "gitSha": "1de790fb47bded049a1543cb707364436e5b0897",
+      "bytes": 2736
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-04.svg",
+      "kind": "added",
+      "sha256": "cf891c5e2dccba9274746fb8df06d769a030bcb8b3f3dfcc45442337f4c95b3c",
+      "gitSha": "c0576993773e0ea7f28c4edf763fac4567d14fb5",
+      "bytes": 2640
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-04.svg.json",
+      "kind": "added",
+      "sha256": "2f63942658b76838ecc1157689460c7c69681d51dd597dcc3204f0dfa9e51629",
+      "gitSha": "212fea7bf9e87fc5ffe33cd894f078ea60fdef7e",
+      "bytes": 2742
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-05.svg",
+      "kind": "added",
+      "sha256": "53942a3b9915a5577b9cb52f409090b9fe376ef58808657272800ae1315db00c",
+      "gitSha": "b7246e47d1e196bc76b3d112e87fb144b8942433",
+      "bytes": 2717
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-05-05.svg.json",
+      "kind": "added",
+      "sha256": "8e5aaba615f18147bfa2f20e35f96b8ed3cd9acc34757f83534949cafb1e6ffc",
+      "gitSha": "eb2dad9356930609fcaecab7368aed4b8da508cc",
+      "bytes": 2718
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-01.svg",
+      "kind": "added",
+      "sha256": "4b9ce312198148f6167ec45a1243cb7181579e845ec1cbc6e3a2dc6e0349e494",
+      "gitSha": "78294f743732d89baa32f72525559dded5bad24d",
+      "bytes": 1905
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-01.svg.json",
+      "kind": "added",
+      "sha256": "740e547acde2ae5c80fd0a2fc9b08c105ac0b911d1f73a3365503db179b6aecb",
+      "gitSha": "90f5d5e38de3234a023e2c61f978d515832741b8",
+      "bytes": 2732
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-02.svg",
+      "kind": "added",
+      "sha256": "950c3725c37661843cd650311149967c5e07fb08b9ee30ddb41aa2a3b24bcd73",
+      "gitSha": "6e8ba4ba441e1ccd8c872cd53dd0482d1a269060",
+      "bytes": 2085
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-02.svg.json",
+      "kind": "added",
+      "sha256": "37328a9afcb7f0235cb173ab58a799e443dd6c47f9e8a678b7c5c309bb23f9ae",
+      "gitSha": "479195382e7e7640d7f0414cb217f1b6eb05ab9a",
+      "bytes": 2707
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-03.svg",
+      "kind": "added",
+      "sha256": "d8a9ee9418fffe2153397af931012f66cdb7f2c1d705233a227e3d1181075e52",
+      "gitSha": "a0ce6cfa8a6dd644b016e542390460f6c74ed8d8",
+      "bytes": 2463
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-03.svg.json",
+      "kind": "added",
+      "sha256": "9e1a2abbdba0c6ac733ef32045a7a9d4cbd6fe5be105e46875f9a73399ef6219",
+      "gitSha": "32736d45ea7a91d7587d415b145b29b63b8273f7",
+      "bytes": 2733
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-04.svg",
+      "kind": "added",
+      "sha256": "1f0d1adf99d8903512d609fd7a9eb7724fdcf83b33196bcb79e8c841c80e3bfd",
+      "gitSha": "6f7a0186423fdf00b23ef6a6cd9633182144fc50",
+      "bytes": 2052
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-04.svg.json",
+      "kind": "added",
+      "sha256": "2287b5ccb89351046781dabf91b7b22cb170248b46463efa31379265f689ae28",
+      "gitSha": "d8f1fc67c8d659010f735c74f937b2477f728fe6",
+      "bytes": 2734
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-05.svg",
+      "kind": "added",
+      "sha256": "c6b8ff446777c132b0e28a065466db3303af744f195d788d7f2e4162f54a8a7e",
+      "gitSha": "c36715b36c67275e6dc9d0cdbf31d46f44ce0b7b",
+      "bytes": 2040
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-06-05.svg.json",
+      "kind": "added",
+      "sha256": "5a6d1508db8723b89aaad66d84452e20504e66ef4c26054b9f1b401c7fe12919",
+      "gitSha": "e959ce2ed1a094fb40ed737271fdf53837e1dfcd",
+      "bytes": 2742
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-01.svg",
+      "kind": "added",
+      "sha256": "d94f55e0e4589b3384814f4c13a685e39776bb5f6a291ba4c4fd856ac5985fa2",
+      "gitSha": "720d78cfda67c86513749245304becff8d3ff1ac",
+      "bytes": 2253
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-01.svg.json",
+      "kind": "added",
+      "sha256": "c80713dbcab5e27cebcdf01d0a5fb8cafdd29a749d5de82f61f3d20686398de3",
+      "gitSha": "48609b95e2e872a586a854b077254f7bb93e49c3",
+      "bytes": 2754
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-02.svg",
+      "kind": "added",
+      "sha256": "1c1e649c462689a4395ccec6ec2408ca052aaf318f5a5e644452ca4173d151dc",
+      "gitSha": "ea9ded51133a9cb2c52eadfbda0848665024d386",
+      "bytes": 2431
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-02.svg.json",
+      "kind": "added",
+      "sha256": "e4251613bbfba736ab31ed7a95bcdfac960172beddc2b8d867d27e900dff5c93",
+      "gitSha": "87ee297962d2794c9b5607f20e9733c2920e7826",
+      "bytes": 2729
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-03.svg",
+      "kind": "added",
+      "sha256": "13882a44d394657974b4387993f4fea7f0556080ef58534a0bd0eb5fa2efcbbb",
+      "gitSha": "049e90a7fc257f2df89e83c9a42a6c8c877df98b",
+      "bytes": 2042
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-03.svg.json",
+      "kind": "added",
+      "sha256": "4fb40b59e53008b71a3fe64fac3d6b73b2c9cf61a3921aa45af462cb58601e88",
+      "gitSha": "2b488374e0d29bc3d4bd75b69149937c25b708e6",
+      "bytes": 2707
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-04.svg",
+      "kind": "added",
+      "sha256": "9fe253c22aa987ff8c3da44a980b49abb6645c0a40ecfdbd570bf59f9dc3660d",
+      "gitSha": "25f89fe7d36e87476fd6de002da514eac2040826",
+      "bytes": 2334
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-04.svg.json",
+      "kind": "added",
+      "sha256": "adb8bd7bdb063b2355f98aed5bc8e746d5840fd3aeca518d75682d8282a88e56",
+      "gitSha": "fe3218895c7a7a2cc2525ca0916f3c959c61c8ec",
+      "bytes": 2729
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-05.svg",
+      "kind": "added",
+      "sha256": "7d2e4076e4b3cfed948d9d345a5f8be895cc1b5f411e2a9497e9180860b28e27",
+      "gitSha": "1533659db1656b7b34fb47b6b8bc513690ad15dc",
+      "bytes": 2509
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-07-05.svg.json",
+      "kind": "added",
+      "sha256": "a11eb04e3ef445cea66b4c7aedb6894678042645fc6da66ce3078ab651abcc15",
+      "gitSha": "c9184e9aa9d70b9d0675f3bb180f329c4736a2a8",
+      "bytes": 2738
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-01.svg",
+      "kind": "added",
+      "sha256": "a5087f74cb67cb1656e3ba81949d018ad11b92242efdc3881c09f257aa8616f8",
+      "gitSha": "ed96945959e651193e398eda551ea21aee1786e1",
+      "bytes": 2338
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-01.svg.json",
+      "kind": "added",
+      "sha256": "1a7d62b2680776c1dd91beab8c87d68daba0d8f701153e10187c976d4d8f25ef",
+      "gitSha": "1930666a7d481b9e5f03219cd2fb7536977ee0fe",
+      "bytes": 2734
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-02.svg",
+      "kind": "added",
+      "sha256": "bdda296d3e8e635a68d48e7cdec262834147f3b03583f0b0259d7880a6f2eb89",
+      "gitSha": "00ee562f151e09787956c6b69a0b987fb8dd054e",
+      "bytes": 2063
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-02.svg.json",
+      "kind": "added",
+      "sha256": "2e188fb18e8df22473621aad871c360835e4bfec23fdec65628fb033887c1628",
+      "gitSha": "6eceefaca75a50dea56dad134813ea816eed8801",
+      "bytes": 2745
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-03.svg",
+      "kind": "added",
+      "sha256": "49674218934671a0bc9572269f753e2985e07321c7addf85e0513775aafe2acd",
+      "gitSha": "41e395ac9c2fe00a455c2f38557bbeaf3515cc35",
+      "bytes": 2641
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-03.svg.json",
+      "kind": "added",
+      "sha256": "daf3e3f60603679c86993b1694f0904b40c91c660f7cec88df27459010ded9ba",
+      "gitSha": "f18f2002544315c331dbc1393f65a5cea89aa642",
+      "bytes": 2735
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-04.svg",
+      "kind": "added",
+      "sha256": "0b1bce75daca1c9774278a1a2cd8c824a305849ae79748438814bd32196e3b68",
+      "gitSha": "e65933a246134c0acf66e342b4ae6a927a932f62",
+      "bytes": 2420
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-04.svg.json",
+      "kind": "added",
+      "sha256": "75d0d1c8df08c69fd099cddd2fc2b1d8862d90eabd097d8e727a7498b533489c",
+      "gitSha": "957e9daadcbc1ea19efbbda66b23a346d19f0a13",
+      "bytes": 2747
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-05.svg",
+      "kind": "added",
+      "sha256": "3b7a1199649eda6cef596d94823c3b331b971970595b6dc8b1c9f91fb934c4b7",
+      "gitSha": "561fb27175687005c440120859eca7a32b4ed518",
+      "bytes": 2629
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-08-05.svg.json",
+      "kind": "added",
+      "sha256": "bb2eb7b63d55070671cbd772c787ac8d4657330ab789fb9eeba430ef4e279aaa",
+      "gitSha": "8c7008ed34d3ccc8ffb3cd72601a8db4eb591076",
+      "bytes": 2746
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-01.svg",
+      "kind": "added",
+      "sha256": "a7db2deabf8b269e93549e63537e6f16760a28bd049e19eb6dfdb5d03d8dcca0",
+      "gitSha": "5853ddf81c8e20d7a42d6054a385e8893907005d",
+      "bytes": 2282
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-01.svg.json",
+      "kind": "added",
+      "sha256": "391371e98d84bd4c1fc9272113c10639217d70b3e1fc1b2bc6cc9ffbc86f0742",
+      "gitSha": "8b36b01379143b65ec6f23a3934ac9553b696a08",
+      "bytes": 2757
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-02.svg",
+      "kind": "added",
+      "sha256": "afd5fceea396174278b1f4ab6d23ebc45730c6212e9bbedf1ad7de6b2a4a190f",
+      "gitSha": "479cd1a07ebdc5e0804c43eae8f2d55765fbbc77",
+      "bytes": 2704
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-02.svg.json",
+      "kind": "added",
+      "sha256": "0683fb399821d7678986f995d17bf7be35acee3c84269b11b9ead51681032ec5",
+      "gitSha": "dd49675626ea34b4ae4c036b2ed51599beec2ef6",
+      "bytes": 2696
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-03.svg",
+      "kind": "added",
+      "sha256": "69a432586208d17343d988a3a4e69d789fabae0e12996b1ea6ee1fa245cb8027",
+      "gitSha": "df439545c6bfbc0b962dc1a7cdf6876b720113f3",
+      "bytes": 2316
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-03.svg.json",
+      "kind": "added",
+      "sha256": "7d4d9a279473a15410bc2a943527c165eae5c6f7bb15c4c01ff4225c7048fd8a",
+      "gitSha": "1724af69c6e6990ee27a63007253350271dd5165",
+      "bytes": 2687
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-04.svg",
+      "kind": "added",
+      "sha256": "b4cd286dafb1c3d06b956b76322de0d03ed51e2e0a64afe9251d7e22dc29149b",
+      "gitSha": "2c255d4a667b8deb3e67953326ecf2877ca26612",
+      "bytes": 2067
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-04.svg.json",
+      "kind": "added",
+      "sha256": "b8844ce0389ea222c1e94d8a9d62f7ff8e40a7ebe750eecf25cb70ec00fea998",
+      "gitSha": "c381e220e95910e6c8aabf83f1602c6dde5125f4",
+      "bytes": 2701
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-05.svg",
+      "kind": "added",
+      "sha256": "48a5b9120a1e5cb1289596a7cdd065734e278280321b1a73d567958c040493f1",
+      "gitSha": "5cb7ab7bb736fa5d14ad3eba1110b01372e19bc9",
+      "bytes": 2331
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-09-05.svg.json",
+      "kind": "added",
+      "sha256": "4d4619964a06f0776dc7433ecaae7788f137f988e72e184413493acb9df1d312",
+      "gitSha": "66c99adaa494bc7473c557e53762a1a152cf2a39",
+      "bytes": 2732
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-01.svg",
+      "kind": "added",
+      "sha256": "f8fa3938921433f60c5879bfb7479a39a0441523067f21db051eb47f1d7fef5e",
+      "gitSha": "c87c27f55f0a6da470d6a0ad2a92ded750da72a2",
+      "bytes": 2422
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-01.svg.json",
+      "kind": "added",
+      "sha256": "bebdea11b842c5975b30d19dc4df416fba3fe1a57a6a299b591171c090b7e594",
+      "gitSha": "2380650fa44895239edc5a67df30872524129b58",
+      "bytes": 2732
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-02.svg",
+      "kind": "added",
+      "sha256": "d031d9d366a25677f7d47f95e2192bd6f87f4d9413886bb4cd058d2fba2ed095",
+      "gitSha": "de1c6706b3a734ce89bc2327d1e5b007e86b2d92",
+      "bytes": 2424
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-02.svg.json",
+      "kind": "added",
+      "sha256": "ce927d6050f01a6c3a40f21d12bdbdeb5d8119e81bd235c2247f8ac28150d6f2",
+      "gitSha": "9fc4d1a7a0b9aae771c859409e9b60b9791abd1e",
+      "bytes": 2768
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-03.svg",
+      "kind": "added",
+      "sha256": "9e38a9b064a4eb9eaff4dd8607276d7cb7b5c6e2e12b9c426166fc630ac93d4d",
+      "gitSha": "570bc9430bb5063a7591ffa9eebacff6c4a50c3c",
+      "bytes": 2089
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-03.svg.json",
+      "kind": "added",
+      "sha256": "8d4219883c8a53575e2162fd6e56d2fc0911006e49039ebb7bde41242acaeeeb",
+      "gitSha": "f311204b4d8b9654e44f47876b8d621f12f5ad56",
+      "bytes": 2745
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-04.svg",
+      "kind": "added",
+      "sha256": "06b1ce8dc97560f4ec0faef020ed1df7d795d788df8539084dd8315d244f883d",
+      "gitSha": "03521accf404307c05d7dee1bf3e5fd586d7b6ab",
+      "bytes": 2716
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-04.svg.json",
+      "kind": "added",
+      "sha256": "ebf2f339c2261601fac532582d370c184585d4dbd4ec90247d4c31213e6f60b7",
+      "gitSha": "ab8b6d4ae565b646faa1011c18531c2e44c136f9",
+      "bytes": 2750
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-05.svg",
+      "kind": "added",
+      "sha256": "13892c0905c16bc2c0bc3f1e50d3bf4e4a75a6e324328571c93fbf2d2361bb82",
+      "gitSha": "5fc4bb0e38405999d707192f19431a5317466c83",
+      "bytes": 2663
+    },
+    {
+      "file": "assets/lessons-v74/english-c1-10-05.svg.json",
+      "kind": "added",
+      "sha256": "91f6dd2d5eff82da5148c78a7c73c5f5417ed91f22e9561e74bbb3b07a5058f8",
+      "gitSha": "2f29530e40002d049590313b415aa55ae19cdb1d",
+      "bytes": 2762
+    },
+    {
+      "file": "cefr-map-v74.json",
+      "kind": "added",
+      "sha256": "e11bbd5065695412f8838854bcba6f6e207c0e09316b044948061e9304a30712",
+      "gitSha": "54c2b4f414a8b254095324a9a53671e6295e90d0",
+      "bytes": 104940
+    },
+    {
+      "file": "cloze.js",
+      "kind": "modified",
+      "sha256": "ca3186c7891ef679b884980aa29c1caab29502f32879e25f89e5b879f32ba98b",
+      "gitSha": "1a0f20bdb20b36ee0ca5eb125027f43085b58e94",
+      "bytes": 179663
+    },
+    {
+      "file": "content-english-v74-authored.json",
+      "kind": "added",
+      "sha256": "c8fa09dda778472c7adf44f3546f2e01aa310bc2c14a0d81a9ac47ebf39c60b4",
+      "gitSha": "9e76e8f7ce94f781038a17b7da4fed59470e8b58",
+      "bytes": 114868
+    },
+    {
+      "file": "content-v74-authored.json",
+      "kind": "added",
+      "sha256": "34193a76b67652102808a916791bc1fdab82f4c55a9fc8fcc470fc822d6311ea",
+      "gitSha": "6f3653ff0b86f3253a9ad6e94c845ea5f29de5d6",
+      "bytes": 179462
+    },
+    {
+      "file": "content-v74-manifest.json",
+      "kind": "added",
+      "sha256": "0318011df8e8a2cf4ec05d45f64f8b24ed4b25db94f94ef70d7ac4143edaef9b",
+      "gitSha": "8108493e7c4777c64e0687602641006a235d5242",
+      "bytes": 69367
+    },
+    {
+      "file": "english-v74-manifest.json",
+      "kind": "added",
+      "sha256": "2b7986c56ff27c1c8ea06e86250387c1ad974b78cbe5dbb8dc1ef2f673bd5704",
+      "gitSha": "fe4d6e6c9a635eb345da7bf8d96658fbbede6c5c",
+      "bytes": 11168
+    },
+    {
+      "file": "extra-facts-v74-tests.js",
+      "kind": "added",
+      "sha256": "cd5ef6d9ffc4f3b38dfa8c05ce6829adae9b177422b263e8674621559e93540d",
+      "gitSha": "4b4308b9dd0613ff7331eb726ca9e227c96b2602",
+      "bytes": 261238
+    },
+    {
+      "file": "extra-facts-v74.js",
+      "kind": "added",
+      "sha256": "be60fbc393e1339c791d66ae73602ceee228d5a1f1ef41b8339279db2717c2c7",
+      "gitSha": "1b986608dc7b63c6756d68a4cd149270c7a249c5",
+      "bytes": 265354
+    },
+    {
+      "file": "GITHUB-SUPABASE-AKTARIM-V74.md",
+      "kind": "added",
+      "sha256": "077b278c25b8a5db37735177151baeb3d53ed22c70de169f329193f09d9c6831",
+      "gitSha": "cead6c7c68c3d29fa12d10e465e00bfd443644ad",
+      "bytes": 4350
+    },
+    {
+      "file": "gorsel-lisanslari-v74.html",
+      "kind": "added",
+      "sha256": "e985d60b0b349df54b729dddd6b9774285edee9ea39cfdbfe9a6716aab75a131",
+      "gitSha": "d34a35b705956e0cd227d9c87af590104b371f88",
+      "bytes": 244441
+    },
+    {
+      "file": "index.html",
+      "kind": "modified",
+      "sha256": "2b690ef5a37b6733e05ba5e7fe2c8cae2dc2a45f3115914edfb5f57fae1e4504",
+      "gitSha": "23fc1d8178ec6e50549545304e4b0d143f33a2bc",
+      "bytes": 48789
+    },
+    {
+      "file": "information-source-review-v74.json",
+      "kind": "added",
+      "sha256": "3e80b301045f9ca836d724d54ff6b438ecff3396b3be70e410b5da7181b4bdb6",
+      "gitSha": "f37866e5c3b0a4ee2a82f2e1d01dc7b6374a820a",
+      "bytes": 103247
+    },
+    {
+      "file": "INGILIZCE-V74-KILAVUZU.md",
+      "kind": "added",
+      "sha256": "97f3e370b36d42a23beac31f5e64812fd3e657cd494a786108acdb46f69ad8f6",
+      "gitSha": "964beaaf52200c5289a0b9d5d7a9f77f266da2ee",
+      "bytes": 12567
+    },
+    {
+      "file": "learning-path.js",
+      "kind": "modified",
+      "sha256": "a4dfcad6de9ac2d097c0963525cb559d958e4a19a829fab44e1d53409082f9c9",
+      "gitSha": "4b416f1bbdf166ac6a2c434a0622b300047a7652",
+      "bytes": 38006
+    },
+    {
+      "file": "media-license-inventory-v74.json",
+      "kind": "added",
+      "sha256": "73ae8be75e48e47901bc0d4edc09c5dd3c1aedbcea70962fb539c827bc06972a",
+      "gitSha": "1c39ae0275de78c869985cd125d3637c9a8c2901",
+      "bytes": 331309
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V74.html",
+      "kind": "added",
+      "sha256": "25ce02ca95b5e776c4501e72e08c9ea7becba2547eca1adf500a123a62ad8ff1",
+      "gitSha": "895470ea165dbab2353af8b6dfd6a13df6cadaba",
+      "bytes": 1403
+    },
+    {
+      "file": "question-editorial-review-v74.json",
+      "kind": "added",
+      "sha256": "66fb39640d9b408d15e6d2b25b8bcd6bd4f8b3d82618b6c1251d16ad720eebda",
+      "gitSha": "ab37287bdbc9aef048cc1a970752ea4a4235b094",
+      "bytes": 64982
+    },
+    {
+      "file": "question-origin-audit-v74/authoring-evidence.json",
+      "kind": "added",
+      "sha256": "61e9c3c4bfd888f072b04a780f50e62578c8d0c273affe01ad3f4e5154610674",
+      "gitSha": "872227c5ff26eb666d0a6d14d0bf8d40edbd3be3",
+      "bytes": 5392
+    },
+    {
+      "file": "question-origin-audit-v74/meb-material-review.json",
+      "kind": "added",
+      "sha256": "f4bb674a73575b415df7e5da416adfdea7cd071e2044fa917328e0c9f04032ed",
+      "gitSha": "ddec0ab676802f2785ad60651ad6abdd6dd1bb60",
+      "bytes": 7646
+    },
+    {
+      "file": "question-origin-audit-v74/question-ledger.csv",
+      "kind": "added",
+      "sha256": "7be51e7032dc3aa4456662c6a8e0dc28e5d6a02d5e9dd32f39e558964b205991",
+      "gitSha": "2417cfacbeab33d7c3663d593326b64cba362118",
+      "bytes": 1519293
+    },
+    {
+      "file": "question-origin-audit-v74/server-scope-check.json",
+      "kind": "added",
+      "sha256": "8673d1d3cce5a333c3fd4b62eceac5f8cf930fe4920a495e37edca35cb27225e",
+      "gitSha": "16ef3c675cb9a44562fc3b8dac161b9c6a247341",
+      "bytes": 662
+    },
+    {
+      "file": "question-origin-audit-v74/short-language-overlaps.json",
+      "kind": "added",
+      "sha256": "4a9d3544c19a72343391e21a24acafd7d3ecdeee50df7a0daf4d5200a2ec901a",
+      "gitSha": "73340d4fc0399598926f1274f30fdbd674d45b9e",
+      "bytes": 1702
+    },
+    {
+      "file": "question-origin-audit-v74/source-access.json",
+      "kind": "added",
+      "sha256": "03db8e76ac975a0a5d16c25052a4401436d55d8e5d6c3b8b359e51e39d2457b9",
+      "gitSha": "06738ad84838ff3d53af23a752639518f094663c",
+      "bytes": 263192
+    },
+    {
+      "file": "question-origin-audit-v74/source-file-hashes.json",
+      "kind": "added",
+      "sha256": "877697ded40eeeace673521262648db4afffda6f5588287f1ef3e32f4c7728ea",
+      "gitSha": "f6ccce2d1728cc2bdb379f12befedc7ee9f936f1",
+      "bytes": 1420
+    },
+    {
+      "file": "question-origin-audit-v74/summary.json",
+      "kind": "added",
+      "sha256": "f5754116b37a029efff2b16f420402d0b7e18e87d71ae6513a03e1089b39187f",
+      "gitSha": "1d442ff2ab4753176e0c5ff2a9235cdf31d570ff",
+      "bytes": 7516
+    },
+    {
+      "file": "SORU-KOKEN-DENETIMI-V74.md",
+      "kind": "added",
+      "sha256": "d0b29649c3ced232ad44a670f801a873e682d741490bfc95aae08d2e7604a60f",
+      "gitSha": "0eb0cc45e29656af13bc0cd92c87c4edc72839d7",
+      "bytes": 8015
+    },
+    {
+      "file": "source-verification-v74.json",
+      "kind": "added",
+      "sha256": "19c78ad7f11fa3601fce54b165d8983c0fd6752e7c949986bde17441c2ee7a42",
+      "gitSha": "7ebf08f708e724bd80ab596eeb683ffcda29ea9f",
+      "bytes": 25022
+    },
+    {
+      "file": "supabase/migrations/20261021200810_english_b2_c1_v74_catalog.sql",
+      "kind": "added",
+      "sha256": "260ae524fae2f8cc674cfce41b667c5518e93439b358afae2f25cb62dc5851fd",
+      "gitSha": "f80831ba813364ce7d635543c579ccb1b08f199a",
+      "bytes": 59429
+    },
+    {
+      "file": "sw.js",
+      "kind": "modified",
+      "sha256": "f75a277845ffb69ce115192e20c5e13e218485d23c158cf6efc72c9c4b6aa312",
+      "gitSha": "ed32a78bd4130bae57ed3280f6f5fe088ad8f667",
+      "bytes": 32229
+    },
+    {
+      "file": "tools/english_v74_svg.py",
+      "kind": "added",
+      "sha256": "dca68c7da2fbff69659ad161b484f6ce9651ad1075552226a46fff1310d402c2",
+      "gitSha": "2dc364c9b535101340974ee1eb21acb5016da427",
+      "bytes": 7570
+    },
+    {
+      "file": "unique-media-v74.js",
+      "kind": "added",
+      "sha256": "bc4ca2471bdc1b086a370d9060574942dabf6864941dc3329c39975032433cb6",
+      "gitSha": "95c8b4c59dabea5cdc45ee8b664ff8713951150d",
+      "bytes": 183308
+    },
+    {
+      "file": "V74-INGILIZCE-KATALOG.sql",
+      "kind": "added",
+      "sha256": "260ae524fae2f8cc674cfce41b667c5518e93439b358afae2f25cb62dc5851fd",
+      "gitSha": "f80831ba813364ce7d635543c579ccb1b08f199a",
+      "bytes": 59429
+    },
+    {
+      "file": "V74-KESFET-KATALOG.sql",
+      "kind": "added",
+      "sha256": "e0783e05732f666262534487bc42880c39a0b9dc6981ded85bec01449777f89c",
+      "gitSha": "da8376ac251ba1af44ff74341ea77db821d80d20",
+      "bytes": 21021
+    },
+    {
+      "file": "vercel.json",
+      "kind": "modified",
+      "sha256": "c1c34b45992ee4dce8b68aac7a578bf1951ffcc92544ad29a75cd354706bf6c9",
+      "gitSha": "134585f239bb6b0335c0a6864a0708f95fd8fb2a",
+      "bytes": 11465
+    },
+    {
+      "file": "verification-v74/all-question-ui-check.json",
+      "kind": "added",
+      "sha256": "24f1cc51eab0a84d6679feeb59c4ffe43aaf09cda8150b948899966b7d4cecd8",
+      "gitSha": "85ce47a99023b49ffdc2e1253e52ee51543cd631",
+      "bytes": 1229
+    },
+    {
+      "file": "verification-v74/content-audit.json",
+      "kind": "added",
+      "sha256": "3a60e1656d38fb3a82468fec2af37b2262bfe07a517e2e02e53f10693382cb0f",
+      "gitSha": "900f3f2d41a911ee701b4859b9bc7b378159ee0e",
+      "bytes": 1041
+    },
+    {
+      "file": "verification-v74/feed-reading-check.json",
+      "kind": "added",
+      "sha256": "2e9d05e73b98a7524ef15c481a1d381fea59e14ecbd53c3bf6a4256a6e4cd25d",
+      "gitSha": "638476be061cd1692641bb5b3b390257b45d9061",
+      "bytes": 16507
+    },
+    {
+      "file": "verification-v74/github-transfer-check.json",
+      "kind": "added",
+      "sha256": "5eeff0b55e279e309a688b7cd4b030de133851d47b59506283d63475bfb9a114",
+      "gitSha": "847f78829a20d09e5a5b3feabcc37ea64a7e7d23",
+      "bytes": 624
+    },
+    {
+      "file": "verification-v74/integration-check.json",
+      "kind": "added",
+      "sha256": "b23da2b4f64e9ac615b7505bf4acce389cb6ec350daf1e136360d0ab85f4dae1",
+      "gitSha": "03d1e02bdb3bca38853b9bc54de5251f890ed5e1",
+      "bytes": 587
+    },
+    {
+      "file": "verification-v74/novelty-check.json",
+      "kind": "added",
+      "sha256": "cafb30afc3be6682644ae55bee43b68c044c805521d727f6a7a2716a99e0c1e2",
+      "gitSha": "0bf751c5d14c2fed9201a0533aae7ce88f27894d",
+      "bytes": 4872
+    },
+    {
+      "file": "verification-v74/sql-check.json",
+      "kind": "added",
+      "sha256": "fb2de6eebd71dfce6528e7364504e99b2577b3a84cf5da9bbb932886477a1f8b",
+      "gitSha": "2a9662c1d862f153bc7724d0483c718a9799aeda",
+      "bytes": 457
+    },
+    {
+      "file": "verification-v74/sql-preparation.json",
+      "kind": "added",
+      "sha256": "62c153b47314ee824ba2311a7717b0adffbd40078655600c0a452365e12f3784",
+      "gitSha": "20d8fe590021402dda3b35319ea77f2f21b38c1c",
+      "bytes": 481
+    },
+    {
+      "file": "verification-v74/supabase-live-check.json",
+      "kind": "added",
+      "sha256": "adebdcff37dec871fabfbf1901cfc2a5b1e29a545a2d2b1c19d61df22cda4ed5",
+      "gitSha": "a9175d0f507e6e14b350337a6fba782e65a16f8e",
+      "bytes": 1944
+    },
+    {
+      "file": "verification-v74/visual-check.json",
+      "kind": "added",
+      "sha256": "9f9b71820ec59df5bc09944b530c634fae4747ceee2a1276f4e46f92fc9ce637",
+      "gitSha": "62a693acd9eafb2fa2d3456a613db5a54d57c5a3",
+      "bytes": 1757
+    }
+  ],
+  "supabaseApplied": true,
+  "supabaseMigration": "20261021200810",
+  "githubBranch": "codex/konupik-v74",
+  "githubPullRequest": "https://github.com/theozzyy/Lessogro/pull/18",
+  "githubMainMerged": false,
+  "deployed": false,
+  "selfExcludedFromHashList": true,
+  "allQuestionsIndependentlyCleared": false
+}

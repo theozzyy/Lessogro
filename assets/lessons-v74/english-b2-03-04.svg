@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" font-family="system-ui, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">İnkâr ile reddetmeyi ayır</title><desc id="desc">denied · altering figures · past action denied. The editor denied altering the figures. Özgün dil öğrenme şeması; fotoğraf veya ölçümlenmiş veri değildir.</desc>
+<defs><linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#102d43"/><stop offset="1" stop-color="#071217"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="800" rx="0" fill="url(#bg)" stroke="none"/>
+<text x="48" y="52" fill="#f6c64f" font-size="17" text-anchor="start" font-weight="500">ENGLISH / B2 / 03.4</text>
+<text x="360" y="102" fill="#eaf0f3" font-size="29" text-anchor="middle" font-weight="700">İnkâr ile reddetmeyi ayır</text>
+<rect x="44" y="191" width="302" height="147" rx="18" fill="#152b37" stroke="#8abaf4"/>
+<text x="195.0" y="230" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">denied</text>
+<rect x="374" y="191" width="302" height="147" rx="18" fill="#152b37" stroke="#82d4c0"/>
+<text x="525.0" y="230" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">past action denied</text>
+<text x="360" y="405" fill="#f6c64f" font-size="42" text-anchor="middle" font-weight="500">↔</text>
+<text x="360" y="465" fill="#f6c64f" font-size="25" text-anchor="middle" font-weight="700">altering figures</text>
+<text x="360" y="586" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">The editor denied altering the figures.</text>
+<text x="360" y="742" fill="#aebcca" font-size="16" text-anchor="middle" font-weight="500">B2 · Başkasının sözünü doğru aktar</text>
+<text x="360" y="775" fill="#f6c64f" font-size="14" text-anchor="middle" font-weight="500">KonuPik · ÖZGÜN DİL ŞEMASI · FOTOĞRAF DEĞİL</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" font-family="system-ui, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Karşıt iki bilgi tek odakta</title><desc id="desc">not the content · FOCUS: timing · caused concern. It was the timing, not the content, that caused concern. Özgün dil öğrenme şeması; fotoğraf veya ölçümlenmiş veri değildir.</desc>
+<defs><linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#102d43"/><stop offset="1" stop-color="#071217"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="800" rx="0" fill="url(#bg)" stroke="none"/>
+<text x="48" y="52" fill="#f6c64f" font-size="17" text-anchor="start" font-weight="500">ENGLISH / C1 / 06.4</text>
+<text x="360" y="102" fill="#eaf0f3" font-size="29" text-anchor="middle" font-weight="700">Karşıt iki bilgi tek odakta</text>
+<rect x="44" y="191" width="302" height="147" rx="18" fill="#152b37" stroke="#8abaf4"/>
+<text x="195.0" y="230" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">not the content</text>
+<rect x="374" y="191" width="302" height="147" rx="18" fill="#152b37" stroke="#82d4c0"/>
+<text x="525.0" y="230" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">caused concern</text>
+<text x="360" y="405" fill="#f6c64f" font-size="42" text-anchor="middle" font-weight="500">↔</text>
+<text x="360" y="465" fill="#f6c64f" font-size="25" text-anchor="middle" font-weight="700">FOCUS: timing</text>
+<text x="360" y="586" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">It was the timing, not the content, that caused</text>
+<text x="360" y="619" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">concern.</text>
+<text x="360" y="742" fill="#aebcca" font-size="16" text-anchor="middle" font-weight="500">C1 · Cleft sentences: bilgiyi odakla</text>
+<text x="360" y="775" fill="#f6c64f" font-size="14" text-anchor="middle" font-weight="500">KonuPik · ÖZGÜN DİL ŞEMASI · FOTOĞRAF DEĞİL</text>
+</svg>

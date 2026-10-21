@@ -1,0 +1,182 @@
+[
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/dersler-cepte?ders=T%C3%BCrk+Dili+ve+Edebiyat%C4%B1&sinif=11",
+    "keys": [
+      "v61-edebiyat-t02-q1",
+      "v61-edebiyat-t02-q2",
+      "v61-edebiyat-t02-q3",
+      "v61-edebiyat-t02-q4",
+      "v61-edebiyat-t02-q5"
+    ],
+    "questionCount": 5,
+    "access": "insufficient_text",
+    "review": "Sayfa iskeleti/yönlendirme alındı; asıl öğretim materyali okunamadı. Soru kökeni doğrulanamadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://orgm.meb.gov.tr/meb_iys_dosyalar/2023_12/21151051_cografya1.pdf",
+    "keys": [
+      "v53-cografya-yogunluk-payda-secimi-q1",
+      "v53-cografya-yogunluk-payda-secimi-q2",
+      "v53-cografya-yogunluk-payda-secimi-q3"
+    ],
+    "questionCount": 3,
+    "access": "unavailable",
+    "review": "Dosyaya erişilemedi; soru kökeni doğrulanamadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/kitap/telafi-egitimi/egitim-materyalleri/tde/9/tde.pdf",
+    "keys": [
+      "v57-edebiyat-t01-q1",
+      "v57-edebiyat-t01-q2",
+      "v57-edebiyat-t01-q3",
+      "v57-edebiyat-t01-q4",
+      "v57-edebiyat-t01-q5",
+      "v57-edebiyat-t03-q1",
+      "v57-edebiyat-t03-q2",
+      "v57-edebiyat-t03-q3",
+      "v57-edebiyat-t03-q4",
+      "v57-edebiyat-t03-q5",
+      "v57-edebiyat-t04-q1",
+      "v57-edebiyat-t04-q2",
+      "v57-edebiyat-t04-q3",
+      "v57-edebiyat-t04-q4",
+      "v57-edebiyat-t04-q5"
+    ],
+    "questionCount": 15,
+    "access": "insufficient_text",
+    "review": "Sayfa iskeleti/yönlendirme alındı; asıl öğretim materyali okunamadı. Soru kökeni doğrulanamadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/felsefe/files/basic-html/page157.html",
+    "keys": [
+      "v53-felsefe-yanlislanabilirlik-uygulama-q3"
+    ],
+    "questionCount": 1,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page105.html",
+    "keys": [
+      "v57-edebiyat-t02-q4",
+      "v57-edebiyat-t02-q5"
+    ],
+    "questionCount": 2,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/cografya/files/basic-html/page63.html",
+    "keys": [
+      "v53-cografya-olcek-uzunluk-alan-q1",
+      "v53-cografya-olcek-uzunluk-alan-q2",
+      "v53-cografya-olcek-uzunluk-alan-q3"
+    ],
+    "questionCount": 3,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tde/index.html",
+    "keys": [
+      "v61-edebiyat-t01-q1",
+      "v61-edebiyat-t01-q2",
+      "v61-edebiyat-t01-q3",
+      "v61-edebiyat-t01-q4",
+      "v61-edebiyat-t01-q5",
+      "v61-edebiyat-t04-q1",
+      "v61-edebiyat-t04-q2",
+      "v61-edebiyat-t04-q3",
+      "v61-edebiyat-t04-q4",
+      "v61-edebiyat-t04-q5"
+    ],
+    "questionCount": 10,
+    "access": "insufficient_text",
+    "review": "Sayfa iskeleti/yönlendirme alındı; asıl öğretim materyali okunamadı. Soru kökeni doğrulanamadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/felsefe/10/unite3/files/basic-html/page33.html",
+    "keys": [
+      "v53-felsefe-kant-niyet-evrensellik-q3"
+    ],
+    "questionCount": 1,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page28.html",
+    "keys": [
+      "v57-edebiyat-t02-q1",
+      "v57-edebiyat-t02-q2",
+      "v57-edebiyat-t02-q3"
+    ],
+    "questionCount": 3,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page11.html",
+    "keys": [
+      "v61-edebiyat-t03-q1",
+      "v61-edebiyat-t03-q2",
+      "v61-edebiyat-t03-q3",
+      "v61-edebiyat-t03-q4",
+      "v61-edebiyat-t03-q5"
+    ],
+    "questionCount": 5,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/12/edebiyat/edebiyat.pdf",
+    "keys": [
+      "v53-edebiyat-metinlerarasi-yontem-q2"
+    ],
+    "questionCount": 1,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/12/edebiyat/files/basic-html/page54.html",
+    "keys": [
+      "v53-edebiyat-metinlerarasi-yontem-q1",
+      "v53-edebiyat-metinlerarasi-yontem-q3"
+    ],
+    "questionCount": 2,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/gctsdriv00c.pdf",
+    "keys": [
+      "v53-edebiyat-anlatim-mesafesi-q1"
+    ],
+    "questionCount": 1,
+    "access": "pdf_font_encoding_unreliable",
+    "review": "PDF yazı tipi kodlaması güvenilir metin eşleştirmesine izin vermedi; görsel karşılaştırma tamamlanmadı.",
+    "copyrightClearance": false
+  },
+  {
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/files/wmh53azsvmt.pdf",
+    "keys": [
+      "v53-edebiyat-anlatim-mesafesi-q2",
+      "v53-edebiyat-anlatim-mesafesi-q3"
+    ],
+    "questionCount": 2,
+    "access": "readable",
+    "review": "İlgili kavram ve örnek bağlamı karşılaştırıldı; birebir soru/çözüm eşleşmesi doğrulanmadı. Farklı ifade veya sayılar tek başına bağımsız yazım kanıtı sayılmadı.",
+    "copyrightClearance": false
+  }
+]

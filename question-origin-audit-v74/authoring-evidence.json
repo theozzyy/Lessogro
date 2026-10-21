@@ -1,0 +1,64 @@
+{
+  "originEvidenceCounts": {
+    "olusum_kaydi_eksik": 745,
+    "repo_ozgunluk_aciklamasi": 1420,
+    "yazim_jsonu_var_koken_beyani_eksik": 420,
+    "gorevde_uretim_kaydi": 605
+  },
+  "sourceHeaders": {
+    "facts.js": "/* Lessogro v20: değişmeyen ders havuzu + kart başına açık konu ve doğrudan CDN eşlemesi.\n   Bilinen görseller API aranmadan yüklenir. Diğerleri aynı konu üzerinden çözülür;\n   harici kaynak gecikirse CSS ders teması kalır. Medya dosyası depolanmaz. */",
+    "extra-facts-science.js": "/* Lessogro: 210 ayrı bilim konusu. Her görsel kaydı kendi kavramını tanımlar. */",
+    "extra-facts-social.js": "/* Lessogro: farklı kavramlardan oluşan sosyal bilimler ve teknoloji havuzu.\n * Her satırın görseli, aynı satırdaki bilgiyi açıklayan yerel çizim içindir.\n * Sıra: anahtar, ders, konu, metin, boşluk, seçenekler, görsel türü, odak, etiketler, ayrıntı, kaynak.\n */",
+    "extra-facts-humanities.js": "/* Lessogro: birbirinden farklı edebiyat, sanat ve insan bilimleri bilgileri.\n   Görsel alanları, ilgili kavram için uygulamanın ürettiği yerel çizimlere yön verir. */",
+    "extra-facts-english.js": "/* Lessogro İngilizce: 12 ünite × 10 özgün A1–B1 kartı.\n   Açıklamalar ve örnekler uygulama için yazıldı; source ilgili öğretim başvurusudur.\n   Her soru kendi hedefini belirtir. Dilbilgisi ve kelime kartları yerel ders şeması kullanır. */",
+    "extra-facts-v45.js": "/* Lessogro v45 · 7 yeni ünite, 70 özgün kart.\n   Kaynaklar bilgiyi/dil kuralını destekler; metinler ve örnekler uygulama için yazıldı.\n   İlk beş ve son beş kart, ayrı ders başlıkları ve seviyeler taşır. */",
+    "extra-facts-v53.js": "/* Lessogro v53 · 50 özgün akış kartı / 150 soru.\n * Önceki baseFacts kayıtlarına dokunmaz; yalnız kalıcı yeni anahtarları sona ekler.\n * Bir konunun üç sorusu test havuzundadır; feedHidden ile yalnız bir konu kartı akışta görünür.\n * Kaynaklar bilgi doğrulaması içindir; soru ve açıklamalar Lessogro için özgün yazılmıştır. */",
+    "extra-facts-v56.js": "/* Lessogro v56 · 18 ders, 144 yeni akış kartı, 72 beş soruluk set / 360 soru.\n * tools/build-content-v56.cjs ile üç editoryal JSON'dan üretilir.\n * Eski kayıtlar ve sıraları korunur; yalnız kalıcı yeni anahtarlar sona eklenir. */",
+    "extra-facts-v57.js": "/* Lessogro v57 · 18 ders, 144 yeni akış kartı, 72 beş soruluk set / 360 soru.\n * tools/build-content-v57.cjs ile iki editoryal JSON'dan üretilir.\n * Eski kayıtlar ve sıraları korunur; yalnız kalıcı yeni anahtarlar sona eklenir. */",
+    "extra-facts-v61.js": "/* Yalnız ek içerik: 144 kart, 72 test, 360 özgün soru. */",
+    "extra-facts-v63.js": "/* V63: yalnız yeni içerik; mevcut kayıtların alanları veya sırası değişmez. */",
+    "extra-facts-v64.js": "/* V64 batch 1: append-only, old records unchanged. */",
+    "extra-facts-v67.js": "/* V67: yalnız yeni kayıtlar, kararlı anahtarlar. */",
+    "extra-facts-v71.js": "/* V71: yalnız Keşfet; soru, test ve ilerleme havuzuna girmez. */",
+    "extra-facts-v73.js": "/* V73: yalnız Keşfet; soru, test ve ilerleme havuzuna girmez. */",
+    "extra-facts-v73-tests.js": "/* V73: özgün çoktan seçmeli soru kökleri. Akışta ders kartı değildir. */",
+    "extra-facts-v74.js": "/* V74: yalnız Keşfet; soru, test ve ilerleme havuzuna girmez. */",
+    "extra-facts-v74-tests.js": "/* V74: özgün B2/C1 çoktan seçmeli soru havuzu; Keşfet kartı değildir. */",
+    "answer-metadata-v45.js": "/* Lessogro v45 · Bu anahtarlı sözcük/cümle sorularında son noktalama\n * anlam ölçütü değildir. Matematik, sayısal ifadeler ve iç noktalama korunur.\n * Liste yeni sorulara otomatik genişlemez; kabul kuralları SQL'e de aktarılır. */",
+    "answer-policy.js": "/* Lessogro v45: conservative answer equivalence and a single spelling review.\n   Keep the correctness rules aligned with the private server matcher. */",
+    "content-engine.js": "/* Lessogro: konu kimliği, soru doğrulama ve hesap başına kalıcı tekrar geçmişi. */",
+    "math-curriculum-v73.js": "/* V73: mevcut StudyBank sorularına anahtarla bağlı konu ve 3×5 ünite setleri. */",
+    "learning-path.js": "/* Lessogro v33 · Mevcut StudyBank içeriğinden ders yolu.\n   Bu modül puan, Sikke veya lig hesabı yapmaz; yalnızca gerçek ders bitişini kaydeder. */",
+    "information-sources-v70.js": ""
+  },
+  "authoredFiles": {
+    "extra-facts-v56.js": [
+      "content-v56-science.json",
+      "content-v56-humanities.json",
+      "content-v56-culture.json"
+    ],
+    "extra-facts-v57.js": [
+      "content-v57-science.json",
+      "content-v57-humanities.json"
+    ],
+    "extra-facts-v61.js": [
+      "content-v61-authored.json"
+    ],
+    "extra-facts-v63.js": [
+      "content-v63-authored.json"
+    ],
+    "extra-facts-v64.js": [
+      "content-v64-authored.json"
+    ],
+    "extra-facts-v67.js": [
+      "content-v67-authored.json"
+    ],
+    "extra-facts-v73-tests.js": [
+      "content-mathematics-v73-authored.json"
+    ],
+    "extra-facts-v74-tests.js": [
+      "content-english-v74-authored.json"
+    ]
+  },
+  "warning": "Depodaki özgünlük açıklaması/yazım JSON dosyası kendi başına bağımsız köken kanıtı değildir."
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" font-family="system-ui, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Öneriyi soru gibi aktarma</title><desc id="desc">a suggestion · suggest + -ing · moving online. Ece suggested moving the discussion online. Özgün dil öğrenme şeması; fotoğraf veya ölçümlenmiş veri değildir.</desc>
+<defs><linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#102d43"/><stop offset="1" stop-color="#071217"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="800" rx="0" fill="url(#bg)" stroke="none"/>
+<text x="48" y="52" fill="#f6c64f" font-size="17" text-anchor="start" font-weight="500">ENGLISH / B2 / 03.1</text>
+<text x="360" y="102" fill="#eaf0f3" font-size="29" text-anchor="middle" font-weight="700">Öneriyi soru gibi aktarma</text>
+<rect x="50" y="168" width="445" height="110" rx="18" fill="#152b37" stroke="#8abaf4"/>
+<text x="272.5" y="207" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">a suggestion</text>
+<path d="M85 278v22l30-22" fill="#152b37" stroke="#8abaf4"/>
+<rect x="225" y="332" width="445" height="110" rx="18" fill="#152b37" stroke="#82d4c0"/>
+<text x="447.5" y="371" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">moving online</text>
+<path d="M630 442v22l-30-22" fill="#152b37" stroke="#82d4c0"/>
+<text x="485" y="309" fill="#f6c64f" font-size="22" text-anchor="middle" font-weight="500">suggest + -ing</text>
+<text x="360" y="586" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">Ece suggested moving the discussion online.</text>
+<text x="360" y="742" fill="#aebcca" font-size="16" text-anchor="middle" font-weight="500">B2 · Başkasının sözünü doğru aktar</text>
+<text x="360" y="775" fill="#f6c64f" font-size="14" text-anchor="middle" font-weight="500">KonuPik · ÖZGÜN DİL ŞEMASI · FOTOĞRAF DEĞİL</text>
+</svg>

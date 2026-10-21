@@ -1,0 +1,44 @@
+{
+  "key": "v74-english-c1-03-01",
+  "file": "assets/lessons-v74/english-c1-03-01.svg",
+  "title": "Plausible henüz kanıtlanmış değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-03-01.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Plausible henüz kanıtlanmış değil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Plausible bir açıklamanın akla yatkın görünmesidir; doğru olduğunun kanıtlanması değildir. Görünürdeki inandırıcılıkla doğruluğu ayır. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "04e9dcbb633ebffc66f6ec97206405c774189932558601ffcb9e06ec56e10e8c",
+  "model": {
+    "family": "reading-lens",
+    "nodes": [
+      "plausible account",
+      "could be true",
+      "not confirmed"
+    ],
+    "originalExample": "The explanation is plausible, but the records do not confirm it."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Nüans: inanılır, mümkün, söylenen",
+    "unitId": "english-v74-c1-u03",
+    "lessonId": "english-v74-c1-u03-l1",
+    "cardIndex": 1,
+    "sourceTitle": "Cambridge · Plausible",
+    "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/plausible",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir.",
+    "lexicalNote": "Cambridge plausible sözlük maddesi C2 etiketi taşır. Burada sözcük tanımı ve Türkçe destekle C1 önerme hassasiyeti görevi içinde sunulur; bütün sözcüklerin C1 resmî listesinde olduğu iddia edilmez."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-09-04",
+  "file": "assets/lessons-v74/english-c1-09-04.svg",
+  "title": "Eksiltide görünmeyen ortak fiil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-09-04.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Eksiltide görünmeyen ortak fiil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · İki bölümde ortak yapı tekrar edilmeyebilir. Eksik kısmı tamamlamak, ikinci bölümün olumlu veya olumsuz yönünü izlemeyi gerektirir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "b4cd286dafb1c3d06b956b76322de0d03ed51e2e0a64afe9251d7e22dc29149b",
+  "model": {
+    "family": "comparison",
+    "nodes": [
+      "some supported",
+      "others did not",
+      "support understood"
+    ],
+    "originalExample": "Some reviewers supported the proposal; others did not."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Söylem bütünlüğü ve referans",
+    "unitId": "english-v74-c1-u09",
+    "lessonId": "english-v74-c1-u09-l1",
+    "cardIndex": 4,
+    "sourceTitle": "Cambridge · Ellipsis",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

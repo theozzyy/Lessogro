@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-05-02",
+  "file": "assets/lessons-v74/english-b2-05-02.svg",
+  "title": "Olasılık kesinlik değildir",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-05-02.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Olasılık kesinlik değildir · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Might have + V3 geçmişte mümkün görülen olayı belirtir. Kanıt yetersizken kesin sonuç gibi aktarma. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "964082352e7c885ce0007f4cbf7265c83d45a0e7e221237b37460c39314865be",
+  "model": {
+    "family": "scope-boundary",
+    "nodes": [
+      "parcel missing",
+      "uncertain explanation",
+      "might have gone"
+    ],
+    "originalExample": "The parcel might have gone to the old address."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Modal fiilde kanıt ve zorunluluk",
+    "unitId": "english-v74-b2-u05",
+    "lessonId": "english-v74-b2-u05-l1",
+    "cardIndex": 2,
+    "sourceTitle": "British Council · Modals: deductions about the past",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

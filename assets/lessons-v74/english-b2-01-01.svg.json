@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-01-01",
+  "file": "assets/lessons-v74/english-b2-01-01.svg",
+  "title": "Güçlük var, sonuç beklenmedik",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-01-01.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Güçlük var, sonuç beklenmedik · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Although bir yan cümle alır; despite ise isim veya -ing yapısıyla bağlanır. Aynı karşıtlık farklı dilbilgisi ister. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "bfefd5e6b0f32014dde47809cdb4296a242ccf6ae9b73bbae28dc28296112501",
+  "model": {
+    "family": "bridge",
+    "nodes": [
+      "limited funding",
+      "DESPITE",
+      "journal published"
+    ],
+    "originalExample": "Despite limited funding, the club published its journal."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Fikirler arasında doğru köprü",
+    "unitId": "english-v74-b2-u01",
+    "lessonId": "english-v74-b2-u01-l1",
+    "cardIndex": 1,
+    "sourceTitle": "British Council · Contrasting ideas",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

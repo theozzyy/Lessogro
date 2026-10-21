@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-05-04",
+  "file": "assets/lessons-v74/english-b2-05-04.svg",
+  "title": "Yasak mı, gereksiz mi?",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-05-04.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Yasak mı, gereksiz mi? · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Mustn’t yapmama zorunluluğu getirir; don’t have to yapmanın zorunlu olmadığını söyler. Serbest olan bir iş yasak değildir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "b953d2df696ff53a2f2d1d139d6e58056987aa50825083c614a63d4e752028fb",
+  "model": {
+    "family": "comparison",
+    "nodes": [
+      "digital ticket valid",
+      "no obligation",
+      "printing optional"
+    ],
+    "originalExample": "You do not have to print the ticket; the digital copy is enough."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Modal fiilde kanıt ve zorunluluk",
+    "unitId": "english-v74-b2-u05",
+    "lessonId": "english-v74-b2-u05-l1",
+    "cardIndex": 4,
+    "sourceTitle": "British Council · Permission and obligation",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

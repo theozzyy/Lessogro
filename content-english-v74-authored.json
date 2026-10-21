@@ -1,0 +1,2397 @@
+[
+  {
+    "level": "B2",
+    "number": 1,
+    "title": "Fikirler arasında doğru köprü",
+    "sourceTitle": "British Council · Contrasting ideas",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+    "cefrRationale": "B2: bağlantı ifadeleriyle karşıtlık, sonuç ve karşılaştırmayı bağlam içinde ayırt etme; CEFR tutarlılık ve bağdaşıklık ölçeği.",
+    "cards": [
+      {
+        "title": "Güçlük var, sonuç beklenmedik",
+        "rule": "Although bir yan cümle alır; despite ise isim veya -ing yapısıyla bağlanır. Aynı karşıtlık farklı dilbilgisi ister.",
+        "example": "Despite limited funding, the club published its journal.",
+        "translation": "Bütçesi sınırlı olsa da kulüp dergisini yayımladı.",
+        "visual": [
+          "limited funding",
+          "DESPITE",
+          "journal published"
+        ]
+      },
+      {
+        "title": "However hangi kapıyı açıyor?",
+        "rule": "However önceki cümleye karşı bir yön değişikliği getirir. İki bağımsız cümleyi yalnız virgülle birleştirmek yerine nokta veya noktalı virgül kullan.",
+        "example": "The route is shorter. However, it is less reliable.",
+        "translation": "Rota daha kısa; ancak daha az güvenilir.",
+        "visual": [
+          "shorter route",
+          "HOWEVER",
+          "less reliable"
+        ]
+      },
+      {
+        "title": "Sonuç mu, ek bilgi mi?",
+        "rule": "Therefore bir sonuç çıkarır; moreover aynı yönde yeni gerekçe ekler. Bağlayıcıyı kelimeye değil fikirler arasındaki ilişkiye göre seç.",
+        "example": "The archive is closed; therefore, we need another source.",
+        "translation": "Arşiv kapalı; bu yüzden başka kaynak gerekli.",
+        "visual": [
+          "archive closed",
+          "THEREFORE",
+          "another source"
+        ]
+      },
+      {
+        "title": "İki durumu yan yana koy",
+        "rule": "Whereas iki durumu karşılaştırabilir; mutlaka bir olayın şaşırtıcı sonucunu anlatmaz. Karşılaştırılan özellikleri paralel kur.",
+        "example": "The first survey was anonymous, whereas the second recorded names.",
+        "translation": "İlk anket isimsizdi; ikincisi adları kaydetti.",
+        "visual": [
+          "survey 1: anonymous",
+          "WHEREAS",
+          "survey 2: names"
+        ]
+      },
+      {
+        "title": "Ek bilgi, daha güçlü gerekçe",
+        "rule": "Moreover aynı savı destekleyen ek bilgi getirir. Sonuç veya karşıtlık bildiren sözcüklerle birbirinin yerine geçmez.",
+        "example": "The proposal saves space. Moreover, it reduces waste.",
+        "translation": "Öneri yer kazandırır; üstelik atığı azaltır.",
+        "visual": [
+          "saves space",
+          "MOREOVER",
+          "reduces waste"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "İzin beklenenden geç geldi ama ekip sunumu yaptı. Hangi cümle hem anlamı hem yapıyı korur?",
+        "answer": "Despite the delay, the team gave its presentation.",
+        "wrong": [
+          "Despite the permit arrived late, the team presented.",
+          "Because of the delay, the presentation was cancelled.",
+          "Although the delay, the team gave its presentation."
+        ],
+        "explanation": "Despite isim grubu alır. Doğru seçenek gecikmeye karşın sunumun yapıldığını söyler."
+      },
+      {
+        "stem": "“The app is convenient. ___, it does not work offline.” İkinci cümle ilk yargıyı sınırlıyor. Hangi bağlayıcı uygundur?",
+        "answer": "However",
+        "wrong": [
+          "Therefore",
+          "Moreover",
+          "For example"
+        ],
+        "explanation": "Çevrimdışı çalışmama bir sınırlamadır; however karşıt yönü işaretler."
+      },
+      {
+        "stem": "“The last ferry has left; ___, we will need to stay overnight.” Hangi sözcük çıkarılan sonucu gösterir?",
+        "answer": "therefore",
+        "wrong": [
+          "nevertheless",
+          "moreover",
+          "similarly"
+        ],
+        "explanation": "Gece kalma gereği feribotun gitmesinin sonucudur; therefore bu bağı kurar."
+      },
+      {
+        "stem": "“The pilot included volunteers, whereas the later study used a random sample.” Whereas burada hangi ilişkiyi kuruyor?",
+        "answer": "İki çalışmanın örneklem yöntemlerini karşılaştırıyor.",
+        "wrong": [
+          "İkinci çalışmanın ilkine neden olduğunu söylüyor.",
+          "İki yöntemin aynı olduğunu söylüyor.",
+          "Çalışmaların hangi gün yapıldığını açıklıyor."
+        ],
+        "explanation": "Cümlede iki farklı örneklem yöntemi karşılaştırılıyor; neden-sonuç iddiası yok."
+      },
+      {
+        "stem": "“The library is near campus. ___, membership is free.” Aynı öneriyi destekleyen ikinci avantaj için hangisi uygundur?",
+        "answer": "Moreover",
+        "wrong": [
+          "Nevertheless",
+          "Instead",
+          "Consequently"
+        ],
+        "explanation": "Ücretsiz üyelik konuma ek bir avantajdır; ilk avantajın sonucu değildir."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Cambridge · Discourse markers",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers-so-right-okay"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "number": 2,
+    "title": "Edilgende zaman ve bilgi odağı",
+    "sourceTitle": "British Council · Passives",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+    "cefrRationale": "B2: farklı zamanlardaki edilgen yapılarla süreç, sonuç ve bilgi odağını ilişkilendirme; CEFR dilbilgisel doğruluk ve bilgi aktarma.",
+    "cards": [
+      {
+        "title": "Tamamlandı mı, sürüyor mu?",
+        "rule": "Has been repaired tamamlanmış onarımı, is being repaired süren onarımı öne çıkarır. Edilgende de zaman ve görünüş anlam taşır.",
+        "example": "The scanner has been repaired, so we can use it again.",
+        "translation": "Tarayıcı onarıldı; yeniden kullanabiliriz.",
+        "visual": [
+          "scanner unavailable",
+          "has been repaired",
+          "usable again"
+        ]
+      },
+      {
+        "title": "Edilgende devam eden iş",
+        "rule": "Being + üçüncü fiil biçimi, devam eden edilgen eylemi kurar. Was being geçmişte belirli bir anda süren işi anlatabilir.",
+        "example": "The samples were being labelled when the alarm rang.",
+        "translation": "Alarm çaldığında örnekler etiketleniyordu.",
+        "visual": [
+          "labelling in progress",
+          "alarm rang",
+          "were being labelled"
+        ]
+      },
+      {
+        "title": "Gelecekte sonuç odağı",
+        "rule": "Will be + üçüncü fiil biçimi gelecekteki edilgen eylemi anlatır. Kimin yapacağını değil hangi işin yapılacağını vurgulayabilirsin.",
+        "example": "The final timetable will be published on Monday.",
+        "translation": "Son program pazartesi yayımlanacak.",
+        "visual": [
+          "MONDAY",
+          "will be published",
+          "final timetable"
+        ]
+      },
+      {
+        "title": "Gereklilik edilgende de var",
+        "rule": "Modal + be + üçüncü fiil biçimi gerekliliği veya olasılığı edilgen kurar. Modal sonrasında fiilin yalın biçimi kullanılır.",
+        "example": "Each application must be checked before approval.",
+        "translation": "Her başvuru onaydan önce kontrol edilmeli.",
+        "visual": [
+          "application",
+          "must be checked",
+          "approval"
+        ]
+      },
+      {
+        "title": "Yapanı söylemek şart mı?",
+        "rule": "By ile yapan kişiyi eklemek bilgiye katkı sağlıyorsa yararlıdır. Yapan bilinmiyor veya önemli değilse edilgen cümlede yer almayabilir.",
+        "example": "The mural was restored by a local conservator.",
+        "translation": "Duvar resmi yerel bir restoratörce onarıldı.",
+        "visual": [
+          "mural",
+          "was restored",
+          "local conservator"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The forms ___ already ___, so no further editing is needed.” Tamamlanmış edilgen işlem için hangisi uygundur?",
+        "answer": "have / been checked",
+        "wrong": [
+          "are / checking",
+          "have / checking",
+          "were / being check"
+        ],
+        "explanation": "Çoğul özneyle have been checked tamamlanmış kontrolün mevcut sonucunu belirtir."
+      },
+      {
+        "stem": "“At 10 a.m., the bridge was still closed because it ___.” O anda süren onarımın doğru edilgen biçimi hangisi?",
+        "answer": "was being repaired",
+        "wrong": [
+          "had repairing",
+          "was been repaired",
+          "has being repaired"
+        ],
+        "explanation": "Was being repaired geçmişte o sırada devam eden edilgen süreci anlatır."
+      },
+      {
+        "stem": "“The results will be released next Thursday.” Bu cümle hangi bilgiyi açıkça verir?",
+        "answer": "Sonuçların gelecekte açıklanacağı zamanı.",
+        "wrong": [
+          "Sonuçları açıklayacak kişinin adını.",
+          "Sonuçların dün açıklandığını.",
+          "Sonuçların şu anda kontrol edildiğini."
+        ],
+        "explanation": "Will be released gelecekte edilgen eylemdir; next Thursday zamanı belirtir."
+      },
+      {
+        "stem": "“All devices must ___ before the flight.” Güvenlik kontrolü gerekliliğini edilgen anlatan biçim hangisi?",
+        "answer": "be inspected",
+        "wrong": [
+          "being inspected",
+          "have inspecting",
+          "inspected"
+        ],
+        "explanation": "Modal must sonrasında yalın be ve inspected gerekir."
+      },
+      {
+        "stem": "“An anonymous donor funded the scholarship.” Bağışçının adını bilmeden bursu öne çıkaran doğru dönüşüm hangisi?",
+        "answer": "The scholarship was funded by an anonymous donor.",
+        "wrong": [
+          "The scholarship funded an anonymous donor.",
+          "An anonymous donor was funded by the scholarship.",
+          "The scholarship has funding an anonymous donor."
+        ],
+        "explanation": "Burs eylemden etkilenendir; edilgende özne olur, bağışçı by grubunda kalır."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "B2",
+    "number": 3,
+    "title": "Başkasının sözünü doğru aktar",
+    "sourceTitle": "British Council · Reported speech: reporting verbs",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-reporting-verbs",
+    "cefrRationale": "B2: konuşma amacını yorumlayıp soru, öneri ve uyarıyı uygun aktarma kalıbıyla yeniden ifade etme.",
+    "cards": [
+      {
+        "title": "Öneriyi soru gibi aktarma",
+        "rule": "Bir öneriyi aktarırken suggest + -ing kullanabilirsin. Suggest someone to kalıbını bu anlamda kullanma.",
+        "example": "Ece suggested moving the discussion online.",
+        "translation": "Ece tartışmayı çevrimiçine taşımayı önerdi.",
+        "visual": [
+          "a suggestion",
+          "suggest + -ing",
+          "moving online"
+        ]
+      },
+      {
+        "title": "Dolaylı soruda düz sıra",
+        "rule": "Dolaylı sorunun iç bölümü soru dizilişini bırakır. Özneyi fiilden önce getir; sıradan sorudaki do yardımcısını taşıma.",
+        "example": "The organiser asked where the speakers were staying.",
+        "translation": "Düzenleyici konuşmacıların nerede kaldığını sordu.",
+        "visual": [
+          "Where are they staying?",
+          "asked where",
+          "they were staying"
+        ]
+      },
+      {
+        "title": "Uyarıda olumsuzluk nerede?",
+        "rule": "Warn someone not to + fiil, birine bir eylemi yapmamasını söyleyen uyarıyı aktarır. Olumsuzluk to önüne gelir.",
+        "example": "The technician warned us not to unplug the server.",
+        "translation": "Teknisyen sunucunun fişini çekmememizi söyledi.",
+        "visual": [
+          "warning",
+          "not to unplug",
+          "server"
+        ]
+      },
+      {
+        "title": "İnkâr ile reddetmeyi ayır",
+        "rule": "Deny + -ing bir eylemi yaptığını inkâr etmektir; refuse to ise istenen işi yapmayı reddetmektir. Konuşanın amacını koru.",
+        "example": "The editor denied altering the figures.",
+        "translation": "Editör rakamları değiştirdiğini inkâr etti.",
+        "visual": [
+          "denied",
+          "altering figures",
+          "past action denied"
+        ]
+      },
+      {
+        "title": "Zaman sözcükleri bağlama bağlı",
+        "rule": "Tomorrow gibi ifadeleri aktarırken konuşmanın ne zaman yapıldığını düşün. Ertesi gün aktarılan bir plan için the following day açıklık sağlar.",
+        "example": "On Friday, she said the workshop would start the following day.",
+        "translation": "Cuma günü atölyenin ertesi gün başlayacağını söyledi.",
+        "visual": [
+          "Friday: report",
+          "the following day",
+          "Saturday: workshop"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“Why don’t we compare both versions?” sözünü bir öneri olarak doğru aktaran seçenek hangisi?",
+        "answer": "She suggested comparing both versions.",
+        "wrong": [
+          "She suggested us to compare both versions.",
+          "She denied comparing both versions.",
+          "She refused comparing both versions."
+        ],
+        "explanation": "Öneri suggest + -ing ile aktarılır; deny inkâr, refuse reddetme anlamı taşır."
+      },
+      {
+        "stem": "“Where did you store the receipts?” Dolaylı soruda doğru sözcük sırası hangisidir?",
+        "answer": "He asked where I had stored the receipts.",
+        "wrong": [
+          "He asked where had I stored the receipts.",
+          "He asked where did I stored the receipts.",
+          "He asked where I had store the receipts."
+        ],
+        "explanation": "Dolaylı soruda özne yardımcıdan önce gelir: I had stored."
+      },
+      {
+        "stem": "“Don’t remove the seal,” the inspector warned. Uyarıyı doğru aktaran seçenek hangisi?",
+        "answer": "The inspector warned us not to remove the seal.",
+        "wrong": [
+          "The inspector warned us to not removing the seal.",
+          "The inspector denied removing the seal.",
+          "The inspector warned that remove not the seal."
+        ],
+        "explanation": "Warn us not to remove hem alıcıyı hem olumsuz uyarıyı doğru kurar."
+      },
+      {
+        "stem": "“I did not leak the draft,” dedi. Söz konusu geçmiş eylemi inkâr eden aktarım hangisi?",
+        "answer": "She denied leaking the draft.",
+        "wrong": [
+          "She refused to read the draft.",
+          "She offered to leak the draft.",
+          "She admitted leaking the draft."
+        ],
+        "explanation": "Denied leaking, sızdırma eylemini yaptığını inkâr eder; admitted bunun tersidir."
+      },
+      {
+        "stem": "Ada salı günü “I will send it tomorrow” dedi. Perşembe günü bu sözü, çarşambayı açıkça belirterek nasıl aktarırsın?",
+        "answer": "Ada said she would send it the following day, Wednesday.",
+        "wrong": [
+          "Ada said she would send it tomorrow, Friday.",
+          "Ada said she sent it the previous Monday.",
+          "Ada said she will send it every Wednesday."
+        ],
+        "explanation": "İlk sözdeki tomorrow çarşambadır; aktarım günündeki yarına dönüşmez."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "British Council · Reported questions",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "number": 4,
+    "title": "Koşulun zamanını ve sınırını oku",
+    "sourceTitle": "British Council · Conditionals: third and mixed",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+    "cefrRationale": "B2: gerçekleşmemiş geçmiş ile bugünkü sonuçları ve koşulun kapsamını bağlamdan ayırma; önerme hassasiyeti.",
+    "cards": [
+      {
+        "title": "Geçmişte başka seçim olsaydı",
+        "rule": "Üçüncü koşul, değiştirilemeyen geçmişe alternatif kurar. If + had + V3 ile would have + V3 birlikte geçmiş sonucu tasarlar.",
+        "example": "If the team had backed up the files, it would have recovered them.",
+        "translation": "Ekip yedek alsaydı dosyaları kurtarabilirdi.",
+        "visual": [
+          "no backup",
+          "imagined past change",
+          "files recovered"
+        ]
+      },
+      {
+        "title": "Geçmiş neden, bugünkü durum",
+        "rule": "Karışık koşulda geçmişteki bir değişim bugünün farklı olmasına bağlanabilir. Sonuç bölümünü zaman anlamına göre seç.",
+        "example": "If we had installed the filter, the water would be cleaner now.",
+        "translation": "Filtreyi takmış olsaydık su şimdi daha temiz olurdu.",
+        "visual": [
+          "past: filter omitted",
+          "alternative installation",
+          "now: cleaner water"
+        ]
+      },
+      {
+        "title": "Bugünkü özellik, geçmiş sonuç",
+        "rule": "Genel bir özellik geçmiş olayı etkileyebilir. If + geçmiş biçim bugünkü varsayımı, would have + V3 geçmiş sonucu gösterebilir.",
+        "example": "If Selin were more patient, she would not have quit yesterday.",
+        "translation": "Selin daha sabırlı olsa dün bırakmazdı.",
+        "visual": [
+          "general patience",
+          "past decision",
+          "yesterday: quit"
+        ]
+      },
+      {
+        "title": "Unless koşulu tersinden kurar",
+        "rule": "Unless çoğunlukla if not anlamı verir. Zaten olumsuz koşulu yeniden not ile tersine çevirmemeye dikkat et.",
+        "example": "The meeting will go ahead unless the venue closes.",
+        "translation": "Mekân kapanmadıkça toplantı yapılacak.",
+        "visual": [
+          "venue stays open",
+          "meeting goes ahead",
+          "closure is exception"
+        ]
+      },
+      {
+        "title": "Provided that: açık şart",
+        "rule": "Provided that ve as long as, bu koşul sağlanırsa anlamında sınır koyabilir. As long as bazı bağlamlarda süre de anlatabilir.",
+        "example": "You may use the studio provided that you book a slot.",
+        "translation": "Saat ayırtmak koşuluyla stüdyoyu kullanabilirsin.",
+        "visual": [
+          "book a slot",
+          "PROVIDED THAT",
+          "use the studio"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Gerçekte alarm kurulmadı ve ekip otobüsü kaçırdı. Hangi cümle bu geçmişe karşıt koşulu doğru kurar?",
+        "answer": "If they had set an alarm, they would have caught the bus.",
+        "wrong": [
+          "If they set an alarm now, they caught the bus yesterday.",
+          "If they had set an alarm, they will catch the bus yesterday.",
+          "If they have set an alarm, they would catch it last week."
+        ],
+        "explanation": "Had set ve would have caught geçmişte gerçekleşmemiş alternatifleri eşler."
+      },
+      {
+        "stem": "Alara dün güvenlik eğitimine katılmadı; bugün ekipmanı kullanamıyor. Geçmişteki farklı bir seçimin bugünkü sonucunu hangi cümle anlatır?",
+        "answer": "If Alara had attended the briefing, she could use the equipment today.",
+        "wrong": [
+          "If Alara attends the briefing, she may use the equipment tomorrow.",
+          "If Alara had attended the briefing, she could have used the equipment yesterday.",
+          "If Alara were qualified now, she could have operated the machine last week."
+        ],
+        "explanation": "Had attended geçmişteki varsayımı, could use today ise bugünkü varsayımsal imkânı kurar."
+      },
+      {
+        "stem": "“If I were less forgetful, I would not have left my ID at home yesterday.” Hangisi doğrudur?",
+        "answer": "Genel bir özellik, geçmişteki unutma olayıyla ilişkilendiriliyor.",
+        "wrong": [
+          "Konuşan dün kimliğini kesinlikle yanında taşımış.",
+          "Konuşan yarın unutkan olacağını bildiriyor.",
+          "İki bölüm de yalnız geleceği anlatıyor."
+        ],
+        "explanation": "Were less forgetful genel varsayım; would not have left geçmişe karşıt sonuçtur."
+      },
+      {
+        "stem": "“We will print the report unless the figures change.” Aynı anlamı koruyan seçenek hangisi?",
+        "answer": "We will print the report if the figures do not change.",
+        "wrong": [
+          "We will print the report only if the figures change.",
+          "We will never print the report.",
+          "We printed the report because the figures changed."
+        ],
+        "explanation": "Unless the figures change burada if the figures do not change anlamındadır."
+      },
+      {
+        "stem": "“You can borrow the recorder provided that you return it by noon.” Kullanıma getirilen şart nedir?",
+        "answer": "Kayıt cihazını en geç öğlen geri vermek.",
+        "wrong": [
+          "Kayıt cihazını öğlenden sonra satın almak.",
+          "Cihazı ödünç almayı reddetmek.",
+          "Cihazın hiç kullanılmaması."
+        ],
+        "explanation": "Provided that dönüş zamanını kullanım izninin koşulu yapar."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Cambridge · Provided that / as long as",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-expressions-unless-should-as-"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "number": 5,
+    "title": "Modal fiilde kanıt ve zorunluluk",
+    "sourceTitle": "British Council · Modals: deductions about the past",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+    "cefrRationale": "B2: çıkarımın kesinlik derecesini, izin ve zorunluluktan ayırarak ayrıntılı anlamı güvenilir aktarma.",
+    "cards": [
+      {
+        "title": "Çıkarım, emir değildir",
+        "rule": "Must have + V3 geçmiş hakkında güçlü çıkarım yapar. Bu kullanım geçmişte yapılması gereken bir emir anlamına gelmez.",
+        "example": "The floor is wet; someone must have cleaned it.",
+        "translation": "Yer ıslak; biri temizlemiş olmalı.",
+        "visual": [
+          "wet floor",
+          "strong inference",
+          "must have cleaned"
+        ]
+      },
+      {
+        "title": "Olasılık kesinlik değildir",
+        "rule": "Might have + V3 geçmişte mümkün görülen olayı belirtir. Kanıt yetersizken kesin sonuç gibi aktarma.",
+        "example": "The parcel might have gone to the old address.",
+        "translation": "Paket eski adrese gitmiş olabilir.",
+        "visual": [
+          "parcel missing",
+          "uncertain explanation",
+          "might have gone"
+        ]
+      },
+      {
+        "title": "İmkânsızlık çıkarımı",
+        "rule": "Can’t have + V3 konuşanın geçmiş olayı mümkün görmediğini anlatır. Bir yasağı bildiren mustn’t ile karıştırma.",
+        "example": "Arda cannot have signed it; he was abroad that day.",
+        "translation": "Arda imzalamış olamaz; o gün yurt dışındaydı.",
+        "visual": [
+          "abroad that day",
+          "contradictory evidence",
+          "cannot have signed"
+        ]
+      },
+      {
+        "title": "Yasak mı, gereksiz mi?",
+        "rule": "Mustn’t yapmama zorunluluğu getirir; don’t have to yapmanın zorunlu olmadığını söyler. Serbest olan bir iş yasak değildir.",
+        "example": "You do not have to print the ticket; the digital copy is enough.",
+        "translation": "Bileti yazdırmak zorunlu değil; dijital kopya yeterli.",
+        "visual": [
+          "digital ticket valid",
+          "no obligation",
+          "printing optional"
+        ]
+      },
+      {
+        "title": "Gereksiz ama yapılmış",
+        "rule": "Needn’t have + V3, gerçekleşmiş bir işin gerekli olmadığını söyler. İşin yapıldığı anlamı, sıradan zorunluluk yokluğundan ayrılır.",
+        "example": "I need not have reserved a seat; half the hall was empty.",
+        "translation": "Koltuk ayırtmam gerekmiyormuş; salonun yarısı boştu.",
+        "visual": [
+          "seat reserved",
+          "unnecessary action",
+          "need not have reserved"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The sealed envelope is empty. The documents must have been removed.” Must have burada ne yapıyor?",
+        "answer": "Eldeki duruma dayanarak geçmişe ilişkin güçlü çıkarım yapıyor.",
+        "wrong": [
+          "Belgeleri gelecekte çıkarma izni veriyor.",
+          "Belgeleri çıkarmamayı yasaklıyor.",
+          "Geçmişte hiçbir şey olmadığını kanıtlıyor."
+        ],
+        "explanation": "Must have been removed mevcut kanıttan çıkarımdır; emir veya mutlak kanıt değildir."
+      },
+      {
+        "stem": "“I am not sure where the cable is. I ___ it in the lab.” Kesinlik iddiası taşımayan geçmiş olasılık için hangisi uygundur?",
+        "answer": "might have left",
+        "wrong": [
+          "must leave",
+          "cannot have left",
+          "should leaving"
+        ],
+        "explanation": "Might have left geçmişte mümkün görülen bir açıklamadır; konuşan emin değildir."
+      },
+      {
+        "stem": "Kamera kaydı Mira’nın hiç binaya girmediğini gösteriyor. “She ___ the document inside the building.” İmkânsızlık çıkarımı hangisi?",
+        "answer": "cannot have signed",
+        "wrong": [
+          "must sign",
+          "has to sign",
+          "must not signing"
+        ],
+        "explanation": "Cannot have signed bu kanıta göre geçmişte imzalamanın mümkün görülmediğini anlatır."
+      },
+      {
+        "stem": "“Visitors do not have to wear a badge on public open days.” Bu kural ne demektir?",
+        "answer": "Bu günlerde yaka kartı takmak zorunlu değildir.",
+        "wrong": [
+          "Bu günlerde yaka kartı takmak yasaktır.",
+          "Tüm ziyaretçiler yaka kartı takmak zorundadır.",
+          "Yalnız çalışanlar binaya girebilir."
+        ],
+        "explanation": "Do not have to yükümlülük olmadığını belirtir; yasak anlamına gelmez."
+      },
+      {
+        "stem": "“I need not have paid for delivery; collection was free.” Hangi bilgi cümleden çıkar?",
+        "answer": "Teslimat ücreti ödendi, ancak buna gerek yoktu.",
+        "wrong": [
+          "Teslimat ücreti hiç ödenmedi.",
+          "Ücretsiz teslimat için gelecek ay ödeme gerekir.",
+          "Ücretin ödenip ödenmediği dilbilgisel olarak belirtilmiyor."
+        ],
+        "explanation": "Need not have paid yapılan ödemenin gereksiz olduğunu ifade eder."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "British Council · Permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "number": 6,
+    "title": "Relative clauses: hangi bilgi gerekli?",
+    "sourceTitle": "British Council · Relative pronouns and relative clauses",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+    "cefrRationale": "B2: tanımlayan ve ekleyen bilgiyi, zamirin görevini ve noktalamanın anlam etkisini birlikte yorumlama.",
+    "cards": [
+      {
+        "title": "Hangi üyelerden söz ediyoruz?",
+        "rule": "Tanımlayıcı ilgi cümlesi hangi kişi veya nesnelerin kastedildiğini sınırlar. Virgülsüz ifade bütün gruba genellenmez.",
+        "example": "Members who submitted a proposal can vote.",
+        "translation": "Öneri sunan üyeler oy kullanabilir.",
+        "visual": [
+          "all members",
+          "who submitted",
+          "eligible voters"
+        ]
+      },
+      {
+        "title": "Virgül bilgiyi ekler",
+        "rule": "Ek bilgi veren ilgi cümlesi virgülle ayrılır. Which nesneye ek bilgi getirir; bu yapıda that kullanma.",
+        "example": "The new scanner, which arrived yesterday, is already in use.",
+        "translation": "Dün gelen yeni tarayıcı şimdiden kullanılıyor.",
+        "visual": [
+          "the new scanner",
+          ", which arrived yesterday,",
+          "already in use"
+        ]
+      },
+      {
+        "title": "Zamir özne mi, nesne mi?",
+        "rule": "Tanımlayıcı ilgi cümlesinde nesne zamiri düşebilir; özne zamiri aynı şekilde düşürülemez. Önce yan cümlenin öznesini bul.",
+        "example": "The article we discussed has been corrected.",
+        "translation": "Tartıştığımız makale düzeltildi.",
+        "visual": [
+          "article: object",
+          "we: subject",
+          "discussed the article"
+        ]
+      },
+      {
+        "title": "Whose yalnız kişiler için değil",
+        "rule": "Whose ardından isim gelir ve sahiplik ilişkisi kurar. Kişilere ek olarak kurum veya nesnelerle de kullanılabilir.",
+        "example": "We chose a journal whose articles are openly available.",
+        "translation": "Makaleleri açık erişimli bir dergi seçtik.",
+        "visual": [
+          "a journal",
+          "whose articles",
+          "openly available"
+        ]
+      },
+      {
+        "title": "Edat öne gelirse",
+        "rule": "Daha resmî ilgi cümlesinde edat zamirin önüne gelebilir. Kişiler için whom, nesneler için which kullanılır; bu konumda that gelmez.",
+        "example": "The fund to which we applied supports local research.",
+        "translation": "Başvurduğumuz fon yerel araştırmayı destekliyor.",
+        "visual": [
+          "apply to the fund",
+          "to which",
+          "we applied"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“Students who completed the safety course may enter the lab.” Metin hangi öğrencilere izin veriyor?",
+        "answer": "Güvenlik kursunu tamamlayan öğrencilere.",
+        "wrong": [
+          "Bütün öğrencilere koşulsuz.",
+          "Kursu tamamlamayan öğrencilere.",
+          "Yalnız kurs öğretmenlerine."
+        ],
+        "explanation": "Virgülsüz who completed bölümü izin verilen öğrenci grubunu sınırlar."
+      },
+      {
+        "stem": "“The telescope, ___ was installed last year, needs servicing.” Ek bilgi veren doğru zamir hangisidir?",
+        "answer": "which",
+        "wrong": [
+          "that",
+          "what",
+          "whose"
+        ],
+        "explanation": "Virgüllü ek bilgi yapısında nesne için which kullanılır; that uygun değildir."
+      },
+      {
+        "stem": "Hangi cümlede tanımlayıcı ilgi zamiri nesne olduğu için doğru biçimde düşürülmüştür?",
+        "answer": "The proposal we approved is online.",
+        "wrong": [
+          "The engineer designed the device is here.",
+          "The map shows the route is missing.",
+          "The student won the prize is absent."
+        ],
+        "explanation": "İlk cümlede we approved the proposal vardır; proposal nesnedir. The map shows ... içindeki düşebilen that ise ilgi zamiri değil, içerik cümlesi bağlayıcısıdır. Diğer iki seçenekte özne ilgi zamiri eksiktir."
+      },
+      {
+        "stem": "“The charity ___ website explains the process answered my email.” Sahipliği doğru gösteren seçenek hangisi?",
+        "answer": "whose",
+        "wrong": [
+          "which",
+          "whom",
+          "who"
+        ],
+        "explanation": "Website isimdir; charity ile sahiplik ilişkisini whose kurar."
+      },
+      {
+        "stem": "“The committee to ___ I submitted the appeal will meet tomorrow.” Resmî edat + ilgi zamiri yapısını tamamla.",
+        "answer": "which",
+        "wrong": [
+          "that",
+          "what",
+          "whose"
+        ],
+        "explanation": "To öne alındığında kurum için which gelir; that edattan sonra kullanılamaz."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "B2",
+    "number": 7,
+    "title": "Phrasal verbs: sözcük değil bağlam",
+    "sourceTitle": "British Council · Phrasal verbs",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+    "cefrRationale": "B2: birden çok sözcüklü fiilin nesne sırasını ve proje/iletişim bağlamındaki anlamını birlikte kullanma.",
+    "cards": [
+      {
+        "title": "Zamir araya girer",
+        "rule": "Ayrılabilen phrasal verb nesnesi it gibi bir zamirse fiille parçacık arasına gelir. İsim nesnesindeki iki sıra zamirde mümkün değildir.",
+        "example": "The offer was unsuitable, so I turned it down.",
+        "translation": "Teklif uygun değildi; bu yüzden reddettim.",
+        "visual": [
+          "turn",
+          "it",
+          "down"
+        ]
+      },
+      {
+        "title": "Put off: zamanı ileri taşı",
+        "rule": "Put off bir işi ertelemek anlamına gelebilir. Bağlama bak; birini bir şeyden soğutmak gibi başka anlamları da vardır.",
+        "example": "They put off the launch until the tests were complete.",
+        "translation": "Testler bitene kadar açılışı ertelediler.",
+        "visual": [
+          "planned launch",
+          "put off",
+          "later launch"
+        ]
+      },
+      {
+        "title": "Carry out: planı uygula",
+        "rule": "Carry out bir araştırma, görev veya işlemi gerçekleştirmektir. Fiziksel olarak dışarı taşımak anlamını her bağlama yükleme.",
+        "example": "The team carried out a survey of evening commuters.",
+        "translation": "Ekip akşam yolcularına yönelik anket yaptı.",
+        "visual": [
+          "survey plan",
+          "carry out",
+          "collected responses"
+        ]
+      },
+      {
+        "title": "Come up with bir bütün",
+        "rule": "Come up with bir fikir veya çözüm üretmektir. Nesne bütün yapının ardından gelir; zamiri parçaların arasına koyma.",
+        "example": "Can you come up with a cheaper alternative?",
+        "translation": "Daha ucuz bir seçenek üretebilir misin?",
+        "visual": [
+          "a problem",
+          "come up with",
+          "an alternative"
+        ]
+      },
+      {
+        "title": "Run out of: stok sona erer",
+        "rule": "Run out of eldeki bir şeyin tükenmesini anlatır. Stok adı of sonrasında gelir; çözüm üretmek veya iptal etmekle karıştırma.",
+        "example": "We ran out of labels before the final box.",
+        "translation": "Son kutuya gelmeden etiketlerimiz tükendi.",
+        "visual": [
+          "labels available",
+          "run out of",
+          "no labels left"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“This invitation does not fit my schedule. I need to ___.” It zamiriyle doğru sıra hangisidir?",
+        "answer": "turn it down",
+        "wrong": [
+          "turn down it",
+          "turn it to down",
+          "down turn it"
+        ],
+        "explanation": "Ayrılabilen turn down zamir nesnesini araya alır: turn it down."
+      },
+      {
+        "stem": "“The outdoor screening was put off until Saturday because of the storm.” Ne oldu?",
+        "answer": "Gösterim daha sonraki bir güne ertelendi.",
+        "wrong": [
+          "Gösterim kalıcı olarak yasaklandı.",
+          "Film fırtına yüzünden yeniden çekildi.",
+          "Gösterim daha erken başladı."
+        ],
+        "explanation": "Put off until Saturday gösterimin cumartesiye ertelendiğini belirtir."
+      },
+      {
+        "stem": "“An independent team will carry out the inspection.” Hangi ifade anlamı korur?",
+        "answer": "An independent team will perform the inspection.",
+        "wrong": [
+          "An independent team will cancel the inspection.",
+          "An independent team will forget the inspection.",
+          "An independent team will hide the inspection."
+        ],
+        "explanation": "Carry out bu bağlamda denetimi gerçekleştirmektir."
+      },
+      {
+        "stem": "“We need an original solution.” Hangi devam cümlesi doğru ve doğaldır?",
+        "answer": "Let us come up with one.",
+        "wrong": [
+          "Let us come one up with.",
+          "Let us come up one with.",
+          "Let us come with up one."
+        ],
+        "explanation": "Üç parçalı come up with ayrılmaz; one yapının sonuna gelir."
+      },
+      {
+        "stem": "“We ran out of printer ink halfway through the booklet.” Baskı neden durdu?",
+        "answer": "Yazıcı mürekkebi tükendi.",
+        "wrong": [
+          "Kitapçığın konusu değişti.",
+          "Yazıcıyı başka yere taşıdılar.",
+          "Mürekkep henüz satın alınmamış diye kesin bilgi verildi."
+        ],
+        "explanation": "Run out of ink eldeki mürekkebin tükendiğini söyler; satın alma geçmişini belirtmez."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "B2",
+    "number": 8,
+    "title": "İş ve öğrenmede doğal collocation",
+    "sourceTitle": "Cambridge · Collocation",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+    "cefrRationale": "B2: ayrıntılı görev ve proje bağlamlarında sık kullanılan sözcük birlikteliklerini doğal ve doğru seçme.",
+    "cards": [
+      {
+        "title": "Sorumluluk alınır",
+        "rule": "Take responsibility for bir işin sorumluluğunu üstlenmektir. Fiili Türkçeden kelimesi kelimesine çevirmek doğal birlikteliği bozabilir.",
+        "example": "The coordinator took responsibility for the missing records.",
+        "translation": "Koordinatör eksik kayıtların sorumluluğunu üstlendi.",
+        "visual": [
+          "take",
+          "responsibility",
+          "for the records"
+        ]
+      },
+      {
+        "title": "Son tarihe yetişmek",
+        "rule": "Meet a deadline işi belirlenen son tarihe kadar bitirmektir. Miss a deadline ise bu tarihe yetişememeyi anlatır.",
+        "example": "We revised the schedule to meet the submission deadline.",
+        "translation": "Teslim tarihine yetişmek için programı değiştirdik.",
+        "visual": [
+          "revised schedule",
+          "meet the deadline",
+          "submit on time"
+        ]
+      },
+      {
+        "title": "Çaba ile sonuç aynı değil",
+        "rule": "Make an effort çaba göstermektir; başarıyı tek başına garanti etmez. Cümlenin sonucunu ayrıca oku.",
+        "example": "He made an effort to clarify the diagram, but questions remained.",
+        "translation": "Şemayı açıklamaya çalıştı, fakat sorular sürdü.",
+        "visual": [
+          "make an effort",
+          "clarify",
+          "questions remain"
+        ]
+      },
+      {
+        "title": "Raise funds: kaynak toplamak",
+        "rule": "Raise funds bir amaç için para toplamaktır. Fund sözcüğünü tek başına ezberlemek yerine doğal fiil birlikteliğini öğren.",
+        "example": "The society raised funds to digitise the archive.",
+        "translation": "Dernek arşivi dijitalleştirmek için para topladı.",
+        "visual": [
+          "community support",
+          "raise funds",
+          "digitise archive"
+        ]
+      },
+      {
+        "title": "Reach an agreement: uzlaşı",
+        "rule": "Reach an agreement bir müzakerenin uzlaşıya varmasını anlatır. Agreement öncesinde ortak karara varma süreci bulunabilir.",
+        "example": "After two meetings, both groups reached an agreement.",
+        "translation": "İki toplantıdan sonra iki grup uzlaştı.",
+        "visual": [
+          "discussion",
+          "reach an agreement",
+          "shared decision"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The project leader agreed to ___ responsibility for the error.” Doğal birliktelik hangisidir?",
+        "answer": "take",
+        "wrong": [
+          "do",
+          "perform",
+          "manufacture"
+        ],
+        "explanation": "Sorumluluk üstlenmek take responsibility ile ifade edilir."
+      },
+      {
+        "stem": "“They submitted the design a day before it was due.” Hangi ifade anlamı korur?",
+        "answer": "They met the deadline.",
+        "wrong": [
+          "They missed the deadline.",
+          "They cancelled the deadline.",
+          "They postponed the submission until after the deadline."
+        ],
+        "explanation": "Son tarihten önce teslim etmek meet the deadline kapsamındadır."
+      },
+      {
+        "stem": "“She made an effort to explain the figures, but the audience remained confused.” Hangisi metinle uyumludur?",
+        "answer": "Çaba gösterildi, ancak açıklama dinleyicilerin anlamasını sağlamadı.",
+        "wrong": [
+          "Hiç açıklama yapılmadı.",
+          "Dinleyicilerin tümü kesin olarak ikna oldu.",
+          "Rakamlar açıklamadan önce değiştirildi."
+        ],
+        "explanation": "Make an effort çabadır; but sonrası beklenen sonucun gelmediğini belirtir."
+      },
+      {
+        "stem": "“The club hopes to ___ funds for new laboratory equipment.” Doğal fiil hangisidir?",
+        "answer": "raise",
+        "wrong": [
+          "rise",
+          "arise",
+          "grow up"
+        ],
+        "explanation": "Raise funds para toplamak için kullanılan geçişli birlikteliktir; rise nesne almaz."
+      },
+      {
+        "stem": "“The two publishers finally reached an agreement.” En doğru anlam hangisidir?",
+        "answer": "İki yayınevi sonunda uzlaşmaya vardı.",
+        "wrong": [
+          "İki yayınevi anlaşmayı kesin olarak ihlal etti.",
+          "İki yayınevi müzakereyi hiç başlatmadı.",
+          "Yayınevlerinden biri ötekini satın aldı."
+        ],
+        "explanation": "Reach an agreement uzlaşıya varmayı söyler; satın alma veya ihlal bilgisi vermez."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "B2",
+    "number": 9,
+    "title": "Yakın sözcükte bağlam karar verir",
+    "sourceTitle": "Cambridge · Easily confused words",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/easily-confused-words",
+    "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+    "cards": [
+      {
+        "title": "Affect fiil, effect burada isim",
+        "rule": "Affect etkilemek fiili; effect etki veya sonuç ismidir. Effect fiil de olabilir, fakat bu karttaki sıradan kullanım isimdir.",
+        "example": "Noise can affect concentration; its effects vary.",
+        "translation": "Gürültü dikkati etkileyebilir; etkileri değişir.",
+        "visual": [
+          "noise",
+          "affect: verb",
+          "effects: noun"
+        ]
+      },
+      {
+        "title": "Economic ile economical farklı",
+        "rule": "Economic ekonomiyle ilişkili demektir; economical ise az kaynak harcayan veya tasarruflu anlamına gelir. Konu ile verimliliği ayır.",
+        "example": "The economic report recommends a more economical heating system.",
+        "translation": "Ekonomi raporu daha tasarruflu bir ısıtma sistemi öneriyor.",
+        "visual": [
+          "economic report",
+          "economy topic",
+          "economical heating"
+        ]
+      },
+      {
+        "title": "Sensible, sensitive demek değil",
+        "rule": "Sensible makul ve sağduyulu; sensitive ise duyarlı veya kolay etkilenen anlamındadır. Aynı Türkçe çağrışım doğru seçimi sağlamaz.",
+        "example": "A sensible policy protects sensitive personal information.",
+        "translation": "Makul bir politika hassas kişisel bilgileri korur.",
+        "visual": [
+          "sensible policy",
+          "good judgement",
+          "sensitive data"
+        ]
+      },
+      {
+        "title": "Önlemek mi, korumak mı?",
+        "rule": "Prevent bir olayın gerçekleşmesini engeller; preserve var olan bir şeyi korur. Prevent someone from + -ing yapısını ayrıca tanı.",
+        "example": "The cover preserves the manuscript and prevents dust from reaching it.",
+        "translation": "Kapak el yazmasını korur ve tozu engeller.",
+        "visual": [
+          "preserve manuscript",
+          "protect what exists",
+          "prevent damage"
+        ]
+      },
+      {
+        "title": "Sayılabilir mi, miktar mı?",
+        "rule": "Fewer sayılabilen çoğul isimlerle, less ise sayılamayan miktarla kullanılır. Daha az veri derken data kullanımındaki bağlamı gözet; açık örneklerle başla.",
+        "example": "The revised form has fewer questions and takes less time.",
+        "translation": "Yeni formda daha az soru var ve daha az zaman alıyor.",
+        "visual": [
+          "fewer questions",
+          "countable items",
+          "less time"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The new timetable may ___ attendance; we will measure its ___ next month.” Buradaki fiil ve isim hangileridir?",
+        "answer": "affect / effect",
+        "wrong": [
+          "effect / affect",
+          "affection / effective",
+          "effective / affect"
+        ],
+        "explanation": "May ardından affect fiili; its ardından bu anlamda effect ismi gelir."
+      },
+      {
+        "stem": "“This heater uses less electricity than the old one.” Hangi sıfat bu özelliği doğrudan anlatır?",
+        "answer": "economical",
+        "wrong": [
+          "economic",
+          "economics",
+          "economy"
+        ],
+        "explanation": "Az enerjiyle çalışması tasarrufluluk, yani economical özelliğidir."
+      },
+      {
+        "stem": "“Given the risk of ice, postponing the trip was a ___ decision.” Makul ve sağduyulu anlamını veren sıfat hangisi?",
+        "answer": "sensible",
+        "wrong": [
+          "sensitive",
+          "sensory",
+          "senseless"
+        ],
+        "explanation": "Sensible iyi muhakemeye dayalı makul kararı niteler; sensitive duyarlılıktır."
+      },
+      {
+        "stem": "“The case prevents moisture from reaching the instrument.” Cümlenin anlamı hangisidir?",
+        "answer": "Kutu nemin alete ulaşmasını engeller.",
+        "wrong": [
+          "Kutu nemin alete ulaşmasını hızlandırır.",
+          "Kutu nemin geçmişte ulaştığını doğrular.",
+          "Kutu aletin kullanılmasını zorunlu kılar."
+        ],
+        "explanation": "Prevent ... from reaching ulaşmayı önlemek anlamındadır."
+      },
+      {
+        "stem": "“The new process requires ___ steps and produces ___ waste.” Standart yazı dilinde doğru çift hangisi?",
+        "answer": "fewer / less",
+        "wrong": [
+          "less / fewer",
+          "few / fewer",
+          "fewer / fewer"
+        ],
+        "explanation": "Steps sayılabilen çoğul isimdir; waste bu bağlamda sayılamayan miktardır."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "B2",
+    "number": 10,
+    "title": "Okumada kanıt, amaç ve gönderim",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume",
+    "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: açıkça işaretlenen savı ve karşıtlığı izleme, bağlamdan sınırlı çıkarım yapma ve gönderimleri çözme; okuma ve ipucu kullanma ölçekleri.",
+    "cards": [
+      {
+        "title": "Her doğru bilgi ana fikir değil",
+        "rule": "Ana fikir, metnin ayrıntılarını bir arada açıklayan yargıdır. Tek örneği bütün metnin amacı sanma; tekrar eden ilişkiyi izle.",
+        "example": "The plan saves water, but maintenance remains expensive.",
+        "translation": "Plan su kazandırıyor; bakım ise hâlâ pahalı.",
+        "visual": [
+          "water saved",
+          "MAIN POINT",
+          "maintenance cost"
+        ]
+      },
+      {
+        "title": "Çıkarımı kanıta bağla",
+        "rule": "Çıkarım metinde aynen yazmayabilir; yine de dayanağı olmalı. Olası bir ayrıntıyı kesin gerçekleşmiş olay gibi seçme.",
+        "example": "Bookings doubled after opening hours were extended.",
+        "translation": "Açılış saatleri uzatıldıktan sonra rezervasyonlar ikiye katlandı.",
+        "visual": [
+          "longer hours",
+          "more bookings",
+          "cause not proved"
+        ]
+      },
+      {
+        "title": "This hangi fikre dönüyor?",
+        "rule": "This bazen tek bir isme değil önceki cümlenin tamamındaki duruma gönderir. Bağlantıyı çevredeki fiil ve sonuçtan bul.",
+        "example": "Several buses were cancelled. This delayed the visit.",
+        "translation": "Birçok otobüs iptal edildi. Bu durum ziyareti geciktirdi.",
+        "visual": [
+          "bus cancellations",
+          "THIS",
+          "delayed visit"
+        ]
+      },
+      {
+        "title": "Örneğin görevi nedir?",
+        "rule": "Bir örnek, yazarın genel savını destekleyebilir. Örnekteki nesneyi değil o örneğin neyi gösterdiğini sorgula.",
+        "example": "Even a small café reused its rainwater, showing the scheme was scalable.",
+        "translation": "Küçük kafe örneği uygulamanın ölçeklenebildiğini gösteriyor.",
+        "visual": [
+          "general claim",
+          "café example",
+          "supports the claim"
+        ]
+      },
+      {
+        "title": "But sonrası neden önemli?",
+        "rule": "But veya yet, ilk bölümün doğurduğu beklentiyi sınırlayabilir. Sadece ilk cümleye dayanarak yazarın tutumunu kesinleştirme.",
+        "example": "The device is affordable, yet replacing its parts is costly.",
+        "translation": "Cihaz uygun fiyatlı; parçalarını değiştirmek ise pahalı.",
+        "visual": [
+          "affordable device",
+          "YET",
+          "costly replacement"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“A college moved its writing workshops online. More students attended, but tutors found it harder to give individual feedback.” En iyi özet hangisidir?",
+        "answer": "Katılım arttı; kişiye özel geri bildirim zorlaştı.",
+        "wrong": [
+          "Çevrimiçi atölyeler her bakımdan başarısız oldu.",
+          "Öğretmenler artık geri bildirim vermiyor.",
+          "Katılım azaldı ve dersler iptal edildi."
+        ],
+        "explanation": "Özet iki açık bulguyu korur; tamamen başarı veya başarısızlık iddiası eklemez."
+      },
+      {
+        "stem": "“The museum extended its Friday opening hours. Evening visits rose, although daytime visits stayed similar.” Metnin desteklediği çıkarım hangisidir?",
+        "answer": "Ek saatler, akşam ziyaretlerinin artmasıyla birlikte görülüyor.",
+        "wrong": [
+          "Ziyaretçilerin hepsi gündüz gelmeyi bıraktı.",
+          "Bilet fiyatları düştüğü için ziyaretler arttı.",
+          "Müze yalnız cuma günleri açıktır."
+        ],
+        "explanation": "Akşam artışı açıkça belirtilir; fiyat veya kesin nedensellik kanıtı yoktur."
+      },
+      {
+        "stem": "“The supplier sent the wrong parts. This forced the workshop to suspend repairs.” This neye gönderir?",
+        "answer": "Yanlış parçaların gönderilmesine.",
+        "wrong": [
+          "Tamirlerin önceden bitirilmesine.",
+          "Atölyenin yeni işçi almasına.",
+          "Parçaların mutlaka ücretsiz olmasına."
+        ],
+        "explanation": "This önceki cümlede anlatılan durumu, yani yanlış parça gönderimini kapsar."
+      },
+      {
+        "stem": "“Shared equipment can reduce waste. For instance, three departments now use one rarely needed scanner.” Tarayıcı örneğinin işlevi nedir?",
+        "answer": "Ortak kullanımın kaynak israfını azaltabileceğini somutlaştırmak.",
+        "wrong": [
+          "Her bölümün ayrı tarayıcı almasını önermek.",
+          "Tarayıcının teknik arızasını açıklamak.",
+          "Üç bölümün kapandığını duyurmak."
+        ],
+        "explanation": "For instance önceki genel yargıya somut destek getirir."
+      },
+      {
+        "stem": "“The new bus route is faster, but it stops too far from the hospital for some patients.” Yazarın değerlendirmesi hangisidir?",
+        "answer": "Hız avantajı var; erişim açısından bir sınırlama sürüyor.",
+        "wrong": [
+          "Rota bütün hastalar için kusursuz.",
+          "Otobüs eskisinden her zaman yavaş.",
+          "Hastane taşınmalıdır."
+        ],
+        "explanation": "But hız avantajını iptal etmeden erişimdeki sorunu ekler; son seçenek metinde yoktur."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 1,
+    "title": "Akademik collocation ile hassas anlatım",
+    "sourceTitle": "Cambridge · Collocation",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
+    "cefrRationale": "C1: soyut savlarda yerleşik birliktelikleri ve iddianın gücünü hassas seçme; geniş kelime dağarcığı ve önerme hassasiyeti.",
+    "cards": [
+      {
+        "title": "Tehdit oluşturmak",
+        "rule": "Pose a threat bir risk oluşturmayı anlatır; tehdit edilen şey to ile eklenebilir. Sözcük birlikteliğini savın kapsamıyla birlikte öğren.",
+        "example": "Unverified claims pose a threat to public trust.",
+        "translation": "Doğrulanmamış iddialar toplumsal güvene tehdit oluşturur.",
+        "visual": [
+          "unverified claims",
+          "pose a threat to",
+          "public trust"
+        ]
+      },
+      {
+        "title": "Bir ayrımı görünür kıl",
+        "rule": "Draw a distinction between iki kavramın farkını açıkça ortaya koyar. Ayrım yapmak, taraflardan birini bütünüyle reddetmek değildir.",
+        "example": "The review draws a distinction between access and meaningful participation.",
+        "translation": "İnceleme erişimle anlamlı katılımı birbirinden ayırıyor.",
+        "visual": [
+          "access",
+          "draw a distinction",
+          "participation"
+        ]
+      },
+      {
+        "title": "Güçlü kanıt, mutlak kanıt değil",
+        "rule": "Compelling evidence ikna edici güçlü kanıttır. Bu niteleme bir çalışmanın bütün sınırlılıklarını otomatik olarak kaldırmaz.",
+        "example": "The records provide compelling evidence of repeated delays.",
+        "translation": "Kayıtlar yinelenen gecikmelere güçlü kanıt sunuyor.",
+        "visual": [
+          "records",
+          "compelling evidence",
+          "repeated delays"
+        ]
+      },
+      {
+        "title": "Sonuçların erişimi genişse",
+        "rule": "Far-reaching implications bir kararın geniş ve önemli sonuçlarına işaret eder. Yakın zamanda olması değil etkisinin kapsamı vurgulanır.",
+        "example": "Changing the funding rule has far-reaching implications for small institutes.",
+        "translation": "Fon kuralını değiştirmek küçük kurumları geniş ölçüde etkiler.",
+        "visual": [
+          "funding rule",
+          "far-reaching",
+          "many institutes"
+        ]
+      },
+      {
+        "title": "Geçici sonuç bildirmek",
+        "rule": "Tentative conclusion henüz kesinleşmemiş, yeniden değerlendirilebilecek sonuçtur. Temkinli niteleme, hiç kanıt olmadığı demek değildir.",
+        "example": "Our tentative conclusion must be checked against a larger sample.",
+        "translation": "Geçici sonucumuz daha büyük örneklemle sınanmalı.",
+        "visual": [
+          "initial evidence",
+          "tentative conclusion",
+          "further checking"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The audit warns that inconsistent labels ___ a threat to accurate comparisons.” Doğal collocation hangisidir?",
+        "answer": "pose",
+        "wrong": [
+          "perform",
+          "manufacture",
+          "undertake"
+        ],
+        "explanation": "Pose a threat tehdit oluşturmak için yerleşik birlikteliktir."
+      },
+      {
+        "stem": "“The author draws a distinction between availability and affordability.” Yazar ne yapıyor?",
+        "answer": "Bir hizmetin var olmasıyla bedelinin karşılanabilmesini ayırıyor.",
+        "wrong": [
+          "İki kavramı bütünüyle eş anlamlı ilan ediyor.",
+          "Hizmetin kaldırılmasını talep ediyor.",
+          "Her ücretli hizmetin erişilebilir olduğunu kanıtlıyor."
+        ],
+        "explanation": "Distinction iki kavram arasındaki farkı ortaya koyar; ayrı bir politika önerisi eklenmez."
+      },
+      {
+        "stem": "“The logs offer compelling evidence of unauthorised access, although the responsible person remains unknown.” Hangi yorum tutarlıdır?",
+        "answer": "Erişim için güçlü kanıt var; failin kimliği yine de belirsiz.",
+        "wrong": [
+          "Failin kimliği kesinleşmiş.",
+          "Yetkisiz erişimin olmadığı kanıtlanmış.",
+          "Compelling sözcüğü bütün belirsizlikleri kaldırıyor."
+        ],
+        "explanation": "Güçlü kanıt olayla ilgilidir; although sonrası kimlik konusundaki sınırı açıklar."
+      },
+      {
+        "stem": "“The reform has far-reaching implications.” Far-reaching bu bağlamda neyi öne çıkarır?",
+        "answer": "Sonuçların kapsamının geniş olmasını.",
+        "wrong": [
+          "Sonuçların yalnız uzak bir ülkede görülmesini.",
+          "Kararın henüz alınmamış olmasını.",
+          "Sonuçların önemsiz olmasını."
+        ],
+        "explanation": "Far-reaching coğrafi uzaklık değil geniş etki alanı belirtir."
+      },
+      {
+        "stem": "“We offer a tentative conclusion pending independent replication.” Hangi yeniden ifade anlamı korur?",
+        "answer": "The conclusion is provisional until it is independently tested again.",
+        "wrong": [
+          "The conclusion is final and cannot be revised.",
+          "Independent testing has already disproved the conclusion.",
+          "There is no conclusion of any kind."
+        ],
+        "explanation": "Tentative geçici ve ihtiyatlıdır; pending doğrulamanın beklendiğini gösterir."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 2,
+    "title": "Register: aynı mesaj, uygun ton",
+    "sourceTitle": "Cambridge · Formal and informal language",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+    "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+    "cards": [
+      {
+        "title": "Talebi yumuşat, amacı koru",
+        "rule": "Resmî bir talepte dolaylı soru baskıyı azaltabilir. Uzun sözcük eklemek tek başına nezaket sağlamaz; alıcı ve bağlam belirleyicidir.",
+        "example": "Would you be able to clarify the eligibility criteria?",
+        "translation": "Başvuru koşullarını netleştirmeniz mümkün mü?",
+        "visual": [
+          "direct demand",
+          "polite request",
+          "clear purpose"
+        ]
+      },
+      {
+        "title": "Eleştiriyi kişiye yöneltme",
+        "rule": "Profesyonel eleştiri kişilik yerine somut sınırlamayı adlandırabilir. Temkinli dil sorunun önemini silmek zorunda değildir.",
+        "example": "The proposal would benefit from a clearer account of costs.",
+        "translation": "Öneride giderlerin daha açık anlatılması yararlı olur.",
+        "visual": [
+          "proposal",
+          "specific limitation",
+          "constructive revision"
+        ]
+      },
+      {
+        "title": "Reddetmek, küçümsemek değildir",
+        "rule": "Resmî bir ret kısa gerekçe ve uygun bir tonla verilebilir. Unable to bu bağlamda yetersizlikten çok talebi karşılayamamayı bildirir.",
+        "example": "We are unable to approve the request without supporting documents.",
+        "translation": "Destekleyici belgeler olmadan talebi onaylayamıyoruz.",
+        "visual": [
+          "request",
+          "documents missing",
+          "approval withheld"
+        ]
+      },
+      {
+        "title": "Samimi ifade her yere uymaz",
+        "rule": "Bir arkadaşla doğal olan kısa ifade resmî başvuruda fazla gündelik kalabilir. Register seçimi doğruluk hatasıyla aynı şey değildir.",
+        "example": "Could you send the revised file? replaces Send it over in a formal request.",
+        "translation": "Resmî talepte daha açık ve nazik ifade seçilir.",
+        "visual": [
+          "friends: send it over",
+          "relationship matters",
+          "formal: could you send"
+        ]
+      },
+      {
+        "title": "İddia ile kişisel saldırıyı ayır",
+        "rule": "I am not convinced by the evidence bir iddianın dayanağını sorgular. Konuşanın niyetine saldırmakla aynı değerlendirme değildir.",
+        "example": "I am not convinced that the evidence supports such a broad claim.",
+        "translation": "Kanıtın bu kadar geniş savı desteklediğine ikna olmadım.",
+        "visual": [
+          "broad claim",
+          "evaluate evidence",
+          "respectful disagreement"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Daha önce tanışmadığınız bir araştırmacıdan yöntem ayrıntısı isteyeceksiniz. Hangi ifade hem açık hem profesyonel tondadır?",
+        "answer": "Would you be able to clarify how the sample was selected?",
+        "wrong": [
+          "Tell me now. Your methods make no sense.",
+          "Hey, send stuff about your thing.",
+          "You must answer me immediately, no excuses."
+        ],
+        "explanation": "Dolaylı soru, açık bir yöntem talebini saygılı bir tonla birleştirir."
+      },
+      {
+        "stem": "Bir değerlendirme raporunda kişi yerine düzeltilebilir soruna odaklanan ifade hangisidir?",
+        "answer": "The analysis would benefit from a clearer explanation of the exclusions.",
+        "wrong": [
+          "The analyst is obviously incapable of thinking.",
+          "Anyone who wrote this must be lazy.",
+          "This is rubbish and the author knows nothing."
+        ],
+        "explanation": "İlk seçenek analizdeki somut eksikliği belirtir; kişiliğe saldırmaz."
+      },
+      {
+        "stem": "“We are unable to process the application until the required evidence is provided.” En doğru yorum hangisidir?",
+        "answer": "İşlem, istenen kanıt sunulana kadar yapılamayacak.",
+        "wrong": [
+          "Başvuru sahibi kalıcı olarak yasaklanmış.",
+          "Başvuru zaten onaylanmış.",
+          "Belgeler sunulsa da işlem asla yapılamaz."
+        ],
+        "explanation": "Until geçici koşulu açıklar; kalıcı ret veya onay anlamı eklenmez."
+      },
+      {
+        "stem": "“Send it over when you can” yakın bir ekip arkadaşına uygunken resmî ilk yazışmada değiştirilmesi isteniyor. En doğru gerekçe hangisidir?",
+        "answer": "İfade dilbilgisel olabilir; ilişkiye göre daha açık ve resmî ton tercih edilir.",
+        "wrong": [
+          "İngilizcede send fiili hiçbir zaman kullanılamaz.",
+          "Gündelik ifadelerin tamamı yanlış İngilizcedir.",
+          "Resmî mesajlar mutlaka edilgen olmak zorundadır."
+        ],
+        "explanation": "Register uygunluğu, dilbilgisel doğruluktan ayrı bir seçimdir."
+      },
+      {
+        "stem": "“I remain unconvinced by the causal claim, although the descriptive findings are useful.” Hangi yorum yazarın tonunu korur?",
+        "answer": "Betimsel bulguları kabul ederken nedensellik savını sorguluyor.",
+        "wrong": [
+          "Araştırmacıların dürüst olmadığını açıkça ilan ediyor.",
+          "Çalışmadaki bütün bulguları değersiz sayıyor.",
+          "Nedenselliği koşulsuz onaylıyor."
+        ],
+        "explanation": "Eleştirinin hedefi nedensellik iddiasıdır; although yararlı kısmı ayrıca teslim eder."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 3,
+    "title": "Nüans: inanılır, mümkün, söylenen",
+    "sourceTitle": "Cambridge Dictionary · Word meanings in context",
+    "source": "https://dictionary.cambridge.org/dictionary/english/plausible",
+    "cefrRationale": "C1: yakın sözcüklerde anlam inceliklerini ve bağlama bağlı çıkarımı çözme; kelime kontrolü ve hassas ifade.",
+    "cards": [
+      {
+        "title": "Plausible henüz kanıtlanmış değil",
+        "rule": "Plausible bir açıklamanın akla yatkın görünmesidir; doğru olduğunun kanıtlanması değildir. Görünürdeki inandırıcılıkla doğruluğu ayır.",
+        "example": "The explanation is plausible, but the records do not confirm it.",
+        "translation": "Açıklama akla yatkın, fakat kayıtlar doğrulamıyor.",
+        "visual": [
+          "plausible account",
+          "could be true",
+          "not confirmed"
+        ]
+      },
+      {
+        "title": "Feasible: uygulanabilirlik sorusu",
+        "rule": "Feasible bir planın mevcut koşullarda yapılabilirliğini anlatır. Bir hikâyenin inandırıcı olmasıyla projenin kaynaklara sığması farklı değerlendirmelerdir.",
+        "example": "The repair is technically feasible but financially unrealistic.",
+        "translation": "Onarım teknik olarak yapılabilir; mali açıdan gerçekçi değil.",
+        "visual": [
+          "technical feasibility",
+          "budget constraint",
+          "practical decision"
+        ]
+      },
+      {
+        "title": "İma eden kim, çıkaran kim?",
+        "rule": "Imply sözüyle dolaylı anlam vermektir; infer ise ipuçlarından anlam çıkarmaktır. Aynı iletişimde iki farklı bakış bulunur.",
+        "example": "The memo implies a delay; readers may infer that the launch will move.",
+        "translation": "Not gecikmeyi ima eder; okur açılışın erteleneceğini çıkarabilir.",
+        "visual": [
+          "writer implies",
+          "message clues",
+          "reader infers"
+        ]
+      },
+      {
+        "title": "Reluctant ile reticent aynı değil",
+        "rule": "Reluctant bir işi yapmaya isteksizliktir. Reticent ise duygu veya düşüncelerini açığa vurmada çekingenliği anlatır; her isteksizliğe uygulanmaz.",
+        "example": "The witness was reticent about the meeting but willing to attend.",
+        "translation": "Tanık toplantı konusunda az konuştu, ama katılmaya istekliydi.",
+        "visual": [
+          "reticent: little said",
+          "reluctant: unwilling",
+          "different attitudes"
+        ]
+      },
+      {
+        "title": "Küçük etki ne kadar küçük?",
+        "rule": "Negligible dikkate alınmayacak kadar küçük anlamını taşır; marginal yalnız küçük veya sınırlı bir farkı anlatabilir. Bağlamdaki ölçütü oku.",
+        "example": "The gain was marginal, not large enough to justify the cost.",
+        "translation": "Kazanç sınırlıydı; maliyeti haklı çıkaracak büyüklükte değildi.",
+        "visual": [
+          "small gain",
+          "decision threshold",
+          "cost not justified"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The account is plausible, though no independent evidence supports it yet.” Hangisi metnin sınırlarını korur?",
+        "answer": "The account seems believable but remains unverified.",
+        "wrong": [
+          "The account has been conclusively established.",
+          "The account has been proved impossible.",
+          "Independent evidence has already confirmed every detail."
+        ],
+        "explanation": "Plausible görünürde inandırıcıdır; though sonrası doğrulama sınırını korur."
+      },
+      {
+        "stem": "“The proposal is feasible within the existing budget.” Burada feasible hangi soruyu yanıtlıyor?",
+        "answer": "Plan mevcut kaynaklarla uygulanabilir mi?",
+        "wrong": [
+          "Planın yazarı ne kadar tanınmış?",
+          "Planın başlığı mecaz mı?",
+          "Plan geçmişte kimin tarafından eleştirilmiş?"
+        ],
+        "explanation": "Feasible mevcut koşullarda gerçekleştirilebilirliği değerlendirir."
+      },
+      {
+        "stem": "“The report does not state that funding will end, but that is what several readers inferred.” Hangisi doğrudur?",
+        "answer": "Bazı okurlar, açıkça yazılmayan bir sonuç çıkarmış.",
+        "wrong": [
+          "Rapor fonun biteceğini kelimesi kelimesine söylemiş.",
+          "Inferred, yazarların raporu yayımladığını belirtir.",
+          "Fonun kesin olarak bittiği kanıtlanmış."
+        ],
+        "explanation": "Infer okurun çıkarımını anlatır; çıkarımın mutlaka doğru olduğunu garanti etmez."
+      },
+      {
+        "stem": "“He was reticent about his role, though he readily agreed to help again.” Reticent burada ne demektir?",
+        "answer": "Kendi rolü hakkında pek açıklama yapmıyordu.",
+        "wrong": [
+          "Bir daha yardım etmeyi kesinlikle reddediyordu.",
+          "Rolü hakkında sürekli ayrıntılı konuşuyordu.",
+          "Yardım etmek için fiziksel olarak yetersizdi."
+        ],
+        "explanation": "Reticent açıklama yapma konusundaki çekingenliktir; yardım isteksizliği değildir."
+      },
+      {
+        "stem": "“The improvement was marginal; the committee judged it insufficient to justify replacement.” Hangi yorum desteklenir?",
+        "answer": "İyileşme sınırlıydı ve değiştirme için yeterli sayılmadı.",
+        "wrong": [
+          "Hiçbir ölçüm yapılmadı.",
+          "Komite çok büyük bir ilerleme saptadı.",
+          "Marginal her bağlamda tam sıfır demektir."
+        ],
+        "explanation": "Küçük iyileşme, karardaki yeterlilik eşiğine ulaşmamış; sıfır olduğu söylenmiyor."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 4,
+    "title": "Hedging: iddiayı kanıtına göre ayarla",
+    "sourceTitle": "Cambridge · Hedges",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+    "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+    "cards": [
+      {
+        "title": "Suggest, prove kadar güçlü değil",
+        "rule": "Evidence suggests bir yorumu desteklerken ihtiyat payı bırakır. Proves daha güçlü bir kanıt iddiasıdır; ikisini otomatik eşitleme.",
+        "example": "The pattern suggests a connection, rather than proving a cause.",
+        "translation": "Örüntü nedenselliği kanıtlamadan bir bağlantıyı düşündürüyor.",
+        "visual": [
+          "observed pattern",
+          "suggests",
+          "possible connection"
+        ]
+      },
+      {
+        "title": "Seem ile görünümü işaretle",
+        "rule": "Seem veya appear görünürdeki değerlendirmeyi belirtir. Bir gözlemden bütün koşullara geçerken bu ihtiyatı kaybetme.",
+        "example": "The revision appears to improve clarity in this sample.",
+        "translation": "Değişiklik bu örneklemde açıklığı artırıyor gibi görünüyor.",
+        "visual": [
+          "this sample",
+          "appears to",
+          "improve clarity"
+        ]
+      },
+      {
+        "title": "Tend to: eğilim, kural değil",
+        "rule": "Tend to bir eğilimi anlatır; her birey veya her olay için istisnasız sonuç bildirmez. Always ile aynı kesinlikte değildir.",
+        "example": "Shorter forms tend to receive more complete responses.",
+        "translation": "Kısa formlar daha eksiksiz yanıt alma eğilimindedir.",
+        "visual": [
+          "shorter forms",
+          "general tendency",
+          "exceptions possible"
+        ]
+      },
+      {
+        "title": "Kapsamı daralt, doğruluğu artır",
+        "rule": "In this sample veya under these conditions gibi sınırlayıcılar savın nerede geçerli olduğunu belirtir. Dar kapsam anlamsız sonuç demek değildir.",
+        "example": "Under these conditions, the method may reduce error.",
+        "translation": "Bu koşullarda yöntem hatayı azaltabilir.",
+        "visual": [
+          "these conditions",
+          "may reduce",
+          "error"
+        ]
+      },
+      {
+        "title": "Birlikte değişmek, neden olmak değil",
+        "rule": "Associated with birlikte değişim ilişkisi bildirir. Başka kanıt yokken causes ile değiştirmen iddiayı gereğinden fazla güçlendirir.",
+        "example": "Longer study time was associated with higher scores in the survey.",
+        "translation": "Ankette çalışma süresiyle yüksek puan birlikte görülüyordu.",
+        "visual": [
+          "study time",
+          "association",
+          "scores; cause uncertain"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The findings suggest a link, but the sample is too small for a firm conclusion.” Hangisi uygun yeniden ifadedir?",
+        "answer": "The data point towards a connection without establishing it conclusively.",
+        "wrong": [
+          "The findings prove a universal law.",
+          "The researchers found no information at all.",
+          "The small sample guarantees that the link is false."
+        ],
+        "explanation": "Suggest destekleyici fakat kesin olmayan yönü belirtir; küçük örneklem mutlak ret de değildir."
+      },
+      {
+        "stem": "Yalnız bir pilot grupta iyileşme görüldü. Hangi ifade kanıtın kapsamına en uygundur?",
+        "answer": "The revision appears to help this pilot group.",
+        "wrong": [
+          "The revision will help every learner in every setting.",
+          "The revision can never fail.",
+          "The revision has eliminated all learning difficulties."
+        ],
+        "explanation": "Appears ve this pilot group gözlem ile genelleme arasındaki sınırı korur."
+      },
+      {
+        "stem": "“Participants tend to revise their estimates after discussion.” Cümle neye izin verir?",
+        "answer": "Bazı katılımcıların tahminini değiştirmemiş olmasına.",
+        "wrong": [
+          "Hiçbir katılımcının tahminini değiştirmemiş olmasının kesinleşmesine.",
+          "Bütün katılımcıların her zaman aynı sayıyı seçmesine.",
+          "Tend to ifadesinin istisnasız bir kural olmasına."
+        ],
+        "explanation": "Tend to eğilimdir; tek tek bütün katılımcılar için zorunlu sonuç değildir."
+      },
+      {
+        "stem": "“Under the tested conditions, the coating may slow corrosion.” Hangi değişiklik iddiayı gerekçesiz biçimde güçlendirir?",
+        "answer": "The coating always prevents corrosion in all environments.",
+        "wrong": [
+          "The coating might slow corrosion under these conditions.",
+          "The tests suggest a possible benefit in this setting.",
+          "The result may not generalise beyond the tested conditions."
+        ],
+        "explanation": "Always ve all environments koşullu olasılığı evrensel kesinliğe çevirir; prevent ayrıca slow’dan güçlüdür."
+      },
+      {
+        "stem": "“Frequent library use was associated with higher grades; family background was not controlled.” En savunulabilir yorum hangisi?",
+        "answer": "İlişki gözlendi; bu bulgu tek başına nedenselliği kurmaz.",
+        "wrong": [
+          "Kütüphane kullanımı notları kesinlikle yükseltir.",
+          "Aile geçmişinin etkisiz olduğu kanıtlandı.",
+          "Notlarla kullanım arasında hiçbir ilişki yok."
+        ],
+        "explanation": "Associated with ilişki bildirir; kontrol edilmeyen başka etkenler varken nedensellik ileri sürülmez."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 5,
+    "title": "Inversion: vurgu ve resmî koşul",
+    "sourceTitle": "British Council · Inversion and conditionals",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+    "cefrRationale": "C1: biçimsel vurguyu ve varsayımın zamanını koruyarak karmaşık yapıyı yeniden ifade etme; dilbilgisel doğruluk ve register kontrolü.",
+    "cards": [
+      {
+        "title": "Only after, ana cümleyi etkiler",
+        "rule": "Only after başlangıca alındığında ana cümlenin yardımcı fiili öznenin önüne gelir. After yan cümlesini ayrıca soru sırasına çevirme.",
+        "example": "Only after the audit ended did the board release the report.",
+        "translation": "Kurul raporu ancak denetim bittikten sonra yayımladı.",
+        "visual": [
+          "after audit ended",
+          "did the board",
+          "release the report"
+        ]
+      },
+      {
+        "title": "Not until ile gecikmiş başlangıç",
+        "rule": "Not until baştaysa devrik sıra ana cümlede kurulur. Olumsuz öge zaman sınırını vurgular; olayın hiç olmadığını söylemez.",
+        "example": "Not until the final round did the pattern become clear.",
+        "translation": "Örüntü ancak son turda belirginleşti.",
+        "visual": [
+          "until final round",
+          "did the pattern",
+          "become clear"
+        ]
+      },
+      {
+        "title": "Had ile geçmiş alternatif",
+        "rule": "Had + özne + V3, if içermeyen resmî üçüncü koşul olabilir. Geçmişe karşıt anlamı would have + V3 ile koru.",
+        "example": "Had we received the warning, we would have changed the route.",
+        "translation": "Uyarıyı alsaydık rotayı değiştirirdik.",
+        "visual": [
+          "warning not received",
+          "Had we received",
+          "alternative past route"
+        ]
+      },
+      {
+        "title": "Were ile varsayımsal plan",
+        "rule": "Were + özne + to + fiil, olasılığı düşük veya varsayımsal durum için resmî koşul kurabilir. Gerçekleşmiş olay ilan etmez.",
+        "example": "Were the archive to close, researchers would lose access.",
+        "translation": "Arşiv kapanacak olsa araştırmacılar erişimi kaybederdi.",
+        "visual": [
+          "hypothetical closure",
+          "Were ... to close",
+          "would lose access"
+        ]
+      },
+      {
+        "title": "Should ile resmî ihtimal",
+        "rule": "Should + özne + yalın fiil, resmî bir olası koşul sunar. Buradaki should öğüt vermek zorunda değildir.",
+        "example": "Should any questions arise, please contact the coordinator.",
+        "translation": "Sorular ortaya çıkarsa koordinatöre başvurun.",
+        "visual": [
+          "possible questions",
+          "Should ... arise",
+          "contact coordinator"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“Only after the files had been verified ___ publish the archive.” Doğru ana cümle sırası hangisi?",
+        "answer": "did the curator",
+        "wrong": [
+          "the curator did",
+          "had the curator to",
+          "the curator was to did"
+        ],
+        "explanation": "Only after ile başlayan yapı ana cümlede yardımcı-özne sırasını gerektirir: did the curator publish."
+      },
+      {
+        "stem": "“Not until the second trial did the device operate reliably.” Hangi yorum doğrudur?",
+        "answer": "Cihazın güvenilir çalışması ancak ikinci denemede gerçekleşti.",
+        "wrong": [
+          "Cihaz ikinci denemede de hiç çalışmadı.",
+          "İlk denemenin kusursuz olduğu açıkça söyleniyor.",
+          "İkinci deneme gelecekte yapılacak."
+        ],
+        "explanation": "Not until zaman sınırını vurgular; operate geçmişte ikinci denemede gerçekleşmiştir."
+      },
+      {
+        "stem": "“If the notice had reached us, we would have attended.” Aynı koşulun resmî devrik biçimi hangisi?",
+        "answer": "Had the notice reached us, we would have attended.",
+        "wrong": [
+          "Were the notice reached us, we would attend yesterday.",
+          "Should the notice had reached us, we would have attended.",
+          "Had reached the notice us, we will attend."
+        ],
+        "explanation": "Üçüncü koşulda if kaldırılır; had öznenin önüne gelir."
+      },
+      {
+        "stem": "“Were the venue to become unavailable, we would meet online.” En yakın anlam hangisidir?",
+        "answer": "If the venue became unavailable, we would meet online.",
+        "wrong": [
+          "The venue became unavailable and we met online.",
+          "The venue can never become unavailable.",
+          "We have already met online because the venue closed."
+        ],
+        "explanation": "Were ... to varsayımsal koşuldur; olayın gerçekleştiğini bildirmez."
+      },
+      {
+        "stem": "“Should further evidence emerge, the committee will reconsider.” Should burada ne işlevdedir?",
+        "answer": "Resmî bir olası koşul sunar.",
+        "wrong": [
+          "Komiteye kanıt üretmesini emreder.",
+          "Yeni kanıtın zaten bulunduğunu bildirir.",
+          "Geçmişteki bir pişmanlığı anlatır."
+        ],
+        "explanation": "Should + özne + yalın fiil, if anlamlı resmî koşulu kurar."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "British Council · Emphasis",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "number": 6,
+    "title": "Cleft sentences: bilgiyi odakla",
+    "sourceTitle": "British Council · Emphasis: cleft sentences",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+    "cefrRationale": "C1: cümlede bilgi odağını bilinçli değiştirme ve karşıt vurguyu yorumlama; pragmatik esneklik ve önerme hassasiyeti.",
+    "cards": [
+      {
+        "title": "Yapanı değil zamanı vurgula",
+        "rule": "It-cleft hangi ögeyi öne alırsa karşıtlık oraya yönelir. It was Monday that yapısında vurgu yapan kişide değil zamandadır.",
+        "example": "It was on Monday that the council approved the plan.",
+        "translation": "Kurulun planı onayladığı gün pazartesiydi.",
+        "visual": [
+          "on Monday",
+          "FOCUS: TIME",
+          "council approved"
+        ]
+      },
+      {
+        "title": "Kişiyi odağa al",
+        "rule": "It was + kişi + who/that, işi yapan kişiyi öne çıkarır. Başka bir kişiye karşı düzeltme bağlamında yararlı olabilir.",
+        "example": "It was the translator who spotted the ambiguity.",
+        "translation": "Belirsizliği fark eden çevirmendi.",
+        "visual": [
+          "the translator",
+          "FOCUS: PERSON",
+          "spotted ambiguity"
+        ]
+      },
+      {
+        "title": "What bölümü konuyu hazırlar",
+        "rule": "What-clause + be, asıl vurguyu be sonrasındaki bilgiye yöneltebilir. Vurgu yalnızca cümlenin ilk sözcüğünde aranmaz.",
+        "example": "What the panel needs is a clearer selection criterion.",
+        "translation": "Kurulun ihtiyacı daha açık bir seçim ölçütüdür.",
+        "visual": [
+          "what the panel needs",
+          "IS",
+          "a clearer criterion"
+        ]
+      },
+      {
+        "title": "Karşıt iki bilgi tek odakta",
+        "rule": "Not X but Y ile birlikte cleft, yanlış varsayımı düzeltebilir. Yargının hangi kısmının reddedildiğini dikkatle izle.",
+        "example": "It was the timing, not the content, that caused concern.",
+        "translation": "Kaygı yaratan içerik değil zamanlamaydı.",
+        "visual": [
+          "not the content",
+          "FOCUS: timing",
+          "caused concern"
+        ]
+      },
+      {
+        "title": "Ters what-cleft de vurgu kurar",
+        "rule": "What-clause sonda da bulunabilir. Öne alınan bilgi, önceki soruya doğrudan yanıt verirken açıklayıcı bölüm arkadan gelir.",
+        "example": "A consistent method is what the reviewers requested.",
+        "translation": "Değerlendiricilerin istediği tutarlı bir yöntemdi.",
+        "visual": [
+          "a consistent method",
+          "IS WHAT",
+          "reviewers requested"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“It was after the appeal that the policy changed.” Cümlenin özellikle odağa aldığı bilgi hangisidir?",
+        "answer": "Değişimin itirazdan sonra olması.",
+        "wrong": [
+          "Politikayı kimin yazdığı.",
+          "Politikanın hiç değişmemesi.",
+          "İtirazın neden yapılmadığı."
+        ],
+        "explanation": "Cleft yapısında öne alınan after the appeal zaman ilişkisidir."
+      },
+      {
+        "stem": "“It was the archivist who noticed the duplicate.” Hangi soru doğrudan odaklanan bilgiyle yanıtlanır?",
+        "answer": "Who noticed the duplicate?",
+        "wrong": [
+          "When was the duplicate printed?",
+          "Where is the archive located?",
+          "Why was the duplicate valuable?"
+        ],
+        "explanation": "The archivist yapan kişi odağıdır; zaman ve neden bilgileri verilmez."
+      },
+      {
+        "stem": "“What the residents objected to was the lack of consultation.” Sakinlerin itiraz ettiği şey nedir?",
+        "answer": "Görüşlerinin alınmamış olması.",
+        "wrong": [
+          "Projenin kesinlikle hiç başlamaması.",
+          "Danışmanlığın ücretsiz olması.",
+          "Bütün sakinlerin taşınmış olması."
+        ],
+        "explanation": "What-clause itirazı tanıtır; was sonrası danışılmaması odağını verir."
+      },
+      {
+        "stem": "“It was the delay, not the price, that made the offer unacceptable.” Hangi yeniden ifade vurguyu korur?",
+        "answer": "The delay rather than the price made the offer unacceptable.",
+        "wrong": [
+          "The price rather than the delay made the offer unacceptable.",
+          "Neither the delay nor the price mattered.",
+          "The offer was accepted because of its low price."
+        ],
+        "explanation": "Not the price reddedilen açıklamadır; asıl neden the delay olarak vurgulanır."
+      },
+      {
+        "stem": "“Independent verification is what the committee requires.” Hangi seçenek aynı gereği korur?",
+        "answer": "What the committee requires is independent verification.",
+        "wrong": [
+          "What requires the committee is independent verification.",
+          "The committee requires independence from all verification.",
+          "Independent verification requires the committee to resign."
+        ],
+        "explanation": "Ters what-cleft, what-clause başa alınarak anlam korunacak biçimde kurulabilir."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 7,
+    "title": "Karmaşık cümlede bağ ve özne",
+    "sourceTitle": "British Council · Participle clauses",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+    "cefrRationale": "C1: yazılı dilde yoğunlaştırılmış yapılarda özne, edilgenlik ve zaman sırasını çözümleyerek esnek ifade kullanma.",
+    "cards": [
+      {
+        "title": "Eşzamanlı eylemde özneyi koru",
+        "rule": "Başlangıçtaki -ing yan yapısının örtük öznesi ana cümle öznesiyle uyuşmalıdır. Yanlış eşleştirme eylemi cansız bir nesne yapıyormuş gibi gösterebilir.",
+        "example": "Reviewing the figures, the analyst noticed a missing entry.",
+        "translation": "Rakamları incelerken analist eksik bir kayıt fark etti.",
+        "visual": [
+          "analyst reviews",
+          "same subject",
+          "analyst notices"
+        ]
+      },
+      {
+        "title": "Having ile önceki eylem",
+        "rule": "Having + V3, ana cümledeki işten önce tamamlanan eylemi yoğun biçimde anlatabilir. Zaman ilişkisini yalnız -ing ekinden çıkarmaya çalışma.",
+        "example": "Having checked both versions, Eren approved the translation.",
+        "translation": "İki sürümü kontrol ettikten sonra Eren çeviriyi onayladı.",
+        "visual": [
+          "check both versions",
+          "HAVING CHECKED",
+          "approve translation"
+        ]
+      },
+      {
+        "title": "Edilgen participle hangi özneye?",
+        "rule": "Geçmiş participle başlangıcı edilgen anlam taşıyabilir. Etkilenen nesneyi ana cümlenin öznesiyle doğru eşleştir.",
+        "example": "Stored in a dry room, the samples remained stable.",
+        "translation": "Kuru odada saklanan örnekler kararlı kaldı.",
+        "visual": [
+          "samples stored",
+          "passive relation",
+          "samples stable"
+        ]
+      },
+      {
+        "title": "Önce tamamlanan edilgen süreç",
+        "rule": "Having been + V3 ana olaydan önce tamamlanan edilgen durumu gösterebilir. Yapanı gizlemekle zaman ilişkisini silmek aynı şey değildir.",
+        "example": "Having been independently reviewed, the protocol was adopted.",
+        "translation": "Bağımsız incelemeden geçen protokol benimsendi.",
+        "visual": [
+          "protocol reviewed",
+          "HAVING BEEN",
+          "protocol adopted"
+        ]
+      },
+      {
+        "title": "İsimleşme bağı görünmez kılmasın",
+        "rule": "Bir eylemi isim grubuna dönüştürmek metni yoğunlaştırabilir. Kimin ne yaptığı belirsizleşiyorsa açık cümleyi tercih et.",
+        "example": "The rejection of the proposal surprised the panel.",
+        "translation": "Önerinin reddedilmesi kurulu şaşırttı.",
+        "visual": [
+          "reject the proposal",
+          "nominalisation",
+          "rejection of the proposal"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Açılıştaki participle yapısının öznesiyle ana cümle öznesini doğru eşleyen seçenek hangisidir?",
+        "answer": "Comparing the estimates, the engineer found an inconsistency.",
+        "wrong": [
+          "Comparing the estimates, an inconsistency was obvious.",
+          "Comparing the estimates, the spreadsheet disappeared.",
+          "Comparing the estimates, the deadline was tomorrow."
+        ],
+        "explanation": "İlk seçenekte karşılaştıran da fark eden de engineer’dır; diğerlerinde örtük özne yanlış nesneye bağlanır."
+      },
+      {
+        "stem": "“Having obtained permission, the team entered the site.” Hangi sıra ifade edilir?",
+        "answer": "Önce izin alındı, ardından alana girildi.",
+        "wrong": [
+          "Önce alana girildi, sonra izin talebi reddedildi.",
+          "İzin alınmadan alana girildiği kesin.",
+          "İki eylem de henüz yalnız gelecekte olabilir."
+        ],
+        "explanation": "Perfect participle having obtained, girişten önce tamamlanan izin alma sürecini belirtir."
+      },
+      {
+        "stem": "“Protected from direct light, the documents retained their colour.” Protected hangi ögeyle ilişkilidir?",
+        "answer": "The documents",
+        "wrong": [
+          "Direct light",
+          "Their colour as a person",
+          "An unnamed researcher who is the main subject"
+        ],
+        "explanation": "Ana cümle öznesi documents, ışıktan korunan nesnelerdir; yapı edilgen anlamlıdır."
+      },
+      {
+        "stem": "“Having been excluded from the initial sample, rural households were contacted separately.” Hangi yeniden ifade özne ve zaman ilişkisini korur?",
+        "answer": "Rural households had been left out of the first sample and were then contacted separately.",
+        "wrong": [
+          "Rural households selected the sample before contacting the researchers.",
+          "Researchers excluded rural households only after contacting them separately.",
+          "Rural households refused to take part after being contacted separately."
+        ],
+        "explanation": "Haneler önce örneklem dışında bırakılan, sonra iletişim kurulan gruptur. Yapı kimin dışladığını veya hanelerin isteksizliğini söylemez."
+      },
+      {
+        "stem": "“The rejection of the proposal surprised the committee.” Bu isimleşmiş cümlede hangi bilgi açıkça belirtilmemiştir?",
+        "answer": "Öneriyi kimin reddettiği.",
+        "wrong": [
+          "Komitenin şaşırdığı.",
+          "Önerinin reddedildiği.",
+          "Bir önerinin söz konusu olduğu."
+        ],
+        "explanation": "The rejection eylemi isimleştirir; yapan kişi cümlede belirtilmemiştir."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "University of Wisconsin–Madison · Nominalisations",
+        "url": "https://writing.wisc.edu/handbook/grammarandstyle/ccs_actionverb/"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "number": 8,
+    "title": "Argüman: kabul, itiraz ve sınır",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume",
+    "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: ayrıntılı bir savı alt gerekçelerle izleme, karşı savı tartma ve sınırlandırılmış sonuç çıkarma; tematik gelişim ve okuma.",
+    "cards": [
+      {
+        "title": "Önce sav, sonra gerekçe",
+        "rule": "Bir argümanda claim ileri sürülen yargı, evidence ise dayanak işlevindedir. Yargının güçlü söylenmesi onu kendi başına kanıt yapmaz.",
+        "example": "The service should expand because the waiting list has doubled.",
+        "translation": "Bekleme listesi ikiye katlandığı için hizmetin genişlemesi savunuluyor.",
+        "visual": [
+          "CLAIM: expand",
+          "BECAUSE",
+          "EVIDENCE: waiting list"
+        ]
+      },
+      {
+        "title": "Karşı tarafı kabul etmek",
+        "rule": "Granted veya admittedly karşı savın bir kısmını teslim edebilir. Ardından gelen however ana konumu koruyabilir; ilk kabul tümden onay değildir.",
+        "example": "Admittedly, the scheme is costly; however, delaying it also has a price.",
+        "translation": "Plan pahalıdır; fakat ertelemenin de bedeli vardır.",
+        "visual": [
+          "concede cost",
+          "HOWEVER",
+          "cost of delay"
+        ]
+      },
+      {
+        "title": "İtirazı gerçekten yanıtla",
+        "rule": "Bir karşı savı çürütmek için aynı konudaki gerekçesine yanıt ver. Başka bir avantaj saymak, hedeflenen itirazı çözmeyebilir.",
+        "example": "The fee may deter applicants; a waiver would address that barrier.",
+        "translation": "Ücret başvuruyu caydırabilir; muafiyet bu engeli hedefler.",
+        "visual": [
+          "objection: fee",
+          "response: waiver",
+          "same barrier"
+        ]
+      },
+      {
+        "title": "Ölçeği aşan sonuçtan kaçın",
+        "rule": "Sonuç dayanağın kapsadığı gruptan daha genişse ek gerekçe gerekir. Küçük bir pilotu bütün nüfusa otomatik genelleme.",
+        "example": "The pilot supports a local trial, not yet a nationwide requirement.",
+        "translation": "Pilot, ülke çapı zorunluluktan önce yerel denemeyi destekliyor.",
+        "visual": [
+          "pilot evidence",
+          "local trial",
+          "universal rule not yet"
+        ]
+      },
+      {
+        "title": "Öneride koşulu görünür tut",
+        "rule": "A conditional recommendation uygulanmanın neye bağlı olduğunu açıklar. Koşulu özetten atmak yazarın savını gereğinden güçlü gösterebilir.",
+        "example": "Expansion is justified only if independent monitoring continues.",
+        "translation": "Genişleme yalnız bağımsız izleme sürerse gerekçelendirilebilir.",
+        "visual": [
+          "expansion",
+          "ONLY IF",
+          "monitoring continues"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The council should extend the clinic’s hours: the waiting list has doubled, and evening appointments are fully booked.” İki ayrıntının işlevi nedir?",
+        "answer": "Çalışma saatlerini uzatma önerisine gerekçe sunmak.",
+        "wrong": [
+          "Saatlerin zaten uzatıldığını ilan etmek.",
+          "Kliniğin taşınmasını zorunlu kılmak.",
+          "Yazarın önerisine itiraz etmek."
+        ],
+        "explanation": "Bekleme ve doluluk verileri should extend savına destek olarak verilmiştir."
+      },
+      {
+        "stem": "“Admittedly, the trial was expensive. Nevertheless, abandoning it now would waste what has already been learned.” Yazarın tutumu hangisi?",
+        "answer": "Maliyeti kabul ediyor, fakat terk etmeye karşı gerekçe sunuyor.",
+        "wrong": [
+          "Maliyetin hiç önemli olmadığını iddia ediyor.",
+          "Denemenin kesin olarak durdurulmasını savunuyor.",
+          "Şimdiye kadar hiçbir şey öğrenilmediğini söylüyor."
+        ],
+        "explanation": "Admittedly bir itirazı teslim eder; nevertheless ana savı farklı yönde sürdürür."
+      },
+      {
+        "stem": "“Critics say the registration fee excludes low-income applicants.” Hangi yanıt itirazın kendisini doğrudan ele alır?",
+        "answer": "Offer a means-tested fee waiver for applicants who cannot afford it.",
+        "wrong": [
+          "Use a brighter colour for the registration page.",
+          "Publish the rules in a larger font only.",
+          "Describe the organisers’ awards in more detail."
+        ],
+        "explanation": "Ücret muafiyeti mali dışlanma engelini hedefler; diğerleri ücret sorununa yanıt değildir."
+      },
+      {
+        "stem": "“Twelve volunteers reported greater confidence after the workshop. The author therefore proposes making it compulsory for all employees.” Akıl yürütmedeki başlıca açık nedir?",
+        "answer": "Sınırlı gönüllü bulgusundan herkese zorunluluk sonucuna sıçranması.",
+        "wrong": [
+          "Hiç katılımcı bulunmaması.",
+          "Güven artışının hiçbir biçimde bildirilmemesi.",
+          "Zorunluluğun açıkça reddedilmesi."
+        ],
+        "explanation": "Küçük ve gönüllü örneklem, tek başına bütün çalışanlara zorunluluğu gerekçelendirmez."
+      },
+      {
+        "stem": "“The project merits extension, provided that its impact is independently evaluated.” Hangi özet yazarın sınırını korur?",
+        "answer": "Yazar, bağımsız etki değerlendirmesi koşuluyla uzatmayı destekliyor.",
+        "wrong": [
+          "Yazar koşulsuz ve süresiz uzatmayı destekliyor.",
+          "Yazar değerlendirmeyi yasaklıyor.",
+          "Yazar projenin hemen bitirilmesini talep ediyor."
+        ],
+        "explanation": "Provided that ile getirilen koşul, önerinin ayrılmaz bir parçasıdır."
+      }
+    ],
+    "extraSources": []
+  },
+  {
+    "level": "C1",
+    "number": 9,
+    "title": "Söylem bütünlüğü ve referans",
+    "sourceTitle": "Cambridge · Ellipsis and substitution",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/ellipsis",
+    "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+    "cards": [
+      {
+        "title": "Tek isme değil duruma gönderim",
+        "rule": "This + özetleyici isim, önceki durumu sınıflandırarak sonraki savın konusu yapabilir. Gönderim zincirini yalnız en yakın isimle çözme.",
+        "example": "The appeal was rejected without explanation. This omission weakened trust.",
+        "translation": "Gerekçenin atlanması güveni zayıflattı.",
+        "visual": [
+          "no explanation",
+          "THIS OMISSION",
+          "weakened trust"
+        ]
+      },
+      {
+        "title": "Such bir türü geri çağırır",
+        "rule": "Such measures daha önce anlatılan türdeki önlemlere dönebilir. Hangi ortak özelliğin kastedildiğini önceki cümleden çıkar.",
+        "example": "The city limited night deliveries. Such measures can reduce noise.",
+        "translation": "Kent gece teslimatını sınırladı; bu tür önlemler gürültüyü azaltabilir.",
+        "visual": [
+          "night delivery limit",
+          "SUCH MEASURES",
+          "noise reduction"
+        ]
+      },
+      {
+        "title": "Do so hangi eylemi taşır?",
+        "rule": "Do so daha önce belirtilen eylemin yerine geçer. Eylemin nesnesini ve koşullarını bağlamdan geri kur; yalnız do sözcüğüne odaklanma.",
+        "example": "Several firms disclosed their costs; others declined to do so.",
+        "translation": "Bazı şirketler maliyetlerini açıkladı; diğerleri bunu reddetti.",
+        "visual": [
+          "disclose costs",
+          "DO SO",
+          "same action"
+        ]
+      },
+      {
+        "title": "Eksiltide görünmeyen ortak fiil",
+        "rule": "İki bölümde ortak yapı tekrar edilmeyebilir. Eksik kısmı tamamlamak, ikinci bölümün olumlu veya olumsuz yönünü izlemeyi gerektirir.",
+        "example": "Some reviewers supported the proposal; others did not.",
+        "translation": "Bazı değerlendiriciler öneriyi destekledi; diğerleri desteklemedi.",
+        "visual": [
+          "some supported",
+          "others did not",
+          "support understood"
+        ]
+      },
+      {
+        "title": "Eski bilgiden yeni bilgiye",
+        "rule": "Önceki sonucu sonraki cümlenin konusu yapmak metni bağlar. Bağlantı sözcüğü eklemek tek başına mantıksal boşluğu gidermez.",
+        "example": "The survey revealed a gap. That gap shaped the next interview round.",
+        "translation": "Anketteki boşluk sonraki görüşme turunu yönlendirdi.",
+        "visual": [
+          "survey reveals gap",
+          "THAT GAP",
+          "next interviews"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The panel rejected the appeal but gave no reasons. This omission prompted a request for review.” Omission hangi eksikliği adlandırıyor?",
+        "answer": "Ret kararının gerekçelendirilmemesini.",
+        "wrong": [
+          "İtirazın hiç yapılmamasını.",
+          "Kurulun hiç toplanmamasını.",
+          "İnceleme talebinin geri alınmasını."
+        ],
+        "explanation": "Omission önceki cümlede atlanan açıklamayı özetler; kararın yokluğu değildir."
+      },
+      {
+        "stem": "“The institution introduced flexible deadlines and anonymous marking. Such measures were intended to improve fairness.” Such measures neyi kapsar?",
+        "answer": "Esnek teslim tarihleri ile isimsiz değerlendirmeyi.",
+        "wrong": [
+          "Kurumun bütün geçmiş politikalarını kesin olarak.",
+          "Yalnız adı verilmeyen bütçe kesintilerini.",
+          "Daha önce reddedilmiş bütün önerileri."
+        ],
+        "explanation": "Such measures hemen önce türü belirtilen iki uygulamaya gönderir."
+      },
+      {
+        "stem": "“All teams were asked to publish their methods, but only two agreed to do so.” Do so hangi eylemin yerini tutar?",
+        "answer": "Publish their methods",
+        "wrong": [
+          "Ask all teams",
+          "Create two teams",
+          "Agree to withdraw"
+        ],
+        "explanation": "Yerine koyma ifadesi önceki publish their methods eylemini taşır."
+      },
+      {
+        "stem": "“The first model accounted for seasonal change; the second did not.” Eksiltilen yapı doğru tamamlandığında hangisi çıkar?",
+        "answer": "The second model did not account for seasonal change.",
+        "wrong": [
+          "The second model did not exist.",
+          "The second model did not change the season.",
+          "The first model did not account for seasonal change."
+        ],
+        "explanation": "Did not önceki account for seasonal change fiil grubunu olumsuz olarak tekrar eder."
+      },
+      {
+        "stem": "“The interviews exposed an overlooked constraint. ___ then became the focus of the revised plan.” En açık ve tutarlı gönderim hangisi?",
+        "answer": "That constraint",
+        "wrong": [
+          "Those interviewers’ holidays",
+          "An unrelated achievement",
+          "The plan’s previous title"
+        ],
+        "explanation": "That constraint önceki yeni bilgiyi sonraki cümlenin konusu yapar; diğerleri desteksiz bilgi ekler."
+      }
+    ],
+    "extraSources": [
+      {
+        "title": "Cambridge · Substitution",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/substitution"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "number": 10,
+    "title": "Örtük tutum ve kanıtın sınırı",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume",
+    "source": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: karmaşık kısa argümanlarda ima edilen tutumu, nitelemeleri ve yazarın amacını yorumlama; ayrıntılı okuma ve çıkarım.",
+    "cards": [
+      {
+        "title": "Övgünün ardındaki sınır",
+        "rule": "Yazar bir başarıyı kabul ederken still veya yet ile temel itirazını koruyabilir. Tonu tek olumlu sıfata bakarak belirleme.",
+        "example": "The report is impressively thorough, yet its central assumption remains untested.",
+        "translation": "Rapor ayrıntılı; yine de temel varsayımı sınanmamış.",
+        "visual": [
+          "thorough report",
+          "YET",
+          "untested assumption"
+        ]
+      },
+      {
+        "title": "Öneri hangi boşluğu yanıtlıyor?",
+        "rule": "Bir sonraki araştırma önerisi, mevcut kanıtın neyi çözmediğini dolaylı gösterebilir. Önerilen işlemi yapılmış gibi okuma.",
+        "example": "A controlled comparison would help distinguish training effects from selection.",
+        "translation": "Kontrollü karşılaştırma eğitimin etkisini seçilimden ayırabilir.",
+        "visual": [
+          "current uncertainty",
+          "proposed comparison",
+          "not yet established"
+        ]
+      },
+      {
+        "title": "Başarı ölçütünü sorgulamak",
+        "rule": "Yazar sayısal artışı kabul edip bunun anlamını tartışabilir. Ölçülen çıktıyla asıl hedefin aynı olup olmadığını kontrol et.",
+        "example": "More visits demonstrate reach, not necessarily deeper engagement.",
+        "translation": "Ziyaret artışı erişimi gösterir; derin katılımı zorunlu olarak değil.",
+        "visual": [
+          "more visits",
+          "reach measured",
+          "engagement uncertain"
+        ]
+      },
+      {
+        "title": "Analojinin görevi kanıt değildir",
+        "rule": "Bir benzetme akıl yürütmeyi görünür kılabilir; tek başına yeni ampirik veri sunmaz. Yazarın karşılaştırmayla neyi açıklamak istediğini bul.",
+        "example": "A map may guide a journey without predicting every delay.",
+        "translation": "Harita yol gösterebilir; her gecikmeyi öngörmez.",
+        "visual": [
+          "map: guidance",
+          "ANALOGY",
+          "not complete prediction"
+        ]
+      },
+      {
+        "title": "Only sözcüğü kapsamı değiştirir",
+        "rule": "Only if zorunlu koşulu, if ise koşul gerçekleşirse beklenen sonucu kurar. Bu yönü ters çevirmek metnin savını değiştirir.",
+        "example": "The claim is persuasive only if the comparison groups are comparable.",
+        "translation": "Savın ikna edici olması için grupların karşılaştırılabilir olması gerekir.",
+        "visual": [
+          "persuasive claim",
+          "ONLY IF",
+          "comparable groups"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "stem": "“The platform has attracted an impressive number of sign-ups. Whether these accounts represent sustained participation, however, is a question the headline figure cannot answer.” Yazarın asıl çekincesi nedir?",
+        "answer": "Kayıt sayısının kalıcı katılımı gösterip göstermemesi.",
+        "wrong": [
+          "Kayıt sayısının mutlaka sahte olması.",
+          "Platforma hiç kimsenin kaydolmamış olması.",
+          "Başlıkta sayısal bilgiye hiçbir zaman yer verilememesi."
+        ],
+        "explanation": "Yazar sayıyı reddetmiyor; ölçütün uzun süreli katılımı temsil etme sınırını sorguluyor."
+      },
+      {
+        "stem": "“The findings are consistent with a training effect, although participants chose whether to enrol. A controlled comparison would therefore be valuable.” Önerinin gerekçesi nedir?",
+        "answer": "Gözlenen farkın eğitimden mi seçilimden mi kaynaklandığını ayırmak.",
+        "wrong": [
+          "Eğitimin etkisinin zaten kesin olarak çürütülmesi.",
+          "Katılımcıların hiçbir seçeneğinin bulunmaması.",
+          "Yeni karşılaştırmanın çoktan tamamlanmış olması."
+        ],
+        "explanation": "Gönüllü katılım başka açıklama yaratır; kontrollü karşılaştırma bu belirsizliği sınamak için öneriliyor."
+      },
+      {
+        "stem": "“To call the policy a failure because it solved no problem completely is to mistake improvement for perfection.” Yazar hangi değerlendirme ölçütünü eleştiriyor?",
+        "answer": "Tam çözüm yoksa hiçbir iyileşme yok sayılmasını.",
+        "wrong": [
+          "Politikaların herhangi bir sonuçla değerlendirilmesini.",
+          "Kısmi iyileşmenin maliyet hiç tartılmadan yeterli sayılmasını.",
+          "Politikanın kesin ve kusursuz başarı ilan edilmesini."
+        ],
+        "explanation": "Yazar başarısızlık yargısındaki kusursuzluk beklentisini eleştirir; tam başarıyı da iddia etmez."
+      },
+      {
+        "stem": "“A forecast is a compass, not a timetable: its value lies in orientation rather than exact arrival times.” Benzetmenin amacı nedir?",
+        "answer": "Tahminin yararını kesin zaman vermekten ayırıp yön göstermesiyle açıklamak.",
+        "wrong": [
+          "Tahminlerin hiçbir işlevinin olmadığını söylemek.",
+          "Gerçek bir tren tarifesindeki saati hesaplamak.",
+          "Pusulaların bütün gecikmeleri ölçtüğünü kanıtlamak."
+        ],
+        "explanation": "Compass benzetmesi yönlendirmeyi açıklar; deneysel doğruluk kanıtı veya tam yararsızlık iddiası değildir."
+      },
+      {
+        "stem": "“The result supports the claim only if the two groups were comparable before the intervention.” Hangisi metnin mantıksal sınırını korur?",
+        "answer": "Başlangıçtaki karşılaştırılabilirlik, sonucun savı desteklemesi için gerekli koşuldur.",
+        "wrong": [
+          "Gruplar karşılaştırılabilirse sonuç savı zorunlu olarak kanıtlar.",
+          "Sonuç bütün koşullarda savı destekler.",
+          "Grupların başlangıç özellikleri önemsizdir."
+        ],
+        "explanation": "Only if gerekli koşulu bildirir; bu koşulun tek başına yeterli olduğunu söylemez."
+      }
+    ],
+    "extraSources": []
+  }
+]

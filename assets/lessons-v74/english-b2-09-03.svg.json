@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-b2-09-03",
+  "file": "assets/lessons-v74/english-b2-09-03.svg",
+  "title": "Sensible, sensitive demek değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-b2-09-03.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Sensible, sensitive demek değil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "B2 · Sensible makul ve sağduyulu; sensitive ise duyarlı veya kolay etkilenen anlamındadır. Aynı Türkçe çağrışım doğru seçimi sağlamaz. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "ce5dee63b2d40cd85a0bd5f77a8fe241f5b2681ff7c42289049da49a69106641",
+  "model": {
+    "family": "comparison",
+    "nodes": [
+      "sensible policy",
+      "good judgement",
+      "sensitive data"
+    ],
+    "originalExample": "A sensible policy protects sensitive personal information."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "B2",
+    "unit": "Yakın sözcükte bağlam karar verir",
+    "unitId": "english-v74-b2-u09",
+    "lessonId": "english-v74-b2-u09-l1",
+    "cardIndex": 3,
+    "sourceTitle": "Cambridge · Sensible or sensitive",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/word-choice-sensitive-or-sensible",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "B2: sık karıştırılan sözcüklerin anlam ve görev farkını bağlamsal kanıtla belirleme; kelime kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

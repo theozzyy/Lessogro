@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-21",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/konupik-v74",
+  "pullRequest": "https://github.com/theozzyy/Lessogro/pull/18",
+  "base": "b922d324cb5964ece1ee78c5431e4b6b402fb981",
+  "firstContentCommit": "f3ac63d40474eb82dfe001b8ce6712c4072698d5",
+  "firstContentTree": "07ae39256beeaff7a06ee34d43a88119ed6cc476",
+  "files": 235,
+  "oldFiles": 4395,
+  "removed": 0,
+  "mismatches": 0,
+  "unchangedOutside": true,
+  "mainMerged": false,
+  "deployed": false,
+  "note": "Bu, B2/C1 kaynak yüklemesinin ilk commit doğrulamasıdır. Köken incelemesi aynı PR'a sonraki commit ile eklenir."
+}

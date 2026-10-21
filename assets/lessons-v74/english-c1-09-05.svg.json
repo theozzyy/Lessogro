@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-09-05",
+  "file": "assets/lessons-v74/english-c1-09-05.svg",
+  "title": "Eski bilgiden yeni bilgiye",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-09-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Eski bilgiden yeni bilgiye · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Önceki sonucu sonraki cümlenin konusu yapmak metni bağlar. Bağlantı sözcüğü eklemek tek başına mantıksal boşluğu gidermez. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "48a5b9120a1e5cb1289596a7cdd065734e278280321b1a73d567958c040493f1",
+  "model": {
+    "family": "timeline",
+    "nodes": [
+      "survey reveals gap",
+      "THAT GAP",
+      "next interviews"
+    ],
+    "originalExample": "The survey revealed a gap. That gap shaped the next interview round."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Söylem bütünlüğü ve referans",
+    "unitId": "english-v74-c1-u09",
+    "lessonId": "english-v74-c1-u09-l1",
+    "cardIndex": 5,
+    "sourceTitle": "Cambridge · It, this and that in paragraphs",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/it-this-and-that-in-paragraphs",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: yoğun metindeki gönderim zincirlerini, eksiltilmiş karşılaştırmayı ve bilgi akışını izleme; bağdaşıklık kontrolü.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

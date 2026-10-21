@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-04-01",
+  "file": "assets/lessons-v74/english-c1-04-01.svg",
+  "title": "Suggest, prove kadar güçlü değil",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-04-01.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "Suggest, prove kadar güçlü değil · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · Evidence suggests bir yorumu desteklerken ihtiyat payı bırakır. Proves daha güçlü bir kanıt iddiasıdır; ikisini otomatik eşitleme. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "adcbf931e513e5f7a20dc13d3c1f2e40d6d3ffec81c1c3bd15edb6cdbe6b0e82",
+  "model": {
+    "family": "scope-boundary",
+    "nodes": [
+      "observed pattern",
+      "suggests",
+      "possible connection"
+    ],
+    "originalExample": "The pattern suggests a connection, rather than proving a cause."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Hedging: iddiayı kanıtına göre ayarla",
+    "unitId": "english-v74-c1-u04",
+    "lessonId": "english-v74-c1-u04-l1",
+    "cardIndex": 1,
+    "sourceTitle": "University of Manchester · Being cautious",
+    "sourceUrl": "https://www.phrasebank.manchester.ac.uk/using-cautious-language/",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: kesinlik, kapsam ve sınırlılık derecelerini dilsel araçlarla hassas ayarlama; CEFR önerme hassasiyeti.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

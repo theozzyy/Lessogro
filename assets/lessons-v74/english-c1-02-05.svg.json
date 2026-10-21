@@ -1,0 +1,43 @@
+{
+  "key": "v74-english-c1-02-05",
+  "file": "assets/lessons-v74/english-c1-02-05.svg",
+  "title": "İddia ile kişisel saldırıyı ayır",
+  "author": "KonuPik için özgün SVG koduyla çizildi",
+  "provider": "KonuPik özgün dil öğrenme şeması",
+  "source": "assets/lessons-v74/english-c1-02-05.svg",
+  "originalFileUrl": null,
+  "kind": "original-diagram",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V74.html",
+  "credit": "İddia ile kişisel saldırıyı ayır · KonuPik özgün SVG çizimi",
+  "usageTerms": "Bu görevde sıfırdan kodlandı; dış fotoğraf, kitap, hazır şema, logo, ikon veya font dosyası kullanılmadı. Ticari KonuPik uygulamasında barındırma, kullanma, dağıtma ve düzenleme amacıyla teslim edildi. Yerel özgün eser kaydıdır; üçüncü taraf CC lisansı veya hukukî garanti değildir.",
+  "changes": "Bu dersin özgün örneği ve kavram ilişkileriyle oluşturuldu. Başka kartın kırpımı/renk varyasyonu değil; görüntü üretim modeli kullanılmadı.",
+  "context": "C1 · I am not convinced by the evidence bir iddianın dayanağını sorgular. Konuşanın niyetine saldırmakla aynı değerlendirme değildir. Özgün açıklayıcı dil şeması; gerçek fotoğraf veya sayısal veri değildir.",
+  "addedAt": "2026-10-21",
+  "checkedAt": "2026-10-21",
+  "sha256": "2242c761b33a60e0309b896b258463344c0baf1fa56e6886d95be234c317f026",
+  "model": {
+    "family": "reading-lens",
+    "nodes": [
+      "broad claim",
+      "evaluate evidence",
+      "respectful disagreement"
+    ],
+    "originalExample": "I am not convinced that the evidence supports such a broad claim."
+  },
+  "curriculum": {
+    "framework": "CEFR Companion Volume 2020",
+    "level": "C1",
+    "unit": "Register: aynı mesaj, uygun ton",
+    "unitId": "english-v74-c1-u02",
+    "lessonId": "english-v74-c1-u02-l1",
+    "cardIndex": 5,
+    "sourceTitle": "Cambridge · Formal and informal language",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+    "cefrUrl": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "cefrRationale": "C1: iletişim ilişkisine ve amaca göre ton/register değiştirme; sosyodilbilimsel uygunluk ve esneklik.",
+    "verificationNote": "Kural/anlam ilgili kaynakta kontrol edildi; örnek, çeviri, bağlam, soru ve çözüm özgün yazıldı. Seçenekler ikinci editoryal geçişte anlam, dilbilgisi ve tek doğru yanıt açısından karşılaştırıldı.",
+    "checkedAt": "2026-10-21",
+    "levelScope": "Pedagojik görev düzeyi; resmî sınav veya sertifika eşdeğerliği iddiası değildir."
+  }
+}

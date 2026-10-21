@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" font-family="system-ui, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Hangi üyelerden söz ediyoruz?</title><desc id="desc">all members · who submitted · eligible voters. Members who submitted a proposal can vote. Özgün dil öğrenme şeması; fotoğraf veya ölçümlenmiş veri değildir.</desc>
+<defs><linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#102d43"/><stop offset="1" stop-color="#071217"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="800" rx="0" fill="url(#bg)" stroke="none"/>
+<text x="48" y="52" fill="#f6c64f" font-size="17" text-anchor="start" font-weight="500">ENGLISH / B2 / 06.1</text>
+<text x="360" y="102" fill="#eaf0f3" font-size="29" text-anchor="middle" font-weight="700">Hangi üyelerden söz ediyoruz?</text>
+<rect x="205" y="175" width="310" height="105" rx="18" fill="#152b37" stroke="#f6c64f"/>
+<text x="360.0" y="214" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">who submitted</text>
+<path d="M280 286 L170 352" stroke="#8abaf4" stroke-width="3" fill="none"/>
+<path d="M170 352 L176.00747401749942 340.47132896084423" stroke="#8abaf4" stroke-width="3" fill="none"/>
+<path d="M170 352 L182.9994033957254 352.12454459122085" stroke="#8abaf4" stroke-width="3" fill="none"/>
+<path d="M440 286 L548 352" stroke="#82d4c0" stroke-width="3" fill="none"/>
+<path d="M548 352 L535.0000136775137 352.0188577615296" stroke="#82d4c0" stroke-width="3" fill="none"/>
+<path d="M548 352 L542.0864504496652 340.4228703161908" stroke="#82d4c0" stroke-width="3" fill="none"/>
+<rect x="35" y="369" width="293" height="112" rx="18" fill="#152b37" stroke="#8abaf4"/>
+<text x="181.5" y="408" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">all members</text>
+<rect x="394" y="369" width="293" height="112" rx="18" fill="#152b37" stroke="#82d4c0"/>
+<text x="540.5" y="408" fill="#eaf0f3" font-size="24" text-anchor="middle" font-weight="500">eligible voters</text>
+<text x="360" y="586" fill="#eaf0f3" font-size="25" text-anchor="middle" font-weight="500">Members who submitted a proposal can vote.</text>
+<text x="360" y="742" fill="#aebcca" font-size="16" text-anchor="middle" font-weight="500">B2 · Relative clauses: hangi bilgi gerekli?</text>
+<text x="360" y="775" fill="#f6c64f" font-size="14" text-anchor="middle" font-weight="500">KonuPik · ÖZGÜN DİL ŞEMASI · FOTOĞRAF DEĞİL</text>
+</svg>
