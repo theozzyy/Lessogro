@@ -1,0 +1,49 @@
+{
+  "version": "V72",
+  "base": "KonuPik V71",
+  "modified": [
+    "FEED-READING-CONTRACT.md",
+    "feed-reading.css",
+    "sw.js",
+    "tools/check-feed-reading.cjs"
+  ],
+  "added": [
+    "V72-DOGRULAMA.json",
+    "AKSIYON-SABITLEME-V72.md",
+    "V72-DEGISEN-DOSYALAR.json"
+  ],
+  "files": [
+    {
+      "path": "AKSIYON-SABITLEME-V72.md",
+      "sha256": "8035bed46d7b404f6e9507e505b5461456bfad65a7d92da59d3e3c455c827c9f",
+      "bytes": 5217
+    },
+    {
+      "path": "FEED-READING-CONTRACT.md",
+      "sha256": "9e0f60a7d09c3f19514549238d06c0d13ef2c534dd92f22ef7f2a06eba820e85",
+      "bytes": 3892
+    },
+    {
+      "path": "V72-DOGRULAMA.json",
+      "sha256": "14ae0e67138e9600b5cede7b8fc8a37f861bb475d5417b538076c1176b192db1",
+      "bytes": 18286
+    },
+    {
+      "path": "feed-reading.css",
+      "sha256": "f642302a5f94c4ad4f506cdbbe46fc7340c040638c19e02053dbc5898e9d0eb1",
+      "bytes": 8605
+    },
+    {
+      "path": "sw.js",
+      "sha256": "fe1a816ad1e2cf1bcf13ef3885736efec141cd6e4937001c3d1f5da9b65e6e4c",
+      "bytes": 23693
+    },
+    {
+      "path": "tools/check-feed-reading.cjs",
+      "sha256": "f79c48a31e8d02a2da4deebc524d324a2a1afc616291585abcebc6780a729e87",
+      "bytes": 12847
+    }
+  ],
+  "selfExcludedFromHashList": true,
+  "sqlRequired": false
+}

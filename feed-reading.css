@@ -10,6 +10,8 @@ html[data-feed-copy-open] #top-controls #category-filter-bar{display:none;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-media-frame > :is(.bg-media,.media-photo,.media-video) {width:100%;height:100%;object-position:center;max-height:none;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-overlay {background:linear-gradient(180deg,#03090d50 0%,transparent 28%,#03090d30 45%,#03090dc4 68%,#03090df5 100%);pointer-events:none;z-index:3;}
 :is(#reels-page,#single-note-container) .reading-reel .reel-media-frame :is(.media-photo[src*="/diagrams-v57/"],.media-photo[src*="/diagrams-v60/"]) {background:#101921;object-position:center 25%;}
+/* Kartın doğrudan çocuğu olan sağ sütun, her iki okuma durumunda da aynı
+   kartın alt kenarına bağlıdır. Açılan metnin/başlığın yüksekliğine bağlamayın. */
 :is(#reels-page,#single-note-container) .reel-item.reading-reel > .actions {position:absolute;inset:auto 6px 18px auto;z-index:12;width:52px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:clamp(6px,1.8svh,13px);margin:0;}
 :is(#reels-page,#single-note-container) .reading-reel .actions .action-group {width:52px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;}
 :is(#reels-page,#single-note-container) .reading-reel .actions .action-btn {width:44px;height:44px;min-height:44px;flex:none;touch-action:manipulation;}
@@ -43,7 +45,6 @@ html[data-feed-copy-open] #top-controls #category-filter-bar{display:none;}
 
 /* Aç/kapat yalnız iç yerleşimi değiştirir. Kart yüksekliği ve snap değişmez. */
 :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .note-content{font-size:var(--feed-copy-size,1rem);line-height:1.35;font-weight:550;overflow:visible;}
-:is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded>.actions{top:calc(var(--feed-copy-header,64px) + clamp(16px,7svh,64px));bottom:auto;}
 :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-full{overflow:visible;max-height:none;}
 :is(#reels-page,#single-note-container) .reel-item.reading-reel.is-copy-expanded .content-area{height:auto;max-height:none;overflow:visible;}
 .feed-copy-full p{white-space:pre-line;margin-bottom:.35em;}
@@ -52,7 +53,8 @@ html[data-feed-copy-open] #top-controls #category-filter-bar{display:none;}
    açıklamanın başlangıcı belirler; bitmap veya kaynak dosyası değiştirilmez. */
 :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .img-credit{max-height:none;overflow:visible;}
 @media(max-height:780px){
-    :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-reading-footer{display:flex;align-items:center;gap:10px;width:calc(100% + 52px);min-height:44px;}
+    /* Kaynaklar sağ aksiyon sütununa taşmaz; aynı metin genişliğinde kalır. */
+    :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-reading-footer{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;}
     :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-controls{flex:0 0 auto;}
     :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .feed-copy-meta{display:block;flex:1;min-width:0;}
     :is(#reels-page,#single-note-container) .reading-reel.is-copy-expanded .music-info{margin-top:0;}

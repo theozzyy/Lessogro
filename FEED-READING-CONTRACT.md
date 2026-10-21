@@ -25,6 +25,10 @@ V66'nın açık metinde kartı doğal yüksekliğe uzatma kararı bununla deği�
 - “Daha az göster” özgün önizleme puntosunu ve yerleşimini geri getirir.
   Açma/kapama `scrollTop` ve snap türünü değiştirmez. Menü/form odak
   korumaları sürer; normal klavye ve dokunmatik gezinme devam eder.
+- Sağ aksiyon sütunu kartın doğrudan çocuğudur; açık/kapalı metinden bağımsız
+  aynı kartın alt kenarına bağlı kalır. `.is-copy-expanded` için ayrı `top`
+  veya viewport'a bağlı `position:fixed` kuralı eklenmez. Ortak kontrolde
+  sütun ile dört düğmenin aç/kapat öncesi/sonrası konumları karşılaştırılır.
 - Video açılan açıklamayı gizleyemez; açıklama açılınca duraklar. Gerçek video,
   altyazı, sessize alma ve kaynak bağlantıları korunur.
 
