@@ -1,0 +1,63 @@
+--- mevcut/account_apply_test.sql
++++ V79/account_apply_test.sql
+@@ -51,6 +51,18 @@
+     end if;
+   end if;
+ 
++  -- V79_OPTIONAL_RETRY: access record only; failed attempts do not complete lessons.
++  if h.details->>'progressionPolicyVersion'='v53' and h.total=5
++    and extract(epoch from r.created_at)*1000>=(case
++      when jsonb_typeof(p->'attemptedLessons'->l.lesson_id->'at')='number'
++        and p->'attemptedLessons'->l.lesson_id->>'at' ~ '^[0-9]{1,16}$'
++      then (p->'attemptedLessons'->l.lesson_id->>'at')::numeric else 0 end) then
++    p:=p||jsonb_build_object('attemptedLessons',coalesce(p->'attemptedLessons','{}')||
++      jsonb_build_object(l.lesson_id,jsonb_build_object('testId',l.test_id,'course',l.course,
++        'total',5,'done',5,'correct',first_n+retry_n,'clientId',p_client_id,
++        'at',floor(extract(epoch from r.created_at)*1000)::bigint)));
++  end if;
++
+   latest:=r.created_at>=coalesce((old->>'lastCompletedAt')::timestamptz,'-infinity'::timestamptz);
+   receipts:=coalesce(old->'receipts','[]');
+   if jsonb_typeof(receipts)<>'array' then receipts:='[]';end if;
+--- mevcut/account_guard_progression_v53.sql
++++ V79/account_guard_progression_v53.sql
+@@ -8,7 +8,8 @@
+ begin
+   select progress->'pendingFailure' into failure from lessogro_private.account_state where owner_id=p_uid;
+   if failure is null or failure->>'policyVersion' is distinct from 'v53' then return;end if;
+-  if failure->>'testId' is distinct from p_test then raise exception 'FAILED_TEST_REQUIRED';end if;
++  -- V79_OPTIONAL_RETRY: a failed lesson never locks a different lesson.
++  if failure->>'testId' is distinct from p_test then return;end if;
+   if jsonb_typeof(p_questions) is distinct from 'array' or jsonb_array_length(p_questions)<>5 then
+     raise exception 'FAILED_QUESTION_SET_REQUIRED';end if;
+   select jsonb_agg(jsonb_build_object('key',value->>'key','kind',value->>'kind') order by ord)
+--- mevcut/account_snapshot.sql
++++ V79/account_snapshot.sql
+@@ -22,7 +22,7 @@
+     'rewardedTestRounds',rewarded,'ink',ink);
+   history_page:=lessogro_private.account_history_page(p_uid,null,100);
+   return jsonb_build_object('ownerId',p_uid,'revision',s.revision,'serverTime',round(extract(epoch from now())*1000)::bigint,
+-    'timezone',s.timezone,'walletBalance',s.wallet_balance,'ink',ink,'daily',daily,'progress',s.progress||jsonb_build_object('progressionPolicyVersion','v53'),
++    'timezone',s.timezone,'walletBalance',s.wallet_balance,'ink',ink,'daily',daily,'progress',s.progress||jsonb_build_object('progressionPolicyVersion','v53','progressionAccessVersion','v79') /* V79_OPTIONAL_RETRY */,
+     'streak',lessogro_private.account_streak(p_uid),'quiz',jsonb_build_object('correct',s.quiz_correct,'wrong',s.quiz_wrong,'answered',s.quiz_answered),
+     'history',history_page->'history','historyCursor',history_page->'cursor','historyHasMore',history_page->'hasMore',
+     'imported',s.imported_at is not null,
+--- mevcut/league_validate_lesson_v46.sql
++++ V79/league_validate_lesson_v46.sql
+@@ -24,7 +24,15 @@
+       where prev.course=lesson_row.course and prev.ordinal<lesson_row.ordinal
+         /* V73_CURRICULUM_TRACK: yalnız aynı sınıf yolunun ön koşulu */
+         and lessogro_private.curriculum_track_v73(prev.course,prev.unit_id)=lessogro_private.curriculum_track_v73(lesson_row.course,lesson_row.unit_id)
+-        and not coalesce((s.progress->'lessons'->prev.lesson_id->>'completed')::boolean,false)) then raise exception 'LESSON_LOCKED';end if;
++        -- V79_OPTIONAL_RETRY: preserve the existing course/track order;
++        -- a verified completed attempt satisfies access, but is not a pass.
++        and not (coalesce((s.progress->'lessons'->prev.lesson_id->>'completed')::boolean,false)
++          or exists(select 1 from lessogro_private.account_history ah
++            where ah.owner_id=uid and ah.lesson_id=prev.lesson_id and ah.kind='lesson'
++              and ah.total=5 and ah.first_correct between 0 and 5 and ah.retry_correct between 0 and 5
++              and ah.first_correct+ah.retry_correct<=5
++              and ah.details->>'progressionPolicyVersion'='v53')))
++    then raise exception 'LESSON_LOCKED';end if;
+   for question_item in select value from jsonb_array_elements(p_validation->'questions') loop
+     if jsonb_typeof(question_item) is distinct from 'object'
+       or question_item->>'key' is null

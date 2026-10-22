@@ -1,0 +1,108 @@
+{
+  "base": "DersKaydir-levels-v78/dersreels",
+  "source": "DersKaydir-profile-tests-v79/dersreels",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "status": "modified",
+      "bytes": 5935,
+      "sha256": "a54912a7d5a8d619934d6264e4ee1c528aff62c9e48162de91c822c195c8707e"
+    },
+    {
+      "path": "PROFIL-TEST-V79.md",
+      "status": "added",
+      "bytes": 4681,
+      "sha256": "b971542743bb682e5c8217ba49c68e58c15ae21195683a66d51ee57e5597121a"
+    },
+    {
+      "path": "TEST-ILERLEME-SOZLESMESI.md",
+      "status": "added",
+      "bytes": 2483,
+      "sha256": "b1cbd919c2817b80ee9d4a46d298a5fb08fb5f39498122b945f0b401b70d3187"
+    },
+    {
+      "path": "V79-SQL-INCELEME.md",
+      "status": "added",
+      "bytes": 25540,
+      "sha256": "66262aab061c4d32902e2f7389c559a537a254230ea3dd4f655c6898d89da29b"
+    },
+    {
+      "path": "V79-SQL-TAM-FARK.diff",
+      "status": "added",
+      "bytes": 4436,
+      "sha256": "dee3afba50fced4d17022bb098fab2ffd1d8887483730ef51c2ec68971533455"
+    },
+    {
+      "path": "backend-league.js",
+      "status": "modified",
+      "bytes": 20135,
+      "sha256": "21f05565a7c49a536da42004e28942ed9ee2040dc52e57680db4364be04280da"
+    },
+    {
+      "path": "cloze.js",
+      "status": "modified",
+      "bytes": 181622,
+      "sha256": "340325d0fd925b98795fb0831e62b9a104e1a4f6754deca3ba7ce040ad54d2db"
+    },
+    {
+      "path": "design-system.css",
+      "status": "modified",
+      "bytes": 25318,
+      "sha256": "348226b828660e0070308ce6e30224d723c99b2b2ac481108a979d84fa1bea75"
+    },
+    {
+      "path": "league.js",
+      "status": "modified",
+      "bytes": 15402,
+      "sha256": "d398a9d77e6d6289fcc5e4453088c2fba48a81acb6053618efea7bab0c567ad2"
+    },
+    {
+      "path": "learning-path.js",
+      "status": "modified",
+      "bytes": 41738,
+      "sha256": "5efcc06171483ad6320b3c1ab5e21271c526527e4f50bbcc2fc7f79338e27e12"
+    },
+    {
+      "path": "learning-profile.css",
+      "status": "modified",
+      "bytes": 8015,
+      "sha256": "ee2a4eedb4ffd528546a47c13b8d24adf9d122b0332757b29db29ccd47dc3e94"
+    },
+    {
+      "path": "profile-learning.js",
+      "status": "modified",
+      "bytes": 22405,
+      "sha256": "9cdf3eea13362124498a5c90d58ff89e37876788969222cbb333b942cc2800cc"
+    },
+    {
+      "path": "supabase/migrations/20261022215720_optional_failed_tests_v79.sql",
+      "status": "added",
+      "bytes": 17079,
+      "sha256": "bbe823bb18a2c0c642f4cc6c4c37157e8f6bb6f27be50b402e007b787ff74a69"
+    },
+    {
+      "path": "sw.js",
+      "status": "modified",
+      "bytes": 32434,
+      "sha256": "a72b54256941ffceeb9975b53f0bdcf62502baab86debd588f5a9233ac448e40"
+    },
+    {
+      "path": "test-scores.js",
+      "status": "modified",
+      "bytes": 4544,
+      "sha256": "42b9f01de5f746fdf51055a607f08dd7cd0268fd3bbad005b4bf11f1b5b93426"
+    },
+    {
+      "path": "tools/check-ui-layout.cjs",
+      "status": "modified",
+      "bytes": 13847,
+      "sha256": "5cbda9c66d46f8126ab89ebc673352a85e3b8e24d26edf675ba588e8375bdb9b"
+    }
+  ],
+  "deleted": [],
+  "sqlRequiredForCloudAccessChange": true,
+  "sqlApplied": false,
+  "sqlApproval": "User declined live application; file retained for review",
+  "githubUploaded": false,
+  "deployed": false
+}

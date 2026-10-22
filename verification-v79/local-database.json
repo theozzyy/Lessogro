@@ -1,0 +1,35 @@
+{
+  "scope": "Isolated local PGlite with synthetic records and stubbed unchanged answer/period helpers; not live account/device verification.",
+  "migration": "20261022215720_optional_failed_tests_v79.sql",
+  "migrationAppliedTwice": true,
+  "oldGlobalFailureBlockReproduced": true,
+  "failedThenNextAllowed": true,
+  "unattemptedPrerequisitePreserved": true,
+  "otherCourseAllowed": true,
+  "gradeTrackPreserved": true,
+  "sameFailedQuestionSetPreserved": true,
+  "failedNotMarkedCompleted": true,
+  "accessVersion": "v79",
+  "points": {
+    "previous": 30,
+    "lowerAttempt": 20,
+    "lowerAdded": 0,
+    "bestAfterLower": 30,
+    "attempt": 100,
+    "added": 70,
+    "best": 100,
+    "repeatAdded": 0,
+    "duplicateApplied": 0,
+    "otherTestAdded": 100
+  },
+  "unchangedScoringFunctions": [
+    {
+      "name": "league_submit_test_v46",
+      "hash": "8417d99f87e9a8b132096e2c627bd574"
+    },
+    {
+      "name": "test_score_response",
+      "hash": "6328a7fff01acbd9e40eb6d09c11fbc6"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "files": [
+    "profile-learning.js",
+    "learning-path.js",
+    "cloze.js",
+    "backend-league.js",
+    "test-scores.js",
+    "league.js",
+    "sw.js"
+  ],
+  "passed": true
+}

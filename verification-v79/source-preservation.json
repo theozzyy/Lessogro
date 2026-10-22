@@ -1,0 +1,24 @@
+{
+  "base": "V78",
+  "unchangedFiles": 4549,
+  "modifiedExistingFiles": [
+    "AGENTS.md",
+    "backend-league.js",
+    "cloze.js",
+    "design-system.css",
+    "league.js",
+    "learning-path.js",
+    "learning-profile.css",
+    "profile-learning.js",
+    "sw.js",
+    "test-scores.js",
+    "tools/check-ui-layout.cjs"
+  ],
+  "unexpectedChanges": [],
+  "deletedFiles": [],
+  "badgeDefinitionsAndAwardLogicUnchanged": true,
+  "fiveQuestionPassRuleUnchanged": true,
+  "liveSqlApplied": false,
+  "liveSqlApproval": "Declined for now; review and local verification requested",
+  "githubUploaded": false
+}
