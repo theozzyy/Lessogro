@@ -335,7 +335,7 @@ function markCardViewed(noteId) {
 const matchesFeedCourse = course => currentCategory === 'all'
     || StudyBank.normalize(course) === StudyBank.normalize(currentCategory);
 function getFilteredPool() {
-    const visible=notesDatabase.filter(n=>!window.LessogroSafety?.isBlocked(n));
+    const visible=notesDatabase.filter(n=>!window.LessogroSafety?.isBlocked(n) && (!window.StudyScope || StudyScope.matchesFact(n)));
     if (currentCategory === 'all') return visible;
     // Yalnız gerçek ders etiketi; başlık/metin üzerinden tahmin yapılmaz.
     return visible.filter(n => matchesFeedCourse(n.course || ''));
@@ -370,7 +370,7 @@ const newQuizStats = () => ({ correct:0, wrong:0, answered:[] });
 let quizStats = newQuizStats();
 let lastQuizAns = null, lastQuizCourse = null, quizTruthRun = 0;
 function nextQuizNote() {
-    const eligible = quizPool.filter(f => matchesFeedCourse(f.course));
+    const eligible = quizPool.filter(f => matchesFeedCourse(f.course) && (!window.StudyScope || StudyScope.matchesFact(f)));
     const f = StudyBank.take('feed', eligible, 1, currentUser)[0];
     if (!f) return null;
     let correct = Math.random() < .5;
@@ -873,9 +873,9 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
         reel.innerHTML = `
             <div class="reel-overlay"></div>
             <div class="quiz-card">
-                <span class="quiz-badge">${esc(note.course)}</span>
-                <div class="quiz-question">Bu derste henüz içerik yok.</div>
-                <p class="empty-note">Seçtiğin dersle ilişkili içerik bulunamadı. Başka bir ders veya Tümü seçeneğini seçebilirsin.</p>
+                <span class="quiz-badge">${esc(window.StudyScope?.label() || note.course)}</span>
+                <div class="quiz-question">Bu filtreye uygun içerik yok.</div>
+                <p class="empty-note">Seçili ders/seviye için açıkça etiketlenmiş içerik bulunamadı. Başka bir seviye veya Tümü seçeneğini seçebilirsin.</p>
                 <button type="button" class="feed-empty-change">Ders Seçimini Değiştir</button>
             </div>`;
         reel.querySelector('.feed-empty-change').onclick = () => window.StudyCourseSearch?.open();
@@ -1273,7 +1273,8 @@ function switchProfileTab(tabId, btnElement) {
     $(tabId).classList.add('active');
 }
 
-function setCategory(course, chipElement) {
+function setCategory(course, level = '') {
+    if (window.StudyScope) return StudyScope.set({course,level:typeof level === 'string' ? level : ''});
     if (typeof course !== 'string' || !course.trim() || course.trim().length > 80) return;
     course = course.trim();
     if (currentCategory === course) return;
@@ -1285,9 +1286,17 @@ function setCategory(course, chipElement) {
     loadInitialReels(true);
 }
 
+window.addEventListener('lessogro:scope-changed',event => {
+    currentCategory = event.detail.course; cardCounter = 0; feedVisualStep = 0;
+    quizQueue = [];
+    window.dispatchEvent(new CustomEvent('lessogro:feed-category',{detail:{course:currentCategory,level:event.detail.level}}));
+    loadInitialReels(true);
+});
+
 // Küçük arayüz köprüsü: yeni seçim alanı mevcut akış motorunu kullanır.
 window.StudyFeed = Object.freeze({
     getSelected:() => currentCategory,
+    getScope:() => window.StudyScope?.get() || {course:currentCategory,level:''},
     select:setCategory,
     getRemovedCount:() => removedFeedReels,
     getRemovedDistance:() => removedFeedDistance,
@@ -1580,8 +1589,9 @@ function updateQuizStatUI() {
         el = $('stat-quiz');
     }
     const t = quizStats.correct + quizStats.wrong;
-    el.textContent = t ? `${quizStats.correct}/${t}` : '0/0';
+    el.textContent = String(quizStats.correct);
     el.title = 'Doğru cevap / toplam cevaplanan soru';
+    el.nextElementSibling.textContent = 'Doğru cevap · ' + t + ' yanıt';
 }
 
 function updateProfileUI() {
@@ -1604,6 +1614,7 @@ function updateProfileUI() {
         emptyPosts.append(hint,action);
     }
     window.ProfileFrames?.mount?.();
+    window.dispatchEvent(new Event('lessogro:profile-updated'));
 }
 
 function openSingleNote(type, noteId) {

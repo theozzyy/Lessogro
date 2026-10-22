@@ -1,0 +1,37 @@
+{
+  "largeText": {
+    "width": 320,
+    "document": 320,
+    "profile": 320,
+    "font": "32px"
+  },
+  "detailOpened": true,
+  "closedByEscape": true,
+  "viewports": [
+    {
+      "width": 320,
+      "document": 320,
+      "profile": 320,
+      "navVisible": true,
+      "badgeWidth": 270,
+      "badgeScroll": 270
+    },
+    {
+      "width": 390,
+      "document": 390,
+      "profile": 390,
+      "navVisible": true,
+      "badgeWidth": 324,
+      "badgeScroll": 324
+    },
+    {
+      "width": 430,
+      "document": 430,
+      "profile": 428,
+      "navVisible": true,
+      "badgeWidth": 362,
+      "badgeScroll": 362
+    }
+  ],
+  "errors": []
+}

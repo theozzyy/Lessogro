@@ -6,7 +6,7 @@ fs.mkdirSync(path.join(out,'screens'),{recursive:true});
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const exported=`
 window.Ui75Check={
- select(course){showPath();selection={course,unit:'',topic:'',level:''};refreshSelection();},
+ select(course){StudyScope.set({course,level:''});showPath();selection={course,unit:'',topic:'',level:''};refreshSelection();},
  question(key,kind){const f=StudyBank.facts.find(f=>f.key===key),q=makeQ({f,i:f.key},kind);S={q,questions:[q],total:5,practice:true,chars:[],start:0,done:0,first:0,retryOk:0,history:[],queue:[],user:me(),economyOwner:economyOwner(),testId:'local-only',clientId:'local-only'};setView('quiz');drawQuestion(q);return {kind:q.kind,word:q.word,opts:q.opts};},
  bank(){return StudyBank.facts.filter(StudyBank.valid).map(f=>({key:f.key,course:f.course,stem:!!f.questionStem,word:f.blank}));},
  state:()=>({kind:S?.q?.kind,status:S?.q?.status,word:S?.q?.word}),

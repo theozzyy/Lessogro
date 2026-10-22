@@ -14,6 +14,7 @@
     };
     const normalize = value => ({
         theme:value?.theme === 'light' ? 'light' : DEFAULTS.theme,
+        scopeLevel:['A1','A2','B1','B2','C1','C2','9. Sınıf','10. Sınıf','11. Sınıf','12. Sınıf'].includes(value?.scopeLevel) ? value.scopeLevel : '',
         effects:typeof value?.effects === 'boolean' ? value.effects : DEFAULTS.effects,
         feedCourse:typeof value?.feedCourse === 'string' && value.feedCourse.trim().length > 0
             && value.feedCourse.trim().length <= 80 ? value.feedCourse.trim() : DEFAULTS.feedCourse
@@ -71,7 +72,9 @@
         setTheme:theme => ['dark', 'light'].includes(theme) ? update({ theme }) : false,
         setEffects:effects => typeof effects === 'boolean' ? update({ effects }) : false,
         setFeedCourse:course => typeof course === 'string' && course.trim().length > 0 && course.trim().length <= 80
-            ? update({feedCourse:course.trim()}) : false,
+            ? update({feedCourse:course.trim(),scopeLevel:''}) : false,
+        setScope:(course,level='') => typeof course === 'string' && course.trim().length > 0 && course.trim().length <= 80
+            ? update({feedCourse:course.trim(),scopeLevel:level}) : false,
         sync:syncUI,
         get persistent() { return persistent; }
     });

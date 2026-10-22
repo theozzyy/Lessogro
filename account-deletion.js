@@ -2,7 +2,7 @@
 (() => {
  'use strict';
  const MESSAGE='HESABIMI SİL';let busy=false;
- const prefixKeys=['Lessogro_AccountCache_v1::','Lessogro_AccountPending_v1::','Lessogro_AccountLocalMigration_v1::',
+ const prefixKeys=['DersKaydir_LearningLedger_v1::','DersKaydir_Badges_v1::','DersKaydir_LearningHistory_v1::','Lessogro_AccountCache_v1::','Lessogro_AccountPending_v1::','Lessogro_AccountLocalMigration_v1::',
   'Lessogro_Streak_v1::','Lessogro_Sikke_v1::','Lessogro_ClozeProg_v1::','Lessogro_Streak_v3::','Lessogro_Quiz_v3::'];
  function clearAccountCache(uid,username){
   for(const prefix of prefixKeys)for(const suffix of [uid,username].filter(Boolean))StudyStorage.removeItem(prefix+suffix);

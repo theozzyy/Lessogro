@@ -1,0 +1,2054 @@
+{
+  "date": "2026-10-22",
+  "labelsAreNotInferred": true,
+  "englishRecords": 411,
+  "levels": [
+    {
+      "level": "A1",
+      "feedCards": 40,
+      "questionRecords": 40,
+      "lessons": 8
+    },
+    {
+      "level": "A2",
+      "feedCards": 73,
+      "questionRecords": 73,
+      "lessons": 13
+    },
+    {
+      "level": "B1",
+      "feedCards": 17,
+      "questionRecords": 17,
+      "lessons": 3
+    },
+    {
+      "level": "B2",
+      "feedCards": 50,
+      "questionRecords": 50,
+      "lessons": 10
+    },
+    {
+      "level": "C1",
+      "feedCards": 50,
+      "questionRecords": 50,
+      "lessons": 10
+    },
+    {
+      "level": "C2",
+      "feedCards": 0,
+      "questionRecords": 0,
+      "lessons": 0
+    }
+  ],
+  "nonCefrRecords": [
+    {
+      "key": "v56-ingilizce-t01-q1",
+      "id": 3264008496,
+      "topic": "Geçmiş olayların zaman ilişkisi",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t01-q2",
+      "id": 3314341353,
+      "topic": "Geçmiş olayların zaman ilişkisi",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t01-q3",
+      "id": 3297563734,
+      "topic": "Geçmiş olayların zaman ilişkisi",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t01-q4",
+      "id": 3347896591,
+      "topic": "Karma koşulda geçmiş neden şimdiki sonuç",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t01-q5",
+      "id": 3331118972,
+      "topic": "Karma koşulda geçmiş neden şimdiki sonuç",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t02-q1",
+      "id": 1867259187,
+      "topic": "Şimdiki zamana ilişkin çıkarım",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t02-q2",
+      "id": 1884036806,
+      "topic": "Şimdiki zamana ilişkin çıkarım",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t02-q3",
+      "id": 1900814425,
+      "topic": "Şimdiki zamana ilişkin çıkarım",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t02-q4",
+      "id": 1917592044,
+      "topic": "Geçmişe ilişkin modal çıkarım",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t02-q5",
+      "id": 1934369663,
+      "topic": "Geçmişe ilişkin modal çıkarım",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t03-q1",
+      "id": 2932180898,
+      "topic": "İlgi cümlesinde ayırt etme",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t03-q2",
+      "id": 2915403279,
+      "topic": "İlgi cümlesinde ayırt etme",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t03-q3",
+      "id": 2898625660,
+      "topic": "İlgi cümlesinde ayırt etme",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t03-q4",
+      "id": 2881848041,
+      "topic": "Edilgen yapıda bilgi odağı",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t03-q5",
+      "id": 2865070422,
+      "topic": "Edilgen yapıda bilgi odağı",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t04-q1",
+      "id": 1535431589,
+      "topic": "Karşıtlıkta isim ve cümle yapısı",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t04-q2",
+      "id": 1485098732,
+      "topic": "Karşıtlıkta isim ve cümle yapısı",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t04-q3",
+      "id": 1501876351,
+      "topic": "Karşıtlıkta isim ve cümle yapısı",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t04-q4",
+      "id": 1451543494,
+      "topic": "Alışkanlık ve alışmış olma",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v56-ingilizce-t04-q5",
+      "id": 1468321113,
+      "topic": "Alışkanlık ve alışmış olma",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t01-q1",
+      "id": 1672468365,
+      "topic": "Dolaylı anlatımda zaman geriye kaydırma",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t01-q2",
+      "id": 1622135508,
+      "topic": "Dolaylı anlatımda zaman geriye kaydırma",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t01-q3",
+      "id": 1638913127,
+      "topic": "Dolaylı anlatımda zaman geriye kaydırma",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t01-q4",
+      "id": 1588580270,
+      "topic": "Dolaylı sorularda sözcük sırası",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t01-q5",
+      "id": 1605357889,
+      "topic": "Dolaylı sorularda sözcük sırası",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t02-q1",
+      "id": 2327815206,
+      "topic": "Wish ile şimdiki duruma aykırı dilek",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t02-q2",
+      "id": 2311037587,
+      "topic": "Wish ile şimdiki duruma aykırı dilek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t02-q3",
+      "id": 2294259968,
+      "topic": "Wish ile şimdiki duruma aykırı dilek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t02-q4",
+      "id": 2411703301,
+      "topic": "Wish ile geçmiş seçime pişmanlık",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t02-q5",
+      "id": 2394925682,
+      "topic": "Wish ile geçmiş seçime pişmanlık",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t03-q1",
+      "id": 2793364407,
+      "topic": "Stop sonrasında eylem ve amaç ayrımı",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t03-q2",
+      "id": 2810142026,
+      "topic": "Stop sonrasında eylem ve amaç ayrımı",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t03-q3",
+      "id": 2826919645,
+      "topic": "Stop sonrasında eylem ve amaç ayrımı",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t03-q4",
+      "id": 2709476312,
+      "topic": "Regret sonrasında pişmanlık ve bildirim",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t03-q5",
+      "id": 2726253931,
+      "topic": "Regret sonrasında pişmanlık ve bildirim",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t04-q1",
+      "id": 1742572440,
+      "topic": "So ve such ile derece ve sonuç",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t04-q2",
+      "id": 1792905297,
+      "topic": "So ve such ile derece ve sonuç",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t04-q3",
+      "id": 1776127678,
+      "topic": "So ve such ile derece ve sonuç",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t04-q4",
+      "id": 1826460535,
+      "topic": "Enough yerleşimi ve too ile aşırılık",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v57-ingilizce-t04-q5",
+      "id": 1809682916,
+      "topic": "Enough yerleşimi ve too ile aşırılık",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t01-q1",
+      "id": 2805702610,
+      "topic": "Olumsuz zarf başa geldiğinde",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t01-q2",
+      "id": 2788924991,
+      "topic": "Olumsuz zarf başa geldiğinde",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t01-q3",
+      "id": 2772147372,
+      "topic": "Olumsuz zarf başa geldiğinde",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t01-q4",
+      "id": 2755369753,
+      "topic": "Only ile koşulun kapsamını okumak",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t01-q5",
+      "id": 2738592134,
+      "topic": "Only ile koşulun kapsamını okumak",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t02-q1",
+      "id": 1608249081,
+      "topic": "Kısaltmada eylemi yapanı kaybetmemek",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t02-q2",
+      "id": 1557916224,
+      "topic": "Kısaltmada eylemi yapanı kaybetmemek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t02-q3",
+      "id": 1574693843,
+      "topic": "Kısaltmada eylemi yapanı kaybetmemek",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t02-q4",
+      "id": 1658581938,
+      "topic": "Önce tamamlanan eylemi belirtmek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t02-q5",
+      "id": 1675359557,
+      "topic": "Önce tamamlanan eylemi belirtmek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t03-q1",
+      "id": 3137530208,
+      "topic": "Vurgulanan parçayı yapıdan okumak",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t03-q2",
+      "id": 3187863065,
+      "topic": "Vurgulanan parçayı yapıdan okumak",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t03-q3",
+      "id": 3171085446,
+      "topic": "Vurgulanan parçayı yapıdan okumak",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t03-q4",
+      "id": 3221418303,
+      "topic": "What bölümünün dışında kalan odak",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t03-q5",
+      "id": 3204640684,
+      "topic": "What bölümünün dışında kalan odak",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t04-q1",
+      "id": 4188322175,
+      "topic": "Yardımcı fiil önceki eylemi temsil edebilir",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t04-q2",
+      "id": 4205099794,
+      "topic": "Yardımcı fiil önceki eylemi temsil edebilir",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t04-q3",
+      "id": 4221877413,
+      "topic": "Yardımcı fiil önceki eylemi temsil edebilir",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t04-q4",
+      "id": 4104434080,
+      "topic": "One ve ones için isim türünü izlemek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v61-ingilizce-t04-q5",
+      "id": 4121211699,
+      "topic": "One ve ones için isim türünü izlemek",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q1",
+      "id": 1480914369,
+      "topic": "Geçmiş koşul bugünkü sonucu etkileyebilir",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q2",
+      "id": 1430581512,
+      "topic": "Geçmiş koşul bugünkü sonucu etkileyebilir",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q3",
+      "id": 1447359131,
+      "topic": "Geçmiş koşul bugünkü sonucu etkileyebilir",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q4",
+      "id": 1531247226,
+      "topic": "Bugünkü özellik geçmiş kararı açıklayabilir",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-mixed-conditions-q5",
+      "id": 1548024845,
+      "topic": "Bugünkü özellik geçmiş kararı açıklayabilir",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q1",
+      "id": 1629894079,
+      "topic": "must have bir geçmiş zorunluluk değildir",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q2",
+      "id": 1646671698,
+      "topic": "must have bir geçmiş zorunluluk değildir",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q3",
+      "id": 1663449317,
+      "topic": "must have bir geçmiş zorunluluk değildir",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q4",
+      "id": 1546005984,
+      "topic": "Olasılık ve olanaksızlık farklı yardımcı ister",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-past-deduction-q5",
+      "id": 1562783603,
+      "topic": "Olasılık ve olanaksızlık farklı yardımcı ister",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q1",
+      "id": 1342984719,
+      "topic": "It is believed ile özne odaklı yapı",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q2",
+      "id": 1359762338,
+      "topic": "It is believed ile özne odaklı yapı",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q3",
+      "id": 1376539957,
+      "topic": "It is believed ile özne odaklı yapı",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q4",
+      "id": 1259096624,
+      "topic": "Daha önceki olaya perfect infinitive",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-reporting-passive-q5",
+      "id": 1275874243,
+      "topic": "Daha önceki olaya perfect infinitive",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q1",
+      "id": 3450044454,
+      "topic": "Few ile a few aynı değerlendirmeyi taşımaz",
+      "storedLevel": "Orta",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q2",
+      "id": 3433266835,
+      "topic": "Few ile a few aynı değerlendirmeyi taşımaz",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q3",
+      "id": 3416489216,
+      "topic": "Few ile a few aynı değerlendirmeyi taşımaz",
+      "storedLevel": "Zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q4",
+      "id": 3533932549,
+      "topic": "Many ve much ismin sayılabilirliğine bağlıdır",
+      "storedLevel": "Orta-zor",
+      "feedVisible": true,
+      "question": true
+    },
+    {
+      "key": "v63-ingilizce-quantifier-nuance-q5",
+      "id": 3517154930,
+      "topic": "Many ve much ismin sayılabilirliğine bağlıdır",
+      "storedLevel": "Orta-zor",
+      "feedVisible": false,
+      "question": true
+    },
+    {
+      "key": "v71-ingilizce-even-if-though",
+      "id": 819146873,
+      "topic": "Even if: olasılık; even though: kabul edilen durum",
+      "storedLevel": "B1/B2",
+      "feedVisible": true,
+      "question": false
+    }
+  ],
+  "nonSingleLevelLessons": [
+    {
+      "id": "english-u11-l1",
+      "title": "Günlük yaşam kelimeleri",
+      "storedLevels": [
+        "A2",
+        "B1"
+      ],
+      "questionKeys": [
+        "english-vocab-receipt",
+        "english-vocab-recipe",
+        "english-vocab-borrow",
+        "english-vocab-lend",
+        "english-vocab-appointment"
+      ]
+    },
+    {
+      "id": "english-u11-l2",
+      "title": "Yolculuk ve yön tarifleri",
+      "storedLevels": [
+        "A2",
+        "B1"
+      ],
+      "questionKeys": [
+        "english-vocab-ingredients",
+        "english-vocab-platform",
+        "english-vocab-luggage",
+        "english-vocab-turn-left",
+        "english-vocab-excuse-me"
+      ]
+    },
+    {
+      "id": "english-v56-ingilizce-01-l1",
+      "title": "Geçmiş olayların zaman ilişkisi / Karma koşulda geçmiş neden şimdiki sonuç",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v56-ingilizce-t01-q1",
+        "v56-ingilizce-t01-q2",
+        "v56-ingilizce-t01-q3",
+        "v56-ingilizce-t01-q4",
+        "v56-ingilizce-t01-q5"
+      ]
+    },
+    {
+      "id": "english-v56-ingilizce-02-l1",
+      "title": "Şimdiki zamana ilişkin çıkarım / Geçmişe ilişkin modal çıkarım",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v56-ingilizce-t02-q1",
+        "v56-ingilizce-t02-q2",
+        "v56-ingilizce-t02-q3",
+        "v56-ingilizce-t02-q4",
+        "v56-ingilizce-t02-q5"
+      ]
+    },
+    {
+      "id": "english-v56-ingilizce-03-l1",
+      "title": "İlgi cümlesinde ayırt etme / Edilgen yapıda bilgi odağı",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v56-ingilizce-t03-q1",
+        "v56-ingilizce-t03-q2",
+        "v56-ingilizce-t03-q3",
+        "v56-ingilizce-t03-q4",
+        "v56-ingilizce-t03-q5"
+      ]
+    },
+    {
+      "id": "english-v56-ingilizce-04-l1",
+      "title": "Karşıtlıkta isim ve cümle yapısı / Alışkanlık ve alışmış olma",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v56-ingilizce-t04-q1",
+        "v56-ingilizce-t04-q2",
+        "v56-ingilizce-t04-q3",
+        "v56-ingilizce-t04-q4",
+        "v56-ingilizce-t04-q5"
+      ]
+    },
+    {
+      "id": "english-v57-ingilizce-01-l1",
+      "title": "Dolaylı anlatımda zaman geriye kaydırma / Dolaylı sorularda sözcük sırası",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v57-ingilizce-t01-q1",
+        "v57-ingilizce-t01-q2",
+        "v57-ingilizce-t01-q3",
+        "v57-ingilizce-t01-q4",
+        "v57-ingilizce-t01-q5"
+      ]
+    },
+    {
+      "id": "english-v57-ingilizce-02-l1",
+      "title": "Wish ile şimdiki duruma aykırı dilek / Wish ile geçmiş seçime pişmanlık",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v57-ingilizce-t02-q1",
+        "v57-ingilizce-t02-q2",
+        "v57-ingilizce-t02-q3",
+        "v57-ingilizce-t02-q4",
+        "v57-ingilizce-t02-q5"
+      ]
+    },
+    {
+      "id": "english-v57-ingilizce-03-l1",
+      "title": "Stop sonrasında eylem ve amaç ayrımı / Regret sonrasında pişmanlık ve bildirim",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v57-ingilizce-t03-q1",
+        "v57-ingilizce-t03-q2",
+        "v57-ingilizce-t03-q3",
+        "v57-ingilizce-t03-q4",
+        "v57-ingilizce-t03-q5"
+      ]
+    },
+    {
+      "id": "english-v57-ingilizce-04-l1",
+      "title": "So ve such ile derece ve sonuç / Enough yerleşimi ve too ile aşırılık",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v57-ingilizce-t04-q1",
+        "v57-ingilizce-t04-q2",
+        "v57-ingilizce-t04-q3",
+        "v57-ingilizce-t04-q4",
+        "v57-ingilizce-t04-q5"
+      ]
+    },
+    {
+      "id": "english-v61-ingilizce-01-l1",
+      "title": "B2/C1 · Olumsuz başlangıçta devrik yapı",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v61-ingilizce-t01-q1",
+        "v61-ingilizce-t01-q2",
+        "v61-ingilizce-t01-q3",
+        "v61-ingilizce-t01-q4",
+        "v61-ingilizce-t01-q5"
+      ]
+    },
+    {
+      "id": "english-v61-ingilizce-02-l1",
+      "title": "B2/C1 · Ortak özne ve participle clause",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v61-ingilizce-t02-q1",
+        "v61-ingilizce-t02-q2",
+        "v61-ingilizce-t02-q3",
+        "v61-ingilizce-t02-q4",
+        "v61-ingilizce-t02-q5"
+      ]
+    },
+    {
+      "id": "english-v61-ingilizce-03-l1",
+      "title": "B2/C1 · Vurguda it-cleft ve what-clause",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v61-ingilizce-t03-q1",
+        "v61-ingilizce-t03-q2",
+        "v61-ingilizce-t03-q3",
+        "v61-ingilizce-t03-q4",
+        "v61-ingilizce-t03-q5"
+      ]
+    },
+    {
+      "id": "english-v61-ingilizce-04-l1",
+      "title": "B2/C1 · Tekrarı önleyen yardımcı ve yerine koyma",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v61-ingilizce-t04-q1",
+        "v61-ingilizce-t04-q2",
+        "v61-ingilizce-t04-q3",
+        "v61-ingilizce-t04-q4",
+        "v61-ingilizce-t04-q5"
+      ]
+    },
+    {
+      "id": "english-v63-ingilizce-mixed-conditions-l1",
+      "title": "B2/C1 · Karışık koşullarda zaman ilişkisi",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v63-ingilizce-mixed-conditions-q1",
+        "v63-ingilizce-mixed-conditions-q2",
+        "v63-ingilizce-mixed-conditions-q3",
+        "v63-ingilizce-mixed-conditions-q4",
+        "v63-ingilizce-mixed-conditions-q5"
+      ]
+    },
+    {
+      "id": "english-v63-ingilizce-past-deduction-l1",
+      "title": "B2 · Geçmiş olaylar hakkında çıkarım",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v63-ingilizce-past-deduction-q1",
+        "v63-ingilizce-past-deduction-q2",
+        "v63-ingilizce-past-deduction-q3",
+        "v63-ingilizce-past-deduction-q4",
+        "v63-ingilizce-past-deduction-q5"
+      ]
+    },
+    {
+      "id": "english-v63-ingilizce-reporting-passive-l1",
+      "title": "C1 · Aktarılan bilgide edilgen raporlama",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v63-ingilizce-reporting-passive-q1",
+        "v63-ingilizce-reporting-passive-q2",
+        "v63-ingilizce-reporting-passive-q3",
+        "v63-ingilizce-reporting-passive-q4",
+        "v63-ingilizce-reporting-passive-q5"
+      ]
+    },
+    {
+      "id": "english-v63-ingilizce-quantifier-nuance-l1",
+      "title": "B2 · Nicelik sözcüklerinde sayı ve anlam",
+      "storedLevels": [
+        "Orta",
+        "Orta-zor",
+        "Zor"
+      ],
+      "questionKeys": [
+        "v63-ingilizce-quantifier-nuance-q1",
+        "v63-ingilizce-quantifier-nuance-q2",
+        "v63-ingilizce-quantifier-nuance-q3",
+        "v63-ingilizce-quantifier-nuance-q4",
+        "v63-ingilizce-quantifier-nuance-q5"
+      ]
+    }
+  ],
+  "mathematics": {
+    "levels": [
+      {
+        "level": "9. Sınıf",
+        "feedCards": 20,
+        "questionRecords": 120,
+        "lessons": 41
+      },
+      {
+        "level": "10. Sınıf",
+        "feedCards": 21,
+        "questionRecords": 125,
+        "lessons": 42
+      },
+      {
+        "level": "11. Sınıf",
+        "feedCards": 15,
+        "questionRecords": 80,
+        "lessons": 24
+      },
+      {
+        "level": "12. Sınıf",
+        "feedCards": 34,
+        "questionRecords": 180,
+        "lessons": 55
+      }
+    ],
+    "noExplicitGrade": [
+      {
+        "key": "legacy-10016",
+        "id": 10016,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10053",
+        "id": 10053,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10137",
+        "id": 10137,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10138",
+        "id": 10138,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10139",
+        "id": 10139,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10140",
+        "id": 10140,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10141",
+        "id": 10141,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "legacy-10142",
+        "id": 10142,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-rasyonel",
+        "id": 135182381,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-moduler-aritmetik",
+        "id": 4052877791,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-mutlak-deger",
+        "id": 4262457268,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-carpma-tersi",
+        "id": 3322360282,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-kesir-toplama",
+        "id": 4142495033,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-yuzde",
+        "id": 2012969475,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-dogru-oranti",
+        "id": 2604293423,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-ters-oranti",
+        "id": 92108746,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-us-carpimi",
+        "id": 3911116794,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-logaritma",
+        "id": 2243659062,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-kume-kesisim",
+        "id": 3938013496,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-fonksiyon",
+        "id": 85564846,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-birebir",
+        "id": 1420244877,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-diskriminant",
+        "id": 936064961,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-egim",
+        "id": 3534303858,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-iki-nokta-uzaklik",
+        "id": 3090166557,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-ucgen-alani",
+        "id": 317182798,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-benzerlik",
+        "id": 3662846618,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-daire-alani",
+        "id": 2143143723,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-yay-radyan",
+        "id": 1623361881,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-tumleyen-olasilik",
+        "id": 341501400,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-bagimsiz-olay",
+        "id": 1860780048,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-aritmetik-ortalama",
+        "id": 2443059368,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-medyan",
+        "id": 973655382,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-mod",
+        "id": 1162503148,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-varyans",
+        "id": 4179553052,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-permutasyon",
+        "id": 3496753815,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-kombinasyon",
+        "id": 2449074588,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-faktoriyel",
+        "id": 1424766948,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-asal-carpan",
+        "id": 3690593077,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-sanal-birim",
+        "id": 248554333,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-turev",
+        "id": 838778348,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-integral",
+        "id": 3335113668,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-limit",
+        "id": 3527004043,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "science-matematik-graf-derece",
+        "id": 3867933263,
+        "storedLevel": null,
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-kosullu-olasilik-tablosu-q1",
+        "id": 3394037562,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-kosullu-olasilik-tablosu-q2",
+        "id": 3377259943,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-kosullu-olasilik-tablosu-q3",
+        "id": 3360482324,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-diziler-modelleme-q1",
+        "id": 1714306817,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-diziler-modelleme-q2",
+        "id": 1663973960,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-diziler-modelleme-q3",
+        "id": 1680751579,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-rasyonel-esitsizlik-sinir-q1",
+        "id": 4097009284,
+        "storedLevel": "Zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-rasyonel-esitsizlik-sinir-q2",
+        "id": 4147342141,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-rasyonel-esitsizlik-sinir-q3",
+        "id": 4130564522,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-agirlikli-karisim-q1",
+        "id": 812778092,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-agirlikli-karisim-q2",
+        "id": 863110949,
+        "storedLevel": "Orta",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-agirlikli-karisim-q3",
+        "id": 846333330,
+        "storedLevel": "Orta",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-parabol-kisitli-minimum-q1",
+        "id": 2892816685,
+        "storedLevel": "Zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-parabol-kisitli-minimum-q2",
+        "id": 2842483828,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v53-matematik-parabol-kisitli-minimum-q3",
+        "id": 2859261447,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t01-q1",
+        "id": 269267945,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t01-q2",
+        "id": 218935088,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t01-q3",
+        "id": 235712707,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t01-q4",
+        "id": 319600802,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t01-q5",
+        "id": 336378421,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t02-q1",
+        "id": 2667366018,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t02-q2",
+        "id": 2650588399,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t02-q3",
+        "id": 2633810780,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t02-q4",
+        "id": 2617033161,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t02-q5",
+        "id": 2600255542,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t03-q1",
+        "id": 1390163987,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t03-q2",
+        "id": 1406941606,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t03-q3",
+        "id": 1423719225,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t03-q4",
+        "id": 1440496844,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t03-q5",
+        "id": 1457274463,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t04-q1",
+        "id": 3788262060,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t04-q2",
+        "id": 3838594917,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t04-q3",
+        "id": 3821817298,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t04-q4",
+        "id": 3737929203,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v56-matematik-t04-q5",
+        "id": 3721151584,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t01-q1",
+        "id": 2159039408,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t01-q2",
+        "id": 2209372265,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t01-q3",
+        "id": 2192594646,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t01-q4",
+        "id": 2242927503,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t01-q5",
+        "id": 2226149884,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t02-q1",
+        "id": 762290099,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t02-q2",
+        "id": 779067718,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t02-q3",
+        "id": 795845337,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t02-q4",
+        "id": 812622956,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t02-q5",
+        "id": 829400575,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t03-q1",
+        "id": 1827211810,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t03-q2",
+        "id": 1810434191,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t03-q3",
+        "id": 1793656572,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t03-q4",
+        "id": 1776878953,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t03-q5",
+        "id": 1760101334,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t04-q1",
+        "id": 430462501,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t04-q2",
+        "id": 380129644,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t04-q3",
+        "id": 396907263,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t04-q4",
+        "id": 346574406,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v57-matematik-t04-q5",
+        "id": 363352025,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t01-q1",
+        "id": 2227193223,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t01-q2",
+        "id": 2243970842,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t01-q3",
+        "id": 2260748461,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t01-q4",
+        "id": 2143305128,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t01-q5",
+        "id": 2160082747,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t02-q1",
+        "id": 3623942532,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t02-q2",
+        "id": 3674275389,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t02-q3",
+        "id": 3657497770,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t02-q4",
+        "id": 3573609675,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t02-q5",
+        "id": 3556832056,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t03-q1",
+        "id": 894016861,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t03-q2",
+        "id": 843684004,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t03-q3",
+        "id": 860461623,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t03-q4",
+        "id": 810128766,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t03-q5",
+        "id": 826906385,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t04-q1",
+        "id": 179687930,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t04-q2",
+        "id": 162910311,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t04-q3",
+        "id": 146132692,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t04-q4",
+        "id": 129355073,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v61-matematik-t04-q5",
+        "id": 112577454,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-trig-donusum-q1",
+        "id": 2137558850,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-trig-donusum-q2",
+        "id": 2120781231,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-trig-donusum-q3",
+        "id": 2104003612,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-trig-donusum-q4",
+        "id": 2087225993,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-trig-donusum-q5",
+        "id": 2070448374,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-matris-boyut-q1",
+        "id": 4206868560,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-matris-boyut-q2",
+        "id": 4257201417,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-matris-boyut-q3",
+        "id": 4240423798,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-matris-boyut-q4",
+        "id": 4290756655,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-matris-boyut-q5",
+        "id": 4273979036,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-aritmetik-terimler-q1",
+        "id": 2026779663,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-aritmetik-terimler-q2",
+        "id": 2043557282,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-aritmetik-terimler-q3",
+        "id": 2060334901,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-aritmetik-terimler-q4",
+        "id": 1942891568,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-aritmetik-terimler-q5",
+        "id": 1959669187,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-binom-katsayi-q1",
+        "id": 441298822,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-binom-katsayi-q2",
+        "id": 424521203,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-binom-katsayi-q3",
+        "id": 407743584,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-binom-katsayi-q4",
+        "id": 525186917,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v63-matematik-binom-katsayi-q5",
+        "id": 508409298,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q1",
+        "id": 1226379119,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q2",
+        "id": 1243156738,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q3",
+        "id": 1259934357,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q4",
+        "id": 1142491024,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v64-matematik-uygun-bolge-q5",
+        "id": 1159268643,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q1",
+        "id": 4271435451,
+        "storedLevel": "Orta",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q2",
+        "id": 4288213070,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q3",
+        "id": 10023393,
+        "storedLevel": "Zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q4",
+        "id": 26801012,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": true
+      },
+      {
+        "key": "v67-matematik-mutlak-deger-aralik-q5",
+        "id": 43578631,
+        "storedLevel": "Orta-zor",
+        "feedVisible": false,
+        "question": true
+      },
+      {
+        "key": "v71-matematik-esit-yol-ortalama",
+        "id": 841515528,
+        "storedLevel": "Orta-zor",
+        "feedVisible": true,
+        "question": false
+      }
+    ]
+  }
+}
