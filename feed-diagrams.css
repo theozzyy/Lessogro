@@ -1,0 +1,23 @@
+/* V76: reserved image area only for registered original teaching SVGs.
+   Photos, assessment media, video controls and the per-card action rail keep
+   their existing layout. No text scroller, card height or snap override. */
+:root {--feed-diagram-edge:#315570;--feed-diagram-canvas:#0c1c2d;--feed-diagram-blue:#5bd2ff;--feed-diagram-gold:#ffd166;}
+:is(#reels-page,#single-note-container) .reel-item.reading-reel[data-feed-visual="diagram"] {background:#08101a!important;color:#f4f6fb;}
+:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .note-content {color:#f4f6fb;}
+:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .reel-media-frame {
+    inset:auto var(--feed-visual-right,68px) auto 12px;top:var(--feed-visual-top,120px);
+    width:auto;height:var(--feed-visual-height,32%);max-height:none;
+    border:1px solid var(--feed-diagram-edge);border-radius:16px;
+    background:radial-gradient(ellipse at 30% 15%,#15374c,#0c1c2d 75%);
+}
+:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .reel-overlay {display:none;}
+:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .media-photo {
+    object-fit:contain!important;object-position:center!important;animation:none;transform:none;
+}
+.feed-diagram-surface {position:absolute;inset:0;z-index:2;--diagram-inset:10px;pointer-events:none;}
+.feed-diagram-surface>svg {position:absolute;inset:var(--diagram-inset);display:block;width:calc(100% - 2 * var(--diagram-inset));height:calc(100% - 2 * var(--diagram-inset));min-width:0;min-height:0;overflow:hidden;}
+:is(#reels-page,#single-note-container) .reading-reel.has-diagram-surface .media-photo {opacity:0!important;}
+:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .content-area {text-shadow:none;}
+:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .feed-read-more {color:var(--feed-diagram-gold);}
+@media(max-width:350px){:is(#reels-page,#single-note-container) .reading-reel[data-feed-visual="diagram"] .reel-media-frame{left:10px;border-radius:12px;}.feed-diagram-surface{--diagram-inset:7px;}}
+@media(prefers-reduced-motion:reduce){.feed-diagram-surface{transition:none;}}

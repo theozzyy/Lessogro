@@ -123,6 +123,11 @@
         const label=author && author!==provider?author+' · '+provider:provider;
         line.textContent='Görsel: '+label+' ('+license+')';
         const children=[line];
+        if(s.discover && s.root.dataset.feedVisual==='diagram') {
+            const presentation=document.createElement('small');
+            presentation.textContent='Gösterimde özgün SVG’nin renk/kontrast sunumu güçlendirilir ve boş dış payları azaltılır. Şekil oranları, çizgiler, etiketler ve kaynak dosyası korunur.';
+            children.push(presentation);
+        }
         if(provider==='Wikimedia Commons') {
             const title=plain(meta?.title || window.StudyMediaSources?.commonsFile?.(meta?.source,true,true),Number.MAX_SAFE_INTEGER);
             if(title){const name=document.createElement('small');name.textContent='Dosya: '+title;children.push(name);}
@@ -213,6 +218,7 @@
         return candidate(s.note.bg || s.note.img,meta,s.entry?.fit);
     }
     function releasePhoto(s) {
+        window.KonuPikFeedDiagrams?.clear(s.root);
         s.version++;
         if(s.photo){s.photo.onload=null;s.photo.onerror=null;s.photo.removeAttribute('src');s.photo.remove();s.photo=null;}
         s.primaryMeta=null;s.phase='theme';
@@ -245,6 +251,7 @@
             // Offscreen bitmap browser HTTP cache üzerinden tekrar kullanılabilir.
             s.phase='ready';image.classList.remove('opacity-0');image.classList.add('media-ready','opacity-100');
             s.root.dataset.mediaState='ready';s.primaryMeta=photo.meta || localCredit;
+            if(s.discover)window.KonuPikFeedDiagrams?.mount(s.root,image,s.entry,url);
             if(!s.video?.classList.contains('media-ready'))credit(s,s.primaryMeta,s.discover?s.entry?.context || '':'');
         };
         image.onload=ready;image.onerror=()=>{
@@ -437,6 +444,7 @@
             started:false,disposed:false,phase:'theme',wasActive:false,version:0,playVersion:0,videoStarted:false,videoFailed:false};
         states.set(img,s);targets.set(root,s);tracked.add(s);
         root.classList.add('media-surface');root.classList.toggle('licensed-discover',discover);
+        if(discover)root.dataset.feedVisual=window.KonuPikFeedDiagrams?.eligible(entry,entry?.url)?'diagram':'photo';
         root.style.background=discover?'linear-gradient(160deg,#121a1b,#0b0e0f)':entry?.gradient || note.gradient ||
             'radial-gradient(ellipse at 35% 20%,#30506e,transparent 70%),linear-gradient(140deg,#243848,#142332)';
         img.loading=options.lazy===false?'eager':'lazy';img.decoding='async';
@@ -452,6 +460,7 @@
         local(s);
         s.dispose=()=>{
             if(s.disposed)return;s.disposed=true;s.version++;s.playVersion++;
+            window.KonuPikFeedDiagrams?.clear(root);
             unsubscribePhoto(s);stopVideo(s,true);s.video?.remove();s.photo?.removeAttribute('src');s.photo?.remove();s.badge?.remove();s.schematic?.remove();s.missing?.remove();
             img.onload=null;img.onerror=null;lazyObserver?.unobserve(root);playbackObserver?.unobserve(root);
             tracked.delete(s);states.delete(img);if(targets.get(root)===s)targets.delete(root);

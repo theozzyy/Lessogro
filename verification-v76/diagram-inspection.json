@@ -1,0 +1,53 @@
+{
+  "scope": "Six representative local SVGs, actual renderer; not an exhaustive visual or license audit.",
+  "results": [
+    {
+      "key": "v56-cografya-t01-q1",
+      "surface": true,
+      "geometryUnchanged": true,
+      "labelsAndDescriptionUnchanged": true,
+      "source": "assets/diagrams-v62/v56-cografya-t01-q1.svg",
+      "viewBox": "184.00000154972076 306.84277078573064 632.0000088214874 738.1886365024541"
+    },
+    {
+      "key": "legacy-10006",
+      "surface": true,
+      "geometryUnchanged": true,
+      "labelsAndDescriptionUnchanged": true,
+      "source": "assets/diagrams-v57/card-10006.svg",
+      "viewBox": "-20 3.124998092651367 940 573.0000019073486"
+    },
+    {
+      "key": "legacy-10033",
+      "surface": true,
+      "geometryUnchanged": true,
+      "labelsAndDescriptionUnchanged": true,
+      "source": "assets/diagrams-v60/legacy-10033.svg",
+      "viewBox": "116.02885437011719 10.277776718139648 769.8347015380859 673.1943912506104"
+    },
+    {
+      "key": "v61-mimari-t01-q1",
+      "surface": true,
+      "geometryUnchanged": true,
+      "labelsAndDescriptionUnchanged": true,
+      "source": "assets/diagrams-v61/v61-mimari-t01-q1.svg",
+      "viewBox": "120 10.116279602050781 760 684.7907028198242"
+    },
+    {
+      "key": "v73-math-mat-9-1-1",
+      "surface": true,
+      "geometryUnchanged": true,
+      "labelsAndDescriptionUnchanged": true,
+      "source": "assets/lessons-v73/math-mat-9-1-1.svg",
+      "viewBox": "22 -0.641510009765625 628 800.6729488372803"
+    },
+    {
+      "key": "v74-english-b2-01-01",
+      "surface": true,
+      "geometryUnchanged": true,
+      "labelsAndDescriptionUnchanged": true,
+      "source": "assets/lessons-v74/english-b2-01-01.svg",
+      "viewBox": "18 14.389938354492188 684 785.641487121582"
+    }
+  ]
+}

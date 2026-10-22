@@ -73,6 +73,17 @@
             state.button.hidden=state.preview.scrollHeight<=state.preview.clientHeight+2;
         }
         if(state.root.classList.contains('video-lesson-reel'))state.root.style.setProperty('--lesson-footer',Math.ceil(area.getBoundingClientRect().height)+48+'px');
+        // A diagram gets the actual free space above this same card's copy.
+        // This changes neither the card height nor the action rail position.
+        if(state.root.dataset.feedVisual==='diagram') {
+            const top=headerHeight(state.root)+8;
+            const end=area.getBoundingClientRect().top-state.root.getBoundingClientRect().top-12;
+            const rail=state.root.querySelector(':scope > .actions');
+            const railTop=rail?rail.getBoundingClientRect().top-state.root.getBoundingClientRect().top:Infinity;
+            state.root.style.setProperty('--feed-visual-top',top+'px');
+            state.root.style.setProperty('--feed-visual-height',Math.max(0,end-top)+'px');
+            state.root.style.setProperty('--feed-visual-right',end>railTop?'68px':'12px');
+        }
     }
     function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{
         scheduled=false;for(const [root,state] of mounted){
