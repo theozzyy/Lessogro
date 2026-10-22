@@ -67,6 +67,7 @@
             else if(a.value.startsWith('url(#'))node.setAttribute(a.name,a.value.replace(/url\(#([^)]*)\)/g,(_,id)=>'url(#'+ids.get(id)+')'));
             else if(['fill','stroke','stop-color'].includes(a.name))node.setAttribute(a.name,colour(a.value,node.localName,a.name));
         }
+        window.DersKaydirBrand?.ownDiagram(svg);
         svg.setAttribute('preserveAspectRatio','xMidYMid meet');
         svg.setAttribute('aria-hidden','true');svg.removeAttribute('role');svg.removeAttribute('aria-labelledby');
         return {svg,box};

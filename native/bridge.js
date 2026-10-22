@@ -10,7 +10,7 @@ if(Capacitor.isNativePlatform()){
  document.documentElement.dataset.platform='android';
  window.LessogroNative=Object.freeze({isNative:true,publicOrigin:'https://lessogro.vercel.app'});
  // Yerel paket reklam JS'sini yüklemez. Ödüllü reklam sağlayıcısı da kapalı kalır.
- navigator.share=async data=>{await Share.share({...publicShareData(data,location.origin,window.LessogroNative.publicOrigin),dialogTitle:'KonuPik içeriğini paylaş'});};
+ navigator.share=async data=>{await Share.share({...publicShareData(data,location.origin,window.LessogroNative.publicOrigin),dialogTitle:'DersKaydır içeriğini paylaş'});};
  function pause(){document.querySelectorAll('video,audio').forEach(media=>media.pause());window.LessogroAudio?.setFlowActive(false);}
  const ready=async()=>{
   try{await StatusBar.setStyle({style:Style.Dark});await StatusBar.setBackgroundColor({color:'#090c0e'});}catch{}

@@ -1,4 +1,4 @@
-/* Lessogro v47 · Küçük baykuş rehberi, mevcut sayfaları ve kontrolleri kullanır.
+/* DersKaydır v47 · Küçük baykuş rehberi, mevcut sayfaları ve kontrolleri kullanır.
  * Otomatik gösterim UID + sunucu tercihiyle; misafir tercihi StudyStorage ile izlenir.
  * Manuel tur tamamlanma tercihini sıfırlamaz. Ekonomi / test verisi yazılmaz. */
 (() => {
@@ -142,7 +142,7 @@
         const intro=phase==='greeting',config=STEPS[step];
         panel.dataset.phase=phase;panel.dataset.step=intro?'0':String(step+1);
         panel.querySelector('#owl-guide-title').textContent=intro?'Baykuş Rehberi':config.title;
-        panel.querySelector('#owl-guide-text').textContent=intro?'Merhaba! KonuPik’yu birlikte keşfedelim mi?':config.text
+        panel.querySelector('#owl-guide-text').textContent=intro?'Merhaba! DersKaydır’ı birlikte keşfedelim mi?':config.text
             +(stepUnavailable?' Bu bölüm şu anda açılamıyor. Rehberde devam edebilir, daha sonra alt gezinmeden yeniden deneyebilirsin.':'');
         const counter=panel.querySelector('.owl-guide-counter');counter.hidden=intro;counter.textContent=intro?'':(step+1)+' / '+STEPS.length;
         counter.setAttribute('aria-label',intro?'':'Adım '+(step+1)+' / '+STEPS.length);

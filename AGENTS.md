@@ -1,5 +1,9 @@
 # Ortak akış okuma kuralı
 
+Güncel uygulama markası DersKaydır. Kullanıcıya görünen yeni metinlerde
+`BRAND-CONTRACT.md` kurallarını izleyin; uyumluluk kimliklerini veya dış
+adresleri körlemesine yeniden adlandırmayın.
+
 Geçerli kullanıcı kararı `FEED-READING-CONTRACT.md` içindedir. Ders ve video
 kartlarında bu sözleşmeyi koruyun. Eski sürüm raporları güncel davranışı
 tanımlamaz.
@@ -29,8 +33,9 @@ tanımlamaz.
 
 Keşfet'in özgün SVG sunumu `feed-diagrams.js/css` içindedir. Yalnız kayıtlı,
 yerel ve özgün şema olarak tanımlı varlıkları bu renk katmanına alın; fotoğraf
-ve üçüncü taraf çizimleri otomatik renklendirmeyin. Geometri ve etiketler
-değiştirilmez. Bilinmeyen SVG özelliğinde özgün görsel gösterilir. Renk ve
+ve üçüncü taraf çizimleri otomatik renklendirmeyin. Geometri ve konu etiketleri
+değiştirilmez. Uygulamaya ait marka alanı `brand.js` ile yalnız sunum kopyasında
+DersKaydır olur. Bilinmeyen SVG özelliğinde özgün görsel gösterilir. Renk ve
 boşluk düzeni için yeni lisans veya bilgi kaynağı uydurulmaz.
 
 Yeni kartlarda `KESFET-ICERIK-SOZLESMESI.md` kurallarına uyun. V71'in

@@ -1,8 +1,8 @@
-/* Lessogro — Service Worker (v63)
+/* DersKaydır — Service Worker (v63)
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'konupik-v76-feed';
+const CACHE = 'derskaydir-v77-brand';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -224,7 +224,7 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
     event.waitUntil(
-        caches.keys().then(keys => Promise.all(keys.filter(k => (k.startsWith('lessogro-') || k.startsWith('konupik-')) && k !== CACHE).map(k => caches.delete(k))))
+        caches.keys().then(keys => Promise.all(keys.filter(k => (k.startsWith('lessogro-') || k.startsWith('konupik-') || k.startsWith('derskaydir-')) && k !== CACHE).map(k => caches.delete(k))))
             .then(() => self.clients.claim())
             .catch(() => { })
     );
@@ -268,10 +268,10 @@ self.addEventListener('fetch', event => {
                 const cached=pageKey ? await (await caches.open(CACHE)).match(pageKey) : null;if(cached)return cached;
                 if(!appPage) {
                     const title=legalSlug ? legalPages[legalSlug] : 'Sayfa yüklenemedi';
-                    return new Response(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><meta name="robots" content="noindex"><title>${title} · KonuPik</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style></head><body><main><h1>${title}</h1><p>Bu sayfa çevrimdışı kullanılamıyor. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/dersler">Ders anlatımları</a> · <a href="/">Uygulamaya dön</a></p></main></body></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','X-Robots-Tag':'noindex'}});
+                    return new Response(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><meta name="robots" content="noindex"><title>${title} · DersKaydır</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}main{max-width:540px;margin:12vh auto;padding:24px}a{color:#f6d36c}</style></head><body><main><h1>${title}</h1><p>Bu sayfa çevrimdışı kullanılamıyor. İnternet bağlantısıyla yeniden açabilirsin.</p><p><a href="/dersler">Ders anlatımları</a> · <a href="/">Uygulamaya dön</a></p></main></body></html>`,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','X-Robots-Tag':'noindex'}});
                 }
 
-                return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>KonuPik</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>KonuPik</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+                return new Response('<!doctype html><html lang="tr"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090c0e"><title>DersKaydır</title><style>html,body{background:#090c0e;color:#f5f3ec;margin:0;font:16px/1.6 system-ui}body{min-height:100dvh;display:grid;place-items:center}main{padding:32px;text-align:center;max-width:420px}button{padding:14px 22px;border:1px solid #9f844a;border-radius:14px;background:#17271e;color:#f6d36c;font:inherit}</style><main><h1>DersKaydır</h1><p>Açılış dosyaları henüz bu cihazda yok. Bağlantını kontrol edip yeniden dene.</p><button onclick="location.reload()">Yeniden dene</button></main></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
             } finally {clearTimeout(timer);}
         })());
         return;

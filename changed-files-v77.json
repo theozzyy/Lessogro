@@ -1,0 +1,981 @@
+{
+  "brand": "DersKaydır",
+  "date": "2026-10-22",
+  "base": "KonuPik-feed-v76",
+  "files": [
+    {
+      "file": "account-deletion.js",
+      "sha256": "8bfb63f496b4d28df6bfd95492ab314e67998eae780c7c5ddd8692ae1a929d1d",
+      "bytes": 6940,
+      "status": "modified"
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "fca04be46966308ac1c2b63026d2da067f23c5147801944207a1278836bfb8b8",
+      "bytes": 3804,
+      "status": "modified"
+    },
+    {
+      "file": "app-icon-source.png",
+      "sha256": "e2806130d53a7a4ef48138694e6b7ba7ead55e5e9668d1d6bfe064b196cafbda",
+      "bytes": 538232,
+      "status": "modified"
+    },
+    {
+      "file": "app.js",
+      "sha256": "feb2299644110340ae0a11e733b9af42e6648d458e1e1000a4248521679d8d74",
+      "bytes": 121837,
+      "status": "modified"
+    },
+    {
+      "file": "apple-touch-icon.png",
+      "sha256": "1a625ce02feea9bf73aeb9304efcc798ffe87a85031e8c3bd04715fce468e0fc",
+      "bytes": 27944,
+      "status": "modified"
+    },
+    {
+      "file": "boot-screen.js",
+      "sha256": "5e2ca8f78cbedf4cc577ff3563c4cf8328ea328dce95ff259e3cd02db80dd222",
+      "bytes": 12077,
+      "status": "modified"
+    },
+    {
+      "file": "BRAND-CONTRACT.md",
+      "sha256": "daa1c523ecf641f803f70001f1e9dd2bc0563f90c16bbba3ee616a8b6676093f",
+      "bytes": 1394,
+      "status": "added"
+    },
+    {
+      "file": "brand.css",
+      "sha256": "93aca2e002cc07560ce47ee5c93faf5bbb2f2dfe6082c33b512aa41868efc740",
+      "bytes": 465,
+      "status": "modified"
+    },
+    {
+      "file": "brand.js",
+      "sha256": "070fcb2305fe1c0c61990fe205d31b8f860b46a522d78e378e53b436c18d75e4",
+      "bytes": 1656,
+      "status": "modified"
+    },
+    {
+      "file": "capacitor.config.json",
+      "sha256": "e682db30d3443ef86bdb4d00514addb0fabedc162d04aacfeab46b5cf8ef2031",
+      "bytes": 470,
+      "status": "modified"
+    },
+    {
+      "file": "cloze.js",
+      "sha256": "e2e93ba7f422e1fca957ebc8b6f9099f1c5fe0d01cb37d79331cbae79d2c0c7a",
+      "bytes": 179903,
+      "status": "modified"
+    },
+    {
+      "file": "derskaydir-icon.svg",
+      "sha256": "70c384190c96ead443f73f6077949ddd18726ebe8d54f7497813220914f564e4",
+      "bytes": 1239,
+      "status": "added"
+    },
+    {
+      "file": "favicon-16.png",
+      "sha256": "5424c6e675dee650fb94b8257b4d167791f6244143f4160befc4e09db33863bd",
+      "bytes": 643,
+      "status": "modified"
+    },
+    {
+      "file": "favicon-32.png",
+      "sha256": "1dfdec347ca19d9bfbcb19749dac9ce2ffa117166c05c560df90093d1367fb30",
+      "bytes": 1639,
+      "status": "modified"
+    },
+    {
+      "file": "favicon.ico",
+      "sha256": "15edae0abcabd286b5a0e1babaf39c4e550ad1bfd31b5bb78efd59c0c5cead31",
+      "bytes": 1661,
+      "status": "modified"
+    },
+    {
+      "file": "feed-diagrams.js",
+      "sha256": "560604dd2f1951e7a4575bdf15d5fbfab0fa8deb937eb9fbdaa82841ece64cf4",
+      "bytes": 8801,
+      "status": "modified"
+    },
+    {
+      "file": "feed-videos.js",
+      "sha256": "dd89d3be2240773d24032615880f2a79fa6bf1682a10a9545db5fea2a5e34fe6",
+      "bytes": 6628,
+      "status": "modified"
+    },
+    {
+      "file": "gizlilik-politikasi.html",
+      "sha256": "f6f47e5a05b5998386a60f89ce3691825eb566cf5543dfb6e843bda13d533d5b",
+      "bytes": 24711,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v58.html",
+      "sha256": "b4433805898157bd12e0b60cc6347023ecb4b35c33f94b4618641bed95f69dd5",
+      "bytes": 27367,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v59.html",
+      "sha256": "c8681145a6567878992df6b1e989a6beedc1dff4daa3f4fe6f8b968dac43b913",
+      "bytes": 10788,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v60.html",
+      "sha256": "0f90bc93eacb1e1cad1ae6e014ef180f8f73def7d48803f19dd83cfb07d29dee",
+      "bytes": 1195819,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v61.html",
+      "sha256": "59e52c1b62639f308c536766ae71e7c0effd72eb134cf7b0eac92ebd05341e08",
+      "bytes": 432570,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v62.html",
+      "sha256": "780b97b7c4e41272ec371717cc4f6f91da85ecebcdfe7a257d1b2c650d233523",
+      "bytes": 1291581,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v63.html",
+      "sha256": "4bf6d622e56ef551a29579742e4c86a8ab50deb5df572fd0d30a7c245d9f50f1",
+      "bytes": 252098,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v64.html",
+      "sha256": "668d26ad0c41751ccf2b481ca1d06eee5e820ec0f4e1f48c8b4efc61d752004f",
+      "bytes": 17793,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v67.html",
+      "sha256": "35b2dc7039691e0190a331a2c3071998fa3f3c751d8a8fb3b1faec240e911663",
+      "bytes": 19078,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v71.html",
+      "sha256": "86e1d5bdd05ec617b8f5d90b093cbbd4272b7325a22efce2710c35f7510e864d",
+      "bytes": 39065,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v73.html",
+      "sha256": "894717f3988024e0c0d1b7f193eb23f529d82fc124b78357d541e25e0c32cdb3",
+      "bytes": 192889,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari-v74.html",
+      "sha256": "88b2b843008ffc41b40a54b3a977231ffa564fd2f65c7380418382615503d020",
+      "bytes": 245645,
+      "status": "modified"
+    },
+    {
+      "file": "gorsel-lisanslari.html",
+      "sha256": "1e32b1e4bc808aab49ada648a7b5d06a58adaae704d518354ef0b9510eca3bdc",
+      "bytes": 379302,
+      "status": "modified"
+    },
+    {
+      "file": "hesap-silme.html",
+      "sha256": "8084fc2f19eebd600980dea41a801fda5b566484924915527fbb6eb0f130eb42",
+      "bytes": 1522,
+      "status": "modified"
+    },
+    {
+      "file": "icon-192.png",
+      "sha256": "68543fc1a768e1215180e0761b41a30b81aa680764d47257f4557c9124c34bb9",
+      "bytes": 31361,
+      "status": "modified"
+    },
+    {
+      "file": "icon-512.png",
+      "sha256": "4031ce7a4ab0087055d504c9eb9a7871abe438f7bd5fb65af17ba0ee84f3da05",
+      "bytes": 170903,
+      "status": "modified"
+    },
+    {
+      "file": "index.html",
+      "sha256": "6d06f8fcced766cf65f6e66749f0ad7d72aecb833c5bb144367dd358a5ced1cd",
+      "bytes": 50022,
+      "status": "modified"
+    },
+    {
+      "file": "kullanim-kosullari.html",
+      "sha256": "ccca9e884376f5d6e4821f1bec2463902a7cb562e786ba20c4c0eec7fe80a208",
+      "bytes": 10647,
+      "status": "modified"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "e9391f7d16530e00216a1ada9aca5071df25e07fbe395c19967db3a8767d5517",
+      "bytes": 1111,
+      "status": "modified"
+    },
+    {
+      "file": "MARKA-DEGISIMI-V77.md",
+      "sha256": "e183ad8a69d1d5942f5203e32f21e39efdb55450d9b7606e194f6377a51d7580",
+      "bytes": 4718,
+      "status": "added"
+    },
+    {
+      "file": "maskable-192.png",
+      "sha256": "68543fc1a768e1215180e0761b41a30b81aa680764d47257f4557c9124c34bb9",
+      "bytes": 31361,
+      "status": "modified"
+    },
+    {
+      "file": "maskable-512.png",
+      "sha256": "4031ce7a4ab0087055d504c9eb9a7871abe438f7bd5fb65af17ba0ee84f3da05",
+      "bytes": 170903,
+      "status": "modified"
+    },
+    {
+      "file": "media-engine.js",
+      "sha256": "639cce5859b7b8914f08b76d92120c11a82ccaabdc098a814ec6cd00cd6c1145",
+      "bytes": 32411,
+      "status": "modified"
+    },
+    {
+      "file": "media-license-brand-v77.json",
+      "sha256": "aca5de117308e59e8108d9081d6680346e99f8291ecf107d5ab5a651d5c466a9",
+      "bytes": 12156,
+      "status": "added"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V57.html",
+      "sha256": "7c64d17104009edf5d599df04cf4d1cf941af6e7f2bced5321abda5f39c67d02",
+      "bytes": 1820,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V60.html",
+      "sha256": "474db1d69c2885fb55b34ad1f591e0e4f94ec7b3819caa63175b158eca799619",
+      "bytes": 1464,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V61.html",
+      "sha256": "e33cac66f8f1343d32e37d95f9fba138de691b897e6b3d3e4cb90a7833b2982f",
+      "bytes": 1311,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V62.html",
+      "sha256": "0ac78822142c7ea39cba8cbd005e67b36551d5071f92aa4fa0ebcb4dac593214",
+      "bytes": 936,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V63.html",
+      "sha256": "3c916feb4ad601f537a10ef8f86ed1db97e2e33e2640491488940ad18053db83",
+      "bytes": 1049,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V64.html",
+      "sha256": "92fe6e54b2df7bfffa90e6a884ed80328a410790583beb614d11355805192bb7",
+      "bytes": 1027,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V67.html",
+      "sha256": "a6446f41404f534b60852c3bb5698f7190bdae59a933a0572a01aa8a433a8df4",
+      "bytes": 877,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V71.html",
+      "sha256": "e50d787058f64ff41e2258bae0c892f75422e5e43ac512f57d6ed576ae517962",
+      "bytes": 1411,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V73.html",
+      "sha256": "9a9e6562135193388ad99251e61dc17098f103e4208da867aab75a9c48691e1d",
+      "bytes": 1411,
+      "status": "modified"
+    },
+    {
+      "file": "ORIGINAL-DIAGRAMS-V74.html",
+      "sha256": "58763f6d5f82af9faa35c2badb6f029f0af9cff92b2f847630868d055079a25a",
+      "bytes": 1411,
+      "status": "modified"
+    },
+    {
+      "file": "owl-guide.js",
+      "sha256": "4b4f6c627743e61550dd75f3880ab0a235e97029b39352a77431aa7c0a8e7b65",
+      "bytes": 16750,
+      "status": "modified"
+    },
+    {
+      "file": "password-reset.js",
+      "sha256": "f98823cf00fac0e25175ca4210b450c7c8ee89ec797c468da74e81b22d25f3be",
+      "bytes": 13934,
+      "status": "modified"
+    },
+    {
+      "file": "rewarded-ad-config.js",
+      "sha256": "64183072ac8131e4ca8bb7b0f791584d92b43dc47da00e04ece471a8eb21e03a",
+      "bytes": 702,
+      "status": "modified"
+    },
+    {
+      "file": "safety.js",
+      "sha256": "42216a9af1484d01b5adb66add681fbe7024c6bb8a4d455030cc9117d1eaa989",
+      "bytes": 14629,
+      "status": "modified"
+    },
+    {
+      "file": "sw.js",
+      "sha256": "d8889182a785e38eaca31d0a1f2d8d83aad1947bdd0475df1a22dd1d5deff9f1",
+      "bytes": 32345,
+      "status": "modified"
+    },
+    {
+      "file": "telif-icerik-bildirimi.html",
+      "sha256": "cb40c38e4348a33c922227a760ad6ee1fbb5494d4c2425dfb1c605e7eff7bd5e",
+      "bytes": 7852,
+      "status": "modified"
+    },
+    {
+      "file": "unique-media-v60.js",
+      "sha256": "66710abe1b6b82663a17f4e170a64741b639e154d4c909b09ec585b792f30b31",
+      "bytes": 204948,
+      "status": "modified"
+    },
+    {
+      "file": "unique-media-v64.js",
+      "sha256": "7cc89e851143bda0d8630c8c6377811bf2c2d773c72879f7be1593a3583dd700",
+      "bytes": 22737,
+      "status": "modified"
+    },
+    {
+      "file": "V61-DERS-GORSEL-LISTESI.html",
+      "sha256": "bd7de3d87cbd67de5c907eb81cb38db2d971970d4469d366c8cf770bd21b9557",
+      "bytes": 757337,
+      "status": "modified"
+    },
+    {
+      "file": "native/bridge.js",
+      "sha256": "3fa0e161731cdd1d41cdedbd1ddfa9f845484d1a3622a0b3e0be3f33dc359363",
+      "bytes": 2481,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/index.html",
+      "sha256": "a69afdd8f21900516ecb28f8b94709180f89ba1dcf67baef32ca7c4fdbc6c485",
+      "bytes": 5046,
+      "status": "modified"
+    },
+    {
+      "file": "tools/build-public-lessons.cjs",
+      "sha256": "49dd4bfc107ecf044957fc0955bd54272d3a58de5160a0da5559b40b97998a62",
+      "bytes": 11780,
+      "status": "modified"
+    },
+    {
+      "file": "tools/configure-android.cjs",
+      "sha256": "7caddbf7fe9041c99a95b02f4feff1a2e4c222462e17682dd60cc0f318c6fdcb",
+      "bytes": 889,
+      "status": "modified"
+    },
+    {
+      "file": "android/app/src/main/assets/capacitor.config.json",
+      "sha256": "ab20d4030fe6ab29a69ac09cbf066d71a139ca9a268ea325547d3d5f0298ce31",
+      "bytes": 411,
+      "status": "modified"
+    },
+    {
+      "file": "android/app/src/main/res/mipmap-nodpi/konupik_mark.png",
+      "sha256": "4031ce7a4ab0087055d504c9eb9a7871abe438f7bd5fb65af17ba0ee84f3da05",
+      "bytes": 170903,
+      "status": "modified"
+    },
+    {
+      "file": "android/app/src/main/res/values/strings.xml",
+      "sha256": "40e1430f7d4867849248e1d9bfdf9dfeb53816416ff13da37fd5955b37a77600",
+      "bytes": 299,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v57/ohm-poster.jpg",
+      "sha256": "415109162d9e7e11f2cfeb0549c3aeecd2a3a9efed830274abd66ca41532c597",
+      "bytes": 65830,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v57/ohm.mp4",
+      "sha256": "ccf5e11d81546798bf2980963374a09450b7fa651417db6180717db7502d4e8d",
+      "bytes": 1159112,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v57/pisagor-poster.jpg",
+      "sha256": "3b5124a351e2093e487571796b724eef7ea9710a43e958bf36348b25886c8f0d",
+      "bytes": 59287,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v57/pisagor.mp4",
+      "sha256": "db9290872f6736aa20ad47a2a15b11f738a5baab54f03c2fcd4fefba06837312",
+      "bytes": 1016785,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v57/transkripsiyon-poster.jpg",
+      "sha256": "3623fe42105e39cd756f3c2572270f99ac33b0a38cf18db3e60c11c1aaea9699",
+      "bytes": 68473,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v57/transkripsiyon.mp4",
+      "sha256": "304cc891ec9f43db691e01c153d18a55d3e440ae7327749281046220ed58389d",
+      "bytes": 1231073,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v59/kaldirma-poster.jpg",
+      "sha256": "3e36cf82ebe97cef1c664b87f986b513ccebb32d4fe3dab76198eac5348e536a",
+      "bytes": 54424,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v59/kaldirma-transcript.txt",
+      "sha256": "d7ce6d2e86dce5702ffcc7d7af2634886e60cc755c74a256ce73283ba50da893",
+      "bytes": 1118,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v59/kaldirma.mp4",
+      "sha256": "e8099264fe7244f9dabb5c6a5c23b88331b50f950353914965d20c9ada6f365c",
+      "bytes": 911716,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v64/sql-belirsizlik-poster.jpg",
+      "sha256": "ec22659309f084f043259ea976dfc982fe3ce3b6e8e2c3c66580bac7ac3be0a2",
+      "bytes": 69125,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v64/sql-belirsizlik.mp4",
+      "sha256": "93a712fcf6c77130408bafb7a0c0f0e087af0f97b88b1502396fa9e6ecbb32ed",
+      "bytes": 705664,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v64/uygun-bolge-poster.jpg",
+      "sha256": "4ec156d9d7557bcf61c9c2eba384ffb312eff0cdcff33180101728fd78c3892f",
+      "bytes": 58096,
+      "status": "modified"
+    },
+    {
+      "file": "assets/video-v64/uygun-bolge.mp4",
+      "sha256": "1506825e0708d41d842267a561446b7328f6e35f725d24f6cf20da7cadddf1c6",
+      "bytes": 681259,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/astronomi/gecis-derinligi-yaricap.html",
+      "sha256": "1ed752bca4e825b8488be4889f241f53ad44a209c0419f37acd71baeb4eebad1",
+      "bytes": 4394,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/astronomi/index.html",
+      "sha256": "22312c320fc460aac6af62bba187136d88fd630477af581d2cddae9680e58b60",
+      "bytes": 2688,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/astronomi/parlaklik-uzaklik.html",
+      "sha256": "2efecc46849dc35b6df640e4f657d0f7b14aaa03da2b1bd294dccc5008e83b93",
+      "bytes": 4412,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/biyoloji/bagli-genler-test-caprazlama.html",
+      "sha256": "77ca54b7c971cce01cf0b628d6efd62d59e2032ea66bb52d0ada4adbf534e3e0",
+      "bytes": 4950,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/biyoloji/enzim-veri-yorumlama.html",
+      "sha256": "f0cb1115fda19e16ad8027ce329c187446f3697f98fa7e7604735dddae54359d",
+      "bytes": 4731,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/biyoloji/index.html",
+      "sha256": "af82a4393b79a02d2f24980d7037abb19d9b2b8ecc5029f3ecce19820239b495",
+      "bytes": 3123,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/biyoloji/mayoz-n-c-tablosu.html",
+      "sha256": "2c23ba3e349882862ef3c4130a2e6d09dee0efbf904551419927c5f03601fd6d",
+      "bytes": 4403,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/cografya/index.html",
+      "sha256": "9355c3e97b85700dfd70a82eee5d1ba6f7cd1cdd537b0c8282b0c91df1175a45",
+      "bytes": 2624,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/cografya/olcek-uzunluk-alan.html",
+      "sha256": "559e32c82e3c4e3088de724ce5a3bc24ed18cff0f93d35e7b828f233b3f5607d",
+      "bytes": 4225,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/cografya/yogunluk-payda-secimi.html",
+      "sha256": "b533455b3225ec4ab34bcc6037b2d93a647724e7e78b2b999be8b569df2902d9",
+      "bytes": 4364,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/edebiyat/anlatim-mesafesi.html",
+      "sha256": "296c3805c6b7d29d6f0681e2651e58e428affe539c453bcdc7f415fcdbbdedbb",
+      "bytes": 4703,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/edebiyat/index.html",
+      "sha256": "aad26339ca701c859971c5fade0c08c79795b65c5816634cbfe44061f35f10a8",
+      "bytes": 2639,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/edebiyat/metinlerarasi-yontem.html",
+      "sha256": "de9a529b11ac3a4fde68337347593c4cf66e3acaf77a973711d91a052039f88e",
+      "bytes": 4914,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/felsefe/index.html",
+      "sha256": "4ae5e699c5bacdae29ff0d4cff7944bf5cf6bcbc63eb1e42f4121346cb484538",
+      "bytes": 3130,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/felsefe/kant-niyet-evrensellik.html",
+      "sha256": "28d05fa2f0ce7f7e85699de0c8be263df42f59f7f2ff2c13e55b432bb07b1631",
+      "bytes": 4738,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/felsefe/ozgurluk-nedensellik.html",
+      "sha256": "8fcd511f8bd5beffc5acf59e6b7fdaae18f321e57f862f527a0e9d66170c8d9f",
+      "bytes": 4637,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/felsefe/yanlislanabilirlik-uygulama.html",
+      "sha256": "6eb058edad2a697f6fddf69e038875a3d11f08204732ced1095a1075af52c096",
+      "bytes": 4697,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/fizik/esnek-olmayan-carpisma.html",
+      "sha256": "c6645578339db5767e3613a192a670d4b56de17e5083e33faf6f46f92bcab69e",
+      "bytes": 4433,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/fizik/guc-devre-kosullari.html",
+      "sha256": "7f58210e38bcddee8438ffaf11a2e05e5cfc2e8b3c5e13d4375af52e3be063e9",
+      "bytes": 4116,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/fizik/hareket-grafigi-alan-egim.html",
+      "sha256": "9358c0112c25bc6c54c574cb4a9f4c38c308daf7803ca1cc6b0f5c243f11652a",
+      "bytes": 4403,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/fizik/index.html",
+      "sha256": "6fe7198ce12b1e7b2a8195533ba3a76e56100fba6755981a485b80f9279786db",
+      "bytes": 3575,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/fizik/tam-yansima-kritik-aci.html",
+      "sha256": "622cc9b90b3e1d7fe74a7d53dad226e6dcc66d89f8863e4672a42ee01c075719",
+      "bytes": 4264,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/index.html",
+      "sha256": "70101be620fea6f2bf32e81df4d0936b75b368ea193341380bf0090ec5dc73dd",
+      "bytes": 6385,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-1.html",
+      "sha256": "9cb257fe771912938b083972bcb49e84ab517ed87518024c8708e7d59f092829",
+      "bytes": 6539,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-10.html",
+      "sha256": "4ac69c8df626af0897264c339a1fa95d1d76d5f870823fe452ffc9862c209eaf",
+      "bytes": 6490,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-11.html",
+      "sha256": "6af34b6fc97548d985ce16a099ba084e75f25a0a731b25b4e7ae69df69364d16",
+      "bytes": 7379,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-12.html",
+      "sha256": "76c8b37952910b47d23c83326e641bf02d44f10abc74163d189379dae3bb8026",
+      "bytes": 7197,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-13.html",
+      "sha256": "e45f61804513be409530317c0786e68d0a0b4cc69fbc1767607bb56b1cf59ab1",
+      "bytes": 6862,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-2.html",
+      "sha256": "6223508c334cae5a40c76f9c701e48559e1e2df0daa3d755d55945d684b564ab",
+      "bytes": 5811,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-3.html",
+      "sha256": "7012befcd93e5a55095f5e9e85cfd50a6893598c38e6dffdf4d567a3c4cb699c",
+      "bytes": 6768,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-4.html",
+      "sha256": "fbc462a8d9c014687598f21f7b12f724a7dbda83fecc22b9cb552a48363a0cb1",
+      "bytes": 6154,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-5.html",
+      "sha256": "e9edaa48e775827e1fd5f70443284c28823f26239ca27a5b470a82948a774272",
+      "bytes": 6476,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-6.html",
+      "sha256": "0be1b0d4fbf9e9326354cc177d703317c07ae3df93fdd4614a816d465d70dd30",
+      "bytes": 6106,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-7.html",
+      "sha256": "9bc496ae83172880407ffe94d0e2e55e5496a026ceb62b56522c8bad7ac6b64c",
+      "bytes": 6728,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-8.html",
+      "sha256": "84911fe14635488516f4ea91d620f8ad910fbc08e280007b50dd035232e16c72",
+      "bytes": 6575,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/ingilizce/unite-9.html",
+      "sha256": "3986a10e5a548071f5a06c72c24afb1077ffe6d32f3b2b52ef098eaef15384a3",
+      "bytes": 6583,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/kimya/deneysel-hiz-yasasi.html",
+      "sha256": "eaf1752c1eac321362f646f8f189a7c0584e5e754a9d3f39f09bda4c3b03b6a2",
+      "bytes": 4297,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/kimya/geometri-molekul-polaritesi.html",
+      "sha256": "519ef085a99c89a43ea92554988268d6116d9c89ade43a4aa41733c6afb2a914",
+      "bytes": 4423,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/kimya/index.html",
+      "sha256": "63ddbeb95608b4a45e437a9863b336bd20248d4e01e052057948e12ba9ec5296",
+      "bytes": 3578,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/kimya/seyreltme-hacim-ayrimi.html",
+      "sha256": "0a5bec7de03354bbd85771bc31fd740a5b6b4f93eb1850ef67dc6785952accf2",
+      "bytes": 4145,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/kimya/sinirlayici-bilesen-verim.html",
+      "sha256": "88524adaf7bd305607f7eb16c15042d0a6c76330e530081ff3743d0bb1dcc519",
+      "bytes": 4233,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/matematik/agirlikli-karisim.html",
+      "sha256": "75b7540a6271362a59706130f56ceb1c67ae72738fe8a9732dbd683dbaef2322",
+      "bytes": 4344,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/matematik/diziler-modelleme.html",
+      "sha256": "12db33503fb33e322879e8e8f768a0edea54513d8926a1d921fe129668fec1f9",
+      "bytes": 4438,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/matematik/index.html",
+      "sha256": "8a4c1657ab73e1b48be4d34c139d9998620468220c0c815f91b08b5965a10e45",
+      "bytes": 4083,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/matematik/kosullu-olasilik-tablosu.html",
+      "sha256": "167485ab72117923dc474605af4ae93422601cfaae5c9c613642c1f5fc96eb24",
+      "bytes": 4328,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/matematik/parabol-kisitli-minimum.html",
+      "sha256": "8a32bf076681d18287b2ddded5bcf8597b8c5835068e831948518d243bca1dd9",
+      "bytes": 4255,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/matematik/rasyonel-esitsizlik-sinir.html",
+      "sha256": "58bdd8a160d645dbe97b17a3c37f54771356f4e534bcc4ae57d6f14268772279",
+      "bytes": 4335,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/mimari/index.html",
+      "sha256": "7317d187178d4df83f2329dc7f141a60340036dea5fa0c7353ef6071c2fdb16c",
+      "bytes": 3091,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/mimari/isi-koprusu-sureklilik.html",
+      "sha256": "5c6d6a06bbe24d5b3377f329503071315d3bd930306f956d7fad61a61fcc639b",
+      "bytes": 4990,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/mimari/miras-mudahale-kaniti.html",
+      "sha256": "be056d36212d6df7b04fcfe1b96295b30781b2cf29b040776036c70f547d5d40",
+      "bytes": 4599,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/mimari/rampa-egim-hesabi.html",
+      "sha256": "d703f5364329e2f0a010a535c50a76bb409ca6b615b6edea711f7999beba7ba4",
+      "bytes": 4435,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzecilik/index.html",
+      "sha256": "48ab31ca78697cf6522af6adc49c7d42c0fc28d4cc9694d8b1c87e4211022b8b",
+      "bytes": 3114,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzecilik/isik-butcesi.html",
+      "sha256": "61925b7d070fa757a107bb9cc948df3a3793e80fa53561d7e506958418debff6",
+      "bytes": 4560,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzecilik/provenans-karar.html",
+      "sha256": "9a9a3c22727196fb578a56104fd300b6fc877f15b101688ede4d95421871fa06",
+      "bytes": 4844,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzecilik/zararli-verisi.html",
+      "sha256": "ca14a4291e56e4da5357ca972eb28c887b10a049e06ce5a6b550712ddc9e0dba",
+      "bytes": 4579,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzik/armonik-spektrum.html",
+      "sha256": "64b1c568a5b2f63ac67a291866a215ec35445751f4e74c3c8a17f526e8692371",
+      "bytes": 4522,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzik/bilesik-olcu-yorumlama.html",
+      "sha256": "fde0d33e494710a37643d49b7231cd95c7f402f5d330512a6fec9426a0285028",
+      "bytes": 4451,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzik/index.html",
+      "sha256": "53700269091a5da6b7a4e6fa8fdb7b37b527ff14a6e6f1018d90d96329092a60",
+      "bytes": 3079,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/muzik/kadans-baglami.html",
+      "sha256": "8debf457295eb4ea0e9189f27d98d9c0f36dd5824ded5a8f297372a8149aa0b6",
+      "bytes": 4484,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/psikoloji/cift-kor-beklenti.html",
+      "sha256": "477758cc9cfe85a6f1557f93bfa14c1c0aa18cf9fe387e9fb27ec97af0f16618",
+      "bytes": 4450,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/psikoloji/index.html",
+      "sha256": "9abdf39bc164fca38cb7e194d364222e67fc0902fdf43df4eb5a7f5716446b8f",
+      "bytes": 3590,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/psikoloji/ornekleme-yanliligi.html",
+      "sha256": "9d0076f8b981bb7c84740f4248c3f42318b0b37f079dffca581ace9b0cd9f0be",
+      "bytes": 4821,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/psikoloji/pekistirme-tarifeleri.html",
+      "sha256": "09a9b3a90b2b6e70b6d6db962fe67e071d7ebea672875f5d5b7b709ee2ef7443",
+      "bytes": 4445,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/psikoloji/sinyal-karar-olcutu.html",
+      "sha256": "cf1b7578c336bcd90affc0504caa4afbc5c5cc86de1fd9afbea8e3df7e44381a",
+      "bytes": 4367,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/sanat/baski-edisyon-kanit.html",
+      "sha256": "78c4a9bf19250e06239c5cfe25a1b8889e035adc7a5e583fb6e6abb686b6872f",
+      "bytes": 4739,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/sanat/goruntu-anlam-katmanlari.html",
+      "sha256": "1786c466600b33b295d6f7fca63cf9ba737c7f5fe1c7a0bb0101ba8d13837feb",
+      "bytes": 4740,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/sanat/index.html",
+      "sha256": "2381be9c1c9c947e6c9a975afc13a7b520328ec0b3ac9f3e8a24dc522db942a0",
+      "bytes": 2611,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/tarih/index.html",
+      "sha256": "3e992d4b3bbca3d00a8c6adb6f053e3f1a2e611c79ad00871b2ca259d45b9ecb",
+      "bytes": 2666,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/tarih/kongre-kararlari-karsilastirma.html",
+      "sha256": "979577b2d5512dd652efc5d3192d124d7eba7dc690a2b75c153e98ae597ee493",
+      "bytes": 4718,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/tarih/radyokarbon-kanit-siniri.html",
+      "sha256": "b04f331e605a2739be9597a8ab4001246197e9d5cbb39c39d2aa7dc961265509",
+      "bytes": 4651,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/teknoloji/imza-gizlilik.html",
+      "sha256": "bcb83fc7c83f4b3c3075a3fb286694624d9c4fe4ce46537fdfedf8cbf657c13e",
+      "bytes": 4568,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/teknoloji/index.html",
+      "sha256": "ae41a57fcf2f3b7807b3e6f3a0822ed107554fa67fecd9366af19cee8a0bc794",
+      "bytes": 3125,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/teknoloji/islem-butunlugu.html",
+      "sha256": "85ec36d380237f97d351512c5d2bd6ddbe1744ba5131d9bddab2972817c8ea7e",
+      "bytes": 4610,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/teknoloji/model-genelleme.html",
+      "sha256": "74be57500db997422c4b3dd67099551506cb297a030d72219a8398239ee8f803",
+      "bytes": 4910,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/tip/bagisiklik-bellek-aktif-pasif.html",
+      "sha256": "5311f13ec3e223d86991bb6b83ce83eb4336a086c4ddd1e813dae7f05364a4ec",
+      "bytes": 4644,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/tip/index.html",
+      "sha256": "328bfc76d8a5062f6e18fb67336f1df44630ee2422433d29a444365560234a03",
+      "bytes": 2648,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/tip/tani-olcutleri-yayginlik.html",
+      "sha256": "8f59774ba894a5776e2dd0e2700f89afd27be4719a7419031bfe326b1e297be0",
+      "bytes": 4355,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/vatandaslik/bireysel-basvuru-sinirlari.html",
+      "sha256": "d81e5f0f31ebb6efaf93bb6b399475d1073127a46a08ef60575b129a6b112531",
+      "bytes": 4651,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/vatandaslik/cbk-kanun-siniri.html",
+      "sha256": "a6a76a050e3af3596a2d40467946acb8eb129fced621febdb6e859934f2d5abe",
+      "bytes": 4503,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/vatandaslik/index.html",
+      "sha256": "ae60e0ceffa64d81e71b33118965d225e1e959971de8a6cb7874229ac2a10f3d",
+      "bytes": 3149,
+      "status": "modified"
+    },
+    {
+      "file": "okuma/vatandaslik/meclis-yeter-sayisi.html",
+      "sha256": "64894ab33693cfe32f8461a383e407d6c34cb12b081e29dd3ab5a26c3745f5cf",
+      "bytes": 4451,
+      "status": "modified"
+    }
+  ],
+  "removedSourceFiles": [],
+  "protectedSourceFiles": 76,
+  "protectedUnchanged": 76,
+  "androidAppId": "com.konupik.app",
+  "sqlRequired": false,
+  "automatedTestsRun": false,
+  "deployed": false,
+  "githubUploaded": false
+}

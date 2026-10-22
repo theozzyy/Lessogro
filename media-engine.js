@@ -1,4 +1,4 @@
-/* Lessogro Medya Motoru
+/* DersKaydır Medya Motoru
    Keşfet: yalnız V60 tek sahipli, dosya bazında onaylı görseller.
    Diğer mevcut ekranlar: eski katalog/fotoğraf/test gösterim akışı korunur. */
 (() => {
@@ -118,14 +118,14 @@
             s.badge.classList.remove('is-open');s.button.setAttribute('aria-expanded','false');
             s.panel.replaceChildren();return;
         }
-        const author=cleanArtist(meta?.author), provider=plain(meta?.provider || 'KonuPik',45);
+        const author=cleanArtist(meta?.author), provider=plain(meta?.provider || 'DersKaydır',45);
         const license=cleanLicense(meta?.license), line=document.createElement('div');line.className='media-credit-line';
         const label=author && author!==provider?author+' · '+provider:provider;
         line.textContent='Görsel: '+label+' ('+license+')';
         const children=[line];
         if(s.discover && s.root.dataset.feedVisual==='diagram') {
             const presentation=document.createElement('small');
-            presentation.textContent='Gösterimde özgün SVG’nin renk/kontrast sunumu güçlendirilir ve boş dış payları azaltılır. Şekil oranları, çizgiler, etiketler ve kaynak dosyası korunur.';
+            presentation.textContent='Gösterimde özgün SVG’nin renk/kontrast sunumu güçlendirilir, boş dış payları azaltılır ve uygulamaya ait marka DersKaydır olarak gösterilir. Konu etiketleri, şekil oranları ve kaynak dosyası korunur.';
             children.push(presentation);
         }
         if(provider==='Wikimedia Commons') {
@@ -156,7 +156,7 @@
             children.push(changes);
             if(window.StudyMediaSources?.licenseFor?.(meta)?.shareAlike) {
                 const shareAlike=document.createElement('small');
-                shareAlike.textContent='ShareAlike: Bu görselin KonuPik tarafından yapılan uyarlamaları aynı lisansla paylaşılır; lisans bağlantısı yukarıdadır.';
+                shareAlike.textContent='ShareAlike: Bu görselin DersKaydır tarafından yapılan uyarlamaları aynı lisansla paylaşılır; lisans bağlantısı yukarıdadır.';
                 children.push(shareAlike);
             }
             const previous=plain(meta?.changes,Number.MAX_SAFE_INTEGER);
@@ -164,7 +164,7 @@
         }
         s.panel.replaceChildren(...children);
     }
-    const localCredit={provider:'KonuPik',license:'Konu şeması'};
+    const localCredit={provider:'DersKaydır',license:'Konu şeması'};
     function local(s) {
         if(!alive(s))return;
         s.img.hidden=true;s.img.removeAttribute('src');s.img.onload=null;s.img.onerror=null;
@@ -186,7 +186,7 @@
         }
         if(s.schematic)s.schematic.hidden=s.quiz || s.assessment && !s.answerRevealed;
         if(!s.video?.classList.contains('media-ready') && !s.photo?.classList.contains('media-ready'))
-            credit(s,s.schematic?localCredit:{provider:'KonuPik',license:'CSS ders teması'},
+            credit(s,s.schematic?localCredit:{provider:'DersKaydır',license:'CSS ders teması'},
                 s.schematic?(s.entry?.topic || s.note.topic || s.note.course)+' için konu çizimi':s.note.course+' için renk teması');
     }
     async function photoFor(s,task={}) {
@@ -368,7 +368,7 @@
                 if(!alive(s))return;
                 if(!wantsVideo(s)){stopVideo(s);return;}
                 clearTimeout(s.videoTimer);clearTimeout(s.stallTimer);s.videoTimer=null;s.stallTimer=null;video.classList.add('media-ready');
-                credit(s,s.entry?.videoAttribution || s.note.videoAttribution || {provider:'KonuPik',license:'Video kaynağı'});
+                credit(s,s.entry?.videoAttribution || s.note.videoAttribution || {provider:'DersKaydır',license:'Video kaynağı'});
             });
             const stall=()=>{
                 if(!wantsVideo(s))return;

@@ -43,7 +43,7 @@
   await refresh();if(!state?.installed)throw Error('SERVICE_UNAVAILABLE');if(state.termsAccepted&&state.termsVersion===VERSION)return true;
   if(termsJob)return termsJob;
   termsJob=new Promise(resolve=>{
-   const d=dialog('Paylaşım kuralları');const p=document.createElement('p');p.textContent='Yalnız paylaşma hakkına sahip olduğun metin, görsel ve sesleri yükle. Hak ihlali, taciz, nefret, tehlikeli içerik ve spam paylaşma. İçeriğin mülkiyeti sende kalır; KonuPik yalnız hizmet içinde barındırma ve gösterme izni alır.';
+   const d=dialog('Paylaşım kuralları');const p=document.createElement('p');p.textContent='Yalnız paylaşma hakkına sahip olduğun metin, görsel ve sesleri yükle. Hak ihlali, taciz, nefret, tehlikeli içerik ve spam paylaşma. İçeriğin mülkiyeti sende kalır; DersKaydır yalnız hizmet içinde barındırma ve gösterme izni alır.';
    const a=document.createElement('a');a.href='/kullanim-kosullari';a.target='_blank';a.rel='noopener';a.textContent='Kullanım koşulları ve içerik kuralları';
    const label=document.createElement('label'),check=document.createElement('input');check.type='checkbox';label.append(check,document.createTextNode(' Kuralları okudum; paylaştığım içerik için gerekli haklara sahibim.'));
    const accept=action('Kabul et ve devam et',async()=>{if(!check.checked)return;const r=await call('accept_terms',{version:VERSION});if(r.data?.accepted!==true)throw Error('NOT_CONFIRMED');state={...state,termsAccepted:true,termsVersion:VERSION};d.dataset.accepted='true';d.close();});accept.disabled=true;check.onchange=()=>accept.disabled=!check.checked;
@@ -87,7 +87,7 @@
    item('Kullanıcıyı bildir',()=>{closeMenu();report('user:'+note.ownerId,context);});
    item('Bu kullanıcıyı engelle',async()=>{try{const r=await call('block',{userId:note.ownerId});if(r.data?.blocked!==true)throw Error('NOT_CONFIRMED');blocked.add(note.ownerId);closeMenu();emit();toast('Bu hesabın gönderileri gizlendi. Ayarlar’dan engeli kaldırabilirsin.');}catch(e){toast(errorMessage(e));}});
   }
-  const email=document.createElement('a');email.href='mailto:lessogro@gmail.com?subject=KonuPik%20i%C3%A7erik%20bildirimi';email.textContent='E-posta ile başvur';email.setAttribute('role','menuitem');menu.append(email);
+  const email=document.createElement('a');email.href='mailto:lessogro@gmail.com?subject=DersKayd%C4%B1r%20i%C3%A7erik%20bildirimi';email.textContent='E-posta ile başvur';email.setAttribute('role','menuitem');menu.append(email);
   menu.addEventListener('click',e=>e.stopPropagation());menu.addEventListener('keydown',e=>{const items=[...menu.querySelectorAll('[role=menuitem]')],index=items.indexOf(document.activeElement);
    if(e.key==='Escape'){e.preventDefault();e.stopPropagation();closeMenu(true);}else if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();e.stopPropagation();items[e.key==='Home'?0:e.key==='End'?items.length-1:(index+(e.key==='ArrowUp'?-1:1)+items.length)%items.length]?.focus({preventScroll:true});}else if(e.key==='Tab')closeMenu(true);});
   document.body.append(menu);activeMenu={menu,button,root};if(typeof menu.showPopover==='function'){menu.setAttribute('popover','manual');menu.showPopover();}positionMenu();menu.querySelector('button')?.focus({preventScroll:true});

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
-    <title>KonuPik</title>
-    <meta name="description" content="KonuPik ile ders anlatımlarını oku ve testlerle öğrenmeni pekiştir. Herkese açık ders anlatımları için /dersler okuma alanını ziyaret et.">
+    <title>DersKaydır</title>
+    <meta name="description" content="DersKaydır ile ders anlatımlarını oku ve testlerle öğrenmeni pekiştir. Herkese açık ders anlatımları için /dersler okuma alanını ziyaret et.">
     <link rel="canonical" href="https://lessogro.vercel.app/">
     <!-- Sahiplik meta etiketi reklam çağırmaz. SDK yalnız uygun ders akışında gerçek izinle, tek kez head'e eklenir. -->
     <meta name="google-adsense-account" content="ca-pub-2289264236304057">
@@ -129,10 +129,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <meta name="theme-color" content="#000000">
     <script defer src="storage.js"></script>
     <script defer src="preferences.js"></script>
-    <meta name="application-name" content="KonuPik">
+    <meta name="application-name" content="DersKaydır">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="KonuPik">
+    <meta name="apple-mobile-web-app-title" content="DersKaydır">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="format-detection" content="telephone=no">
     <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
@@ -171,7 +171,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 <link rel="stylesheet" href="feed-diagrams.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
 <link rel="stylesheet" href="brand.css"><script defer src="brand.js"></script></head>
 <body>
-    <div id="study-boot" data-state="loading" role="dialog" aria-modal="true" aria-label="KonuPik açılıyor" tabindex="-1"><div class="sb-content">
+    <div id="study-boot" data-state="loading" role="dialog" aria-modal="true" aria-label="DersKaydır açılıyor" tabindex="-1"><div class="sb-content">
       <div class="sb-scene" aria-hidden="true">
         <div class="sb-book">
           <svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg" focusable="false">
@@ -212,7 +212,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
           <img class="sb-owl" src="mascot-owl.png" width="140" height="167" alt="" fetchpriority="high" decoding="async">
         </div>
       </div>
-      <div class="sb-brand" aria-hidden="true" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
+      <div class="sb-brand" aria-hidden="true" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></div>
       <div class="sb-status" role="status" aria-live="polite" aria-atomic="true">
         <span class="sb-wait-dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <p id="study-boot-message"></p>
@@ -222,7 +222,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 
     <div id="setup-page" class="setup-overlay">
         <div class="setup-box">
-            <div class="setup-logo" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
+            <div class="setup-logo" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></div>
             <h2 id="auth-title">Kayıt Ol</h2>
             <p id="auth-desc">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
             
@@ -259,7 +259,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         <form id="forgot-password-form" class="pw-panel p-6 sm:p-8">
             <div class="pw-heading flex items-start justify-between gap-4">
                 <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></span>
+                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span>
                     <h2 id="forgot-password-title" class="pw-title mt-2 text-xl font-semibold">Şifremi Unuttum</h2>
                 </div>
                 <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request" aria-label="Şifre sıfırlama penceresini kapat">
@@ -303,7 +303,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         <div id="top-controls" class="top-controls">
             <div class="top-header-row">
                 <div class="brand-group">
-                    <div class="logo" role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></div>
+                    <div class="logo" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></div>
                     <!-- AŞAMA 2: Günlük Seri Rozeti -->
                     <div class="streak-badge" id="streak-badge" onclick="showStreakInfo()">
                         <span class="streak-ico" data-ico="flame" data-size="16"></span><span id="streak-count">1</span>
@@ -368,7 +368,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         </div>
 
         <div id="profile-page" class="page">
-            <header class="profile-masthead"><span role="img" aria-label="KonuPik" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Konu</span><span class="brand-pik" aria-hidden="true">Pik</span></span></header>
+            <header class="profile-masthead"><span role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span></header>
             <div class="profile-header">
                 <button type="button" class="settings-btn" onclick="openSettings()" aria-label="Ayarları aç" aria-haspopup="dialog" aria-controls="settings-modal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 3-.6 2.4-2.2 1.3-2.4-.7-2 3.5 1.8 1.7v2.6l-1.8 1.7 2 3.5 2.4-.7 2.2 1.3L9 22h4l.6-2.4 2.2-1.3 2.4.7 2-3.5-1.8-1.7v-2.6l1.8-1.7-2-3.5-2.4.7-2.2-1.3L13 3Z"/><circle cx="11" cy="12.5" r="3.2"/></svg>
                 </button>

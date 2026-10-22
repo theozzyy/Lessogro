@@ -50,7 +50,7 @@
         }
         frame.prepend(video);(root.querySelector('.feed-copy-meta')||root.querySelector('.content-area'))?.append(notice,links);mounted.set(root,video);
         window.LessogroFeedReading?.refresh();
-        const music=root.querySelector('.music-info');if(music)music.textContent='Yapay sesli Türkçe anlatım · Müzik içermez · @lessogro';
+        const music=root.querySelector('.music-info');if(music)music.textContent='Yapay sesli Türkçe anlatım · Müzik içermez · DersKaydır Stüdyo';
         video.addEventListener('play',()=>{
             if(document.hidden || !root.classList.contains('active-reel')){video.pause();return;}
             active=root;stopOthers(root);window.LessogroAudio?.setFlowActive(false);

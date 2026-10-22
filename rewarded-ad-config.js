@@ -7,7 +7,7 @@
         provider:'google-ad-manager',
         format:'rewarded',
         rewardCoins:5,
-        rewardCurrency:'KonuPik Sikke',
+        rewardCurrency:'DersKaydır Sikke',
         // Gerçek Ad Manager reklam birimi ve güvenilir sunucu doğrulaması henüz yok.
         adUnitPath:null,
         verificationContractVersion:null,
