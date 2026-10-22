@@ -83,7 +83,7 @@ function documentPage({title, description, url, file, body, breadcrumbs = []}) {
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#090c0e">
   <meta name="color-scheme" content="dark">
-  <title>${escape(title)} · Lessogro</title>
+  <title>${escape(title)} · DersKaydır</title>
   <meta name="description" content="${escape(description)}">
   <link rel="canonical" href="${escape(origin + url)}">
   <link rel="icon" href="/favicon.ico">
@@ -91,17 +91,17 @@ function documentPage({title, description, url, file, body, breadcrumbs = []}) {
 </head>
 <body>
   <a class="skip-link" href="#icerik">İçeriğe geç</a>
-  <header class="site-header"><a class="brand" href="/dersler">Lesso<span>gro</span></a><nav aria-label="Ana bağlantılar"><a href="/dersler">Dersler</a><a href="/">Uygulamayı aç</a></nav></header>
+  <header class="site-header"><a class="brand" href="/dersler">Ders<span>Kaydır</span></a><nav aria-label="Ana bağlantılar"><a href="/dersler">Dersler</a><a href="/">Uygulamayı aç</a></nav></header>
   <main id="icerik">${crumbs}${body}</main>
-  <footer><nav aria-label="Yasal sayfalar"><a href="/gizlilik-politikasi">Gizlilik Politikası</a><a href="/kullanim-kosullari">Kullanım Koşulları</a><a href="/telif-icerik-bildirimi">Telif / İçerik Bildirimi</a><a href="mailto:lessogro@gmail.com">İletişim</a></nav><p>Lessogro · Ders anlatımları</p></footer>
+  <footer><nav aria-label="Yasal sayfalar"><a href="/gizlilik-politikasi">Gizlilik Politikası</a><a href="/kullanim-kosullari">Kullanım Koşulları</a><a href="/telif-icerik-bildirimi">Telif / İçerik Bildirimi</a><a href="mailto:lessogro@gmail.com">İletişim</a></nav><p>DersKaydır · Ders anlatımları</p></footer>
 </body>
 </html>
 `;
     write(file, html);routes.push({url, file, title});
 }
 const card = lesson => `<li><a class="lesson-link" href="${escape(lesson.url)}"><span class="eyebrow">${escape(lesson.subtitle)}${lesson.level ? ' · ' + escape(lesson.level) : ''}</span><h2>${escape(lesson.title)}</h2><p>${escape(shortDescription(lesson.intro || lesson.examples[0].explanation))}</p><span class="read-link">Anlatımı oku <span aria-hidden="true">→</span></span></a></li>`;
-documentPage({title:'Ders anlatımları', description:'Lessogro ders anlatımlarını konu açıklamaları, çözümlü örnekleri ve kaynaklarıyla oku. Derslere giriş yapmadan erişebilirsin.', url:'/dersler', file:'okuma/index.html',
-    body:`<section class="page-heading"><p class="eyebrow">Lessogro · Okuma alanı</p><h1>Ders anlatımları</h1><p>Konuları açıklamaları ve çözümlü örnekleriyle incele. Test çözmek ve ilerlemeni kaydetmek için uygulamaya geçebilirsin.</p></section><ul class="course-grid">${[...courses.values()].map(course => `<li><a class="course-link" href="/dersler/${escape(course.slug)}"><h2>${escape(course.name)}</h2><p>${course.lessons.length} konu anlatımı</p><span class="read-link">Konuları gör <span aria-hidden="true">→</span></span></a></li>`).join('')}</ul>`});
+documentPage({title:'Ders anlatımları', description:'DersKaydır ders anlatımlarını konu açıklamaları, çözümlü örnekleri ve kaynaklarıyla oku. Derslere giriş yapmadan erişebilirsin.', url:'/dersler', file:'okuma/index.html',
+    body:`<section class="page-heading"><p class="eyebrow">DersKaydır · Okuma alanı</p><h1>Ders anlatımları</h1><p>Konuları açıklamaları ve çözümlü örnekleriyle incele. Test çözmek ve ilerlemeni kaydetmek için uygulamaya geçebilirsin.</p></section><ul class="course-grid">${[...courses.values()].map(course => `<li><a class="course-link" href="/dersler/${escape(course.slug)}"><h2>${escape(course.name)}</h2><p>${course.lessons.length} konu anlatımı</p><span class="read-link">Konuları gör <span aria-hidden="true">→</span></span></a></li>`).join('')}</ul>`});
 for(const course of courses.values()) {
     documentPage({title:course.name + ' ders anlatımları', description:course.name + ' konularını açıklamaları, çözümlü örnekleri ve kaynaklarıyla incele.', url:'/dersler/' + course.slug, file:'okuma/' + course.slug + '/index.html', breadcrumbs:[{title:'Dersler', url:'/dersler'}],
         body:`<section class="page-heading"><p class="eyebrow">Ders anlatımları</p><h1>${escape(course.name)}</h1><p>${course.lessons.length} konu anlatımı</p></section><ul class="lesson-list">${course.lessons.map(card).join('')}</ul>`});

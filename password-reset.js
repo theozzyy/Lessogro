@@ -1,4 +1,4 @@
-/* Lessogro v30 — ES module; ortak Auth hata mesajları ve Supabase istemcisi.
+/* DersKaydır v30 — ES module; ortak Auth hata mesajları ve Supabase istemcisi.
    Auth dinleyicisi supabase.js içinde erken kaydedilir. Burada ikinci istemci yok. */
 const byId = id => document.getElementById(id);
 const authService = () => {
@@ -206,7 +206,7 @@ async function submitNewPassword(event) {
         byId('new-password-modal').close();
         byId('new-password-form').reset();
         finishRecovery();
-        announce('Şifren güncellendi. KonuPik kullanmaya devam edebilirsin.');
+        announce('Şifren güncellendi. DersKaydır kullanmaya devam edebilirsin.');
         dialogChanged();
     } catch (error) {
         if (attempt !== recoveryRevision) return;

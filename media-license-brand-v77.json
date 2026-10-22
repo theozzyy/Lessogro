@@ -1,0 +1,214 @@
+{
+  "brand": "DersKaydır",
+  "date": "2026-10-22",
+  "type": "Owned branding adaptation; original lesson media and license lineage retained",
+  "files": [
+    {
+      "file": "assets/video-v57/ohm.mp4",
+      "oldSha256": "59fc2d33af4dc98c8efd0fbb901893074910572cd210157fd27c4130929adcf1",
+      "sha256": "ccf5e11d81546798bf2980963374a09450b7fa651417db6180717db7502d4e8d",
+      "change": "Existing own brand regions only; original compressed audio stream copied, no narration/subtitle/lesson changes."
+    },
+    {
+      "file": "assets/video-v57/pisagor.mp4",
+      "oldSha256": "5c6f18c445b01850c41d1ba1c5150547de8de8f2cd62d7d683e2cf1fc23555e5",
+      "sha256": "db9290872f6736aa20ad47a2a15b11f738a5baab54f03c2fcd4fefba06837312",
+      "change": "Existing own brand regions only; original compressed audio stream copied, no narration/subtitle/lesson changes."
+    },
+    {
+      "file": "assets/video-v57/transkripsiyon.mp4",
+      "oldSha256": "4209256e144561175685425e4f17e21d7ab0329c42cf0de112e705ecd525b2a8",
+      "sha256": "304cc891ec9f43db691e01c153d18a55d3e440ae7327749281046220ed58389d",
+      "change": "Existing own brand regions only; original compressed audio stream copied, no narration/subtitle/lesson changes."
+    },
+    {
+      "file": "assets/video-v57/ohm-poster.jpg",
+      "oldSha256": "309d0d79b05e5443f65be1fc479fb80081a4acd969d48368928a0b143903ed2e",
+      "sha256": "415109162d9e7e11f2cfeb0549c3aeecd2a3a9efed830274abd66ca41532c597",
+      "change": "Existing own brand title region only."
+    },
+    {
+      "file": "assets/video-v57/pisagor-poster.jpg",
+      "oldSha256": "7ac85b474db44859abf65fbb98113334088f164075a92bee3689927c0b473f44",
+      "sha256": "3b5124a351e2093e487571796b724eef7ea9710a43e958bf36348b25886c8f0d",
+      "change": "Existing own brand title region only."
+    },
+    {
+      "file": "assets/video-v57/transkripsiyon-poster.jpg",
+      "oldSha256": "11627d9e2cbe39ba583912344583c5cada9c3345c88e54caf95d106db10bc388",
+      "sha256": "3623fe42105e39cd756f3c2572270f99ac33b0a38cf18db3e60c11c1aaea9699",
+      "change": "Existing own brand title region only."
+    },
+    {
+      "file": "assets/video-v59/kaldirma.mp4",
+      "oldSha256": "e3d2a801c434a9bff1c715be0fbad261ac90bfdb5443204929c4b7d1c5f3ed5c",
+      "sha256": "e8099264fe7244f9dabb5c6a5c23b88331b50f950353914965d20c9ada6f365c",
+      "change": "Existing own brand regions only; original compressed audio stream copied, no narration/subtitle/lesson changes."
+    },
+    {
+      "file": "assets/video-v59/kaldirma-poster.jpg",
+      "oldSha256": "a23e7b7d07842285bc5975b66ffed713d41e0f83552bbcb54a02010dede0cd90",
+      "sha256": "3e36cf82ebe97cef1c664b87f986b513ccebb32d4fe3dab76198eac5348e536a",
+      "change": "Existing own brand title region only."
+    },
+    {
+      "file": "assets/video-v64/sql-belirsizlik.mp4",
+      "oldSha256": "591ecff7e5d6570f92bd2f3436fbc4ecad6118a50bea1ba43c56e680527876cf",
+      "sha256": "93a712fcf6c77130408bafb7a0c0f0e087af0f97b88b1502396fa9e6ecbb32ed",
+      "change": "Existing own brand regions only; original compressed audio stream copied, no narration/subtitle/lesson changes."
+    },
+    {
+      "file": "assets/video-v64/uygun-bolge.mp4",
+      "oldSha256": "bb85a10a78fc69f161c00055b3d58864ebb8723484a6f208b2183010b96e4d48",
+      "sha256": "1506825e0708d41d842267a561446b7328f6e35f725d24f6cf20da7cadddf1c6",
+      "change": "Existing own brand regions only; original compressed audio stream copied, no narration/subtitle/lesson changes."
+    },
+    {
+      "file": "assets/video-v64/sql-belirsizlik-poster.jpg",
+      "oldSha256": "25a3ebe89e3f23447c3c6f82d8c12dc131c0fd49a887379c5c2ff69b145bedd4",
+      "sha256": "ec22659309f084f043259ea976dfc982fe3ce3b6e8e2c3c66580bac7ac3be0a2",
+      "change": "Existing own brand title region only."
+    },
+    {
+      "file": "assets/video-v64/uygun-bolge-poster.jpg",
+      "oldSha256": "3c50a990f952b01d7623066de27e5ca0d4b54d3da628684acde460051d237660",
+      "sha256": "4ec156d9d7557bcf61c9c2eba384ffb312eff0cdcff33180101728fd78c3892f",
+      "change": "Existing own brand title region only."
+    }
+  ],
+  "inventoryNote": "Eski envanterler tarihsel kaynak/attribution kanıtı olarak korunur; güncel marka uyarlamalarının yeni dosya hash değerleri bu ek kayıttadır. Lisans, eser sahibi, ders metni, ses ve altyazı yeniden lisanslanmadı/değiştirilmedi.",
+  "icons": [
+    {
+      "file": "derskaydir-icon.svg",
+      "sha256": "70c384190c96ead443f73f6077949ddd18726ebe8d54f7497813220914f564e4",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "app-icon-source.png",
+      "sha256": "e2806130d53a7a4ef48138694e6b7ba7ead55e5e9668d1d6bfe064b196cafbda",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "icon-512.png",
+      "sha256": "4031ce7a4ab0087055d504c9eb9a7871abe438f7bd5fb65af17ba0ee84f3da05",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "icon-192.png",
+      "sha256": "68543fc1a768e1215180e0761b41a30b81aa680764d47257f4557c9124c34bb9",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "maskable-512.png",
+      "sha256": "4031ce7a4ab0087055d504c9eb9a7871abe438f7bd5fb65af17ba0ee84f3da05",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "maskable-192.png",
+      "sha256": "68543fc1a768e1215180e0761b41a30b81aa680764d47257f4557c9124c34bb9",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "apple-touch-icon.png",
+      "sha256": "1a625ce02feea9bf73aeb9304efcc798ffe87a85031e8c3bd04715fce468e0fc",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "favicon-32.png",
+      "sha256": "1dfdec347ca19d9bfbcb19749dac9ce2ffa117166c05c560df90093d1367fb30",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "favicon-16.png",
+      "sha256": "5424c6e675dee650fb94b8257b4d167791f6244143f4160befc4e09db33863bd",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "favicon.ico",
+      "sha256": "15edae0abcabd286b5a0e1babaf39c4e550ad1bfd31b5bb78efd59c0c5cead31",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    },
+    {
+      "file": "android/app/src/main/res/mipmap-nodpi/konupik_mark.png",
+      "sha256": "4031ce7a4ab0087055d504c9eb9a7871abe438f7bd5fb65af17ba0ee84f3da05",
+      "title": "DersKaydır uygulama simgesi",
+      "author": "Uygulama için özgün vektör kodu",
+      "source": "derskaydir-icon.svg",
+      "basedOn": "konupik-icon.svg",
+      "license": "Uygulama için özgün vektör çalışması; üçüncü taraf Creative Commons lisansı iddia edilmez",
+      "licenseUrl": "gorsel-lisanslari.html#marka-v77",
+      "change": "Mevcut özgün kitap/tüy kompozisyonunda K harfi D ile değiştirildi. Beyaz/altın renkler korundu. Dış fotoğraf/logo/font varlığı eklenmedi.",
+      "date": "2026-10-22"
+    }
+  ]
+}

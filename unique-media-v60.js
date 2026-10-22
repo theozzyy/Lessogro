@@ -3140,7 +3140,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Pisagor",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "7ac85b474db44859abf65fbb98113334088f164075a92bee3689927c0b473f44",
+    "sha256": "3b5124a351e2093e487571796b724eef7ea9710a43e958bf36348b25886c8f0d",
     "sourceIdentity": "assets/video-v57/pisagor-poster.jpg",
     "contentKeys": [
       "legacy-10137"
@@ -3169,7 +3169,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Ohm yasası",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "309d0d79b05e5443f65be1fc479fb80081a4acd969d48368928a0b143903ed2e",
+    "sha256": "415109162d9e7e11f2cfeb0549c3aeecd2a3a9efed830274abd66ca41532c597",
     "sourceIdentity": "assets/video-v57/ohm-poster.jpg",
     "contentKeys": [
       "science-fizik-ohm"
@@ -3198,7 +3198,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Transkripsiyon",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "11627d9e2cbe39ba583912344583c5cada9c3345c88e54caf95d106db10bc388",
+    "sha256": "3623fe42105e39cd756f3c2572270f99ac33b0a38cf18db3e60c11c1aaea9699",
     "sourceIdentity": "assets/video-v57/transkripsiyon-poster.jpg",
     "contentKeys": [
       "science-biyoloji-transkripsiyon"
@@ -3227,7 +3227,7 @@ const candidates=[
     "kind": "owned-video-poster",
     "topic": "Kaldırma kuvvetinden batma oranına",
     "context": "Yalnız bu derse ait özgün anlatım videosunun kapak karesi; başka bir dersin fotoğrafı veya görseli olarak kullanılmaz.",
-    "sha256": "a23e7b7d07842285bc5975b66ffed713d41e0f83552bbcb54a02010dede0cd90",
+    "sha256": "3e36cf82ebe97cef1c664b87f986b513ccebb32d4fe3dab76198eac5348e536a",
     "sourceIdentity": "assets/video-v59/kaldirma-poster.jpg",
     "contentKeys": [
       "v56-fizik-t01-q4"

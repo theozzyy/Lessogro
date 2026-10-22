@@ -52,7 +52,7 @@
    <label>Güncel şifre<input name="password" type="password" autocomplete="current-password" required></label>
    <label>Onay için HESABIMI SİL yaz<input name="confirmation" autocomplete="off" required pattern="HESABIMI SİL"></label>
    <button type="submit" class="safety-danger">Hesabımı kalıcı olarak sil</button></fieldset><p data-delete-status role="status" aria-live="polite"></p></form>
-   <p>Giriş yapamıyorsan <a href="mailto:lessogro@gmail.com?subject=KonuPik%20hesap%20silme%20ba%C5%9Fvurusu">e-posta ile silme başvurusu</a> yapabilirsin. Parolanı e-posta ile gönderme. Kimlik doğrulanmadan hesap silinmez.</p>`;
+   <p>Giriş yapamıyorsan <a href="mailto:lessogro@gmail.com?subject=DersKayd%C4%B1r%20hesap%20silme%20ba%C5%9Fvurusu">e-posta ile silme başvurusu</a> yapabilirsin. Parolanı e-posta ile gönderme. Kimlik doğrulanmadan hesap silinmez.</p>`;
   return box;
  }
  async function open(){

@@ -1,4 +1,5 @@
-/* Yalnız marka harf renkleri; mevcut yazı tipi, ölçü, kalınlık ve hizalama miras alınır. */
+/* Ders (beyaz) / Kaydır (altın). Eski sınıf adları uyumluluk içindir;
+   mevcut yazı tipi, ölçü, kalınlık ve hizalama miras alınır. */
 [data-wordmark="konupik"]{background:none!important;-webkit-text-fill-color:currentColor;white-space:nowrap;text-transform:none;}
 [data-wordmark="konupik"]>.brand-konu{color:#fff!important;-webkit-text-fill-color:#fff;}
 [data-wordmark="konupik"]>.brand-pik{color:#fbbf24!important;-webkit-text-fill-color:#fbbf24;}
