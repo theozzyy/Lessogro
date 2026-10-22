@@ -34,6 +34,25 @@ V66'nın açık metinde kartı doğal yüksekliğe uzatma kararı bununla deği�
 
 ## Punto ve sığma sınırı
 
+### V76 özgün şema sunumu
+
+Kayıtlı yerel özgün SVG'ler `feed-diagrams.js/css` ile yalnız gösterim sırasında
+renklendirilir. Ana dosyadaki şekil koordinatları, metinler, oranlar ve kaynak
+kayıtları değişmez. Yalnız dekoratif tam tuval zemini kart zeminine bırakılır;
+boş dış paylar, bütün etiket ve atıfların sınırları ölçülerek azaltılır. Fotoğraf,
+üçüncü taraf bilimsel çizim ve test görselleri bu renk dönüşümüne katılmaz.
+
+Ortak okuyucu, şemaya başlık ile metin arasında gerçekten kalan alanı verir.
+Bu alan aç/kapat sırasında değişebilir; kart yüksekliği, sağ sütun ve alt menü
+değişmez. Şema sütunla aynı düşey aralığa gelirse onun genişliği de ayrılır.
+Renk gösterimini yeniden tam ekran karartmanın altına almayın. Desteklenmeyen
+SVG öğelerinde mevcut kaynak görsel korunur; kısmi/yeni bir çizim üretilmez.
+
+V76, aşağıdaki eski alt punto sınırını değiştirmez. 320×568 gibi kısa ekranda
+çok uzun bir metni hem okunabilir büyük puntoyla hem eksiksiz tek panelde
+göstermek her içerik için mümkün değildir. Metni kesme, yeni iç kaydırma ya da
+kartı uzatma yoluyla bu sınırlama gizlenmez; teslimde açıkça raporlanır.
+
 Tek ekran + eksiksiz metin tercihi, dar/kısa ekranda küçük punto gerektirir.
 Bu bir okunabilirlik garantisi değildir. En uzun metin ve bütün gerçek dersler
 için bulunan en küçük punto doğrulama raporunda yazılır. Pinch zoom engellenmez;

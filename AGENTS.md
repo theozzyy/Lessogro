@@ -27,6 +27,12 @@ tanımlamaz.
 
 ## Keşfet içerik grupları
 
+Keşfet'in özgün SVG sunumu `feed-diagrams.js/css` içindedir. Yalnız kayıtlı,
+yerel ve özgün şema olarak tanımlı varlıkları bu renk katmanına alın; fotoğraf
+ve üçüncü taraf çizimleri otomatik renklendirmeyin. Geometri ve etiketler
+değiştirilmez. Bilinmeyen SVG özelliğinde özgün görsel gösterilir. Renk ve
+boşluk düzeni için yeni lisans veya bilgi kaynağı uydurulmaz.
+
 Yeni kartlarda `KESFET-ICERIK-SOZLESMESI.md` kurallarına uyun. V71'in
 `feedOnly` kayıtları soru veya test değildir; bu kayıtları ödül/ilerleme
 havuzlarına katmayın. Yeni görsel için dosya bazında hak kaydı ve yeni bilgi

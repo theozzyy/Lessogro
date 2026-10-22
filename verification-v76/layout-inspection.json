@@ -1,0 +1,194 @@
+{
+  "scope": "Local Chrome UI inspection with actual components and network isolated fixture; not physical Android or exhaustive regression.",
+  "views": [
+    {
+      "width": 320,
+      "height": 568,
+      "closed": {
+        "height": 502,
+        "scroll": 0,
+        "rail": {
+          "x": 262,
+          "y": 212.15625,
+          "width": 52,
+          "height": 271.84375,
+          "top": 212.15625,
+          "right": 314,
+          "bottom": 484,
+          "left": 262
+        },
+        "nav": {
+          "x": 0,
+          "y": 502,
+          "width": 320,
+          "height": 66,
+          "top": 502,
+          "right": 320,
+          "bottom": 568,
+          "left": 0
+        }
+      },
+      "open": {
+        "height": 502,
+        "scroll": 0,
+        "rail": {
+          "x": 262,
+          "y": 212.15625,
+          "width": 52,
+          "height": 271.84375,
+          "top": 212.15625,
+          "right": 314,
+          "bottom": 484,
+          "left": 262
+        },
+        "nav": {
+          "x": 0,
+          "y": 502,
+          "width": 320,
+          "height": 66,
+          "top": 502,
+          "right": 320,
+          "bottom": 568,
+          "left": 0
+        },
+        "font": "10.75px",
+        "fit": "fit",
+        "horizontal": false,
+        "innerScroller": false
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "closed": {
+        "height": 778,
+        "scroll": 0,
+        "rail": {
+          "x": 332,
+          "y": 479.8125,
+          "width": 52,
+          "height": 280.1875,
+          "top": 479.8125,
+          "right": 384,
+          "bottom": 760,
+          "left": 332
+        },
+        "nav": {
+          "x": 0,
+          "y": 778,
+          "width": 390,
+          "height": 66,
+          "top": 778,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "open": {
+        "height": 778,
+        "scroll": 0,
+        "rail": {
+          "x": 332,
+          "y": 479.8125,
+          "width": 52,
+          "height": 280.1875,
+          "top": 479.8125,
+          "right": 384,
+          "bottom": 760,
+          "left": 332
+        },
+        "nav": {
+          "x": 0,
+          "y": 778,
+          "width": 390,
+          "height": 66,
+          "top": 778,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "font": "15.25px",
+        "fit": "fit",
+        "horizontal": false,
+        "innerScroller": false
+      }
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "closed": {
+        "height": 866,
+        "scroll": 0,
+        "rail": {
+          "x": 371,
+          "y": 567.8125,
+          "width": 52,
+          "height": 280.1875,
+          "top": 567.8125,
+          "right": 423,
+          "bottom": 848,
+          "left": 371
+        },
+        "nav": {
+          "x": 1,
+          "y": 866,
+          "width": 428,
+          "height": 66,
+          "top": 866,
+          "right": 429,
+          "bottom": 932,
+          "left": 1
+        }
+      },
+      "open": {
+        "height": 866,
+        "scroll": 0,
+        "rail": {
+          "x": 371,
+          "y": 567.8125,
+          "width": 52,
+          "height": 280.1875,
+          "top": 567.8125,
+          "right": 423,
+          "bottom": 848,
+          "left": 371
+        },
+        "nav": {
+          "x": 1,
+          "y": 866,
+          "width": 428,
+          "height": 66,
+          "top": 866,
+          "right": 429,
+          "bottom": 932,
+          "left": 1
+        },
+        "font": "17.75px",
+        "fit": "fit",
+        "horizontal": false,
+        "innerScroller": false
+      }
+    }
+  ],
+  "photo": {
+    "key": "legacy-10003",
+    "visual": "photo",
+    "diagramLayer": false
+  },
+  "knownLongestSmallScreen": {
+    "key": "v57-teknoloji-t04-q4",
+    "length": 848,
+    "font": "9px",
+    "fit": "fit"
+  },
+  "errors": [],
+  "mainFeedScrollAfterExpand": {
+    "scroll": 778,
+    "firstExpanded": "false",
+    "visible": [
+      "v56-biyoloji-t04-q1"
+    ]
+  },
+  "newAutomatedTestsAdded": false,
+  "existingTestScriptsRun": false
+}

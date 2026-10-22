@@ -1,0 +1,26 @@
+{
+  "checkedAtUTC": "2026-10-22T13:11:24.484011+00:00",
+  "baseline": "KonuPik-ui-v75/dersreels",
+  "allUnrelatedSourceFilesByteEqual": true,
+  "changedExistingSource": [
+    "AGENTS.md",
+    "FEED-READING-CONTRACT.md",
+    "feed-reading.js",
+    "index.html",
+    "media-engine.js",
+    "sw.js",
+    "tools/feed-reading-fixture.cjs"
+  ],
+  "newSource": [
+    "feed-diagrams.css",
+    "feed-diagrams.js"
+  ],
+  "mediaFilesByteEqual": 3690,
+  "mediaRegistriesAndLicensesByteEqual": true,
+  "appSocialNavigationAndScoringByteEqual": true,
+  "backendAndDataFilesByteEqual": true,
+  "newScientificOrLessonContent": false,
+  "testsAdded": false,
+  "testScriptsRun": false,
+  "note": "Source hash inspection plus local browser previews, not a full automated regression or live/physical-device check."
+}
