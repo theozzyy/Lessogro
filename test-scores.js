@@ -43,5 +43,17 @@
         const id = [...matches][0];
         return {testId:forLesson(id), legacyClientIds:legacyReceipts(id, entry.username, entry.clientId)};
     }
-    window.StudyTestScores = Object.freeze({forLesson,forQuick,legacyReceipts,resolveLegacyEntry});
+    function validScoreResult(result) {
+        // A server response may contain a newer current best than this receipt.
+        // The receipt's gain is still only the improvement on its previous best.
+        if(!result || typeof result!=='object')return false;
+        if(result.legacy===true)return result.duplicate===true && Number(result.appliedPoints)===0;
+        const max=String(result.testId||'').startsWith('quick:')?10:100;
+        const metric=value=>value!==null && value!==undefined && (typeof value==='number'||typeof value==='string'&&/^\d+$/.test(value)) && Number.isInteger(Number(value))&&Number(value)>=0&&Number(value)<=max;
+        if(![result.previousBest,result.attemptPoints,result.bestPoints,result.delta??result.points,result.appliedPoints].every(metric))return false;
+        const prior=Number(result.previousBest),attempt=Number(result.attemptPoints),best=Number(result.bestPoints),delta=Number(result.delta??result.points),applied=Number(result.appliedPoints);
+        return best>=Math.max(prior,attempt) && delta===Math.max(0,attempt-prior)
+            && delta<=Math.max(0,max-prior) && applied===(result.duplicate?0:delta);
+    }
+    window.StudyTestScores = Object.freeze({forLesson,forQuick,legacyReceipts,resolveLegacyEntry,validScoreResult});
 })();

@@ -1,5 +1,18 @@
 # Ortak akış okuma kuralı
 
+## V79 test erişimi ve puan tavanı
+
+- Güncel kullanıcı kararı: başarısız testin tekrarı isteğe bağlıdır. Bitirilmiş
+  beş soruluk deneme sıradaki teste erişim sağlar; başarılı ders/rozet sayılmaz.
+  Farklı dersteki `pendingFailure` yeni testi kilitlemez. Gerçek ders sırası ve
+  bağımsız sınıf/seviye yolları korunur. `TEST-ILERLEME-SOZLESMESI.md` geçerlidir.
+- Başarı eşiği değişmez: 5 soruda en az 3 doğru. Eski tamamlanmalar ve geçmiş
+  puanlar sıfırlanmaz. Puan hesabı aynı UID + test kimliği için en iyi sonuçtaki
+  artıştır; toplam en fazla 100'dür. Aynı makbuz iki kez puan eklemez.
+- Profilin ana ilerleme/rozet görünümü kısa özet ve küçük ikon şerididir.
+  Büyük sayaçlar, koşullar ve veri açıklamaları aynı profil içindeki ayrıntı
+  görünümüne aittir. Rozet koşulları ve kazanılma kayıtları sunum için değiştirilmez.
+
 ## Ders ve seviye kapsamı
 
 - Akış ve Öğren/Test için tek ders/seviye seçimi `learning-scope.js` içindedir.

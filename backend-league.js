@@ -173,7 +173,8 @@
             (!(legacyReplay && data.testId==null) && data.testId!==entry.testId) ||
             data.ownerId!==user.id || data.clientId!==entry.clientId ||
             !metric(data.attemptPoints) || !metric(data.previousBest) || !metric(data.bestPoints) ||
-            !inRange(data.delta ?? data.points) || !inRange(data.appliedPoints))throw new Error('INVALID_SCORE_RESPONSE');
+            !inRange(data.delta ?? data.points) || !inRange(data.appliedPoints) ||
+            !window.StudyTestScores?.validScoreResult(data))throw new Error('INVALID_SCORE_RESPONSE');
         if(canonical(data.username)!==canonical(entry.username))throw new Error('AUTH_REQUIRED');
         if(canonical(entry.username)===getUsername())write('Lessogro_CloudUser_v1',{username:data.username,ownerId:user.id,league:data.league,week:data.week});
         return {...data,username:data.username,ownerId:user.id,clientId:entry.clientId,testId:entry.testId,saved:true,pending:false};

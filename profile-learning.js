@@ -9,7 +9,7 @@
     const now=()=>StudyAccount.now();
     const validDate=value=>Number.isFinite(Date.parse(value)) ? value : null;
     const dayOffset=(day,offset)=>{const date=new Date(day+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+offset);return date.toISOString().slice(0,10);};
-    let root=null, detail=null, returnFocus=null, scopeMode='all', activeOwner='', history=new Map(), historyComplete=false, loading=false, historyError='', epoch=0, loadedRevision=-1;
+    let root=null, detail=null, returnFocus=null, scopeMode='selected', activeOwner='', history=new Map(), historyComplete=false, loading=false, historyError='', epoch=0, loadedRevision=-1;
     function source() {
         const id=owner(), cloud=StudyAccount.isCloud(), snapshot=StudyAccount.snapshot();
         const ready=!cloud || snapshot?.ownerId===id;
@@ -24,7 +24,7 @@
             addHistory(cached.records);historyComplete=cached.complete===true;
             if(historyComplete)loadedRevision=cached.revision;
         }
-        if(detail){detail.hidden=true;detail.replaceChildren();}
+        if(detail){profileView='overview';selectedBadge='';detailOrigin=null;detail.hidden=true;detail.replaceChildren();}
     }
     const isFive=r=>Number(r?.total)===5 && Number(r?.done ?? r?.total)===5;
     const correct=r=>Number.isFinite(Number(r?.correct)) ? Number(r.correct) : Number(r?.first||0)+Number(r?.retry ?? r?.retryOk ?? 0);
@@ -96,71 +96,108 @@
         if(changed)write(BADGES+all.id,stored);
         return rows;
     }
-    function el(tag,className,text) {const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;}
-    const dateLabel=value=>new Intl.DateTimeFormat('tr-TR',{dateStyle:'medium',timeZone:StudyAccount.snapshot()?.timezone || Intl.DateTimeFormat().resolvedOptions().timeZone}).format(new Date(value));
-    function openBadge(badge,button,focus=true) {
-        returnFocus=button;detail.dataset.badgeId=badge.id;detail.replaceChildren();detail.hidden=false;
-        const title=el('h4','',badge.name);title.id='learning-badge-detail-title';
-        const close=el('button','learning-detail-close','Kapat');close.type='button';close.onclick=closeBadge;
-        const earned=badge.state==='earned',state=earned?'✓ Kazanıldı':badge.state==='progress'?'◐ İlerliyor':'○ Kilitli';
-        detail.append(title,close,el('p','',state),el('p','',badge.condition),
-            el('p','',`İlerleme: ${earned?badge.goal:badge.value}/${badge.goal} ${badge.unit} · Kalan: ${earned?0:Math.max(0,badge.goal-badge.value)}`));
-        if(earned)detail.append(el('p','',`Kazanılma kaydı: ${dateLabel(badge.earnedAt)}`),el('small','','Koşul bu cihazda ilk doğrulandığında kaydedilen tarihtir; eski bir kazanılma tarihi tahmin edilmez.'));
-        detail.append(el('small','','Bu rozet Sikke, enerji veya lig puanı vermez.'));if(focus)detail.focus({preventScroll:true});
+    function el(tag,className,text) {
+        const node=document.createElement(tag);
+        if(className)node.className=className;
+        if(text!==undefined)node.textContent=text;
+        return node;
     }
-    function closeBadge() {detail.hidden=true;root.querySelectorAll('.learning-badge').forEach(b=>b.setAttribute('aria-expanded','false'));const target=returnFocus?.isConnected?returnFocus:root.querySelector('.learning-badge');target?.focus({preventScroll:true});}
+    const dateLabel=value=>new Intl.DateTimeFormat('tr-TR',{dateStyle:'medium',timeZone:StudyAccount.snapshot()?.timezone || Intl.DateTimeFormat().resolvedOptions().timeZone}).format(new Date(value));
+    let profileView='overview',selectedBadge='',detailOrigin=null;
+    const stateLabel=badge=>badge.state==='earned'?'✓ Kazanıldı':badge.state==='progress'?'◐ İlerliyor':'○ Kilitli';
+    function showDetails(view,button,badgeId='') {
+        detailOrigin=button;profileView=view;selectedBadge=badgeId;render();
+        detail?.focus({preventScroll:true});
+        detail?.scrollIntoView({block:'nearest',behavior:'instant'});
+    }
+    function closeDetails() {
+        profileView='overview';selectedBadge='';render();
+        const target=detailOrigin?.isConnected?detailOrigin:detailOrigin?.dataset.badgeId?root.querySelector('[data-badge-id="'+detailOrigin.dataset.badgeId+'"]'):root.querySelector('.learning-open-progress');
+        target?.focus({preventScroll:true});
+    }
     function mount() {
         if(root)return;
         const tabs=document.querySelector('#profile-page .profile-tabs');if(!tabs)return;
         root=el('div','learning-profile');root.id='profile-learning';
-        root.innerHTML=`<section class="learning-progress-card" aria-labelledby="learning-progress-title"><header><h3 id="learning-progress-title">Öğrenme ilerlemesi</h3><button type="button" class="learning-history-link">Test geçmişi · Tümü</button></header><label class="learning-scope-field">İlerleme kapsamı<select aria-label="Profil ilerleme kapsamı"><option value="all">Toplam</option><option value="selected">Seçili filtre</option></select></label><p class="learning-scope-label"></p><dl class="learning-stat-grid"></dl><p class="learning-empty" hidden></p><button type="button" class="learning-start">Seçili dersin testlerine git</button><p class="learning-data-note" role="status" aria-live="polite"></p><button type="button" class="learning-sync">Geçmişi yeniden oku</button></section><section class="learning-badge-section" aria-labelledby="learning-badges-title"><header><h3 id="learning-badges-title">Rozetlerim</h3><span class="learning-earned-count"></span><button type="button" class="learning-badges-all" aria-expanded="false">Tüm rozetler</button></header><div class="learning-badge-list" role="list" aria-label="Rozetler"></div><section class="learning-badge-detail" role="region" aria-labelledby="learning-badge-detail-title" tabindex="-1" hidden></section><p class="learning-badge-storage">Rozet kayıtları bu cihazda, hesabına ayrı saklanır; buluta yeni rozet verisi yazılmaz. Rozetler toplam başarılarını izler.</p></section>`;
-        tabs.before(root);detail=root.querySelector('.learning-badge-detail');
-        root.querySelector('select').onchange=event=>{scopeMode=event.target.value;render();};
-        root.querySelector('.learning-start').onclick=()=>{if(scopeMode==='all')StudyScope.clear();window.switchTab?.('cloze');};
-        root.querySelector('.learning-history-link').onclick=()=>document.getElementById('stat-quiz')?.closest('.stat')?.click();
-        root.querySelector('.learning-sync').onclick=()=>loadHistory(true);
-        root.querySelector('.learning-badges-all').onclick=event=>{const expanded=root.querySelector('.learning-badge-list').classList.toggle('is-all');event.currentTarget.setAttribute('aria-expanded',String(expanded));event.currentTarget.textContent=expanded?'Yatay liste':'Tüm rozetler';};
-        detail.addEventListener('keydown',event=>{if(event.key==='Escape'){event.stopPropagation();closeBadge();}});
+        root.innerHTML=`<section class="learning-progress-card learning-overview" aria-labelledby="learning-progress-title"><header><h3 id="learning-progress-title">Öğrenme ilerlemesi</h3><button type="button" class="learning-open-progress" aria-expanded="false" aria-controls="learning-profile-details">Tümünü gör <span aria-hidden="true">›</span></button></header><p class="learning-summary-scope"></p><p class="learning-summary-count"></p><progress class="learning-summary-progress" aria-label="Başarıyla tamamlanan dersler"></progress></section><section class="learning-badge-section learning-overview" aria-labelledby="learning-badges-title"><header><h3 id="learning-badges-title">Rozetlerim</h3><span class="learning-earned-count"></span><button type="button" class="learning-badges-all" aria-expanded="false" aria-controls="learning-profile-details">Tüm rozetler <span aria-hidden="true">›</span></button></header><div class="learning-badge-strip" role="list" aria-label="Rozetler"></div></section><section id="learning-profile-details" class="learning-details-panel" role="region" aria-labelledby="learning-details-title" tabindex="-1" hidden></section>`;
+        tabs.before(root);detail=root.querySelector('.learning-details-panel');
+        root.querySelector('.learning-open-progress').onclick=event=>showDetails('progress',event.currentTarget);
+        root.querySelector('.learning-badges-all').onclick=event=>showDetails('badges',event.currentTarget);
+        root.addEventListener('keydown',event=>{if(event.key==='Escape'&&profileView!=='overview'){event.preventDefault();event.stopPropagation();closeDetails();}});
+    }
+    function badgeCard(badge) {
+        const item=el('article','learning-badge-full is-'+badge.state);
+        const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,28);
+        const copy=el('div','learning-badge-copy');copy.append(el('h4','',badge.name),el('p','learning-badge-state',stateLabel(badge)),el('p','',badge.condition));
+        copy.append(el('p','learning-badge-value',`${badge.state==='earned'?badge.goal:badge.value}/${badge.goal} ${badge.unit} · Kalan: ${badge.state==='earned'?0:Math.max(0,badge.goal-badge.value)}`));
+        const progress=el('progress');progress.max=badge.goal;progress.value=badge.state==='earned'?badge.goal:badge.value;progress.setAttribute('aria-label',badge.name+' ilerlemesi');copy.append(progress);
+        if(badge.earnedAt)copy.append(el('p','learning-badge-date','Kazanılma kaydı: '+dateLabel(badge.earnedAt)));
+        item.append(icon,copy);return item;
+    }
+    function dataNote(data) {
+        let text=!data.ready?'Hesap kayıtları bekleniyor; değerler henüz bilinmiyor.':loading?'Eski test kayıtları okunuyor; bilinen kayıtlar gösteriliyor.':historyError||
+            (data.cloud&&!historyComplete?'Son eşitlenen kayıtlar gösteriliyor; eski geçmiş henüz tam okunmadı.':'Kaydı bulunan oturumlar gösterilir; kaydı olmayan eski denemeler tahmin edilmez.');
+        if(data.uncertain)text+=' '+data.uncertain+' eski ders kaydında başarı kanıtı eksik; geçilen test/rozet sayısına katılmadı.';
+        return text;
+    }
+    function renderDetails(data,all,rows) {
+        if(profileView==='overview'){detail.hidden=true;return;}
+        const focused=detail.contains(document.activeElement)?document.activeElement?.dataset.focusKey:null;
+        detail.hidden=false;detail.replaceChildren();
+        const head=el('header'),title=el('h3','',profileView==='progress'?'Öğrenme ayrıntıları':profileView==='badge'?'Rozet ayrıntısı':'Tüm rozetler');title.id='learning-details-title';
+        const back=el('button','learning-detail-close','‹ Profile dön');back.type='button';back.dataset.focusKey='back';back.onclick=closeDetails;head.append(title,back);detail.append(head);
+        if(profileView==='progress') {
+            const field=el('label','learning-scope-field','İlerleme kapsamı '),select=el('select');select.setAttribute('aria-label','Profil ilerleme kapsamı');select.dataset.focusKey='scope';
+            for(const [value,text]of [['all','Toplam'],['selected','Seçili filtre']]){const option=el('option','',text);option.value=value;select.append(option);}select.value=scopeMode;
+            select.onchange=event=>{scopeMode=event.target.value;render();};field.append(select);detail.append(field,el('p','learning-scope-label',scopeMode==='selected'?'Seçili kapsam: '+StudyScope.label(StudyScope.get()):'Toplam · Tüm dersler ve seviyeler'));
+            const stats=el('dl','learning-stat-grid');
+            for(const [label,value,note] of [['Çözülen test',data.solved,'5 soruluk biten oturumlar; tekrarlar dahil'],['Başarıyla geçilen test',data.passed,'Farklı testler · en az 3/5 doğru'],['Tamamlanan ders',data.completed,'Başarıyla geçilen 5 soruluk dersler'],['Mevcut seri',data.currentStreak,'Genel seri · seviyeye özel değildir']]) {
+                const cell=el('div','learning-stat');cell.append(el('dt','',label),el('dd','',data.ready?String(value):'—'),el('small','',note));stats.append(cell);
+            }
+            detail.append(stats);
+            if(data.ready&&!data.solved)detail.append(el('p','learning-empty','Henüz bu kapsamda test çözmedin.'));
+            const start=el('button','learning-start','Testlere git');start.type='button';start.onclick=()=>{if(scopeMode==='all')StudyScope.clear();closeDetails();window.switchTab?.('cloze');};detail.append(start);
+            const note=el('p','learning-data-note',dataNote(data));note.setAttribute('role','status');detail.append(note);
+            const tools=el('div','learning-detail-tools'),historyButton=el('button','learning-history-link','Test geçmişi · Tümü'),sync=el('button','learning-sync','Geçmişi yeniden oku');
+            historyButton.type=sync.type='button';historyButton.onclick=()=>document.getElementById('stat-quiz')?.closest('.stat')?.click();sync.onclick=()=>loadHistory(true);sync.disabled=loading;tools.append(historyButton,sync);detail.append(tools);
+        } else {
+            const list=el('div','learning-badge-catalog');
+            const visible=profileView==='badge'?rows.filter(row=>row.id===selectedBadge):rows;
+            visible.forEach(badge=>list.append(badgeCard(badge)));detail.append(list);
+            if(profileView==='badge') {const allButton=el('button','learning-badges-all','Tüm rozetleri gör ›');allButton.type='button';allButton.onclick=()=>{profileView='badges';render();detail.focus({preventScroll:true});};detail.append(allButton);}
+            const persistent=[LEDGER,BADGES,HISTORY].every(prefix=>StudyStorage.isPersistent(prefix+all.id)!==false);
+            detail.append(el('p','learning-badge-storage',persistent?'Rozet tarihleri bu cihazda, hesabına ayrı saklanır; tarih koşulun bu cihazda ilk doğrulandığı andır. Buluta yeni rozet verisi yazılmaz.':'Kalıcı depolama kullanılamıyor; yeni yerel kayıtlar yalnız bu oturumda tutuluyor.'));
+            detail.append(el('p','learning-badge-storage','Rozetler toplam başarılarını izler; Sikke, enerji veya lig puanı vermez.'));
+        }
+        if(focused)detail.querySelector('[data-focus-key="'+focused+'"]')?.focus({preventScroll:true});
     }
     function render() {
         mount();if(!root)return;
-        const all=model(),selected=StudyScope.get(),data=scopeMode==='selected'?model(selected):all,b2=model({course:'İngilizce',level:'B2'});
-        root.querySelector('.learning-scope-label').textContent=scopeMode==='selected'?'Seçili kapsam: '+StudyScope.label(selected):'Toplam · Tüm dersler ve seviyeler';
-        root.querySelector('.learning-start').textContent=scopeMode==='all'?'Tüm derslerin testlerine git':'Seçili dersin testlerine git';
-        const stats=root.querySelector('dl');stats.replaceChildren();
-        for(const [label,value,note] of [['Çözülen test',data.solved,'5 soruluk biten oturumlar; tekrarlar dahil'],['Başarıyla geçilen test',data.passed,'Farklı testler · en az 3/5 doğru'],['Tamamlanan ders',data.completed,'Başarıyla geçilen 5 soruluk dersler'],['Mevcut seri',data.currentStreak,'Genel seri · seviyeye özel değildir']]) {
-            const cell=el('div','learning-stat');cell.append(el('dt','',label),el('dd','',data.ready?String(value):'—'),el('small','',note));stats.append(cell);
-        }
-        const empty=root.querySelector('.learning-empty');empty.hidden=!data.ready||data.solved>0;
-        empty.textContent='Bu kapsamda kayıtlı tamamlanmış test yok. İlk testine Öğren ekranından başlayabilirsin.';
-        const oldStreak=document.querySelector('#stat-streak span:last-child');if(oldStreak)oldStreak.textContent=String(all.currentStreak);
-        const note=root.querySelector('.learning-data-note');
-        note.textContent=!data.ready?'Hesap kayıtları bekleniyor; değerler henüz bilinmiyor.':loading?'Eski test kayıtları okunuyor; bilinen kayıtlar gösteriliyor.':historyError||
-            (data.cloud && !historyComplete?'Son eşitlenen kayıtlar gösteriliyor; eski geçmiş henüz tam okunmadı.':'Kaydı bulunan oturumlar gösterilir; kaydı olmayan eski denemeler tahmin edilmez.');
-        if(data.uncertain)note.textContent+=' '+data.uncertain+' eski ders kaydında başarı kanıtı eksik; geçilen test/rozet sayısına katılmadı.';
-        const list=root.querySelector('.learning-badge-list');list.replaceChildren();const rows=badges(all,b2);
-        root.querySelector('.learning-earned-count').textContent=rows.filter(r=>r.state==='earned').length+'/'+rows.length+' kazanıldı';
+        const all=model(),selected=StudyScope.get(),scope=scopeMode==='selected'?selected:{course:'all',level:''},data=scopeMode==='selected'?model(selected):all,b2=model({course:'İngilizce',level:'B2'}),rows=badges(all,b2);
+        root.dataset.view=profileView;
+        root.querySelector('.learning-summary-scope').textContent=scopeMode==='selected'?StudyScope.label(selected):'Toplam · Tüm dersler';
+        const total=[...byId.values()].filter(lesson=>StudyScope.matchesLesson(lesson,scope)).length;
+        root.querySelector('.learning-summary-count').textContent=data.ready?`${data.completed} / ${total} ders tamamlandı`:'Hesap kayıtları yükleniyor…';
+        const bar=root.querySelector('.learning-summary-progress');bar.max=Math.max(1,total);bar.value=data.ready?data.completed:0;
+        bar.setAttribute('aria-valuetext',data.ready?`${data.completed} / ${total} ders başarıyla tamamlandı`:'Kayıtlar bekleniyor');
+        root.querySelector('.learning-open-progress').setAttribute('aria-expanded',String(profileView==='progress'));
+        root.querySelector('.learning-badges-all').setAttribute('aria-expanded',String(['badges','badge'].includes(profileView)));
+        root.querySelector('.learning-earned-count').textContent=rows.filter(row=>row.state==='earned').length+'/'+rows.length+' kazanıldı';
+        const list=root.querySelector('.learning-badge-strip'),focused=document.activeElement?.dataset.badgeId;list.replaceChildren();
         for(const badge of rows) {
             const item=el('div','learning-badge-item');item.setAttribute('role','listitem');
-            const button=el('button','learning-badge is-'+badge.state);button.type='button';button.dataset.badgeId=badge.id;button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','learning-badge-detail');
-            const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,30);
-            const state=badge.state==='earned'?'✓ Kazanıldı':badge.state==='progress'?'◐ İlerliyor':'○ Kilitli';
-            button.setAttribute('aria-label',badge.name+' · '+state+' · '+badge.condition);
-            button.append(icon,el('strong','',badge.name),el('span','',state),el('small','',`${badge.state==='earned'?badge.goal:badge.value}/${badge.goal} ${badge.unit}`));
-            button.append(el('small','',badge.id==='seven-days'?`Günlük ${STREAK_GOAL} kart hedefi`:badge.goal+' farklı test · en az 3/5'));
-            if(badge.earnedAt)button.append(el('small','',dateLabel(badge.earnedAt)));
-            const progress=el('progress');progress.max=badge.goal;progress.value=badge.state==='earned'?badge.goal:badge.value;progress.setAttribute('aria-label',badge.name+' ilerlemesi');button.append(progress);
-            button.onclick=()=>{root.querySelectorAll('.learning-badge').forEach(b=>b.setAttribute('aria-expanded','false'));button.setAttribute('aria-expanded','true');openBadge(badge,button);};item.append(button);list.append(item);
+            const button=el('button','learning-badge-mini is-'+badge.state);button.type='button';button.dataset.badgeId=badge.id;
+            button.setAttribute('aria-label',`${badge.name} · ${stateLabel(badge)} · ${badge.state==='earned'?badge.goal:badge.value}/${badge.goal}`);button.title=badge.name+' · '+stateLabel(badge);
+            button.setAttribute('aria-expanded',String(profileView==='badge'&&selectedBadge===badge.id));button.setAttribute('aria-controls','learning-profile-details');
+            const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,25);
+            const mark=el('span','learning-badge-mark',badge.state==='earned'?'✓':badge.state==='progress'?'◐':'○');mark.setAttribute('aria-hidden','true');
+            button.append(icon,mark);button.onclick=()=>showDetails('badge',button,badge.id);item.append(button);list.append(item);
         }
-        detail.id='learning-badge-detail';
-        if(!detail.hidden && detail.dataset.badgeId) {
-            const badge=rows.find(b=>b.id===detail.dataset.badgeId),button=root.querySelector(`.learning-badge[data-badge-id="${detail.dataset.badgeId}"]`);
-            if(badge && button){button.setAttribute('aria-expanded','true');openBadge(badge,button,false);}
-        }
-        root.querySelector('.learning-badge-storage').textContent=[LEDGER,BADGES,HISTORY].some(prefix=>StudyStorage.isPersistent(prefix+all.id)===false)
-            ?'Tarayıcı kalıcı kayda izin vermedi. Yeni yerel kayıtlar yalnız bu oturumda tutuluyor; eşitlenmiş hesap kayıtları korunur.'
-            :'Rozet kayıtları bu cihazda, hesabına ayrı saklanır; buluta yeni rozet verisi yazılmaz. Rozetler toplam başarılarını izler.';
+        if(focused&&profileView==='overview')list.querySelector('[data-badge-id="'+focused+'"]')?.focus({preventScroll:true});
+        const oldStreak=document.querySelector('#stat-streak span:last-child');if(oldStreak)oldStreak.textContent=String(all.currentStreak);
+        renderDetails(data,all,rows);
     }
+
     async function loadHistory(force=false) {
         const src=source();resetOwner(src.id);
         if(!src.cloud||!src.ready||loading||(!force&&loadedRevision===src.snapshot.revision))return;

@@ -105,7 +105,6 @@ function rankList(data) {
         .replace('</li>','<span class="lg-podium-position" aria-label="'+Number(r.rank)+'. sıra">'+Number(r.rank)+'</span></li>')).join('')+'</ol>';
     if(rest.length)html+='<ol class="cz-list" aria-label="'+(global?'Genel sezon sıralaması':'Haftalık lig sıralaması')+'" start="'+Number(rest[0].rank)+'">'+rest.map(r=>row(r,data)).join('')+'</ol>';
     if(!data.rows.length)html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>'+esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
-    if(data.me)html+='<section class="lg-my-position" aria-label="Senin sıran"><span class="lg-my-label">Senin sıran</span><ol class="cz-list">'+row(data.me,data)+'</ol></section>';
     return html;
 }
 function archiveSelector(view,p,opened) {

@@ -13,7 +13,12 @@ const prog = () => {
     try {
         const u = economyOwner(), scoped = KEY + '::' + u;
         const saved = StudyStorage.getItem(scoped);
-        if (saved) return JSON.parse(saved) || {};
+        if (saved) {
+            const value=JSON.parse(saved)||{},snapshot=window.StudyAccount?.snapshot();
+            const cached=JSON.parse(StudyStorage.getItem('DersKaydir_LearningHistory_v1::'+u)||'null');
+            const history=[...(snapshot?.ownerId===u&&Array.isArray(snapshot.history)?snapshot.history:[]),...(cached?.ownerId===u&&Array.isArray(cached.records)?cached.records:[])];
+            return window.StudyLessons?.withAttemptHistory(value,history)||value;
+        }
         if (document.documentElement.dataset.boot !== 'loading' && !cloudMode() && u !== '_guest' && !StudyStorage.getItem(KEY + '::migrated')) {
             const old = JSON.parse(StudyStorage.getItem(KEY)) || {};
             StudyStorage.setItem(scoped, JSON.stringify(old));
@@ -1528,10 +1533,9 @@ function start(lesson) {
     if (cloudMode() && StudyAccount.snapshot()?.progress?.progressionPolicyVersion !== 'v53')
         return economyNotice('Başarı kuralının sunucu güncellemesi gerekli. Hesabın ve eski ilerlemen korunuyor; ücretsiz alıştırmayı kullanabilirsin.',6500);
     if (!lesson?.id) lesson = S?.lessonId ? StudyLessons.getLesson(S.lessonId) : null;
-    const failure = StudyLessons.pendingFailure(prog());
-    if (failure && failure.lessonId !== lesson?.id)
-        return economyNotice('Önce başarısız olduğun testi yeniden çözmelisin: ' + StudyLessons.getLesson(failure.lessonId).title,6500);
     if (!lesson || !StudyScope.matchesLesson(lesson) || StudyLessons.state(lesson, prog()) === 'locked') return;
+    if (cloudMode() && StudyAccount.snapshot()?.progress?.progressionAccessVersion!=='v79' && StudyLessons.needsAccessUpdate(lesson,prog()))
+        return economyNotice('Bu geçiş için V79 sunucu güncellemesi gerekiyor. Önceki sonuçların korunuyor; başarısız testini istersen yeniden çözebilirsin.',6500);
     const draft = readDraft();
     // İlerleme ve cüzdan kaydı tamamlanmadan tur nesnesi değiştirilmez.
     // Bulut gönderimi kendi kalıcı kuyruğunda sürer; ders seçimi onu beklemez.
@@ -1600,9 +1604,6 @@ function resumeDraft(expectedId) {
     if (typeof expectedId === 'string' && expectedId !== draft.lessonId) return;
     if (cloudMode() && StudyAccount.snapshot()?.progress?.progressionPolicyVersion !== 'v53')
         return economyNotice('Testi sürdürmek için başarı kuralının sunucu güncellemesi gerekli. Kayıtlı cevapların korunuyor.',6500);
-    const failure = StudyLessons.pendingFailure(prog());
-    if (failure && failure.lessonId !== draft.lessonId)
-        return economyNotice('Önce başarısız olduğun aynı testi yeniden çözmelisin.',5500);
     selectionChosen = true; inkStartIntent = null; inkOfferLessonId = draft.lessonId;
     if (S?.practice) persistDraft();
     if (S?.ended && S.clientId === draft.clientId && S.economyOwner === economyOwner() && S.user === me()) {
@@ -1611,6 +1612,8 @@ function resumeDraft(expectedId) {
         return;
     }
     const lesson = StudyLessons.getLesson(draft.lessonId);
+    if (cloudMode() && StudyAccount.snapshot()?.progress?.progressionAccessVersion!=='v79' && StudyLessons.needsAccessUpdate(lesson,prog()))
+        return economyNotice('Bu teste geçiş için V79 sunucu güncellemesi gerekiyor. Kayıtlı cevapların korunuyor.',6500);
     if (scoredRound && !scoredRound.ended && scoredRound.clientId === draft.clientId && scoredRound.economyOwner === economyOwner() && scoredRound.user === me()) {
         S = scoredRound; S.paused = false; S.pauseReason = '';
         S.selection = lessonContext(lesson,draft.selection);
@@ -1962,7 +1965,8 @@ function completedAccountScore(round,outcome) {
     if (!Number.isFinite(Number(score.score ?? score.totalPoints)) || Number(score.score ?? score.totalPoints) < 0
         || !Number.isFinite(Number(score.rank)) || Number(score.rank) < 1
         || !metric(score.attemptPoints) || !metric(score.previousBest) || !metric(score.bestPoints)
-        || !metric(score.delta ?? score.points) || !metric(score.appliedPoints)) return {...base,code:'INVALID_SCORE_RESPONSE'};
+        || !metric(score.delta ?? score.points) || !metric(score.appliedPoints)
+        || !StudyTestScores.validScoreResult({...score,testId:identity.testId,duplicate:!!(outcome.duplicate||score.duplicate),appliedPoints:outcome.duplicate||score.duplicate?0:score.appliedPoints})) return {...base,code:'INVALID_SCORE_RESPONSE'};
     const duplicate = !!(outcome.duplicate || score.duplicate);
     return {...score,...identity,duplicate,appliedPoints:duplicate ? 0 : score.appliedPoints,
         saved:true,pending:false,queued:false,persistent:true,accountCompletion:true,accountCompleted:true};
@@ -1982,12 +1986,12 @@ function renderScoreResult(result,line=g('cz-rank'),round=S) {
     if(!line?.isConnected || !result || !scoreResultMatches(round,result))return;
     const rewardLine = g('cz-score-award'), bestLine = g('cz-test-best');
     if(result.saved) {
-        const delta = Math.max(0,Number(result.delta ?? result.points) || 0);
+        const delta = Math.max(0,Number(result.appliedPoints) || 0);
         const best = result.bestPoints == null ? null : Number(result.bestPoints);
-        if(bestLine && Number.isFinite(best))bestLine.textContent='Bu testin en iyi puanı: ' + best + '/100';
+        if(bestLine && Number.isFinite(best))bestLine.textContent='Bu testten kazanılan toplam: ' + best + '/100 · Kalan: ' + Math.max(0,100-best);
         if(rewardLine)rewardLine.textContent=result.legacy
             ? 'Yeni lig kazanımı: +0 · Bu eski gönderim zaten kaydedilmiş; tekrar puan eklenmedi.'
-            : 'Bu denemenin lig katkısı: +' + delta + ' puan'
+            : 'Bu gönderimin lig katkısı: +' + delta + ' puan'
                 + (result.duplicate ? ' · Daha önce kaydedildi; tekrar puan eklenmedi.' : delta === 0 ? ' · Önceki en iyi puanı aşmadın.' : '');
         line.innerHTML=`${Ico.html('medal',16)} Lig sıran: <b>#${Number(result.rank)}</b> <span class="mut">· ${Number(result.totalPoints ?? result.score)} haftalık puan</span>`;
     }
@@ -2146,6 +2150,7 @@ async function finish() {
         if ((inkState().level < 1 && !allAnswersRecorded(S)) || S.q?.inkPending) { inkStopped = true; return null; }
         const P = prog(), receipts = Array.isArray(P.roundReceipts) ? P.roundReceipts : [];
         if (!receipts.includes(S.clientId)) {
+            StudyLessons.recordAttempt(P,lesson,S);
             P.best = Math.max(P.best || 0,S.first); P.bestPts = Math.max(P.bestPts || 0,pts); P.played = (P.played || 0)+(passed ? 1 : 0);
             P.courses = P.courses && typeof P.courses === 'object' ? P.courses : {};
             Object.entries(S.courseStats).forEach(([course,stats]) => {
@@ -2178,10 +2183,10 @@ async function finish() {
     window.StudyLearningProgress?.recordRound(completedRound);
     updateSelectionSummary();
     const stars = passed ? (pts >= 85 ? 3 : pts >= 55 ? 2 : 1) : 0, correct = S.first + S.retryOk;
-    const nextCandidate = passed ? StudyLessons.nextLesson(lesson,P) : null;
+    const nextCandidate = StudyLessons.nextLesson(lesson,P);
     const following = nextCandidate && StudyScope.matchesLesson(nextCandidate) ? nextCandidate : null;
     e.classList.toggle('is-failed',!passed);
-    e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon,24)} ${label}</h2><p>${esc(lesson.title)}</p>${passed ? '' : '<p class="cz-failure-note">Başarmak için 5 sorudan en az 3 doğru gerekir. Aynı beş soruyu baştan çöz; bu deneme dersi tamamlamaz ve sonraki testi açmaz.</p>'}
+    e.innerHTML = `<h2 class="cz-endh">${Ico.html(icon,24)} ${label}</h2><p>${esc(lesson.title)}</p>${passed ? '' : '<p class="cz-failure-note">Başarı için en az 3/5 doğru gerekir. Bu ders tamamlanmadı; istersen tekrar çözebilir veya sıradaki teste geçebilirsin.</p>'}
 ${ring(pts)}<div class="cz-stars" aria-label="${stars} yıldız">${[1,2,3].map(n => `<span class="${n <= stars ? 'on' : ''}">${Ico.html('star',30)}</span>`).join('')}</div>
 <p class="cz-sum">${correct}/5 doğru · ${5-correct}/5 yanlış<br>${S.first}/5 ilk denemede doğru · ${S.retryOk} tekrar denemede doğru<br><span id="cz-test-best">Bu testin cihazdaki en iyi sonucu: ${Number(P.lessons?.[lesson.id]?.bestPts) || pts}/100</span></p>
 <p id="cz-score-award" class="cz-rankline" role="status" aria-live="polite">Yeni lig kazanımı: sunucu onayı bekleniyor.</p>
@@ -2192,7 +2197,7 @@ ${reviewAnswers(S)}<div class="cz-result-actions">${following ? '<button type="b
 <button type="button" class="cz-ghost2" id="cz-showboard"><span data-ico="trophy" data-size="18"></span> Ligi Gör</button><button type="button" class="cz-ghost" id="cz-home">Ana Sayfa</button></div>`;
     Ico.fill(e); animateRing(e,pts);
     g('cz-again').onclick = () => start(lesson);
-    if (g('cz-nextlesson')) g('cz-nextlesson').onclick = () => {if (StudyLessons.passes(completedRound)) start(following);};
+    if (g('cz-nextlesson')) g('cz-nextlesson').onclick = () => start(following);
     g('cz-backpath').onclick = showPath; g('cz-showboard').onclick = () => showTab('board'); g('cz-home').onclick = () => switchTab('reels');
     mood(passed ? 'happy' : 'sad'); sfx(passed ? 'win' : 'bad');
     const coinLine = g('cz-coin-reward');

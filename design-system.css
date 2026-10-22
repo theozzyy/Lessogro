@@ -163,10 +163,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible {outline:2px solid va
 #cz-board .cz-list .lg-score-line {gap:3px;}
 #cz-board .cz-list .lg-score-line b {font-size:.9rem;}
 #cz-board .cz-list .lg-score-line>span {font-size:.65rem;}
-#cz-board .lg-my-position {position:sticky;bottom:0;z-index:3;margin-top:14px;padding-top:5px;background:var(--kp-canvas);}
-#cz-board .lg-my-label {display:block;margin:0 0 4px;color:var(--kp-secondary);font-size:.72rem;}
-#cz-board .lg-my-position .cz-list {border:1.5px solid var(--kp-accent-edge);box-shadow:var(--kp-shadow);}
-#cz-board .lg-my-position .lg-rank-row.me {background:var(--kp-accent-soft);}
 
 /* Profile is a real account summary; earned frame controls stay server-owned. */
 #profile-page .profile-masthead {padding:20px var(--kp-page-gutter) 12px;font-size:1.8rem;font-weight:800;letter-spacing:-1px;line-height:1.25;}

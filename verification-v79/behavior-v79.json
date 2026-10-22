@@ -1,0 +1,105 @@
+{
+  "scope": "Local Chrome, isolated synthetic account/progress and mocked score transport. No live account or Android device verification.",
+  "compact": {
+    "scope": "İngilizce · B2",
+    "count": "3 / 10 ders tamamlandı",
+    "height": 299.296875,
+    "mainStatsVisible": false,
+    "miniBadges": 4,
+    "width": 390,
+    "document": 390
+  },
+  "profileWidths": [
+    {
+      "width": 320,
+      "page": 320,
+      "profile": 320,
+      "mainHeight": 291.296875
+    },
+    {
+      "width": 390,
+      "page": 390,
+      "profile": 390,
+      "mainHeight": 299.296875
+    },
+    {
+      "width": 430,
+      "page": 430,
+      "profile": 428,
+      "mainHeight": 299.296875
+    }
+  ],
+  "fixtureCounters": {
+    "solved": 8,
+    "passed": 3,
+    "streak": 7
+  },
+  "badgeDatePreserved": "2026-10-10T12:00:00.000Z",
+  "detailCounters": "Çözülen test\n8\n5 soruluk biten oturumlar; tekrarlar dahil\nBaşarıyla geçilen test\n3\nFarklı testler · en az 3/5 doğru\nTamamlanan ders\n3\nBaşarıyla geçilen 5 soruluk dersler\nMevcut seri\n7\nGenel seri · seviyeye özel değildir",
+  "allBadgeDetailCount": 4,
+  "b2Detail": "Rozet ayrıntısı\n‹ Profile dön\nB2 Kaşifi\n\n◐ İlerliyor\n\nİngilizce B2 etiketli 5 farklı 5 soruluk testi en az 3 doğruyla geç.\n\n3/5 B2 testi · Kalan: 2\n\nTüm rozetleri gör ›\n\nRozet tarihleri bu cihazda, hesabına ayrı saklanır; tarih koşulun bu cihazda ilk doğrulandığı andır. Buluta yeni rozet verisi yazılmaz.\n\nRozetler toplam başarılarını izler; Sikke, enerji veya lig puanı vermez.",
+  "focusReturn": "learning-open-progress",
+  "largeText": {
+    "width": 320,
+    "document": 320,
+    "detail": 294,
+    "client": 294,
+    "ownScroller": "visible"
+  },
+  "failedFlow": {
+    "before": {
+      "lessonId": "tarih-sources-legacy-10010",
+      "total": 5,
+      "done": 0,
+      "ended": false,
+      "first": 0,
+      "retry": 0
+    },
+    "failed": {
+      "lessonId": "tarih-sources-legacy-10010",
+      "total": 5,
+      "done": 5,
+      "ended": true,
+      "first": 2,
+      "retry": 0
+    },
+    "failedNotMarkedCompleted": true,
+    "nextButton": true,
+    "after": {
+      "lessonId": "tarih-sources-social-kronoloji",
+      "total": 5,
+      "done": 0,
+      "ended": false,
+      "first": 0,
+      "retry": 0
+    }
+  },
+  "capResponseGuard": {
+    "gain70Accepted": true,
+    "overCapRejected": true,
+    "duplicateZeroAccepted": true,
+    "lowerNoGainAccepted": true,
+    "otherTestIndependent": true,
+    "newerBestReceiptAccepted": true,
+    "fractionRejected": true
+  },
+  "errors": [],
+  "mockedTransportScoreDisplay": {
+    "first": {
+      "best": "Bu testten kazanılan toplam: 100/100 · Kalan: 0",
+      "gain": "Bu gönderimin lig katkısı: +70 puan",
+      "state": {
+        "lessonId": "tarih-sources-social-kronoloji",
+        "total": 5,
+        "done": 5,
+        "ended": true,
+        "first": 5,
+        "retry": 0
+      }
+    },
+    "repeat": {
+      "best": "Bu testten kazanılan toplam: 100/100 · Kalan: 0",
+      "gain": "Bu gönderimin lig katkısı: +0 puan · Önceki en iyi puanı aşmadın."
+    }
+  }
+}
