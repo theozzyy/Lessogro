@@ -1,0 +1,211 @@
+{
+  "scope": "Local Chrome only; isolated synthetic local records and mocked read-only account history. No production writes or live account test.",
+  "viewports": [
+    {
+      "width": 320,
+      "document": 320,
+      "profile": 320,
+      "navVisible": true,
+      "badgeWidth": 270,
+      "badgeScroll": 270
+    },
+    {
+      "width": 390,
+      "document": 390,
+      "profile": 390,
+      "navVisible": true,
+      "badgeWidth": 324,
+      "badgeScroll": 324
+    },
+    {
+      "width": 430,
+      "document": 430,
+      "profile": 428,
+      "navVisible": true,
+      "badgeWidth": 362,
+      "badgeScroll": 362
+    }
+  ],
+  "localFixture": {
+    "scope": "Synthetic local browser records only; not production account data.",
+    "b2": {
+      "solved": 5,
+      "passed": 3,
+      "completed": 3,
+      "streak": 6
+    },
+    "c1": {
+      "solved": 2,
+      "passed": 2,
+      "completed": 2,
+      "streak": 6
+    },
+    "total": {
+      "solved": 8,
+      "passed": 6,
+      "completed": 6,
+      "streak": 6
+    },
+    "badges": [
+      {
+        "id": "first-success",
+        "state": "earned",
+        "value": 1,
+        "goal": 1,
+        "earnedAt": "2026-10-22T20:21:07.195Z"
+      },
+      {
+        "id": "test-master",
+        "state": "progress",
+        "value": 6,
+        "goal": 10,
+        "earnedAt": null
+      },
+      {
+        "id": "b2-explorer",
+        "state": "progress",
+        "value": 3,
+        "goal": 5,
+        "earnedAt": null
+      },
+      {
+        "id": "seven-days",
+        "state": "progress",
+        "value": 6,
+        "goal": 7,
+        "earnedAt": null
+      }
+    ]
+  },
+  "earnedFixture": {
+    "badges": [
+      {
+        "id": "first-success",
+        "state": "earned",
+        "value": 1,
+        "earnedAt": "2026-10-22T20:21:07.195Z"
+      },
+      {
+        "id": "test-master",
+        "state": "earned",
+        "value": 10,
+        "earnedAt": "2026-10-22T20:21:07.386Z"
+      },
+      {
+        "id": "b2-explorer",
+        "state": "earned",
+        "value": 5,
+        "earnedAt": "2026-10-22T20:21:07.386Z"
+      },
+      {
+        "id": "seven-days",
+        "state": "earned",
+        "value": 7,
+        "earnedAt": "2026-10-22T20:21:07.386Z"
+      }
+    ],
+    "unchangedOnRefresh": true,
+    "b2Passed": 5
+  },
+  "cloudHistoryFixture": {
+    "scope": "Mocked existing read-only history API; no live request.",
+    "calls": 1,
+    "b2": {
+      "solved": 2,
+      "passed": 1
+    },
+    "c1": {
+      "solved": 1,
+      "passed": 1
+    },
+    "cache": {
+      "ownerId": "00000000-0000-4000-8000-000000000078",
+      "revision": 78,
+      "complete": true,
+      "records": [
+        {
+          "kind": "lesson",
+          "clientId": "cloud-fixture-c1",
+          "lessonId": "english-v74-c1-u01-l1",
+          "total": 5,
+          "first": 3,
+          "retry": 0,
+          "at": 1792701353593,
+          "details": {
+            "passed": true,
+            "progressionPolicyVersion": "v53"
+          }
+        },
+        {
+          "kind": "lesson",
+          "clientId": "cloud-fixture-b2-pass",
+          "lessonId": "english-v74-b2-u01-l1",
+          "total": 5,
+          "first": 3,
+          "retry": 0,
+          "at": 1792701353593,
+          "details": {
+            "passed": true,
+            "progressionPolicyVersion": "v53"
+          }
+        },
+        {
+          "kind": "lesson",
+          "clientId": "cloud-fixture-b2-fail",
+          "lessonId": "english-v74-b2-u02-l1",
+          "total": 5,
+          "first": 2,
+          "retry": 0,
+          "at": 1792701353593,
+          "details": {
+            "passed": true,
+            "progressionPolicyVersion": "v53"
+          }
+        }
+      ]
+    },
+    "note": "Kaydı bulunan oturumlar gösterilir; kaydı olmayan eski denemeler tahmin edilmez.",
+    "otherAccountB2": {
+      "solved": 6,
+      "passed": 5
+    }
+  },
+  "errors": [],
+  "realB2Lesson": {
+    "id": "english-v74-b2-u01-l1",
+    "questions": 5,
+    "level": "B2"
+  },
+  "b2FeedKeys": [
+    {
+      "key": "v74-english-b2-09-03",
+      "level": "B2",
+      "quiz": false
+    },
+    {
+      "key": "v74-english-b2-02-03",
+      "level": "B2",
+      "quiz": false
+    },
+    {
+      "key": "v74-english-b2-06-01",
+      "level": "B2",
+      "quiz": false
+    },
+    {
+      "key": "v74-english-b2-03-01",
+      "level": "B2",
+      "quiz": false
+    },
+    {
+      "key": "v74-english-b2-01-03",
+      "level": "B2",
+      "quiz": false
+    },
+    {
+      "key": "v74-english-b2-10-03",
+      "level": "B2",
+      "quiz": false
+    }
+  ]
+}

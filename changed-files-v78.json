@@ -1,0 +1,129 @@
+{
+  "base": "DersKaydir-brand-v77/dersreels",
+  "source": "DersKaydir-levels-v78/dersreels",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "status": "modified",
+      "bytes": 5019,
+      "sha256": "fb33186a87a4f31890971c64d48355a1950ba0a438020fd66d9f29982a2b4cd1"
+    },
+    {
+      "path": "LEVEL-MAPPING-AUDIT-V78.json",
+      "status": "added",
+      "bytes": 52329,
+      "sha256": "3d112d42e51cceb991d2f7ef3e5f7575bc6fa3bafb1a551d03fe99cd526d4408"
+    },
+    {
+      "path": "SEVIYE-PROFIL-V78.md",
+      "status": "added",
+      "bytes": 9343,
+      "sha256": "e61a8c013a1d36d7a1d72c9fb9c44ccdc52b73f748d3ef2ab13b9974fbf2c06e"
+    },
+    {
+      "path": "account-deletion.js",
+      "status": "modified",
+      "bytes": 7032,
+      "sha256": "4c1735e688044516b87d75f430994b88f8666a4591246222cb6900706a9087fe"
+    },
+    {
+      "path": "app.js",
+      "status": "modified",
+      "bytes": 122643,
+      "sha256": "c78694869ad7f47f76245cef03d427cf030dd0e4e88f173be0ca8c36c23e1708"
+    },
+    {
+      "path": "cloze.js",
+      "status": "modified",
+      "bytes": 180840,
+      "sha256": "69d4118f5cd954df81752e2db8a54f5cc3078acd3690555bb7fb7f69a1609c50"
+    },
+    {
+      "path": "course-search.js",
+      "status": "modified",
+      "bytes": 16332,
+      "sha256": "790781c6c47d3fdc1e50d7985ed483e2d68252f50828c57b9dcd9068c8f61c5f"
+    },
+    {
+      "path": "index.html",
+      "status": "modified",
+      "bytes": 50295,
+      "sha256": "9a3ff959c4c5214327bcc8495a3622a6e4558fa9a50c57de5d735bb536aed2b1"
+    },
+    {
+      "path": "learning-path.js",
+      "status": "modified",
+      "bytes": 39152,
+      "sha256": "ca0bb55b858af2c5b7a12d6e22c9a0064d4be8b4b516fdf6bb68ed5b6588d1bc"
+    },
+    {
+      "path": "learning-profile.css",
+      "status": "added",
+      "bytes": 6929,
+      "sha256": "50f9a7f94c2fe79adadf14b627bc1dd56177099dc304bce74769f676193761ef"
+    },
+    {
+      "path": "learning-scope.js",
+      "status": "added",
+      "bytes": 2978,
+      "sha256": "993ef7005301eb48dae6b83e3dbdd4870cdac4f7acb1d60a41b270ed1c87279e"
+    },
+    {
+      "path": "practice-engine.js",
+      "status": "modified",
+      "bytes": 3631,
+      "sha256": "2a24c61f9cadeb3ad427e9ac3d9640bb4cb9d88552dd679764d93b5d2fc10c7f"
+    },
+    {
+      "path": "preferences.js",
+      "status": "modified",
+      "bytes": 5154,
+      "sha256": "d55b6b0da836ce1eac64dd4c230fdbb2eccf7800e804bbeef904d0b0e21a8d98"
+    },
+    {
+      "path": "profile-learning.js",
+      "status": "added",
+      "bytes": 19744,
+      "sha256": "c00b2ca1c1a4ffb64c6a855e8b40979b5008ae27f3f510566d275c580f09fa97"
+    },
+    {
+      "path": "storage.js",
+      "status": "modified",
+      "bytes": 2379,
+      "sha256": "6d086d522f8bc1b7233366a5d8b55f167e9dbcbe88eba3837c97aa6b372bffee"
+    },
+    {
+      "path": "sw.js",
+      "status": "modified",
+      "bytes": 32429,
+      "sha256": "c42123fe35afc5cfaf3e9e5b835182c25e07b01639a3f8c6a14b41138d79e024"
+    },
+    {
+      "path": "tools/check-ui-layout.cjs",
+      "status": "modified",
+      "bytes": 13845,
+      "sha256": "05e07691588dafff7ddaa4aeba92ec2189f0fea01ff3edea5f39e89aa512ef21"
+    },
+    {
+      "path": "tools/feed-reading-fixture.cjs",
+      "status": "modified",
+      "bytes": 6815,
+      "sha256": "71abec0206861575877a48fbd426aa9f71bcc86482b275465af03cbea5991e04"
+    }
+  ],
+  "deleted": [],
+  "sqlRequired": false,
+  "sqlApplied": false,
+  "githubUploaded": false,
+  "deployed": false,
+  "androidBuilt": false,
+  "protectedSource": {
+    "base": "DersKaydir-brand-v77",
+    "protectedFiles": 3770,
+    "allProtectedUnchanged": true,
+    "differences": [],
+    "gradingAndUnlockFunctionsUnchanged": true,
+    "sqlApplied": false,
+    "productionChanged": false
+  }
+}

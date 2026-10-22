@@ -1,5 +1,24 @@
 # Ortak akış okuma kuralı
 
+## Ders ve seviye kapsamı
+
+- Akış ve Öğren/Test için tek ders/seviye seçimi `learning-scope.js` içindedir.
+  Seçimi `StudyScope.set` ile yayınlayın; ekranlara ayrı seviye varsayımı eklemeyin.
+- İngilizce CEFR yalnız açık katalog etiketinden okunur. `Orta`, `Zor`,
+  `B1/B2`, eksik etiket veya metin içeriği B2'ye dönüştürülmez. Sıfır içerikli
+  C2 seçimi boş durum gösterir; başka seviyeden içerikle doldurulmaz.
+- Seviye seçiliyken dersin soru havuzundaki her kayıt aynı açık düzeyde olmalı.
+  Eski dersleri filtre için bölüp kimlik/ön koşul/ilerleme kayıtlarını değiştirmeyin.
+- `profile-learning.js` seviyeye özel sonuçları ders kimliklerinden hesaplar;
+  `progress.courses` toplamını B2 istatistiği gibi sunmayın. Hızlı sorular ve
+  ücretsiz alıştırmalar beş soruluk başarılı ders yerine sayılmaz.
+- Rozetler görsel başarı kayıtlarıdır; Sikke, enerji veya yetki vermez.
+  Bulut başarılarının kaynağı mevcut eşitlenmiş hesap/sonuç kayıtlarıdır.
+  Yerel rozet tarihi cihazda ilk doğrulama tarihidir; sunucuda ortak kazanım
+  tarihi veya cihazlar arası rozet senkronizasyonu varmış gibi sunmayın.
+
+## Akış sözleşmesi
+
 Güncel uygulama markası DersKaydır. Kullanıcıya görünen yeni metinlerde
 `BRAND-CONTRACT.md` kurallarını izleyin; uyumluluk kimliklerini veya dış
 adresleri körlemesine yeniden adlandırmayın.

@@ -38,9 +38,11 @@
             <p id="course-search-description">Bir ders seç; akışta yalnızca o dersin içeriklerini gör.</p>
             <label class="course-search-field" for="course-search-input">
                 ${magnifier}
-                <span class="course-search-sr-only">Ders adına göre ara</span>
-                <input id="course-search-input" type="search" placeholder="Ders ara" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-controls="course-search-options" aria-describedby="course-search-status">
+                <span class="course-search-sr-only">Ders veya seviye ara</span>
+                <input id="course-search-input" type="search" placeholder="Ders veya seviye ara (ör. B2)" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-controls="course-search-options" aria-describedby="course-search-status">
             </label>
+            <div class="course-search-favorites" role="group" aria-label="Sık kullanılan dersler"></div>
+            <section class="course-level-panel" aria-labelledby="course-level-title" hidden><h3 id="course-level-title"></h3><div class="course-level-options" role="group" aria-label="Alt filtre"></div><p>Yalnız açıkça etiketlenmiş içerikler gösterilir. Sıfır içerikli seçimler boş görünür.</p></section>
             <p id="course-search-status" class="course-search-status" role="status" aria-live="polite" aria-atomic="true"></p>
             <div id="course-search-options" class="course-search-options" role="group" aria-label="Ders seçimi"></div>
             <p class="course-search-empty" hidden>Bu adla eşleşen ders bulunamadı. Aramanı değiştir veya arama kutusunu temizle.</p>
@@ -52,6 +54,9 @@
     const status = overlay.querySelector('.course-search-status');
     const empty = overlay.querySelector('.course-search-empty');
     const closeButton = overlay.querySelector('.course-search-close');
+    const favorites = overlay.querySelector('.course-search-favorites');
+    const levelPanel = overlay.querySelector('.course-level-panel');
+    const levelOptions = overlay.querySelector('.course-level-options');
     const key = value => window.StudyBank.normalize(value);
     // Arama Türkçe harfleri ve aksansız klavye girişini de kabul eder.
     const searchKey = value => key(value).normalize('NFD').replace(/\p{M}/gu, '').replace(/ı/g, 'i');
@@ -59,34 +64,55 @@
     let opened = false, opener = null, previousInert = false;
 
     function syncSelection() {
-        const selected = feed.getSelected();
-        const name = selected === 'all' ? 'Tümü'
-            : feed.getCourses().find(course => key(course) === key(selected)) || selected;
+        const scope = StudyScope.get();
+        const name = scope.course === 'all' ? 'Tümü' : StudyScope.label(scope);
         label.textContent = name;
-        chip.dataset.course = selected;
-        chip.setAttribute('aria-label', name + ' seçili. Ders seçimini değiştir');
-        chip.title = 'Seçili ders: ' + name;
+        chip.dataset.course = scope.course;
+        chip.dataset.level = scope.level;
+        chip.setAttribute('aria-label', name + ' seçili. Ders ve seviye seçimini değiştir');
+        chip.title = 'Seçili filtre: ' + name;
         measureChip();
     }
-
+    function courseButton(course, selected) {
+        const button = document.createElement('button'); button.type = 'button';
+        button.className = 'course-search-option'; button.dataset.course = course;
+        button.setAttribute('aria-pressed', String(selected === course));
+        button.textContent = (selected === course ? '✓ ' : '') + (course === 'all' ? 'Tümü / temizle' : course);
+        return button;
+    }
     function renderOptions() {
-        const selected = feed.getSelected();
-        const query = searchKey(input.value);
-        const courses = [{id:'all', name:'Tümü'}, ...feed.getCourses().map(name => ({id:name, name}))];
-        const matches = courses.filter(course => searchKey(course.name).includes(query));
-        const fragment = document.createDocumentFragment();
-        for (const course of matches) {
-            const button = document.createElement('button');
-            button.type = 'button';
-            button.className = 'course-search-option';
-            button.dataset.course = course.id;
-            button.textContent = course.name;
-            button.setAttribute('aria-pressed', String(key(selected) === key(course.id)));
-            fragment.append(button);
+        const scope = StudyScope.get(), query = searchKey(input.value.trim());
+        const courses = ['all', ...feed.getCourses()];
+        const matches = courses.filter(course => searchKey(course === 'all' ? 'Tümü temizle' : course).includes(query));
+        options.replaceChildren(...matches.map(course => courseButton(course,scope.course)));
+        favorites.replaceChildren(...['all','Matematik','İngilizce','Tarih'].filter(c => courses.includes(c)).map(c => courseButton(c,scope.course)));
+        // A CEFR search can select English directly, even before a course is chosen.
+        let levelCourse = scope.course;
+        if (query && StudyScope.CEFR.some(level => searchKey('İngilizce '+level).includes(query))) levelCourse = 'İngilizce';
+        const levels = StudyScope.levels(levelCourse);
+        const visible = levels.filter(level => !query || searchKey(levelCourse+' '+level).includes(query) || searchKey(levelCourse).includes(query));
+        levelPanel.hidden = !levels.length || (!!query && !visible.length);
+        overlay.querySelector('#course-level-title').textContent = levelCourse === 'Matematik' ? 'Matematik · Sınıf seçimi' : 'İngilizce · CEFR seviyesi';
+        levelOptions.replaceChildren();
+        if (!levelPanel.hidden) {
+            const list = [{value:'',title:levelCourse === 'Matematik' ? 'Tüm sınıflar / eski havuz' : 'Tüm seviyeler'},...visible.map(level => ({value:level,title:level}))];
+            for (const item of list) {
+                const scopeOption = {course:levelCourse,level:item.value};
+                const active = scope.course === levelCourse && scope.level === item.value;
+                const button = document.createElement('button'); button.type = 'button'; button.dataset.level = item.value; button.dataset.levelCourse = levelCourse;
+                button.setAttribute('aria-pressed',String(active));
+                const title = document.createElement('strong'); title.textContent = (active ? '✓ ' : '') + item.title;
+                const count = document.createElement('small');
+                const cards = StudyBank.facts.filter(f => f.feedHidden !== true && StudyScope.matchesFact(f,scopeOption)).length;
+                const tests = StudyLessons.unitsFor(levelCourse).flatMap(u => u.lessons).filter(l => StudyScope.matchesLesson(l,scopeOption)).length;
+                count.textContent = cards+' kart · '+tests+' test'+(!cards && !tests ? ' · İçerik yok' : '');
+                button.append(title,count); levelOptions.append(button);
+            }
         }
-        options.replaceChildren(fragment);
-        empty.hidden = matches.length > 0;
-        status.textContent = matches.length ? matches.length + ' seçenek' : 'Eşleşen ders yok';
+        const total = matches.length + (levelPanel.hidden ? 0 : visible.length);
+        empty.hidden = total > 0;
+        empty.textContent = 'Bu aramayla eşleşen ders veya seviye bulunamadı. Aramanı değiştir veya temizle.';
+        status.textContent = total ? matches.length + ' ders · Seçili: ' + StudyScope.label(scope) : 'Eşleşen ders veya seviye yok';
     }
 
     function open() {
@@ -98,6 +124,7 @@
         setBubbleHidden(false);
         opened = true;
         overlay.hidden = false;
+        panel.scrollTop = 0;
         app.inert = true;
         search.setAttribute('aria-expanded', 'true');
         chip.setAttribute('aria-expanded', 'true');
@@ -123,15 +150,21 @@
     input.addEventListener('input', renderOptions);
     closeButton.addEventListener('click', () => close());
     overlay.addEventListener('click', event => { if (event.target === overlay) close(); });
-    options.addEventListener('click', event => {
-        const button = event.target.closest('button[data-course]');
-        if (!button || !options.contains(button)) return;
+    function selectCourse(event) {
+        const button = event.target.closest('button[data-course]'); if (!button) return;
         const course = button.dataset.course;
-        close({restoreFocus:false});
-        feed.select(course); // Mevcut sıralama / kullanıcı etkileşim kayıtları korunur.
-        syncSelection();
-        setBubbleHidden(false);
-        chip.focus({preventScroll:true});
+        feed.select(course,''); syncSelection(); setBubbleHidden(false);
+        if (StudyScope.levels(course).length) {
+            input.value = ''; renderOptions(); panel.scrollTop = 0;
+            levelPanel.querySelector('button')?.focus({preventScroll:true});
+        } else {close({restoreFocus:false});chip.focus({preventScroll:true});}
+    }
+    options.addEventListener('click',selectCourse);
+    favorites.addEventListener('click',selectCourse);
+    levelOptions.addEventListener('click',event => {
+        const button = event.target.closest('button[data-level]'); if (!button) return;
+        feed.select(button.dataset.levelCourse,button.dataset.level);
+        close({restoreFocus:false});syncSelection();setBubbleHidden(false);chip.focus({preventScroll:true});
     });
     overlay.addEventListener('keydown', event => {
         // Arama açıkken ana akışın ok/PageUp/PageDown dinleyicisine ulaşmasın.
@@ -198,7 +231,7 @@
     scroller.addEventListener('scroll', () => {
         if (!scrollFrame) scrollFrame = requestAnimationFrame(observeScroll);
     }, {passive:true});
-    window.addEventListener('lessogro:feed-category', () => { syncSelection(); setBubbleHidden(false); });
+    window.addEventListener('lessogro:feed-category', () => { syncSelection(); setBubbleHidden(false); if(opened)renderOptions(); });
     window.addEventListener('lessogro:feed-reset', () => { setBubbleHidden(false); resetScrollBaseline(); });
     // Dolu/boş reklamın kaldırılması kullanıcı tarafından yukarı kaydırma sayılmaz.
     window.addEventListener('lessogro:feed-layout', resetScrollBaseline);

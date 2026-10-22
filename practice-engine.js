@@ -25,12 +25,13 @@
     }
 
     function take(user = '') {
-        // Seçili ders/ünite/konu/seviye veya kilit durumu bu havuza uygulanmaz.
+        // Ortak ders/seviye kapsamı uygulanır; puanlı ders kilitleri veya ödüller değişmez.
         // Uygulamanın gerçek soru kaynağı StudyBank'tir; Supabase lig için kullanılır.
-        const pool = [...new Map(StudyBank.facts.filter(StudyBank.valid)
+        const pool = [...new Map(StudyBank.facts.filter(f => StudyBank.valid(f) && (!window.StudyScope || StudyScope.matchesFact(f)))
             .map(fact => [StudyBank.keyOf(fact), fact])).values()];
         if (pool.length < ROUND_SIZE) return [];
-        const key = PREFIX + (user || '_guest'), saved = read(key);
+        const scope = window.StudyScope?.get();
+        const key = PREFIX + (user || '_guest') + (scope && scope.course !== 'all' ? '::'+scope.course+'::'+scope.level : ''), saved = read(key);
         const availableKeys = new Set(pool.map(StudyBank.keyOf));
         const seen = new Set((Array.isArray(saved.seen) ? saved.seen : [])
             .filter(id => availableKeys.has(id)));

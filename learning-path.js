@@ -310,7 +310,7 @@
         const topic = String(selection.topic || '');
         if (topic && !lesson.topics.includes(topic)) return null;
         const level = String(selection.level || '');
-        if (level && (lesson.levels.length !== 1 || lesson.levels[0] !== level)) return null;
+        if (level && !window.StudyScope.matchesLesson(lesson,{course:lesson.course,level})) return null;
         return {course:lesson.course,unit:selectedUnit ? unit.id : '',topic,level};
     }
     function selectionMatchesDraft(selection,draft) {
@@ -333,7 +333,7 @@
             return (!selectedUnit || selectedUnit === lesson.unitId
                     || (lessonUnit?.number && selectedUnit === String(lessonUnit.number)))
                 && (!topic || lesson.topics.includes(topic))
-                && (!level || (lesson.levels.length === 1 && lesson.levels[0] === level));
+                && (!level || window.StudyScope.matchesLesson(lesson,{course:lesson.course,level}));
         };
 
         // Tüm dersler görünümü mevcut derslerden oluşur. Başka konuya ait

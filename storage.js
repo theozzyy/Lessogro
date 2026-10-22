@@ -4,7 +4,7 @@
     'use strict';
     const transient=new Map();
     let issue=null;
-    const disposable=key=>/^Lessogro_MediaURLs_v\d+$/.test(key) ||
+    const disposable=key=>/^DersKaydir_LearningHistory_v1::/.test(key) || /^Lessogro_MediaURLs_v\d+$/.test(key) ||
         /^Lessogro_(?:CloudRead_v2|SupabaseBoard_v2|PublicBoard_v3)::/.test(key);
     function classify(error) {
         return error?.name==='QuotaExceededError' || error?.name==='NS_ERROR_DOM_QUOTA_REACHED'
