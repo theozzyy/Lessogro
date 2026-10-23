@@ -472,9 +472,11 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <button class="install-x" aria-label="Kapat" onclick="dismissInstallBanner()"><span data-ico="close" data-size="16"></span></button>
         </div>
 
+        <div id="quests-page" class="page" aria-label="Görevler"></div>
         <nav class="bottom-nav" aria-label="Ana gezinme">
             <button type="button" class="nav-btn active" id="nav-reels" aria-current="page" aria-label="Ana sayfa (yenile)" onclick="onHomeTap()"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></span><span class="nav-label">Ana sayfa</span></button>
             <button type="button" class="nav-btn" id="nav-add" aria-label="İçerik ekle" onclick="switchTab('add')"><span class="nav-icon" aria-hidden="true"><div class="add-icon-wrapper"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div></span><span class="nav-label">Ekle</span></button>
+            <button type="button" class="nav-btn" id="nav-quests" aria-label="Görevler" onclick="switchTab('quests')"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg></span><span class="nav-label">Görevler</span></button>
             <button type="button" class="nav-btn" id="nav-profile" aria-label="Profil" onclick="switchTab('profile')"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><span class="nav-label">Profil</span></button>
         </nav>
 
@@ -558,6 +560,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="account-history.js"></script>
     <script defer src="learning-milestones-v81.js"></script>
     <script defer src="profile-learning.js"></script>
+    <link rel="stylesheet" href="quests.css">
+    <script defer src="quest-rules-v82.js"></script>
+    <script defer src="quests-local.js"></script>
+    <script defer src="quests.js"></script>
     <script defer src="course-search.js"></script>
     <script defer src="owl-guide.js"></script>
     <script type="module" src="password-reset.js"></script>

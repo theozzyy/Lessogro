@@ -1,0 +1,48 @@
+{
+  "scope": "Isolated PGlite with synthetic accounts and existing schema fixtures; not production user execution or device verification.",
+  "v81": {
+    "reappliedWithoutDuplicates": true,
+    "newQuestionAndFeedRows": 133,
+    "newTests": 19,
+    "oldLessonRowsPreserved": 669,
+    "oldQuestionRowsPreserved": 3398,
+    "score": {
+      "previous": 30,
+      "added": 70,
+      "total": 100,
+      "repeat": 0,
+      "duplicate": 0
+    },
+    "failedThenNextAllowed": true
+  },
+  "v82": {
+    "migrationCompiled": true,
+    "existingFunctionsUnchanged": 12,
+    "baseFailureXP": 3,
+    "baseAfterFirstPassXP": 5,
+    "partialAndUnappliedXP": 0,
+    "sameTestRepeatXP": 0,
+    "dailyFixed": true,
+    "dailyTasks": 3,
+    "weeklyTasks": 3,
+    "courseRotation": true,
+    "accessibleLessonsOnly": true,
+    "dailySikkeGrantedOnce": 10,
+    "dailyCompletionBonus": true,
+    "weeklyXP": 70,
+    "closedWeeklyAndMonthlyRankXP": 120,
+    "participationXP": 5,
+    "pendingLeagueXP": 0,
+    "rankAndParticipationExclusive": true,
+    "otherWalletUnchanged": true,
+    "rlsTables": 6,
+    "acl": {
+      "anon_rpc": false,
+      "auth_rpc": true,
+      "auth_table": false
+    },
+    "ownerIsolated": true,
+    "syntheticAuthDeleteCascade": true
+  },
+  "productionWrites": 0
+}

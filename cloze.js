@@ -2181,6 +2181,7 @@ async function finish() {
         return;
     }
     window.StudyLearningProgress?.recordRound(completedRound);
+    window.StudyQuests?.refresh();
     updateSelectionSummary();
     const stars = passed ? (pts >= 85 ? 3 : pts >= 55 ? 2 : 1) : 0, correct = S.first + S.retryOk;
     const nextCandidate = StudyLessons.nextLesson(lesson,P);
@@ -2358,6 +2359,26 @@ const syncAudioControls = () => FocusAudio.sync();
 const active = () => !resourcePanel && !inkBuyConfirmation && !document.querySelector('.ask-overlay') && S && !S.superseded && !S.ended && (S.practice || !S.paused) && viewMode === 'quiz' && g('cloze-page').classList.contains('active') && !g('cz-quizview').hidden;
 
 function init() {
+    // Guest task coins use the existing wallet lock and durable, non-pruned receipts.
+    // No amount/delta is accepted from a caller and this path is unavailable for cloud accounts.
+    window.StudyQuestWallet = () => {
+        const owner=economyOwner();
+        if(cloudMode())return Promise.resolve({ok:false,reason:'cloud_required'});
+        return changeWallet(owner,(_balance,record)=>{
+            const saved=record.questRewardsV82&&typeof record.questRewardsV82==='object'&&!Array.isArray(record.questRewardsV82)?record.questRewardsV82:{};
+            const receipts={...saved};let coins=0;
+            for(const reward of window.StudyQuestLocal?.coinClaims(owner)||[]) {
+                if(receipts[reward.key])continue;
+                receipts[reward.key]=true;coins+=reward.coins;
+            }
+            return {delta:coins,requirePersistent:true,record:{questRewardsV82:receipts},result:{kind:'quest',coins}};
+        });
+    };
+    // Tasks can start an actual accessible lesson through the existing start/draft/ink guards.
+    window.StudyQuestLesson = lessonId => {
+        const lesson = StudyLessons.getLesson(lessonId);
+        if (lesson) openPathLesson(lesson);
+    };
     const nav = document.querySelector('.bottom-nav');
     if (!nav || g('cloze-page')) return;
     const btn = document.createElement('button');

@@ -1,0 +1,11 @@
+{
+  "version": 82,
+  "migration": "20261023204344_quests_xp_v82.sql",
+  "generatorExecutesLiveSQL": false,
+  "executionReceipt": "verification-v82/live-sql.json",
+  "dailyTemplates": 15,
+  "weeklyTemplates": 3,
+  "existingFeedPostKeys": 1831,
+  "source": "quest-rules-v82.json + existing StudyBank metadata",
+  "scoreFunctionsChanged": false
+}

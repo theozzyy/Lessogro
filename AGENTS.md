@@ -1,5 +1,39 @@
 # Ortak akış okuma kuralı
 
+## V82 XP ve Görevler sözleşmesi
+
+- Alt gezinme Ana sayfa / Ekle / Görevler / Öğren / Profil sırasındadır. Ekle
+  işlevi korunur. Görevler gerçek `.page` sekmesidir; modal veya ikinci akış değildir.
+- `quest-rules-v82.json` görevlerin yazım kaydı; `tools/quests-v82.sql` sunucu
+  şablonudur. `tools/build-quests-v82.cjs` mevcut 1.831 gönderinin anahtarlarını ve
+  görev havuzunu yerel migration'a üretir; SQL veya ağ çağrısı yapmaz.
+- XP, test/lig puanı ve Sikke birbirinden ayrıdır. İlk tam 5 soruluk farklı test
+  +3 XP; aynı testi ilk kez en az 3/5 ile geçmek +2 XP. Sunucu defteri UID + olay
+  anahtarıyla tekilleşir. Eski puan/ilerleme kayıtları XP için değiştirilmez.
+- Seviye n → n+1 gereksinimi 50 + 25×(n−1); n. seviyenin toplam eşiği
+  25×(n−1)×(n+2)/2'dir. Örnek ekran sayıları sabit değer olarak kullanılmaz.
+- Bulut ödülleri yalnız `lessogro_quests_v82` ve özel, RLS açık defterlerden
+  gelir. İstemci XP/Sikke miktarı, sıralama, başarı veya görev tanımı gönderemez.
+  Kurulum yokken ödül verilmiş gibi gösterilmez. V81 ve V82 migration'ları,
+  24 Ekim 2026'da açık kullanıcı onayı ve yalıtılmış yerel doğrulama sonrasında
+  canlıya uygulandı. `verification-v82/live-sql.json` güncel makbuzdur;
+  eski taslak başlıklarından yeni bir uygulama gereği çıkarmayın, tekrar çalıştırmayın.
+- Günlük görev ataması kullanıcı + yerel tarih; haftalık atama kullanıcı +
+  mevcut lig takviminin pazartesi haftasıyla kalıcıdır. Yenileme görevleri yeniden
+  seçmez. Sadece katalogda gerçekten açık testler günlük atamaya alınır.
+- Gönderi sayımı mevcut görünürlük kararından ve kalıcı içerik anahtarından
+  gelir; render UID'si, beğeni veya tekrar görüntüleme ayrı gönderi sayılmaz.
+  Gönderi okundu iddiası istemcinin görünürlük sinyalidir; insanın okuduğuna dair
+  sunucu kanıtı değildir. Ödülün tek seferliği sunucuda sağlanır.
+- Lig XP'si sadece sunucuda `finalized_at` bulunan gerçek haftalık/takvim aylık
+  dönemlerden gelir. Mevcut finalizasyon/puan/Sikke RPC'leri değiştirilmez;
+  kapanmamış dönemin geçici sırasından XP hesaplanmaz.
+- Misafir XP'si bu cihazdaki gerçek beş soruluk ders makbuzları ve yerel görev
+  makbuzlarından hesaplanır; buluta taşınmaz. `quests-local.js` yerel görev
+  seçimi/ilerlemesini hesap başına kalıcı tutar. Sikke, cloze.js'nin mevcut
+  cüzdan kilidi + süresiz makbuzuyla bir kez verilir; genel delta API'si yoktur.
+  Kalıcı depolama veya Web Locks yoksa yerel ödül yazımı durur ve durum gösterilir.
+
 ## V81 içerik ve öğrenme aşamaları
 
 - `tools/author-content-v81.py` özgün yazım kaydıdır; `tools/build-content-v81.py`
@@ -9,7 +43,9 @@
   Yeni İngilizce düzeyleri açık etiketlidir. B2/C1 mevcut aynı düzey yoluna,
   A1/A2/B1 ek grupları birbirinden bağımsız açık düzey yollarına bağlanır.
   Sunucu kataloğu ve özel yol sınıflandırıcısı aynı eşleşmeyi taşımalıdır.
-  V81 SQL dosyası hazırlanmıştır; bu görevde canlıya uygulanmamıştır.
+  V81 SQL 24 Ekim 2026'da onayla canlıya uygulanmıştır: 133 yeni anahtar ve
+  19 ders/test. Eski içerik ve hesap kayıtları korunmuştur; makbuz V82 doğrulama
+  klasöründedir. Eski sürüm raporları ilk teslim tarihindeki durumu anlatır.
 - `learning-milestones-v81.js` yalnız mevcut doğrulanmış farklı başarıları
   sayar. Beş soruda en az üç doğru gerekir; başarısız bitiriş erişim sağlar,
   başarı rozeti sağlamaz. Tekrar, yeni makbuz veya aynı sorunun çözülmesi

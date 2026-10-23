@@ -1,0 +1,16 @@
+{
+  "scope": "Real source modules with synthetic guest storage, fixed clock and a lock adapter. No browser/device or cloud user data.",
+  "levelBoundaries": true,
+  "dailySelectionPersistent": true,
+  "baseXP": {
+    "failed": 3,
+    "passedLater": 5
+  },
+  "sameTestRepeatXP": 0,
+  "uniquePostsAndQuestions": true,
+  "dailyBonusOnce": true,
+  "coinClaims": 10,
+  "dailyRollover": true,
+  "courseRotation": true,
+  "cloudRejectsLocalEvidence": true
+}
