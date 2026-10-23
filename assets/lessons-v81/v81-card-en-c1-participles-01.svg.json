@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-c1-participles-01",
+  "url": "assets/lessons-v81/v81-card-en-c1-participles-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Cümlenin görünmeyen öznesi kim?",
+  "context": "Yoğun yazılı anlatımda participle clause öznesini ve zaman ilişkisini değerlendirme",
+  "sha256": "99b7b22f00066116d514ea0817d29ba2f29a6c41f63b7aea504920dbbec6661e",
+  "sourceIdentity": "original:v81:v81-card-en-c1-participles-01",
+  "contentKeys": [
+    "v81-card-en-c1-participles-01"
+  ],
+  "lessonId": 373518959,
+  "lessonCourse": "İngilizce",
+  "lessonText": "C1 · Bir participle clause çoğunlukla ana cümlenin öznesine bağlanır. Yanlış özne seçimi, eylemi yapamayacak bir nesneye yaptırır.\n\nHaving checked the seals, the technician signed the form.\nMühürleri kontrol eden ve imzalayan kişi teknisyendir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Cümlenin görünmeyen öznesi kim?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-c1-participles-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Cümlenin görünmeyen öznesi kim? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-c1-participles-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

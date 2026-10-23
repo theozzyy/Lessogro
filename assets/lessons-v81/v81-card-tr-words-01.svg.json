@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-words-01",
+  "url": "assets/lessons-v81/v81-card-tr-words-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Ağır sözcüğünün yükünü bağlam taşır",
+  "context": "TDE2.2: söz varlığını bağlamdan anlamlandırma",
+  "sha256": "df4f09fe0b3973dcc65d44099d53a5f592ea08cd707bf94e583b3005d97c2836",
+  "sourceIdentity": "original:v81:v81-card-tr-words-01",
+  "contentKeys": [
+    "v81-card-tr-words-01"
+  ],
+  "lessonId": 1255213900,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Bir sözcüğün anlamını tek başına değil kullanıldığı ilişki içinde belirle. Ağır çanta fiziksel ağırlığı, ağır eleştiri ise incitici ya da sert bir değerlendirmeyi anlatabilir.\n\nAnlam seçimini cümlenin diğer sözcükleri sınırlar.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Ağır sözcüğünün yükünü bağlam taşır",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-words-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Ağır sözcüğünün yükünü bağlam taşır · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-words-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

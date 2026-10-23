@@ -1,0 +1,1799 @@
+{
+  "date": "2026-10-23",
+  "authoring": "New explanations, scenarios, stems, options and solutions authored for DersKaydır; source texts/exercises not copied.",
+  "sources": {
+    "tde": {
+      "title": "MEB · Türk Dili ve Edebiyatı programı (2026)",
+      "url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf"
+    },
+    "history": {
+      "title": "MEB · Tarih programı (2026)",
+      "url": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf"
+    },
+    "tdk": {
+      "title": "TDK · Noktalama İşaretleri",
+      "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+    },
+    "spelling": {
+      "title": "TDK · Bağlaç Olan da/de",
+      "url": "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/"
+    },
+    "locative": {
+      "title": "TDK · Bulunma Durumu Ekinin Yazılışı",
+      "url": "https://tdk.gov.tr/icerik/yazim-kurallari/bulunma-durumu-eki-da-de-ta-tenin-yazilisi/"
+    },
+    "loc": {
+      "title": "Library of Congress · Getting Started with Primary Sources",
+      "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+    },
+    "writing": {
+      "title": "The Met · The Origins of Writing",
+      "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+    },
+    "orhon": {
+      "title": "TDV · Orhon Yazıtları, Mustafa S. Kaçalin",
+      "url": "https://islamansiklopedisi.org.tr/orhon-yazitlari"
+    },
+    "timar": {
+      "title": "TDV · Timar, Halil İnalcık",
+      "url": "https://islamansiklopedisi.org.tr/timar"
+    },
+    "reform": {
+      "title": "TDV · Tanzimat",
+      "url": "https://islamansiklopedisi.org.tr/tanzimat"
+    },
+    "islahat": {
+      "title": "TDV · Islahat Fermanı",
+      "url": "https://islamansiklopedisi.org.tr/islahat-fermani"
+    },
+    "constitutional": {
+      "title": "TDV · Meşrutiyet",
+      "url": "https://islamansiklopedisi.org.tr/mesrutiyet"
+    },
+    "independence": {
+      "title": "MSB · Millî Mücadele Dönemi",
+      "url": "https://ata.msb.gov.tr/Sayfa/SayfaGoster/milli-mucadele-donemi"
+    },
+    "cefr": {
+      "title": "Council of Europe · CEFR Companion Volume 2020",
+      "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+    },
+    "simple": {
+      "title": "British Council · Present simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+    },
+    "countable": {
+      "title": "British Council · Countable and uncountable nouns",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable"
+    },
+    "perfect": {
+      "title": "British Council · Present perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect"
+    },
+    "modal": {
+      "title": "British Council · Deductions about the present",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"
+    },
+    "indirect": {
+      "title": "BBC Learning English · Indirect questions",
+      "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_36_indirect_questions_explanation.pdf"
+    },
+    "ellipsis": {
+      "title": "British Council · Ellipsis",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/ellipsis"
+    },
+    "participle": {
+      "title": "British Council · Participle clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"
+    }
+  },
+  "units": [
+    {
+      "id": "tr-reading",
+      "course": "Türkçe",
+      "title": "Kanıtla okuma ve çıkarım",
+      "level": "Lise / TYT",
+      "grade": null,
+      "outcome": "TDE2.2: açık bilgi ile gerekçeli çıkarımı ayırma",
+      "source": "tde",
+      "skill": "reading",
+      "cards": [
+        {
+          "title": "Söylenen ile çıkarılan aynı mı?",
+          "text": "Metindeki açık bilgi doğrudan gösterilebilir. Çıkarım ise bu bilgiye dayanır ama metni aşan bir kesinlik taşımaz.\n\n“Otobüs gecikti; salona birkaç kişi koşarak girdi.” Geç kalanların tümünün aynı otobüste olduğunu söyleyemeyiz.",
+          "kind": "evidence",
+          "labels": [
+            "Açık bilgi",
+            "Metin içi ipucu",
+            "Sınırlı çıkarım"
+          ]
+        },
+        {
+          "title": "Bir sözcük iddianın sınırını çizer",
+          "text": "Bazı, tümü ve yalnız sözcükleri yargının kapsamını değiştirir. Ana düşünceyi seçerken örneğin ayrıntısına değil metnin taşıdığı ortak yargıya bak.\n\n“Bazı okurlar not alıyor.” cümlesi bütün okurların not aldığını kanıtlamaz.",
+          "kind": "scope",
+          "labels": [
+            "BAZI",
+            "TÜMÜ",
+            "Aynı kapsam değil"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Bir okul, kütüphanenin açık kaldığı süreyi artırdıktan sonra ziyaret sayısının yükseldiğini bildiriyor. Başka veri yoksa hangi yargı savunulabilir?",
+          "answer": "İki değişim birlikte görülmüş; tek başına neden kanıtlanmamıştır.",
+          "wrong": [
+            "Ziyaret artışının tek nedeni saatlerdir.",
+            "Öğrencilerin tamamı daha çok kitap okumuştur.",
+            "Kütüphaneye artık herkes her gün gitmektedir."
+          ],
+          "explanation": "Birlikte değişme nedenselliği tek başına belirlemez; metinde okuma ve tüm öğrenciler hakkında veri yok.",
+          "source": null
+        },
+        {
+          "stem": "“Bazı üreticiler kuraklığa dayanıklı tohum denedi.” bilgisi hangi yargıyı destekler?",
+          "answer": "En az bir üretici bu tohumu denemiştir.",
+          "wrong": [
+            "Bütün üreticiler eski tohumu bırakmıştır.",
+            "Yeni tohum her bölgede verimi artırmıştır.",
+            "Hiçbir üretici eski tohumunu kullanmamıştır."
+          ],
+          "explanation": "Bazı, grubun en az bir bölümünü kapsar; tümü veya sonuç hakkında kesinlik vermez.",
+          "source": null
+        },
+        {
+          "stem": "“Bir arşiv tarandığında yalnız belgeler değil, belgelerin tutulma biçimi de incelenir. Eksik bir kayıt, olayın hiç yaşanmadığını her zaman göstermez.” Bu parçanın ana düşüncesi nedir?",
+          "answer": "Kayıtlar, oluşma ve korunma koşullarıyla birlikte yorumlanmalıdır.",
+          "wrong": [
+            "Arşivlerdeki bütün kayıtlar yanlıştır.",
+            "Yalnız eksiksiz belgeler tarihî değer taşır.",
+            "Arşivler sadece belge sayısıyla değerlendirilir."
+          ],
+          "explanation": "İki cümleyi ortaklaştıran yargı, belgeyi koşullarıyla değerlendirmektir; mutlak olumsuzluk yok.",
+          "source": null
+        },
+        {
+          "stem": "“Festivalin ikinci günü yağmur yağdı. Açık hava gösterileri kapalı salona taşındı.” Metinden kesin olarak ne anlaşılır?",
+          "answer": "Gösterilerin yapılacağı mekân değişmiştir.",
+          "wrong": [
+            "Festival tamamen iptal edilmiştir.",
+            "Bütün ziyaretçiler evlerine dönmüştür.",
+            "Bilet fiyatları düşürülmüştür."
+          ],
+          "explanation": "Doğrudan bildirilen sonuç mekân değişimidir; iptal, ziyaretçi davranışı ve fiyat hakkında bilgi verilmez.",
+          "source": null
+        },
+        {
+          "stem": "Bir yazar “Bu yöntem verimi artırabilir; ancak küçük örneklem yüzünden sonuç her gruba genellenemez.” diyor. Yazarın tutumu hangisidir?",
+          "answer": "Olumlu olasılığı kabul edip kanıtın sınırını belirtme",
+          "wrong": [
+            "Kesin ve sınırsız başarı ilan etme",
+            "Yöntemi hiçbir gerekçe vermeden reddetme",
+            "Örneklemin büyüklüğünü önemsiz sayma"
+          ],
+          "explanation": "Artırabilir olasılık bildirir; ikinci bölüm genellemenin sınırını açıklar.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "tr-paragraph",
+      "course": "Türkçe",
+      "title": "Paragrafta bağ ve akış",
+      "level": "Lise / TYT",
+      "grade": null,
+      "outcome": "TDE2.2: metin yapısını ve bağlantıları çözümleme",
+      "source": "tde",
+      "skill": "reading",
+      "cards": [
+        {
+          "title": "Bu yüzden hangi cümleye tutunur?",
+          "text": "Paragraftaki bağlantı ifadeleri düşüncenin yönünü gösterir. Bu yüzden önceki gerekçenin sonucuna, oysa bir karşıtlığa bağlanır.\n\n“Yol buzlanmıştı. Bu yüzden servis gecikti.” İkinci cümle ilk durumu sonuçlandırır.",
+          "kind": "flow",
+          "labels": [
+            "Buzlanan yol",
+            "Bu yüzden",
+            "Geciken servis"
+          ]
+        },
+        {
+          "title": "Bir ayrıntı akışı nasıl bozar?",
+          "text": "Paragrafı kuran cümleler ortak bir odakta ilerler. Konu yakınlığı tek başına yeterli değildir; her cümlenin önceki ve sonrakiyle kurduğu bağa bak.\n\nTohum saklama koşullarını açıklayan paragrafta bahçenin duvar rengi odak dışı kalabilir.",
+          "kind": "focus",
+          "labels": [
+            "Ortak odak",
+            "Destekleyici ayrıntı",
+            "Odak dışı bilgi"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "I. Yağmur suyu depoda biriktirildi. II. Bu suyla bahçedeki fideler sulandı. III. Böylece şebeke suyu tüketimi azaldı. II. cümledeki “bu su” neye gönderim yapar?",
+          "answer": "Depoda biriktirilen yağmur suyuna",
+          "wrong": [
+            "Şebekeden alınan içme suyuna",
+            "Bahçenin dışına akan atık suya",
+            "Henüz depoya ulaşmayan yer altı suyuna"
+          ],
+          "explanation": "Gönderim önceki cümlede tanıtılan suya yönelir.",
+          "source": null
+        },
+        {
+          "stem": "“Araştırmacılar daha çok örnek topladı. ___ ilk sonuçları yeniden sınamak istiyorlardı.” Boşluğa hangi bağlayıcı uygundur?",
+          "answer": "Çünkü",
+          "wrong": [
+            "Buna rağmen",
+            "Oysa",
+            "Sonuç olarak"
+          ],
+          "explanation": "İkinci cümle daha fazla örnek toplamanın gerekçesini verir.",
+          "source": null
+        },
+        {
+          "stem": "“Bu cihaz hafiftir ve az yer kaplar. Oysa aynı sınıftaki eski cihazlar taşınırken iki kişiye ihtiyaç duyulurdu.” İkinci cümlenin işlevi nedir?",
+          "answer": "Karşılaştırmayla yeni cihazın taşınabilirliğini belirginleştirmek",
+          "wrong": [
+            "İlk cümledeki bütün bilgileri geçersiz saymak",
+            "Cihazın fiyatını sayısal olarak açıklamak",
+            "İlk cümlenin nedenini kesin olarak göstermek"
+          ],
+          "explanation": "Oysa iki dönem arasındaki taşıma farkını vurgular; hafiflik bilgisini çürütmez.",
+          "source": null
+        },
+        {
+          "stem": "I. Yeni kompost alanı için gölgeli bir köşe seçildi. II. Alanın zeminine hava geçişi sağlayacak dallar yerleştirildi. III. Belediyenin logosu geçen yıl değişti. IV. Üstüne sebze artıkları ve kuru yapraklar katmanlandı. Hangi cümle akışı bozar?",
+          "answer": "III",
+          "wrong": [
+            "I",
+            "II",
+            "IV"
+          ],
+          "explanation": "Diğer cümleler kompost alanının hazırlanma sırasını kurar; logo değişimi bu odağa bağlanmaz.",
+          "source": null
+        },
+        {
+          "stem": "A. Ardından bu kayıtlar tarihe göre sıralandı. B. Son aşamada eksik haftalar raporda belirtildi. C. Önce çalışma alanındaki gözlem defterleri toplandı. Mantıklı işlem sırası hangisidir?",
+          "answer": "C → A → B",
+          "wrong": [
+            "A → C → B",
+            "B → A → C",
+            "C → B → A"
+          ],
+          "explanation": "Önce tanıtılmamış kayıtlara “bu kayıtlar” denemez; toplama, sıralama ve son raporlama sırası gerekir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "tr-words",
+      "course": "Türkçe",
+      "title": "Bağlamda sözcük ve anlatım",
+      "level": "Lise / TYT",
+      "grade": null,
+      "outcome": "TDE2.2: söz varlığını bağlamdan anlamlandırma",
+      "source": "tde",
+      "skill": "reading",
+      "cards": [
+        {
+          "title": "Ağır sözcüğünün yükünü bağlam taşır",
+          "text": "Bir sözcüğün anlamını tek başına değil kullanıldığı ilişki içinde belirle. Ağır çanta fiziksel ağırlığı, ağır eleştiri ise incitici ya da sert bir değerlendirmeyi anlatabilir.\n\nAnlam seçimini cümlenin diğer sözcükleri sınırlar.",
+          "kind": "context",
+          "labels": [
+            "ağır çanta",
+            "Fiziksel nitelik",
+            "ağır eleştiri",
+            "Soyut değerlendirme"
+          ]
+        },
+        {
+          "title": "Yakın anlam, her yerde eş anlam değildir",
+          "text": "Yakın anlamlı sözcükler her cümlede birbirinin yerine geçmez. Sözcük değişince ton, kapsam veya deyimsel anlam değişebilir.\n\n“Sözünü tartarak konuştu.” cümlesinde tartmak, terazi kullanmak değil söyleyeceğini düşünerek seçmektir.",
+          "kind": "balance",
+          "labels": [
+            "Sözcük",
+            "Bağlam",
+            "Uygun anlam"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "“Kurul, öneriyi masaya yatırmadan bütçe ayırmak istemedi.” cümlesindeki “masaya yatırmak” hangi anlamdadır?",
+          "answer": "Ayrıntılarıyla değerlendirmek",
+          "wrong": [
+            "Fiziksel olarak taşımak",
+            "Gizlice ortadan kaldırmak",
+            "Hemen kabul edip uygulamak"
+          ],
+          "explanation": "Kurul ve bütçe bağlamı, deyimin inceleme/değerlendirme anlamını seçtirir.",
+          "source": null
+        },
+        {
+          "stem": "“Yazar, bu bölümde ağır bir dil kullanmış.” yargısında “ağır” hangi özellikten söz eder?",
+          "answer": "Anlaşılması güç anlatımdan",
+          "wrong": [
+            "Kitabın fiziksel kütlesinden",
+            "Bölümün baskı maliyetinden",
+            "Yazarın konuşma hızından"
+          ],
+          "explanation": "Dil sözcüğüyle ilişki, ağırlığın soyut ve anlaşılabilirliğe ilişkin kullanımını gösterir.",
+          "source": null
+        },
+        {
+          "stem": "“Dergi, genç araştırmacılara kapı açıyor.” cümlesindeki anlatımı hangi ifade anlamca korur?",
+          "answer": "Genç araştırmacılara fırsat sunuyor.",
+          "wrong": [
+            "Derginin binasına yeni kapı takıyor.",
+            "Yalnız gençlerin yazmasını yasaklıyor.",
+            "Her başvuruyu incelemeden yayımlıyor."
+          ],
+          "explanation": "Kapı açmak bu bağlamda fırsat sağlamak demektir; her başvurunun kabulünü garanti etmez.",
+          "source": null
+        },
+        {
+          "stem": "“Ekibin sessiz başarısı, yıllarca süren düzenli çalışmaya dayanıyordu.” cümlesinde “sessiz” en çok neyi vurgular?",
+          "answer": "Gösterişten uzak oluşu",
+          "wrong": [
+            "Hiç ses kaydı alınmadığını",
+            "Başarının önemsiz olduğunu",
+            "Ekip üyelerinin konuşamadığını"
+          ],
+          "explanation": "Başarıyı niteleyen sessiz, burada fiziksel ses yokluğu değil gösterişsizliği anlatır.",
+          "source": null
+        },
+        {
+          "stem": "“Bu dar yorum, metnin başka okumalara açık yönlerini dışarıda bırakıyor.” cümlesinde “dar” yerine hangisi uygundur?",
+          "answer": "Sınırlı",
+          "wrong": [
+            "Kısa boylu",
+            "Hızlı",
+            "Saydam"
+          ],
+          "explanation": "Yorumun kapsayıcılığı eleştirilir; fiziksel ölçü veya hız anlatılmaz.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "tr-sentences",
+      "course": "Türkçe",
+      "title": "Cümlede koşul, gerekçe ve amaç",
+      "level": "Lise / TYT",
+      "grade": null,
+      "outcome": "TDE2.2: cümleler arası anlam ilişkisini çözümleme",
+      "source": "tde",
+      "skill": "meaning",
+      "cards": [
+        {
+          "title": "Amaç henüz ulaşılmak istenendir",
+          "text": "Neden, gerçekleşen bir durumu açıklar; amaç, ulaşılmak istenen sonucu belirtir.\n\n“Belgeleri korumak için kopya aldık.” cümlesinde koruma amaçtır. Kopya alınmış olması, belgelerin hiç zarar görmeyeceğini kanıtlamaz.",
+          "kind": "target",
+          "labels": [
+            "Kopya almak",
+            "Korumak için",
+            "Amaç"
+          ]
+        },
+        {
+          "title": "Ancak sözcüğü sınır koyabilir",
+          "text": "Bir sonucun belirli koşula bağlanması, koşulun gerçekten gerçekleştiğini söylemez.\n\n“Başvuru ancak imzalanırsa işleme alınır.” İmza gerekli koşuldur; bu cümle, başka bir koşul bulunmadığını tek başına belirtmez.",
+          "kind": "condition",
+          "labels": [
+            "İncelemeye alındıysa",
+            "İmza vardır",
+            "İmza tek başına yeterli olmayabilir"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "“Ek notları, okur kavramları daha kolay karşılaştırsın diye hazırladım.” cümlesinde ek notların hazırlanması hangi ilişkiyle açıklanır?",
+          "answer": "Amaç",
+          "wrong": [
+            "Karşılaştırma sonucu",
+            "Varsayım",
+            "Pişmanlık"
+          ],
+          "explanation": "Okurun karşılaştırmasını kolaylaştırmak hedeflenen sonuçtur.",
+          "source": null
+        },
+        {
+          "stem": "“Başvuru formu eksik olduğu için işlem ertelendi.” cümlesindeki ilişki hangisidir?",
+          "answer": "Neden–sonuç",
+          "wrong": [
+            "Amaç–sonuç",
+            "Koşulun gerçekleştiğine dair varsayım",
+            "Öneri–uyarı"
+          ],
+          "explanation": "Eksik form, gerçekleşmiş ertelemenin gerekçesidir.",
+          "source": null
+        },
+        {
+          "stem": "“Soruları okuyunca metnin ayrıntılarını daha iyi fark ettim.” Bu yargıdan hangisi çıkarılamaz?",
+          "answer": "Soruları okumadan metnin hiçbir bölümünü anlamamıştım.",
+          "wrong": [
+            "Sorular ayrıntıları fark etmeme yardımcı olmuştur.",
+            "Soruların okunması ile fark etme arasında bağ kurulmuştur.",
+            "Anlatıcı kendi deneyimini aktarmaktadır."
+          ],
+          "explanation": "Daha iyi fark etmek, daha önce hiçbir şey anlaşılmadığı anlamına gelmez.",
+          "source": null
+        },
+        {
+          "stem": "“Yalnız ön kayıt yaptıranlar atölyeye katılabilir.” bilgisi hangisini kesin olarak belirtir?",
+          "answer": "Ön kayıt, katılım için gerekli koşuldur.",
+          "wrong": [
+            "Ön kayıt yaptıran herkes kesinlikle katılacaktır.",
+            "Katılanların hiçbiri ön kayıt yaptırmamıştır.",
+            "Atölyenin başka katılım koşulu olamaz."
+          ],
+          "explanation": "Yalnız ifadesi gerekli koşul koyar; kontenjan gibi başka koşulları dışlamaz.",
+          "source": null
+        },
+        {
+          "stem": "“Keşke ölçümleri aynı saatte yapsaydık.” diyen kişi hangi tutumu dile getirir?",
+          "answer": "Geçmişteki bir uygulamaya yönelik pişmanlık",
+          "wrong": [
+            "Gelecek için kesin vaat",
+            "Kanıtlanmış bilimsel genelleme",
+            "Tarafsız bir tanım"
+          ],
+          "explanation": "Keşke ve geçmişe dönük yapsaydık, gerçekleşmemiş bir tercihe duyulan üzüntüyü bildirir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "tr-writing",
+      "course": "Türkçe",
+      "title": "Yazım ve noktalama kararları",
+      "level": "Lise / TYT",
+      "grade": null,
+      "outcome": "TDE4.4: yazıyı dil ve anlatım bakımından gözden geçirme",
+      "source": "tdk",
+      "skill": "writing",
+      "cards": [
+        {
+          "title": "De: ek mi, bağlaç mı?",
+          "text": "Bulunma eki sözcüğe bitişir: “Atölyede buluştuk.” Katılma anlamı veren de bağlacı ayrılır: “Ece de geldi.”\n\nAyrı yazılan de, ta/te biçimine dönmez. Silme denemesi yardımcıdır; kararı cümlenin anlam ve görev ilişkisiyle ver.",
+          "kind": "compare",
+          "labels": [
+            "atölyede",
+            "Bulunma eki",
+            "Ece de",
+            "Katılma anlamı"
+          ],
+          "source": "spelling",
+          "supportingSources": [
+            "locative"
+          ]
+        },
+        {
+          "title": "İşaret, ilişkinin yerini gösterir",
+          "text": "İki nokta açıklama veya örnekten önce gelebilir; hitap sözünü virgül ayırır. Kişi adlarına gelen durum ekleri kesmeyle ayrılır.\n\n“Derya, listede iki başlık var: gözlem ve yorum.” İşaretler farklı görevler üstlenir.",
+          "kind": "syntax",
+          "labels": [
+            "Derya,",
+            "iki başlık var:",
+            "gözlem ve yorum"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Hangi cümlede de/da doğru yazılmıştır?",
+          "answer": "Bu raporu Deniz de inceleyecek.",
+          "wrong": [
+            "Bu raporu Denizde inceleyecek.",
+            "Bu raporu Deniz te inceleyecek.",
+            "Bu raporu Denizda inceleyecek."
+          ],
+          "explanation": "Deniz de, onun da inceleyeceğini bildirir; bağlaç ayrı yazılır ve te/ta olmaz.",
+          "source": "spelling"
+        },
+        {
+          "stem": "Hangi cümlede bulunma eki doğru yazılmıştır?",
+          "answer": "Belgeler çekmecede duruyor.",
+          "wrong": [
+            "Belgeler çekmece de duruyor.",
+            "Belgeler çekmece’de duruyor.",
+            "Belgeler çekmecede’ duruyor."
+          ],
+          "explanation": "Çekmece bir cins isimdir; bulunma eki bitişir ve kesme kullanılmaz.",
+          "source": "locative"
+        },
+        {
+          "stem": "“Eren buradaki iki dosyayı incele.” cümlesinde kişiye seslenişi açıkça göstermek için hangi yazım gerekir?",
+          "answer": "Eren, buradaki iki dosyayı incele.",
+          "wrong": [
+            "Eren; buradaki iki dosyayı incele.",
+            "Eren buradaki, iki dosyayı incele.",
+            "Eren buradaki iki: dosyayı incele."
+          ],
+          "explanation": "Hitap edilen addan sonra virgül gelir.",
+          "source": null
+        },
+        {
+          "stem": "Hangi cümlede iki nokta doğru görevle kullanılmıştır?",
+          "answer": "Çantasında üç araç vardı: defter, cetvel ve pusula.",
+          "wrong": [
+            "Çantasında: üç araç vardı.",
+            "Çantasında üç: araç vardı.",
+            "Çantasında üç araç: vardı."
+          ],
+          "explanation": "Tamamlanmış açıklayıcı bölümün ardından örnekler sıralanır.",
+          "source": null
+        },
+        {
+          "stem": "Kişi adı olan Selin’e yönelme eki getirildiğinde doğru yazım hangisidir?",
+          "answer": "Selin’e",
+          "wrong": [
+            "Seline",
+            "Selin e",
+            "Selin’e’"
+          ],
+          "explanation": "Özel ada getirilen durum eki kesmeyle ayrılır; ekten sonra ikinci kesme konmaz.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "tr-grammar",
+      "course": "Türkçe",
+      "title": "Cümlede görev ve fiilimsi",
+      "level": "Lise / TYT",
+      "grade": null,
+      "outcome": "TDE2.2 ve TDE4.4: dil yapısını anlam ve işlevle ilişkilendirme",
+      "source": "tde",
+      "skill": "grammar",
+      "cards": [
+        {
+          "title": "Görev, sorulduğu cümlede belirlenir",
+          "text": "Bir sözcüğün cümledeki görevini tek başına biçiminden çıkarma.\n\n“Araştırmacı sonuçları dün açıkladı.” cümlesinde yüklem açıkladı; eylemi yapan araştırmacıdır. Dün, olayın ne zaman gerçekleştiğini belirtir.",
+          "kind": "roles",
+          "labels": [
+            "Araştırmacı",
+            "sonuçları",
+            "dün",
+            "açıkladı"
+          ]
+        },
+        {
+          "title": "Fiilimsi yargıya nasıl bağlanır?",
+          "text": "Fiilimsiler eylem anlamı taşısa da çekimli yüklem olmak zorunda değildir.\n\n“Notları düzenleyen öğrenci çıktı.” cümlesinde düzenleyen, öğrenciyi niteler; ana yargı çıktı yüklemindedir. Kalıcı adlaşmış sözcüklerle her eki aynı sayma.",
+          "kind": "branch",
+          "labels": [
+            "düzenleyen",
+            "öğrenci",
+            "çıktı"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "“Gönüllüler eski defterleri özenle taradı.” cümlesinin yüklemi hangisidir?",
+          "answer": "taradı",
+          "wrong": [
+            "Gönüllüler",
+            "eski defterleri",
+            "özenle"
+          ],
+          "explanation": "Cümlenin zaman ve kişiyle çekimlenmiş temel yargısı taradı sözcüğündedir.",
+          "source": null
+        },
+        {
+          "stem": "“Komisyon önerileri dün değerlendirdi.” cümlesinde “dün” hangi soruya cevap verir?",
+          "answer": "Ne zaman?",
+          "wrong": [
+            "Kim?",
+            "Neyi?",
+            "Nereye?"
+          ],
+          "explanation": "Dün, değerlendirmenin zamanını belirtir.",
+          "source": null
+        },
+        {
+          "stem": "“Bahçedeki fidanları iki öğrenci suladı.” cümlesinde sulama eylemini yapan öge hangisidir?",
+          "answer": "iki öğrenci",
+          "wrong": [
+            "Bahçedeki",
+            "fidanları",
+            "suladı"
+          ],
+          "explanation": "Yükleme sorulan kim sorusu iki öğrenci yanıtını verir; cümle sırası özneyi değiştirmez.",
+          "source": null
+        },
+        {
+          "stem": "“Dosyayı inceleyen görevli not aldı.” cümlesindeki “inceleyen” nasıl görev yapar?",
+          "answer": "Görevliyi niteleyen sıfat-fiil",
+          "wrong": [
+            "Cümlenin tek çekimli yüklemi",
+            "Yer bildiren çekim eki",
+            "Bir bağlaç"
+          ],
+          "explanation": "İnceleyen, hangi görevli sorusunu karşılar ve eylemden türemiş bir niteleyicidir.",
+          "source": null
+        },
+        {
+          "stem": "“Metni okuyarak soruyu çözdü.” cümlesindeki “okuyarak” hangi anlamı kurar?",
+          "answer": "Çözmenin yapılış biçimini bildiren zarf-fiil",
+          "wrong": [
+            "Çözme eylemini yapan kişi",
+            "Metnin bulunduğu yer",
+            "Bağımsız gelecek zaman yargısı"
+          ],
+          "explanation": "Okuyarak, nasıl çözdü sorusuna cevap verir; ana yüklem çözdüdür.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "hi-method",
+      "course": "Tarih",
+      "title": "Kronoloji ve kaynak sorgulama",
+      "level": "9. Sınıf",
+      "grade": 9,
+      "outcome": "TAR.9.1.2–3: kaynakları sorgulayıp kanıta dayalı yorumlama",
+      "source": "loc",
+      "skill": "history-method",
+      "cards": [
+        {
+          "title": "Belgenin yaşı doğruluk garantisi mi?",
+          "text": "Birinci el kaynak, incelenen döneme ait tanıklık veya nesne olabilir; bu onun yanılmaz olduğu anlamına gelmez. Üreteni, amacı ve başka kanıtlarla ilişkisi sorgulanır.\n\nBir resmî rapor ile özel günlük aynı olayı farklı amaçlarla anlatabilir.",
+          "kind": "evidence",
+          "labels": [
+            "Kaynak",
+            "Amaç ve bağlam",
+            "Başka kanıt"
+          ]
+        },
+        {
+          "title": "MÖ tarihlerde yönü karıştırma",
+          "text": "Milattan önce numara küçüldükçe günümüze yaklaşılır. MÖ 900, MÖ 1200’den sonradır.\n\nMilattan önce ile milattan sonra arasında yıl 0 kullanılmaz. Bu yüzden sınırı aşan sürelerde basit toplamı otomatik sonuç sayma.",
+          "kind": "timeline",
+          "labels": [
+            "MÖ 1200",
+            "MÖ 900",
+            "MÖ 1",
+            "MS 1"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Bir araştırmada MÖ 860 ve MÖ 540 tarihli iki buluntu karşılaştırılıyor. Hangisi doğrudur?",
+          "answer": "MÖ 860 tarihli buluntu daha eskidir.",
+          "wrong": [
+            "MÖ 540 tarihli buluntu daha eskidir.",
+            "İki buluntu aynı yıla aittir.",
+            "MÖ tarihleri sıralanamaz."
+          ],
+          "explanation": "MÖ yıllarında daha büyük sayı daha erken tarihi gösterir.",
+          "source": null
+        },
+        {
+          "stem": "Bir limanın 1890’daki yük trafiğini inceleyen araştırmacı için hangisi doğrudan dönem kaynağıdır?",
+          "answer": "Limanın 1890 tarihli yük kayıt defteri",
+          "wrong": [
+            "2020’de yazılmış genel tarih özeti",
+            "Günümüzde çekilmiş kurmaca bir dizi",
+            "Yüzyılları kapsayan yeni bir ansiklopedi maddesi"
+          ],
+          "explanation": "Defter incelenen faaliyet sırasında üretilmiştir; bu sınıflama içeriğin doğruluğunu otomatik garanti etmez.",
+          "source": null
+        },
+        {
+          "stem": "Bir yöneticinin kendi başarılarını anlattığı mektup bulundu. İlk uygun yaklaşım hangisidir?",
+          "answer": "Mektubun amacı ve başka kaynaklarla uyumunu incelemek",
+          "wrong": [
+            "Eski olduğu için her cümleyi doğru saymak",
+            "Öznel olduğu için belgeyi bütünüyle yok saymak",
+            "Yalnız el yazısının güzelliğini değerlendirmek"
+          ],
+          "explanation": "Öznellik kaynağı değersizleştirmez; bakış açısı ve destekleyici kanıtlar sorgulanır.",
+          "source": null
+        },
+        {
+          "stem": "Aynı sel için iki tutanak farklı zarar sayıları veriyor. Bu farkı açıklamadan önce ne yapılmalıdır?",
+          "answer": "Tutanakların kapsamı, tarihi ve sayım ölçütü karşılaştırılmalıdır.",
+          "wrong": [
+            "Sayıları ortalayıp kesin gerçek ilan edilmelidir.",
+            "Büyük sayı veren belge mutlaka seçilmelidir.",
+            "İki belge de gerekçesiz reddedilmelidir."
+          ],
+          "explanation": "Farklı coğrafya veya sayım zamanı aynı olay için farklı ama bağdaşabilir rakamlar üretebilir.",
+          "source": null
+        },
+        {
+          "stem": "“Arşivde dilekçe bulamadık; demek ki hiçbir itiraz yaşanmadı.” yargısının sorunu nedir?",
+          "answer": "Kayıt yokluğunu olayın yokluğuyla kesin biçimde eşitlemesi",
+          "wrong": [
+            "İki belgeyi karşılaştırması",
+            "Tarihi olayları sıraya koyması",
+            "Belgenin yazarını araştırması"
+          ],
+          "explanation": "Kayıt kaybolmuş veya hiç arşivlenmemiş olabilir; yokluk tek başına kesin kanıt değildir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "hi-writing",
+      "course": "Tarih",
+      "title": "İlk kentler ve yazılı kayıt",
+      "level": "9. Sınıf",
+      "grade": 9,
+      "outcome": "Eski Çağ toplumlarında ekonomik yaşam ile yazılı kayıt arasındaki bağı yorumlama",
+      "source": "writing",
+      "skill": "ancient",
+      "cards": [
+        {
+          "title": "Bir tabletin hesabı neyi anlatır?",
+          "text": "Uruk’taki erken yazı örnekleri, malların ve dağıtımın kaydını tutan yönetim işleriyle ilişkilidir. Yazı yalnız bir edebî anlatım aracı olarak ortaya çıkmış sayılmaz.\n\nTahıl giriş çıkışını kaydeden bir tablet ekonomik örgütlenmeye de kanıt sunar.",
+          "kind": "ledger",
+          "labels": [
+            "Tahıl girişi",
+            "Kayıt",
+            "Dağıtım"
+          ]
+        },
+        {
+          "title": "Yazı, her soruyu cevaplamaz",
+          "text": "Kil tabletteki kayıt, onu üreten kurumun izini taşır; toplumdaki herkesin yaşamını eksiksiz anlatmaz. Çivi yazısı zamanla ekonomik kayıt dışında hukuk, inanç ve edebiyat gibi alanlarda da kullanıldı.\n\nBir belgenin konusu ile bütün uygarlığın yapısını karıştırma.",
+          "kind": "network",
+          "labels": [
+            "Ekonomi",
+            "Hukuk",
+            "İnanç",
+            "Edebiyat"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Bir erken kent tabletinde tahıl miktarları ve teslim alanların işaretleri bulunuyor. En doğrudan hangi faaliyetle ilişkilendirilebilir?",
+          "answer": "Ürünlerin kaydı ve dağıtımıyla",
+          "wrong": [
+            "Bir yöneticiye yöneltilen destansı övgüyle",
+            "Bir gök olayının dönemsel gözlemiyle",
+            "Bir anlaşmazlıkta tarafların hukuki savunmasıyla"
+          ],
+          "explanation": "Belirtilen içerik ekonomik kayıt işlevine uygundur; çağdaş kurumlar anakronik olur.",
+          "source": null
+        },
+        {
+          "stem": "Erken yazılı kayıtların yönetim işlerinde kullanılması hangi ihtiyacı azaltmaya yardımcı olur?",
+          "answer": "İşlemleri yalnız bellekte tutma zorunluluğunu",
+          "wrong": [
+            "Toplumun bütün iletişim ihtiyacını",
+            "Her türlü ölçme gereksinimini",
+            "Tarımda suya duyulan ihtiyacı"
+          ],
+          "explanation": "Kayıt, işlem bilgisinin saklanmasını sağlar; iletişim, ölçme ve sulama ihtiyacını ortadan kaldırmaz.",
+          "source": null
+        },
+        {
+          "stem": "Çivi yazısıyla yazılmış bir metnin konusu ekonomik değil edebî ise nasıl yorumlanmalıdır?",
+          "answer": "Yazının zamanla farklı amaçlarla da kullanıldığı anlaşılır.",
+          "wrong": [
+            "Belge yazılı kaynak olamaz.",
+            "Bütün ekonomik tabletlerin sahte olduğu kanıtlanır.",
+            "Yazı yalnız şiir için geliştirilmiştir."
+          ],
+          "explanation": "Aynı yazı sistemi farklı tür belgelerde kullanılabilir.",
+          "source": null
+        },
+        {
+          "stem": "Yalnız bir depo tabletinden “kentte herkes eşit miktarda ürün alıyordu” sonucu çıkarılıyor. Neden temkin gerekir?",
+          "answer": "Tek kaydın kapsamı bütün kent halkını temsil etmeyebilir.",
+          "wrong": [
+            "Tabletler hiçbir ekonomik bilgi vermez.",
+            "Eski toplumlarda ürün dağıtılmazdı.",
+            "Yazılı belge mutlaka kurmacadır."
+          ],
+          "explanation": "Depo veya kurum kaydı toplumun tümünü kapsamayabilir; genelleme ek kanıt ister.",
+          "source": null
+        },
+        {
+          "stem": "Bir müze açıklaması “bu kayıt, yönetime bağlı tahıl dağıtımını gösterir” diyor. Hangi yeni bulgu bu yorumu doğrudan destekler?",
+          "answer": "Aynı kurumda alıcı ve miktarları sıralayan benzer kayıtlar",
+          "wrong": [
+            "Aynı dönemdeki bir hükümdarın yalnız unvanlarını sayan yazıt",
+            "Aynı bölgedeki mezarların konumunu gösteren bir plan",
+            "Aynı dönemdeki bir ayinin dualarını içeren metin"
+          ],
+          "explanation": "Benzer bağlamdaki karşılaştırılabilir kayıtlar ekonomik işlev yorumunu güçlendirir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "hi-turkic",
+      "course": "Tarih",
+      "title": "Türk tarihi ve yazıtları okuma",
+      "level": "9. Sınıf",
+      "grade": 9,
+      "outcome": "Türk tarihindeki yazılı kaynakları dönem ve bakış açısıyla değerlendirme",
+      "source": "orhon",
+      "skill": "turkic",
+      "cards": [
+        {
+          "title": "Taştaki söz de bir bakış açısı taşır",
+          "text": "Kül Tigin ve Bilge Kağan yazıtları II. Türk Kağanlığı çevresindeki olayları ve siyasal öğütleri aktarır. Bunları yalnız savaş listesi gibi okumak, topluma seslenen yönlerini kaçırır.\n\nYazıtın kimin adına ve hangi amaçla dikildiği de sorulmalıdır.",
+          "kind": "document",
+          "labels": [
+            "Olay anlatımı",
+            "Siyasi öğüt",
+            "Kaynağın bakışı"
+          ]
+        },
+        {
+          "title": "Aynı dönem, farklı anlatıcılar",
+          "text": "Tonyukuk yazıtında devlet adamının mücadelelerdeki rolü öne çıkar. Kül Tigin yazıtı 732, Bilge Kağan yazıtı 735 yılıyla ilişkilendirilir.\n\nYakın dönemli iki metin, farklı kişileri ve amaçları öne çıkarabilir; ortak olaylar karşılaştırılarak okunur.",
+          "kind": "compare",
+          "labels": [
+            "Kül Tigin · 732",
+            "Tonyukuk · rol anlatımı",
+            "Bilge Kağan · 735",
+            "Dönem ve amaç"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Orhon yazıtları bir toplumun birlik içinde kalmasını öğütlüyorsa, bu bölüm en çok hangi amaçla ilişkilidir?",
+          "answer": "Siyasal ve toplumsal bir mesaj iletmekle",
+          "wrong": [
+            "Bir ticaret işleminin alacak ve borçlarını kaydetmekle",
+            "Yalnız bir hükümdarın özel günlük yaşamını kaydetmekle",
+            "Bir dinî ayinin uygulanma sırasını bildirmekle"
+          ],
+          "explanation": "Öğüt ve birlik vurgusu kamusal-siyasal mesaj taşır.",
+          "source": null
+        },
+        {
+          "stem": "Kül Tigin yazıtı 732, Bilge Kağan yazıtı 735 ile tarihleniyor. Aralarındaki kronolojik ilişki hangisidir?",
+          "answer": "Bilge Kağan yazıtı üç yıl sonradır.",
+          "wrong": [
+            "Kül Tigin yazıtı üç yıl sonradır.",
+            "İkisi farklı binyıllara aittir.",
+            "Bilge Kağan yazıtı üç yüzyıl öncedir."
+          ],
+          "explanation": "Aynı miladi takvim içindeki 735−732 farkı üç yıldır.",
+          "source": null
+        },
+        {
+          "stem": "Tonyukuk’un kendi rolünü öne çıkarması tarih araştırmasında ne gerektirir?",
+          "answer": "Anlatıcının konumunu dikkate alıp başka kanıtlarla karşılaştırmayı",
+          "wrong": [
+            "Kaynağı hiç okumadan geçersiz saymayı",
+            "Metni bütün çağlar için değişmez yasa saymayı",
+            "Bütün diğer yazıtları yok saymayı"
+          ],
+          "explanation": "Anlatıcının rolü bakış açısını etkiler; bu, karşılaştırmalı okuma gerektirir.",
+          "source": null
+        },
+        {
+          "stem": "Bir araştırmacı, yazıtlardaki halka seslenişleri inceliyor. Hangi soru konusuna en uygundur?",
+          "answer": "Yönetici, topluma hangi davranışları öğütlüyor?",
+          "wrong": [
+            "Yazıtın günümüzdeki restorasyonunda hangi malzeme kullanılmıştır?",
+            "Yazıtın bulunduğu yerin bugünkü ziyaretçi sayısı nedir?",
+            "Taşın mineral bileşimi hangi yöntemle belirlenmiştir?"
+          ],
+          "explanation": "Halka seslenişin içeriğine yönelik soru dönem ve kaynakla uyumludur.",
+          "source": null
+        },
+        {
+          "stem": "Yazıtları “Türklerin tarihteki tek yazılı kaynağı” diye tanıtmak neden doğru değildir?",
+          "answer": "Bir kaynak grubundan bütün tarih için dışlayıcı sonuç çıkarır.",
+          "wrong": [
+            "Yazılı kaynakların yalnız hükümdarlarca hazırlanabileceğini varsayar.",
+            "Taş üzerine yazılmış metinlerin mutlaka kurmaca olduğunu varsayar.",
+            "Kaynağın oluşma tarihiyle bulunma tarihini eşit sayar."
+          ],
+          "explanation": "Önemli bir kaynak grubunun varlığı, başka dönem ve türlerdeki kaynakların yokluğunu göstermez.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "hi-timar",
+      "course": "Tarih",
+      "title": "Osmanlı’da gelir, toprak ve hizmet",
+      "level": "10. Sınıf",
+      "grade": 10,
+      "outcome": "TAR.10.2.3: toprak ve ordu düzeni ilişkisini çözümleme",
+      "source": "timar",
+      "skill": "ottoman",
+      "cards": [
+        {
+          "title": "Toprak mı veriliyor, gelir mi?",
+          "text": "Klasik timar düzeninde sipahiye belirli vergi gelirlerinden yararlanma hakkı hizmet karşılığında tahsis edilir. Bu, toprağın sınırsız özel mülk olarak verilmesiyle aynı değildir.\n\nGelirin kaynağı, toplama yetkisi ve hizmet yükümlülüğü ayrı incelenir.",
+          "kind": "layers",
+          "labels": [
+            "Toprağın hukuki statüsü",
+            "Vergi geliri tahsisi",
+            "Hizmet yükümlülüğü"
+          ]
+        },
+        {
+          "title": "Bir kurum birkaç işe bağlanır",
+          "text": "Timar sistemi taşra yönetimi, vergi düzeni ve atlı askerî hizmeti ilişkilendirir. Tahsis görev ve koşullara bağlıdır; modern tapulu satış veya otomatik miras gibi düşünülmez.\n\nBir kayıttaki gelir tahsisini incelerken hizmet karşılığını da ara.",
+          "kind": "network",
+          "labels": [
+            "Vergi düzeni",
+            "Taşra yönetimi",
+            "Atlı hizmet",
+            "Koşullu tahsis"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Bir kayıtta sipahiye belli köylerin vergi gelirini toplama hakkı tanınıyor. Hangisi bu kayıttan tek başına çıkarılamaz?",
+          "answer": "Köy arazilerinin sınırsız özel mülk olarak satıldığı",
+          "wrong": [
+            "Gelir tahsisi yapıldığı",
+            "Bir vergi kaynağı tanımlandığı",
+            "Tahsis sahibinin belirtildiği"
+          ],
+          "explanation": "Vergi geliri tahsisi, toprağın özel mülkiyetle satılması demek değildir.",
+          "source": null
+        },
+        {
+          "stem": "Timarlı sipahinin gelir tahsisi karşılığındaki temel askerî yükümlülüğü hangisidir?",
+          "answer": "Sefere atlı hizmet sunmak",
+          "wrong": [
+            "Donanma gemilerinin yapım giderini şahsen üstlenmek",
+            "Yeniçeri ocağının maaş defterini düzenlemek",
+            "İltizam ihalesinde peşin ödeme yapan mültezim olmak"
+          ],
+          "explanation": "Sistem, taşra gelirleriyle atlı askerî hizmeti ilişkilendirir.",
+          "source": null
+        },
+        {
+          "stem": "Bir timar tahsisinin hizmet şartları araştırılacaksa hangi belge daha doğrudan yararlıdır?",
+          "answer": "Tahsis ve yükümlülükleri gösteren dönem kayıtları",
+          "wrong": [
+            "Aynı dönemin yalnız sikke tasarımlarını inceleyen katalog",
+            "Komşu bir devletin saray törenlerini anlatan seyahatname",
+            "Yalnız pazar fiyatlarını veren ve tahsis belirtmeyen liste"
+          ],
+          "explanation": "Araştırma sorusuyla aynı kurum ve döneme ait kayıt doğrudan kanıt sağlar.",
+          "source": null
+        },
+        {
+          "stem": "Timarı “devletin toprağı koşulsuz ve sonsuza dek bağışlaması” diye açıklayan görüşün temel sorunu nedir?",
+          "answer": "Gelir tahsisini hizmet koşulundan ve hukuki statüden koparması",
+          "wrong": [
+            "Toprak ile gelir arasında ayrım yapması",
+            "Hizmet yükümlülüğünü incelemesi",
+            "Dönem kayıtlarını karşılaştırması"
+          ],
+          "explanation": "Koşullu gelir/hizmet ilişkisi, sınırsız mülkiyet bağışı şeklinde açıklanamaz.",
+          "source": null
+        },
+        {
+          "stem": "“Timar yalnız bir askerî düzenlemedir; vergiyle ilgisi yoktur.” iddiasını hangi bilgi zayıflatır?",
+          "answer": "Askerî hizmet için belirli vergi gelirlerinin tahsis edilmesi",
+          "wrong": [
+            "Sipahilerin farklı bölgelerde bulunması",
+            "Kayıtların eski olması",
+            "Köy adlarının zamanla değişebilmesi"
+          ],
+          "explanation": "Askerî hizmet ile vergi geliri arasındaki doğrudan bağ, yalnız askerî olduğu iddiasını yetersiz kılar.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "hi-reforms",
+      "course": "Tarih",
+      "title": "Reform belgeleri ve temsil",
+      "level": "11. Sınıf",
+      "grade": 11,
+      "outcome": "TAR.11.2.2: siyasi ve idari değişimin etkilerini sorgulama",
+      "source": "reform",
+      "skill": "reforms",
+      "cards": [
+        {
+          "title": "Güvence ile temsil aynı değişim mi?",
+          "text": "Tanzimat Fermanı 1839’da can, mal ve yargılama gibi güvenceleri öne çıkardı. 1856 Islahat Fermanı özellikle din farkına dayalı eşitsizlikleri azaltma yönünde hükümler taşıdı.\n\nBir belgedeki hedefi, bütün sorunların hemen çözüldüğü iddiasıyla karıştırma.",
+          "kind": "timeline",
+          "labels": [
+            "1839 · Tanzimat",
+            "1856 · Islahat",
+            "Hedef ≠ tam uygulama"
+          ]
+        },
+        {
+          "title": "Anayasa, meclis ve yeniden açılma",
+          "text": "1876’da Kanun-ı Esasi’nin ilanı ve meclisli yönetim deneyimi, 1908’de meşrutiyetin yeniden işlerlik kazanmasıyla aynı tarih değildir.\n\nBir reformu okurken belgenin ilanını, kurumun çalışmasını ve uygulamanın devamını ayrı izle.",
+          "kind": "steps",
+          "labels": [
+            "1876 · Anayasa",
+            "Meclisin durumu",
+            "1908 · Yeniden işlerlik"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "1839 tarihli bir belgede can ve mal güvenliğiyle yargılama ilkeleri vurgulanıyorsa hangi gelişmeyle ilişki kurulması beklenir?",
+          "answer": "Tanzimat Fermanı",
+          "wrong": [
+            "Islahat Fermanı",
+            "II. Meşrutiyet’in ilanı",
+            "Saltanatın kaldırılması"
+          ],
+          "explanation": "Belirtilen tarih ve güvenceler Tanzimat Fermanı bağlamına uyar.",
+          "source": null
+        },
+        {
+          "stem": "1856 reformunda farklı dinlere mensup tebaanın kamu hizmetine erişimiyle ilgili hükümler bulunması hangi hedefi gösterir?",
+          "answer": "Din temelli eşitsizlikleri azaltma hedefini",
+          "wrong": [
+            "Meclisin hükümeti denetlemesini esas alan anayasal düzeni",
+            "Vergi gelirlerinin timarlı sipahiye tahsisinin yaygınlaşmasını",
+            "Egemenliğin saltanattan cumhuriyete aktarılmasını"
+          ],
+          "explanation": "Hükümlerin yönü kamusal eşitlik hedefidir; uygulamanın eksiksizliği ayrıca araştırılır.",
+          "source": "islahat"
+        },
+        {
+          "stem": "1876 ile 1908’i karşılaştıran bir öğrenci hangi ayrımı korumalıdır?",
+          "answer": "Anayasanın ilk ilanı ile meşrutiyetin yeniden işlerlik kazanmasını",
+          "wrong": [
+            "İlk tarihin Islahat Fermanı, ikincisinin Tanzimat olduğunu",
+            "İki tarihin de anayasa öncesi dönemlere ait olduğunu",
+            "Meclisin yalnız 1908 yılında ilk kez kurulmuş olduğunu"
+          ],
+          "explanation": "I. Meşrutiyet başlangıcıyla II. Meşrutiyet dönemi birbirinden ayrılır.",
+          "source": "constitutional"
+        },
+        {
+          "stem": "Bir ferman eşitlik hedefi açıklıyor. Bu hedefin tam uygulandığını değerlendirmek için ayrıca ne gerekir?",
+          "answer": "Uygulamaya ilişkin kayıt ve örneklerin incelenmesi",
+          "wrong": [
+            "Yalnız belgenin başlığının okunması",
+            "İlan tarihinin ezberlenmesi",
+            "Belgenin eski olduğunun belirtilmesi"
+          ],
+          "explanation": "Norm koymakla uygulamada gerçekleşme aynı değildir; hedef-sonuç ilişkisi kanıtla araştırılır.",
+          "source": "islahat"
+        },
+        {
+          "stem": "Bir kurum tarihi çizelgesinde 1839, 1856, 1876 ve 1908 ayrı duraklar olarak gösteriliyor. Bu sunumun başlıca yararı nedir?",
+          "answer": "Farklı reform aşamalarını tek olay gibi göstermeyi önlemesi",
+          "wrong": [
+            "Bütün gelişmelerin aynı gün olduğunu kanıtlaması",
+            "Her reformun eksiksiz uygulandığını kanıtlaması",
+            "Olayların nedenlerini araştırmayı gereksiz kılması"
+          ],
+          "explanation": "Kronoloji aşamaları ayırır; tek başına eksiksiz uygulama veya nedensellik kanıtı sunmaz.",
+          "source": "constitutional"
+        }
+      ]
+    },
+    {
+      "id": "hi-independence",
+      "course": "Tarih",
+      "title": "Millî Mücadele’de örgütlenme ve diplomasi",
+      "level": "Lise / TYT–KPSS",
+      "grade": null,
+      "outcome": "Millî Mücadele sürecinde temsil, egemenlik ve diplomasi ilişkisini yorumlama",
+      "source": "independence",
+      "skill": "independence",
+      "cards": [
+        {
+          "title": "Yerel direniş ortak örgüte dönüşür",
+          "text": "Amasya Genelgesi ulusal irade ve kongre çağrısıyla bir örgütlenme yönü çizdi. Sivas Kongresi’nde bölgesel cemiyetlerin ortak bir çatıya bağlanması, yerel çabanın ülke ölçeğinde eşgüdümünü güçlendirdi.\n\nÇağrı, örgüt ve temsil birbirini izleyen farklı adımlardır.",
+          "kind": "network",
+          "labels": [
+            "Kongre çağrısı",
+            "Ortak örgüt",
+            "Genişleyen temsil"
+          ]
+        },
+        {
+          "title": "Ateşkes ile barışın işlevi ayrıdır",
+          "text": "TBMM’nin 23 Nisan 1920’de açılması, millî iradeye dayanan karar merkezini kurdu. Mudanya Ateşkesi ile Lozan Barış Antlaşması aynı belge değildir. Lozan 24 Temmuz 1923’te imzalandı.\n\nAskerî duruşu düzenleyen ateşkesle kapsamlı barış görüşmelerini ayır.",
+          "kind": "timeline",
+          "labels": [
+            "1920 · TBMM",
+            "1922 · Mudanya",
+            "1923 · Lozan"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Amasya Genelgesi’nde ülke çapında kongre düzenlenmesinin istenmesi hangi ihtiyaca yöneliktir?",
+          "answer": "Millî mücadeleyi ortak temsil ve eşgüdüme bağlamaya",
+          "wrong": [
+            "Yalnız tek bir şehrin belediye yönetimini düzenlemeye",
+            "Barış antlaşmasının sınır maddelerini o tarihte onaylamaya",
+            "Meclisin açılışından sonraki bir hükûmeti denetlemeye"
+          ],
+          "explanation": "Kongre çağrısı, ortak karar ve temsil oluşturma amacına yönelir.",
+          "source": null
+        },
+        {
+          "stem": "Sivas Kongresi’nde bölgesel cemiyetlerin ortak çatı altında birleştirilmesi hangi sonucu hedefler?",
+          "answer": "Direniş çalışmalarında birlik ve eşgüdümü artırmayı",
+          "wrong": [
+            "Her bölgenin birbirinden bağımsız diplomasi yürütmesini",
+            "Mevcut tüm yerel girişimlerin katılımını durdurmayı",
+            "Yalnız ekonomik faaliyetleri ortaklaştırıp siyasi temsili dışlamayı"
+          ],
+          "explanation": "Ortak çatı farklı yerel girişimleri ulusal ölçekte ilişkilendirir.",
+          "source": null
+        },
+        {
+          "stem": "TBMM’nin 23 Nisan 1920’de açılması öncelikle hangi alanda kurumsal bir adımı gösterir?",
+          "answer": "Millî iradeye dayalı karar ve temsil merkezinin oluşmasında",
+          "wrong": [
+            "Lozan Antlaşması’nın o gün imzalanmasında",
+            "Harf değişikliğinin o gün tamamlanmasında",
+            "Bütün askerî harekâtın o gün sona ermesinde"
+          ],
+          "explanation": "Meclisin açılması temsil ve karar alma yapısına ilişkindir; diğer olaylar farklı tarihlerdedir.",
+          "source": null
+        },
+        {
+          "stem": "Bir çalışma Mudanya’yı ateşkes, Lozan’ı barış antlaşması olarak sınıflıyor. Bu ayrım neyi korur?",
+          "answer": "Belgelerin askerî duruş ve barış düzeni bakımından farklı işlevlerini",
+          "wrong": [
+            "Ateşkesin barış antlaşmasındaki bütün hükümleri zaten içerdiğini",
+            "Barış antlaşmasının yalnız cephedeki ateşin kesilmesini düzenlediğini",
+            "Diplomatik müzakere ile askerî duruşun aynı işlem olduğunu"
+          ],
+          "explanation": "Ateşkes ile barış antlaşması kapsam ve işlev bakımından aynı belge değildir.",
+          "source": null
+        },
+        {
+          "stem": "Bir çizelge Lozan’ın imzasını 24 Temmuz 1923’e yerleştiriyor. Hangisi doğru bir araştırma tutumudur?",
+          "answer": "İmza tarihini onay ve yürürlük işlemleriyle karıştırmamak",
+          "wrong": [
+            "İmzanın her türlü onay işlemiyle aynı gün olduğunu varsaymak",
+            "Takvim bilgisini hiçbir kaynakla kontrol etmemek",
+            "Lozan’ı 1920’de açılan bir meclis olarak adlandırmak"
+          ],
+          "explanation": "Antlaşmanın imzalanması, onaylanması ve yürürlüğü ayrı hukuki/tarihî aşamalardır.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-a1-routines",
+      "course": "İngilizce",
+      "title": "A1 · Bir günün düzenini anlat",
+      "level": "A1",
+      "grade": null,
+      "outcome": "Kısa günlük programı anlama; alışkanlığı basit cümleyle ifade etme",
+      "source": "simple",
+      "skill": "english-routine",
+      "cards": [
+        {
+          "title": "Rutin mi, şu an mı?",
+          "text": "A1 · Düzenli yapılan işleri present simple ile anlatabilirsin. He/she/it ile olumlu fiil çoğunlukla -s alır; does kullanılan soruda ana fiil yalındır.\n\nLina checks the noticeboard every morning.\nLina her sabah duyuru panosuna bakar.",
+          "kind": "steps",
+          "labels": [
+            "Lina",
+            "checks",
+            "every morning"
+          ]
+        },
+        {
+          "title": "Does gelince ikinci bir -s gerekmez",
+          "text": "A1 · Olumsuzda doesn’t, soruda does kullanıldığında ana fiile yeniden -s ekleme.\n\nDoes the workshop open on Fridays? — Yes, it does.\nAtölye cuma günleri açılıyor mu? — Evet. Kısa yanıtta fiili tekrar etmek gerekmez.",
+          "kind": "dialogue",
+          "labels": [
+            "Does it open?",
+            "Yes, it does.",
+            "opens → does open"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Complete the routine: “My flatmate ___ the plants every Sunday.”",
+          "answer": "waters",
+          "wrong": [
+            "water",
+            "watering",
+            "are water"
+          ],
+          "explanation": "My flatmate üçüncü tekil kişidir; düzenli eylemde waters kullanılır.",
+          "source": null
+        },
+        {
+          "stem": "Choose the correct question about a regular timetable.",
+          "answer": "Does the library close at six?",
+          "wrong": [
+            "Does the library closes at six?",
+            "Do the library closes at six?",
+            "Is the library close at six?"
+          ],
+          "explanation": "Does kullanıldığında ana fiil close yalın kalır.",
+          "source": null
+        },
+        {
+          "stem": "Complete: “We ___ print every email; we read most of them on screen.”",
+          "answer": "don’t",
+          "wrong": [
+            "doesn’t",
+            "isn’t",
+            "not does"
+          ],
+          "explanation": "We öznesiyle present simple olumsuzunda don’t kullanılır.",
+          "source": null
+        },
+        {
+          "stem": "“The reading room opens at nine and closes at five.” When can you use it?",
+          "answer": "At ten in the morning.",
+          "wrong": [
+            "At seven in the morning.",
+            "At eight in the evening.",
+            "At midnight."
+          ],
+          "explanation": "10.00 verilen açılış-kapanış aralığındadır; diğer saatler dışındadır.",
+          "source": null
+        },
+        {
+          "stem": "“Does your brother Deniz work here on Mondays?” Choose the correct short answer.",
+          "answer": "Yes, he does.",
+          "wrong": [
+            "Yes, he do.",
+            "Yes, he is work.",
+            "Yes, he does works."
+          ],
+          "explanation": "Does ile sorulan alışkanlık sorusunda kısa yanıt he does biçimindedir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-a2-quantities",
+      "course": "İngilizce",
+      "title": "A2 · Bir etkinliğin ihtiyaç listesini oku",
+      "level": "A2",
+      "grade": null,
+      "outcome": "Somut ihtiyaç listesindeki miktar ve eksik bilgiyi ayırt etme",
+      "source": "countable",
+      "skill": "english-quantity",
+      "cards": [
+        {
+          "title": "How many mi, how much mı?",
+          "text": "A2 · Sayılabilir çoğul isimlerle how many; sayılamayan isimlerle how much kullanılır. Information ve advice standart kullanımda sayılamaz.\n\nHow many badges do we need? How much paper is left?\nKaç yaka kartı gerekiyor? Ne kadar kâğıt kaldı?",
+          "kind": "compare",
+          "labels": [
+            "How many badges?",
+            "Sayılabilir",
+            "How much paper?",
+            "Sayılamayan"
+          ]
+        },
+        {
+          "title": "Listeyi yalnız kelime kelime okuma",
+          "text": "A2 · Bir ihtiyaç notunda kalan miktarı ve istenen eylemi birlikte oku. Some olumlu cümlelerde; any birçok soru ve olumsuz cümlede kullanılır.\n\nWe have some cups, but we don’t have any tea.\nBardak var; çay yok. Eksik olanı notun tamamı belirler.",
+          "kind": "ledger",
+          "labels": [
+            "Cups: available",
+            "Tea: none",
+            "Action: bring tea"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Complete the question about chairs: “How ___ chairs are still in the hall?”",
+          "answer": "many",
+          "wrong": [
+            "much",
+            "any",
+            "a"
+          ],
+          "explanation": "Chairs sayılabilir çoğuldur; how many gerekir.",
+          "source": null
+        },
+        {
+          "stem": "Choose the standard sentence.",
+          "answer": "We need some information about the venue.",
+          "wrong": [
+            "We need an information about the venue.",
+            "We need three informations about the venue.",
+            "We need many information about the venue."
+          ],
+          "explanation": "Information bu kullanımda sayılamaz; some information doğaldır.",
+          "source": null
+        },
+        {
+          "stem": "Read: “We have enough cups. Please bring tea; there is none left.” What should you bring?",
+          "answer": "Tea.",
+          "wrong": [
+            "More cups.",
+            "A new table.",
+            "Printed invitations."
+          ],
+          "explanation": "Not, bardakların yeterli olduğunu ve çayın tükendiğini açıkça belirtir.",
+          "source": null
+        },
+        {
+          "stem": "Complete: “There isn’t ___ milk in the kitchen.”",
+          "answer": "any",
+          "wrong": [
+            "many",
+            "a",
+            "an"
+          ],
+          "explanation": "Milk sayılamaz; verilen olumsuz yapıda any uygundur.",
+          "source": null
+        },
+        {
+          "stem": "A note says “Only two seats are available for Friday.” Which message keeps the meaning?",
+          "answer": "Two people can still book for Friday.",
+          "wrong": [
+            "Every seat is already taken.",
+            "The event is cancelled on Friday.",
+            "There is no limit on Friday bookings."
+          ],
+          "explanation": "İki boş yer hâlâ rezervasyon yapılabileceğini gösterir; iptal veya sınırsızlık bilgisi yoktur.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-b1-experience",
+      "course": "İngilizce",
+      "title": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "level": "B1",
+      "grade": null,
+      "outcome": "Tanıdık bir konudaki deneyimi ve zamanı belirtilmiş olayı anlama",
+      "source": "perfect",
+      "skill": "english-experience",
+      "cards": [
+        {
+          "title": "Deneyimin tarihi belirtilmiş mi?",
+          "text": "B1 · Present perfect, şu ana kadarki deneyimi veya bugünle bağı vurgulayabilir. Bitmiş bir zamanı açıkça verdiğinde past simple kullanırsın.\n\nI have visited the archive twice. I visited it last Thursday.\nDeneyim ve tarihli ziyaret aynı zaman bakışını taşımaz.",
+          "kind": "timeline",
+          "labels": [
+            "Experience so far",
+            "last Thursday",
+            "Finished time"
+          ]
+        },
+        {
+          "title": "Since başlangıç, for süre gösterir",
+          "text": "B1 · Bugüne uzanan bir durumda since başlangıç noktasını, for süreyi verir. Ever deneyim sorularında, yet ise beklenen işin tamamlanıp tamamlanmadığını sorarken kullanılabilir.\n\nI have known Elif since 2021.\nElif’i 2021’den beri tanıyorum.",
+          "kind": "scope",
+          "labels": [
+            "since 2021",
+            "Başlangıç",
+            "for five years",
+            "Süre"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Choose the grammatically correct sentence for a finished past time.",
+          "answer": "We attended the exhibition last Saturday.",
+          "wrong": [
+            "We have attended the exhibition last Saturday.",
+            "We attends the exhibition last Saturday.",
+            "We attending the exhibition last Saturday."
+          ],
+          "explanation": "Last Saturday bitmiş bir zamanı belirtir; attended past simple biçimidir.",
+          "source": null
+        },
+        {
+          "stem": "Complete: “I have worked in this laboratory ___ March.”",
+          "answer": "since",
+          "wrong": [
+            "for",
+            "during of",
+            "ago"
+          ],
+          "explanation": "March bu yapıda başlangıç noktasıdır; since kullanılır.",
+          "source": null
+        },
+        {
+          "stem": "“Have you ever repaired a bicycle?” What is being asked?",
+          "answer": "Whether you have that experience at any time before now.",
+          "wrong": [
+            "The exact date on which you repaired your latest bicycle.",
+            "Whether you are repairing a bicycle at this moment.",
+            "Whether you plan to repair one during your next holiday."
+          ],
+          "explanation": "Ever ve present perfect, şimdiye kadarki deneyimi sorar.",
+          "source": null
+        },
+        {
+          "stem": "“I haven’t sent the application yet.” Which statement is supported?",
+          "answer": "Sending the application is still unfinished.",
+          "wrong": [
+            "The application was definitely sent yesterday.",
+            "The speaker never intends to apply.",
+            "The application has been rejected."
+          ],
+          "explanation": "Yet içeren olumsuz ifade işin henüz tamamlanmadığını söyler; niyet veya ret hakkında kesinlik vermez.",
+          "source": null
+        },
+        {
+          "stem": "Complete the duration: “They have lived in the same building ___ eight years.”",
+          "answer": "for",
+          "wrong": [
+            "since",
+            "at",
+            "ago"
+          ],
+          "explanation": "Eight years bir süredir; for kullanılır. Since bir başlangıç noktası ister.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-b2-deduction",
+      "course": "İngilizce",
+      "title": "B2 · Kanıttan olasılık çıkar",
+      "level": "B2",
+      "grade": null,
+      "outcome": "Kanıta göre çıkarımın gücünü ayırt etme; gereklilikle karıştırmama",
+      "source": "modal",
+      "skill": "english-deduction",
+      "cards": [
+        {
+          "title": "Must her zaman zorunluluk değildir",
+          "text": "B2 · Must, kanıta dayalı güçlü bir çıkarım da kurabilir. Might/could daha açık bir olasılık bırakır; can’t güçlü imkânsızlık çıkarımı yapar.\n\nThe floor is wet; the window might be open.\nBu bir olasılıktır, tek açıklamanın kanıtı değil.",
+          "kind": "scale",
+          "labels": [
+            "might / could",
+            "Olasılık",
+            "must",
+            "Güçlü çıkarım"
+          ]
+        },
+        {
+          "title": "Kanıtın gücü sözcüğü değiştirir",
+          "text": "B2 · Çıkarımda mustn’t ile can’t aynı değildir: mustn’t çoğunlukla yasak, can’t ise bir durumun olamayacağına dair yargıdır.\n\nThat can’t be our parcel; the address is different.\nAdres farklı olduğu için paketin bize ait olmadığı çıkarılır.",
+          "kind": "compare",
+          "labels": [
+            "mustn’t enter",
+            "Yasak",
+            "can’t be ours",
+            "Çıkarım"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "The tracking record says the parcel is still abroad. Assume that record is accurate. Someone claims it is already on your desk. Which response expresses a strong deduction?",
+          "answer": "That can’t be our parcel; the tracking record places it abroad.",
+          "wrong": [
+            "That must be our parcel; its location does not matter.",
+            "It may be our parcel, so its identity is now certain.",
+            "It must arrive today because the record gives no delivery date."
+          ],
+          "explanation": "Can’t burada yasak değil, verilen doğru kanıta göre güçlü olumsuz çıkarım bildirir.",
+          "source": null
+        },
+        {
+          "stem": "“The lights are on, but the caretaker sometimes leaves them on overnight.” Which conclusion is best calibrated?",
+          "answer": "Someone might be inside, but the lights alone do not prove it.",
+          "wrong": [
+            "Everyone must be inside.",
+            "Nobody could ever enter the building.",
+            "The lights prove that the caretaker is working now."
+          ],
+          "explanation": "Alternatif açıklama bulunduğu için might ile sınırlı bir olasılık uygundur.",
+          "source": null
+        },
+        {
+          "stem": "Which use of must expresses deduction rather than a rule?",
+          "answer": "That must be the replacement filter; its code matches the order.",
+          "wrong": [
+            "Visitors must wear a badge.",
+            "Staff must sign this form before entry.",
+            "You must not photograph the documents."
+          ],
+          "explanation": "Eşleşen kod kanıtından kimlik çıkarılır; diğer seçenekler yükümlülük/yasak bildirir.",
+          "source": null
+        },
+        {
+          "stem": "A sign says “You mustn’t enter without supervision.” What does it communicate?",
+          "answer": "Entry without supervision is prohibited.",
+          "wrong": [
+            "It is impossible that anyone is currently inside.",
+            "The writer is only guessing about entry.",
+            "Supervision is optional for everyone."
+          ],
+          "explanation": "Mustn’t burada girişe ilişkin yasak koyar; olgusal bir çıkarım değildir.",
+          "source": null
+        },
+        {
+          "stem": "“The scratches could be from transport; we need to inspect the packaging.” Which interpretation is accurate?",
+          "answer": "Transport is a possible explanation that still needs checking.",
+          "wrong": [
+            "Transport has been established as the only cause.",
+            "The packaging has already been inspected completely.",
+            "The scratches are known to have existed before manufacture."
+          ],
+          "explanation": "Could ve ek inceleme gereği açıklamanın henüz kesinleşmediğini gösterir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-b2-indirect",
+      "course": "İngilizce",
+      "title": "B2 · Bilgi isterken yapı ve ton",
+      "level": "B2",
+      "grade": null,
+      "outcome": "Daha resmî bilgi isteğinde gömülü soru dizilişini ve uygun tonu kullanma",
+      "source": "indirect",
+      "skill": "english-register",
+      "cards": [
+        {
+          "title": "Kibar başlangıç dizilişi de değiştirir",
+          "text": "B2 · Could you tell me gibi bir başlangıçtan sonra gömülü bölüm bildirme dizilişi taşır: özne, ardından fiil.\n\nCould you tell me where the replacement parts are stored?\nYedek parçaların nerede tutulduğunu söyleyebilir misiniz? Are the parts sırası burada kullanılmaz.",
+          "kind": "syntax",
+          "labels": [
+            "Could you tell me",
+            "where",
+            "the parts are stored"
+          ]
+        },
+        {
+          "title": "Evet/hayır sorusunu nasıl gömersin?",
+          "text": "B2 · Evet/hayır türündeki bilgiyi gömerken if veya whether kullanılabilir. Gömülü bölümde do/does ile ikinci bir soru devriği kurulmaz.\n\nDo you know whether the fee includes delivery?\nÜcrete teslimatın dahil olup olmadığını biliyor musunuz?",
+          "kind": "dialogue",
+          "labels": [
+            "Does it include delivery?",
+            "Do you know whether",
+            "it includes delivery?"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Choose the correctly formed request.",
+          "answer": "Could you tell me when the inspection starts?",
+          "wrong": [
+            "Could you tell me when does the inspection start?",
+            "Could you tell me when starts the inspection?",
+            "Could you tell me when the inspection start?"
+          ],
+          "explanation": "Gömülü bölümde the inspection starts bildirme dizilişi kullanılır.",
+          "source": null
+        },
+        {
+          "stem": "Complete: “Do you know ___ the quotation includes installation?”",
+          "answer": "whether",
+          "wrong": [
+            "what that",
+            "does",
+            "that whether does"
+          ],
+          "explanation": "Bir evet/hayır bilgisini gömmek için whether uygundur.",
+          "source": null
+        },
+        {
+          "stem": "Which is suitable for a formal first email asking for a deadline?",
+          "answer": "Could you let me know when the revised proposal is due?",
+          "wrong": [
+            "Give me the deadline; I expect an immediate reply.",
+            "You should have told me the deadline already.",
+            "There is no need to tell me when the proposal is due."
+          ],
+          "explanation": "İlk seçenek hem doğal ve dilbilgisel hem de bağlama uygun kibar bir bilgi isteğidir.",
+          "source": null
+        },
+        {
+          "stem": "Correct the embedded clause: “I wonder where are the consent forms.”",
+          "answer": "I wonder where the consent forms are.",
+          "wrong": [
+            "I wonder where do the consent forms are.",
+            "I wonder where the consent forms is.",
+            "I wonder where are consent the forms."
+          ],
+          "explanation": "Where sonrasında özne-fiil dizilişi gerekir; forms çoğul olduğu için are korunur.",
+          "source": null
+        },
+        {
+          "stem": "“Would you mind telling me which entrance is accessible?” What information is requested?",
+          "answer": "The identity of an accessible entrance.",
+          "wrong": [
+            "Confirmation that all entrances are accessible.",
+            "The date when the entrances were last repaired.",
+            "Permission to make an entrance accessible."
+          ],
+          "explanation": "Which entrance, erişilebilir olan girişin hangisi olduğunu sorar; başka bir eylem istemez.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-c1-ellipsis",
+      "course": "İngilizce",
+      "title": "C1 · Eksiltme ve gönderimi izle",
+      "level": "C1",
+      "grade": null,
+      "outcome": "Bağlamdan geri getirilen yapıları ve söylem tutarlılığını çözümleme",
+      "source": "ellipsis",
+      "skill": "english-cohesion",
+      "cards": [
+        {
+          "title": "Eksik görünen yapı bağlamda tamam mı?",
+          "text": "C1 · Ellipsis, bağlamdan açıkça geri getirilebilen öğeyi tekrar etmemektir. Her sözcük keyfî biçimde atılamaz; yardımcı fiil ve anlam ilişkisi korunur.\n\nMina has checked the appendix, but I haven’t.\nİkinci bölümde checked the appendix yeniden söylenmez.",
+          "kind": "gap",
+          "labels": [
+            "Mina has checked it",
+            "but I haven’t",
+            "[checked it]"
+          ]
+        },
+        {
+          "title": "Kısalık, belirsizlik üretmemeli",
+          "text": "C1 · Bir eksiltmenin neyi karşıladığını önceki yargıdan belirle. Karşılaştırma veya karşıtlık korunmalı; eksik öğeyi yanlış eylemle tamamlamamalısın.\n\nSome reviewers read the full report; others only the summary.\nİkinci bölümde read bağlamdan anlaşılır.",
+          "kind": "compare",
+          "labels": [
+            "Some read the full report",
+            "Others [read] the summary",
+            "Tekrar azalır",
+            "Gönderim korunur"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "“The first panel can review the appeal today; the second can’t.” What is omitted after can’t?",
+          "answer": "review the appeal today",
+          "wrong": [
+            "review the appeal only tomorrow",
+            "review a different appeal today",
+            "review every appeal submitted today"
+          ],
+          "explanation": "İkinci yardımcı fiil, önceki eylem grubunu karşıtlık içinde geri çağırır.",
+          "source": null
+        },
+        {
+          "stem": "“I haven’t approved the final wording, though the editor has.” Which expansion preserves the meaning?",
+          "answer": "The editor has approved the final wording.",
+          "wrong": [
+            "The editor has approved a different version of the wording.",
+            "The editor has not approved the final wording either.",
+            "The editor has approved every future version."
+          ],
+          "explanation": "Has, approved the final wording grubunu tamamlar; bütün gelecek sürümlere genişletilemez.",
+          "source": null
+        },
+        {
+          "stem": "Which sentence uses recoverable ellipsis while preserving a contrast in object?",
+          "answer": "The chair read the recommendation; the secretary, the supporting evidence.",
+          "wrong": [
+            "The chair read the recommendation; the secretary did too.",
+            "The chair read the recommendation, and so did the secretary.",
+            "Both the chair and the secretary read the recommendation."
+          ],
+          "explanation": "İkinci bölümde read anlaşılır; özne ve nesne karşıtlığı açık kalır.",
+          "source": null
+        },
+        {
+          "stem": "“Aya wanted to challenge the assumption but decided not to.” What does not to refer to?",
+          "answer": "Not to challenge the assumption.",
+          "wrong": [
+            "Not to make any decision at all.",
+            "Not to have wanted anything.",
+            "Not to explain every possible assumption."
+          ],
+          "explanation": "To, daha önce tanıtılan challenge the assumption eylemine gönderir.",
+          "source": null
+        },
+        {
+          "stem": "A report says “We could repeat the trial, but should we?” Which nuance is preserved by the ellipsis?",
+          "answer": "Practical possibility is distinguished from whether repetition is advisable.",
+          "wrong": [
+            "Practical possibility is presented as sufficient justification for repetition.",
+            "The decision to repeat is presented as already final.",
+            "Advice about repetition is treated as evidence that repetition has occurred."
+          ],
+          "explanation": "Could imkânı, should yerindeliği sorgular; eksiltilen repeat the trial ifadesidir.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "en-c1-participles",
+      "course": "İngilizce",
+      "title": "C1 · Sıkıştırılmış cümlede özne denetimi",
+      "level": "C1",
+      "grade": null,
+      "outcome": "Yoğun yazılı anlatımda participle clause öznesini ve zaman ilişkisini değerlendirme",
+      "source": "participle",
+      "skill": "english-clause",
+      "cards": [
+        {
+          "title": "Cümlenin görünmeyen öznesi kim?",
+          "text": "C1 · Bir participle clause çoğunlukla ana cümlenin öznesine bağlanır. Yanlış özne seçimi, eylemi yapamayacak bir nesneye yaptırır.\n\nHaving checked the seals, the technician signed the form.\nMühürleri kontrol eden ve imzalayan kişi teknisyendir.",
+          "kind": "branch",
+          "labels": [
+            "Having checked",
+            "the technician",
+            "signed"
+          ]
+        },
+        {
+          "title": "Having checked ile checked aynı odak değil",
+          "text": "C1 · Having + past participle, ana eylemden önce tamamlanmayı belirginleştirebilir. Edilgen bir participle ise öznenin eylemden etkilendiğini anlatabilir.\n\nStored in a dry cabinet, the samples remained stable.\nSaklanan şey samples; dolap saklama eylemini yapan özne değildir.",
+          "kind": "layers",
+          "labels": [
+            "Having checked · önce",
+            "signed · sonra",
+            "Stored · edilgen"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Who checked the safety seals in “Having checked the safety seals, the technician signed the handover form”?",
+          "answer": "The technician.",
+          "wrong": [
+            "The writer of the handover form, who may be someone else.",
+            "The person who manufactured the safety seals.",
+            "A supervisor whose identity the sentence does not specify."
+          ],
+          "explanation": "Başlangıçtaki participle yapısı ana cümlenin öznesi technician ile ilişkilidir.",
+          "source": null
+        },
+        {
+          "stem": "Which revision removes the dangling modifier in “Walking into the laboratory, the warning sign caught my attention”?",
+          "answer": "Walking into the laboratory, I noticed the warning sign.",
+          "wrong": [
+            "Walking into the laboratory, the sign was yellow.",
+            "Walking into the laboratory, the wall held the sign.",
+            "Walking into the laboratory, the doorway was narrow."
+          ],
+          "explanation": "Yürüyen özne I ile açıkça eşleştirilir; tabela, duvar veya kapı yürüyen kişi değildir.",
+          "source": null
+        },
+        {
+          "stem": "“Having submitted the evidence, the team awaited a decision.” Which sequence is expressed?",
+          "answer": "Submission was completed before the waiting described.",
+          "wrong": [
+            "The decision necessarily preceded the submission.",
+            "The evidence itself waited for the team.",
+            "Submission is only a plan for next year."
+          ],
+          "explanation": "Having submitted tamamlanmış önceki eylemi, awaited sonraki beklemeyi kurar.",
+          "source": null
+        },
+        {
+          "stem": "Expand the reduced clause without changing the meaning: “The appendix, omitted from the print edition, remains available online.”",
+          "answer": "The appendix, which was omitted from the print edition, remains available online.",
+          "wrong": [
+            "The appendix, which omitted the print edition, remains available online.",
+            "The appendix remains online because it omits the print edition.",
+            "Having omitted the print edition, the appendix remains online."
+          ],
+          "explanation": "Omitted edilgendir: çıkarılan öğe appendix olur. Yanlış seçenekler eki çıkarma eyleminin yapanı hâline getirir veya neden ilişkisi ekler.",
+          "source": null
+        },
+        {
+          "stem": "Which sentence keeps both the logical subject and the intended prior completion?",
+          "answer": "Having compared both editions, the researcher recorded the differences.",
+          "wrong": [
+            "Having compared both editions, the differences recorded the researcher.",
+            "Having compared both editions, the desk was polished.",
+            "Having compared both editions, the archive was built in 1920."
+          ],
+          "explanation": "Karşılaştıran ve kaydeden aynı araştırmacıdır; having compared önce tamamlanan işlemi belirtir.",
+          "source": null
+        }
+      ]
+    }
+  ]
+}

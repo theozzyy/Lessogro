@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-writing-02",
+  "url": "assets/lessons-v81/v81-card-tr-writing-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "İşaret, ilişkinin yerini gösterir",
+  "context": "TDE4.4: yazıyı dil ve anlatım bakımından gözden geçirme",
+  "sha256": "ee6ebb631a0cc9afe6b5737fa9e26f78eeefa8461cab5ecb82ae0a10cf396543",
+  "sourceIdentity": "original:v81:v81-card-tr-writing-02",
+  "contentKeys": [
+    "v81-card-tr-writing-02"
+  ],
+  "lessonId": 2677500654,
+  "lessonCourse": "Türkçe",
+  "lessonText": "İki nokta açıklama veya örnekten önce gelebilir; hitap sözünü virgül ayırır. Kişi adlarına gelen durum ekleri kesmeyle ayrılır.\n\n“Derya, listede iki başlık var: gözlem ve yorum.” İşaretler farklı görevler üstlenir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "İşaret, ilişkinin yerini gösterir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-writing-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "İşaret, ilişkinin yerini gösterir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-writing-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

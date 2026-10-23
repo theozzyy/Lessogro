@@ -1,0 +1,117 @@
+--- V80/AGENTS.md
++++ V81/AGENTS.md
+@@ -1,4 +1,23 @@
+ # Ortak akış okuma kuralı
++
++## V81 içerik ve öğrenme aşamaları
++
++- `tools/author-content-v81.py` özgün yazım kaydıdır; `tools/build-content-v81.py`
++  bu kayıtları, kart başına SVG'yi ve hak envanterini üretir. Üretici ağ/SQL
++  çağırmaz. Kaynaklar bilgi/dil doğrulaması içindir; soru veya medya alınmaz.
++- Türkçe ayrı kurstur; Edebiyat'ın eski kimlikleri veya sonuçları taşınmaz.
++  Yeni İngilizce düzeyleri açık etiketlidir. B2/C1 mevcut aynı düzey yoluna,
++  A1/A2/B1 ek grupları birbirinden bağımsız açık düzey yollarına bağlanır.
++  Sunucu kataloğu ve özel yol sınıflandırıcısı aynı eşleşmeyi taşımalıdır.
++  V81 SQL dosyası hazırlanmıştır; bu görevde canlıya uygulanmamıştır.
++- `learning-milestones-v81.js` yalnız mevcut doğrulanmış farklı başarıları
++  sayar. Beş soruda en az üç doğru gerekir; başarısız bitiriş erişim sağlar,
++  başarı rozeti sağlamaz. Tekrar, yeni makbuz veya aynı sorunun çözülmesi
++  farklı test sayısını artırmaz. Ünite rozeti tüm ünite derslerini gerektirir.
++- Eski dört rozetin koşulları, kayıt anahtarı ve tarihleri değişmez. Yeni
++  rozetler aynı hesap başına yerel kayıtta bir kez saklanır; yeni bulut rozet
++  senkronizasyonu veya puan/enerji/coin ödülü yoktur. Ayrıntılar mevcut
++  kompakt profil şeridinin “Tüm rozetler” görünümündedir.
+ 
+ ## V80 dekoratif hareket
+ 
+--- V80/index.html
++++ V81/index.html
+@@ -513,6 +513,8 @@
+     <script defer src="extra-facts-v73-tests.js"></script>
+     <script defer src="extra-facts-v74.js"></script>
+     <script defer src="extra-facts-v74-tests.js"></script>
++    <script defer src="extra-facts-v81.js"></script>
++    <script defer src="extra-facts-v81-tests.js"></script>
+     <script defer src="answer-metadata-v45.js"></script>
+     <script defer src="answer-policy.js"></script>
+     <script defer src="test-image-policy.js"></script>
+@@ -540,6 +542,7 @@
+     <script defer src="unique-media-v71.js"></script>
+     <script defer src="unique-media-v73.js"></script>
+     <script defer src="unique-media-v74.js"></script>
++    <script defer src="unique-media-v81.js"></script>
+     <script defer src="feed-diagrams.js"></script>
+     <script defer src="media-engine.js"></script>
+     <script defer src="photos.js"></script>
+@@ -553,6 +556,7 @@
+     <script defer src="league.js"></script>
+     <script defer src="cloze.js"></script>
+     <script defer src="account-history.js"></script>
++    <script defer src="learning-milestones-v81.js"></script>
+     <script defer src="profile-learning.js"></script>
+     <script defer src="course-search.js"></script>
+     <script defer src="owl-guide.js"></script>
+--- V80/learning-path.js
++++ V81/learning-path.js
+@@ -5,7 +5,7 @@
+     const bank = window.StudyBank;
+     if (!bank) return;
+     const courseCodes = {
+-        Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
++        Türkçe:'turkce', Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
+         Edebiyat:'edebiyat', Psikoloji:'psikoloji', Astronomi:'astronomi', Biyoloji:'biyoloji',
+         Sanat:'sanat', Felsefe:'felsefe', Fizik:'fizik', Kimya:'kimya', Matematik:'matematik',
+         Tıp:'tip', Müzik:'muzik', Mimari:'mimari', Teknoloji:'teknoloji', İngilizce:'english'
+@@ -181,6 +181,11 @@
+                 group.lessonTitles=poolsFor(group.facts).map(pool=>pool[0]?.lessonTitle);
+                 const advancedEnglish = course === 'İngilizce' && group.id.match(/^v74-(b2|c1)-u(0[1-9]|10)$/);
+                 if (advancedEnglish) group.progressionTrack = 'english-v74-' + advancedEnglish[1];
++                if (group.id.startsWith('v81-')) {
++                    const tracks=new Set(group.facts.map(f=>f.expansionUnit.progressionTrack || ''));
++                    if(tracks.size!==1)throw Error('V81_MIXED_PROGRESSION_TRACK');
++                    group.progressionTrack=[...tracks][0];
++                }
+                 units.push(makeUnit(course,group));
+             }
+             if (course === 'Matematik' && window.StudyMathCurriculum) {
+--- V80/profile-learning.js
++++ V81/profile-learning.js
+@@ -78,14 +78,16 @@
+         return {...src,solved:[...records.values()].reduce((sum,r)=>sum+Math.max(r.minimum,r.receipts.size),0),passed:passed.size,
+             completed:passed.size,passedIds:passed,currentStreak:current,verifiedStreak:count,uncertain};
+     }
+-    const definitions=[
++    const originalDefinitions=[
+         {id:'first-success',name:'İlk Başarı',icon:'star',goal:1,condition:'Bir 5 soruluk dersi en az 3 doğruyla geç.',unit:'farklı test'},
+         {id:'test-master',name:'Test Ustası',icon:'trophy',goal:10,condition:'10 farklı 5 soruluk testi en az 3 doğruyla geç.',unit:'farklı test'},
+         {id:'b2-explorer',name:'B2 Kaşifi',icon:'target',goal:5,condition:'İngilizce B2 etiketli 5 farklı 5 soruluk testi en az 3 doğruyla geç.',unit:'B2 testi'},
+         {id:'seven-days',name:'7 Gün Serisi',icon:'flame',goal:7,condition:`Mevcut günlük öğrenme hedefini art arda 7 yerel günde tamamla (günde ${STREAK_GOAL} farklı kart).`,unit:'gün'}
+     ];
++    const definitions=[...originalDefinitions,...(window.StudyLearningMilestones?.definitions || [])];
+     function badges(all,b2) {
+-        const stored=read(BADGES+all.id,{}), values=[all.passed,all.passed,b2.passed,all.verifiedStreak];let changed=false;
++        const stored=read(BADGES+all.id,{}), values=[all.passed,all.passed,b2.passed,all.verifiedStreak,
++            ...(window.StudyLearningMilestones?.definitions || []).map(def=>StudyLearningMilestones.value(def,all.passedIds,byId))];let changed=false;
+         const rows=definitions.map((definition,i)=>{
+             if(all.ready && values[i]>=definition.goal && !validDate(stored[definition.id]?.earnedAt)) {
+                 stored[definition.id]={earnedAt:new Date(now()).toISOString(),basis:'Condition verified from existing account/local records; badge first recorded on this device.'};changed=true;
+--- V80/sw.js
++++ V81/sw.js
+@@ -2,7 +2,7 @@
+    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
+    Müzik/görsel isteklerine DOKUNMAZ. */
+ 
+-const CACHE = 'derskaydir-v80-motion';
++const CACHE = 'derskaydir-v81-content';
+ // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
+ // PUBLIC_READING_ROUTES_BEGIN
+ const READING_PAGES = Object.freeze({
+@@ -193,6 +193,8 @@
+ SHELL.push('extra-facts-v57.js', 'licensed-media-v57.js', 'feed-reading.js', 'feed-reading.css', 'feed-diagrams.js', 'feed-diagrams.css', 'media-license-inventory-v57.json');
+ SHELL.push('feed-videos.js', 'feed-videos.css', 'assets/video-v57/inventory.json');
+ SHELL.push('study-motion.js', 'study-motion.css');
++SHELL.push(...["extra-facts-v81.js", "extra-facts-v81-tests.js", "unique-media-v81.js", "learning-milestones-v81.js", "media-license-inventory-v81.json", "information-source-review-v81.json", "gorsel-lisanslari-v81.html", "ORIGINAL-DIAGRAMS-V81.html", "assets/lessons-v81/v81-card-tr-reading-01.svg", "assets/lessons-v81/v81-card-tr-reading-02.svg", "assets/lessons-v81/v81-card-tr-paragraph-01.svg", "assets/lessons-v81/v81-card-tr-paragraph-02.svg", "assets/lessons-v81/v81-card-tr-words-01.svg", "assets/lessons-v81/v81-card-tr-words-02.svg", "assets/lessons-v81/v81-card-tr-sentences-01.svg", "assets/lessons-v81/v81-card-tr-sentences-02.svg", "assets/lessons-v81/v81-card-tr-writing-01.svg", "assets/lessons-v81/v81-card-tr-writing-02.svg", "assets/lessons-v81/v81-card-tr-grammar-01.svg", "assets/lessons-v81/v81-card-tr-grammar-02.svg", "assets/lessons-v81/v81-card-hi-method-01.svg", "assets/lessons-v81/v81-card-hi-method-02.svg", "assets/lessons-v81/v81-card-hi-writing-01.svg", "assets/lessons-v81/v81-card-hi-writing-02.svg", "assets/lessons-v81/v81-card-hi-turkic-01.svg", "assets/lessons-v81/v81-card-hi-turkic-02.svg", "assets/lessons-v81/v81-card-hi-timar-01.svg", "assets/lessons-v81/v81-card-hi-timar-02.svg", "assets/lessons-v81/v81-card-hi-reforms-01.svg", "assets/lessons-v81/v81-card-hi-reforms-02.svg", "assets/lessons-v81/v81-card-hi-independence-01.svg", "assets/lessons-v81/v81-card-hi-independence-02.svg", "assets/lessons-v81/v81-card-en-a1-routines-01.svg", "assets/lessons-v81/v81-card-en-a1-routines-02.svg", "assets/lessons-v81/v81-card-en-a2-quantities-01.svg", "assets/lessons-v81/v81-card-en-a2-quantities-02.svg", "assets/lessons-v81/v81-card-en-b1-experience-01.svg", "assets/lessons-v81/v81-card-en-b1-experience-02.svg", "assets/lessons-v81/v81-card-en-b2-deduction-01.svg", "assets/lessons-v81/v81-card-en-b2-deduction-02.svg", "assets/lessons-v81/v81-card-en-b2-indirect-01.svg", "assets/lessons-v81/v81-card-en-b2-indirect-02.svg", "assets/lessons-v81/v81-card-en-c1-ellipsis-01.svg", "assets/lessons-v81/v81-card-en-c1-ellipsis-02.svg", "assets/lessons-v81/v81-card-en-c1-participles-01.svg", "assets/lessons-v81/v81-card-en-c1-participles-02.svg"]);
++
+ SHELL.push('licensed-media-v58.js', 'gorsel-lisanslari-v58.html', 'media-license-inventory-v58.json');
+ SHELL.push('profile-frames.js', 'profile-frames.css');
+ SHELL.push('owl-guide.js', 'owl-guide.css');

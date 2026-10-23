@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-grammar-01",
+  "url": "assets/lessons-v81/v81-card-tr-grammar-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Görev, sorulduğu cümlede belirlenir",
+  "context": "TDE2.2 ve TDE4.4: dil yapısını anlam ve işlevle ilişkilendirme",
+  "sha256": "8d6d9c4e8521b78c131679977f033955af38b71deae572dd653713646c6077de",
+  "sourceIdentity": "original:v81:v81-card-tr-grammar-01",
+  "contentKeys": [
+    "v81-card-tr-grammar-01"
+  ],
+  "lessonId": 2080524620,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Bir sözcüğün cümledeki görevini tek başına biçiminden çıkarma.\n\n“Araştırmacı sonuçları dün açıkladı.” cümlesinde yüklem açıkladı; eylemi yapan araştırmacıdır. Dün, olayın ne zaman gerçekleştiğini belirtir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Görev, sorulduğu cümlede belirlenir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-grammar-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Görev, sorulduğu cümlede belirlenir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-grammar-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

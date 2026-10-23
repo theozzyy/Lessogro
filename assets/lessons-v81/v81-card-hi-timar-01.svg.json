@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-timar-01",
+  "url": "assets/lessons-v81/v81-card-hi-timar-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Toprak mı veriliyor, gelir mi?",
+  "context": "TAR.10.2.3: toprak ve ordu düzeni ilişkisini çözümleme",
+  "sha256": "1aa1a6aa235815f9372544b7af2b0c1b306a9895adf188f8063b8355033c31c3",
+  "sourceIdentity": "original:v81:v81-card-hi-timar-01",
+  "contentKeys": [
+    "v81-card-hi-timar-01"
+  ],
+  "lessonId": 2478044587,
+  "lessonCourse": "Tarih",
+  "lessonText": "Klasik timar düzeninde sipahiye belirli vergi gelirlerinden yararlanma hakkı hizmet karşılığında tahsis edilir. Bu, toprağın sınırsız özel mülk olarak verilmesiyle aynı değildir.\n\nGelirin kaynağı, toplama yetkisi ve hizmet yükümlülüğü ayrı incelenir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Toprak mı veriliyor, gelir mi?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-timar-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Toprak mı veriliyor, gelir mi? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-timar-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

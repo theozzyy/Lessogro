@@ -1,0 +1,40 @@
+{
+  "scope": "Local VM, real catalog and model; synthetic account records only, no database or remote calls.",
+  "oldFactsPreserved": 3398,
+  "oldLessonsPreserved": 669,
+  "newCards": 38,
+  "newQuestions": 95,
+  "newUnits": 19,
+  "newTests": 19,
+  "newBadges": 12,
+  "totalBadges": 16,
+  "oldAwardDatePreserved": true,
+  "awardReloadAndOwnerIsolation": true,
+  "repeatsDoNotIncreaseDistinctTests": true,
+  "failedTestsDoNotCountAsPass": true,
+  "cloudIgnoresLocalProof": true,
+  "allFiveQuestionPools": true,
+  "thresholdsAndOptionalFailureRetry": true,
+  "explicitEnglishLevels": true,
+  "mediaBindingsAndHashes": 38,
+  "courseCounts": [
+    {
+      "course": "Türkçe",
+      "cards": 12,
+      "tests": 6,
+      "questions": 30
+    },
+    {
+      "course": "Tarih",
+      "cards": 12,
+      "tests": 6,
+      "questions": 30
+    },
+    {
+      "course": "İngilizce",
+      "cards": 14,
+      "tests": 7,
+      "questions": 35
+    }
+  ]
+}

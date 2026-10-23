@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-timar-02",
+  "url": "assets/lessons-v81/v81-card-hi-timar-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Bir kurum birkaç işe bağlanır",
+  "context": "TAR.10.2.3: toprak ve ordu düzeni ilişkisini çözümleme",
+  "sha256": "f3e7a0bbde73e63da4bc52f45c44d11749fb9295fc0fe59455c2a76aece53cad",
+  "sourceIdentity": "original:v81:v81-card-hi-timar-02",
+  "contentKeys": [
+    "v81-card-hi-timar-02"
+  ],
+  "lessonId": 2494822206,
+  "lessonCourse": "Tarih",
+  "lessonText": "Timar sistemi taşra yönetimi, vergi düzeni ve atlı askerî hizmeti ilişkilendirir. Tahsis görev ve koşullara bağlıdır; modern tapulu satış veya otomatik miras gibi düşünülmez.\n\nBir kayıttaki gelir tahsisini incelerken hizmet karşılığını da ara.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Bir kurum birkaç işe bağlanır",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-timar-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Bir kurum birkaç işe bağlanır · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-timar-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

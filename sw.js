@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'derskaydir-v80-motion';
+const CACHE = 'derskaydir-v81-content';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -193,6 +193,8 @@ SHELL.push('extra-facts-v56.js', 'licensed-media-v56.js', 'gorsel-lisanslari.htm
 SHELL.push('extra-facts-v57.js', 'licensed-media-v57.js', 'feed-reading.js', 'feed-reading.css', 'feed-diagrams.js', 'feed-diagrams.css', 'media-license-inventory-v57.json');
 SHELL.push('feed-videos.js', 'feed-videos.css', 'assets/video-v57/inventory.json');
 SHELL.push('study-motion.js', 'study-motion.css');
+SHELL.push(...["extra-facts-v81.js", "extra-facts-v81-tests.js", "unique-media-v81.js", "learning-milestones-v81.js", "media-license-inventory-v81.json", "information-source-review-v81.json", "gorsel-lisanslari-v81.html", "ORIGINAL-DIAGRAMS-V81.html", "assets/lessons-v81/v81-card-tr-reading-01.svg", "assets/lessons-v81/v81-card-tr-reading-02.svg", "assets/lessons-v81/v81-card-tr-paragraph-01.svg", "assets/lessons-v81/v81-card-tr-paragraph-02.svg", "assets/lessons-v81/v81-card-tr-words-01.svg", "assets/lessons-v81/v81-card-tr-words-02.svg", "assets/lessons-v81/v81-card-tr-sentences-01.svg", "assets/lessons-v81/v81-card-tr-sentences-02.svg", "assets/lessons-v81/v81-card-tr-writing-01.svg", "assets/lessons-v81/v81-card-tr-writing-02.svg", "assets/lessons-v81/v81-card-tr-grammar-01.svg", "assets/lessons-v81/v81-card-tr-grammar-02.svg", "assets/lessons-v81/v81-card-hi-method-01.svg", "assets/lessons-v81/v81-card-hi-method-02.svg", "assets/lessons-v81/v81-card-hi-writing-01.svg", "assets/lessons-v81/v81-card-hi-writing-02.svg", "assets/lessons-v81/v81-card-hi-turkic-01.svg", "assets/lessons-v81/v81-card-hi-turkic-02.svg", "assets/lessons-v81/v81-card-hi-timar-01.svg", "assets/lessons-v81/v81-card-hi-timar-02.svg", "assets/lessons-v81/v81-card-hi-reforms-01.svg", "assets/lessons-v81/v81-card-hi-reforms-02.svg", "assets/lessons-v81/v81-card-hi-independence-01.svg", "assets/lessons-v81/v81-card-hi-independence-02.svg", "assets/lessons-v81/v81-card-en-a1-routines-01.svg", "assets/lessons-v81/v81-card-en-a1-routines-02.svg", "assets/lessons-v81/v81-card-en-a2-quantities-01.svg", "assets/lessons-v81/v81-card-en-a2-quantities-02.svg", "assets/lessons-v81/v81-card-en-b1-experience-01.svg", "assets/lessons-v81/v81-card-en-b1-experience-02.svg", "assets/lessons-v81/v81-card-en-b2-deduction-01.svg", "assets/lessons-v81/v81-card-en-b2-deduction-02.svg", "assets/lessons-v81/v81-card-en-b2-indirect-01.svg", "assets/lessons-v81/v81-card-en-b2-indirect-02.svg", "assets/lessons-v81/v81-card-en-c1-ellipsis-01.svg", "assets/lessons-v81/v81-card-en-c1-ellipsis-02.svg", "assets/lessons-v81/v81-card-en-c1-participles-01.svg", "assets/lessons-v81/v81-card-en-c1-participles-02.svg"]);
+
 SHELL.push('licensed-media-v58.js', 'gorsel-lisanslari-v58.html', 'media-license-inventory-v58.json');
 SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');

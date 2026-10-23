@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-reforms-02",
+  "url": "assets/lessons-v81/v81-card-hi-reforms-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Anayasa, meclis ve yeniden açılma",
+  "context": "TAR.11.2.2: siyasi ve idari değişimin etkilerini sorgulama",
+  "sha256": "499381c6d64c8426b074868d4cdf0674dcfda9b1868d88cd2fc5cedbb9606f87",
+  "sourceIdentity": "original:v81:v81-card-hi-reforms-02",
+  "contentKeys": [
+    "v81-card-hi-reforms-02"
+  ],
+  "lessonId": 3248617861,
+  "lessonCourse": "Tarih",
+  "lessonText": "1876’da Kanun-ı Esasi’nin ilanı ve meclisli yönetim deneyimi, 1908’de meşrutiyetin yeniden işlerlik kazanmasıyla aynı tarih değildir.\n\nBir reformu okurken belgenin ilanını, kurumun çalışmasını ve uygulamanın devamını ayrı izle.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Anayasa, meclis ve yeniden açılma",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-reforms-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Anayasa, meclis ve yeniden açılma · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-reforms-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

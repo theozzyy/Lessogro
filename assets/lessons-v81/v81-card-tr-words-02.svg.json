@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-words-02",
+  "url": "assets/lessons-v81/v81-card-tr-words-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Yakın anlam, her yerde eş anlam değildir",
+  "context": "TDE2.2: söz varlığını bağlamdan anlamlandırma",
+  "sha256": "5d3e55624d1b48b8355c80dab40b7014415f52f1e70da92d7abdfb6991ded166",
+  "sourceIdentity": "original:v81:v81-card-tr-words-02",
+  "contentKeys": [
+    "v81-card-tr-words-02"
+  ],
+  "lessonId": 1305546757,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Yakın anlamlı sözcükler her cümlede birbirinin yerine geçmez. Sözcük değişince ton, kapsam veya deyimsel anlam değişebilir.\n\n“Sözünü tartarak konuştu.” cümlesinde tartmak, terazi kullanmak değil söyleyeceğini düşünerek seçmektir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Yakın anlam, her yerde eş anlam değildir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-words-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Yakın anlam, her yerde eş anlam değildir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-words-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

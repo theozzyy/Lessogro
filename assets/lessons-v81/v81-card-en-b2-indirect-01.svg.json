@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-b2-indirect-01",
+  "url": "assets/lessons-v81/v81-card-en-b2-indirect-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Kibar başlangıç dizilişi de değiştirir",
+  "context": "Daha resmî bilgi isteğinde gömülü soru dizilişini ve uygun tonu kullanma",
+  "sha256": "b0732c8d4e07373e8bb6b96ab3d82f530c4946620440d070beaa1e778d1d59b8",
+  "sourceIdentity": "original:v81:v81-card-en-b2-indirect-01",
+  "contentKeys": [
+    "v81-card-en-b2-indirect-01"
+  ],
+  "lessonId": 472850787,
+  "lessonCourse": "İngilizce",
+  "lessonText": "B2 · Could you tell me gibi bir başlangıçtan sonra gömülü bölüm bildirme dizilişi taşır: özne, ardından fiil.\n\nCould you tell me where the replacement parts are stored?\nYedek parçaların nerede tutulduğunu söyleyebilir misiniz? Are the parts sırası burada kullanılmaz.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Kibar başlangıç dizilişi de değiştirir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-b2-indirect-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Kibar başlangıç dizilişi de değiştirir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-b2-indirect-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

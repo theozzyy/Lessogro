@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-reading-02",
+  "url": "assets/lessons-v81/v81-card-tr-reading-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Bir sözcük iddianın sınırını çizer",
+  "context": "TDE2.2: açık bilgi ile gerekçeli çıkarımı ayırma",
+  "sha256": "eb13297c10ba2ea36c65cdcf13df06b878d71296bd25750fd4e6ed51d3b5ec66",
+  "sourceIdentity": "original:v81:v81-card-tr-reading-02",
+  "contentKeys": [
+    "v81-card-tr-reading-02"
+  ],
+  "lessonId": 1286961438,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Bazı, tümü ve yalnız sözcükleri yargının kapsamını değiştirir. Ana düşünceyi seçerken örneğin ayrıntısına değil metnin taşıdığı ortak yargıya bak.\n\n“Bazı okurlar not alıyor.” cümlesi bütün okurların not aldığını kanıtlamaz.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Bir sözcük iddianın sınırını çizer",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-reading-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Bir sözcük iddianın sınırını çizer · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-reading-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

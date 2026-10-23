@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-sentences-02",
+  "url": "assets/lessons-v81/v81-card-tr-sentences-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Ancak sözcüğü sınır koyabilir",
+  "context": "TDE2.2: cümleler arası anlam ilişkisini çözümleme",
+  "sha256": "85e46b895a99957fcc5750ba89a54a2a0223466c20cbe8454bde857adbbf3916",
+  "sourceIdentity": "original:v81:v81-card-tr-sentences-02",
+  "contentKeys": [
+    "v81-card-tr-sentences-02"
+  ],
+  "lessonId": 205970592,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Bir sonucun belirli koşula bağlanması, koşulun gerçekten gerçekleştiğini söylemez.\n\n“Başvuru ancak imzalanırsa işleme alınır.” İmza gerekli koşuldur; bu cümle, başka bir koşul bulunmadığını tek başına belirtmez.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Ancak sözcüğü sınır koyabilir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-sentences-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Ancak sözcüğü sınır koyabilir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-sentences-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

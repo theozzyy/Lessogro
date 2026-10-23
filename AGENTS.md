@@ -1,5 +1,24 @@
 # Ortak akış okuma kuralı
 
+## V81 içerik ve öğrenme aşamaları
+
+- `tools/author-content-v81.py` özgün yazım kaydıdır; `tools/build-content-v81.py`
+  bu kayıtları, kart başına SVG'yi ve hak envanterini üretir. Üretici ağ/SQL
+  çağırmaz. Kaynaklar bilgi/dil doğrulaması içindir; soru veya medya alınmaz.
+- Türkçe ayrı kurstur; Edebiyat'ın eski kimlikleri veya sonuçları taşınmaz.
+  Yeni İngilizce düzeyleri açık etiketlidir. B2/C1 mevcut aynı düzey yoluna,
+  A1/A2/B1 ek grupları birbirinden bağımsız açık düzey yollarına bağlanır.
+  Sunucu kataloğu ve özel yol sınıflandırıcısı aynı eşleşmeyi taşımalıdır.
+  V81 SQL dosyası hazırlanmıştır; bu görevde canlıya uygulanmamıştır.
+- `learning-milestones-v81.js` yalnız mevcut doğrulanmış farklı başarıları
+  sayar. Beş soruda en az üç doğru gerekir; başarısız bitiriş erişim sağlar,
+  başarı rozeti sağlamaz. Tekrar, yeni makbuz veya aynı sorunun çözülmesi
+  farklı test sayısını artırmaz. Ünite rozeti tüm ünite derslerini gerektirir.
+- Eski dört rozetin koşulları, kayıt anahtarı ve tarihleri değişmez. Yeni
+  rozetler aynı hesap başına yerel kayıtta bir kez saklanır; yeni bulut rozet
+  senkronizasyonu veya puan/enerji/coin ödülü yoktur. Ayrıntılar mevcut
+  kompakt profil şeridinin “Tüm rozetler” görünümündedir.
+
 ## V80 dekoratif hareket
 
 - Lig/akış hareketi yalnız `study-motion.js/css` sunum katmanıdır. Gerçek lig

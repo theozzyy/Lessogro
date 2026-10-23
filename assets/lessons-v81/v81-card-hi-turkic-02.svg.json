@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-turkic-02",
+  "url": "assets/lessons-v81/v81-card-hi-turkic-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Aynı dönem, farklı anlatıcılar",
+  "context": "Türk tarihindeki yazılı kaynakları dönem ve bakış açısıyla değerlendirme",
+  "sha256": "60300e47632269dd3307dd2f7b651788b46ea398e180dbac8fd1da68e15f7ad9",
+  "sourceIdentity": "original:v81:v81-card-hi-turkic-02",
+  "contentKeys": [
+    "v81-card-hi-turkic-02"
+  ],
+  "lessonId": 827795469,
+  "lessonCourse": "Tarih",
+  "lessonText": "Tonyukuk yazıtında devlet adamının mücadelelerdeki rolü öne çıkar. Kül Tigin yazıtı 732, Bilge Kağan yazıtı 735 yılıyla ilişkilendirilir.\n\nYakın dönemli iki metin, farklı kişileri ve amaçları öne çıkarabilir; ortak olaylar karşılaştırılarak okunur.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Aynı dönem, farklı anlatıcılar",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-turkic-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Aynı dönem, farklı anlatıcılar · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-turkic-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-grammar-02",
+  "url": "assets/lessons-v81/v81-card-tr-grammar-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Fiilimsi yargıya nasıl bağlanır?",
+  "context": "TDE2.2 ve TDE4.4: dil yapısını anlam ve işlevle ilişkilendirme",
+  "sha256": "613b72037162a94dcd2108f275d77f52314049b942e39b71c468d0c0394b5383",
+  "sourceIdentity": "original:v81:v81-card-tr-grammar-02",
+  "contentKeys": [
+    "v81-card-tr-grammar-02"
+  ],
+  "lessonId": 2130857477,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Fiilimsiler eylem anlamı taşısa da çekimli yüklem olmak zorunda değildir.\n\n“Notları düzenleyen öğrenci çıktı.” cümlesinde düzenleyen, öğrenciyi niteler; ana yargı çıktı yüklemindedir. Kalıcı adlaşmış sözcüklerle her eki aynı sayma.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Fiilimsi yargıya nasıl bağlanır?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-grammar-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Fiilimsi yargıya nasıl bağlanır? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-grammar-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

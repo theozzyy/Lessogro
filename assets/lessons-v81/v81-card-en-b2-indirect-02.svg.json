@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-b2-indirect-02",
+  "url": "assets/lessons-v81/v81-card-en-b2-indirect-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Evet/hayır sorusunu nasıl gömersin?",
+  "context": "Daha resmî bilgi isteğinde gömülü soru dizilişini ve uygun tonu kullanma",
+  "sha256": "bb766e985248c7ede38fbc511bf01cc429ead09d91bfde0d00074281a64642dc",
+  "sourceIdentity": "original:v81:v81-card-en-b2-indirect-02",
+  "contentKeys": [
+    "v81-card-en-b2-indirect-02"
+  ],
+  "lessonId": 489628406,
+  "lessonCourse": "İngilizce",
+  "lessonText": "B2 · Evet/hayır türündeki bilgiyi gömerken if veya whether kullanılabilir. Gömülü bölümde do/does ile ikinci bir soru devriği kurulmaz.\n\nDo you know whether the fee includes delivery?\nÜcrete teslimatın dahil olup olmadığını biliyor musunuz?",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Evet/hayır sorusunu nasıl gömersin?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-b2-indirect-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Evet/hayır sorusunu nasıl gömersin? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-b2-indirect-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

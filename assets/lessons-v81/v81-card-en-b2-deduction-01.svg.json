@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-b2-deduction-01",
+  "url": "assets/lessons-v81/v81-card-en-b2-deduction-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Must her zaman zorunluluk değildir",
+  "context": "Kanıta göre çıkarımın gücünü ayırt etme; gereklilikle karıştırmama",
+  "sha256": "22fcb2a692bc496b6227cfb2e1e91a3cedc1aed6b412c7219c57121196d365fd",
+  "sourceIdentity": "original:v81:v81-card-en-b2-deduction-01",
+  "contentKeys": [
+    "v81-card-en-b2-deduction-01"
+  ],
+  "lessonId": 2743650430,
+  "lessonCourse": "İngilizce",
+  "lessonText": "B2 · Must, kanıta dayalı güçlü bir çıkarım da kurabilir. Might/could daha açık bir olasılık bırakır; can’t güçlü imkânsızlık çıkarımı yapar.\n\nThe floor is wet; the window might be open.\nBu bir olasılıktır, tek açıklamanın kanıtı değil.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Must her zaman zorunluluk değildir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-b2-deduction-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Must her zaman zorunluluk değildir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-b2-deduction-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

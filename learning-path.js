@@ -5,7 +5,7 @@
     const bank = window.StudyBank;
     if (!bank) return;
     const courseCodes = {
-        Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
+        Türkçe:'turkce', Tarih:'tarih', Coğrafya:'cografya', Vatandaşlık:'vatandaslik', Müzecilik:'muzecilik',
         Edebiyat:'edebiyat', Psikoloji:'psikoloji', Astronomi:'astronomi', Biyoloji:'biyoloji',
         Sanat:'sanat', Felsefe:'felsefe', Fizik:'fizik', Kimya:'kimya', Matematik:'matematik',
         Tıp:'tip', Müzik:'muzik', Mimari:'mimari', Teknoloji:'teknoloji', İngilizce:'english'
@@ -181,6 +181,11 @@
                 group.lessonTitles=poolsFor(group.facts).map(pool=>pool[0]?.lessonTitle);
                 const advancedEnglish = course === 'İngilizce' && group.id.match(/^v74-(b2|c1)-u(0[1-9]|10)$/);
                 if (advancedEnglish) group.progressionTrack = 'english-v74-' + advancedEnglish[1];
+                if (group.id.startsWith('v81-')) {
+                    const tracks=new Set(group.facts.map(f=>f.expansionUnit.progressionTrack || ''));
+                    if(tracks.size!==1)throw Error('V81_MIXED_PROGRESSION_TRACK');
+                    group.progressionTrack=[...tracks][0];
+                }
                 units.push(makeUnit(course,group));
             }
             if (course === 'Matematik' && window.StudyMathCurriculum) {

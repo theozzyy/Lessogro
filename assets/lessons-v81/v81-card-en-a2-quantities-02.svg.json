@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-a2-quantities-02",
+  "url": "assets/lessons-v81/v81-card-en-a2-quantities-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Listeyi yalnız kelime kelime okuma",
+  "context": "Somut ihtiyaç listesindeki miktar ve eksik bilgiyi ayırt etme",
+  "sha256": "45ea07bd32dbceed4558b84fee8f1a3a28d834ecdb5e0a4606b6ce05311d5618",
+  "sourceIdentity": "original:v81:v81-card-en-a2-quantities-02",
+  "contentKeys": [
+    "v81-card-en-a2-quantities-02"
+  ],
+  "lessonId": 1960742216,
+  "lessonCourse": "İngilizce",
+  "lessonText": "A2 · Bir ihtiyaç notunda kalan miktarı ve istenen eylemi birlikte oku. Some olumlu cümlelerde; any birçok soru ve olumsuz cümlede kullanılır.\n\nWe have some cups, but we don’t have any tea.\nBardak var; çay yok. Eksik olanı notun tamamı belirler.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Listeyi yalnız kelime kelime okuma",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-a2-quantities-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Listeyi yalnız kelime kelime okuma · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-a2-quantities-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}
