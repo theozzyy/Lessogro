@@ -1,0 +1,40 @@
+{
+  "same_files": 4624,
+  "modified": [
+    "AGENTS.md",
+    "app.js",
+    "index.html",
+    "league.js",
+    "sw.js",
+    "tools/feed-reading-fixture.cjs"
+  ],
+  "deleted": [],
+  "protected_files_unchanged": 3745,
+  "no_backend_content_score_media_or_license_changes": true,
+  "line_diff": {
+    "AGENTS.md": {
+      "added": 11,
+      "removed": 0
+    },
+    "app.js": {
+      "added": 1,
+      "removed": 0
+    },
+    "index.html": {
+      "added": 2,
+      "removed": 0
+    },
+    "league.js": {
+      "added": 8,
+      "removed": 4
+    },
+    "sw.js": {
+      "added": 2,
+      "removed": 1
+    },
+    "tools/feed-reading-fixture.cjs": {
+      "added": 1,
+      "removed": 1
+    }
+  }
+}

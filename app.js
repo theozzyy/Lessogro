@@ -980,6 +980,7 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
 
     window.LessogroSafety?.mount(reel,note);
     targetContainer.appendChild(reel);
+    window.StudyMotion?.mountFeed(reel,note);
     if (!isModal) reelObserver.observe(reel);
     if (!isModal && targetContainer === reelsContainer) window.StudyFeedAds?.afterOrganic(reel, note);
 }

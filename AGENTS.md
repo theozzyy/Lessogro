@@ -1,5 +1,16 @@
 # Ortak akış okuma kuralı
 
+## V80 dekoratif hareket
+
+- Lig/akış hareketi yalnız `study-motion.js/css` sunum katmanıdır. Gerçek lig
+  sırası, dönem, puan, ödül, kullanıcı kimliği ve içerik kaydı bu katmandan yazılmaz.
+- Podyum yalnız gerçek ilk üç sırayı gösterir; alt sabit “Senin sıran” satırı eklenmez.
+- Akış dekorasyonu yalnız kayıtlı özgün SVG sunumunun arkasındadır. Fotoğraf,
+  video veya bilimsel şekil/etiket/yön/ölçek canlandırma için değiştirilmez.
+- Görünmeyen kart/podyum, gizli sekme, hareketi azalt ve veri tasarrufu koşullarında
+  dekoratif hareket durur. Ses efektleri tercihi görsel hareket anahtarı değildir.
+- Okuma bileşeni, kart yüksekliği, snap, kaydırma ve sağ aksiyon sütunu korunur.
+
 ## V79 test erişimi ve puan tavanı
 
 - Güncel kullanıcı kararı: başarısız testin tekrarı isteğe bağlıdır. Bitirilmiş
