@@ -1,0 +1,977 @@
+{
+  "version": 81,
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v81-content",
+  "baseSha": "a55847e46f9f45f8cd96c693428201a1d1e21594",
+  "baseTree": "b91707702c184fbdb19bc1498aa3f1f47888b4c8",
+  "sourceFiles": [
+    {
+      "path": "AGENTS.md",
+      "file": "payload-000.txt",
+      "bytes": 8048,
+      "gitSha": "a0ebeb5a33b410c23e6176f58bc2d02d5b08624d",
+      "sha256": "248caa6cbc9f352b217daf84d250606bdd9377becc11740e3870dfb624127cc2",
+      "kind": "modified",
+      "baseGitSha": "5c3931483eb546f543492eebe350c9391094a61e"
+    },
+    {
+      "path": "ICERIK-ROZET-V81.md",
+      "file": "payload-001.txt",
+      "bytes": 16577,
+      "gitSha": "7ac7650c5ab484e5431a1550de9e525273c9560a",
+      "sha256": "3e17eebfaa60b9ca9af45fbd8aeaa69e656cf8b742eb19e7c9ddf4deb01ed63f",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V81.html",
+      "file": "payload-002.txt",
+      "bytes": 894,
+      "gitSha": "410b1737f076d58059c5006038952de887e55ac3",
+      "sha256": "93e4635eada9f3243fe3b5a396e73f72d88f6bef7951706e85c3ec777611f2da",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "V81-SQL-INCELEME.md",
+      "file": "payload-003.txt",
+      "bytes": 860,
+      "gitSha": "98997841e17af228f368e138d539c12d0c78fff8",
+      "sha256": "63755d9d5322786bed19a06e46e68e3779e02b98777386f21af361a0cc70a600",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a1-routines-01.svg",
+      "file": "payload-004.txt",
+      "bytes": 1482,
+      "gitSha": "470c24ee6cb0a442e03893f4c16ca6a271aedbfa",
+      "sha256": "5ee3b2322fe3d022b9d308a53c8007b41f461eb99b02c3346007133b7f548ee3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a1-routines-01.svg.json",
+      "file": "payload-005.txt",
+      "bytes": 1764,
+      "gitSha": "079a1258f349a89a8b445f6c7968cc1d98e78485",
+      "sha256": "5ba52880743d3e1bc34f8476ee675f0f898490043ff1fb62fc34c363710830e3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a1-routines-02.svg",
+      "file": "payload-006.txt",
+      "bytes": 1441,
+      "gitSha": "b4e94a45f78cb95d96dcc15de98b02dcecfcb5b3",
+      "sha256": "9ba918a4e8e078d4697d776853eb9adaae7e5802511f6efa14af8c999a1b3029",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a1-routines-02.svg.json",
+      "file": "payload-007.txt",
+      "bytes": 1797,
+      "gitSha": "be3de93fec0cd1a41ecf58c2dc5a6b0493864c8d",
+      "sha256": "39b63db1d259538975346cfaddc5a9d330f9f09fbc755d66bbc4f21322b45dd8",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a2-quantities-01.svg",
+      "file": "payload-008.txt",
+      "bytes": 1604,
+      "gitSha": "ded4e60f29c74132814ba848764fe5d4bb213789",
+      "sha256": "45bc17508ea8b569635e0903806f62a288488bed791f0fcc33662942dd17cd78",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a2-quantities-01.svg.json",
+      "file": "payload-009.txt",
+      "bytes": 1790,
+      "gitSha": "75ea91466d8767e3e830fa216f83d853b70b46d8",
+      "sha256": "7fe0df6a9d46adbafb47451c5d272db0dcf81f78d118a2cfd0103bd448588e6b",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a2-quantities-02.svg",
+      "file": "payload-010.txt",
+      "bytes": 1449,
+      "gitSha": "d059cb036725913bb81177d243c64e60f452e660",
+      "sha256": "45ea07bd32dbceed4558b84fee8f1a3a28d834ecdb5e0a4606b6ce05311d5618",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-a2-quantities-02.svg.json",
+      "file": "payload-011.txt",
+      "bytes": 1820,
+      "gitSha": "49fc3b5f645d75101965981a0a5f38721f1f5912",
+      "sha256": "54eadce9956a15ea20e1382d1ef2e564300ed36a78e380dadca89d6781a313ea",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b1-experience-01.svg",
+      "file": "payload-012.txt",
+      "bytes": 1621,
+      "gitSha": "2e52b98c3d17b9e24adb29c97159c25a41dedeba",
+      "sha256": "7e5a0a7929c1c080b739422c58f58c835f5141753284970689f5bd0d5e4adc73",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b1-experience-01.svg.json",
+      "file": "payload-013.txt",
+      "bytes": 1842,
+      "gitSha": "16faec2add3bce757b53bc5afd1fbd37b4f5a3a2",
+      "sha256": "ed4122aa490d0036b57270e69531dc1886dfd14ebe0a6967e71fa8d3fa591e24",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b1-experience-02.svg",
+      "file": "payload-014.txt",
+      "bytes": 1697,
+      "gitSha": "75310b77d5567b83257999474f4f9a6e48d1afe7",
+      "sha256": "4164525e7231385887494d209eef5b5b500eaaa993dadd93dbeabb65bd5b5141",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b1-experience-02.svg.json",
+      "file": "payload-015.txt",
+      "bytes": 1841,
+      "gitSha": "3cd35f1839218b5b437ad232f7d736a85901aa55",
+      "sha256": "34518a1971b822e5bfb4e8351861bc6b4b405c409bf3489fc606b6347ec05b1d",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-deduction-01.svg",
+      "file": "payload-016.txt",
+      "bytes": 1695,
+      "gitSha": "d2fd1ac8b414738a350d338a2457e01a755851ea",
+      "sha256": "22fcb2a692bc496b6227cfb2e1e91a3cedc1aed6b412c7219c57121196d365fd",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-deduction-01.svg.json",
+      "file": "payload-017.txt",
+      "bytes": 1844,
+      "gitSha": "b17dab2134afddf47ae587f9548b99f919b09741",
+      "sha256": "cd7a3cf9460b6c87c72ffc1c64d37b7baf8859f0d46b61460a36ecdc4187f178",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-deduction-02.svg",
+      "file": "payload-018.txt",
+      "bytes": 1705,
+      "gitSha": "9d2f03434f37be91f1eab2b27e4be011227d36b4",
+      "sha256": "79a9f4b7c8529f4856c4fbc58000ead6cf3a0b3c4ea2f0bf8ebe4a8d05313438",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-deduction-02.svg.json",
+      "file": "payload-019.txt",
+      "bytes": 1862,
+      "gitSha": "5b11eff0cf15c46f8856894cc775b0f749e9f1ca",
+      "sha256": "e90426d251b5b88929a8deed1bb02a04dd76878f1629f3d5c231adfee0c47e93",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-indirect-01.svg",
+      "file": "payload-020.txt",
+      "bytes": 1910,
+      "gitSha": "eacdd43dad2266612bf6f44f82fb3e5e06e759ef",
+      "sha256": "b0732c8d4e07373e8bb6b96ab3d82f530c4946620440d070beaa1e778d1d59b8",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-indirect-01.svg.json",
+      "file": "payload-021.txt",
+      "bytes": 1880,
+      "gitSha": "3ba738ea69977b599738e65845b20c5678893997",
+      "sha256": "79e7aca06e703095c57a2e1375e78b6f06b7d09a3291e20b6fece6499480a6a2",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-indirect-02.svg",
+      "file": "payload-022.txt",
+      "bytes": 1467,
+      "gitSha": "33580d60761c9d3adf8cfb77728ef13a63f7efb9",
+      "sha256": "bb766e985248c7ede38fbc511bf01cc429ead09d91bfde0d00074281a64642dc",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-b2-indirect-02.svg.json",
+      "file": "payload-023.txt",
+      "bytes": 1832,
+      "gitSha": "f7aec8305f1aa65b1fd05308af8b30da91d1243b",
+      "sha256": "29cb571aa833b0bd08f20c9ad2660a60858b4cbd36108f772aec4c8e8bded12d",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-ellipsis-01.svg",
+      "file": "payload-024.txt",
+      "bytes": 1435,
+      "gitSha": "613d80fb507bb674acfd48caf06377818c40de34",
+      "sha256": "486e6fbad62120be2cd31a97e99825c41a64441a4e565615dbee226497c6eb7c",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-ellipsis-01.svg.json",
+      "file": "payload-025.txt",
+      "bytes": 1862,
+      "gitSha": "e49221396123cbd6f4d1d3892229bb9e736a94a7",
+      "sha256": "3844c12d5ccbbc839cefaf4427188545a38abb35343e85450fc4314ec25d26dd",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-ellipsis-02.svg",
+      "file": "payload-026.txt",
+      "bytes": 1901,
+      "gitSha": "4b1120d84628a4e7eb9ae1bf5fc9307f3cd6c3ef",
+      "sha256": "dfe823d062af2967489dc76915a5bb0fe6a809c556e538fb28091360d0b3bccc",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-ellipsis-02.svg.json",
+      "file": "payload-027.txt",
+      "bytes": 1847,
+      "gitSha": "8b0223ed084515bc5cc8bfa2121ae49d0155acf7",
+      "sha256": "af4cbf7298ecd029f4476cd8fc18b46e16fa5dd52f6ab005233c02e4661ae22a",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-participles-01.svg",
+      "file": "payload-028.txt",
+      "bytes": 1603,
+      "gitSha": "3c524c7e844123c87e685e2f7eb36be1a86e5247",
+      "sha256": "99b7b22f00066116d514ea0817d29ba2f29a6c41f63b7aea504920dbbec6661e",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-participles-01.svg.json",
+      "file": "payload-029.txt",
+      "bytes": 1855,
+      "gitSha": "46f8a1acafcefb01f354d61ce9d684e5f56f2183",
+      "sha256": "a2372d448c1828b78d034e2fa07012a0ae83621b5d5ad0ab2b1a816c33f598d7",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-participles-02.svg",
+      "file": "payload-030.txt",
+      "bytes": 1471,
+      "gitSha": "99b50b529c46dd5d1ed25ef016c9715030ca4cec",
+      "sha256": "c4273b8db8683d546414a6bec784a47f8dcf7e3875646f9212f941bce0675c1d",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-en-c1-participles-02.svg.json",
+      "file": "payload-031.txt",
+      "bytes": 1906,
+      "gitSha": "bcfb7d4d1b01385647038895054f569fc2b825b7",
+      "sha256": "120a7471da54e74948e076bf16ebf59ccbcc9076b3be23ecd2c9b15657be1ee6",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-independence-01.svg",
+      "file": "payload-032.txt",
+      "bytes": 2099,
+      "gitSha": "842636e5358ab47a87a9829b67fa61150055f640",
+      "sha256": "f84bdedcd33dd2a01fa1db9870aaffd3df24e6b3846889eb660117891cc7e312",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-independence-01.svg.json",
+      "file": "payload-033.txt",
+      "bytes": 1884,
+      "gitSha": "4e4818aa86bf9aaa37b2457641e1259fa3f54083",
+      "sha256": "461d2552e8b96d301554902c737b38453f348538eb1ccd35663ab200eea5a586",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-independence-02.svg",
+      "file": "payload-034.txt",
+      "bytes": 1561,
+      "gitSha": "273f0de4e593157361243df8c627e0fb0ac0b60d",
+      "sha256": "4cc716b5446ff4dbb57643543e6ed476d5aa64fa2fb5960db73a3c03503fd065",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-independence-02.svg.json",
+      "file": "payload-035.txt",
+      "bytes": 1866,
+      "gitSha": "b7ed661a363cfe272b8a2caa826c4d0439915673",
+      "sha256": "64c8d6e06bd23033deaf9b11a6cbc61b6311aac8eac347db876ef022cb45b2f1",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-method-01.svg",
+      "file": "payload-036.txt",
+      "bytes": 1890,
+      "gitSha": "db05c71e50bdba530b964bd61b83ded02f3ffe2c",
+      "sha256": "8099360ef023ed9addc6fd6e38295fdbb60c0a8cd7c26446d16dac39a77cdecc",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-method-01.svg.json",
+      "file": "payload-037.txt",
+      "bytes": 1788,
+      "gitSha": "298313617e774af92c382219fbfd54707a4d8b3f",
+      "sha256": "e92000e6c40437ddb12992984d7f4cc74b53881403ecbef447b893efd24ae2ff",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-method-02.svg",
+      "file": "payload-038.txt",
+      "bytes": 1710,
+      "gitSha": "1a1d4fed8204abc7bab9bbc956856420dd69155f",
+      "sha256": "e8511db05204bf91bfe035cdb1f0d2c3730f0d732a2a8bc43ce35b294730c1be",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-method-02.svg.json",
+      "file": "payload-039.txt",
+      "bytes": 1757,
+      "gitSha": "ce3a3127673c58fae30ed569a61d90edb63219c4",
+      "sha256": "2b4e7670043e20794867e6fb63639345e4788b755256fef0e2c5ba0cd5c913fa",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-reforms-01.svg",
+      "file": "payload-040.txt",
+      "bytes": 1730,
+      "gitSha": "a39b440b0b3a1403e482086548097495616335e4",
+      "sha256": "f2d82ff7beedf0c13b3ede3fe00442d47bcacf656d5a4d4fa3b65270ef6b71cc",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-reforms-01.svg.json",
+      "file": "payload-041.txt",
+      "bytes": 1817,
+      "gitSha": "2b78bacacb6cf9cf35e89c8c42b26785d7ce36fa",
+      "sha256": "55762c19bffb3711baa94eca48591dc520c105ffa60d98e0d5a286ea0aaf48e5",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-reforms-02.svg",
+      "file": "payload-042.txt",
+      "bytes": 1627,
+      "gitSha": "831f2734eca51efbedaf41a5e340e63391575403",
+      "sha256": "499381c6d64c8426b074868d4cdf0674dcfda9b1868d88cd2fc5cedbb9606f87",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-reforms-02.svg.json",
+      "file": "payload-043.txt",
+      "bytes": 1770,
+      "gitSha": "11b4bdae786341887388b159e62cf4eb58552f69",
+      "sha256": "80b662b5ec26c1715465d0e4b8b93ccaa528e79de95f1ec96ebb33923c0f9bb3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-timar-01.svg",
+      "file": "payload-044.txt",
+      "bytes": 1465,
+      "gitSha": "94a9858554cbf350b44921001b538d1ee1c96a90",
+      "sha256": "1aa1a6aa235815f9372544b7af2b0c1b306a9895adf188f8063b8355033c31c3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-timar-01.svg.json",
+      "file": "payload-045.txt",
+      "bytes": 1768,
+      "gitSha": "3d794e84f4af8bd26c5fa08f2dead0145e199532",
+      "sha256": "7ae93665eb63ac364ce2b142795d1b6a7262cc53402b4928998112314153159c",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-timar-02.svg",
+      "file": "payload-046.txt",
+      "bytes": 2270,
+      "gitSha": "c48fe5f6003fe1d2cb51301a8147ecb886a4e4c0",
+      "sha256": "f3e7a0bbde73e63da4bc52f45c44d11749fb9295fc0fe59455c2a76aece53cad",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-timar-02.svg.json",
+      "file": "payload-047.txt",
+      "bytes": 1766,
+      "gitSha": "d6f6fd1ca3d8b2e081d10e444d8d569268cd4278",
+      "sha256": "dcb427deb4791b8d1d5167786ee45363fb09cd013e676f8f37a0830643a0ba90",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-turkic-01.svg",
+      "file": "payload-048.txt",
+      "bytes": 1480,
+      "gitSha": "4b695b2a887d38b50ef119fe9fe6d3301beee403",
+      "sha256": "c7253a8eb6456ba82923b14e96a6449720d2c43220c36baa8581dac260b142fc",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-turkic-01.svg.json",
+      "file": "payload-049.txt",
+      "bytes": 1839,
+      "gitSha": "5a5895e0566102b0949661afce4eb28a9b47e5ba",
+      "sha256": "b5141c40f300d01790859d047d1e3002dc8d7b2f1041bff0673ffc27ad3bfcbf",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-turkic-02.svg",
+      "file": "payload-050.txt",
+      "bytes": 1815,
+      "gitSha": "acb2360da7368860120ca1f34d6b167b24098239",
+      "sha256": "60300e47632269dd3307dd2f7b651788b46ea398e180dbac8fd1da68e15f7ad9",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-turkic-02.svg.json",
+      "file": "payload-051.txt",
+      "bytes": 1814,
+      "gitSha": "50e1c13f23b55b08b0ae0b8e86e3d0b53be9b1cf",
+      "sha256": "36611e98b5a888786f53aac2e105800fc72353f793a5d38441d719d7d4ef22dd",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-writing-01.svg",
+      "file": "payload-052.txt",
+      "bytes": 1441,
+      "gitSha": "0dbf8641d439d3c0fe4df40c8005440b19a175d2",
+      "sha256": "8bf263fb132d99c340754855fb62179557b9b1b85aa5c8ce977b7f520b57ff26",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-writing-01.svg.json",
+      "file": "payload-053.txt",
+      "bytes": 1827,
+      "gitSha": "c5def6bc859dc2273a9ba851f1a3f73da1468150",
+      "sha256": "886d90c8a249b3001873cbc6b4e4a754ac3b9cc45ca094ed7f08062a86d9f566",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-writing-02.svg",
+      "file": "payload-054.txt",
+      "bytes": 2149,
+      "gitSha": "18d6309fb7102b51913cd968f428431eefd9abfc",
+      "sha256": "901765e669076dfb017c9ec10ff3a4c14f8674cdfdde1cf0496dcee4d96feec6",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-hi-writing-02.svg.json",
+      "file": "payload-055.txt",
+      "bytes": 1816,
+      "gitSha": "7e13adc9c46edebaa1d7645729d529b9d93ff330",
+      "sha256": "2d2e66858565464e72fb216937cded630f02f493c64dc34d26bbcbe9c9264fa6",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-grammar-01.svg",
+      "file": "payload-056.txt",
+      "bytes": 1921,
+      "gitSha": "bbe544b7756d2a91db00891fa24274b021de99f2",
+      "sha256": "8d6d9c4e8521b78c131679977f033955af38b71deae572dd653713646c6077de",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-grammar-01.svg.json",
+      "file": "payload-057.txt",
+      "bytes": 1780,
+      "gitSha": "42fe806b26749fe6fb277375842be0a5fea616d5",
+      "sha256": "c83822f0cbc2e0dc297e70a1b1e378b79bf9c424f215fbd4895c4e682a6d3ef0",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-grammar-02.svg",
+      "file": "payload-058.txt",
+      "bytes": 1605,
+      "gitSha": "c400bdfac59a476b49b686bc482f633542191c9e",
+      "sha256": "613b72037162a94dcd2108f275d77f52314049b942e39b71c468d0c0394b5383",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-grammar-02.svg.json",
+      "file": "payload-059.txt",
+      "bytes": 1796,
+      "gitSha": "e80a908f359510708739cde574a5cb5f87208ef8",
+      "sha256": "214616c60628c1a43f78713eab9438c273845a6faa010ce7295630611c6326e5",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-paragraph-01.svg",
+      "file": "payload-060.txt",
+      "bytes": 1608,
+      "gitSha": "ad0872894b3c2238ffe8a0dfda1aa993fc15686e",
+      "sha256": "8ebca9e6cc3ea93b868866ae6e8394498dc25ac520073c2fd48b6c7e7cbab3e8",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-paragraph-01.svg.json",
+      "file": "payload-061.txt",
+      "bytes": 1770,
+      "gitSha": "76c43dba1c097a46b6c2f95025a8785d98da1883",
+      "sha256": "56d48df9ecadb27cf98f8fce33d883c22a19c006e88bb2fcf392dc3f49509910",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-paragraph-02.svg",
+      "file": "payload-062.txt",
+      "bytes": 1456,
+      "gitSha": "d9edde576fa22cf6cba55f8ccea7f6d342efed74",
+      "sha256": "84926a875fc75aca55c2662a2d1e3069448a6757e2d71a0da26eee6a0f600ab8",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-paragraph-02.svg.json",
+      "file": "payload-063.txt",
+      "bytes": 1791,
+      "gitSha": "f24aabbdcdc9c184537d1a1690ef764ab6bab375",
+      "sha256": "810c81598c54df04e8a2ed51d1de093cadb79effaca6e97267bca81d98aae3e6",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-reading-01.svg",
+      "file": "payload-064.txt",
+      "bytes": 1903,
+      "gitSha": "e0a99f201eed4c99af66bdc35d2090082c12ba6c",
+      "sha256": "a4b4608fc133b8182ca9b559126ef1954d76d12d41a07b44954648722f23d596",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-reading-01.svg.json",
+      "file": "payload-065.txt",
+      "bytes": 1777,
+      "gitSha": "670d31a1ffb61db5436c9f09e406871c9a9277cb",
+      "sha256": "2962ca48735d4bfc9225e374fecc06596e335da363f8655d57c9c86af62789f5",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-reading-02.svg",
+      "file": "payload-066.txt",
+      "bytes": 1509,
+      "gitSha": "2a5c70d968c60b3f11b33940241f892eab97ea00",
+      "sha256": "eb13297c10ba2ea36c65cdcf13df06b878d71296bd25750fd4e6ed51d3b5ec66",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-reading-02.svg.json",
+      "file": "payload-067.txt",
+      "bytes": 1804,
+      "gitSha": "a2b1d9f15498814cf022d8c382fd5bcd37509b28",
+      "sha256": "267624da1cfb74c5b325a4ad4e408fa9dd529cb4709746caed2ace34c8ef85a3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-sentences-01.svg",
+      "file": "payload-068.txt",
+      "bytes": 1467,
+      "gitSha": "9ea012def5d79a0f9efd79a415f1ecc87f2c579c",
+      "sha256": "4aff329809b9d6c7067633f2268069dcbbd854065f126fc704009e98596d14ee",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-sentences-01.svg.json",
+      "file": "payload-069.txt",
+      "bytes": 1765,
+      "gitSha": "9164395bf342373a9cd0adc15865e6852998f1a7",
+      "sha256": "cf6cf54bb2ef1df51c9d7e197885c29295120d820b0462b3a13cf7943ba2e93b",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-sentences-02.svg",
+      "file": "payload-070.txt",
+      "bytes": 1624,
+      "gitSha": "1bc2fb82b04ad833356e4c5fed6fb0b7096cf4da",
+      "sha256": "85e46b895a99957fcc5750ba89a54a2a0223466c20cbe8454bde857adbbf3916",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-sentences-02.svg.json",
+      "file": "payload-071.txt",
+      "bytes": 1767,
+      "gitSha": "43e0f5966d58827e9d23fd7ba9096cb205e81cd0",
+      "sha256": "c08c43eaad33735841e08694d0d06f4ef9f4299a8b2250aa1afcb200e6520506",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-words-01.svg",
+      "file": "payload-072.txt",
+      "bytes": 1316,
+      "gitSha": "25963313503b96cb6643cfca2e50f0bea37e22f1",
+      "sha256": "df4f09fe0b3973dcc65d44099d53a5f592ea08cd707bf94e583b3005d97c2836",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-words-01.svg.json",
+      "file": "payload-073.txt",
+      "bytes": 1801,
+      "gitSha": "e18b03257d836a360b06a5857bc454ddc380f757",
+      "sha256": "b710e78c41c74abbfc9c2bbbe1bb9a72d4b3dd2ed5a8d49c0ddd45b07ce906b3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-words-02.svg",
+      "file": "payload-074.txt",
+      "bytes": 1252,
+      "gitSha": "2f997dbd61ee373978d32f4de270a895dea4ef70",
+      "sha256": "5d3e55624d1b48b8355c80dab40b7014415f52f1e70da92d7abdfb6991ded166",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-words-02.svg.json",
+      "file": "payload-075.txt",
+      "bytes": 1782,
+      "gitSha": "765ce65eed8c1805a5d134b66e3d4126b4aa5ebd",
+      "sha256": "8555ee559eef0d5352f60a17c6d5f907604e233b311a2f267464e3d6657aecfc",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-writing-01.svg",
+      "file": "payload-076.txt",
+      "bytes": 1593,
+      "gitSha": "6ba4b6d986af68fef51ec63c0532198f38719213",
+      "sha256": "7643aaf0d3464613069110a34187218c90457dd75a71eb70fa18f10db20f0ff6",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-writing-01.svg.json",
+      "file": "payload-077.txt",
+      "bytes": 1744,
+      "gitSha": "2bb0308cf3cfaa73293a6dbbd63a433a412973f9",
+      "sha256": "11a09c588de0ab1dba0fa078f4a095be1641b982da870bd7995e50dadd63f472",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-writing-02.svg",
+      "file": "payload-078.txt",
+      "bytes": 1899,
+      "gitSha": "cc100923caf62c8159048cb8235803a61a29f15e",
+      "sha256": "ee6ebb631a0cc9afe6b5737fa9e26f78eeefa8461cab5ecb82ae0a10cf396543",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "assets/lessons-v81/v81-card-tr-writing-02.svg.json",
+      "file": "payload-079.txt",
+      "bytes": 1770,
+      "gitSha": "34a377c568dd323f32f2d39e57556ed6254bf0d5",
+      "sha256": "3197f243132a9e3612d58a8da323d1430aeba73e68776019e8737fa65275a509",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "content-v81-authored.json",
+      "file": "payload-080.txt",
+      "bytes": 84530,
+      "gitSha": "3777be24988f4934c42a66c8c1c33528deaf1395",
+      "sha256": "442561c7ba7e85e51f3b1e8161586385a7e4ecf9ad8c50e7b1d9f9bdae94b15b",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "extra-facts-v81-tests.js",
+      "file": "payload-081.txt",
+      "bytes": 227043,
+      "gitSha": "6b06d3e65c8af673dbe0a3d862af7a59c6e288c0",
+      "sha256": "465efc0d4ec332f5815edc78724bb29455eefe7a8e5c57b91f53d8c00301d109",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "extra-facts-v81.js",
+      "file": "payload-082.txt",
+      "bytes": 84085,
+      "gitSha": "0c177abd0e512b8cad9bab71d27203d086d45aa2",
+      "sha256": "54dba0877e8bc42c0706cf245804d99e942ce83b525b6f5f2314c5d0fa61cf4d",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "gorsel-lisanslari-v81.html",
+      "file": "payload-083.txt",
+      "bytes": 24094,
+      "gitSha": "eef646ee377321a97ecb42a20871051f58128dec",
+      "sha256": "988e994f8db2471f8b1f7f490405186959a04ab79d467f93d0771e067fab9ede",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "gorsel-lisanslari.html",
+      "file": "payload-084.txt",
+      "bytes": 379415,
+      "gitSha": "5d4827934389f9eeaf0b21c90a2e88b77394febe",
+      "sha256": "67e94fb4d89b4221d1392e2f11a88792dfe640abfdd6f3aa0849d861807f1278",
+      "kind": "modified",
+      "baseGitSha": "b0bf7e17e8bfa0331de182cf0777e90da5020439"
+    },
+    {
+      "path": "index.html",
+      "file": "payload-085.txt",
+      "bytes": 50738,
+      "gitSha": "36ee4168e375d45629c19639b95815fd251fa617",
+      "sha256": "8070322c30fef5faba3c88d574e4da5895705b60469622fc0ba9af9b23604d43",
+      "kind": "modified",
+      "baseGitSha": "9ddaa8fb666bfb8c63f6eb04aa95ade010bd5ac1"
+    },
+    {
+      "path": "information-source-review-v81.json",
+      "file": "payload-086.txt",
+      "bytes": 25637,
+      "gitSha": "4c763bf24d0934cc768ee27a83a768fb3b698a2d",
+      "sha256": "f009762ef4c08741870befcaf461232217efcafe4cc69bb94249f6104a187e49",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "learning-milestones-v81.js",
+      "file": "payload-087.txt",
+      "bytes": 2308,
+      "gitSha": "2908ae1421a86052d950ee3e96115f92f31866a9",
+      "sha256": "2a8a703586827471f7fadff10558754b02c77a091f2283381942f5f27ef1c39b",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "learning-path.js",
+      "file": "payload-088.txt",
+      "bytes": 42075,
+      "gitSha": "cd71f8c307b9f9b6223377f577235b8979cc9d56",
+      "sha256": "62aa3cf81053961abd9fa3070b9937329990a5e091589ee9a67f2189ac65558d",
+      "kind": "modified",
+      "baseGitSha": "17b0f8e5e7667dfdc88b098cec56fc2a08a8d317"
+    },
+    {
+      "path": "media-license-inventory-v81.json",
+      "file": "payload-089.txt",
+      "bytes": 73443,
+      "gitSha": "0f1d9eda1c742f1b2032482ba6505d99157e2b31",
+      "sha256": "39cbe2452a8758a2ca826d0e73a66cb30d7cc0e6d27865883e4afddce691c9f3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "profile-learning.js",
+      "file": "payload-090.txt",
+      "bytes": 22650,
+      "gitSha": "2f3187932c335baff65e4f0165dd232881e7ab9f",
+      "sha256": "2345fc1b3af4b69489f201d33c62b381d34d7ee4f189bc5a9d8fcf45765008f5",
+      "kind": "modified",
+      "baseGitSha": "162a425baece96c0f45e086101b50e8b713e7d3e"
+    },
+    {
+      "path": "supabase/.temp/cli-latest",
+      "file": "payload-091.txt",
+      "bytes": 8,
+      "gitSha": "4c1a50dc3763f2b44e332621f83695242efe2e42",
+      "sha256": "e259ceef24c76934bc3c6884c465e636c7f058e1b275e46de8d1e51a5dc8c4c4",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "supabase/migrations/20261023142613_content_and_milestones_v81.sql",
+      "file": "payload-092.txt",
+      "bytes": 58080,
+      "gitSha": "8cf240b8572a2a2f2bfe9e92adf7b608e3f10d1a",
+      "sha256": "525cf5c36212edfbfaaf45b8b6baf588b0143bfea5d8bc4c591aa975edc35b38",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "sw.js",
+      "file": "payload-093.txt",
+      "bytes": 34677,
+      "gitSha": "76b2ddf139ed3523df7a909a593b0e5791410d5c",
+      "sha256": "888264dab9c40a58c2217e0b5760b59fe81ddca0873da38ffdb1d2b87416c6e7",
+      "kind": "modified",
+      "baseGitSha": "8b7717f624afce88722125b0240d32af3451e471"
+    },
+    {
+      "path": "tools/author-content-v81.py",
+      "file": "payload-094.txt",
+      "bytes": 57269,
+      "gitSha": "a801fa67791019d762ed6f549cbf48fb02942ba2",
+      "sha256": "3450fa84301edf8930b3bb7401474e9c13f219aad28c6341f726d735a8cf1e4e",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "tools/build-content-v81.py",
+      "file": "payload-095.txt",
+      "bytes": 13041,
+      "gitSha": "9181793ee147c401df406f9319884b92ced0adec",
+      "sha256": "042d755774bcba1014c1c7b8a2cacd2fd9875f5f4de09a986ec716c0b0daac8c",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "unique-media-v81.js",
+      "file": "payload-096.txt",
+      "bytes": 72739,
+      "gitSha": "4d59ab2ea9da0cd82748b933cc424f43c327ed6f",
+      "sha256": "2cd5fcf0e322b1464b63498208fb87dbb4a3d3d4d55da7e340c147da28380998",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/content-audit.json",
+      "file": "payload-097.txt",
+      "bytes": 2564520,
+      "gitSha": "bdb825c5bab79903bdf88e11230786876b74764c",
+      "sha256": "ce085491e9bb31420b0febd9c9f60f3ab5a66af052c72dcc33f3c8b73b4e328a",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/content-ui-check.json",
+      "file": "payload-098.txt",
+      "bytes": 8439,
+      "gitSha": "0e81b49b071ab552b27a3f68f41e3705e0c96fec",
+      "sha256": "12c982e587d43fdc85507a389658c9c5107a65705bd2524b45fcded66f131773",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/execution-context.json",
+      "file": "payload-099.txt",
+      "bytes": 994,
+      "gitSha": "2f7994f095ba3f932754aa879cae517e70a1a190",
+      "sha256": "545e5eac2c740773ae5dc847ab84bafd178d6867371b2bc18c791081beef5e79",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/existing-source-changes.diff",
+      "file": "payload-100.txt",
+      "bytes": 9443,
+      "gitSha": "f0a38340985b780bddd56481192c04d9309011a9",
+      "sha256": "5feb4d5f462ba3f76f5940bb4fd540b38b56e56ff61aba6270b94cee94638e31",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/existing-ui-check.json",
+      "file": "payload-101.txt",
+      "bytes": 12642,
+      "gitSha": "955117162b8301039acea22aaa79f507662f3588",
+      "sha256": "904b9b478e79da93a88ba7103810af1d73ea005ef3b866a794973ad23fe43550",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/feed-reading-check.json",
+      "file": "payload-102.txt",
+      "bytes": 16512,
+      "gitSha": "5c1eba35c8f68bc58d4da885a6a59234947a4c1e",
+      "sha256": "e2b35d16808d72ef2def6fa351d68a48004cd1034eeeb8be81e4765aed6d01f5",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/local-database.json",
+      "file": "payload-103.txt",
+      "bytes": 952,
+      "gitSha": "841a0309057a3fefff84505f2f37eb19b513de69",
+      "sha256": "6a74316eb32f516779025e38f7cfb34aa90a3583a949a8075df1ceced7bce1d6",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/model-check.json",
+      "file": "payload-104.txt",
+      "bytes": 942,
+      "gitSha": "880fe36309431a18538d7eeb4f0ff5c4b9c14228",
+      "sha256": "ea2ff980d2b742ee1bbe0946ff85f169a2a6b4b25085ae4c1b6d0a96a22639c4",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "verification-v81/originality-review.json",
+      "file": "payload-105.txt",
+      "bytes": 37495,
+      "gitSha": "5e9ff866f2615df7d34167d37a162affe44bb24b",
+      "sha256": "78106d2a529c99c735c7ff54d5671a474755a5829ef00c1f8482afb50d7f6cc3",
+      "kind": "added",
+      "baseGitSha": null
+    },
+    {
+      "path": "GITHUB-AKTARIM-V81.md",
+      "file": "GITHUB-AKTARIM-V81.md",
+      "bytes": 2479,
+      "gitSha": "5dbceea2704c65a9e48430c1888af6b83658d2dd",
+      "sha256": "c785ede178837c34d3bfa1d7441af92adaf7482dc51a16bb3f86a1f0ba57c6ea",
+      "kind": "added",
+      "baseGitSha": null
+    }
+  ],
+  "applicationTestsRerunDuringTransfer": false,
+  "liveSupabaseApplied": false,
+  "mergeRequested": false,
+  "branchAutomaticDeploymentEnabled": false,
+  "screenshotsAndArchivesIncluded": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-b1-experience-02",
+  "url": "assets/lessons-v81/v81-card-en-b1-experience-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Since başlangıç, for süre gösterir",
+  "context": "Tanıdık bir konudaki deneyimi ve zamanı belirtilmiş olayı anlama",
+  "sha256": "4164525e7231385887494d209eef5b5b500eaaa993dadd93dbeabb65bd5b5141",
+  "sourceIdentity": "original:v81:v81-card-en-b1-experience-02",
+  "contentKeys": [
+    "v81-card-en-b1-experience-02"
+  ],
+  "lessonId": 2363335405,
+  "lessonCourse": "İngilizce",
+  "lessonText": "B1 · Bugüne uzanan bir durumda since başlangıç noktasını, for süreyi verir. Ever deneyim sorularında, yet ise beklenen işin tamamlanıp tamamlanmadığını sorarken kullanılabilir.\n\nI have known Elif since 2021.\nElif’i 2021’den beri tanıyorum.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Since başlangıç, for süre gösterir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-b1-experience-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Since başlangıç, for süre gösterir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-b1-experience-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

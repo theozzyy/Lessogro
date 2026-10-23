@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-turkic-01",
+  "url": "assets/lessons-v81/v81-card-hi-turkic-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Taştaki söz de bir bakış açısı taşır",
+  "context": "Türk tarihindeki yazılı kaynakları dönem ve bakış açısıyla değerlendirme",
+  "sha256": "c7253a8eb6456ba82923b14e96a6449720d2c43220c36baa8581dac260b142fc",
+  "sourceIdentity": "original:v81:v81-card-hi-turkic-01",
+  "contentKeys": [
+    "v81-card-hi-turkic-01"
+  ],
+  "lessonId": 777462612,
+  "lessonCourse": "Tarih",
+  "lessonText": "Kül Tigin ve Bilge Kağan yazıtları II. Türk Kağanlığı çevresindeki olayları ve siyasal öğütleri aktarır. Bunları yalnız savaş listesi gibi okumak, topluma seslenen yönlerini kaçırır.\n\nYazıtın kimin adına ve hangi amaçla dikildiği de sorulmalıdır.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Taştaki söz de bir bakış açısı taşır",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-turkic-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Taştaki söz de bir bakış açısı taşır · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-turkic-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

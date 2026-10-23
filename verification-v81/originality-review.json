@@ -1,0 +1,687 @@
+{
+  "scope": "Exact comparison against the full repository baseline plus textual neighbours in the same course (also Edebiyat for new Türkçe). Not a web-wide plagiarism search or a legal certificate. Standard rules/facts are shared; authored situations, questions and solutions must not be copied.",
+  "authorship": "All V81 stems, options, examples and explanations were written for this task in tools/author-content-v81.py. MEB only supplies curriculum mapping, reference sources supply rule/fact checks. No exercise bank or publisher questions copied.",
+  "editorialPasses": 2,
+  "independentHumanReviewer": false,
+  "baselineFacts": 3398,
+  "newQuestions": 95,
+  "newCards": 38,
+  "actions": [
+    "B1 prompt revised to ask for a grammatically correct finished-time sentence; the former prompt was too broad.",
+    "Weak historical/register distractors replaced with relevant alternatives.",
+    "C1 manuscript/light item replaced after similarity to v74-en-c1-u07-q03 was noticed. New item tests expansion of an omitted passive relative clause in an appendix/publication context.",
+    "Necessary-condition SVG direction corrected so review implies signature; signature is not shown as sufficient.",
+    "Person-name case suffix phrasing narrowed to avoid an overgeneralization about every proper noun/inflection."
+  ],
+  "remainingBoundaries": [
+    "Common short grammar expressions and historical events recur as subject matter. A shared rule/event alone is not proof of copying.",
+    "Older pools retain the unresolved origin/licensing limits documented in SORU-KOKEN-DENETIMI-V74.md; this batch does not certify them."
+  ],
+  "nearestTextualNeighbours": [
+    {
+      "newKey": "v81-q-hi-independence-02",
+      "new": "Sivas Kongresi’nde bölgesel cemiyetlerin ortak çatı altında birleştirilmesi hangi sonucu hedefler?",
+      "closestKey": "social-sivas-kongresi",
+      "ratio": 0.597,
+      "old": "Sivas Kongresi'nde millî cemiyetler, Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirildi."
+    },
+    {
+      "newKey": "v81-q-en-c1-participles-03",
+      "new": "“Having submitted the evidence, the team awaited a decision.” Which sequence is expressed?",
+      "closestKey": "v61-ingilizce-t02-q4",
+      "ratio": 0.541,
+      "old": "Having completed the measurements, the team compared the results."
+    },
+    {
+      "newKey": "v81-q-en-c1-participles-01",
+      "new": "Who checked the safety seals in “Having checked the safety seals, the technician signed the handover form”?",
+      "closestKey": "v61-ingilizce-t01-q4",
+      "ratio": 0.535,
+      "old": "Only after the samples had cooled did the technician open the chamber."
+    },
+    {
+      "newKey": "v81-q-en-b2-deduction-03",
+      "new": "Which use of must expresses deduction rather than a rule?",
+      "closestKey": "v56-ingilizce-t02-q2",
+      "ratio": 0.526,
+      "old": "“The director must be in a meeting; her assistant has asked us to wait.” Here, must expresses a strong deduction rather than an instruction."
+    },
+    {
+      "newKey": "v81-q-en-a1-routines-04",
+      "new": "“The reading room opens at nine and closes at five.” When can you use it?",
+      "closestKey": "v63-ingilizce-past-deduction-q2",
+      "ratio": 0.481,
+      "old": "The museum was closed all day; she cannot have been inside it."
+    },
+    {
+      "newKey": "v81-q-hi-reforms-04",
+      "new": "Bir ferman eşitlik hedefi açıklıyor. Bu hedefin tam uygulandığını değerlendirmek için ayrıca ne gerekir?",
+      "closestKey": "v63-tarih-arkeolojik-baglam-q2",
+      "ratio": 0.473,
+      "old": "Bir mızrak ucunun belirli savaşta kullanıldığını söylemek için biçimine ek olarak bağlamsal kanıt gerekir."
+    },
+    {
+      "newKey": "v81-q-en-b1-experience-04",
+      "new": "“I haven’t sent the application yet.” Which statement is supported?",
+      "closestKey": "v74-en-c1-u02-q03",
+      "ratio": 0.473,
+      "old": "“We are unable to process the application until the required evidence is provided.” En doğru yorum hangisidir?"
+    },
+    {
+      "newKey": "v81-q-hi-independence-01",
+      "new": "Amasya Genelgesi’nde ülke çapında kongre düzenlenmesinin istenmesi hangi ihtiyaca yöneliktir?",
+      "closestKey": "social-amasya-genelgesi",
+      "ratio": 0.465,
+      "old": "Amasya Genelgesi, bağımsızlığı milletin azim ve kararının kurtaracağı düşüncesini ortaya koydu."
+    },
+    {
+      "newKey": "v81-q-en-a1-routines-01",
+      "new": "Complete the routine: “My flatmate ___ the plants every Sunday.”",
+      "closestKey": "v74-en-b2-u06-q01",
+      "ratio": 0.465,
+      "old": "“Students who completed the safety course may enter the lab.” Metin hangi öğrencilere izin veriyor?"
+    },
+    {
+      "newKey": "v81-q-tr-grammar-01",
+      "new": "“Gönüllüler eski defterleri özenle taradı.” cümlesinin yüklemi hangisidir?",
+      "closestKey": "humanities-gezi-yazisi",
+      "ratio": 0.462,
+      "old": "Bir yazarın gezdiği yerleri gözlemleriyle birlikte anlattığı metin türü gezi yazısıdır."
+    },
+    {
+      "newKey": "v81-q-hi-writing-02",
+      "new": "Erken yazılı kayıtların yönetim işlerinde kullanılması hangi ihtiyacı azaltmaya yardımcı olur?",
+      "closestKey": "v56-tarih-t03-q2",
+      "ratio": 0.462,
+      "old": "Marshall Planı kapsamında hammadde ve üretim desteği anlatılan bir metinde kullanılan temel araç ekonomik yardımdır."
+    },
+    {
+      "newKey": "v81-q-en-a2-quantities-04",
+      "new": "Complete: “There isn’t ___ milk in the kitchen.”",
+      "closestKey": "v63-ingilizce-past-deduction-q3",
+      "ratio": 0.459,
+      "old": "I am not sure where he went; he might have taken the earlier train."
+    },
+    {
+      "newKey": "v81-q-en-a2-quantities-02",
+      "new": "Choose the standard sentence.",
+      "closestKey": "v56-ingilizce-t04-q2",
+      "ratio": 0.456,
+      "old": "Choose the standard contrast phrase: The team completed the catalogue despite the delay."
+    },
+    {
+      "newKey": "v81-q-en-b1-experience-05",
+      "new": "Complete the duration: “They have lived in the same building ___ eight years.”",
+      "closestKey": "v74-en-b2-u05-q01",
+      "ratio": 0.455,
+      "old": "“The sealed envelope is empty. The documents must have been removed.” Must have burada ne yapıyor?"
+    },
+    {
+      "newKey": "v81-q-hi-turkic-02",
+      "new": "Kül Tigin yazıtı 732, Bilge Kağan yazıtı 735 ile tarihleniyor. Aralarındaki kronolojik ilişki hangisidir?",
+      "closestKey": "v63-tarih-misir-temsil-q3",
+      "ratio": 0.454,
+      "old": "Heykelin granit oluşu ile hükümdarın halkça sevilmesi iddiası arasındaki kanıt ilişkisi doğrudan değildir."
+    },
+    {
+      "newKey": "v81-q-en-a2-quantities-01",
+      "new": "Complete the question about chairs: “How ___ chairs are still in the hall?”",
+      "closestKey": "v74-en-c1-u03-q04",
+      "ratio": 0.452,
+      "old": "“He was reticent about his role, though he readily agreed to help again.” Reticent burada ne demektir?"
+    },
+    {
+      "newKey": "v81-q-hi-method-04",
+      "new": "Aynı sel için iki tutanak farklı zarar sayıları veriyor. Bu farkı açıklamadan önce ne yapılmalıdır?",
+      "closestKey": "legacy-10010",
+      "ratio": 0.449,
+      "old": "Tarihin bilinen ilk yazılı barış antlaşmalarından biri, Mısırlılar ve Hititler arasında imzalanan Kadeş Antlaşması'dır."
+    },
+    {
+      "newKey": "v81-q-en-b2-deduction-02",
+      "new": "“The lights are on, but the caretaker sometimes leaves them on overnight.” Which conclusion is best calibrated?",
+      "closestKey": "v74-en-c1-u04-q01",
+      "ratio": 0.449,
+      "old": "“The findings suggest a link, but the sample is too small for a firm conclusion.” Hangisi uygun yeniden ifadedir?"
+    },
+    {
+      "newKey": "v81-q-en-c1-ellipsis-05",
+      "new": "A report says “We could repeat the trial, but should we?” Which nuance is preserved by the ellipsis?",
+      "closestKey": "v57-ingilizce-t01-q3",
+      "ratio": 0.446,
+      "old": "Use tense backshift to report “I will collect the parcel”: Bora said that he would collect the parcel."
+    },
+    {
+      "newKey": "v81-q-hi-writing-01",
+      "new": "Bir erken kent tabletinde tahıl miktarları ve teslim alanların işaretleri bulunuyor. En doğrudan hangi faaliyetle ilişkilendirilebilir?",
+      "closestKey": "v64-tarih-roma-gorsel-mesaj-q1",
+      "ratio": 0.444,
+      "old": "Bir Roma sikkesinde hükümdarın idealize portresinin bulunması doğrudan hükümdarın kamusal temsilini araştırmak için uygundur."
+    },
+    {
+      "newKey": "v81-q-tr-reading-02",
+      "new": "“Bazı üreticiler kuraklığa dayanıklı tohum denedi.” bilgisi hangi yargıyı destekler?",
+      "closestKey": "legacy-10094",
+      "ratio": 0.443,
+      "old": "Göktürkler tarafından dikilen Orhun Yazıtları, Türkçenin bilinen ilk yazılı belgeleri arasındadır."
+    },
+    {
+      "newKey": "v81-q-hi-timar-01",
+      "new": "Bir kayıtta sipahiye belli köylerin vergi gelirini toplama hakkı tanınıyor. Hangisi bu kayıttan tek başına çıkarılamaz?",
+      "closestKey": "v56-tarih-t04-q4",
+      "ratio": 0.442,
+      "old": "Bir kasabanın korunmuş vergi defterlerinde kadın adlarının az olması, kadınların kasabada bulunmadığını tek başına kanıtlamaz; önce kaydın kapsamı incelenmelidir."
+    },
+    {
+      "newKey": "v81-q-tr-paragraph-02",
+      "new": "“Araştırmacılar daha çok örnek topladı. ___ ilk sonuçları yeniden sınamak istiyorlardı.” Boşluğa hangi bağlayıcı uygundur?",
+      "closestKey": "v61-edebiyat-t01-q2",
+      "ratio": 0.44,
+      "old": "“Veriler tek okuldan toplandı; örneklem de dardı. Bu yüzden sonuçlar bütün ülkeye genellenemez.” Boşluğa düşünce ilişkisini koruyan bağlayıcı gelir."
+    },
+    {
+      "newKey": "v81-q-hi-turkic-03",
+      "new": "Tonyukuk’un kendi rolünü öne çıkarması tarih araştırmasında ne gerektirir?",
+      "closestKey": "social-birincil-kaynak",
+      "ratio": 0.439,
+      "old": "Bir olayın yaşandığı dönemde üretilen günlük, mektup veya resmî belge, tarih araştırmasında birincil kaynak olabilir."
+    },
+    {
+      "newKey": "v81-q-en-c1-ellipsis-01",
+      "new": "“The first panel can review the appeal today; the second can’t.” What is omitted after can’t?",
+      "closestKey": "v74-en-c1-u09-q01",
+      "ratio": 0.438,
+      "old": "“The panel rejected the appeal but gave no reasons. This omission prompted a request for review.” Omission hangi eksikliği adlandırıyor?"
+    },
+    {
+      "newKey": "v81-q-en-a1-routines-02",
+      "new": "Choose the correct question about a regular timetable.",
+      "closestKey": "v63-ingilizce-past-deduction-q1",
+      "ratio": 0.433,
+      "old": "The road is wet and the sky has cleared. It must have rained earlier."
+    },
+    {
+      "newKey": "v81-q-tr-words-03",
+      "new": "“Dergi, genç araştırmacılara kapı açıyor.” cümlesindeki anlatımı hangi ifade anlamca korur?",
+      "closestKey": "v63-edebiyat-anlati-sure-q2",
+      "ratio": 0.432,
+      "old": "Tek bir karşılaşmanın üç kişinin ağzından üç kez anlatılması, olayın üç kez gerçekleştiği anlamına gelmez."
+    },
+    {
+      "newKey": "v81-q-hi-writing-05",
+      "new": "Bir müze açıklaması “bu kayıt, yönetime bağlı tahıl dağıtımını gösterir” diyor. Hangi yeni bulgu bu yorumu doğrudan destekler?",
+      "closestKey": "v56-tarih-t01-q3",
+      "ratio": 0.431,
+      "old": "Bir tüccarın günlüğü fiyatları, bir resmî kayıt da vergi tahsilatını gösteriyorsa bu kaynakların değeri araştırma sorusuna göre değişir."
+    },
+    {
+      "newKey": "v81-q-en-b1-experience-03",
+      "new": "“Have you ever repaired a bicycle?” What is being asked?",
+      "closestKey": "v61-ingilizce-t04-q4",
+      "ratio": 0.431,
+      "old": "These folders are damaged; use the new ones instead."
+    },
+    {
+      "newKey": "v81-q-en-b2-indirect-02",
+      "new": "Complete: “Do you know ___ the quotation includes installation?”",
+      "closestKey": "v61-ingilizce-t01-q2",
+      "ratio": 0.431,
+      "old": "Rarely do these instruments require recalibration under stable laboratory conditions."
+    },
+    {
+      "newKey": "v81-q-hi-timar-02",
+      "new": "Timarlı sipahinin gelir tahsisi karşılığındaki temel askerî yükümlülüğü hangisidir?",
+      "closestKey": "social-timar",
+      "ratio": 0.43,
+      "old": "Osmanlı tımar sisteminde bazı vergi gelirleri, askerî hizmet gibi yükümlülükler karşılığında sipahilere tahsis edilirdi."
+    },
+    {
+      "newKey": "v81-q-en-b2-indirect-01",
+      "new": "Choose the correctly formed request.",
+      "closestKey": "v56-ingilizce-t04-q2",
+      "ratio": 0.43,
+      "old": "Choose the standard contrast phrase: The team completed the catalogue despite the delay."
+    },
+    {
+      "newKey": "v81-q-en-c1-ellipsis-02",
+      "new": "“I haven’t approved the final wording, though the editor has.” Which expansion preserves the meaning?",
+      "closestKey": "v74-en-c1-u02-q05",
+      "ratio": 0.43,
+      "old": "“I remain unconvinced by the causal claim, although the descriptive findings are useful.” Hangi yorum yazarın tonunu korur?"
+    },
+    {
+      "newKey": "v81-q-hi-method-02",
+      "new": "Bir limanın 1890’daki yük trafiğini inceleyen araştırmacı için hangisi doğrudan dönem kaynağıdır?",
+      "closestKey": "social-birincil-kaynak",
+      "ratio": 0.429,
+      "old": "Bir olayın yaşandığı dönemde üretilen günlük, mektup veya resmî belge, tarih araştırmasında birincil kaynak olabilir."
+    },
+    {
+      "newKey": "v81-q-en-b1-experience-01",
+      "new": "Choose the grammatically correct sentence for a finished past time.",
+      "closestKey": "v61-ingilizce-t04-q1",
+      "ratio": 0.429,
+      "old": "Mira’s checked the references, and Arda has too."
+    },
+    {
+      "newKey": "v81-q-en-a1-routines-05",
+      "new": "“Does your brother Deniz work here on Mondays?” Choose the correct short answer.",
+      "closestKey": "v74-en-c1-u05-q05",
+      "ratio": 0.427,
+      "old": "“Should further evidence emerge, the committee will reconsider.” Should burada ne işlevdedir?"
+    },
+    {
+      "newKey": "v81-q-en-b2-indirect-04",
+      "new": "Correct the embedded clause: “I wonder where are the consent forms.”",
+      "closestKey": "v57-ingilizce-t02-q1",
+      "ratio": 0.427,
+      "old": "I do not know the answer now. I wish I knew the answer."
+    },
+    {
+      "newKey": "v81-q-en-c1-participles-05",
+      "new": "Which sentence keeps both the logical subject and the intended prior completion?",
+      "closestKey": "v61-ingilizce-t01-q5",
+      "ratio": 0.427,
+      "old": "Only when the gate had been secured was the program allowed to continue."
+    },
+    {
+      "newKey": "v81-q-en-b2-deduction-01",
+      "new": "The tracking record says the parcel is still abroad. Assume that record is accurate. Someone claims it is already on your desk. Which response expresses a strong deduction?",
+      "closestKey": "v56-ingilizce-t02-q2",
+      "ratio": 0.424,
+      "old": "“The director must be in a meeting; her assistant has asked us to wait.” Here, must expresses a strong deduction rather than an instruction."
+    },
+    {
+      "newKey": "v81-q-tr-grammar-05",
+      "new": "“Metni okuyarak soruyu çözdü.” cümlesindeki “okuyarak” hangi anlamı kurar?",
+      "closestKey": "v61-edebiyat-t01-q1",
+      "ratio": 0.422,
+      "old": "Yöntem hızlıydı. Ancak örneklem küçüktü cümlelerinde ikinci cümle ilk yargıya bir sınırlama getirir."
+    },
+    {
+      "newKey": "v81-q-hi-independence-03",
+      "new": "TBMM’nin 23 Nisan 1920’de açılması öncelikle hangi alanda kurumsal bir adımı gösterir?",
+      "closestKey": "v63-tarih-agirlik-yazit-q2",
+      "ratio": 0.421,
+      "old": "Bir nesnenin üç deben diye yazılması ile bugün tartılan kütlesi farklı veri türleridir."
+    },
+    {
+      "newKey": "v81-q-hi-independence-05",
+      "new": "Bir çizelge Lozan’ın imzasını 24 Temmuz 1923’e yerleştiriyor. Hangisi doğru bir araştırma tutumudur?",
+      "closestKey": "legacy-10072",
+      "ratio": 0.421,
+      "old": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalanmış ve Türkiye'nin bağımsızlığı uluslararası alanda tanınmıştır."
+    },
+    {
+      "newKey": "v81-q-tr-reading-04",
+      "new": "“Festivalin ikinci günü yağmur yağdı. Açık hava gösterileri kapalı salona taşındı.” Metinden kesin olarak ne anlaşılır?",
+      "closestKey": "v57-edebiyat-t04-q1",
+      "ratio": 0.419,
+      "old": "Bilinen bir kişi veya olayı ayrıntılı anlatmadan hatırlatan edebî gönderme telmih olarak adlandırılır."
+    },
+    {
+      "newKey": "v81-q-tr-grammar-03",
+      "new": "“Bahçedeki fidanları iki öğrenci suladı.” cümlesinde sulama eylemini yapan öge hangisidir?",
+      "closestKey": "v61-edebiyat-t04-q2",
+      "ratio": 0.419,
+      "old": "“Ben eski defteri seçtim, o yeni olanı.” cümlesinde ikinci bölümün söylenmeyen yüklemi bağlamdan “seçti” olarak tamamlanıyor. Bu kullanım eksilti örneğidir."
+    },
+    {
+      "newKey": "v81-q-tr-reading-01",
+      "new": "Bir okul, kütüphanenin açık kaldığı süreyi artırdıktan sonra ziyaret sayısının yükseldiğini bildiriyor. Başka veri yoksa hangi yargı savunulabilir?",
+      "closestKey": "v45-literature-enjambment",
+      "ratio": 0.418,
+      "old": "Bir düşüncenin dilbilgisel olarak tamamlanmadan sonraki dizeye akmasına anjambman, yani dize taşması denir."
+    },
+    {
+      "newKey": "v81-q-hi-turkic-01",
+      "new": "Orhon yazıtları bir toplumun birlik içinde kalmasını öğütlüyorsa, bu bölüm en çok hangi amaçla ilişkilidir?",
+      "closestKey": "v56-tarih-t01-q3",
+      "ratio": 0.418,
+      "old": "Bir tüccarın günlüğü fiyatları, bir resmî kayıt da vergi tahsilatını gösteriyorsa bu kaynakların değeri araştırma sorusuna göre değişir."
+    },
+    {
+      "newKey": "v81-q-hi-reforms-02",
+      "new": "1856 reformunda farklı dinlere mensup tebaanın kamu hizmetine erişimiyle ilgili hükümler bulunması hangi hedefi gösterir?",
+      "closestKey": "v56-tarih-t02-q4",
+      "ratio": 0.417,
+      "old": "Bir grev haberinde yalnız işverenin sözlerine yer verilmesi, çalışanların görüşünün bulunmadığını değil haberde temsil edilmediğini gösterir."
+    },
+    {
+      "newKey": "v81-q-en-b2-indirect-05",
+      "new": "“Would you mind telling me which entrance is accessible?” What information is requested?",
+      "closestKey": "v74-en-c1-u01-q03",
+      "ratio": 0.415,
+      "old": "“The logs offer compelling evidence of unauthorised access, although the responsible person remains unknown.” Hangi yorum tutarlıdır?"
+    },
+    {
+      "newKey": "v81-q-tr-sentences-05",
+      "new": "“Keşke ölçümleri aynı saatte yapsaydık.” diyen kişi hangi tutumu dile getirir?",
+      "closestKey": "humanities-pastoral-siir",
+      "ratio": 0.414,
+      "old": "Kır yaşamını, çobanları ve doğayı konu edinen şiir türü pastoral şiirdir."
+    },
+    {
+      "newKey": "v81-q-hi-writing-04",
+      "new": "Yalnız bir depo tabletinden “kentte herkes eşit miktarda ürün alıyordu” sonucu çıkarılıyor. Neden temkin gerekir?",
+      "closestKey": "v64-tarih-roma-gorsel-mesaj-q2",
+      "ratio": 0.414,
+      "old": "Aynı unvanı taşıyan sikkelerden bütün halkın yönetimi desteklediği sonucu çıkarılırsa kanıtın sınırı aşılmış olur."
+    },
+    {
+      "newKey": "v81-q-tr-reading-05",
+      "new": "Bir yazar “Bu yöntem verimi artırabilir; ancak küçük örneklem yüzünden sonuç her gruba genellenemez.” diyor. Yazarın tutumu hangisidir?",
+      "closestKey": "v61-edebiyat-t01-q2",
+      "ratio": 0.413,
+      "old": "“Veriler tek okuldan toplandı; örneklem de dardı. Bu yüzden sonuçlar bütün ülkeye genellenemez.” Boşluğa düşünce ilişkisini koruyan bağlayıcı gelir."
+    },
+    {
+      "newKey": "v81-q-hi-reforms-05",
+      "new": "Bir kurum tarihi çizelgesinde 1839, 1856, 1876 ve 1908 ayrı duraklar olarak gösteriliyor. Bu sunumun başlıca yararı nedir?",
+      "closestKey": "v56-tarih-t04-q4",
+      "ratio": 0.412,
+      "old": "Bir kasabanın korunmuş vergi defterlerinde kadın adlarının az olması, kadınların kasabada bulunmadığını tek başına kanıtlamaz; önce kaydın kapsamı incelenmelidir."
+    },
+    {
+      "newKey": "v81-q-en-c1-ellipsis-04",
+      "new": "“Aya wanted to challenge the assumption but decided not to.” What does not to refer to?",
+      "closestKey": "v74-en-c1-u09-q04",
+      "ratio": 0.412,
+      "old": "“The first model accounted for seasonal change; the second did not.” Eksiltilen yapı doğru tamamlandığında hangisi çıkar?"
+    },
+    {
+      "newKey": "v81-q-hi-timar-04",
+      "new": "Timarı “devletin toprağı koşulsuz ve sonsuza dek bağışlaması” diye açıklayan görüşün temel sorunu nedir?",
+      "closestKey": "social-vakanuvis",
+      "ratio": 0.411,
+      "old": "Osmanlı Devleti'nde olayları kaydetmekle görevli resmî tarihçilere vakanüvis denirdi."
+    },
+    {
+      "newKey": "v81-q-hi-method-03",
+      "new": "Bir yöneticinin kendi başarılarını anlattığı mektup bulundu. İlk uygun yaklaşım hangisidir?",
+      "closestKey": "v63-tarih-arkeolojik-baglam-q2",
+      "ratio": 0.41,
+      "old": "Bir mızrak ucunun belirli savaşta kullanıldığını söylemek için biçimine ek olarak bağlamsal kanıt gerekir."
+    },
+    {
+      "newKey": "v81-q-en-a1-routines-03",
+      "new": "Complete: “We ___ print every email; we read most of them on screen.”",
+      "closestKey": "v61-ingilizce-t02-q4",
+      "ratio": 0.409,
+      "old": "Having completed the measurements, the team compared the results."
+    },
+    {
+      "newKey": "v81-q-tr-words-02",
+      "new": "“Yazar, bu bölümde ağır bir dil kullanmış.” yargısında “ağır” hangi özellikten söz eder?",
+      "closestKey": "v61-edebiyat-t02-q2",
+      "ratio": 0.407,
+      "old": "Eser iyidir çünkü seviyorum cümlesi, genel bir değer yargısı için açık bir ölçüt sunmaz."
+    },
+    {
+      "newKey": "v81-q-hi-turkic-04",
+      "new": "Bir araştırmacı, yazıtlardaki halka seslenişleri inceliyor. Hangi soru konusuna en uygundur?",
+      "closestKey": "v61-tarih-t01-q5",
+      "ratio": 0.407,
+      "old": "Tahrir kaydındaki bir köy adının günümüzde başka adla anılması araştırmada yer adlarının tarihsel eşleştirilmesi sorununu gündeme getirir."
+    },
+    {
+      "newKey": "v81-q-hi-timar-05",
+      "new": "“Timar yalnız bir askerî düzenlemedir; vergiyle ilgisi yoktur.” iddiasını hangi bilgi zayıflatır?",
+      "closestKey": "v57-tarih-t02-q1",
+      "ratio": 0.407,
+      "old": "1838 Baltalimanı Ticaret Antlaşması, Osmanlı Devleti ile İngiltere arasında imzalandı."
+    },
+    {
+      "newKey": "v81-q-hi-turkic-05",
+      "new": "Yazıtları “Türklerin tarihteki tek yazılı kaynağı” diye tanıtmak neden doğru değildir?",
+      "closestKey": "social-sozlu-tarih",
+      "ratio": 0.406,
+      "old": "Sözlü tarih, geçmişteki olaylara veya yaşam biçimlerine ilişkin tanıklıkları görüşmeler yoluyla kaydeden araştırma yöntemidir."
+    },
+    {
+      "newKey": "v81-q-en-a2-quantities-05",
+      "new": "A note says “Only two seats are available for Friday.” Which message keeps the meaning?",
+      "closestKey": "v61-ingilizce-t04-q4",
+      "ratio": 0.406,
+      "old": "These folders are damaged; use the new ones instead."
+    },
+    {
+      "newKey": "v81-q-hi-timar-03",
+      "new": "Bir timar tahsisinin hizmet şartları araştırılacaksa hangi belge daha doğrudan yararlıdır?",
+      "closestKey": "v61-tarih-t03-q5",
+      "ratio": 0.404,
+      "old": "Bir mübadilin hatıratındaki deneyimi bütün grubun kesin ortak deneyimi saymak temsil sorunu yaratır."
+    },
+    {
+      "newKey": "v81-q-hi-reforms-03",
+      "new": "1876 ile 1908’i karşılaştıran bir öğrenci hangi ayrımı korumalıdır?",
+      "closestKey": "v57-tarih-t04-q2",
+      "ratio": 0.404,
+      "old": "Medeni nikâhın düzenlenmesi ile milletvekili seçme hakkının tanınması karşılaştırıldığında medeni haklar ile siyasi haklar ayrımı yapılmalıdır."
+    },
+    {
+      "newKey": "v81-q-tr-grammar-04",
+      "new": "“Dosyayı inceleyen görevli not aldı.” cümlesindeki “inceleyen” nasıl görev yapar?",
+      "closestKey": "v56-edebiyat-t03-q4",
+      "ratio": 0.402,
+      "old": "“Kapının aralığından keskin bir reçine kokusu sızdı” cümlesindeki duyusal imge, öncelikle koku duyusuna seslenir."
+    },
+    {
+      "newKey": "v81-q-tr-writing-02",
+      "new": "Hangi cümlede bulunma eki doğru yazılmıştır?",
+      "closestKey": "v63-edebiyat-anlati-sure-q1",
+      "ratio": 0.4,
+      "old": "On yıl geçti cümlesiyle uzun dönemin kısaca verilmesi anlatı süresi bakımından özetleme örneğidir."
+    },
+    {
+      "newKey": "v81-q-hi-reforms-01",
+      "new": "1839 tarihli bir belgede can ve mal güvenliğiyle yargılama ilkeleri vurgulanıyorsa hangi gelişmeyle ilişki kurulması beklenir?",
+      "closestKey": "v57-tarih-t01-q2",
+      "ratio": 0.4,
+      "old": "Bir mukataanın iltizama verilmesi, öncelikle vergi tahsil hakkının sözleşmeyle devredilmesi anlamına gelir."
+    },
+    {
+      "newKey": "v81-q-en-b2-indirect-03",
+      "new": "Which is suitable for a formal first email asking for a deadline?",
+      "closestKey": "v61-ingilizce-t03-q1",
+      "ratio": 0.4,
+      "old": "It was the curator who discovered the missing label."
+    },
+    {
+      "newKey": "v81-q-tr-sentences-01",
+      "new": "“Ek notları, okur kavramları daha kolay karşılaştırsın diye hazırladım.” cümlesinde ek notların hazırlanması hangi ilişkiyle açıklanır?",
+      "closestKey": "v57-edebiyat-t04-q1",
+      "ratio": 0.398,
+      "old": "Bilinen bir kişi veya olayı ayrıntılı anlatmadan hatırlatan edebî gönderme telmih olarak adlandırılır."
+    },
+    {
+      "newKey": "v81-q-en-c1-participles-02",
+      "new": "Which revision removes the dangling modifier in “Walking into the laboratory, the warning sign caught my attention”?",
+      "closestKey": "v56-ingilizce-t03-q2",
+      "ratio": 0.398,
+      "old": "Choose a relative pronoun referring to a person: The analyst who prepared the report will answer the questions."
+    },
+    {
+      "newKey": "v81-q-tr-grammar-02",
+      "new": "“Komisyon önerileri dün değerlendirdi.” cümlesinde “dün” hangi soruya cevap verir?",
+      "closestKey": "v57-edebiyat-t03-q1",
+      "ratio": 0.397,
+      "old": "Dize sonlarında aynı görevdeki eklerin tekrarı redif olarak değerlendirilir."
+    },
+    {
+      "newKey": "v81-q-tr-words-05",
+      "new": "“Bu dar yorum, metnin başka okumalara açık yönlerini dışarıda bırakıyor.” cümlesinde “dar” yerine hangisi uygundur?",
+      "closestKey": "v56-edebiyat-t03-q4",
+      "ratio": 0.396,
+      "old": "“Kapının aralığından keskin bir reçine kokusu sızdı” cümlesindeki duyusal imge, öncelikle koku duyusuna seslenir."
+    },
+    {
+      "newKey": "v81-q-en-b2-deduction-05",
+      "new": "“The scratches could be from transport; we need to inspect the packaging.” Which interpretation is accurate?",
+      "closestKey": "v57-ingilizce-t01-q2",
+      "ratio": 0.396,
+      "old": "Use tense backshift to report “We have finished the model”: They said that they had finished the model."
+    },
+    {
+      "newKey": "v81-q-tr-writing-05",
+      "new": "Kişi adı olan Selin’e yönelme eki getirildiğinde doğru yazım hangisidir?",
+      "closestKey": "humanities-cerceve-hikaye",
+      "ratio": 0.395,
+      "old": "Bir ana anlatının içine başka anlatıların yerleştirildiği kurguya çerçeve hikâye denir."
+    },
+    {
+      "newKey": "v81-q-tr-sentences-04",
+      "new": "“Yalnız ön kayıt yaptıranlar atölyeye katılabilir.” bilgisi hangisini kesin olarak belirtir?",
+      "closestKey": "v61-edebiyat-t04-q4",
+      "ratio": 0.393,
+      "old": "Bu görev için yazılmış sağır edici sessizlik söz öbeği, zıt anlamların sıkı birleşmesi bakımından oksimoron örneği olarak okunabilir."
+    },
+    {
+      "newKey": "v81-q-en-c1-participles-04",
+      "new": "Expand the reduced clause without changing the meaning: “The appendix, omitted from the print edition, remains available online.”",
+      "closestKey": "v74-en-c1-u09-q04",
+      "ratio": 0.393,
+      "old": "“The first model accounted for seasonal change; the second did not.” Eksiltilen yapı doğru tamamlandığında hangisi çıkar?"
+    },
+    {
+      "newKey": "v81-q-en-b2-deduction-04",
+      "new": "A sign says “You mustn’t enter without supervision.” What does it communicate?",
+      "closestKey": "v74-en-b2-u07-q03",
+      "ratio": 0.392,
+      "old": "“An independent team will carry out the inspection.” Hangi ifade anlamı korur?"
+    },
+    {
+      "newKey": "v81-q-tr-sentences-02",
+      "new": "“Başvuru formu eksik olduğu için işlem ertelendi.” cümlesindeki ilişki hangisidir?",
+      "closestKey": "v63-edebiyat-paragraf-kanit-q3",
+      "ratio": 0.39,
+      "old": "Paragraf birliğinin temel ölçütü cümlelerin ortak düşünceye hizmet etmesidir."
+    },
+    {
+      "newKey": "v81-q-en-a2-quantities-03",
+      "new": "Read: “We have enough cups. Please bring tea; there is none left.” What should you bring?",
+      "closestKey": "v57-ingilizce-t01-q3",
+      "ratio": 0.389,
+      "old": "Use tense backshift to report “I will collect the parcel”: Bora said that he would collect the parcel."
+    },
+    {
+      "newKey": "v81-q-tr-words-01",
+      "new": "“Kurul, öneriyi masaya yatırmadan bütçe ayırmak istemedi.” cümlesindeki “masaya yatırmak” hangi anlamdadır?",
+      "closestKey": "legacy-10094",
+      "ratio": 0.388,
+      "old": "Göktürkler tarafından dikilen Orhun Yazıtları, Türkçenin bilinen ilk yazılı belgeleri arasındadır."
+    },
+    {
+      "newKey": "v81-q-en-b1-experience-02",
+      "new": "Complete: “I have worked in this laboratory ___ March.”",
+      "closestKey": "v74-en-b2-u08-q04",
+      "ratio": 0.388,
+      "old": "“The club hopes to ___ funds for new laboratory equipment.” Doğal fiil hangisidir?"
+    },
+    {
+      "newKey": "v81-q-hi-independence-04",
+      "new": "Bir çalışma Mudanya’yı ateşkes, Lozan’ı barış antlaşması olarak sınıflıyor. Bu ayrım neyi korur?",
+      "closestKey": "v63-tarih-demiryolu-kaynak-q2",
+      "ratio": 0.387,
+      "old": "Sanayi toplumunu anlatan resim, sosyal tarih için kaynak olurken sanatçının seçimlerini içerir."
+    },
+    {
+      "newKey": "v81-q-en-c1-ellipsis-03",
+      "new": "Which sentence uses recoverable ellipsis while preserving a contrast in object?",
+      "closestKey": "v57-ingilizce-t01-q4",
+      "ratio": 0.385,
+      "old": "In a reported question, use statement word order: She asked where the studio was."
+    },
+    {
+      "newKey": "v81-q-tr-words-04",
+      "new": "“Ekibin sessiz başarısı, yıllarca süren düzenli çalışmaya dayanıyordu.” cümlesinde “sessiz” en çok neyi vurgular?",
+      "closestKey": "v63-edebiyat-anlati-sure-q3",
+      "ratio": 0.384,
+      "old": "Her sabah aynı yolu yürürdü cümlesi çok sayıda olayı topluca sunar."
+    },
+    {
+      "newKey": "v81-q-tr-writing-03",
+      "new": "“Eren buradaki iki dosyayı incele.” cümlesinde kişiye seslenişi açıkça göstermek için hangi yazım gerekir?",
+      "closestKey": "v61-edebiyat-t04-q2",
+      "ratio": 0.384,
+      "old": "“Ben eski defteri seçtim, o yeni olanı.” cümlesinde ikinci bölümün söylenmeyen yüklemi bağlamdan “seçti” olarak tamamlanıyor. Bu kullanım eksilti örneğidir."
+    },
+    {
+      "newKey": "v81-q-tr-sentences-03",
+      "new": "“Soruları okuyunca metnin ayrıntılarını daha iyi fark ettim.” Bu yargıdan hangisi çıkarılamaz?",
+      "closestKey": "v57-edebiyat-t04-q3",
+      "ratio": 0.383,
+      "old": "Bir özel adın metinde bulunması, tek başına telmih yapıldığını kanıtlamaz."
+    },
+    {
+      "newKey": "v81-q-tr-writing-04",
+      "new": "Hangi cümlede iki nokta doğru görevle kullanılmıştır?",
+      "closestKey": "v45-literature-caesura",
+      "ratio": 0.379,
+      "old": "Ölçülü bir dizede cümlecik sınırı veya noktalama ile belirebilen iç durak caesura olarak adlandırılır."
+    },
+    {
+      "newKey": "v81-q-tr-writing-01",
+      "new": "Hangi cümlede de/da doğru yazılmıştır?",
+      "closestKey": "humanities-gezi-yazisi",
+      "ratio": 0.374,
+      "old": "Bir yazarın gezdiği yerleri gözlemleriyle birlikte anlattığı metin türü gezi yazısıdır."
+    },
+    {
+      "newKey": "v81-q-hi-method-01",
+      "new": "Bir araştırmada MÖ 860 ve MÖ 540 tarihli iki buluntu karşılaştırılıyor. Hangisi doğrudur?",
+      "closestKey": "v56-tarih-t03-q5",
+      "ratio": 0.369,
+      "old": "Truman Doktrini ile Marshall Planı’nı karşılaştırırken en ayırt edici yaklaşım hedef ve kapsamı incelemektir."
+    },
+    {
+      "newKey": "v81-q-tr-paragraph-05",
+      "new": "A. Ardından bu kayıtlar tarihe göre sıralandı. B. Son aşamada eksik haftalar raporda belirtildi. C. Önce çalışma alanındaki gözlem defterleri toplandı. Mantıklı işlem sırası hangisidir?",
+      "closestKey": "v63-edebiyat-odak-anlatici-q2",
+      "ratio": 0.368,
+      "old": "Ali kapıyı kapadı; kimse onun kaygısını bilmiyordu ifadesi, yalnız dış gözlemden farklı olarak iç durum bildirir."
+    },
+    {
+      "newKey": "v81-q-tr-reading-03",
+      "new": "“Bir arşiv tarandığında yalnız belgeler değil, belgelerin tutulma biçimi de incelenir. Eksik bir kayıt, olayın hiç yaşanmadığını her zaman göstermez.” Bu parçanın ana düşüncesi nedir?",
+      "closestKey": "humanities-biyografi",
+      "ratio": 0.367,
+      "old": "Bir kişinin yaşamının başka bir yazar tarafından anlatıldığı metne biyografi denir. Kişinin kendi yaşamını anlatması ise otobiyografidir."
+    },
+    {
+      "newKey": "v81-q-hi-writing-03",
+      "new": "Çivi yazısıyla yazılmış bir metnin konusu ekonomik değil edebî ise nasıl yorumlanmalıdır?",
+      "closestKey": "v63-tarih-demiryolu-kaynak-q4",
+      "ratio": 0.365,
+      "old": "Bir tarih resmini değerlendirirken konu zamanı ile üretim zamanı ayrı tutulmalıdır."
+    },
+    {
+      "newKey": "v81-q-hi-method-05",
+      "new": "“Arşivde dilekçe bulamadık; demek ki hiçbir itiraz yaşanmadı.” yargısının sorunu nedir?",
+      "closestKey": "legacy-10071",
+      "ratio": 0.359,
+      "old": "Fransız İhtilali 1789'da başlamış ve özgürlük, eşitlik, kardeşlik fikirlerinin yayılmasına yol açmıştır."
+    },
+    {
+      "newKey": "v81-q-tr-paragraph-03",
+      "new": "“Bu cihaz hafiftir ve az yer kaplar. Oysa aynı sınıftaki eski cihazlar taşınırken iki kişiye ihtiyaç duyulurdu.” İkinci cümlenin işlevi nedir?",
+      "closestKey": "v56-edebiyat-t04-q5",
+      "ratio": 0.347,
+      "old": "Bir şiirde dönüş noktasını saptarken yalnız bağlaç saymak yerine bölümlerin anlam ilişkisini incelemek gerekir."
+    },
+    {
+      "newKey": "v81-q-tr-paragraph-04",
+      "new": "I. Yeni kompost alanı için gölgeli bir köşe seçildi. II. Alanın zeminine hava geçişi sağlayacak dallar yerleştirildi. III. Belediyenin logosu geçen yıl değişti. IV. Üstüne sebze artıkları ve kuru yapraklar katmanlandı. Hangi cümle akışı bozar?",
+      "closestKey": "humanities-cerceve-hikaye",
+      "ratio": 0.338,
+      "old": "Bir ana anlatının içine başka anlatıların yerleştirildiği kurguya çerçeve hikâye denir."
+    },
+    {
+      "newKey": "v81-q-tr-paragraph-01",
+      "new": "I. Yağmur suyu depoda biriktirildi. II. Bu suyla bahçedeki fideler sulandı. III. Böylece şebeke suyu tüketimi azaldı. II. cümledeki “bu su” neye gönderim yapar?",
+      "closestKey": "v61-edebiyat-t01-q4",
+      "ratio": 0.331,
+      "old": "Bu yaklaşım ifadesiyle başlayan cümlede yaklaşımın daha önce tanıtılmış olması gönderim bağı kurar."
+    }
+  ]
+}

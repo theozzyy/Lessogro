@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-method-02",
+  "url": "assets/lessons-v81/v81-card-hi-method-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "MÖ tarihlerde yönü karıştırma",
+  "context": "TAR.9.1.2–3: kaynakları sorgulayıp kanıta dayalı yorumlama",
+  "sha256": "e8511db05204bf91bfe035cdb1f0d2c3730f0d732a2a8bc43ce35b294730c1be",
+  "sourceIdentity": "original:v81:v81-card-hi-method-02",
+  "contentKeys": [
+    "v81-card-hi-method-02"
+  ],
+  "lessonId": 3472647450,
+  "lessonCourse": "Tarih",
+  "lessonText": "Milattan önce numara küçüldükçe günümüze yaklaşılır. MÖ 900, MÖ 1200’den sonradır.\n\nMilattan önce ile milattan sonra arasında yıl 0 kullanılmaz. Bu yüzden sınırı aşan sürelerde basit toplamı otomatik sonuç sayma.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "MÖ tarihlerde yönü karıştırma",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-method-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "MÖ tarihlerde yönü karıştırma · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-method-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

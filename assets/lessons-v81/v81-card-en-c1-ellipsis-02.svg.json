@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-c1-ellipsis-02",
+  "url": "assets/lessons-v81/v81-card-en-c1-ellipsis-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Kısalık, belirsizlik üretmemeli",
+  "context": "Bağlamdan geri getirilen yapıları ve söylem tutarlılığını çözümleme",
+  "sha256": "dfe823d062af2967489dc76915a5bb0fe6a809c556e538fb28091360d0b3bccc",
+  "sourceIdentity": "original:v81:v81-card-en-c1-ellipsis-02",
+  "contentKeys": [
+    "v81-card-en-c1-ellipsis-02"
+  ],
+  "lessonId": 2746641925,
+  "lessonCourse": "İngilizce",
+  "lessonText": "C1 · Bir eksiltmenin neyi karşıladığını önceki yargıdan belirle. Karşılaştırma veya karşıtlık korunmalı; eksik öğeyi yanlış eylemle tamamlamamalısın.\n\nSome reviewers read the full report; others only the summary.\nİkinci bölümde read bağlamdan anlaşılır.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Kısalık, belirsizlik üretmemeli",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-c1-ellipsis-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Kısalık, belirsizlik üretmemeli · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-c1-ellipsis-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

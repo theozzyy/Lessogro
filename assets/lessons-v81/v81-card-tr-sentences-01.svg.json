@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-sentences-01",
+  "url": "assets/lessons-v81/v81-card-tr-sentences-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Amaç henüz ulaşılmak istenendir",
+  "context": "TDE2.2: cümleler arası anlam ilişkisini çözümleme",
+  "sha256": "4aff329809b9d6c7067633f2268069dcbbd854065f126fc704009e98596d14ee",
+  "sourceIdentity": "original:v81:v81-card-tr-sentences-01",
+  "contentKeys": [
+    "v81-card-tr-sentences-01"
+  ],
+  "lessonId": 256303449,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Neden, gerçekleşen bir durumu açıklar; amaç, ulaşılmak istenen sonucu belirtir.\n\n“Belgeleri korumak için kopya aldık.” cümlesinde koruma amaçtır. Kopya alınmış olması, belgelerin hiç zarar görmeyeceğini kanıtlamaz.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Amaç henüz ulaşılmak istenendir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-sentences-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Amaç henüz ulaşılmak istenendir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-sentences-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

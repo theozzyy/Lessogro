@@ -1,0 +1,17 @@
+{
+  "executedFor": "V81 source, 23 October 2026",
+  "date": "2026-10-23",
+  "scope": "Local Chrome/VM/PGlite only. External browser requests blocked; no production account, database write or physical device.",
+  "feedReportDateNote": "Existing check-feed-reading.cjs has a hardcoded 2026-10-21 report.date. That raw value is preserved; the V81 execution is 2026-10-23, not a fresh live-site/device assertion.",
+  "limitations": [
+    "Live V81 SQL not applied. Authenticated new scored tests require catalog approval/application before publication.",
+    "Badge dates are existing account-isolated local first-verification records, not a new cross-device backend timestamp.",
+    "Previous source/copyright gaps are not certified by this batch.",
+    "No physical Android device used."
+  ],
+  "answerChecks": {
+    "correctBrowserOptions": 95,
+    "wrongOptionsRejectedByActualPolicy": 285
+  },
+  "sqlSha256": "525cf5c36212edfbfaaf45b8b6baf588b0143bfea5d8bc4c591aa975edc35b38"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-method-01",
+  "url": "assets/lessons-v81/v81-card-hi-method-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Belgenin yaşı doğruluk garantisi mi?",
+  "context": "TAR.9.1.2–3: kaynakları sorgulayıp kanıta dayalı yorumlama",
+  "sha256": "8099360ef023ed9addc6fd6e38295fdbb60c0a8cd7c26446d16dac39a77cdecc",
+  "sourceIdentity": "original:v81:v81-card-hi-method-01",
+  "contentKeys": [
+    "v81-card-hi-method-01"
+  ],
+  "lessonId": 3455869831,
+  "lessonCourse": "Tarih",
+  "lessonText": "Birinci el kaynak, incelenen döneme ait tanıklık veya nesne olabilir; bu onun yanılmaz olduğu anlamına gelmez. Üreteni, amacı ve başka kanıtlarla ilişkisi sorgulanır.\n\nBir resmî rapor ile özel günlük aynı olayı farklı amaçlarla anlatabilir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Belgenin yaşı doğruluk garantisi mi?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-method-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Belgenin yaşı doğruluk garantisi mi? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-method-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

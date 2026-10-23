@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-writing-01",
+  "url": "assets/lessons-v81/v81-card-hi-writing-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Bir tabletin hesabı neyi anlatır?",
+  "context": "Eski Çağ toplumlarında ekonomik yaşam ile yazılı kayıt arasındaki bağı yorumlama",
+  "sha256": "8bf263fb132d99c340754855fb62179557b9b1b85aa5c8ce977b7f520b57ff26",
+  "sourceIdentity": "original:v81:v81-card-hi-writing-01",
+  "contentKeys": [
+    "v81-card-hi-writing-01"
+  ],
+  "lessonId": 141234756,
+  "lessonCourse": "Tarih",
+  "lessonText": "Uruk’taki erken yazı örnekleri, malların ve dağıtımın kaydını tutan yönetim işleriyle ilişkilidir. Yazı yalnız bir edebî anlatım aracı olarak ortaya çıkmış sayılmaz.\n\nTahıl giriş çıkışını kaydeden bir tablet ekonomik örgütlenmeye de kanıt sunar.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Bir tabletin hesabı neyi anlatır?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-writing-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Bir tabletin hesabı neyi anlatır? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-writing-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

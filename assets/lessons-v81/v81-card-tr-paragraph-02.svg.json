@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-paragraph-02",
+  "url": "assets/lessons-v81/v81-card-tr-paragraph-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Bir ayrıntı akışı nasıl bozar?",
+  "context": "TDE2.2: metin yapısını ve bağlantıları çözümleme",
+  "sha256": "84926a875fc75aca55c2662a2d1e3069448a6757e2d71a0da26eee6a0f600ab8",
+  "sourceIdentity": "original:v81:v81-card-tr-paragraph-02",
+  "contentKeys": [
+    "v81-card-tr-paragraph-02"
+  ],
+  "lessonId": 3793376364,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Paragrafı kuran cümleler ortak bir odakta ilerler. Konu yakınlığı tek başına yeterli değildir; her cümlenin önceki ve sonrakiyle kurduğu bağa bak.\n\nTohum saklama koşullarını açıklayan paragrafta bahçenin duvar rengi odak dışı kalabilir.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Bir ayrıntı akışı nasıl bozar?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-paragraph-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Bir ayrıntı akışı nasıl bozar? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-paragraph-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-a2-quantities-01",
+  "url": "assets/lessons-v81/v81-card-en-a2-quantities-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "How many mi, how much mı?",
+  "context": "Somut ihtiyaç listesindeki miktar ve eksik bilgiyi ayırt etme",
+  "sha256": "45bc17508ea8b569635e0903806f62a288488bed791f0fcc33662942dd17cd78",
+  "sourceIdentity": "original:v81:v81-card-en-a2-quantities-01",
+  "contentKeys": [
+    "v81-card-en-a2-quantities-01"
+  ],
+  "lessonId": 2011075073,
+  "lessonCourse": "İngilizce",
+  "lessonText": "A2 · Sayılabilir çoğul isimlerle how many; sayılamayan isimlerle how much kullanılır. Information ve advice standart kullanımda sayılamaz.\n\nHow many badges do we need? How much paper is left?\nKaç yaka kartı gerekiyor? Ne kadar kâğıt kaldı?",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "How many mi, how much mı?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-a2-quantities-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "How many mi, how much mı? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-a2-quantities-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

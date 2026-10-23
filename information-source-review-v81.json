@@ -1,0 +1,474 @@
+{
+  "sources": {
+    "tde": {
+      "title": "MEB · Türk Dili ve Edebiyatı programı (2026)",
+      "url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf"
+    },
+    "history": {
+      "title": "MEB · Tarih programı (2026)",
+      "url": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf"
+    },
+    "tdk": {
+      "title": "TDK · Noktalama İşaretleri",
+      "url": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+    },
+    "spelling": {
+      "title": "TDK · Bağlaç Olan da/de",
+      "url": "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/"
+    },
+    "locative": {
+      "title": "TDK · Bulunma Durumu Ekinin Yazılışı",
+      "url": "https://tdk.gov.tr/icerik/yazim-kurallari/bulunma-durumu-eki-da-de-ta-tenin-yazilisi/"
+    },
+    "loc": {
+      "title": "Library of Congress · Getting Started with Primary Sources",
+      "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+    },
+    "writing": {
+      "title": "The Met · The Origins of Writing",
+      "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+    },
+    "orhon": {
+      "title": "TDV · Orhon Yazıtları, Mustafa S. Kaçalin",
+      "url": "https://islamansiklopedisi.org.tr/orhon-yazitlari"
+    },
+    "timar": {
+      "title": "TDV · Timar, Halil İnalcık",
+      "url": "https://islamansiklopedisi.org.tr/timar"
+    },
+    "reform": {
+      "title": "TDV · Tanzimat",
+      "url": "https://islamansiklopedisi.org.tr/tanzimat"
+    },
+    "islahat": {
+      "title": "TDV · Islahat Fermanı",
+      "url": "https://islamansiklopedisi.org.tr/islahat-fermani"
+    },
+    "constitutional": {
+      "title": "TDV · Meşrutiyet",
+      "url": "https://islamansiklopedisi.org.tr/mesrutiyet"
+    },
+    "independence": {
+      "title": "MSB · Millî Mücadele Dönemi",
+      "url": "https://ata.msb.gov.tr/Sayfa/SayfaGoster/milli-mucadele-donemi"
+    },
+    "cefr": {
+      "title": "Council of Europe · CEFR Companion Volume 2020",
+      "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4"
+    },
+    "simple": {
+      "title": "British Council · Present simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+    },
+    "countable": {
+      "title": "British Council · Countable and uncountable nouns",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable"
+    },
+    "perfect": {
+      "title": "British Council · Present perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect"
+    },
+    "modal": {
+      "title": "British Council · Deductions about the present",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present"
+    },
+    "indirect": {
+      "title": "BBC Learning English · Indirect questions",
+      "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_36_indirect_questions_explanation.pdf"
+    },
+    "ellipsis": {
+      "title": "British Council · Ellipsis",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/ellipsis"
+    },
+    "participle": {
+      "title": "British Council · Participle clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"
+    }
+  },
+  "review": [
+    {
+      "unit": "v81-tr-reading",
+      "sourceKeys": [
+        "tde"
+      ],
+      "outcome": "TDE2.2: açık bilgi ile gerekçeli çıkarımı ayırma",
+      "claimsReviewed": [
+        "Metindeki açık bilgi doğrudan gösterilebilir. Çıkarım ise bu bilgiye dayanır ama metni aşan bir kesinlik taşımaz.\n\n“Otobüs gecikti; salona birkaç kişi koşarak girdi.” Geç kalanların tümünün aynı otobüste olduğunu söyleyemeyiz.",
+        "Bazı, tümü ve yalnız sözcükleri yargının kapsamını değiştirir. Ana düşünceyi seçerken örneğin ayrıntısına değil metnin taşıdığı ortak yargıya bak.\n\n“Bazı okurlar not alıyor.” cümlesi bütün okurların not aldığını kanıtlamaz."
+      ],
+      "questionKeys": [
+        "v81-q-tr-reading-01",
+        "v81-q-tr-reading-02",
+        "v81-q-tr-reading-03",
+        "v81-q-tr-reading-04",
+        "v81-q-tr-reading-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-tr-paragraph",
+      "sourceKeys": [
+        "tde"
+      ],
+      "outcome": "TDE2.2: metin yapısını ve bağlantıları çözümleme",
+      "claimsReviewed": [
+        "Paragraftaki bağlantı ifadeleri düşüncenin yönünü gösterir. Bu yüzden önceki gerekçenin sonucuna, oysa bir karşıtlığa bağlanır.\n\n“Yol buzlanmıştı. Bu yüzden servis gecikti.” İkinci cümle ilk durumu sonuçlandırır.",
+        "Paragrafı kuran cümleler ortak bir odakta ilerler. Konu yakınlığı tek başına yeterli değildir; her cümlenin önceki ve sonrakiyle kurduğu bağa bak.\n\nTohum saklama koşullarını açıklayan paragrafta bahçenin duvar rengi odak dışı kalabilir."
+      ],
+      "questionKeys": [
+        "v81-q-tr-paragraph-01",
+        "v81-q-tr-paragraph-02",
+        "v81-q-tr-paragraph-03",
+        "v81-q-tr-paragraph-04",
+        "v81-q-tr-paragraph-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-tr-words",
+      "sourceKeys": [
+        "tde"
+      ],
+      "outcome": "TDE2.2: söz varlığını bağlamdan anlamlandırma",
+      "claimsReviewed": [
+        "Bir sözcüğün anlamını tek başına değil kullanıldığı ilişki içinde belirle. Ağır çanta fiziksel ağırlığı, ağır eleştiri ise incitici ya da sert bir değerlendirmeyi anlatabilir.\n\nAnlam seçimini cümlenin diğer sözcükleri sınırlar.",
+        "Yakın anlamlı sözcükler her cümlede birbirinin yerine geçmez. Sözcük değişince ton, kapsam veya deyimsel anlam değişebilir.\n\n“Sözünü tartarak konuştu.” cümlesinde tartmak, terazi kullanmak değil söyleyeceğini düşünerek seçmektir."
+      ],
+      "questionKeys": [
+        "v81-q-tr-words-01",
+        "v81-q-tr-words-02",
+        "v81-q-tr-words-03",
+        "v81-q-tr-words-04",
+        "v81-q-tr-words-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-tr-sentences",
+      "sourceKeys": [
+        "tde"
+      ],
+      "outcome": "TDE2.2: cümleler arası anlam ilişkisini çözümleme",
+      "claimsReviewed": [
+        "Neden, gerçekleşen bir durumu açıklar; amaç, ulaşılmak istenen sonucu belirtir.\n\n“Belgeleri korumak için kopya aldık.” cümlesinde koruma amaçtır. Kopya alınmış olması, belgelerin hiç zarar görmeyeceğini kanıtlamaz.",
+        "Bir sonucun belirli koşula bağlanması, koşulun gerçekten gerçekleştiğini söylemez.\n\n“Başvuru ancak imzalanırsa işleme alınır.” İmza gerekli koşuldur; bu cümle, başka bir koşul bulunmadığını tek başına belirtmez."
+      ],
+      "questionKeys": [
+        "v81-q-tr-sentences-01",
+        "v81-q-tr-sentences-02",
+        "v81-q-tr-sentences-03",
+        "v81-q-tr-sentences-04",
+        "v81-q-tr-sentences-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-tr-writing",
+      "sourceKeys": [
+        "locative",
+        "spelling",
+        "tdk"
+      ],
+      "outcome": "TDE4.4: yazıyı dil ve anlatım bakımından gözden geçirme",
+      "claimsReviewed": [
+        "Bulunma eki sözcüğe bitişir: “Atölyede buluştuk.” Katılma anlamı veren de bağlacı ayrılır: “Ece de geldi.”\n\nAyrı yazılan de, ta/te biçimine dönmez. Silme denemesi yardımcıdır; kararı cümlenin anlam ve görev ilişkisiyle ver.",
+        "İki nokta açıklama veya örnekten önce gelebilir; hitap sözünü virgül ayırır. Kişi adlarına gelen durum ekleri kesmeyle ayrılır.\n\n“Derya, listede iki başlık var: gözlem ve yorum.” İşaretler farklı görevler üstlenir."
+      ],
+      "questionKeys": [
+        "v81-q-tr-writing-01",
+        "v81-q-tr-writing-02",
+        "v81-q-tr-writing-03",
+        "v81-q-tr-writing-04",
+        "v81-q-tr-writing-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-tr-grammar",
+      "sourceKeys": [
+        "tde"
+      ],
+      "outcome": "TDE2.2 ve TDE4.4: dil yapısını anlam ve işlevle ilişkilendirme",
+      "claimsReviewed": [
+        "Bir sözcüğün cümledeki görevini tek başına biçiminden çıkarma.\n\n“Araştırmacı sonuçları dün açıkladı.” cümlesinde yüklem açıkladı; eylemi yapan araştırmacıdır. Dün, olayın ne zaman gerçekleştiğini belirtir.",
+        "Fiilimsiler eylem anlamı taşısa da çekimli yüklem olmak zorunda değildir.\n\n“Notları düzenleyen öğrenci çıktı.” cümlesinde düzenleyen, öğrenciyi niteler; ana yargı çıktı yüklemindedir. Kalıcı adlaşmış sözcüklerle her eki aynı sayma."
+      ],
+      "questionKeys": [
+        "v81-q-tr-grammar-01",
+        "v81-q-tr-grammar-02",
+        "v81-q-tr-grammar-03",
+        "v81-q-tr-grammar-04",
+        "v81-q-tr-grammar-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-hi-method",
+      "sourceKeys": [
+        "loc"
+      ],
+      "outcome": "TAR.9.1.2–3: kaynakları sorgulayıp kanıta dayalı yorumlama",
+      "claimsReviewed": [
+        "Birinci el kaynak, incelenen döneme ait tanıklık veya nesne olabilir; bu onun yanılmaz olduğu anlamına gelmez. Üreteni, amacı ve başka kanıtlarla ilişkisi sorgulanır.\n\nBir resmî rapor ile özel günlük aynı olayı farklı amaçlarla anlatabilir.",
+        "Milattan önce numara küçüldükçe günümüze yaklaşılır. MÖ 900, MÖ 1200’den sonradır.\n\nMilattan önce ile milattan sonra arasında yıl 0 kullanılmaz. Bu yüzden sınırı aşan sürelerde basit toplamı otomatik sonuç sayma."
+      ],
+      "questionKeys": [
+        "v81-q-hi-method-01",
+        "v81-q-hi-method-02",
+        "v81-q-hi-method-03",
+        "v81-q-hi-method-04",
+        "v81-q-hi-method-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-hi-writing",
+      "sourceKeys": [
+        "writing"
+      ],
+      "outcome": "Eski Çağ toplumlarında ekonomik yaşam ile yazılı kayıt arasındaki bağı yorumlama",
+      "claimsReviewed": [
+        "Uruk’taki erken yazı örnekleri, malların ve dağıtımın kaydını tutan yönetim işleriyle ilişkilidir. Yazı yalnız bir edebî anlatım aracı olarak ortaya çıkmış sayılmaz.\n\nTahıl giriş çıkışını kaydeden bir tablet ekonomik örgütlenmeye de kanıt sunar.",
+        "Kil tabletteki kayıt, onu üreten kurumun izini taşır; toplumdaki herkesin yaşamını eksiksiz anlatmaz. Çivi yazısı zamanla ekonomik kayıt dışında hukuk, inanç ve edebiyat gibi alanlarda da kullanıldı.\n\nBir belgenin konusu ile bütün uygarlığın yapısını karıştırma."
+      ],
+      "questionKeys": [
+        "v81-q-hi-writing-01",
+        "v81-q-hi-writing-02",
+        "v81-q-hi-writing-03",
+        "v81-q-hi-writing-04",
+        "v81-q-hi-writing-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-hi-turkic",
+      "sourceKeys": [
+        "orhon"
+      ],
+      "outcome": "Türk tarihindeki yazılı kaynakları dönem ve bakış açısıyla değerlendirme",
+      "claimsReviewed": [
+        "Kül Tigin ve Bilge Kağan yazıtları II. Türk Kağanlığı çevresindeki olayları ve siyasal öğütleri aktarır. Bunları yalnız savaş listesi gibi okumak, topluma seslenen yönlerini kaçırır.\n\nYazıtın kimin adına ve hangi amaçla dikildiği de sorulmalıdır.",
+        "Tonyukuk yazıtında devlet adamının mücadelelerdeki rolü öne çıkar. Kül Tigin yazıtı 732, Bilge Kağan yazıtı 735 yılıyla ilişkilendirilir.\n\nYakın dönemli iki metin, farklı kişileri ve amaçları öne çıkarabilir; ortak olaylar karşılaştırılarak okunur."
+      ],
+      "questionKeys": [
+        "v81-q-hi-turkic-01",
+        "v81-q-hi-turkic-02",
+        "v81-q-hi-turkic-03",
+        "v81-q-hi-turkic-04",
+        "v81-q-hi-turkic-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-hi-timar",
+      "sourceKeys": [
+        "timar"
+      ],
+      "outcome": "TAR.10.2.3: toprak ve ordu düzeni ilişkisini çözümleme",
+      "claimsReviewed": [
+        "Klasik timar düzeninde sipahiye belirli vergi gelirlerinden yararlanma hakkı hizmet karşılığında tahsis edilir. Bu, toprağın sınırsız özel mülk olarak verilmesiyle aynı değildir.\n\nGelirin kaynağı, toplama yetkisi ve hizmet yükümlülüğü ayrı incelenir.",
+        "Timar sistemi taşra yönetimi, vergi düzeni ve atlı askerî hizmeti ilişkilendirir. Tahsis görev ve koşullara bağlıdır; modern tapulu satış veya otomatik miras gibi düşünülmez.\n\nBir kayıttaki gelir tahsisini incelerken hizmet karşılığını da ara."
+      ],
+      "questionKeys": [
+        "v81-q-hi-timar-01",
+        "v81-q-hi-timar-02",
+        "v81-q-hi-timar-03",
+        "v81-q-hi-timar-04",
+        "v81-q-hi-timar-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-hi-reforms",
+      "sourceKeys": [
+        "constitutional",
+        "islahat",
+        "reform"
+      ],
+      "outcome": "TAR.11.2.2: siyasi ve idari değişimin etkilerini sorgulama",
+      "claimsReviewed": [
+        "Tanzimat Fermanı 1839’da can, mal ve yargılama gibi güvenceleri öne çıkardı. 1856 Islahat Fermanı özellikle din farkına dayalı eşitsizlikleri azaltma yönünde hükümler taşıdı.\n\nBir belgedeki hedefi, bütün sorunların hemen çözüldüğü iddiasıyla karıştırma.",
+        "1876’da Kanun-ı Esasi’nin ilanı ve meclisli yönetim deneyimi, 1908’de meşrutiyetin yeniden işlerlik kazanmasıyla aynı tarih değildir.\n\nBir reformu okurken belgenin ilanını, kurumun çalışmasını ve uygulamanın devamını ayrı izle."
+      ],
+      "questionKeys": [
+        "v81-q-hi-reforms-01",
+        "v81-q-hi-reforms-02",
+        "v81-q-hi-reforms-03",
+        "v81-q-hi-reforms-04",
+        "v81-q-hi-reforms-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-hi-independence",
+      "sourceKeys": [
+        "independence"
+      ],
+      "outcome": "Millî Mücadele sürecinde temsil, egemenlik ve diplomasi ilişkisini yorumlama",
+      "claimsReviewed": [
+        "Amasya Genelgesi ulusal irade ve kongre çağrısıyla bir örgütlenme yönü çizdi. Sivas Kongresi’nde bölgesel cemiyetlerin ortak bir çatıya bağlanması, yerel çabanın ülke ölçeğinde eşgüdümünü güçlendirdi.\n\nÇağrı, örgüt ve temsil birbirini izleyen farklı adımlardır.",
+        "TBMM’nin 23 Nisan 1920’de açılması, millî iradeye dayanan karar merkezini kurdu. Mudanya Ateşkesi ile Lozan Barış Antlaşması aynı belge değildir. Lozan 24 Temmuz 1923’te imzalandı.\n\nAskerî duruşu düzenleyen ateşkesle kapsamlı barış görüşmelerini ayır."
+      ],
+      "questionKeys": [
+        "v81-q-hi-independence-01",
+        "v81-q-hi-independence-02",
+        "v81-q-hi-independence-03",
+        "v81-q-hi-independence-04",
+        "v81-q-hi-independence-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-a1-routines",
+      "sourceKeys": [
+        "simple"
+      ],
+      "outcome": "Kısa günlük programı anlama; alışkanlığı basit cümleyle ifade etme",
+      "claimsReviewed": [
+        "A1 · Düzenli yapılan işleri present simple ile anlatabilirsin. He/she/it ile olumlu fiil çoğunlukla -s alır; does kullanılan soruda ana fiil yalındır.\n\nLina checks the noticeboard every morning.\nLina her sabah duyuru panosuna bakar.",
+        "A1 · Olumsuzda doesn’t, soruda does kullanıldığında ana fiile yeniden -s ekleme.\n\nDoes the workshop open on Fridays? — Yes, it does.\nAtölye cuma günleri açılıyor mu? — Evet. Kısa yanıtta fiili tekrar etmek gerekmez."
+      ],
+      "questionKeys": [
+        "v81-q-en-a1-routines-01",
+        "v81-q-en-a1-routines-02",
+        "v81-q-en-a1-routines-03",
+        "v81-q-en-a1-routines-04",
+        "v81-q-en-a1-routines-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-a2-quantities",
+      "sourceKeys": [
+        "countable"
+      ],
+      "outcome": "Somut ihtiyaç listesindeki miktar ve eksik bilgiyi ayırt etme",
+      "claimsReviewed": [
+        "A2 · Sayılabilir çoğul isimlerle how many; sayılamayan isimlerle how much kullanılır. Information ve advice standart kullanımda sayılamaz.\n\nHow many badges do we need? How much paper is left?\nKaç yaka kartı gerekiyor? Ne kadar kâğıt kaldı?",
+        "A2 · Bir ihtiyaç notunda kalan miktarı ve istenen eylemi birlikte oku. Some olumlu cümlelerde; any birçok soru ve olumsuz cümlede kullanılır.\n\nWe have some cups, but we don’t have any tea.\nBardak var; çay yok. Eksik olanı notun tamamı belirler."
+      ],
+      "questionKeys": [
+        "v81-q-en-a2-quantities-01",
+        "v81-q-en-a2-quantities-02",
+        "v81-q-en-a2-quantities-03",
+        "v81-q-en-a2-quantities-04",
+        "v81-q-en-a2-quantities-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-b1-experience",
+      "sourceKeys": [
+        "perfect"
+      ],
+      "outcome": "Tanıdık bir konudaki deneyimi ve zamanı belirtilmiş olayı anlama",
+      "claimsReviewed": [
+        "B1 · Present perfect, şu ana kadarki deneyimi veya bugünle bağı vurgulayabilir. Bitmiş bir zamanı açıkça verdiğinde past simple kullanırsın.\n\nI have visited the archive twice. I visited it last Thursday.\nDeneyim ve tarihli ziyaret aynı zaman bakışını taşımaz.",
+        "B1 · Bugüne uzanan bir durumda since başlangıç noktasını, for süreyi verir. Ever deneyim sorularında, yet ise beklenen işin tamamlanıp tamamlanmadığını sorarken kullanılabilir.\n\nI have known Elif since 2021.\nElif’i 2021’den beri tanıyorum."
+      ],
+      "questionKeys": [
+        "v81-q-en-b1-experience-01",
+        "v81-q-en-b1-experience-02",
+        "v81-q-en-b1-experience-03",
+        "v81-q-en-b1-experience-04",
+        "v81-q-en-b1-experience-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-b2-deduction",
+      "sourceKeys": [
+        "modal"
+      ],
+      "outcome": "Kanıta göre çıkarımın gücünü ayırt etme; gereklilikle karıştırmama",
+      "claimsReviewed": [
+        "B2 · Must, kanıta dayalı güçlü bir çıkarım da kurabilir. Might/could daha açık bir olasılık bırakır; can’t güçlü imkânsızlık çıkarımı yapar.\n\nThe floor is wet; the window might be open.\nBu bir olasılıktır, tek açıklamanın kanıtı değil.",
+        "B2 · Çıkarımda mustn’t ile can’t aynı değildir: mustn’t çoğunlukla yasak, can’t ise bir durumun olamayacağına dair yargıdır.\n\nThat can’t be our parcel; the address is different.\nAdres farklı olduğu için paketin bize ait olmadığı çıkarılır."
+      ],
+      "questionKeys": [
+        "v81-q-en-b2-deduction-01",
+        "v81-q-en-b2-deduction-02",
+        "v81-q-en-b2-deduction-03",
+        "v81-q-en-b2-deduction-04",
+        "v81-q-en-b2-deduction-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-b2-indirect",
+      "sourceKeys": [
+        "indirect"
+      ],
+      "outcome": "Daha resmî bilgi isteğinde gömülü soru dizilişini ve uygun tonu kullanma",
+      "claimsReviewed": [
+        "B2 · Could you tell me gibi bir başlangıçtan sonra gömülü bölüm bildirme dizilişi taşır: özne, ardından fiil.\n\nCould you tell me where the replacement parts are stored?\nYedek parçaların nerede tutulduğunu söyleyebilir misiniz? Are the parts sırası burada kullanılmaz.",
+        "B2 · Evet/hayır türündeki bilgiyi gömerken if veya whether kullanılabilir. Gömülü bölümde do/does ile ikinci bir soru devriği kurulmaz.\n\nDo you know whether the fee includes delivery?\nÜcrete teslimatın dahil olup olmadığını biliyor musunuz?"
+      ],
+      "questionKeys": [
+        "v81-q-en-b2-indirect-01",
+        "v81-q-en-b2-indirect-02",
+        "v81-q-en-b2-indirect-03",
+        "v81-q-en-b2-indirect-04",
+        "v81-q-en-b2-indirect-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-c1-ellipsis",
+      "sourceKeys": [
+        "ellipsis"
+      ],
+      "outcome": "Bağlamdan geri getirilen yapıları ve söylem tutarlılığını çözümleme",
+      "claimsReviewed": [
+        "C1 · Ellipsis, bağlamdan açıkça geri getirilebilen öğeyi tekrar etmemektir. Her sözcük keyfî biçimde atılamaz; yardımcı fiil ve anlam ilişkisi korunur.\n\nMina has checked the appendix, but I haven’t.\nİkinci bölümde checked the appendix yeniden söylenmez.",
+        "C1 · Bir eksiltmenin neyi karşıladığını önceki yargıdan belirle. Karşılaştırma veya karşıtlık korunmalı; eksik öğeyi yanlış eylemle tamamlamamalısın.\n\nSome reviewers read the full report; others only the summary.\nİkinci bölümde read bağlamdan anlaşılır."
+      ],
+      "questionKeys": [
+        "v81-q-en-c1-ellipsis-01",
+        "v81-q-en-c1-ellipsis-02",
+        "v81-q-en-c1-ellipsis-03",
+        "v81-q-en-c1-ellipsis-04",
+        "v81-q-en-c1-ellipsis-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    },
+    {
+      "unit": "v81-en-c1-participles",
+      "sourceKeys": [
+        "participle"
+      ],
+      "outcome": "Yoğun yazılı anlatımda participle clause öznesini ve zaman ilişkisini değerlendirme",
+      "claimsReviewed": [
+        "C1 · Bir participle clause çoğunlukla ana cümlenin öznesine bağlanır. Yanlış özne seçimi, eylemi yapamayacak bir nesneye yaptırır.\n\nHaving checked the seals, the technician signed the form.\nMühürleri kontrol eden ve imzalayan kişi teknisyendir.",
+        "C1 · Having + past participle, ana eylemden önce tamamlanmayı belirginleştirebilir. Edilgen bir participle ise öznenin eylemden etkilendiğini anlatabilir.\n\nStored in a dry cabinet, the samples remained stable.\nSaklanan şey samples; dolap saklama eylemini yapan özne değildir."
+      ],
+      "questionKeys": [
+        "v81-q-en-c1-participles-01",
+        "v81-q-en-c1-participles-02",
+        "v81-q-en-c1-participles-03",
+        "v81-q-en-c1-participles-04",
+        "v81-q-en-c1-participles-05"
+      ],
+      "reviewedAt": "2026-10-23",
+      "reviewKind": "Agent editorial/factual review; no independent human reviewer or global copyright certification claimed."
+    }
+  ]
+}

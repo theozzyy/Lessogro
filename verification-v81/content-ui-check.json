@@ -1,0 +1,363 @@
+{
+  "testedAtUTC": "2026-10-23T14:58:35.717Z",
+  "browser": "156.0.8078.47",
+  "scope": "Yerel Chrome; gerçek index/renderer/stiller/içerikler; ağ ve oturum açılışı yalıtıldı. Lig yerleşimi açıkça sentetik kontrol verisidir, uygulamaya veri eklenmez. Fiziksel cihaz/canlı hesap kontrolü değildir.",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "newTurkishFeed": true,
+      "sixTurkishTests": true,
+      "c1Only": true,
+      "compact16Badges": true,
+      "allBadgeDetails": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "newTurkishFeed": true,
+      "sixTurkishTests": true,
+      "c1Only": true,
+      "compact16Badges": true,
+      "allBadgeDetails": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "newTurkishFeed": true,
+      "sixTurkishTests": true,
+      "c1Only": true,
+      "compact16Badges": true,
+      "allBadgeDetails": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "newTurkishFeed": true,
+      "sixTurkishTests": true,
+      "c1Only": true,
+      "compact16Badges": true,
+      "allBadgeDetails": true
+    }
+  ],
+  "errors": [],
+  "blockedExternalRequests": 1,
+  "serverWrites": 0,
+  "checkedAnswers": [
+    "v81-q-tr-reading-01",
+    "v81-q-tr-reading-02",
+    "v81-q-tr-reading-03",
+    "v81-q-tr-reading-04",
+    "v81-q-tr-reading-05",
+    "v81-q-tr-paragraph-01",
+    "v81-q-tr-paragraph-02",
+    "v81-q-tr-paragraph-03",
+    "v81-q-tr-paragraph-04",
+    "v81-q-tr-paragraph-05",
+    "v81-q-tr-words-01",
+    "v81-q-tr-words-02",
+    "v81-q-tr-words-03",
+    "v81-q-tr-words-04",
+    "v81-q-tr-words-05",
+    "v81-q-tr-sentences-01",
+    "v81-q-tr-sentences-02",
+    "v81-q-tr-sentences-03",
+    "v81-q-tr-sentences-04",
+    "v81-q-tr-sentences-05",
+    "v81-q-tr-writing-01",
+    "v81-q-tr-writing-02",
+    "v81-q-tr-writing-03",
+    "v81-q-tr-writing-04",
+    "v81-q-tr-writing-05",
+    "v81-q-tr-grammar-01",
+    "v81-q-tr-grammar-02",
+    "v81-q-tr-grammar-03",
+    "v81-q-tr-grammar-04",
+    "v81-q-tr-grammar-05",
+    "v81-q-hi-method-01",
+    "v81-q-hi-method-02",
+    "v81-q-hi-method-03",
+    "v81-q-hi-method-04",
+    "v81-q-hi-method-05",
+    "v81-q-hi-writing-01",
+    "v81-q-hi-writing-02",
+    "v81-q-hi-writing-03",
+    "v81-q-hi-writing-04",
+    "v81-q-hi-writing-05",
+    "v81-q-hi-turkic-01",
+    "v81-q-hi-turkic-02",
+    "v81-q-hi-turkic-03",
+    "v81-q-hi-turkic-04",
+    "v81-q-hi-turkic-05",
+    "v81-q-hi-timar-01",
+    "v81-q-hi-timar-02",
+    "v81-q-hi-timar-03",
+    "v81-q-hi-timar-04",
+    "v81-q-hi-timar-05",
+    "v81-q-hi-reforms-01",
+    "v81-q-hi-reforms-02",
+    "v81-q-hi-reforms-03",
+    "v81-q-hi-reforms-04",
+    "v81-q-hi-reforms-05",
+    "v81-q-hi-independence-01",
+    "v81-q-hi-independence-02",
+    "v81-q-hi-independence-03",
+    "v81-q-hi-independence-04",
+    "v81-q-hi-independence-05",
+    "v81-q-en-a1-routines-01",
+    "v81-q-en-a1-routines-02",
+    "v81-q-en-a1-routines-03",
+    "v81-q-en-a1-routines-04",
+    "v81-q-en-a1-routines-05",
+    "v81-q-en-a2-quantities-01",
+    "v81-q-en-a2-quantities-02",
+    "v81-q-en-a2-quantities-03",
+    "v81-q-en-a2-quantities-04",
+    "v81-q-en-a2-quantities-05",
+    "v81-q-en-b1-experience-01",
+    "v81-q-en-b1-experience-02",
+    "v81-q-en-b1-experience-03",
+    "v81-q-en-b1-experience-04",
+    "v81-q-en-b1-experience-05",
+    "v81-q-en-b2-deduction-01",
+    "v81-q-en-b2-deduction-02",
+    "v81-q-en-b2-deduction-03",
+    "v81-q-en-b2-deduction-04",
+    "v81-q-en-b2-deduction-05",
+    "v81-q-en-b2-indirect-01",
+    "v81-q-en-b2-indirect-02",
+    "v81-q-en-b2-indirect-03",
+    "v81-q-en-b2-indirect-04",
+    "v81-q-en-b2-indirect-05",
+    "v81-q-en-c1-ellipsis-01",
+    "v81-q-en-c1-ellipsis-02",
+    "v81-q-en-c1-ellipsis-03",
+    "v81-q-en-c1-ellipsis-04",
+    "v81-q-en-c1-ellipsis-05",
+    "v81-q-en-c1-participles-01",
+    "v81-q-en-c1-participles-02",
+    "v81-q-en-c1-participles-03",
+    "v81-q-en-c1-participles-04",
+    "v81-q-en-c1-participles-05"
+  ],
+  "badgeStatesAndDates": [
+    {
+      "name": "İlk Başarı",
+      "state": "learning-badge-full is-earned"
+    },
+    {
+      "name": "Test Ustası",
+      "state": "learning-badge-full is-progress"
+    },
+    {
+      "name": "B2 Kaşifi",
+      "state": "learning-badge-full is-locked"
+    },
+    {
+      "name": "7 Gün Serisi",
+      "state": "learning-badge-full is-progress"
+    },
+    {
+      "name": "Türkçe · 1 Başarı",
+      "state": "learning-badge-full is-earned"
+    },
+    {
+      "name": "Türkçe · 3 Başarı",
+      "state": "learning-badge-full is-earned"
+    },
+    {
+      "name": "Türkçe · 5 Başarı",
+      "state": "learning-badge-full is-progress"
+    },
+    {
+      "name": "Tarih · 1 Başarı",
+      "state": "learning-badge-full is-locked"
+    },
+    {
+      "name": "Tarih · 5 Başarı",
+      "state": "learning-badge-full is-locked"
+    },
+    {
+      "name": "Tarih · 20 Başarı",
+      "state": "learning-badge-full is-locked"
+    },
+    {
+      "name": "İngilizce · 1 Başarı",
+      "state": "learning-badge-full is-earned"
+    },
+    {
+      "name": "İngilizce · 5 Başarı",
+      "state": "learning-badge-full is-progress"
+    },
+    {
+      "name": "İngilizce · 20 Başarı",
+      "state": "learning-badge-full is-progress"
+    },
+    {
+      "name": "C1 İz Sürücü",
+      "state": "learning-badge-full is-progress"
+    },
+    {
+      "name": "Anlamın İzinde",
+      "state": "learning-badge-full is-earned"
+    },
+    {
+      "name": "Tarih Rotası",
+      "state": "learning-badge-full is-locked"
+    }
+  ],
+  "svgBounds": [
+    {
+      "key": "v81-card-tr-reading-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-reading-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-paragraph-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-paragraph-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-words-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-words-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-sentences-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-sentences-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-writing-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-writing-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-grammar-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-tr-grammar-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-method-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-method-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-writing-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-writing-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-turkic-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-turkic-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-timar-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-timar-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-reforms-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-reforms-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-independence-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-hi-independence-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-a1-routines-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-a1-routines-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-a2-quantities-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-a2-quantities-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-b1-experience-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-b1-experience-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-b2-deduction-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-b2-deduction-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-b2-indirect-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-b2-indirect-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-c1-ellipsis-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-c1-ellipsis-02",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-c1-participles-01",
+      "overflow": []
+    },
+    {
+      "key": "v81-card-en-c1-participles-02",
+      "overflow": []
+    }
+  ]
+}

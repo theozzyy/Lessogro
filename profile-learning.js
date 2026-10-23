@@ -78,14 +78,16 @@
         return {...src,solved:[...records.values()].reduce((sum,r)=>sum+Math.max(r.minimum,r.receipts.size),0),passed:passed.size,
             completed:passed.size,passedIds:passed,currentStreak:current,verifiedStreak:count,uncertain};
     }
-    const definitions=[
+    const originalDefinitions=[
         {id:'first-success',name:'İlk Başarı',icon:'star',goal:1,condition:'Bir 5 soruluk dersi en az 3 doğruyla geç.',unit:'farklı test'},
         {id:'test-master',name:'Test Ustası',icon:'trophy',goal:10,condition:'10 farklı 5 soruluk testi en az 3 doğruyla geç.',unit:'farklı test'},
         {id:'b2-explorer',name:'B2 Kaşifi',icon:'target',goal:5,condition:'İngilizce B2 etiketli 5 farklı 5 soruluk testi en az 3 doğruyla geç.',unit:'B2 testi'},
         {id:'seven-days',name:'7 Gün Serisi',icon:'flame',goal:7,condition:`Mevcut günlük öğrenme hedefini art arda 7 yerel günde tamamla (günde ${STREAK_GOAL} farklı kart).`,unit:'gün'}
     ];
+    const definitions=[...originalDefinitions,...(window.StudyLearningMilestones?.definitions || [])];
     function badges(all,b2) {
-        const stored=read(BADGES+all.id,{}), values=[all.passed,all.passed,b2.passed,all.verifiedStreak];let changed=false;
+        const stored=read(BADGES+all.id,{}), values=[all.passed,all.passed,b2.passed,all.verifiedStreak,
+            ...(window.StudyLearningMilestones?.definitions || []).map(def=>StudyLearningMilestones.value(def,all.passedIds,byId))];let changed=false;
         const rows=definitions.map((definition,i)=>{
             if(all.ready && values[i]>=definition.goal && !validDate(stored[definition.id]?.earnedAt)) {
                 stored[definition.id]={earnedAt:new Date(now()).toISOString(),basis:'Condition verified from existing account/local records; badge first recorded on this device.'};changed=true;

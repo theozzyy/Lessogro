@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-hi-writing-02",
+  "url": "assets/lessons-v81/v81-card-hi-writing-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Yazı, her soruyu cevaplamaz",
+  "context": "Eski Çağ toplumlarında ekonomik yaşam ile yazılı kayıt arasındaki bağı yorumlama",
+  "sha256": "901765e669076dfb017c9ec10ff3a4c14f8674cdfdde1cf0496dcee4d96feec6",
+  "sourceIdentity": "original:v81:v81-card-hi-writing-02",
+  "contentKeys": [
+    "v81-card-hi-writing-02"
+  ],
+  "lessonId": 191567613,
+  "lessonCourse": "Tarih",
+  "lessonText": "Kil tabletteki kayıt, onu üreten kurumun izini taşır; toplumdaki herkesin yaşamını eksiksiz anlatmaz. Çivi yazısı zamanla ekonomik kayıt dışında hukuk, inanç ve edebiyat gibi alanlarda da kullanıldı.\n\nBir belgenin konusu ile bütün uygarlığın yapısını karıştırma.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Yazı, her soruyu cevaplamaz",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-hi-writing-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Yazı, her soruyu cevaplamaz · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-hi-writing-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

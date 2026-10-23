@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-tr-paragraph-01",
+  "url": "assets/lessons-v81/v81-card-tr-paragraph-01.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Bu yüzden hangi cümleye tutunur?",
+  "context": "TDE2.2: metin yapısını ve bağlantıları çözümleme",
+  "sha256": "8ebca9e6cc3ea93b868866ae6e8394498dc25ac520073c2fd48b6c7e7cbab3e8",
+  "sourceIdentity": "original:v81:v81-card-tr-paragraph-01",
+  "contentKeys": [
+    "v81-card-tr-paragraph-01"
+  ],
+  "lessonId": 3843709221,
+  "lessonCourse": "Türkçe",
+  "lessonText": "Paragraftaki bağlantı ifadeleri düşüncenin yönünü gösterir. Bu yüzden önceki gerekçenin sonucuna, oysa bir karşıtlığa bağlanır.\n\n“Yol buzlanmıştı. Bu yüzden servis gecikti.” İkinci cümle ilk durumu sonuçlandırır.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Bu yüzden hangi cümleye tutunur?",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-tr-paragraph-01.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Bu yüzden hangi cümleye tutunur? · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-tr-paragraph-01"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}

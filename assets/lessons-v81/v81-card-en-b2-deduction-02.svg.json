@@ -1,0 +1,30 @@
+{
+  "id": "v81-card-en-b2-deduction-02",
+  "url": "assets/lessons-v81/v81-card-en-b2-deduction-02.svg",
+  "fit": "contain",
+  "kind": "original-diagram",
+  "topic": "Kanıtın gücü sözcüğü değiştirir",
+  "context": "Kanıta göre çıkarımın gücünü ayırt etme; gereklilikle karıştırmama",
+  "sha256": "79a9f4b7c8529f4856c4fbc58000ead6cf3a0b3c4ea2f0bf8ebe4a8d05313438",
+  "sourceIdentity": "original:v81:v81-card-en-b2-deduction-02",
+  "contentKeys": [
+    "v81-card-en-b2-deduction-02"
+  ],
+  "lessonId": 2726872811,
+  "lessonCourse": "İngilizce",
+  "lessonText": "B2 · Çıkarımda mustn’t ile can’t aynı değildir: mustn’t çoğunlukla yasak, can’t ise bir durumun olamayacağına dair yargıdır.\n\nThat can’t be our parcel; the address is different.\nAdres farklı olduğu için paketin bize ait olmadığı çıkarılır.",
+  "attribution": {
+    "provider": "DersKaydır özgün açıklayıcı şema",
+    "title": "Kanıtın gücü sözcüğü değiştirir",
+    "author": "DersKaydır için özgün SVG koduyla oluşturuldu",
+    "source": "assets/lessons-v81/v81-card-en-b2-deduction-02.svg",
+    "license": "LicenseRef-KonuPik-Original",
+    "licenseUrl": "ORIGINAL-DIAGRAMS-V81.html",
+    "credit": "Kanıtın gücü sözcüğü değiştirir · DersKaydır özgün SVG çizimi",
+    "usageTerms": "Bu görev için sıfırdan kodlandı. Ticari DersKaydır uygulamasında kullanma, çoğaltma, dağıtma ve değiştirme amacıyla teslim edildi. Üçüncü taraf CC lisansı veya hukuk garantisi değildir.",
+    "changes": "Fotoğraf, hazır çizim veya üretken görsel modeli kullanılmadı; bu karta özgü kavramlar ve ilişki düzeni kodlandı.",
+    "inventoryUrl": "gorsel-lisanslari-v81.html#v81-card-en-b2-deduction-02"
+  },
+  "accessedAt": "2026-10-23",
+  "addedAt": "2026-10-23"
+}
