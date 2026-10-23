@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'derskaydir-v79-profile-tests';
+const CACHE = 'derskaydir-v80-motion';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -192,6 +192,7 @@ SHELL.push('extra-facts-v53.js');
 SHELL.push('extra-facts-v56.js', 'licensed-media-v56.js', 'gorsel-lisanslari.html', 'media-license-inventory-v56.json');
 SHELL.push('extra-facts-v57.js', 'licensed-media-v57.js', 'feed-reading.js', 'feed-reading.css', 'feed-diagrams.js', 'feed-diagrams.css', 'media-license-inventory-v57.json');
 SHELL.push('feed-videos.js', 'feed-videos.css', 'assets/video-v57/inventory.json');
+SHELL.push('study-motion.js', 'study-motion.css');
 SHELL.push('licensed-media-v58.js', 'gorsel-lisanslari-v58.html', 'media-license-inventory-v58.json');
 SHELL.push('profile-frames.js', 'profile-frames.css');
 SHELL.push('owl-guide.js', 'owl-guide.css');

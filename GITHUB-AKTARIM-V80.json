@@ -1,0 +1,102 @@
+{
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v80-motion",
+  "base_commit": "bfadfed7be54824d54f90b6fecb96500a260eab7",
+  "client_date": "2026-10-23",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha": "5c3931483eb546f543492eebe350c9391094a61e",
+      "sha256": "653f430e0a4e9725d24851c50664356b195acdb4f4ce9ad0ff20c0ea3f41957f"
+    },
+    {
+      "path": "HAREKET-V80.md",
+      "git_blob_sha": "d5a8cd20ca8950b55f5c8966544e8e7c3492d360",
+      "sha256": "4ed7d692b84a4544ba9c8f56dfdc7e437ffd1344cdca92e33c3b7bc42451e53e"
+    },
+    {
+      "path": "README-GUNCELLEME-V80.md",
+      "git_blob_sha": "ac3e27e002c8fbe4987f59899e3e750762649500",
+      "sha256": "0761f063ce6101d96a874ee54a21ad26e7e9b02d2ab69912af08acf2c9e0a9aa"
+    },
+    {
+      "path": "app.js",
+      "git_blob_sha": "63489600d178ee619236894cfbd4928bc7ecda3d",
+      "sha256": "1e5f483639fba480fcd02e94ca23486f51a8bb8e2ccf8ec4ecd3f18585012018"
+    },
+    {
+      "path": "index.html",
+      "git_blob_sha": "9ddaa8fb666bfb8c63f6eb04aa95ade010bd5ac1",
+      "sha256": "e849d08935e714019e74cc88cc021f49ab31769e0c83625a64e9663ecdfd2461"
+    },
+    {
+      "path": "league.js",
+      "git_blob_sha": "f7a34e7d86b7adebb8a92d77342267a9e3eb36ac",
+      "sha256": "a4d3b2586c93b54bef449953b427bfa6eb7b64a1ecd60a1d5a27f09eeede403e"
+    },
+    {
+      "path": "study-motion.css",
+      "git_blob_sha": "8a6516405ce4041f3db6dc1dc458f5ab9a1fed3b",
+      "sha256": "5388c02d9fecae4eaedb9a2e4ec0aad7bc13e6d1d4e0316af48e0ea089f8704a"
+    },
+    {
+      "path": "study-motion.js",
+      "git_blob_sha": "3c6dcdf7c91dabb48c64392bf6749af77bc99223",
+      "sha256": "2287a5235d63633cc5f7a05af2be2265e2183ea312a87d5000a101826a4d60a7"
+    },
+    {
+      "path": "sw.js",
+      "git_blob_sha": "8b7717f624afce88722125b0240d32af3451e471",
+      "sha256": "82f6fba32bb438bf54d11b5ccfd7289e8220534c5fd43c02235d336c57d7f7cd"
+    },
+    {
+      "path": "tools/feed-reading-fixture.cjs",
+      "git_blob_sha": "6cdb0ffdcbf5e6d84028ccc55e329e0bc47b3b13",
+      "sha256": "88dbeb2884ccd293590280e7ff0cb14a1dad9ea8332ceea87bbabbfd2ea6b586"
+    },
+    {
+      "path": "verification-v80/execution-context.json",
+      "git_blob_sha": "7362e0582827e115e98e956acbff0be686f53761",
+      "sha256": "88c4c0a402c6f947b9b86590908faa98d46d51fb0bd313b7099b12688aa713aa"
+    },
+    {
+      "path": "verification-v80/feed-reading-check.json",
+      "git_blob_sha": "feac243bf479d0376a715e8a6434389da0b265b3",
+      "sha256": "ba83de3d8d4073e42d6474fbfd1210e6030390be1b52473d2328b4e763da2d78"
+    },
+    {
+      "path": "verification-v80/motion-check.json",
+      "git_blob_sha": "997087eddcfdcde163040a37d70fe3475fde7884",
+      "sha256": "8e6bbe863ce33aa9f5ce70337206c2a9e7e85c22254d3dcf3742248a386c2ada"
+    },
+    {
+      "path": "verification-v80/source-preservation.json",
+      "git_blob_sha": "e25ab7bba652eed8886a2e5aac16a01149f68f37",
+      "sha256": "95de5d8456c27292e07c73b959f694b757e832abf7fa13edb2952d9212054de4"
+    },
+    {
+      "path": "verification-v80/ui-check.json",
+      "git_blob_sha": "adeda6cdec8882e3919c8623eb50b4541050edcc",
+      "sha256": "bc69f89741dd005fc33d30ebc0ccd4f90a55dd8b55867c116155f78cf1307daa"
+    },
+    {
+      "path": "vercel.json",
+      "git_blob_sha": "964dbb4a14826c142f843671977f650e424f7c74",
+      "sha256": "e4ca7e740e6ac8c9f47511bb0c8c290af5b9764d63838577468500910de32e80"
+    },
+    {
+      "path": "GITHUB-AKTARIM-V80.md",
+      "git_blob_sha": "73bda74ae52155c5c8983e789ad15cbee2d68fec",
+      "sha256": "d1f3cead931848abf1add9cd3c5a9ab67b14a75c0a2e7406929b1bbbf9e6d7af"
+    }
+  ],
+  "excluded": [
+    "verification-v80/*.png",
+    "changed-files-v80.json",
+    "ZIP/reference media/AAB/signing secrets"
+  ],
+  "reason": "PNG upload rejected by automatic approval review; only sources and textual verification records transferred.",
+  "supabase_changed": false,
+  "tests_rerun_for_transfer": false,
+  "no_auto_deployment": true
+}

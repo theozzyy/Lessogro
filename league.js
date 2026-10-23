@@ -22,7 +22,7 @@ const seasonName=p=>p?.seasonName || 'Sezon bilgisi';
 const range=p=>safeDate(p.startAt,p.timezone,{day:'numeric',month:'long'})+' – '+
     safeDate(Date.parse(p.endAt)-1,p.timezone,{day:'numeric',month:'long',year:'numeric'});
 function stopClock(box) {clearInterval(clocks.get(box));clocks.delete(box);}
-function invalidate(box) {if(!box)return;requests.set(box,(requests.get(box) || 0)+1);stopClock(box);}
+function invalidate(box) {if(!box)return;requests.set(box,(requests.get(box) || 0)+1);stopClock(box);window.StudyMotion?.suspendLeague(box);}
 function visible(box) {
     return box?.isConnected && !document.hidden && !box.closest('[hidden]') &&
         (!box.closest('#cloze-page') || box.closest('#cloze-page').classList.contains('active'));
@@ -53,7 +53,8 @@ function row(r,data) {
     const icon=top?'<span class="cz-medal '+colour+'">'+Ico.html(rank===1?'crown':'medal',18)+'</span>':'<span class="cz-rk">'+number(rank)+'</span>';
     const reward=potential?'<span class="lg-reward">'+number(r.rewardCoins)+' sikke '+(r.rewardStatus==='awarded'?'verildi':'ödülü')+'</span>':'';
     const frameTitle=frame?seasonName(r.frame || data.period)+' · '+rank+'. sıra çerçevesi':'';
-    return '<li class="cz-row lg-rank-row'+(own?' me':'')+(global && top?' top '+colour:'')+'">'+icon+
+    return '<li class="cz-row lg-rank-row'+(own?' me':'')+(global && top?' top '+colour:'')+'"'+
+        (r.ownerId?' data-lg-owner="'+esc(r.ownerId)+'"':'')+' data-lg-rank="'+rank+'">'+icon+
         '<span class="cz-av'+(frame?' lg-avatar-frame '+colour:'')+'"'+(frame?' title="'+esc(frameTitle)+'"':'')+'>'+esc(String(r.username || '?')[0].toUpperCase())+'</span>'+
         '<span class="cz-nm"><b>@'+esc(r.username)+'</b>'+
         (frame?'<small class="lg-frame-caption">'+esc(frameTitle)+'</small>':'')+'</span>'+
@@ -100,9 +101,9 @@ function rankList(data) {
     const leaders=data.rows.filter(r=>Number(r.rank)>=1 && Number(r.rank)<=3);
     const rest=data.rows.filter(r=>!(Number(r.rank)>=1 && Number(r.rank)<=3));
     let html='';
-    if(leaders.length)html+='<ol class="lg-podium" aria-label="İlk üç oyuncu">'+leaders.map(r=>
+    if(leaders.length)html+='<div class="lg-podium-stage"><ol class="lg-podium" aria-label="İlk üç oyuncu">'+leaders.map(r=>
         row(r,data).replace('class="cz-row lg-rank-row','class="cz-row lg-rank-row lg-podium-place lg-podium-'+Number(r.rank))
-        .replace('</li>','<span class="lg-podium-position" aria-label="'+Number(r.rank)+'. sıra">'+Number(r.rank)+'</span></li>')).join('')+'</ol>';
+        .replace('</li>','<span class="lg-podium-position" aria-label="'+Number(r.rank)+'. sıra">'+Number(r.rank)+'</span></li>')).join('')+'</ol></div>';
     if(rest.length)html+='<ol class="cz-list" aria-label="'+(global?'Genel sezon sıralaması':'Haftalık lig sıralaması')+'" start="'+Number(rest[0].rank)+'">'+rest.map(r=>row(r,data)).join('')+'</ol>';
     if(!data.rows.length)html+='<div class="cz-empty">'+Ico.html('target',34)+'<p>'+esc(p.status==='open'?'Bu dönemde henüz puan yok. İlk testini tamamla.':'Bu dönemde sıralama kaydı bulunmuyor.')+'</p></div>';
     return html;
@@ -181,7 +182,10 @@ async function render(box,user,api,options={}) {
         html+='<div class="cz-empty lg-board-error" role="status">'+Ico.html('wifioff',34)+'<p>'+esc(data.problem || 'Sıralama yüklenemedi.')+
             '</p><button type="button" data-lg-refresh>Yeniden dene</button></div>';
     }
+    const motionKey=JSON.stringify([owner,scope,p?.id || null]);
+    const previousPositions=window.StudyMotion?.captureLeague(box,motionKey);
     box.innerHTML=html;box.dataset.lgScope=scope;box.dataset.lgPeriod=view.periodId || '';box.dataset.lgSource=data.source;
+    window.StudyMotion?.refreshLeague(box,motionKey,previousPositions);
     box.setAttribute('aria-busy','false');bind(box,options);status(box,options.liveState);
     const select=box.querySelector('[data-lg-period]');
     if(select)select.onchange=()=>{view.periodId=select.value || null;invalidate(box);render(box,user,api,options);};

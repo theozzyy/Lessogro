@@ -1,0 +1,6 @@
+{
+  "recorded_at": "2026-10-23T11:41:11.402010+00:00",
+  "client_date": "2026-10-23",
+  "scope": "Local browser only; external calls blocked. No Supabase, live account, deployment or physical Android test.",
+  "existing_tool_note": "The feed-reading checker has a pre-existing hardcoded report date. Its command was rerun for this V80 source on the client date; the raw tool output is retained."
+}

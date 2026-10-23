@@ -1,0 +1,236 @@
+{
+  "scope": "Isolated local Chrome, real source/renderer/catalog; synthetic league response. No live account, database write or physical device.",
+  "sizes": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "boardOverflow": false,
+      "podium": [
+        {
+          "rank": "1",
+          "left": 116.328125,
+          "top": 341.984375,
+          "score": "100"
+        },
+        {
+          "rank": "2",
+          "left": 22,
+          "top": 367.984375,
+          "score": "93"
+        },
+        {
+          "rank": "3",
+          "left": 210.65625,
+          "top": 383.984375,
+          "score": "86"
+        }
+      ],
+      "active": true,
+      "rays": "running",
+      "pinned": 0,
+      "menu": [
+        "Ana sayfa",
+        "Ekle",
+        "Öğren",
+        "Profil"
+      ],
+      "changedRows": 2
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "boardOverflow": false,
+      "podium": [
+        {
+          "rank": "1",
+          "left": 129.65625,
+          "top": 341.984375,
+          "score": "100"
+        },
+        {
+          "rank": "2",
+          "left": 22,
+          "top": 367.984375,
+          "score": "93"
+        },
+        {
+          "rank": "3",
+          "left": 237.328125,
+          "top": 383.984375,
+          "score": "86"
+        }
+      ],
+      "active": true,
+      "rays": "running",
+      "pinned": 0,
+      "menu": [
+        "Ana sayfa",
+        "Ekle",
+        "Öğren",
+        "Profil"
+      ],
+      "changedRows": 2
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "boardOverflow": false,
+      "podium": [
+        {
+          "rank": "1",
+          "left": 139.65625,
+          "top": 343.59375,
+          "score": "100"
+        },
+        {
+          "rank": "2",
+          "left": 22,
+          "top": 369.59375,
+          "score": "93"
+        },
+        {
+          "rank": "3",
+          "left": 257.328125,
+          "top": 385.59375,
+          "score": "86"
+        }
+      ],
+      "active": true,
+      "rays": "running",
+      "pinned": 0,
+      "menu": [
+        "Ana sayfa",
+        "Ekle",
+        "Öğren",
+        "Profil"
+      ],
+      "changedRows": 2
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "boardOverflow": false,
+      "podium": [
+        {
+          "rank": "1",
+          "left": 153.328125,
+          "top": 346.71875,
+          "score": "100"
+        },
+        {
+          "rank": "2",
+          "left": 23,
+          "top": 372.71875,
+          "score": "93"
+        },
+        {
+          "rank": "3",
+          "left": 283.65625,
+          "top": 388.71875,
+          "score": "86"
+        }
+      ],
+      "active": true,
+      "rays": "running",
+      "pinned": 0,
+      "menu": [
+        "Ana sayfa",
+        "Ekle",
+        "Öğren",
+        "Profil"
+      ],
+      "changedRows": 2
+    }
+  ],
+  "errors": [],
+  "externalBlocked": 1,
+  "reducedLeague": true,
+  "globalPreserved": true,
+  "feed": [
+    {
+      "key": "10016",
+      "theme": "lattice",
+      "active": true,
+      "visual": "diagram",
+      "play": "running",
+      "layerIndex": "1",
+      "diagramIndex": "2"
+    },
+    {
+      "key": "10012",
+      "theme": "light",
+      "active": false,
+      "visual": "diagram",
+      "play": "paused",
+      "layerIndex": "1",
+      "diagramIndex": "2"
+    },
+    {
+      "key": "10054",
+      "theme": "canopy",
+      "active": false,
+      "visual": "diagram",
+      "play": "paused",
+      "layerIndex": "1",
+      "diagramIndex": null
+    },
+    {
+      "key": "10033",
+      "theme": "spectrum",
+      "active": false,
+      "visual": "diagram",
+      "play": "paused",
+      "layerIndex": "1",
+      "diagramIndex": null
+    },
+    {
+      "key": "10006",
+      "theme": "stars",
+      "active": false,
+      "visual": "diagram",
+      "play": "paused",
+      "layerIndex": "1",
+      "diagramIndex": null
+    },
+    {
+      "key": "10000",
+      "theme": null,
+      "active": false,
+      "visual": "diagram",
+      "play": null,
+      "layerIndex": null,
+      "diagramIndex": null
+    }
+  ],
+  "sameCardStableActions": true,
+  "offscreenPaused": true,
+  "themeChecks": [
+    {
+      "theme": "light",
+      "display": "block",
+      "play": "running"
+    },
+    {
+      "theme": "canopy",
+      "display": "block",
+      "play": "running"
+    },
+    {
+      "theme": "spectrum",
+      "display": "block",
+      "play": "running"
+    },
+    {
+      "theme": "stars",
+      "display": "block",
+      "play": "running"
+    }
+  ],
+  "backgroundHidden": false,
+  "visibilityHandlerSimulated": true,
+  "reducedFeed": true,
+  "dataSaverPaused": true,
+  "hiddenPagePaused": true,
+  "removalClean": true,
+  "status": "PASS"
+}

@@ -1,0 +1,47 @@
+/* V80 original CSS decoration. No card heights, scroll rules or action-rail offsets. */
+:root {--study-motion-gold:#fbbf24;--study-motion-silver:#b9d0e3;--study-motion-bronze:#e69a69;}
+#cz-board .lg-podium-stage {position:relative;isolation:isolate;border-radius:20px;overflow:hidden;margin:4px 0 18px;padding:14px 6px 0;background:radial-gradient(ellipse at 50% 94%,#fbbf2430,transparent 74%);}
+#cz-board .lg-podium-stage::before,#cz-board .lg-podium-stage::after {content:"";position:absolute;z-index:-1;pointer-events:none;inset:-30% -20%;transform-origin:50% 90%;opacity:.2;background:repeating-conic-gradient(from 12deg at 50% 90%,transparent 0deg 21deg,#fbbf2448 25deg 32deg,transparent 37deg 58deg);animation:study-podium-rays 22s ease-in-out infinite alternate;animation-play-state:paused;}
+#cz-board .lg-podium-stage::after {inset:12% 0 0;background:radial-gradient(ellipse at 50% 80%,#ffd16635,transparent 66%);animation-name:study-podium-glow;animation-duration:9s;}
+#cz-board .lg-podium-stage[data-motion-active]::before,#cz-board .lg-podium-stage[data-motion-active]::after {animation-play-state:running;}
+#cz-board .lg-podium-stage .lg-podium {position:relative;margin-bottom:12px;gap:7px;}
+#cz-board .lg-podium-stage .lg-podium-place {--podium-metal:var(--study-motion-silver);border-color:color-mix(in srgb,var(--podium-metal) 44%,var(--kp-edge));box-shadow:inset 0 1px 0 color-mix(in srgb,var(--podium-metal) 16%,transparent);background:linear-gradient(165deg,color-mix(in srgb,var(--podium-metal) 7%,var(--kp-raised)),var(--kp-surface));}
+#cz-board .lg-podium-stage .lg-podium-1 {--podium-metal:var(--study-motion-gold);min-height:236px;border-color:var(--kp-accent-edge);background:linear-gradient(165deg,var(--kp-accent-soft),var(--kp-surface));}
+#cz-board .lg-podium-stage .lg-podium-2 {min-height:210px;}
+#cz-board .lg-podium-stage .lg-podium-3 {--podium-metal:var(--study-motion-bronze);min-height:194px;}
+#cz-board .lg-podium-stage .cz-av {border-color:var(--podium-metal);}
+#cz-board .lg-podium-stage .cz-medal,#cz-board .lg-podium-stage .lg-podium-position {color:var(--podium-metal);}
+#cz-board .lg-podium-stage .lg-podium-position {display:grid;place-items:center;min-width:28px;min-height:28px;border:1px solid color-mix(in srgb,var(--podium-metal) 65%,transparent);border-radius:50%;background:color-mix(in srgb,var(--podium-metal) 10%,var(--kp-surface));font-size:.9rem;}
+#cz-board .lg-podium-stage[data-motion-active]:not([data-rank-update]) .lg-podium-place {animation:study-podium-arrive 380ms ease-out both;}
+#cz-board .lg-podium-stage[data-motion-active] .lg-podium-2 {animation-delay:40ms;}
+#cz-board .lg-podium-stage[data-motion-active] .lg-podium-3 {animation-delay:80ms;}
+/* Ambient imagery stays below the complete, immutable diagram surface (z-index 2). */
+.reel-media-frame>.feed-ambient {display:none;position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;contain:paint;opacity:.32;}
+.reading-reel[data-feed-visual="diagram"].has-diagram-surface .feed-ambient {display:block;}
+.feed-ambient i {position:absolute;inset:-12%;display:block;pointer-events:none;animation:study-ambient-drift 18s ease-in-out infinite alternate;animation-play-state:paused;}
+.feed-ambient i+i {animation-duration:24s;animation-delay:-7s;}
+.reading-reel[data-motion-active]:not(.paused):not(.is-copy-expanded) .feed-ambient i {animation-play-state:running;}
+.feed-ambient-stars i {background:radial-gradient(circle at 18% 24%,#9bdfff 0 1px,transparent 2px),radial-gradient(circle at 74% 68%,#ffd166 0 1px,transparent 2px),radial-gradient(circle at 65% 15%,#81c8ff 0 1px,transparent 2px),radial-gradient(ellipse at 80% 15%,#2888b935,transparent 52%);}
+.feed-ambient-stars i+i {transform:rotate(180deg);background:radial-gradient(circle at 34% 82%,#bbebff 0 1px,transparent 2px),radial-gradient(circle at 80% 32%,#c4e5ff 0 1px,transparent 2px);}
+.feed-ambient-lattice i {inset:0;background:linear-gradient(90deg,#66d5ff18 1px,transparent 1px),linear-gradient(#66d5ff18 1px,transparent 1px);background-size:36px 36px;animation-name:study-ambient-breathe;}
+.feed-ambient-lattice i+i {background:radial-gradient(ellipse at 20% 35%,#56cfff55,transparent 55%);}
+.feed-ambient-light i {background:linear-gradient(125deg,transparent 26%,#54cafa48 49%,transparent 68%);}
+.feed-ambient-light i+i {background:radial-gradient(ellipse at 80% 20%,#ffd16640,transparent 65%);}
+.feed-ambient-canopy i {background:radial-gradient(ellipse at 12% 75%,#49dec74a,transparent 60%);}
+.feed-ambient-canopy i+i {background:radial-gradient(ellipse at 90% 5%,#93d8994a,transparent 56%);}
+.feed-ambient-spectrum i {background:linear-gradient(105deg,transparent 10%,#51cbe73d 32%,transparent 60%);}
+.feed-ambient-spectrum i+i {background:radial-gradient(ellipse at 75% 35%,#c4a4ff45,transparent 60%);}
+html[data-theme="light"] #cz-board .lg-podium-stage {background:radial-gradient(ellipse at 50% 94%,#bc850c18,transparent 74%);}
+html[data-theme="light"] #cz-board .lg-podium-stage .lg-podium-place {--podium-metal:#50677c;}
+html[data-theme="light"] #cz-board .lg-podium-stage .lg-podium-1 {--podium-metal:#8b6500;}
+html[data-theme="light"] #cz-board .lg-podium-stage .lg-podium-3 {--podium-metal:#9b4e27;}
+html[data-theme="light"] #cz-board .lg-podium-stage::before,html[data-theme="light"] #cz-board .lg-podium-stage::after {opacity:.12;}
+@keyframes study-podium-rays {from {transform:rotate(-5deg);opacity:.22;}to {transform:rotate(5deg);opacity:.38;}}
+@keyframes study-podium-glow {from {transform:scale(.95);opacity:.3;}to {transform:scale(1.04);opacity:.48;}}
+@keyframes study-podium-arrive {from {transform:translateY(8px);opacity:.8;}to {transform:translateY(0);opacity:1;}}
+@keyframes study-ambient-drift {from {transform:translate(-3px,3px);opacity:.45;}to {transform:translate(5px,-4px);opacity:.75;}}
+@keyframes study-ambient-breathe {from {opacity:.18;}to {opacity:.4;}}
+@media(prefers-reduced-motion:reduce) {
+    #cz-board .lg-podium-stage::before,#cz-board .lg-podium-stage::after,#cz-board .lg-podium-stage .lg-podium-place,.feed-ambient i {animation:none!important;transform:none;}
+    .reel-media-frame>.feed-ambient {display:none!important;}
+}
