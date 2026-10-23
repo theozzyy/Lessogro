@@ -1,0 +1,184 @@
+{
+  "project": "dodrflkwjekldjipgbqd",
+  "verifiedAt": "2026-10-24",
+  "sourceMigration": "20261023221353_quests_loading_fix_v83.sql",
+  "liveMigration": {
+    "name": "quests_loading_fix_v83",
+    "version": "20261023221743"
+  },
+  "rootCauses": [
+    {
+      "code": "57014",
+      "message": "statement timeout",
+      "location": "quest_open_lessons_v82 repeatedly compares preceding lesson pairs"
+    },
+    {
+      "code": "42501",
+      "message": "permission denied for schema lessogro_private",
+      "location": "public lessogro_quests_v82 invoker wrapper"
+    }
+  ],
+  "local": {
+    "scope": "Isolated PGlite with synthetic accounts and existing schema fixtures; not production user execution or device verification.",
+    "v81": {
+      "reappliedWithoutDuplicates": true,
+      "newQuestionAndFeedRows": 133,
+      "newTests": 19,
+      "oldLessonRowsPreserved": 669,
+      "oldQuestionRowsPreserved": 3398,
+      "score": {
+        "previous": 30,
+        "added": 70,
+        "total": 100,
+        "repeat": 0,
+        "duplicate": 0
+      },
+      "failedThenNextAllowed": true
+    },
+    "v83": {
+      "namespaceReproduced": true,
+      "onlyOpenLessonsFunctionChanged": true,
+      "authenticatedFirstSnapshotMs": 109,
+      "authenticatedTimeoutMs": 8000
+    },
+    "v82": {
+      "migrationCompiled": true,
+      "existingFunctionsUnchanged": 12,
+      "baseFailureXP": 3,
+      "baseAfterFirstPassXP": 5,
+      "partialAndUnappliedXP": 0,
+      "sameTestRepeatXP": 0,
+      "dailyFixed": true,
+      "dailyTasks": 3,
+      "weeklyTasks": 3,
+      "courseRotation": true,
+      "accessibleLessonsOnly": true,
+      "dailySikkeGrantedOnce": 10,
+      "dailyCompletionBonus": true,
+      "weeklyXP": 70,
+      "closedWeeklyAndMonthlyRankXP": 120,
+      "participationXP": 5,
+      "pendingLeagueXP": 0,
+      "rankAndParticipationExclusive": true,
+      "otherWalletUnchanged": true,
+      "rlsTables": 6,
+      "acl": {
+        "anon_rpc": false,
+        "auth_rpc": true,
+        "auth_table": false
+      },
+      "ownerIsolated": true,
+      "syntheticAuthDeleteCascade": true
+    },
+    "productionWrites": 0
+  },
+  "live": {
+    "equivalence": {
+      "accounts": 7,
+      "rows": 4816,
+      "oldOpen": 245,
+      "newOpen": 245,
+      "differences": 0
+    },
+    "rpc": [
+      {
+        "version": 82,
+        "elapsedMs": 256,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      },
+      {
+        "version": 82,
+        "elapsedMs": 205,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      },
+      {
+        "version": 82,
+        "elapsedMs": 213,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      },
+      {
+        "version": 82,
+        "elapsedMs": 186,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      },
+      {
+        "version": 82,
+        "elapsedMs": 219,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      },
+      {
+        "version": 82,
+        "elapsedMs": 284,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      },
+      {
+        "version": 82,
+        "elapsedMs": 215,
+        "taskCounts": [
+          3,
+          3
+        ],
+        "validTasks": true,
+        "periodCount": 2,
+        "ownerMatches": true
+      }
+    ],
+    "rpcMode": "SET LOCAL ROLE authenticated, 8s timeout; canonical existing-account data; entire transaction ROLLBACK. Not an HTTP/browser/device test.",
+    "changedFunction": "lessogro_private.quest_open_lessons_v82(uuid)",
+    "otherFunctionsUnchanged": 72,
+    "acl": {
+      "schemaUsage": true,
+      "authenticatedRPC": true,
+      "anonymousRPC": false,
+      "authenticatedTableAccess": false
+    },
+    "verificationWritesRolledBack": true,
+    "data": {
+      "periods": 0,
+      "xpEvents": 0,
+      "postViews": 0,
+      "walletHash": "a1f6ae5a57d825efbef98bfbe2867fe6",
+      "progressHash": "11ed03ca4446d47030b0382cd40f639c"
+    },
+    "walletUnchanged": true,
+    "progressUnchanged": true,
+    "advisorsUnchanged": true
+  },
+  "sourceSHA256": "bcb16ccba1a2ed603e616cf52ed1aea17aa06cdf0940e2aa18a1224011a61c8d"
+}

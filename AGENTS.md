@@ -1,5 +1,22 @@
 # Ortak akış okuma kuralı
 
+## V83 görev yükleme düzeltmesi
+
+- `20261023221353_quests_loading_fix_v83.sql`, açık kullanıcı onayıyla canlıya
+  uygulandı. Canlı makbuz `verification-v83/results.json` içindedir. V81/V82
+  veya eski kurulum SQL dosyalarını yeniden çalıştırmayın: eski şema REVOKE
+  komutları yeni RPC'nin gereken USAGE iznini kaldırabilir.
+- Görevlerin açık ders sorgusu, ders/seviye yolunu katalog satırı başına bir
+  kez hesaplar; ilk karşılanmamış ön koşul sınırını kullanır. Önceki dersleri
+  her kart için yeniden çiftler halinde tarayan pahalı sorguya dönmeyin.
+  Aynı erişim kararı korunur; başarısız tam deneme sonraki derse erişim sağlar.
+- Public RPC invoker olarak kalır; authenticated için özel şema USAGE ve
+  yalnız mevcut giriş fonksiyonu EXECUTE izinleri gerekir. USAGE, doğrudan
+  tablo erişimi veya diğer fonksiyonları çalıştırma izni değildir.
+- RPC kontrolü yalnız yönetici SQL oturumuyla yapılmışsa HTTP, tarayıcı veya
+  cihaz kontrolü diye raporlamayın. Üretim hesaplarıyla tanı amaçlı çağrılar
+  tam işlem ROLLBACK içinde olmalı; deneme ödül/kayıtları kalıcı yazılmamalıdır.
+
 ## V82 XP ve Görevler sözleşmesi
 
 - Alt gezinme Ana sayfa / Ekle / Görevler / Öğren / Profil sırasındadır. Ekle
