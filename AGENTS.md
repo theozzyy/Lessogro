@@ -1,5 +1,21 @@
 # Ortak akış okuma kuralı
 
+## V84 test sunucusu sözleşmesi onarımı
+
+- `V84-SQL-INCELEME.md` test başlatma hatasının tanısını ve tam düzeltme SQL'ini
+  açıklar. Bu tam dosya ayrı kullanıcı onayıyla canlıya uygulandı;
+  `verification-v84/live-database.json` makbuzdur. Kaynak dosyanın bulunması
+  gelecekteki sunucu durumunu kanıtlamaz; sürüm bilgisi ve gövde birlikte okunur.
+- `cloze.js` içindeki v53 başarı ve v79 erişim yeterlilik kontrollerini kaldırıp
+  sunucu uyumsuzluğunu gizlemeyin. Sürüm bilgisi yalnız gerçek sunucu davranışı
+  doğrulandıktan sonra snapshot yanıtında yer almalıdır.
+- Test tamamlamada `lessogro_account_operation` gerçek cevapları mevcut
+  ders/seviye doğrulayıcısına kontrol ettirmeli; eski kurs geneli kilidine veya
+  istemcinin doğru sayısını kabul eden eski puan yoluna dönmemelidir.
+- Snapshot sürümü, 3/5 uygulayıcısı ve başarısız tekrar koruması birlikte
+  değerlendirilir. Migration geçmişinde V79 olması, güncel gövdenin sonradan
+  eski kurulum SQL'iyle ezilmediği anlamına gelmez.
+
 ## V83 görev yükleme düzeltmesi
 
 - `20261023221353_quests_loading_fix_v83.sql`, açık kullanıcı onayıyla canlıya

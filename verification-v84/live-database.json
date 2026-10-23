@@ -1,0 +1,121 @@
+{
+  "project": "dodrflkwjekldjipgbqd",
+  "verifiedDate": "2026-10-24 Europe/Istanbul",
+  "sourceMigration": "20261023224101_restore_test_progression_v84.sql",
+  "liveMigration": {
+    "name": "restore_test_progression_v84",
+    "version": "20261023225949"
+  },
+  "approvedByUser": true,
+  "changedFunctions": [
+    "lessogro_private.account_apply_test",
+    "lessogro_private.account_guard_progression_v53",
+    "lessogro_private.account_snapshot",
+    "public.lessogro_account_operation"
+  ],
+  "otherFunctionsPreserved": 69,
+  "local": {
+    "missingPolicyReproduced": true,
+    "policyRestored": "v53",
+    "accessRestored": "v79",
+    "changedFunctions": [
+      "lessogro_private.account_apply_test",
+      "lessogro_private.account_guard_progression_v53",
+      "lessogro_private.account_snapshot",
+      "public.lessogro_account_operation"
+    ],
+    "actualAccountCompletion": true,
+    "realAnswerChecker": true,
+    "localCollation": "C for ASCII English fixtures; live ICU not emulated",
+    "A1FailureThenNext": true,
+    "failedNotCompleted": true,
+    "independentA2Path": true,
+    "forgedCountsRejected": true,
+    "unattemptedLockPreserved": true,
+    "duplicateAward": 0,
+    "previousScore": 30,
+    "addScore": 70,
+    "totalScore": 100,
+    "repeatScore": 0,
+    "unverifiedAdCoins": 0
+  },
+  "live": {
+    "acl": {
+      "privateUsage": true,
+      "anonOperation": false,
+      "authOperation": true
+    },
+    "counts": {
+      "xp": 5,
+      "states": 7,
+      "history": 108,
+      "accounts": 9,
+      "appliedTests": 62,
+      "questPeriods": 4
+    },
+    "migration": [
+      {
+        "name": "restore_test_progression_v84",
+        "version": "20261023225949"
+      }
+    ],
+    "walletHash": "a1f6ae5a57d825efbef98bfbe2867fe6",
+    "historyHash": "0847b5d2dece3df3789033c61c777219",
+    "progressHash": "11ed03ca4446d47030b0382cd40f639c",
+    "testBestHash": "cc347e0c5356963aac07935a3383a56b",
+    "probeReceipts": 0,
+    "serverPolicies": [
+      {
+        "access": "v79",
+        "policy": "v53"
+      },
+      {
+        "access": "v79",
+        "policy": "v53"
+      },
+      {
+        "access": "v79",
+        "policy": "v53"
+      },
+      {
+        "access": "v79",
+        "policy": "v53"
+      },
+      {
+        "access": "v79",
+        "policy": "v53"
+      },
+      {
+        "access": "v79",
+        "policy": "v53"
+      },
+      {
+        "access": "v79",
+        "policy": "v53"
+      }
+    ],
+    "rpc": {
+      "access": "v79",
+      "policy": "v53",
+      "elapsedMs": 312,
+      "retryDelta": 60,
+      "retryTotal": 100,
+      "failedCoins": 0,
+      "previousBest": 40,
+      "duplicateCoins": 0,
+      "actualAnswerChecker": true,
+      "nextA1TestCompleted": true,
+      "failedTestRetryPassed": true,
+      "failedFirstNotCompleted": true
+    },
+    "mode": "Canonical existing data; public account_sync + account_operation as authenticated under 8s timeout; all probe writes ROLLBACK. Not HTTP/browser/device.",
+    "walletUnchanged": true,
+    "progressUnchanged": true,
+    "historyUnchanged": true,
+    "testBestUnchanged": true,
+    "advisorsCountsUnchanged": true
+  },
+  "frontendChanged": false,
+  "deploymentPerformed": false,
+  "sourceSHA256": "99224c3da37682e758ef527af6ed1a63a393a8d0def88fb9e480ab06f3f3dc62"
+}
