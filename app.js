@@ -295,6 +295,9 @@ function refreshStreakUI() {
 
 // Sadece GERÇEKTEN görüntülenen kart sayılır (sekme/filtre değişimi saymaz)
 function markCardViewed(noteId) {
+    // Reuse the existing visible-card gate. Ephemeral reel UIDs never become quest IDs.
+    const viewedPost = notesDatabase.find(item => item.id === noteId);
+    if (viewedPost?.contentKey) window.StudyQuests?.postSeen(viewedPost.contentKey);
     if (window.StudyAccount?.isCloud()) {
         if (!StudyAccount.isReady() || document.documentElement.dataset.boot === 'loading') return;
         const note = notesDatabase.find(item => item.id === noteId);
@@ -1057,6 +1060,7 @@ function answerQuiz(btn, uid, userChoice) {
     buttons.forEach(b => { b.style.pointerEvents = 'none'; b.disabled = true; });
 
     const isCorrect = (userChoice === note.correct);
+    window.StudyQuests?.quickAnswered(note.contentKey,isCorrect);
     if (isCorrect) {
         quizCombo++;
         btn.classList.add('correct');
@@ -1263,7 +1267,7 @@ function refreshFeed() {
 }
 
 function showStreakInfo() {
-    showToast('Her gün en az ' + STREAK_GOAL + ' kart inceleyerek serini koru!', 'flame');
+    showToast('Her gün en az ' + STREAK_GOAL + ' gönderi inceleyerek serini koru!', 'flame');
 }
 
 function switchProfileTab(tabId, btnElement) {

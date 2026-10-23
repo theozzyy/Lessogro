@@ -1,0 +1,25 @@
+{
+  "version": 82,
+  "dailyBonusXP": 5,
+  "courses": ["Türkçe", "Tarih", "İngilizce", "Matematik"],
+  "templates": [
+    {"id":"day-turkce","pool":"course","course":"Türkçe","metric":"tests","goal":1,"xp":5,"coins":0,"title":"Bir Türkçe testini tamamla"},
+    {"id":"day-tarih","pool":"course","course":"Tarih","metric":"tests","goal":1,"xp":5,"coins":0,"title":"Bir Tarih testini tamamla"},
+    {"id":"day-english","pool":"course","course":"İngilizce","metric":"tests","goal":1,"xp":5,"coins":0,"title":"Bir İngilizce testini tamamla"},
+    {"id":"day-math","pool":"course","course":"Matematik","metric":"tests","goal":1,"xp":5,"coins":0,"title":"Bir Matematik testini tamamla"},
+    {"id":"finish-one","pool":"test","metric":"tests","goal":1,"xp":4,"coins":0,"title":"Bir testi son sorusuna kadar bitir"},
+    {"id":"pass-one","pool":"test","metric":"passes","goal":1,"xp":5,"coins":0,"title":"Bir testi en az 3/5 doğruyla geç"},
+    {"id":"finish-two","pool":"test","metric":"tests","goal":2,"xp":6,"coins":0,"title":"İki farklı testi tamamla"},
+    {"id":"pass-two","pool":"test","metric":"passes","goal":2,"xp":8,"coins":0,"title":"İki farklı testi başarıyla geç"},
+    {"id":"two-courses","pool":"test","metric":"testCourses","goal":2,"xp":6,"coins":0,"title":"İki farklı dersten test tamamla"},
+    {"id":"posts-five","pool":"feed","metric":"posts","goal":5,"xp":0,"coins":10,"title":"Ana sayfada 5 farklı gönderiyi incele"},
+    {"id":"posts-eight","pool":"feed","metric":"posts","goal":8,"xp":0,"coins":12,"title":"Ana sayfada 8 farklı gönderiyi incele"},
+    {"id":"posts-courses","pool":"feed","metric":"postCourses","goal":3,"xp":0,"coins":8,"title":"Üç farklı dersin gönderilerini incele"},
+    {"id":"quick-three","pool":"feed","metric":"quick","goal":3,"xp":4,"coins":0,"title":"Akışta 3 farklı soruyu doğru yanıtla"},
+    {"id":"quick-five","pool":"feed","metric":"quick","goal":5,"xp":6,"coins":0,"title":"Akışta 5 farklı soruyu doğru yanıtla"},
+    {"id":"quick-courses","pool":"feed","metric":"quickCourses","goal":2,"xp":5,"coins":0,"title":"Akışta iki dersten birer soruyu doğru yanıtla"},
+    {"id":"week-seven","pool":"weekly","metric":"passes","goal":7,"xp":25,"coins":0,"title":"7 farklı testi başarıyla geç"},
+    {"id":"week-five-days","pool":"weekly","metric":"testDays","goal":5,"xp":20,"coins":0,"title":"5 ayrı günde en az bir testi tamamla"},
+    {"id":"week-three-courses","pool":"weekly","metric":"passCourses","goal":3,"xp":25,"coins":0,"title":"3 farklı dersten birer testi başarıyla geç"}
+  ]
+}
