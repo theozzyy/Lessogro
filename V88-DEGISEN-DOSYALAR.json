@@ -1,0 +1,123 @@
+{
+  "baseCommit": "b0c055afd5948e766d129c45136c6b2695c925e9",
+  "baseTree": "ceed7c2952a82eeb8fcca59d13dd08e5506b9110",
+  "branch": "codex/derskaydir-v88-auth-mail",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 22897,
+      "sha256": "16610207ab83c9ee97c37dfc53ac5d1cc2377db2b41e450710b807144bbc46ed",
+      "gitBlob": "ef51e7ba0a6637e739018ddac66184598926ddb5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "V88-AKTARIM-DURUMU.md",
+      "bytes": 1896,
+      "sha256": "ba5f0cb1ad46c647e57f7d3634bc80e1cd05c8d0c39e397442379411a5f5f482",
+      "gitBlob": "33265abd580df29ecf567607bc38dc30525873ed",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "V88-KAYIT-RAPORU.md",
+      "bytes": 6858,
+      "sha256": "0dd0fa3af09b0f62b7072dc93e9f27e6a77681d53fbb8fcab354bff150a9c99f",
+      "gitBlob": "99dafbfdc35ccf80e7b325ed5efd318720e720a8",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "V88-SMTP-DUZELTME.md",
+      "bytes": 4677,
+      "sha256": "576fd4ec7e2a0649780b01d14423694f47a48fd196fdf99e9a720bde84c1de85",
+      "gitBlob": "65eb1b5681682311c58fbb8d276fa6505d4f9bb3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "app.js",
+      "bytes": 123774,
+      "sha256": "0f990517a9b9fec88694c42ba3e6f4c23127de064b93aee34cd7fc505ce38fe5",
+      "gitBlob": "ea572dee7114767d67220fa987cee9938ab1def8",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "auth-mail.js",
+      "bytes": 1758,
+      "sha256": "30aed99368cbc7dc9cd13488ef0c16ac173e1d913908f3be725d47764a68d16e",
+      "gitBlob": "8abafa3067d92094f3986be59876546dc076a242",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 52439,
+      "sha256": "86d50a9477a4eaf52ba545bd11d5149b1cb6819e00f5f466f004201082c4f7a9",
+      "gitBlob": "290b9e7c30842568b70373cbfb12dc3d40c04ea1",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "style.css",
+      "bytes": 32180,
+      "sha256": "1c0d46fa38757a6cf0521ee0863e3ed3d98de01899fe612339815ab788e65d51",
+      "gitBlob": "fd0f4ed609ef1c745b755c4c5d462b7e597e2193",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "supabase.js",
+      "bytes": 25741,
+      "sha256": "3ba9e56a63b3385b8285955cd00220f48c75a0e41bdf51a7d942caa3fff8def3",
+      "gitBlob": "a9cc3c978569636536b6911714840e19f8aa2278",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 34831,
+      "sha256": "9ec7287b6de0611cce5766f535f6a3009e09175507187e177fcc1f569716dcd0",
+      "gitBlob": "313a9e81ec93c339372e3e9e5aae4f075c117423",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "tools/check-auth-mail-v88.cjs",
+      "bytes": 8988,
+      "sha256": "1ac192224106927fa7e690aa07b3a5966ef45160cc56068491d583958116fd49",
+      "gitBlob": "426de5f39bec1343f24429a621942f3cba6df1e4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "verification-v88/auth-checks.json",
+      "bytes": 103,
+      "sha256": "34d44a7f3d6f1d0ebf4ee8229ef1952c1651bd6dfd17062974d0016342eafb1b",
+      "gitBlob": "7e04aad25826b73f13e098f9c1604b53054c150e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "verification-v88/build.json",
+      "bytes": 371,
+      "sha256": "b7318da329e62b0332eeb40a4a652ddf0623343791bd2c5473465f8c35f0a1ec",
+      "gitBlob": "851f10cbf788401cf445d1b700b7a2a7728e59a7",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "verification-v88/diagnosis.json",
+      "bytes": 915,
+      "sha256": "3788da8347fe886890fc96edd370fe0c7ab9fe302d512bf89e136b86cfa92be4",
+      "gitBlob": "0612b15721ead28c424d5a234e0187a9267949aa",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "verification-v88/layout.json",
+      "bytes": 4082,
+      "sha256": "032b682b134a691e9b3f17406ab16b544b0d42ec66c138dd176cc68b9bc8ce72",
+      "gitBlob": "b18f00ea6d25badebf08245e999d21fb0fcf9101",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "verification-v88/source-diff.json",
+      "bytes": 607,
+      "sha256": "d1206c0003a978c98ff39b7169f37685297a138767ac5dcf35b1c845bfa3b26f",
+      "gitBlob": "d817b9a811a16a4184ddfeefc98e011f1a5f24f8",
+      "encoding": "utf-8"
+    }
+  ],
+  "manifestExcludesItself": true,
+  "localOnly": [
+    "verification-v88/auth-layout.png"
+  ]
+}

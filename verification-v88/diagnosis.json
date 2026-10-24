@@ -1,0 +1,25 @@
+{
+  "source": "Approved read-only Supabase Auth logs and Auth user aggregate query",
+  "projectRef": "dodrflkwjekldjipgbqd",
+  "failedRequestWindowUTC": {
+    "from": "2026-10-24T20:02:15Z",
+    "to": "2026-10-24T20:02:35Z"
+  },
+  "endpoint": "POST /auth/v1/signup",
+  "failedRequests": 5,
+  "status": 500,
+  "authErrorCode": "unexpected_failure",
+  "smtpProvider": "Google",
+  "smtpCategory": "AUTH_REJECTED_535",
+  "providerDiagnostic": "Username and Password not accepted",
+  "sameTargetAcrossFiveRequests": true,
+  "targetAuthAccounts": 0,
+  "targetConfirmedAccounts": 0,
+  "authAccountsCreatedInWindow": 0,
+  "PIIOrRawLogIncluded": false,
+  "liveSettingsChangedByAgent": false,
+  "realEmailsSentByAgent": 0,
+  "SMTPSecretInspected": false,
+  "productionFixVerified": false,
+  "ownerResponse": "Owner will update credential directly in secure SMTP dashboard; save/test not confirmed"
+}
