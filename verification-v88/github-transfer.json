@@ -1,0 +1,21 @@
+{
+  "pr": "https://github.com/theozzyy/Lessogro/pull/31",
+  "branch": "codex/derskaydir-v88-auth-mail",
+  "sourceCommit": "3b3adbe3df891f7212de0f0e51ec21a464cd615b",
+  "sourceTree": "6d6ce6d064b2071c9a838993d40ed9ecef9b3948",
+  "baseMain": "b0c055afd5948e766d129c45136c6b2695c925e9",
+  "sourceFilesVerified": 17,
+  "allSourceBlobHashesMatch": true,
+  "mainMergedByAgent": false,
+  "frontendDeployedByAgent": false,
+  "supabaseNewSQLRequired": false,
+  "supabaseWrites": 0,
+  "realEmailsSent": 0,
+  "smtpRootCauseFixed": false,
+  "smtpOwnerSecurePanelStepPending": true,
+  "localOnly": [
+    "verification-v88/auth-layout.png"
+  ],
+  "localOnlyReason": "Automatic review rejected optional synthetic screenshot transfer; code and text/JSON proof transferred instead",
+  "fixedTestInputs": "Runtime-only synthetic form data; no hardcoded passwords; 53 checks pass"
+}

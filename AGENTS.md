@@ -3,8 +3,10 @@
 - Güncel kanıt V88-KAYIT-RAPORU.md ve verification-v88/ dizinindedir.
 - Google SMTP 535 kimlik reddi kanıtlandı. Hesap sahibi gizli ayarı panelde
   kendisi güncelleyeceğini onayladı; kaydettiği/test ettiği doğrulanmadı.
-- V88 GitHub aktarımı kullanıcı tarafından istendi; dal
-  `codex/derskaydir-v88-auth-mail`. Güncel makbuz V88-AKTARIM-DURUMU.md.
+- V88 kaynak/metin kanıtları GitHub PR #31,
+  `codex/derskaydir-v88-auth-mail` dalına aktarıldı.
+  Güncel makbuz V88-AKTARIM-DURUMU.md ve verification-v88/github-transfer.json.
+  V88 main birleştirmesi/site dağıtımı yapılmadı.
   V87 PR #30 kullanıcı tarafından main’e birleştirilmiş; V88 başlangıcında
   main `b0c055afd5948e766d129c45136c6b2695c925e9` olarak doğrulandı.
 - Bu görevde canlı yazma, e-posta testi, SQL veya site dağıtımı yapılmadı.

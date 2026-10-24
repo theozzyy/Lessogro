@@ -5,23 +5,23 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "bytes": 22897,
-      "sha256": "16610207ab83c9ee97c37dfc53ac5d1cc2377db2b41e450710b807144bbc46ed",
-      "gitBlob": "ef51e7ba0a6637e739018ddac66184598926ddb5",
+      "bytes": 22687,
+      "sha256": "a6d22ef6f8aadc47f5a6e63332e9a58e43eb15e2fcf74591e66db0e003ee277a",
+      "gitBlob": "6b307aae0c7f21db6cb61aa549f29b29b98267da",
       "encoding": "utf-8"
     },
     {
       "path": "V88-AKTARIM-DURUMU.md",
-      "bytes": 1896,
-      "sha256": "ba5f0cb1ad46c647e57f7d3634bc80e1cd05c8d0c39e397442379411a5f5f482",
-      "gitBlob": "33265abd580df29ecf567607bc38dc30525873ed",
+      "bytes": 2381,
+      "sha256": "f5fd23b1d1f6d006137a49408eec6211727fb9a5db14e67b4ed89f1ff2c54249",
+      "gitBlob": "f08dfc6c29ed3a0ca51e1563abecb00dcdd2ea4f",
       "encoding": "utf-8"
     },
     {
       "path": "V88-KAYIT-RAPORU.md",
-      "bytes": 6858,
-      "sha256": "0dd0fa3af09b0f62b7072dc93e9f27e6a77681d53fbb8fcab354bff150a9c99f",
-      "gitBlob": "99dafbfdc35ccf80e7b325ed5efd318720e720a8",
+      "bytes": 6880,
+      "sha256": "0cba743aa86b05e6ecc0c8078c5f9fcbce0edb9fcda0be931ac335eb6ba10573",
+      "gitBlob": "4f19107344822fdac47dd92d814b3435bf64d274",
       "encoding": "utf-8"
     },
     {
@@ -99,6 +99,13 @@
       "bytes": 915,
       "sha256": "3788da8347fe886890fc96edd370fe0c7ab9fe302d512bf89e136b86cfa92be4",
       "gitBlob": "0612b15721ead28c424d5a234e0187a9267949aa",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "verification-v88/github-transfer.json",
+      "bytes": 885,
+      "sha256": "f92d20f73e9542644405c621c0d6f4081418673ac6c4140eabf6da401a6bbc18",
+      "gitBlob": "c13fee61a5b50e1fa6596903a9aec58c846b872e",
       "encoding": "utf-8"
     },
     {

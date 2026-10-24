@@ -10,7 +10,8 @@ onayladı; kaydettiği veya test yaptığı varsayılmadı.
 
 Yeni kaynak: `outputs/DersKaydir-auth-mail-v88/dersreels`.
 V87 kaynakları ve diğer işler geri alınmadı. Kullanıcının sonraki isteğiyle
-V88 kaynakları ve kanıtları `codex/derskaydir-v88-auth-mail` dalına aktarılır;
+V88 kaynakları ve metin/JSON kanıtları PR #31 ile
+`codex/derskaydir-v88-auth-mail` dalına aktarıldı;
 güncel durum `V88-AKTARIM-DURUMU.md` içindedir. Bu görevde
 site/Play dağıtımı, canlı SQL/migration, kullanıcı/SMTP ayarı yazması veya
 gerçek e-posta gönderimi yapılmadı. Yeni SQL gerekmiyor.
