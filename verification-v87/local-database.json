@@ -1,0 +1,43 @@
+{
+  "scope": "Isolated PGlite; synthetic sessions and clock advancement, not live/mobile/concurrent clients",
+  "migration": "20261024173902_duel_topics_start_v87.sql",
+  "productionWrites": 0,
+  "compiled": true,
+  "reapplySafe": true,
+  "baselineDriftAborts": true,
+  "protectedRecordsUnchangedAtInstall": true,
+  "unchangedExistingFunctions": 48,
+  "changedExistingFunctions": [
+    "duels_v85",
+    "duel_pair_v85",
+    "lessogro_duels_v85"
+  ],
+  "sameFiveKeysAndOrder": true,
+  "sameChoicesAndStartsAt": true,
+  "topicLabelsFromUnitTitles": true,
+  "answerNotRevealedEarly": true,
+  "legacyNoFlagFriendAndRankedAfterInstall": true,
+  "distinctTopicsSelected": 5,
+  "onlyCommonOpenCourseLevel": true,
+  "singleOpenTopicRejected": true,
+  "selectionModesNeverMixed": true,
+  "B2C1NeverMixed": true,
+  "codeTTLAndSingleUseRegression": true,
+  "codeRequestReplaySameMatch": true,
+  "ineligibleCodeJoinCountsAgainstRateLimit": true,
+  "duplicateAnswerOnce": true,
+  "friendFee": 0,
+  "rankedFeeOnlyBothAccept": 10,
+  "technicalRefundOnce": true,
+  "XPWin": 10,
+  "XPLoss": 3,
+  "normalLessonHistoryUnchanged": true,
+  "existingXPQuestScoreRegression": true,
+  "acl": {
+    "anon": false,
+    "entry": true,
+    "bypass": false,
+    "picker": false,
+    "matches": false
+  }
+}

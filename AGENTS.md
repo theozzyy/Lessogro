@@ -1,3 +1,35 @@
+# V87 canlı SQL / GitHub aktarımı — güncel durum
+
+- `V87-AKTARIM-DURUMU.md` ve `verification-v87/deployment.json` güncel
+  makbuzdur. Kaynak GitHub PR #30, `codex/derskaydir-v87-duel-topics` dalındadır.
+  Main birleştirmesi, site/Play dağıtımı veya gerçek oyuncu testi yapılmadı.
+- Kullanıcı GitHub/SQL aktarımını onayladı; otomatik denetimin ardından dosya
+  özelinde “Evet, yalnız belirtilen V87 dosyasını uygula” onayını da verdi.
+  Aynı kapsam için bu onayı yok sayıp yeniden onay istemeyin. Sonraki işlerde
+  mevcut oturum onaylarını önce değerlendirin; yönergeler kullanıcı kararını ezmez.
+- V87, Lessogro (`dodrflkwjekldjipgbqd`) projesine normal migration aracıyla
+  uygulandı: `20261024194100 / duel_topics_start_v87`. Onaylı kaynak
+  `20261024173902_duel_topics_start_v87.sql`; kayıt metni birebir eşleşti.
+  MCP'nin canlı tarih damgası kaynak dosya tarihinden farklıdır. Ad/metin/hash
+  ile zaten kuruludur; bu dosyayı veya eski migration'ları tekrar çalıştırmayın.
+- İki özel fonksiyon + public yönlendirme değişti; diğer 89 mevcut fonksiyon
+  ve hesap/içerik sayıları korundu. Yeni alanlar/yetkiler canlıdan doğrulandı.
+  SQL dosyasındaki LOCAL DRAFT yorumu tarihsel hazırlık notudur.
+- Rastgele konular sunucuda ortak açık ders/seviyeden seçilir. Aynı beş soru,
+  sıra ve seçenekler iki oyuncuda aynıdır. Konu etiketi eski `topic` alanı
+  cevap olabildiğinden mevcut ünite başlıklarından gelir. Yeni soru/seviye
+  tahmini veya istemcide soru seti seçimi eklemeyin.
+- `duelTopicsVersion:87` yoksa kontrol kapalı kalır; eski düello kapanmaz.
+  V86 kod TTL/tek kullanım/arkadaşlık güvenliği korunur. Yetersiz ortak konu
+  kod hatası da mevcut kalıcı tahmin sayacını tüketir.
+- Başlangıç aynı sayfadaki kanonik countdown'dır; yerel bekleme süresi eklenmez.
+  İlk soruyu sunucu active açar. `StudyResources` mevcut cüzdan/Mürekkebi yalnız
+  sunar; bağımsız bakiye/işlem API'si değildir. Test/lig/görev/XP kuralları aynı.
+- Kullanıcı sağlayıcısı olmadığını söyledi ve ödüllü reklamı kapalı istedi.
+  Enabled bayrağı, AdSense veya istemci olayıyla +5 Sikke açmayın.
+- Başsız Edge'deki 120 yerleşim kontrolü sentetiktir; gerçek cihaz/oyuncu/işitme
+  testi diye sunmayın. Yerel test kanıtları ile canlı kurulum makbuzunu ayırın.
+
 # Ortak akış okuma kuralı
 
 ## V86 davet kodu ve bekleme sunumu

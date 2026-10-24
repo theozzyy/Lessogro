@@ -1,0 +1,136 @@
+{
+  "version": 87,
+  "baseline": "DersKaydir-duel-codes-v86",
+  "productionSqlApplied": true,
+  "migrationVersion": "20261024194100",
+  "deployed": false,
+  "githubTransferred": true,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "d9c4cc335dc5c762a81a2c01115371c00929a5f569754bdac80bf5b62fe5d917",
+      "bytes": 21448,
+      "status": "modified"
+    },
+    {
+      "path": "V87-AKTARIM-DURUMU.md",
+      "sha256": "5308bc61376153c107c07a262a23715c7bee6a715fd043b25eea0b36313d0fb6",
+      "bytes": 3537,
+      "status": "added"
+    },
+    {
+      "path": "V87-DUELLO-RAPORU.md",
+      "sha256": "bb3aab6d29a39267cbaa8b6b4a4eb8d562e9e9fff12ddca91a06becf6ffadfee",
+      "bytes": 7365,
+      "status": "added"
+    },
+    {
+      "path": "V87-SQL-INCELEME.md",
+      "sha256": "2d0865d5f73d7204031a7b5e027adbcfafc2b7fb382ce72d8ffdad00183e7a8f",
+      "bytes": 30280,
+      "status": "added"
+    },
+    {
+      "path": "cloze.js",
+      "sha256": "931847eaa1282d5177073fb1cf27619531f0d44e8ab46fb86a157505462b80df",
+      "bytes": 184894,
+      "status": "modified"
+    },
+    {
+      "path": "duels.css",
+      "sha256": "ddc39bc81590a49f553a7dabbc0e5f281e56b4b3130c8bbe78d20e07a9fefa91",
+      "bytes": 10641,
+      "status": "modified"
+    },
+    {
+      "path": "duels.js",
+      "sha256": "d47f0bdd400b630db2f969135440828472bfcc893bc446f05c503fc360dfe600",
+      "bytes": 38820,
+      "status": "modified"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "0bd39b19d4b479b6fcc222e660fd8f4efbbc872e55be4ee92ec27deff48ef5c5",
+      "bytes": 34817,
+      "status": "modified"
+    },
+    {
+      "path": "supabase/migrations/20261024173902_duel_topics_start_v87.sql",
+      "sha256": "fbef2b66b6621aaf106f265cda9ffffc2d22dce81bb8bcd6ecc4f84129cea89c",
+      "bytes": 26296,
+      "status": "added"
+    },
+    {
+      "path": "tools/build-duel-topics-v87.cjs",
+      "sha256": "570ad0764d87895e39603911fb7a3eed893fb6b43c06b3f253fd60861ebbad47",
+      "bytes": 4569,
+      "status": "added"
+    },
+    {
+      "path": "tools/check-duel-presentation-v87.cjs",
+      "sha256": "03c2da44325c76e3d8f113e56fcb532a14710bc681a446783ac58121efa23097",
+      "bytes": 7205,
+      "status": "added"
+    },
+    {
+      "path": "tools/check-duel-sfx-v87.cjs",
+      "sha256": "2483db72b925e9f91318edb0dedc0ea8ee0086248471782e73ea8ac7e7ff2f55",
+      "bytes": 4931,
+      "status": "added"
+    },
+    {
+      "path": "tools/duel-topics-v87.sql",
+      "sha256": "57176dd74eeda6c857ddbd95301993871f6571d02b6bb27561772916f220d03b",
+      "bytes": 7447,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/browser-layout.json",
+      "sha256": "468607fdeb2491ee90fcc12e14c1672805b5cad6c438012f2222ac5015bb2167",
+      "bytes": 52922,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/deployment.json",
+      "sha256": "fdb7e98d3a3194442201e1ecc96ef998562a7c3115ffe079a8bbbd11f67f8391",
+      "bytes": 6436,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/legacy-regression.json",
+      "sha256": "860fb4330425255f7bea67875cdccf2fe8a79d740c08e7cc5c088c48e8da9f84",
+      "bytes": 2224,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/local-database.json",
+      "sha256": "278dd13b8f7c1b78972b4f5adf7b2b3d8d6b345625de0515838401415468d943",
+      "bytes": 1277,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/mobile-start-preview.png",
+      "sha256": "b7953d5f6375e65dfa02c77249c20d73ecb9262366d6d2d2aeaa08aacc5605d4",
+      "bytes": 146734,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/presentation.json",
+      "sha256": "949e272460a5bcbe2c7d8355f7f4fd8ef4c9ced79121ccc87a4da8120e074b73",
+      "bytes": 513,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/sfx.json",
+      "sha256": "054c2668caec0348951dd29d8d642223517a1a8208ee23a6ff4afdc1ac3a082f",
+      "bytes": 564,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/static-build.json",
+      "sha256": "9b257fc0c9f766546da811ebcc5a9b460afa5b107c061fca8c6aaf0f0d8c83f6",
+      "bytes": 1502,
+      "status": "added"
+    }
+  ]
+}
