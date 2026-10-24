@@ -1,5 +1,38 @@
 # Ortak akış okuma kuralı
 
+## V84 test sunucusu sözleşmesi onarımı
+
+- `V84-SQL-INCELEME.md` test başlatma hatasının tanısını ve tam düzeltme SQL'ini
+  açıklar. Bu tam dosya ayrı kullanıcı onayıyla canlıya uygulandı;
+  `verification-v84/live-database.json` makbuzdur. Kaynak dosyanın bulunması
+  gelecekteki sunucu durumunu kanıtlamaz; sürüm bilgisi ve gövde birlikte okunur.
+- `cloze.js` içindeki v53 başarı ve v79 erişim yeterlilik kontrollerini kaldırıp
+  sunucu uyumsuzluğunu gizlemeyin. Sürüm bilgisi yalnız gerçek sunucu davranışı
+  doğrulandıktan sonra snapshot yanıtında yer almalıdır.
+- Test tamamlamada `lessogro_account_operation` gerçek cevapları mevcut
+  ders/seviye doğrulayıcısına kontrol ettirmeli; eski kurs geneli kilidine veya
+  istemcinin doğru sayısını kabul eden eski puan yoluna dönmemelidir.
+- Snapshot sürümü, 3/5 uygulayıcısı ve başarısız tekrar koruması birlikte
+  değerlendirilir. Migration geçmişinde V79 olması, güncel gövdenin sonradan
+  eski kurulum SQL'iyle ezilmediği anlamına gelmez.
+
+## V83 görev yükleme düzeltmesi
+
+- `20261023221353_quests_loading_fix_v83.sql`, açık kullanıcı onayıyla canlıya
+  uygulandı. Canlı makbuz `verification-v83/results.json` içindedir. V81/V82
+  veya eski kurulum SQL dosyalarını yeniden çalıştırmayın: eski şema REVOKE
+  komutları yeni RPC'nin gereken USAGE iznini kaldırabilir.
+- Görevlerin açık ders sorgusu, ders/seviye yolunu katalog satırı başına bir
+  kez hesaplar; ilk karşılanmamış ön koşul sınırını kullanır. Önceki dersleri
+  her kart için yeniden çiftler halinde tarayan pahalı sorguya dönmeyin.
+  Aynı erişim kararı korunur; başarısız tam deneme sonraki derse erişim sağlar.
+- Public RPC invoker olarak kalır; authenticated için özel şema USAGE ve
+  yalnız mevcut giriş fonksiyonu EXECUTE izinleri gerekir. USAGE, doğrudan
+  tablo erişimi veya diğer fonksiyonları çalıştırma izni değildir.
+- RPC kontrolü yalnız yönetici SQL oturumuyla yapılmışsa HTTP, tarayıcı veya
+  cihaz kontrolü diye raporlamayın. Üretim hesaplarıyla tanı amaçlı çağrılar
+  tam işlem ROLLBACK içinde olmalı; deneme ödül/kayıtları kalıcı yazılmamalıdır.
+
 ## V82 XP ve Görevler sözleşmesi
 
 - Alt gezinme Ana sayfa / Ekle / Görevler / Öğren / Profil sırasındadır. Ekle
