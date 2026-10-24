@@ -1,0 +1,34 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const root=path.resolve(__dirname,'..');
+const store=new Map(),played=[];let enabled=false,hidden=false;
+const c={window:{StudyPreferences:{get:()=>({effects:enabled})},LessogroAudio:{sfx:k=>played.push(k)}},
+ document:{get hidden(){return hidden},getElementById:()=>({classList:{contains:()=>true}}),addEventListener:()=>{}},
+ StudyStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)},Set,JSON,String,Object};
+vm.createContext(c);vm.runInContext(fs.readFileSync(root+'/duel-lobby.js','utf8'),c);const ui=c.window.StudyDuelLobby;
+assert.equal(ui.normalize('abCD - efgh – jklm'),'ABCDEFGHJKLM');assert.equal(ui.format('ABCDEFGHJKLM'),'ABCD-EFGH-JKLM');assert(ui.valid('abcd efgh-jklm'));assert(!ui.valid('AAAA-OOOO-1111'));
+const host={userId:'host',username:'yerel_host'},guest={userId:'guest',username:'yerel_guest'};
+const room={id:'local-room',host,guest:null,matchId:null};
+assert(ui.render(room,null,'host').includes('Rakip bekleniyor'));assert(!ui.render(room,null,'host').includes('Rakip katıldı!'));
+const match={id:'local-match',kind:'friend',status:'confirming',hostId:'host',guestId:'guest',players:[host,guest]};
+const joined={match,room:{...room,guest,matchId:match.id},serverTime:1000};
+ui.reset('host');ui.state({},joined,'host');assert.deepEqual(played,[],'effects off must be silent');
+enabled=true;ui.state({},joined,'host');assert.deepEqual(played,[],'enabling effects does not replay old join');
+match.id='another-match';joined.room.matchId=match.id;ui.state({},joined,'host');ui.state(joined,joined,'host');assert.deepEqual(played,['duel-joined']);
+match.status='countdown';ui.state(joined,joined,'host');for(const n of [3,3,2,2,1,1])ui.countdown(match,n);
+assert.equal(played.filter(x=>x==='duel-touch').length,1);assert.equal(played.filter(x=>x==='duel-count').length,3);
+const questionState={match:{...match,status:'active',phase:'question',question:{number:1,startsAt:new Date(900).toISOString()}},serverTime:1000};
+ui.state(joined,questionState,'host');ui.state(questionState,questionState,'host');assert.equal(played.filter(x=>x==='duel-start').length,1);
+const reveal={...questionState,match:{...questionState.match,phase:'reveal',question:{...questionState.match.question,responses:[{userId:'host',correct:true}]}}};
+ui.state(questionState,reveal,'host');ui.state(reveal,reveal,'host');assert.equal(played.filter(x=>x==='ok').length,1);
+ui.reset('host');ui.state(questionState,reveal,'host');assert.equal(played.filter(x=>x==='ok').length,1,'reload must not replay reveal');
+hidden=true;ui.state({}, {match:{...match,id:'hidden-match'}},'host');hidden=false;ui.state({}, {match:{...match,id:'hidden-match'}},'host');assert.equal(played.filter(x=>x==='duel-touch').length,1,'hidden state must not queue sound');
+const source=fs.readFileSync(root+'/cloze.js','utf8');const effect=source.slice(source.indexOf('    function effect(kind) {'),source.indexOf('    function setMediaPaused'));
+const voices=[];const fx={supported:true,unlocked:true,visible:()=>true,effectsEnabled:()=>false,ensure:()=>true,performance:{now:()=>100},lastTap:0,fxEpoch:0,fxVoices:new Set(),ctx:{state:'running',currentTime:0},fxBus:{},voice:(...a)=>voices.push(a),suspendPending:null,sync:()=>{}};
+vm.createContext(fx);vm.runInContext(effect+'\nglobalThis.playEffect=effect;',fx);
+for(const k of ['duel-joined','duel-touch','duel-count','duel-start','ok','bad'])fx.playEffect(k);assert.equal(voices.length,0);
+fx.effectsEnabled=()=>true;for(const k of ['duel-joined','duel-touch','duel-count','duel-start'])fx.playEffect(k);assert.equal(voices.length,7);assert(Math.max(...voices.map(x=>x[3]))<=.055);
+const css=fs.readFileSync(root+'/duel-lobby.css','utf8');assert(css.includes('@media(prefers-reduced-motion:reduce)'));assert(css.includes('.duel-lobby-slot.guest{grid-column:3;}'));assert(css.includes('data-lobby-paused'));
+const html=fs.readFileSync(root+'/index.html','utf8');assert(html.indexOf('src="duel-lobby.js"')<html.indexOf('src="duels.js"'));assert(html.includes('href="duel-lobby.css"'));
+const main=fs.readFileSync(root+'/duels.js','utf8');assert(!main.includes('receiveURL'));assert(!main.includes('navigator.share'));assert(!main.includes("url.hash='duel='"));
+const proof={scope:'Node VM presentation/actual existing effect function; not audible/device/browser verification',effectsDisabledSilent:true,existingAudioEngineOnly:true,lowVolumeNewTones:true,arrivalOnlyFromServerState:true,joinTouchStartOnce:true,countdownExactlyThree:true,revealFeedbackOnce:true,mutedOrHiddenEventsNotReplayed:true,cuesPersistPerAccount:true,normalization:true,reducedMotionStaticRule:true,guestGridColumnCorrect:true,noInviteURLOrDeepLink:true,scriptOrder:true};
+fs.mkdirSync(root+'/verification-v87',{recursive:true});fs.writeFileSync(root+'/verification-v87/sfx.json',JSON.stringify(proof,null,2)+'\n');console.log(proof);

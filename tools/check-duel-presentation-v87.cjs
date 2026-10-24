@@ -1,0 +1,36 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path'),crypto=require('crypto');
+const root=path.resolve(__dirname,'..');
+const nodes=new Map(),listeners={},requests=[],intervals=[];let fixture,html='';
+const classes=new Set(['active']),page={scrollTop:0,classList:{contains:k=>classes.has(k),toggle:(k,on)=>on?classes.add(k):classes.delete(k)},contains:()=>false,querySelector:()=>null,querySelectorAll:()=>[]};
+Object.defineProperty(page,'innerHTML',{get:()=>html,set:v=>{html=v;nodes.clear();for(const m of v.matchAll(/<[^>]+\bid="([^"]+)"[^>]*>/g)){const n={id:m[1],value:'',textContent:'',events:{},addEventListener(k,fn){this.events[k]=fn;},focus(){},setAttribute(){},querySelector(){return null;},classList:{toggle(){}},get selectionStart(){return 0;},setSelectionRange(){}};nodes.set(n.id,n);}}});
+const uid='00000000-0000-4000-8000-000000000087',rival='00000000-0000-4000-8000-000000000088';
+const c={window:{},document:{hidden:false,activeElement:null,getElementById:id=>id==='duels-page'?page:nodes.get(id)||null,querySelector:()=>null,addEventListener(){}},performance:{now:()=>1000},Date,URL,crypto,setTimeout,clearTimeout,setInterval:fn=>intervals.push(fn),navigator:{clipboard:{writeText:async()=>{}}},HTMLElement:class{},StudyStorage:{getItem:()=>null,setItem:()=>true,removeItem(){}},StudyAccount:{owner:()=>uid,isReady:()=>true,isCloud:()=>true,sync:async()=>{},hasCache:()=>true},StudyScope:{get:()=>({course:'İngilizce',level:'B2'})},SupabaseLeague:{getClient:async()=>({rpc:async(name,arg)=>{requests.push({name,...arg});return{data:structuredClone(fixture)};}})}};
+Object.assign(c.window,{StudyAccount:c.StudyAccount,switchTab(){},StudyRewardedAds:{status:()=>({available:false,message:'Sağlayıcı bağlı değil.'})},StudyResources:{markup:()=>'<button id="duel-resource-pill">Bakiye</button>',paint(){},open(){}},StudyDuelLobby:{reset(){},state(){},mount(){},countdown(){},render:()=>'<div data-room-stage="test">Sunucu bekleme durumu</div>',normalize:s=>s,valid:()=>true,format:s=>s},addEventListener:(k,fn)=>listeners[k]=fn});
+const code=fs.readFileSync(root+'/duels.js','utf8').replace(' reset();refresh();\n})();',` window.__test={set(data){state=data;owner=data.ownerId;service='ready';course='İngilizce';level='B2';view='play';dismissed='';lastHTML='';render();},act,selection,playHTML};\n})();`);
+vm.createContext(c);vm.runInContext(code,c);
+const player=(id,name)=>({userId:id,username:name,score:0,correct:0});
+const fresh=()=>({version:85,ownerId:uid,serverTime:Date.now(),inviteCodeVersion:86,duelTopicsVersion:87,friendCount:0,friends:[],invites:[],scopes:[{course:'İngilizce',level:'B2'},{course:'İngilizce',level:'C1'}],room:null,match:null,queue:null});
+(async()=>{
+ fixture=fresh();c.window.__test.set(fixture);assert(html.includes('Rastgele konular'));assert(html.includes('duel-resource-pill'));assert(html.includes('Reklam izle, 5 Sikke kazan · Kullanılamıyor'));
+ nodes.get('duel-topics').events.change({target:{value:'random'}});await c.window.__test.act('queue_join',{dataset:{}});
+ assert.equal(requests.at(-1).name,'lessogro_duels_v85');assert.equal(requests.at(-1).p_payload.randomTopics,true);assert.equal(requests.at(-1).p_payload.level,'B2');
+ await c.window.__test.act('invite_create',{dataset:{user:rival}});assert.equal(requests.at(-1).p_payload.randomTopics,true);assert.equal(requests.at(-1).p_payload.userId,rival);
+ const calls=requests.length;await c.window.__test.act('ad_info',{dataset:{}});assert.equal(requests.length,calls,'Disabled ad never requests reward/provider/server');
+ fixture=fresh();delete fixture.duelTopicsVersion;c.window.__test.set(fixture);assert(html.includes('sunucu güncellemesi bekleniyor'));assert(/id="duel-topics" disabled/.test(html));
+ await c.window.__test.act('queue_join',{dataset:{}});assert(!('randomTopics' in requests.at(-1).p_payload),'Old server keeps original flow without silently accepting random topics');
+ fixture=fresh();fixture.match={id:crypto.randomUUID(),kind:'friend',status:'confirming',course:'İngilizce',level:'B2',randomTopics:true,topics:['Bağlaçlar','Edilgen yapı'],players:[player(uid,'yerel_bir'),player(rival,'yerel_iki')],fee:0,expiresAt:new Date(Date.now()+45000).toISOString()};
+ c.window.__test.set(fixture);assert(!html.includes('class="duel-intro"'));assert(!classes.has('duel-starting'));
+ fixture.match.status='countdown';fixture.match.startsAt=new Date(Date.now()+3000).toISOString();c.window.__test.set(fixture);
+ assert(html.includes('class="duel-intro"'));assert(classes.has('duel-starting'));for(const label of ['@yerel_bir','@yerel_iki','Rastgele konular','Bağlaçlar','Edilgen yapı','5 soru'])assert(html.includes(label),label);
+ assert(!html.includes('data-duel-answer'),'Countdown cannot show questions early');assert(html.includes('data-duel-countdown="'+fixture.match.startsAt+'"'));
+ fixture.match.status='active';fixture.match.phase='question';fixture.match.question={number:1,prompt:'Yerel soru',choices:['a','b','c','d'],startsAt:new Date().toISOString(),endsAt:new Date(Date.now()+15000).toISOString(),responses:[],language:'tr'};c.window.__test.set(fixture);
+ assert(!classes.has('duel-starting'));assert(html.includes('Soru 1 / 5'));assert(html.includes('data-duel-answer="3"'));
+ // Exercise the actual shared read-only capsule against changing fixture records.
+ const source=fs.readFileSync(root+'/cloze.js','utf8'),shared=source.slice(source.indexOf('    window.StudyResources ='),source.indexOf('    // Tasks can start'));
+ const values={coins:{},ink:{},well:{classList:{toggle(){}}},attrs:{}},capsule={querySelector:s=>s==='[data-duel-coins]'?values.coins:s==='[data-duel-ink]'?values.ink:values.well,setAttribute:(k,v)=>values.attrs[k]=v};
+ let balance=60,ink=5,ready=true;const resources={window:{},economyOwner:()=>uid,cloudMode:()=>true,StudyAccount:{hasCache:()=>ready},readBalance:()=>balance,inkState:()=>({level:ink}),inkCountdown:()=>'',coinIcon:()=>'<svg></svg>',Object};
+ vm.createContext(resources);vm.runInContext(shared,resources);const api=resources.window.StudyResources;
+ api.paint({querySelector:()=>capsule});assert.equal(values.coins.textContent,'60');assert.equal(values.ink.textContent,'5/5');balance=50;ink=4;api.paint({querySelector:()=>capsule});assert.equal(values.coins.textContent,'50');assert.equal(values.ink.textContent,'4/5');ready=false;api.paint({querySelector:()=>capsule});assert.equal(values.coins.textContent,'—');assert.equal(values.ink.textContent,'—/5');
+ const proof={scope:'Actual component functions in Node VM and existing SFX tests; not browser geometry, live multiplayer or device audio',topicSelectionSendsServerFlag:true,oldServerKeepsWorking:true,missingCapabilityDisablesTopicOption:true,introOnlyCanonicalCountdown:true,realParticipantFieldsEscaped:true,startsAtServerValue:true,questionNotSentByIntro:true,sharedReadOnlyWalletInk:true,unknownBalanceNotInvented:true,adDisabledNoRequestsOrRewards:true};
+ fs.mkdirSync(root+'/verification-v87',{recursive:true});fs.writeFileSync(root+'/verification-v87/presentation.json',JSON.stringify(proof,null,2)+'\n');console.log(proof);
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,13 @@
+{
+  "scope": "Actual component functions in Node VM and existing SFX tests; not browser geometry, live multiplayer or device audio",
+  "topicSelectionSendsServerFlag": true,
+  "oldServerKeepsWorking": true,
+  "missingCapabilityDisablesTopicOption": true,
+  "introOnlyCanonicalCountdown": true,
+  "realParticipantFieldsEscaped": true,
+  "startsAtServerValue": true,
+  "questionNotSentByIntro": true,
+  "sharedReadOnlyWalletInk": true,
+  "unknownBalanceNotInvented": true,
+  "adDisabledNoRequestsOrRewards": true
+}

@@ -1,0 +1,123 @@
+{
+  "version": 87,
+  "baseline": "DersKaydir-duel-codes-v86",
+  "productionSqlApplied": false,
+  "deployed": false,
+  "githubTransferred": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "bcad2c76b361f649729ec1d703c9c1ff7fac13835cae8d27debfa6e086aa24ac",
+      "bytes": 20887,
+      "status": "modified"
+    },
+    {
+      "path": "V87-DUELLO-RAPORU.md",
+      "sha256": "4e575586095ec81a0efba02fb83c5cef6d109b8004164ecb679e08a04166cee2",
+      "bytes": 6972,
+      "status": "added"
+    },
+    {
+      "path": "V87-SQL-INCELEME.md",
+      "sha256": "5f918cfc543ac6eec9ba3dc984e6f2a73316d86c5e1e2168f461222a94e5aef0",
+      "bytes": 29851,
+      "status": "added"
+    },
+    {
+      "path": "cloze.js",
+      "sha256": "a0f2fc7f663b7a9609a15fb94c40b45b0eae6e0474650a8e05be247442c1fafc",
+      "bytes": 182377,
+      "status": "modified"
+    },
+    {
+      "path": "duels.css",
+      "sha256": "ddc39bc81590a49f553a7dabbc0e5f281e56b4b3130c8bbe78d20e07a9fefa91",
+      "bytes": 10641,
+      "status": "modified"
+    },
+    {
+      "path": "duels.js",
+      "sha256": "698368b077d74b9f3e8f093ebe8d658890d9c9de522648f7bebac7f10291747a",
+      "bytes": 38535,
+      "status": "modified"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "0bd39b19d4b479b6fcc222e660fd8f4efbbc872e55be4ee92ec27deff48ef5c5",
+      "bytes": 34817,
+      "status": "modified"
+    },
+    {
+      "path": "supabase/migrations/20261024173902_duel_topics_start_v87.sql",
+      "sha256": "fbef2b66b6621aaf106f265cda9ffffc2d22dce81bb8bcd6ecc4f84129cea89c",
+      "bytes": 26296,
+      "status": "added"
+    },
+    {
+      "path": "tools/build-duel-topics-v87.cjs",
+      "sha256": "570ad0764d87895e39603911fb7a3eed893fb6b43c06b3f253fd60861ebbad47",
+      "bytes": 4569,
+      "status": "added"
+    },
+    {
+      "path": "tools/check-duel-presentation-v87.cjs",
+      "sha256": "318626b978a92bad441df4519d971364d5fae34a78f5340962443f022606acaf",
+      "bytes": 7183,
+      "status": "added"
+    },
+    {
+      "path": "tools/check-duel-sfx-v87.cjs",
+      "sha256": "2483db72b925e9f91318edb0dedc0ea8ee0086248471782e73ea8ac7e7ff2f55",
+      "bytes": 4931,
+      "status": "added"
+    },
+    {
+      "path": "tools/duel-topics-v87.sql",
+      "sha256": "57176dd74eeda6c857ddbd95301993871f6571d02b6bb27561772916f220d03b",
+      "bytes": 7447,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/browser-layout.json",
+      "sha256": "468607fdeb2491ee90fcc12e14c1672805b5cad6c438012f2222ac5015bb2167",
+      "bytes": 52922,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/legacy-regression.json",
+      "sha256": "860fb4330425255f7bea67875cdccf2fe8a79d740c08e7cc5c088c48e8da9f84",
+      "bytes": 2224,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/local-database.json",
+      "sha256": "278dd13b8f7c1b78972b4f5adf7b2b3d8d6b345625de0515838401415468d943",
+      "bytes": 1277,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/mobile-start-preview.png",
+      "sha256": "b7953d5f6375e65dfa02c77249c20d73ecb9262366d6d2d2aeaa08aacc5605d4",
+      "bytes": 146734,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/presentation.json",
+      "sha256": "949e272460a5bcbe2c7d8355f7f4fd8ef4c9ced79121ccc87a4da8120e074b73",
+      "bytes": 513,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/sfx.json",
+      "sha256": "054c2668caec0348951dd29d8d642223517a1a8208ee23a6ff4afdc1ac3a082f",
+      "bytes": 564,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/static-build.json",
+      "sha256": "5c6fc3a3fd013ecec021bbd39b84247bf404949b071d4886c1f49efb70934ba0",
+      "bytes": 1354,
+      "status": "added"
+    }
+  ]
+}

@@ -1,3 +1,28 @@
+# V87 Düello geliştirmesi — yerel, canlıya uygulanmadı
+
+- `V87-DUELLO-RAPORU.md` güncel yerel kapsamdır. Tam SQL ve etki
+  `V87-SQL-INCELEME.md` içindedir. V87 için canlı SQL, site dağıtımı veya
+  GitHub aktarımı yapılmadı. Geçmiş V85/V86 canlı onaylarını yeniden kullanmayın.
+- Yeni migration `20261024173902_duel_topics_start_v87.sql` yalnız yereldedir.
+  Eski dosyaları tekrar çalıştırmayın. Beklenmeyen fonksiyon özeti varsa V87
+  korumasını kaldırıp canlı gövdeyi ezmeyin. Yeni canlı uygulama ayrı onay ister.
+- Rastgele konular sunucuda ortak açık ders/seviyeden seçilir. Aynı beş soru,
+  sıra ve seçenekler iki oyuncuda aynıdır. Konu etiketinde eski `topic` alanı
+  cevap olabildiğinden yalnız mevcut ünite başlıkları kullanılır. Seviye tahmini,
+  yeni soru ve istemcide soru seti seçimi eklemeyin.
+- `duelTopicsVersion:87` yoksa konu kontrolü açıklamayla kapalı kalır;
+  eski arkadaş/rastgele düello kapanmaz. V86 kod TTL/tek kullanım/arkadaşlık
+  güvenliği aynı katmandadır. Mevcut public RPC adı korunur.
+- Başlangıç, aynı Düello sayfasındaki kanonik countdown durumudur. Ek yerel
+  bekleme süresi veya yeni sayfa/modal eklemeyin; ilk soruyu sunucu active açar.
+- `StudyResources` yalnız mevcut cüzdan/Mürekkebi sunar; bağımsız bakiye veya
+  işlem API'si değildir. Normal test/lig/görev/XP/Sikke kuralları değişmez.
+- Kullanıcı sağlayıcısı olmadığını belirtti ve ödüllü reklamın kapalı kalmasını
+  istedi. Bilgi düğmesi reklam, sahte süre veya ödül üretmez. Yalnız enabled
+  bayrağı, AdSense veya istemci tamamlanma olayıyla +5 Sikke açmayın.
+- Başsız Edge'deki 120 yerleşim kontrolü sentetik veridir; gerçek hesap/cihaz/
+  işitme testi diye sunmayın. Kanıtlar `verification-v87/` içindedir.
+
 # Ortak akış okuma kuralı
 
 ## V86 davet kodu ve bekleme sunumu

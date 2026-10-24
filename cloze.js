@@ -2378,6 +2378,21 @@ function init() {
             return {delta:coins,requirePersistent:true,record:{questRewardsV82:receipts},result:{kind:'quest',coins}};
         });
     };
+    // Read-only shared resource presentation. Existing wallet/ink operations remain private.
+    window.StudyResources = Object.freeze({
+        markup: () => '<button type="button" id="duel-resource-pill" class="cz-resource-pill" aria-label="Sikke ve Mürekkep seçeneklerini Öğren ekranında aç"><span class="cz-resource-coins"><span aria-hidden="true">'+coinIcon('duel-capsule')+'</span><strong data-duel-coins>—</strong></span><span class="cz-resource-divider" aria-hidden="true"></span><span class="cz-resource-ink"><span class="cz-inkwell" aria-hidden="true"></span><strong data-duel-ink>—/5</strong></span></button>',
+        paint: root => {
+            const capsule=root?.querySelector('#duel-resource-pill');if(!capsule)return;
+            const owner=economyOwner(),ready=!cloudMode()||StudyAccount.hasCache();
+            const balance=ready?readBalance(owner):null,view=ready?inkState():null;
+            capsule.querySelector('[data-duel-coins]').textContent=balance===null?'—':String(balance);
+            capsule.querySelector('[data-duel-ink]').textContent=view?view.level+'/5':'—/5';
+            capsule.querySelector('.cz-inkwell').classList.toggle('is-empty',!!view&&view.level===0);
+            capsule.setAttribute('aria-label',(balance===null?'Bakiye bekleniyor':balance+' Sikke')+'. Mürekkep: '+(view?view.level+'/5':'bekleniyor')+'. Seçenekleri Öğren ekranında aç');
+            capsule.title=view?inkCountdown(view):'Hesap kaydı bekleniyor';
+        },
+        open: () => {window.switchTab('cloze');openResources(g('cz-resource-pill'));}
+    });
     // Tasks can start an actual accessible lesson through the existing start/draft/ink guards.
     window.StudyQuestLesson = lessonId => {
         const lesson = StudyLessons.getLesson(lessonId);

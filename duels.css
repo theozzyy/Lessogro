@@ -50,3 +50,44 @@
 @media(min-width:600px){.duel-modes{grid-template-columns:1fr 1fr;}}
 @media(max-width:350px){#duels-page{padding-inline:12px;}.duel-panel{padding:12px;}.duel-peer-actions{width:100%;padding-left:50px;}#duel-search,#duel-code{grid-template-columns:1fr;}.duel-players{gap:5px;}.duel-options button{padding:10px;}}
 @media(prefers-reduced-motion:reduce){#duels-page *{scroll-behavior:auto!important;transition:none!important;}}
+
+/* V87: Learn's shared resource data, existing Duel page, no fixed overlay. */
+.duels-header{flex-wrap:wrap;}
+.duels-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;}
+.duels-heading h1{margin:0!important;}
+.duel-topic-select{grid-column:1/-1;}
+#duel-resource-pill{display:inline-flex;align-items:center;justify-content:center;flex:0 1 auto;gap:5px;min-height:44px;max-width:100%;margin-left:auto;padding:6px 9px;border:1px solid var(--kp-edge);border-radius:22px;background:var(--kp-surface);color:var(--kp-text);font:inherit;font-size:.86rem;cursor:pointer;}
+#duel-resource-pill :is(.cz-resource-coins,.cz-resource-ink){display:inline-flex;align-items:center;gap:4px;min-width:0;}
+#duel-resource-pill strong{white-space:nowrap;overflow-wrap:normal;}
+#duel-resource-pill .cz-resource-coins{color:var(--kp-gold);}
+#duel-resource-pill .cz-coin{width:25px;height:24px;}
+#duel-resource-pill .cz-inkwell{flex:0 0 26px;width:26px;height:26px;}
+#duel-resource-pill .cz-resource-divider{width:1px;height:23px;background:var(--kp-edge);}
+.duel-topic-label{display:block;color:var(--kp-accent-text);font-size:.8rem;}
+.duel-topic-list{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;padding:0;list-style:none;}
+.duel-topic-list li{font-size:.75rem;padding:5px 8px;background:var(--kp-raised);border:1px solid var(--kp-edge);border-radius:9px;max-width:100%;overflow-wrap:anywhere;}
+#duels-page.duel-starting{padding-bottom:12px;}
+.duel-starting :is(.duels-heading,.duel-view-tabs){display:none;}
+.duel-starting .duel-status:empty{display:none;}
+.duel-intro{min-height:calc(100svh - var(--nav-total,72px) - 100px);box-sizing:border-box;display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;min-width:0;padding:8px 0 16px;}
+#duels-page .duel-intro h2{font-size:clamp(1.5rem,7vw,2rem);}
+.duel-intro .duel-topic-list{display:block;margin:6px 0;line-height:1.5;}
+.duel-intro .duel-topic-list li{display:inline;padding:0;border:0;background:transparent;font-size:.8125rem;}
+.duel-intro .duel-topic-list li+li:before{content:' · ';color:var(--kp-secondary);}
+.duel-intro-players{margin:10px 0;align-items:start;}
+.duel-intro-players>.duel-vs{align-self:start;line-height:1.2;margin-top:calc(24px - .6em);}
+.duel-intro-players .duel-avatar{width:48px;height:48px;font-size:1.3rem;}
+.duel-intro .duel-lobby{padding:6px;margin:4px 0;}
+.duel-intro .duel-lobby-slot svg{width:54px;height:54px;}
+.duel-intro .duel-lobby-slot :is(strong,small),.duel-intro .duel-lobby-label{display:none;}
+.duel-intro .duel-lobby-ring{width:36px;height:36px;left:calc(50% - 18px);top:10px;}
+.duel-intro .duel-countdown{padding:4px;font-size:clamp(2.5rem,12vw,3rem);}
+.duel-countdown.is-waiting{font-size:1rem!important;line-height:1.5;overflow-wrap:anywhere;}
+.duel-intro>p{margin:5px 0!important;}
+.duel-intro>.duel-button{align-self:center;}
+@media(max-width:350px){
+ .duels-header{gap:5px;}.duels-header .logo{font-size:23px;}
+ #duel-resource-pill{font-size:.76rem;padding:6px;gap:4px;}
+ #duel-resource-pill .cz-coin{width:21px;height:22px;}
+ #duel-resource-pill .cz-inkwell{width:24px;height:24px;flex-basis:24px;}
+}
