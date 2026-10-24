@@ -1,0 +1,111 @@
+{
+  "version": 86,
+  "productionMigrationApplied": false,
+  "deployed": false,
+  "githubTransferred": true,
+  "baseline": "DersKaydir-duels-v85",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4f88d8530aae4de6053e2e34826511567da2b9004ece84db0ee9251d9c49785c",
+      "bytes": 18958,
+      "status": "modified"
+    },
+    {
+      "path": "DUELLO-KOD-V86.md",
+      "sha256": "84036449cec221082767b75c8d5f3cd4d98953cbaff0a40ec7e8d3ae7a81e14a",
+      "bytes": 6981,
+      "status": "added"
+    },
+    {
+      "path": "cloze.js",
+      "sha256": "ca4fde12928be06dc485df2241f5fe71c68e8b48d33a35dce6d12e0299384a07",
+      "bytes": 183286,
+      "status": "modified"
+    },
+    {
+      "path": "duel-lobby.css",
+      "sha256": "4359ba37a76af54927587202b49736bc13f633ba3f86178491247bbaf6cff856",
+      "bytes": 4235,
+      "status": "added"
+    },
+    {
+      "path": "duel-lobby.js",
+      "sha256": "852964240391e63648bf4e8a6d8f96554d88e22c8d901205fb9fcd3ac3aba312",
+      "bytes": 4552,
+      "status": "added"
+    },
+    {
+      "path": "duels.js",
+      "sha256": "1935a4e9a78a2dd026c36f9b51afb722a2bdeed23bd1280fb8572093d64bdada",
+      "bytes": 34821,
+      "status": "modified"
+    },
+    {
+      "path": "index.html",
+      "sha256": "36a0a879eb657f640e7f77ed01b31fefaa3e4f0119508c9e27c787512e66a9cf",
+      "bytes": 52135,
+      "status": "modified"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "7cb51774cd041e70361e676d60a731010445e7538a0666bdf58f6ede81706508",
+      "bytes": 34818,
+      "status": "modified"
+    },
+    {
+      "path": "native/bridge.js",
+      "sha256": "3fa0e161731cdd1d41cdedbd1ddfa9f845484d1a3622a0b3e0be3f33dc359363",
+      "bytes": 2481,
+      "status": "modified"
+    },
+    {
+      "path": "supabase/migrations/20261024144316_duel_invite_codes_v86.sql",
+      "sha256": "25a47a40138fe6e7c37c92728cf7d5b8fbc6ba8eb86a68571775b674ea6471e4",
+      "bytes": 12239,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/legacy-regression.json",
+      "sha256": "b3c0ea6b73d4d4734f325f0f734c060980783b91897e12e71c60bb8d3def7825",
+      "bytes": 2225,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/local-database.json",
+      "sha256": "cc211e29eb250469f7123a10a9855ff6029629119b0613679f2d9b5e2dd155a3",
+      "bytes": 967,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/presentation.json",
+      "sha256": "054c2668caec0348951dd29d8d642223517a1a8208ee23a6ff4afdc1ac3a082f",
+      "bytes": 564,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/static-build.json",
+      "sha256": "f34abbdd082e13299232dc3b568c2024eb2766d0f171c89d3451fd3251d67129",
+      "bytes": 1091,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/v85-regression.json",
+      "sha256": "dd98d86c35eea0193e756a73dbc3187f044f7f72064b208d4e31f5783775ed5a",
+      "bytes": 1114,
+      "status": "added"
+    },
+    {
+      "path": "V86-AKTARIM-DURUMU.md",
+      "sha256": "c2239963ce7e9d0c9e829a67be8e33fae40f6be76cc7202e24b2a344d369e4e1",
+      "bytes": 2022,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/deployment.json",
+      "sha256": "af46488a691b0b978b798ccdf69083604c46d2e8fa831aa49fc7567121471c1d",
+      "bytes": 648,
+      "status": "added"
+    }
+  ]
+}

@@ -1240,7 +1240,11 @@ const FocusAudio = (() => {
             const start = ctx.currentTime + .005;
             const tone = (frequency, offset, duration, type = 'sine', volume = .16, target) =>
                 voice(frequency, start + offset, duration, volume, type, fxBus, fxVoices, .012, target);
-            if (kind === 'ok') { tone(784, 0, .16, 'triangle'); tone(1175, .13, .30, 'triangle'); }
+            if (kind === 'duel-joined') { tone(880,0,.14,'sine',.055); tone(1413,0,.19,'sine',.022); }
+            else if (kind === 'duel-touch') { tone(420,0,.12,'triangle',.045,310); tone(980,.02,.13,'sine',.02); }
+            else if (kind === 'duel-count') tone(620,.14,.065,'sine',.045);
+            else if (kind === 'duel-start') { tone(659,0,.10,'sine',.05); tone(988,.07,.18,'sine',.045); }
+            else if (kind === 'ok') { tone(784, 0, .16, 'triangle'); tone(1175, .13, .30, 'triangle'); }
             else if (kind === 'bad') tone(190, 0, .28, 'triangle', .18, 130);
             else if (kind === 'tap' || kind === 'key') tone(520, 0, .035, 'sine', .055, 310);
             else if (kind === 'coin') {

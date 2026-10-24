@@ -1,0 +1,32 @@
+/* Original vector/CSS lobby; never changes feed, nav, test geometry or scoring. */
+.duel-lobby{border:1px solid var(--kp-edge);border-radius:16px;background:var(--kp-canvas);padding:14px 10px;margin:14px 0;isolation:isolate;overflow:hidden;}
+.duel-lobby-tools{display:grid;grid-template-columns:minmax(0,1fr) 12px minmax(0,1fr);align-items:start;position:relative;gap:4px;}
+.duel-lobby-slot{display:grid;justify-items:center;gap:7px;text-align:center;position:relative;min-width:0;z-index:1;}
+.duel-lobby-slot.guest{grid-column:3;}
+.duel-lobby-slot svg,.duel-lobby-dots{width:clamp(72px,22vw,108px);height:clamp(72px,22vw,108px);box-sizing:border-box;border:2px solid var(--kp-gold);border-radius:50%;background:var(--kp-raised);padding:7px;}
+.duel-lobby-slot.guest svg{border-color:#9fc5ee;}.duel-lobby-dots{display:grid;place-items:center;border:2px dashed #7898b6;color:#a4c5e5;font-size:2.2rem;padding:0;}
+.duel-lobby-slot strong{font-size:.82rem;overflow-wrap:anywhere;max-width:100%;}.duel-lobby-slot small{font-size:.68rem;color:var(--kp-secondary);}
+.lobby-gold{fill:var(--kp-gold);stroke:#b98718;stroke-width:2;}.lobby-handle{fill:#ae752e;stroke:#e9b65b;stroke-width:2;}.lobby-guard{fill:#e6ab30;stroke:#ffe09a;stroke-width:2;}.lobby-steel{fill:#8298b2;stroke:#cce0f4;stroke-width:3;}.lobby-shine{fill:none;stroke:#fff3c0;stroke-width:3;stroke-linecap:round;}
+#duels-page .duel-lobby-label{text-align:center;font-size:1rem;font-weight:750;margin:14px 0 0;}
+.duel-lobby-ring{position:absolute;left:calc(50% - 25px);top:22px;width:50px;height:50px;border:2px solid var(--kp-gold);border-radius:50%;opacity:0;pointer-events:none;z-index:0;}
+.duel-lobby[data-stage=ready] .host svg{transform:translateX(9px) rotate(6deg);}.duel-lobby[data-stage=ready] .guest svg{transform:translateX(-9px) rotate(-6deg);}
+.duel-lobby[data-stage=ready] .duel-lobby-ring{opacity:.35;}
+.duel-lobby[data-animate=true][data-stage=waiting] .host svg{animation:duel-sword-seat .5s ease-out both;}
+.duel-lobby[data-stage=waiting] .duel-lobby-dots{animation:duel-wait-breathe 3s ease-in-out infinite;}
+.duel-lobby[data-animate=true][data-stage=joined] .guest svg{animation:duel-hammer-seat .45s ease-out both;}
+.duel-lobby[data-animate=true][data-stage=joined] .guest:before{content:'';position:absolute;top:28px;right:10%;width:40px;height:2px;background:#9fc5ee;animation:duel-trail .45s ease-out both;pointer-events:none;}
+.duel-lobby[data-animate=true][data-stage=ready] .host svg{animation:duel-host-touch .4s ease-out both;}
+.duel-lobby[data-animate=true][data-stage=ready] .guest svg{animation:duel-guest-touch .4s ease-out both;}
+.duel-lobby[data-animate=true][data-stage=ready] .duel-lobby-ring{animation:duel-soft-ring .65s ease-out both;}
+.duel-code-card{padding:14px;border:1px solid var(--kp-accent-edge);border-radius:12px;margin:12px 0;background:var(--kp-canvas);}
+.duel-readable-code{display:block;font-family:ui-monospace,monospace;font-size:clamp(1rem,5vw,1.55rem);font-weight:750;letter-spacing:.05em;color:var(--kp-accent-text);user-select:all;overflow-wrap:anywhere;margin:10px 0;}
+#duel-invite-code{text-transform:uppercase;font-family:ui-monospace,monospace;letter-spacing:.04em;}
+#duels-page:not(.active) .duel-lobby *,#duels-page[data-lobby-paused] .duel-lobby *{animation-play-state:paused!important;}
+@keyframes duel-sword-seat{from{opacity:.2;transform:translateX(-18px) rotate(-9deg);}to{opacity:1;transform:none;}}
+@keyframes duel-hammer-seat{from{opacity:.25;transform:translateX(22px) rotate(12deg);}to{opacity:1;transform:none;}}
+@keyframes duel-wait-breathe{50%{border-color:#b5d2ee;background:var(--kp-surface);}}
+@keyframes duel-trail{from{opacity:.45;transform:translateX(14px);}to{opacity:0;transform:translateX(-8px);}}
+@keyframes duel-host-touch{from{transform:none;}to{transform:translateX(9px) rotate(6deg);}}
+@keyframes duel-guest-touch{from{transform:none;}to{transform:translateX(-9px) rotate(-6deg);}}
+@keyframes duel-soft-ring{0%{opacity:0;transform:scale(.7);}45%{opacity:.55;}100%{opacity:.2;transform:scale(1.35);}}
+@media(prefers-reduced-motion:reduce){.duel-lobby *,.duel-lobby *:before{animation:none!important;transition:none!important;}.duel-lobby[data-stage=ready] .duel-lobby-ring{opacity:.35;}}
