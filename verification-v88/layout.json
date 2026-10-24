@@ -1,0 +1,155 @@
+{
+  "fixtures": 8,
+  "passed": true,
+  "results": [
+    {
+      "width": 320,
+      "textScale": 1,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 320,
+      "textScale": 1.3,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 360,
+      "textScale": 1,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 360,
+      "textScale": 1.3,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 390,
+      "textScale": 1,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 390,
+      "textScale": 1.3,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 430,
+      "textScale": 1,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    },
+    {
+      "width": 430,
+      "textScale": 1.3,
+      "checks": {
+        "singleRequest": true,
+        "errorVisible": true,
+        "noTechnicalError": true,
+        "resendVisible": true,
+        "cooldown": true,
+        "guestAvailable": true,
+        "oneStatus": true,
+        "loginAvailable": true,
+        "noHorizontalOverflow": true,
+        "touchTargets": true,
+        "bottomLinksReachable": true
+      },
+      "passed": true
+    }
+  ],
+  "browserOnly": true,
+  "realEmailsSent": 0,
+  "productionWrites": 0,
+  "fixtureIsolation": "Preview only: separate Web Lock names per independent viewport",
+  "redirectSubstitution": "Preview only: about:srcdoc base replaced by reserved example.test"
+}

@@ -368,3 +368,11 @@ input, textarea { -webkit-user-select: text; user-select: text; font-size: 16px;
 .at-symbol{display:flex;align-items:center}
 .comments-header button,.settings-header button{display:inline-flex;align-items:center;justify-content:center}
 .install-x{display:inline-flex;align-items:center;justify-content:center}
+
+/* V88: kayıt/giriş geri bildirimi mevcut kutuda, erişilebilir ve tek kopya. */
+#auth-desc { overflow-wrap:anywhere; }
+#auth-switch { background:transparent; border:0; padding:8px; min-height:44px; font-family:inherit; }
+#auth-switch:focus-visible,#auth-resend:focus-visible { outline:2px solid var(--accent-color,#f6d36c); outline-offset:3px; }
+#auth-switch:disabled,#auth-resend:disabled,#auth-btn:disabled { opacity:.65; cursor:wait; }
+#auth-resend { width:100%; min-height:44px; white-space:normal; overflow-wrap:anywhere; }
+#auth-resend[hidden] { display:none; }

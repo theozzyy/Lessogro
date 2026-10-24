@@ -138,12 +138,25 @@
     async function signUp(username,email,password) {
         username=nameOf(username);
         if(!/^[a-z0-9_]{3,20}$/.test(username))throw error('INVALID_USERNAME','Kullanıcı adı 3-20 karakter; a-z, 0-9 ve _ kullan.');
-        const c=await getClient();
-        const {data,error:e}=await c.auth.signUp({email:email.trim(),password,options:{
-            data:{username},emailRedirectTo:new URL('./',location.href).href}});
-        if(e)throw e;
-        if(!data.session)return {confirmationRequired:true};
-        return {profile:await myProfile(true)};
+        return window.StudyAuthMail.run(async()=>{
+            const c=await getClient();
+            const {data,error:e}=await c.auth.signUp({email:email.trim(),password,options:{
+                data:{username},emailRedirectTo:new URL('./',location.href).href}});
+            if(e)throw e;
+            if(!data?.user)throw error('AUTH_RESPONSE_INVALID','Hesap yanıtı doğrulanamadı.');
+            if(!data.session)return {confirmationRequired:true};
+            return {profile:await myProfile(true)};
+        });
+    }
+    async function resendConfirmation(email) {
+        return window.StudyAuthMail.run(async()=>{
+            const c=await getClient();
+            const {error:e}=await c.auth.resend({type:'signup',email:email.trim(),options:{
+                emailRedirectTo:new URL('./',location.href).href}});
+            if(e)throw e;
+            // Auth hesap varlığını gizleyebilir. Teslim edildi / yeni hesap açıldı iddiası yok.
+            return {confirmationRequested:true};
+        });
     }
     async function signIn(email,password,username=null) {
         const c=await getClient(), {error:e}=await c.auth.signInWithPassword({email:email.trim(),password});if(e)throw e;
@@ -295,11 +308,14 @@
         if(listeners.size && !channel)connectRealtime();
     });
     // Auth HTTP yanıtını ağ hatası gibi gösterme. Ham sunucu mesajını/kişisel veriyi UI'ye yazma.
-    function authMessage(e) {
+    function authMessage(e,{technical=true}={}) {
         const code=String(e?.code || ''), text=String(e?.message || ''), status=Number(e?.status) || 0;
         const safeCode=/^[a-zA-Z0-9_]{1,64}$/.test(code)?code:'';
         const reference=[safeCode,status>=400 && status<=599?'HTTP '+status:''].filter(Boolean).join(' · ');
-        const result=value=>value+(reference?' ['+reference+']':'');
+        const result=value=>value+(technical && reference?' ['+reference+']':'');
+        if(code==='AUTH_MAIL_BUSY')return 'Bir hesap isteği sürüyor. Tamamlanmasını bekle.';
+        if(code==='AUTH_MAIL_COOLDOWN')return 'Yeni bir e-posta isteği için '+Math.max(1,Math.ceil(Number(e.retryAfter)||60))+' saniye bekle.';
+        if(code==='AUTH_RESPONSE_INVALID')return 'Hesap isteğinin sonucu doğrulanamadı. E-posta kutunu kontrol et; hemen yeniden kayıt olma.';
         if(code==='invalid_credentials' || code==='invalid_login_credentials' || /Invalid login credentials/i.test(text))return result('E-posta veya şifre hatalı.');
         if(code==='email_not_confirmed' || /Email not confirmed/i.test(text))return result('E-postandaki doğrulama bağlantısını açıp yeniden giriş yap.');
         if(code==='email_address_not_authorized')return result('Bu adrese doğrulama e-postası gönderilemiyor. E-posta hizmetinin yapılandırılması gerekiyor.');
@@ -341,6 +357,6 @@
     }
     const identity=()=>profile?{username:profile.username,ownerId:profile.ownerId,offline:!!profile.offline}:read(GUEST) || cachedIdentity();
     window.SupabaseLeague={getClient,submitScore,getLeague,getLeaderboard,getView,submitRound,getTestBest,currentWeek,enterGuest,flushScores,
-        subscribeLeaderboard,signUp,signIn,restore,signOut,message,authMessage,
+        subscribeLeaderboard,signUp,resendConfirmation,signIn,restore,signOut,message,authMessage,
         identity,passwordRecoveryState,finishPasswordRecovery,invalidatePasswordRecovery,ensureAnonymousSession};
 })();

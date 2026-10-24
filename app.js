@@ -1353,49 +1353,87 @@ function checkUserSetup() {
     syncVisibleAudio();
 }
 
-function toggleAuthMode() {
+let authRequestBusy=false, authResendVisible=false;
+function refreshAuthControls() {
+    const seconds=window.StudyAuthMail?.remaining() || 0;
+    const button=$('auth-btn'), resend=$('auth-resend');
+    button.disabled=authRequestBusy || (!isLoginMode && seconds>0);
+    button.textContent=authRequestBusy ? 'Bağlanıyor…' : !isLoginMode && seconds ? 'Yeniden dene ('+seconds+' sn)' : isLoginMode ? 'Giriş Yap' : 'Kayıt Ol';
+    if(resend) {
+        resend.hidden=!authResendVisible;
+        resend.disabled=authRequestBusy || seconds>0;
+        resend.textContent=seconds ? 'E-postayı yeniden gönder ('+seconds+' sn)' : 'Doğrulama e-postasını yeniden gönder';
+    }
+    ['auth-guest','auth-forgot','auth-switch','setup-username','setup-email','setup-password'].forEach(id=>{if($(id))$(id).disabled=authRequestBusy;});
+    $('setup-page').setAttribute('aria-busy',String(authRequestBusy));
+}
+function toggleAuthMode(force=false) {
+    if(authRequestBusy && !force)return;
     isLoginMode = !isLoginMode;
-    $('auth-title').textContent = isLoginMode ? "Giriş Yap" : "Kayıt Ol";
-    $('auth-desc').textContent = isLoginMode ? "Kaldığın yerden devam et." : "Öğrenme serüvenine katılmak için hesap oluştur.";
-    $('auth-btn').textContent = isLoginMode ? "Giriş Yap" : "Kayıt Ol";
-    document.querySelector('.auth-switch').innerHTML = isLoginMode ? "Hesabın yok mu? <b>Kayıt Ol</b>" : "Zaten hesabın var mı? <b>Giriş Yap</b>";
+    $('auth-title').textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol';
+    $('auth-desc').textContent = isLoginMode ? 'Kaldığın yerden devam et.' : 'Öğrenme serüvenine katılmak için hesap oluştur.';
+    $('auth-switch').innerHTML = isLoginMode ? 'Hesabın yok mu? <b>Kayıt Ol</b>' : 'Zaten hesabın var mı? <b>Giriş Yap</b>';
     $('auth-username-field').hidden = isLoginMode && !cloudNeedsUsername;
     $('setup-password').autocomplete = isLoginMode ? 'current-password' : 'new-password';
     if ($('auth-forgot')) $('auth-forgot').hidden = !isLoginMode;
+    refreshAuthControls();
 }
-
-async function handleAuth() {
-    const userVal = $('setup-username').value.trim().toLowerCase();
-    const emailVal = $('setup-email').value.trim();
-    const passVal = $('setup-password').value;
-    if ($('auth-btn').disabled) return;
-    if ((!isLoginMode || cloudNeedsUsername) && !/^[a-z0-9_]{3,20}$/.test(userVal)) { showToast("Kullanıcı adı 3-20 karakter; sadece a-z, 0-9 ve _ olabilir."); return; }
-    if (!$('setup-email').checkValidity() || !emailVal) { showToast('Geçerli bir e-posta adresi yaz.'); return; }
-    if (passVal.length < (isLoginMode ? 1 : 8)) { showToast('Şifre en az 8 karakter olmalıdır.'); return; }
-    const button = $('auth-btn'); button.disabled = true; button.textContent = 'Bağlanıyor…';
-    $('auth-desc').textContent = isLoginMode ? 'Kaldığın yerden devam et.' : 'Öğrenme serüvenine katılmak için hesap oluştur.';
-    $('auth-desc').setAttribute('aria-live', 'polite');
-    try {
-        const result = isLoginMode ? await SupabaseLeague.signIn(emailVal,passVal,cloudNeedsUsername?userVal:null) : await SupabaseLeague.signUp(userVal,emailVal,passVal);
-        if (result.confirmationRequired) {
-            $('setup-password').value = '';
-            if (!isLoginMode) toggleAuthMode();
-            $('auth-desc').textContent = 'E-postandaki doğrulama bağlantısını aç, ardından giriş yap.';
-            showToast('Doğrulama bağlantısı için e-postanı kontrol et.');
-        } else await loginSuccess(result.profile.username);
-    } catch (e) {
-        if (/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(String(e.message))) {
-            cloudNeedsUsername=true;
-            if(!isLoginMode)toggleAuthMode();
-            $('auth-username-field').hidden=false;
-            $('auth-desc').textContent='Bu e-posta hesabı için kullanılmayan bir kullanıcı adı seçip yeniden giriş yap.';
+function showAuthFeedback(e) {
+    const code=String(e?.code || ''), text=String(e?.message || '');
+    const profileError=/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(text);
+    if(profileError) {
+        cloudNeedsUsername=true;
+        if(!isLoginMode)toggleAuthMode(true);
+        $('auth-username-field').hidden=false;
+        $('auth-desc').textContent='Bu e-posta hesabı için kullanılmayan bir kullanıcı adı seçip yeniden giriş yap.';
+    } else {
+        if(code==='user_already_exists' || /User already registered/i.test(text)) {
+            if(!isLoginMode)toggleAuthMode(true);
         }
-        const feedback = SupabaseLeague.authMessage(e);
-        if (!/USERNAME_TAKEN|INVALID_USERNAME|duplicate key|PROFILE_REQUIRED/.test(String(e.message))) $('auth-desc').textContent = feedback;
-        showToast(feedback);
+        if(code==='email_not_confirmed' || /Email not confirmed/i.test(text))authResendVisible=true;
+        $('auth-desc').textContent=SupabaseLeague.authMessage(e,{technical:false});
     }
-    finally { button.disabled = false; button.textContent = isLoginMode ? 'Giriş Yap' : 'Kayıt Ol'; }
+    // Kalıcı, erişilebilir tek mesaj; aynı uzun hatayı toast ile üst üste bindirme.
 }
+async function handleAuth() {
+    if(authRequestBusy || $('auth-btn').disabled)return;
+    const userVal=$('setup-username').value.trim().toLowerCase(), emailVal=$('setup-email').value.trim(), passVal=$('setup-password').value;
+    if((!isLoginMode || cloudNeedsUsername) && !/^[a-z0-9_]{3,20}$/.test(userVal)) { $('auth-desc').textContent='Kullanıcı adı 3-20 karakter; sadece a-z, 0-9 ve _ olabilir.'; return; }
+    if(!$('setup-email').checkValidity() || !emailVal) { $('auth-desc').textContent='Geçerli bir e-posta adresi yaz.'; return; }
+    if(passVal.length<(isLoginMode?1:8)) { $('auth-desc').textContent=isLoginMode?'Şifreni yaz.':'Şifre en az 8 karakter olmalıdır.'; return; }
+    const login=isLoginMode;
+    authRequestBusy=true;refreshAuthControls();
+    $('auth-desc').textContent=login?'Giriş yapılıyor…':'Kayıt isteği gönderiliyor…';
+    try {
+        const result=login ? await SupabaseLeague.signIn(emailVal,passVal,cloudNeedsUsername?userVal:null) : await SupabaseLeague.signUp(userVal,emailVal,passVal);
+        if(result.confirmationRequired) {
+            $('setup-password').value='';
+            if(!isLoginMode)toggleAuthMode(true);
+            authResendVisible=true;
+            $('auth-desc').textContent='İstek alındı. Doğrulama gerekiyorsa e-posta kutunu kontrol et, bağlantıyı açıp giriş yap. Zaten kayıtlıysan mevcut şifreni kullan.';
+        } else await loginSuccess(result.profile.username);
+    } catch(e) {
+        // Belirsiz sonuçta yeniden kayıt yerine açık bir resend seçeneği de sun.
+        if(!login && (Number(e?.status)>=500 || /fetch|network|timeout|abort/i.test(String(e?.message)) || ['AbortError','TimeoutError','AuthRetryableFetchError','AUTH_RESPONSE_INVALID'].includes(e?.name || e?.code)))authResendVisible=true;
+        showAuthFeedback(e);
+    }
+    finally {authRequestBusy=false;refreshAuthControls();}
+}
+async function resendAuthConfirmation() {
+    if(authRequestBusy || $('auth-resend').disabled)return;
+    const email=$('setup-email').value.trim();
+    if(!email || !$('setup-email').checkValidity()) { $('auth-desc').textContent='Geçerli bir e-posta adresi yaz.'; return; }
+    authRequestBusy=true;refreshAuthControls();
+    $('auth-desc').textContent='Doğrulama e-postası isteniyor…';
+    try {
+        await SupabaseLeague.resendConfirmation(email);
+        $('auth-desc').textContent='İstek alındı. Bu adres için doğrulama bekleniyorsa e-posta kutunu ve spam klasörünü kontrol et. Zaten doğruladıysan giriş yap.';
+    } catch(e) {showAuthFeedback(e);}
+    finally {authRequestBusy=false;refreshAuthControls();}
+}
+window.addEventListener('storage',()=>refreshAuthControls());
+setInterval(()=>{if($('setup-page').style.display!=='none')refreshAuthControls();},1000);
+refreshAuthControls();
 
 async function loginSuccess(username, { notify = true } = {}) {
     const profile = SupabaseLeague.identity();
@@ -1406,7 +1444,7 @@ async function loginSuccess(username, { notify = true } = {}) {
     }
     else StudyAccount.reset();
     if (profile?.ownerId && SupabaseLeague.identity()?.ownerId !== profile.ownerId) return;
-    cloudNeedsUsername=false;
+    cloudNeedsUsername=false;authResendVisible=false;
     currentUser = username;
     StudyStorage.setItem(SESSION_KEY, currentUser);
     $('setup-page').style.display = 'none';
@@ -2162,10 +2200,12 @@ window.addEventListener('lessogro:recovery-finished', () => {
 
 // Lig kurulumu/ağ hatası ders akışının girişini engellemez.
 async function continueAsGuest() {
+    if(authRequestBusy)return;
+    authRequestBusy=true;refreshAuthControls();
     const b=$('auth-guest');b.disabled=true;
     try {
         const p=await SupabaseLeague.enterGuest();await loginSuccess(p.username);
         if(p.localGuest && p.reason==='anonymous_provider_disabled')showToast('Misafir ilerlemen bu cihazda saklanır. Bulut ligi için hesabına giriş yap.');
-    } finally {b.disabled=false;}
+    } finally {authRequestBusy=false;refreshAuthControls();}
 }
 window.addEventListener('lessogro:guest-ready',e=>{if(currentUser===e.detail.username)window.dispatchEvent(new Event('lessogro:account-ready'));});

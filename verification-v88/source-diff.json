@@ -1,0 +1,25 @@
+{
+  "base": "DersKaydir-duel-flow-v87/dersreels",
+  "modified": [
+    "AGENTS.md",
+    "app.js",
+    "index.html",
+    "style.css",
+    "supabase.js",
+    "sw.js"
+  ],
+  "added": [
+    "V88-KAYIT-RAPORU.md",
+    "V88-SMTP-DUZELTME.md",
+    "auth-mail.js",
+    "tools/check-auth-mail-v88.cjs",
+    "verification-v88/auth-checks.json",
+    "verification-v88/auth-layout.png",
+    "verification-v88/build.json",
+    "verification-v88/diagnosis.json",
+    "verification-v88/layout.json",
+    "verification-v88/source-diff.json"
+  ],
+  "removed": [],
+  "unchangedInheritedFiles": 4802
+}

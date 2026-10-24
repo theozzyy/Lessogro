@@ -1,0 +1,12 @@
+{
+  "productionAssetBuild": "passed",
+  "command": "node tools/prepare-native.cjs",
+  "bundledApplication": true,
+  "bundledSupabaseSDK": true,
+  "webAdScripts": 0,
+  "authGuardPackaged": true,
+  "nativeRedirectPreserved": true,
+  "indexSha256": "7eb5b9c42365abca0da58ba0ae1a4b559b8275a5e15baf866bc5959da5227f9e",
+  "aabBuilt": false,
+  "deployment": false
+}

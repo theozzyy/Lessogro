@@ -226,7 +226,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         <div class="setup-box">
             <div class="setup-logo" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></div>
             <h2 id="auth-title">Kayıt Ol</h2>
-            <p id="auth-desc">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
+            <p id="auth-desc" role="status" aria-live="polite" aria-atomic="true">Öğrenme serüvenine katılmak için bir hesap oluştur.</p>
             
             <div class="input-wrapper" id="auth-username-field">
                 <span class="at-symbol">@</span>
@@ -243,9 +243,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             </div>
             
             <button onclick="handleAuth()" class="setup-btn" id="auth-btn">Kayıt Ol</button>
+            <button type="button" id="auth-resend" class="auth-guest" onclick="resendAuthConfirmation()" hidden>Doğrulama e-postasını yeniden gönder</button>
             <button type="button" id="auth-forgot" class="pw-forgot text-sm text-amber-500 hover:text-amber-400" aria-haspopup="dialog" aria-controls="forgot-password-modal" hidden>Şifremi Unuttum?</button>
             <button type="button" id="auth-guest" class="auth-guest" onclick="continueAsGuest()">Misafir olarak devam et</button>
-            <p class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></p>
+            <button type="button" id="auth-switch" class="auth-switch" onclick="toggleAuthMode()">Zaten hesabın var mı? <b>Giriş Yap</b></button>
             <p><a href="/dersler" style="display:inline-flex;align-items:center;min-height:44px;color:var(--accent-color,#f6d36c);text-underline-offset:3px">Dersleri giriş yapmadan oku</a></p>
             <a href="/gizlilik-politikasi" style="display:inline-flex;align-items:center;min-height:44px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Gizlilik Politikası</a>
             <a href="/kullanim-kosullari" style="display:inline-flex;align-items:center;min-height:44px;margin-left:12px;color:var(--text-muted);font-size:13px;text-underline-offset:3px">Kullanım Koşulları</a>
@@ -489,6 +490,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="config.js"></script>
     <script id="supabase-sdk" async src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script defer src="leaderboard-reader.js"></script>
+    <script defer src="auth-mail.js"></script>
     <script defer src="supabase.js"></script>
     <script defer src="studio-service.js"></script>
     <script defer src="safety.js"></script>
