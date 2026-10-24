@@ -1218,8 +1218,9 @@ function switchTab(tabName) {
     $('top-controls').style.display = (tabName === 'reels') ? 'flex' : 'none';
     $('install-banner').classList.toggle('off-page',tabName !== 'reels');
     document.querySelectorAll('.nav-btn').forEach(btn => { btn.classList.remove('active'); btn.removeAttribute('aria-current'); });
-    $('nav-' + tabName).classList.add('active');
-    $('nav-' + tabName).setAttribute('aria-current', 'page');
+    const navButton = $('nav-' + (tabName === 'add' ? 'profile' : tabName));
+    navButton?.classList.add('active');
+    navButton?.setAttribute('aria-current', 'page');
 
     if (tabName !== 'reels') pauseAudio();
 
@@ -1451,6 +1452,15 @@ function openSettings() {
     modal.classList.add('active');
     modal.focus({ preventScroll:true });
 }
+function openCreateSettings() {
+    openSettings();
+    const control = $('settings-create-post');
+    control?.scrollIntoView({block:'nearest',behavior:'auto'});control?.focus({preventScroll:true});
+}
+function openCreatePost() {
+    closeSettings();
+    switchTab('add'); // applyStudioAccess and the server creator permission remain authoritative.
+}
 function closeSettings() {
     const modal = $('settings-modal'), wasOpen = modal.classList.contains('active');
     modal.classList.remove('active');
@@ -1615,7 +1625,7 @@ function updateProfileUI() {
         const hint = document.createElement('span'); hint.className = 'profile-empty-hint';
         hint.textContent = 'Öğrendiklerini paylaşarak kendi not arşivini oluştur.';
         const action = document.createElement('button'); action.type = 'button'; action.className = 'profile-empty-action';
-        action.textContent = 'İlk notunu paylaş'; action.onclick = () => switchTab('add');
+        action.textContent = 'Gönderi oluştur · Ayarlar'; action.onclick = openCreateSettings;
         emptyPosts.append(hint,action);
     }
     window.ProfileFrames?.mount?.();

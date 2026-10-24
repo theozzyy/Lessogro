@@ -1,0 +1,36 @@
+{
+  "staticNav": [
+    "nav-reels",
+    "nav-duels",
+    "nav-quests",
+    "nav-profile"
+  ],
+  "learnInsertedBeforeProfileByExistingCloze": true,
+  "duplicateIds": [],
+  "missingScripts": [],
+  "creationPagePreserved": true,
+  "oldAddNavRemoved": true,
+  "settingsCreateAction": true,
+  "preservedFiles": [
+    "feed-reading.js",
+    "feed-reading.css",
+    "quests.js",
+    "quests.css",
+    "quests-local.js",
+    "quest-rules-v82.js",
+    "cloze.js",
+    "learning-path.js",
+    "learning-scope.js",
+    "test-scores.js",
+    "account-sync.js",
+    "safety.js",
+    "profile-learning.js",
+    "learning-profile.css",
+    "preferences.js",
+    "supabase.js"
+  ],
+  "allListedCoreFilesPreserved": true,
+  "visualUI": "Blocked by Computer Use URL policy; no native/mobile screenshot verification",
+  "nativeBundle": true,
+  "dependenciesUnchanged": true
+}

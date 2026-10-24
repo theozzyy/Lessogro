@@ -1,0 +1,461 @@
+{
+  "version": 85,
+  "migration": "20261024121849_friends_duels_v85.sql",
+  "liveApplied": false,
+  "existingQuestions": 2613,
+  "eligibleLessons": 583,
+  "groups": {
+    "Tarih · Ders düzeyi": 31,
+    "Coğrafya · Ders düzeyi": 25,
+    "Vatandaşlık · Ders düzeyi": 21,
+    "Müzecilik · Ders düzeyi": 22,
+    "Edebiyat · Ders düzeyi": 22,
+    "Psikoloji · Ders düzeyi": 22,
+    "Astronomi · Ders düzeyi": 23,
+    "Biyoloji · Ders düzeyi": 21,
+    "Sanat · Ders düzeyi": 24,
+    "Felsefe · Ders düzeyi": 22,
+    "Fizik · Ders düzeyi": 23,
+    "Kimya · Ders düzeyi": 23,
+    "Matematik · 9. Sınıf": 41,
+    "Matematik · 10. Sınıf": 42,
+    "Matematik · 11. Sınıf": 24,
+    "Matematik · 12. Sınıf": 54,
+    "Tıp · Ders düzeyi": 21,
+    "Müzik · Ders düzeyi": 22,
+    "Mimari · Ders düzeyi": 21,
+    "Teknoloji · Ders düzeyi": 22,
+    "İngilizce · A1": 9,
+    "İngilizce · A2": 14,
+    "İngilizce · B1": 4,
+    "İngilizce · B2": 12,
+    "İngilizce · C1": 12,
+    "Türkçe · Ders düzeyi": 6
+  },
+  "excluded": [
+    {
+      "id": "tarih-sources-social-fenike-alfabesi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "tarih-modern-social-harf-devrimi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "tarih-v53-tarih-uygulama-v53-tarih-radyokarbon-kanit-siniri-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "cografya-climate-social-mangrov",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "cografya-v53-cografya-uygulama-v53-cografya-yogunluk-payda-secimi-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "vatandaslik-state-social-masumiyet",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "vatandaslik-participation-social-dogrudan-demokrasi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "vatandaslik-rights-social-kamu-yarari",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "vatandaslik-v53-vatandaslik-uygulama-v53-vatandaslik-cbk-kanun-siniri-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzecilik-display-humanities-kurator",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzecilik-heritage-humanities-arkeolojik-baglam",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzecilik-v53-muzecilik-uygulama-v53-muzecilik-provenans-karar-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "edebiyat-poetry-humanities-didaktik-siir",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "edebiyat-narrative-humanities-bilinc-akisi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "edebiyat-genres-humanities-fabl",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "edebiyat-v53-edebiyat-uygulama-v53-edebiyat-anlatim-mesafesi-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "psikoloji-memory-humanities-degisim-korlugu",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "psikoloji-learning-legacy-10101",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "psikoloji-research-legacy-10103",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "psikoloji-v53-psikoloji-uygulama-v53-psikoloji-cift-kor-beklenti-q3",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "astronomi-solar-science-astronomi-ceres",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "astronomi-observations-legacy-10031",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "astronomi-v53-astronomi-uygulama-v53-astronomi-parlaklik-uzaklik-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "biyoloji-cells-science-biyoloji-fosfolipit-zar",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "biyoloji-genetics-legacy-10114",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "biyoloji-living-science-biyoloji-liken",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "biyoloji-v53-biyoloji-uygulama-v53-biyoloji-enzim-veri-yorumlama-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "sanat-materials-humanities-kuru-kazima",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "sanat-visual-humanities-pointilizm",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "sanat-v53-sanat-uygulama-v53-sanat-goruntu-anlam-katmanlari-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "felsefe-argument-humanities-ad-hominem",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "felsefe-knowledge-humanities-ozgur-irade",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "felsefe-ethics-humanities-etik",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "felsefe-v53-felsefe-uygulama-v53-felsefe-yanlislanabilirlik-uygulama-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "fizik-mechanics-science-fizik-bernoulli",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "fizik-waves-science-fizik-dalga-hizi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "fizik-electric-science-fizik-paralel-devre",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "fizik-v53-fizik-uygulama-v53-fizik-guc-devre-kosullari-q3",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "kimya-atoms-science-kimya-orbital",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "kimya-reactions-science-kimya-ekzotermik",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "kimya-materials-science-kimya-kromatografi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "kimya-v53-kimya-uygulama-v53-kimya-seyreltme-hacim-ayrimi-q3",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "matematik-numbers-legacy-10016",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-numbers-science-matematik-rasyonel",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-numbers-science-matematik-yuzde",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-numbers-science-matematik-kume-kesisim",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-geometry-legacy-10137",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-geometry-science-matematik-ucgen-alani",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-probability-science-matematik-tumleyen-olasilik",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v53-matematik-uygulama-v53-matematik-kosullu-olasilik-tablosu-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v53-matematik-uygulama-v53-matematik-diziler-modelleme-q3",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v53-matematik-uygulama-v53-matematik-agirlikli-karisim-q2",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v56-matematik-01-v56-matematik-t01-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v56-matematik-02-v56-matematik-t02-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v56-matematik-03-v56-matematik-t03-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v56-matematik-04-v56-matematik-t04-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v57-matematik-01-v57-matematik-t01-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v57-matematik-02-v57-matematik-t02-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v57-matematik-03-v57-matematik-t03-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v57-matematik-04-v57-matematik-t04-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v61-matematik-01-v61-matematik-t01-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v61-matematik-02-v61-matematik-t02-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v61-matematik-03-v61-matematik-t03-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v61-matematik-04-v61-matematik-t04-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v63-matematik-trig-donusum-v63-matematik-trig-donusum-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v63-matematik-matris-boyut-v63-matematik-matris-boyut-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v63-matematik-aritmetik-terimler-v63-matematik-aritmetik-terimler-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v63-matematik-binom-katsayi-v63-matematik-binom-katsayi-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v64-matematik-uygun-bolge-v64-matematik-uygun-bolge-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v67-matematik-mutlak-deger-aralik-v67-matematik-mutlak-deger-aralik-q1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "matematik-v73-g12-t6-control-12-6-1-1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "tip-circulation-science-tip-alyuvar-cekirdek",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "tip-organs-science-tip-glomerulus",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "tip-nerves-science-tip-vestibuler",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "tip-v53-tip-uygulama-v53-tip-tani-olcutleri-yayginlik-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzik-sound-humanities-kromatik-dizi",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzik-expression-humanities-diminuendo",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzik-instruments-legacy-10020",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "muzik-v53-muzik-uygulama-v53-muzik-bilesik-olcu-yorumlama-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "mimari-structure-humanities-konsol",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "mimari-spaces-humanities-revak",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "mimari-sustainability-humanities-rampa",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "mimari-v53-mimari-uygulama-v53-mimari-isi-koprusu-sureklilik-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "teknoloji-software-social-derleyici",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "teknoloji-networks-social-router",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "teknoloji-data-social-kayipsiz-sikistirma",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "teknoloji-v53-teknoloji-uygulama-v53-teknoloji-model-genelleme-q1",
+      "reason": "Not five existing short valid masked questions"
+    },
+    {
+      "id": "english-u11-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-u11-l2",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v56-ingilizce-01-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v56-ingilizce-02-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v56-ingilizce-03-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v56-ingilizce-04-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v57-ingilizce-01-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v57-ingilizce-02-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v57-ingilizce-03-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v57-ingilizce-04-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v61-ingilizce-01-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v61-ingilizce-02-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v61-ingilizce-03-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v61-ingilizce-04-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v63-ingilizce-mixed-conditions-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v63-ingilizce-past-deduction-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v63-ingilizce-reporting-passive-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    },
+    {
+      "id": "english-v63-ingilizce-quantifier-nuance-l1",
+      "reason": "Explicit consistent level/grade is absent"
+    }
+  ],
+  "source": "Current StudyBank + StudyLessons + explicit StudyScope metadata + read-only canonical answer catalog",
+  "canonicalRows": 3285,
+  "newEducationalContent": 0,
+  "questionKeysSHA256": "e405aec0673aa481ab02c65f6654ca41ee324f47f3b7638dadc2f993ca149e5d"
+}

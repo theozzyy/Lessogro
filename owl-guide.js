@@ -7,8 +7,8 @@
     const STEPS=Object.freeze([
         {page:'reels',title:'Ana sayfa',target:['#selected-course-chip','#course-search-btn','#nav-reels'],
             text:'Ders seçerek akışta ilgilendiğin içerikleri görebilirsin. Beğen, yorum yap, kaydet veya paylaş; müzik ve arama kontrolleri üstte.'},
-        {page:'add',title:'Ekle · İçerik Stüdyosu',target:['#add-page .page-title','#nav-add'],
-            text:'İçerik Stüdyosu’nda ders notları hazırlayabilirsin. Paylaşım onaylı üretici hesabı gerektirir; erişim ve başvuru durumun bu ekranda görünür.'},
+        {page:'duels',title:'Düello ve Arkadaşlar',target:['#duels-page h1','#nav-duels'],
+            text:'Arkadaşlık isteklerini yönet, ücretsiz arkadaş düellosu oyna veya aynı ders ve seviyede rakip ara. Gönderi oluşturma Profil → Ayarlar içinde; mevcut üretici yetkisi gerekir.'},
         {page:'cloze',tab:'quiz',view:'path',title:'Öğren · Ders yolu',target:['#cz-selection > summary','#cz-tab-quiz','#nav-cloze'],
             text:'Ders ve konu seçerek öğrenme yolunu takip et. Ders testleri beş sorudur; sikke, mürekkep, ipucu ve ücretsiz alıştırma seçeneklerine kaynak alanından erişebilirsin.'},
         {page:'cloze',tab:'board',title:'Lig',target:['#cz-board .lg-scopes','#cz-tab-board','#nav-cloze'],

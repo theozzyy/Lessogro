@@ -332,6 +332,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         </div>
 
         <div id="add-page" class="page">
+            <button type="button" class="duel-button" onclick="switchTab('profile');openSettings()">← Ayarlar’a dön</button>
             <div class="page-title">İçerik Stüdyosu</div>
             <div class="locked-state">
                 <div class="lock-icon-wrapper">
@@ -453,7 +454,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                     </div><p id="preferences-status" class="preference-status mt-4 text-xs text-zinc-400" role="status" aria-live="polite" aria-atomic="true"></p></section><section class="settings-group" aria-label="Hesap ve gizlilik"><h4><span data-ico="user" data-size="21" aria-hidden="true"></span>Hesap ve gizlilik</h4><a class="settings-option" href="/gizlilik-politikasi" style="text-decoration:none">
                     <span data-ico="lock" data-size="20" aria-hidden="true"></span>
                     Gizlilik Politikası
-                </a><button type="button" class="settings-option" onclick="LessogroSafety.showBlocks()">Engellenen hesaplar</button><button type="button" class="settings-option" id="safety-moderation" hidden onclick="LessogroSafety.moderation()">İçerik bildirimlerini incele</button><button type="button" class="settings-option text-danger" onclick="LessogroAccountDeletion.open()">Hesabımı sil</button><a class="settings-option" href="/hesap-silme">Hesap silme web sayfası</a></section><section class="settings-group" aria-label="Yardım ve içerik"><h4><span data-ico="book" data-size="21" aria-hidden="true"></span>Yardım ve içerik</h4><a class="settings-option" href="/dersler" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Ders anlatımlarını oku</span></a><a class="settings-option" href="/gorsel-lisanslari-v67.html" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Görsel kaynakları ve lisanslar</span></a><button type="button" class="settings-option" id="start-owl-guide" onclick="startOwlGuide()" aria-controls="owl-guide">
+                </a><button type="button" class="settings-option" onclick="LessogroSafety.showBlocks()">Engellenen hesaplar</button><button type="button" class="settings-option" id="safety-moderation" hidden onclick="LessogroSafety.moderation()">İçerik bildirimlerini incele</button><button type="button" class="settings-option text-danger" onclick="LessogroAccountDeletion.open()">Hesabımı sil</button><a class="settings-option" href="/hesap-silme">Hesap silme web sayfası</a></section><section class="settings-group" aria-label="Gönderi oluşturma"><h4>Gönderiler</h4><button type="button" id="settings-create-post" class="settings-option" onclick="openCreatePost()">Gönderi oluştur</button><p class="preference-status">İçerik Stüdyosu’nun mevcut üretici erişim koşulları geçerlidir.</p></section><section class="settings-group" aria-label="Yardım ve içerik"><h4><span data-ico="book" data-size="21" aria-hidden="true"></span>Yardım ve içerik</h4><a class="settings-option" href="/dersler" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Ders anlatımlarını oku</span></a><a class="settings-option" href="/gorsel-lisanslari-v67.html" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Görsel kaynakları ve lisanslar</span></a><button type="button" class="settings-option" id="start-owl-guide" onclick="startOwlGuide()" aria-controls="owl-guide">
                     <span data-ico="book" data-size="20" aria-hidden="true"></span>
                     Rehberi Başlat
                 </button><button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
@@ -472,10 +473,11 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <button class="install-x" aria-label="Kapat" onclick="dismissInstallBanner()"><span data-ico="close" data-size="16"></span></button>
         </div>
 
+        <div id="duels-page" class="page" aria-label="Düello ve arkadaşlar"></div>
         <div id="quests-page" class="page" aria-label="Görevler"></div>
         <nav class="bottom-nav" aria-label="Ana gezinme">
             <button type="button" class="nav-btn active" id="nav-reels" aria-current="page" aria-label="Ana sayfa (yenile)" onclick="onHomeTap()"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></span><span class="nav-label">Ana sayfa</span></button>
-            <button type="button" class="nav-btn" id="nav-add" aria-label="İçerik ekle" onclick="switchTab('add')"><span class="nav-icon" aria-hidden="true"><div class="add-icon-wrapper"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div></span><span class="nav-label">Ekle</span></button>
+            <button type="button" class="nav-btn" id="nav-duels" aria-label="Düello" onclick="switchTab('duels')"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 3 16 16M20 3 4 19M3 15l6 6M15 15l6 6M4 3l1 5 3-3-4-2ZM20 3l-1 5-3-3 4-2Z"/></svg></span><span class="nav-label">Düello</span></button>
             <button type="button" class="nav-btn" id="nav-quests" aria-label="Görevler" onclick="switchTab('quests')"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg></span><span class="nav-label">Görevler</span></button>
             <button type="button" class="nav-btn" id="nav-profile" aria-label="Profil" onclick="switchTab('profile')"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span><span class="nav-label">Profil</span></button>
         </nav>
@@ -564,6 +566,8 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="quest-rules-v82.js"></script>
     <script defer src="quests-local.js"></script>
     <script defer src="quests.js"></script>
+    <link rel="stylesheet" href="duels.css">
+    <script defer src="duels.js"></script>
     <script defer src="course-search.js"></script>
     <script defer src="owl-guide.js"></script>
     <script type="module" src="password-reset.js"></script>

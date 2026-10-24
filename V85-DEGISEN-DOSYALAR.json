@@ -1,0 +1,123 @@
+{
+  "version": 85,
+  "productionMigrationApplied": false,
+  "deployed": false,
+  "baseline": "DersKaydir-tests-fix-v84",
+  "excludedGenerated": [
+    "node_modules",
+    "www",
+    "build",
+    ".gradle",
+    ".temp"
+  ],
+  "manifestExcludesOwnHash": true,
+  "deletedFiles": [],
+  "catalogExcludedReasons": {
+    "Not five existing short valid masked questions": 59,
+    "Explicit consistent level/grade is absent": 46
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "status": "modified",
+      "sha256": "e6b53c16dc35ed8807479cf338383efa270bf6904f6ca70f174441a1a690c82b",
+      "bytes": 16169
+    },
+    {
+      "path": "DUELLO-V85-TESLIM.md",
+      "status": "added",
+      "sha256": "88a8ae03610afe5d74917dd20a80e62c7d7d361103d2bf7021230eeabbb3c6db",
+      "bytes": 10147
+    },
+    {
+      "path": "DUELS-V85-CATALOG.json",
+      "status": "added",
+      "sha256": "962d373fedf196717711726eea865c9e256b33e7685a2dabd2e9f8a449440cd0",
+      "bytes": 15594
+    },
+    {
+      "path": "V85-AKTARIM-DURUMU.md",
+      "status": "added",
+      "sha256": "50f54da7cfb58973ff4e261ac31cdc6ae6487789f4becf1f673e5ce39446eafb",
+      "bytes": 1779
+    },
+    {
+      "path": "app.js",
+      "status": "modified",
+      "sha256": "f6d0ff44d5e2410da091fb48e28e96b704ddade2c3e9ad675acea856eeeaaa3c",
+      "bytes": 121264
+    },
+    {
+      "path": "duels.css",
+      "status": "added",
+      "sha256": "b1fa43cafbfe230d1d76420f1af3e8e30d72f47f074c2490c23a88342ede45cd",
+      "bytes": 7457
+    },
+    {
+      "path": "duels.js",
+      "status": "added",
+      "sha256": "0a97a840de0908e3104537a5c5a5429a51985444068e9b056aae5476fb719a4a",
+      "bytes": 31792
+    },
+    {
+      "path": "index.html",
+      "status": "modified",
+      "sha256": "3a4681d12c41fc6b0c3dcb16b2d092f2a778d602829050b902f9445402cb545d",
+      "bytes": 51460
+    },
+    {
+      "path": "owl-guide.js",
+      "status": "modified",
+      "sha256": "23f9f2fc75fc61ea2c9ba603b42a823935335e25dfb2e794ad1d39f94b7756f4",
+      "bytes": 16525
+    },
+    {
+      "path": "sw.js",
+      "status": "modified",
+      "sha256": "8009b0b65c57a4bf1df693bf77e79dbb5c0c5057031cb692979640c8eb7289a4",
+      "bytes": 34473
+    },
+    {
+      "path": "native/bridge.js",
+      "status": "modified",
+      "sha256": "3d60e55902ee97d311d87ad34894b94f0ecbbade32816d0728a5d0bcc05c5b6c",
+      "bytes": 2669
+    },
+    {
+      "path": "supabase/migrations/20261024121849_friends_duels_v85.sql",
+      "status": "added",
+      "sha256": "cf242dd1815bccd85c90ce71c666a8ee49923a12358eab3a43d4fdadd2c5de78",
+      "bytes": 668591
+    },
+    {
+      "path": "tools/build-duels-v85.cjs",
+      "status": "added",
+      "sha256": "5f80459d7abeb2a691c27f84c4bd495bd257f716e4f0f9e83c2d023e151cb57f",
+      "bytes": 5339
+    },
+    {
+      "path": "tools/duels-v85.sql",
+      "status": "added",
+      "sha256": "3d9f64bf0c08bf343f27e178da82b3bad1c028441169b8cad01507c0eee233df",
+      "bytes": 44213
+    },
+    {
+      "path": "verification-v85/legacy-regression.json",
+      "status": "added",
+      "sha256": "266b4a1a5b4d4cd0b111c17b84d30a26cccf0bb0d5285d089ea1513f7245d3ca",
+      "bytes": 2225
+    },
+    {
+      "path": "verification-v85/local-database.json",
+      "status": "added",
+      "sha256": "dd98d86c35eea0193e756a73dbc3187f044f7f72064b208d4e31f5783775ed5a",
+      "bytes": 1114
+    },
+    {
+      "path": "verification-v85/static-build.json",
+      "status": "added",
+      "sha256": "5ec2cec978f590d378abe1384ddde5b82d99a36f11131353d73771ac31a13bbd",
+      "bytes": 857
+    }
+  ]
+}
