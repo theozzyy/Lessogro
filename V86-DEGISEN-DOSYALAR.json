@@ -1,20 +1,26 @@
 {
   "version": 86,
-  "productionMigrationApplied": false,
+  "productionMigrationApplied": true,
   "deployed": false,
   "githubTransferred": true,
   "baseline": "DersKaydir-duels-v85",
   "files": [
     {
       "path": "AGENTS.md",
-      "sha256": "79ceb4660632a18f2cfdb947963948a3385205df7d4a7abb7fd6913052e7ece2",
-      "bytes": 18960,
+      "sha256": "ef6c20cc1c7abf29f93b2d5a5042179e82b21f3e0d9b4ace40b7e5d897b29bd7",
+      "bytes": 19051,
       "status": "modified"
     },
     {
       "path": "DUELLO-KOD-V86.md",
-      "sha256": "84036449cec221082767b75c8d5f3cd4d98953cbaff0a40ec7e8d3ae7a81e14a",
-      "bytes": 6981,
+      "sha256": "27000b20db49fed2905ce6a157e17be5ddd367dd8dbf7814ae4a4ab3ed51a3d4",
+      "bytes": 7655,
+      "status": "added"
+    },
+    {
+      "path": "V86-AKTARIM-DURUMU.md",
+      "sha256": "f314dbea9e0ab1aab9f8d0417add17d8be8f3ec2c2b87bccccfa3ed320eb8edb",
+      "bytes": 3334,
       "status": "added"
     },
     {
@@ -66,9 +72,21 @@
       "status": "added"
     },
     {
+      "path": "verification-v86/deployment.json",
+      "sha256": "0bdf78b22a8278cc6cd80bee72baf736efd6c8393efcdfb7ad7055595821a74f",
+      "bytes": 4539,
+      "status": "added"
+    },
+    {
+      "path": "verification-v86/direct-atomic-verification.json",
+      "sha256": "684bf370d0111ee9bd42ed219a35bde70e59edae2bd52a13c4a9a3a6891f892d",
+      "bytes": 424,
+      "status": "added"
+    },
+    {
       "path": "verification-v86/legacy-regression.json",
-      "sha256": "b3c0ea6b73d4d4734f325f0f734c060980783b91897e12e71c60bb8d3def7825",
-      "bytes": 2225,
+      "sha256": "5b1bcd4ef15c9d880ea053a0ea32a554933cdb8513af4873d2c2ba01c27faed0",
+      "bytes": 2224,
       "status": "added"
     },
     {
@@ -85,26 +103,14 @@
     },
     {
       "path": "verification-v86/static-build.json",
-      "sha256": "f34abbdd082e13299232dc3b568c2024eb2766d0f171c89d3451fd3251d67129",
-      "bytes": 1091,
+      "sha256": "5f3891d90918caf1b576083c2b1474518cfa1cd188e0bf644d900a4dae68076f",
+      "bytes": 1089,
       "status": "added"
     },
     {
       "path": "verification-v86/v85-regression.json",
       "sha256": "dd98d86c35eea0193e756a73dbc3187f044f7f72064b208d4e31f5783775ed5a",
       "bytes": 1114,
-      "status": "added"
-    },
-    {
-      "path": "V86-AKTARIM-DURUMU.md",
-      "sha256": "a5ff4f90e55c17d3795dd2df166b5cd29703f3d5424c5a3f49d342194497a66f",
-      "bytes": 2294,
-      "status": "added"
-    },
-    {
-      "path": "verification-v86/deployment.json",
-      "sha256": "0b77b87113c3fa0925a979c4abb8a0cca9ebfe97279faa155ef66fe322f55d26",
-      "bytes": 826,
       "status": "added"
     }
   ]

@@ -1,10 +1,11 @@
 # V86 — Davet kodu, bekleme hareketi ve ses
 
 24 Ekim 2026. Mevcut V85 düello sistemi üzerine dar kapsamlı güncelleme.
-**GitHub aktarımı kullanıcı isteğiyle V86 dalına hazırlanmıştır. Canlı SQL
-kurulum çağrıları aracı oturum hatasıyla sonuçlandı; SQL ve site dağıtımı
-yapılmadı.** Güncel makbuz `V86-AKTARIM-DURUMU.md` içindedir. V86 sunucu desteği
-olmadığında yeni kod işlemleri açıklamayla kapalı kalır; rastgele düello korunur.
+**GitHub aktarımı PR #29 ile tamamlandı. V86 SQL ve migration kaydı, alternatif
+atomik yürütme yöntemi için ayrı açık kullanıcı onayıyla canlıya uygulandı.**
+Canlı sürüm `20261024144316_duel_invite_codes_v86`; kanıt
+`verification-v86/deployment.json`. Main birleştirmesi ve frontend/site dağıtımı
+yapılmadı. Önceki yerel taslak/başarısız çağrı notları kurulum öncesi durumu anlatır.
 
 ## Davet ve oda
 
@@ -56,7 +57,7 @@ ancak sunucunun cevapları açtığı aşamada, olay başına bir kez çalar. Ol
 anahtarları mevcut cihaz depolamasında hesap başına tutulur. Yenileme, tekrar
 yanıt ve sesi sonradan açmak eski sesleri yeniden oynatmaz.
 
-## Yerel migration — uygulanmadı
+## Uygulanan V86 migration
 
 `supabase/migrations/20261024144316_duel_invite_codes_v86.sql`:
 
@@ -71,9 +72,12 @@ yanıt ve sesi sonradan açmak eski sesleri yeniden oynatmaz.
   puan, Sikke ve XP hesaplayan mevcut fonksiyon gövdeleri değiştirilmez.
 
 Sunucu değişikliği gereklidir: kısa kodun rastgeleliği, tek kullanımı, oda
-sahipliği ve başarısız deneme sayacı istemciye bırakılamaz. Canlıya geçiş için
-bu tam migration ayrıca onaylanmalı ve frontend ile birlikte planlanmalıdır.
-Bu görevde yalnız salt okunur mevcut kaynak/şema bilgisi incelendi.
+sahipliği ve başarısız deneme sayacı istemciye bırakılamaz. Normal migration
+aracındaki oturum hatası nedeniyle aynı V86 DDL ve migration geçmişi kaydı,
+ayrıca onaylanan tek işlem içinde uygulandı. Yeni eklenen geçmiş kaydının kaynak
+metnindeki aktarım hatası sonradan yalnız bu kayıtta düzeltildi ve asıl dosyayla
+eşitliği doğrulandı. Çalışan fonksiyonlar bu düzeltmede değişmedi. Bu migration
+tekrar çalıştırılmamalıdır; frontend ayrıca PR #29 üzerinden dağıtılmalıdır.
 
 ## Doğrulama ve korunanlar
 
@@ -93,6 +97,10 @@ Bu görevde yalnız salt okunur mevcut kaynak/şema bilgisi incelendi.
   alt menü, gönderi oluşturma yetkisi/Ayarlar, profil/rozet/görev dosyaları
   değiştirilmedi. Normal test dosyasında yalnız mevcut efekt işleyicisine dört
   ses türü eklendi; soru/ekonomi/ilerleme kodu korunur.
+- Canlı kontrolde kod üretimi/normalleştirme, RLS, RPC izinleri ve migration
+  kaydı doğrulandı. Mevcut 58 özel fonksiyonun gövdesi değişmedi. Bakiye, test
+  geçmişi/ödülleri, XP, lig, arkadaşlık, davet ve maç kayıtları kurulum öncesi
+  ile aynıydı. Anonim ve geçerli oturumsuz RPC çağrıları reddedildi.
 - Yerel SQL tek bağlantılı ve sentetik Auth/Cron'dur; gerçek çok oyunculu ağ
   veya üretim testi değildir. Fiziksel cihazda işitsel kontrol yapılmadı.
   Tarayıcı yerel önizleme adresine `ERR_CONNECTION_TIMED_OUT` ile erişemedi;

@@ -6,12 +6,13 @@
   koddur. `duel-lobby.js/css` özgün SVG/CSS bekleme sunumudur; gerçek oda/maç
   durumu `duels.js` üzerinden mevcut RPC'den gelir. İstemcide kod/rakip/başlangıç
   üretmeyin. Arkadaş sayısı, rastgele maç, puan ve ödül yollarını değiştirmeyin.
-- `20261024144316_duel_invite_codes_v86.sql` YEREL TASLAKTIR; canlıya uygulanmadı.
-  V85'in canlı kurulmuş olması V86'nın da kurulduğu anlamına gelmez. Kullanıcının
-  sonraki GitHub/Supabase aktarımı isteğiyle üç uygulama çağrısı yapıldı; tümü
-  de `Invalid or expired requestState` hatası verdi. V86 nesneleri sonrasında
-  yoktu. Güncel makbuz `V86-AKTARIM-DURUMU.md` içindedir. Eski SQL'leri topluca
-  çalıştırmayın; yeni canlı SQL kapsamını ayrı onay olmadan genişletmeyin.
+- V86 SQL ve migration kaydı, alternatif yöntem için ayrı açık kullanıcı onayıyla
+  Lessogro (`dodrflkwjekldjipgbqd`) projesine uygulandı. Canlı sürüm
+  `20261024144316_duel_invite_codes_v86`. Normal migration aracı oturum hatası
+  verdiğinden onaylı atomik SQL yolu kullanıldı. Makbuz `verification-v86/deployment.json`.
+  Kaynak/history metni birebir eşleştirildi; mevcut 58 özel fonksiyon korundu.
+  Bu SQL'i veya eski migration'ları yeniden çalıştırmayın. Yeni canlı değişiklik
+  ayrı onay gerektirir. Frontend PR #29'dadır; main birleştirmesi/dağıtım yapılmadı.
 - V85 davet kaydı odanın kalıcı kimliğidir. Kod 10 dakika/tek kullanım, yalnız
   kabul edilmiş arkadaş, boş oda koşullarıyla doğrulanır. Yeni kod sahibinin
   eski kullanılmamış kodlarını iptal eder. Boşluk/tire ve büyük harf normalleşir.

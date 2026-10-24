@@ -1,0 +1,11 @@
+{
+  "scope": "Isolated PGlite with synthetic Auth and actual migration-history column shape, not live writes",
+  "sameApprovedSourceDDL": true,
+  "historyRegistrationInsideSameTransaction": true,
+  "historyConflictRollsBackAllDDL": true,
+  "noPartialColumnAfterConflict": true,
+  "normalApplyRegistersOnce": true,
+  "storedSourceExactlyMatchesApprovedFile": true,
+  "replayDoesNotDuplicate": true,
+  "productionWrites": 0
+}

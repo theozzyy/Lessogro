@@ -1,7 +1,7 @@
 {
   "version": 86,
-  "productionMigrationApplied": false,
-  "githubTransferred": false,
+  "productionMigrationApplied": true,
+  "githubTransferred": true,
   "deployed": false,
   "productionBuild": "node tools/prepare-native.cjs passed",
   "bundledAppAndSupabaseSdk": true,
