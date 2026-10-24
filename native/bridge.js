@@ -20,6 +20,7 @@ if(Capacitor.isNativePlatform()){
  };
  ready();
  App.addListener('appStateChange',({isActive})=>{if(!isActive)pause();else{window.dispatchEvent(new Event('resize'));if(window.StudyAccount?.isCloud())StudyAccount.sync().catch(()=>{});window.LessogroSafety?.refresh();}});
+ App.addListener('appUrlOpen',({url})=>{try{const u=new URL(url);if(u.origin!==window.LessogroNative.publicOrigin)return;if(window.StudyDuels)StudyDuels.receiveURL(url);else window.DersKaydirPendingDuelURL=url;}catch{}});
  App.addListener('backButton',({canGoBack})=>{
   if(dismissOverlay(window,document))return;
   if(!document.getElementById('reels-page')?.classList.contains('active')){if(typeof window.switchTab==='function')window.switchTab('reels');else if(canGoBack)history.back();return;}

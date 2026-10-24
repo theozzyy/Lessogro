@@ -1,5 +1,49 @@
 # Ortak akış okuma kuralı
 
+## V85 Arkadaşlar ve Düello — güncel kullanıcı kararı
+
+- Alt menü artık Ana sayfa / Düello / Görevler / Öğren / Profil'dir. Eski Ekle
+  menü kuralı bu kararla değişmiştir. Gönderi oluşturma silinmez; Ayarlar'daki
+  `openCreatePost` aynı `add-page`, `applyStudioAccess` ve sunucu üretici iznini
+  kullanır. Profilin gönderi eylemi Ayarlar'a yönlendirir. Başka kullanıcıya
+  üretici yetkisi veya yeni bir yükleme yolu eklemeyin.
+- `duels.js/css` gerçek ayrı sayfadır. Arkadaş sayısı yalnız sunucunun kabul
+  edilmiş ve engellenmemiş ilişkilerinden gelir. Avatar bulut alanı yoktur;
+  kullanıcı adının harf simgesi gösterilir. Sahte oyuncu/online durumu eklenmez.
+- `tools/duels-v85.sql` sunucu şablonu; `tools/build-duels-v85.cjs` mevcut
+  soru metinlerini/seçeneklerini ve açık seviye etiketlerini kataloglar. Üretici
+  salt okunur kanonik cevap metadata dosyası ister, SQL/ağ çağrısı yapmaz.
+  Yeni soru, şema veya eğitim görseli üretmez; eksik seviye tahmin edilmez.
+- V85 migration tam dosya/proje için ayrı açık kullanıcı onayıyla Lessogro'ya
+  uygulandı: canlı sürüm `20261024135546_friends_duels_v85`. Makbuz
+  `verification-v85/live-database.json` içindedir. Tekrar uygulamayın;
+  V81–V84/eski kurulumları topluca çalıştırmayın. Yeni canlı değişiklik ayrı onay
+  gerektirir. Frontend PR #28'dedir; main birleştirmesi/site dağıtımı yapılmadı.
+- Arkadaşlık ve maç yetkisi sabit auth UID + mevcut gerçek auth session ile
+  sunucuda doğrulanır. Doğru cevap, zaman, puan veya ödül istemciden kabul edilmez.
+  Public RPC invoker, özel giriş definer'dır; yeni tablolar RLS açık ve doğrudan
+  anon/authenticated erişimine kapalıdır. Cevaplar soru başlangıcında topluca çıkmaz.
+- Maç 5 soru × 15 saniyedir. Ortak ders ve açık seviye, aynı soru/sıra korunur.
+  İki oyuncu cevaplamadan veya süre bitmeden güncel sorunun doğruluğu/puanı çıkmaz.
+  Bilinen seçenekten tek cevap; 100 doğru + sunucu hızından en fazla 20 puan.
+- Arkadaş maçı ücretsiz. Sıralamalı maçta kuyruğa giriş ücretsiz; iki onayda
+  ayrı ayrı 10 Sikke kesilir. İptal/teknik hata iadesi tekilleşir; kazanana
+  oyuncuların giriş bedelleri aktarılmaz. Açık terk hükmen sonuçtur; XP vermez.
+- Normal tamamlanmada 10/3/5 XP, hesap yerel gününde en fazla 3 maç. XP anahtarı
+  `duel:<matchId>` mevcut XP defterindedir. Test/lig puanı ve ders geçmişi yazılmaz.
+  Eski +3/+2 test XP'si, seviye formülü, günlük/haftalık görevler aynen korunur.
+- Cron dakikada bir iptal/iade/temizlik işler; aynı durum katılımcı isteğinde de
+  ilerler. Tek bağlantı kopması otomatik hükmen kayıp değildir. Süre sonunda
+  iki tarafın son 5 saniyede bağlantısı doğrulanamamışsa teknik iptal/iade yapılır.
+- Yeni geçici istek/davetler 30 gün, kota sayaçları 1 gün, bitmiş maç ayrıntıları
+  90 gün tutulur. Mevcut toplam XP defteri korunur; hesap silmede yeni FK'lar
+  ve anonimleşen maç üyeleri kalan oyuncunun iadesine izin verir.
+- Bilgisayar Kullanımı Windows URL güvenlik denetiminde durdu; mobil görsel
+  kontrol yapılmış gibi raporlamayın. Yerel RPC/derleme kanıtları ayrı tutulur.
+- Canlı sentetik Auth/oturum yazma testi otomatik onay denetimince reddedildi,
+  yürütülmedi. Salt okunur RPC yetki kontrolleri, Cron başarı kayıtları ve mevcut
+  veri/fonksiyon eşitliği doğrulandı; iki gerçek oyunculu maç testi sayılmaz.
+
 ## V84 test sunucusu sözleşmesi onarımı
 
 - `V84-SQL-INCELEME.md` test başlatma hatasının tanısını ve tam düzeltme SQL'ini
