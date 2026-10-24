@@ -1,0 +1,236 @@
+{
+  "projectId": "dodrflkwjekldjipgbqd",
+  "project": "Lessogro",
+  "migrationVersion": "20261024194100",
+  "migrationName": "duel_topics_start_v87",
+  "sourceFile": "supabase/migrations/20261024173902_duel_topics_start_v87.sql",
+  "sqlSHA256": "fbef2b66b6621aaf106f265cda9ffffc2d22dce81bb8bcd6ecc4f84129cea89c",
+  "applied": true,
+  "storedSourceExactlyMatchesApprovedFile": true,
+  "statementCount": 1,
+  "changedExistingFunctions": [
+    "lessogro_duels_v85(text,uuid,jsonb)",
+    "lessogro_private.duel_pair_v85(uuid)",
+    "lessogro_private.duels_v85(text,uuid,jsonb)"
+  ],
+  "preservedExistingFunctions": 89,
+  "newFunctions": [
+    "lessogro_private.duel_create_v87(uuid,uuid,text,text,text,boolean)",
+    "lessogro_private.duel_decorate_v87(uuid,jsonb)",
+    "lessogro_private.duel_match_meta_v87(uuid,jsonb)",
+    "lessogro_private.duel_pick_v87(uuid,uuid,text,text,boolean)",
+    "lessogro_private.duel_pool_topics_v87(uuid,uuid,text,text)",
+    "lessogro_private.duels_v87(text,uuid,jsonb)"
+  ],
+  "newColumns": [
+    {
+      "type": "boolean",
+      "table": "duel_invites_v85",
+      "column": "random_topics_v87",
+      "default": "false"
+    },
+    {
+      "type": "boolean",
+      "table": "duel_matches_v85",
+      "column": "random_topics_v87",
+      "default": "false"
+    },
+    {
+      "type": "ARRAY",
+      "table": "duel_matches_v85",
+      "column": "topics_v87",
+      "default": "'{}'::text[]"
+    },
+    {
+      "type": "boolean",
+      "table": "duel_queue_v85",
+      "column": "random_topics_v87",
+      "default": "false"
+    }
+  ],
+  "acl": [
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": false,
+      "signature": "lessogro_duels_v85(text,uuid,jsonb)",
+      "authenticated": true
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": false,
+      "signature": "lessogro_private.duel_create_v87(uuid,uuid,text,text,text,boolean)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": false,
+      "signature": "lessogro_private.duel_decorate_v87(uuid,jsonb)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": false,
+      "signature": "lessogro_private.duel_match_meta_v87(uuid,jsonb)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": false,
+      "signature": "lessogro_private.duel_pick_v87(uuid,uuid,text,text,boolean)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": false,
+      "signature": "lessogro_private.duel_pool_topics_v87(uuid,uuid,text,text)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": true,
+      "signature": "lessogro_private.duels_v85(text,uuid,jsonb)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": true,
+      "signature": "lessogro_private.duels_v86(text,uuid,jsonb)",
+      "authenticated": false
+    },
+    {
+      "anon": false,
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": true,
+      "signature": "lessogro_private.duels_v87(text,uuid,jsonb)",
+      "authenticated": true
+    }
+  ],
+  "privateTables": [
+    {
+      "rls": true,
+      "table": "duel_answers_v85",
+      "anonRead": false,
+      "authRead": false
+    },
+    {
+      "rls": true,
+      "table": "duel_invites_v85",
+      "anonRead": false,
+      "authRead": false
+    },
+    {
+      "rls": true,
+      "table": "duel_matches_v85",
+      "anonRead": false,
+      "authRead": false
+    },
+    {
+      "rls": true,
+      "table": "duel_queue_v85",
+      "anonRead": false,
+      "authRead": false
+    }
+  ],
+  "protectedCounts": {
+    "accounts": {
+      "before": 7,
+      "after": 7
+    },
+    "history": {
+      "before": 113,
+      "after": 113
+    },
+    "questions": {
+      "before": 3513,
+      "after": 3513
+    },
+    "lessons": {
+      "before": 688,
+      "after": 688
+    }
+  },
+  "realPlayerOrDeviceTest": false,
+  "mainMerged": false,
+  "frontendDeployedByAgent": false,
+  "advisors": {
+    "before": [
+      {
+        "name": "rls_enabled_no_policy",
+        "level": "INFO",
+        "count": 46,
+        "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy"
+      },
+      {
+        "name": "anon_security_definer_function_executable",
+        "level": "WARN",
+        "count": 1,
+        "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0028_anon_security_definer_function_executable"
+      },
+      {
+        "name": "authenticated_security_definer_function_executable",
+        "level": "WARN",
+        "count": 22,
+        "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable"
+      },
+      {
+        "name": "auth_leaked_password_protection",
+        "level": "WARN",
+        "count": 1,
+        "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection"
+      }
+    ],
+    "after": [
+      {
+        "name": "rls_enabled_no_policy",
+        "level": "INFO",
+        "count": 46,
+        "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy"
+      },
+      {
+        "name": "anon_security_definer_function_executable",
+        "level": "WARN",
+        "count": 1,
+        "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0028_anon_security_definer_function_executable"
+      },
+      {
+        "name": "authenticated_security_definer_function_executable",
+        "level": "WARN",
+        "count": 22,
+        "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable"
+      },
+      {
+        "name": "auth_leaked_password_protection",
+        "level": "WARN",
+        "count": 1,
+        "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection"
+      }
+    ],
+    "newGroups": []
+  }
+}

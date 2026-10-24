@@ -1,32 +1,39 @@
 {
   "version": 87,
   "baseline": "DersKaydir-duel-codes-v86",
-  "productionSqlApplied": false,
+  "productionSqlApplied": true,
+  "migrationVersion": "20261024194100",
   "deployed": false,
-  "githubTransferred": false,
+  "githubTransferred": true,
   "files": [
     {
       "path": "AGENTS.md",
-      "sha256": "bcad2c76b361f649729ec1d703c9c1ff7fac13835cae8d27debfa6e086aa24ac",
-      "bytes": 20887,
+      "sha256": "d9c4cc335dc5c762a81a2c01115371c00929a5f569754bdac80bf5b62fe5d917",
+      "bytes": 21448,
       "status": "modified"
     },
     {
+      "path": "V87-AKTARIM-DURUMU.md",
+      "sha256": "5308bc61376153c107c07a262a23715c7bee6a715fd043b25eea0b36313d0fb6",
+      "bytes": 3537,
+      "status": "added"
+    },
+    {
       "path": "V87-DUELLO-RAPORU.md",
-      "sha256": "4e575586095ec81a0efba02fb83c5cef6d109b8004164ecb679e08a04166cee2",
-      "bytes": 6972,
+      "sha256": "bb3aab6d29a39267cbaa8b6b4a4eb8d562e9e9fff12ddca91a06becf6ffadfee",
+      "bytes": 7365,
       "status": "added"
     },
     {
       "path": "V87-SQL-INCELEME.md",
-      "sha256": "5f918cfc543ac6eec9ba3dc984e6f2a73316d86c5e1e2168f461222a94e5aef0",
-      "bytes": 29851,
+      "sha256": "2d0865d5f73d7204031a7b5e027adbcfafc2b7fb382ce72d8ffdad00183e7a8f",
+      "bytes": 30280,
       "status": "added"
     },
     {
       "path": "cloze.js",
-      "sha256": "a0f2fc7f663b7a9609a15fb94c40b45b0eae6e0474650a8e05be247442c1fafc",
-      "bytes": 182377,
+      "sha256": "931847eaa1282d5177073fb1cf27619531f0d44e8ab46fb86a157505462b80df",
+      "bytes": 184894,
       "status": "modified"
     },
     {
@@ -37,8 +44,8 @@
     },
     {
       "path": "duels.js",
-      "sha256": "698368b077d74b9f3e8f093ebe8d658890d9c9de522648f7bebac7f10291747a",
-      "bytes": 38535,
+      "sha256": "d47f0bdd400b630db2f969135440828472bfcc893bc446f05c503fc360dfe600",
+      "bytes": 38820,
       "status": "modified"
     },
     {
@@ -61,8 +68,8 @@
     },
     {
       "path": "tools/check-duel-presentation-v87.cjs",
-      "sha256": "318626b978a92bad441df4519d971364d5fae34a78f5340962443f022606acaf",
-      "bytes": 7183,
+      "sha256": "03c2da44325c76e3d8f113e56fcb532a14710bc681a446783ac58121efa23097",
+      "bytes": 7205,
       "status": "added"
     },
     {
@@ -81,6 +88,12 @@
       "path": "verification-v87/browser-layout.json",
       "sha256": "468607fdeb2491ee90fcc12e14c1672805b5cad6c438012f2222ac5015bb2167",
       "bytes": 52922,
+      "status": "added"
+    },
+    {
+      "path": "verification-v87/deployment.json",
+      "sha256": "fdb7e98d3a3194442201e1ecc96ef998562a7c3115ffe079a8bbbd11f67f8391",
+      "bytes": 6436,
       "status": "added"
     },
     {
@@ -115,8 +128,8 @@
     },
     {
       "path": "verification-v87/static-build.json",
-      "sha256": "5c6fc3a3fd013ecec021bbd39b84247bf404949b071d4886c1f49efb70934ba0",
-      "bytes": 1354,
+      "sha256": "9b257fc0c9f766546da811ebcc5a9b460afa5b107c061fca8c6aaf0f0d8c83f6",
+      "bytes": 1502,
       "status": "added"
     }
   ]

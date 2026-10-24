@@ -1,8 +1,9 @@
 {
   "version": 87,
-  "productionSqlApplied": false,
-  "productionWrites": 0,
-  "githubTransferred": false,
+  "productionSqlApplied": true,
+  "productionDdlApplied": true,
+  "productionBusinessRecordsWrittenByInstall": 0,
+  "githubTransferred": true,
   "deployed": false,
   "productionAssetBuild": "node tools/prepare-native.cjs passed",
   "bundledApplication": true,
@@ -42,5 +43,7 @@
   "physicalDeviceOrRealMultiplayerVerified": false,
   "audibleDeviceVerified": false,
   "migration": "20261024173902_duel_topics_start_v87.sql",
+  "migrationVersion": "20261024194100",
+  "storedSourceExactlyMatchesApprovedFile": true,
   "sqlSha256": "fbef2b66b6621aaf106f265cda9ffffc2d22dce81bb8bcd6ecc4f84129cea89c"
 }

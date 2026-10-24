@@ -1,8 +1,11 @@
 # DersKaydır V87 — Düello güncellemesi
 
 24 Ekim 2026. Kaynak: `DersKaydir-duel-codes-v86/dersreels` çalışma kopyası.
-Yerel geliştirmedir. V87 SQL canlıya uygulanmadı; GitHub aktarımı, site dağıtımı ve
-Play yüklemesi yapılmadı. Önceki V85/V86 raporlarının dağıtım bilgileri tarihseldir.
+Yerel geliştirme ve doğrulama ardından, ayrı dosya onayıyla V87 SQL canlıya
+uygulandı: `20261024194100`. Kaynak ve kanıtlar GitHub PR #30 dalına
+aktarıldı. Güncel makbuz `V87-AKTARIM-DURUMU.md` ve `verification-v87/deployment.json`
+içindedir. Main birleştirmesi, site dağıtımı ve Play yüklemesi yapılmadı.
+Önceki V85/V86 raporlarının dağıtım bilgileri tarihseldir.
 
 ## Hazırlananlar
 
@@ -93,8 +96,10 @@ yerine geçmez. Yeni AAB bu görevin çıktısı değildir.
 - `verification-v87/`, `V87-SQL-INCELEME.md`, `V87-DEGISEN-DOSYALAR.json`, `AGENTS.md`:
   kanıtlar, tam SQL, değişiklik listesi ve kalıcı proje yönergeleri.
 
-**Canlıya geçiş için:** tam SQL ve etkisi `V87-SQL-INCELEME.md` içindedir.
-V87 migration yalnız yerel dosyadır; canlıya uygulanması için ayrı açık onay
-gerekir. Eski migration'lar yeniden çalıştırılmaz. Gerçek hesaplarla maç testi
-ve ardından ayrı izinli uygulama dağıtımı gerekir. SQL uygulanana kadar yeni
-konu seçimini uygulamada çalışıyor saymayın.
+**Canlı SQL aktarımı tamamlandı:** V87, `20261024194100` kaydıyla kuruldu.
+Tam kaynak `V87-SQL-INCELEME.md` içindedir ve canlı kayıttaki SQL ile aynıdır.
+Mevcut 89 diğer fonksiyon ve kayıt sayıları korundu; yeni alanlar ve izinler
+canlıdan doğrulandı. Mevcut güvenlik danışmanı grupları/sayıları değişmedi.
+Önceki hazırlık notlarındaki “uygulanmadı” durumu bu makbuzla güncellenmiştir.
+Eski migration'lar yeniden çalıştırılmaz. Gerçek hesaplarla maç testi,
+main birleştirmesi ve frontend dağıtımı bu aktarımda yapılmadı.

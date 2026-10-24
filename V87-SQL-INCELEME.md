@@ -1,4 +1,9 @@
-# V87 SQL incelemesi — canlıya uygulanmadı
+# V87 SQL incelemesi — canlıya uygulandı
+
+24 Ekim 2026, dosya özelindeki açık onayla Lessogro
+(`dodrflkwjekldjipgbqd`) projesine uygulandı. Canlı migration: `20261024194100`.
+Kaydedilen SQL metni aşağıdaki onaylı kaynakla aynıdır. Güncel makbuz
+`verification-v87/deployment.json` içindedir; bu dosya yeniden çalıştırılmaz.
 
 Tam dosya: `supabase/migrations/20261024173902_duel_topics_start_v87.sql`  
 SHA-256: `fbef2b66b6621aaf106f265cda9ffffc2d22dce81bb8bcd6ecc4f84129cea89c`  
@@ -45,14 +50,16 @@ onay gerektiren ücret/ödül işlemlerini kullanır. Yeni bir ödül türü yok
 Dosya tek `begin/commit` işlemidir. İlk gövde özeti kontrolü, beklenmeyen V85/V86
 girişi, eşleştirici veya public yönlendirme değişikliği varsa DDL'den önce durur.
 Koruma hatası alınırsa denetimi kaldırmayın; güncel gövde incelenmelidir.
-Yalnız bu dosya için ayrı canlı onay gerekir. Eski migration'ları topluca
-çalıştırmayın; SQL Editor/CLI komutu bu görevde canlıya gönderilmedi.
+Yalnız bu dosya için ayrı canlı onay alındı ve normal migration aracıyla
+uygulandı. Eski migration'ları veya bu kurulumu tekrar çalıştırmayın.
 
 Yalıtılmış PGlite'de dosya iki kez uygulandı; veri/ACL/5 soru/ücret/iade/cevap
 tekilleştirmesi ve eski test/XP/görev regresyonları geçti. Sonradan değiştirilmiş
 bir gövde örneğinde korumanın DDL'yi durdurması da denendi. Bu kontroller canlı
 Supabase SQL, HTTP, iki gerçek cihaz veya gerçek eşzamanlı yoğunluk testi değildir.
-Üretim advisor incelemesi bu görevde yapılmadı; mevcut canlı veriye dokunulmadı.
+Canlı metadata/yetki ve advisor öncesi/sonrası incelemesi tamamlandı.
+Yeni advisor grubu yok; mevcut uyarılar aktarım durum belgesindedir.
+Kurulum, mevcut hesap/ilerleme/bakiye kayıtlarına DML çalıştırmaz.
 
 Üretici: `node tools/build-duel-topics-v87.cjs`; yalnız bu mevcut yerel migration
 dosyasını yeniden üretir, ağa/DB'ye bağlanmaz. CLI ile yeni dosya oluşturuldu;
