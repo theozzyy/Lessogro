@@ -1,5 +1,34 @@
 # Ortak akış okuma kuralı
 
+## V86 davet kodu ve bekleme sunumu
+
+- Güncel davet biçimi URL/deep link değil, sunucunun oluşturduğu 12 karakterlik
+  koddur. `duel-lobby.js/css` özgün SVG/CSS bekleme sunumudur; gerçek oda/maç
+  durumu `duels.js` üzerinden mevcut RPC'den gelir. İstemcide kod/rakip/başlangıç
+  üretmeyin. Arkadaş sayısı, rastgele maç, puan ve ödül yollarını değiştirmeyin.
+- V86 SQL ve migration kaydı, alternatif yöntem için ayrı açık kullanıcı onayıyla
+  Lessogro (`dodrflkwjekldjipgbqd`) projesine uygulandı. Canlı sürüm
+  `20261024144316_duel_invite_codes_v86`. Normal migration aracı oturum hatası
+  verdiğinden onaylı atomik SQL yolu kullanıldı. Makbuz `verification-v86/deployment.json`.
+  Kaynak/history metni birebir eşleştirildi; mevcut 58 özel fonksiyon korundu.
+  Bu SQL'i veya eski migration'ları yeniden çalıştırmayın. Yeni canlı değişiklik
+  ayrı onay gerektirir. Frontend PR #29'dadır; main birleştirmesi/dağıtım yapılmadı.
+- V85 davet kaydı odanın kalıcı kimliğidir. Kod 10 dakika/tek kullanım, yalnız
+  kabul edilmiş arkadaş, boş oda koşullarıyla doğrulanır. Yeni kod sahibinin
+  eski kullanılmamış kodlarını iptal eder. Boşluk/tire ve büyük harf normalleşir.
+- Kod tahminleri 5/dakika, 30/saat sınırındadır. Başarısız tahmini exception ile
+  geri alıp sayacı sıfırlamayın; doğrulanmış `errorCode` yanıtı kullanılır.
+- Kamu RPC adı/sürüm 85 korunur; V86 yalnız davet katmanını ve oda metadatasını
+  ekler, diğer eylemleri aynı özel V85 işleyicisine devreder. Doğrudan eski özel
+  giriş izni kaldırılır; istemci yeni özel giriş ve aynı public invoker'ı kullanır.
+- Sesler yalnız mevcut `LessogroAudio.sfx` / efekt tercihi üzerinden çalar.
+  Tekilleştirme sahibi+maç+olay anahtarındadır. Ses açmak eski olayları oynatmaz.
+  3/2/1 mevcut sunucu zamanından, başlangıç ve cevap sesi sunucu teyidinden gelir.
+- Hareketi azalt tercihi statik aynı durumu göstermeli. DOM yenileme aynı bekleme
+  animasyonunu baştan başlatmamalı. Gizli sayfa hareketi/sesi durmalıdır.
+- Yeni kod desteği sunucuda yoksa davet kodu işlemleri açıklamayla kapalıdır;
+  UUID bağlantı paylaşımına geri düşmeyin. Rastgele düelloyu kapatmayın.
+
 ## V85 Arkadaşlar ve Düello — güncel kullanıcı kararı
 
 - Alt menü artık Ana sayfa / Düello / Görevler / Öğren / Profil'dir. Eski Ekle
@@ -18,7 +47,9 @@
   uygulandı: canlı sürüm `20261024135546_friends_duels_v85`. Makbuz
   `verification-v85/live-database.json` içindedir. Tekrar uygulamayın;
   V81–V84/eski kurulumları topluca çalıştırmayın. Yeni canlı değişiklik ayrı onay
-  gerektirir. Frontend PR #28'dedir; main birleştirmesi/site dağıtımı yapılmadı.
+  gerektirir. V86 başlangıcında GitHub main `4215d52a01c2b9bdda03237925d87abb2841327f`
+  ile PR #28'in birleştirilmiş olduğu salt okunur doğrulandı. Önceki V85 raporunun
+  main/dağıtım notları ilk teslim tarihindeki durumu anlatır; V86 dağıtılmadı.
 - Arkadaşlık ve maç yetkisi sabit auth UID + mevcut gerçek auth session ile
   sunucuda doğrulanır. Doğru cevap, zaman, puan veya ödül istemciden kabul edilmez.
   Public RPC invoker, özel giriş definer'dır; yeni tablolar RLS açık ve doğrudan

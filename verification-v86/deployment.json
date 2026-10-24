@@ -1,0 +1,165 @@
+{
+  "version": 86,
+  "project": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "region": "eu-west-2",
+  "sourceSql": "20261024144316_duel_invite_codes_v86.sql",
+  "sourceSqlSha256": "25a47a40138fe6e7c37c92728cf7d5b8fbc6ba8eb86a68571775b674ea6471e4",
+  "migrationApplied": true,
+  "liveMigrationVersion": "20261024144316",
+  "liveMigrationName": "duel_invite_codes_v86",
+  "executionMethod": "Explicitly approved SQL transaction including migration history registration",
+  "explicitExactFileAndAlternativeMethodApproved": true,
+  "normalMigrationToolAttempts": 4,
+  "normalMigrationToolError": "Invalid or expired requestState",
+  "automaticReviewInitiallyRejectedAlternative": true,
+  "installedAfterAdditionalExplicitMethodApproval": true,
+  "historySourceMetadataRepaired": true,
+  "storedSourceExactlyMatchesApprovedFile": true,
+  "storedSourceMd5": "33ee056b9a88e6cb8d2df674c56c25c1",
+  "storedSourceCharacters": 12227,
+  "coreFunctionBodiesPreserved": 58,
+  "protectedDataPreserved": true,
+  "protectedBefore": {
+    "account_state": {
+      "hash": "65a14b3851ca6ac32800ac92d3d06350",
+      "count": 7
+    },
+    "xp_events_v82": {
+      "hash": "9146d300546eff7ed5de9fbc1da96cbe",
+      "count": 14
+    },
+    "account_history": {
+      "hash": "20adb8bc727b151fa9936839d715bf90",
+      "count": 111
+    },
+    "friendships_v85": {
+      "hash": "1d62a77852d9c8738be315a8c5a8a389",
+      "count": 1
+    },
+    "duel_invites_v85": {
+      "hash": "75191c312049f79f52cd71dec8a6902a",
+      "count": 1
+    },
+    "duel_matches_v85": {
+      "hash": "604efa53f156ff420247a1b63fec9a9f",
+      "count": 2
+    },
+    "league_scores_v46": {
+      "hash": "19922c03f681149a6cab293eee820605",
+      "count": 23
+    },
+    "account_test_rewards": {
+      "hash": "a30efa638037cfa26d8be8750e331f51",
+      "count": 65
+    },
+    "account_applied_tests": {
+      "hash": "0a0a18577f6c8dd6d0e37ee0f4c1caff",
+      "count": 65
+    }
+  },
+  "protectedAfter": {
+    "account_state": {
+      "hash": "65a14b3851ca6ac32800ac92d3d06350",
+      "count": 7
+    },
+    "xp_events_v82": {
+      "hash": "9146d300546eff7ed5de9fbc1da96cbe",
+      "count": 14
+    },
+    "account_history": {
+      "hash": "20adb8bc727b151fa9936839d715bf90",
+      "count": 111
+    },
+    "friendships_v85": {
+      "hash": "1d62a77852d9c8738be315a8c5a8a389",
+      "count": 1
+    },
+    "duel_invites_v85": {
+      "hash": "75191c312049f79f52cd71dec8a6902a",
+      "count": 1
+    },
+    "duel_matches_v85": {
+      "hash": "604efa53f156ff420247a1b63fec9a9f",
+      "count": 2
+    },
+    "league_scores_v46": {
+      "hash": "19922c03f681149a6cab293eee820605",
+      "count": 23
+    },
+    "account_test_rewards": {
+      "hash": "a30efa638037cfa26d8be8750e331f51",
+      "count": 65
+    },
+    "account_applied_tests": {
+      "hash": "0a0a18577f6c8dd6d0e37ee0f4c1caff",
+      "count": 65
+    }
+  },
+  "schema": {
+    "entry": "lessogro_private.duels_v86(text,uuid,jsonb)",
+    "history": [
+      {
+        "version": "20261024144316",
+        "name": "duel_invite_codes_v86",
+        "source_characters": 12227,
+        "source_md5": "33ee056b9a88e6cb8d2df674c56c25c1"
+      }
+    ],
+    "publicAnon": false,
+    "attemptsRLS": true,
+    "attemptsRows": 0,
+    "codeGenerator": {
+      "length": 12,
+      "alphabetValid": true
+    },
+    "normalization": true,
+    "publicInvoker": true,
+    "shortCodeColumn": {
+      "type": "text",
+      "nullable": "YES"
+    },
+    "attemptsDirectRead": false,
+    "publicAuthenticated": true,
+    "newEntryAuthenticated": true,
+    "oldEntryAuthenticated": false,
+    "generatorAuthenticated": false
+  },
+  "readOnlyRPCVerification": [
+    {
+      "anonymous_denied": true,
+      "missing_session_denied": true,
+      "read_only_verification": true
+    }
+  ],
+  "newSecurityWarnCount": 0,
+  "securityLints": [
+    {
+      "name": "rls_enabled_no_policy",
+      "level": "INFO",
+      "count": 46
+    },
+    {
+      "name": "anon_security_definer_function_executable",
+      "level": "WARN",
+      "count": 1
+    },
+    {
+      "name": "authenticated_security_definer_function_executable",
+      "level": "WARN",
+      "count": 22
+    },
+    {
+      "name": "auth_leaked_password_protection",
+      "level": "WARN",
+      "count": 1
+    }
+  ],
+  "githubTransferred": true,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/29",
+  "githubBranch": "codex/derskaydir-v86-invite-codes",
+  "frontendDeployed": false,
+  "mainMerged": false,
+  "liveBusinessDataTested": false,
+  "physicalDeviceOrAudibleVerification": false
+}

@@ -1,4 +1,4 @@
-/* V85: server-owned friends/duels. No local opponent, score, wallet delta or reward fallback. */
+/* V86 invitation codes / lobby; V85: server-owned friends/duels. No local opponent, score, wallet delta or reward fallback. */
 (() => {
  'use strict';
  const $=id=>document.getElementById(id),UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -7,6 +7,8 @@
  let state=null,owner='',epoch=0,view='play',service='loading',notice='',busy=false,pollJob=null,pollDue=0;
  let course='',level='',search='',results=[],friendProfile=null,reportUser=null,dismissed='',pendingCode='',lastHTML='';
  let clockAt=0,clockBase=0,transportFailed=false,searchTimer=null,allowNavigation=false,leaveDialog=null,reportDraft={reason:'harassment',details:''};
+ const lobby=window.StudyDuelLobby;
+ const codesReady=()=>state?.inviteCodeVersion===86;
  const page=()=>document.getElementById('duels-page');
  const active=()=>page()?.classList.contains('active')&&!document.hidden;
  const now=()=>clockBase?clockBase+Math.max(0,performance.now()-clockAt):Date.now();
@@ -23,16 +25,17 @@
    USER_NOT_FOUND:'Kullanıcı bulunamadı.',USERNAME_QUERY_REQUIRED:'Kullanıcı adının en az 3 karakterini yaz: a–z, 0–9 veya _.',
    FRIEND_REQUIRED:'Özel davet için önce arkadaşlık isteği kabul edilmiş olmalı.',FRIEND_LIMIT:'Günlük 20 arkadaşlık isteği sınırına ulaştın.',
    INVITE_LIMIT:'Bir saatte en fazla 20 davet oluşturabilirsin.',REPORT_LIMIT:'Günlük bildirim sınırına ulaştın.',RATE_LIMIT:'Çok sık istek gönderildi. Biraz bekleyip yeniden dene.',
-   INVITE_NOT_FOUND:'Davet kodu bulunamadı.',INVITE_EXPIRED:'Davetin süresi dolmuş veya gönderen iptal etmiş.',INVITE_NOT_YOURS:'Bu davet başka bir arkadaş için oluşturulmuş.',
+   INVITE_INVALID:'Davet kodu geçersiz. 12 karakterlik kodu kontrol et.',INVITE_USED:'Bu kod daha önce kullanıldı. Yeni kod iste.',ROOM_FULL:'Bu oda dolu. Yeni bir davet kodu iste.',ROOM_STARTED:'Bu odanın maçı başladı; kodla katılım kapandı.',SELF_ROOM:'Kendi odana katılamazsın.',INVITE_REPLACED:'Bu kod iptal edildi veya yeni bir kodla değiştirildi.',INVITE_RATE_LIMIT:'Kod deneme sınırına ulaştın. Dakikada 5, saatte 30 deneme yapabilirsin.',INVITE_NOT_FOUND:'Davet kodu bulunamadı.',INVITE_EXPIRED:'Davet kodunun 10 dakikalık süresi doldu. Yeni kod iste.',INVITE_NOT_YOURS:'Bu davet başka bir arkadaş için oluşturulmuş.',
    NO_SHARED_QUESTIONS:'İki hesap için bu ders/seviyede beş ortak ve açık soru bulunamadı.',PLAYER_BUSY:'Oyunculardan biri zaten bir maçta.',QUEUE_NOT_FOUND:'Arama kuyruğu sona erdi. Yeniden rakip ara.',
    MATCH_NOT_FOUND:'Bu maç hesabına ait değil veya artık bulunamıyor.',MATCH_NOT_CONFIRMING:'Eşleşmenin onay süresi sona erdi veya maç başladı.',
    QUESTION_CLOSED:'Bu sorunun süresi sona erdi. Güncel maç durumu alınıyor.',ANSWER_ALREADY_SUBMITTED:'Bu soruya cevabın zaten kaydedildi.',
    REQUEST_CONFLICT:'Aynı işlem kimliği farklı bir istekle kullanılamaz.',INVALID_ANSWER:'Cevap seçeneklerden biri olmalı.'};
+  if(values[code])return values[code];
   for(const [k,v] of Object.entries(values))if(code.includes(k))return v;
   if(error?.code==='PGRST202'||error?.code==='42883'||/schema cache|does not exist/.test(code))return 'Arkadaşlar ve Düello sunucu kurulumu bekleniyor. Henüz eşleşme, ücret veya ödül işlemi yapılmadı.';
   return 'Bağlantı doğrulanamadı. Maç varsa yeniden bağlan; sunucu yanıtı alınmadan ücret veya sonuç varsayılmaz.';
  }
- function reset(){epoch++;owner=window.StudyAccount?.owner()||'';state=null;service='loading';notice='';results=[];friendProfile=null;dismissed='';reportUser=null;lastHTML='';clockBase=0;transportFailed=false;render();}
+ function reset(){epoch++;owner=window.StudyAccount?.owner()||'';state=null;service='loading';notice='';results=[];friendProfile=null;dismissed='';reportUser=null;lastHTML='';lobby.reset(owner);clockBase=0;transportFailed=false;render();}
  function validate(data,id){return data?.version===85&&data.ownerId===id&&Number.isSafeInteger(data.serverTime)
   &&(!data.match||UUID.test(data.match.id)&&Array.isArray(data.match.players)&&data.match.players.length===2)
   &&(!data.friends||Array.isArray(data.friends)&&Number.isSafeInteger(data.friendCount));}
@@ -46,12 +49,14 @@
   // serverTime is an estimate for display; all deadlines and scoring remain authoritative in SQL.
   clockBase=r.data.serverTime+Math.max(0,(performance.now()-sent)/2);clockAt=performance.now();
   if(state?.serverTime>r.data.serverTime)return state;
-  const before=state?.match;state={...(state||{}),...r.data};service='ready';transportFailed=false;
+  const before=state;state={...(state||{}),...r.data};service='ready';transportFailed=false;
   if(state.match&&['confirming','countdown','active'].includes(state.match.status)){view='play';dismissed='';}
   if(!course&&state.scopes?.length){const s=StudyScope.get(),same=state.scopes.find(x=>x.course===s.course&&x.level===s.level);course=(same||state.scopes[0]).course;level=(same||state.scopes[0]).level;}
-  if(before?.status!==state.match?.status||['match_accept','match_leave','match_decline'].includes(action)){
+  if(before?.match?.status!==state.match?.status||['match_accept','match_leave','match_decline'].includes(action)){
    StudyAccount.sync().catch(()=>{});window.StudyQuests?.refresh();
   }
+  if(r.data.errorCode){const error=Error(r.data.errorCode);error.serverReply=true;throw error;}
+  lobby.state(before,state,owner);
   return state;
  }
  async function refresh(brief=false){
@@ -67,8 +72,8 @@
   finally{pollJob=null;}})();return pollJob;
  }
  async function mutate(action,payload={}){
-  if(busy)return null;busy=true;notice='İşlem doğrulanıyor…';render();
-  const token=epoch,key='DersKaydir_DuelPending_v85::'+owner;let request=crypto.randomUUID(),answer=null;
+  if(busy)return null;if(['invite_create','invite_redeem'].includes(action)&&!codesReady()){notice='Davet kodu için V86 sunucu güncellemesi gerekiyor. Mevcut rastgele düello korunuyor.';render();return null;}busy=true;notice='İşlem doğrulanıyor…';render();
+  const token=epoch,key=(action.startsWith('invite_')?'DersKaydir_DuelPending_v86::':'DersKaydir_DuelPending_v85::')+owner;let request=crypto.randomUUID(),answer=null;
   try{const old=JSON.parse(StudyStorage.getItem(key)||'null');if(old?.action===action&&UUID.test(old.request)&&JSON.stringify(old.payload)===JSON.stringify(payload))request=old.request;
    StudyStorage.setItem(key,JSON.stringify({action,payload,request}));}catch{}
   // A transport retry reuses this immutable request ID; no new score or wallet delta is sent.
@@ -76,12 +81,12 @@
    if(token!==epoch)return null;notice='';try{const old=JSON.parse(StudyStorage.getItem(key)||'null');if(old?.request===request)StudyStorage.removeItem(key);}catch{}
    if(action==='block'){await window.LessogroSafety?.refresh();friendProfile=null;reportUser=null;}
    if(action==='report'){notice='Bildirimin mevcut moderasyon kuyruğuna kaydedildi.';reportUser=null;}
-   if(action==='invite_create'&&answer.outcome?.code){pendingCode='';notice='Davet oluşturuldu. 10 dakika içinde yalnız kabul edilmiş arkadaşın kullanabilir.';}
+   if(action==='invite_create'&&answer.outcome?.code){pendingCode='';notice='Davet kodu oluşturuldu. Önceki kullanılmamış kodun geçersiz. Kabul edilmiş arkadaşın 10 dakika içinde katılabilir.';}
    return answer;
-  }catch(e){if(token===epoch){notice=message(e);transportFailed=true;}return null;}
+  }catch(e){if(token===epoch){notice=message(e);transportFailed=!e.serverReply;if(e.serverReply)try{StudyStorage.removeItem(key);}catch{}}return null;}
   finally{busy=false;if(token===epoch)render();}
  }
- const button=(label,action,data='',kind='')=>'<button type="button" class="duel-button '+kind+'" data-duel-action="'+action+'" '+data+' '+(busy?'disabled':'')+'>'+esc(label)+'</button>';
+ const button=(label,action,data='',kind='')=>'<button type="button" class="duel-button '+kind+'" data-duel-action="'+action+'" '+data+' '+(busy||(action==='invite_create'&&!codesReady())?'disabled':'')+'>'+esc(label)+'</button>';
  function selection(){
   const scopes=state?.scopes||[],courses=[...new Set(scopes.map(s=>s.course))],levels=scopes.filter(s=>s.course===course);
   return '<div class="duel-scope"><label>Ders<select id="duel-course" '+(busy?'disabled':'')+'>'+courses.map(c=>'<option '+(c===course?'selected':'')+'>'+esc(c)+'</option>').join('')+'</select></label>'+
@@ -97,9 +102,9 @@
   return '<li class="duel-peer">'+avatar(p)+'<div class="duel-peer-name">'+name+'</div><div class="duel-peer-actions">'+actions+'</div></li>';
  }
  function inviteList(){
-  const list=state?.invites||[];if(!list.length)return '';
+  const list=codesReady()?(state?.invites||[]):[];if(!list.length)return '';
   return '<section class="duel-panel"><h2>Davetler</h2><ul class="duel-list">'+list.map(i=>'<li class="duel-invite"><div><strong>'+esc(i.sender.userId===owner?'Gönderdiğin davet':shortName(i.sender))+'</strong><p>'+esc(scopeLabel(i.course,i.level))+' · Ücretsiz · '+formatDate(i.expiresAt)+'’e kadar</p></div>'+
-   (i.sender.userId===owner?button('Paylaş','share','data-code="'+i.code+'"')+button('İptal','invite_cancel','data-invite="'+i.id+'"'):button('Daveti aç','invite_redeem','data-code-id="'+i.id+'"','primary'))+'</li>').join('')+'</ul></section>';
+   (i.sender.userId===owner?button('Kodu kopyala','copy_code','data-code="'+i.code+'"')+button('İptal','invite_cancel','data-invite="'+i.id+'"'):button('Düelloya katıl','invite_redeem','data-code-id="'+i.id+'"','primary'))+'</li>').join('')+'</ul></section>';
  }
  function friendsHTML(){
   if(friendProfile){const p=friendProfile,friend=(state.friends||[]).some(x=>x.userId===p.userId);
@@ -118,7 +123,7 @@
   const me=own(m),rival=opponent(m),fee=m.fee?'Oyuncu başına 10 Sikke':'Ücretsiz arkadaş maçı';
   const players='<div class="duel-players">'+m.players.map(p=>'<div>'+avatar(p)+'<strong>'+esc(p.userId===owner?'Sen':shortName(p))+'</strong><span>'+p.score+' puan · '+p.correct+' doğru</span>'+
    (m.status==='confirming'?'<small>'+ (p.accepted?'✓ Kabul etti':'Onay bekleniyor')+'</small>':'')+'</div>').join('<span class="duel-vs">VS</span>')+'</div>';
-  let html='<section class="duel-panel duel-match"><h2>'+esc(scopeLabel(m.course,m.level))+'</h2><p class="duel-muted">'+fee+'</p>'+players;
+  let html='<section class="duel-panel duel-match"><h2>'+esc(scopeLabel(m.course,m.level))+'</h2><p class="duel-muted">'+fee+'</p>'+(['confirming','countdown'].includes(m.status)&&m.kind==='friend'?lobby.render(state.room,m,owner):'')+players;
   if(m.status==='confirming')return html+'<p>İki oyuncu da kabul ettiğinde maç başlar. Şu an ücret kesilmedi.</p><p data-duel-deadline="'+esc(m.expiresAt)+'"></p>'+(!me?.accepted?button(m.fee?'10 Sikke ile kabul et':'Ücretsiz maçı kabul et','match_accept','data-match="'+m.id+'"','primary'):'<p>✓ Onayın kaydedildi; rakibin bekleniyor.</p>')+button('Vazgeç','match_decline','data-match="'+m.id+'"')+'</section>';
   if(m.status==='countdown')return html+'<div class="duel-countdown" role="timer" data-duel-countdown="'+esc(m.startsAt)+'">3</div><p>Aynı beş soru, aynı sıra, her soruda 15 saniye. İpucu yok.</p>'+button('Başlamadan vazgeç','match_decline','data-match="'+m.id+'"')+'</section>';
   if(m.status==='active'&&m.question){const q=m.question,reveal=m.phase==='reveal',response=q.responses?.find(x=>x.userId===owner);
@@ -137,13 +142,20 @@
  }
  function sourceLink(q){try{const u=new URL(q.sourceUrl);if(u.protocol!=='https:')return '';return '<a href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer">'+esc(q.sourceTitle||'Bilginin kaynağı')+'</a>';}catch{return '';}}
  function playHTML(){
-  const m=state?.match;if(m&&m.id!==dismissed)return matchHTML(m);
+  const m=state?.match;if(m&&['confirming','countdown','active'].includes(m.status))return matchHTML(m);
+  if(state.room?.status==='waiting'&&!state.queue)return waitingHTML(state.room);
+  if(m&&m.id!==dismissed)return matchHTML(m);
   if(state.queue)return '<section class="duel-panel"><h2>Uygun rakip aranıyor</h2><p>'+esc(scopeLabel(state.queue.course,state.queue.level))+'</p><p>Bu aşamada Sikke kesilmez. Rakip bulununca iki oyuncu da 10 Sikke bedelini kabul eder.</p><p class="duel-muted">Aynı ders/seviye korunur. Bekledikçe yalnız başarı puanı aralığı genişler. Sahte rakip eklenmez.</p>'+button('Aramayı durdur','queue_leave')+'</section>';
   const last=state.recent?.[0];
-  return '<section class="duel-panel"><h2>1v1 Düello</h2>'+selection()+'<div class="duel-modes"><article><h3>Arkadaşla düello</h3><p>Kabul edilmiş arkadaşına özel maç.</p><strong>Ücretsiz</strong>'+button('Arkadaş seç','friends_open','','primary')+button('Davet bağlantısı oluştur','invite_create')+'</article><article><h3>Rastgele sıralamalı düello</h3><p>Aynı ders ve seviyede aktif rakip. İki taraf da kabul edince başlar.</p><strong>Oyuncu başına 10 Sikke</strong>'+button('Rakip bul','queue_join','','primary')+'</article></div></section>'+inviteList()+
-   '<section class="duel-panel"><h2>Davet kodu</h2><form id="duel-code"><label>Arkadaşının davet kodu<input id="duel-invite-code" value="'+esc(pendingCode)+'" autocomplete="off" maxlength="36" placeholder="Davet kodunu yapıştır"></label><button class="duel-button" type="submit">Daveti aç</button></form><p class="duel-muted">Kod 10 dakika geçerlidir; gönderenle kabul edilmiş arkadaşlık gerekir.</p></section>'+
+  return '<section class="duel-panel"><h2>1v1 Düello</h2>'+selection()+'<div class="duel-modes"><article><h3>Arkadaşla düello</h3><p>Kabul edilmiş arkadaşına özel maç.</p><strong>Ücretsiz</strong>'+button('Arkadaş seç','friends_open','','primary')+button('Davet kodu oluştur','invite_create')+'<p class="duel-muted">Yeni kod, önceki kullanılmamış kodunu geçersiz kılar.</p>'+(!codesReady()?'<p>Davet kodu sunucu güncellemesi bekleniyor.</p>':'')+'</article><article><h3>Rastgele sıralamalı düello</h3><p>Aynı ders ve seviyede aktif rakip. İki taraf da kabul edince başlar.</p><strong>Oyuncu başına 10 Sikke</strong>'+button('Rakip bul','queue_join','','primary')+'</article></div></section>'+inviteList()+
+   '<section class="duel-panel"><h2>Davet kodu</h2><form id="duel-code"><label>Arkadaşının davet kodu<input id="duel-invite-code" value="'+esc(pendingCode)+'" autocomplete="off" maxlength="24" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH-JKLM" '+(!codesReady()?'disabled':'')+'></label><button class="duel-button" type="submit" '+(!codesReady()?'disabled':'')+'>Düelloya katıl</button></form><p class="duel-muted">Kod 10 dakika geçerli ve tek kullanımlıktır; gönderenle kabul edilmiş arkadaşlık gerekir. Boşluk/tire ekleyerek yapıştırabilirsin.</p></section>'+
    '<details class="duel-panel duel-rules"><summary>Puan, Sikke ve bağlantı kuralları</summary><p>5 soru, her soruya 15 saniye. Doğru cevap 100 + sunucunun ölçtüğü hıza göre en fazla 20 puan; yanlış veya süre aşımı 0.</p><p>Eşit puanda doğru sayısı, ardından toplam sunucu yanıt süresi karşılaştırılır. Yine eşitse beraberliktir.</p><p>Giriş Sikkeleri kazanana aktarılmaz. Başlamayan/teknik iptal olan maçta ücret iade edilir. Başladıktan sonra açıkça ayrılmak hükmen sonuçtur ve maç XP’si kazandırmaz.</p><p>Tamamlanan maç: kazanan +10, kaybeden +3, beraberlikte +5 XP. Günde en fazla 3 maç için XP. Bugün ödüllendirilen maç: '+(state.duelXPCount||0)+' / 3.</p><p>Bağlantı kesilirse geri dönerek aynı maça bağlanabilirsin; sunucu süreleri devam eder. Süre sonunda iki tarafın da son 5 saniyede bağlantısı doğrulanamamışsa sonuç dayatılmaz; teknik iptal/iade uygulanır. Tek kopma otomatik hükmen kayıp değildir.</p></details>'+
    (last?'<section class="duel-panel"><h2>Son maç</h2><p>'+esc(scopeLabel(last.course,last.level))+'</p>'+button('Sonucu aç','last_match')+'</section>':'');
+ }
+ function waitingHTML(room){
+  return '<section class="duel-panel"><h2>Arkadaşla düello · Ücretsiz</h2><p>'+esc(scopeLabel(room.course,room.level))+'</p>'+lobby.render(room,null,owner)+
+   '<div class="duel-code-card"><strong>Davet kodun</strong><code class="duel-readable-code" tabindex="0">'+esc(lobby.format(room.code))+'</code><p data-room-expiry="'+esc(room.expiresAt)+'"></p>'+button('Kodu kopyala','copy_code','data-code="'+esc(room.code)+'"')+'</div>'+
+   '<p class="duel-muted">Kod yalnız kabul edilmiş bir arkadaşını bu boş odaya alır. Rakibin katılması sunucudan doğrulanır. Yeni kod oluşturursan bu kod geçersiz olur.</p>'+button('Yeni kod oluştur','invite_create','data-room="'+room.id+'"')+button('Odayı kapat','invite_cancel','data-invite="'+room.id+'"')+'</section>';
  }
  function render(){
   const root=page();if(!root)return;renderCounter();
@@ -155,7 +167,7 @@
    '<p class="duel-status" role="status" aria-live="polite">'+esc(known?notice:'')+'</p>'+ (transportFailed&&known?'<p class="duel-offline">Bağlantı kesildi veya yanıt doğrulanamadı. Görünen son kayıt korunuyor; kalan süre sunucuda devam eder. '+button('Yeniden bağlan','refresh')+'</p>':'')+body;
   if(html===lastHTML){paintTimers();return;}
   const focus=document.activeElement,id=root.contains(focus)?focus.id:'',selection=id&&'selectionStart'in focus?[focus.selectionStart,focus.selectionEnd]:null;
-  const scroll=root.scrollTop;root.innerHTML=html;lastHTML=html;root.scrollTop=scroll;
+  const oldLobby=root.querySelector('[data-room-stage]'),scroll=root.scrollTop;root.innerHTML=html;lastHTML=html;root.scrollTop=scroll;lobby.mount(root,oldLobby);
   if(id&&$(id)){if(id==='duel-search-text')$(id).value=search;$(id).focus({preventScroll:true});if(selection)$(id).setSelectionRange(...selection);}
   bind();paintTimers();
  }
@@ -170,8 +182,9 @@
  }
  function paintTimers(){
   const t=now();page()?.querySelectorAll('[data-duel-deadline]').forEach(n=>{const left=Math.max(0,Math.ceil((Date.parse(n.dataset.duelDeadline)-t)/1000));n.textContent=left>0?left+' sn kaldı':'Sunucu sonucu bekleniyor…';});
-  page()?.querySelectorAll('[data-duel-countdown]').forEach(n=>{const left=Math.max(0,Math.ceil((Date.parse(n.dataset.duelCountdown)-t)/1000));n.textContent=left?String(left):'Başla';});
+  page()?.querySelectorAll('[data-duel-countdown]').forEach(n=>{const left=Math.max(0,Math.ceil((Date.parse(n.dataset.duelCountdown)-t)/1000));n.textContent=left?String(left):'Başlangıç doğrulanıyor…';lobby.countdown(state?.match,left);});
   page()?.querySelectorAll('[data-duel-progress]').forEach(n=>n.value=Math.max(0,Math.min(15,(Date.parse(n.dataset.duelProgress)-t)/1000)));
+  page()?.querySelectorAll('[data-room-expiry]').forEach(n=>{const seconds=Math.max(0,Math.ceil((Date.parse(n.dataset.roomExpiry)-t)/1000));n.textContent=seconds?Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0')+' kaldı':'Kodun süresi doldu; sunucu durumu yenileniyor.';});
   const m=state?.match,q=m?.question,closed=!q||t<Date.parse(q.startsAt)||t>=Date.parse(q.endsAt)||m.phase==='reveal'||own(m)?.submitted;
   page()?.querySelectorAll('[data-duel-answer]').forEach(b=>b.disabled=busy||closed||transportFailed);
  }
@@ -184,18 +197,16 @@
   $('duel-level')?.addEventListener('change',e=>{level=e.target.value;render();});
   $('duel-search')?.addEventListener('submit',e=>{e.preventDefault();runSearch();});
   $('duel-search-text')?.addEventListener('input',e=>{search=e.target.value;clearTimeout(searchTimer);if(search.trim().length>=3)searchTimer=setTimeout(runSearch,500);else{results=[];}});
-  $('duel-code')?.addEventListener('submit',e=>{e.preventDefault();pendingCode=$('duel-invite-code').value.trim();if(!UUID.test(pendingCode)){notice='Geçerli davet kodunu tam olarak yapıştır.';render();return;}redeem(pendingCode);});
+  $('duel-code')?.addEventListener('submit',e=>{e.preventDefault();pendingCode=lobby.normalize($('duel-invite-code').value);if(!lobby.valid(pendingCode)){notice='12 karakterlik davet kodunu yaz veya yapıştır.';render();return;}redeem(pendingCode);});
+  $('duel-invite-code')?.addEventListener('input',e=>{const node=e.target,pos=node.selectionStart;pendingCode=lobby.normalize(node.value);const next=lobby.normalize(node.value.slice(0,pos)).length;node.value=pendingCode;node.setSelectionRange(next,next);});
   $('duel-report')?.addEventListener('submit',e=>{e.preventDefault();mutate('report',{userId:reportUser,reason:e.target.elements.reason.value,details:e.target.elements.details.value.trim()});});
   $('duel-report')?.addEventListener('input',e=>{reportDraft={reason:e.currentTarget.elements.reason.value,details:e.currentTarget.elements.details.value};});
  }
  async function runSearch(){const query=search.trim().toLowerCase(),token=epoch;try{const r=await call('search',{query});if(token===epoch&&query===search.trim().toLowerCase()){results=r.outcome?.search||[];notice=results.length?'':'Bu kullanıcı adıyla sonuç bulunamadı.';render();}}catch(e){notice=message(e);render();}}
  async function redeem(code){const r=await mutate('invite_redeem',{code});if(r){dismissed='';view='play';pendingCode='';render();}}
- async function share(code){
-  const base=window.LessogroNative?.publicOrigin||document.querySelector('link[rel="canonical"]')?.href||location.href;
-  const url=new URL('./',base);url.hash='duel='+code;
-  try{if(navigator.share)await navigator.share({title:'DersKaydır · Arkadaşla düello',text:'Ücretsiz 1v1 düello daveti. Kod 10 dakika geçerli; kabul edilmiş arkadaşlık gerekir.',url:url.href});
-   else if(navigator.clipboard){await navigator.clipboard.writeText(url.href);notice='Davet bağlantısı kopyalandı.';}else{notice=url.href;}render();
-  }catch(e){if(e?.name!=='AbortError'){notice='Paylaşım açılamadı. Davet kodu: '+code;render();}}
+ async function copyCode(code){
+  if(!lobby.valid(code))return;try{await navigator.clipboard.writeText(lobby.format(code));notice='Davet kodu kopyalandı.';}
+  catch{notice='Kopyalama izni yok. Ekrandaki kodu seçip kopyalayabilirsin: '+lobby.format(code);}render();
  }
  async function act(action,b){
   if(action==='refresh'){await refresh();return;}
@@ -205,7 +216,7 @@
   if(action==='dismiss_match'){dismissed=state.match.id;render();return;}
   if(action==='last_match'){dismissed='';state.match=state.recent[0];view='play';render();return;}
   if(action==='leave_confirm'){askLeave();return;}
-  if(action==='share'){await share(b.dataset.code);return;}
+  if(action==='copy_code'){await copyCode(b.dataset.code);return;}
   if(action==='rematch'){const m=state.match;course=m.course;level=m.level;dismissed=m.id;
    if(m.kind==='ranked'){const r=await mutate('queue_join',{course,level});if(r)dismissed=m.id;}
    else await mutate('invite_create',{course,level,userId:opponent(m)?.userId});render();return;}
@@ -213,9 +224,10 @@
    // The invited player receives the UUID invitation ID; redeem resolves it without disclosing another target's token.
    const r=await mutate('invite_redeem',{inviteId:i.id});if(r){view='play';dismissed='';render();}return;}
   let payload={};
-  if(action==='queue_join'||action==='invite_create')payload={course,level};
+  if(b.dataset.room&&state.room)payload={course:state.room.course,level:state.room.level,...(state.room.targetId?{userId:state.room.targetId}:{})};
+  if((action==='queue_join'||action==='invite_create')&&!b.dataset.room)payload={course,level};
   if(b.dataset.user)payload.userId=b.dataset.user;if(b.dataset.match)payload.matchId=b.dataset.match;if(b.dataset.invite)payload.inviteId=b.dataset.invite;
-  const r=await mutate(action,payload);if(r&&action==='invite_create'&&r.outcome?.code)await share(r.outcome.code);
+  const r=await mutate(action,payload);if(r&&action==='invite_create'){view='play';friendProfile=null;dismissed=state.match?.id||'';render();}
   if(r&&['queue_join','queue_leave'].includes(action)){view='play';render();}
  }
  function openFriends(){view='friends';friendProfile=null;window.switchTab('duels');render();refresh();}
@@ -228,23 +240,22 @@
   d.querySelector('[data-leave]').onclick=async()=>{const b=d.querySelector('[data-leave]');b.disabled=true;const r=await mutate('match_leave',{matchId:m.id});if(r){d.close();if(next){allowNavigation=true;try{next();}finally{allowNavigation=false;}}}else{d.querySelector('[role=status]').textContent=notice;b.disabled=false;}};
   d.addEventListener('close',()=>{leaveDialog=null;d.remove();opener?.isConnected&&opener.focus({preventScroll:true});},{once:true});d.showModal();d.querySelector('[data-stay]').focus();
  }
- function receiveURL(value){try{const u=new URL(value,location.href),code=new URLSearchParams(u.hash.slice(1)).get('duel');if(UUID.test(code||'')){pendingCode=code;view='play';if(StudyAccount.isReady())window.switchTab('duels');render();return true;}}catch{}return false;}
  const originalSwitch=window.switchTab;
  window.switchTab=function(t){
   if(t!=='duels'&&active()&&!allowNavigation&&state?.match&&['confirming','countdown','active'].includes(state.match.status))return askLeave(()=>window.switchTab(t));
   if(t!=='duels'&&active()&&state?.queue)mutate('queue_leave').catch(()=>{});
   originalSwitch(t);if(t==='duels'){render();refresh();}
  };
- window.StudyDuels=Object.freeze({openFriends,receiveURL,refresh:()=>refresh(),status:()=>({installed:service==='ready',ownerId:owner})});
+ window.StudyDuels=Object.freeze({openFriends,refresh:()=>refresh(),status:()=>({installed:service==='ready',ownerId:owner})});
  window.addEventListener('lessogro:account-ready',()=>{reset();refresh();if(pendingCode)window.switchTab('duels');});
  window.addEventListener('lessogro:cloud-auth',()=>{reset();refresh();});
  window.addEventListener('lessogro:safety-changed',()=>refresh());window.addEventListener('online',()=>refresh());
  window.addEventListener('lessogro:page-changed',e=>{if(['duels','profile'].includes(e.detail?.page))refresh();});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
  setInterval(()=>{if(!active()||busy||performance.now()<pollDue)return;
-  const live=!!(state?.queue||['confirming','countdown','active'].includes(state?.match?.status));
+  const live=!!(state?.queue||state?.room?.status==='waiting'||['confirming','countdown','active'].includes(state?.match?.status));
   pollDue=performance.now()+(live?1200:8000);refresh(live);
  },400);
  setInterval(()=>{if(active())paintTimers();},200);
- reset();receiveURL(window.DersKaydirPendingDuelURL||location.href);delete window.DersKaydirPendingDuelURL;refresh();
+ reset();refresh();
 })();
