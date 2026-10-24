@@ -2,31 +2,42 @@
 
 24 Ekim 2026.
 
-GitHub hedefi: özel `theozzyy/Lessogro` deposunda
-`codex/derskaydir-v85-friends-duels` dalı, `main` tabanı
-`931befe6c78e4d0e6de71f9c3e60752284334def`.
-Kaynaklar inceleme PR'ına aktarılır; main birleştirmesi veya site dağıtımı yapılmaz.
+## GitHub
 
-Supabase hedefi salt okunur doğrulandı: Lessogro (`dodrflkwjekldjipgbqd`),
-eu-west-2, PostgreSQL 17.11. V84 mevcuttur, V85 mevcut değildir.
+Özel depo `theozzyy/Lessogro`, dal `codex/derskaydir-v85-friends-duels`.
+[PR #28](https://github.com/theozzyy/Lessogro/pull/28) açıldı ve bu sohbete eklendi.
+Main birleştirmesi veya frontend/site dağıtımı yapılmadı. İlk aktarımda 18 dosyanın
+yerel Git blob özeti uzak dosyayla aynıydı. Ardından canlı kurulum makbuzu eklendi.
 
-Kullanıcının GitHub/SQL aktarımı isteği üzerine yalnız
-`supabase/migrations/20261024121849_friends_duels_v85.sql` uygulanmak istendi.
-Otomatik onay denetimi önceki canlı migration yasağını gerekçe göstererek işlemi
-reddetti. **V85 uygulanmadı.** Sonraki salt okunur kontrolde RPC ve arkadaş tablosu
-yoktu, V85 Cron işi sayısı sıfırdı. Yürütmeyi başka yoldan deneme yapılmadı.
+## Supabase — uygulandı
 
-Dosyanın SHA-256 değeri:
-`cf242dd1815bccd85c90ce71c666a8ee49923a12358eab3a43d4fdadd2c5de78`.
-Tam SQL repoda ve kaynak paketindedir. Etkilerin ayrıntısı
-`DUELLO-V85-TESLIM.md` içindedir: 12 yeni özel tablo, yeni RPC/yardımcılar,
-engelleme tetikleyicisi, 583 mevcut ders/2.613 mevcut soruluk düello kataloğu
-ve dakikalık bakım Cron işi. Mevcut kullanıcı kayıtları sıfırlanmaz; yetkili
-maç işlemleri belirtilen kurallarla Sikke kesintisi/iadesi ve XP yazabilir.
+Lessogro (`dodrflkwjekldjipgbqd`), eu-west-2, PostgreSQL 17.11.
+Tam dosya/proje için ayrı açık kullanıcı onayı alındı ve yalnız V85 uygulandı:
 
-Canlı kurulum için bu tam dosya ve hedef proje adıyla ayrı açık onay gerekir.
-Onay olmadan tekrar yürütülmeyecek; eski migration'lar topluca çalıştırılmayacak.
-SQL kurulmadan yeni Arkadaşlar/Düello özellikleri canlı kullanıma hazır sayılmaz.
+- Kaynak dosya: `supabase/migrations/20261024121849_friends_duels_v85.sql`.
+- SHA-256: `cf242dd1815bccd85c90ce71c666a8ee49923a12358eab3a43d4fdadd2c5de78`.
+- Canlı migration: `20261024135546_friends_duels_v85`.
+- 12 özel tablo, gerçek RPC/yardımcıları, engelleme tetikleyicisi,
+  583 mevcut ders/2.613 mevcut soruluk katalog kuruldu.
+- `derskaydir-duels-v85` Cron'u dakikada bir çalışır; canlı başarı kayıtları okundu.
+- Mevcut 45 fonksiyon ve bakiye/test/XP/lig kayıtları kurulum karşılaştırmasında
+  değişmedi. Yeni tablolar RLS açık, doğrudan anonim/kullanıcı SELECT izni kapalı.
+- Anonim ve geçerli oturumsuz RPC çağrıları salt okunur kontrolde reddedildi.
 
-Yerel SQL/doğrulama kanıtları `verification-v85/` içindedir. Gerçek iki hesap,
-fiziksel cihaz, çok bağlantılı yük/ağ ve mobil görsel kontrolü henüz tamamlanmadı.
+Makbuz: `verification-v85/live-database.json`. Eski migration'lar yeniden
+çalıştırılmadı; hesap, geçmiş, bakiye veya ilerleme sıfırlanmadı.
+
+İlk kurulum isteği otomatik onay denetimince önceki canlı değişiklik sınırı
+gerekçesiyle reddedilmişti. Ardından kullanıcı bu tam dosya/projeyi açıkça
+onayladı; ikinci denemede migration başarıyla kuruldu.
+
+## Kalan doğrulama
+
+Canlı sentetik Auth/oturum/maç yazma testi, migration onayının bu ilave test
+yazımlarını açıkça kapsamadığı gerekçesiyle otomatik denetim tarafından reddedildi.
+Test yürütülmedi; test hesabı oluşturulmadı. Salt okunur kontroller tamamlandı.
+İki gerçek oyunculu uçtan uca maç, fiziksel cihaz, çok bağlantılı yük/ağ ve mobil
+görsel kontrolü henüz tamamlanmadı. Yerel RPC/regresyon kanıtları ayrı tutulur.
+
+Yeni arayüzün canlı olması için PR'ın ayrıca birleştirilmesi ve frontend'in
+dağıtılması gerekir; bu işlemler yapılmış gibi raporlanmaz.

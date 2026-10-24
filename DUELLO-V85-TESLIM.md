@@ -1,8 +1,10 @@
 # DersKaydır V85 — Arkadaşlar ve 1v1 Düello
 
-24 Ekim 2026. Bu teslim yerel kaynak kodu ve yalıtılmış veritabanı doğrulamasıdır.
-**V85 canlı Supabase'e uygulanmadı, uygulama dağıtılmadı. Mevcut canlı uygulamada
-bu özelliklerin kullanıma açıldığı iddia edilmez.**
+24 Ekim 2026. **V85 SQL'i tam dosya ve proje için ayrı açık kullanıcı onayıyla
+Lessogro (`dodrflkwjekldjipgbqd`) projesine uygulandı.** Canlı migration sürümü
+`20261024135546_friends_duels_v85`; kanıt `verification-v85/live-database.json`.
+Kaynaklar GitHub PR #28'dedir. Main birleştirmesi ve frontend/site dağıtımı
+yapılmadı; yeni arayüzün canlıda kullanıma açıldığı iddia edilmez.
 
 ## Uygulanan yerel değişiklikler
 
@@ -69,7 +71,7 @@ doğrulayıcısıyla her seçenek kümesinde tam bir doğru cevap arar. Bu kontr
 soru havuzunun bağımsız kapsamlı telif veya pedagojik denetimi yerine geçmez.
 Önceki kaynak/lisans incelemelerindeki çözülmemiş durumlar kapanmış sayılmaz.
 
-## Hazırlanan SQL ve etkisi — uygulanmadı
+## Uygulanan SQL ve etkisi
 
 Tam dosya: `supabase/migrations/20261024121849_friends_duels_v85.sql`.
 Kaynak şablon: `tools/duels-v85.sql`; katalog üreticisi:
@@ -97,8 +99,12 @@ saklanır. Toplam XP defteri korunur. Kullanıcı silmede yeni yabancı anahtarl
 oyuncu için gerekli iade korunur. Yeni veri kategorileri/süreler gizlilik
 belgelerine canlıya geçişten önce yansıtılmalıdır; hukuki uygunluk garantisi yoktur.
 
-Üretim kimlik doğrulama şeması ve kanonik cevap metadata'sı yalnız salt okunur
-incelendi. Bu görevde canlı SQL yazımı, Cron kurulumu ve dağıtım sayısı **0**.
+Üretim kimlik doğrulama şeması ve kanonik cevap metadata'sı salt okunur incelendi.
+Sonraki ayrı açık kullanıcı onayıyla yalnız V85 migration uygulandı; önceki
+migration'lar yeniden çalıştırılmadı. Cron kuruldu ve canlı çalışmaları başarılı.
+Kurulum öncesi/sonrası karşılaştırmada mevcut bakiye, test geçmişi, XP, lig ve
+test ödül kayıtları aynıydı; mevcut 45 fonksiyon gövdesi değişmedi. Kullanıcı
+hesapları üzerinde maç testi yapılmadı. Frontend dağıtımı sayısı **0**.
 
 ## Doğrulama kanıtları ve sınırları
 
@@ -111,7 +117,14 @@ incelendi. Bu görevde canlı SQL yazımı, Cron kurulumu ve dağıtım sayısı
   günlük/haftalık görevler ve mevcut lig ödül tekilleştirmesi korundu.
 - Bu SQL kontrolleri tek yerel bağlantıda, sentetik Auth/Cron ile çalıştı.
   Canlı ICU karşılaştırması, gerçek eşzamanlı bağlantı ve Cron çalışması kanıtı
-  değildir. Cron bakım fonksiyonu yerelde doğrudan çağrıldı.
+  değildir. Cron bakım fonksiyonu yerelde doğrudan çağrıldı. Ayrı canlı kurulum
+  kontrolünde gerçek Cron başarı kayıtları ve 12 tablonun RLS/kapalı doğrudan
+  erişimi doğrulandı; anonim ve geçerli oturumsuz RPC çağrıları reddedildi.
+- `verification-v85/live-database.json`: gerçek proje/sürüm, katalog sayıları,
+  RPC yetkileri, Cron başarıları, mevcut veri ve fonksiyon eşitliği. Sentetik
+  Auth/oturum/maç yazma testi otomatik onay denetimince migration onayı kapsamı
+  dışında görülerek reddedildi; çalıştırılmadı ve test hesabı oluşturulmadı.
+  Canlı iki oyunculu maç doğrulanmış değildir.
 - `verification-v85/static-build.json`: nav/yol bağlantıları, aynı kalan çekirdek
   dosyalar ve yerel paket doğrulaması. `node tools/prepare-native.cjs` başarılı;
   gerçek uygulama ve Supabase SDK'sı paketlendi. Yeni bağımlılık/reklam eklenmedi.
@@ -124,14 +137,14 @@ incelendi. Bu görevde canlı SQL yazımı, Cron kurulumu ve dağıtım sayısı
 
 ## Canlıya geçmeden önce bekleyen adımlar
 
-1. Tam V85 SQL ve etkileri için ayrı açık kullanıcı onayı. Bu teslim onay istemez
-   ve canlıya uygulama yetkisi varsaymaz.
+1. V85 SQL kurulumu tamamlandı; aynı dosyayı yeniden uygulamayın. Sonraki canlı
+   değişiklikler için yeniden kapsamı açık kullanıcı onayı gerekir.
 2. Yalıtılmış Supabase/Postgres ortamında gerçek iki bağlantı, oturum, zamanlama,
    ödeme yarışları, Cron ve hesap silme ilişkilerinin kontrolü; yük testi.
 3. İki test hesabı ve gerçek Android/dar telefonlarda arkadaşlık, davet, 5 soruluk
    maç, yeniden bağlanma, iade ve ödül tekrarına karşı uçtan uca kontrol.
 4. Gizlilik/saklama metinleri ve yeni kullanıcı etkileşiminin moderasyon süreci.
-5. Onaylanan backend ile frontend'in ayrıca kontrollü dağıtımı. Android HTTPS
+5. Kurulan backend ile frontend'in ayrıca kontrollü dağıtımı. Android HTTPS
    uygulama bağlantısı yönlendirmesi doğrulanmadı; kod yapıştırma yolu mevcuttur.
 
 ## Başlıca değişen dosyalar

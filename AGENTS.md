@@ -14,9 +14,11 @@
   soru metinlerini/seçeneklerini ve açık seviye etiketlerini kataloglar. Üretici
   salt okunur kanonik cevap metadata dosyası ister, SQL/ağ çağrısı yapmaz.
   Yeni soru, şema veya eğitim görseli üretmez; eksik seviye tahmin edilmez.
-- V85 migration YEREL TASLAKTIR; canlıya uygulanmadı ve dağıtım yapılmadı.
-  Ayrı açık onay gelmeden uygulamayın. V81–V84/eski kurulumları topluca çalıştırmayın.
-  Canlıya geçiş etkisi `DUELLO-V85-TESLIM.md` içindedir.
+- V85 migration tam dosya/proje için ayrı açık kullanıcı onayıyla Lessogro'ya
+  uygulandı: canlı sürüm `20261024135546_friends_duels_v85`. Makbuz
+  `verification-v85/live-database.json` içindedir. Tekrar uygulamayın;
+  V81–V84/eski kurulumları topluca çalıştırmayın. Yeni canlı değişiklik ayrı onay
+  gerektirir. Frontend PR #28'dedir; main birleştirmesi/site dağıtımı yapılmadı.
 - Arkadaşlık ve maç yetkisi sabit auth UID + mevcut gerçek auth session ile
   sunucuda doğrulanır. Doğru cevap, zaman, puan veya ödül istemciden kabul edilmez.
   Public RPC invoker, özel giriş definer'dır; yeni tablolar RLS açık ve doğrudan
@@ -38,6 +40,9 @@
   ve anonimleşen maç üyeleri kalan oyuncunun iadesine izin verir.
 - Bilgisayar Kullanımı Windows URL güvenlik denetiminde durdu; mobil görsel
   kontrol yapılmış gibi raporlamayın. Yerel RPC/derleme kanıtları ayrı tutulur.
+- Canlı sentetik Auth/oturum yazma testi otomatik onay denetimince reddedildi,
+  yürütülmedi. Salt okunur RPC yetki kontrolleri, Cron başarı kayıtları ve mevcut
+  veri/fonksiyon eşitliği doğrulandı; iki gerçek oyunculu maç testi sayılmaz.
 
 ## V84 test sunucusu sözleşmesi onarımı
 

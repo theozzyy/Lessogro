@@ -1,0 +1,261 @@
+{
+  "version": 85,
+  "project": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "region": "eu-west-2",
+  "sourceSql": "20261024121849_friends_duels_v85.sql",
+  "sourceSqlSha256": "cf242dd1815bccd85c90ce71c666a8ee49923a12358eab3a43d4fdadd2c5de78",
+  "migrationApplied": true,
+  "liveMigrationVersion": "20261024135546",
+  "migrationName": "friends_duels_v85",
+  "userExplicitlyApprovedExactFileAndProject": true,
+  "frontendDeployed": false,
+  "mainMerged": false,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/28",
+  "oldFunctionBodiesPreserved": true,
+  "oldFunctionCount": 45,
+  "protectedDataPreserved": true,
+  "protectedBefore": {
+    "auth_users": {
+      "count": 9
+    },
+    "account_state": {
+      "hash": "eddf175191b0d735bd4ce3d375ed19a1",
+      "count": 7
+    },
+    "xp_events_v82": {
+      "hash": "0b3711e4c330febcf0210131216380c5",
+      "count": 10
+    },
+    "account_history": {
+      "hash": "20adb8bc727b151fa9936839d715bf90",
+      "count": 111
+    },
+    "league_scores_v46": {
+      "hash": "19922c03f681149a6cab293eee820605",
+      "count": 23
+    },
+    "account_test_rewards": {
+      "hash": "a30efa638037cfa26d8be8750e331f51",
+      "count": 65
+    },
+    "account_applied_tests": {
+      "hash": "0a0a18577f6c8dd6d0e37ee0f4c1caff",
+      "count": 65
+    }
+  },
+  "protectedAfter": {
+    "auth_users": {
+      "count": 9
+    },
+    "account_state": {
+      "hash": "eddf175191b0d735bd4ce3d375ed19a1",
+      "count": 7
+    },
+    "xp_events_v82": {
+      "hash": "0b3711e4c330febcf0210131216380c5",
+      "count": 10
+    },
+    "account_history": {
+      "hash": "20adb8bc727b151fa9936839d715bf90",
+      "count": 111
+    },
+    "league_scores_v46": {
+      "hash": "19922c03f681149a6cab293eee820605",
+      "count": 23
+    },
+    "account_test_rewards": {
+      "hash": "a30efa638037cfa26d8be8750e331f51",
+      "count": 65
+    },
+    "account_applied_tests": {
+      "hash": "0a0a18577f6c8dd6d0e37ee0f4c1caff",
+      "count": 65
+    }
+  },
+  "liveSchema": {
+    "rpc": "lessogro_duels_v85(text,uuid,jsonb)",
+    "cron": [
+      {
+        "jobid": 13,
+        "active": true,
+        "command": "select lessogro_private.duel_sweep_v85()",
+        "schedule": "* * * * *"
+      }
+    ],
+    "queue": 0,
+    "tables": [
+      {
+        "rls": true,
+        "name": "duel_answers_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_invites_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_lessons_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_limits_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_matches_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_members_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_questions_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_queue_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_requests_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_wallet_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "duel_xp_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      },
+      {
+        "rls": true,
+        "name": "friendships_v85",
+        "anonymousSelect": false,
+        "authenticatedSelect": false
+      }
+    ],
+    "friends": 0,
+    "lessons": 583,
+    "matches": 0,
+    "rpcAnon": false,
+    "xpEvents": 0,
+    "questions": 2613,
+    "rpcInvoker": true,
+    "blockTrigger": 1,
+    "walletEvents": 0,
+    "rpcAuthenticated": true
+  },
+  "readOnlyRPCChecks": [
+    {
+      "anonymous_denied": true,
+      "missing_session_denied": true,
+      "read_only_verification": true
+    }
+  ],
+  "cronRuns": [
+    {
+      "jobid": 13,
+      "jobname": "derskaydir-duels-v85",
+      "active": true,
+      "status": "succeeded",
+      "return_message": "1 row",
+      "start_time": "2026-10-24 14:06:00.044809+00",
+      "end_time": "2026-10-24 14:06:00.054177+00"
+    },
+    {
+      "jobid": 13,
+      "jobname": "derskaydir-duels-v85",
+      "active": true,
+      "status": "succeeded",
+      "return_message": "1 row",
+      "start_time": "2026-10-24 14:05:00.026769+00",
+      "end_time": "2026-10-24 14:05:00.043763+00"
+    },
+    {
+      "jobid": 13,
+      "jobname": "derskaydir-duels-v85",
+      "active": true,
+      "status": "succeeded",
+      "return_message": "1 row",
+      "start_time": "2026-10-24 14:04:00.076178+00",
+      "end_time": "2026-10-24 14:04:00.084768+00"
+    }
+  ],
+  "securityBefore": [
+    {
+      "name": "rls_enabled_no_policy",
+      "level": "INFO",
+      "count": 33
+    },
+    {
+      "name": "anon_security_definer_function_executable",
+      "level": "WARN",
+      "count": 1
+    },
+    {
+      "name": "authenticated_security_definer_function_executable",
+      "level": "WARN",
+      "count": 22
+    },
+    {
+      "name": "auth_leaked_password_protection",
+      "level": "WARN",
+      "count": 1
+    }
+  ],
+  "securityAfter": [
+    {
+      "name": "rls_enabled_no_policy",
+      "level": "INFO",
+      "count": 45
+    },
+    {
+      "name": "anon_security_definer_function_executable",
+      "level": "WARN",
+      "count": 1
+    },
+    {
+      "name": "authenticated_security_definer_function_executable",
+      "level": "WARN",
+      "count": 22
+    },
+    {
+      "name": "auth_leaked_password_protection",
+      "level": "WARN",
+      "count": 1
+    }
+  ],
+  "newExposedDefinerWarnings": 0,
+  "privateTablesHaveNoDirectPoliciesByDesign": true,
+  "liveSyntheticAccountTest": {
+    "executed": false,
+    "blockedByAutomaticApprovalReview": true,
+    "reason": "Migration-only approval did not explicitly authorize live synthetic Auth/session/leaderboard fixture writes even with rollback",
+    "persistentTestUsers": 0
+  },
+  "physicalDeviceOrTwoPlayerUITested": false
+}

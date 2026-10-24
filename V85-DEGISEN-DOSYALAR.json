@@ -1,6 +1,7 @@
 {
   "version": 85,
-  "productionMigrationApplied": false,
+  "productionMigrationApplied": true,
+  "liveMigrationVersion": "20261024135546",
   "deployed": false,
   "baseline": "DersKaydir-tests-fix-v84",
   "excludedGenerated": [
@@ -20,14 +21,14 @@
     {
       "path": "AGENTS.md",
       "status": "modified",
-      "sha256": "e6b53c16dc35ed8807479cf338383efa270bf6904f6ca70f174441a1a690c82b",
-      "bytes": 16169
+      "sha256": "51cca834ca4343f46b8cb74fab758e5dab408293767b159a92d2cb3336c9d7ba",
+      "bytes": 16593
     },
     {
       "path": "DUELLO-V85-TESLIM.md",
       "status": "added",
-      "sha256": "88a8ae03610afe5d74917dd20a80e62c7d7d361103d2bf7021230eeabbb3c6db",
-      "bytes": 10147
+      "sha256": "1d46ad4f44f955b1932d3adac7e66c16e3f1602ed7af2e0e1b700d1f3f89c82d",
+      "bytes": 11269
     },
     {
       "path": "DUELS-V85-CATALOG.json",
@@ -38,8 +39,8 @@
     {
       "path": "V85-AKTARIM-DURUMU.md",
       "status": "added",
-      "sha256": "50f54da7cfb58973ff4e261ac31cdc6ae6487789f4becf1f673e5ce39446eafb",
-      "bytes": 1779
+      "sha256": "11feefec6c9228dc3dc9c72c6ecb58443c1dd19f363a6049d79e34a3e2c0c8f3",
+      "bytes": 2288
     },
     {
       "path": "app.js",
@@ -106,6 +107,12 @@
       "status": "added",
       "sha256": "266b4a1a5b4d4cd0b111c17b84d30a26cccf0bb0d5285d089ea1513f7245d3ca",
       "bytes": 2225
+    },
+    {
+      "path": "verification-v85/live-database.json",
+      "status": "added",
+      "sha256": "d216c3f445b20e73754504245094a79168b5b6c970c75f831e77eba0ad181815",
+      "bytes": 6501
     },
     {
       "path": "verification-v85/local-database.json",
