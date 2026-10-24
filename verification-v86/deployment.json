@@ -4,7 +4,7 @@
   "sourceSql": "20261024144316_duel_invite_codes_v86.sql",
   "sourceSqlSha256": "25a47a40138fe6e7c37c92728cf7d5b8fbc6ba8eb86a68571775b674ea6471e4",
   "migrationApplied": false,
-  "writeAttempts": 2,
+  "writeAttempts": 3,
   "error": "Invalid or expired requestState",
   "errorCode": "INVALID_ARGUMENT",
   "postAttemptReadOnlyChecks": {
@@ -17,5 +17,9 @@
   "githubBranch": "codex/derskaydir-v86-invite-codes",
   "frontendDeployed": false,
   "mainMerged": false,
-  "liveBusinessDataTested": false
+  "liveBusinessDataTested": false,
+  "explicitExactFileApprovalReceived": true,
+  "cliAuthenticated": false,
+  "cliError": "AccessTokenRequiredError",
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/29"
 }

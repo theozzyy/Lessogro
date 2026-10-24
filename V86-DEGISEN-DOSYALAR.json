@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "sha256": "4f88d8530aae4de6053e2e34826511567da2b9004ece84db0ee9251d9c49785c",
-      "bytes": 18958,
+      "sha256": "79ceb4660632a18f2cfdb947963948a3385205df7d4a7abb7fd6913052e7ece2",
+      "bytes": 18960,
       "status": "modified"
     },
     {
@@ -97,14 +97,14 @@
     },
     {
       "path": "V86-AKTARIM-DURUMU.md",
-      "sha256": "c2239963ce7e9d0c9e829a67be8e33fae40f6be76cc7202e24b2a344d369e4e1",
-      "bytes": 2022,
+      "sha256": "a5ff4f90e55c17d3795dd2df166b5cd29703f3d5424c5a3f49d342194497a66f",
+      "bytes": 2294,
       "status": "added"
     },
     {
       "path": "verification-v86/deployment.json",
-      "sha256": "af46488a691b0b978b798ccdf69083604c46d2e8fa831aa49fc7567121471c1d",
-      "bytes": 648,
+      "sha256": "0b77b87113c3fa0925a979c4abb8a0cca9ebfe97279faa155ef66fe322f55d26",
+      "bytes": 826,
       "status": "added"
     }
   ]

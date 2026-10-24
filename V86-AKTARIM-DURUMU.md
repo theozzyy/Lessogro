@@ -12,7 +12,7 @@ Kullanıcının GitHub/Supabase aktarımı isteğiyle yalnız
 `20261024144316_duel_invite_codes_v86.sql` uygulanmak istendi.
 SHA-256: `25a47a40138fe6e7c37c92728cf7d5b8fbc6ba8eb86a68571775b674ea6471e4`.
 
-İki yazma çağrısı da SQL sonucu yerine
+Tam dosya/proje için yenilenen açık onay sonrasında da dahil üç yazma çağrısı SQL sonucu yerine
 `McpServerError: Invalid or expired requestState` / `INVALID_ARGUMENT` hatası
 döndürdü. Bu hata SQL doğrulama hatası veya açık bir güvenlik reddi olarak
 yorumlanmadı. Aynı işlemi belirsiz biçimde tekrar etmek yerine gerçek şema okundu:
@@ -37,3 +37,5 @@ sıfırlama yoktur. Tam SQL repoda; ayrıntılar `DUELLO-KOD-V86.md` içindedir.
 Yerel SQL, 10 Sikke kesinti/iade, ses tekilleştirme ve paketleme kontrolleri geçti.
 Mobil tarayıcı/işitsel fiziksel cihaz kontrolleri tamamlanmadı. SQL aracı bağlantı
 durumu düzeltilmeden başarılı kurulum iddia edilmeyecek.
+
+Ek kontrol: mevcut Supabase CLI oturumu yok (`AccessTokenRequiredError`). Kullanıcıdan anahtar/parola istenmedi; bağlantının yeniden yetkilendirilmesi gerekiyor. GitHub aktarımı PR #29 ile tamamlandı.

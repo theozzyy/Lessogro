@@ -8,7 +8,7 @@
   üretmeyin. Arkadaş sayısı, rastgele maç, puan ve ödül yollarını değiştirmeyin.
 - `20261024144316_duel_invite_codes_v86.sql` YEREL TASLAKTIR; canlıya uygulanmadı.
   V85'in canlı kurulmuş olması V86'nın da kurulduğu anlamına gelmez. Kullanıcının
-  sonraki GitHub/Supabase aktarımı isteğiyle iki uygulama çağrısı yapıldı; ikisi
+  sonraki GitHub/Supabase aktarımı isteğiyle üç uygulama çağrısı yapıldı; tümü
   de `Invalid or expired requestState` hatası verdi. V86 nesneleri sonrasında
   yoktu. Güncel makbuz `V86-AKTARIM-DURUMU.md` içindedir. Eski SQL'leri topluca
   çalıştırmayın; yeni canlı SQL kapsamını ayrı onay olmadan genişletmeyin.
