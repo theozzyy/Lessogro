@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'derskaydir-v89-lilac-ui';
+const CACHE = 'derskaydir-v90-brand-ui';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -173,7 +173,7 @@ const READING_PAGES = Object.freeze({
 });
 // PUBLIC_READING_ROUTES_END
 const SHELL = ['./', 'index.html', 'style.css','design-system.css','brand.css','brand.js', 'responsive.css', 'viewport.js', 'storage.js', 'fallback-scenes.js', 'fallback-visuals.js', 'media.css', 'media-catalog.js', 'media-sources.js', 'media-engine.js', 'photos.js', 'facts.js', 'config.js', 'leaderboard-reader.js', 'supabase.js', 'backend-league.js', 'extra-facts-science.js', 'extra-facts-social.js', 'extra-facts-humanities.js', 'content-engine.js', 'audio-dna.js', 'app.js', 'cloze.js', 'cloze.css', 'league.js', 'league.css', 'icons.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
-SHELL.push('study-ui.js','study-ui.css','assets/ui-v89/friends.svg','assets/ui-v89/orbit.svg','assets/ui-v89/calendar.svg','assets/ui-v89/trail.svg','assets/ui-v89/learning-owl.svg','ui-art-provenance-v89.json','auth-mail.js', 'password-reset.js', 'password-reset.css');
+SHELL.push('study-ui.js','study-ui.css','ui-art-provenance-v89.json','auth-mail.js', 'password-reset.js', 'password-reset.css');
 SHELL.push('image-loader.js', 'preferences.js', 'preferences.css');
 SHELL.push('extra-facts-english.js');
 SHELL.push('learning-path.js', 'learning-path.css');

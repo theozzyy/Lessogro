@@ -1,9 +1,8 @@
-/* V89: presentation only. No Auth, RPC, balance, reward or progress writes. */
+/* V90: presentation only. No Auth, RPC, balance, reward or progress writes. */
 (() => {
     'use strict';
     const shapes={
         book:'<path d="M3 5q5-2 9 1 4-3 9-1v15q-5-2-9 0-4-2-9 0Z"/><path d="M12 6v14M6 9h3m6 0h3M6 12h3m6 0h3"/>',
-        ink:'<path d="M20 3C12 2 5 7 5 15l4 3C17 17 21 10 20 3Z"/><path d="m3 22 13-14M8 17v-5m3 2h5"/>',
         random:'<path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2 0 4-3 6-6s4-6 6-6h3m-4-4 4 4-4 4"/>',
         calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 6 3 3 5-6"/>',
         chevron:'<path d="m9 5 7 7-7 7"/>',
@@ -15,13 +14,11 @@
         return '<svg class="study-icon" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+shapes[name]+'</svg>';
     }
     const brand=()=>'<span role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span>';
-    const art=name=>['friends','orbit','calendar','trail','learning-owl'].includes(name)?'<img class="study-art study-art-'+name+'" src="assets/ui-v89/'+name+'.svg" alt="" aria-hidden="true" decoding="async" width="160" height="130">':'';
+    const art=()=>''; // V89 decorative art is no longer rendered.
     const resources=where=>window.StudyResources?.markup(where+'-resource-pill')||'';
     function paint(root) {
         window.StudyResources?.paint(root);
-        root?.querySelectorAll('.cz-resource-pill .cz-inkwell').forEach(well=>{
-            if(!well.querySelector('svg')){well.innerHTML=icon('ink',18);well.dataset.studyInk='1';}
-        });
+
     }
     function mountProfileHeader() {
         const header=document.querySelector('#profile-page .profile-masthead');
@@ -37,13 +34,12 @@
         const learning=document.getElementById('cloze-page'),quiz=document.getElementById('cz-quizview');
         const path=!!quiz&&!quiz.hidden&&quiz.dataset.testView==='path';
         learning?.classList.toggle('study-themed',path);
-        if(!path)learning?.querySelectorAll('[data-study-ink]').forEach(well=>{well.replaceChildren();delete well.dataset.studyInk;});
         mountProfileHeader();
         document.querySelectorAll('.study-themed').forEach(paint);
         // The theme preference and all stored values remain owned by StudyPreferences.
         const themed=document.querySelector('.page.active.study-themed,.page.active#cloze-page');
         document.querySelector('meta[name="theme-color"]')?.setAttribute('content',themed
-            ? document.documentElement.dataset.theme==='light'?'#F7F7F2':'#171625'
+            ? document.documentElement.dataset.theme==='light'?'#f5f7fb':'#08101a'
             : document.documentElement.dataset.theme==='light'?'#ffffff':'#000000');
     }
     let pending=false;

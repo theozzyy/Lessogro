@@ -1,0 +1,53 @@
+{
+  "version": 90,
+  "newMediaCreated": 0,
+  "externalMediaDownloaded": 0,
+  "assets": [
+    {
+      "file": "inkwell-pair.png",
+      "sha256": "00502ccc3058a0469863631bd1d2f8f45d5ac80873d6548fe22a2a0455fcb78f",
+      "bytes": 1051643,
+      "recoveredFrom": "Existing V88 source; files unchanged",
+      "sourceNote": "V34 ink.css describes the supplied 1774x887 two-sprite PNG. Original full hokka/quill and empty sprite are restored through CSS.",
+      "newThirdPartyLicenseClaim": false
+    },
+    {
+      "file": "icons.js",
+      "sha256": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29",
+      "bytes": 5722,
+      "recoveredFrom": "Existing V88 source; files unchanged",
+      "sourceNote": "Existing project line-icon definitions; used by navigation and duel option headers.",
+      "newThirdPartyLicenseClaim": false
+    },
+    {
+      "file": "brand.css",
+      "sha256": "93aca2e002cc07560ce47ee5c93faf5bbb2f2dfe6082c33b512aa41868efc740",
+      "bytes": 465,
+      "recoveredFrom": "Existing V88 source; files unchanged",
+      "sourceNote": "Existing white/gold wordmark definitions.",
+      "newThirdPartyLicenseClaim": false
+    },
+    {
+      "file": "mascot-owl.png",
+      "sha256": "65d91afda7eb6d7f7cf46e944414b8e319c14ecb736c64bbd154e31362505aac",
+      "bytes": 2052748,
+      "recoveredFrom": "Existing V88 source; files unchanged",
+      "sourceNote": "V32 guide records user-provided PNG; owner now says rights uncertain. Original bytes retained but restoration deferred.",
+      "newThirdPartyLicenseClaim": false
+    }
+  ],
+  "owl": {
+    "ownerAnswer": "Hayır / emin değilim; maskot adımını beklet",
+    "originalRestored": false,
+    "newMascotCreated": false,
+    "learningPathV89OwlVisible": false,
+    "otherScreenReferencesChanged": false,
+    "needs": "Verified usage rights or an approved mascot asset"
+  },
+  "historicalV89Art": {
+    "deleted": false,
+    "usedOnRequestedFourScreens": false
+  },
+  "paletteSource": "Existing V88 design-system.css and brand.css; no mockup purple palette used",
+  "legalGuarantee": false
+}

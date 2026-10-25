@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": 76,
+  "modified": [
+    "AGENTS.md",
+    "BRAND-CONTRACT.md",
+    "duels.js",
+    "quests.js",
+    "study-ui.css",
+    "study-ui.js",
+    "sw.js"
+  ],
+  "preservedInheritedFiles": 4834,
+  "removed": [],
+  "liveRequests": 0,
+  "liveWrites": 0,
+  "historicalV89SVGsRetained": 5,
+  "newSVGs": 0,
+  "originalOwlRights": "Owner uncertain; restoration explicitly deferred",
+  "originalInkAsset": "inkwell-pair.png",
+  "scope": "Byte/region comparisons and actual shared UI API in a Node VM; browser geometry is separate"
+}

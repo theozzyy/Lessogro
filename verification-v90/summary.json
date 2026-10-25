@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "version": 90,
+  "layoutScenarios": 96,
+  "behaviorAssertions": 112,
+  "contractChecks": 76,
+  "unchangedInheritedFiles": 4834,
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "widths": [
+    320,
+    360,
+    390,
+    430
+  ],
+  "rootTextScales": [
+    1,
+    1.3,
+    2
+  ],
+  "accountSource": "Actual source components with isolated synthetic account/service adapter; no live requests",
+  "originalColorsVerified": true,
+  "originalBrandColorsVerified": true,
+  "originalInkSpriteVerified": true,
+  "lastActionReachable": true,
+  "newIllustrationsVisibleOnRequestedScreens": false,
+  "owlRestoration": "Explicitly deferred by owner due to uncertain usage rights",
+  "physicalDeviceTest": false,
+  "liveRequests": 0,
+  "liveWrites": 0,
+  "githubUploaded": false,
+  "deployed": false
+}

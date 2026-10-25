@@ -1,13 +1,12 @@
 # Uygulama markası: DersKaydır
 
-## V89 ekran teması kararı
+## V90 — önceki marka görünümü geri yüklendi
 
-Düello, Görevler, Öğren ders yolu ve Profil'de kullanıcının yeni mockup kararı
-geçerlidir: `Ders` tema metin rengi, `Kaydır` açık temada `#7156E8`, koyuda
-`#A48BFF` olur. Eski altın yazı kuralı bu dört ekran için değiştirilmiştir.
-Ortak alt menü aynı paleti kullanır. Ana sayfa kartları, test çözme ve lig
-sunumu yeniden tasarlanmaz. Teknik/harici adlar ve veriler aynı kalır.
-`UI-SURFACES-CONTRACT-V89.md` ve study-ui.css ortak kaynaktır.
+V89'un dört ekrandaki mor/lavanta kararı kullanıcının yeni talimatıyla
+geçersizdir. Eski lacivert yüzeyler ve altın sarısı `#fbbf24` kullanılır;
+logo her temada Ders beyaz / Kaydır altındır. Açık temada beyaz logo kısmı
+eski lacivert küçük zeminle okunur kalır. `UI-RESTORATION-V90.md` geçerlidir.
+Veri, kimlik ve iş kuralları bu görsel karar için değiştirilmez.
 
 Kullanıcıya görünen güncel ad **DersKaydır**. Sözcük işaretinde **Ders** beyaz,
 **Kaydır** mevcut altın sarısı `#fbbf24`; mevcut yazı tipi ve kalınlık korunur.

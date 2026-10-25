@@ -1,0 +1,106 @@
+{
+  "version": 90,
+  "base": "DersKaydir-lilac-ui-v89/dersreels",
+  "baseGitCommit": "bc3a44d26c5af296f3bc69877838eddbaddc9aa3",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 26233,
+      "sha256": "4dbad07a44b80e2d7fbe128e266f72a7666f168ab4b1349ecf9db7ea183c5684"
+    },
+    {
+      "path": "BRAND-CONTRACT.md",
+      "bytes": 1843,
+      "sha256": "ed2e8e592c87745f85ef9e4c7ef2ec828b8764cd4c163d8a00d33c3ad4e7d1ba"
+    },
+    {
+      "path": "UI-RESTORATION-V90.md",
+      "bytes": 2637,
+      "sha256": "a8dbe077c378e0bdd5a5d4881bdd6ba9a0f513669822bc0cfbfd3d5698c6eb8f"
+    },
+    {
+      "path": "V90-AKTARIM-DURUMU.md",
+      "bytes": 1688,
+      "sha256": "d5779e9fc7f3477658a05baa9f255e54329bb1fde083c86752d0d842bd3ce3ff"
+    },
+    {
+      "path": "V90-ARAYUZ-RAPORU.md",
+      "bytes": 4820,
+      "sha256": "b66d04876fb3e12cd3d6b54e3c72d8015639ac7f4cb53b9cde100d1c801b96d0"
+    },
+    {
+      "path": "duels.js",
+      "bytes": 39039,
+      "sha256": "fd1cfa902db78645515db229af3f9f31bc607a9e74dad52e82327febde87c4a3"
+    },
+    {
+      "path": "quests.js",
+      "bytes": 16664,
+      "sha256": "711a86e15ce646441a4904573f4409ce8c43415db1a1024be5aa42d68ad18c68"
+    },
+    {
+      "path": "study-ui.css",
+      "bytes": 35361,
+      "sha256": "a239a4ad9d9bddffebd740cf6491d4197200973d69aeca09410b740167eaf1b3"
+    },
+    {
+      "path": "study-ui.js",
+      "bytes": 3856,
+      "sha256": "0de2b0569f5252d45f92b4861177f96d2a06c2301c58a3606ce59ac1da2362d9"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 34870,
+      "sha256": "495188c273684fa26ecb411d78c2cf2859e5eb736d052b45b7a1325555d2d5bf"
+    },
+    {
+      "path": "tools/check-ui-contract-v90.cjs",
+      "bytes": 8415,
+      "sha256": "60b50552930e3415148bbcbd4bc812b8df310768249af51b1c27738f038bfbbe"
+    },
+    {
+      "path": "ui-art-provenance-v90.json",
+      "bytes": 2139,
+      "sha256": "8bdf0dbf33022a41b963a62807283566f9668ddd3826fbffa482837a3b78c3b2"
+    },
+    {
+      "path": "verification-v90/build.json",
+      "bytes": 444,
+      "sha256": "46a2965a09aa8f770737da91796eee367dd50273e15a05a3f727d9b326bb9941"
+    },
+    {
+      "path": "verification-v90/contracts.json",
+      "bytes": 549,
+      "sha256": "16d1721727626c2f27b8c233db223edbe9e15d00f2e2c02281308f457d95fb74"
+    },
+    {
+      "path": "verification-v90/github-transfer.json",
+      "bytes": 994,
+      "sha256": "b3aeb6d763d13dba2565f5dff28b491908fb0a41d0b62d693db8daa39d0fc7b3"
+    },
+    {
+      "path": "verification-v90/layout.json",
+      "bytes": 87635,
+      "sha256": "cf0b0717ea03feb656bde1a5ebe49093cc08c93183e3057ddab6971a5dd715d3"
+    },
+    {
+      "path": "verification-v90/summary.json",
+      "bytes": 841,
+      "sha256": "256f968317da36abdce64f637e41fb4adec13c06db63bd4f5decedd0c85d7166"
+    }
+  ],
+  "manifestExcludesItself": true,
+  "localOnly": [
+    "verification-v88/auth-layout.png",
+    "verification-v89/ui-mosaic-local.png",
+    "verification-v90/ui-mosaic-local.png"
+  ],
+  "deleted": [],
+  "sqlRequired": false,
+  "githubUploaded": true,
+  "deployed": false,
+  "owlRestorationDeferredByOwner": true,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/33",
+  "sourceCommit": "cc7a9026ac6110ed5d76cd52b51781c5fafdc4b1",
+  "githubBaseMain": "a5f245f5d0358fe59f2793810dc895b273f83ba1"
+}
