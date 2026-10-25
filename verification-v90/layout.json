@@ -1,0 +1,3170 @@
+{
+  "fixtures": 8,
+  "passed": true,
+  "results": [
+    {
+      "done": true,
+      "screen": "quests",
+      "theme": "dark",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "quests-sync",
+        "text": " Yeniden eşitle",
+        "top": 637.65625,
+        "bottom": 687.65625,
+        "pageTop": 0,
+        "pageBottom": 718,
+        "navTop": 718,
+        "scrollers": [
+          {
+            "id": "quests-page",
+            "cls": "page study-themed active",
+            "top": 1173,
+            "max": 1173
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "profile",
+      "theme": "dark",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "badgeDetailsOpen": true,
+        "progressDetailsOpen": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "profile-empty-action",
+        "text": "Gönderi oluştur · Ayarlar",
+        "top": 582.78125,
+        "bottom": 688.3125,
+        "pageTop": 0,
+        "pageBottom": 718,
+        "navTop": 718,
+        "scrollers": [
+          {
+            "id": "profile-page",
+            "cls": "page study-themed active",
+            "top": 1024,
+            "max": 1025
+          },
+          {
+            "id": "",
+            "cls": "learning-badge-strip",
+            "top": 16,
+            "max": 16
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "quests",
+      "theme": "light",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            14,
+            14
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "quests",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            28,
+            28
+          ],
+          "visibleTaskRows": 3,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "quests-sync",
+        "text": " Yeniden eşitle",
+        "top": 671.65625,
+        "bottom": 721.65625,
+        "pageTop": 0,
+        "pageBottom": 752.40625,
+        "navTop": 752.40625,
+        "scrollers": [
+          {
+            "id": "quests-page",
+            "cls": "page study-themed active",
+            "top": 1147,
+            "max": 1147
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "duels",
+      "theme": "dark",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "duel-button",
+        "text": "Reklam izle, 5 Sikke kazan · Kullanılamıyor",
+        "top": 549.484375,
+        "bottom": 646.265625,
+        "pageTop": 0,
+        "pageBottom": 718,
+        "navTop": 718,
+        "scrollers": [
+          {
+            "id": "duels-page",
+            "cls": "page study-themed active",
+            "top": 1179,
+            "max": 1179
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "profile",
+      "theme": "light",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "profile",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "badgeDetailsOpen": true,
+        "progressDetailsOpen": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "profile-empty-action",
+        "text": "Gönderi oluştur · Ayarlar",
+        "top": 618.234375,
+        "bottom": 723.765625,
+        "pageTop": 0,
+        "pageBottom": 752.40625,
+        "navTop": 752.40625,
+        "scrollers": [
+          {
+            "id": "profile-page",
+            "cls": "page study-themed active",
+            "top": 998,
+            "max": 1001
+          },
+          {
+            "id": "",
+            "cls": "learning-badge-strip",
+            "top": 16,
+            "max": 16
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "duels",
+      "theme": "light",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14,
+            12,
+            14,
+            12
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2,
+            15.6,
+            18.2,
+            15.6
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "duels",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28,
+            24,
+            28,
+            24
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "duel-button",
+        "text": "Reklam izle, 5 Sikke kazan · Kullanılamıyor",
+        "top": 583.484375,
+        "bottom": 680.265625,
+        "pageTop": 0,
+        "pageBottom": 752.40625,
+        "navTop": 752.40625,
+        "scrollers": [
+          {
+            "id": "duels-page",
+            "cls": "page study-themed active",
+            "top": 1153,
+            "max": 1153
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "learn",
+      "theme": "dark",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "dark",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(8, 16, 26)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "leagueKeepsOwnLayout": true,
+        "solverKeepsOwnLayout": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "lp-test-row-action",
+        "text": "Yeniden çöz",
+        "top": 554.46875,
+        "bottom": 636.46875,
+        "pageTop": 0,
+        "pageBottom": 718,
+        "navTop": 718,
+        "scrollers": [
+          {
+            "id": "cz-quizview",
+            "cls": "cz-view",
+            "top": 3080,
+            "max": 3092
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "done": true,
+      "screen": "learn",
+      "theme": "light",
+      "readings": [
+        {
+          "width": 320,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 320,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "24px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 360,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "25.35px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 390,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "27.95px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            14
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 1.3,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "31.2px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            18.2
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        },
+        {
+          "width": 430,
+          "textScale": 2,
+          "screen": "learn",
+          "theme": "light",
+          "noHorizontalOverflow": true,
+          "pageAboveNav": true,
+          "headerResource": true,
+          "controlsInBounds": true,
+          "badgeCarouselContained": true,
+          "controlOffenders": [],
+          "resourceCoins": "73",
+          "resourceInk": "4/5",
+          "brandSize": "48px",
+          "navContentFits": true,
+          "palette": "rgb(245, 247, 251)",
+          "bodyTextSizes": [
+            28
+          ],
+          "visibleTaskRows": 0,
+          "navLabels": [
+            "Ana sayfa",
+            "Düello",
+            "Görevler",
+            "Öğren",
+            "Profil"
+          ]
+        }
+      ],
+      "behavior": {
+        "weeklyOnly": true,
+        "dailyOnly": true,
+        "fiveQuestions": true,
+        "xpFromData": true,
+        "friendCountFromData": true,
+        "combinedScopeLabel": true,
+        "serverScopeUnchanged": true,
+        "noCoinDebitOnQueue": true,
+        "canonicalResourceBinding": true,
+        "leagueKeepsOwnLayout": true,
+        "solverKeepsOwnLayout": true,
+        "originalBrandColors": true,
+        "originalInkSprite": true,
+        "noNewPurpleIllustrations": true,
+        "lastActionReachable": true
+      },
+      "lastAction": {
+        "id": "",
+        "cls": "lp-test-row-action",
+        "text": "Yeniden çöz",
+        "top": 580.921875,
+        "bottom": 662.921875,
+        "pageTop": 0,
+        "pageBottom": 752.40625,
+        "navTop": 752.40625,
+        "scrollers": [
+          {
+            "id": "cz-quizview",
+            "cls": "cz-view",
+            "top": 3070,
+            "max": 3074
+          }
+        ]
+      },
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

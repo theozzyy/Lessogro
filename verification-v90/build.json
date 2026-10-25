@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "command": "node tools/prepare-native.cjs",
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "indexSha256": "c49b8cdf662574947bde785b9d8392d853dd6efc60791d947309c9b1543ff59e",
+  "currentCSSAndJSMatchBundle": true,
+  "originalInkPNGMatchesSource": true,
+  "newProvenancePackaged": true,
+  "unverifiedOriginalOwlPackaged": false,
+  "aabProduced": false,
+  "deployed": false
+}

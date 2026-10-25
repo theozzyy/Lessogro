@@ -1,3 +1,24 @@
+# V90 — eski DersKaydır renkleri ve özgün Mürekkep simgesi
+
+- Kullanıcının son kararı `UI-RESTORATION-V90.md` içindedir. V89'un mor/lavanta
+  renk kararı geçerli değildir. Dört ekran ve ortak gezinme V88'in
+  design-system.css/brand.css lacivert-altın kaynaklarına döner.
+- `study-ui.css` mevcut düzeni daha okunur metinlerle sunar; yeni font yoktur.
+  `study-ui.js` eski hokka/tüy resmini başka SVG ile değiştirmez. Sikke çizimi,
+  icons.js ve inkwell-pair.png birebir korunur. Örnek sayaç eklemeyin.
+- V89'un yeni dekoratif çizimleri bu dört ekranda kullanılmaz. Dosyalar ve
+  eski hak kayıtları tarihsel kaynak olarak korunur; yeni medya üretilmedi.
+- Kullanıcı eski baykuşun kullanım hakkından emin olmadığını söyledi ve
+  maskot adımını bekletti. Eski PNG yeniden etkinleştirilmedi, yeni mor baykuş
+  Öğren ders yolunda görünmez; yerine yeni karakter/yer tutucu koymayın.
+  Hakkı doğrulanmış kaynak gelmeden bu adımı tamamlanmış göstermeyin.
+- Test, davet, arkadaşlık, Sikke/Mürekkep, XP, görev, rozet ve lig mantığı
+  korunur. V90 için SQL veya canlı hizmet değişikliği gerekmez. Bu görevde
+  GitHub aktarımı, main birleştirmesi veya site/Play dağıtımı yapılmadı.
+  Önceki PR #32, V89 içindir; V90'un yüklenmiş olduğu anlamına gelmez.
+- Son kanıtlar V90-ARAYUZ-RAPORU.md ve verification-v90/ içindedir.
+  Başsız tarayıcı/sentetik hesap kontrolünü fiziksel cihaz testi diye sunmayın.
+
 # V89 mor/mint ekran sunumu
 
 - Güncel kullanıcı tasarım kararı `UI-SURFACES-CONTRACT-V89.md` içindedir.
