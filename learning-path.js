@@ -421,6 +421,7 @@
             element('span','lp-journey-title','Yolculuğu'));
         hero.append(title,element('p','lp-description',visibleLessons.length ? context.join(' · ')
             : 'Bu seçime uygun kullanılabilir test bulunmuyor.'));
+        hero.insertAdjacentHTML('beforeend',window.StudyUI?.art('learning-trail') || '');
         container.append(hero);
         const summary = element('section','lp-summary');
         const summaryCopy = element('div','lp-summary-copy');
@@ -433,7 +434,7 @@
         bar.setAttribute('aria-valuemax',String(visibleLessons.length));
         bar.setAttribute('aria-valuenow',String(done));
         const fill = element('span'); fill.style.width = percent + '%'; bar.append(fill);
-        summary.append(summaryCopy,bar); container.append(summary);
+        summary.append(summaryCopy,bar); hero.append(summary);
 
         function unitContext(lesson) {
             const units = unitsFor(lesson.course);
@@ -479,12 +480,13 @@
             const owl = element('img','lp-current-owl');
             owl.src = 'assets/ui-v89/learning-owl.svg'; owl.alt = ''; owl.width = 112; owl.height = 136;
             owl.setAttribute('aria-hidden','true');
-            heading.append(owl); activeSection.append(heading);
+            heading.insertAdjacentHTML('afterbegin','<span class="lp-current-marker" aria-hidden="true">'+(window.Ico?.html('target',26) || '')+'</span>');
+            heading.append(owl);
             const card = element('article','lp-test-card lp-test-' + status
                 + (sameSelectionDraft ? ' lp-test-draft' : ''));
             card.dataset.lessonId = current.id; card.dataset.course = current.course;
             card.dataset.unitId = current.unitId; card.setAttribute('aria-current','step');
-            card.append(lessonCopy(current,true));
+            card.append(heading,lessonCopy(current,true));
             if (sameSelectionDraft) {
                 const step = Math.max(1,Math.min(5,(Number(draft.done) || 0) + 1));
                 card.append(element('p','lp-test-session',failedDraft ? 'Başarısız · ' + failure.correct + '/5 doğru · Sonuç kaydı bekliyor' : draft.completionPending
@@ -534,8 +536,12 @@
                 const copy = lessonCopy(lesson);
                 const stateLabel = status === 'completed' ? 'Tamamlandı' : status === 'retry' ? 'Başarısız · Tekrar çözebilirsin' : status === 'locked' ? 'Kilitli' : 'Sıradaki';
                 copy.append(element('span','lp-test-status',stateLabel));
-                if (status === 'locked') copy.append(element('p','lp-test-requirement',requirement(lesson)));
-                row.append(icon,copy);
+                if (status === 'locked') {
+                    const access = element('details','lp-access-note');
+                    access.append(element('summary','','Kilitli · Ön koşul'),element('p','lp-test-requirement',requirement(lesson)));
+                    copy.append(access);
+                }
+                row.append(element('span','lp-test-order',String(lesson.index)),icon,copy);
                 if (status !== 'locked') {
                     const actionText = status === 'completed' || status==='retry' ? 'Yeniden çöz' : 'Başla';
                     const action = element('button','lp-test-row-action',actionText);

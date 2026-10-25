@@ -1,5 +1,13 @@
 # Uygulama markası: DersKaydır
 
+## V92 ekran kompozisyonu
+
+Dört ekran için yeni sunum kararı `SCREEN-COMPOSITION-V92.md` içindedir.
+Lacivert/altın marka aynı kalır; kartların mavi-lacivert yardımcı yüzeyleri
+yalnız bu ekranlarda kullanılır. Mor/lila/pembe tema eklenmez. V91 alt menü
+değiştirilmez. Özgün dört dekoratif SVG, eski baykuşun yerine geçmez.
+
+
 ## V90 — önceki marka görünümü geri yüklendi
 
 V89'un dört ekrandaki mor/lavanta kararı kullanıcının yeni talimatıyla

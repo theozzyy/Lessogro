@@ -1,4 +1,4 @@
-/* V90: presentation only. No Auth, RPC, balance, reward or progress writes. */
+/* V92: presentation only. No Auth, RPC, balance, reward or progress writes. */
 (() => {
     'use strict';
     const shapes={
@@ -14,7 +14,7 @@
         return '<svg class="study-icon" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+shapes[name]+'</svg>';
     }
     const brand=()=>'<span role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span>';
-    const art=()=>''; // V89 decorative art is no longer rendered.
+    const art=name=>['duel-friends','duel-orbit','quest-calendar','learning-trail'].includes(name)?'<img class="study-art study-art-'+name+'" src="assets/ui-v92/'+name+'.svg" alt="" aria-hidden="true" decoding="async" width="240" height="150">':'';
     const resources=where=>window.StudyResources?.markup(where+'-resource-pill')||'';
     function paint(root) {
         window.StudyResources?.paint(root);

@@ -1,0 +1,57 @@
+{
+  "version": 92,
+  "assets": [
+    {
+      "file": "assets/ui-v92/duel-friends.svg",
+      "sha256": "051ec80220e48aa042c28977dfd1706583ad92f522d76a2ee092a1e7da7885b7",
+      "creator": "DersKaydır proje çalışması / V92",
+      "kind": "Original code-authored decorative SVG",
+      "source": "Independently authored local SVG geometry; no external media, tracing, raster crop or third-party character",
+      "sourceUrl": null,
+      "license": "Project-original artwork; no third-party material used",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-25",
+      "educationalData": false
+    },
+    {
+      "file": "assets/ui-v92/duel-orbit.svg",
+      "sha256": "ae60074cf15e916f2a8ca9f945994533066f37b1246939623fc75675375fa8f8",
+      "creator": "DersKaydır proje çalışması / V92",
+      "kind": "Original code-authored decorative SVG",
+      "source": "Independently authored local SVG geometry; no external media, tracing, raster crop or third-party character",
+      "sourceUrl": null,
+      "license": "Project-original artwork; no third-party material used",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-25",
+      "educationalData": false
+    },
+    {
+      "file": "assets/ui-v92/quest-calendar.svg",
+      "sha256": "697c102d3014b502cc56e3dc5159b4f3af51aadcab07cca95e6558fb4f1950f3",
+      "creator": "DersKaydır proje çalışması / V92",
+      "kind": "Original code-authored decorative SVG",
+      "source": "Independently authored local SVG geometry; no external media, tracing, raster crop or third-party character",
+      "sourceUrl": null,
+      "license": "Project-original artwork; no third-party material used",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-25",
+      "educationalData": false
+    },
+    {
+      "file": "assets/ui-v92/learning-trail.svg",
+      "sha256": "90a0355f2e0b76abbcc9a053b754b7691bd264165181ed72f7ecaf921a750234",
+      "creator": "DersKaydır proje çalışması / V92",
+      "kind": "Original code-authored decorative SVG",
+      "source": "Independently authored local SVG geometry; no external media, tracing, raster crop or third-party character",
+      "sourceUrl": null,
+      "license": "Project-original artwork; no third-party material used",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-25",
+      "educationalData": false
+    }
+  ],
+  "existingOwl": "Original mascot-owl.png bytes retained. Owner previously deferred rights confirmation; no new/replacement owl and no reactivation.",
+  "existingResources": "Original lydia-coin.svg, inline Sikke SVG and inkwell-pair.png unchanged.",
+  "referenceRole": "Layout and generic illustration subjects only; no OCR, crop, phone frame or screenshot embedding.",
+  "legalGuarantee": false
+}

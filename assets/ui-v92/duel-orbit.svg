@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" fill="none">
+<defs><radialGradient id="sea" cx=".3" cy=".2" r=".9"><stop stop-color="#7edfff"/><stop offset=".5" stop-color="#259ee5"/><stop offset="1" stop-color="#13509a"/></radialGradient></defs>
+<ellipse cx="121" cy="142" rx="75" ry="5" fill="#061d33" opacity=".4"/>
+<path d="M59 89C7 120 43 142 131 107S221 30 170 47" stroke="#1b8f8c" stroke-width="12"/>
+<circle cx="119" cy="74" r="51" fill="url(#sea)" stroke="#68cfff" stroke-width="2"/>
+<path d="m100 29 15 8-4 15-18 6-7 12-15-1m63-36 13 14-2 18 17 7 6 13-20 12-1 21-17 7-13-13 5-14-15-13 9-20 19-1 5-12-9-14" fill="#23c8a0"/>
+<path d="M62 84C14 117 57 133 140 98S219 29 175 47" stroke="#51e3c2" stroke-width="11" stroke-linecap="round"/>
+<path d="M64 84q-15 10-20 16m110-13q24-11 39-22" stroke="#afffdf" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+<circle cx="188" cy="24" r="9" fill="#fbbf24"/><circle cx="44" cy="41" r="6" fill="#4fc8f0"/><circle cx="195" cy="116" r="4" fill="#36c6a9"/>
+<path d="M45 17v11m-5-5h10m159 53v10m-5-5h10M177 132h11" stroke="#91d1f1" stroke-width="3" stroke-linecap="round"/>
+</svg>
