@@ -1,0 +1,27 @@
+{
+  "pr": "https://github.com/theozzyy/Lessogro/pull/32",
+  "branch": "codex/derskaydir-v89-lilac-ui",
+  "sourceCommit": "2416924de5cfce5de639d6ed9e8f644e3b707b12",
+  "sourceTree": "016fb55d711c7a771b5b50a267ad0b6a83b0252f",
+  "baseMain": "75b097c707b358e64c1c3922a3062454cbdb672e",
+  "sourceFilesVerified": 28,
+  "allSourceBlobHashesMatch": true,
+  "followUpChange": "Transfer receipt and documentation only; application source unchanged",
+  "sqlRequired": false,
+  "supabaseQueries": 0,
+  "supabaseWrites": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "localOnly": [
+    "verification-v88/auth-layout.png",
+    "verification-v89/ui-mosaic-local.png"
+  ],
+  "verification": {
+    "layoutScenarios": 96,
+    "behaviorAssertions": 80,
+    "contractChecks": 60,
+    "nativeAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveTwoPlayerTest": false
+  }
+}

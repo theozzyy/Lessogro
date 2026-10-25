@@ -5,8 +5,8 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "bytes": 23915,
-      "sha256": "8e7c2b321d3fd7882a5d77acb91e277a902c7e7acdfddef88ec09b6c6333896c"
+      "bytes": 24233,
+      "sha256": "9fcb610944a807f4286d54d80eb392c84724269924173d6947f67821e14743e8"
     },
     {
       "path": "BRAND-CONTRACT.md",
@@ -19,9 +19,14 @@
       "sha256": "7576521e80c27764eb4378615ab9669147271b8b14b943bc19f41b1363deadb1"
     },
     {
+      "path": "V89-AKTARIM-DURUMU.md",
+      "bytes": 1482,
+      "sha256": "1cd6fa3e67d51e89af8df8058648cefe763dad6d76597f5bcba3d513ceed7604"
+    },
+    {
       "path": "V89-ARAYUZ-RAPORU.md",
-      "bytes": 6607,
-      "sha256": "92dbfe2ec61ad7b1f28c0e333df141a882e1384ba02b26ff76b0ecc0864fc234"
+      "bytes": 6907,
+      "sha256": "091d8ca7e3400878a839e3b2371f79b9ec1edf47e641008c2f2023df23c62809"
     },
     {
       "path": "assets/ui-v89/calendar.svg",
@@ -124,6 +129,11 @@
       "sha256": "3c3fc50534eb1e5f21047b1e0febd891c40d55dcf5df0f3a8951fa6f16d5152e"
     },
     {
+      "path": "verification-v89/github-transfer.json",
+      "bytes": 906,
+      "sha256": "7f04b2d1735b35c19dd47b06c8777d8766668bc18a601aef086cbbfb97ad04f2"
+    },
+    {
       "path": "verification-v89/layout.json",
       "bytes": 74623,
       "sha256": "b404b411ad077b0c5715038c47089f847a614af53f7a3e6113a2aa5b78e8b2c6"
@@ -147,5 +157,7 @@
   "deleted": [],
   "sqlRequired": false,
   "deployed": false,
-  "githubUploaded": false
+  "githubUploaded": true,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/32",
+  "sourceCommit": "2416924de5cfce5de639d6ed9e8f644e3b707b12"
 }

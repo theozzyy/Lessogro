@@ -88,11 +88,16 @@ garanti veya eski PNG için telif onayı değildir.
 - Başsız Edge, gerçek kaynak bileşenleri ve **yalıtılmış sentetik hesap** ile
   kullanıldı; dış ağ CSP ile kapalıydı. Bu değerler uygulama verisine yazılmaz.
   Bu kontrol fiziksel cihaz veya iki gerçek oyunculu canlı maç testi değildir.
-- Supabase sorgusu/yazması, migration, canlı ayar, GitHub aktarımı,
-  PR birleştirmesi ve site/Play dağıtımı yapılmadı. Yeni SQL gerekmiyor.
+- İlk yerel teslimde canlı servis/SQL veya GitHub aktarımı yapılmadı.
+  Kullanıcının sonraki isteğiyle kaynaklar ve metin/JSON kanıtları
+  [GitHub PR #32](https://github.com/theozzyy/Lessogro/pull/32) ile aktarıldı.
+  Supabase sorgusu/yazması, migration, canlı ayar, PR birleştirmesi ve
+  site/Play dağıtımı yapılmadı. Yeni SQL gerekmiyor.
+  Aktarım makbuzu: V89-AKTARIM-DURUMU.md.
 
 Kaynak: outputs/DersKaydir-lilac-ui-v89/dersreels. Önceki V88/diğer çalışma
 klasörleri geri alınmadı. GitHub main, başlangıçta kullanıcı tarafından
 birleştirilmiş V88 ile aynı ağaçta doğrulandı. Bu görev yayın değil, yerel
-uygulama ve doğrulama teslimidir. Görsel örnek sentetik olduğu etiketlenmiş
+uygulama ve doğrulama teslimidir; kaynaklar ayrıca PR #32 ile GitHub’dadır.
+Görsel örnek sentetik olduğu etiketlenmiş
 verification-v89/ui-mosaic-local.png dosyasında yerelde tutulur.

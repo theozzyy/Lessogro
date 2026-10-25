@@ -12,7 +12,11 @@
 - Özgün SVG hak/üretim kaydı ui-art-provenance-v89.json içindedir. Eski
   mascot-owl.png için yalnız kullanıcıdan geldiğine dair kayıt bulundu;
   bağımsız ticari hak doğrulaması yok. Yeni kod SVG baykuşu kullanılır.
-- Bu görsel görevde canlı servis/SQL/GitHub/site dağıtımı yapılmadı.
+- V89 kaynakları ve metin/JSON kanıtları kullanıcı isteğiyle GitHub PR #32,
+  `codex/derskaydir-v89-lilac-ui` dalına aktarıldı. Güncel makbuz
+  V89-AKTARIM-DURUMU.md ve verification-v89/github-transfer.json içindedir.
+  Main birleştirmesi, site/Play dağıtımı veya canlı Supabase işlemi yapılmadı.
+  Yeni SQL gerekmiyor; eski migration dosyalarını tekrar çalıştırmayın.
   Son yerel doğrulama V89-ARAYUZ-RAPORU.md ve verification-v89/ içindedir.
   Fiziksel cihaz veya gerçek hesapla düello testi yapıldığı iddia edilmez.
 
