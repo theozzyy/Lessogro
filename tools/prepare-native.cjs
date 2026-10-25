@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),esbuild=require('esbuild');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'www');
-const excluded=new Set(['node_modules','www','android','supabase','native','tools','artifacts','.git','kontroller-v63','ads-config.js','ads-screen.js','ads-consent.js','ads-site.js','feed-ads.js','feed-ads.css','ads.txt','sw.js']);
+const excluded=new Set(['mascot-owl.png','node_modules','www','android','supabase','native','tools','artifacts','.git','kontroller-v63','ads-config.js','ads-screen.js','ads-consent.js','ads-site.js','feed-ads.js','feed-ads.css','ads.txt','sw.js']);
 const rootFiles=/\.(?:js|css|html|png|svg|ico|webmanifest|woff2?|mp3|wav|ogg)$/i;
 async function run(){
  if(out!==path.join(root,'www')||path.dirname(out)!==root)throw Error('Unsafe build directory');
@@ -14,7 +14,7 @@ async function run(){
   else if(e.isFile()&&rootFiles.test(e.name))fs.copyFileSync(path.join(root,e.name),path.join(out,e.name));
  }
  // JSON hak envanterleri kullanıcı bağlantılarının çalışması için pakete alınır.
- for(const f of fs.readdirSync(root).filter(f=>/^(media-license|photos-approved|licensed-media|media-additions).*\.json$/.test(f)))fs.copyFileSync(path.join(root,f),path.join(out,f));
+ for(const f of fs.readdirSync(root).filter(f=>/^(media-license|photos-approved|licensed-media|media-additions|ui-art-provenance).*\.json$/.test(f)))fs.copyFileSync(path.join(root,f),path.join(out,f));
  fs.mkdirSync(path.join(out,'vendor'),{recursive:true});
  await esbuild.build({stdin:{contents:"export * from '@supabase/supabase-js';",resolveDir:root},bundle:true,format:'iife',globalName:'supabase',platform:'browser',target:'es2022',outfile:path.join(out,'vendor/supabase.js'),legalComments:'eof'});
  await esbuild.build({entryPoints:[path.join(root,'native/bridge.js')],bundle:true,format:'iife',platform:'browser',target:'es2022',outfile:path.join(out,'native-bridge.js'),legalComments:'eof'});

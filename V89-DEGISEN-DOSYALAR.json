@@ -1,0 +1,163 @@
+{
+  "version": 89,
+  "base": "DersKaydir-auth-mail-v88/dersreels",
+  "baseGitCommit": "75b097c707b358e64c1c3922a3062454cbdb672e",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 24233,
+      "sha256": "9fcb610944a807f4286d54d80eb392c84724269924173d6947f67821e14743e8"
+    },
+    {
+      "path": "BRAND-CONTRACT.md",
+      "bytes": 1894,
+      "sha256": "98000131d29849e0a9b1ddb2038857dacd1a32bc7555d895b5b0354a4158f570"
+    },
+    {
+      "path": "UI-SURFACES-CONTRACT-V89.md",
+      "bytes": 3125,
+      "sha256": "7576521e80c27764eb4378615ab9669147271b8b14b943bc19f41b1363deadb1"
+    },
+    {
+      "path": "V89-AKTARIM-DURUMU.md",
+      "bytes": 1482,
+      "sha256": "1cd6fa3e67d51e89af8df8058648cefe763dad6d76597f5bcba3d513ceed7604"
+    },
+    {
+      "path": "V89-ARAYUZ-RAPORU.md",
+      "bytes": 6907,
+      "sha256": "091d8ca7e3400878a839e3b2371f79b9ec1edf47e641008c2f2023df23c62809"
+    },
+    {
+      "path": "assets/ui-v89/calendar.svg",
+      "bytes": 622,
+      "sha256": "8af64dbea40d6babcd50eb6ca6fa21a03c9d3d1c449c7ef5653e6e1dfe515def"
+    },
+    {
+      "path": "assets/ui-v89/friends.svg",
+      "bytes": 1214,
+      "sha256": "87ad04e572760cf3cc5360994341c025461432923e0adaaa8504258b496bef41"
+    },
+    {
+      "path": "assets/ui-v89/learning-owl.svg",
+      "bytes": 897,
+      "sha256": "dc2efe3cd1696700eb987b6290be8a2bf35ba693356c8344f4cbc94231af594f"
+    },
+    {
+      "path": "assets/ui-v89/orbit.svg",
+      "bytes": 967,
+      "sha256": "3d18fd8476252e4b0c78a93f92f6badb6cf116eb308049fd7974b959dd062bc1"
+    },
+    {
+      "path": "assets/ui-v89/trail.svg",
+      "bytes": 647,
+      "sha256": "febbb21520f4029e4cfe6cac8b4bc0f0a8254004d9213c219efb7411355ed6ee"
+    },
+    {
+      "path": "cloze.js",
+      "bytes": 185169,
+      "sha256": "47ba1cf6e93958fd65d08431c8fd21abf5cb712db4ad9e8b5d0907fe271be6d2"
+    },
+    {
+      "path": "duels.js",
+      "bytes": 38906,
+      "sha256": "20235a87acfe80ba252c554d76a692f105a831cd27c6c4818d69f52cfa620f23"
+    },
+    {
+      "path": "index.html",
+      "bytes": 52647,
+      "sha256": "1452e3069fea08b1ebf8a003889ef1a39b1f38d88ac2f3fb909868736d35724f"
+    },
+    {
+      "path": "learning-path.js",
+      "bytes": 42089,
+      "sha256": "7080005c2062ff421480a10d29fe80534c6808326b13fcbb493d51962a593b33"
+    },
+    {
+      "path": "owl-guide.js",
+      "bytes": 16541,
+      "sha256": "b5fb54c26deaeb6b1c10ba89dcc806db7a59ff16df7c57df1a89cd56072fb0f3"
+    },
+    {
+      "path": "quests.js",
+      "bytes": 16688,
+      "sha256": "3aac61106aff7d4dbbd495e39132a9982f621cf6a6607de9ab99ee0edf0d5659"
+    },
+    {
+      "path": "study-ui.css",
+      "bytes": 29018,
+      "sha256": "246b8f03678f9b0db1cc8b04b97aa23dacbfd277a1f31823b92c462d3e2617e7"
+    },
+    {
+      "path": "study-ui.js",
+      "bytes": 4461,
+      "sha256": "a71f336c88f24e1f3e317ada31cae3490b124e949cd9ab2f219a4b9e6f6a3116"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 35012,
+      "sha256": "0fb47de0b6ba1c7ea8d7abc9c84cb8b316eb95a902bf012a9c571ef078958860"
+    },
+    {
+      "path": "tools/check-duel-presentation-v87.cjs",
+      "bytes": 7333,
+      "sha256": "96cdb25ddad8bd0abc257dbd5d432f28ba7197cf060a4f931feeeca8f8f673a3"
+    },
+    {
+      "path": "tools/check-ui-contract-v89.cjs",
+      "bytes": 6995,
+      "sha256": "6ab3af3754b09d1507c9f8ced425eace1b2174bc9b71bedb6073d86299c435c0"
+    },
+    {
+      "path": "tools/prepare-native.cjs",
+      "bytes": 4881,
+      "sha256": "b3374fd80421849d0e1e5eaf19600161e139458287ba833577df8333acf9f17e"
+    },
+    {
+      "path": "ui-art-provenance-v89.json",
+      "bytes": 3693,
+      "sha256": "a4344ae0159320872da329f1c324f748aa7ceff53291eec19cd6357e2fa0877e"
+    },
+    {
+      "path": "verification-v89/build.json",
+      "bytes": 434,
+      "sha256": "09cda66a90cefe3474007570b1d1577086d12bd24e7f3f77b2353f00a1acb2bb"
+    },
+    {
+      "path": "verification-v89/contracts.json",
+      "bytes": 519,
+      "sha256": "3c3fc50534eb1e5f21047b1e0febd891c40d55dcf5df0f3a8951fa6f16d5152e"
+    },
+    {
+      "path": "verification-v89/github-transfer.json",
+      "bytes": 906,
+      "sha256": "7f04b2d1735b35c19dd47b06c8777d8766668bc18a601aef086cbbfb97ad04f2"
+    },
+    {
+      "path": "verification-v89/layout.json",
+      "bytes": 74623,
+      "sha256": "b404b411ad077b0c5715038c47089f847a614af53f7a3e6113a2aa5b78e8b2c6"
+    },
+    {
+      "path": "verification-v89/summary.json",
+      "bytes": 899,
+      "sha256": "c940094555b6987ecbd13a02e0c1fd2e960a0e97df4a7d54505f8771c9c157ac"
+    },
+    {
+      "path": "verification-v89/text-contrast.json",
+      "bytes": 1155,
+      "sha256": "804199e295d09e5b16a56fbac8c572f572c95c31bcd4179dd8aa2662bd637a5c"
+    }
+  ],
+  "manifestExcludesItself": true,
+  "localOnly": [
+    "verification-v88/auth-layout.png",
+    "verification-v89/ui-mosaic-local.png"
+  ],
+  "deleted": [],
+  "sqlRequired": false,
+  "deployed": false,
+  "githubUploaded": true,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/32",
+  "sourceCommit": "2416924de5cfce5de639d6ed9e8f644e3b707b12"
+}

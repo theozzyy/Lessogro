@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": 60,
+  "modified": [
+    "AGENTS.md",
+    "BRAND-CONTRACT.md",
+    "cloze.js",
+    "duels.js",
+    "index.html",
+    "learning-path.js",
+    "owl-guide.js",
+    "quests.js",
+    "sw.js",
+    "tools/check-duel-presentation-v87.cjs",
+    "tools/prepare-native.cjs"
+  ],
+  "preservedInheritedFiles": 4810,
+  "removed": [],
+  "liveRequests": 0,
+  "liveWrites": 0,
+  "originalSVGs": 5,
+  "scope": "Byte/region comparisons and actual shared UI API in a Node VM; browser geometry is separate"
+}

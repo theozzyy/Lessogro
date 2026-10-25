@@ -79,7 +79,7 @@ const SVG = (p) => `<svg viewBox="0 0 24 24" width="22" height="22" stroke="curr
 const ICON_MUSIC = SVG('<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>');
 const MUSIC_BUTTON_CONTENT = ICON_MUSIC.replace('<svg ', '<svg class="focus-music-icon" aria-hidden="true" ') + '<span class="focus-music-dot" aria-hidden="true"></span>';
 
-const MASCOT = `<div id="cz-mascot" class="cz-mascot"><div class="cz-owl-breathe"><img class="cz-owl-image" src="mascot-owl.png" alt="DersKaydır baykuş maskotu" decoding="async"></div></div>`;
+const MASCOT = `<div id="cz-mascot" class="cz-mascot"><div class="cz-owl-breathe"><img class="cz-owl-image" src="assets/ui-v89/learning-owl.svg" alt="DersKaydır baykuş maskotu" decoding="async"></div></div>`;
 
 const INK_DROP = '<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 2C9 7 4 12 4 18a8 8 0 0 0 16 0c0-6-5-11-8-16Z"/></svg>';
 function inkPanel(id, compact = false) {
@@ -2380,16 +2380,21 @@ function init() {
     };
     // Read-only shared resource presentation. Existing wallet/ink operations remain private.
     window.StudyResources = Object.freeze({
-        markup: () => '<button type="button" id="duel-resource-pill" class="cz-resource-pill" aria-label="Sikke ve Mürekkep seçeneklerini Öğren ekranında aç"><span class="cz-resource-coins"><span aria-hidden="true">'+coinIcon('duel-capsule')+'</span><strong data-duel-coins>—</strong></span><span class="cz-resource-divider" aria-hidden="true"></span><span class="cz-resource-ink"><span class="cz-inkwell" aria-hidden="true"></span><strong data-duel-ink>—/5</strong></span></button>',
+        markup: (id='duel-resource-pill') => {
+            if(!['duel-resource-pill','quests-resource-pill','profile-resource-pill'].includes(id))return '';
+            return '<button type="button" id="'+id+'" data-study-resources class="cz-resource-pill" aria-label="Sikke ve Mürekkep seçeneklerini Öğren ekranında aç"><span class="cz-resource-coins"><span aria-hidden="true">'+coinIcon(id)+'</span><strong data-duel-coins>—</strong></span><span class="cz-resource-divider" aria-hidden="true"></span><span class="cz-resource-ink"><span class="cz-inkwell" aria-hidden="true"></span><strong data-duel-ink>—/5</strong></span></button>';
+        },
         paint: root => {
-            const capsule=root?.querySelector('#duel-resource-pill');if(!capsule)return;
+            const capsules=root?.querySelectorAll('[data-study-resources]');if(!capsules?.length)return;
             const owner=economyOwner(),ready=!cloudMode()||StudyAccount.hasCache();
             const balance=ready?readBalance(owner):null,view=ready?inkState():null;
-            capsule.querySelector('[data-duel-coins]').textContent=balance===null?'—':String(balance);
-            capsule.querySelector('[data-duel-ink]').textContent=view?view.level+'/5':'—/5';
-            capsule.querySelector('.cz-inkwell').classList.toggle('is-empty',!!view&&view.level===0);
-            capsule.setAttribute('aria-label',(balance===null?'Bakiye bekleniyor':balance+' Sikke')+'. Mürekkep: '+(view?view.level+'/5':'bekleniyor')+'. Seçenekleri Öğren ekranında aç');
-            capsule.title=view?inkCountdown(view):'Hesap kaydı bekleniyor';
+            capsules.forEach(capsule=>{
+                capsule.querySelector('[data-duel-coins]').textContent=balance===null?'—':String(balance);
+                capsule.querySelector('[data-duel-ink]').textContent=view?view.level+'/5':'—/5';
+                capsule.querySelector('.cz-inkwell').classList.toggle('is-empty',!!view&&view.level===0);
+                capsule.setAttribute('aria-label',(balance===null?'Bakiye bekleniyor':balance+' Sikke')+'. Mürekkep: '+(view?view.level+'/5':'bekleniyor')+'. Seçenekleri Öğren ekranında aç');
+                capsule.title=view?inkCountdown(view):'Hesap kaydı bekleniyor';
+            });
         },
         open: () => {window.switchTab('cloze');openResources(g('cz-resource-pill'));}
     });

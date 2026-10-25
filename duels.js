@@ -7,7 +7,7 @@
  let state=null,owner='',epoch=0,view='play',service='loading',notice='',busy=false,pollJob=null,pollDue=0;
  let randomTopics=false,course='',level='',search='',results=[],friendProfile=null,reportUser=null,dismissed='',pendingCode='',lastHTML='';
  let clockAt=0,clockBase=0,transportFailed=false,searchTimer=null,allowNavigation=false,leaveDialog=null,reportDraft={reason:'harassment',details:''};
- const lobby=window.StudyDuelLobby;
+ const lobby=window.StudyDuelLobby,ui=window.StudyUI;
  const codesReady=()=>state?.inviteCodeVersion===86;
  const topicsReady=()=>state?.duelTopicsVersion===87;
  const scopePayload=(c=course,l=level,r=randomTopics)=>({course:c,level:l,...(topicsReady()?{randomTopics:r}:{})});
@@ -92,9 +92,9 @@
  }
  const button=(label,action,data='',kind='')=>'<button type="button" class="duel-button '+kind+'" data-duel-action="'+action+'" '+data+' '+(busy||(action==='invite_create'&&!codesReady())?'disabled':'')+'>'+esc(label)+'</button>';
  function selection(){
-  const scopes=state?.scopes||[],courses=[...new Set(scopes.map(s=>s.course))],levels=scopes.filter(s=>s.course===course);
-  return '<div class="duel-scope"><label>Ders<select id="duel-course" '+(busy?'disabled':'')+'>'+courses.map(c=>'<option '+(c===course?'selected':'')+'>'+esc(c)+'</option>').join('')+'</select></label>'+
-   (levels.some(s=>s.level)?'<label>Seviye / sınıf<select id="duel-level" '+(busy?'disabled':'')+'>'+levels.map(s=>'<option value="'+esc(s.level)+'" '+(s.level===level?'selected':'')+'>'+esc(s.level||'Ders düzeyi')+'</option>').join('')+'</select></label>':'')+'<label class="duel-topic-select">Konu seçimi<select id="duel-topics" '+(busy||!topicsReady()?'disabled':'')+'><option value="pool" '+(!randomTopics?'selected':'')+'>Mevcut ders havuzu</option><option value="random" '+(randomTopics?'selected':'')+'>Rastgele konular</option></select></label></div>'+(!topicsReady()?'<p class="duel-muted">Rastgele konular için sunucu güncellemesi bekleniyor. Mevcut düello kullanılabilir.</p>':'<p class="duel-muted">Rastgele konular, ortak açık konular arasında dağıtılır; en az iki konu gerekir.</p>');
+  const scopes=state?.scopes||[];
+  return '<div class="duel-scope"><label class="duel-scope-main"><span class="study-field-icon" aria-hidden="true">'+ui.icon('book')+'</span><span class="study-sr-only">Ders ve seviye / sınıf</span><select id="duel-scope" aria-label="Düello dersi ve seviye / sınıf" '+(busy?'disabled':'')+'>'+scopes.map((s,i)=>'<option value="'+i+'" '+(s.course===course&&s.level===level?'selected':'')+'>'+esc(scopeLabel(s.course,s.level))+'</option>').join('')+'</select></label>'+
+   '<label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Rastgele konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy||!topicsReady()?'disabled':'')+'><option value="pool" '+(!randomTopics?'selected':'')+'>Mevcut ders havuzu</option><option value="random" '+(randomTopics?'selected':'')+'>Rastgele konular</option></select></label></div>'+(!topicsReady()?'<p class="duel-muted">Rastgele konular için sunucu güncellemesi bekleniyor. Mevcut düello kullanılabilir.</p>':'');
  }
  function peerRow(p,type='friend'){
   const name='<button type="button" class="duel-name" data-duel-profile="'+esc(p.userId)+'">'+esc(shortName(p))+'</button>';
@@ -160,15 +160,15 @@
   if(m&&m.id!==dismissed)return matchHTML(m);
   if(state.queue)return '<section class="duel-panel"><h2>Uygun rakip aranıyor</h2><p>'+esc(scopeLabel(state.queue.course,state.queue.level))+'</p>'+(state.queue.randomTopics?'<p class="duel-topic-label">Rastgele konular</p>':'')+'<p>Bu aşamada Sikke kesilmez. Rakip bulununca iki oyuncu da 10 Sikke bedelini kabul eder.</p><p class="duel-muted">Aynı ders/seviye korunur. Bekledikçe yalnız başarı puanı aralığı genişler. Sahte rakip eklenmez.</p>'+button('Aramayı durdur','queue_leave')+'</section>';
   const last=state.recent?.[0];
-  return '<section class="duel-panel"><h2>1v1 Düello</h2>'+selection()+'<div class="duel-modes"><article><h3>Arkadaşla düello</h3><p>Kabul edilmiş arkadaşına özel maç.</p><strong>Ücretsiz</strong>'+button('Arkadaş seç','friends_open','','primary')+button('Davet kodu oluştur','invite_create')+'<p class="duel-muted">Yeni kod, önceki kullanılmamış kodunu geçersiz kılar.</p>'+(!codesReady()?'<p>Davet kodu sunucu güncellemesi bekleniyor.</p>':'')+'</article><article><h3>Rastgele sıralamalı düello</h3><p>Aynı ders ve seviyede aktif rakip. İki taraf da kabul edince başlar.</p><strong>Oyuncu başına 10 Sikke</strong>'+button('Rakip bul','queue_join','','primary')+'</article></div></section>'+rewardedHTML()+inviteList()+
-   '<section class="duel-panel"><h2>Davet kodu</h2><form id="duel-code"><label>Arkadaşının davet kodu<input id="duel-invite-code" value="'+esc(pendingCode)+'" autocomplete="off" maxlength="24" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH-JKLM" '+(!codesReady()?'disabled':'')+'></label><button class="duel-button" type="submit" '+(!codesReady()?'disabled':'')+'>Düelloya katıl</button></form><p class="duel-muted">Kod 10 dakika geçerli ve tek kullanımlıktır; gönderenle kabul edilmiş arkadaşlık gerekir. Boşluk/tire ekleyerek yapıştırabilirsin.</p></section>'+
+  return '<section class="duel-home" aria-label="Düello seçenekleri">'+selection()+'<div class="duel-modes"><article class="duel-mode-friend">'+ui.art('friends')+'<div class="duel-mode-copy"><h2>Arkadaşla düello</h2><p>Kabul edilmiş arkadaşına özel maç.</p><p class="duel-mode-scope">'+esc(scopeLabel())+'</p><strong>Ücretsiz</strong>'+button('Arkadaş seç','friends_open','','primary')+'</div></article><article class="duel-mode-random">'+ui.art('orbit')+'<div class="duel-mode-copy"><h2>Rastgele rakip</h2><p>Aynı ders ve seviyede aktif rakiple oyna.</p><p class="duel-mode-scope">'+esc(scopeLabel())+'</p><strong>Oyuncu başına 10 Sikke</strong>'+button('Rakip bul','queue_join','','primary')+'</div></article></div></section>'+inviteList()+
+   '<section class="duel-panel duel-code-entry"><h2>'+ui.icon('share',20)+' Davet kodu</h2><form id="duel-code"><label><span class="study-sr-only">Arkadaşının davet kodu</span><input id="duel-invite-code" aria-label="Arkadaşının davet kodu" value="'+esc(pendingCode)+'" autocomplete="off" maxlength="24" autocapitalize="characters" spellcheck="false" placeholder="12 karakterlik kod" '+(!codesReady()?'disabled':'')+'></label><button class="duel-button" type="submit" '+(!codesReady()?'disabled':'')+'>Katıl</button></form>'+button('Davet kodu oluştur','invite_create','','subtle')+'<p class="duel-muted">Kod 10 dakika geçerli, tek kullanımlıktır. Kabul edilmiş arkadaşın katılabilir. Yeni kod, önceki kullanılmamış kodunu geçersiz kılar.</p></section>'+rewardedHTML()+
    '<details class="duel-panel duel-rules"><summary>Puan, Sikke ve bağlantı kuralları</summary><p>5 soru, her soruya 15 saniye. Doğru cevap 100 + sunucunun ölçtüğü hıza göre en fazla 20 puan; yanlış veya süre aşımı 0.</p><p>Eşit puanda doğru sayısı, ardından toplam sunucu yanıt süresi karşılaştırılır. Yine eşitse beraberliktir.</p><p>Giriş Sikkeleri kazanana aktarılmaz. Başlamayan/teknik iptal olan maçta ücret iade edilir. Başladıktan sonra açıkça ayrılmak hükmen sonuçtur ve maç XP’si kazandırmaz.</p><p>Tamamlanan maç: kazanan +10, kaybeden +3, beraberlikte +5 XP. Günde en fazla 3 maç için XP. Bugün ödüllendirilen maç: '+(state.duelXPCount||0)+' / 3.</p><p>Bağlantı kesilirse geri dönerek aynı maça bağlanabilirsin; sunucu süreleri devam eder. Süre sonunda iki tarafın da son 5 saniyede bağlantısı doğrulanamamışsa sonuç dayatılmaz; teknik iptal/iade uygulanır. Tek kopma otomatik hükmen kayıp değildir.</p></details>'+
    (last?'<section class="duel-panel"><h2>Son maç</h2><p>'+esc(scopeLabel(last.course,last.level))+'</p>'+button('Sonucu aç','last_match')+'</section>':'');
  }
  function rewardedHTML(){
   const status=window.StudyRewardedAds?.status?.();
   // No real provider/verification contract is installed. Never simulate a viewing timer or grant.
-  return '<section class="duel-panel duel-ad"><h2>Sikke seçenekleri</h2><button type="button" class="duel-button" data-duel-action="ad_info" aria-disabled="true">Reklam izle, 5 Sikke kazan · Kullanılamıyor</button><p class="duel-muted">'+esc(status?.message||'Ödüllü reklam sağlayıcısı henüz bağlı değil.')+' Reklam gösterilmez ve Sikke verilmez.</p></section>';
+  return '<details class="duel-panel duel-ad"><summary>Sikke seçenekleri</summary><button type="button" class="duel-button" data-duel-action="ad_info" aria-disabled="true">Reklam izle, 5 Sikke kazan · Kullanılamıyor</button><p class="duel-muted">'+esc(status?.message||'Ödüllü reklam sağlayıcısı henüz bağlı değil.')+' Reklam gösterilmez ve Sikke verilmez.</p></details>';
  }
  function waitingHTML(room){
   return '<section class="duel-panel"><h2>Arkadaşla düello · Ücretsiz</h2><p>'+esc(scopeLabel(room.course,room.level))+'</p>'+(room.randomTopics?'<p class="duel-topic-label">Rastgele konular</p>':'')+lobby.render(room,null,owner)+
@@ -181,14 +181,14 @@
   let body='';if(!known)body='<section class="duel-panel"><h2>Arkadaşlar ve Düello</h2><p>'+esc(service==='guest'?'Arkadaşlık ve gerçek oyuncuyla düello için bulut hesabına giriş yap. Misafir rakip veya yerel ödül üretilmez.':notice||'Hesap ve sunucu kayıtları hazırlanıyor…')+'</p>'+button('Yeniden bağlan','refresh')+'</section>';
   else body=(view==='friends'?friendsHTML():playHTML());
   const wasStarting=root.classList.contains('duel-starting'),starting=known&&view==='play'&&state?.match?.status==='countdown';root.classList.toggle('duel-starting',!!starting);
-  const html='<header class="duels-header"><span class="logo" aria-label="DersKaydır">Ders<span>Kaydır</span></span>'+(window.StudyResources?.markup()||'')+'</header><div class="duels-heading"><h1>Düello</h1><button type="button" class="duel-refresh" data-duel-action="refresh" aria-label="Arkadaşlar ve maç durumunu yenile">↻</button></div>'+
+  const html='<header class="duels-header study-masthead">'+ui.brand()+(window.StudyResources?.markup()||'')+'</header><div class="duels-heading"><h1>Düello</h1><button type="button" class="duel-refresh" data-duel-action="refresh" aria-label="Arkadaşlar ve maç durumunu yenile">'+ui.icon('refresh',20)+'</button></div>'+
    '<div class="duel-view-tabs" role="group" aria-label="Düello bölümü"><button type="button" data-duel-view="play" aria-pressed="'+(view==='play')+'">1v1 Düello</button><button type="button" data-duel-view="friends" '+(['confirming','countdown','active'].includes(state?.match?.status)?'disabled':'')+' aria-pressed="'+(view==='friends')+'">Arkadaşlar'+(known?' · '+state.friendCount:'')+'</button></div>'+
    '<p class="duel-status" role="status" aria-live="polite">'+esc(known?notice:'')+'</p>'+ (transportFailed&&known?'<p class="duel-offline">Bağlantı kesildi veya yanıt doğrulanamadı. Görünen son kayıt korunuyor; kalan süre sunucuda devam eder. '+button('Yeniden bağlan','refresh')+'</p>':'')+body;
   if(html===lastHTML){paintTimers();return;}
   const focus=document.activeElement,id=root.contains(focus)?focus.id:'',selection=id&&'selectionStart'in focus?[focus.selectionStart,focus.selectionEnd]:null;
   const oldLobby=root.querySelector('[data-room-stage]'),scroll=root.scrollTop;root.innerHTML=html;lastHTML=html;root.scrollTop=scroll;lobby.mount(root,oldLobby);
   if(id&&$(id)){if(id==='duel-search-text')$(id).value=search;$(id).focus({preventScroll:true});if(selection)$(id).setSelectionRange(...selection);}
-  bind();paintTimers();if(starting&&!wasStarting){root.scrollTop=0;$('duel-intro-title')?.focus({preventScroll:true});}
+  bind();paintTimers();ui.paint(root);ui.sync();if(starting&&!wasStarting){root.scrollTop=0;$('duel-intro-title')?.focus({preventScroll:true});}
  }
  function renderCounter(){
   const header=document.querySelector('#profile-page .profile-header');if(!header)return;
@@ -213,8 +213,7 @@
   root.querySelectorAll('[data-duel-profile]').forEach(b=>b.onclick=async()=>{const id=b.dataset.duelProfile;const p=[...(state.friends||[]),...(state.incoming||[]),...(state.outgoing||[]),...results].find(x=>x.userId===id);if(p){friendProfile=p;view='friends';render();}});
   root.querySelectorAll('[data-duel-answer]').forEach(b=>b.onclick=async()=>{const m=state?.match,q=m?.question;if(!q||b.disabled)return;await mutate('answer',{matchId:m.id,number:q.number,answer:q.choices[Number(b.dataset.duelAnswer)]});});
   root.querySelectorAll('[data-duel-action]').forEach(b=>b.onclick=()=>act(b.dataset.duelAction,b));
-  $('duel-course')?.addEventListener('change',e=>{course=e.target.value;level=(state.scopes.find(s=>s.course===course)||{}).level||'';render();});
-  $('duel-level')?.addEventListener('change',e=>{level=e.target.value;render();});
+  $('duel-scope')?.addEventListener('change',e=>{const scope=state.scopes[Number(e.target.value)];if(scope){course=scope.course;level=scope.level;render();}});
   $('duel-topics')?.addEventListener('change',e=>{randomTopics=e.target.value==='random'&&topicsReady();render();});
   $('duel-resource-pill')?.addEventListener('click',()=>window.StudyResources?.open());
   $('duel-search')?.addEventListener('submit',e=>{e.preventDefault();runSearch();});

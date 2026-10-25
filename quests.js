@@ -114,15 +114,15 @@
     }
     function taskAction(task) {
         const enabled=status==='ready'&&!state?.periods.some(p=>p.kind===period&&Date.parse(p.endAt)<=StudyAccount.now());
-        if(task.completed)return '<span class="quest-done">✓ Tamamlandı</span>';
+        if(task.completed)return '<span class="quest-done">'+StudyUI.icon('check',14)+' Tamamlandı</span>';
         const label=task.progress>0?'Devam':'Başla';
         return '<button type="button" data-quest-start="'+esc(task.id)+'" '+(!enabled?'disabled':'')+'>'+label+'</button>';
     }
     function taskHTML(t) {
         const reward=t.xp?'+'+t.xp+' XP':'+'+t.coins+' Sikke';
-        return '<article class="quest-card"><span class="quest-symbol" aria-hidden="true">'+(t.coins?'◉':t.course?'▣':'✓')+'</span><div class="quest-copy">'+
+        return '<article class="quest-card '+(t.completed?'is-complete':'')+'"><span class="quest-symbol" aria-hidden="true">'+StudyUI.icon(t.completed?'checkc':t.coins?'post':t.course?'book':'target',22)+'</span><div class="quest-copy">'+
             (t.course?'<small>Günün dersi · '+esc(t.course)+'</small>':'')+'<h3>'+esc(t.title)+'</h3><div class="quest-progress"><progress value="'+Math.min(t.progress,t.goal)+'" max="'+t.goal+'" aria-label="'+esc(t.title)+'"></progress><span>'+Math.min(t.progress,t.goal)+' / '+t.goal+'</span></div></div>'+
-            '<div class="quest-reward"><strong class="'+(t.coins?'is-coins':'')+'">'+reward+'</strong>'+taskAction(t)+'</div></article>';
+            '<div class="quest-reward"><strong class="'+(t.coins?'is-coins':'')+'">'+StudyUI.icon(t.coins?'circle':'bolt',15)+reward+'</strong>'+taskAction(t)+'</div></article>';
     }
     function xpHTML(x,local=false) {
         return '<div class="xp-head"><span class="xp-level" aria-hidden="true">'+x.level+'</span><h3>Seviye '+x.level+'</h3><strong>'+number(x.total)+' XP</strong></div>'+
@@ -144,15 +144,19 @@
         const p=state?.periods.find(v=>v.kind===period),tasks=p?.tasks||[],count=tasks.filter(t=>t.completed).length;
         const expired=p&&Date.parse(p.endAt)<=StudyAccount.now();
         const badge=known?'Seviye '+x.level+' · '+number(x.total)+' XP':'XP kaydı bekleniyor';
-        page.innerHTML='<header class="quests-header"><div class="logo" aria-label="DersKaydır">Ders<span>Kaydır</span></div><span class="quests-xp">'+badge+'</span></header>'+
-            '<h1>Görevler</h1><p class="quests-intro">Bugün küçük adımlarla ilerle</p><div class="quests-period" role="group" aria-label="Görev dönemi">'+['daily','weekly'].map(k=>'<button type="button" data-quest-period="'+k+'" aria-pressed="'+(period===k)+'">'+(k==='daily'?'Günlük':'Haftalık')+'</button>').join('')+'</div>'+
+        const weekly=state?.periods.find(v=>v.kind==='weekly'),weeklyTasks=weekly?.tasks||[];
+        const weeklyCount=weeklyTasks.filter(t=>t.completed).length,weeklyXP=weeklyTasks.reduce((sum,t)=>sum+(Number(t.xp)||0),0);
+        page.innerHTML='<header class="quests-header study-masthead">'+StudyUI.brand()+StudyUI.resources('quests')+'</header>'+
+            '<div class="quests-title"><h1>Görevler</h1><span class="quests-xp">'+badge+'</span></div><div class="quests-period" role="group" aria-label="Görev dönemi">'+['daily','weekly'].map(k=>'<button type="button" data-quest-period="'+k+'" aria-pressed="'+(period===k)+'">'+(k==='daily'?'Günlük':'Haftalık')+'</button>').join('')+'</div>'+
             (notice?'<p class="quests-status" role="status">'+esc(notice)+'</p>':'')+
             (expired?'<p role="status">Dönem bitti. Yeni görevler için eşitle.</p>':'')+
-            '<section class="quests-list" aria-label="'+(period==='daily'?'Günlük görevler':'Haftalık görevler')+'"><div class="quests-list-title"><h2>'+ (period==='daily'?'Günlük görevler':'Haftalık görevler')+'</h2><span>'+count+' / '+tasks.length+' tamamlandı</span></div>'+
-            tasks.map(taskHTML).join('')+(tasks.length===0?'<p class="quests-empty">'+(local?'Görevler hesap kayıtlarınla birlikte açılır.':status==='ready'?'Erişilebilir test bulunamadı. Görevler için Öğren ekranındaki derslerini kontrol et.':'Henüz doğrulanmış görev kaydı yok.')+'</p>':'')+
-            (period==='daily'&&tasks.length===3?'<div class="quest-bonus"><span aria-hidden="true">★</span><div><strong>3 günlük görevi tamamla · +5 XP</strong><p>'+count+' / 3 · '+(p.bonusAwarded?'✓ Bonus verildi':'Günlük tamamlama bonusu')+'</p></div></div>':'')+'</section>'+
+            '<section class="quests-list" aria-label="'+(period==='daily'?'Günlük görevler':'Haftalık görevler')+'"><div class="quests-overview"><div><h2>'+ (period==='daily'?'Günlük görevler':'Haftalık görevler')+'</h2><strong>'+count+' / '+tasks.length+' <small>tamamlandı</small></strong></div>'+StudyUI.art('calendar')+
+            (period==='daily'&&tasks.length===3?'<div class="quest-bonus"><span>Günlük tamamlama bonusu</span><strong>'+StudyUI.icon('star',19)+' +'+StudyQuestRulesV82.dailyBonusXP+' XP</strong><small>'+(p.bonusAwarded?'Bonus verildi':'3 günlük görevi tamamla')+'</small></div>':'')+'</div>'+
+            tasks.map(taskHTML).join('')+(tasks.length===0?'<p class="quests-empty">'+(local?'Görevler hesap kayıtlarınla birlikte açılır.':status==='ready'?'Erişilebilir test bulunamadı. Görevler için Öğren ekranındaki derslerini kontrol et.':'Henüz doğrulanmış görev kaydı yok.')+'</p>':'')+'</section>'+
+            (period==='daily'?'<button type="button" class="quests-weekly-summary" data-quest-period="weekly"><span class="weekly-symbol">'+StudyUI.icon('calendar',27)+'</span><span><strong>Haftalık görevler</strong><small>'+(weekly?weeklyCount+' / '+weeklyTasks.length+' tamamlandı':'Haftalık görevleri gör')+'</small></span><span class="weekly-reward">'+(weeklyXP?'Toplam '+weeklyXP+' XP':'')+StudyUI.icon('chevron',18)+'</span></button>':'')+
             (p?'<p class="quest-calendar">'+esc(p.label)+' · '+esc(p.timezone)+(expired?' · Süresi doldu':'')+'</p>':'')+
-            '<button type="button" class="quests-sync">Yeniden eşitle</button>';
+            '<button type="button" class="quests-sync">'+StudyUI.icon('refresh',16)+' Yeniden eşitle</button>';
+        StudyUI.paint(page);StudyUI.sync();
         page.querySelectorAll('[data-quest-period]').forEach(b=>b.onclick=()=>{period=b.dataset.questPeriod;render();page.querySelector('[data-quest-period="'+period+'"]').focus();});
         page.querySelector('.quests-sync').onclick=()=>sync();
         page.querySelectorAll('[data-quest-start]').forEach(b=>b.onclick=()=>{

@@ -1,0 +1,292 @@
+/* V89 — one palette and scale, scoped to the four requested surfaces.
+   Feed geometry and existing solver/league layouts stay intact. */
+:root {
+ --nav-height:max(65px,calc(2rem + 24px));
+ --dk-bg:#171625;--dk-card:#242338;--dk-raised:#2D2B42;--dk-text:#F7F5FF;
+ --dk-muted:#B9B4CC;--dk-accent:#A48BFF;--dk-on-accent:#211837;
+ --dk-soft:#34304F;--dk-edge:#48435E;--dk-field-edge:#756C92;
+ --dk-success:#52D6B1;--dk-success-text:#68E2C0;--dk-success-soft:#223F3C;
+ --dk-coral:#FF9A84;--dk-coral-text:#FFB19F;--dk-coral-soft:#49313D;
+ --dk-shadow:0 5px 18px #08061421;--dk-radius:18px;--dk-gap:12px;--dk-gutter:16px;
+ --dk-cta:linear-gradient(110deg,#A48BFF,#B39DFF);--dk-nav:#1D1B2D;
+}
+:root[data-theme="light"] {
+ --dk-bg:#F7F7F2;--dk-card:#FFFFFF;--dk-raised:#F1EDF9;--dk-text:#29263D;
+ --dk-muted:#70677F;--dk-accent:#7156E8;--dk-on-accent:#FFFFFF;
+ --dk-soft:#EEE8FF;--dk-edge:#E1DDEB;--dk-field-edge:#A59ABD;
+ --dk-success:#27B99A;--dk-success-text:#087C67;--dk-success-soft:#E2F7F0;
+ --dk-coral:#FF806B;--dk-coral-text:#A84736;--dk-coral-soft:#FFF0EB;
+ --dk-shadow:0 4px 15px #44356B08;--dk-cta:linear-gradient(110deg,#7156E8,#795EEA);--dk-nav:#FFFFFF;
+}
+.study-themed,#cloze-page {
+ --kp-canvas:var(--dk-bg);--kp-surface:var(--dk-card);--kp-raised:var(--dk-raised);
+ --kp-text:var(--dk-text);--kp-secondary:var(--dk-muted);--kp-muted:var(--dk-muted);
+ --kp-edge:var(--dk-edge);--kp-edge-strong:var(--dk-field-edge);
+ --kp-gold:var(--dk-accent);--kp-gold-fill:var(--dk-cta);--kp-accent-text:var(--dk-accent);
+ --kp-accent-soft:var(--dk-soft);--kp-accent-edge:var(--dk-accent);
+ --kp-success:var(--dk-success-text);--kp-success-surface:var(--dk-success-soft);
+ --app-focus:var(--dk-accent);--kp-shadow:var(--dk-shadow);--kp-radius:var(--dk-radius);
+ color:var(--dk-text);background:var(--dk-bg);
+}
+.study-themed :is(button,input,select,textarea) {font-family:inherit;}
+.study-themed :is(h1,h2,h3,p,strong,small,button,label) {overflow-wrap:anywhere;}
+.study-themed :is(button,a,select,input):focus-visible,.bottom-nav .nav-btn:focus-visible {
+ outline:2px solid var(--dk-accent);outline-offset:3px;
+}
+.study-sr-only {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;}
+.study-icon,.study-themed .ico {flex:none;vertical-align:middle;stroke-width:1.8;}
+.study-art {display:block;object-fit:contain;pointer-events:none;}
+.study-themed :is(.study-masthead,.cz-brand-row) {
+ display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;min-height:58px;
+ padding:12px 0 10px;margin:0 0 8px;
+}
+.study-themed :is(.study-masthead,.cz-brand-row) [data-wordmark] {
+ display:inline-flex!important;flex-wrap:nowrap!important;background:transparent!important;padding:0!important;
+ font-size:clamp(21px,6.1vw,27px);font-weight:850;letter-spacing:-1.1px;line-height:1.2;white-space:nowrap!important;
+}
+.study-themed [data-wordmark]>.brand-konu {color:var(--dk-text)!important;-webkit-text-fill-color:var(--dk-text)!important;}
+.study-themed [data-wordmark]>.brand-pik {color:var(--dk-accent)!important;-webkit-text-fill-color:var(--dk-accent)!important;}
+#cloze-page [data-wordmark]>.brand-konu {color:var(--dk-text)!important;-webkit-text-fill-color:var(--dk-text)!important;}
+#cloze-page [data-wordmark]>.brand-pik {color:var(--dk-accent)!important;-webkit-text-fill-color:var(--dk-accent)!important;}
+.study-themed :is(.cz-resource-pill,#cz-resource-pill) {
+ display:inline-flex;align-items:center;gap:4px;flex:none;min-height:44px;min-width:0;
+ padding:0!important;margin:0;border:0!important;box-shadow:none!important;background:transparent!important;
+ color:var(--dk-text);font-size:.76rem;line-height:1.1;border-radius:12px;
+}
+.study-themed .cz-resource-pill :is(.cz-resource-coins,.cz-resource-ink) {
+ display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:32px;padding:5px 7px;
+ border-radius:14px;background:var(--dk-soft);color:var(--dk-text);white-space:nowrap;
+}
+.study-themed .cz-resource-pill strong {font-size:.76rem;color:var(--dk-text);font-variant-numeric:tabular-nums;}
+.study-themed .cz-resource-pill :is(.cz-resource-divider,.cz-resource-chevron) {display:none!important;}
+.study-themed .cz-resource-pill :is(.cz-resource-coins>span,.cz-inkwell) {width:18px;height:20px;min-width:18px;}
+.study-themed .cz-resource-pill .cz-resource-coins svg {width:19px;height:19px;}
+.study-themed .cz-resource-pill .cz-coin {width:18px!important;height:18px!important;overflow:hidden;}
+.study-themed .cz-resource-pill .cz-inkwell {display:inline-flex;background:none!important;filter:none;transform:none;color:var(--dk-success-text);}
+.study-themed .cz-resource-pill .cz-inkwell::before,.study-themed .cz-resource-pill .cz-inkwell::after {display:none;}
+.study-themed .cz-resource-pill .cz-inkwell svg {width:18px;height:20px;}
+.study-themed .cz-resource-pill .cz-inkwell.is-empty {color:var(--dk-muted);}
+
+/* Shared navigation keeps its real dimensions, safe area and existing routing. */
+.bottom-nav {background:var(--dk-nav)!important;border-color:var(--dk-edge)!important;box-shadow:0 -4px 16px #17162508;}
+.bottom-nav .nav-btn {border-radius:13px;color:var(--dk-muted)!important;gap:4px;}
+.bottom-nav .nav-btn.active {background:var(--dk-soft)!important;color:var(--dk-accent)!important;box-shadow:none!important;}
+.bottom-nav .nav-btn.active .nav-icon {filter:none!important;}
+.bottom-nav .nav-btn .nav-label {font-size:.68rem;line-height:1.15;font-weight:550;white-space:normal;overflow-wrap:anywhere;}
+.bottom-nav .nav-btn :is(.nav-icon,svg) {stroke-width:1.8;}
+
+/* Duel: combined existing scope, secondary topic mode, two balanced choices. */
+#duels-page.study-themed,#quests-page.study-themed {padding:0 var(--dk-gutter) 20px;}
+#duels-page.study-themed h1,#quests-page.study-themed h1 {font-size:clamp(27px,7.4vw,32px);line-height:1.2;letter-spacing:-.8px;margin:0;font-weight:800;}
+.study-themed .duels-heading {display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 8px;}
+.study-themed .duel-refresh {display:grid;place-items:center;min-width:44px;height:44px;background:transparent;border:0;color:var(--dk-muted);padding:10px;}
+.study-themed .duel-view-tabs {display:flex;gap:6px;padding:0;border:0;background:transparent;margin:0 0 12px;}
+.study-themed .duel-view-tabs button {font-size:.74rem;min-height:38px;padding:7px 12px;border-radius:12px;}
+.study-themed .duel-view-tabs [aria-pressed="true"] {background:var(--dk-soft);color:var(--dk-accent);}
+.study-themed .duel-status:empty {display:none;}
+.study-themed .duel-scope {display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0 0 12px;}
+.study-themed .duel-scope-main {position:relative;display:block!important;}
+.study-themed .study-field-icon {display:grid;place-items:center;width:24px;height:24px;color:var(--dk-accent);}
+.study-themed .duel-scope-main>.study-field-icon {position:absolute;left:12px;top:12px;pointer-events:none;}
+#duels-page.study-themed .duel-scope-main select {padding-left:44px;min-height:48px;font-size:.88rem;font-weight:650;background:var(--dk-card);border-color:var(--dk-edge);border-radius:14px;}
+#duels-page.study-themed .duel-topic-select {display:grid;grid-template-columns:34px minmax(0,1fr);align-items:center;gap:2px 6px;padding:10px 12px;border-radius:15px;background:var(--dk-soft);color:var(--dk-text);}
+.study-themed .duel-topic-select>.study-field-icon {grid-row:1/3;width:30px;height:38px;}
+.study-themed .duel-topic-select>span:not(.study-field-icon) {font-size:.84rem;font-weight:750;}
+#duels-page.study-themed .duel-topic-select select {grid-column:2;min-height:44px;padding:3px 24px 3px 0;border:0;border-radius:0;background:transparent;color:var(--dk-muted);font-size:.76rem;}
+.study-themed .duel-modes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.study-themed .duel-modes article {display:flex;flex-direction:column;padding:0;overflow:hidden;border:1px solid var(--dk-edge);border-radius:var(--dk-radius);background:var(--dk-card);}
+.study-themed .duel-modes .study-art {width:100%;height:102px;padding:5px 9px 0;background:var(--dk-soft);}
+.study-themed .duel-modes .duel-mode-random .study-art {background:var(--dk-success-soft);}
+.study-themed .duel-mode-copy {display:flex;flex:1;flex-direction:column;align-items:center;text-align:center;padding:10px 8px 9px;}
+#duels-page.study-themed .duel-mode-copy h2 {margin:0 0 5px;font-size:.92rem;line-height:1.3;letter-spacing:-.3px;}
+#duels-page.study-themed .duel-mode-copy p {margin:0 0 5px;font-size:.76rem;line-height:1.5;color:var(--dk-muted);}
+#duels-page.study-themed .duel-mode-copy .duel-mode-scope {font-size:.7rem;font-weight:600;color:var(--dk-text);}
+.study-themed .duel-mode-copy>strong {margin:2px 0 8px;font-size:.7rem;color:var(--dk-success-text);}
+.study-themed .duel-mode-copy>.duel-button {width:100%;margin:auto 0 0;min-height:44px;padding:8px 4px;font-size:.78rem;}
+.study-themed .duel-button.primary {background:var(--dk-cta);color:var(--dk-on-accent);border-color:transparent;box-shadow:none;}
+.study-themed .duel-mode-random .duel-button.primary {background:var(--dk-success-soft);border:1px solid var(--dk-success);color:var(--dk-success-text);}
+.study-themed .duel-panel {margin:12px 0;padding:13px;border-color:var(--dk-edge);border-radius:var(--dk-radius);background:var(--dk-card);box-shadow:var(--dk-shadow);}
+.study-themed .duel-code-entry h2 {display:flex;align-items:center;gap:9px;font-size:.95rem!important;margin:0 0 9px!important;}
+.study-themed .duel-code-entry h2 svg {color:var(--dk-accent);}
+#duels-page.study-themed #duel-code {align-items:center;}
+#duels-page.study-themed #duel-invite-code {min-height:44px;font-size:.85rem;border-color:var(--dk-edge);background:var(--dk-bg);padding:10px;}
+.study-themed #duel-code .duel-button {margin:0;min-width:58px;color:var(--dk-accent);border:0;background:var(--dk-soft);}
+.study-themed .duel-code-entry .subtle {display:block;margin:5px 0 0;padding:5px 0;background:transparent;border:0;min-height:38px;color:var(--dk-accent);font-size:.74rem;}
+#duels-page.study-themed .duel-code-entry .duel-muted {margin:4px 0 0;font-size:.69rem!important;}
+.study-themed :is(.duel-ad,.duel-rules) summary {display:flex;align-items:center;min-height:34px;font-size:.78rem;color:var(--dk-muted);cursor:pointer;}
+.study-themed .duel-button:not(.primary):not(.subtle) {background:var(--dk-raised);color:var(--dk-text);}
+
+/* Quests: real selected period only; weekly card is a switch, not another list. */
+.study-themed .quests-title {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0 14px;}
+.study-themed .quests-xp {font-size:.68rem;border:0;padding:4px 0;background:transparent;}
+.study-themed .quests-period {padding:3px;gap:4px;margin:0 0 12px;border-radius:14px;background:var(--dk-card);border-color:var(--dk-edge);}
+.study-themed .quests-period button {min-height:44px;color:var(--dk-muted);font-size:.84rem;border-radius:11px;}
+.study-themed .quests-period [aria-pressed="true"] {background:var(--dk-cta);color:var(--dk-on-accent);}
+.study-themed .quests-list {padding:0;border:0;border-radius:0;background:transparent;}
+.study-themed .quests-overview {display:grid;grid-template-columns:minmax(0,1fr) 55px auto;align-items:center;gap:6px;padding:13px;border:1px solid var(--dk-edge);border-radius:var(--dk-radius);background:var(--dk-card);}
+.study-themed .quests-overview h2 {font-size:.7rem;line-height:1.4;font-weight:550;color:var(--dk-muted);margin:0 0 5px;}
+.study-themed .quests-overview>div>strong {font-size:1.4rem;white-space:nowrap;}
+.study-themed .quests-overview strong small {font-size:.64rem;font-weight:500;}
+.study-themed .quests-overview>.study-art {width:55px;height:53px;}
+.study-themed .quest-bonus {display:flex;flex-direction:column;align-items:flex-end;gap:3px;margin:0;padding:0;border:0;text-align:right;}
+.study-themed .quest-bonus>span,.study-themed .quest-bonus small {font-size:.59rem;color:var(--dk-muted);line-height:1.4;}
+.study-themed .quest-bonus strong {display:flex;align-items:center;gap:4px;font-size:.83rem;color:var(--dk-accent);}
+.study-themed .quest-card {grid-template-columns:29px minmax(0,1fr) auto;gap:8px;padding:12px 10px;margin-top:10px;background:var(--dk-card);border-color:var(--dk-edge);border-radius:var(--dk-radius);min-height:94px;}
+.study-themed .quest-symbol {display:grid;width:29px;height:34px;border-radius:9px;background:var(--dk-soft);color:var(--dk-accent);}
+.study-themed .quest-card.is-complete .quest-symbol {background:var(--dk-success);color:var(--dk-bg);}
+.study-themed .quest-copy h3 {font-size:.76rem;line-height:1.45;margin-bottom:8px;font-weight:600;}
+.study-themed .quest-copy small {font-size:.63rem;margin-bottom:3px;}
+.study-themed .quest-progress {gap:5px;}
+.study-themed .quest-progress span {font-size:.65rem;}
+.study-themed .quest-progress progress {height:6px;}
+.study-themed progress {appearance:none;border:0;border-radius:30px;overflow:hidden;background:var(--dk-raised);}
+.study-themed progress::-webkit-progress-bar {background:var(--dk-raised);border-radius:30px;}
+.study-themed progress::-webkit-progress-value {background:var(--dk-success);border-radius:30px;}
+.study-themed progress::-moz-progress-bar {background:var(--dk-success);border-radius:30px;}
+.study-themed .quest-reward {gap:4px;min-width:60px;}
+.study-themed .quest-reward strong {display:flex;align-items:center;justify-content:center;gap:3px;min-height:29px;padding:5px 6px;font-size:.72rem;border-radius:11px;background:var(--dk-soft);color:var(--dk-accent);}
+.study-themed .quest-reward strong.is-coins {background:var(--dk-coral-soft);color:var(--dk-coral-text);}
+.study-themed .quest-card.is-complete .quest-reward strong {background:var(--dk-success-soft);color:var(--dk-success-text);}
+.study-themed .quest-reward :is(button,.quest-done) {font-size:.64rem;min-height:30px;padding:3px 6px;}
+.study-themed .quest-reward button {background:transparent;border:0;color:var(--dk-accent);min-height:44px;}
+.study-themed .quest-done {display:flex;align-items:center;gap:3px;color:var(--dk-success-text);}
+.study-themed .quests-weekly-summary {display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:15px 13px;min-height:83px;margin:14px 0;border:1px solid var(--dk-success);border-radius:var(--dk-radius);background:var(--dk-success-soft);color:var(--dk-text);text-align:left;}
+.study-themed .weekly-symbol {color:var(--dk-success-text);}
+.study-themed .quests-weekly-summary strong {display:block;font-size:.85rem;margin-bottom:6px;}
+.study-themed .quests-weekly-summary small {font-size:.72rem;color:var(--dk-muted);}
+.study-themed .weekly-reward {display:flex;align-items:center;gap:3px;font-size:.69rem;color:var(--dk-success-text);text-align:right;}
+.study-themed .quests-sync {display:flex;align-items:center;justify-content:center;gap:7px;background:transparent;border:0;color:var(--dk-accent);font-size:.73rem;margin:10px auto;}
+.study-themed .quest-calendar {font-size:.67rem;text-align:center;margin:12px 0;color:var(--dk-muted);}
+.study-themed .quests-status {font-size:.74rem;line-height:1.5;margin:0 0 10px;}
+
+/* New learning layout is path-only. Shared colors also reach its existing solver/league. */
+:root #cloze-page,:root #cloze-page .cz-wrap {background:var(--dk-bg);color:var(--dk-text);}
+:root #cloze-page .cz-brand {padding:0;background:transparent;border:0;}
+:root #cloze-page :is(.cz-tabbtn.on,#cz-check:not(:disabled),.cz-again,.lg-scopes button[aria-pressed="true"]) {background:var(--dk-cta);color:var(--dk-on-accent);border-color:transparent;box-shadow:none;}
+:root #cloze-page.study-themed,:root #cloze-page.study-themed .cz-wrap {background:var(--dk-bg);color:var(--dk-text);}
+#cloze-page.study-themed .cz-brand-row {padding:12px var(--dk-gutter) 10px;}
+:root #cloze-page.study-themed .cz-brand {padding:0;background:transparent;border:0;}
+#cloze-page.study-themed .cz-heading[data-path-header] {padding:0 var(--dk-gutter) 8px;}
+#cloze-page.study-themed .cz-heading[data-path-header] .cz-tabs {border-color:var(--dk-edge);background:var(--dk-card);border-radius:14px;}
+#cloze-page.study-themed .cz-heading[data-path-header] .cz-tabs .cz-tabbtn.on {color:var(--dk-on-accent);background:var(--dk-cta);box-shadow:none;border:0;}
+#cloze-page.study-themed .cz-heading .cz-tabbtn {font-size:.83rem;min-height:42px;}
+#cloze-page.study-themed #cz-selection {margin:0 var(--dk-gutter) 4px;border-color:var(--dk-edge);background:var(--dk-card);border-radius:13px;}
+#cloze-page.study-themed #cz-selection>summary {min-height:46px;padding:10px 12px;font-size:.84rem;}
+#cloze-page.study-themed .cz-selection-caption {color:var(--dk-muted);font-size:.72rem;}
+#cloze-page.study-themed #cz-selection select {background:var(--dk-bg);color:var(--dk-text);border-color:var(--dk-field-edge);min-height:44px;}
+#cloze-page.study-themed .cz-selection-start {background:var(--dk-cta);color:var(--dk-on-accent);box-shadow:none;border:0;}
+#cloze-page.study-themed #cz-path {padding-inline:var(--dk-gutter);}
+#cloze-page.study-themed #cz-path .lp-hero {position:relative;padding:13px 74px 5px 0;min-height:75px;}
+#cloze-page.study-themed #cz-path .lp-hero::after {content:"";position:absolute;right:0;top:9px;width:72px;height:65px;background:url('assets/ui-v89/trail.svg') center/contain no-repeat;pointer-events:none;}
+#cloze-page.study-themed #cz-path .lp-hero h2 {font-size:clamp(22px,6.5vw,28px);line-height:1.2;letter-spacing:-.6px;}
+#cloze-page.study-themed #cz-path .lp-description {font-size:.75rem;line-height:1.45;color:var(--dk-muted);margin-top:5px;}
+#cloze-page.study-themed #cz-path .lp-summary {gap:7px;margin:3px 0 13px;}
+#cloze-page.study-themed #cz-path .lp-summary-copy strong {font-size:.9rem;}
+#cloze-page.study-themed #cz-path .lp-summary-copy span {font-size:.72rem;}
+#cloze-page.study-themed #cz-path .lp-progressbar {height:7px;background:var(--dk-raised);}
+#cloze-page.study-themed #cz-path .lp-progressbar>span {background:var(--dk-success);}
+#cloze-page.study-themed #cz-path .lp-current-section {position:relative;}
+#cloze-page.study-themed #cz-path .lp-current-heading {margin:0;min-height:48px;padding-right:68px;}
+#cloze-page.study-themed #cz-path .lp-current-heading .lp-section-title {font-size:1rem;}
+#cloze-page.study-themed #cz-path .lp-current-owl {position:absolute;right:13px;top:38px;width:58px;height:72px;z-index:1;filter:drop-shadow(0 3px 5px #17162518);}
+#cloze-page.study-themed #cz-path .lp-test-card {padding:14px;border:1px solid var(--dk-edge);background:var(--dk-card);border-radius:var(--dk-radius);box-shadow:var(--dk-shadow);}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-copy {min-height:60px;padding-right:54px;}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-unit {font-size:.68rem;margin-bottom:4px;color:var(--dk-muted);}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-meta {font-size:.66rem;margin:0 0 4px;}
+#cloze-page.study-themed #cz-path .lp-test-title {font-size:.97rem;line-height:1.45;}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-description {margin:8px -54px 0 0;font-size:.74rem;line-height:1.55;color:var(--dk-muted);}
+#cloze-page.study-themed #cz-path .lp-test-action {min-height:44px;border-radius:13px;box-shadow:none;background:var(--dk-cta);color:var(--dk-on-accent);font-size:.87rem;}
+#cloze-page.study-themed #cz-path .lp-test-rule {font-size:.69rem;background:transparent;padding:9px 0 0;margin:9px 0 0;border:0;color:var(--dk-muted);}
+#cloze-page.study-themed #cz-path .lp-list-section>.lp-section-title {font-size:1rem;margin:17px 0 8px;}
+#cloze-page.study-themed #cz-path .lp-unit-heading {padding:8px 0 3px;}
+#cloze-page.study-themed #cz-path .lp-unit-heading h4 {font-size:.71rem;}
+#cloze-page.study-themed #cz-path .lp-test-row {display:grid;grid-template-columns:29px minmax(0,1fr) auto;gap:8px;padding:10px;margin:7px 0;border:1px solid var(--dk-edge);border-radius:15px;background:var(--dk-card);align-items:center;}
+#cloze-page.study-themed #cz-path .lp-test-row::before {display:none;}
+#cloze-page.study-themed #cz-path .lp-test-icon {grid-row:1;grid-column:1;width:28px;height:30px;border:0;border-radius:11px;background:var(--dk-soft);color:var(--dk-accent);}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-copy {grid-column:2;grid-row:1;border:0;padding:0;background:transparent;}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-title {font-size:.83rem;}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-meta {font-size:.68rem;}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-description {display:none;}
+#cloze-page.study-themed #cz-path .lp-test-status {font-size:.64rem;color:var(--dk-muted);}
+#cloze-page.study-themed #cz-path .lp-test-requirement {font-size:.64rem;line-height:1.45;margin-top:5px;}
+#cloze-page.study-themed #cz-path .lp-test-row-action {grid-column:3;grid-row:1;min-height:44px;border:0;padding:5px;background:transparent;color:var(--dk-accent);font-size:.7rem;max-width:65px;}
+
+/* Profile: existing avatar, friends/frames, counters, details and social tabs. */
+:root #profile-page.study-themed {background:var(--dk-bg);color:var(--dk-text);}
+:root #profile-page.study-themed .profile-masthead>[data-wordmark] {background:transparent!important;padding:0!important;}
+#profile-page.study-themed .profile-masthead {padding:12px var(--dk-gutter) 8px;gap:6px;font-size:inherit;}
+#profile-page.study-themed .profile-masthead [data-wordmark] {margin-right:auto;}
+#profile-page.study-themed .settings-btn {position:static!important;flex:none;width:44px;height:44px;min-width:44px;margin:0;padding:8px;color:var(--dk-muted);}
+#profile-page.study-themed .profile-header {grid-template-columns:62px minmax(0,1fr);gap:6px 12px;padding:8px var(--dk-gutter) 10px;}
+#profile-page.study-themed .profile-pic-wrapper {width:62px;height:66px;grid-row:1/3;}
+#profile-page.study-themed :is(.profile-pic,#profile-image) {width:62px;height:62px;border-color:var(--dk-field-edge);background:var(--dk-raised);}
+#profile-page.study-themed .profile-pic svg {stroke:var(--dk-muted);width:32px;height:32px;}
+#profile-page.study-themed .edit-badge {width:23px;height:23px;border-color:var(--dk-card);background:var(--dk-accent);}
+#profile-page.study-themed #display-username {font-size:.98rem;line-height:1.3;grid-column:2;grid-row:1;margin:0;overflow-wrap:anywhere;}
+#profile-page.study-themed .profile-social-actions {grid-column:2;grid-row:2;display:flex;flex-wrap:wrap;gap:0 9px;align-items:center;}
+#profile-page.study-themed .profile-friends {min-height:44px;padding:3px 0;border:0;border-radius:0;background:transparent;color:var(--dk-muted);font-size:.72rem;}
+#profile-page.study-themed .profile-frames-control {position:static;margin:0;min-height:44px;padding:5px 9px;font-size:.67rem;border:0;background:var(--dk-soft);color:var(--dk-accent);border-radius:12px;}
+#profile-page.study-themed .profile-stats {grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:6px 0 0;padding:8px 0;}
+#profile-page.study-themed .profile-stats .stat {padding:0 4px;border-color:var(--dk-edge);gap:4px;}
+#profile-page.study-themed .profile-stats strong {font-size:.87rem;line-height:1.3;}
+#profile-page.study-themed .profile-stats .stat>span {font-size:.61rem;line-height:1.35;color:var(--dk-muted);}
+#profile-page.study-themed .profile-xp {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;margin:3px var(--dk-gutter) 10px;padding:10px 13px;background:var(--dk-card);border-color:var(--dk-edge);border-radius:var(--dk-radius);}
+#profile-page.study-themed .xp-head {grid-column:1/-1;gap:8px;margin-bottom:0;}
+#profile-page.study-themed .profile-xp>h3,#profile-page.study-themed .profile-xp>p {grid-column:1/-1;}
+#profile-page.study-themed .xp-head h3 {font-size:.87rem;}
+#profile-page.study-themed .xp-head strong {font-size:.75rem;}
+#profile-page.study-themed .xp-level {min-width:26px;height:30px;background:var(--dk-cta);color:var(--dk-on-accent);font-size:1.05rem;}
+#profile-page.study-themed .profile-xp>progress {grid-column:1/-1;height:6px;}
+#profile-page.study-themed .profile-xp>progress::-webkit-progress-value {background:var(--dk-accent);}
+#profile-page.study-themed .profile-xp>progress::-moz-progress-bar {background:var(--dk-accent);}
+#profile-page.study-themed .xp-foot {grid-column:1;grid-row:3;font-size:.65rem;margin-top:0;gap:2px;}
+#profile-page.study-themed .xp-info {grid-column:2;grid-row:3;align-self:end;margin:0;font-size:.66rem;}
+#profile-page.study-themed .xp-info[open] {grid-column:1/-1;grid-row:4;}
+#profile-page.study-themed .xp-info summary {min-height:28px;color:var(--dk-accent);}
+#profile-page.study-themed .learning-profile {padding:0 var(--dk-gutter);gap:10px;}
+#profile-page.study-themed :is(.learning-progress-card,.learning-badge-section) {margin:0 0 10px;padding:11px 12px;border-color:var(--dk-edge);border-radius:var(--dk-radius);background:var(--dk-card);}
+#profile-page.study-themed .learning-progress-card {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 7px;align-items:center;}
+#profile-page.study-themed .learning-progress-card header {grid-column:1/-1;}
+#profile-page.study-themed .learning-overview header {gap:6px;}
+#profile-page.study-themed .learning-overview h3 {font-size:.88rem;}
+#profile-page.study-themed :is(.learning-open-progress,.learning-badges-all) {font-size:.65rem;min-height:36px;padding:3px 0;color:var(--dk-accent);}
+#profile-page.study-themed .learning-summary-scope {grid-column:1;font-size:.75rem;margin:0;color:var(--dk-muted);}
+#profile-page.study-themed .learning-summary-count {grid-column:2;font-size:.7rem;margin:0;text-align:right;}
+#profile-page.study-themed .learning-summary-progress {grid-column:1/-1;height:5px;}
+#profile-page.study-themed .learning-earned-count {font-size:.67rem;color:var(--dk-muted);}
+#profile-page.study-themed .learning-badge-strip {gap:5px;padding:5px 0 1px;}
+#profile-page.study-themed .learning-badge-mini {min-width:43px;width:43px;min-height:48px;padding:2px;border:0;background:transparent;}
+#profile-page.study-themed .learning-badge-mini .learning-badge-icon {width:35px;height:38px;}
+#profile-page.study-themed .learning-badge-mini.is-locked .learning-badge-icon {background:var(--dk-raised);color:var(--dk-muted);}
+#profile-page.study-themed .learning-badge-mini.is-progress .learning-badge-icon {background:var(--dk-soft);color:var(--dk-accent);}
+#profile-page.study-themed .learning-badge-mini.is-earned .learning-badge-icon {background:var(--dk-success-soft);color:var(--dk-success-text);}
+#profile-page.study-themed .profile-tabs {margin:0 var(--dk-gutter);padding:0;border-color:var(--dk-edge);gap:4px;}
+#profile-page.study-themed .profile-tabs .tab-btn {padding:9px 1px;min-height:48px;gap:5px;color:var(--dk-muted);font-size:.72rem;white-space:nowrap;}
+#profile-page.study-themed .profile-tabs .tab-btn svg {width:18px;height:18px;flex:none;}
+#profile-page.study-themed .profile-tabs .tab-btn.active {color:var(--dk-accent);border-color:var(--dk-accent);}
+#profile-page.study-themed .profile-content {padding:10px var(--dk-gutter);}
+#profile-page.study-themed :is(.profile-empty,.empty-state) {margin:0;padding:20px 15px;border-color:var(--dk-edge);background:var(--dk-card);border-radius:var(--dk-radius);}
+#profile-page.study-themed :is(.profile-empty,.empty-state) h3 {font-size:.95rem;}
+#profile-page.study-themed :is(.profile-empty,.empty-state) p {font-size:.8rem;}
+#profile-page.study-themed :is(.profile-empty,.empty-state) :is(button,.profile-empty-action) {background:var(--dk-cta);color:var(--dk-on-accent);border:0;box-shadow:none;}
+
+@media(max-width:350px) {
+ :root {--dk-gutter:12px;}
+ .study-themed .study-masthead [data-wordmark] {font-size:21px;letter-spacing:-1px;}
+ .study-themed .cz-resource-pill :is(.cz-resource-coins,.cz-resource-ink) {padding:4px 5px;gap:3px;}
+ .study-themed .cz-resource-pill strong {font-size:.7rem;}
+ .study-themed .quest-card {grid-template-columns:25px minmax(0,1fr) auto;gap:6px;padding:11px 8px;}
+ .study-themed .quest-symbol {width:25px;height:30px;}
+ .study-themed .quest-copy h3 {font-size:.72rem;}
+ .study-themed .quests-overview {grid-template-columns:minmax(0,1fr) auto;padding:11px;}
+ .study-themed .quests-overview>.study-art {display:none;}
+ .study-themed .quests-overview>div>strong {font-size:1.25rem;}
+ .study-themed .duel-mode-copy {padding-inline:7px;}
+ #duels-page.study-themed .duel-mode-copy h2 {font-size:.85rem;}
+ .study-themed .duel-mode-copy>.duel-button {font-size:.73rem;}
+ #profile-page.study-themed .profile-masthead {gap:3px;}
+ #profile-page.study-themed .profile-stats .stat {padding:0 2px;}
+ #profile-page.study-themed .profile-tabs .tab-btn {font-size:.65rem;gap:3px;}
+ .bottom-nav .nav-btn .nav-label {font-size:.62rem;}
+}
+@media(prefers-reduced-motion:reduce) {.study-themed * {scroll-behavior:auto!important;}}
