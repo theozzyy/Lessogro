@@ -1,0 +1,218 @@
+/* V92: four real screens, new composition. No feed, quiz, league or navigation
+   geometry changes. bottom-navigation.css remains the V91 component owner. */
+:is(#duels-page,#quests-page,#profile-page,#cloze-page).study-themed {
+ --dk-card:#0a223a;--dk-raised:#103351;--dk-soft:#0d2d48;--dk-edge:#25445f;
+ --dk-field-edge:#547b9c;--dk-muted:#bdd1e5;--dk-success:#24d5a1;
+ --dk-success-text:#61e8be;--dk-success-soft:#073f3c;
+ --dk-coral:#fbbf24;--dk-coral-text:#ffdc78;--dk-coral-soft:#16334b;
+ --screen-blue:#35b8ff;--screen-blue-text:#a4d7ff;--screen-blue-soft:#153f65;
+ --screen-hero:#0c2b47;--screen-on-blue:#f5faff;
+ --kp-danger:#ffc36a;--app-danger-text:#ffc36a;--app-error-text:#ffc36a;
+ background:radial-gradient(ellipse at 100% 0,#08233a 0,transparent 48%),var(--dk-bg);
+}
+:root[data-theme="light"] :is(#duels-page,#quests-page,#profile-page,#cloze-page).study-themed {
+ --dk-card:#fff;--dk-raised:#e3edf7;--dk-soft:#e9f3fc;--dk-edge:#bfcede;
+ --dk-field-edge:#7d99b3;--dk-muted:#415d76;--dk-success:#08785b;
+ --dk-success-text:#08785b;--dk-success-soft:#e2f6ed;
+ --dk-coral:#805404;--dk-coral-text:#805404;--dk-coral-soft:#fff3cf;
+ --screen-blue:#087ead;--screen-blue-text:#155f8f;--screen-blue-soft:#e3eff9;
+ --screen-hero:#edf5fc;--screen-on-blue:#fff;
+ --kp-danger:#8c5008;--app-danger-text:#8c5008;--app-error-text:#8c5008;
+ background:var(--dk-bg);
+}
+.study-themed .study-masthead {min-height:56px;margin-bottom:8px;padding-block:10px 8px;}
+.study-themed .cz-resource-pill {background:var(--dk-card)!important;}
+.study-themed .study-art {display:block;max-width:100%;height:auto;object-fit:contain;pointer-events:none;}
+.study-themed :is(h1,h2,h3) {text-wrap:pretty;}
+
+/* Duel: one selector, topic row, two illustrated choices and one code form. */
+#duels-page.study-themed .duels-heading {margin:0 0 5px;}
+#duels-page.study-themed .duel-view-tabs {margin:0 0 10px;gap:8px;}
+#duels-page.study-themed .duel-view-tabs button {min-height:34px;padding:5px 10px;font-size:.8125rem;}
+#duels-page.study-themed .duel-view-tabs [aria-pressed="true"] {background:var(--dk-raised);}
+#duels-page.study-themed .duel-scope {gap:10px;margin-bottom:12px;}
+#duels-page.study-themed .duel-scope-main select {min-height:48px;border-radius:14px;background:var(--dk-card);}
+#duels-page.study-themed .study-field-icon {color:var(--screen-blue-text);}
+#duels-page.study-themed .duel-topic-select {padding:10px 12px;background:var(--dk-soft);border:1px solid var(--dk-edge);text-align:left;}
+#duels-page.study-themed .duel-topic-select>span:not(.study-field-icon) {font-size:.9375rem;}
+#duels-page.study-themed .duel-topic-select select {font-size:.8125rem!important;min-height:30px;line-height:1.4;}
+#duels-page.study-themed .duel-modes {gap:12px;}
+#duels-page.study-themed .duel-modes article {border-color:var(--dk-edge);box-shadow:0 4px 14px #0001;}
+#duels-page.study-themed .duel-modes .study-art {width:100%;height:112px;padding:0 4px;background:radial-gradient(ellipse at 50% 100%,var(--screen-blue-soft),transparent 75%);}
+#duels-page.study-themed .duel-mode-random .study-art {background:radial-gradient(ellipse at 50% 70%,var(--screen-blue-soft),transparent 75%);}
+#duels-page.study-themed .duel-mode-copy {padding:9px 9px 10px;background:var(--dk-card);border-radius:14px 14px 0 0;}
+#duels-page.study-themed .duel-mode-copy h2 {font-size:1rem;line-height:1.3;}
+#duels-page.study-themed .duel-mode-copy p {font-size:.875rem;line-height:1.45;margin-bottom:5px;}
+#duels-page.study-themed .duel-mode-copy .duel-mode-scope {font-size:.75rem;color:var(--screen-blue-text);}
+#duels-page.study-themed .duel-mode-copy>strong {font-size:.75rem;margin:1px 0 8px;}
+#duels-page.study-themed .duel-mode-copy>.duel-button {min-height:46px;border-radius:999px;font-size:.875rem;padding-inline:7px;}
+#duels-page.study-themed .duel-mode-random .duel-button.primary {background:#164b76;color:var(--screen-on-blue);border:1px solid #3676a5;}
+#duels-page.study-themed .duel-code-entry {margin:12px 0 8px;padding:12px 14px;}
+#duels-page.study-themed .duel-code-entry h2 {margin-bottom:2px!important;font-size:1rem!important;}
+#duels-page.study-themed .duel-code-entry .duel-code-caption {font-size:.8125rem;color:var(--dk-muted);margin:0 0 9px 29px;}
+#duels-page.study-themed #duel-code {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;}
+#duels-page.study-themed #duel-code label {min-width:0;}
+#duels-page.study-themed #duel-invite-code {font-size:1rem;min-height:46px;letter-spacing:.02em;background:var(--dk-bg);}
+#duels-page.study-themed #duel-code>.duel-button {min-height:46px;min-width:65px;padding:8px 14px;background:var(--dk-cta);color:var(--dk-on-accent);border-radius:12px;}
+#duels-page.study-themed .duel-code-entry .subtle {display:inline-flex;margin:4px 10px 0 0;padding:3px 0;min-height:34px;font-size:.8125rem;}
+#duels-page.study-themed .duel-code-help {font-size:.75rem;margin-top:3px;color:var(--dk-muted);}
+#duels-page.study-themed .duel-code-help summary {cursor:pointer;min-height:30px;display:flex;align-items:center;color:var(--screen-blue-text);}
+#duels-page.study-themed :is(.duel-ad,.duel-rules) {margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;}
+#duels-page.study-themed :is(.duel-ad,.duel-rules)>summary {min-height:42px;padding:5px 2px;font-size:.8125rem;border-bottom:1px solid var(--dk-edge);}
+#duels-page.study-themed :is(.duel-ad,.duel-rules)[open] {padding-bottom:10px;}
+#duels-page.study-themed :is(.duel-ad,.duel-rules)>p {font-size:.875rem;line-height:1.55;margin:9px 0;}
+#duels-page.study-themed .duel-recent {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 12px;margin-top:10px;}
+#duels-page.study-themed .duel-recent h2 {font-size:.875rem;margin:0;}
+#duels-page.study-themed .duel-recent p {font-size:.8125rem;margin:0;color:var(--dk-muted);}
+#duels-page.study-themed .duel-recent .duel-button {grid-column:2;grid-row:1/3;min-height:44px;margin:0;padding:5px 10px;font-size:.8125rem;}
+
+/* Quests: actual counts, explicit status, slim progress and real reward. */
+#quests-page.study-themed .quests-title {margin:0 0 12px;}
+#quests-page.study-themed .quests-period {margin-bottom:10px;}
+#quests-page.study-themed .quests-overview {position:relative;min-height:88px;padding:10px 14px;grid-template-columns:minmax(0,1fr) minmax(100px,42%);gap:0 8px;overflow:visible;}
+#quests-page.study-themed .quests-overview>div:first-child {grid-column:1;grid-row:1;}
+#quests-page.study-themed .quests-overview h2 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+#quests-page.study-themed .quests-overview>div>strong {font-size:1.5rem;line-height:1.25;}
+#quests-page.study-themed .quests-overview strong small {font-size:.75rem;}
+#quests-page.study-themed .quests-overview>.study-art {grid-column:1;grid-row:2;position:static;width:72px;height:43px;align-self:end;justify-self:center;}
+#quests-page.study-themed .quest-bonus {grid-column:2;grid-row:1/3;max-width:148px;align-self:center;gap:3px;padding-top:0;}
+#quests-page.study-themed .quest-bonus>span {font-size:.75rem;}
+#quests-page.study-themed .quest-bonus strong {font-size:1.125rem;line-height:1.25;color:var(--dk-accent-ink);}
+#quests-page.study-themed .quest-bonus small {font-size:.75rem;}
+#quests-page.study-themed .quest-card {display:grid;grid-template-columns:20px 26px minmax(0,1fr) auto;gap:8px;align-items:center;min-height:96px;padding:12px 10px;margin-top:10px;}
+#quests-page.study-themed .quest-state-mark {display:grid;place-items:center;align-self:center;width:20px;height:20px;border:2px solid #82acd0;border-radius:50%;color:var(--dk-bg);}
+#quests-page.study-themed .quest-card.is-complete .quest-state-mark {background:var(--dk-success);border-color:var(--dk-success);color:var(--dk-bg);}
+#quests-page.study-themed .quest-symbol {width:26px;height:32px;background:var(--screen-blue-soft);color:var(--screen-blue-text);border-radius:7px;}
+#quests-page.study-themed .quest-card.is-complete .quest-symbol {background:var(--screen-blue-soft);color:var(--screen-blue-text);}
+#quests-page.study-themed .quest-copy h3 {font-size:.875rem;line-height:1.4;font-weight:550;margin:0 0 9px;}
+#quests-page.study-themed .quest-copy>small {font-size:.75rem;line-height:1.35;margin:0 0 3px;}
+#quests-page.study-themed .quest-progress {gap:6px;}
+#quests-page.study-themed .quest-progress progress {height:7px;}
+#quests-page.study-themed .quest-progress span {font-size:.75rem;}
+#quests-page.study-themed .quest-progress progress::-webkit-progress-value {background:var(--screen-blue);}
+#quests-page.study-themed .quest-progress progress::-moz-progress-bar {background:var(--screen-blue);}
+#quests-page.study-themed .quest-card.is-complete progress::-webkit-progress-value {background:var(--dk-success);}
+#quests-page.study-themed .quest-card.is-complete progress::-moz-progress-bar {background:var(--dk-success);}
+#quests-page.study-themed .quest-reward {min-width:62px;gap:2px;}
+#quests-page.study-themed .quest-reward strong {min-height:36px;padding:6px;border-radius:12px;font-size:.8125rem;color:var(--screen-blue-text);background:var(--screen-blue-soft);}
+#quests-page.study-themed .quest-reward strong.is-coins {flex-direction:column;gap:2px;color:var(--dk-accent-ink);background:var(--dk-coral-soft);font-size:.75rem;}
+#quests-page.study-themed .quest-coin {display:block;width:23px;height:20px;object-fit:contain;}
+#quests-page.study-themed .quest-card.is-complete .quest-reward strong {background:var(--dk-success-soft);color:var(--dk-success-text);}
+#quests-page.study-themed .quest-reward :is(button,.quest-done) {font-size:.75rem;min-height:32px;padding:2px;}
+#quests-page.study-themed .quests-weekly-summary {margin:12px 0 8px;padding:13px;min-height:78px;border-color:var(--dk-edge);background:linear-gradient(110deg,var(--dk-soft),var(--dk-card));}
+#quests-page.study-themed .weekly-symbol {color:var(--dk-accent-ink);}
+#quests-page.study-themed .quests-weekly-summary strong {font-size:1rem;margin-bottom:5px;}
+#quests-page.study-themed .quests-weekly-summary small {font-size:.75rem;}
+#quests-page.study-themed .weekly-reward {font-size:.75rem;color:var(--dk-success-text);}
+#quests-page.study-themed .quest-calendar {font-size:.75rem;margin:8px 0;}
+#quests-page.study-themed .quests-sync {font-size:.8125rem;min-height:40px;margin:0 auto;}
+
+/* Learning: compact course hero and a real primary test card. */
+#cloze-page.study-themed .cz-wrap {background:transparent;}
+#cloze-page.study-themed .cz-brand-row {min-height:56px;margin-bottom:6px;padding-block:10px 8px;}
+#cloze-page.study-themed #cz-selection {margin-bottom:4px;}
+#cloze-page.study-themed #cz-path .lp-hero {display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:5px 10px;position:relative;min-height:0;padding:9px 0 16px;}
+#cloze-page.study-themed #cz-path .lp-hero h2 {grid-column:1/-1;grid-row:1;font-size:clamp(1.5rem,6.7vw,1.8rem);line-height:1.18;}
+#cloze-page.study-themed #cz-path .lp-description {grid-column:1;grid-row:2;font-size:.875rem;line-height:1.45;max-width:none;margin-top:0;}
+#cloze-page.study-themed #cz-path .lp-hero>.study-art {grid-column:2;grid-row:2/4;position:static;width:104px;height:85px;align-self:end;}
+#cloze-page.study-themed #cz-path .lp-summary {grid-column:1;grid-row:3;width:100%;gap:7px;margin:0;}
+#cloze-page.study-themed #cz-path .lp-summary-copy {flex-wrap:wrap;gap:3px 6px;}
+#cloze-page.study-themed #cz-path .lp-summary-copy strong {font-size:1rem;}
+#cloze-page.study-themed #cz-path .lp-summary-copy span {font-size:.8125rem;}
+#cloze-page.study-themed #cz-path .lp-progressbar {height:8px;}
+#cloze-page.study-themed #cz-path .lp-progressbar>span {background:var(--screen-blue);}
+#cloze-page.study-themed #cz-path .lp-test-card {padding:14px;border-color:var(--dk-edge);background:linear-gradient(130deg,var(--screen-hero),var(--dk-card));box-shadow:0 4px 18px #0001;}
+#cloze-page.study-themed #cz-path .lp-current-heading {display:flex;align-items:center;gap:8px;min-height:30px;margin:0 0 8px;padding:0;}
+#cloze-page.study-themed #cz-path .lp-current-marker {display:flex;align-items:center;flex:none;color:var(--dk-accent-ink);}
+#cloze-page.study-themed #cz-path .lp-current-heading .lp-section-title {font-size:1rem;line-height:1.3;}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-unit {font-size:.75rem;margin-bottom:4px;}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-meta {font-size:.75rem;margin-bottom:5px;}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-title {font-size:1.125rem;line-height:1.4;}
+#cloze-page.study-themed #cz-path .lp-test-card .lp-test-description {font-size:.875rem;line-height:1.5;margin:9px 0 0;}
+#cloze-page.study-themed #cz-path .lp-test-action {min-height:46px;margin-top:12px;font-size:1rem;border-radius:13px;}
+#cloze-page.study-themed #cz-path .lp-test-rule {margin-top:8px;padding-top:6px;font-size:.75rem;}
+#cloze-page.study-themed #cz-path .lp-list-section>.lp-section-title {font-size:1.0625rem;margin:16px 0 8px;}
+#cloze-page.study-themed #cz-path .lp-unit-heading {padding-top:7px;}
+#cloze-page.study-themed #cz-path .lp-unit-heading h4 {font-size:.75rem;}
+#cloze-page.study-themed #cz-path .lp-test-row {grid-template-columns:32px minmax(0,1fr) 44px;gap:10px;padding:11px 12px;margin:8px 0;align-items:center;}
+#cloze-page.study-themed #cz-path .lp-test-order {grid-column:1;grid-row:1;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--screen-blue-soft);color:var(--screen-blue-text);font-weight:700;font-size:1rem;}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-copy {grid-column:2;grid-row:1;}
+#cloze-page.study-themed #cz-path .lp-test-locked .lp-test-copy {grid-column:2;}
+#cloze-page.study-themed #cz-path .lp-test-icon {grid-column:3;grid-row:1;align-self:center;background:transparent;color:var(--screen-blue-text);}
+#cloze-page.study-themed #cz-path .lp-test-row:not(.lp-test-locked) .lp-test-icon {display:none;}
+#cloze-page.study-themed #cz-path .lp-test-row-action {grid-column:3;grid-row:1;width:44px;max-width:100%;padding:3px;min-width:0;min-height:44px;font-size:0;line-height:0;}
+#cloze-page.study-themed #cz-path .lp-test-row-action svg {display:block;width:18px;height:18px;flex:none;}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-title {font-size:1rem;line-height:1.35;}
+#cloze-page.study-themed #cz-path .lp-test-row .lp-test-meta {font-size:.75rem;line-height:1.4;}
+#cloze-page.study-themed #cz-path .lp-test-locked .lp-test-status {display:none;}
+#cloze-page.study-themed #cz-path .lp-access-note {font-size:.75rem;color:var(--dk-muted);}
+#cloze-page.study-themed #cz-path .lp-access-note summary {min-height:28px;cursor:pointer;line-height:1.5;padding-top:3px;}
+#cloze-page.study-themed #cz-path .lp-access-note .lp-test-requirement {font-size:.8125rem;line-height:1.5;margin:6px 0 0;}
+
+/* Profile: own avatar, compact XP, two scan-friendly summaries and real badges. */
+#profile-page.study-themed .profile-masthead {min-height:56px;margin-bottom:4px;padding-block:10px 8px;}
+#profile-page.study-themed .profile-header {padding-top:3px;padding-bottom:8px;gap:5px 12px;}
+#profile-page.study-themed #display-username {font-size:1.125rem;}
+#profile-page.study-themed .profile-friends {min-height:32px;font-size:.8125rem;}
+#profile-page.study-themed .profile-frames-control {min-height:36px;font-size:.75rem;}
+#profile-page.study-themed .profile-stats {margin-top:7px;padding:7px 0;}
+#profile-page.study-themed .profile-stats strong {font-size:1rem;}
+#profile-page.study-themed .profile-stats .stat>span {font-size:.75rem;line-height:1.4;}
+#profile-page.study-themed .profile-xp {position:relative;gap:6px 8px;margin:3px 16px 10px;padding:12px;}
+#profile-page.study-themed .xp-head {gap:9px;}
+#profile-page.study-themed .xp-level {height:36px;min-width:32px;font-size:1.25rem;}
+#profile-page.study-themed .xp-head h3 {font-size:1rem;}
+#profile-page.study-themed .xp-head strong {font-size:.875rem;}
+#profile-page.study-themed .profile-xp>progress {height:7px;}
+#profile-page.study-themed .profile-xp>progress::-webkit-progress-value {background:var(--screen-blue);}
+#profile-page.study-themed .profile-xp>progress::-moz-progress-bar {background:var(--screen-blue);}
+#profile-page.study-themed .xp-foot {font-size:.75rem;}
+#profile-page.study-themed .xp-info {font-size:.75rem;}
+#profile-page.study-themed .xp-info summary {min-height:28px;}
+#profile-page.study-themed .learning-profile {margin:0 0 10px;gap:10px;}
+#profile-page.study-themed :is(.learning-progress-card,.learning-badge-section) {padding:11px 12px;margin:0;}
+#profile-page.study-themed .learning-progress-card {grid-template-columns:minmax(0,1fr) minmax(65px,35%);gap:5px 8px;}
+#profile-page.study-themed .learning-overview header {margin-bottom:4px;}
+#profile-page.study-themed .learning-overview h3 {font-size:1rem;}
+#profile-page.study-themed :is(.learning-open-progress,.learning-badges-all) {min-height:32px;color:var(--screen-blue-text)!important;font-size:.75rem;}
+#profile-page.study-themed .learning-summary-scope {grid-column:1/-1;grid-row:2;font-size:.8125rem;}
+#profile-page.study-themed .learning-summary-count {grid-column:1;grid-row:3;font-size:.8125rem;line-height:1.4;}
+#profile-page.study-themed .learning-summary-progress {grid-column:2;grid-row:3;align-self:center;height:6px;}
+#profile-page.study-themed .learning-summary-progress::-webkit-progress-value {background:var(--screen-blue);}
+#profile-page.study-themed .learning-summary-progress::-moz-progress-bar {background:var(--screen-blue);}
+#profile-page.study-themed .learning-earned-count {font-size:.75rem;}
+#profile-page.study-themed .learning-badge-strip {gap:5px;padding-block:5px 4px;overflow-y:hidden;}
+#profile-page.study-themed .learning-badge-mini {min-width:43px;min-height:49px;}
+#profile-page.study-themed .learning-badge-mini.is-progress .learning-badge-icon {background:var(--screen-blue-soft);color:var(--screen-blue-text);}
+#profile-page.study-themed .learning-badge-mini.is-earned .learning-badge-icon {background:linear-gradient(130deg,#ad7112,#ffcf58);color:#17202c;}
+#profile-page.study-themed .profile-tabs {margin-top:1px;}
+#profile-page.study-themed .profile-tabs .tab-btn {font-size:.8125rem;min-height:46px;}
+#profile-page.study-themed :is(.profile-empty,.empty-state) {padding:17px 14px;gap:10px;}
+#profile-page.study-themed :is(.profile-empty,.empty-state)>svg {width:48px;height:48px;color:var(--screen-blue-text);}
+#profile-page.study-themed :is(.profile-empty,.empty-state) h3 {font-size:1rem;}
+#profile-page.study-themed :is(.profile-empty,.empty-state) p {font-size:.875rem;line-height:1.5;}
+
+@media(max-width:350px) {
+ #duels-page.study-themed .duel-modes {gap:10px;}
+ #duels-page.study-themed .duel-mode-copy {padding-inline:7px;}
+ #duels-page.study-themed .duel-modes .study-art {height:100px;}
+ #quests-page.study-themed .quests-overview {grid-template-columns:minmax(0,1fr) minmax(100px,42%);}
+ #quests-page.study-themed .quests-overview>.study-art {display:none;}
+ #quests-page.study-themed .quest-bonus {max-width:130px;}
+ #quests-page.study-themed .quest-card {grid-template-columns:18px 23px minmax(0,1fr) auto;gap:6px;padding:11px 8px;}
+ #quests-page.study-themed .quest-symbol {width:23px;}
+ #quests-page.study-themed .quest-reward {min-width:58px;}
+ #quests-page.study-themed .quest-reward strong {padding:5px;font-size:.75rem;}
+ #cloze-page.study-themed #cz-path .lp-test-row {grid-template-columns:28px minmax(0,1fr) 44px;gap:8px;padding:10px;}
+ #cloze-page.study-themed #cz-path .lp-test-order {width:28px;height:28px;font-size:.875rem;}
+ #profile-page.study-themed .learning-progress-card {grid-template-columns:minmax(0,1fr) minmax(60px,30%);}
+}
+
+/* Existing XP explanation stays in native details; closed it is a small
+   information action rather than a fourth summary row. */
+#profile-page.study-themed .xp-head {padding-right:26px;flex-wrap:wrap;}
+#profile-page.study-themed .xp-info:not([open]) {position:absolute;right:10px;top:12px;margin:0;grid-column:auto;grid-row:auto;}
+#profile-page.study-themed .xp-info:not([open]) summary {display:grid;place-items:center;width:28px;min-height:28px;padding:0;}
+#profile-page.study-themed .xp-info[open] {position:static;grid-column:1/-1;grid-row:4;}
+#profile-page.study-themed .xp-info[open] summary {min-height:32px;}
+#profile-page.study-themed :is(.profile-empty,.empty-state) {height:auto;min-height:0;}

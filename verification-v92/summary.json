@@ -1,0 +1,37 @@
+{
+  "version": 92,
+  "passed": true,
+  "layoutScenarios": 96,
+  "behaviorAssertions": 174,
+  "sourceContractChecks": 62,
+  "unchangedInheritedFiles": 4846,
+  "widths": [
+    320,
+    360,
+    390,
+    430
+  ],
+  "rootTextScales": [
+    1,
+    1.3,
+    2
+  ],
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "actualSourceModules": 75,
+  "accountSource": "Isolated synthetic account/service adapter; actual production renderers",
+  "nativeAssetsBuild": true,
+  "newOriginalSVGs": 4,
+  "newMascots": 0,
+  "originalOwlRestoration": "Deferred by existing owner decision",
+  "v91BottomNavigationUnchanged": true,
+  "decorativeArtOverlaps": 0,
+  "liveRequests": 0,
+  "liveWrites": 0,
+  "physicalDeviceTest": false,
+  "liveTwoPlayerTest": false,
+  "githubUploaded": false,
+  "deployed": false
+}

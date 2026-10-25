@@ -1,0 +1,137 @@
+{
+  "version": 92,
+  "base": "DersKaydir-bottom-nav-v91/dersreels",
+  "baseGitCommit": "89c157774c7f6cec3c8199d8e9ed231836ea8ffc",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 27898,
+      "sha256": "9f3ba0b7b7f9010db8554e8d99c2abc3709b7caa07540297301e5ffe6cdded09"
+    },
+    {
+      "path": "BRAND-CONTRACT.md",
+      "bytes": 2189,
+      "sha256": "46ae3bd8aad8db2dd4dfd288209956c971886dadece1499ae80c394cb29e43fb"
+    },
+    {
+      "path": "SCREEN-COMPOSITION-V92.md",
+      "bytes": 2837,
+      "sha256": "0449094adbedc0c174ebce4eb10d8b44d06983e10f50c7ca6158646ff74c3d48"
+    },
+    {
+      "path": "V92-AKTARIM-DURUMU.md",
+      "bytes": 1613,
+      "sha256": "fd0dadc421f5bfe0516daf55dc4d369767962784682a87b2a433d6b2b18ade98"
+    },
+    {
+      "path": "V92-ARAYUZ-RAPORU.md",
+      "bytes": 5750,
+      "sha256": "fa8a6c05e08010e51593e332cb1759aae8ab866c5339c02abb723789fd968317"
+    },
+    {
+      "path": "assets/ui-v92/duel-friends.svg",
+      "bytes": 2244,
+      "sha256": "051ec80220e48aa042c28977dfd1706583ad92f522d76a2ee092a1e7da7885b7"
+    },
+    {
+      "path": "assets/ui-v92/duel-orbit.svg",
+      "bytes": 1153,
+      "sha256": "ae60074cf15e916f2a8ca9f945994533066f37b1246939623fc75675375fa8f8"
+    },
+    {
+      "path": "assets/ui-v92/learning-trail.svg",
+      "bytes": 705,
+      "sha256": "90a0355f2e0b76abbcc9a053b754b7691bd264165181ed72f7ecaf921a750234"
+    },
+    {
+      "path": "assets/ui-v92/quest-calendar.svg",
+      "bytes": 798,
+      "sha256": "697c102d3014b502cc56e3dc5159b4f3af51aadcab07cca95e6558fb4f1950f3"
+    },
+    {
+      "path": "duels.js",
+      "bytes": 39068,
+      "sha256": "bd82e403c3ee7c1d7384637a709598e0b8cd80ddaf9f233a89abb976a7abfc05"
+    },
+    {
+      "path": "index.html",
+      "bytes": 52988,
+      "sha256": "61f93a814430be621baa34d6a8e00d21562e445f39bd04b619a0b1523d44942a"
+    },
+    {
+      "path": "learning-path.js",
+      "bytes": 42567,
+      "sha256": "79309ecaca51f1d7ced9a5b57e311d9f88e0b17e875f41392334c2dbc770836c"
+    },
+    {
+      "path": "quests.js",
+      "bytes": 17064,
+      "sha256": "e4e392011adf03ded75b45372d80472355ee6afbc2b5b181ab9f06710d392c50"
+    },
+    {
+      "path": "screen-composition.css",
+      "bytes": 20424,
+      "sha256": "34c0017aaad310c3e1f8326e81e90a65621b0e90fdd3d3f27b4809c8da7d0a7c"
+    },
+    {
+      "path": "study-ui.js",
+      "bytes": 4038,
+      "sha256": "3a6886e47f43d32c1f825bdd43cca245b39805208dbac22ab818e68a8d2f0ff5"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 35176,
+      "sha256": "b0ade23fe136690ae2145bd7d44bf513df28177b7cb641aec872a529bc4f49d5"
+    },
+    {
+      "path": "tools/check-screen-contract-v92.cjs",
+      "bytes": 8386,
+      "sha256": "e5e7e9a29c9448f3bcb8262936c1ccc3f3d4f269aa3fc339195a8c2148865a83"
+    },
+    {
+      "path": "ui-art-provenance-v92.json",
+      "bytes": 2795,
+      "sha256": "e83ecda6c40f135d150519bdc2dfd4d0f89c9c016d35f5f7f9fc273b676438f4"
+    },
+    {
+      "path": "verification-v92/build.json",
+      "bytes": 429,
+      "sha256": "b4a5e601252ef3760c5e33b0b4afd666e512b59e80fbb898c64a40f8182752b0"
+    },
+    {
+      "path": "verification-v92/contracts.json",
+      "bytes": 539,
+      "sha256": "393e7b711cb9bdf0151edee20374a37249bffeebccf3cadde6234b42e03fccec"
+    },
+    {
+      "path": "verification-v92/github-transfer.json",
+      "bytes": 850,
+      "sha256": "2da2a397d47f95307395ebb1ec8704c2a9e101c97c1995bd91944305bac01a8a"
+    },
+    {
+      "path": "verification-v92/layout.json",
+      "bytes": 93503,
+      "sha256": "cc00cd2d7cbbc57bba2391faa891f9871ae990d6a68e3b68150c231d6435c080"
+    },
+    {
+      "path": "verification-v92/summary.json",
+      "bytes": 821,
+      "sha256": "8b2f21e9f745b4ec0f77c6c38c5963481c2b14c815bf2f520bf5b63b2df78ad7"
+    }
+  ],
+  "manifestExcludesItself": true,
+  "localOnly": [
+    "verification-v88/auth-layout.png",
+    "verification-v89/ui-mosaic-local.png",
+    "verification-v90/ui-mosaic-local.png",
+    "verification-v92/ui-mosaic-local.png"
+  ],
+  "deleted": [],
+  "sqlRequired": false,
+  "githubUploaded": true,
+  "deployed": false,
+  "owlRestorationDeferredByOwner": true,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/35",
+  "sourceCommit": "41ce9f70dca6229a91b3172b88a26374bbeb4f3e",
+  "githubBaseMain": "9546cf4735cb1d231d6063717d2a89b740007761"
+}

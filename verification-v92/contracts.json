@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": 62,
+  "modified": [
+    "AGENTS.md",
+    "BRAND-CONTRACT.md",
+    "duels.js",
+    "index.html",
+    "learning-path.js",
+    "quests.js",
+    "study-ui.js",
+    "sw.js"
+  ],
+  "preservedInheritedFiles": 4846,
+  "removed": [],
+  "newOriginalSVGs": 4,
+  "newMascots": 0,
+  "originalOwlRestoration": "Deferred by prior explicit owner choice; not reactivated",
+  "liveRequests": 0,
+  "liveWrites": 0,
+  "scope": "Existing Node source/region comparisons and original asset hashes; browser geometry is separate"
+}

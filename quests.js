@@ -120,16 +120,18 @@
     }
     function taskHTML(t) {
         const reward=t.xp?'+'+t.xp+' XP':'+'+t.coins+' Sikke';
-        return '<article class="quest-card '+(t.completed?'is-complete':'')+'"><span class="quest-symbol" aria-hidden="true">'+StudyUI.icon(t.completed?'checkc':t.coins?'post':t.course?'book':'target',22)+'</span><div class="quest-copy">'+
+        const statusIcon=t.completed?StudyUI.icon('check',15):'';
+        const rewardIcon=t.coins?'<img class="quest-coin" src="lydia-coin.svg" alt="" aria-hidden="true" width="22" height="19">':StudyUI.icon('bolt',15);
+        return '<article class="quest-card '+(t.completed?'is-complete':'')+'"><span class="quest-state-mark" aria-hidden="true">'+statusIcon+'</span><span class="quest-symbol" aria-hidden="true">'+StudyUI.icon(t.coins?'post':t.course?'book':'target',22)+'</span><div class="quest-copy">'+
             (t.course?'<small>Günün dersi · '+esc(t.course)+'</small>':'')+'<h3>'+esc(t.title)+'</h3><div class="quest-progress"><progress value="'+Math.min(t.progress,t.goal)+'" max="'+t.goal+'" aria-label="'+esc(t.title)+'"></progress><span>'+Math.min(t.progress,t.goal)+' / '+t.goal+'</span></div></div>'+
-            '<div class="quest-reward"><strong class="'+(t.coins?'is-coins':'')+'">'+StudyUI.icon(t.coins?'circle':'bolt',15)+reward+'</strong>'+taskAction(t)+'</div></article>';
+            '<div class="quest-reward"><strong class="'+(t.coins?'is-coins':'')+'">'+rewardIcon+reward+'</strong>'+taskAction(t)+'</div></article>';
     }
     function xpHTML(x,local=false) {
         return '<div class="xp-head"><span class="xp-level" aria-hidden="true">'+x.level+'</span><h3>Seviye '+x.level+'</h3><strong>'+number(x.total)+' XP</strong></div>'+
             '<progress value="'+x.current+'" max="'+x.need+'" aria-label="Seviye ilerlemesi"></progress><div class="xp-foot"><span>'+x.current+' / '+x.need+' XP</span><span>Seviye '+(x.level+1)+' için '+x.remaining+' XP</span></div>'+
             (local?'<small class="xp-source">Bu cihazdaki kayıtlar</small>':'');
     }
-    const info='<details class="xp-info"><summary>XP nasıl kazanılır?</summary><p>Bir testi ilk kez tamamen bitir: +3 XP. Aynı testi ilk kez en az 3/5 doğruyla geç: +2 XP. Tekrarlar XP eklemez. Görev XP’si ve Sikke ödülleri ayrı gösterilir. XP, test ve lig puanını değiştirmez.</p><p>Sonraki seviye için 50 + 25 × (mevcut seviye − 1) XP gerekir.</p><p>Kesinleşen haftalık lig: 1. +50, 2. +30, 3. +20, 4–10. +10 XP; derece ödülü almayan ve 3 farklı test bitirenlere +5 XP. Takvim ayı ligi: +100 / +70 / +50 / +25 XP; derece ödülü almayan ve 10 farklı test bitirenlere +10 XP. Ödüller sunucu kesinleştirmesinden sonra eşitlemede bir kez işlenir.</p></details>';
+    const info='<details class="xp-info"><summary aria-label="XP nasıl kazanılır?" title="XP nasıl kazanılır?">'+StudyUI.icon('info',16)+'<span class="study-sr-only">XP nasıl kazanılır?</span></summary><p>Bir testi ilk kez tamamen bitir: +3 XP. Aynı testi ilk kez en az 3/5 doğruyla geç: +2 XP. Tekrarlar XP eklemez. Görev XP’si ve Sikke ödülleri ayrı gösterilir. XP, test ve lig puanını değiştirmez.</p><p>Sonraki seviye için 50 + 25 × (mevcut seviye − 1) XP gerekir.</p><p>Kesinleşen haftalık lig: 1. +50, 2. +30, 3. +20, 4–10. +10 XP; derece ödülü almayan ve 3 farklı test bitirenlere +5 XP. Takvim ayı ligi: +100 / +70 / +50 / +25 XP; derece ödülü almayan ve 10 farklı test bitirenlere +10 XP. Ödüller sunucu kesinleştirmesinden sonra eşitlemede bir kez işlenir.</p></details>';
     function render() {
         const page=document.getElementById('quests-page'),profile=document.getElementById('profile-page');if(!page||!profile)return;
         let xpBox=document.getElementById('profile-xp');
@@ -150,7 +152,7 @@
             '<div class="quests-title"><h1>Görevler</h1><span class="quests-xp">'+badge+'</span></div><div class="quests-period" role="group" aria-label="Görev dönemi">'+['daily','weekly'].map(k=>'<button type="button" data-quest-period="'+k+'" aria-pressed="'+(period===k)+'">'+(k==='daily'?'Günlük':'Haftalık')+'</button>').join('')+'</div>'+
             (notice?'<p class="quests-status" role="status">'+esc(notice)+'</p>':'')+
             (expired?'<p role="status">Dönem bitti. Yeni görevler için eşitle.</p>':'')+
-            '<section class="quests-list" aria-label="'+(period==='daily'?'Günlük görevler':'Haftalık görevler')+'"><div class="quests-overview"><div><h2>'+ (period==='daily'?'Günlük görevler':'Haftalık görevler')+'</h2><strong>'+count+' / '+tasks.length+' <small>tamamlandı</small></strong></div>'+
+            '<section class="quests-list" aria-label="'+(period==='daily'?'Günlük görevler':'Haftalık görevler')+'"><div class="quests-overview"><div><h2>'+ (period==='daily'?'Günlük görevler':'Haftalık görevler')+'</h2><strong>'+count+' / '+tasks.length+' <small>tamamlandı</small></strong></div>'+StudyUI.art('quest-calendar')+
             (period==='daily'&&tasks.length===3?'<div class="quest-bonus"><span>Günlük tamamlama bonusu</span><strong>'+StudyUI.icon('star',19)+' +'+StudyQuestRulesV82.dailyBonusXP+' XP</strong><small>'+(p.bonusAwarded?'Bonus verildi':'3 günlük görevi tamamla')+'</small></div>':'')+'</div>'+
             tasks.map(taskHTML).join('')+(tasks.length===0?'<p class="quests-empty">'+(local?'Görevler hesap kayıtlarınla birlikte açılır.':status==='ready'?'Erişilebilir test bulunamadı. Görevler için Öğren ekranındaki derslerini kontrol et.':'Henüz doğrulanmış görev kaydı yok.')+'</p>':'')+'</section>'+
             (period==='daily'?'<button type="button" class="quests-weekly-summary" data-quest-period="weekly"><span class="weekly-symbol">'+StudyUI.icon('calendar',27)+'</span><span><strong>Haftalık görevler</strong><small>'+(weekly?weeklyCount+' / '+weeklyTasks.length+' tamamlandı':'Haftalık görevleri gör')+'</small></span><span class="weekly-reward">'+(weeklyXP?'Toplam '+weeklyXP+' XP':'')+StudyUI.icon('chevron',18)+'</span></button>':'')+

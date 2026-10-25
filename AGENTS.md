@@ -1,3 +1,26 @@
+# V92 — dört ekranın kompozisyonu
+
+- Kullanıcının son görsel hedefi SCREEN-COMPOSITION-V92.md içindedir.
+  screen-composition.css yalnız Düello, Görevler, Öğren ders yolu ve Profil'in
+  study-themed sunumunu düzenler. Ana sayfa, test çözücü, lig ve sunucu mantığı
+  bu tasarımın kapsamı dışındadır. V91 bottom-navigation.css birebir korunur.
+- Renk değişikliğinden fazlası yapıldı: iki görselli Düello kartı, gerçek
+  durum/ödül sütunlu görev satırları, bir ana test kartı ve kompakt profil
+  özetleri. Yerel SVG'ler ui-art-provenance-v92.json ile kayıtlıdır.
+- Sayaç, seviye, kurs, kilit, ödül veya kullanıcı örneği sabit yazılmaz.
+  Aynı servisler ve olay kimlikleri kullanılır. Yeni SQL veya veri yazma yoktur.
+- Eski baykuşun kullanım hakkı için önceki açık bekletme kararı sürer.
+  mascot-owl.png ve diğer mevcut varlıklar değişmedi; yeni/replacement baykuş
+  yapılmadı. Hedefteki baykuş konumunu tamamlandı veya lisanslı ilan etmeyin.
+- Öğren'de kilit nedeni native details ile açılır; metni ve gerçek ön koşulu
+  aynı kalır. Kısa satırın ok düğmesi mevcut eylem ve aria-label'i taşır.
+- Kaynak koruma denetimi tools/check-screen-contract-v92.cjs; yerel tarayıcı
+  kanıtları verification-v92/ içindedir. Sentetik hesap kontrolü fiziksel cihaz
+  veya iki gerçek oyuncu testi değildir. Kullanıcının sonraki isteğiyle
+  V92 GitHub PR #35 / `codex/derskaydir-v92-screen-composition` dalına
+  aktarıldı. Makbuz V92-AKTARIM-DURUMU.md içindedir. SQL gerekmez;
+  main birleştirmesi, Supabase işlemi veya dağıtım yapılmadı.
+
 # V90 — eski DersKaydır renkleri ve özgün Mürekkep simgesi
 
 - Kullanıcının son kararı `UI-RESTORATION-V90.md` içindedir. V89'un mor/lavanta
