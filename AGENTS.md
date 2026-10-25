@@ -16,7 +16,10 @@
   aynı kalır. Kısa satırın ok düğmesi mevcut eylem ve aria-label'i taşır.
 - Kaynak koruma denetimi tools/check-screen-contract-v92.cjs; yerel tarayıcı
   kanıtları verification-v92/ içindedir. Sentetik hesap kontrolü fiziksel cihaz
-  veya iki gerçek oyuncu testi değildir. GitHub/dağıtım bu görevde yapılmadı.
+  veya iki gerçek oyuncu testi değildir. Kullanıcının sonraki isteğiyle
+  V92 GitHub PR #35 / `codex/derskaydir-v92-screen-composition` dalına
+  aktarıldı. Makbuz V92-AKTARIM-DURUMU.md içindedir. SQL gerekmez;
+  main birleştirmesi, Supabase işlemi veya dağıtım yapılmadı.
 
 # V90 — eski DersKaydır renkleri ve özgün Mürekkep simgesi
 

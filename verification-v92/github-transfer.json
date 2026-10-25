@@ -1,0 +1,24 @@
+{
+  "pr": "https://github.com/theozzyy/Lessogro/pull/35",
+  "branch": "codex/derskaydir-v92-screen-composition",
+  "sourceCommit": "41ce9f70dca6229a91b3172b88a26374bbeb4f3e",
+  "sourceTree": "1ef59a399fef20f2aa922f0d675203e693ff2ed1",
+  "baseMain": "9546cf4735cb1d231d6063717d2a89b740007761",
+  "sourceFilesVerified": 22,
+  "allSourceBlobHashesMatch": true,
+  "followUpChange": "Transfer receipt and documentation only; application source unchanged",
+  "sqlRequired": false,
+  "supabaseQueries": 0,
+  "supabaseWrites": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "owlRestorationDeferredByOwner": true,
+  "verification": {
+    "layoutScenarios": 96,
+    "behaviorAssertions": 174,
+    "contractChecks": 62,
+    "nativeAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveTwoPlayerTest": false
+  }
+}

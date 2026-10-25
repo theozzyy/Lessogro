@@ -81,5 +81,7 @@ değiştirilmez. Maskotun kullanımı ayrıca hakkı doğrulanmış kaynak gerek
   bağdaştırıcısı** kullanıldı; dış ağ kapalıydı. Bu fiziksel telefon veya iki
   gerçek oyunculu canlı maç testi değildir. Örnekteki sayılar uygulamaya
   yazılmaz. Görsel kanıt yalnız yerelde: verification-v92/ui-mosaic-local.png.
-- Önceki çalışma klasörleri korunur. GitHub aktarımı, PR birleştirmesi ve
-  site/Play dağıtımı bu iş kapsamında yapılmadı. Yeni font/bağımlılık yoktur.
+- Önceki çalışma klasörleri korunur. İlk yerel teslimden sonra kullanıcının
+  isteğiyle [GitHub PR #35](https://github.com/theozzyy/Lessogro/pull/35)
+  açıldı; makbuz V92-AKTARIM-DURUMU.md içindedir. PR birleştirmesi,
+  Supabase işlemi veya site/Play dağıtımı yapılmadı. Yeni font/bağımlılık yoktur.
