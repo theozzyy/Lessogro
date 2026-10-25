@@ -5,8 +5,8 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "bytes": 25742,
-      "sha256": "1f654b36652ba658bf2491ead4a49035116b524a9a241ae558d0bb38bae96793"
+      "bytes": 26233,
+      "sha256": "4dbad07a44b80e2d7fbe128e266f72a7666f168ab4b1349ecf9db7ea183c5684"
     },
     {
       "path": "BRAND-CONTRACT.md",
@@ -19,9 +19,14 @@
       "sha256": "a8dbe077c378e0bdd5a5d4881bdd6ba9a0f513669822bc0cfbfd3d5698c6eb8f"
     },
     {
+      "path": "V90-AKTARIM-DURUMU.md",
+      "bytes": 1688,
+      "sha256": "d5779e9fc7f3477658a05baa9f255e54329bb1fde083c86752d0d842bd3ce3ff"
+    },
+    {
       "path": "V90-ARAYUZ-RAPORU.md",
-      "bytes": 4611,
-      "sha256": "36cb3b06895e92f4ab7b898097936039b3ca950b1dc4da18165ce79b056e6525"
+      "bytes": 4820,
+      "sha256": "b66d04876fb3e12cd3d6b54e3c72d8015639ac7f4cb53b9cde100d1c801b96d0"
     },
     {
       "path": "duels.js",
@@ -69,6 +74,11 @@
       "sha256": "16d1721727626c2f27b8c233db223edbe9e15d00f2e2c02281308f457d95fb74"
     },
     {
+      "path": "verification-v90/github-transfer.json",
+      "bytes": 994,
+      "sha256": "b3aeb6d763d13dba2565f5dff28b491908fb0a41d0b62d693db8daa39d0fc7b3"
+    },
+    {
       "path": "verification-v90/layout.json",
       "bytes": 87635,
       "sha256": "cf0b0717ea03feb656bde1a5ebe49093cc08c93183e3057ddab6971a5dd715d3"
@@ -87,7 +97,10 @@
   ],
   "deleted": [],
   "sqlRequired": false,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "deployed": false,
-  "owlRestorationDeferredByOwner": true
+  "owlRestorationDeferredByOwner": true,
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/33",
+  "sourceCommit": "cc7a9026ac6110ed5d76cd52b51781c5fafdc4b1",
+  "githubBaseMain": "a5f245f5d0358fe59f2793810dc895b273f83ba1"
 }

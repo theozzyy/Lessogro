@@ -65,5 +65,8 @@ maskotun geri yüklendiği/yayıma hazır olduğu iddia edilmez.
 - 5 soru / en az 3 doğru, başarısız denemeden sonra devam, test puan tavanı,
   arkadaşlık/davet kodu, Sikke, Mürekkep, XP, görev/rozet ve lig işleyişleri
   korunur. Yeni şema, SQL veya canlı Supabase işlemi yoktur.
-- GitHub aktarımı, main birleştirmesi veya site/Play dağıtımı bu görevde
-  yapılmadı. V89 ve önceki çalışma klasörleri korunur.
+- İlk yerel teslimden sonra kullanıcının isteğiyle V90 kaynakları ve metin/JSON
+  kanıtları [GitHub PR #33](https://github.com/theozzyy/Lessogro/pull/33) ile
+  aktarıldı. Main birleştirmesi, site/Play dağıtımı veya Supabase işlemi
+  yapılmadı. Makbuz V90-AKTARIM-DURUMU.md içindedir. V89 ve önceki çalışma
+  klasörleri korunur.

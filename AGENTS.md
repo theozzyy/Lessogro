@@ -13,9 +13,11 @@
   Öğren ders yolunda görünmez; yerine yeni karakter/yer tutucu koymayın.
   Hakkı doğrulanmış kaynak gelmeden bu adımı tamamlanmış göstermeyin.
 - Test, davet, arkadaşlık, Sikke/Mürekkep, XP, görev, rozet ve lig mantığı
-  korunur. V90 için SQL veya canlı hizmet değişikliği gerekmez. Bu görevde
-  GitHub aktarımı, main birleştirmesi veya site/Play dağıtımı yapılmadı.
-  Önceki PR #32, V89 içindir; V90'un yüklenmiş olduğu anlamına gelmez.
+  korunur. V90 için SQL veya canlı hizmet değişikliği gerekmez.
+  V90 kullanıcı isteğiyle GitHub PR #33 / `codex/derskaydir-v90-brand-ui`
+  dalına aktarıldı; makbuz V90-AKTARIM-DURUMU.md içindedir. Main birleştirmesi,
+  site/Play dağıtımı veya Supabase işlemi yapılmadı. V89 PR #32 kullanıcı
+  tarafından main’e birleştirilmiş olarak başlangıçta doğrulandı.
 - Son kanıtlar V90-ARAYUZ-RAPORU.md ve verification-v90/ içindedir.
   Başsız tarayıcı/sentetik hesap kontrolünü fiziksel cihaz testi diye sunmayın.
 

@@ -1,0 +1,29 @@
+{
+  "pr": "https://github.com/theozzyy/Lessogro/pull/33",
+  "branch": "codex/derskaydir-v90-brand-ui",
+  "sourceCommit": "cc7a9026ac6110ed5d76cd52b51781c5fafdc4b1",
+  "sourceTree": "4220a052073009a7afe0708a02261e51af679e36",
+  "baseMain": "a5f245f5d0358fe59f2793810dc895b273f83ba1",
+  "sourceFilesVerified": 16,
+  "allSourceBlobHashesMatch": true,
+  "followUpChange": "Transfer receipt and documentation only; application source unchanged",
+  "sqlRequired": false,
+  "supabaseQueries": 0,
+  "supabaseWrites": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "owlRestorationDeferredByOwner": true,
+  "localOnly": [
+    "verification-v88/auth-layout.png",
+    "verification-v89/ui-mosaic-local.png",
+    "verification-v90/ui-mosaic-local.png"
+  ],
+  "verification": {
+    "layoutScenarios": 96,
+    "behaviorAssertions": 112,
+    "contractChecks": 76,
+    "nativeAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveTwoPlayerTest": false
+  }
+}
