@@ -125,7 +125,7 @@
         panel=make('section','owl-guide');panel.id='owl-guide';panel.hidden=true;
         panel.setAttribute('role','region');panel.setAttribute('aria-labelledby','owl-guide-title');
         panel.setAttribute('aria-describedby','owl-guide-text');
-        panel.innerHTML='<div class="owl-guide-mascot" aria-hidden="true"><img src="mascot-owl.png" alt="" width="64" height="76" decoding="async"></div><div class="owl-guide-balloon"><div class="owl-guide-heading"><h2 id="owl-guide-title"></h2><span class="owl-guide-counter"></span><button type="button" class="owl-guide-close" data-guide-action="close" aria-label="Baykuş Rehberi’ni kapat">×</button></div><p id="owl-guide-text" role="status" aria-live="polite" aria-atomic="true"></p><div class="owl-guide-actions"></div></div>';
+        panel.innerHTML='<div class="owl-guide-mascot" aria-hidden="true"><img src="assets/ui-v89/learning-owl.svg" alt="" width="64" height="76" decoding="async"></div><div class="owl-guide-balloon"><div class="owl-guide-heading"><h2 id="owl-guide-title"></h2><span class="owl-guide-counter"></span><button type="button" class="owl-guide-close" data-guide-action="close" aria-label="Baykuş Rehberi’ni kapat">×</button></div><p id="owl-guide-text" role="status" aria-live="polite" aria-atomic="true"></p><div class="owl-guide-actions"></div></div>';
         nav.before(panel);
         panel.addEventListener('click',event=>{
             const button=event.target.closest('[data-guide-action]');

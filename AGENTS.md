@@ -1,3 +1,21 @@
+# V89 mor/mint ekran sunumu
+
+- Güncel kullanıcı tasarım kararı `UI-SURFACES-CONTRACT-V89.md` içindedir.
+  Dört ekran ve ortak gezinme mor/mint açık-koyu temaya geçti. Bu ekranlarda
+  eski lacivert/altın görünümü geri getirmeyin; tercih kaynağı StudyPreferences.
+- Yeni ortak sunum study-ui.js/css; veri, Auth, RPC veya ödül otoritesi değildir.
+  StudyResources aynı mevcut hesap okuyucusudur. Örnek sayıları gerçek veri
+  gibi kullanmayın. Tek scope seçimi course/level değerlerini sunucudan alır.
+- Öğren ders yolu yeni sunumu kullanır; test çözme/ligde sınıf kaldırılır.
+  Ortak renkler/marka aynı palettedir; test/lig yerleşimi aynı kalır.
+  Ana sayfa okuma geometrisi/eylem sütunu ve iş kuralları korunur.
+- Özgün SVG hak/üretim kaydı ui-art-provenance-v89.json içindedir. Eski
+  mascot-owl.png için yalnız kullanıcıdan geldiğine dair kayıt bulundu;
+  bağımsız ticari hak doğrulaması yok. Yeni kod SVG baykuşu kullanılır.
+- Bu görsel görevde canlı servis/SQL/GitHub/site dağıtımı yapılmadı.
+  Son yerel doğrulama V89-ARAYUZ-RAPORU.md ve verification-v89/ içindedir.
+  Fiziksel cihaz veya gerçek hesapla düello testi yapıldığı iddia edilmez.
+
 # V88 Auth e-posta incelemesi — canlı SMTP adımı bekliyor
 
 - Güncel kanıt V88-KAYIT-RAPORU.md ve verification-v88/ dizinindedir.

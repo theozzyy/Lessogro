@@ -1,0 +1,71 @@
+{
+  "version": 89,
+  "existingOwl": {
+    "file": "mascot-owl.png",
+    "evidence": "V32-GUNCELLEME-KILAVUZU.md identifies a user-provided PNG; independent commercial-use permission not established",
+    "decision": "Historical PNG retained without rewriting provenance. New learning-path, quiz mascot and existing guide image references use the independently code-authored SVG; only asset references changed in quiz/guide."
+  },
+  "references": "User mockups inform layout/palette and generic illustration style only; no OCR, crop, raster embedding or third-party downloads.",
+  "assets": [
+    {
+      "file": "assets/ui-v89/friends.svg",
+      "title": "Birbirini destekleyen iki öğrenci",
+      "kind": "Original code-authored SVG interface illustration",
+      "creator": "DersKaydır proje çalışması / V89",
+      "source": "Local SVG geometry authored for this task; no external image, tracing or character asset",
+      "sourceUrl": null,
+      "thirdPartyLicense": null,
+      "usage": "Created for use and modification in this project; no third-party license asserted",
+      "checkedOn": "2026-10-25",
+      "sha256": "87ad04e572760cf3cc5360994341c025461432923e0adaaa8504258b496bef41"
+    },
+    {
+      "file": "assets/ui-v89/orbit.svg",
+      "title": "Gezegen ve yörünge",
+      "kind": "Original code-authored SVG interface illustration",
+      "creator": "DersKaydır proje çalışması / V89",
+      "source": "Local SVG geometry authored for this task; no external image, tracing or character asset",
+      "sourceUrl": null,
+      "thirdPartyLicense": null,
+      "usage": "Created for use and modification in this project; no third-party license asserted",
+      "checkedOn": "2026-10-25",
+      "sha256": "3d18fd8476252e4b0c78a93f92f6badb6cf116eb308049fd7974b959dd062bc1"
+    },
+    {
+      "file": "assets/ui-v89/calendar.svg",
+      "title": "Görev takvimi",
+      "kind": "Original code-authored SVG interface illustration",
+      "creator": "DersKaydır proje çalışması / V89",
+      "source": "Local SVG geometry authored for this task; no external image, tracing or character asset",
+      "sourceUrl": null,
+      "thirdPartyLicense": null,
+      "usage": "Created for use and modification in this project; no third-party license asserted",
+      "checkedOn": "2026-10-25",
+      "sha256": "8af64dbea40d6babcd50eb6ca6fa21a03c9d3d1c449c7ef5653e6e1dfe515def"
+    },
+    {
+      "file": "assets/ui-v89/trail.svg",
+      "title": "Öğrenme yolculuğu",
+      "kind": "Original code-authored SVG interface illustration",
+      "creator": "DersKaydır proje çalışması / V89",
+      "source": "Local SVG geometry authored for this task; no external image, tracing or character asset",
+      "sourceUrl": null,
+      "thirdPartyLicense": null,
+      "usage": "Created for use and modification in this project; no third-party license asserted",
+      "checkedOn": "2026-10-25",
+      "sha256": "febbb21520f4029e4cfe6cac8b4bc0f0a8254004d9213c219efb7411355ed6ee"
+    },
+    {
+      "file": "assets/ui-v89/learning-owl.svg",
+      "title": "Küçük özgün baykuş",
+      "kind": "Original code-authored SVG interface illustration",
+      "creator": "DersKaydır proje çalışması / V89",
+      "source": "Local SVG geometry authored for this task; no external image, tracing or character asset",
+      "sourceUrl": null,
+      "thirdPartyLicense": null,
+      "usage": "Created for use and modification in this project; no third-party license asserted",
+      "checkedOn": "2026-10-25",
+      "sha256": "dc2efe3cd1696700eb987b6290be8a2bf35ba693356c8344f4cbc94231af594f"
+    }
+  ]
+}

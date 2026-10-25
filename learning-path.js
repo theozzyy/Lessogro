@@ -477,7 +477,7 @@
             heading.append(element('h3','lp-section-title',failedDraft || (failedCurrent && !sameSelectionDraft) ? 'İstersen yeniden çöz' : sameSelectionDraft ? 'Kaldığın yer'
                 : status === 'completed' ? 'Bilgini tazele' : 'Sıradaki test'));
             const owl = element('img','lp-current-owl');
-            owl.src = 'mascot-owl.png'; owl.alt = ''; owl.width = 1117; owl.height = 1368;
+            owl.src = 'assets/ui-v89/learning-owl.svg'; owl.alt = ''; owl.width = 112; owl.height = 136;
             owl.setAttribute('aria-hidden','true');
             heading.append(owl); activeSection.append(heading);
             const card = element('article','lp-test-card lp-test-' + status

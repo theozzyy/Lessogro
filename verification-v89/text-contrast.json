@@ -1,0 +1,53 @@
+{
+  "scope": "Selected shared text palette combinations; not a full accessibility certification",
+  "pairs": [
+    {
+      "pair": "light text",
+      "text": "#29263D",
+      "background": "#F7F7F2",
+      "ratio": 13.581
+    },
+    {
+      "pair": "light secondary",
+      "text": "#70677F",
+      "background": "#FFFFFF",
+      "ratio": 5.336
+    },
+    {
+      "pair": "light primary CTA endpoint",
+      "text": "#FFFFFF",
+      "background": "#795EEA",
+      "ratio": 4.563
+    },
+    {
+      "pair": "light mint text",
+      "text": "#087C67",
+      "background": "#E2F7F0",
+      "ratio": 4.597
+    },
+    {
+      "pair": "light coral text",
+      "text": "#A84736",
+      "background": "#FFF0EB",
+      "ratio": 5.226
+    },
+    {
+      "pair": "dark text",
+      "text": "#F7F5FF",
+      "background": "#171625",
+      "ratio": 16.521
+    },
+    {
+      "pair": "dark secondary",
+      "text": "#B9B4CC",
+      "background": "#242338",
+      "ratio": 7.623
+    },
+    {
+      "pair": "dark primary CTA",
+      "text": "#211837",
+      "background": "#A48BFF",
+      "ratio": 6.17
+    }
+  ]
+}

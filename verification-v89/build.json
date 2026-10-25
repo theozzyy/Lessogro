@@ -1,0 +1,14 @@
+{
+  "command": "node tools/prepare-native.cjs",
+  "passed": true,
+  "bundledApplication": true,
+  "bundledSupabaseSDK": true,
+  "webAdScripts": 0,
+  "newScriptPresent": true,
+  "cssMatchesCurrentSource": true,
+  "newSVGsPackaged": true,
+  "indexSHA256": "c49b8cdf662574947bde785b9d8392d853dd6efc60791d947309c9b1543ff59e",
+  "deployed": false,
+  "legacyUnverifiedOwlPackaged": false,
+  "newArtProvenancePackaged": true
+}
