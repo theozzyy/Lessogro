@@ -16,7 +16,10 @@
   `20261025213703_duel_scope_pool_v93.sql`; history SHA-256 birebir aynı.
   Tekrar çalıştırmayın. Makbuz verification-v93/live-database.json içindedir.
   229 yeni soru ve 2.309 eski boş kaynak URL'si doğrulandı; 95 mevcut fonksiyon
-  ve korunan 9 kayıt grubu özeti eşleşti. GitHub/frontend yayını yapılmadı.
+  ve korunan 9 kayıt grubu özeti eşleşti. Kaynaklar kullanıcının sonraki
+  isteğiyle GitHub PR #36 / `codex/derskaydir-v93-duel-pool` dalına
+  aktarıldı. Makbuz V93-AKTARIM-DURUMU.md içindedir. Main birleştirmesi
+  veya frontend/site/Play dağıtımı yapılmadı. SQL tekrar çalıştırılmadı.
   Güncel rapor V93-DUELLO-RAPORU.md, tam etki V93-SQL-INCELEME.md içindedir.
 - Hâlâ 383 konu 30 sorunun altında. Bütün havuzu tamamlandı diye sunmayın.
   Fiziksel cihaz/canlı iki oyuncu testi yok; sentetik kanıtları ayırın.

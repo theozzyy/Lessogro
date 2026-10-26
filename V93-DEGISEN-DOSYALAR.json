@@ -9,8 +9,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 29201,
-      "sha256": "f297624b7f6809c1ffbaaa3f6c5b5413de6788839b73c5d458a432eacbfd2062"
+      "bytes": 29428,
+      "sha256": "bc2b5fffa2c02ef50052afa96dcfe0e11313837d0e0f3d74d7c838f98e4bbedf"
     },
     {
       "path": "DUEL-POOL-V93-CATALOG.json",
@@ -18,9 +18,14 @@
       "sha256": "900604d79254f8656b3263dcb32858b212c409880cd5581112c7ad455e8010f3"
     },
     {
+      "path": "V93-AKTARIM-DURUMU.md",
+      "bytes": 1830,
+      "sha256": "55edb73707330d00b6596cd6e6ac50611b668a395211337e491e0d96260b5195"
+    },
+    {
       "path": "V93-DUELLO-RAPORU.md",
-      "bytes": 8461,
-      "sha256": "b070306e1a8e8d2ecfb47d99dca8248de74bbdfc5318b2c66e09357f7790103a"
+      "bytes": 8652,
+      "sha256": "030f44e3cf677648c1cf632ffc7891b73a9c38857b0726feecd928c99c9fbb82"
     },
     {
       "path": "V93-SQL-INCELEME.md",
@@ -98,6 +103,11 @@
       "sha256": "da946491a961e9523b495d37f76c259ecb78fcf7ce58f8e7d51526f2776e53a8"
     },
     {
+      "path": "verification-v93/github-transfer.json",
+      "bytes": 1207,
+      "sha256": "698e6e62ad4adc5c653de4b76c00b2818e89f50c878345751a1929a60f34a8c7"
+    },
+    {
       "path": "verification-v93/layout.json",
       "bytes": 94325,
       "sha256": "77fe1ed50a6170b2599911747807be5b61edf6fd90c6656c233f8fe293c3739d"
@@ -124,15 +134,15 @@
     },
     {
       "path": "verification-v93/summary.json",
-      "bytes": 1071,
-      "sha256": "81a2a13b97fb7c4429efad6fc7c24354a4e7abafaafd2f6d9821ddea3f547099"
+      "bytes": 1133,
+      "sha256": "e1056146e117bdb5b221ca6404f901df2c64e46db9f41178002c7cd66377ddbf"
     }
   ],
   "unchangedInheritedFiles": 4867,
   "deleted": [],
   "sqlRequired": true,
   "sqlApplied": true,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "deployed": false,
   "localOnly": [
     "verification-v88/auth-layout.png",
@@ -140,5 +150,8 @@
     "verification-v90/ui-mosaic-local.png",
     "verification-v92/ui-mosaic-local.png"
   ],
-  "liveMigrationVersion": "20261025235347"
+  "liveMigrationVersion": "20261025235347",
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/36",
+  "sourceCommit": "7ba2c15bfdf14332673fbf9727ab9b553f7006aa",
+  "githubBaseMain": "5ffcf1f489b0da3247f124b8ebf10bc299c6087d"
 }

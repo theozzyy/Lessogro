@@ -27,9 +27,10 @@
   "sqlSHA256": "7060d0f80de7e1d69d51c42675b807d9d4d9d1e0d53e43a560209b6088045dca",
   "sqlRequired": true,
   "liveApplied": true,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "deployed": false,
   "newAuthoredDuelAnswersBundled": false,
   "liveMigrationVersion": "20261025235347",
-  "liveVerification": "verification-v93/live-database.json"
+  "liveVerification": "verification-v93/live-database.json",
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/36"
 }

@@ -2,8 +2,10 @@
 
 26 Ekim 2026. Kullanıcının dosya özelindeki açık onayıyla V93 SQL Lessogro
 (`dodrflkwjekldjipgbqd`) projesine uygulandı. Canlı migration sürümü `20261025235347`;
-onaylı dosyanın SHA-256 özeti history kaydıyla birebir eşleşti. GitHub aktarımı
-veya frontend/site/Play dağıtımı bu görevde yapılmadı.
+onaylı dosyanın SHA-256 özeti history kaydıyla birebir eşleşti. Kaynaklar
+kullanıcının sonraki isteğiyle [GitHub PR #36](https://github.com/theozzyy/Lessogro/pull/36)
+olarak aktarıldı. Makbuz V93-AKTARIM-DURUMU.md içindedir. Main birleştirmesi
+veya frontend/site/Play dağıtımı yapılmadı; SQL tekrar çalıştırılmadı.
 
 ## Eşleşme
 

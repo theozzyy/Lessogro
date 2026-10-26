@@ -1,0 +1,31 @@
+{
+  "version": 93,
+  "checkedOn": "2026-10-26",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/36",
+  "branch": "codex/derskaydir-v93-duel-pool",
+  "sourceCommit": "7ba2c15bfdf14332673fbf9727ab9b553f7006aa",
+  "sourceTree": "2a6f1372199c8b2c67bdac72059c6319cb936446",
+  "baseMain": "5ffcf1f489b0da3247f124b8ebf10bc299c6087d",
+  "sourceFilesVerified": 26,
+  "allSourceBlobHashesMatch": true,
+  "unrelatedBaseFilesPreserved": true,
+  "deletedFiles": [],
+  "followUpChange": "Transfer receipt and documentation only; runtime and approved SQL unchanged",
+  "supabaseAlreadyApplied": true,
+  "liveMigrationVersion": "20261025235347",
+  "liveMigrationName": "duel_scope_pool_v93",
+  "approvedSQLSHA256": "7060d0f80de7e1d69d51c42675b807d9d4d9d1e0d53e43a560209b6088045dca",
+  "liveVerification": "verification-v93/live-database.json",
+  "supabaseQueriesThisTransfer": 0,
+  "supabaseWritesThisTransfer": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "verification": {
+    "layoutScenarios": 96,
+    "behaviorAssertions": 196,
+    "localDatabasePassed": true,
+    "productionAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveTwoPlayerTest": false
+  }
+}
