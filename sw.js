@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'derskaydir-v93-duel-pool';
+const CACHE = 'derskaydir-v94-learn-duel';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({

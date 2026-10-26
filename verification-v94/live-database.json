@@ -1,0 +1,97 @@
+{
+  "version": 94,
+  "checkedOn": "2026-10-26",
+  "project": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "approvedSource": "20261026110736_duel_wildcards_english_v94.sql",
+  "approvedSQLSHA256": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da",
+  "installationMethod": "Direct atomic DO transaction after two normal apply_migration calls failed with Invalid or expired requestState",
+  "atomicWrapperSHA256": "0ce2db76f3cc3f78205228d2807236121a75d7fd51f2d4887085ddeac81908fc",
+  "exactApprovedBusinessCommandsPreserved": true,
+  "history": {
+    "name": "duel_wildcards_english_v94",
+    "version": "20261026110736",
+    "statements": 1,
+    "sourceSHA256": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da"
+  },
+  "counts": {
+    "duelAll": 3067,
+    "duelNew": 225,
+    "scopesNew": 225,
+    "canonicalNew": 225
+  },
+  "englishCounts": {
+    "A1": 85,
+    "A2": 110,
+    "B1": 65,
+    "B2": 135,
+    "C1": 135
+  },
+  "englishTotal": 530,
+  "englishTopics": 40,
+  "englishTopicsBelow30": 28,
+  "invalidNewAnswersOrSources": 0,
+  "changedPrivateFunctions": [
+    "duel_options_v93",
+    "duel_choose_v93",
+    "duel_pair_v85",
+    "duels_v85",
+    "duel_decorate_v87"
+  ],
+  "unchangedExistingFunctions": 99,
+  "privateAndPublicTablesAndRLSUnchanged": true,
+  "permissions": {
+    "anonRPC": false,
+    "directPicker": false,
+    "directScopes": false,
+    "directQuestions": false,
+    "authenticatedRPC": true
+  },
+  "protectedRecordGroups": [
+    "league",
+    "duel_xp",
+    "xp_events",
+    "duel_wallet",
+    "duel_answers",
+    "duel_matches",
+    "account_state",
+    "account_history",
+    "account_lessons",
+    "duel_questions_old",
+    "account_questions_old",
+    "duel_question_scopes_old"
+  ],
+  "allProtectedRecordHashesAndCountsMatch": true,
+  "protectedCounts": {
+    "league": 22,
+    "duel_xp": 24,
+    "xp_events": 43,
+    "duel_wallet": 8,
+    "duel_answers": 122,
+    "duel_matches": 16,
+    "account_state": 8,
+    "account_history": 114,
+    "account_lessons": 688,
+    "duel_questions_old": 2842,
+    "account_questions_old": 3742,
+    "duel_question_scopes_old": 229
+  },
+  "readOnlyLivePicker": {
+    "singleTopic": true,
+    "questionCount": 5,
+    "b2VsC1HasNoPool": true,
+    "distinctQuestions": 5,
+    "allVsHistoryCourse": "Tarih",
+    "commonEligibleCount": 5,
+    "historyVsEnglishHasNoPool": true,
+    "englishWildcardVsA1HasPool": true,
+    "sameSpecificHistoryHasPool": true
+  },
+  "liveMatchCreated": false,
+  "liveAnswerOrFeeOrRewardTestWrites": false,
+  "physicalDeviceTest": false,
+  "liveTwoPlayerTest": false,
+  "frontendDeployed": false,
+  "githubUploaded": false
+}
+

@@ -1,0 +1,9 @@
+{
+  "approvedSQLHash": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da",
+  "exactBusinessCommandsPreserved": true,
+  "sourceHashCheckedInSQL": true,
+  "historyFailureRollsBackAllDDLAndQuestionInserts": true,
+  "historyAndDDLAtomic": true,
+  "retryDoesNotDuplicateHistoryOrQuestions": true,
+  "localSyntheticOnly": true
+}

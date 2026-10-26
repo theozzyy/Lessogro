@@ -11,6 +11,13 @@
  const codesReady=()=>state?.inviteCodeVersion===86;
  const topicsReady=()=>state?.duelTopicsVersion===87;
  const selectionReady=()=>state?.duelSelectionVersion===93;
+ const wildcardLevelReady=()=>state?.duelWildcardLevelVersion===94;
+ function availableScopes(){
+  const scopes=state?.scopes||[];
+  if(!wildcardLevelReady())return scopes;
+  const wild=[...new Set(scopes.filter(s=>s.level).map(s=>s.course))].map(course=>({course,level:'*'}));
+  return [...wild,...scopes];
+ }
  const scopePayload=(c=course,l=level,r=randomTopics,t=topic)=>({course:c,level:l,...(selectionReady()?{topic:t}:topicsReady()?{randomTopics:r}:{})});
  const page=()=>document.getElementById('duels-page');
  const active=()=>page()?.classList.contains('active')&&!document.hidden;
@@ -20,7 +27,7 @@
  const opponent=m=>m?.players?.find(p=>p.userId!==owner);
  const own=m=>m?.players?.find(p=>p.userId===owner);
  const formatDate=value=>{try{return new Intl.DateTimeFormat('tr-TR',{hour:'2-digit',minute:'2-digit'}).format(new Date(value));}catch{return '';}};
- const scopeLabel=(c=course,l=level)=>[c==='*'?'Tümü':c,l].filter(Boolean).join(' · ');
+ const scopeLabel=(c=course,l=level)=>[c==='*'?'Tümü':c,l==='*'?(c==='Matematik'?'Tüm sınıflar':'Tüm seviyeler'):l].filter(Boolean).join(' · ');
  function message(error){const code=String(error?.message||error?.code||'');
   const values={AUTH_REQUIRED:'Hesabına yeniden giriş yap.',ACCOUNT_REQUIRED:'Bulut hesabın ve kullanıcı adın hazır olmalı.',SELF_REQUEST:'Kendine istek veya davet gönderemezsin.',
    ALREADY_FRIENDS:'Zaten arkadaşsınız.',REQUEST_PENDING:'Bu iki hesap arasında bekleyen bir istek var.',REQUEST_NOT_FOUND:'Bu istek artık beklemiyor.',
@@ -93,8 +100,8 @@
  }
  const button=(label,action,data='',kind='')=>'<button type="button" class="duel-button '+kind+'" data-duel-action="'+action+'" '+data+' '+(busy||(action==='invite_create'&&!codesReady())?'disabled':'')+'>'+esc(label)+'</button>';
  function selection(){
-  const scopes=state?.scopes||[],topicOptions=(state?.topicOptions||[]).filter(s=>s.course===course&&s.level===level);
-  if(selectionReady())return '<div class="duel-scope"><label class="duel-scope-main"><span class="study-field-icon" aria-hidden="true">'+ui.icon('book')+'</span><span class="study-sr-only">Ders ve seviye / sınıf</span><select id="duel-scope" aria-label="Düello dersi ve seviye / sınıf" '+(busy?'disabled':'')+'><option value="all" '+(course==='*'?'selected':'')+'>Tümü</option>'+scopes.map((s,i)=>'<option value="'+i+'" '+(s.course===course&&s.level===level?'selected':'')+'>'+esc(scopeLabel(s.course,s.level))+'</option>').join('')+'</select></label><label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy||course==='*'?'disabled':'')+'><option value="all" '+(topic==='*'?'selected':'')+'>Tümü · Rastgele tek konu</option>'+topicOptions.map((t,i)=>'<option value="'+i+'" '+(t.topic===topic?'selected':'')+'>'+esc(t.topic)+'</option>').join('')+'</select></label></div><p class="duel-muted">Tümü seçimi iki oyuncunun ortak açık içeriklerinden bir ders, seviye ve tek konu belirler. İki oyuncu aynı sırada aynı 5 soruyu görür.</p>';
+  const scopes=availableScopes(),topicOptions=(state?.topicOptions||[]).filter(s=>s.course===course&&(level==='*'||s.level===level));
+  if(selectionReady())return '<div class="duel-scope"><label class="duel-scope-main"><span class="study-field-icon" aria-hidden="true">'+ui.icon('book')+'</span><span class="study-sr-only">Ders ve seviye / sınıf</span><select id="duel-scope" aria-label="Düello dersi ve seviye / sınıf" '+(busy?'disabled':'')+'><option value="all" '+(course==='*'?'selected':'')+'>Tümü</option>'+scopes.map((s,i)=>'<option value="'+i+'" '+(s.course===course&&s.level===level?'selected':'')+'>'+esc(scopeLabel(s.course,s.level))+'</option>').join('')+'</select></label><label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy||course==='*'?'disabled':'')+'><option value="all" '+(topic==='*'?'selected':'')+'>Tümü · Rastgele tek konu</option>'+topicOptions.map((t,i)=>'<option value="'+i+'" '+(t.topic===topic?'selected':'')+'>'+esc((level==='*'&&t.level?t.level+' · ':'')+t.topic)+'</option>').join('')+'</select></label></div><p class="duel-muted">Tümü seçimi iki oyuncunun ortak açık içeriklerinden bir ders, seviye ve tek konu belirler. İki oyuncu aynı sırada aynı 5 soruyu görür.</p>';
   return '<div class="duel-scope"><label class="duel-scope-main"><span class="study-field-icon" aria-hidden="true">'+ui.icon('book')+'</span><span class="study-sr-only">Ders ve seviye / sınıf</span><select id="duel-scope" aria-label="Düello dersi ve seviye / sınıf" '+(busy?'disabled':'')+'><option disabled>Tümü · Sunucu güncellemesi bekleniyor</option>'+scopes.map((s,i)=>'<option value="'+i+'" '+(s.course===course&&s.level===level?'selected':'')+'>'+esc(scopeLabel(s.course,s.level))+'</option>').join('')+'</select></label>'+
    '<label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Rastgele konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy||!topicsReady()?'disabled':'')+'><option value="pool" '+(!randomTopics?'selected':'')+'>Mevcut ders havuzu</option><option value="random" '+(randomTopics?'selected':'')+'>Rastgele konular</option></select></label></div>'+(!topicsReady()?'<p class="duel-muted">Rastgele konular için sunucu güncellemesi bekleniyor. Mevcut düello kullanılabilir.</p>':'');
  }
@@ -215,8 +222,8 @@
   root.querySelectorAll('[data-duel-profile]').forEach(b=>b.onclick=async()=>{const id=b.dataset.duelProfile;const p=[...(state.friends||[]),...(state.incoming||[]),...(state.outgoing||[]),...results].find(x=>x.userId===id);if(p){friendProfile=p;view='friends';render();}});
   root.querySelectorAll('[data-duel-answer]').forEach(b=>b.onclick=async()=>{const m=state?.match,q=m?.question;if(!q||b.disabled)return;await mutate('answer',{matchId:m.id,number:q.number,answer:q.choices[Number(b.dataset.duelAnswer)]});});
   root.querySelectorAll('[data-duel-action]').forEach(b=>b.onclick=()=>act(b.dataset.duelAction,b));
-  $('duel-scope')?.addEventListener('change',e=>{if(e.target.value==='all'&&selectionReady()){course='*';level='';topic='*';randomTopics=false;render();return;}const scope=state.scopes[Number(e.target.value)];if(scope){course=scope.course;level=scope.level;topic='*';randomTopics=false;render();}});
-  $('duel-topics')?.addEventListener('change',e=>{if(selectionReady()){const choices=(state.topicOptions||[]).filter(s=>s.course===course&&s.level===level);topic=e.target.value==='all'?'*':choices[Number(e.target.value)]?.topic||'*';}else randomTopics=e.target.value==='random'&&topicsReady();render();});
+  $('duel-scope')?.addEventListener('change',e=>{if(e.target.value==='all'&&selectionReady()){course='*';level='';topic='*';randomTopics=false;render();return;}const scope=availableScopes()[Number(e.target.value)];if(scope){course=scope.course;level=scope.level;topic='*';randomTopics=false;render();}});
+  $('duel-topics')?.addEventListener('change',e=>{if(selectionReady()){const choices=(state.topicOptions||[]).filter(s=>s.course===course&&(level==='*'||s.level===level));topic=e.target.value==='all'?'*':choices[Number(e.target.value)]?.topic||'*';}else randomTopics=e.target.value==='random'&&topicsReady();render();});
   $('duel-resource-pill')?.addEventListener('click',()=>window.StudyResources?.open());
   $('duel-search')?.addEventListener('submit',e=>{e.preventDefault();runSearch();});
   $('duel-search-text')?.addEventListener('input',e=>{search=e.target.value;clearTimeout(searchTimer);if(search.trim().length>=3)searchTimer=setTimeout(runSearch,500);else{results=[];}});

@@ -1,0 +1,66 @@
+{
+  "cefr": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+  "sources": {
+    "be": {
+      "title": "British Council · Present simple: be",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple-be"
+    },
+    "present": {
+      "title": "British Council · Present simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple"
+    },
+    "past": {
+      "title": "British Council · Past continuous and past simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple"
+    },
+    "prep": {
+      "title": "British Council · Prepositions of time and place",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-time"
+    },
+    "links": {
+      "title": "Cambridge English Grammar Today · Conjunctions",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions"
+    },
+    "perfect": {
+      "title": "British Council · Present perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect"
+    },
+    "discourse": {
+      "title": "Cambridge English Grammar Today · Discourse markers",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers"
+    },
+    "deduction": {
+      "title": "British Council · Modals: deductions about the past",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past"
+    },
+    "hedge": {
+      "title": "Cambridge English Grammar Today · Discourse markers: hedges",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/discourse-markers"
+    },
+    "polite": {
+      "title": "Cambridge English Grammar Today · Politeness",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/politeness"
+    }
+  },
+  "sourceRole": "Verification only; no source exercises copied",
+  "supportingSources": [
+    {
+      "title": "Cambridge · Possessive pronouns",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/possessive%2Bpronouns"
+    },
+    {
+      "title": "British Council · Prepositions of place",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place"
+    },
+    {
+      "title": "British Council · Verbs in time and if clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses"
+    },
+    {
+      "title": "University of Warwick · Discourse markers",
+      "url": "https://warwick.ac.uk/fac/soc/al/globalpad-rip/openhouse/academicenglishskills/grammar/discourse/"
+    }
+  ],
+  "checkedOn": "2026-10-26",
+  "accessNote": "Resmî kaynaklar doğrudan sayfa veya arama dizini metninden okundu. Bazı Cambridge sayfaları doğrudan istekte 403 verdi; erişilen dizin metni kullanıldı. Alıştırmalar veya görseller alınmadı."
+}

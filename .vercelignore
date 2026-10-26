@@ -3,3 +3,8 @@
 /tools/duel-questions-v93-authored.json
 /supabase/migrations/*_duel_scope_pool_v93.sql
 /verification-v93/
+# V94 authoring/review inputs contain server-side answer keys.
+/tools/*v94*
+/supabase/migrations/*_duel_wildcards_english_v94.sql
+/supabase/migrations/*_duel_question_clarity_v94.sql
+/verification-v94/

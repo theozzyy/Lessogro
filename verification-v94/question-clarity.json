@@ -1,0 +1,11 @@
+{
+  "scope": "Local PGlite with actual answer matcher, six original V94 records and synthetic match reference; no live changes",
+  "migration": "20261026143807_duel_question_clarity_v94.sql",
+  "questions": 6,
+  "singleCanonicalAnswerEach": true,
+  "answersAndIDsPreserved": true,
+  "idempotent": true,
+  "anyExistingMatchBlocksWholePatch": true,
+  "earlierChangesRolledBack": true,
+  "liveApplied": false
+}

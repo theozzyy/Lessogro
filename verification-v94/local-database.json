@@ -1,0 +1,275 @@
+{
+  "scope": "Isolated PGlite; actual RPC bodies, synthetic users and controlled clock. No live account or physical device test.",
+  "migration": "20261026110736_duel_wildcards_english_v94.sql",
+  "idempotent": true,
+  "contentCollisionAborts": true,
+  "newQuestions": 225,
+  "expandedTopics": 10,
+  "eachExpandedTopicHas30": true,
+  "insufficientSingleTopicRejectedWithoutCharge": true,
+  "unchangedFunctionCount": 58,
+  "wildcardVsHistory": true,
+  "wildcardVsEnglish": true,
+  "sameSpecificCourse": true,
+  "bothWildcards": true,
+  "independentLevelWildcard": true,
+  "gradeWildcard": true,
+  "conflictingCourseOrLevelNotMatched": true,
+  "unknownTopicRejected": true,
+  "commonAccessibleLessonsOnly": true,
+  "singleConcreteTopic": true,
+  "sameStoredFiveQuestionsAndChoices": true,
+  "equalServerStartAndDeadline": true,
+  "earlyFirstPlayerDoesNotAdvancePeer": true,
+  "noFutureAnswers": true,
+  "duplicateAnswersIdempotent": true,
+  "previousScoringTimingAndFeeFunctionsPreserved": true,
+  "rankedFeeOnlyBothConfirm": 10,
+  "friendCodeFree": true,
+  "normalLessonHistoryUnchanged": true,
+  "bothPlayersLastThreeExcludedWhenEnough": true,
+  "allExistingQuestionTextAndCanonicalAnswersPreserved": true,
+  "productionWrites": 0,
+  "englishCounts": [
+    {
+      "course": "İngilizce",
+      "level": "A1",
+      "topic": "A1 · Bir günün düzenini anlat",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "A1",
+      "topic": "Artikeller ve çoğullar",
+      "n": 10
+    },
+    {
+      "course": "İngilizce",
+      "level": "A1",
+      "topic": "Present simple",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "A1",
+      "topic": "Selamlaşma ve zamirler",
+      "n": 10
+    },
+    {
+      "course": "İngilizce",
+      "level": "A1",
+      "topic": "To be ve iyelik",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "A2 · Bir etkinliğin ihtiyaç listesini oku",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Gelecek planları",
+      "n": 10
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Karşılaştırmalar",
+      "n": 10
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Modal fiiller",
+      "n": 10
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Past simple",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Present continuous",
+      "n": 10
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2",
+      "topic": "Yer ve zaman edatları",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "B1",
+      "topic": "B1 cümle bağlantıları",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "B1",
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "B1",
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Başkasının sözünü doğru aktar",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Bilgi isterken yapı ve ton",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Edilgende zaman ve bilgi odağı",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Fikirler arasında doğru köprü",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Kanıttan olasılık çıkar",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Koşulun zamanını ve sınırını oku",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Modal fiilde kanıt ve zorunluluk",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Okumada kanıt, amaç ve gönderim",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Phrasal verbs: sözcük değil bağlam",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Relative clauses: hangi bilgi gerekli?",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Yakın sözcükte bağlam karar verir",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · İş ve öğrenmede doğal collocation",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Akademik collocation ile hassas anlatım",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Argüman: kabul, itiraz ve sınır",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Cleft sentences: bilgiyi odakla",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Eksiltme ve gönderimi izle",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Hedging: iddiayı kanıtına göre ayarla",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Inversion: vurgu ve resmî koşul",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Karmaşık cümlede bağ ve özne",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Nüans: inanılır, mümkün, söylenen",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Register: aynı mesaj, uygun ton",
+      "n": 30
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Söylem bütünlüğü ve referans",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Sıkıştırılmış cümlede özne denetimi",
+      "n": 5
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Örtük tutum ve kanıtın sınırı",
+      "n": 30
+    }
+  ]
+}

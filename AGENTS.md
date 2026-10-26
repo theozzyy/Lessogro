@@ -1,3 +1,40 @@
+# V94 — Öğren önizleme güvenliği / bağımsız düello jokerleri
+
+- Öğren önizlemesinde `fact.topic` veya `lesson.topics` doğrudan yazdırılmaz;
+  eski alanlar cevap içerebilir. Ortak `StudyLessons.preview/previewText`
+  yalnız güvenli başlık/ünite/çıktı metadatası sunar. Konu seçici değerleri
+  sayısal sunum kimliğidir; mevcut filtre verisi ve ders kimliği değişmez.
+- Geri bildirim, yeni soru ve ders yoluna dönüşte DOM'dan temizlenir.
+  `reviewAnswers` yalnız bitmiş 5 soruluk turun sonuç görünümünde HTML üretir.
+  CSS ile gizlemeyi güvenlik sınırı saymayın. Çevrimdışı mevcut soru bankası
+  istemcide korunur; bu çalışma onu sunuculu sınav sistemine dönüştürmez.
+- Ders ve seviye/sınıf jokerleri ayrı kesişir. `*` ayrı bir ders değildir.
+  Somut aynı ders/seviye/tek konudan 5 soru sunucuda bir kez seçilir.
+  Yeni seviye jokeri yalnız `duelWildcardLevelVersion:94` ile etkinleşir;
+  eski V93 sunucusunda mevcut ders Tümü ve somut seviye seçimleri sürer.
+- V94 SQL tam dosya için açık kullanıcı onayıyla Lessogro projesine uygulandı:
+  `20261026110736 / duel_wildcards_english_v94`. Kaynak/history SHA-256 aynıdır.
+  Normal migration aracı iki kez requestState hatası verdiğinden aynı onaylı
+  komutlar ve migration kaydı tek atomik SQL işlemiyle kuruldu. Kayıt hatasında
+  tüm DDL/soru eklerinin geri alındığı ve tekrarın çoğalmadığı yerelde doğrulandı.
+  225 soru, 530 İngilizce toplamı, 12 korunan kayıt grubu ve diğer 99 fonksiyon
+  canlıdan doğrulandı. Makbuz verification-v94/live-database.json içindedir.
+  Yeni canlı SQL sonraki işlerde ayrı onay gerektirir; V94/V93/eski göçleri çalıştırmayın.
+- Yeni İngilizce sorular tools/duel-questions-v94-authored.json içindedir;
+  kaynak/CEFR/ikinci kontrol kayıtları aynı tools grubundadır. Bunlar sunucu
+  girdisidir, native/SW/hosting paketine alınmaz. .vercelignore kuralını koruyun.
+- 10 konu 30 soruya yükseltilir; 28 İngilizce konu hâlâ 30'un altındadır.
+  Yerel test veya kod teslimini canlı kurulum, iki gerçek oyuncu ya da fiziksel
+  cihaz kontrolü gibi sunmayın. Güncel rapor V94-OGREN-DUELLO-RAPORU.md içindedir.
+
+- Son içerik netlik eki de ayrı kullanıcı onayıyla kuruldu:
+  `20261026145114 / duel_question_clarity_v94`. Kaynak `20261026143807_duel_question_clarity_v94.sql`;
+  hash/history ve 6 kayıt doğrulandı. Yeni 5 yönerge/1 yanlış seçenek düzeltildi;
+  cevap/kimlik/sonuç değişmedi. Hiçbir maçta kullanılmış anahtar değiştirilmez.
+  İki onaylı SQL ve ilk authored JSON tarihsel, değişmez girdidir; etkin sorular
+  tools/duel-questions-v94-effective.json içinde ilk girdi + netlik ekidir.
+  Bu dosyaları tekrar uygulamayın. Yeni canlı değişiklik yine ayrı onay gerektirir.
+
 # V93 — Düello Tümü / tek konu / tekrar azaltma
 
 - Yeni kullanıcı kararı: yeni maçlar tek ders/seviye ve tek konudan aynı 5 soru.

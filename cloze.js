@@ -393,12 +393,13 @@ function renderInkPause() {
         ? 'Yanlış cevabın kaydı henüz tamamlanmadı. Testin ve kazandığın doğru cevaplar korunuyor. Güvenli kayıt için tekrar deneyebilir veya ücretsiz alıştırmaya geçebilirsin.'
         : 'Her yanlış soru yalnızca bir kademe tüketir. Testin, cevapların ve kazandığın doğru cevaplar korunuyor. Mürekkep 30 dakikada bir yenilenir; satın almak zorunda değilsin.';
     if (!round) g('cz-ink-pause-description').textContent = 'Puanlı bir teste başlamak için en az bir kademe gerekir; başlangıçta Mürekkep harcanmaz. Kayıtlı testin varsa korunur. 30 dakikalık yenilenmeyi bekleyebilir veya ücretsiz alıştırma yapabilirsin.';
-    if (offered) g('cz-ink-pause-description').textContent = offered.course + ' · ' + offered.title + ' için Mürekkep bekleniyor. Kayıtlı diğer testin korunur; Mürekkep hazır olduğunda seçtiğin ders açılır. Ücretsiz alıştırma yapabilirsin.';
+    if (offered) g('cz-ink-pause-description').textContent = offered.course + ' · ' + StudyLessons.preview(offered).title + ' için Mürekkep bekleniyor. Kayıtlı diğer testin korunur; Mürekkep hazır olduğunda seçtiğin ders açılır. Ücretsiz alıştırma yapabilirsin.';
     else if (view.level > 0 && !round?.q?.inkPending) g('cz-ink-pause-description').textContent = 'Mürekkebin hazır. Cevapların ve tur puanın korunuyor; Aynı Teste Devam Et ile kaldığın yerden sürdürebilirsin.';
     const checkpoint = g('cz-ink-checkpoint'); checkpoint.hidden = !round;
     if (round) checkpoint.textContent = 'Yanıtlanan: ' + Math.min(TOTAL,round.done + (round.q?.feedback ? 1 : 0)) + '/5 · Korunan tur puanı: ' + calcPoints(round.first,round.retryOk,round.total) + '/100 (test bitince kaydedilir).';
     const feedback = g('cz-ink-answerfeedback'), q = round?.q;
     feedback.hidden = !q?.feedback;
+    if (!q?.feedback) feedback.replaceChildren();
     if (q?.feedback) feedback.innerHTML = `<strong>Son cevabın: ${esc(q.lastAnswer || '—')}</strong><p>Doğru cevap: <b lang="${lang(q.f)}">${esc(q.word)}</b></p>${authoredExplanation(q.f) ? '<p>' + authoredExplanation(q.f) + '</p>' : ''}`;
     refreshInk(false);
 }
@@ -1383,10 +1384,14 @@ function refreshSelection() {
     const levels = StudyScope.levels(selection.course);
     selection.level = selectOptions(levelSelect, levels.map(level => [level, level]), mathematics ? 'Tüm sınıflar / eski havuz' : 'Tüm seviyeler', selection.level);
     const units = selection.course ? eligibleUnits() : [];
-    selection.unit = selectOptions(g('cz-unit-select'), units.map(unit => [unit.id, unit.title]), 'Tüm üniteler', selection.unit);
+    selection.unit = selectOptions(g('cz-unit-select'), units.map(unit => [unit.id, StudyLessons.previewText(unit.title,unit.lessons,'Ünite ' + unit.number)]), 'Tüm üniteler', selection.unit);
     const topicLessons = units.filter(unit => !selection.unit || unit.id === selection.unit).flatMap(unit => unit.lessons);
     const topics = [...new Set(topicLessons.flatMap(lesson => lesson.topics))];
-    selection.topic = selectOptions(g('cz-topic-select'), topics.map(topic => [topic, topic]), 'Tüm konular', selection.topic);
+    // Opaque option values keep answer-bearing legacy topics out of HTML too.
+    const topicIndex = topics.indexOf(selection.topic);
+    const selectedTopic = selectOptions(g('cz-topic-select'), topics.map((topic,index) => [String(index), StudyLessons.previewText(topic,topicLessons,'Konu ' + (index + 1))]), 'Tüm konular', topicIndex < 0 ? '' : String(topicIndex));
+    selection.topic = selectedTopic === '' ? '' : topics[Number(selectedTopic)];
+    g('cz-topic-select')._topics = topics;
     g('cz-topic-select').disabled = !selection.course;
     saveSelection();
     updateSelectionSummary();
@@ -1394,7 +1399,7 @@ function refreshSelection() {
 }
 function updateSelectionSummary() {
     const unit = selection.course && StudyLessons.unitsFor(selection.course).find(item => item.id === selection.unit);
-    const context = [selection.level, unit?.title || '', selection.topic].filter(Boolean).join(' · ');
+    const context = [selection.level, unit ? StudyLessons.previewText(unit.title,unit.lessons,'Seçili ünite') : '', StudyLessons.previewText(selection.topic,eligibleUnits().flatMap(u=>u.lessons))].filter(Boolean).join(' · ');
     g('cz-selection-label').textContent = StudyScope.label();
     g('cz-selection').querySelector('summary').setAttribute('aria-label','Ders seçimi: ' + (selection.course || 'Tüm dersler') + (context ? ' · ' + context : ''));
     const P = prog(), lessons = eligibleUnits().filter(u => !selection.unit || u.id === selection.unit).flatMap(u => u.lessons).filter(l => !selection.topic || l.topics.includes(selection.topic));
@@ -1495,6 +1500,11 @@ function resumePathDraft(expectedId, expectedClientId) {
 function setView(mode) {
     closeResources(false);
     viewMode = mode; g('cz-quizview').dataset.testView = mode;
+    if (mode !== 'result') g('cz-end').querySelector('.cz-round-review')?.remove();
+    else if (S?.ended && S.done === TOTAL && !S.finalizing && !g('cz-end').querySelector('.cz-round-review')) {
+        const actions = g('cz-end').querySelector('.cz-result-actions');
+        if (actions) actions.insertAdjacentHTML('beforebegin',reviewAnswers(S));
+    }
     g('cz-path').hidden = mode !== 'path'; g('cz-selection').hidden = mode !== 'path'; g('cz-ink-path').hidden = true;
     syncResourceVisibility();
     g('cz-test-top').hidden = mode === 'path' || (mode === 'paused' && (!S || S.ended));
@@ -1514,7 +1524,12 @@ function showPath() {
     persistDraft();
     inkStartIntent = null;
     if (S?.practice) S = scoredRound && scoredRound.economyOwner === economyOwner() && scoredRound.user === me() ? scoredRound : null;
-    closeDrawer(); closeAd(false); setView('path'); refreshSelection();
+    closeDrawer(); closeAd(false); setView('path');
+    // Clear old assessment DOM rather than merely hiding it behind the path.
+    for (const id of ['cz-sentence','cz-mc','cz-bank','cz-answer-boxes','cz-hint-letters','cz-ink-answerfeedback']) g(id)?.replaceChildren();
+    g('cz-answer-text').value = '';
+    g('cz-lesson-title').textContent = ''; g('cz-poolmeta').textContent = '';
+    refreshSelection();
     StudyPhotos.unmount?.(g('cz-art'));
 }
 function buildRound(lesson, questions, base = {}) {
@@ -1594,8 +1609,8 @@ function start(lesson) {
             return q;
         });
         S = buildRound(lesson, questions); scoredRound = S;
-        g('cz-lesson-title').textContent = lesson.title;
-        g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
+        g('cz-lesson-title').textContent = StudyLessons.preview(lesson).title;
+        g('cz-poolmeta').textContent = StudyLessons.preview(lesson).unitTitle + ' · 5 soru';
         showTab('quiz', true); setView('quiz'); next();
     };
     if (((draft && !draft.completionPending) || (S && !S.ended && (S.done > 0 || S.q?.attempts.length || S.q?.hintUsed))) && typeof askConfirm === 'function')
@@ -1621,7 +1636,7 @@ function resumeDraft(expectedId) {
     if (scoredRound && !scoredRound.ended && scoredRound.clientId === draft.clientId && scoredRound.economyOwner === economyOwner() && scoredRound.user === me()) {
         S = scoredRound; S.paused = false; S.pauseReason = '';
         S.selection = lessonContext(lesson,draft.selection);
-        g('cz-lesson-title').textContent = lesson.title; g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
+        g('cz-lesson-title').textContent = StudyLessons.preview(lesson).title; g('cz-poolmeta').textContent = StudyLessons.preview(lesson).unitTitle + ' · 5 soru';
         showTab('quiz',true); setView('quiz');
         if (S.done === TOTAL) return finish();
         drawQuestion(S.q,true); return;
@@ -1631,7 +1646,7 @@ function resumeDraft(expectedId) {
         return Object.assign(makeQ({f:fact,i:fact.key},saved.kind),saved,{f:fact,inkBusy:false});
     });
     S = buildRound(lesson,questions,draft); S.paused = false; S.pauseReason = ''; scoredRound = S;
-    g('cz-lesson-title').textContent = lesson.title; g('cz-poolmeta').textContent = lesson.unitTitle + ' · 5 soru';
+    g('cz-lesson-title').textContent = StudyLessons.preview(lesson).title; g('cz-poolmeta').textContent = StudyLessons.preview(lesson).unitTitle + ' · 5 soru';
     showTab('quiz',true); setView('quiz'); next(true);
 }
 
@@ -1668,6 +1683,7 @@ function syncTestVisual(q) {
 }
 function drawQuestion(q, restoring = false) {
     const n = [...q.word].length, cloze = q.kind === 'cloze';
+    if (!q.feedback) g('cz-ink-answerfeedback').replaceChildren();
     S.locked = false; S.chars = []; S.boxes = []; S.optBtns = []; S.answerText = '';
     q.spellingNotice = restoring && q.spellingWarningUsed && !q.feedback
         ? 'Bu sorudaki tek yazım uyarısı kullanıldı. Yazımını kontrol edip cevabını tekrar gönderebilirsin.' : '';
@@ -1906,7 +1922,7 @@ async function result(ok, count = true) {
     if (!round.practice && q.inkPending) await consumeWrongInk(round,q);
     else if (!round.practice && inkState().level < 1 && !allAnswersRecorded(round)) pauseScored('empty',round);
 }
-function closeDrawer() { g('cz-drawer').classList.remove('show'); }
+function closeDrawer() { g('cz-drawer').classList.remove('show'); g('cz-drawer').replaceChildren(); }
 function retryQuestion() {
     if (!active() || !scoreReady() || !S.locked || S.ok || S.q.retried || !g('cz-drawer').classList.contains('show')) return;
     const q = S.q; q.retried = true; q.feedback = false; q.answerText = ''; q.draftChars = []; q.selectedIndex = -1;
@@ -2105,6 +2121,7 @@ function animateRing(e, p) {
 }
 
 function reviewAnswers(round) {
+    if (viewMode !== 'result' || !round?.ended || round.done !== TOTAL || round.total !== TOTAL) return '';
     return `<details id="cz-review" class="cz-round-review"><summary>Doğru ve yanlış cevapları gözden geçir (${round.total})</summary>${round.questions.map((q,index) => {
         const right = q.status === 'first' || q.status === 'retry';
         const status = q.status === 'first' ? 'İlk denemede doğru' : q.status === 'retry' ? 'Tekrar denemede doğru' : 'Yanlış';
@@ -2434,7 +2451,7 @@ function init() {
         selectionChosen = true; StudyScope.set({course:event.target.value || 'all',level:''}); refreshSelection();
     };
     g('cz-unit-select').onchange = event => { selectionChosen = true; selection.unit = event.target.value; selection.topic = ''; refreshSelection(); };
-    g('cz-topic-select').onchange = event => { selectionChosen = true; selection.topic = event.target.value; saveSelection(); updateSelectionSummary(); renderPath(); };
+    g('cz-topic-select').onchange = event => { selectionChosen = true; selection.topic = event.target.value === '' ? '' : event.target._topics?.[Number(event.target.value)] || ''; saveSelection(); updateSelectionSummary(); renderPath(); };
     g('cz-level-select').onchange = event => { selectionChosen = true; StudyScope.set({course:selection.course || 'all',level:event.target.value}); refreshSelection(); };
     g('cz-start-selection').onclick = applySelection;
     restoreSelection(); refreshSelection();
