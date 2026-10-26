@@ -15,7 +15,7 @@
   "migration": "20261026110736_duel_wildcards_english_v94.sql",
   "sqlSHA256": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da",
   "liveApplied": true,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "deployed": false,
   "physicalDeviceTest": false,
   "liveTwoPlayerTest": false,
@@ -26,5 +26,6 @@
   "liveEnglishQuestionCount": 530,
   "clarificationsApplied": 6,
   "clarificationMigrationVersion": "20261026145114",
-  "clarificationVerification": "verification-v94/question-clarity-live.json"
+  "clarificationVerification": "verification-v94/question-clarity-live.json",
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/37"
 }

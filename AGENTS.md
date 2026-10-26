@@ -19,6 +19,10 @@
   tüm DDL/soru eklerinin geri alındığı ve tekrarın çoğalmadığı yerelde doğrulandı.
   225 soru, 530 İngilizce toplamı, 12 korunan kayıt grubu ve diğer 99 fonksiyon
   canlıdan doğrulandı. Makbuz verification-v94/live-database.json içindedir.
+  Kaynaklar sonraki kullanıcı isteğiyle GitHub PR #37 /
+  `codex/derskaydir-v94-learn-duel` dalına aktarıldı. Aktarım kaydı
+  V94-AKTARIM-DURUMU.md içindedir. Main birleştirmesi/dağıtım veya
+  bu GitHub aktarımında Supabase sorgusu/yazması yapılmadı.
   Yeni canlı SQL sonraki işlerde ayrı onay gerektirir; V94/V93/eski göçleri çalıştırmayın.
 - Yeni İngilizce sorular tools/duel-questions-v94-authored.json içindedir;
   kaynak/CEFR/ikinci kontrol kayıtları aynı tools grubundadır. Bunlar sunucu

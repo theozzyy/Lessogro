@@ -23,9 +23,10 @@
   iki gerçek oyuncu testi yapılmadı.
 - Makbuz: verification-v94/live-database.json. Eski proje geneli güvenlik
   danışmanı uyarıları aynı kaldı; verification-v94/security-notes.json.
-- V94 kaynakları yerelde hazır; GitHub aktarımı, main birleştirmesi veya
-  frontend/site/Play dağıtımı bu görevde yapılmadı. Öğren'deki önizleme
-  düzeltmesi, istemci kaynakları yayımlandığında canlı arayüze ulaşır.
+- V94 kaynakları sonraki kullanıcı isteğiyle GitHub PR #37 olarak aktarıldı;
+  ayrıntılı makbuz aşağıdadır. Main birleştirmesi veya frontend/site/Play
+  dağıtımı yapılmadı. Öğren'deki önizleme düzeltmesi, istemci kaynakları
+  yayımlandığında canlı arayüze ulaşır.
 - Migration'ı yeniden çalıştırmayın. Gelecek canlı SQL ayrı kapsam/onay gerektirir.
 
 ## Onaylı altı soruluk netlik eki
@@ -39,3 +40,21 @@
   12 kayıt grubu korundu. Makbuz verification-v94/question-clarity-live.json.
 - Etkin soru girdisi tools/duel-questions-v94-effective.json içindedir.
   İlk V94 kaynak ve hash'i değişmedi. İki migration'ı tekrar çalıştırmayın.
+
+## GitHub aktarımı — 26 Ekim 2026
+
+- Hedef özel `theozzyy/Lessogro` deposu; dal `codex/derskaydir-v94-learn-duel`.
+- [PR #37](https://github.com/theozzyy/Lessogro/pull/37) açıldı; main'e birleştirilmedi.
+- Başlangıç main `115beacb530a26efcfbe67b6af5f59f80acacdcd`; V93 PR #36 birleştirilmişti.
+- Kaynak commit `5b29e13872952c90dd8c1a921370bfe619738117`; ağaç `cab8b89662c868febad2a6a13b8ec8507919eef1`.
+  30 kaynak dosyasının Git blob özetleri uzak ağaçtan yerel dosyalarla eşleşti.
+  Diğer 5.000 dosya korundu; dosya silinmedi. Bu kayıt ve belge durumları
+  aynı PR'a yalnız belge commit'iyle eklendi; çalışma zamanı/SQL değişmedi.
+- İki V94 SQL kurulumu önceki açık onaylarla zaten canlıdaydı. Makbuzlar
+  verification-v94/live-database.json ve question-clarity-live.json içindedir.
+  Bu GitHub aktarımında Supabase sorgusu/yazması veya migration tekrarı yapılmadı.
+- ZIP, ekran görüntüsü, bağımlılık, native çıktı ve gizli bilgi yüklenmedi.
+  Cevap anahtarı yazım girdileri kaynak depoda tutulur; Vercel/native/SW
+  istemci paketlerine alınmaz. Main/site/Play dağıtımı yapılmadı.
+
+Makbuz: verification-v94/github-transfer.json.

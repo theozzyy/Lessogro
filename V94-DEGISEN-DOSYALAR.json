@@ -9,18 +9,18 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 32253,
-      "sha256": "1072a2d1c2ab428e6ee7afc880f81fe211902193669631cb5aba645d534d69f9"
+      "bytes": 32522,
+      "sha256": "18717366091835fe1578cf3868427b91813650606376fe585716ffd60b48a99f"
     },
     {
       "path": "V94-AKTARIM-DURUMU.md",
-      "bytes": 2988,
-      "sha256": "2c0721a9eadc4a3e3a2319cdc15d1ca67e08447802a3674547311e97c0d846d9"
+      "bytes": 4244,
+      "sha256": "f87913de8084dc6a11b9bd3f526ab48439939d9a59c09bebeeeb1687f6960575"
     },
     {
       "path": "V94-OGREN-DUELLO-RAPORU.md",
-      "bytes": 10945,
-      "sha256": "12c1fcdac9a255140ebf51e557d3db3cf5593bbdd88ebe0e9cf2efbccb83a30d"
+      "bytes": 11130,
+      "sha256": "c8f37b8f6174abfa8dbcabc127ababadb05f6412caaf5c3cc12570a272c32158"
     },
     {
       "path": "V94-SORU-NETLIK-INCELEMESI.md",
@@ -108,6 +108,11 @@
       "sha256": "386b1045bde7e8d9aa43725a57dad0236a53abc9e862c28e4cf12cc3d54acbe6"
     },
     {
+      "path": "verification-v94/github-transfer.json",
+      "bytes": 1476,
+      "sha256": "dfc01381b1af245ffd48cc3aa8a0445dacf1571a88b37eec03f1e2221b798fbb"
+    },
+    {
       "path": "verification-v94/layout.json",
       "bytes": 101797,
       "sha256": "b088c58f49eae434b603843ce36e7afda50868b096a2136c8b1aa3e34d310ac5"
@@ -144,14 +149,14 @@
     },
     {
       "path": "verification-v94/summary.json",
-      "bytes": 1051,
-      "sha256": "4ec6400f24c47d844c0c23db3afe59f2ebfd181901edf8a66ed223a97176795b"
+      "bytes": 1113,
+      "sha256": "a59f0c41fd847c8fe8e868490a2a108f571fd945d1d3e0933a47cfbf5aaacbfd"
     }
   ],
   "deleted": [],
   "unchangedInheritedFiles": 4889,
   "sqlApplied": true,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "deployed": false,
   "localOnly": [
     "node_modules/",
@@ -170,5 +175,8 @@
     "version": "20261026145114",
     "statements": 1,
     "sourceSHA256": "834c0c00b0a9337c57abfb90d8880e454b13b517cfe270889152342a8bcb35b6"
-  }
+  },
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/37",
+  "sourceCommit": "5b29e13872952c90dd8c1a921370bfe619738117",
+  "githubBaseMain": "115beacb530a26efcfbe67b6af5f59f80acacdcd"
 }

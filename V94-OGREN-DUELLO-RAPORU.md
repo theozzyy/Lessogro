@@ -6,8 +6,10 @@ Migration: `20261026110736 / duel_wildcards_english_v94`; kaynak/history SHA-256
 birebir eşleşti. Normal migration aracı iki kez `Invalid or expired requestState`
 verdiğinden, aynı onaylı komutlar ve migration kaydı doğrulanmış tek atomik SQL
 işlemiyle kuruldu. 225 yeni soru ve bağımsız seviye jokeri sunucuda hazırdır.
-**Frontend/site/Play dağıtımı ve V94 GitHub aktarımı yapılmadı.** Öğren ekranı
+**V94 kaynakları [GitHub PR #37](https://github.com/theozzyy/Lessogro/pull/37) ile aktarıldı.**
+Main birleştirmesi ve frontend/site/Play dağıtımı yapılmadı. Öğren ekranı
 düzeltmesinin canlı arayüzde görünmesi için bu kaynak sürümünün yayımlanması gerekir.
+Güncel aktarım makbuzu V94-AKTARIM-DURUMU.md içindedir; SQL tekrar çalıştırılmadı.
 Makbuz verification-v94/live-database.json ve V94-AKTARIM-DURUMU.md içindedir.
 
 ## Cevap sızıntısının nedeni ve düzeltme
