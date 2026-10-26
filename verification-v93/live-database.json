@@ -1,0 +1,89 @@
+{
+  "projectId": "dodrflkwjekldjipgbqd",
+  "checkedOn": "2026-10-26",
+  "sourceMigration": "20261025213703_duel_scope_pool_v93.sql",
+  "approvedSHA256": "7060d0f80de7e1d69d51c42675b807d9d4d9d1e0d53e43a560209b6088045dca",
+  "liveMigration": {
+    "name": "duel_scope_pool_v93",
+    "version": "20261025235347",
+    "statements": 1,
+    "sourceSHA256": "7060d0f80de7e1d69d51c42675b807d9d4d9d1e0d53e43a560209b6088045dca"
+  },
+  "validation": {
+    "catalog": {
+      "total": 2842,
+      "byCourse": {
+        "Tarih": 139,
+        "Türkçe": 25,
+        "Matematik": 15,
+        "İngilizce": 50
+      },
+      "newMappings": 229,
+      "newQuestions": 229,
+      "invalidNewAnswers": 0,
+      "missingOldSourceURLs": 304,
+      "restoredOldSourceURLs": 2309
+    },
+    "columns": [
+      "topic_v93",
+      "repeated_questions_v93",
+      "selection_version_v93",
+      "topic_v93"
+    ],
+    "security": {
+      "rls": true,
+      "entry": true,
+      "anonRPC": false,
+      "privatePicker": false,
+      "authenticatedRPC": true,
+      "authenticatedRead": false
+    },
+    "migration": {
+      "name": "duel_scope_pool_v93",
+      "version": "20261025235347",
+      "statements": 1,
+      "sourceSHA256": "7060d0f80de7e1d69d51c42675b807d9d4d9d1e0d53e43a560209b6088045dca"
+    }
+  },
+  "protection": {
+    "changedFunctions": [
+      "duel_pair_v85",
+      "duels_v85",
+      "duel_decorate_v87"
+    ],
+    "unchangedExistingFunctions": 95,
+    "rowProofsMatch": {
+      "league": true,
+      "duel_xp": true,
+      "xp_events": true,
+      "duel_wallet": true,
+      "duel_answers": true,
+      "account_state": true,
+      "account_history": true,
+      "account_lessons": true,
+      "account_questions_old": true
+    }
+  },
+  "drySelection": [
+    {
+      "proof": {
+        "level": "",
+        "topic": "Koleksiyon, kayıt ve koruma",
+        "course": "Müzecilik",
+        "readOnly": true,
+        "repeated": 0,
+        "topic_count": 1,
+        "matchCreated": false,
+        "distinct_keys": 5,
+        "eligible_keys": 5,
+        "question_count": 5
+      }
+    }
+  ],
+  "applicationResult": "success",
+  "onlyApprovedMigrationApplied": true,
+  "existingMigrationsRerun": false,
+  "accountOrMatchTestWrites": 0,
+  "frontendUploaded": false,
+  "deployedByAgent": false
+}

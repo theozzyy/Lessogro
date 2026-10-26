@@ -1,0 +1,144 @@
+{
+  "version": 93,
+  "base": "DersKaydir-screen-composition-v92/dersreels",
+  "files": [
+    {
+      "path": ".vercelignore",
+      "bytes": 266,
+      "sha256": "02e6759517868d6825fff1f5ac377c05d31876aea1408abc66d6f9df3a2a3f10"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 29201,
+      "sha256": "f297624b7f6809c1ffbaaa3f6c5b5413de6788839b73c5d458a432eacbfd2062"
+    },
+    {
+      "path": "DUEL-POOL-V93-CATALOG.json",
+      "bytes": 107912,
+      "sha256": "900604d79254f8656b3263dcb32858b212c409880cd5581112c7ad455e8010f3"
+    },
+    {
+      "path": "V93-DUELLO-RAPORU.md",
+      "bytes": 8461,
+      "sha256": "b070306e1a8e8d2ecfb47d99dca8248de74bbdfc5318b2c66e09357f7790103a"
+    },
+    {
+      "path": "V93-SQL-INCELEME.md",
+      "bytes": 2704,
+      "sha256": "f4932ec0569e41d6890308c05b04aeb8aa67fed1333caa29b61eed248480d294"
+    },
+    {
+      "path": "duels.css",
+      "bytes": 10917,
+      "sha256": "acbc6a541d13f118b57a6266ce5e32ef99426043e3f0026bc47eef4fac7d48ef"
+    },
+    {
+      "path": "duels.js",
+      "bytes": 41139,
+      "sha256": "0ed22ff24753246739e06900924f28af1fe3964a06cbdfad6ccb93f6fa988105"
+    },
+    {
+      "path": "supabase/migrations/20261025213703_duel_scope_pool_v93.sql",
+      "bytes": 921479,
+      "sha256": "7060d0f80de7e1d69d51c42675b807d9d4d9d1e0d53e43a560209b6088045dca"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 35167,
+      "sha256": "0a15f615cc3bf34af2f6718a1bed8c82a1ea06716083cc88a7fa8d2be66e8041"
+    },
+    {
+      "path": "tools/build-duel-pool-v93.py",
+      "bytes": 9295,
+      "sha256": "421613d9f936a017c2935ea06df3be81b59265a70d3c51240f02eb4f11275a69"
+    },
+    {
+      "path": "tools/duel-baseline-v93.json",
+      "bytes": 19864,
+      "sha256": "3feb5df82c6d07bacdae4823de40da42526ef9497a0135501d0d11b1c4d21ee1"
+    },
+    {
+      "path": "tools/duel-question-sources-v93.json",
+      "bytes": 6034,
+      "sha256": "7bc63b753ca6587a49f49a1e905d351e8d945651a313e0b72f6971b54444172e"
+    },
+    {
+      "path": "tools/duel-questions-v93-authored.json",
+      "bytes": 344633,
+      "sha256": "58e36ff423ab8fee37be8b0046a84e882d1ee32c0c1e7e3817b6efd4388bb5b2"
+    },
+    {
+      "path": "tools/duel-questions-v93-withheld.json",
+      "bytes": 2295,
+      "sha256": "a2c108807b1f3da49aa2fb6d5f51a33a329948b951dd135e691a05b73ecd5c87"
+    },
+    {
+      "path": "tools/duel-scope-pool-v93.sql",
+      "bytes": 9518,
+      "sha256": "51fd9bf805e04450168902aed831085ef449398679602f7866220b21e867a358"
+    },
+    {
+      "path": "tools/duel-source-recovery-v93.json",
+      "bytes": 644229,
+      "sha256": "039a8f9d666ea463e9c5a9d48f15fba120c7cb6900f77691e7f62a972492ab22"
+    },
+    {
+      "path": "tools/recover-duel-sources-v93.cjs",
+      "bytes": 2142,
+      "sha256": "5358703d9f69da15bc35145fd64747d40e7b38a5c6a1b13b598ebffdd6ee3d71"
+    },
+    {
+      "path": "verification-v93/build.json",
+      "bytes": 244,
+      "sha256": "e2ea29464eabd4139b8f74b6f5d256613d42b3b052686a3c20aa2a5ffe43285d"
+    },
+    {
+      "path": "verification-v93/content-audit.json",
+      "bytes": 3993,
+      "sha256": "da946491a961e9523b495d37f76c259ecb78fcf7ce58f8e7d51526f2776e53a8"
+    },
+    {
+      "path": "verification-v93/layout.json",
+      "bytes": 94325,
+      "sha256": "77fe1ed50a6170b2599911747807be5b61edf6fd90c6656c233f8fe293c3739d"
+    },
+    {
+      "path": "verification-v93/live-database.json",
+      "bytes": 2286,
+      "sha256": "267e0876982c45b733ee86853b576ebec407624f5ce7854821fc6e1f591284ee"
+    },
+    {
+      "path": "verification-v93/local-database.json",
+      "bytes": 1089,
+      "sha256": "38aa6f9f880c19263565ef5c5b5e99e6988d0d9651c7baead2c6b8239a7f45c9"
+    },
+    {
+      "path": "verification-v93/security-notes.json",
+      "bytes": 856,
+      "sha256": "0a9043b2be62e7279ba636da44ae4ca9229c17caed0401b7b40ff47aecea31b0"
+    },
+    {
+      "path": "verification-v93/source-preservation.json",
+      "bytes": 408,
+      "sha256": "60901c34f4e944ea0ce81df5f5738350547ae9889fc901093f8a7acff2405342"
+    },
+    {
+      "path": "verification-v93/summary.json",
+      "bytes": 1071,
+      "sha256": "81a2a13b97fb7c4429efad6fc7c24354a4e7abafaafd2f6d9821ddea3f547099"
+    }
+  ],
+  "unchangedInheritedFiles": 4867,
+  "deleted": [],
+  "sqlRequired": true,
+  "sqlApplied": true,
+  "githubUploaded": false,
+  "deployed": false,
+  "localOnly": [
+    "verification-v88/auth-layout.png",
+    "verification-v89/ui-mosaic-local.png",
+    "verification-v90/ui-mosaic-local.png",
+    "verification-v92/ui-mosaic-local.png"
+  ],
+  "liveMigrationVersion": "20261025235347"
+}

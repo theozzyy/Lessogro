@@ -1,0 +1,122 @@
+{
+  "archive": {
+    "title": "National Archives · Document Analysis",
+    "url": "https://www.archives.gov/education/lessons/worksheets",
+    "verificationNote": "Yöntem doğrulaması; çalışma kâğıdı/soru kopyalanmadı."
+  },
+  "cuneiform": {
+    "title": "British Museum · Cuneiform, an introduction",
+    "url": "https://smarthistory.org/cuneiform/",
+    "verificationNote": "Tarihsel olgu ve yazı/kayıt bağlamı; özgün soru ve senaryolar."
+  },
+  "timar": {
+    "title": "TDV İslâm Ansiklopedisi · Timar",
+    "url": "https://islamansiklopedisi.org.tr/timar",
+    "verificationNote": "Kurumsal işlev doğrulaması; kaynak cümlesi/sorusu kopyalanmadı."
+  },
+  "tahrir": {
+    "title": "TDV İslâm Ansiklopedisi · Tahrir",
+    "url": "https://islamansiklopedisi.org.tr/tahrir",
+    "verificationNote": "Kurum ve kayıt kapsamı doğrulaması."
+  },
+  "iltizam": {
+    "title": "TDV İslâm Ansiklopedisi · İltizam",
+    "url": "https://islamansiklopedisi.org.tr/iltizam--vergi",
+    "verificationNote": "Vergi tahsil düzeninin işlevi doğrulandı."
+  },
+  "vakif": {
+    "title": "TDV İslâm Ansiklopedisi · Vakıf",
+    "url": "https://islamansiklopedisi.org.tr/vakif",
+    "verificationNote": "Tahsis ve hizmet ilişkisi doğrulandı."
+  },
+  "divan": {
+    "title": "TDV İslâm Ansiklopedisi · Dîvân-ı Hümâyun",
+    "url": "https://islamansiklopedisi.org.tr/divan-i-humayun",
+    "verificationNote": "Merkezî karar organının işlevi doğrulandı."
+  },
+  "kadi": {
+    "title": "TDV İslâm Ansiklopedisi · Kadı",
+    "url": "https://islamansiklopedisi.org.tr/kadi",
+    "verificationNote": "Yargı ve yerel kayıt işlevi doğrulandı."
+  },
+  "muhimme": {
+    "title": "TDV İslâm Ansiklopedisi · Mühimme Defteri",
+    "url": "https://islamansiklopedisi.org.tr/muhimme-defteri",
+    "verificationNote": "Karar kaydı ve muhatap bağlamı doğrulandı."
+  },
+  "lonca": {
+    "title": "TDV İslâm Ansiklopedisi · Lonca",
+    "url": "https://islamansiklopedisi.org.tr/lonca",
+    "verificationNote": "Mesleki örgütlenme işlevi doğrulandı."
+  },
+  "tanzimat": {
+    "title": "TDV İslâm Ansiklopedisi · Tanzimat",
+    "url": "https://islamansiklopedisi.org.tr/tanzimat",
+    "verificationNote": "Tarih ve reform bağlamı doğrulandı; metin alınmadı."
+  },
+  "islahat": {
+    "title": "TDV İslâm Ansiklopedisi · Islahat Fermanı",
+    "url": "https://islamansiklopedisi.org.tr/islahat-fermani",
+    "verificationNote": "1856, kapsam ve diplomatik bağlam kontrolü."
+  },
+  "kanuni": {
+    "title": "TDV İslâm Ansiklopedisi · Kānûn-ı Esâsî",
+    "url": "https://islamansiklopedisi.org.tr/kanun-i-esasi",
+    "verificationNote": "Anayasa, iki meclis ve anayasal değişim bağlamı kontrolü."
+  },
+  "amasya": {
+    "title": "Atatürk Ansiklopedisi · Amasya Genelgesi",
+    "url": "https://ataturkansiklopedisi.gov.tr/detay/4899",
+    "verificationNote": "Resmî kaynağın arama dizininde görülen metninden olgu doğrulaması; doğrudan sayfa zaman aşımına uğradı."
+  },
+  "chronology": {
+    "title": "MSB Atatürk Sitesi · Atatürk Kronolojisi",
+    "url": "https://ata.msb.gov.tr/Sayfa/SayfaGoster/ataturk-kronolojisi",
+    "verificationNote": "Olay sırası ve tarihler kontrol edildi; soru/ifade kopyalanmadı."
+  },
+  "mudanya": {
+    "title": "TBMM · Mudanya üzerine tutanak",
+    "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak20230120/22/2/7/Tam/46409f18-38d6-4eb7-89e0-d809b226266e.html",
+    "verificationNote": "TBMM temsilcisi ve ateşkesin kapsamı kontrol edildi."
+  },
+  "cabinet": {
+    "title": "Atatürk Ansiklopedisi · İcra Vekilleri Heyeti",
+    "url": "https://ataturkansiklopedisi.gov.tr/detay/740/%C4%B0cra-Vekilleri-Heyeti",
+    "verificationNote": "1923 kabine usulü, Cumhurbaşkanı ve Meclis onayı; arama dizininde erişilen metinden kontrol."
+  },
+  "revolutions": {
+    "title": "MSB Atatürk Sitesi · Atatürk İnkılapları",
+    "url": "https://ata.msb.gov.tr/Sayfa/SayfaGoster/ataturk-inkilaplari",
+    "verificationNote": "Tarihsel düzenlemelerin konu ve tarih bağlamı kontrolü."
+  },
+  "saltanat": {
+    "title": "Atatürk Ansiklopedisi · Saltanatın Kaldırılması",
+    "url": "https://ataturkansiklopedisi.gov.tr/detay/222/Saltanat%C4%B1n-Kald%C4%B1r%C4%B1lmas%C4%B1",
+    "verificationNote": "1922 kararı ve Lozan temsil bağlamı kontrolü."
+  },
+  "lawreform": {
+    "title": "Atatürk Ansiklopedisi · Atatürk ve Hukuk Devrimi",
+    "url": "https://ataturkansiklopedisi.gov.tr/detay/848/Atat%C3%BCrk-ve-Hukuk-Devrimi",
+    "verificationNote": "Medeni hukuk ve kadınların siyasal hakları; arama dizini metninden kontrol."
+  },
+  "b2reading": {
+    "title": "British Council · B2 reading (yalnız düzey çerçevesi)",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2",
+    "verificationNote": "B2 görüş, gönderim ve açık/örtük ilişkiyi anlama. Metinler/sorular tamamen özgün; kaynak alıştırmaları kullanılmadı."
+  },
+  "c1reading": {
+    "title": "British Council · C1 reading (yalnız düzey çerçevesi)",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/c1",
+    "verificationNote": "C1 örtük tutum, retorik çekince, koşul ve çıkarım. Kaynak alıştırmaları kullanılmadı."
+  },
+  "original": {
+    "title": "Özgün paragraf · Bağ ve akış incelemesi",
+    "url": "https://www.archives.gov/education/lessons/worksheets",
+    "verificationNote": "Metin ve yanıt özgün senaryonun içinde doğrulanır; bağlantı yalnız kanıtla okuma yöntemi içindir."
+  },
+  "mebmath": {
+    "title": "MEB TYMM Matematik · Yalnız tema/seviye eşleştirmesi",
+    "url": "https://tymm.meb.gov.tr/ogretim-programlari/ders/matematik-dersi",
+    "verificationNote": "9. sınıf İstatistiksel Araştırma Süreci eşleştirmesi; hesaplar bağımsız çözüldü, kitap/soru alınmadı."
+  }
+}

@@ -1,3 +1,26 @@
+# V93 — Düello Tümü / tek konu / tekrar azaltma
+
+- Yeni kullanıcı kararı: yeni maçlar tek ders/seviye ve tek konudan aynı 5 soru.
+  Tümü yalnız seçim filtresidir; gerçek maçta somut ders/seviye/konu gösterilir.
+- Sunucu seçim sürümü 93 olmadan Tümü'yü etkin saymayın. Cihaz soru seçmez.
+  V86 kod katmanı ve V85 zaman/puan/ücret/iade/XP uygulayıcıları korunur.
+- Son üç gösterimi başlamış maç, iki oyuncunun ortak geçmişi ve aynı kökün
+  başka kimliği dikkate alınır. Havuz yetersizse onaydan önce uyarı korunur.
+- tools/duel-questions-v93-authored.json sunucu girdisidir; native/SW/istemci
+  paketine eklemeyin. .vercelignore yeni cevap/migration girdilerini dışlar.
+- Yeni 229 soru ve 2.309 eski boş kaynak bağlantısı yerel SQL'dedir; mevcut soru
+  metinleri/cevapları ve kullanıcı kayıtları değiştirilmez. Kaynak kurtarma,
+  yeni doğruluk veya telif onayı değildir. 304 eski kaynak URL'si eksiktir.
+- Kullanıcı bu tam V93 SQL dosyasını açıkça onayladı; Lessogro projesine
+  `20261025235347 / duel_scope_pool_v93` olarak uygulandı. Onaylı kaynak
+  `20261025213703_duel_scope_pool_v93.sql`; history SHA-256 birebir aynı.
+  Tekrar çalıştırmayın. Makbuz verification-v93/live-database.json içindedir.
+  229 yeni soru ve 2.309 eski boş kaynak URL'si doğrulandı; 95 mevcut fonksiyon
+  ve korunan 9 kayıt grubu özeti eşleşti. GitHub/frontend yayını yapılmadı.
+  Güncel rapor V93-DUELLO-RAPORU.md, tam etki V93-SQL-INCELEME.md içindedir.
+- Hâlâ 383 konu 30 sorunun altında. Bütün havuzu tamamlandı diye sunmayın.
+  Fiziksel cihaz/canlı iki oyuncu testi yok; sentetik kanıtları ayırın.
+
 # V92 — dört ekranın kompozisyonu
 
 - Kullanıcının son görsel hedefi SCREEN-COMPOSITION-V92.md içindedir.
