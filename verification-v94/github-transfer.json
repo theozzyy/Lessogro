@@ -1,0 +1,37 @@
+{
+  "version": 94,
+  "checkedOn": "2026-10-26",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v94-learn-duel",
+  "baseMain": "115beacb530a26efcfbe67b6af5f59f80acacdcd",
+  "sourceCommit": "5b29e13872952c90dd8c1a921370bfe619738117",
+  "sourceTree": "cab8b89662c868febad2a6a13b8ec8507919eef1",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/37",
+  "sourceFilesVerified": 30,
+  "unrelatedBaseFilesPreserved": 5000,
+  "allSourceBlobHashesMatch": true,
+  "deletedFiles": [],
+  "supabaseAlreadyApplied": true,
+  "liveMigrations": [
+    "20261026110736 / duel_wildcards_english_v94",
+    "20261026145114 / duel_question_clarity_v94"
+  ],
+  "approvedSQLSHA256": {
+    "supabase/migrations/20261026110736_duel_wildcards_english_v94.sql": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da",
+    "supabase/migrations/20261026143807_duel_question_clarity_v94.sql": "834c0c00b0a9337c57abfb90d8880e454b13b517cfe270889152342a8bcb35b6"
+  },
+  "supabaseQueriesThisTransfer": 0,
+  "supabaseWritesThisTransfer": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "followUpChange": "Transfer receipt/documentation only; runtime and approved SQL unchanged",
+  "verification": {
+    "previewLessonsChecked": 688,
+    "layoutScenarios": 96,
+    "behaviorAssertions": 228,
+    "localDatabasePassed": true,
+    "productionAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveTwoPlayerTest": false
+  }
+}

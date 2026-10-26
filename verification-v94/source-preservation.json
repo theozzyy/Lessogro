@@ -1,0 +1,19 @@
+{
+  "base": "V93",
+  "existingFilesChanged": [
+    ".vercelignore",
+    "AGENTS.md",
+    "cloze.js",
+    "duels.js",
+    "learning-path.js",
+    "sw.js"
+  ],
+  "deleted": [],
+  "unchangedInheritedFiles": 4889,
+  "duelTransportRequestReceiptsAndQuestionScoreFeeResultRendererIdentical": true,
+  "normalTestEvaluationScoringAndRewardFunctionsIdentical": true,
+  "themeNavIconsAssetsOtherScreensAndOriginalContentUnchanged": true,
+  "newRuntimeImages": 0,
+  "liveApplied": true,
+  "liveVerification": "verification-v94/live-database.json"
+}

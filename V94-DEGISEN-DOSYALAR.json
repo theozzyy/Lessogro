@@ -1,0 +1,182 @@
+{
+  "version": 94,
+  "base": "DersKaydir-duel-pool-v93/dersreels",
+  "files": [
+    {
+      "path": ".vercelignore",
+      "bytes": 468,
+      "sha256": "799a6cc5156414e75765e85c7166a0f8d2f21a9e636ce316932d49588197bb08"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 32522,
+      "sha256": "18717366091835fe1578cf3868427b91813650606376fe585716ffd60b48a99f"
+    },
+    {
+      "path": "V94-AKTARIM-DURUMU.md",
+      "bytes": 4244,
+      "sha256": "f87913de8084dc6a11b9bd3f526ab48439939d9a59c09bebeeeb1687f6960575"
+    },
+    {
+      "path": "V94-OGREN-DUELLO-RAPORU.md",
+      "bytes": 11130,
+      "sha256": "c8f37b8f6174abfa8dbcabc127ababadb05f6412caaf5c3cc12570a272c32158"
+    },
+    {
+      "path": "V94-SORU-NETLIK-INCELEMESI.md",
+      "bytes": 1402,
+      "sha256": "9bb895cc800e109e08b9bb87787a37f3ce22f3325dc0d2ed068f030872639819"
+    },
+    {
+      "path": "V94-SQL-INCELEME.md",
+      "bytes": 2650,
+      "sha256": "a64dd6f312a6727eb50f6b7b3c3c9ce57d93a4043dc578d9ef34248ab094d018"
+    },
+    {
+      "path": "cloze.js",
+      "bytes": 184378,
+      "sha256": "83da97457f79eaece9fa17e1b25e88faf987004def09338436a17219ffe08a94"
+    },
+    {
+      "path": "duels.js",
+      "bytes": 41587,
+      "sha256": "41c2bd6550f4dbba745b7e23d8c35f24e28dcc1dffe7958d0c15058b1d2fe9ee"
+    },
+    {
+      "path": "learning-path.js",
+      "bytes": 43457,
+      "sha256": "59467bd84f49e84fba1341f604b914ac9ad0227d7c3c20bea3b15230b4c5dcf4"
+    },
+    {
+      "path": "supabase/migrations/20261026110736_duel_wildcards_english_v94.sql",
+      "bytes": 1183278,
+      "sha256": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da"
+    },
+    {
+      "path": "supabase/migrations/20261026143807_duel_question_clarity_v94.sql",
+      "bytes": 8683,
+      "sha256": "834c0c00b0a9337c57abfb90d8880e454b13b517cfe270889152342a8bcb35b6"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 35168,
+      "sha256": "f62586d7df238acc2ff215153d0a11c502fbe12af952dc40451f559f02efdd76"
+    },
+    {
+      "path": "tools/build-duel-english-v94.py",
+      "bytes": 5885,
+      "sha256": "98e5d7db19e53a1fa0502757cdbe4b366dc233b5897ad28a9c97cad09f478025"
+    },
+    {
+      "path": "tools/duel-question-review-v94.json",
+      "bytes": 24547,
+      "sha256": "3e6766c8cbd412ba1d4783ecdeef420c2a153e49a5566d6ca7bbbc97f335ed26"
+    },
+    {
+      "path": "tools/duel-question-sources-v94.json",
+      "bytes": 3181,
+      "sha256": "db2fbd51d852e46280bd28495178e4466a8f9f288500c4553a1d6ac97cf8a81f"
+    },
+    {
+      "path": "tools/duel-questions-v94-authored.json",
+      "bytes": 555213,
+      "sha256": "d134555f66fbe1c357c749de57767ecb53c97552b542d0b5b9624990397089d3"
+    },
+    {
+      "path": "tools/duel-questions-v94-clarifications.json",
+      "bytes": 8597,
+      "sha256": "ac535bd06a6371dd008719f0370c08f935e241cb07efbdf64c5499f35a772825"
+    },
+    {
+      "path": "tools/duel-questions-v94-effective.json",
+      "bytes": 577398,
+      "sha256": "c90964494db8e4202680a9e1e4640a39f4a2e96a597e54c8bc837b68c1e44c01"
+    },
+    {
+      "path": "verification-v94/build.json",
+      "bytes": 425,
+      "sha256": "801b00f5a38bd0a59d7599f60fe8f9faaa852c318d94c2d65990a1b3376ba37b"
+    },
+    {
+      "path": "verification-v94/content-audit.json",
+      "bytes": 15401,
+      "sha256": "6736e04a43cd940a1dd32ee430dc0d24ea101072ab47129520042505d3ce7457"
+    },
+    {
+      "path": "verification-v94/direct-install.json",
+      "bytes": 339,
+      "sha256": "386b1045bde7e8d9aa43725a57dad0236a53abc9e862c28e4cf12cc3d54acbe6"
+    },
+    {
+      "path": "verification-v94/github-transfer.json",
+      "bytes": 1476,
+      "sha256": "dfc01381b1af245ffd48cc3aa8a0445dacf1571a88b37eec03f1e2221b798fbb"
+    },
+    {
+      "path": "verification-v94/layout.json",
+      "bytes": 101797,
+      "sha256": "b088c58f49eae434b603843ce36e7afda50868b096a2136c8b1aa3e34d310ac5"
+    },
+    {
+      "path": "verification-v94/live-database.json",
+      "bytes": 2659,
+      "sha256": "df1f17b5bcfe2445f1e7349ee28682eb554ce8ac84b8a8f5c026a326692546ae"
+    },
+    {
+      "path": "verification-v94/local-database.json",
+      "bytes": 6483,
+      "sha256": "a488836b91ef95ada17eb8448b1428ba16d0dc4c716d4d273a28b31c56dbf4e5"
+    },
+    {
+      "path": "verification-v94/question-clarity-live.json",
+      "bytes": 848,
+      "sha256": "0ab36eb977c421267d16cdc4ff48caa4b85ef07f0205439b77794ef308361b4a"
+    },
+    {
+      "path": "verification-v94/question-clarity.json",
+      "bytes": 408,
+      "sha256": "9f037d1bc101dc4f24f509bf7aba39ffae53c5d71f110c2740722e2ce4f6614e"
+    },
+    {
+      "path": "verification-v94/security-notes.json",
+      "bytes": 1432,
+      "sha256": "7452c15f8c169e8da5fa6b363db5f9ceeebbb7c520a80605016c6e5f0246ecb5"
+    },
+    {
+      "path": "verification-v94/source-preservation.json",
+      "bytes": 557,
+      "sha256": "ca1486d3474f4752dbb1bb158345e74320b405eacbc729556e4b7d522f98e42d"
+    },
+    {
+      "path": "verification-v94/summary.json",
+      "bytes": 1113,
+      "sha256": "a59f0c41fd847c8fe8e868490a2a108f571fd945d1d3e0933a47cfbf5aaacbfd"
+    }
+  ],
+  "deleted": [],
+  "unchangedInheritedFiles": 4889,
+  "sqlApplied": true,
+  "githubUploaded": true,
+  "deployed": false,
+  "localOnly": [
+    "node_modules/",
+    "www/"
+  ],
+  "liveMigration": {
+    "name": "duel_wildcards_english_v94",
+    "version": "20261026110736",
+    "statements": 1,
+    "sourceSHA256": "fa2eddd837678fb49e50d00b5726eb80f733b060bcc5a427648e3326fe9ae2da"
+  },
+  "liveVerification": "verification-v94/live-database.json",
+  "claritySQLApplied": true,
+  "clarityMigration": {
+    "name": "duel_question_clarity_v94",
+    "version": "20261026145114",
+    "statements": 1,
+    "sourceSHA256": "834c0c00b0a9337c57abfb90d8880e454b13b517cfe270889152342a8bcb35b6"
+  },
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/37",
+  "sourceCommit": "5b29e13872952c90dd8c1a921370bfe619738117",
+  "githubBaseMain": "115beacb530a26efcfbe67b6af5f59f80acacdcd"
+}

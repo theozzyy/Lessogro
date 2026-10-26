@@ -1,0 +1,659 @@
+{
+  "checkedOn": "2026-10-26",
+  "method": "Second editorial pass by the same agent; not an independent human or legal audit",
+  "reviewed": 225,
+  "revisions": [
+    {
+      "key": "v94-a1routine-19",
+      "before": {
+        "prompt": "Choose the correct word order for a routine.",
+        "choices": [
+          "Usually I on Fridays cook.",
+          "I on usually cook Fridays.",
+          "I usually cook on Fridays.",
+          "I cook usually on Fridays."
+        ],
+        "correct": 2,
+        "explanation": "Tarafsız temel dizilişte usually ana fiil cook'tan önce gelir; diğer seçenekler doğal temel dizilişi vermez."
+      },
+      "after": {
+        "prompt": "Choose the neutral word order for saying that cooking is your Friday habit.",
+        "choices": [
+          "I usually cook on Fridays.",
+          "I usually cooks on Fridays.",
+          "I usually cooking on Fridays.",
+          "I usually to cook on Fridays."
+        ],
+        "correct": 0,
+        "explanation": "Usually ana fiilden önce gelir; I öznesiyle yalın cook kullanılır."
+      }
+    },
+    {
+      "key": "v94-a2prep-12",
+      "before": {
+        "prompt": "Complete: “Please leave your shoes _____ the door, not in the hallway outside.”",
+        "choices": [
+          "inside",
+          "between",
+          "above",
+          "through"
+        ],
+        "correct": 0,
+        "explanation": "Not ... outside karşıtlığı, kapının iç tarafını belirten inside'ı gerektirir."
+      },
+      "after": {
+        "prompt": "Complete: “Leave your shoes just _____ the front door, on the hall floor.”",
+        "choices": [
+          "inside",
+          "between",
+          "above",
+          "through"
+        ],
+        "correct": 0,
+        "explanation": "Hall floor bilgisi kapıdan girince iç taraftaki yeri belirtir; just inside uygundur."
+      }
+    },
+    {
+      "key": "v94-b2modal-23",
+      "before": {
+        "prompt": "“The figures are identical to last month's. The file _____ updated.” Choose the negative deduction meaning it is impossible that it was updated, given the speaker's evidence.",
+        "choices": [
+          "can't have been",
+          "must have been",
+          "has to be",
+          "might being"
+        ],
+        "correct": 0,
+        "explanation": "İstenen güçlü olumsuz çıkarım can't have been updated biçimindedir."
+      },
+      "after": {
+        "prompt": "“The archive remained disconnected for the entire morning. It _____ updated remotely during that period.” Choose the strong negative deduction.",
+        "choices": [
+          "can't have been",
+          "must have been",
+          "has to be",
+          "might being"
+        ],
+        "correct": 0,
+        "explanation": "Belirtilen tüm dönem boyunca uzak bağlantı yoktur; istenen geçmiş olumsuz çıkarım can’t have been updated remotely olur."
+      }
+    },
+    {
+      "key": "v94-c1register-01",
+      "before": {
+        "choices": [
+          "We are unable to accommodate the request on this occasion.",
+          "No chance. Don't bother asking again.",
+          "Yeah, whatever, maybe we'll do it.",
+          "Your request is silly and you should know better."
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "We are unable to accommodate the request on this occasion.",
+          "We hope to accommodate the request shortly.",
+          "We are unable to accommodate the request because you missed the deadline.",
+          "We can accommodate the request subject to confirmation."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-02",
+      "before": {
+        "choices": [
+          "Everyone knows you invented these numbers.",
+          "Could you clarify how these totals were calculated?",
+          "Why did you deliberately falsify the totals?",
+          "Your calculations are obviously dishonest."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "Could you clarify how these totals were calculated?",
+          "Could you explain why you chose to alter the totals?",
+          "Could you confirm that these totals have already been independently verified?",
+          "Could you recalculate all the figures before explaining the method?"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-03",
+      "before": {
+        "choices": [
+          "Please note that the meeting has been postponed.",
+          "Heads up, we've shoved the meeting back, mate.",
+          "You lot should have guessed the meeting moved.",
+          "Whatever, the meeting thing isn't happening."
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "Please note that the meeting has been postponed.",
+          "Please note that the meeting may need to be postponed.",
+          "Please note that we are considering postponing the meeting.",
+          "Please note that the meeting has been cancelled permanently."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-04",
+      "before": {
+        "choices": [
+          "Send it or we'll make you regret it.",
+          "You never do anything properly.",
+          "The document is worthless anyway.",
+          "We would appreciate receiving the outstanding document by Friday."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "We would appreciate receiving the outstanding document by Friday.",
+          "We would appreciate receiving the document by Friday; otherwise a penalty will apply.",
+          "Thank you for sending the document, which we have already received.",
+          "Please consider whether the document might be useful at some later stage."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-05",
+      "before": {
+        "choices": [
+          "This is nonsense and so is everyone supporting it.",
+          "I agree completely, although I oppose every part.",
+          "There is no proposal worth discussing.",
+          "I see the rationale, but I have concerns about the proposed timetable."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "I see the rationale, but I have concerns about the proposed timetable.",
+          "I accept the timetable in full and have no reservations.",
+          "The proposal is unacceptable in every respect.",
+          "Your proposal shows that you have not understood the brief."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-06",
+      "before": {
+        "choices": [
+          "The authors brag about their brilliant change.",
+          "The authors' obviously perfect change saved everyone.",
+          "The authors are ridiculous for making any claim.",
+          "The authors argue that the change improved access."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "The authors argue that the change improved access.",
+          "The authors establish beyond doubt that the change improved access.",
+          "The change obviously improved access, as any reader can see.",
+          "The authors merely pretend that the change improved access."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-07",
+      "before": {
+        "choices": [
+          "Would you be able to review the attached section by Tuesday?",
+          "Review this now. I don't care about your workload.",
+          "You are reviewing it, whether you like it or not.",
+          "Why haven't you done the impossible already?"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "Would you be able to review the attached section by Tuesday?",
+          "I have scheduled your review of the section for Tuesday without checking.",
+          "Would it be possible for you to review something at some point?",
+          "Since you are certainly free on Tuesday, you will review it then."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-08",
+      "before": {
+        "choices": [
+          "Stuff happens; deal with it.",
+          "Everything is perfect, so stop complaining.",
+          "Someone somewhere probably did something.",
+          "We apologise for the disruption and are working to restore the service."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "We apologise for the disruption and are working to restore the service.",
+          "We apologise for your misunderstanding; the service has not been disrupted.",
+          "The service has been fully restored, although repairs are still ongoing.",
+          "We are not responsible for the disruption, so no action is planned."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-09",
+      "before": {
+        "choices": [
+          "You have figures, which is interesting.",
+          "The figures are irrelevant to me.",
+          "I refuse to receive any figures.",
+          "Could you send me the figures, please?"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "Could you send me the figures, please?",
+          "Could you confirm that you have already sent me the figures?",
+          "Could you explain why you refused to send the figures?",
+          "Could you delete the figures from the shared folder, please?"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-10",
+      "before": {
+        "choices": [
+          "Could you revise the final paragraph for clarity?",
+          "Discard the entire article immediately.",
+          "Do not alter a single word anywhere.",
+          "Your whole argument must be abandoned."
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "Could you revise the final paragraph for clarity?",
+          "Could you rewrite every section and reconsider the central claim?",
+          "Could you leave the final paragraph unchanged and revise the title only?",
+          "Could you withdraw the article rather than revise its wording?"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-11",
+      "before": {
+        "choices": [
+          "Dates are your responsibility, not ours.",
+          "There was an error in our previous message; the correct date is 18 June.",
+          "You must have misunderstood everything we wrote.",
+          "If you read properly, you would see no problem."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "There was an error in our previous message; the correct date is 18 June.",
+          "Our previous date was correct; please revise your understanding.",
+          "There may have been an error, but we cannot identify a corrected date.",
+          "We apologise that you read 18 June as a different date."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-12",
+      "before": {
+        "choices": [
+          "The deadline does not apply to me.",
+          "Would there be any flexibility in the submission deadline?",
+          "Thank you for the extension you have already approved.",
+          "I have moved your deadline unilaterally."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "Would there be any flexibility in the submission deadline?",
+          "Thank you for confirming the extension to the submission deadline.",
+          "I shall submit later, as the deadline is clearly optional.",
+          "Could you confirm the extension that has already been granted?"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-13",
+      "before": {
+        "choices": [
+          "Like, remember that chat thing we had?",
+          "Yo, here's that stuff from before.",
+          "You should know what this is without explanation.",
+          "Further to our discussion, I have attached the revised schedule."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "Further to our discussion, I have attached the revised schedule.",
+          "Pursuant to a discussion that has not yet taken place, the schedule is final.",
+          "The attached schedule precedes any discussion and requires no revision.",
+          "Please find the schedule we have not yet revised following our discussion."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-14",
+      "before": {
+        "choices": [
+          "There can be no possible alternative.",
+          "One option would be to trial the system in a single branch.",
+          "We have agreed to launch everywhere, though nobody has agreed.",
+          "You already approved my preferred option."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "One option would be to trial the system in a single branch.",
+          "We will trial the system in one branch, as everyone has now agreed.",
+          "The committee has approved a single-branch trial.",
+          "The only permissible option is a trial in one branch."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-15",
+      "before": {
+        "choices": [
+          "We will confirm availability once the schedule has been checked.",
+          "Your date is guaranteed, even though we have not checked.",
+          "We have no idea and don't care.",
+          "Assume any date you like is confirmed."
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "We will confirm availability once the schedule has been checked.",
+          "Your preferred date has been reserved and is guaranteed.",
+          "We have checked the schedule and confirmed the requested date.",
+          "We cannot accommodate the date under any future circumstances."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-16",
+      "before": {
+        "choices": [
+          "Whoever wrote this is incompetent.",
+          "This code is stupid, just like its author.",
+          "There is no need to describe the behaviour.",
+          "The current validation step does not reject empty input."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "The current validation step does not reject empty input.",
+          "The developer neglected basic validation through carelessness.",
+          "The developer is responsible for every input failure in the system.",
+          "The software is defective in every respect and cannot be used."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-17",
+      "before": {
+        "choices": [
+          "No explanation could possibly matter.",
+          "I would be grateful for any feedback you can provide on the decision.",
+          "You must reverse this immediately because I demand it.",
+          "Your decision proves you know nothing."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "I would be grateful for any feedback you can provide on the decision.",
+          "I would be grateful if you would overturn the decision without further review.",
+          "I accept that no feedback exists and do not wish to receive any.",
+          "I would appreciate confirmation that my application has already been accepted."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-18",
+      "before": {
+        "choices": [
+          "The participant proved that all staff were dishonest.",
+          "Every participant rejected the process completely.",
+          "The participant described the process as unnecessarily complex.",
+          "The process was unquestionably pointless for everyone."
+        ],
+        "correct": 2
+      },
+      "after": {
+        "choices": [
+          "The participant described the process as unnecessarily complex.",
+          "The process was unnecessarily complex for all participants.",
+          "The participant demonstrated that the process was objectively unusable.",
+          "All participants described the process as unnecessarily complex."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-19",
+      "before": {
+        "choices": [
+          "You should already know everything.",
+          "Further information is impossible by definition.",
+          "Please let us know if you require any further information.",
+          "Don't waste our time with questions."
+        ],
+        "correct": 2
+      },
+      "after": {
+        "choices": [
+          "Please let us know if you require any further information.",
+          "We trust that no further clarification will be necessary.",
+          "Please confirm that all your questions have already been answered.",
+          "Further information will be provided only if a new contract is signed."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-20",
+      "before": {
+        "choices": [
+          "I would question the assumption about travel costs.",
+          "I reject every claim in the report.",
+          "The report has no usable content whatsoever.",
+          "Nothing in the report can ever be correct."
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "I would question the assumption about travel costs.",
+          "I would question every assumption and conclusion in the report.",
+          "I would endorse the travel-cost assumption without qualification.",
+          "I would regard the report as wholly invalid on unrelated grounds."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-21",
+      "before": {
+        "choices": [
+          "Perhaps yes, perhaps no; act as though it is extended.",
+          "We definitely can extend it, but actually cannot.",
+          "Your booking is irrelevant to us.",
+          "Unfortunately, we cannot extend the booking period."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "choices": [
+          "Unfortunately, we cannot extend the booking period.",
+          "We might be able to extend it; please treat it as extended meanwhile.",
+          "We regret the inconvenience and confirm that the period is extended.",
+          "We cannot extend the period unless you ask, which you have now done."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-22",
+      "before": {
+        "choices": [
+          "Everyone has already read it, whether true or not.",
+          "Would you be comfortable with us circulating the draft to the review group?",
+          "We have circulated your draft despite your refusal.",
+          "Your consent is unnecessary because we say so."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "Would you be comfortable with us circulating the draft to the review group?",
+          "We would like to thank you for agreeing to circulate the draft.",
+          "We will circulate the draft unless you object after it has been sent.",
+          "We have circulated the draft and assume that you approve."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-23",
+      "before": {
+        "choices": [
+          "Could you clarify the final point in your message?",
+          "You are incapable of writing anything useful.",
+          "Nobody should ever read your messages.",
+          "Your message is a joke, obviously."
+        ],
+        "correct": 0
+      },
+      "after": {
+        "choices": [
+          "Could you clarify the final point in your message?",
+          "Your final point is invalid, although I have not understood it.",
+          "Could you remove the final point before explaining what it means?",
+          "Could you confirm that your final point was intended to be misleading?"
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-24",
+      "before": {
+        "choices": [
+          "There is no decision to be made because I decide everything.",
+          "We recommend a phased rollout; the final decision remains with the committee.",
+          "We have removed the committee's authority without approval.",
+          "The committee has already agreed, though it has not met."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "choices": [
+          "We recommend a phased rollout; the final decision remains with the committee.",
+          "We have approved a phased rollout on behalf of the committee.",
+          "The committee has approved our recommendation as its final decision.",
+          "A phased rollout is mandatory and the committee has no remaining discretion."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-c1register-25",
+      "before": {
+        "choices": [
+          "Your silence proves you rejected the proposal.",
+          "I know you read it and refused to respond.",
+          "I am following up on my earlier email in case it was missed.",
+          "You deliberately ignored my email, as everyone knows."
+        ],
+        "correct": 2
+      },
+      "after": {
+        "choices": [
+          "I am following up on my earlier email in case it was missed.",
+          "I am following up because you deliberately chose not to reply.",
+          "I take your lack of response as formal acceptance of the proposal.",
+          "Thank you for the response that you have already sent."
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "key": "v94-b1perfect-19",
+      "before": {
+        "prompt": "Complete: “I have waited _____ twenty minutes.”",
+        "choices": [
+          "ago",
+          "for",
+          "since",
+          "at since"
+        ],
+        "correct": 1,
+        "explanation": "Twenty minutes bir süre uzunluğudur; for ile belirtilir."
+      },
+      "after": {
+        "prompt": "“The first delay lasted twenty minutes; the second has lasted twenty minutes.” Which contrast is expressed?",
+        "choices": [
+          "The second delay continues now; the first is presented as finished.",
+          "Both delays are necessarily still continuing.",
+          "Neither delay has begun.",
+          "The second delay must have ended before the first began."
+        ],
+        "correct": 0,
+        "explanation": "Lasted bitmiş çerçeve, has lasted mevcut zamana uzanan durum sunar; başka ayrıntı olmadan olaylar arası sıra kesinleştirilmez."
+      }
+    },
+    {
+      "key": "v94-b1links-11",
+      "before": {
+        "prompt": "“You may borrow the tablet _____ you return it by Friday.” Choose the phrase introducing the borrowing condition.",
+        "choices": [
+          "as long as",
+          "even though",
+          "as soon as not",
+          "because of"
+        ],
+        "correct": 0,
+        "explanation": "As long as ödünç almayı belirtilen dönüş koşuluna bağlar."
+      },
+      "after": {
+        "prompt": "“You may use the studio as long as a supervisor is present.” Which situation does the rule permit?",
+        "choices": [
+          "Using it while a supervisor is there.",
+          "Using it alone because you booked early.",
+          "Using it after every supervisor has left.",
+          "Using it without supervision on any day."
+        ],
+        "correct": 0,
+        "explanation": "As long as stüdyoyu kullanmayı bir görevlinin hazır bulunması koşuluna bağlar."
+      }
+    }
+  ],
+  "sourcesCopied": false,
+  "cefrIsPedagogicalMappingNotCertification": true
+}

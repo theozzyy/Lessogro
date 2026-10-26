@@ -1,0 +1,27 @@
+{
+  "version": 94,
+  "patch": "six-question-clarification",
+  "checkedOn": "2026-10-26",
+  "project": "dodrflkwjekldjipgbqd",
+  "approvedSource": "20261026143807_duel_question_clarity_v94.sql",
+  "history": {
+    "name": "duel_question_clarity_v94",
+    "version": "20261026145114",
+    "statements": 1,
+    "sourceSHA256": "834c0c00b0a9337c57abfb90d8880e454b13b517cfe270889152342a8bcb35b6"
+  },
+  "questions": 6,
+  "promptsClarified": 5,
+  "wrongChoicesClarified": 1,
+  "allExpectedValuesMatch": true,
+  "singleCanonicalAnswerEach": true,
+  "canonicalAnswersAndIDsPreserved": true,
+  "existingV93QuestionsUnchanged": true,
+  "all104FunctionDefinitionsUnchanged": true,
+  "all12ProtectedGroupsCountsAndHashesMatch": true,
+  "duelQuestionCount": 3067,
+  "englishQuestionCount": 530,
+  "liveApplied": true,
+  "matchOrFeeOrRewardTestWrites": false
+}
+

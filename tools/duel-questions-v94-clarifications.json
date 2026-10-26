@@ -1,0 +1,156 @@
+{
+  "version": 94,
+  "checkedOn": "2026-10-26",
+  "changes": [
+    {
+      "key": "v94-a2prep-12",
+      "before": {
+        "prompt": "Complete: “Leave your shoes just _____ the front door, on the hall floor.”",
+        "choices": [
+          "above",
+          "through",
+          "inside",
+          "between"
+        ]
+      },
+      "after": {
+        "prompt": "Complete: “Leave your shoes just _____ the front door, on the hall floor.”",
+        "choices": [
+          "above",
+          "during",
+          "inside",
+          "between"
+        ]
+      },
+      "correctAnswerUnchanged": "inside",
+      "reason": "Konumda through da doğal bir okuma verebildiği için tek yanlış edat değiştirildi.",
+      "explanation": "Hall floor bilgisi kapıdan girince iç taraftaki yeri belirtir; just inside uygundur."
+    },
+    {
+      "key": "v94-c1register-07",
+      "before": {
+        "prompt": "Which request is least imposing while still asking for a specific action?",
+        "choices": [
+          "Would it be possible for you to review something at some point?",
+          "Since you are certainly free on Tuesday, you will review it then.",
+          "Would you be able to review the attached section by Tuesday?",
+          "I have scheduled your review of the section for Tuesday without checking."
+        ]
+      },
+      "after": {
+        "prompt": "You need a review of the attached section by Tuesday, without assuming your colleague is free. Which request preserves those details and leaves room to decline?",
+        "choices": [
+          "Would it be possible for you to review something at some point?",
+          "Since you are certainly free on Tuesday, you will review it then.",
+          "Would you be able to review the attached section by Tuesday?",
+          "I have scheduled your review of the section for Tuesday without checking."
+        ]
+      },
+      "correctAnswerUnchanged": "Would you be able to review the attached section by Tuesday?",
+      "reason": "Görev, taahhüt, kapsam ve kayıt koşulları yönergede açıklaştırıldı; birden fazla nazik ifade olabilmesi tek doğru seçenekle karıştırılmadı.",
+      "explanation": "Would you be able to muhatabın imkanını sorarak belirli işi ve süreyi belirtir."
+    },
+    {
+      "key": "v94-c1register-10",
+      "before": {
+        "prompt": "An editor asks for a minor change rather than orders a complete rewrite. Which wording matches?",
+        "choices": [
+          "Could you withdraw the article rather than revise its wording?",
+          "Could you revise the final paragraph for clarity?",
+          "Could you rewrite every section and reconsider the central claim?",
+          "Could you leave the final paragraph unchanged and revise the title only?"
+        ]
+      },
+      "after": {
+        "prompt": "An editor wants only the final paragraph clarified, with the rest of the article preserved. Which request keeps that limited scope?",
+        "choices": [
+          "Could you withdraw the article rather than revise its wording?",
+          "Could you revise the final paragraph for clarity?",
+          "Could you rewrite every section and reconsider the central claim?",
+          "Could you leave the final paragraph unchanged and revise the title only?"
+        ]
+      },
+      "correctAnswerUnchanged": "Could you revise the final paragraph for clarity?",
+      "reason": "Görev, taahhüt, kapsam ve kayıt koşulları yönergede açıklaştırıldı; birden fazla nazik ifade olabilmesi tek doğru seçenekle karıştırılmadı.",
+      "explanation": "Final paragraph ve clarity, değişikliğin sınırlı kapsamını açık tutar."
+    },
+    {
+      "key": "v94-c1register-13",
+      "before": {
+        "prompt": "Which expression is suitable for a formal email referring to an earlier exchange?",
+        "choices": [
+          "Please find the schedule we have not yet revised following our discussion.",
+          "Further to our discussion, I have attached the revised schedule.",
+          "Pursuant to a discussion that has not yet taken place, the schedule is final.",
+          "The attached schedule precedes any discussion and requires no revision."
+        ]
+      },
+      "after": {
+        "prompt": "In a formal follow-up email, refer to the earlier discussion and confirm that the revised schedule is attached. Which sentence fulfils both purposes?",
+        "choices": [
+          "Please find the schedule we have not yet revised following our discussion.",
+          "Further to our discussion, I have attached the revised schedule.",
+          "Pursuant to a discussion that has not yet taken place, the schedule is final.",
+          "The attached schedule precedes any discussion and requires no revision."
+        ]
+      },
+      "correctAnswerUnchanged": "Further to our discussion, I have attached the revised schedule.",
+      "reason": "Görev, taahhüt, kapsam ve kayıt koşulları yönergede açıklaştırıldı; birden fazla nazik ifade olabilmesi tek doğru seçenekle karıştırılmadı.",
+      "explanation": "Further to önceki görüşmeyle bağlantıyı resmî yazışma tonunda kurar."
+    },
+    {
+      "key": "v94-c1register-16",
+      "before": {
+        "prompt": "An internal technical note should describe a failure without insulting its author. Which wording fits?",
+        "choices": [
+          "The software is defective in every respect and cannot be used.",
+          "The current validation step does not reject empty input.",
+          "The developer neglected basic validation through carelessness.",
+          "The developer is responsible for every input failure in the system."
+        ]
+      },
+      "after": {
+        "prompt": "A test shows that empty input is not rejected. Which technical note reports only that observed behaviour, without personal blame or unsupported generalisation?",
+        "choices": [
+          "The software is defective in every respect and cannot be used.",
+          "The current validation step does not reject empty input.",
+          "The developer neglected basic validation through carelessness.",
+          "The developer is responsible for every input failure in the system."
+        ]
+      },
+      "correctAnswerUnchanged": "The current validation step does not reject empty input.",
+      "reason": "Görev, taahhüt, kapsam ve kayıt koşulları yönergede açıklaştırıldı; birden fazla nazik ifade olabilmesi tek doğru seçenekle karıştırılmadı.",
+      "explanation": "İlk seçenek kişiye saldırmadan ölçülebilir teknik davranışı bildirir."
+    },
+    {
+      "key": "v94-c1register-25",
+      "before": {
+        "prompt": "You need to follow up on an unanswered email without claiming the recipient ignored it deliberately. Which fits?",
+        "choices": [
+          "Thank you for the response that you have already sent.",
+          "I am following up on my earlier email in case it was missed.",
+          "I am following up because you deliberately chose not to reply.",
+          "I take your lack of response as formal acceptance of the proposal."
+        ]
+      },
+      "after": {
+        "prompt": "Follow up on an unanswered email to seek a response, without assigning blame, inferring acceptance or claiming a reply exists. Which wording meets those limits?",
+        "choices": [
+          "Thank you for the response that you have already sent.",
+          "I am following up on my earlier email in case it was missed.",
+          "I am following up because you deliberately chose not to reply.",
+          "I take your lack of response as formal acceptance of the proposal."
+        ]
+      },
+      "correctAnswerUnchanged": "I am following up on my earlier email in case it was missed.",
+      "reason": "Görev, taahhüt, kapsam ve kayıt koşulları yönergede açıklaştırıldı; birden fazla nazik ifade olabilmesi tek doğru seçenekle karıştırılmadı.",
+      "explanation": "In case it was missed olası açıklama sunar; niyet veya sonuç hakkında kanıtsız iddia kurmaz."
+    }
+  ],
+  "canonicalAnswersIDsResultsAndCountsUnchanged": true,
+  "existingV93QuestionsUntouched": true,
+  "sourceRole": "Özgün yazımın son kalite kontrolü; kaynak soru/örnek kullanılmadı.",
+  "liveApplied": true,
+  "liveMigrationVersion": "20261026145114",
+  "liveVerification": "verification-v94/question-clarity-live.json"
+}
