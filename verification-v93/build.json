@@ -1,0 +1,8 @@
+{
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "indexSha256": "1061c3aad8a74fc91e0744102fd769de6f2750518bc60381060dd0431f950ecd",
+  "duelJSMatchesSource": true,
+  "authoredAnswersIncluded": false
+}

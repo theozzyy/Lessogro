@@ -1,0 +1,152 @@
+{
+  "checkedOn": "2026-10-26",
+  "liveCatalogQuestionKeys": 2613,
+  "newQuestions": 229,
+  "afterApplyQuestionKeys": 2842,
+  "addedByCourse": {
+    "Tarih": 139,
+    "İngilizce": 50,
+    "Türkçe": 25,
+    "Matematik": 15
+  },
+  "topicScopes": 393,
+  "topicsBelow30After": 383,
+  "expandedTopics": [
+    {
+      "course": "Matematik",
+      "level": "9. Sınıf",
+      "topic": "9. Sınıf · İstatistiksel Araştırma Süreci",
+      "before": 15,
+      "added": 15,
+      "after": 30,
+      "beforeUniqueStems": 15,
+      "afterUniqueStems": 30,
+      "remainingTo30": 0
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "Değişen dünya ve Cumhuriyet",
+      "before": 10,
+      "added": 18,
+      "after": 28,
+      "beforeUniqueStems": 10,
+      "afterUniqueStems": 28,
+      "remainingTo30": 2
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "Kronoloji ve kaynak sorgulama",
+      "before": 5,
+      "added": 24,
+      "after": 29,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 29,
+      "remainingTo30": 1
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "Millî Mücadele’de örgütlenme ve diplomasi",
+      "before": 5,
+      "added": 25,
+      "after": 30,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 30,
+      "remainingTo30": 0
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "Osmanlı ve tarihî kurumlar",
+      "before": 15,
+      "added": 14,
+      "after": 29,
+      "beforeUniqueStems": 15,
+      "afterUniqueStems": 29,
+      "remainingTo30": 1
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "Reform belgeleri ve temsil",
+      "before": 5,
+      "added": 22,
+      "after": 27,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 27,
+      "remainingTo30": 3
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "Tarih araştırması ve ilk uygarlıklar",
+      "before": 15,
+      "added": 15,
+      "after": 30,
+      "beforeUniqueStems": 15,
+      "afterUniqueStems": 30,
+      "remainingTo30": 0
+    },
+    {
+      "course": "Tarih",
+      "level": "",
+      "topic": "İlk kentler ve yazılı kayıt",
+      "before": 5,
+      "added": 21,
+      "after": 26,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 26,
+      "remainingTo30": 4
+    },
+    {
+      "course": "Türkçe",
+      "level": "",
+      "topic": "Paragrafta bağ ve akış",
+      "before": 5,
+      "added": 25,
+      "after": 30,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 30,
+      "remainingTo30": 0
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2",
+      "topic": "B2 · Okumada kanıt, amaç ve gönderim",
+      "before": 5,
+      "added": 25,
+      "after": 30,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 30,
+      "remainingTo30": 0
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1",
+      "topic": "C1 · Örtük tutum ve kanıtın sınırı",
+      "before": 5,
+      "added": 25,
+      "after": 30,
+      "beforeUniqueStems": 5,
+      "afterUniqueStems": 30,
+      "remainingTo30": 0
+    }
+  ],
+  "existingIdenticalStemGroups": 0,
+  "existingDuplicateKeyGroups": [],
+  "existingMissingSourceURL": 2613,
+  "newExactOrNumberOnlyDuplicates": 0,
+  "withheldSemanticNearDuplicates": 11,
+  "numericAnswersIndependentlyComputed": 5,
+  "medianPropertyCases": 168,
+  "sourceRole": "Factual/framework verification; source questions/prose not copied",
+  "limits": [
+    "Not an exhaustive web copyright search or independent human review.",
+    "Existing external-source factual accuracy was not independently re-edited across all 2613 records.",
+    "Live installation and two real-player tests not performed."
+  ],
+  "existingRecordedSourceLinksRecoverable": 2309,
+  "existingSourceURLStillMissingAfterApply": 304
+}

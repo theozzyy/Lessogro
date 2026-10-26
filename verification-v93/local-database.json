@@ -1,0 +1,33 @@
+{
+  "scope": "Isolated PostgreSQL/PGlite, synthetic accounts and manually advanced clock; not live players or physical devices",
+  "migration": "20261025213703_duel_scope_pool_v93.sql",
+  "compiled": true,
+  "idempotent": true,
+  "contentCollisionAborts": true,
+  "baselineDriftAborts": true,
+  "liveNotNullNoteIdConstraintReproduced": true,
+  "newAnswerSetsValidated": 229,
+  "existingQuestionTextChoicesAndCanonicalAnswersPreserved": true,
+  "protectedFunctionsPreserved": true,
+  "allVersusSpecific": true,
+  "allFriendCode": true,
+  "courseLevelAndTopicIntersection": true,
+  "lockedContentExcluded": true,
+  "sameFiveKeysAndChoicesAndDeadlines": true,
+  "noFutureAnswerLeak": true,
+  "duplicateAnswerIdempotent": true,
+  "rankedFeeOnlyBothConfirm": 10,
+  "refundOnce": true,
+  "friendFee": 0,
+  "normalLessonProgressUnchanged": true,
+  "lastThreeForBothPlayers": true,
+  "seenPromptAliasesExcluded": true,
+  "fallbackNoticeBeforeConfirm": true,
+  "originalCodeGateAndRPC": true,
+  "acl": {
+    "picker": false,
+    "questions": false,
+    "anon": false
+  },
+  "productionWrites": 0
+}

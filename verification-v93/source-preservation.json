@@ -1,0 +1,16 @@
+{
+  "base": "V92",
+  "existingFilesChanged": [
+    "AGENTS.md",
+    "duels.css",
+    "duels.js",
+    "sw.js"
+  ],
+  "deleted": [],
+  "unchangedInheritedFiles": 4867,
+  "RPCTransportAndRequestReceiptsIdentical": true,
+  "ExistingQuestionScoreFeeResultRendererIdentical": true,
+  "otherScreensNavThemeContentAuthWalletAndAssetsUnchanged": true,
+  "newRuntimeImages": 0,
+  "liveApplied": true
+}

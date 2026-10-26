@@ -91,3 +91,6 @@
  #duel-resource-pill .cz-coin{width:21px;height:22px;}
  #duel-resource-pill .cz-inkwell{width:24px;height:24px;flex-basis:24px;}
 }
+
+/* V93: truthful limited-pool warning remains within its match card. */
+.duel-repeat-warning{padding:10px;border:1px solid var(--kp-accent-text);border-radius:10px;color:var(--kp-text);background:var(--kp-raised);font-size:.875rem;line-height:1.5;overflow-wrap:anywhere;}

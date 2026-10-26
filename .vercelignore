@@ -1,0 +1,5 @@
+# V93 authored answer keys and migration are server-side review inputs.
+# Runtime assets, existing build scripts and normal application routes remain included.
+/tools/duel-questions-v93-authored.json
+/supabase/migrations/*_duel_scope_pool_v93.sql
+/verification-v93/
