@@ -1,0 +1,28 @@
+{
+  "key": "v96-hi-kablo-haber",
+  "file": "assets/lessons-v96/hi-kablo-haber.svg",
+  "title": "Haber hızlanınca insanın yolculuğu da hızlanmış olmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/hi-kablo-haber.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Telgrafın bilgi aktarımını fiziksel taşımacılıktan ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "transport-channels",
+  "informationSource": "https://history.state.gov/milestones/1866-1898/telegraph",
+  "sha256": "b43a7b0cb4735e89c5e81d9d91952a77757f24ae3ccf677840b950053c767851",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_hi_kablo_haber",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "transport-comparison"
+}

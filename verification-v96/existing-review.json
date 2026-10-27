@@ -1,0 +1,50 @@
+{
+  "checkedExistingPosts": 1831,
+  "emptyTexts": [],
+  "exactTextDuplicates": 0,
+  "sameTitleGroups": [
+    {
+      "title": "1989",
+      "keys": [
+        "legacy-10039",
+        "legacy-10159"
+      ]
+    },
+    {
+      "title": "18",
+      "keys": [
+        "legacy-10062",
+        "legacy-10086"
+      ]
+    },
+    {
+      "title": "Must her zaman zorunluluk değildir",
+      "keys": [
+        "v56-ingilizce-t02-q1",
+        "v81-card-en-b2-deduction-01"
+      ]
+    }
+  ],
+  "lexicalNearPairs": [
+    {
+      "first": "v45-philosophy-modus-ponens",
+      "second": "v45-philosophy-modus-tollens",
+      "titles": [
+        "Modus ponens",
+        "Modus tollens"
+      ],
+      "score": 0.7778
+    },
+    {
+      "first": "humanities-crescendo",
+      "second": "humanities-diminuendo",
+      "titles": [
+        "Crescendo",
+        "Diminuendo"
+      ],
+      "score": 0.6364
+    }
+  ],
+  "threshold": 0.52,
+  "decision": "Existing content preserved. Title/lexical overlap is a review candidate, not an automatic duplicate or copyright finding. New batch was separately checked against all 1831 existing texts and per-card learning objectives."
+}

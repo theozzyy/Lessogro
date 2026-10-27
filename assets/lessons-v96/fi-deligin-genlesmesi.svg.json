@@ -1,0 +1,28 @@
+{
+  "key": "v96-fi-deligin-genlesmesi",
+  "file": "assets/lessons-v96/fi-deligin-genlesmesi.svg",
+  "title": "Serbestçe ısınan levhanın deliği de büyüyebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/fi-deligin-genlesmesi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Düzgün serbest genleşmede boşluğun boyut değişimini yorumlamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "expanding-annulus",
+  "informationSource": "https://openstax.org/books/college-physics-ap-courses/pages/13-2-thermal-expansion-of-solids-and-liquids",
+  "sha256": "bc81e94ac19f007a03846e65ca1091ddd1f07e10a80e44cd33a7a8d782be7158",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_fi_deligin_genlesmesi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "area-geometry"
+}

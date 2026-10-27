@@ -1,0 +1,28 @@
+{
+  "key": "v96-mat-olcek-hacim",
+  "file": "assets/lessons-v96/mat-olcek-hacim.svg",
+  "title": "Uzunluk, alan ve hacim aynı hızla büyümez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/mat-olcek-hacim.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Benzer cisimlerde uzunluk, alan ve hacim ölçeklerini ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "cube-scaling",
+  "informationSource": "https://openstax.org/books/contemporary-mathematics/pages/9-3-measuring-volume",
+  "sha256": "b7c3afe3dd74c8a2d578dd0b61c08cb2d9e3e8312bf65b5bbc0116841e531c88",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_mat_olcek_hacim",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "volume-geometry"
+}

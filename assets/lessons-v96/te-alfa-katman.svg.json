@@ -1,0 +1,28 @@
+{
+  "key": "v96-te-alfa-katman",
+  "file": "assets/lessons-v96/te-alfa-katman.svg",
+  "title": "Saydamlık arkadaki rengin katkısını açar",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/te-alfa-katman.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Opak arka plan üzerinde alfa katkısını ve görünmezlikle silmenin farkını okumak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "alpha-layers",
+  "informationSource": "https://www.w3.org/TR/compositing-1/#simplealphacompositing",
+  "sha256": "c786a290a525b69f6e8c830e5202db1a7d64dbd30ec53fda9523bf66eb2f615c",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_te_alfa_katman",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "layer-stack"
+}

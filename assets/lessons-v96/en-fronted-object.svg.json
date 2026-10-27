@@ -1,0 +1,28 @@
+{
+  "key": "v96-en-fronted-object",
+  "file": "assets/lessons-v96/en-fronted-object.svg",
+  "title": "Nesneyi öne taşımak her zaman devriklik değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/en-fronted-object.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Nesne öne alımını olumsuz zarf devrikliğinden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "fronting-ribbons",
+  "informationSource": "https://dictionary.cambridge.org/us/grammar/british-grammar/fronting",
+  "sha256": "03fe0f858d08b707ea212b63fbe110e547eccc33d940c1e89862422462c13de7",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_en_fronted_object",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "sentence-analysis"
+}

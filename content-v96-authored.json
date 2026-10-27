@@ -1,0 +1,770 @@
+[
+  {
+    "slug": "tr-soru-ekinde-sinir",
+    "course": "Türkçe",
+    "title": "Soru ekinin iki yanında aynı kural yok",
+    "text": "“Sunumu bitirdiniz mi?” cümlesinde mi ayrı yazılır. “Sunuma katılacak mısınız?” örneğinde ise kişi eki soru ekine bağlanır: mısınız.\n\nBoşluğu sözcük ile soru eki arasına koy; soru ekinden sonra gelen eki ayrıca ayırma.",
+    "learningObjective": "Soru ekinin öncesindeki boşluğu ve sonrasındaki ek sınırını ayırt etmek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/",
+    "sourceName": "TDK · Soru eki",
+    "media": {
+      "type": "diagram",
+      "composition": "word-boundaries",
+      "context": "Soru ekinin öncesindeki boşluğu ve sonrasındaki ek sınırını ayırt etmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "sentence-analysis"
+    },
+    "novelty": "Mevcut de bağlacından farklı olarak soru ekinin iki sınırı karşılaştırılır."
+  },
+  {
+    "slug": "tr-pekistirme",
+    "course": "Türkçe",
+    "title": "Pekiştirme bir sözcüğün içinde kurulur",
+    "text": "“Sapsarı bir yaprak” sözünde sapsarı, rengin derecesini güçlendiren pekiştirmeli sıfattır ve bitişik yazılır. “Sarı sarı yapraklar” ise ayrı yazılan bir ikilemedir.\n\nVurgu taşıyan her yapıyı aynı yazım kuralına bağlama.",
+    "learningObjective": "Pekiştirmeli sıfatı ikilemeden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/pekistirmeli-sozlerin-yazilisi/",
+    "sourceName": "TDK · Pekiştirmeli sözler",
+    "media": {
+      "type": "diagram",
+      "composition": "morphology-branch",
+      "context": "Pekiştirmeli sıfatı ikilemeden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "branching-map"
+    },
+    "novelty": "Eski eş/yakın anlam kartları yerine farklı sözcük oluşturma ve yazım yolları."
+  },
+  {
+    "slug": "tr-sira-sayisi",
+    "course": "Türkçe",
+    "title": "Sıra sayısında iki gösterimi üst üste bindirme",
+    "text": "Sekizinci sıra, “8.” veya “8’inci” biçiminde yazılabilir. Nokta zaten sıra anlamı verdiği için “8.’inci” biçiminde iki gösterim birleştirilmez.\n\nBir sayıdaki işaretin görevini belirlemek, gereksiz eki fark etmeyi sağlar.",
+    "learningObjective": "Sıra sayısının noktalı ve ekli gösterimlerini ayrı kullanmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/",
+    "sourceName": "TDK · Sayıların yazılışı",
+    "media": {
+      "type": "diagram",
+      "composition": "notation-alternatives",
+      "context": "Sıra sayısının noktalı ve ekli gösterimlerini ayrı kullanmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "comparison"
+    },
+    "novelty": "Sayı okuma değil, iki sıra sayısı işaretinin birlikte kullanılmamasıdır."
+  },
+  {
+    "slug": "tr-kurum-kesme",
+    "course": "Türkçe",
+    "title": "Kurum adıyla kişi adı aynı eki farklı alır",
+    "text": "“Ece’ye dosya verildi” sözünde özel kişi adına gelen ek kesmeyle ayrılır. Kurum adı ise “Türk Dil Kurumuna başvuru yapıldı” biçiminde eki bitişik alır.\n\nBüyük harfle başlayan her adın sonuna otomatik olarak kesme koyma.",
+    "learningObjective": "Kişi ve kurum adlarında ek yazımını karşılaştırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+    "sourceName": "TDK · Kesme işareti",
+    "media": {
+      "type": "diagram",
+      "composition": "spelling-columns",
+      "context": "Kişi ve kurum adlarında ek yazımını karşılaştırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "comparison"
+    },
+    "novelty": "Eski de yazımı kartından farklı özel ad alt türü ve ek sınırı."
+  },
+  {
+    "slug": "tr-noktali-virgul",
+    "course": "Türkçe",
+    "title": "İki listenin sınırını daha güçlü ayır",
+    "text": "“Çantada kalem, silgi; rafta sözlük, atlas vardı.” cümlesinde virgül her grubun içini, noktalı virgül iki grubu ayırır.\n\nNoktalı virgül rastgele uzun bir durak değildir; burada iç içe liste sınırlarını okunur kılar.",
+    "learningObjective": "İçinde virgül bulunan grupların noktalı virgülle ayrılmasını okumak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+    "sourceName": "TDK · Noktalı virgül",
+    "media": {
+      "type": "diagram",
+      "composition": "nested-lists",
+      "context": "İçinde virgül bulunan grupların noktalı virgülle ayrılmasını okumak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "group-hierarchy"
+    },
+    "novelty": "Mevcut genel işaret kartı iki nokta örnekler; burada iki iç listenin hiyerarşisi kuruluyor."
+  },
+  {
+    "slug": "tr-alinti-isareti",
+    "course": "Türkçe",
+    "title": "Alıntının sorusu tırnağın içinde kalır",
+    "text": "“Taslak hazır mı?” diye sordu. Soru işareti, aktarılan sözün parçası olduğu için kapanış tırnağından önce gelir.\n\nDış cümlenin anlatma fiili bulunması, alıntının kendi soru işaretini tırnağın dışına taşımaz.",
+    "learningObjective": "Alıntının bitiş işaretini dış cümlenin sınırından ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+    "sourceName": "TDK · Tırnak işareti",
+    "media": {
+      "type": "diagram",
+      "composition": "quote-scope",
+      "context": "Alıntının bitiş işaretini dış cümlenin sınırından ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "dialogue"
+    },
+    "novelty": "Alıntı içi ve dışı noktalama kapsamı; yeni kısa özgün örnek."
+  },
+  {
+    "slug": "tr-kisaltma-sesi",
+    "course": "Türkçe",
+    "title": "Kısaltmanın eki nasıl okunduğuna bağlı",
+    "text": "“TBMM’ye” örneğinde son harfin adı, “TÜBİTAK’a” örneğinde ise sözcük gibi okunan kısaltmanın son sesi esas alınır. Ek kesmeyle ayrılır.\n\nYalnız son yazılı harfe bakmak yerine kısaltmayı sesli okumayı dene.",
+    "learningObjective": "Harf harf ve sözcük gibi okunan kısaltmalara uygun ek getirmek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/",
+    "sourceName": "TDK · Kısaltmalar",
+    "media": {
+      "type": "diagram",
+      "composition": "sound-routing",
+      "context": "Harf harf ve sözcük gibi okunan kısaltmalara uygun ek getirmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "flow-routing"
+    },
+    "novelty": "Yazılı harf ile okunan son ses ayrımı; soru ekinden farklı yazım gerekçesi."
+  },
+  {
+    "slug": "tr-hece-satir",
+    "course": "Türkçe",
+    "title": "Satır sonu, her ek sınırı değildir",
+    "text": "Denizci sözcüğü hecelerine de-niz-ci diye ayrılır. Satır sonunda “de-” ile bölüp sonraki satırda “nizci” diye sürdürmek mümkündür.\n\nSözcüğün kök ve eklerini çözümlemek başka, yazıda hece sınırını izlemek başka işlemdir.",
+    "learningObjective": "Hece sınırını kök/ek sınırından ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/hece-yapisi-ve-satir-sonunda-kelimelerin-bolunmesi/",
+    "sourceName": "TDK · Hece ve satır sonu",
+    "media": {
+      "type": "diagram",
+      "composition": "syllable-stair",
+      "context": "Hece sınırını kök/ek sınırından ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "step-sequence"
+    },
+    "novelty": "Mevcut fiilimsi çözümlemesi yerine yazının satırdaki bölünme birimi."
+  },
+  {
+    "slug": "mat-euler-iz",
+    "course": "Matematik",
+    "title": "Bir çizgide bütün kenarları bir kez geçmek",
+    "text": "Bağlantılı bir ağda her kenarı tam bir kez geçen açık Euler izi için tek dereceli iki düğüm gerekir. Çizimde A’nın derecesi 3, D’nin 1’dir.\n\nD–A–B–C–A yolu dört kenarı da bir kez kullanır; düğüme yeniden uğramak yasak değildir.",
+    "learningObjective": "Kenar tekrarı ile düğüm tekrarını ayırıp açık Euler izini doğrulamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/12-6-euler-trails",
+    "sourceName": "OpenStax · Euler trails",
+    "media": {
+      "type": "diagram",
+      "composition": "euler-network",
+      "context": "Kenar tekrarı ile düğüm tekrarını ayırıp açık Euler izini doğrulamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "network-graph"
+    },
+    "novelty": "Mevcut düğüm derecesi tanımını geçerli bir kenar izi ölçütüne taşır."
+  },
+  {
+    "slug": "mat-guvercin-yuvasi",
+    "course": "Matematik",
+    "title": "Tam dağıtmayı denemeden tekrarı kanıtla",
+    "text": "13 kişinin doğum aylarını 12 aya yerleştirdiğinde en az bir ay iki kişi içerir. Her ayda en çok bir kişi bulunsaydı toplam en fazla 12 olurdu.\n\nBu, hangi ayda tekrar olduğunu söylemez; tekrarın kaçınılmaz olduğunu kanıtlar.",
+    "learningObjective": "Güvercin yuvası ilkesini karşı varsayımın kapasitesinden çıkarmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_lec01.pdf",
+    "sourceName": "MIT OCW · Pigeonhole principle; Ankur Moitra",
+    "media": {
+      "type": "diagram",
+      "composition": "capacity-grid",
+      "context": "Güvercin yuvası ilkesini karşı varsayımın kapasitesinden çıkarmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "counting-grid"
+    },
+    "novelty": "Mevcut permütasyon/kombinasyondan farklı varlık ve kapasite kanıtı."
+  },
+  {
+    "slug": "mat-birlesim-sayma",
+    "course": "Matematik",
+    "title": "İki sayımın ortaklarını iki kez bırakma",
+    "text": "1’den 30’a kadar 2’nin katı 15, 3’ün katı 10 sayı vardır. İkisinin de katı olan 5 sayı, iki listede birden sayılır.\n\nEn az birine bölünen sayı adedi 15 + 10 − 5 = 20’dir. Çıkardığın ortak kısım, ilk iki sayımda zaten iki kez bulunur.",
+    "learningObjective": "İki kümenin birleşim sayısında ortak sayımı düzeltmek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/7-8-the-addition-rule-for-probability",
+    "sourceName": "OpenStax · Inclusion/exclusion",
+    "media": {
+      "type": "diagram",
+      "composition": "venn-count",
+      "context": "İki kümenin birleşim sayısında ortak sayımı düzeltmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "set-diagram"
+    },
+    "novelty": "Aralık kesişiminden farklı sonlu birleşimin çift sayımını hesaplar."
+  },
+  {
+    "slug": "mat-alan-olasilik",
+    "course": "Matematik",
+    "title": "Rastgele nokta için alan neden işe yarar?",
+    "text": "Kenar uzunluğu 2 olan kareden alan üzerinde düzgün seçilen bir noktanın, içteki yarıçapı 1 olan daireye düşme olasılığı π/4’tür.\n\nPay π, payda 4 birimkaredir. Bu oran, noktalar karenin her bölgesinde aynı yoğunlukla seçiliyorsa geçerlidir.",
+    "learningObjective": "Düzgün alan seçimi varsayımıyla geometrik olasılık kurmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/7-5-basic-concepts-of-probability",
+    "sourceName": "OpenStax · Probability; bağımsız alan hesabı",
+    "media": {
+      "type": "diagram",
+      "composition": "area-probability",
+      "context": "Düzgün alan seçimi varsayımıyla geometrik olasılık kurmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "area-geometry"
+    },
+    "novelty": "Eski ayrık eş olasılık kartını kopyalamaz; sürekli alan modeli ve varsayımı."
+  },
+  {
+    "slug": "mat-bagil-belirsizlik",
+    "course": "Matematik",
+    "title": "Aynı hata, aynı göreli büyüklük değildir",
+    "text": "2 cm ve 100 cm ölçümlerinin ikisi de ±0,5 cm belirsizlik taşısın. Göreli belirsizlikler sırasıyla %25 ve %0,5’tir.\n\nMutlak belirsizlikler eşitken ölçülen büyüklükler farklıdır. Karşılaştırmada 0,5’i her ölçümün kendi değerine böl.",
+    "learningObjective": "Mutlak ve göreli ölçüm belirsizliğini farklı paydalarla hesaplamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures",
+    "sourceName": "OpenStax · Measurement uncertainty",
+    "media": {
+      "type": "diagram",
+      "composition": "relative-error-bars",
+      "context": "Mutlak ve göreli ölçüm belirsizliğini farklı paydalarla hesaplamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "bar-chart"
+    },
+    "novelty": "Yüzde tanımından farklı aynı mutlak belirsizliği normalize etme amacı."
+  },
+  {
+    "slug": "mat-renklendirme-kaniti",
+    "course": "Matematik",
+    "title": "Domino sayısı tutsa da kaplama olmayabilir",
+    "text": "4×4 dama tahtasının karşılıklı iki köşe karesini çıkar. Kalan 14 kare, sayı bakımından 7 dominoya uyar. Fakat iki köşe aynı renktir; geride 6 koyu, 8 açık kare kalır.\n\nHer domino birer renk örttüğünden tam kaplama mümkün değildir.",
+    "learningObjective": "Renklendirme değişmeziyle sayısal yeterliliğin neden yetmediğini göstermek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://ocw.mit.edu/courses/res-6-011-the-art-of-insight-in-science-and-engineering-mastering-complexity-fall-2014/3bca850386a3005c22134fa62fb3bad5_MITRES_6-011F14_art_insfin.pdf",
+    "sourceName": "MIT OCW · Invariants; klasik matematiksel ilke, özgün anlatım/çizim",
+    "media": {
+      "type": "diagram",
+      "composition": "checkerboard-proof",
+      "context": "Renklendirme değişmeziyle sayısal yeterliliğin neden yetmediğini göstermek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "counting-grid"
+    },
+    "novelty": "Eski tümevarım/karşı örnek yerine kaplama değişmezi. Çizim sıfırdan kodlandı. Renklendirme ilkesi klasik matematik bilgisidir; bu fikrin bize ait olduğu iddia edilmez. Kaynağın cümlesi, faresi, 8×8 problemi veya çizimi kopyalanmadı."
+  },
+  {
+    "slug": "mat-karmasik-eslenik",
+    "course": "Matematik",
+    "title": "Eşlenikle çarpınca yön değil uzaklık kalır",
+    "text": "z = 3 + 4i için eşlenik 3 − 4i’dir. Çarpım (3 + 4i)(3 − 4i) = 9 + 16 = 25 olur.\n\nKarmaşık düzlemde orijine uzaklık 5’tir; z ile eşleniğinin çarpımı bu uzaklığın karesidir. i² = −1 işaretini koru.",
+    "learningObjective": "Karmaşık sayının eşleniği, modülü ve çarpımı arasındaki bağı kurmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/precalculus-2e/pages/3-1-complex-numbers",
+    "sourceName": "OpenStax · Complex numbers",
+    "media": {
+      "type": "diagram",
+      "composition": "complex-plane",
+      "context": "Karmaşık sayının eşleniği, modülü ve çarpımı arasındaki bağı kurmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "coordinate-graph"
+    },
+    "novelty": "Mevcut sanal birim tanımından farklı geometrik modül ve eşlenik bağı."
+  },
+  {
+    "slug": "mat-olcek-hacim",
+    "course": "Matematik",
+    "title": "Uzunluk, alan ve hacim aynı hızla büyümez",
+    "text": "Bir küpün bütün kenarları iki katına çıkınca yüzey alanı 4, hacmi 8 katına çıkar. Çünkü alan iki, hacim üç uzunluk çarpanı taşır.\n\n“İki kat büyük” ifadesini kullanmadan önce hangi büyüklüğün karşılaştırıldığını belirt.",
+    "learningObjective": "Benzer cisimlerde uzunluk, alan ve hacim ölçeklerini ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/9-3-measuring-volume",
+    "sourceName": "OpenStax · Measuring volume; bağımsız ölçek hesabı",
+    "media": {
+      "type": "diagram",
+      "composition": "cube-scaling",
+      "context": "Benzer cisimlerde uzunluk, alan ve hacim ölçeklerini ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "volume-geometry"
+    },
+    "novelty": "Mevcut iki boyutlu benzerlikten farklı üç boyutlu hacim ölçeği."
+  },
+  {
+    "slug": "en-future-in-progress",
+    "course": "İngilizce",
+    "title": "Gelecekte bir ana kamerayı yerleştir",
+    "text": "Future continuous, gelecekte belirli bir anda sürüyor olacak eylemi gösterebilir: “At six tomorrow, I’ll be rehearsing.”\n\nOdak eylemin bitişi değil, saat altıda devam ediyor oluşudur. Türkçesi: Yarın altıda prova yapıyor olacağım.",
+    "learningObjective": "Future continuous ile gelecekte devam eden eylemi yorumlamak.",
+    "level": "B2",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect",
+    "sourceName": "British Council · Future continuous",
+    "media": {
+      "type": "diagram",
+      "composition": "ongoing-time-window",
+      "context": "Future continuous ile gelecekte devam eden eylemi yorumlamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "timeline"
+    },
+    "novelty": "Eski present continuous ve gelecek planlarından farklı gelecek referans anı.",
+    "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+  },
+  {
+    "slug": "en-future-complete",
+    "course": "İngilizce",
+    "title": "Gelecekteki sınırdan geriye bak",
+    "text": "Future perfect, gelecekteki bir sınırdan önce tamamlanmış eyleme bakar: “By noon, we’ll have packed the equipment.”\n\nÖğle olduğunda ekipmanı toplamış olacağız. By noon, tam öğlen başlayan işi değil, o zamana kadar tamamlanmayı anlatır.",
+    "learningObjective": "Future perfect ile bir gelecek sınırından önce tamamlanmayı ayırt etmek.",
+    "level": "B2",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect",
+    "sourceName": "British Council · Future perfect",
+    "media": {
+      "type": "diagram",
+      "composition": "completion-deadline",
+      "context": "Future perfect ile bir gelecek sınırından önce tamamlanmayı ayırt etmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "timeline"
+    },
+    "novelty": "Önceki present perfect deneyimi yerine gelecekte tamamlanma ölçütü.",
+    "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+  },
+  {
+    "slug": "en-due-two-uses",
+    "course": "İngilizce",
+    "title": "Due to iki farklı yapıda görünebilir",
+    "text": "“The ferry is due to leave at nine” beklenen kalkış saatini anlatır. “The delay was due to fog” ise gecikmenin nedenini verir.\n\nİlk yapıda to + fiil, ikincide neden bildiren isim grubu vardır. Sözcükler aynı görünse de görevleri değişir.",
+    "learningObjective": "Be due to + fiil ile neden bildiren due to + isim yapısını ayırmak.",
+    "level": "B2",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/be-expressions-be-able-to-be-due-to",
+    "sourceName": "Cambridge · Be expressions",
+    "media": {
+      "type": "diagram",
+      "composition": "syntax-fork",
+      "context": "Be due to + fiil ile neden bildiren due to + isim yapısını ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "branching-map"
+    },
+    "novelty": "Eski because/despite bağlaçları yerine iki due to yapısının çözümlemesi.",
+    "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+  },
+  {
+    "slug": "en-rather-subject",
+    "course": "İngilizce",
+    "title": "Tercihte özne değişirse yapı da değişir",
+    "text": "“I’d rather sketch” kendi tercihimdir; fiil yalın gelir. “I’d rather you sketched” ise senin şimdi ya da ileride ne yapmanı tercih ettiğimi anlatabilir.\n\nİkinci cümledeki geçmiş biçim, burada geçmişte yapılmış bir çizimi bildirmek zorunda değildir.",
+    "learningObjective": "Would rather yapısında aynı ve farklı öznenin dilbilgisel etkisini çözmek.",
+    "level": "B2",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather-would-sooner",
+    "sourceName": "Cambridge · Would rather",
+    "media": {
+      "type": "diagram",
+      "composition": "subject-bridge",
+      "context": "Would rather yapısında aynı ve farklı öznenin dilbilgisel etkisini çözmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "sentence-analysis"
+    },
+    "novelty": "Wish ve koşul cümlelerinden farklı tercih yapısında özne değişimi.",
+    "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+  },
+  {
+    "slug": "en-adjective-order",
+    "course": "İngilizce",
+    "title": "İsimden önce her sıfat aynı yere yerleşmez",
+    "text": "“A narrow wooden shelf” doğal bir sıralamadır: boyut bildiren narrow, malzeme bildiren wooden’dan önce gelir.\n\nBu tür sıralar genel eğilimdir; bütün sıfatları değişmez bir mekanik formüle çevirmek yerine bağlam ve vurguyu da dikkate al.",
+    "learningObjective": "Boyut ve malzeme sıfatlarının olağan dizilişini okumak.",
+    "level": "B2",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adjective-order",
+    "sourceName": "British Council · Adjective order",
+    "media": {
+      "type": "diagram",
+      "composition": "adjective-stack",
+      "context": "Boyut ve malzeme sıfatlarının olağan dizilişini okumak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "sentence-analysis"
+    },
+    "novelty": "Eski karşılaştırma sıfatlarının çekimi değil, iki farklı sıfatın isim önündeki göreli yeri.",
+    "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+  },
+  {
+    "slug": "en-comparison-size",
+    "course": "İngilizce",
+    "title": "Karşılaştırmanın farkı da derecelenir",
+    "text": "“This route is slightly safer” küçük bir güvenlik farkı söyler; “far safer” daha büyük bir farkı vurgular.\n\nSafer karşılaştırmayı kurar, slightly ve far farkın derecesini değiştirir. Buradaki far, fiziksel uzaklık bildiren bir yer ifadesi değildir.",
+    "learningObjective": "Comparative önündeki fark derecesini bağlam içinde ayırt etmek.",
+    "level": "B2",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://dictionaryblog.cambridge.org/2018/06/06/its-nowhere-near-as-good-modifying-comparisons/",
+    "sourceName": "Cambridge · Modifying comparisons",
+    "media": {
+      "type": "diagram",
+      "composition": "comparison-scale",
+      "context": "Comparative önündeki fark derecesini bağlam içinde ayırt etmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "qualitative-scale"
+    },
+    "novelty": "Eski tall/taller kalıbı yerine karşılaştırmanın miktarını değiştiren zarflar.",
+    "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+  },
+  {
+    "slug": "en-fronted-object",
+    "course": "İngilizce",
+    "title": "Nesneyi öne taşımak her zaman devriklik değildir",
+    "text": "“The schedule we can change; the venue we can’t.” ifadesinde iki nesne karşıtlık için öne alınır. We can dizilişi korunur.\n\nFronting ile olumsuz zarf sonrası yardımcı fiil devrikliğini aynı işlem sanma: odağın taşınması her yapıda aynı dizilişi gerektirmez.",
+    "learningObjective": "Nesne öne alımını olumsuz zarf devrikliğinden ayırmak.",
+    "level": "C1",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://dictionary.cambridge.org/us/grammar/british-grammar/fronting",
+    "sourceName": "Cambridge · Fronting",
+    "media": {
+      "type": "diagram",
+      "composition": "fronting-ribbons",
+      "context": "Nesne öne alımını olumsuz zarf devrikliğinden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "sentence-analysis"
+    },
+    "novelty": "Eski inversion ve cleft biçimlerinden farklı, özne-yardımcı sırası korunmuş karşıt nesne odağı.",
+    "cefrRationale": "C1: bilgi odağı ve yoğun iki liste arasındaki söylem ilişkisini çözme."
+  },
+  {
+    "slug": "en-respectively",
+    "course": "İngilizce",
+    "title": "İki listenin eşleşmesini sırayla oku",
+    "text": "“The kiln and the oven reached 900 and 220 degrees, respectively.” cümlesinde ilk araç ilk sıcaklığa, ikinci araç ikinci sıcaklığa eşleşir.\n\nRespectively iki listeyi çaprazlamaz; söyleniş sırasını korur. Verilerin hangi birime ait olduğunu ayrıca kontrol et.",
+    "learningObjective": "Respectively içeren yoğun bilgi cümlesinde sıralı eşleşmeyi çözmek.",
+    "level": "C1",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://dictionary.cambridge.org/dictionary/english/respectively",
+    "sourceName": "Cambridge · Respectively",
+    "media": {
+      "type": "diagram",
+      "composition": "ordered-pairing",
+      "context": "Respectively içeren yoğun bilgi cümlesinde sıralı eşleşmeyi çözmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "paired-mapping"
+    },
+    "novelty": "Eski zamir gönderimi yerine iki açık liste arasında sıralı bağ. Derece birimi belirtilmediği için Celsius diye yorumlanmıyor.",
+    "cefrRationale": "C1: bilgi odağı ve yoğun iki liste arasındaki söylem ilişkisini çözme."
+  },
+  {
+    "slug": "hi-referans-meridyen",
+    "course": "Tarih",
+    "title": "Sıfır boylam doğada çizili bir sınır değil",
+    "text": "1884 Washington konferansında Greenwich meridyeni ortak sıfır boylam referansı seçildi. Seçim, haritaların aynı başlangıç çizgisine göre karşılaştırılmasına yardım etti.\n\nEkvator fiziksel dönme eksenine bağlıdır; boylamın sıfırının yeri ise ortak bir uzlaşıdır.",
+    "learningObjective": "Tarihsel bir ölçüm standardı seçimini doğal coğrafi sınırdan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://oceanservice.noaa.gov/facts/longitude.html",
+    "sourceName": "NOAA · Longitude",
+    "media": {
+      "type": "diagram",
+      "composition": "reference-globe",
+      "context": "Tarihsel bir ölçüm standardı seçimini doğal coğrafi sınırdan ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "globe-section"
+    },
+    "novelty": "Eski genel kronolojiye veya doğuda saat ilerler bilgisine indirgenmez; 1884 ortak referans kararı."
+  },
+  {
+    "slug": "hi-seneca-talep",
+    "course": "Tarih",
+    "title": "Bir hak talebi, yürürlükteki hak değildir",
+    "text": "1848 Seneca Falls toplantısındaki Declaration of Sentiments, kadınlar için eşit haklar ve oy hakkı talebini içeriyordu.\n\nBir bildirinin ne istediği ile o tarihte hukuk düzeninin neye izin verdiği farklı sorulardır. Belgeyi okurken talebi gerçekleşmiş sonuç diye yazma.",
+    "learningObjective": "1848 bildirgesinin talebini gerçekleşmiş bir hukukî sonuçtan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://www.nps.gov/articles/declaration-of-sentiments-the-first-women-s-rights-convention.htm",
+    "sourceName": "NPS · Declaration of Sentiments",
+    "media": {
+      "type": "diagram",
+      "composition": "petition-document",
+      "context": "1848 bildirgesinin talebini gerçekleşmiş bir hukukî sonuçtan ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "document-annotation"
+    },
+    "novelty": "Eski Türkiye 1934 temsil kartından farklı tarihsel belge ve hak talebi okuması."
+  },
+  {
+    "slug": "hi-suveys-baglanti",
+    "course": "Tarih",
+    "title": "Bir kanal iki deniz arasındaki rotayı değiştirir",
+    "text": "17 Kasım 1869’da açılan Süveyş Kanalı, Akdeniz ile Kızıldeniz arasında bir su yolu oluşturdu. Böylece uygun deniz yolculukları Afrika’nın güneyini dolaşmadan yapılabildi.\n\nŞema bağlantıyı gösterir; gerçek kıyı çizgisi, ölçek ya da güncel geçiş süresi vermez.",
+    "learningObjective": "1869 kanal açılışının iki denizi bağlayan ulaşım etkisini okumak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx",
+    "sourceName": "Suez Canal Authority · Canal characteristics",
+    "media": {
+      "type": "diagram",
+      "composition": "waterway-section",
+      "context": "1869 kanal açılışının iki denizi bağlayan ulaşım etkisini okumak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "route-map"
+    },
+    "novelty": "Eski kervansaray ve ticaret araçlarından farklı kanal ile denizler arası süreksizliği kaldırma."
+  },
+  {
+    "slug": "hi-takvim-atlama",
+    "course": "Tarih",
+    "title": "Takvim yaprağı atlamak zamanı durdurmaz",
+    "text": "Gregoryen takvimi ilk benimseyen bazı ülkelerde 4 Ekim 1582’yi 15 Ekim izledi. Aradaki on tarih etiketi atlandı; insanlar on gün yaşamadan geleceğe sıçramadı.\n\nDiğer ülkeler aynı anda geçmedi. Tarih karşılaştırırken hangi takvimin kullanıldığını sor.",
+    "learningObjective": "1582 takvim düzeltmesini geçen fiziksel süreden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+    "sourceName": "NASA GSFC · Calendars and their history",
+    "media": {
+      "type": "diagram",
+      "composition": "calendar-gap",
+      "context": "1582 takvim düzeltmesini geçen fiziksel süreden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "timeline"
+    },
+    "novelty": "Eski neden takvim çeviririz kartından farklı belgelenmiş 1582 etiket sıçraması."
+  },
+  {
+    "slug": "hi-catalhoyuk-cati",
+    "course": "Tarih",
+    "title": "Bir yerleşimin dolaşım yolu çatıda olabilir",
+    "text": "Çatalhöyük’te bitişik evler ve çatıdan girişler, bugünkü sokak-kapı alışkanlığımızdan farklı bir yerleşim düzeni gösterir.\n\nBir evin planını yorumlarken günümüz apartman girişini varsayma. Çizim, bu erişim ilkesinin temsili kesitidir; kazı planının kopyası değildir.",
+    "learningObjective": "Çatıdan giriş bilgisinden farklı bir yerleşim dolaşımı yorumlamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://whc.unesco.org/en/list/1405",
+    "sourceName": "UNESCO · Neolithic Site of Çatalhöyük",
+    "media": {
+      "type": "diagram",
+      "composition": "house-cutaway",
+      "context": "Çatıdan giriş bilgisinden farklı bir yerleşim dolaşımı yorumlamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "cutaway"
+    },
+    "novelty": "Eski Göbeklitepe ve üretici yaşam tanımlarından farklı mimari erişim ve arkeolojik yorum."
+  },
+  {
+    "slug": "hi-kablo-haber",
+    "course": "Tarih",
+    "title": "Haber hızlanınca insanın yolculuğu da hızlanmış olmaz",
+    "text": "1866’da işler hâle gelen Atlantik telgraf bağlantısı, kıtalar arasında haberin gemiyle taşınmasını bekleme zorunluluğunu azalttı.\n\nBu, yolcuların ya da yüklerin kablodan geçtiği anlamına gelmez. Ulaşım tarihi ile iletişim tarihinin hızlarını ayrı değerlendir.",
+    "learningObjective": "Telgrafın bilgi aktarımını fiziksel taşımacılıktan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://history.state.gov/milestones/1866-1898/telegraph",
+    "sourceName": "U.S. Office of the Historian · Telegraph, 1866",
+    "media": {
+      "type": "diagram",
+      "composition": "transport-channels",
+      "context": "Telgrafın bilgi aktarımını fiziksel taşımacılıktan ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "transport-comparison"
+    },
+    "novelty": "Eski makineleşen üretim kartı yerine iletişim ve eşya taşımacılığının farklı hızı."
+  },
+  {
+    "slug": "fi-itme-alani",
+    "course": "Fizik",
+    "title": "Kuvvet-zaman alanı momentum değişimini verir",
+    "text": "Bir cisme aynı yönde 2 saniye boyunca net 4 N kuvvet etki ederse itme 8 N·s olur. Bu değer momentum değişimine eşittir.\n\nKuvvet-zaman grafiğinde dikdörtgenin yüksekliği kuvvet, tabanı süredir. Alanı enerji değil, momentum değişimi olarak oku.",
+    "learningObjective": "Net kuvvet-zaman alanından itme ve momentum değişimini hesaplamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force",
+    "sourceName": "OpenStax · Momentum and force",
+    "media": {
+      "type": "diagram",
+      "composition": "force-time-area",
+      "context": "Net kuvvet-zaman alanından itme ve momentum değişimini hesaplamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "coordinate-graph"
+    },
+    "novelty": "Eski momentum korunumu değil, dış net kuvvetin zamanda birikimi."
+  },
+  {
+    "slug": "fi-deligin-genlesmesi",
+    "course": "Fizik",
+    "title": "Serbestçe ısınan levhanın deliği de büyüyebilir",
+    "text": "Her yönde aynı şekilde ve serbestçe genleşen, pozitif genleşme katsayılı metal levhada delik de büyür. Deliği aynı metalden bir parçayla doldurmuş gibi düşün: hayalî parça da genişlerdi.\n\nBu sonuç, mekanik olarak sıkıştırılmış her levhaya koşulsuz taşınmaz.",
+    "learningObjective": "Düzgün serbest genleşmede boşluğun boyut değişimini yorumlamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/college-physics-ap-courses/pages/13-2-thermal-expansion-of-solids-and-liquids",
+    "sourceName": "OpenStax · Thermal expansion",
+    "media": {
+      "type": "diagram",
+      "composition": "expanding-annulus",
+      "context": "Düzgün serbest genleşmede boşluğun boyut değişimini yorumlamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "area-geometry"
+    },
+    "novelty": "Eski öz ısı/ısı dengesi yerine geometrik boşluğun genleşmesi."
+  },
+  {
+    "slug": "bi-direnc-secimi",
+    "course": "Biyoloji",
+    "title": "Antibiyotik, bakteriye amaç öğretmez",
+    "text": "Bir bakteri grubunda önceden bulunan dirençli varyantlar, uygun antibiyotik ortamında duyarlı olanlara göre daha çok çoğalabilir. Popülasyondaki oran böyle değişir.\n\n“İhtiyaç duyduğu için direnç geliştirdi” demek yerine kalıtsal çeşitlilik ve seçilim etkisini ayır.",
+    "learningObjective": "Dirençli varyantın seçilmesini amaçlı bireysel değişimden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+    "sourceName": "OpenStax · Natural selection",
+    "media": {
+      "type": "diagram",
+      "composition": "population-selection",
+      "context": "Dirençli varyantın seçilmesini amaçlı bireysel değişimden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "process-diagram"
+    },
+    "novelty": "Eski Darwin ve genetik sürüklenmeden farklı seçici ortamda varyant oranı. Tıbbi tedavi önerisi değildir."
+  },
+  {
+    "slug": "bi-endosimbiyoz",
+    "course": "Biyoloji",
+    "title": "Bir organelin kökeni birden çok izde aranır",
+    "text": "Mitokondrinin kendi DNA’sı, bakterilere benzeyen özellikleri ve çift zarı, bakteriyel atadan endosimbiyozla köken aldığı görüşünü destekleyen kanıtlar arasındadır.\n\nBu, bugünkü mitokondrinin hücreden tamamen bağımsız yaşayabildiği anlamına gelmez.",
+    "learningObjective": "Mitokondri kökenine ilişkin kanıtları bugünkü bağımsızlık iddiasından ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+    "sourceName": "OpenStax · Eukaryotic origins",
+    "media": {
+      "type": "diagram",
+      "composition": "organelle-cutaway",
+      "context": "Mitokondri kökenine ilişkin kanıtları bugünkü bağımsızlık iddiasından ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "cutaway"
+    },
+    "novelty": "Eski mitokondri enerji işlevi yerine evrimsel köken için çoklu kanıt."
+  },
+  {
+    "slug": "co-antipot",
+    "course": "Coğrafya",
+    "title": "Dünyanın karşı noktası iki koordinatı da değiştirir",
+    "text": "30° kuzey, 40° doğu noktasının karşıtı 30° güney, 140° batıdır. Enlemin işareti değişir; boylama 180° eklenip uygun doğu-batı aralığına dönülür.\n\nYalnız doğuyu batı yapmak yetmez: 40° batı aynı noktanın antipodu değildir.",
+    "learningObjective": "Antipodun enlem ve boylamını iki ayrı işlemle bulmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://oceanservice.noaa.gov/facts/longitude.html",
+    "sourceName": "NOAA · Longitude; özgün koordinat hesabı",
+    "media": {
+      "type": "diagram",
+      "composition": "antipodal-diameter",
+      "context": "Antipodun enlem ve boylamını iki ayrı işlemle bulmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "globe-section"
+    },
+    "novelty": "Eski meridyen/enlem tanımlarından farklı karşı nokta hesabı. Küre geometrisi ayrıca hesaplandı."
+  },
+  {
+    "slug": "co-ruzgar-gulu",
+    "course": "Coğrafya",
+    "title": "Rüzgâr gülünün kolu nereden geldiğini söyler",
+    "text": "Temsili 10 gözlemin 5’inde rüzgâr kuzeyden, 3’ünde doğudan, 2’sinde batıdan esmiş olsun. Frekanslar %50, %30 ve %20’dir.\n\nKuzey kolu, rüzgârın kuzeye gittiğini değil kuzeyden geldiğini belirtir. Kol uzunluğu burada hız değil, görülme sıklığıdır.",
+    "learningObjective": "Rüzgâr gülünde yön ve frekansı hızdan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://www.bom.gov.au/climate/averages/wind/wind_rose.shtml",
+    "sourceName": "Australian Bureau of Meteorology · Wind roses",
+    "media": {
+      "type": "diagram",
+      "composition": "wind-rose",
+      "context": "Rüzgâr gülünde yön ve frekansı hızdan ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "radial-frequency"
+    },
+    "novelty": "Eski muson/meltem süreçlerinden farklı yön frekansı grafiği okuması."
+  },
+  {
+    "slug": "ki-azeotrop",
+    "course": "Kimya",
+    "title": "Kaynamak her karışımı sürekli zenginleştirmez",
+    "text": "Azeotropik koşulda dengedeki sıvı ve buharın bileşimi aynıdır. Bu noktada aynı basınçta basit damıtma, yeni buharı bileşenlerden biri bakımından zenginleştirmez.\n\nTek bir kaynama davranışı görmek, örneğin mutlaka saf madde olduğunu kanıtlamaz.",
+    "learningObjective": "Azeotropik noktada sıvı-buhar bileşim eşitliğini yorumlamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://goldbook.iupac.org/terms/view/15315",
+    "sourceName": "IUPAC · Azeotropic point",
+    "media": {
+      "type": "diagram",
+      "composition": "phase-composition",
+      "context": "Azeotropik noktada sıvı-buhar bileşim eşitliğini yorumlamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "phase-section"
+    },
+    "novelty": "Eski damıtma tanımına karşı yeni sınır koşulu. Kaynak tanımın ifadesi veya çizimi kopyalanmadı."
+  },
+  {
+    "slug": "ki-ortalama-atom",
+    "course": "Kimya",
+    "title": "Ortalama atom kütlesi tek atomun kütlesi değil",
+    "text": "Varsayımsal bir örnekte atomların %60’ı 20 u, %40’ı 22 u kütleli olsun. Ağırlıklı ortalama 0,60×20 + 0,40×22 = 20,8 u’dur.\n\nBu hesap, tek tek atomların 20,8 u olduğu anlamına gelmez. Gerçek izotop kütleleri tam sayı olmak zorunda değildir.",
+    "learningObjective": "İzotop bolluğuyla ağırlıklı ortalamayı tek atomdan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://openstax.org/books/chemistry-atoms-first-2e/pages/2-3-atomic-structure-and-symbolism",
+    "sourceName": "OpenStax · Atomic mass",
+    "media": {
+      "type": "diagram",
+      "composition": "isotope-histogram",
+      "context": "İzotop bolluğuyla ağırlıklı ortalamayı tek atomdan ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "bar-chart"
+    },
+    "novelty": "Eski izotop tanımı ve kütle numarası yerine varsayımsal bolluk hesabı; bor örneği kopyalanmadı."
+  },
+  {
+    "slug": "te-bayt-sirasi",
+    "course": "Teknoloji",
+    "title": "Baytların yeri değişir, bitlerin içi değil",
+    "text": "16 bitlik 0x4A2F sayısı, büyük endian düzende düşük adresten başlayarak 4A, 2F; küçük endian düzende 2F, 4A baytlarıyla saklanır.\n\nSaklama düzenini bilmeden iki baytı okumak başka bir sayı verebilir. Bu işlem her baytın içindeki bitleri ters çevirmek değildir.",
+    "learningObjective": "İki baytlı sayıda adres sırasıyla bit sırasını ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Endianness",
+    "sourceName": "MDN · Endianness",
+    "media": {
+      "type": "diagram",
+      "composition": "byte-lanes",
+      "context": "İki baytlı sayıda adres sırasıyla bit sırasını ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "matrix-table"
+    },
+    "novelty": "Eski bayt ve Unicode konularından farklı çok baytlı sayı saklama sırası; MDN sayısal örneği kopyalanmadı."
+  },
+  {
+    "slug": "te-alfa-katman",
+    "course": "Teknoloji",
+    "title": "Saydamlık arkadaki rengin katkısını açar",
+    "text": "Opak bir zemin üstünde alfa değeri 0,25 olan ön katman, basit kaynak-üstte bileştirmede renge %25; arka katman %75 katkı verir. Hesap aynı renk uzayında yapılır.\n\nAlfa sıfır olduğunda öndeki katman görünmez olur; arka görüntü silinmiş olmaz.",
+    "learningObjective": "Opak arka plan üzerinde alfa katkısını ve görünmezlikle silmenin farkını okumak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu okuryazarlığı",
+    "exams": [],
+    "source": "https://www.w3.org/TR/compositing-1/#simplealphacompositing",
+    "sourceName": "W3C · Simple alpha compositing",
+    "media": {
+      "type": "diagram",
+      "composition": "alpha-layers",
+      "context": "Opak arka plan üzerinde alfa katkısını ve görünmezlikle silmenin farkını okumak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+      "compositionFamily": "layer-stack"
+    },
+    "novelty": "Eski raster/vektör tanımı yerine piksel katmanlarının saydamlık katkısı."
+  }
+]

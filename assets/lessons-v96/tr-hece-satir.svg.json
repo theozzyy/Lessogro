@@ -1,0 +1,28 @@
+{
+  "key": "v96-tr-hece-satir",
+  "file": "assets/lessons-v96/tr-hece-satir.svg",
+  "title": "Satır sonu, her ek sınırı değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/tr-hece-satir.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Hece sınırını kök/ek sınırından ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "syllable-stair",
+  "informationSource": "https://tdk.gov.tr/icerik/yazim-kurallari/hece-yapisi-ve-satir-sonunda-kelimelerin-bolunmesi/",
+  "sha256": "599c404101f232865d4b2c7954e00e151f9e2ef1ba75172f002aeb162c6eeadb",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_tr_hece_satir",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "step-sequence"
+}

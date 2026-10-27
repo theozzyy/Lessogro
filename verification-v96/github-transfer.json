@@ -1,0 +1,38 @@
+{
+  "version": 96,
+  "checkedOn": "2026-10-27",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v96-feed-variety",
+  "baseMain": "d99243946177ca0a3d86b0b8683bd2a1c391fbbb",
+  "baseTree": "87ccd7ac6afb1a3095999bb0aec90d75373064db",
+  "sourceCommit": "5b157c8b85811cf44828610555720fe4b0d2d801",
+  "sourceTree": "85773d5907c8c5eecad7d50f9ad4cfdbd4cce745",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/39",
+  "sourceFilesVerified": 116,
+  "unrelatedBaseFilesPreserved": 5048,
+  "allSourceBlobHashesMatch": true,
+  "deletedFiles": [],
+  "supabaseAlreadyApplied": true,
+  "approvedSQLSHA256": "84a686fe891b0254abbf5fee980d84ab63138f77d07ecc5d9fe0e76af285903d",
+  "supabaseQueriesThisTransfer": 0,
+  "supabaseWritesThisTransfer": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "observedVercelStatus": "failure: Canceled from the Vercel Dashboard",
+  "followUpChange": "Transfer receipt, documentation and original line ending preservation; semantic runtime and approved SQL unchanged",
+  "excludedFromGitHub": [
+    "PNG screenshots",
+    "verification-v96/catalog-audit.json (full regenerated historical catalog)",
+    "ZIP/dependencies/native build"
+  ],
+  "verification": {
+    "newCards": 40,
+    "newOriginalDiagrams": 40,
+    "activeFeedCards": 1871,
+    "tests": 688,
+    "scoredQuestions": 3285,
+    "paginationAndReadingPassed": true,
+    "productionAssetsBuild": true,
+    "physicalDeviceTest": false
+  }
+}

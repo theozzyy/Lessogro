@@ -1,0 +1,1033 @@
+{
+  "version": 96,
+  "baseline": "DersKaydir-duel-cycle-v95/dersreels",
+  "modifiedExisting": [
+    ".vercelignore",
+    "AGENTS.md",
+    "app.js",
+    "index.html",
+    "sw.js",
+    "tools/build-feed-batch.cjs"
+  ],
+  "deleted": [],
+  "added": 163,
+  "files": [
+    {
+      "path": ".vercelignore",
+      "status": "modified",
+      "sha256": "7ceb8eb0f5bb3cb0e3199a3e3200f30c4f04e380ba2cfabaa494b00dabb03a4b",
+      "bytes": 734
+    },
+    {
+      "path": "AGENTS.md",
+      "status": "modified",
+      "sha256": "da8c51d2de075259d81aefc0465ceb6668b2be3b7c20929378687a6d363199e9",
+      "bytes": 36645
+    },
+    {
+      "path": "FEED-SESSION-CONTRACT-V96.md",
+      "status": "added",
+      "sha256": "c8619096612a5880ffab18fcc2aea290bc2bd70c1ba6318dcf654949bdc4c201",
+      "bytes": 3211
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V96.html",
+      "status": "added",
+      "sha256": "598f8b26bc56120abbee7c91ac77f92704ded2cdce857daf8a874af83ffae9b1",
+      "bytes": 1411
+    },
+    {
+      "path": "V96-AKIS-RAPORU.md",
+      "status": "added",
+      "sha256": "b41f77a79c035cdcb5cb9e0b17c7f2a2f6d2597645dbef6004de87f8c6f1d137",
+      "bytes": 21502
+    },
+    {
+      "path": "V96-AKTARIM-DURUMU.md",
+      "status": "added",
+      "sha256": "e4acc14608db894cef22c27588f90e281049fe28c74cbf0d539d921c10ccc22f",
+      "bytes": 1961
+    },
+    {
+      "path": "V96-KESFET-KATALOG.sql",
+      "status": "added",
+      "sha256": "84a686fe891b0254abbf5fee980d84ab63138f77d07ecc5d9fe0e76af285903d",
+      "bytes": 10957
+    },
+    {
+      "path": "app.js",
+      "status": "modified",
+      "sha256": "9704d276321120484b9139e5505d6ce6c7e745374e4d376f1136efe5971fe629",
+      "bytes": 124798
+    },
+    {
+      "path": "assets/lessons-v96/bi-direnc-secimi.svg",
+      "status": "added",
+      "sha256": "179b4f84f068f758bb1bf12ed63dde025c6624891c9a0cad80dced8c3e90764d",
+      "bytes": 3322
+    },
+    {
+      "path": "assets/lessons-v96/bi-direnc-secimi.svg.json",
+      "status": "added",
+      "sha256": "b44d5dfe9e19797b5ffb56eef05e68e935ec5399740fd5ebe95af9de9c355839",
+      "bytes": 1494
+    },
+    {
+      "path": "assets/lessons-v96/bi-endosimbiyoz.svg",
+      "status": "added",
+      "sha256": "6ba0a6da603616a68c978c39a96a76cb91f41e04740b379565d87f4634aa7301",
+      "bytes": 1966
+    },
+    {
+      "path": "assets/lessons-v96/bi-endosimbiyoz.svg.json",
+      "status": "added",
+      "sha256": "a66bb1888614a144507c13c714e86a505ff5e8e499423de0c5f2f50f60119e04",
+      "bytes": 1497
+    },
+    {
+      "path": "assets/lessons-v96/co-antipot.svg",
+      "status": "added",
+      "sha256": "4414b3f7c1b4f9e66700e94fb6d00ee3e1c0d4bef06b36768703a32e53521e63",
+      "bytes": 1281
+    },
+    {
+      "path": "assets/lessons-v96/co-antipot.svg.json",
+      "status": "added",
+      "sha256": "18bca941c52c88107b5219c30d659db11305585e582b9ed9123d96ede5d22414",
+      "bytes": 1447
+    },
+    {
+      "path": "assets/lessons-v96/co-ruzgar-gulu.svg",
+      "status": "added",
+      "sha256": "8df52bafea3fea0f52627507d2fec5f73f15a820cc5cb567237d189e9106112a",
+      "bytes": 1396
+    },
+    {
+      "path": "assets/lessons-v96/co-ruzgar-gulu.svg.json",
+      "status": "added",
+      "sha256": "dcb2e37de558d303883095b81c1509e391703287203d089335b86f04ebe4007e",
+      "bytes": 1456
+    },
+    {
+      "path": "assets/lessons-v96/en-adjective-order.svg",
+      "status": "added",
+      "sha256": "1086e5223fd05fb096a2a8e9104f201b5eeb8e7e1f8c1d2d72f887d382c12088",
+      "bytes": 1538
+    },
+    {
+      "path": "assets/lessons-v96/en-adjective-order.svg.json",
+      "status": "added",
+      "sha256": "4f39702157696972d13346d605b78c766cbef69496336307eeb15e0daa2bf407",
+      "bytes": 1525
+    },
+    {
+      "path": "assets/lessons-v96/en-comparison-size.svg",
+      "status": "added",
+      "sha256": "1769212aaacbc104c24f6087d43c89d09e6aef74c5ce3cb5cb845779dcd24adc",
+      "bytes": 993
+    },
+    {
+      "path": "assets/lessons-v96/en-comparison-size.svg.json",
+      "status": "added",
+      "sha256": "a29e8c67addd790584a5a020d180905cbab47c5a60a05b60e6ce8cfd46cff259",
+      "bytes": 1521
+    },
+    {
+      "path": "assets/lessons-v96/en-due-two-uses.svg",
+      "status": "added",
+      "sha256": "40fa11ff47c282f33e80d957d27f3c9a50b3f2ef66510cc46b5b54ea6a01368d",
+      "bytes": 1581
+    },
+    {
+      "path": "assets/lessons-v96/en-due-two-uses.svg.json",
+      "status": "added",
+      "sha256": "282594da4b7973255c2cbd635d37b5d6ebe8c9183efdfbb21c2d744485219a52",
+      "bytes": 1497
+    },
+    {
+      "path": "assets/lessons-v96/en-fronted-object.svg",
+      "status": "added",
+      "sha256": "03fe0f858d08b707ea212b63fbe110e547eccc33d940c1e89862422462c13de7",
+      "bytes": 1293
+    },
+    {
+      "path": "assets/lessons-v96/en-fronted-object.svg.json",
+      "status": "added",
+      "sha256": "9c1aa2fe0c3f8be20c3594fb29248718963f8b8c6eccaaa8005c3db70d02cf59",
+      "bytes": 1491
+    },
+    {
+      "path": "assets/lessons-v96/en-future-complete.svg",
+      "status": "added",
+      "sha256": "79c77989df1d5ccb08947dc7dd8a60ad7542407234f47bed0e1cbfc9e092804d",
+      "bytes": 1535
+    },
+    {
+      "path": "assets/lessons-v96/en-future-complete.svg.json",
+      "status": "added",
+      "sha256": "8e99f9bbed4c4ac3d9fe1041618c9dc82191efd3d16306b44fbe59ad67643068",
+      "bytes": 1521
+    },
+    {
+      "path": "assets/lessons-v96/en-future-in-progress.svg",
+      "status": "added",
+      "sha256": "c044e1511ecdca37ee43554d327259d67cc09f503022d5cf8ea600f7e75db779",
+      "bytes": 1338
+    },
+    {
+      "path": "assets/lessons-v96/en-future-in-progress.svg.json",
+      "status": "added",
+      "sha256": "5f64fc20cdeb35f29746365e1545e28a72585def7c1685f969b7b0c912481a68",
+      "bytes": 1521
+    },
+    {
+      "path": "assets/lessons-v96/en-rather-subject.svg",
+      "status": "added",
+      "sha256": "f891071bf99de81611ce8a9cf655c84a86a19b08dd97daf83f496cdfe4d485f9",
+      "bytes": 1466
+    },
+    {
+      "path": "assets/lessons-v96/en-rather-subject.svg.json",
+      "status": "added",
+      "sha256": "680f00e6421990fa30261f1e36a3236996ec6dfc4b6b100b18efe498467a0f25",
+      "bytes": 1517
+    },
+    {
+      "path": "assets/lessons-v96/en-respectively.svg",
+      "status": "added",
+      "sha256": "ebad454e63298d5bc668623f331a6b640d8b7c4d669089a0dbe02a4f819f8071",
+      "bytes": 1693
+    },
+    {
+      "path": "assets/lessons-v96/en-respectively.svg.json",
+      "status": "added",
+      "sha256": "38e36fb37a4782e4f3a669c19548959c499b3f3d6b046cbc79622a33f7f86815",
+      "bytes": 1479
+    },
+    {
+      "path": "assets/lessons-v96/fi-deligin-genlesmesi.svg",
+      "status": "added",
+      "sha256": "bc81e94ac19f007a03846e65ca1091ddd1f07e10a80e44cd33a7a8d782be7158",
+      "bytes": 1393
+    },
+    {
+      "path": "assets/lessons-v96/fi-deligin-genlesmesi.svg.json",
+      "status": "added",
+      "sha256": "e1be83a2e35e208373f04cc07417d4a6f03c03e0c36ce8068da0a384ac071e67",
+      "bytes": 1552
+    },
+    {
+      "path": "assets/lessons-v96/fi-itme-alani.svg",
+      "status": "added",
+      "sha256": "f5b16b29c170a067589f134bdf21b5231d313dd66d809aee4cba02a436714ae1",
+      "bytes": 1752
+    },
+    {
+      "path": "assets/lessons-v96/fi-itme-alani.svg.json",
+      "status": "added",
+      "sha256": "54a8dfd7152c3b66f0a3fc081f9ceb3b0d113d3ec3048d123aa0c23106896282",
+      "bytes": 1490
+    },
+    {
+      "path": "assets/lessons-v96/hi-catalhoyuk-cati.svg",
+      "status": "added",
+      "sha256": "09970f057097709d61c8c57d44dad72da3d8bb4291a2369c3f9e4d100359bbd3",
+      "bytes": 1817
+    },
+    {
+      "path": "assets/lessons-v96/hi-catalhoyuk-cati.svg.json",
+      "status": "added",
+      "sha256": "b7717cfded6c5d2e8a17749db61e2d3be2a0132ceb50191de6aed3e6524e7d25",
+      "bytes": 1459
+    },
+    {
+      "path": "assets/lessons-v96/hi-kablo-haber.svg",
+      "status": "added",
+      "sha256": "b43a7b0cb4735e89c5e81d9d91952a77757f24ae3ccf677840b950053c767851",
+      "bytes": 1310
+    },
+    {
+      "path": "assets/lessons-v96/hi-kablo-haber.svg.json",
+      "status": "added",
+      "sha256": "63de63a1bc390704a143b47fe3f7f22ae55a419105bfa4dd3ed90c93fe0b215d",
+      "bytes": 1488
+    },
+    {
+      "path": "assets/lessons-v96/hi-referans-meridyen.svg",
+      "status": "added",
+      "sha256": "7c6d4e5070c35be677b246350203a7584b18a9b6d6a8d6fd6e7e4d6382cfebe1",
+      "bytes": 1253
+    },
+    {
+      "path": "assets/lessons-v96/hi-referans-meridyen.svg.json",
+      "status": "added",
+      "sha256": "debcdf412f030e5af66ca2c44e834a860c46071a70fbc263aaf21d1d7aba5393",
+      "bytes": 1496
+    },
+    {
+      "path": "assets/lessons-v96/hi-seneca-talep.svg",
+      "status": "added",
+      "sha256": "6f845be413b7a860d375292e77aa87ba53cf1cab37c81b3921ea944cb8035ff2",
+      "bytes": 1546
+    },
+    {
+      "path": "assets/lessons-v96/hi-seneca-talep.svg.json",
+      "status": "added",
+      "sha256": "90798d06bbc2ff8ff6196a0c0a5c9705c2d0454f8b4620d4955dae880ec90b3e",
+      "bytes": 1520
+    },
+    {
+      "path": "assets/lessons-v96/hi-suveys-baglanti.svg",
+      "status": "added",
+      "sha256": "e642cdde838e27c5534efd308200c558552554d117ca9a62c0497ec92becc723",
+      "bytes": 1444
+    },
+    {
+      "path": "assets/lessons-v96/hi-suveys-baglanti.svg.json",
+      "status": "added",
+      "sha256": "f02abc65b958b2951534d6d33b215e02506fea4c86ee2d3173ece927e7c18227",
+      "bytes": 1517
+    },
+    {
+      "path": "assets/lessons-v96/hi-takvim-atlama.svg",
+      "status": "added",
+      "sha256": "fa992a3996c2b93590ecf5e461c76435dfe17d0e935373de88d70eb21259513f",
+      "bytes": 1647
+    },
+    {
+      "path": "assets/lessons-v96/hi-takvim-atlama.svg.json",
+      "status": "added",
+      "sha256": "38ae6102f45b4432a80c5ea3dcd1eb727851bb941473fe8f09c992c85ff3f070",
+      "bytes": 1447
+    },
+    {
+      "path": "assets/lessons-v96/ki-azeotrop.svg",
+      "status": "added",
+      "sha256": "07281f68fd659d4240b930526827508209c42011dddd30c23dacf03bd85ee93d",
+      "bytes": 1407
+    },
+    {
+      "path": "assets/lessons-v96/ki-azeotrop.svg.json",
+      "status": "added",
+      "sha256": "03e6bed10c096332cd14ea902457e4afcfed0c597211fa3fd282c91bdf3e9f0b",
+      "bytes": 1443
+    },
+    {
+      "path": "assets/lessons-v96/ki-ortalama-atom.svg",
+      "status": "added",
+      "sha256": "2069253f5d53af1e600e7269ad24f8e2ac29ce28a72dca914cabf9faf2748811",
+      "bytes": 1317
+    },
+    {
+      "path": "assets/lessons-v96/ki-ortalama-atom.svg.json",
+      "status": "added",
+      "sha256": "7e5edc3b7f524ee5e75ad491d9362a5fca8ac905e6fbae6e083d7b73b3829b0e",
+      "bytes": 1508
+    },
+    {
+      "path": "assets/lessons-v96/mat-alan-olasilik.svg",
+      "status": "added",
+      "sha256": "aae5e6493100c93acbd97c2ee4bc28065a3b099be4ae51978facaae63e95fb04",
+      "bytes": 1261
+    },
+    {
+      "path": "assets/lessons-v96/mat-alan-olasilik.svg.json",
+      "status": "added",
+      "sha256": "b5ddb964f5506694e55aa9efb85fd463528623eff86bfb61f12658719dffc918",
+      "bytes": 1506
+    },
+    {
+      "path": "assets/lessons-v96/mat-bagil-belirsizlik.svg",
+      "status": "added",
+      "sha256": "f53ebf247787744e0dfa0a4f56725d2199c8b4fbbd92b9b72e8f5bdd79afd5f3",
+      "bytes": 1452
+    },
+    {
+      "path": "assets/lessons-v96/mat-bagil-belirsizlik.svg.json",
+      "status": "added",
+      "sha256": "5fba5547de0223dacad9b7d9fdd17433038027da86ea7faf81032087ac39d81b",
+      "bytes": 1540
+    },
+    {
+      "path": "assets/lessons-v96/mat-birlesim-sayma.svg",
+      "status": "added",
+      "sha256": "5bff1069ea8007b478675d33089df4e4ab64d275f3ff5befbf9869f1ccff07f6",
+      "bytes": 1278
+    },
+    {
+      "path": "assets/lessons-v96/mat-birlesim-sayma.svg.json",
+      "status": "added",
+      "sha256": "8da3590b701986995ab411544cb5b48801e1c4ad1822fa627e0765d5896d4f64",
+      "bytes": 1505
+    },
+    {
+      "path": "assets/lessons-v96/mat-euler-iz.svg",
+      "status": "added",
+      "sha256": "91484b715a3525854332a8bc317837f73b2fc6d2d70963844d1a482e3f54630a",
+      "bytes": 2242
+    },
+    {
+      "path": "assets/lessons-v96/mat-euler-iz.svg.json",
+      "status": "added",
+      "sha256": "e855641fbf5c2705363f089ffdf8c20665d5765dac1cc514a53082d603b9fad9",
+      "bytes": 1486
+    },
+    {
+      "path": "assets/lessons-v96/mat-guvercin-yuvasi.svg",
+      "status": "added",
+      "sha256": "a4333d89ea1a85e3e4bb70cb5f189301172fd919ad6517df0f3d18969e9e6d09",
+      "bytes": 4112
+    },
+    {
+      "path": "assets/lessons-v96/mat-guvercin-yuvasi.svg.json",
+      "status": "added",
+      "sha256": "e0fc2b0a48f4eb8a52590951f6b592b690485b513bd8487e26c5a533866b86b2",
+      "bytes": 1543
+    },
+    {
+      "path": "assets/lessons-v96/mat-karmasik-eslenik.svg",
+      "status": "added",
+      "sha256": "cd0460e118691cda7d63c5f6c7bdfa107bc77a411133c4d3f0f93019c15c6851",
+      "bytes": 2173
+    },
+    {
+      "path": "assets/lessons-v96/mat-karmasik-eslenik.svg.json",
+      "status": "added",
+      "sha256": "55af8cba0e7e338b85a9e0b0840a100dcbf789600a948c0205cef3f9f9dfbfac",
+      "bytes": 1517
+    },
+    {
+      "path": "assets/lessons-v96/mat-olcek-hacim.svg",
+      "status": "added",
+      "sha256": "b7c3afe3dd74c8a2d578dd0b61c08cb2d9e3e8312bf65b5bbc0116841e531c88",
+      "bytes": 1654
+    },
+    {
+      "path": "assets/lessons-v96/mat-olcek-hacim.svg.json",
+      "status": "added",
+      "sha256": "2b6a17608753a2b3a1472a19737e6c78b3cddeb586ca1aab3af57693e3cd759b",
+      "bytes": 1484
+    },
+    {
+      "path": "assets/lessons-v96/mat-renklendirme-kaniti.svg",
+      "status": "added",
+      "sha256": "0f6909c43ddb0d39c9383c0c878201087346364af15f84c73b39aabef780dc5c",
+      "bytes": 3068
+    },
+    {
+      "path": "assets/lessons-v96/mat-renklendirme-kaniti.svg.json",
+      "status": "added",
+      "sha256": "1aef7858efc52426c921b079f4dbb3bc162b631d1a22a5f68c14fa46bbe66dc8",
+      "bytes": 1636
+    },
+    {
+      "path": "assets/lessons-v96/te-alfa-katman.svg",
+      "status": "added",
+      "sha256": "c786a290a525b69f6e8c830e5202db1a7d64dbd30ec53fda9523bf66eb2f615c",
+      "bytes": 1267
+    },
+    {
+      "path": "assets/lessons-v96/te-alfa-katman.svg.json",
+      "status": "added",
+      "sha256": "096d36e8aad84d7cf4227fedccc19e8f8559df901151a68bba1c9d51a38f110b",
+      "bytes": 1481
+    },
+    {
+      "path": "assets/lessons-v96/te-bayt-sirasi.svg",
+      "status": "added",
+      "sha256": "ccb13b9e3b5f7e4282d299aeac6582a72909f9b53d8ce0778c5a64cefd3f1e19",
+      "bytes": 1990
+    },
+    {
+      "path": "assets/lessons-v96/te-bayt-sirasi.svg.json",
+      "status": "added",
+      "sha256": "7ff24f1c9c0861f5ec51498453fdb1e4879ef8a96e6ddd2234338877785e794e",
+      "bytes": 1459
+    },
+    {
+      "path": "assets/lessons-v96/tr-alinti-isareti.svg",
+      "status": "added",
+      "sha256": "975fc4ccf512f08f19c1dd9220e1fb40dbda881e4b91da869a3805fe7146dfb7",
+      "bytes": 1068
+    },
+    {
+      "path": "assets/lessons-v96/tr-alinti-isareti.svg.json",
+      "status": "added",
+      "sha256": "c08c9ef739f1ac0df5a3e539a8fc98304ab8b31244820aded80dcfbd3210a66a",
+      "bytes": 1488
+    },
+    {
+      "path": "assets/lessons-v96/tr-hece-satir.svg",
+      "status": "added",
+      "sha256": "599c404101f232865d4b2c7954e00e151f9e2ef1ba75172f002aeb162c6eeadb",
+      "bytes": 1603
+    },
+    {
+      "path": "assets/lessons-v96/tr-hece-satir.svg.json",
+      "status": "added",
+      "sha256": "99cd4ed246ffac836da4b1fd2dfdb7bb32dc64089b5037a26a260073fbc4a292",
+      "bytes": 1470
+    },
+    {
+      "path": "assets/lessons-v96/tr-kisaltma-sesi.svg",
+      "status": "added",
+      "sha256": "b8aac459ec637fb29473627146d564cf4c50d3e83488153b438d756dc2d603bf",
+      "bytes": 1791
+    },
+    {
+      "path": "assets/lessons-v96/tr-kisaltma-sesi.svg.json",
+      "status": "added",
+      "sha256": "bdebc2e9c49ebf9b0f94f9ff11233778d189dfbaf961d5f92ea26ff4a62c768c",
+      "bytes": 1463
+    },
+    {
+      "path": "assets/lessons-v96/tr-kurum-kesme.svg",
+      "status": "added",
+      "sha256": "a62fe26b709fede36da1e2c780c19e5f2f01cc63b5827cb227653888a3d8436f",
+      "bytes": 1425
+    },
+    {
+      "path": "assets/lessons-v96/tr-kurum-kesme.svg.json",
+      "status": "added",
+      "sha256": "b9e8c84a73654114a8acdb42c730a03bbe43ab283b5574e1fccbbfa6ffbda5f1",
+      "bytes": 1475
+    },
+    {
+      "path": "assets/lessons-v96/tr-noktali-virgul.svg",
+      "status": "added",
+      "sha256": "4e96c153c25899a1e6c36aedd61182155cf2a7a2bf2d497c7200f00f86ceff94",
+      "bytes": 1494
+    },
+    {
+      "path": "assets/lessons-v96/tr-noktali-virgul.svg.json",
+      "status": "added",
+      "sha256": "b88c9712a9d61873f463fac323d04bbcc8bdec19f336f447ce402d24ae4e3230",
+      "bytes": 1503
+    },
+    {
+      "path": "assets/lessons-v96/tr-pekistirme.svg",
+      "status": "added",
+      "sha256": "1d5b4e6b7610d9708617106c57f3d2430dfdb2ba503cb0a4e829b2e639aaec47",
+      "bytes": 1395
+    },
+    {
+      "path": "assets/lessons-v96/tr-pekistirme.svg.json",
+      "status": "added",
+      "sha256": "dc9fc4a1b3f18ba6c385e1a956ab24b33d07de6fc7c082cd6098e46d1c2d1782",
+      "bytes": 1452
+    },
+    {
+      "path": "assets/lessons-v96/tr-sira-sayisi.svg",
+      "status": "added",
+      "sha256": "4581be5611038271865fd5c8428c0947a2967a38c8463895357a1302d7ae63a3",
+      "bytes": 1196
+    },
+    {
+      "path": "assets/lessons-v96/tr-sira-sayisi.svg.json",
+      "status": "added",
+      "sha256": "93c4a72b25b324c174cf21d0311c09056f41a88f5772be45e9653bc6c326a060",
+      "bytes": 1478
+    },
+    {
+      "path": "assets/lessons-v96/tr-soru-ekinde-sinir.svg",
+      "status": "added",
+      "sha256": "412d1f1ea78694a42d22821d513281463405d11de68a470aa11cdd490089b978",
+      "bytes": 1318
+    },
+    {
+      "path": "assets/lessons-v96/tr-soru-ekinde-sinir.svg.json",
+      "status": "added",
+      "sha256": "0c27c647e8c3cb96d33248c8009055f12cc2e81ca595e9c69d4b926fe41320bd",
+      "bytes": 1518
+    },
+    {
+      "path": "content-v96-authored.json",
+      "status": "added",
+      "sha256": "562d34c09b1b1d23e1b6043545b905ffdb3b44f0d6735a15373ca634e237911b",
+      "bytes": 47768
+    },
+    {
+      "path": "content-v96-manifest.json",
+      "status": "added",
+      "sha256": "dd2b3babeea8f90e4ce261a072f4f04ee5ffeb04a0a535c0179b0fea47c9ea81",
+      "bytes": 29564
+    },
+    {
+      "path": "extra-facts-v96.js",
+      "status": "added",
+      "sha256": "3c7b7c3addb58f3e412a42d6b37a536b734f83a864e7b023317d42bafd496f79",
+      "bytes": 75895
+    },
+    {
+      "path": "feed-session.js",
+      "status": "added",
+      "sha256": "80d7fb1fe574381049bd2945fa36f60c75abc02a7c4ee68eb3b13fe1b7b5b4b2",
+      "bytes": 2025
+    },
+    {
+      "path": "gorsel-lisanslari-v96.html",
+      "status": "added",
+      "sha256": "584402d10a6da2f101bb59ef06416607c80934370cc6a34e2fa4504010f79bea",
+      "bytes": 71216
+    },
+    {
+      "path": "index.html",
+      "status": "modified",
+      "sha256": "9a48946a2a6a0e30d539a36c003e38190e29297c0f9b5d382d6bf0c68fa0a89e",
+      "bytes": 53148
+    },
+    {
+      "path": "information-source-review-v96.json",
+      "status": "added",
+      "sha256": "b3177676210cf6e32cdbd3b8baabd90035260c0cf0af8f7e03ada968a56d0990",
+      "bytes": 26229
+    },
+    {
+      "path": "media-license-inventory-v96.json",
+      "status": "added",
+      "sha256": "c0a0dbc9010892528d0498b4d74bc7f60246d3114a80491f7ce0cc044b136af7",
+      "bytes": 73853
+    },
+    {
+      "path": "sw.js",
+      "status": "modified",
+      "sha256": "2542c7d44ecef6ee1d6c35e58545657bdf87c462de7640bfe810b00024b04d06",
+      "bytes": 37160
+    },
+    {
+      "path": "tools/build-feed-art-v96.py",
+      "status": "added",
+      "sha256": "d18f8a49634c90ff51a25ef7f63253457a0c72fd19cd4e15830cefabd0565ee0",
+      "bytes": 18064
+    },
+    {
+      "path": "tools/build-feed-batch.cjs",
+      "status": "modified",
+      "sha256": "cb4c6c27ad1aadd26d98932968e92246997894a05d6d7b95e97ae62c58ab06ea",
+      "bytes": 14087
+    },
+    {
+      "path": "tools/build-feed-catalog-v96.cjs",
+      "status": "added",
+      "sha256": "68cf720f5c58a20e6fcc736c75291063c7912e75a7c6494658c802142f2e04f1",
+      "bytes": 1881
+    },
+    {
+      "path": "tools/check-feed-batch-v96.cjs",
+      "status": "added",
+      "sha256": "d2709b3919095210fe0039a40da1365c1ae560869e03e59789a868ebf35f77bb",
+      "bytes": 6371
+    },
+    {
+      "path": "tools/check-feed-session-v96.cjs",
+      "status": "added",
+      "sha256": "161eb979262fc582dcf6238e6153f08ea4684b6eb75b134b36740983826043be",
+      "bytes": 6865
+    },
+    {
+      "path": "unique-media-v96.js",
+      "status": "added",
+      "sha256": "20b1549058d54d9e80edfd451b38d577af9a12b442924a37465423e0a1ea4709",
+      "bytes": 62931
+    },
+    {
+      "path": "verification-v96/bi-direnc-secimi.png",
+      "status": "added",
+      "sha256": "3fa18506874d73c8cd8039bef880ed0a22726df9bc58442b8c5b6c16ec76ffc0",
+      "bytes": 24645
+    },
+    {
+      "path": "verification-v96/bi-endosimbiyoz.png",
+      "status": "added",
+      "sha256": "0fe22626e531152706e651f582a3997bba784f728814ffc08ec06668077f09fc",
+      "bytes": 36948
+    },
+    {
+      "path": "verification-v96/build.json",
+      "status": "added",
+      "sha256": "ee8128eb250ba627ccd106223fb5634800b1018fd8f5e32c28930e7c97997062",
+      "bytes": 1645
+    },
+    {
+      "path": "verification-v96/catalog-audit.json",
+      "status": "added",
+      "sha256": "6a73447ba8d33b79061f3c3566950c0f0910ab8c88427bdfb58f80df00590354",
+      "bytes": 2610378
+    },
+    {
+      "path": "verification-v96/catalog-local.json",
+      "status": "added",
+      "sha256": "371b43e09dbe7e8ff253aa851e2760c1a24e6e64621b407c1918a685d6b06b03",
+      "bytes": 552
+    },
+    {
+      "path": "verification-v96/co-antipot.png",
+      "status": "added",
+      "sha256": "9910463e09b1a5fe62903fbb9eb0e996c93b7051da8a2f9d40d08e856dbf872b",
+      "bytes": 26074
+    },
+    {
+      "path": "verification-v96/co-ruzgar-gulu.png",
+      "status": "added",
+      "sha256": "5326b6c3f560f47bd3d7a2434b3b2dedd6b963634215401418c8e5e9fe3c17d7",
+      "bytes": 20067
+    },
+    {
+      "path": "verification-v96/content-audit.json",
+      "status": "added",
+      "sha256": "d97da6e1a286df4f05fcfea934ac09ba6906d01f18a709310cd583cd708a88ee",
+      "bytes": 22951
+    },
+    {
+      "path": "verification-v96/diagram-contact-1.png",
+      "status": "added",
+      "sha256": "df4a64642c73c67f779d101d151a1404304dbd969d7bad0d2cbc566d53d4aad7",
+      "bytes": 340335
+    },
+    {
+      "path": "verification-v96/diagram-contact-2.png",
+      "status": "added",
+      "sha256": "5003a72f2852cf0b06ca8a60b7edc200725d0f434dea05f3ced1c1848034ad2b",
+      "bytes": 394458
+    },
+    {
+      "path": "verification-v96/en-adjective-order.png",
+      "status": "added",
+      "sha256": "8202938fdebf91e17fb6344e5ea3fcece874a84b502364b98fdc1b4f88409b5e",
+      "bytes": 17422
+    },
+    {
+      "path": "verification-v96/en-comparison-size.png",
+      "status": "added",
+      "sha256": "489cc288f6337585e7efd60bcc60ca6fb4e6832560bc5e234be7155d27cf51f7",
+      "bytes": 17775
+    },
+    {
+      "path": "verification-v96/en-due-two-uses.png",
+      "status": "added",
+      "sha256": "fd315b05ea074567ff1deb066597ce315a7ff25470da62582de9f24cab218bb1",
+      "bytes": 22233
+    },
+    {
+      "path": "verification-v96/en-fronted-object.png",
+      "status": "added",
+      "sha256": "696b43cbcb2f1b01b5612ec9c48494d7333e3f3b683905590ab650108dc1fe88",
+      "bytes": 25084
+    },
+    {
+      "path": "verification-v96/en-future-complete.png",
+      "status": "added",
+      "sha256": "d17bcb800c8759bf0c99fd514d3fe0b707d976e46a82e8af83db4f0eac29a7c8",
+      "bytes": 17287
+    },
+    {
+      "path": "verification-v96/en-future-in-progress.png",
+      "status": "added",
+      "sha256": "be40efccb813d9f64c9769fe2ec423b079e5ca7d5e121ade78da3c4d12ad1c25",
+      "bytes": 19983
+    },
+    {
+      "path": "verification-v96/en-rather-subject.png",
+      "status": "added",
+      "sha256": "58930b63665322605e6456e7dbfad5233127c753568c8c969767bb72bbd1ba1c",
+      "bytes": 24038
+    },
+    {
+      "path": "verification-v96/en-respectively.png",
+      "status": "added",
+      "sha256": "d336766009e0011934f7c78c101a282a13c60e174d4dd6eaf26607406bc747eb",
+      "bytes": 19164
+    },
+    {
+      "path": "verification-v96/existing-review.json",
+      "status": "added",
+      "sha256": "a696e1856da54613e85d46076b7730b104c7dd762ccf3c351dbb5f41876bfef4",
+      "bytes": 1208
+    },
+    {
+      "path": "verification-v96/feed-390.png",
+      "status": "added",
+      "sha256": "2d96cde3dfe97ad5cd0e93d625fe5391736012efc49d7468397f2c8dbbcdffdb",
+      "bytes": 124288
+    },
+    {
+      "path": "verification-v96/fi-deligin-genlesmesi.png",
+      "status": "added",
+      "sha256": "282b4e0b29b3a23a554c3661afd03d7bda12af9041102556f4c5d70e03187700",
+      "bytes": 31581
+    },
+    {
+      "path": "verification-v96/fi-itme-alani.png",
+      "status": "added",
+      "sha256": "3b1647819a830d6987f52e85799d981fd01ab0de0330f2577caaf4aadc9d9f91",
+      "bytes": 15571
+    },
+    {
+      "path": "verification-v96/github-transfer.json",
+      "status": "added",
+      "sha256": "bda3a251e30013c40403de40e6b9b525e78455bd22ba3ce7ebf2c7c774925723",
+      "bytes": 1451
+    },
+    {
+      "path": "verification-v96/hi-catalhoyuk-cati.png",
+      "status": "added",
+      "sha256": "43b917fda61cf5a607bea4ce67592475d8642f28255f661269a25fad1d7c6818",
+      "bytes": 18882
+    },
+    {
+      "path": "verification-v96/hi-kablo-haber.png",
+      "status": "added",
+      "sha256": "91ade5428962326e1d2bbf8afe187170a227b3a1cb067429e1f90c62a47b6b02",
+      "bytes": 28210
+    },
+    {
+      "path": "verification-v96/hi-referans-meridyen.png",
+      "status": "added",
+      "sha256": "9743ff034cb5af58830319e68a5bd3e8b5c1e2353232b1a5f67f890045a2ba55",
+      "bytes": 30305
+    },
+    {
+      "path": "verification-v96/hi-seneca-talep.png",
+      "status": "added",
+      "sha256": "c401355d0574053ae60968018f69bb22cd34693b5ea27c1fd5f7d8fa46aea8e4",
+      "bytes": 21672
+    },
+    {
+      "path": "verification-v96/hi-suveys-baglanti.png",
+      "status": "added",
+      "sha256": "96f9b1c9cdc3f99ec8cabe47de9cc92aa22e7ff8528a0ba2f9ca3f0847ad9358",
+      "bytes": 21702
+    },
+    {
+      "path": "verification-v96/hi-takvim-atlama.png",
+      "status": "added",
+      "sha256": "982e6fa2ff218f6253b0c8cca307175b91590eb4f42617e87ca27ddfd7563d16",
+      "bytes": 20589
+    },
+    {
+      "path": "verification-v96/ki-azeotrop.png",
+      "status": "added",
+      "sha256": "ded58232fe8b9110c6c4c7ae91eded82704e013d9f1fecb21f4c7c0d1784051f",
+      "bytes": 21755
+    },
+    {
+      "path": "verification-v96/ki-ortalama-atom.png",
+      "status": "added",
+      "sha256": "7fcfc975f3db6d1052a8afd5808d66e70ab1df91276cd712f7be27b9a8c00eca",
+      "bytes": 18353
+    },
+    {
+      "path": "verification-v96/live-catalog.json",
+      "status": "added",
+      "sha256": "c0a9ab22d30c1a0bd4601e16d707f88dd51ac4901e571c140766d7960e753db1",
+      "bytes": 3676
+    },
+    {
+      "path": "verification-v96/mat-alan-olasilik.png",
+      "status": "added",
+      "sha256": "a19c43e5b88014d197916c09b6db1cefd9e13198eca35e6a995dd388182f545b",
+      "bytes": 19139
+    },
+    {
+      "path": "verification-v96/mat-bagil-belirsizlik.png",
+      "status": "added",
+      "sha256": "3f023d9440a4eceeb655fbe0d102d9daa8bc5ebe8847c82f099c299551d2b573",
+      "bytes": 20860
+    },
+    {
+      "path": "verification-v96/mat-birlesim-sayma.png",
+      "status": "added",
+      "sha256": "27940c4e59392ac2727c85c2ab493dbdfc252cace375d7348c100db41c26ebb5",
+      "bytes": 27673
+    },
+    {
+      "path": "verification-v96/mat-euler-iz.png",
+      "status": "added",
+      "sha256": "d762749032e81f497f65a74308e6052f98166832deb2751bac79c8e142ff3efa",
+      "bytes": 24887
+    },
+    {
+      "path": "verification-v96/mat-guvercin-yuvasi.png",
+      "status": "added",
+      "sha256": "0eb568e2c97d6a946d70277a61d1e89d58cf99c2a42e0f5ba0aafc0051b95072",
+      "bytes": 20936
+    },
+    {
+      "path": "verification-v96/mat-karmasik-eslenik.png",
+      "status": "added",
+      "sha256": "9dc4df7b2e6f4a2f748f6cf69a744987a0921b743f0ffbc678c3040db08995e5",
+      "bytes": 14320
+    },
+    {
+      "path": "verification-v96/mat-olcek-hacim.png",
+      "status": "added",
+      "sha256": "bd07d1b01e6eac5b0782e7806b54b08ae29276e29db528189555be2ed9690a73",
+      "bytes": 13745
+    },
+    {
+      "path": "verification-v96/mat-renklendirme-kaniti.png",
+      "status": "added",
+      "sha256": "ae813cce1b1ebe64567ef4eeb9b890afae38ba218a3975e53203dd45e29daf45",
+      "bytes": 22370
+    },
+    {
+      "path": "verification-v96/new-card-ui.json",
+      "status": "added",
+      "sha256": "b428226c0780059491171bc689aab062e78eedb49579ff7bac530a94f59022df",
+      "bytes": 78442
+    },
+    {
+      "path": "verification-v96/numerical-checks.json",
+      "status": "added",
+      "sha256": "31c0b4886c296612f036b200e625184c3e6475667fa06f6e6822810de71a8128",
+      "bytes": 1069
+    },
+    {
+      "path": "verification-v96/pagination-dom.json",
+      "status": "added",
+      "sha256": "6271a95b79588e3dc121da29166088ed3b3198e71dcb590ab5decabc15972504",
+      "bytes": 506
+    },
+    {
+      "path": "verification-v96/pagination-selection.json",
+      "status": "added",
+      "sha256": "0d2ee2392d2598c20378e383ddd13e2ec82c2bf7f6cc349f3d16872ccbc1846c",
+      "bytes": 609
+    },
+    {
+      "path": "verification-v96/reading/feed-reading-check.json",
+      "status": "added",
+      "sha256": "6142a6edbb59a9cb8c7b52dc2ea194d55b6c6f8460a3b858046b0adb407f2765",
+      "bytes": 17326
+    },
+    {
+      "path": "verification-v96/reading/reading-1280-900.png",
+      "status": "added",
+      "sha256": "79f4b0e14d433ae93abed17c2e9b62141bd4e2062d9b078892cc6a56470f8784",
+      "bytes": 205330
+    },
+    {
+      "path": "verification-v96/reading/reading-320-568.png",
+      "status": "added",
+      "sha256": "4616ce7c35afce2624c746680ab70cedfe25262b37633e133e6b97c6d30b4535",
+      "bytes": 91379
+    },
+    {
+      "path": "verification-v96/reading/reading-320-740.png",
+      "status": "added",
+      "sha256": "1913e7ac8549d6af63684aeba9e66eac192738228e49f4927f35ddc6e046160b",
+      "bytes": 128242
+    },
+    {
+      "path": "verification-v96/reading/reading-360-800.png",
+      "status": "added",
+      "sha256": "7ddcf6b9855349741ca7d48ba2b656ea8944b93ff4dcefd6d2e6aa3cd26bf837",
+      "bytes": 139318
+    },
+    {
+      "path": "verification-v96/reading/reading-390-844.png",
+      "status": "added",
+      "sha256": "56f7fe2f5ccb57c6e6ad709f731ec01f80d68400054dad7786b6058f6d59f575",
+      "bytes": 157511
+    },
+    {
+      "path": "verification-v96/reading/reading-508-907.png",
+      "status": "added",
+      "sha256": "7b00b912ad311421c5a6aaab9aac0d919466c9f3866b2a020894718f89ddf46e",
+      "bytes": 186433
+    },
+    {
+      "path": "verification-v96/reading/reading-520-907.png",
+      "status": "added",
+      "sha256": "138266ab04c34d32994c8f71404ad50fed933b009b7d62ff360ef9466b761dcc",
+      "bytes": 186792
+    },
+    {
+      "path": "verification-v96/reading/reading-844-390.png",
+      "status": "added",
+      "sha256": "881d818b66532abd06a1e764dda0732d21ad333546b8fdd97a981d23c69b3151",
+      "bytes": 93795
+    },
+    {
+      "path": "verification-v96/source-preservation.json",
+      "status": "added",
+      "sha256": "a26590171e65c38947140231dcce038b93a431ba5efe6bb67935dd8b5705be36",
+      "bytes": 2781
+    },
+    {
+      "path": "verification-v96/summary.json",
+      "status": "added",
+      "sha256": "68cc750c10fe4f33f62a348157b970be467333fe478cf804f9f9efa1d60dff21",
+      "bytes": 1944
+    },
+    {
+      "path": "verification-v96/te-alfa-katman.png",
+      "status": "added",
+      "sha256": "6795b6fee4d7c668c082d8692d7c521cf21ac97ddd320452c68bf131234a4b38",
+      "bytes": 19687
+    },
+    {
+      "path": "verification-v96/te-bayt-sirasi.png",
+      "status": "added",
+      "sha256": "e04b8f091105543975cdb5e798bb1e31be239d513373b0dd9b26e7b70890d3fd",
+      "bytes": 27426
+    },
+    {
+      "path": "verification-v96/tr-alinti-isareti.png",
+      "status": "added",
+      "sha256": "2c153760428b489f8caf0f6980a1ba95c37913738779e45e5f86b32ead5375d4",
+      "bytes": 18813
+    },
+    {
+      "path": "verification-v96/tr-hece-satir.png",
+      "status": "added",
+      "sha256": "2ce346cbb4bcc7a527ba6dd3fc56e20f1a6ab3a5dc3d38a41392cedb564ef2fb",
+      "bytes": 15418
+    },
+    {
+      "path": "verification-v96/tr-kisaltma-sesi.png",
+      "status": "added",
+      "sha256": "a8caa57b8abbfb5bd0f75560acceaaf7d4e8189a6f1545ffa26e6b3a1a8a7f5e",
+      "bytes": 22614
+    },
+    {
+      "path": "verification-v96/tr-kurum-kesme.png",
+      "status": "added",
+      "sha256": "56f229d01f36bf08e45f71485f05a084507df44151a9ea9a5daa81f2a5fc6b8c",
+      "bytes": 17482
+    },
+    {
+      "path": "verification-v96/tr-noktali-virgul.png",
+      "status": "added",
+      "sha256": "440af14278887d9fdde93e47b977c91899db4ed0e747349cbd716271f18c1460",
+      "bytes": 20177
+    },
+    {
+      "path": "verification-v96/tr-pekistirme.png",
+      "status": "added",
+      "sha256": "c170238a947485632a3c069a83b2f24668afd8a7c5c9e5a1ddce175eb354ab55",
+      "bytes": 16304
+    },
+    {
+      "path": "verification-v96/tr-sira-sayisi.png",
+      "status": "added",
+      "sha256": "82d0755da04dbd27886d886ff909b4685704d94c95abd834fee9f105b9d8528a",
+      "bytes": 21493
+    },
+    {
+      "path": "verification-v96/tr-soru-ekinde-sinir.png",
+      "status": "added",
+      "sha256": "865ad850046aa30bb30b9a68baf94ffd8a79f6a1c70899a54aada3d7c9322b98",
+      "bytes": 14409
+    },
+    {
+      "path": "verification-v96/visible-media.json",
+      "status": "added",
+      "sha256": "f13df57d0b61719da24364ab780299b36de5b71fbc3c1e0eb7485c50a5f7796d",
+      "bytes": 1094
+    }
+  ],
+  "manifestSelfExcludedFromHashes": true,
+  "dependenciesAndBuildOutputExcluded": true,
+  "sqlAlreadyAppliedDoNotReplay": true
+}

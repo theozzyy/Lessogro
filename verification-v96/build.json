@@ -1,0 +1,42 @@
+{
+  "checkedOn": "2026-10-27",
+  "command": "node tools/prepare-native.cjs",
+  "exitCode": 0,
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "newRuntimeAssetsMatchSource": [
+    "extra-facts-v96.js",
+    "unique-media-v96.js",
+    "feed-session.js",
+    "gorsel-lisanslari-v96.html",
+    "media-license-inventory-v96.json",
+    "ORIGINAL-DIAGRAMS-V96.html"
+  ],
+  "newDiagramsPresentAndByteIdentical": 40,
+  "serverSqlToolsAndVerificationExcluded": true,
+  "indexSha256": "6dd32db56492f9c2d32305d76d0ef430ab07fde308653d0c329984ea89d0b726",
+  "newRuntimeSha256": {
+    "extra-facts-v96.js": "3c7b7c3addb58f3e412a42d6b37a536b734f83a864e7b023317d42bafd496f79",
+    "unique-media-v96.js": "20b1549058d54d9e80edfd451b38d577af9a12b442924a37465423e0a1ea4709",
+    "feed-session.js": "80d7fb1fe574381049bd2945fa36f60c75abc02a7c4ee68eb3b13fe1b7b5b4b2",
+    "gorsel-lisanslari-v96.html": "584402d10a6da2f101bb59ef06416607c80934370cc6a34e2fa4504010f79bea",
+    "media-license-inventory-v96.json": "c0a0dbc9010892528d0498b4d74bc7f60246d3114a80491f7ce0cc044b136af7",
+    "ORIGINAL-DIAGRAMS-V96.html": "598f8b26bc56120abbee7c91ac77f92704ded2cdce857daf8a874af83ffae9b1"
+  },
+  "syntaxChecked": [
+    "app.js",
+    "feed-session.js",
+    "extra-facts-v96.js",
+    "unique-media-v96.js",
+    "sw.js",
+    "tools/build-feed-batch.cjs",
+    "tools/build-feed-catalog-v96.cjs",
+    "tools/check-feed-batch-v96.cjs",
+    "tools/check-feed-session-v96.cjs"
+  ],
+  "androidAabBuilt": false,
+  "physicalDeviceTested": false,
+  "frontendDeployed": false,
+  "githubUploadedInThisTask": true
+}

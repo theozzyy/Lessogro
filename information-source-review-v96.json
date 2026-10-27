@@ -1,0 +1,538 @@
+{
+  "checkedAt": "2026-10-27",
+  "reviews": [
+    {
+      "slug": "tr-soru-ekinde-sinir",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Soru ekinin öncesindeki boşluğu ve sonrasındaki ek sınırını ayırt etmek.",
+      "novelty": "Mevcut de bağlacından farklı olarak soru ekinin iki sınırı karşılaştırılır.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-pekistirme",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Pekiştirmeli sıfatı ikilemeden ayırmak.",
+      "novelty": "Eski eş/yakın anlam kartları yerine farklı sözcük oluşturma ve yazım yolları.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/pekistirmeli-sozlerin-yazilisi/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-sira-sayisi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Sıra sayısının noktalı ve ekli gösterimlerini ayrı kullanmak.",
+      "novelty": "Sayı okuma değil, iki sıra sayısı işaretinin birlikte kullanılmamasıdır.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-kurum-kesme",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Kişi ve kurum adlarında ek yazımını karşılaştırmak.",
+      "novelty": "Eski de yazımı kartından farklı özel ad alt türü ve ek sınırı.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-noktali-virgul",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "İçinde virgül bulunan grupların noktalı virgülle ayrılmasını okumak.",
+      "novelty": "Mevcut genel işaret kartı iki nokta örnekler; burada iki iç listenin hiyerarşisi kuruluyor.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-alinti-isareti",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Alıntının bitiş işaretini dış cümlenin sınırından ayırmak.",
+      "novelty": "Alıntı içi ve dışı noktalama kapsamı; yeni kısa özgün örnek.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-kisaltma-sesi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Harf harf ve sözcük gibi okunan kısaltmalara uygun ek getirmek.",
+      "novelty": "Yazılı harf ile okunan son ses ayrımı; soru ekinden farklı yazım gerekçesi.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "tr-hece-satir",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Hece sınırını kök/ek sınırından ayırmak.",
+      "novelty": "Mevcut fiilimsi çözümlemesi yerine yazının satırdaki bölünme birimi.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/hece-yapisi-ve-satir-sonunda-kelimelerin-bolunmesi/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "accessNote": "TDK resmî sayfasının indekslenmiş metni de okundu; doğrudan açılış bazı sayfalarda 502 döndürdü. Özgün örnekler kullanıldı."
+    },
+    {
+      "slug": "mat-euler-iz",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Kenar tekrarı ile düğüm tekrarını ayırıp açık Euler izini doğrulamak.",
+      "novelty": "Mevcut düğüm derecesi tanımını geçerli bir kenar izi ölçütüne taşır.",
+      "sources": [
+        "https://openstax.org/books/contemporary-mathematics/pages/12-6-euler-trails"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "mat-guvercin-yuvasi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Güvercin yuvası ilkesini karşı varsayımın kapasitesinden çıkarmak.",
+      "novelty": "Mevcut permütasyon/kombinasyondan farklı varlık ve kapasite kanıtı.",
+      "sources": [
+        "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_lec01.pdf"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "mat-birlesim-sayma",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "İki kümenin birleşim sayısında ortak sayımı düzeltmek.",
+      "novelty": "Aralık kesişiminden farklı sonlu birleşimin çift sayımını hesaplar.",
+      "sources": [
+        "https://openstax.org/books/contemporary-mathematics/pages/7-8-the-addition-rule-for-probability"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "mat-alan-olasilik",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Düzgün alan seçimi varsayımıyla geometrik olasılık kurmak.",
+      "novelty": "Eski ayrık eş olasılık kartını kopyalamaz; sürekli alan modeli ve varsayımı.",
+      "sources": [
+        "https://openstax.org/books/contemporary-mathematics/pages/7-5-basic-concepts-of-probability"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "validation": "Özgün sürekli model: alan yoğunluğu 1/4; birim diskin çift integrali π olduğundan P=π/4. Kaynaktan alınmış bir alıştırma değildir."
+    },
+    {
+      "slug": "mat-bagil-belirsizlik",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Mutlak ve göreli ölçüm belirsizliğini farklı paydalarla hesaplamak.",
+      "novelty": "Yüzde tanımından farklı aynı mutlak belirsizliği normalize etme amacı.",
+      "sources": [
+        "https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "mat-renklendirme-kaniti",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Renklendirme değişmeziyle sayısal yeterliliğin neden yetmediğini göstermek.",
+      "novelty": "Eski tümevarım/karşı örnek yerine kaplama değişmezi. Çizim sıfırdan kodlandı. Renklendirme ilkesi klasik matematik bilgisidir; bu fikrin bize ait olduğu iddia edilmez. Kaynağın cümlesi, faresi, 8×8 problemi veya çizimi kopyalanmadı.",
+      "sources": [
+        "https://ocw.mit.edu/courses/res-6-011-the-art-of-insight-in-science-and-engineering-mastering-complexity-fall-2014/3bca850386a3005c22134fa62fb3bad5_MITRES_6-011F14_art_insfin.pdf"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "mat-karmasik-eslenik",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Karmaşık sayının eşleniği, modülü ve çarpımı arasındaki bağı kurmak.",
+      "novelty": "Mevcut sanal birim tanımından farklı geometrik modül ve eşlenik bağı.",
+      "sources": [
+        "https://openstax.org/books/precalculus-2e/pages/3-1-complex-numbers"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "mat-olcek-hacim",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Benzer cisimlerde uzunluk, alan ve hacim ölçeklerini ayırmak.",
+      "novelty": "Mevcut iki boyutlu benzerlikten farklı üç boyutlu hacim ölçeği.",
+      "sources": [
+        "https://openstax.org/books/contemporary-mathematics/pages/9-3-measuring-volume"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "en-future-in-progress",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Future continuous ile gelecekte devam eden eylemi yorumlamak.",
+      "novelty": "Eski present continuous ve gelecek planlarından farklı gelecek referans anı.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+    },
+    {
+      "slug": "en-future-complete",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Future perfect ile bir gelecek sınırından önce tamamlanmayı ayırt etmek.",
+      "novelty": "Önceki present perfect deneyimi yerine gelecekte tamamlanma ölçütü.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+    },
+    {
+      "slug": "en-due-two-uses",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Be due to + fiil ile neden bildiren due to + isim yapısını ayırmak.",
+      "novelty": "Eski because/despite bağlaçları yerine iki due to yapısının çözümlemesi.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/be-expressions-be-able-to-be-due-to",
+        "https://dictionary.cambridge.org/dictionary/english/due",
+        "https://dictionary.cambridge.org/dictionary/english/due-to"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+    },
+    {
+      "slug": "en-rather-subject",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Would rather yapısında aynı ve farklı öznenin dilbilgisel etkisini çözmek.",
+      "novelty": "Wish ve koşul cümlelerinden farklı tercih yapısında özne değişimi.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/would-rather-would-sooner"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+    },
+    {
+      "slug": "en-adjective-order",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Boyut ve malzeme sıfatlarının olağan dizilişini okumak.",
+      "novelty": "Eski karşılaştırma sıfatlarının çekimi değil, iki farklı sıfatın isim önündeki göreli yeri.",
+      "sources": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adjective-order"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+    },
+    {
+      "slug": "en-comparison-size",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Comparative önündeki fark derecesini bağlam içinde ayırt etmek.",
+      "novelty": "Eski tall/taller kalıbı yerine karşılaştırmanın miktarını değiştiren zarflar.",
+      "sources": [
+        "https://dictionaryblog.cambridge.org/2018/06/06/its-nowhere-near-as-good-modifying-comparisons/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "B2: zaman/görev karşılaştırmasını bağlamda çözme."
+    },
+    {
+      "slug": "en-fronted-object",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Nesne öne alımını olumsuz zarf devrikliğinden ayırmak.",
+      "novelty": "Eski inversion ve cleft biçimlerinden farklı, özne-yardımcı sırası korunmuş karşıt nesne odağı.",
+      "sources": [
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/fronting"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "C1: bilgi odağı ve yoğun iki liste arasındaki söylem ilişkisini çözme."
+    },
+    {
+      "slug": "en-respectively",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Respectively içeren yoğun bilgi cümlesinde sıralı eşleşmeyi çözmek.",
+      "novelty": "Eski zamir gönderimi yerine iki açık liste arasında sıralı bağ. Derece birimi belirtilmediği için Celsius diye yorumlanmıyor.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/respectively"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": "C1: bilgi odağı ve yoğun iki liste arasındaki söylem ilişkisini çözme."
+    },
+    {
+      "slug": "hi-referans-meridyen",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tarihsel bir ölçüm standardı seçimini doğal coğrafi sınırdan ayırmak.",
+      "novelty": "Eski genel kronolojiye veya doğuda saat ilerler bilgisine indirgenmez; 1884 ortak referans kararı.",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/longitude.html"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "hi-seneca-talep",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "1848 bildirgesinin talebini gerçekleşmiş bir hukukî sonuçtan ayırmak.",
+      "novelty": "Eski Türkiye 1934 temsil kartından farklı tarihsel belge ve hak talebi okuması.",
+      "sources": [
+        "https://www.nps.gov/articles/declaration-of-sentiments-the-first-women-s-rights-convention.htm"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "hi-suveys-baglanti",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "1869 kanal açılışının iki denizi bağlayan ulaşım etkisini okumak.",
+      "novelty": "Eski kervansaray ve ticaret araçlarından farklı kanal ile denizler arası süreksizliği kaldırma.",
+      "sources": [
+        "https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "hi-takvim-atlama",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "1582 takvim düzeltmesini geçen fiziksel süreden ayırmak.",
+      "novelty": "Eski neden takvim çeviririz kartından farklı belgelenmiş 1582 etiket sıçraması.",
+      "sources": [
+        "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "hi-catalhoyuk-cati",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Çatıdan giriş bilgisinden farklı bir yerleşim dolaşımı yorumlamak.",
+      "novelty": "Eski Göbeklitepe ve üretici yaşam tanımlarından farklı mimari erişim ve arkeolojik yorum.",
+      "sources": [
+        "https://whc.unesco.org/en/list/1405"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "hi-kablo-haber",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Telgrafın bilgi aktarımını fiziksel taşımacılıktan ayırmak.",
+      "novelty": "Eski makineleşen üretim kartı yerine iletişim ve eşya taşımacılığının farklı hızı.",
+      "sources": [
+        "https://history.state.gov/milestones/1866-1898/telegraph"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "fi-itme-alani",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Net kuvvet-zaman alanından itme ve momentum değişimini hesaplamak.",
+      "novelty": "Eski momentum korunumu değil, dış net kuvvetin zamanda birikimi.",
+      "sources": [
+        "https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "fi-deligin-genlesmesi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Düzgün serbest genleşmede boşluğun boyut değişimini yorumlamak.",
+      "novelty": "Eski öz ısı/ısı dengesi yerine geometrik boşluğun genleşmesi.",
+      "sources": [
+        "https://openstax.org/books/college-physics-ap-courses/pages/13-2-thermal-expansion-of-solids-and-liquids"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "bi-direnc-secimi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Dirençli varyantın seçilmesini amaçlı bireysel değişimden ayırmak.",
+      "novelty": "Eski Darwin ve genetik sürüklenmeden farklı seçici ortamda varyant oranı. Tıbbi tedavi önerisi değildir.",
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "bi-endosimbiyoz",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Mitokondri kökenine ilişkin kanıtları bugünkü bağımsızlık iddiasından ayırmak.",
+      "novelty": "Eski mitokondri enerji işlevi yerine evrimsel köken için çoklu kanıt.",
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "co-antipot",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Antipodun enlem ve boylamını iki ayrı işlemle bulmak.",
+      "novelty": "Eski meridyen/enlem tanımlarından farklı karşı nokta hesabı. Küre geometrisi ayrıca hesaplandı.",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/longitude.html"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null,
+      "validation": "Birim küre vektörü (cosφcosλ,cosφsinλ,sinφ) negatifiyle karşılaştırıldı; (30,40) → (−30,−140). NOAA koordinat tanımına ek bağımsız geometri hesabıdır."
+    },
+    {
+      "slug": "co-ruzgar-gulu",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Rüzgâr gülünde yön ve frekansı hızdan ayırmak.",
+      "novelty": "Eski muson/meltem süreçlerinden farklı yön frekansı grafiği okuması.",
+      "sources": [
+        "https://www.bom.gov.au/climate/averages/wind/wind_rose.shtml"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "ki-azeotrop",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Azeotropik noktada sıvı-buhar bileşim eşitliğini yorumlamak.",
+      "novelty": "Eski damıtma tanımına karşı yeni sınır koşulu. Kaynak tanımın ifadesi veya çizimi kopyalanmadı.",
+      "sources": [
+        "https://goldbook.iupac.org/terms/view/15315"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "ki-ortalama-atom",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "İzotop bolluğuyla ağırlıklı ortalamayı tek atomdan ayırmak.",
+      "novelty": "Eski izotop tanımı ve kütle numarası yerine varsayımsal bolluk hesabı; bor örneği kopyalanmadı.",
+      "sources": [
+        "https://openstax.org/books/chemistry-atoms-first-2e/pages/2-3-atomic-structure-and-symbolism"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "te-bayt-sirasi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "İki baytlı sayıda adres sırasıyla bit sırasını ayırmak.",
+      "novelty": "Eski bayt ve Unicode konularından farklı çok baytlı sayı saklama sırası; MDN sayısal örneği kopyalanmadı.",
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Glossary/Endianness"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    },
+    {
+      "slug": "te-alfa-katman",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Opak arka plan üzerinde alfa katkısını ve görünmezlikle silmenin farkını okumak.",
+      "novelty": "Eski raster/vektör tanımı yerine piksel katmanlarının saydamlık katkısı.",
+      "sources": [
+        "https://www.w3.org/TR/compositing-1/#simplealphacompositing"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "İlke/bilgi doğrulaması; metin, örnek veya şema kopyalanmadı.",
+      "cefrRationale": null
+    }
+  ],
+  "reviewScope": "Kaynaklar standart ilkeleri/olguları doğrular. Metinler ve çizimler bağımsız yazıldı. Matematiksel yöntemlerin veya olguların ilk kez üretildiği iddia edilmez. Haricî eser, alıştırma, fotoğraf veya şema kopyalanmadı."
+}

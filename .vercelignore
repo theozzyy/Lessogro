@@ -12,3 +12,8 @@
 /tools/*v95*
 /supabase/migrations/*_duel_question_cycle_v95.sql
 /verification-v95/
+
+# V96 catalog review/build inputs are not application routes.
+/tools/*v96*
+/V96-KESFET-KATALOG.sql
+/verification-v96/

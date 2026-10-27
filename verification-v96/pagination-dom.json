@@ -1,0 +1,23 @@
+{
+  "scope": "Actual renderer/selection/pruning functions; offline Chromium fixture, no live writes.",
+  "results": [
+    {
+      "width": 320,
+      "uniqueEmitted": 155,
+      "maxAnchorDelta": 0,
+      "prunedCards": 143,
+      "tabReturnKeepsScroll": true,
+      "domWindow": 12,
+      "errors": []
+    },
+    {
+      "width": 430,
+      "uniqueEmitted": 155,
+      "maxAnchorDelta": 0,
+      "prunedCards": 143,
+      "tabReturnKeepsScroll": true,
+      "domWindow": 12,
+      "errors": []
+    }
+  ]
+}

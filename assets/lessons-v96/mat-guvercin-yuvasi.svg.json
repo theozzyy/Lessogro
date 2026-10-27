@@ -1,0 +1,28 @@
+{
+  "key": "v96-mat-guvercin-yuvasi",
+  "file": "assets/lessons-v96/mat-guvercin-yuvasi.svg",
+  "title": "Tam dağıtmayı denemeden tekrarı kanıtla",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/mat-guvercin-yuvasi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Güvercin yuvası ilkesini karşı varsayımın kapasitesinden çıkarmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "capacity-grid",
+  "informationSource": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_lec01.pdf",
+  "sha256": "a4333d89ea1a85e3e4bb70cb5f189301172fd919ad6517df0f3d18969e9e6d09",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_mat_guvercin_yuvasi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "counting-grid"
+}

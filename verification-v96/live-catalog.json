@@ -1,0 +1,161 @@
+{
+  "version": 96,
+  "checkedOn": "2026-10-27",
+  "project": "dodrflkwjekldjipgbqd",
+  "liveApplied": true,
+  "approvedSQL": "V96-KESFET-KATALOG.sql",
+  "approvedSHA256": "84a686fe891b0254abbf5fee980d84ab63138f77d07ecc5d9fe0e76af285903d",
+  "method": "execute_sql: exact approved DML file; no schema migration",
+  "before": [
+    {
+      "catalog_count": 0,
+      "quest_count": 0,
+      "function_hash": "f3395680a32d49add69440008de5777b"
+    }
+  ],
+  "after": [
+    {
+      "catalog_count": 40,
+      "quest_count": 40,
+      "matching_feed_only": 40,
+      "function_hash": "f3395680a32d49add69440008de5777b"
+    }
+  ],
+  "protectedGroupsBefore": [
+    {
+      "name": "account_state",
+      "n": 8,
+      "hash": "a1bf51fd317c287f512057e2b3d78091"
+    },
+    {
+      "name": "account_history",
+      "n": 114,
+      "hash": "bdc57e4f5d38a67ff93f404f0f5b46d6"
+    },
+    {
+      "name": "account_lessons",
+      "n": 688,
+      "hash": "7b206b3bb8e652ea2eeffd2049b55b27"
+    },
+    {
+      "name": "duel_matches_v85",
+      "n": 20,
+      "hash": "cf8ad4f114dc1de50d1080ec832799d7"
+    },
+    {
+      "name": "duel_answers_v85",
+      "n": 162,
+      "hash": "c489a375e3d6d119f9f716a801f8c7a6"
+    },
+    {
+      "name": "duel_wallet_v85",
+      "n": 12,
+      "hash": "0130c0d139217774fc85bfe0e252fdf9"
+    },
+    {
+      "name": "duel_xp_v85",
+      "n": 32,
+      "hash": "ecbeee0177accafad05bf1d12d7e049f"
+    },
+    {
+      "name": "xp_events_v82",
+      "n": 52,
+      "hash": "3ed4a2f00d1b06f6e4dcd60c020f8883"
+    },
+    {
+      "name": "account_questions",
+      "n": 4015,
+      "hash": "43c174cd3f4e5bcf400fc5795b4387ee"
+    },
+    {
+      "name": "duel_questions_v85",
+      "n": 3115,
+      "hash": "63e5310c7de50895f18a29f8807e6040"
+    },
+    {
+      "name": "duel_question_scopes_v93",
+      "n": 502,
+      "hash": "dd24380386df21e5b19e995c056920cc"
+    },
+    {
+      "name": "leaderboard",
+      "n": 23,
+      "hash": "691656ffd2f7ba50aecd930a4626ebc8"
+    },
+    {
+      "name": "quest_post_catalog_v82",
+      "n": 1831,
+      "hash": "e0f157f4b82d028f3c7e540073d3645d"
+    }
+  ],
+  "protectedGroupsAfter": [
+    {
+      "name": "account_state",
+      "n": 8,
+      "hash": "a1bf51fd317c287f512057e2b3d78091"
+    },
+    {
+      "name": "account_history",
+      "n": 114,
+      "hash": "bdc57e4f5d38a67ff93f404f0f5b46d6"
+    },
+    {
+      "name": "account_lessons",
+      "n": 688,
+      "hash": "7b206b3bb8e652ea2eeffd2049b55b27"
+    },
+    {
+      "name": "duel_matches_v85",
+      "n": 20,
+      "hash": "cf8ad4f114dc1de50d1080ec832799d7"
+    },
+    {
+      "name": "duel_answers_v85",
+      "n": 162,
+      "hash": "c489a375e3d6d119f9f716a801f8c7a6"
+    },
+    {
+      "name": "duel_wallet_v85",
+      "n": 12,
+      "hash": "0130c0d139217774fc85bfe0e252fdf9"
+    },
+    {
+      "name": "duel_xp_v85",
+      "n": 32,
+      "hash": "ecbeee0177accafad05bf1d12d7e049f"
+    },
+    {
+      "name": "xp_events_v82",
+      "n": 52,
+      "hash": "3ed4a2f00d1b06f6e4dcd60c020f8883"
+    },
+    {
+      "name": "account_questions",
+      "n": 4015,
+      "hash": "43c174cd3f4e5bcf400fc5795b4387ee"
+    },
+    {
+      "name": "duel_questions_v85",
+      "n": 3115,
+      "hash": "63e5310c7de50895f18a29f8807e6040"
+    },
+    {
+      "name": "duel_question_scopes_v93",
+      "n": 502,
+      "hash": "dd24380386df21e5b19e995c056920cc"
+    },
+    {
+      "name": "leaderboard",
+      "n": 23,
+      "hash": "691656ffd2f7ba50aecd930a4626ebc8"
+    },
+    {
+      "name": "quest_post_catalog_v82",
+      "n": 1831,
+      "hash": "e0f157f4b82d028f3c7e540073d3645d"
+    }
+  ],
+  "protectedChanges": [],
+  "noSchemaOrRPCChanges": true,
+  "frontendDeployed": false
+}
