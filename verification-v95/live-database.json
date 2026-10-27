@@ -1,0 +1,235 @@
+{
+  "version": 95,
+  "verifiedOn": "2026-10-27",
+  "project": "dodrflkwjekldjipgbqd",
+  "liveApplied": true,
+  "approvedSource": "20261027113133_duel_question_cycle_v95.sql",
+  "approvedSourceSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "method": "Supabase dashboard SQL editor; approved source and migration history committed atomically. Browser CRLF normalized to original LF before SHA-256 guard.",
+  "migrationHistory": [
+    {
+      "version": "20261027113133",
+      "name": "duel_question_cycle_v95",
+      "statements": 1,
+      "source_sha256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24"
+    }
+  ],
+  "b1DedicatedTopics": [
+    {
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "raw": 33,
+      "unique_families": 30
+    },
+    {
+      "topic": "B1 cümle bağlantıları",
+      "raw": 30,
+      "unique_families": 30
+    },
+    {
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "raw": 30,
+      "unique_families": 30
+    }
+  ],
+  "questions": [
+    {
+      "canonical_new": 48,
+      "duel_new": 48,
+      "scopes_new": 48,
+      "invalid_new": 0,
+      "english_total": 578,
+      "family_metadata": 4,
+      "usage_rows": 50,
+      "exposure_receipts": 72
+    }
+  ],
+  "protectedRecordGroupsBefore": [
+    {
+      "name": "account_state",
+      "n": 8,
+      "hash": "c00c96a5ff696346205f6bd5b1ecd043"
+    },
+    {
+      "name": "account_history",
+      "n": 114,
+      "hash": "bdc57e4f5d38a67ff93f404f0f5b46d6"
+    },
+    {
+      "name": "account_lessons",
+      "n": 688,
+      "hash": "7b206b3bb8e652ea2eeffd2049b55b27"
+    },
+    {
+      "name": "duel_matches_v85",
+      "n": 18,
+      "hash": "0cd0a0ba247721edd1df10772a57faa2"
+    },
+    {
+      "name": "duel_answers_v85",
+      "n": 142,
+      "hash": "d5323953a49526e82c34845066c70f16"
+    },
+    {
+      "name": "duel_wallet_v85",
+      "n": 12,
+      "hash": "0130c0d139217774fc85bfe0e252fdf9"
+    },
+    {
+      "name": "duel_xp_v85",
+      "n": 28,
+      "hash": "3f9280116103aaf868b27a99bd5e6e4a"
+    },
+    {
+      "name": "xp_events_v82",
+      "n": 47,
+      "hash": "cb6d736970471014c4d67aeab66df58c"
+    },
+    {
+      "name": "account_questions",
+      "n": 3967,
+      "hash": "317d12de89e24f14d568c7a1a465aa54"
+    },
+    {
+      "name": "duel_questions_v85",
+      "n": 3067,
+      "hash": "0c483676b945765a62b643a45b1db94b"
+    },
+    {
+      "name": "duel_question_scopes_v93",
+      "n": 454,
+      "hash": "8a7b8a0bc0871b6819e51a91ee285a28"
+    },
+    {
+      "name": "leaderboard",
+      "n": 22,
+      "hash": "752a4246d6e49ef433b6f3a7458c463a"
+    }
+  ],
+  "protectedRecordGroupsAfter": [
+    {
+      "name": "account_state",
+      "n": 8,
+      "hash": "c00c96a5ff696346205f6bd5b1ecd043"
+    },
+    {
+      "name": "account_history",
+      "n": 114,
+      "hash": "bdc57e4f5d38a67ff93f404f0f5b46d6"
+    },
+    {
+      "name": "account_lessons",
+      "n": 688,
+      "hash": "7b206b3bb8e652ea2eeffd2049b55b27"
+    },
+    {
+      "name": "duel_matches_v85",
+      "n": 18,
+      "hash": "0cd0a0ba247721edd1df10772a57faa2"
+    },
+    {
+      "name": "duel_answers_v85",
+      "n": 142,
+      "hash": "d5323953a49526e82c34845066c70f16"
+    },
+    {
+      "name": "duel_wallet_v85",
+      "n": 12,
+      "hash": "0130c0d139217774fc85bfe0e252fdf9"
+    },
+    {
+      "name": "duel_xp_v85",
+      "n": 28,
+      "hash": "3f9280116103aaf868b27a99bd5e6e4a"
+    },
+    {
+      "name": "xp_events_v82",
+      "n": 47,
+      "hash": "cb6d736970471014c4d67aeab66df58c"
+    },
+    {
+      "name": "account_questions",
+      "n": 3967,
+      "hash": "317d12de89e24f14d568c7a1a465aa54"
+    },
+    {
+      "name": "duel_questions_v85",
+      "n": 3067,
+      "hash": "0c483676b945765a62b643a45b1db94b"
+    },
+    {
+      "name": "duel_question_scopes_v93",
+      "n": 454,
+      "hash": "8a7b8a0bc0871b6819e51a91ee285a28"
+    },
+    {
+      "name": "leaderboard",
+      "n": 22,
+      "hash": "752a4246d6e49ef433b6f3a7458c463a"
+    }
+  ],
+  "protectedRecordDeltas": [],
+  "scopeHashComparison": "Existing scope provenance excludes only the four approved repeatFamilyV95 metadata additions; new V95 question rows excluded from old-record comparisons.",
+  "existingFunctionCountBefore": 104,
+  "functionCountAfter": 107,
+  "unchangedExistingFunctions": 100,
+  "changedExistingFunctions": [
+    "duel_pool_v93",
+    "duel_options_v93",
+    "duel_choose_v93",
+    "duel_meta_v93"
+  ],
+  "tablePermissions": [
+    {
+      "relname": "duel_question_usage_v95",
+      "relrowsecurity": true,
+      "anon_access": false,
+      "authenticated_access": false
+    },
+    {
+      "relname": "duel_seen_receipts_v95",
+      "relrowsecurity": true,
+      "anon_access": false,
+      "authenticated_access": false
+    }
+  ],
+  "functionPermissions": [
+    {
+      "proname": "duel_fingerprint_v95",
+      "anon_exec": false,
+      "auth_exec": false
+    },
+    {
+      "proname": "duel_record_seen_v95",
+      "anon_exec": false,
+      "auth_exec": false
+    },
+    {
+      "proname": "duel_seen_trigger_v95",
+      "anon_exec": false,
+      "auth_exec": false
+    },
+    {
+      "proname": "lessogro_duels_v85",
+      "anon_exec": false,
+      "auth_exec": true
+    }
+  ],
+  "readOnlyPicker": [
+    {
+      "course": "İngilizce",
+      "level": "B1",
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "five_questions": true,
+      "five_families": true,
+      "no_learning_test_keys": true,
+      "repeated": 0
+    }
+  ],
+  "verificationCreatedMatch": false,
+  "verificationSubmittedAnswer": false,
+  "verificationChargedWallet": false,
+  "physicalDeviceTest": false,
+  "liveTwoPlayerTest": false,
+  "githubUploaded": false,
+  "frontendDeployed": false
+}

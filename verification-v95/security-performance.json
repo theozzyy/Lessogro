@@ -1,0 +1,14 @@
+{
+  "scope": "Isolated synthetic DB checkpoint; timings are local, not production SLA.",
+  "b1ChooseMs": [
+    760,
+    750,
+    721,
+    768,
+    756
+  ],
+  "with10000UsageRowsMs": 883,
+  "accountDeletionCascadesCompactHistory": true,
+  "sqlSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "productionWrites": 0
+}

@@ -1,0 +1,122 @@
+{
+  "version": 95,
+  "base": "DersKaydir-learn-duel-v94/dersreels",
+  "files": [
+    {
+      "path": ".vercelignore",
+      "bytes": 615,
+      "sha256": "b49a22843c9fbae2af65b0c2f427acf6002dba08a4aac53aed190df603e71460"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 34582,
+      "sha256": "1a4436ebcf57c23c94590af9c0b712283ed827ba88c8320942ce55c8ffbbfdbe"
+    },
+    {
+      "path": "DUEL-QUESTION-CYCLE-CONTRACT.md",
+      "bytes": 3246,
+      "sha256": "fe83cf0d1ddf974986ceb2154c438c5fbb9bf133f67b12ea5d2b5c3c91f714ee"
+    },
+    {
+      "path": "V95-DUELLO-RAPORU.md",
+      "bytes": 8809,
+      "sha256": "e8a8a1e776b18b59fc2e07efefaf433c3f6cf0da8c5d7da5b0e4ccb1fcabe619"
+    },
+    {
+      "path": "V95-SQL-INCELEME.md",
+      "bytes": 3544,
+      "sha256": "b38db11b27dd7998aab0c38bab037c161e25978648c6e2adc28981e660091e85"
+    },
+    {
+      "path": "supabase/migrations/20261027113133_duel_question_cycle_v95.sql",
+      "bytes": 280262,
+      "sha256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24"
+    },
+    {
+      "path": "tools/author-duel-b1-v95.py",
+      "bytes": 18504,
+      "sha256": "c01b3874af8745dea4d859285fee11099235b2725e13b327049dadc07563c762"
+    },
+    {
+      "path": "tools/build-duel-cycle-v95.py",
+      "bytes": 6601,
+      "sha256": "7b2c1a15351a0c45d953e705f82de780294e0a28b1da32d84fedc73d01c6003f"
+    },
+    {
+      "path": "tools/duel-b1-questions-v95.json",
+      "bytes": 128222,
+      "sha256": "7690e51d70ae09fcd845ac3b148287c50d0686b9256edf3d93e964ee10d0c426"
+    },
+    {
+      "path": "tools/duel-cycle-v95.sql",
+      "bytes": 7448,
+      "sha256": "a4561809bbd04580a5e007e3944b3626142aac11e15afe1db1ced75f6a2bc3ef"
+    },
+    {
+      "path": "tools/duel-question-sources-v95.json",
+      "bytes": 950,
+      "sha256": "51b0a8902844933514fd1194d74d0edf74a08e69b4f1ee35d000474d24a38fec"
+    },
+    {
+      "path": "verification-v95/build.json",
+      "bytes": 242,
+      "sha256": "52ff20e24027db15be6b45b5535ea7ce565f887d3af1edafd78b7700cd01dd9f"
+    },
+    {
+      "path": "verification-v95/content-audit.json",
+      "bytes": 1510,
+      "sha256": "caa1e04151ed7516cfce86992834b6fbaa3868370e59177d5514413be52fb848"
+    },
+    {
+      "path": "verification-v95/deployment.json",
+      "bytes": 1730,
+      "sha256": "c693f9e489b1562e0b31850d1f991daa73d5a50530528b0ebf5b00b5390615f9"
+    },
+    {
+      "path": "verification-v95/direct-install.json",
+      "bytes": 390,
+      "sha256": "729b378176c86e840b18cef6f402c4895aa3fc478019d9fd929582bcf0686837"
+    },
+    {
+      "path": "verification-v95/legacy-regression.json",
+      "bytes": 2305,
+      "sha256": "9c3fc8109863c0a58fe3eb63498b7f420cce638c2efe580cc00f94de1e3f9532"
+    },
+    {
+      "path": "verification-v95/live-before.json",
+      "bytes": 1323,
+      "sha256": "02371e76697c0752e98da74d2f22ab5c20b6775ade55a64b0519028210e5dcd5"
+    },
+    {
+      "path": "verification-v95/live-database.json",
+      "bytes": 5721,
+      "sha256": "7cad22b8e60bbbd01e86457313a0fb97c863fcca391ca883f39d771121180f23"
+    },
+    {
+      "path": "verification-v95/local-database.json",
+      "bytes": 1859,
+      "sha256": "889984aa8ae736528cca2884127f3a14136bcefe088e4f126fbe2cd804b13982"
+    },
+    {
+      "path": "verification-v95/security-performance.json",
+      "bytes": 345,
+      "sha256": "737e96dd57edca7d8d1af984ec8973267e8de26c57bb146500ce38c59384c02c"
+    },
+    {
+      "path": "verification-v95/source-preservation.json",
+      "bytes": 307,
+      "sha256": "2892768d27752102d0ba70889d5563e670c77152b80d735699be8e07bb9e4c26"
+    },
+    {
+      "path": "verification-v95/summary.json",
+      "bytes": 1074,
+      "sha256": "e50989315abd699a45aaebe821c12eb15a56874426ed1ee3a39b3a2116a1c990"
+    }
+  ],
+  "deleted": [],
+  "sqlApplied": true,
+  "githubUploaded": false,
+  "deployed": false,
+  "userApproved": true,
+  "installationStatus": "installed_verified"
+}

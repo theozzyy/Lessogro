@@ -1,0 +1,48 @@
+{
+  "checkedOn": "2026-10-27",
+  "project": "dodrflkwjekldjipgbqd",
+  "main": {
+    "sha": "2d67900a32eb542dcbd17f84367919108a94f14b",
+    "tree": "88db4b3df17dea0dcac21163141eb7b1477b4d99"
+  },
+  "b1TopicsBefore": [
+    {
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "total": 30,
+      "unique_stems": 30,
+      "supplemental": 25,
+      "lessons": [
+        "english-v81-en-b1-experience-l1"
+      ]
+    },
+    {
+      "topic": "B1 cümle bağlantıları",
+      "total": 30,
+      "unique_stems": 30,
+      "supplemental": 20,
+      "lessons": [
+        "english-u12-l1",
+        "english-u12-l2"
+      ]
+    },
+    {
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "total": 5,
+      "unique_stems": 5,
+      "supplemental": 0,
+      "lessons": [
+        "english-v45-english-context-l2"
+      ]
+    }
+  ],
+  "sourceFunctionHashes": {
+    "duel_choose_v93": "81bbd0bf01dee49609e0384b96979054",
+    "duel_create_v93": "1c97e489a8d7d3da2b312bd24dba7df4",
+    "duel_options_v93": "cd721333bb074a7c41fd4946e701d368",
+    "duel_pool_v93": "61d1737a0b76f49e0acbbcf07ee960d3",
+    "duel_recent_keys_v93": "8fed88ee5672b0cff6b97a83496766a1",
+    "duel_sweep_v85": "120805626b2c7f40764bfe19a024bf57"
+  },
+  "readOnly": true,
+  "productionWrites": 0
+}

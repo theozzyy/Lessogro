@@ -1,3 +1,30 @@
+# V95 — ayrı B1 düello havuzu / kalıcı tekrar döngüsü
+
+- Güncel seçme kuralı DUEL-QUESTION-CYCLE-CONTRACT.md içindedir. B1'de dersin
+  sabit beş `fact_keys` sorusuna dönmeyin; ayrı kapsam kayıtlarını kullanın.
+- Yalnız son üç maç filtresi yeterli değildir. Çift/konu kullanım özeti,
+  en az kullanım ve en eski gösterim sırası, iki oyuncunun ortak geçmişi
+  korunur. Maç/soru gösterim makbuzu bir kez işlenir; başlamayan iptal sayılmaz.
+- 48 yeni özgün soru tools/duel-b1-questions-v95.json içindedir. Üç konuda
+  30'ar ayrı seçim ailesi hedeflenir. Dört eski sözcük varyasyonu aynı aileye
+  alınır; metin, cevap, kimlik ve geçmişi silinmez. Kaynaklar yalnız dil/CEFR
+  kontrolüdür; örnek veya sınav sorusu kopyalama izni değildir.
+- tools/duel-cycle-v95.sql şablon ve build-duel-cycle-v95.py yalnız yerel
+  üreticidir. Soru/cevap girdileri Vercel/native/SW paketine alınmaz.
+- V95 SQL tam dosyaya özel açık kullanıcı onayıyla canlıya uygulandı ve doğrulandı:
+  `20261027113133 / duel_question_cycle_v95`. Tam kaynak/history SHA-256 aynı.
+  Bağlı yazma aracı requestState hatasından sonra kullanıcı panelde giriş yaptı;
+  aynı kaynak ve geçmiş kaydı dashboard'da atomik kuruldu. Kaynak değişmedi.
+  verification-v95/live-database.json ve deployment.json güncel kanıttır.
+  V95 veya önceki göçleri tekrar çalıştırmayın. Yeni canlı SQL ayrı onay gerektirir.
+  İki yeni özel tablo, üç invoker yardımcı ve bir gösterim tetikleyicisi vardır.
+  Dört mevcut seçim/metadata fonksiyonu değişti; diğer 100 mevcut gövde aynı.
+  12 korunan kayıt grubunun sayı/hash değerleri aynı kaldı. Yeni canlı maç/cevap
+  veya ödül testi yapılmadı; fiziksel cihaz/iki gerçek oyuncu kontrolü eksiktir.
+- Kullanım özeti ayrıntılı maçların 90 günlük temizliğinden sonra korunur;
+  iki hesaptan biri silinince FK ile temizlenir. Gösterim sayısı gözle okuma
+  kanıtı değildir. Eski temizlenmiş maçlar için uydurma geçmiş oluşturulmaz.
+
 # V94 — Öğren önizleme güvenliği / bağımsız düello jokerleri
 
 - Öğren önizlemesinde `fact.topic` veya `lesson.topics` doğrudan yazdırılmaz;

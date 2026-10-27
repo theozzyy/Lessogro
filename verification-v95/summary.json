@@ -1,0 +1,38 @@
+{
+  "version": 95,
+  "checkedOn": "2026-10-27",
+  "newQuestions": 48,
+  "effectiveB1Families": 90,
+  "topics": [
+    {
+      "topic": "B1 cümle bağlantıları",
+      "raw": 30,
+      "unique": 30
+    },
+    {
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "raw": 33,
+      "unique": 30
+    },
+    {
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "raw": 30,
+      "unique": 30
+    }
+  ],
+  "sqlFile": "20261027113133_duel_question_cycle_v95.sql",
+  "sqlSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "localDatabasePassed": true,
+  "productionAssetsBuild": true,
+  "liveApplied": true,
+  "githubUploaded": false,
+  "deployed": false,
+  "physicalDeviceTest": false,
+  "liveTwoPlayerTest": false,
+  "productionWrites": 1,
+  "userApproved": true,
+  "installationStatus": "installed_verified",
+  "deploymentVerification": "verification-v95/deployment.json",
+  "productionWritesUnit": "atomic migration transaction",
+  "liveVerification": "verification-v95/live-database.json"
+}
