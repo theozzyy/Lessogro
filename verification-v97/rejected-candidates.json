@@ -1,0 +1,55 @@
+{
+  "reason": "Already present in feed or learning/test records. Not published as new V97 posts.",
+  "items": [
+    {
+      "concept": "Eksik temel ses",
+      "keys": [
+        "v53-muzik-armonik-spektrum-q3"
+      ]
+    },
+    {
+      "concept": "Gettier",
+      "keys": [
+        "v56-felsefe-t02-q5"
+      ]
+    },
+    {
+      "concept": "Serbest dolaylı anlatım",
+      "keys": [
+        "v56-edebiyat-t01-q4",
+        "v56-edebiyat-t01-q5"
+      ]
+    },
+    {
+      "concept": "Mezzotint",
+      "keys": [
+        "v57-sanat-t01-q4",
+        "v57-sanat-t01-q5"
+      ]
+    },
+    {
+      "concept": "Siyanotip",
+      "keys": [
+        "v57-sanat-t02-q1",
+        "v57-sanat-t02-q2",
+        "v57-sanat-t02-q3"
+      ]
+    },
+    {
+      "concept": "Silika jel ile nem tamponlama",
+      "keys": [
+        "v45-museum-silica-gel"
+      ]
+    },
+    {
+      "concept": "Hemiola / altı eşit birimin 3+3 ve 2+2+2 gruplaması",
+      "keys": [
+        "v53-muzik-bilesik-olcu-yorumlama-q1",
+        "v53-muzik-bilesik-olcu-yorumlama-q3",
+        "v63-muzik-bilesik-vurus-q2"
+      ],
+      "replacement": "mz-hocket",
+      "discardedTrialArtRemoved": true
+    }
+  ]
+}

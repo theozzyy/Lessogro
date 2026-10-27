@@ -1,0 +1,28 @@
+{
+  "key": "v97-bi-isi-degisimi",
+  "file": "assets/lessons-v97/bi-isi-degisimi.svg",
+  "title": "Soğuk ayakta dönen kan, gelen kandan ısı alabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/bi-isi-degisimi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Karşı akımlı ısı değişiminin çevreye ısı kaybını azaltmasını açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "bi-isi-degisimi",
+  "compositionFamily": "transport-comparison",
+  "informationSource": "https://www.allaboutbirds.org/news/why-dont-birds-get-cold-feet/",
+  "sha256": "9c33137f299722dd33b238f1e485619dc0c6a962a3be4397449dfbcd93f5c10a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "bi_isi_degisimi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v97-ps-kodlama-ozgullugu",
+  "file": "assets/lessons-v97/ps-kodlama-ozgullugu.svg",
+  "title": "Doğru ipucu, öğrenirken kurduğun bağa dayanabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/ps-kodlama-ozgullugu.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Geri getirme ipucunun kodlama koşuluyla ilişkisini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "ps-kodlama-ozgullugu",
+  "compositionFamily": "paired-mapping",
+  "informationSource": "https://www.ocf.berkeley.edu/~jfkihlstrom/IntroductionWeb/memory_supplement.htm",
+  "sha256": "acbd27a8253a8ece4fe91a9384635467f99e2f9a3a9ea1d3d4bbe4ebd2deac45",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "ps_kodlama_ozgullugu",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

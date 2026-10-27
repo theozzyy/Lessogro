@@ -1,0 +1,39 @@
+{
+  "actuallyDisplayed": [
+    "tr-unlu-daralmasi",
+    "tr-buyuk-unlu",
+    "hi-quipu",
+    "hi-penny-post",
+    "co-ekman",
+    "co-saltasyon",
+    "mu-anoksi",
+    "mu-oddy",
+    "ed-palimpsest",
+    "ed-anadiplosis",
+    "ps-dilin-ucunda",
+    "ps-kodlama-ozgullugu",
+    "as-librasyon",
+    "as-ozdevinim",
+    "bi-quorum",
+    "bi-isi-degisimi",
+    "sa-anamorfoz",
+    "sa-monotip",
+    "fe-sorites",
+    "fe-cifte-etki",
+    "fi-arago",
+    "fi-barkhausen",
+    "ki-misel",
+    "ki-zeolit",
+    "mz-akort",
+    "mz-hocket",
+    "mi-ters-cati",
+    "mi-kapiler",
+    "te-bloom",
+    "te-lamport"
+  ],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "remoteRequestsBlocked": true
+}

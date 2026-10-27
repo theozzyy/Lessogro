@@ -1,0 +1,28 @@
+{
+  "key": "v97-te-lamport",
+  "file": "assets/lessons-v97/te-lamport.svg",
+  "title": "Büyük zaman damgası tek başına nedensellik kanıtı değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/te-lamport.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Lamport saati kuralını ve zaman sırası-nedensellik ayrımını tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "te-lamport",
+  "compositionFamily": "timeline",
+  "informationSource": "https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/",
+  "sha256": "aa8f9f0262887c5f5cf22aac80764867ff39eaddece85cb4da09be81b1f82375",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "te_lamport",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

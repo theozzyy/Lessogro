@@ -1,0 +1,28 @@
+{
+  "key": "v97-hi-penny-post",
+  "file": "assets/lessons-v97/hi-penny-post.svg",
+  "title": "Küçük bir pul, ücretin ne zaman ödendiğini gösterir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/hi-penny-post.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Penny Black örneğiyle posta ücretinin önceden ödenmesini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "hi-penny-post",
+  "compositionFamily": "step-sequence",
+  "informationSource": "https://staging1.postalmuseum.org/blog/what-is-a-stamp/",
+  "sha256": "1c237d900a5d0df7d9594d619e040311a0179d5079c18f1c4b0c010dc364cd30",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "hi_penny_post",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

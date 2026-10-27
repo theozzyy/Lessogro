@@ -1,0 +1,16 @@
+{
+  "scope": "Isolated PostgreSQL/PGlite; synthetic catalog and sentinel. No network or production write.",
+  "sqlFile": "V97-KESFET-KATALOG.sql",
+  "sha256": "415371ef030b514f6bc1ca587a677ab2283cec3792d45ad845900267be11a314",
+  "tables": [
+    "lessogro_private.account_questions",
+    "lessogro_private.quest_post_catalog_v82"
+  ],
+  "newRowsPerTable": 30,
+  "schemaOrFunctionChange": false,
+  "idempotent": true,
+  "existingSentinelPreserved": true,
+  "conflictRollsBackAllAccountInserts": true,
+  "scoredQuestionsAdded": 0,
+  "liveApplied": false
+}

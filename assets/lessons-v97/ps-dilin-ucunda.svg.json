@@ -1,0 +1,28 @@
+{
+  "key": "v97-ps-dilin-ucunda",
+  "file": "assets/lessons-v97/ps-dilin-ucunda.svg",
+  "title": "Bildiğini hissetmek, o anda söyleyebilmek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/ps-dilin-ucunda.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Anlık geri getirme güçlüğünü hiç öğrenmeme iddiasından ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "ps-dilin-ucunda",
+  "compositionFamily": "flow-routing",
+  "informationSource": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+  "sha256": "bcb24737a3918a620d107f0065554b80e435a1f55ab461e5bb8809662b14622c",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "ps_dilin_ucunda",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

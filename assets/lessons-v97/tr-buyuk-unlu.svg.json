@@ -1,0 +1,28 @@
+{
+  "key": "v97-tr-buyuk-unlu",
+  "file": "assets/lessons-v97/tr-buyuk-unlu.svg",
+  "title": "Bir sözcükte ünlülerin kalınlığını izle",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/tr-buyuk-unlu.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Kalınlık-incelik uyumunu tanımak ve istisnadan yanlış köken sonucu çıkarmamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "tr-buyuk-unlu",
+  "compositionFamily": "comparison",
+  "informationSource": "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/",
+  "sha256": "d9f3c851d3e169d44555c9e13a2247d9515a1c9f1cdb2807921147ea0ad0e229",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "tr_buyuk_unlu",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
