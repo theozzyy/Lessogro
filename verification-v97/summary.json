@@ -70,7 +70,7 @@
   },
   "liveCatalogApplied": true,
   "sqlDraftRowsPerExistingTable": 30,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "frontendDeployed": false,
   "report": "V97-YENI-KONULAR-RAPORU.md"
 }

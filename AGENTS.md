@@ -22,6 +22,11 @@
   dosyasını koruyun. Fiziksel cihaz ve frontend dağıtımı kontrol edilmedi.
 - Güncel rapor: V97-YENI-KONULAR-RAPORU.md. Mevcut sekmeler/ikon/maskot/
   Sikke/Mürekkep dosyaları bu içerik görevi için değiştirilemez.
+- V97 kaynakları sonraki kullanıcı isteğiyle GitHub PR #40 /
+  `codex/derskaydir-v97-new-topics` dalına aktarıldı. Güncel makbuz
+  `V97-AKTARIM-DURUMU.md` ve `verification-v97/github-transfer.json` içindedir.
+  Main birleştirmesi veya site/Play dağıtımı yapılmadı. Bu GitHub aktarımında
+  Supabase sorgusu/yazması yoktur; onaylı katalog SQL’ini tekrar çalıştırmayın.
 
 # V96 — özgün gönderiler / sonlu ve tekil Ana sayfa akışı
 

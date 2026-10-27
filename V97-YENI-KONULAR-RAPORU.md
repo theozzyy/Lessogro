@@ -169,3 +169,12 @@ SQL başlığındaki “hazırlandı” ifadesi onaylanan değişmez kaynağın 
 notudur; güncel uygulama durumu canlı makbuzdadır. Yeniden çalıştırmayın.
 Bu, canlı kullanıcı hesabından bildirim/ödül uçtan uca testi değildir.
 Frontend/GitHub/site dağıtımı bu katalog işleminde yapılmadı.
+
+## Sonraki GitHub aktarımı — 28 Ekim 2026
+
+Kaynaklar ve metin/JSON kanıtları [PR #40](https://github.com/theozzyy/Lessogro/pull/40)
+ile `codex/derskaydir-v97-new-topics` dalına aktarıldı. 101 dosyanın uzak blob
+özetleri yerel kaynakla eşleşti; diğer 5.161 dosya korundu. Main birleştirmesi,
+Supabase işlemi veya site/Play dağıtımı yapılmadı. Vercel kontrolü dashboard’dan
+iptal edilmiş görünüyor. Tam aktarım ve dışarıda tutulan yerel kanıtlar
+V97-AKTARIM-DURUMU.md içindedir.
