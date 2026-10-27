@@ -25,7 +25,7 @@
   "localDatabasePassed": true,
   "productionAssetsBuild": true,
   "liveApplied": true,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "deployed": false,
   "physicalDeviceTest": false,
   "liveTwoPlayerTest": false,
@@ -34,5 +34,6 @@
   "installationStatus": "installed_verified",
   "deploymentVerification": "verification-v95/deployment.json",
   "productionWritesUnit": "atomic migration transaction",
-  "liveVerification": "verification-v95/live-database.json"
+  "liveVerification": "verification-v95/live-database.json",
+  "githubPR": "https://github.com/theozzyy/Lessogro/pull/38"
 }

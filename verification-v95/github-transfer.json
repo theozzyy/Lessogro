@@ -1,0 +1,32 @@
+{
+  "version": 95,
+  "checkedOn": "2026-10-27",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v95-duel-cycle",
+  "baseMain": "2d67900a32eb542dcbd17f84367919108a94f14b",
+  "baseTree": "88db4b3df17dea0dcac21163141eb7b1477b4d99",
+  "sourceCommit": "ff4452e822352c7e479b197755e1853c52fc8365",
+  "sourceTree": "2f94e03053b2cf6a58042f85f38988a2cd2f490f",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/38",
+  "sourceFilesVerified": 23,
+  "unrelatedBaseFilesPreserved": 5029,
+  "allSourceBlobHashesMatch": true,
+  "deletedFiles": [],
+  "supabaseAlreadyApplied": true,
+  "liveMigration": "20261027113133 / duel_question_cycle_v95",
+  "approvedSQLSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "supabaseQueriesThisTransfer": 0,
+  "supabaseWritesThisTransfer": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "followUpChange": "Transfer receipt and documentation only; runtime and approved SQL unchanged",
+  "verification": {
+    "localDatabasePassed": true,
+    "productionAssetsBuild": true,
+    "b1Topics": 3,
+    "familiesPerTopic": 30,
+    "newOriginalQuestions": 48,
+    "physicalDeviceTest": false,
+    "liveTwoPlayerTest": false
+  }
+}

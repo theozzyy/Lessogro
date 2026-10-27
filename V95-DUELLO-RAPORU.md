@@ -3,7 +3,9 @@
 27 Ekim 2026. Yerel geliştirme, testler ve **V95 canlı Supabase kurulumu tamamlandı**.
 Dosyaya özel kullanıcı onayıyla kaynak ve migration geçmişi aynı atomik işlemde
 kuruldu; canlı kayıt ve kaynak hash'i sonradan salt okunur doğrulandı.
-GitHub aktarımı veya site dağıtımı yapılmadı. Önceki V94 kurulumları tekrar çalıştırılmadı.
+Kaynaklar sonraki kullanıcı isteğiyle [GitHub PR #38](https://github.com/theozzyy/Lessogro/pull/38)
+ile aktarıldı. Main birleştirmesi veya site/Play dağıtımı yapılmadı. Önceki V94
+kurulumları tekrar çalıştırılmadı. Güncel aktarım makbuzu V95-AKTARIM-DURUMU.md içindedir.
 
 ## Kök neden ve başlangıç kanıtı
 

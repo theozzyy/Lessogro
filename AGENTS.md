@@ -16,6 +16,10 @@
   Bağlı yazma aracı requestState hatasından sonra kullanıcı panelde giriş yaptı;
   aynı kaynak ve geçmiş kaydı dashboard'da atomik kuruldu. Kaynak değişmedi.
   verification-v95/live-database.json ve deployment.json güncel kanıttır.
+  V95 kaynakları sonraki kullanıcı isteğiyle GitHub PR #38 /
+  `codex/derskaydir-v95-duel-cycle` dalına aktarıldı. Makbuz
+  V95-AKTARIM-DURUMU.md içindedir. Main birleştirmesi/dağıtım veya
+  bu GitHub aktarımında Supabase sorgusu/yazması yapılmadı.
   V95 veya önceki göçleri tekrar çalıştırmayın. Yeni canlı SQL ayrı onay gerektirir.
   İki yeni özel tablo, üç invoker yardımcı ve bir gösterim tetikleyicisi vardır.
   Dört mevcut seçim/metadata fonksiyonu değişti; diğer 100 mevcut gövde aynı.
