@@ -1,0 +1,90 @@
+{
+  "version": 96,
+  "checkedOn": "2026-10-27",
+  "beforeCards": 1831,
+  "newCards": 40,
+  "afterCards": 1871,
+  "newPhotos": 0,
+  "newOriginalDiagrams": 40,
+  "oldMissingImagesCompleted": 0,
+  "newMissingImages": 0,
+  "testsUnchanged": 688,
+  "scoredQuestionsUnchanged": 3285,
+  "newCardUi": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "checked": 40,
+      "minimumExpandedFontPx": 12.25
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "checked": 40,
+      "minimumExpandedFontPx": 17
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "checked": 40,
+      "minimumExpandedFontPx": 18.25
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "checked": 40,
+      "minimumExpandedFontPx": 19.75
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "checked": 40,
+      "minimumExpandedFontPx": 12
+    }
+  ],
+  "allCardReader": "PASS:1871 cards,8 sizes; historical long-content minimum8.25px remains",
+  "pagination": {
+    "scope": "Actual renderer/selection/pruning functions; offline Chromium fixture, no live writes.",
+    "results": [
+      {
+        "width": 320,
+        "uniqueEmitted": 155,
+        "maxAnchorDelta": 0,
+        "prunedCards": 143,
+        "tabReturnKeepsScroll": true,
+        "domWindow": 12,
+        "errors": []
+      },
+      {
+        "width": 430,
+        "uniqueEmitted": 155,
+        "maxAnchorDelta": 0,
+        "prunedCards": 143,
+        "tabReturnKeepsScroll": true,
+        "domWindow": 12,
+        "errors": []
+      }
+    ]
+  },
+  "liveCatalogApplied": true,
+  "liveCatalogRows": [
+    40,
+    40
+  ],
+  "protectedLiveGroupsUnchanged": 13,
+  "serverFunctionDigestUnchanged": true,
+  "githubUploaded": false,
+  "frontendDeployed": false,
+  "physicalDeviceTested": false,
+  "report": "V96-AKIS-RAPORU.md"
+}

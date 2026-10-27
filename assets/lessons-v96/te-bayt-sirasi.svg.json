@@ -1,0 +1,28 @@
+{
+  "key": "v96-te-bayt-sirasi",
+  "file": "assets/lessons-v96/te-bayt-sirasi.svg",
+  "title": "Baytların yeri değişir, bitlerin içi değil",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/te-bayt-sirasi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "İki baytlı sayıda adres sırasıyla bit sırasını ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "byte-lanes",
+  "informationSource": "https://developer.mozilla.org/en-US/docs/Glossary/Endianness",
+  "sha256": "ccb13b9e3b5f7e4282d299aeac6582a72909f9b53d8ce0778c5a64cefd3f1e19",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_te_bayt_sirasi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "matrix-table"
+}

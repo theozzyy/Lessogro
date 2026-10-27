@@ -1,0 +1,835 @@
+{
+  "beforeCards": 1831,
+  "newCards": 40,
+  "afterCards": 1871,
+  "newExactDuplicates": 0,
+  "existingExactDuplicates": 0,
+  "nearCandidateThreshold": 0.32,
+  "newNearCandidates": [],
+  "nearestExistingByNewCard": [
+    {
+      "key": "v96-tr-soru-ekinde-sinir",
+      "nearest": [
+        {
+          "score": 0.0606,
+          "key": "social-yedekleme",
+          "title": "Verinin ayrı kopyası"
+        },
+        {
+          "score": 0.0588,
+          "key": "v74-english-c1-05-01",
+          "title": "Only after, ana cümleyi etkiler"
+        },
+        {
+          "score": 0.0588,
+          "key": "v57-ingilizce-t01-q4",
+          "title": "B1/B2 · Soru artık cümlenin içinde"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-pekistirme",
+      "nearest": [
+        {
+          "score": 0.0789,
+          "key": "v73-math-mat-10-4-2",
+          "title": "Parabolün tepe noktası en küçük değeri söyler"
+        },
+        {
+          "score": 0.0612,
+          "key": "v71-vatandaslik-yasama-guvenceleri",
+          "title": "Sorumsuzluk ile dokunulmazlık aynı güvence değildir"
+        },
+        {
+          "score": 0.06,
+          "key": "v63-kimya-denge-etki-q1",
+          "title": "Q anlık oranı, K denge koşulunu anlatır"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-sira-sayisi",
+      "nearest": [
+        {
+          "score": 0.069,
+          "key": "science-matematik-sanal-birim",
+          "title": "Sanal birim"
+        },
+        {
+          "score": 0.0667,
+          "key": "v45-literature-refrain",
+          "title": "Nakarat"
+        },
+        {
+          "score": 0.0645,
+          "key": "humanities-tremolo",
+          "title": "Tremolo"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-kurum-kesme",
+      "nearest": [
+        {
+          "score": 0.0741,
+          "key": "v81-card-tr-writing-02",
+          "title": "İşaret, ilişkinin yerini gösterir"
+        },
+        {
+          "score": 0.0667,
+          "key": "v73-math-mat-10-4-2",
+          "title": "Parabolün tepe noktası en küçük değeri söyler"
+        },
+        {
+          "score": 0.0625,
+          "key": "v73-math-mat-10-3-2",
+          "title": "Ortak bölen ve ortak katın yönleri farklıdır"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-noktali-virgul",
+      "nearest": [
+        {
+          "score": 0.0676,
+          "key": "v57-ingilizce-t04-q1",
+          "title": "B1/B2 · Sıfat mı, isim grubu mu?"
+        },
+        {
+          "score": 0.0625,
+          "key": "v73-math-12-4-1-2",
+          "title": "Dönüşümlerin sırası yer değiştirilebilir mi?"
+        },
+        {
+          "score": 0.06,
+          "key": "v81-card-tr-writing-02",
+          "title": "İşaret, ilişkinin yerini gösterir"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-alinti-isareti",
+      "nearest": [
+        {
+          "score": 0.0784,
+          "key": "v74-english-c1-05-01",
+          "title": "Only after, ana cümleyi etkiler"
+        },
+        {
+          "score": 0.0638,
+          "key": "v74-english-b2-03-02",
+          "title": "Dolaylı soruda düz sıra"
+        },
+        {
+          "score": 0.0588,
+          "key": "english-be-negative",
+          "title": "To be olumsuzluğu"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-kisaltma-sesi",
+      "nearest": [
+        {
+          "score": 0.0727,
+          "key": "v63-edebiyat-siir-kanit-q4",
+          "title": "Ses örüntüsü anlamı destekleyebilir"
+        },
+        {
+          "score": 0.0685,
+          "key": "v61-vatandaslik-t01-q1",
+          "title": "Teklif ile kabul farklı çoğunluk ister"
+        },
+        {
+          "score": 0.0606,
+          "key": "v61-ingilizce-t02-q4",
+          "title": "Önce tamamlanan eylemi belirtmek"
+        }
+      ]
+    },
+    {
+      "key": "v96-tr-hece-satir",
+      "nearest": [
+        {
+          "score": 0.0606,
+          "key": "english-quantity-much",
+          "title": "Sayılamayan miktar"
+        },
+        {
+          "score": 0.0571,
+          "key": "english-quantity-many",
+          "title": "Sayılabilir miktar"
+        },
+        {
+          "score": 0.0556,
+          "key": "v45-literature-end-stopped",
+          "title": "Dize sonunda tamamlanma"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-euler-iz",
+      "nearest": [
+        {
+          "score": 0.093,
+          "key": "v73-math-mat-9-5-2",
+          "title": "“Her” ile “bazı”nın değili farklıdır"
+        },
+        {
+          "score": 0.0727,
+          "key": "v63-edebiyat-anlati-sure-q4",
+          "title": "Bir olay kaç kez anlatılıyor?"
+        },
+        {
+          "score": 0.0714,
+          "key": "v63-fizik-hava-sutunu-q4",
+          "title": "Her boru bütün harmonikleri vermez"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-guvercin-yuvasi",
+      "nearest": [
+        {
+          "score": 0.0811,
+          "key": "legacy-10083",
+          "title": "iki"
+        },
+        {
+          "score": 0.0746,
+          "key": "v56-psikoloji-t02-q4",
+          "title": "Ortak üründe bireysel katkının görünürlüğü"
+        },
+        {
+          "score": 0.0667,
+          "key": "science-matematik-kume-kesisim",
+          "title": "Kümelerin kesişimi"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-birlesim-sayma",
+      "nearest": [
+        {
+          "score": 0.0741,
+          "key": "legacy-10139",
+          "title": "2"
+        },
+        {
+          "score": 0.0645,
+          "key": "social-kanuniesasi",
+          "title": "Osmanlı'nın anayasası"
+        },
+        {
+          "score": 0.0645,
+          "key": "legacy-10073",
+          "title": "Osman"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-alan-olasilik",
+      "nearest": [
+        {
+          "score": 0.0714,
+          "key": "v61-cografya-t04-q1",
+          "title": "Milimetre yağışı hacme dönüştürmek"
+        },
+        {
+          "score": 0.0652,
+          "key": "v73-math-mat-10-5-2",
+          "title": "Fonksiyon işlemi bir algoritma olabilir"
+        },
+        {
+          "score": 0.0571,
+          "key": "science-matematik-daire-alani",
+          "title": "Dairenin alanı"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-bagil-belirsizlik",
+      "nearest": [
+        {
+          "score": 0.0513,
+          "key": "v73-math-12-5-3-2",
+          "title": "Kapalı aralıkta uç noktalar da adaydır"
+        },
+        {
+          "score": 0.0455,
+          "key": "v63-tip-aksiyon-esik-q4",
+          "title": "Refrakter dönem iletim düzenini sınırlar"
+        },
+        {
+          "score": 0.0385,
+          "key": "humanities-otoportre",
+          "title": "Otoportre"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-renklendirme-kaniti",
+      "nearest": [
+        {
+          "score": 0.0789,
+          "key": "v45-music-relative-minor",
+          "title": "İlgili minör"
+        },
+        {
+          "score": 0.0769,
+          "key": "science-matematik-fonksiyon",
+          "title": "Fonksiyon"
+        },
+        {
+          "score": 0.075,
+          "key": "legacy-10043",
+          "title": "bağımsız"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-karmasik-eslenik",
+      "nearest": [
+        {
+          "score": 0.0833,
+          "key": "v73-math-mat-9-2-2",
+          "title": "Mutlak değer grafiğinin köşesi ipucu verir"
+        },
+        {
+          "score": 0.0714,
+          "key": "v73-math-mat-10-4-3",
+          "title": "Karekök grafiği tanım sınırında başlar"
+        },
+        {
+          "score": 0.0667,
+          "key": "v73-math-mat-11-3-1",
+          "title": "Periyot ile genlik farklı yönde çalışır"
+        }
+      ]
+    },
+    {
+      "key": "v96-mat-olcek-hacim",
+      "nearest": [
+        {
+          "score": 0.1562,
+          "key": "science-matematik-daire-alani",
+          "title": "Dairenin alanı"
+        },
+        {
+          "score": 0.125,
+          "key": "v73-math-mat-10-1-3",
+          "title": "Alanda taban değişirse yükseklik de izlenir"
+        },
+        {
+          "score": 0.102,
+          "key": "v73-math-mat-10-4-6",
+          "title": "Modelin kökü bağlama da uymalı"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-future-in-progress",
+      "nearest": [
+        {
+          "score": 0.087,
+          "key": "v74-english-b2-02-02",
+          "title": "Edilgende devam eden iş"
+        },
+        {
+          "score": 0.0857,
+          "key": "english-future-arrangement",
+          "title": "Kesinleşmiş buluşma"
+        },
+        {
+          "score": 0.0625,
+          "key": "english-preposition-at-time",
+          "title": "Saatlerle zaman edatı"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-future-complete",
+      "nearest": [
+        {
+          "score": 0.0714,
+          "key": "v74-english-b2-08-02",
+          "title": "Son tarihe yetişmek"
+        },
+        {
+          "score": 0.0588,
+          "key": "english-perfect-have",
+          "title": "Present perfect yardımcısı"
+        },
+        {
+          "score": 0.0577,
+          "key": "v63-ingilizce-reporting-passive-q4",
+          "title": "Daha önceki olaya perfect infinitive"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-due-two-uses",
+      "nearest": [
+        {
+          "score": 0.0805,
+          "key": "v56-ingilizce-t04-q1",
+          "title": "Despite sonrası neden değişiyor?"
+        },
+        {
+          "score": 0.0698,
+          "key": "v73-math-mat-10-4-2",
+          "title": "Parabolün tepe noktası en küçük değeri söyler"
+        },
+        {
+          "score": 0.0674,
+          "key": "v56-ingilizce-t04-q4",
+          "title": "Used to aynı biçimde tek anlam taşımaz"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-rather-subject",
+      "nearest": [
+        {
+          "score": 0.0857,
+          "key": "english-be-question",
+          "title": "To be sorusu"
+        },
+        {
+          "score": 0.0833,
+          "key": "v74-english-c1-05-05",
+          "title": "Should ile resmî ihtimal"
+        },
+        {
+          "score": 0.0769,
+          "key": "v63-ingilizce-mixed-conditions-q1",
+          "title": "Geçmiş koşul bugünkü sonucu etkileyebilir"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-adjective-order",
+      "nearest": [
+        {
+          "score": 0.0727,
+          "key": "v63-muzecilik-nem-malzeme-q1",
+          "title": "Nem bütün malzemeleri aynı etkilemez"
+        },
+        {
+          "score": 0.0698,
+          "key": "v73-math-12-1-3-1",
+          "title": "Logaritmik denklemin kökünü geri kontrol et"
+        },
+        {
+          "score": 0.0556,
+          "key": "v63-kimya-denge-etki-q4",
+          "title": "Üsleri atlamak denge yorumunu bozar"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-comparison-size",
+      "nearest": [
+        {
+          "score": 0.0811,
+          "key": "science-astronomi-asteroit-kusagi",
+          "title": "Ana asteroit kuşağı"
+        },
+        {
+          "score": 0.08,
+          "key": "v63-matematik-trig-donusum-q1",
+          "title": "Genlik ile yukarı öteleme farklıdır"
+        },
+        {
+          "score": 0.08,
+          "key": "v53-fizik-guc-devre-kosullari-q1",
+          "title": "Güç karşılaştırmasında sabit kalan büyüklük"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-fronted-object",
+      "nearest": [
+        {
+          "score": 0.0833,
+          "key": "english-continuous-are",
+          "title": "They ile devam eden eylem"
+        },
+        {
+          "score": 0.0727,
+          "key": "v63-muzik-aaba-bolum-q1",
+          "title": "A harfi aynı bölüm ailesine dönüşü gösterir"
+        },
+        {
+          "score": 0.061,
+          "key": "v61-ingilizce-t01-q1",
+          "title": "Olumsuz zarf başa geldiğinde"
+        }
+      ]
+    },
+    {
+      "key": "v96-en-respectively",
+      "nearest": [
+        {
+          "score": 0.0625,
+          "key": "v74-english-b2-09-04",
+          "title": "Önlemek mi, korumak mı?"
+        },
+        {
+          "score": 0.0556,
+          "key": "science-matematik-kume-kesisim",
+          "title": "Kümelerin kesişimi"
+        },
+        {
+          "score": 0.0536,
+          "key": "v63-teknoloji-db-tutarlilik-q4",
+          "title": "Yabancı anahtar ilişkinin varlığını denetler"
+        }
+      ]
+    },
+    {
+      "key": "v96-hi-referans-meridyen",
+      "nearest": [
+        {
+          "score": 0.0727,
+          "key": "v73-math-mat-11-3-6",
+          "title": "Yüzde artışta aynı fark değil aynı çarpan var"
+        },
+        {
+          "score": 0.06,
+          "key": "v73-math-mat-10-3-3",
+          "title": "Kalan hesabında sayının tamamına ihtiyaç yok"
+        },
+        {
+          "score": 0.0566,
+          "key": "v63-matematik-binom-katsayi-q4",
+          "title": "Katsayı toplamı için değişkene bir verilir"
+        }
+      ]
+    },
+    {
+      "key": "v96-hi-seneca-talep",
+      "nearest": [
+        {
+          "score": 0.05,
+          "key": "social-acik-kaynak",
+          "title": "Kaynak koda erişim"
+        },
+        {
+          "score": 0.0488,
+          "key": "v45-music-enharmonic",
+          "title": "Enharmonik eşitlik"
+        },
+        {
+          "score": 0.0465,
+          "key": "science-matematik-kesir-toplama",
+          "title": "Kesir toplama"
+        }
+      ]
+    },
+    {
+      "key": "v96-hi-suveys-baglanti",
+      "nearest": [
+        {
+          "score": 0.0517,
+          "key": "v63-mimari-dogal-hava-q1",
+          "title": "İki açıklık tek başına hava akış garantisi değildir"
+        },
+        {
+          "score": 0.0476,
+          "key": "humanities-olcek",
+          "title": "Çizim ölçeği"
+        },
+        {
+          "score": 0.0465,
+          "key": "social-akdeniz-iklimi",
+          "title": "Yaz kuraklığı"
+        }
+      ]
+    },
+    {
+      "key": "v96-hi-takvim-atlama",
+      "nearest": [
+        {
+          "score": 0.0541,
+          "key": "legacy-10082",
+          "title": "1923"
+        },
+        {
+          "score": 0.0526,
+          "key": "v71-edebiyat-kolofon-mustensih",
+          "title": "Nüshayı yazan kişi, eserin yazarı olmayabilir"
+        },
+        {
+          "score": 0.0513,
+          "key": "humanities-polifoni",
+          "title": "Polifoni"
+        }
+      ]
+    },
+    {
+      "key": "v96-hi-catalhoyuk-cati",
+      "nearest": [
+        {
+          "score": 0.0513,
+          "key": "legacy-10008",
+          "title": "kaşlar"
+        },
+        {
+          "score": 0.0513,
+          "key": "humanities-major-dizi",
+          "title": "Majör dizi"
+        },
+        {
+          "score": 0.05,
+          "key": "v63-biyoloji-hw-alel-q4",
+          "title": "Dengeye uyum, bütün süreçlerin yokluğunu kanıtlamaz"
+        }
+      ]
+    },
+    {
+      "key": "v96-hi-kablo-haber",
+      "nearest": [
+        {
+          "score": 0.0556,
+          "key": "english-preposition-between",
+          "title": "İki nesnenin arasında"
+        },
+        {
+          "score": 0.0526,
+          "key": "v61-cografya-t03-q4",
+          "title": "Kısa ve uzun dalga akıları ayırmak"
+        },
+        {
+          "score": 0.0526,
+          "key": "social-bluetooth",
+          "title": "Kısa mesafede bağlantı"
+        }
+      ]
+    },
+    {
+      "key": "v96-fi-itme-alani",
+      "nearest": [
+        {
+          "score": 0.1389,
+          "key": "science-fizik-ikinci-yasa",
+          "title": "Newton'un ikinci yasası"
+        },
+        {
+          "score": 0.0952,
+          "key": "legacy-10125",
+          "title": "eylemsizlik"
+        },
+        {
+          "score": 0.0789,
+          "key": "science-fizik-kaldirma-kuvveti",
+          "title": "Arşimet ilkesi"
+        }
+      ]
+    },
+    {
+      "key": "v96-fi-deligin-genlesmesi",
+      "nearest": [
+        {
+          "score": 0.0588,
+          "key": "v74-english-b2-01-03",
+          "title": "Sonuç mu, ek bilgi mi?"
+        },
+        {
+          "score": 0.0577,
+          "key": "v63-ingilizce-mixed-conditions-q1",
+          "title": "Geçmiş koşul bugünkü sonucu etkileyebilir"
+        },
+        {
+          "score": 0.0526,
+          "key": "v61-sanat-t01-q1",
+          "title": "Negatif kalıp ve pozitif döküm"
+        }
+      ]
+    },
+    {
+      "key": "v96-bi-direnc-secimi",
+      "nearest": [
+        {
+          "score": 0.0492,
+          "key": "v63-sanat-baski-matris-q4",
+          "title": "Baskı yönü kalıptan tersine dönebilir"
+        },
+        {
+          "score": 0.0488,
+          "key": "english-comparative-more-interesting",
+          "title": "Uzun sıfat"
+        },
+        {
+          "score": 0.0476,
+          "key": "humanities-sutun-basligi",
+          "title": "Sütun başlığı"
+        }
+      ]
+    },
+    {
+      "key": "v96-bi-endosimbiyoz",
+      "nearest": [
+        {
+          "score": 0.0667,
+          "key": "legacy-10035",
+          "title": "Dunning"
+        },
+        {
+          "score": 0.0667,
+          "key": "humanities-otoportre",
+          "title": "Otoportre"
+        },
+        {
+          "score": 0.0571,
+          "key": "humanities-ritim",
+          "title": "Ritim"
+        }
+      ]
+    },
+    {
+      "key": "v96-co-antipot",
+      "nearest": [
+        {
+          "score": 0.0625,
+          "key": "v73-math-mat-11-2-3",
+          "title": "Bir içbükey köşe şeklin yönünü değiştirir"
+        },
+        {
+          "score": 0.0606,
+          "key": "social-enlem",
+          "title": "Kuzey veya güneye uzaklık"
+        },
+        {
+          "score": 0.0606,
+          "key": "legacy-10079",
+          "title": "Ekvator"
+        }
+      ]
+    },
+    {
+      "key": "v96-co-ruzgar-gulu",
+      "nearest": [
+        {
+          "score": 0.0526,
+          "key": "social-kumul",
+          "title": "Rüzgârın kum tepeleri"
+        },
+        {
+          "score": 0.0345,
+          "key": "legacy-10134",
+          "title": "Au"
+        },
+        {
+          "score": 0.0323,
+          "key": "legacy-10139",
+          "title": "2"
+        }
+      ]
+    },
+    {
+      "key": "v96-ki-azeotrop",
+      "nearest": [
+        {
+          "score": 0.0833,
+          "key": "v63-tarih-arkeolojik-baglam-q1",
+          "title": "Mühür kimlik, yetki veya simge taşıyabilir"
+        },
+        {
+          "score": 0.0723,
+          "key": "v56-kimya-t01-q1",
+          "title": "Tepkime bölümünden denge yönünü bulmak"
+        },
+        {
+          "score": 0.0714,
+          "key": "v63-teknoloji-db-tutarlilik-q4",
+          "title": "Yabancı anahtar ilişkinin varlığını denetler"
+        }
+      ]
+    },
+    {
+      "key": "v96-ki-ortalama-atom",
+      "nearest": [
+        {
+          "score": 0.1154,
+          "key": "v63-edebiyat-siir-kanit-q1",
+          "title": "Şairle konuşan sesi ayır"
+        },
+        {
+          "score": 0.1111,
+          "key": "v73-math-12-2-1-1",
+          "title": "Dizi, her pozitif tam sayıya bir değer atar"
+        },
+        {
+          "score": 0.1081,
+          "key": "v73-math-mat-9-5-2",
+          "title": "“Her” ile “bazı”nın değili farklıdır"
+        }
+      ]
+    },
+    {
+      "key": "v96-te-bayt-sirasi",
+      "nearest": [
+        {
+          "score": 0.0714,
+          "key": "science-kimya-denklestirme",
+          "title": "Tepkime denkleştirme"
+        },
+        {
+          "score": 0.0667,
+          "key": "v73-math-mat-11-3-7",
+          "title": "Bileşkede içteki fonksiyon önce çalışır"
+        },
+        {
+          "score": 0.0659,
+          "key": "v56-kimya-t01-q4",
+          "title": "Basınç ve sıcaklık aynı tür etki değildir"
+        }
+      ]
+    },
+    {
+      "key": "v96-te-alfa-katman",
+      "nearest": [
+        {
+          "score": 0.0735,
+          "key": "v61-biyoloji-t03-q1",
+          "title": "Taşıma kapasitesi büyümeyi nasıl sınırlar?"
+        },
+        {
+          "score": 0.0714,
+          "key": "v73-math-12-6-2-2",
+          "title": "Belirli integralde sabit neden kaybolur?"
+        },
+        {
+          "score": 0.0714,
+          "key": "v73-math-12-5-2-1",
+          "title": "Türev, küçük aralıktaki ortalama değişimin limitidir"
+        }
+      ]
+    }
+  ],
+  "geometryOnlyUnique": 40,
+  "newExternalMedia": 0,
+  "newOriginalSVG": 40,
+  "newScoredQuestions": 0,
+  "newTests": 0,
+  "inheritedAssetFilesUnchanged": true,
+  "protectedFilesSHA256": {
+    "feed-reading.js": "0227bc5482c42c210b22db89e60546b0f8f591a85cf8b90ab7d86efa0a25c318",
+    "feed-reading.css": "f642302a5f94c4ad4f506cdbbe46fc7340c040638c19e02053dbc5898e9d0eb1",
+    "feed-diagrams.js": "560604dd2f1951e7a4575bdf15d5fbfab0fa8deb937eb9fbdaa82841ece64cf4",
+    "feed-diagrams.css": "d18bf48540db54920ddf4e0809c4c623fcec53f024218a0be603e97161898f72",
+    "style.css": "1c0d46fa38757a6cf0521ee0863e3ed3d98de01899fe612339815ab788e65d51",
+    "design-system.css": "348226b828660e0070308ce6e30224d723c99b2b2ac481108a979d84fa1bea75",
+    "brand.css": "93aca2e002cc07560ce47ee5c93faf5bbb2f2dfe6082c33b512aa41868efc740",
+    "bottom-navigation.css": "d3db35df6814dccd9276a7c02a01c445bebe1054129ff558575f3a2f8b9477cd",
+    "icons.js": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29",
+    "cloze.js": "83da97457f79eaece9fa17e1b25e88faf987004def09338436a17219ffe08a94",
+    "learning-path.js": "59467bd84f49e84fba1341f604b914ac9ad0227d7c3c20bea3b15230b4c5dcf4",
+    "duels.js": "41c2bd6550f4dbba745b7e23d8c35f24e28dcc1dffe7958d0c15058b1d2fe9ee",
+    "quests.js": "e4e392011adf03ded75b45372d80472355ee6afbc2b5b181ab9f06710d392c50",
+    "profile-learning.js": "2345fc1b3af4b69489f201d33c62b381d34d7ee4f189bc5a9d8fcf45765008f5",
+    "mascot-owl.png": "65d91afda7eb6d7f7cf46e944414b8e319c14ecb736c64bbd154e31362505aac"
+  },
+  "scope": "Exact text/hash and lexical candidate checks plus explicit per-card novelty review. Does not prove universal semantic originality, third-party rights or every historical claim."
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v96-en-rather-subject",
+  "file": "assets/lessons-v96/en-rather-subject.svg",
+  "title": "Tercihte özne değişirse yapı da değişir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/en-rather-subject.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Would rather yapısında aynı ve farklı öznenin dilbilgisel etkisini çözmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "subject-bridge",
+  "informationSource": "https://dictionary.cambridge.org/grammar/british-grammar/would-rather-would-sooner",
+  "sha256": "f891071bf99de81611ce8a9cf655c84a86a19b08dd97daf83f496cdfe4d485f9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_en_rather_subject",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "sentence-analysis"
+}

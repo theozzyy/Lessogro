@@ -1,0 +1,28 @@
+{
+  "key": "v96-en-comparison-size",
+  "file": "assets/lessons-v96/en-comparison-size.svg",
+  "title": "Karşılaştırmanın farkı da derecelenir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/en-comparison-size.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Comparative önündeki fark derecesini bağlam içinde ayırt etmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "comparison-scale",
+  "informationSource": "https://dictionaryblog.cambridge.org/2018/06/06/its-nowhere-near-as-good-modifying-comparisons/",
+  "sha256": "1769212aaacbc104c24f6087d43c89d09e6aef74c5ce3cb5cb845779dcd24adc",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_en_comparison_size",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "qualitative-scale"
+}

@@ -1,0 +1,52 @@
+{
+  "checkedOn": "2026-10-27",
+  "scope": "Independent calculations for newly authored examples; not external copied assessments.",
+  "passed": true,
+  "checks": {
+    "eulerDegrees": {
+      "A": 3,
+      "B": 2,
+      "C": 2,
+      "D": 1
+    },
+    "eulerRoute": [
+      "D",
+      "A",
+      "B",
+      "C",
+      "A"
+    ],
+    "eulerUsesEveryEdgeExactlyOnce": true,
+    "pigeonhole": {
+      "people": 13,
+      "months": 12,
+      "repeatNecessary": true
+    },
+    "unionMultiples2or3Through30": 20,
+    "uniformDiskInSquare": 0.7853981633974483,
+    "relativeUncertaintyPercent": [
+      25.0,
+      0.5
+    ],
+    "remainingBoardColours": [
+      6,
+      8
+    ],
+    "complexConjugateProduct": 25,
+    "complexModulus": 5,
+    "lengthAreaVolumeFactors": [
+      2,
+      4,
+      8
+    ],
+    "impulseNs": 8,
+    "antipodalVectorsOpposite": true,
+    "windCountsTotal": 10,
+    "weightedAtomicMassU": 20.8,
+    "endianValue": "0x4a2f",
+    "alphaOpaqueContributions": [
+      0.25,
+      0.75
+    ]
+  }
+}

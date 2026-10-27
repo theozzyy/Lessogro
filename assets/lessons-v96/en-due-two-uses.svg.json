@@ -1,0 +1,28 @@
+{
+  "key": "v96-en-due-two-uses",
+  "file": "assets/lessons-v96/en-due-two-uses.svg",
+  "title": "Due to iki farklı yapıda görünebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/en-due-two-uses.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Be due to + fiil ile neden bildiren due to + isim yapısını ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "syntax-fork",
+  "informationSource": "https://dictionary.cambridge.org/grammar/british-grammar/be-expressions-be-able-to-be-due-to",
+  "sha256": "40fa11ff47c282f33e80d957d27f3c9a50b3f2ef66510cc46b5b54ea6a01368d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_en_due_two_uses",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "branching-map"
+}

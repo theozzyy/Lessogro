@@ -206,6 +206,7 @@ let uidCounter = 0;
 let modalUid = null;
 let cardCounter = 0;
 let feedVisualStep = 0;
+let feedEndAppended = false;
 let activeUid = null;
 
 // ---------- Veritabanı: sürümleme + kalıcı kimlikler ----------
@@ -345,20 +346,27 @@ function getFilteredPool() {
 }
 
 function nextOrderedNote(pool) {
+    pool = StudyFeedSession.diverse(pool, currentUser);
     const photoTurn=(feedVisualStep++ % 3)===0;
     const isExternal=note=>{const entry=window.LessogroLicensedMedia?.get(note);return entry?.attribution?.provider==='Wikimedia Commons' && !/\.svg(?:[?#]|$)/i.test(entry.url);};
     return StudyBank.take('feed', pool, 1, currentUser,{prefer:note=>isExternal(note)===photoTurn})[0];
 }
 
 function getNextNote() {
+    const all = getFilteredPool();
+    const pool = StudyFeedSession.available(all, currentUser);
+    if (!pool.length) {
+        if (feedEndAppended) return null;
+        feedEndAppended = true;
+        return {id:-1,isEmpty:true,isEnd:all.length>0,course:currentCategory,gradient:gradientFor(currentCategory)};
+    }
     cardCounter++;
     if (cardCounter % 6 === 0) {
-        const q = nextQuizNote();
-        if (q) return q;                       // seçili derse ait test yoksa normal karta devam
+        const q = nextQuizNote(pool);
+        if (q) return q;
     }
-    const pool = getFilteredPool();
-    if (!pool.length) return { id: -1, isEmpty: true, course: currentCategory, gradient: gradientFor(currentCategory) };
     const note = window.LessogroFeedVideos?.select(pool,nextOrderedNote) || nextOrderedNote(pool);
+    if (!note || !StudyFeedSession.claim(note,currentUser)) return null;
     note.gradient = note.gradient || gradientFor(note.course);
     return note;
 }
@@ -372,10 +380,11 @@ let quizQueue = [];
 const newQuizStats = () => ({ correct:0, wrong:0, answered:[] });
 let quizStats = newQuizStats();
 let lastQuizAns = null, lastQuizCourse = null, quizTruthRun = 0;
-function nextQuizNote() {
-    const eligible = quizPool.filter(f => matchesFeedCourse(f.course) && (!window.StudyScope || StudyScope.matchesFact(f)));
+function nextQuizNote(remaining = getFilteredPool()) {
+    const remainingKeys = new Set(remaining.map(StudyFeedSession.keyOf));
+    const eligible = StudyFeedSession.available(quizPool,currentUser).filter(f => remainingKeys.has(f.key) && matchesFeedCourse(f.course) && (!window.StudyScope || StudyScope.matchesFact(f)));
     const f = StudyBank.take('feed', eligible, 1, currentUser)[0];
-    if (!f) return null;
+    if (!f || !StudyFeedSession.claim({...f,isQuiz:true},currentUser)) return null;
     let correct = Math.random() < .5;
     if (quizTruthRun >= 3 && correct === lastQuizAns) correct = !correct;
     const at = StudyBank.locate(f.text, f.blank, f.language);
@@ -877,8 +886,8 @@ function createReelElement(note, targetContainer = reelsContainer, isModal = fal
             <div class="reel-overlay"></div>
             <div class="quiz-card">
                 <span class="quiz-badge">${esc(window.StudyScope?.label() || note.course)}</span>
-                <div class="quiz-question">Bu filtreye uygun içerik yok.</div>
-                <p class="empty-note">Seçili ders/seviye için açıkça etiketlenmiş içerik bulunamadı. Başka bir seviye veya Tümü seçeneğini seçebilirsin.</p>
+                <div class="quiz-question" role="status">${note.isEnd ? 'Bu seçimdeki gönderilerin sonuna geldin.' : 'Bu filtreye uygun içerik yok.'}</div>
+                <p class="empty-note">${note.isEnd ? 'Bu oturumda eklenen gönderiler yeniden döndürülmez. Başka bir ders veya seviye seçebilirsin.' : 'Seçili ders/seviye için açıkça etiketlenmiş içerik bulunamadı. Başka bir seviye veya Tümü seçeneğini seçebilirsin.'}</p>
                 <button type="button" class="feed-empty-change">Ders Seçimini Değiştir</button>
             </div>`;
         reel.querySelector('.feed-empty-change').onclick = () => window.StudyCourseSearch?.open();
@@ -1135,13 +1144,17 @@ function ensureUpcomingReels(element) {
     for (let next = element.nextElementSibling; next; next = next.nextElementSibling) {
         if (next.classList.contains('reel-item')) upcoming++;
     }
-    while (upcoming < 5) { addNextReel(); upcoming++; }
+    while (upcoming < 5) { if (!addNextReel()) break; upcoming++; }
 }
 function addNextReel() {
-    createReelElement(getNextNote());
+    const note = getNextNote();
+    if (!note) return false;
+    createReelElement(note);
     const organicCount = () => Array.from(reelsContainer.children).filter(el => el.classList.contains('reel-item')).length;
     while (organicCount() > MAX_REELS || reelsContainer.children.length > MAX_REELS + 3) {
         const first = reelsContainer.firstElementChild;
+        if (first.getBoundingClientRect().bottom > reelsContainer.getBoundingClientRect().top + 1) break;
+        const previousScroll = reelsContainer.scrollTop;
         const h = first.nextElementSibling
             ? first.nextElementSibling.getBoundingClientRect().top - first.getBoundingClientRect().top
             : first.getBoundingClientRect().height;
@@ -1152,9 +1165,10 @@ function addNextReel() {
         if (first.classList.contains('reel-item')) removedFeedReels++;
         removedFeedDistance += h;
         reelsContainer.style.scrollBehavior = 'auto';
-        reelsContainer.scrollTop -= h;
+        reelsContainer.scrollTop = Math.max(0, previousScroll - h);
         reelsContainer.style.scrollBehavior = '';
     }
+    return true;
 }
 
 function loadInitialReels(reshuffle = false) {
@@ -1170,10 +1184,11 @@ function loadInitialReels(reshuffle = false) {
     removedFeedDistance = 0;
     window.dispatchEvent(new Event('lessogro:feed-reset'));
     cardCounter = 0;
+    feedEndAppended = false;
     quizQueue = []; lastQuizAns = null; lastQuizCourse = null; quizTruthRun = 0;
     activeUid = null;
     const initialCount = getFilteredPool().length ? 6 : 1;
-    for (let i = 0; i < initialCount; i++) createReelElement(getNextNote());
+    for (let i = 0; i < initialCount; i++) { const note = getNextNote(); if (!note) break; createReelElement(note); }
     if (reelsContainer.firstElementChild) activeUid = reelsContainer.firstElementChild.dataset.id;
     playActive();
     selectVisibleReel();

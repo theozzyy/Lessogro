@@ -1,0 +1,28 @@
+{
+  "key": "v96-fi-itme-alani",
+  "file": "assets/lessons-v96/fi-itme-alani.svg",
+  "title": "Kuvvet-zaman alanı momentum değişimini verir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/fi-itme-alani.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Net kuvvet-zaman alanından itme ve momentum değişimini hesaplamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "force-time-area",
+  "informationSource": "https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force",
+  "sha256": "f5b16b29c170a067589f134bdf21b5231d313dd66d809aee4cba02a436714ae1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_fi_itme_alani",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "coordinate-graph"
+}

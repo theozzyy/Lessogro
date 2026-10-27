@@ -1,0 +1,28 @@
+{
+  "key": "v96-hi-takvim-atlama",
+  "file": "assets/lessons-v96/hi-takvim-atlama.svg",
+  "title": "Takvim yaprağı atlamak zamanı durdurmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/hi-takvim-atlama.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "1582 takvim düzeltmesini geçen fiziksel süreden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "calendar-gap",
+  "informationSource": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+  "sha256": "fa992a3996c2b93590ecf5e461c76435dfe17d0e935373de88d70eb21259513f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_hi_takvim_atlama",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "timeline"
+}

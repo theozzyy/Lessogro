@@ -1,0 +1,28 @@
+{
+  "key": "v96-en-future-complete",
+  "file": "assets/lessons-v96/en-future-complete.svg",
+  "title": "Gelecekteki sınırdan geriye bak",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/en-future-complete.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Future perfect ile bir gelecek sınırından önce tamamlanmayı ayırt etmek. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "completion-deadline",
+  "informationSource": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect",
+  "sha256": "79c77989df1d5ccb08947dc7dd8a60ad7542407234f47bed0e1cbfc9e092804d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_en_future_complete",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "timeline"
+}

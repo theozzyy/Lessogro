@@ -1,3 +1,24 @@
+# V96 — özgün gönderiler / sonlu ve tekil Ana sayfa akışı
+
+- `FEED-SESSION-CONTRACT-V96.md` sonlu seçim, sekme/kullanıcı başına sabit
+  gönderi anahtarı, bitiş durumu ve kaydırma telafisini tanımlar. Filtre veya
+  sayfalama sırasında yayımlama listesini sıfırlayıp aynı içeriği döndürmeyin.
+- 40 yeni yalnız-akış gönderisi ve 40 bağımsız SVG vardır. Test/soru eklenmez.
+  27 editoryal yapısal aile, ortak çizim ilkelleri ve karta özel geometri
+  kullanılır. Farklı renk veya metin tek başına yeni şema sayılmaz.
+- Kart okuyucu, aksiyon rayı, tema/alt menü ve diğer uygulama iş kuralları
+  korunur. Sonraki düzenlemede mevcut okuma ve sayfalama kontrollerini çalıştırın.
+- V96 katalog SQL'i tam dosya için ayrı kullanıcı onayıyla canlıya uygulandı:
+  40 `account_questions` + 40 `quest_post_catalog_v82`. Kaynak SHA-256
+  `84a686fe891b0254abbf5fee980d84ab63138f77d07ecc5d9fe0e76af285903d`.
+  Eski 13 kayıt grubu ve sunucu fonksiyon özetleri aynı kaldı. Yeniden uygulama.
+  Yeni canlı SQL ayrı onay gerektirir. Canlı kullanıcı raporu/ödülü üretilmedi.
+- Kaynaklar içerik doğrulamasıdır; metin, soru veya resim kopyalama izni değildir.
+  `information-source-review-v96.json`, `.svg.json` yan dosyaları ve
+  `gorsel-lisanslari-v96.html` kayıtlarını koruyun. V96 raporu kapsamı ve eski
+  uzun metinlerde kalan küçük punto sınırlamasını açıklar. Fiziksel Android
+  veya frontend dağıtımı bu kontrolün parçası değildir.
+
 # V95 — ayrı B1 düello havuzu / kalıcı tekrar döngüsü
 
 - Güncel seçme kuralı DUEL-QUESTION-CYCLE-CONTRACT.md içindedir. B1'de dersin

@@ -1,0 +1,28 @@
+{
+  "key": "v96-mat-bagil-belirsizlik",
+  "file": "assets/lessons-v96/mat-bagil-belirsizlik.svg",
+  "title": "Aynı hata, aynı göreli büyüklük değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/mat-bagil-belirsizlik.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Mutlak ve göreli ölçüm belirsizliğini farklı paydalarla hesaplamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "relative-error-bars",
+  "informationSource": "https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures",
+  "sha256": "f53ebf247787744e0dfa0a4f56725d2199c8b4fbbd92b9b72e8f5bdd79afd5f3",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_mat_bagil_belirsizlik",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "bar-chart"
+}

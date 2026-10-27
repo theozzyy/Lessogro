@@ -1,0 +1,55 @@
+{
+  "baseline": "DersKaydir-duel-cycle-v95/dersreels",
+  "checkedOn": "2026-10-27",
+  "modifiedExistingFiles": [
+    ".vercelignore",
+    "AGENTS.md",
+    "app.js",
+    "index.html",
+    "sw.js",
+    "tools/build-feed-batch.cjs"
+  ],
+  "deletedBaselineFiles": [],
+  "oldAssetFilesByteIdentical": 3775,
+  "otherBaselineFilesByteIdentical": 4937,
+  "protectedPresentationAndBusinessFiles": {
+    "feed-reading.js": "0227bc5482c42c210b22db89e60546b0f8f591a85cf8b90ab7d86efa0a25c318",
+    "feed-reading.css": "f642302a5f94c4ad4f506cdbbe46fc7340c040638c19e02053dbc5898e9d0eb1",
+    "feed-diagrams.js": "560604dd2f1951e7a4575bdf15d5fbfab0fa8deb937eb9fbdaa82841ece64cf4",
+    "feed-diagrams.css": "d18bf48540db54920ddf4e0809c4c623fcec53f024218a0be603e97161898f72",
+    "style.css": "1c0d46fa38757a6cf0521ee0863e3ed3d98de01899fe612339815ab788e65d51",
+    "brand.js": "070fcb2305fe1c0c61990fe205d31b8f860b46a522d78e378e53b436c18d75e4",
+    "learning-path.js": "59467bd84f49e84fba1341f604b914ac9ad0227d7c3c20bea3b15230b4c5dcf4",
+    "quests.js": "e4e392011adf03ded75b45372d80472355ee6afbc2b5b181ab9f06710d392c50",
+    "profile-learning.js": "2345fc1b3af4b69489f201d33c62b381d34d7ee4f189bc5a9d8fcf45765008f5",
+    "study-motion.js": "2287a5235d63633cc5f7a05af2be2265e2183ea312a87d5000a101826a4d60a7",
+    "mascot-owl.png": "65d91afda7eb6d7f7cf46e944414b8e319c14ecb736c64bbd154e31362505aac"
+  },
+  "modifiedFilesSha256": {
+    ".vercelignore": {
+      "before": "b49a22843c9fbae2af65b0c2f427acf6002dba08a4aac53aed190df603e71460",
+      "after": "7ceb8eb0f5bb3cb0e3199a3e3200f30c4f04e380ba2cfabaa494b00dabb03a4b"
+    },
+    "AGENTS.md": {
+      "before": "2da7a48220e76599bfa2085c5ab294ed5686f96399c15a4aa7e188c63c55e6f1",
+      "after": "400c0ae0bad62461d7bcc15e7607a4ff363b375198c859c8a0bb1614685fe4b0"
+    },
+    "app.js": {
+      "before": "0f990517a9b9fec88694c42ba3e6f4c23127de064b93aee34cd7fc505ce38fe5",
+      "after": "9704d276321120484b9139e5505d6ce6c7e745374e4d376f1136efe5971fe629"
+    },
+    "index.html": {
+      "before": "61f93a814430be621baa34d6a8e00d21562e445f39bd04b619a0b1523d44942a",
+      "after": "305a442bd22072773d7a17bd18bba0f65e7bc999b28a39499dfab1cb0232dc40"
+    },
+    "sw.js": {
+      "before": "f62586d7df238acc2ff215153d0a11c502fbe12af952dc40451f559f02efdd76",
+      "after": "0dd466fdd7277da8632a76d4f31a862aee8c57e1f396bd5cbb68c5c9a2354c0b"
+    },
+    "tools/build-feed-batch.cjs": {
+      "before": "5168cf3d15f60bac749ac8fb73f0bdd911249cfe7423a59e2147f5d2ea22bf2a",
+      "after": "0c78103138918fd1a15c432ce47828a27d6d194a1c92f69f1da9f3decb49f6bd"
+    }
+  },
+  "note": "Generated build/dependencies/.temp excluded. New V96 files are additional. No old course/test/user/mascot/icon asset overwritten."
+}

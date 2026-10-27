@@ -1,0 +1,28 @@
+{
+  "key": "v96-bi-endosimbiyoz",
+  "file": "assets/lessons-v96/bi-endosimbiyoz.svg",
+  "title": "Bir organelin kökeni birden çok izde aranır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/bi-endosimbiyoz.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Mitokondri kökenine ilişkin kanıtları bugünkü bağımsızlık iddiasından ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "organelle-cutaway",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+  "sha256": "6ba0a6da603616a68c978c39a96a76cb91f41e04740b379565d87f4634aa7301",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_bi_endosimbiyoz",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "cutaway"
+}

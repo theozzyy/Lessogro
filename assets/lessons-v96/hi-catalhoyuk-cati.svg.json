@@ -1,0 +1,28 @@
+{
+  "key": "v96-hi-catalhoyuk-cati",
+  "file": "assets/lessons-v96/hi-catalhoyuk-cati.svg",
+  "title": "Bir yerleşimin dolaşım yolu çatıda olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/hi-catalhoyuk-cati.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Çatıdan giriş bilgisinden farklı bir yerleşim dolaşımı yorumlamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "house-cutaway",
+  "informationSource": "https://whc.unesco.org/en/list/1405",
+  "sha256": "09970f057097709d61c8c57d44dad72da3d8bb4291a2369c3f9e4d100359bbd3",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_hi_catalhoyuk_cati",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "cutaway"
+}

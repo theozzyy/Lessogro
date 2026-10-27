@@ -2,7 +2,7 @@
    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
    Müzik/görsel isteklerine DOKUNMAZ. */
 
-const CACHE = 'derskaydir-v94-learn-duel';
+const CACHE = 'derskaydir-v96-feed-variety';
 // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
 // PUBLIC_READING_ROUTES_BEGIN
 const READING_PAGES = Object.freeze({
@@ -311,3 +311,6 @@ self.addEventListener('fetch', event => {
         }).catch(() => caches.open(CACHE).then(cache => cache.match(req)))
     );
 });
+
+// V96: local feed-only diagrams; no external media or test answer payload.
+SHELL.push(...["feed-session.js", "extra-facts-v96.js", "unique-media-v96.js", "gorsel-lisanslari-v96.html", "ORIGINAL-DIAGRAMS-V96.html", "media-license-inventory-v96.json", "assets/lessons-v96/tr-soru-ekinde-sinir.svg", "assets/lessons-v96/tr-pekistirme.svg", "assets/lessons-v96/tr-sira-sayisi.svg", "assets/lessons-v96/tr-kurum-kesme.svg", "assets/lessons-v96/tr-noktali-virgul.svg", "assets/lessons-v96/tr-alinti-isareti.svg", "assets/lessons-v96/tr-kisaltma-sesi.svg", "assets/lessons-v96/tr-hece-satir.svg", "assets/lessons-v96/mat-euler-iz.svg", "assets/lessons-v96/mat-guvercin-yuvasi.svg", "assets/lessons-v96/mat-birlesim-sayma.svg", "assets/lessons-v96/mat-alan-olasilik.svg", "assets/lessons-v96/mat-bagil-belirsizlik.svg", "assets/lessons-v96/mat-renklendirme-kaniti.svg", "assets/lessons-v96/mat-karmasik-eslenik.svg", "assets/lessons-v96/mat-olcek-hacim.svg", "assets/lessons-v96/en-future-in-progress.svg", "assets/lessons-v96/en-future-complete.svg", "assets/lessons-v96/en-due-two-uses.svg", "assets/lessons-v96/en-rather-subject.svg", "assets/lessons-v96/en-adjective-order.svg", "assets/lessons-v96/en-comparison-size.svg", "assets/lessons-v96/en-fronted-object.svg", "assets/lessons-v96/en-respectively.svg", "assets/lessons-v96/hi-referans-meridyen.svg", "assets/lessons-v96/hi-seneca-talep.svg", "assets/lessons-v96/hi-suveys-baglanti.svg", "assets/lessons-v96/hi-takvim-atlama.svg", "assets/lessons-v96/hi-catalhoyuk-cati.svg", "assets/lessons-v96/hi-kablo-haber.svg", "assets/lessons-v96/fi-itme-alani.svg", "assets/lessons-v96/fi-deligin-genlesmesi.svg", "assets/lessons-v96/bi-direnc-secimi.svg", "assets/lessons-v96/bi-endosimbiyoz.svg", "assets/lessons-v96/co-antipot.svg", "assets/lessons-v96/co-ruzgar-gulu.svg", "assets/lessons-v96/ki-azeotrop.svg", "assets/lessons-v96/ki-ortalama-atom.svg", "assets/lessons-v96/te-bayt-sirasi.svg", "assets/lessons-v96/te-alfa-katman.svg"]);

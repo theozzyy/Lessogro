@@ -1,0 +1,28 @@
+{
+  "key": "v96-en-adjective-order",
+  "file": "assets/lessons-v96/en-adjective-order.svg",
+  "title": "İsimden önce her sıfat aynı yere yerleşmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/en-adjective-order.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Boyut ve malzeme sıfatlarının olağan dizilişini okumak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "adjective-stack",
+  "informationSource": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adjective-order",
+  "sha256": "1086e5223fd05fb096a2a8e9104f201b5eeb8e7e1f8c1d2d72f887d382c12088",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_en_adjective_order",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "sentence-analysis"
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v96-bi-direnc-secimi",
+  "file": "assets/lessons-v96/bi-direnc-secimi.svg",
+  "title": "Antibiyotik, bakteriye amaç öğretmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/bi-direnc-secimi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Dirençli varyantın seçilmesini amaçlı bireysel değişimden ayırmak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "population-selection",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+  "sha256": "179b4f84f068f758bb1bf12ed63dde025c6624891c9a0cad80dced8c3e90764d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_bi_direnc_secimi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "process-diagram"
+}

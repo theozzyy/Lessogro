@@ -1,0 +1,28 @@
+{
+  "key": "v96-mat-euler-iz",
+  "file": "assets/lessons-v96/mat-euler-iz.svg",
+  "title": "Bir çizgide bütün kenarları bir kez geçmek",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v96/mat-euler-iz.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V96.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf eser/lisans beyanı değildir.",
+  "changes": "Başka bir görsel kopyalanmadı, izlenmedi, kırpılmadı veya renklendirilmedi.",
+  "context": "Kenar tekrarı ile düğüm tekrarını ayırıp açık Euler izini doğrulamak. Özgün öğretim şeması; gerçek fotoğraf veya ölçüm kaydı değildir.",
+  "composition": "euler-network",
+  "informationSource": "https://openstax.org/books/contemporary-mathematics/pages/12-6-euler-trails",
+  "sha256": "91484b715a3525854332a8bc317837f73b2fc6d2d70963844d1a482e3f54630a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v96.py",
+    "drawingFunction": "draw_mat_euler_iz",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  },
+  "compositionFamily": "network-graph"
+}
