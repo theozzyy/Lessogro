@@ -8,3 +8,7 @@
 /supabase/migrations/*_duel_wildcards_english_v94.sql
 /supabase/migrations/*_duel_question_clarity_v94.sql
 /verification-v94/
+# V95 duel authoring and server-only exposure/migration inputs.
+/tools/*v95*
+/supabase/migrations/*_duel_question_cycle_v95.sql
+/verification-v95/

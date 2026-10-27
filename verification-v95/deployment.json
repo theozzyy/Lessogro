@@ -1,0 +1,39 @@
+{
+  "version": 95,
+  "checkedOn": "2026-10-27",
+  "project": "dodrflkwjekldjipgbqd",
+  "approvedSource": "20261027113133_duel_question_cycle_v95.sql",
+  "approvedSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "explicitUserApprovalReceived": true,
+  "liveApplied": true,
+  "installationStatus": "installed_verified",
+  "method": "Supabase dashboard SQL editor; approved source and migration history committed atomically. Browser CRLF normalized to original LF before SHA-256 guard.",
+  "migrationHistory": [
+    {
+      "version": "20261027113133",
+      "name": "duel_question_cycle_v95",
+      "statements": 1,
+      "source_sha256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24"
+    }
+  ],
+  "completedMigrationTransactions": 1,
+  "normalMigrationAttemptsFailed": 2,
+  "connectorAtomicAttemptsFailed": 1,
+  "connectorError": "Invalid or expired requestState",
+  "dashboardHashGuardAbortBeforeWrites": 1,
+  "dashboardSuccessfulTransactions": 1,
+  "browserLineEndingNormalizationOnly": true,
+  "localAtomicVerification": {
+    "approvedSourceSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+    "wrapperSHA256": "6fc91e4d1c34fbe42bffe00d185f2bb64d5e0b19dbec9580c13eb3f1e81592cb",
+    "browserCRLFVerified": true,
+    "historyInsertFailureRollsBackAllDDLAndQuestions": true,
+    "idempotentHistoryAndQuestions": true,
+    "exactSourcePreservedInHistory": true,
+    "productionWrites": 0
+  },
+  "latestReadOnlyVerification": "verification-v95/live-database.json",
+  "githubUploaded": false,
+  "frontendDeployed": false,
+  "nextStep": "Do not reapply V95. No further production change is needed for this task."
+}

@@ -1,0 +1,9 @@
+{
+  "approvedSourceSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "wrapperSHA256": "6fc91e4d1c34fbe42bffe00d185f2bb64d5e0b19dbec9580c13eb3f1e81592cb",
+  "browserCRLFVerified": true,
+  "historyInsertFailureRollsBackAllDDLAndQuestions": true,
+  "idempotentHistoryAndQuestions": true,
+  "exactSourcePreservedInHistory": true,
+  "productionWrites": 0
+}

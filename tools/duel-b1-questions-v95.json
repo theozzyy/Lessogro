@@ -1,0 +1,2194 @@
+[
+  {
+    "key": "v95-b1-experience-01",
+    "noteId": -95000001,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "A travel diary says: “I have crossed this bridge many times, but I crossed it on foot for the first time yesterday.” What was new yesterday?",
+    "choices": [
+      "Walking across the bridge.",
+      "Seeing the bridge for the first time.",
+      "Crossing the bridge by any method.",
+      "Writing a diary for the first time."
+    ],
+    "correct": 0,
+    "explanation": "İlk kez olan şey köprüyü görmek değil, yaya geçmektir; geçmiş deneyim ile belirli olay ayrılır.",
+    "skill": "reading",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-02",
+    "noteId": -95000002,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "Repair the verb form: “The new volunteer has gave three tours so far.”",
+    "choices": [
+      "has giving",
+      "has give",
+      "has gives",
+      "has given"
+    ],
+    "correct": 3,
+    "explanation": "Have/has sonrasında give fiilinin past participle biçimi given gerekir.",
+    "skill": "grammar",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-03",
+    "noteId": -95000003,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "“Have you tried the new swimming pool?” “Yes, twice.” Which follow-up asks for the date of the latest visit?",
+    "choices": [
+      "How long is the pool?",
+      "Who usually goes with you?",
+      "When did you last go?",
+      "How often do you swim?"
+    ],
+    "correct": 2,
+    "explanation": "Son ziyaretin ne zaman gerçekleştiği when + past simple ile sorulur; diğer sorular tarih istemez.",
+    "skill": "interaction",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-04",
+    "noteId": -95000004,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "Read the two updates: “At noon, the missing dog had not returned. It has now returned.” Which update describes the current situation?",
+    "choices": [
+      "The dog returns every noon.",
+      "The dog is back now.",
+      "The dog is still missing.",
+      "The dog returned before noon."
+    ],
+    "correct": 1,
+    "explanation": "Now ile verilen yeni bilgi köpeğin şu anda döndüğüdür; öğlenki eski durum hâlâ geçerli değildir.",
+    "skill": "reading",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-05",
+    "noteId": -95000005,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "“I’ve never managed to repair that lock.” Which phrase best explains managed to here?",
+    "choices": [
+      "Succeeded in repairing.",
+      "Wanted to repair.",
+      "Was allowed to repair.",
+      "Needed to repair."
+    ],
+    "correct": 0,
+    "explanation": "Manage to bir işi başarmak anlamındadır; istek, izin veya gereklilik tek başına başarı bildirmez.",
+    "skill": "vocabulary",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · manage",
+        "url": "https://dictionary.cambridge.org/dictionary/english/manage"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-06",
+    "noteId": -95000006,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "“I’ve lived in three cities, but I live in just one now.” Which claim is NOT supported?",
+    "choices": [
+      "The speaker has experience of living in three cities.",
+      "The speaker lives in one city now.",
+      "Some of the speaker’s city experience is in the past.",
+      "The speaker currently lives in all three cities."
+    ],
+    "correct": 3,
+    "explanation": "Geçmiş yaşam deneyimi, şu anda üç yerde birden oturulduğu anlamına gelmez; just one now bunu dışlar.",
+    "skill": "reading",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-07",
+    "noteId": -95000007,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "The organiser asks about progress up to this moment. Which reply directly gives that progress?",
+    "choices": [
+      "We sell tickets at the door every Friday.",
+      "We will print the tickets tomorrow.",
+      "We have sold half the tickets so far.",
+      "We sold tickets at last year’s fair."
+    ],
+    "correct": 2,
+    "explanation": "So far ve present perfect bugüne kadarki ilerlemeyi verir; diğer seçenekler geçmiş olay, rutin veya plandır.",
+    "skill": "usage",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-experience-08",
+    "noteId": -95000008,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+    "lessonId": "english-v81-en-b1-experience-l1",
+    "prompt": "Put the words in normal question order: “ever / your neighbours / you / helped / have”.",
+    "choices": [
+      "Ever have helped you your neighbours?",
+      "Have you ever helped your neighbours?",
+      "You have helped ever your neighbours?",
+      "Have ever your neighbours helped you?"
+    ],
+    "correct": 1,
+    "explanation": "Bu soruda yardımcı fiil have, özne you, ever ve past participle helped sırası kullanılır.",
+    "skill": "grammar",
+    "sourceTitle": "British Council · Present perfect",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-01",
+    "noteId": -95000009,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "Join the ideas without changing their meaning: “The gallery closes at six. Arrive earlier than six.”",
+    "choices": [
+      "Arrive before the gallery closes.",
+      "Arrive because the gallery closes.",
+      "Arrive unless the gallery closes.",
+      "Arrive although the gallery closes."
+    ],
+    "correct": 0,
+    "explanation": "Before zaman sırasını, yani kapanıştan önce gelmeyi korur.",
+    "skill": "grammar",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-02",
+    "noteId": -95000010,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "“Bring either a printed ticket or the code on your phone.” What is required?",
+    "choices": [
+      "Both forms at the same time.",
+      "A printed ticket without its code.",
+      "A phone without any ticket information.",
+      "One of the two forms of proof."
+    ],
+    "correct": 3,
+    "explanation": "Either ... or iki alternatiften birinin yeterli olduğunu belirtir.",
+    "skill": "reading",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-03",
+    "noteId": -95000011,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "Choose the relative word for a place: “This is the workshop _____ we repair donated bikes.”",
+    "choices": [
+      "who",
+      "what",
+      "where",
+      "whose"
+    ],
+    "correct": 2,
+    "explanation": "Yer bildiren ve orada yapılan işi anlatan yan cümlede where uygundur.",
+    "skill": "grammar",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-04",
+    "noteId": -95000012,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "Which sentence uses a relative clause to identify the red notebook as the item Mina borrowed?",
+    "choices": [
+      "The notebook is red, while Mina is borrowing it.",
+      "This is the red notebook which Mina borrowed.",
+      "This is Mina, who borrowed a notebook.",
+      "Mina borrowed a notebook because it was red."
+    ],
+    "correct": 1,
+    "explanation": "İlk seçenek defteri doğrudan ilgi yan cümlesiyle tanımlar; diğerleri farklı ilişkiler kurar.",
+    "skill": "grammar",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-05",
+    "noteId": -95000013,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "Complete the paired structure: “Both the map _____ the timetable are out of date.”",
+    "choices": [
+      "and",
+      "or",
+      "nor",
+      "but"
+    ],
+    "correct": 0,
+    "explanation": "Both ... and iki öğeyi birlikte kapsar; çoğul are ile uyumludur.",
+    "skill": "grammar",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-06",
+    "noteId": -95000014,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "“The sports hall is open. However, the changing rooms are closed.” Which part limits the good news?",
+    "choices": [
+      "The sports hall cannot be entered.",
+      "The changing rooms have reopened.",
+      "The hall and changing rooms are both closed.",
+      "The changing rooms cannot be used."
+    ],
+    "correct": 3,
+    "explanation": "However sonrasındaki karşıt bilgi soyunma odalarının kullanılamadığıdır; salonun açık olması değişmez.",
+    "skill": "reading",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-07",
+    "noteId": -95000015,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "“I’ll lend you my charger if you return it tonight.” Which action fulfils the stated condition?",
+    "choices": [
+      "Lending the charger to someone else.",
+      "Keeping the charger until next week.",
+      "Giving the charger back tonight.",
+      "Buying another charger tomorrow."
+    ],
+    "correct": 2,
+    "explanation": "Koşul, ödünç alınan şarj aletinin bu gece geri verilmesidir.",
+    "skill": "reading",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-08",
+    "noteId": -95000016,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "Complete the purpose phrase: “They moved the chairs _____ make space for the dance practice.”",
+    "choices": [
+      "so",
+      "to",
+      "for",
+      "because"
+    ],
+    "correct": 1,
+    "explanation": "Bir eylemin amacı to + fiil ile belirtilir; for ardından bu yalın fiil yapısı gelmez.",
+    "skill": "grammar",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-09",
+    "noteId": -95000017,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "“The old entrance is closed, so use the side gate.” Which diagram of the meaning is correct?",
+    "choices": [
+      "Entrance closed → use side gate.",
+      "Use side gate → entrance will close.",
+      "Entrance open → avoid side gate.",
+      "Side gate closed → use old entrance."
+    ],
+    "correct": 0,
+    "explanation": "So önceki durumdan çıkan talimatı bağlar; neden-sonuç yönü ters çevrilmez.",
+    "skill": "reasoning",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-links-10",
+    "noteId": -95000018,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "B1 cümle bağlantıları",
+    "lessonId": "english-u12-l1",
+    "prompt": "“You may collect the parcel after you receive our message.” Which action must happen first?",
+    "choices": [
+      "Collecting the parcel.",
+      "Sending a parcel back.",
+      "Paying for a new message.",
+      "Receiving the message."
+    ],
+    "correct": 3,
+    "explanation": "After yapısı paketi almadan önce mesajın alınması gerektiğini gösterir.",
+    "skill": "reading",
+    "sourceTitle": "Cambridge English Grammar Today · Conjunctions",
+    "sourceUrl": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-01",
+    "noteId": -95000019,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Your appointment has moved from Monday morning to Tuesday afternoon. Reply if the new time is unsuitable.” What should you do if Tuesday is impossible?",
+    "choices": [
+      "Wait for a second appointment letter.",
+      "Cancel without telling anyone.",
+      "Reply to explain the problem.",
+      "Attend on Monday as originally planned."
+    ],
+    "correct": 2,
+    "explanation": "Mesaj, yeni zaman uygun değilse cevap verilmesini istiyor.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-02",
+    "noteId": -95000020,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The room price includes breakfast but excludes parking.” Which cost may be added?",
+    "choices": [
+      "All meals automatically.",
+      "Parking.",
+      "Breakfast.",
+      "The room itself again."
+    ],
+    "correct": 1,
+    "explanation": "Excludes fiyatın kapsamadığı hizmeti belirtir; park ücreti ek olabilir.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-03",
+    "noteId": -95000021,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Returns accepted within fourteen days for unused items with a receipt.” Which return meets all three conditions?",
+    "choices": [
+      "An unused item bought ten days ago, with its receipt.",
+      "A used item bought yesterday, with its receipt.",
+      "An unused item bought a month ago, with its receipt.",
+      "An unused item bought yesterday, without its receipt."
+    ],
+    "correct": 0,
+    "explanation": "Süre, kullanılmamış olma ve fiş koşullarının üçü de ilk seçenekte karşılanır.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-04",
+    "noteId": -95000022,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Registration closes at noon on Friday. Payment can follow on Monday.” What must be done by Friday noon?",
+    "choices": [
+      "Payment only.",
+      "Attendance at the first class.",
+      "Collection of a refund.",
+      "Registration."
+    ],
+    "correct": 3,
+    "explanation": "Son tarih kayıt içindir; ödeme pazartesi yapılabilir.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-05",
+    "noteId": -95000023,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The blue size is sold out. We can reserve one from next week’s delivery.” What is offered?",
+    "choices": [
+      "Returning an item already bought.",
+      "Changing the delivery to this morning.",
+      "Keeping a future item for the customer.",
+      "Selling a blue item immediately."
+    ],
+    "correct": 2,
+    "explanation": "Reserve burada sonraki teslimattan gelecek bir ürünü ayırmak demektir.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-06",
+    "noteId": -95000024,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The coach now leaves from Gate C instead of Gate A. The departure time is unchanged.” What has changed?",
+    "choices": [
+      "The travel date.",
+      "The departure gate.",
+      "The departure time.",
+      "The destination."
+    ],
+    "correct": 1,
+    "explanation": "Instead of yeni kapıyı bildirir; saat özellikle değişmedi deniyor.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-07",
+    "noteId": -95000025,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The interview is at 10:30. Please arrive at least ten minutes early.” Which arrival meets the request?",
+    "choices": [
+      "10:15.",
+      "10:25.",
+      "10:30.",
+      "10:40."
+    ],
+    "correct": 0,
+    "explanation": "At least ten minutes early en az on dakika önce demektir; 10:15 on beş dakika erkendir.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-08",
+    "noteId": -95000026,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The match has been postponed until Tuesday because the field is unsafe.” What is announced?",
+    "choices": [
+      "The match will start earlier today.",
+      "The match has already finished.",
+      "The match will never be played.",
+      "The match is planned for a later day."
+    ],
+    "correct": 3,
+    "explanation": "Postpone ileri bir zamana ertelemektir; burada yeni gün salıdır, kalıcı iptal değildir.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · postpone",
+        "url": "https://dictionary.cambridge.org/dictionary/english/postpone"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-09",
+    "noteId": -95000027,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Could you look after my plants while I’m away?” What help is requested?",
+    "choices": [
+      "Watching the plants from outside.",
+      "Buying plants for the trip.",
+      "Taking care of the plants.",
+      "Searching for missing plants."
+    ],
+    "correct": 2,
+    "explanation": "Look after bakımını üstlenmek demektir.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · look-after",
+        "url": "https://dictionary.cambridge.org/dictionary/english/look-after"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-10",
+    "noteId": -95000028,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“We’ve run out of paper. Use the digital form for now.” What caused the instruction?",
+    "choices": [
+      "Only printed forms are accepted.",
+      "There is no paper left.",
+      "The digital form has stopped working.",
+      "The paper form is too long."
+    ],
+    "correct": 1,
+    "explanation": "Run out of bir malzemenin kalmaması anlamına gelir; bu yüzden dijital form isteniyor.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · run-out",
+        "url": "https://dictionary.cambridge.org/dictionary/english/run-out"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-11",
+    "noteId": -95000029,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“I missed the lesson. Can I borrow your notes to catch up?” What is the purpose?",
+    "choices": [
+      "Learning the material that was missed.",
+      "Arriving before the lesson begins.",
+      "Taking the notes away permanently.",
+      "Changing the subject of the lesson."
+    ],
+    "correct": 0,
+    "explanation": "Catch up burada kaçırılan öğrenme içeriğini tamamlamak anlamındadır.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · catch-up",
+        "url": "https://dictionary.cambridge.org/dictionary/english/catch-up"
+      },
+      {
+        "title": "Oxford Advanced American Dictionary · Catch up (learning missed material)",
+        "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/catch-up_2"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-12",
+    "noteId": -95000030,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The lift has broken down. Please use the stairs.” Why are the stairs suggested?",
+    "choices": [
+      "The stairs are being repaired.",
+      "The lift is full of luggage.",
+      "The building is closing.",
+      "The lift is not working."
+    ],
+    "correct": 3,
+    "explanation": "Break down bir makinenin arızalanması anlamında kullanılmıştır.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · break-down",
+        "url": "https://dictionary.cambridge.org/dictionary/english/break-down"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-13",
+    "noteId": -95000031,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The delivery fee is non-refundable, but we will return the item price.” What money will the customer receive?",
+    "choices": [
+      "Both the item price and delivery fee.",
+      "Neither amount under any condition.",
+      "The item price only.",
+      "The delivery fee only."
+    ],
+    "correct": 2,
+    "explanation": "Ürün fiyatı iade edilir; non-refundable teslimat ücretinin iade edilmeyeceğini belirtir.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-14",
+    "noteId": -95000032,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Your library books are due back by Thursday.” Which meaning fits due back?",
+    "choices": [
+      "They were returned last Thursday.",
+      "They must be returned no later than Thursday.",
+      "They may first be borrowed on Thursday.",
+      "They will be delivered after Thursday."
+    ],
+    "correct": 1,
+    "explanation": "Due back by son iade tarihini bildirir; bu tarihten daha önce dönmeleri de uygundur.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-15",
+    "noteId": -95000033,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Drop the keys off at reception on your way out.” What should you do?",
+    "choices": [
+      "Leave the keys at reception.",
+      "Throw the keys away outside.",
+      "Collect new keys from reception.",
+      "Post the keys after arriving home."
+    ],
+    "correct": 0,
+    "explanation": "Drop off bu bağlamda belirlenen yere bırakıp teslim etmektir.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      },
+      {
+        "title": "Cambridge Dictionary · drop-off",
+        "url": "https://dictionary.cambridge.org/dictionary/english/drop-off"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-16",
+    "noteId": -95000034,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Visitors may enter the workshop only if they wear safety glasses.” Which visitor meets the rule?",
+    "choices": [
+      "A visitor carrying glasses in a bag.",
+      "A visitor promising to buy glasses later.",
+      "A visitor wearing ordinary sunglasses only.",
+      "A visitor wearing safety glasses."
+    ],
+    "correct": 3,
+    "explanation": "Only if zorunlu koşulu belirtir: güvenlik gözlüğü takılmış olmalıdır.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-17",
+    "noteId": -95000035,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“If the upload fails, email the file. Do not send both versions.” What should you do after a successful upload?",
+    "choices": [
+      "Delete the uploaded file.",
+      "Report every upload as failed.",
+      "Do not email another copy.",
+      "Email the file as well."
+    ],
+    "correct": 2,
+    "explanation": "E-posta yalnız yükleme başarısızsa istenir; başarılı yüklemede ikinci kopya gönderilmez.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-18",
+    "noteId": -95000036,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Before collecting your badge, show your booking confirmation at the desk.” Which step comes first?",
+    "choices": [
+      "Leaving the desk without a badge.",
+      "Showing the booking confirmation.",
+      "Collecting the badge.",
+      "Making a new booking at the desk."
+    ],
+    "correct": 1,
+    "explanation": "Before ile verilen sıra, önce rezervasyon onayını göstermektir.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-19",
+    "noteId": -95000037,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The new lockers are next to the old ones. Those need a coin; the new lockers use a code.” What does those refer to?",
+    "choices": [
+      "The old lockers.",
+      "The new lockers.",
+      "The codes.",
+      "The coins."
+    ],
+    "correct": 0,
+    "explanation": "İkinci bölüm yeni dolapları ayrı anlattığı için those eski dolaplara gönderme yapar.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-20",
+    "noteId": -95000038,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The evening class is full, but places remain in the afternoon class.” Which conclusion is supported?",
+    "choices": [
+      "All classes have been cancelled.",
+      "Evening students must move to the afternoon.",
+      "The afternoon class costs less.",
+      "An afternoon place may still be available."
+    ],
+    "correct": 3,
+    "explanation": "Yalnız öğleden sonra yer kaldığı belirtiliyor; zorunlu taşıma veya fiyat bilgisi yok.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-21",
+    "noteId": -95000039,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "A friend invites you to dinner. You cannot come but want to suggest Saturday. Which reply does both politely?",
+    "choices": [
+      "Sorry, I can’t make it this time.",
+      "Could you tell me the address for tonight?",
+      "Thanks for inviting me. Could we meet on Saturday instead?",
+      "Thanks, I’d love to come this evening."
+    ],
+    "correct": 2,
+    "explanation": "İlk seçenek daveti nazikçe karşılayıp alternatif gün önerir; diğerleri niyetle çelişir.",
+    "skill": "interaction",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-22",
+    "noteId": -95000040,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "You read “Bring suitable footwear” but need to know if trainers are allowed. Which message asks exactly that?",
+    "choices": [
+      "Why was the activity cancelled?",
+      "Are trainers suitable for the activity?",
+      "Where can I buy any shoes?",
+      "Have you already brought my trainers?"
+    ],
+    "correct": 1,
+    "explanation": "Belirsizliği gidermek için spor ayakkabının uygun olup olmadığı doğrudan sorulur.",
+    "skill": "interaction",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-23",
+    "noteId": -95000041,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "Maya says, “I can cover your shift on Friday, but not on Saturday.” Which message reports her offer accurately?",
+    "choices": [
+      "Maya can work my Friday shift.",
+      "Maya can work my Saturday shift.",
+      "Maya can cover both shifts.",
+      "Maya has refused to cover either shift."
+    ],
+    "correct": 0,
+    "explanation": "Teklif cuma içindir; cumartesi açıkça kapsam dışıdır.",
+    "skill": "reading",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-24",
+    "noteId": -95000042,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Take the folder that has a green label; leave the plain folder here.” Which folder should you take?",
+    "choices": [
+      "The plain one.",
+      "Both folders.",
+      "Whichever folder is nearest the door.",
+      "The one with a green label."
+    ],
+    "correct": 3,
+    "explanation": "That ile başlayan yan cümle alınacak dosyayı yeşil etiketiyle tanımlar.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-25",
+    "noteId": -95000043,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“You don’t have to print the ticket; the screen version is accepted.” What is the rule?",
+    "choices": [
+      "Printing is required.",
+      "Only a printed ticket is accepted.",
+      "Printing is optional.",
+      "Printing is forbidden."
+    ],
+    "correct": 2,
+    "explanation": "Don’t have to zorunluluk olmadığını anlatır; yasak anlamına gelmez.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-26",
+    "noteId": -95000044,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Please let us know whether you need a vegetarian meal.” What information is requested?",
+    "choices": [
+      "How to cook a vegetarian meal.",
+      "Whether a vegetarian meal is needed.",
+      "Why the meal has been cancelled.",
+      "Who prepared last week’s meal."
+    ],
+    "correct": 1,
+    "explanation": "Whether evet-hayır türünde bir tercih bilgisini ister.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-27",
+    "noteId": -95000045,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“You must keep the receipt until the repair is complete.” When may the stated requirement end?",
+    "choices": [
+      "When the repair is complete.",
+      "As soon as the item reaches the shop.",
+      "Before the repair begins.",
+      "Only when another item is purchased."
+    ],
+    "correct": 0,
+    "explanation": "Until koşulun onarım tamamlanana kadar sürdüğünü belirtir.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-28",
+    "noteId": -95000046,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“Sam couldn’t find the entrance, so I sent him a map.” Which event was the response to the problem?",
+    "choices": [
+      "Sam changing the entrance.",
+      "The map going missing.",
+      "Closing the entrance.",
+      "Sending Sam a map."
+    ],
+    "correct": 3,
+    "explanation": "So ile bağlanan ikinci eylem soruna verilen yanıttır.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-29",
+    "noteId": -95000047,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“The person whose bag is blocking the door should move it.” Who is being addressed?",
+    "choices": [
+      "The person who built the door.",
+      "Everyone carrying any bag anywhere.",
+      "The owner of the bag by the door.",
+      "Anyone who wants to buy a bag."
+    ],
+    "correct": 2,
+    "explanation": "Whose sahipliği belirtir; kapıyı kapatan çantanın sahibi kastedilir.",
+    "skill": "grammar",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  },
+  {
+    "key": "v95-b1-context-30",
+    "noteId": -95000048,
+    "course": "İngilizce",
+    "level": "B1",
+    "topic": "Mesajları oku, bağlama göre yaz",
+    "lessonId": "english-v45-english-context-l2",
+    "prompt": "“We are short of volunteers for the morning shift; the afternoon team is complete.” Where is extra help needed?",
+    "choices": [
+      "On neither shift.",
+      "On the morning shift.",
+      "On the afternoon shift only.",
+      "On both shifts equally."
+    ],
+    "correct": 1,
+    "explanation": "Short of yeterli sayıda olmamayı, complete ise ekibin tamam olduğunu bildirir.",
+    "skill": "vocabulary",
+    "sourceTitle": "Council of Europe · CEFR Companion Volume · B1 reading correspondence/instructions",
+    "sourceUrl": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrSource": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "cefrRationale": "B1: tanıdık günlük durumlarda kısa açık iletileri, zaman/koşul ilişkilerini ve temel gerekçeleri anlama; uzmanlık veya soyut C1 çıkarımı gerektirmez.",
+    "sourceRole": "Yalnız dil kuralı veya CEFR beceri ölçütü kontrolü. Kaynaktan soru, örnek, seçenek veya çözüm alınmadı.",
+    "authorship": "DersKaydır için bağımsız özgün yazım; kitap/sınav/soru bankası kullanılmadı.",
+    "checkedOn": "2026-10-27",
+    "reviewStatus": "reviewed",
+    "verificationNote": "İkinci editoryal geçiş: her seçeneğin istenen anlam/yapı ile karşılaştırılması, tek uygun cevap, açıklama, B1 bağlamı ve eski 530 kayıtla tekrar kontrolü. Bağımsız insan/telif sertifikası değildir.",
+    "supportingSources": [
+      {
+        "title": "British Council · B1 reading skills scope",
+        "url": "https://learnenglish.britishcouncil.org/skills/reading/b1-reading"
+      },
+      {
+        "title": "British Council · Defining relative clauses",
+        "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/relative-clauses-defining-relative-clauses"
+      },
+      {
+        "title": "British Council · Modals: permission and obligation",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation"
+      },
+      {
+        "title": "Cambridge English · B1 Preliminary vocabulary scope (August 2025 word list only, no exercises used)",
+        "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf"
+      }
+    ]
+  }
+]

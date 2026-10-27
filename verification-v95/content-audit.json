@@ -1,0 +1,37 @@
+{
+  "checkedOn": "2026-10-27",
+  "oldEnglishCompared": 530,
+  "oldB1Questions": 65,
+  "newB1Questions": 48,
+  "newByTopic": {
+    "B1 · Deneyim ile bitmiş zamanı ayır": 8,
+    "B1 cümle bağlantıları": 10,
+    "Mesajları oku, bağlama göre yaz": 30
+  },
+  "newBySkill": {
+    "reading": 15,
+    "grammar": 17,
+    "interaction": 3,
+    "vocabulary": 11,
+    "usage": 1,
+    "reasoning": 1
+  },
+  "exactNewDuplicates": [],
+  "nearMatchesAtTokenJaccard055": [],
+  "manualReview": "All 48 stems/options/keys/explanations checked in a second editorial pass. Heuristics do not prove universal semantic uniqueness or copyright clearance.",
+  "retiredDraftChoices": [
+    "turn up / call off replaced by simpler B1 tasks after level check",
+    "one repeated continuing-state task replaced",
+    "relative-clause prompt narrowed; polite reply distractors made natural"
+  ],
+  "existingSamePatternFamily": [
+    "v94-b1perfect-02",
+    "v94-b1perfect-10",
+    "v94-b1perfect-18",
+    "v94-b1perfect-21"
+  ],
+  "familyRationale": "Same finished-past-form selection with lexical/time substitutions: one selection family, four original records preserved.",
+  "readingTiming": "15-second existing limit preserved; short notices and single-step inferences. Physical timed learner testing not performed.",
+  "sourceChecks": "CoE/BC pages read; Cambridge direct pages sometimes 403, authoritative search-index entries used. No source exercises copied.",
+  "liveApplied": false
+}

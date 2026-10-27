@@ -1,0 +1,63 @@
+{
+  "sqlSHA256": "d5038320876e6d77da9ded0751374a61ea9db32f72d32f4c74f092b895113c24",
+  "scope": "Isolated PostgreSQL/PGlite with real RPC bodies and synthetic users, not production or physical device.",
+  "newQuestions": 48,
+  "b1Topics": [
+    {
+      "topic": "B1 cümle bağlantıları",
+      "raw": 30,
+      "unique": 30
+    },
+    {
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "raw": 33,
+      "unique": 30
+    },
+    {
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "raw": 30,
+      "unique": 30
+    }
+  ],
+  "cycleChecks": [
+    {
+      "topic": "B1 cümle bağlantıları",
+      "uniqueQuestions": 30,
+      "sixMatchesWithoutRepeat": true,
+      "seventhUsesOldestFive": true,
+      "survivesMatchCleanup": true
+    },
+    {
+      "topic": "B1 · Deneyim ile bitmiş zamanı ayır",
+      "uniqueQuestions": 30,
+      "sixMatchesWithoutRepeat": true,
+      "seventhUsesOldestFive": true,
+      "survivesMatchCleanup": true
+    },
+    {
+      "topic": "Mesajları oku, bağlama göre yaz",
+      "uniqueQuestions": 30,
+      "sixMatchesWithoutRepeat": true,
+      "seventhUsesOldestFive": true,
+      "survivesMatchCleanup": true
+    }
+  ],
+  "lessonQuestionKeysExcludedFromB1Duels": true,
+  "oldCanonicalAnswersAndQuestionTextsPreserved": true,
+  "otherOldFunctionBodiesPreserved": 59,
+  "otherPlayersCombinedHistory": true,
+  "partialExposureOnly": true,
+  "duplicateExposureReceiptIdempotent": true,
+  "prestartCancelDoesNotConsume": true,
+  "selectionAloneDoesNotConsume": true,
+  "sameServerFiveKeysOrderAndDeadlines": true,
+  "forgedClientKeysIgnored": true,
+  "duplicateAnswerIdempotent": true,
+  "rankedFeeOnlyAfterBothAccept": 10,
+  "normalLessonHistoryUnchanged": true,
+  "privateRLSAndACL": true,
+  "migrationIdempotent": true,
+  "collisionAtomic": true,
+  "liveApplied": false,
+  "productionWrites": 0
+}
