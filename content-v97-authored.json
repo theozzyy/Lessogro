@@ -1,0 +1,754 @@
+[
+  {
+    "slug": "tr-unlu-daralmasi",
+    "course": "Türkçe",
+    "conceptId": "v97-concept-tr-unlu-daralmasi",
+    "concept": "Ünlü daralması",
+    "title": "Beklemek, bekliyor olur; her ek aynı etkiyi yapmaz",
+    "text": "Bekle- fiiline -yor geldiğinde son e daralır: bekliyor. Gelecek zamanda ise bekleyecek yazılır; konuşmada duyulan her daralmayı yazıya taşımayız.\n\nÜnlü daralmasını incelerken yalnız sözcüğün sesine değil, gelen eke de bak.",
+    "learningObjective": "-yor önündeki daralmayı başka ünlüyle başlayan eklerin yazımından ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/unlu-daralmasi/",
+    "sourceName": "TDK · Ünlü daralması",
+    "aliases": [
+      "ünlü daralması",
+      "vowel narrowing"
+    ],
+    "novelty": "Eski soru eki, hece bölme ve fiilimsi kayıtlarından farklı bir ses olayı ve yazım koşulu.",
+    "media": {
+      "type": "diagram",
+      "composition": "tr-unlu-daralmasi",
+      "compositionFamily": "comparison",
+      "context": "-yor önündeki daralmayı başka ünlüyle başlayan eklerin yazımından ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "tr-buyuk-unlu",
+    "course": "Türkçe",
+    "conceptId": "v97-concept-tr-buyuk-unlu",
+    "concept": "Büyük ünlü uyumu",
+    "title": "Bir sözcükte ünlülerin kalınlığını izle",
+    "text": "Büyük ünlü uyumu, ünlülerin kalınlık-incelik dizilişiyle ilgilidir. “Uzaklık”ta u-a-ı kalın; “incelik”te i-e-i ince ünlülerdir.\n\nBu düzen her sözcük için zorunlu değildir. Örneğin “elma” Türkçe olduğu hâlde uyuma aykırıdır; kuraldan tek başına köken çıkarılmaz.",
+    "learningObjective": "Kalınlık-incelik uyumunu tanımak ve istisnadan yanlış köken sonucu çıkarmamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/",
+    "sourceName": "TDK · Büyük ünlü uyumu",
+    "aliases": [
+      "büyük ünlü uyumu",
+      "vowel harmony"
+    ],
+    "novelty": "Önceki Türkçe içeriklerinde ses uyumu sınıflandırması yok; noktalama ve anlam konularından ayrıdır.",
+    "media": {
+      "type": "diagram",
+      "composition": "tr-buyuk-unlu",
+      "compositionFamily": "comparison",
+      "context": "Kalınlık-incelik uyumunu tanımak ve istisnadan yanlış köken sonucu çıkarmamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "hi-quipu",
+    "course": "Tarih",
+    "conceptId": "v97-concept-hi-quipu",
+    "concept": "Quipu ile sayısal kayıt",
+    "title": "Kayıt tutmak her zaman harf yazmak değildir",
+    "text": "İnka quipu ya da khipu kayıtlarında iplerin düğümleri, renkleri ve düzeni sayısal bilgiyi taşımaya yardım ederdi. Vergi ve emek kayıtları bunların kullanım alanlarındandı.\n\nBu araçları yalnız süs veya herkesçe okunabilen bir alfabe saymak yanlıştır; bütün anlamlarının çözüldüğü de söylenemez.",
+    "learningObjective": "Quipuyu harfli yazıdan ayırıp idarî kayıt işlevini açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://americanindian.si.edu/exhibitions/infinityofnations/andes/143866.html",
+    "sourceName": "Smithsonian NMAI · Inka khipu",
+    "aliases": [
+      "quipu",
+      "khipu"
+    ],
+    "novelty": "Eski çivi yazısı/tablet ve genel belge konularında olmayan, düğümlü İnka kayıt teknolojisi.",
+    "media": {
+      "type": "diagram",
+      "composition": "hi-quipu",
+      "compositionFamily": "knotted-record",
+      "context": "Quipuyu harfli yazıdan ayırıp idarî kayıt işlevini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "hi-penny-post",
+    "course": "Tarih",
+    "conceptId": "v97-concept-hi-penny-post",
+    "concept": "1840 Penny Black ve ön ödemeli posta",
+    "title": "Küçük bir pul, ücretin ne zaman ödendiğini gösterir",
+    "text": "Britanya’da 1840’ta kullanıma giren Penny Black, posta ücretinin gönderici tarafından önceden ödendiğini gösteren yapışkan puldu. Bir penilik tarife, belirli ağırlık sınırındaki yurt içi mektuplar için geçerliydi.\n\nPulun değeriyle mektubun içindeki bilginin değerini karıştırma.",
+    "learningObjective": "Penny Black örneğiyle posta ücretinin önceden ödenmesini açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://staging1.postalmuseum.org/blog/what-is-a-stamp/",
+    "sourceName": "The Postal Museum · What is a Stamp?",
+    "aliases": [
+      "penny black",
+      "penny post",
+      "ön ödemeli posta"
+    ],
+    "novelty": "Önceki telgraf ve ulaşım anlatımlarından farklı olarak posta ücretinin önceden ödendiğini kanıtlama aracı.",
+    "media": {
+      "type": "diagram",
+      "composition": "hi-penny-post",
+      "compositionFamily": "step-sequence",
+      "context": "Penny Black örneğiyle posta ücretinin önceden ödenmesini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "co-ekman",
+    "course": "Coğrafya",
+    "conceptId": "v97-concept-co-ekman",
+    "concept": "Ekman taşınımı",
+    "title": "Rüzgâr ile suyun net taşınma yönü aynı olmayabilir",
+    "text": "İdeal Ekman modelinde, rüzgârın etkilediği su tabakasının derinlik boyunca toplam taşınımı Kuzey Yarımküre’de rüzgârın sağına, Güney’de soluna yönelir. Açı yaklaşık 90°’dir.\n\nBu, tek bir yüzey suyu parçasının her koşulda 90° gittiği iddiası değildir.",
+    "learningObjective": "Net Ekman taşınımını yüzeydeki tek akıntı yönünden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://pmel.noaa.gov/news-and-media/highlights/steady-state-ocean-response-wind-forcing-extratropical-frontal-regions",
+    "sourceName": "NOAA PMEL · Ocean response to wind forcing",
+    "aliases": [
+      "ekman taşınım",
+      "ekman transport"
+    ],
+    "novelty": "Rüzgâr gülü ve Coriolis genel anlatımlarının ötesinde, derinliğe tümleşik deniz suyu taşınımı.",
+    "media": {
+      "type": "diagram",
+      "composition": "co-ekman",
+      "compositionFamily": "transport-vectors",
+      "context": "Net Ekman taşınımını yüzeydeki tek akıntı yönünden ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "co-saltasyon",
+    "course": "Coğrafya",
+    "conceptId": "v97-concept-co-saltasyon",
+    "concept": "Rüzgârla taşınmada saltasyon",
+    "title": "Kum taneleri yalnız uçmaz; sıçrayarak da ilerler",
+    "text": "Rüzgârın taşıdığı kum tanelerinin kısa sıçramalarla ilerlemesine saltasyon denir. Yere çarpan bir tanecik başka taneleri de harekete geçirebilir.\n\nBu yol, ince tozun havada askıda kalmasından ve daha iri tanelerin yüzeyde sürüklenmesinden farklıdır.",
+    "learningObjective": "Saltasyonu askıda taşınma ve yüzeyde sürüklenmeden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://pubs.usgs.gov/gip/deserts/eolian/",
+    "sourceName": "USGS · Eolian Processes",
+    "aliases": [
+      "saltasyon",
+      "saltation"
+    ],
+    "novelty": "Eski genel rüzgâr/aşınma konularında açıklanmayan tanecik taşıma mekanizması.",
+    "media": {
+      "type": "diagram",
+      "composition": "co-saltasyon",
+      "compositionFamily": "particle-trajectories",
+      "context": "Saltasyonu askıda taşınma ve yüzeyde sürüklenmeden ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "mu-anoksi",
+    "course": "Müzecilik",
+    "conceptId": "v97-concept-mu-anoksi",
+    "concept": "Anoksi ile zararlı mücadelesi",
+    "title": "Böcek mücadelesinde oksijeni azaltmak bir yöntemdir",
+    "text": "Anoksi uygulamasında, uygun kapalı ortamda oksijen çok düşük düzeye indirilerek esere zarar veren böceklerle mücadele edilir. Amaç eseri böcek ilacıyla kaplamak değildir.\n\nSüre ve ortam koşulları zararlıya ve esere göre uzmanlarca belirlenir; her koleksiyona aynı işlem uygulanmaz.",
+    "learningObjective": "Anoksinin kapalı ortamda oksijen azaltma ilkesini açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests/comparison-treatment-methods.html",
+    "sourceName": "Canadian Conservation Institute · Treatment Methods",
+    "aliases": [
+      "anoksi",
+      "anoxia"
+    ],
+    "novelty": "Eski zararlı izleme kaydı tuzakla saptama üzerinedir; düşük oksijenle kontrollü müdahale ayrı yöntemdir.",
+    "media": {
+      "type": "diagram",
+      "composition": "mu-anoksi",
+      "compositionFamily": "process-diagram",
+      "context": "Anoksinin kapalı ortamda oksijen azaltma ilkesini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "mu-oddy",
+    "course": "Müzecilik",
+    "conceptId": "v97-concept-mu-oddy",
+    "concept": "Oddy testi",
+    "title": "Vitrindeki yeni malzemeyi eserden önce sınamak",
+    "text": "Oddy testinde, sergide kullanılacak malzemenin saldığı maddelerin etkisi bakır, gümüş ve kurşun kuponlarda gözlenir. Sonuç, aynı koşullardaki malzemesiz kontrolle karşılaştırılır.\n\nBu bir hızlandırılmış korozyon taramasıdır; her zararsızlık sorununu tek başına çözmez.",
+    "learningObjective": "Oddy testinin malzeme-kontrol karşılaştırmasını ve kapsam sınırını tanımak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.getty.edu/vow/AATFullDisplay?find=firing&logic=OR&note=&subjectid=300387584",
+    "sourceName": "Getty AAT · Oddy test",
+    "aliases": [
+      "oddy testi",
+      "oddy test"
+    ],
+    "novelty": "Silika jel, renk hedefi ve provenans kayıtlarından farklı, sergileme malzemesi emisyon taraması.",
+    "media": {
+      "type": "diagram",
+      "composition": "mu-oddy",
+      "compositionFamily": "comparison",
+      "context": "Oddy testinin malzeme-kontrol karşılaştırmasını ve kapsam sınırını tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "ed-palimpsest",
+    "course": "Edebiyat",
+    "conceptId": "v97-concept-ed-palimpsest",
+    "concept": "Palimpsest",
+    "title": "Bir sayfa iki ayrı yazı katmanı taşıyabilir",
+    "text": "Palimpsest, önceki yazısı silinip yeniden yazılmış bir yazı yüzeyidir; özellikle parşömenlerde görülür. Eski katmanın izleri uygun görüntüleme ile bazen yeniden okunabilir.\n\nAlttaki yazının varlığı, üstteki metnin onun devamı veya aynı yazara ait olduğu anlamına gelmez.",
+    "learningObjective": "Yeniden kullanılan yazı yüzeyindeki metin katmanlarını ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.bl.uk/stories/blogs/posts/palimpsests-the-art-of-medieval-recycling",
+    "sourceName": "British Library · Palimpsests",
+    "aliases": [
+      "palimpsest"
+    ],
+    "novelty": "Eski müstensih/nüsha ayrımından farklı olarak aynı yüzeyde silinmiş ve yeniden yazılmış katmanlar.",
+    "media": {
+      "type": "diagram",
+      "composition": "ed-palimpsest",
+      "compositionFamily": "layer-stack",
+      "context": "Yeniden kullanılan yazı yüzeyindeki metin katmanlarını ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "ed-anadiplosis",
+    "course": "Edebiyat",
+    "conceptId": "v97-concept-ed-anadiplosis",
+    "concept": "Anadiplosis",
+    "title": "Cümlenin son sözcüğü yeni cümleye köprü olabilir",
+    "text": "“Tek çıkış bu kapı. Kapı, yeni bir avluya açılıyor.” örneğinde kapı sözcüğü ilk cümlenin sonundan ikincinin başına taşınır. Bu tekrar düzeni anadiplosis diye adlandırılır.\n\nHer sözcük tekrarı bu yapıyı kurmaz; bitiş ile başlangıç arasındaki konum önemlidir.",
+    "learningObjective": "Anadiplosiste ardışık birimlerin son-baş tekrarını bulmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://rhetoric.byu.edu/Figures/A/anadiplosis.htm",
+    "sourceName": "BYU Silva Rhetoricae · Anadiplosis",
+    "aliases": [
+      "anadiplosis"
+    ],
+    "novelty": "Nakarat/aliterasyon/gönderim zincirinden farklı, bitiş-başlangıç sözcük tekrarı; örnek bağımsız yazıldı.",
+    "media": {
+      "type": "diagram",
+      "composition": "ed-anadiplosis",
+      "compositionFamily": "sentence-analysis",
+      "context": "Anadiplosiste ardışık birimlerin son-baş tekrarını bulmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "ps-dilin-ucunda",
+    "course": "Psikoloji",
+    "conceptId": "v97-concept-ps-dilin-ucunda",
+    "concept": "Dilimin ucunda olgusu",
+    "title": "Bildiğini hissetmek, o anda söyleyebilmek değildir",
+    "text": "Bir adı bildiğini hissedip o anda söyleyememek, dilimin ucunda olgusuna örnektir. Kişi bazen ilk sesi gibi parçalı ipuçlarını hatırlayabilir.\n\nBu yaşantı, bilginin hiç öğrenilmediğini ya da kesin olarak silindiğini tek başına göstermez; erişim ile depolamayı ayırmak gerekir.",
+    "learningObjective": "Anlık geri getirme güçlüğünü hiç öğrenmeme iddiasından ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+    "sourceName": "OpenStax · Problems with Memory",
+    "aliases": [
+      "dilimin ucunda",
+      "tip-of-the-tongue"
+    ],
+    "novelty": "Eski kaynak izleme yanlış köken atamasıdır; burada bilinen sözcüğe geçici erişim güçlüğü ele alınır.",
+    "media": {
+      "type": "diagram",
+      "composition": "ps-dilin-ucunda",
+      "compositionFamily": "flow-routing",
+      "context": "Anlık geri getirme güçlüğünü hiç öğrenmeme iddiasından ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "ps-kodlama-ozgullugu",
+    "course": "Psikoloji",
+    "conceptId": "v97-concept-ps-kodlama-ozgullugu",
+    "concept": "Kodlama özgüllüğü",
+    "title": "Doğru ipucu, öğrenirken kurduğun bağa dayanabilir",
+    "text": "Kodlama özgüllüğü ilkesine göre bir geri getirme ipucunun işe yaraması, öğrenme sırasında kurulan bağla örtüşmesine bağlıdır. Herkese aynı genel ipucu aynı ölçüde yardımcı olmayabilir.\n\nÖrtüşme hatırlamayı destekleyebilir; aynı odaya dönmek her anıyı kesin getiren bir yöntem değildir.",
+    "learningObjective": "Geri getirme ipucunun kodlama koşuluyla ilişkisini açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.ocf.berkeley.edu/~jfkihlstrom/IntroductionWeb/memory_supplement.htm",
+    "sourceName": "UC Berkeley · Encoding Specificity",
+    "aliases": [
+      "kodlama özgüllüğü",
+      "encoding specificity"
+    ],
+    "novelty": "Eski geri getirme alıştırması ve öğrenme transferinden farklı; ipucu ile ilk kodlamanın etkileşimi.",
+    "media": {
+      "type": "diagram",
+      "composition": "ps-kodlama-ozgullugu",
+      "compositionFamily": "paired-mapping",
+      "context": "Geri getirme ipucunun kodlama koşuluyla ilişkisini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "as-librasyon",
+    "course": "Astronomi",
+    "conceptId": "v97-concept-as-librasyon",
+    "concept": "Ay librasyonu",
+    "title": "Ay’ın kenarından biraz daha fazlasını görebiliriz",
+    "text": "Ay’ın Dünya’ya yaklaşık aynı yüzünü çevirmesi, hep tam aynı yüzde 50’yi gördüğümüz anlamına gelmez. Librasyon denen görünür salınımlar kenarların biraz ötesini de açar.\n\nZaman içinde toplam yüzeyin yaklaşık %59’u görülebilir; bu alanın tamamı tek anda görünmez.",
+    "learningObjective": "Librasyonda zaman içinde görülebilen toplam alanı anlık görünür alandan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://science.nasa.gov/moon/viewing-tips/",
+    "sourceName": "NASA Science · Moon Observation Tips",
+    "aliases": [
+      "ay librasyonu",
+      "lunar libration"
+    ],
+    "novelty": "Eski eşzamanlı dönüş/faz konusundan farklı, kenar ötesinin zamana yayılan görünürlüğü; kalibrasyon sözcüğü eşleşmeleri ilgisiz.",
+    "media": {
+      "type": "diagram",
+      "composition": "as-librasyon",
+      "compositionFamily": "globe-section",
+      "context": "Librasyonda zaman içinde görülebilen toplam alanı anlık görünür alandan ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "as-ozdevinim",
+    "course": "Astronomi",
+    "conceptId": "v97-concept-as-ozdevinim",
+    "concept": "Yıldız özdevinimi",
+    "title": "Takımyıldızların biçimi sonsuza dek sabit değildir",
+    "text": "Bir yıldızın gökyüzündeki konumunun yıllar boyunca açısal değişimine özdevinim denir. Farklı yıldızların farklı hareketleri, uzun zamanlarda takımyıldız şekillerini değiştirir.\n\nBu ölçüm, doğrudan kilometre/saat hız değildir; uzaklık bilgisi olmadan uzaydaki tam hızı vermez.",
+    "learningObjective": "Açısal özdevinimi doğrusal hızdan ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Proper_motion",
+    "sourceName": "ESA Gaia · Proper motion",
+    "aliases": [
+      "özdevinim",
+      "proper motion"
+    ],
+    "novelty": "Eski paralaks ve radyal Doppler ölçümlerinden farklı, gök düzleminde uzun dönem açısal yer değiştirme.",
+    "media": {
+      "type": "diagram",
+      "composition": "as-ozdevinim",
+      "compositionFamily": "coordinate-graph",
+      "context": "Açısal özdevinimi doğrusal hızdan ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "bi-quorum",
+    "course": "Biyoloji",
+    "conceptId": "v97-concept-bi-quorum",
+    "concept": "Quorum sensing",
+    "title": "Bakteri topluluğunda kimyasal sinyal birikebilir",
+    "text": "Bazı bakteriler, salgıladıkları sinyal moleküllerinin yoğunluğuna bağlı olarak gen etkinliklerini birlikte değiştirebilir. Bu iletişim düzenine quorum sensing denir.\n\nBu, bilinçli bir toplantı değildir; sinyal üretimi, algılanması ve hücresel yanıtın oluşturduğu biyokimyasal bir süreçtir.",
+    "learningObjective": "Quorum sensing sürecini bilinçli karar benzetmesinden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://asm.org/articles/2020/june/how-quorum-sensing-works",
+    "sourceName": "American Society for Microbiology · Quorum Sensing",
+    "aliases": [
+      "quorum sensing"
+    ],
+    "novelty": "Antibiyotik seçilimi ve basit hücre iletişimi örneklerinden farklı olarak yoğunluğa bağlı toplu gen düzenlenmesi.",
+    "media": {
+      "type": "diagram",
+      "composition": "bi-quorum",
+      "compositionFamily": "process-diagram",
+      "context": "Quorum sensing sürecini bilinçli karar benzetmesinden ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "bi-isi-degisimi",
+    "course": "Biyoloji",
+    "conceptId": "v97-concept-bi-isi-degisimi",
+    "concept": "Karşı akımlı ısı değişimi",
+    "title": "Soğuk ayakta dönen kan, gelen kandan ısı alabilir",
+    "text": "Bazı kuşlarda bacağa giden atardamar ile dönen toplardamar birbirine yakındır. Zıt yönde akan kanlar arasında ısı aktarımı, vücuda dönen kanı ısıtırken ayağa giden kanı soğutur.\n\nBöylece çevreye ısı kaybı azalabilir; bu düzen ayakların gövde kadar sıcak olduğu anlamına gelmez.",
+    "learningObjective": "Karşı akımlı ısı değişiminin çevreye ısı kaybını azaltmasını açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.allaboutbirds.org/news/why-dont-birds-get-cold-feet/",
+    "sourceName": "Cornell Lab of Ornithology · Cold feet",
+    "aliases": [
+      "karşı akımlı ısı",
+      "countercurrent heat"
+    ],
+    "novelty": "Eski Henle kulpu çözünmüş madde gradyanıdır; burada kuş damarları arasında ısı aktarımı işlenir, böbrek anlatımı tekrarlanmaz.",
+    "media": {
+      "type": "diagram",
+      "composition": "bi-isi-degisimi",
+      "compositionFamily": "transport-comparison",
+      "context": "Karşı akımlı ısı değişiminin çevreye ısı kaybını azaltmasını açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "sa-anamorfoz",
+    "course": "Sanat",
+    "conceptId": "v97-concept-sa-anamorfoz",
+    "concept": "Anamorfoz",
+    "title": "Şeklin okunması bakış açısına bağlı olabilir",
+    "text": "Anamorfozda görüntü, belirli bir bakış noktasından anlamlı görünmesi için kasıtlı olarak dönüştürülür. Önden bakarken uzamış görünen biçim, uygun eğik açıdan toparlanabilir.\n\nBuradaki mesele çizimi rastgele bozmak değil, yüzey ile izleme noktasını birlikte tasarlamaktır.",
+    "learningObjective": "Anamorfozda özel bakış noktasının rolünü açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.nationalgallery.org.uk/media/popb55oy/stories-of-art-1500-1600-week-4-handout.pdf",
+    "sourceName": "National Gallery · Anamorphosis glossary",
+    "aliases": [
+      "anamorfoz",
+      "anamorfosis",
+      "anamorphosis"
+    ],
+    "novelty": "Eski doğrusal perspektif/sanatçı portresi konularından farklı; görüntünün özel gözlem noktasına göre dönüştürülmesi.",
+    "media": {
+      "type": "diagram",
+      "composition": "sa-anamorfoz",
+      "compositionFamily": "comparison",
+      "context": "Anamorfozda özel bakış noktasının rolünü açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "sa-monotip",
+    "course": "Sanat",
+    "conceptId": "v97-concept-sa-monotip",
+    "concept": "Monotip baskı",
+    "title": "Düz yüzeydeki boyadan tek baskıya",
+    "text": "Monotipte boya ya da mürekkep, oyulmuş kalıcı bir kalıp yerine genellikle düz bir yüzeyde düzenlenip kâğıda aktarılır. Belirgin ilk baskının ardından daha soluk bir iz alınabilse de aynı görüntüyü eşit biçimde çoğaltmak amaç değildir.\n\nBu yönüyle seri kalıp baskısından ayrılır.",
+    "learningObjective": "Monotipin kalıcı oyuk kalıptan farklı aktarım mantığını tanımak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.metmuseum.org/es/met-publications/the-painterly-print-monotypes-from-the-seventeenth-to-the-twentieth-century",
+    "sourceName": "The Met · The Painterly Print",
+    "aliases": [
+      "monotip",
+      "monotype"
+    ],
+    "novelty": "Mezzotintte yüzey pürüzünü azaltma ve siyanotip ışık kimyasından farklı, düz yüzeyden tekil boya aktarımı.",
+    "media": {
+      "type": "diagram",
+      "composition": "sa-monotip",
+      "compositionFamily": "step-sequence",
+      "context": "Monotipin kalıcı oyuk kalıptan farklı aktarım mantığını tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "fe-sorites",
+    "course": "Felsefe",
+    "conceptId": "v97-concept-fe-sorites",
+    "concept": "Sorites paradoksu",
+    "title": "Küçük farklar zinciri belirsiz bir sınırı zorlar",
+    "text": "Sorites paradoksu, sınırı keskin olmayan sözcüklerle kurulan bir akıl yürütme sorununu gösterir. “Tek bir kum tanesi eksiltmek yığını yok etmez” adımı sürekli yinelenirse, hiç tane kalmadığında da yığın varmış gibi bir sonuca gidilebilir.\n\nSorun, her küçük adımı sınırsızca taşıyan varsayımdadır.",
+    "learningObjective": "Belirsiz yüklemlerde küçük değişim varsayımının zincirleme sonucunu görmek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://plato.stanford.edu/entries/sorites-paradox/",
+    "sourceName": "Stanford Encyclopedia of Philosophy · Sorites",
+    "aliases": [
+      "sorites",
+      "yığın paradoksu"
+    ],
+    "novelty": "Eski tümevarım/koşullu çıkarım tartışmalarından farklı olarak belirsiz yüklem ve hoşgörü adımının paradoksu.",
+    "media": {
+      "type": "diagram",
+      "composition": "fe-sorites",
+      "compositionFamily": "step-sequence",
+      "context": "Belirsiz yüklemlerde küçük değişim varsayımının zincirleme sonucunu görmek. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "fe-cifte-etki",
+    "course": "Felsefe",
+    "conceptId": "v97-concept-fe-cifte-etki",
+    "concept": "Çifte etki ilkesi",
+    "title": "Öngörülen sonuç ile amaçlanan sonuç ayrılabilir",
+    "text": "Çifte etki ilkesi, kötü bir sonucu amaç veya araç olarak istemek ile iyi bir amaç izlerken onu yan etki olarak öngörmek arasında ayrım yapar.\n\n“İstememiştim” demek tek başına yeterli değildir: eylemin niteliği, zararın azaltılması ve orantılılık da tartışılır. İlke üzerinde görüş birliği yoktur.",
+    "learningObjective": "Çifte etkide niyet-öngörü ayrımının tek başına izin gerekçesi olmadığını tanımak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://plato.stanford.edu/entries/double-effect/",
+    "sourceName": "Stanford Encyclopedia of Philosophy · Double Effect",
+    "aliases": [
+      "çifte etki",
+      "double effect"
+    ],
+    "novelty": "Genel Kant/yararcılık karşılaştırmasından farklı, öngörülen yan etkiyi araç olarak kullanmama ve ek koşullar.",
+    "media": {
+      "type": "diagram",
+      "composition": "fe-cifte-etki",
+      "compositionFamily": "branching-map",
+      "context": "Çifte etkide niyet-öngörü ayrımının tek başına izin gerekçesi olmadığını tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "fi-arago",
+    "course": "Fizik",
+    "conceptId": "v97-concept-fi-arago",
+    "concept": "Arago-Poisson ışık noktası",
+    "title": "Bir diskin gölgesinin ortasında ışık olabilir",
+    "text": "Uygun deney koşullarında opak dairesel bir diskin geometrik gölgesinin merkezinde parlak bir nokta görülebilir. Arago-Poisson noktası, diskin çevresinden kırınıma uğrayan ışığın girişimiyle açıklanır.\n\nNoktanın varlığı, diskin ortasının delik veya saydam olduğunu göstermez.",
+    "learningObjective": "Opak disk gölgesindeki merkezî ışık noktasını kırınım ve girişimle ilişkilendirmek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://physicslabs.colorado.edu/demos/optics/diffraction/diffraction-around-objects/diffraction-around-opaque-disk/",
+    "sourceName": "University of Colorado Boulder · Diffraction around Opaque Disk",
+    "aliases": [
+      "arago",
+      "poisson noktası",
+      "poisson spot"
+    ],
+    "novelty": "Eski genel dalga girişiminden farklı, opak dairesel engelin gölge merkezindeki özel kırınım olgusu.",
+    "media": {
+      "type": "diagram",
+      "composition": "fi-arago",
+      "compositionFamily": "comparison",
+      "context": "Opak disk gölgesindeki merkezî ışık noktasını kırınım ve girişimle ilişkilendirmek. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "fi-barkhausen",
+    "course": "Fizik",
+    "conceptId": "v97-concept-fi-barkhausen",
+    "concept": "Barkhausen etkisi",
+    "title": "Mıknatıslanma her ölçekte pürüzsüz artmaz",
+    "text": "Ferromanyetik bir örnekte alan bölgelerinin değişimi küçük sıçramalar oluşturabilir. Çevresindeki bobinde oluşan elektrik darbeleri yükseltildiğinde tıkırtı duyulabilir: Barkhausen etkisi.\n\nSes, mıknatısın metale çarpması değildir; mıknatıslanmadaki değişimin elektriksel olarak algılanmasıdır.",
+    "learningObjective": "Barkhausen sinyalini bölge değişimleri ve indüklenen darbelerle açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://sciencedemonstrations.fas.harvard.edu/presentations/barkhausen-effect",
+    "sourceName": "Harvard · Barkhausen Effect",
+    "aliases": [
+      "barkhausen"
+    ],
+    "novelty": "Eski elektromanyetik indüksiyonun genel tanımından farklı, ferromanyetik bölge sıçramalarını algılama.",
+    "media": {
+      "type": "diagram",
+      "composition": "fi-barkhausen",
+      "compositionFamily": "process-diagram",
+      "context": "Barkhausen sinyalini bölge değişimleri ve indüklenen darbelerle açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "ki-misel",
+    "course": "Kimya",
+    "conceptId": "v97-concept-ki-misel",
+    "concept": "Kritik misel derişimi",
+    "title": "Derişim arttıkça moleküllerin birlikteliği değişebilir",
+    "text": "Yüzey etkin maddeler, uygun koşullarda misel denen kümeler oluşturur. Kritik misel derişimi, eklenen moleküllerin belirgin biçimde bu kümelere katılmaya başladığı dar aralığı tanımlamak için kullanılır.\n\nDeğer ölçülen özelliğe ve koşullara bağlıdır; her madde için tek evrensel sayı değildir.",
+    "learningObjective": "Kritik misel derişimini koşullara bağlı kümelenme eşiği olarak açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://goldbook.iupac.org/terms/view/C01395",
+    "sourceName": "IUPAC Gold Book · Critical micelle concentration",
+    "aliases": [
+      "kritik misel",
+      "critical micelle"
+    ],
+    "novelty": "Eski çözelti derişimi, kaynama/azeotrop örneklerinden farklı, yüzey etkin molekül kümelenmesi.",
+    "media": {
+      "type": "diagram",
+      "composition": "ki-misel",
+      "compositionFamily": "process-diagram",
+      "context": "Kritik misel derişimini koşullara bağlı kümelenme eşiği olarak açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "ki-zeolit",
+    "course": "Kimya",
+    "conceptId": "v97-concept-ki-zeolit",
+    "concept": "Zeolitlerde moleküler elek",
+    "title": "Molekül için boşluk kadar giriş de önemlidir",
+    "text": "Zeolitlerin kristal yapısında birbirine bağlı küçük boşluklar ve bunlara açılan pencereler bulunur. Bazı moleküller bu açıklıklardan geçerken daha büyük olanlar dışarıda kalabilir; moleküler elek etkisi buradan doğar.\n\nSeçiciliği yalnız yüzeyin toplam alanına bağlamak yeterli değildir.",
+    "learningObjective": "Zeolitte pencere boyutunun moleküler eleme üzerindeki rolünü tanımak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://pubs.usgs.gov/of/1973/0261/report.pdf",
+    "sourceName": "USGS · Molecular Sieve Properties",
+    "aliases": [
+      "zeolit",
+      "zeolite",
+      "moleküler elek"
+    ],
+    "novelty": "Eski filtrasyon/adsorpsiyon tanımlarından farklı, kristal pencere boyutuyla moleküler eleme.",
+    "media": {
+      "type": "diagram",
+      "composition": "ki-zeolit",
+      "compositionFamily": "cutaway",
+      "context": "Zeolitte pencere boyutunun moleküler eleme üzerindeki rolünü tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "mz-akort",
+    "course": "Müzik",
+    "conceptId": "v97-concept-mz-akort",
+    "concept": "Piyanoda esnetilmiş akort",
+    "title": "Gerçek piyano teli ideal telden ayrılabilir",
+    "text": "Piyano telinin sertliği, üst kısmi sesleri temel frekansın tam katlarından biraz yukarı kaydırabilir. Bu inharmoniklik nedeniyle akortta oktavlar ideal 2:1 oranına göre bir miktar genişletilebilir.\n\nBu kontrollü esnetme, piyanonun rastgele akortsuz bırakılması değildir.",
+    "learningObjective": "Tel inharmonikliği ile esnetilmiş piyano akordu arasındaki ilişkiyi açıklamak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://acoustics.org/pressroom/httpdocs/134th/galembo.htm",
+    "sourceName": "Acoustical Society of America · Piano acoustics",
+    "aliases": [
+      "esnetilmiş akort",
+      "stretch tuning",
+      "inharmoniklik"
+    ],
+    "novelty": "Eksik temel algısı ve çalgı transpozisyonundan farklı, gerçek telin kısmi frekansları ve akort aralıkları.",
+    "media": {
+      "type": "diagram",
+      "composition": "mz-akort",
+      "compositionFamily": "frequency-spectrum",
+      "context": "Tel inharmonikliği ile esnetilmiş piyano akordu arasındaki ilişkiyi açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "mz-hocket",
+    "course": "Müzik",
+    "conceptId": "v97-concept-mz-hocket",
+    "concept": "Hocket",
+    "title": "Bir ezgi farklı sesler arasında tamamlanabilir",
+    "text": "Hocket tekniğinde bir ezginin parçaları farklı seslere ya da çalgılara dağıtılır. Bir ses dururken diğeri devam ederek birlikte kesintisiz bir çizgi kurabilir.\n\nŞemada do ve mi birinci sese, re ve fa ikinciye aittir. İki partiyi ayrı okumakla toplam ezgiyi duymak aynı şey değildir.",
+    "learningObjective": "Hockette ezgi parçalarının sesler arasında tamamlanmasını göstermek.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://ccnmtl.columbia.edu/projects/jazzglossary/h/hocket.html",
+    "sourceName": "Columbia University Jazz Glossary · Hocket",
+    "aliases": [
+      "hocket",
+      "hoquetus"
+    ],
+    "novelty": "Hemiola adayı eski 6/8-3/4 içeriğiyle örtüştüğü için reddedildi. Yerine eski kontrpuan ve biçim konularında olmayan, ezgi notalarının seslere dağıtılması seçildi.",
+    "media": {
+      "type": "diagram",
+      "composition": "mz-hocket",
+      "compositionFamily": "matrix-table",
+      "context": "Hockette ezgi parçalarının sesler arasında tamamlanmasını göstermek. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "mi-ters-cati",
+    "course": "Mimari",
+    "conceptId": "v97-concept-mi-ters-cati",
+    "concept": "Ters çatı katman sırası",
+    "title": "Isı yalıtımı su yalıtımının üstünde olabilir",
+    "text": "Ters çatıda ısı yalıtım katmanı, su yalıtım örtüsünün üstünde yer alır. Böylece örtünün dış sıcaklık değişimlerinden ve bazı dış etkilerden korunması amaçlanır.\n\nBu yalnızca katman ilkesidir; çizimdeki sıra her yapı için ayrıntılı bir uygulama projesi yerine geçmez.",
+    "learningObjective": "Ters çatının su ve ısı yalıtımı katman sırasını tanımak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.wbdg.org/api/documents/media/3436e098-6883-4c0c-80f6-b2bd14950736/file",
+    "sourceName": "WBDG · UFC Roofing glossary",
+    "aliases": [
+      "ters çatı",
+      "inverted roof",
+      "protected membrane roof"
+    ],
+    "novelty": "Eski taşıyıcı/kemer/kubbe konularında olmayan, korunan su yalıtımı katman dizilimi.",
+    "media": {
+      "type": "diagram",
+      "composition": "mi-ters-cati",
+      "compositionFamily": "layer-stack",
+      "context": "Ters çatının su ve ısı yalıtımı katman sırasını tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "mi-kapiler",
+    "course": "Mimari",
+    "conceptId": "v97-concept-mi-kapiler",
+    "concept": "Kapiler kırıcı tabaka",
+    "title": "Büyük boşluklar kılcal su yolunu kesebilir",
+    "text": "Su, ince gözenekli yapı malzemelerinde kılcal yolla yükselebilir. Uygun iri taneli bir tabakadaki büyük boşluklar bu sürekli kılcal yolu kesmeye yardımcı olur.\n\nKılcal suyu durdurmak ile su buharını durdurmak aynı görev değildir; buhar kontrolü ayrıca değerlendirilir.",
+    "learningObjective": "Kılcal kırıcı boşluk yapısını buhar kesici işlevinden ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+    "sourceName": "PNNL Building America · Moisture Flow",
+    "aliases": [
+      "kapiler kırıcı",
+      "kılcal kırıcı",
+      "capillary break"
+    ],
+    "novelty": "Eski genel yalıtım/nem konularından farklı, iri boşlukla sıvı suyun kılcal yolunu kesme mekanizması.",
+    "media": {
+      "type": "diagram",
+      "composition": "mi-kapiler",
+      "compositionFamily": "comparison",
+      "context": "Kılcal kırıcı boşluk yapısını buhar kesici işlevinden ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "te-bloom",
+    "course": "Teknoloji",
+    "conceptId": "v97-concept-te-bloom",
+    "concept": "Bloom filtresi",
+    "title": "Yok cevabı kesin, var cevabı ihtimalli olabilir",
+    "text": "Standart Bloom filtresi bir kaydın kümede kesinlikle bulunmadığını ya da bulunabileceğini hızlıca söyler. Bit çakışmaları nedeniyle “olabilir” yanıtı yanlış pozitif olabilir; gerektiğinde asıl kayıt kontrol edilir.\n\nDoğru kullanılan, silmesiz standart modelde eklenen kayıt için yanlış negatif beklenmez.",
+    "learningObjective": "Standart Bloom filtresinde olası üyelik ile kesin yokluğu ayırmak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://redis.io/docs/latest/stack/bloom/",
+    "sourceName": "Redis documentation · Probabilistic data structures",
+    "aliases": [
+      "bloom filtresi",
+      "bloom filter"
+    ],
+    "novelty": "Eski karma, önbellek ve veritabanı içeriklerinden farklı; tek yönlü hata sınırı olan yaklaşık küme üyeliği.",
+    "media": {
+      "type": "diagram",
+      "composition": "te-bloom",
+      "compositionFamily": "matrix-table",
+      "context": "Standart Bloom filtresinde olası üyelik ile kesin yokluğu ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  },
+  {
+    "slug": "te-lamport",
+    "course": "Teknoloji",
+    "conceptId": "v97-concept-te-lamport",
+    "concept": "Lamport mantıksal saati",
+    "title": "Büyük zaman damgası tek başına nedensellik kanıtı değildir",
+    "text": "Lamport saatlerinde bir olay diğerinden nedensel olarak önceyse zaman damgası daha küçüktür. Mesaj alıcısı sayacını, kendi değeriyle gelen değerin büyüğünden bir fazlasına taşır.\n\nTersi zorunlu değildir: küçük damga görmek iki olay arasında mutlaka nedensel bağ bulunduğunu kanıtlamaz.",
+    "learningObjective": "Lamport saati kuralını ve zaman sırası-nedensellik ayrımını tanımak.",
+    "level": "Orta",
+    "gradeBand": "Lise / konu zenginleştirme",
+    "exams": [],
+    "source": "https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/",
+    "sourceName": "Leslie Lamport · Time, Clocks and the Ordering of Events",
+    "aliases": [
+      "lamport"
+    ],
+    "novelty": "Eski bayt sırası, senkronizasyon ve şifreleme anlatımlarından farklı, dağıtık olaylarda mantıksal zamanın tek yönlü garantisi.",
+    "media": {
+      "type": "diagram",
+      "composition": "te-lamport",
+      "compositionFamily": "timeline",
+      "context": "Lamport saati kuralını ve zaman sırası-nedensellik ayrımını tanımak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir."
+    }
+  }
+]

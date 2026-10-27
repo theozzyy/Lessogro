@@ -1,0 +1,619 @@
+{
+  "version": 97,
+  "checkedOn": "2026-10-27",
+  "project": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "region": "eu-west-2",
+  "liveApplied": true,
+  "approvedSQL": "V97-KESFET-KATALOG.sql",
+  "approvedSHA256": "415371ef030b514f6bc1ca587a677ab2283cec3792d45ad845900267be11a314",
+  "method": "execute_sql: exact approved DML file; no DDL or migration history entry",
+  "before": {
+    "catalog_count": 0,
+    "quest_count": 0,
+    "matching_account_rows": 0,
+    "matching_quest_rows": 0,
+    "function_hash": "fe08618c8eeecadadc1c04942fb0167c",
+    "private_tables": [
+      "account_activity_days",
+      "account_applied_quick",
+      "account_applied_tests",
+      "account_history",
+      "account_lessons",
+      "account_migrations",
+      "account_operations",
+      "account_questions",
+      "account_state",
+      "account_test_rewards",
+      "account_views",
+      "content_reports",
+      "duel_answers_v85",
+      "duel_code_attempts_v86",
+      "duel_invites_v85",
+      "duel_lessons_v85",
+      "duel_limits_v85",
+      "duel_matches_v85",
+      "duel_members_v85",
+      "duel_question_scopes_v93",
+      "duel_question_usage_v95",
+      "duel_questions_v85",
+      "duel_queue_v85",
+      "duel_requests_v85",
+      "duel_seen_receipts_v95",
+      "duel_wallet_v85",
+      "duel_xp_v85",
+      "friendships_v85",
+      "league_config_v46",
+      "league_events_v46",
+      "league_members_v46",
+      "league_periods_v46",
+      "league_rankings_v46",
+      "league_rewards_v46",
+      "league_scores_v46",
+      "moderation_actions",
+      "profile_frame_selection_v46",
+      "profile_frames_v46",
+      "quest_config_v82",
+      "quest_periods_v82",
+      "quest_post_catalog_v82",
+      "quest_post_views_v82",
+      "quest_templates_v82",
+      "safety_moderators",
+      "score_migrations",
+      "ugc_terms_acceptances",
+      "user_blocks",
+      "xp_events_v82"
+    ]
+  },
+  "after": {
+    "catalog_count": 30,
+    "quest_count": 30,
+    "matching_account_rows": 30,
+    "matching_quest_rows": 30,
+    "function_hash": "fe08618c8eeecadadc1c04942fb0167c",
+    "private_tables": [
+      "account_activity_days",
+      "account_applied_quick",
+      "account_applied_tests",
+      "account_history",
+      "account_lessons",
+      "account_migrations",
+      "account_operations",
+      "account_questions",
+      "account_state",
+      "account_test_rewards",
+      "account_views",
+      "content_reports",
+      "duel_answers_v85",
+      "duel_code_attempts_v86",
+      "duel_invites_v85",
+      "duel_lessons_v85",
+      "duel_limits_v85",
+      "duel_matches_v85",
+      "duel_members_v85",
+      "duel_question_scopes_v93",
+      "duel_question_usage_v95",
+      "duel_questions_v85",
+      "duel_queue_v85",
+      "duel_requests_v85",
+      "duel_seen_receipts_v95",
+      "duel_wallet_v85",
+      "duel_xp_v85",
+      "friendships_v85",
+      "league_config_v46",
+      "league_events_v46",
+      "league_members_v46",
+      "league_periods_v46",
+      "league_rankings_v46",
+      "league_rewards_v46",
+      "league_scores_v46",
+      "moderation_actions",
+      "profile_frame_selection_v46",
+      "profile_frames_v46",
+      "quest_config_v82",
+      "quest_periods_v82",
+      "quest_post_catalog_v82",
+      "quest_post_views_v82",
+      "quest_templates_v82",
+      "safety_moderators",
+      "score_migrations",
+      "ugc_terms_acceptances",
+      "user_blocks",
+      "xp_events_v82"
+    ]
+  },
+  "protectedGroupsBefore": [
+    {
+      "name": "account_activity_days",
+      "n": 45,
+      "hash": "fb857261126de65a3fd8c1178f4bea59"
+    },
+    {
+      "name": "account_applied_quick",
+      "n": 34,
+      "hash": "9d9e4b877f8d394915f5e295d311d29a"
+    },
+    {
+      "name": "account_applied_tests",
+      "n": 66,
+      "hash": "f830937fee4f1380800868264a3a0710"
+    },
+    {
+      "name": "account_history",
+      "n": 114,
+      "hash": "69a86f5457bb17a6503b6ec176d8a722"
+    },
+    {
+      "name": "account_lessons",
+      "n": 688,
+      "hash": "6c3fb550b7bfe1bf69e6de90c431e1ef"
+    },
+    {
+      "name": "account_migrations",
+      "n": 14,
+      "hash": "7fe8a3b719cfc069c129833d428365e4"
+    },
+    {
+      "name": "account_operations",
+      "n": 1356,
+      "hash": "bcc036e899fe78f1226339fe0362f9ef"
+    },
+    {
+      "name": "account_questions",
+      "n": 4055,
+      "hash": "d3a5b07b445c08b1a00c56cac3d9d072"
+    },
+    {
+      "name": "account_state",
+      "n": 8,
+      "hash": "6eabac5ccc3199eeb34d70c79b6b52c7"
+    },
+    {
+      "name": "account_test_rewards",
+      "n": 66,
+      "hash": "83f64c87181d05dfea06591e4e9f924c"
+    },
+    {
+      "name": "account_views",
+      "n": 1223,
+      "hash": "50d97942eab02c9027eccb76ded834ad"
+    },
+    {
+      "name": "content_reports",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "duel_answers_v85",
+      "n": 162,
+      "hash": "16f8821982ae17964a7921eee312a7d1"
+    },
+    {
+      "name": "duel_code_attempts_v86",
+      "n": 4,
+      "hash": "ccf0b645f68e5d9b19c131ebc30d3869"
+    },
+    {
+      "name": "duel_invites_v85",
+      "n": 21,
+      "hash": "be39434c593118273d4459b7186c1949"
+    },
+    {
+      "name": "duel_lessons_v85",
+      "n": 583,
+      "hash": "168e8edfd3345007efaf5fffaf67b7da"
+    },
+    {
+      "name": "duel_limits_v85",
+      "n": 37,
+      "hash": "fb884b08dc301aaeda7a2a651229c747"
+    },
+    {
+      "name": "duel_matches_v85",
+      "n": 20,
+      "hash": "41470f3eef614170624aeccc51caa5de"
+    },
+    {
+      "name": "duel_members_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "duel_question_scopes_v93",
+      "n": 502,
+      "hash": "a226c9d6d848881bbd3b1374875b78d3"
+    },
+    {
+      "name": "duel_question_usage_v95",
+      "n": 60,
+      "hash": "fff76e8ccde90ecf4da7275d53a1f397"
+    },
+    {
+      "name": "duel_questions_v85",
+      "n": 3115,
+      "hash": "c3b85c415f9710719bb82a6f3b9d7263"
+    },
+    {
+      "name": "duel_queue_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "duel_requests_v85",
+      "n": 296,
+      "hash": "010f605202aa92c8c98f9bdec4e9aeca"
+    },
+    {
+      "name": "duel_seen_receipts_v95",
+      "n": 82,
+      "hash": "53ed6f6e94d10a7296baa4035b35ef00"
+    },
+    {
+      "name": "duel_wallet_v85",
+      "n": 12,
+      "hash": "2900c881d99ed53cf3958abccdf469c6"
+    },
+    {
+      "name": "duel_xp_v85",
+      "n": 32,
+      "hash": "3097333f680b8c94b93bd19604ef5c61"
+    },
+    {
+      "name": "friendships_v85",
+      "n": 2,
+      "hash": "72c7d2a6aef4ba91bc25d8627acae597"
+    },
+    {
+      "name": "league_config_v46",
+      "n": 1,
+      "hash": "3f1e89395d690ccd507303aee9ecba64"
+    },
+    {
+      "name": "league_events_v46",
+      "n": 120,
+      "hash": "a3e3a887b3428c297dc404e7f72899f5"
+    },
+    {
+      "name": "league_members_v46",
+      "n": 9,
+      "hash": "23644269b2482d1a4c4387f15fe2e539"
+    },
+    {
+      "name": "league_periods_v46",
+      "n": 5,
+      "hash": "1c83bd121d0fbb8c6fd867638137552f"
+    },
+    {
+      "name": "league_rankings_v46",
+      "n": 25,
+      "hash": "3e9c4b171d32c94d062381fdd587e1fc"
+    },
+    {
+      "name": "league_rewards_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "league_scores_v46",
+      "n": 25,
+      "hash": "0f45138f32a4b26cfa4af091117c1c15"
+    },
+    {
+      "name": "moderation_actions",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "profile_frame_selection_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "profile_frames_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "quest_config_v82",
+      "n": 1,
+      "hash": "39ca1be77852821a452325e4f0db65c8"
+    },
+    {
+      "name": "quest_periods_v82",
+      "n": 20,
+      "hash": "13645de2278d7026a876761b5d2be486"
+    },
+    {
+      "name": "quest_post_catalog_v82",
+      "n": 1871,
+      "hash": "956f823c9ef0eb4a84cdb3066f0b24c8"
+    },
+    {
+      "name": "quest_post_views_v82",
+      "n": 136,
+      "hash": "1f7a72b8464976841aa50506ecee6044"
+    },
+    {
+      "name": "quest_templates_v82",
+      "n": 18,
+      "hash": "99b62dbb35aeb928f524b3901eb2b7c2"
+    },
+    {
+      "name": "safety_moderators",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "score_migrations",
+      "n": 1,
+      "hash": "88d50974641db7cb52596b10c3dcf832"
+    },
+    {
+      "name": "ugc_terms_acceptances",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "user_blocks",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "xp_events_v82",
+      "n": 52,
+      "hash": "e9721873c80f27ce8d1f740accfcf649"
+    }
+  ],
+  "protectedGroupsAfter": [
+    {
+      "name": "account_activity_days",
+      "n": 45,
+      "hash": "fb857261126de65a3fd8c1178f4bea59"
+    },
+    {
+      "name": "account_applied_quick",
+      "n": 34,
+      "hash": "9d9e4b877f8d394915f5e295d311d29a"
+    },
+    {
+      "name": "account_applied_tests",
+      "n": 66,
+      "hash": "f830937fee4f1380800868264a3a0710"
+    },
+    {
+      "name": "account_history",
+      "n": 114,
+      "hash": "69a86f5457bb17a6503b6ec176d8a722"
+    },
+    {
+      "name": "account_lessons",
+      "n": 688,
+      "hash": "6c3fb550b7bfe1bf69e6de90c431e1ef"
+    },
+    {
+      "name": "account_migrations",
+      "n": 14,
+      "hash": "7fe8a3b719cfc069c129833d428365e4"
+    },
+    {
+      "name": "account_operations",
+      "n": 1356,
+      "hash": "bcc036e899fe78f1226339fe0362f9ef"
+    },
+    {
+      "name": "account_questions",
+      "n": 4055,
+      "hash": "d3a5b07b445c08b1a00c56cac3d9d072"
+    },
+    {
+      "name": "account_state",
+      "n": 8,
+      "hash": "6eabac5ccc3199eeb34d70c79b6b52c7"
+    },
+    {
+      "name": "account_test_rewards",
+      "n": 66,
+      "hash": "83f64c87181d05dfea06591e4e9f924c"
+    },
+    {
+      "name": "account_views",
+      "n": 1223,
+      "hash": "50d97942eab02c9027eccb76ded834ad"
+    },
+    {
+      "name": "content_reports",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "duel_answers_v85",
+      "n": 162,
+      "hash": "16f8821982ae17964a7921eee312a7d1"
+    },
+    {
+      "name": "duel_code_attempts_v86",
+      "n": 4,
+      "hash": "ccf0b645f68e5d9b19c131ebc30d3869"
+    },
+    {
+      "name": "duel_invites_v85",
+      "n": 21,
+      "hash": "be39434c593118273d4459b7186c1949"
+    },
+    {
+      "name": "duel_lessons_v85",
+      "n": 583,
+      "hash": "168e8edfd3345007efaf5fffaf67b7da"
+    },
+    {
+      "name": "duel_limits_v85",
+      "n": 37,
+      "hash": "fb884b08dc301aaeda7a2a651229c747"
+    },
+    {
+      "name": "duel_matches_v85",
+      "n": 20,
+      "hash": "41470f3eef614170624aeccc51caa5de"
+    },
+    {
+      "name": "duel_members_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "duel_question_scopes_v93",
+      "n": 502,
+      "hash": "a226c9d6d848881bbd3b1374875b78d3"
+    },
+    {
+      "name": "duel_question_usage_v95",
+      "n": 60,
+      "hash": "fff76e8ccde90ecf4da7275d53a1f397"
+    },
+    {
+      "name": "duel_questions_v85",
+      "n": 3115,
+      "hash": "c3b85c415f9710719bb82a6f3b9d7263"
+    },
+    {
+      "name": "duel_queue_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "duel_requests_v85",
+      "n": 296,
+      "hash": "010f605202aa92c8c98f9bdec4e9aeca"
+    },
+    {
+      "name": "duel_seen_receipts_v95",
+      "n": 82,
+      "hash": "53ed6f6e94d10a7296baa4035b35ef00"
+    },
+    {
+      "name": "duel_wallet_v85",
+      "n": 12,
+      "hash": "2900c881d99ed53cf3958abccdf469c6"
+    },
+    {
+      "name": "duel_xp_v85",
+      "n": 32,
+      "hash": "3097333f680b8c94b93bd19604ef5c61"
+    },
+    {
+      "name": "friendships_v85",
+      "n": 2,
+      "hash": "72c7d2a6aef4ba91bc25d8627acae597"
+    },
+    {
+      "name": "league_config_v46",
+      "n": 1,
+      "hash": "3f1e89395d690ccd507303aee9ecba64"
+    },
+    {
+      "name": "league_events_v46",
+      "n": 120,
+      "hash": "a3e3a887b3428c297dc404e7f72899f5"
+    },
+    {
+      "name": "league_members_v46",
+      "n": 9,
+      "hash": "23644269b2482d1a4c4387f15fe2e539"
+    },
+    {
+      "name": "league_periods_v46",
+      "n": 5,
+      "hash": "1c83bd121d0fbb8c6fd867638137552f"
+    },
+    {
+      "name": "league_rankings_v46",
+      "n": 25,
+      "hash": "3e9c4b171d32c94d062381fdd587e1fc"
+    },
+    {
+      "name": "league_rewards_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "league_scores_v46",
+      "n": 25,
+      "hash": "0f45138f32a4b26cfa4af091117c1c15"
+    },
+    {
+      "name": "moderation_actions",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "profile_frame_selection_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "profile_frames_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "quest_config_v82",
+      "n": 1,
+      "hash": "39ca1be77852821a452325e4f0db65c8"
+    },
+    {
+      "name": "quest_periods_v82",
+      "n": 20,
+      "hash": "13645de2278d7026a876761b5d2be486"
+    },
+    {
+      "name": "quest_post_catalog_v82",
+      "n": 1871,
+      "hash": "956f823c9ef0eb4a84cdb3066f0b24c8"
+    },
+    {
+      "name": "quest_post_views_v82",
+      "n": 136,
+      "hash": "1f7a72b8464976841aa50506ecee6044"
+    },
+    {
+      "name": "quest_templates_v82",
+      "n": 18,
+      "hash": "99b62dbb35aeb928f524b3901eb2b7c2"
+    },
+    {
+      "name": "safety_moderators",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "score_migrations",
+      "n": 1,
+      "hash": "88d50974641db7cb52596b10c3dcf832"
+    },
+    {
+      "name": "ugc_terms_acceptances",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "user_blocks",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "xp_events_v82",
+      "n": 52,
+      "hash": "e9721873c80f27ce8d1f740accfcf649"
+    }
+  ],
+  "protectedDeltas": [],
+  "executionSucceeded": true,
+  "questionsAdded": 0,
+  "testsAdded": 0,
+  "functionsUnchanged": true,
+  "protectedGroupCount": 48,
+  "priorMigrationsReapplied": false,
+  "frontendDeployed": false,
+  "githubUploaded": false,
+  "limits": "Catalog rows and preservation verified by read-only SQL. No live user report/quest reward or physical device action performed."
+}

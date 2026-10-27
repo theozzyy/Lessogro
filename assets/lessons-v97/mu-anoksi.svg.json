@@ -1,0 +1,28 @@
+{
+  "key": "v97-mu-anoksi",
+  "file": "assets/lessons-v97/mu-anoksi.svg",
+  "title": "Böcek mücadelesinde oksijeni azaltmak bir yöntemdir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/mu-anoksi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Anoksinin kapalı ortamda oksijen azaltma ilkesini açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "mu-anoksi",
+  "compositionFamily": "process-diagram",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests/comparison-treatment-methods.html",
+  "sha256": "72621d17803d99ff5d3558e5d3cefb0ba1e9f24ce952713c73c007a3b05260a6",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "mu_anoksi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

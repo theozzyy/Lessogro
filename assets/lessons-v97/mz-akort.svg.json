@@ -1,0 +1,28 @@
+{
+  "key": "v97-mz-akort",
+  "file": "assets/lessons-v97/mz-akort.svg",
+  "title": "Gerçek piyano teli ideal telden ayrılabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/mz-akort.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Tel inharmonikliği ile esnetilmiş piyano akordu arasındaki ilişkiyi açıklamak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "mz-akort",
+  "compositionFamily": "frequency-spectrum",
+  "informationSource": "https://acoustics.org/pressroom/httpdocs/134th/galembo.htm",
+  "sha256": "ad9f3c899004364f4799222738b1529875f1bf71072aa569eb803568c09c48f7",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "mz_akort",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

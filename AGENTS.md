@@ -1,3 +1,33 @@
+# V97 — mevcut katalogda bulunmayan 30 akış konusu
+
+- Yeni içerik öncesinde yalnız akış değil, gizli sorular dahil 3.571 kayıt ve
+  688 ders/testin başlık/konu/metin/bağlantısı envantere alındı. Kanıtlar
+  verification-v97/ içindedir. Ortak test başlığı otomatik kopya içerik değildir.
+- 15 derse ikişer yeni alt konu; 30 feedOnly anlatım ve 30 bağımsız SVG.
+  Yeni conceptId/concept metadatasını koruyun. Eski soru/metin/kimlik değişmez.
+  Hemiola dahil mevcut konu adayları reddedildi; yalnız etiket benzerliğine bakmayın.
+- app.js, kart/okuyucu, tema, gezinme ve test/puan/ödül kodları değişmez.
+  V96 sonlu tekil oturum sözleşmesi geçerlidir. Yeni data modülü mevcut zincire
+  eklenir; yeni ekran veya alternatif kart renderer'ı oluşturmayın.
+- Mevcut üreticiye yalnız isteğe bağlı conceptId/concept alanları ve V97
+  iki-katalog taslağının üretim çağrısı eklendi. Eski sürümleri yeniden üretmeyin.
+- V97-KESFET-KATALOG.sql tam dosya için ayrı açık kullanıcı onayıyla
+  Lessogro (dodrflkwjekldjipgbqd) projesine uygulandı: mevcut iki kataloğa
+  30’ar kayıt. SHA-256: 415371ef030b514f6bc1ca587a677ab2283cec3792d45ad845900267be11a314.
+  verification-v97/live-catalog.json güncel makbuzdur. Eski 48 kayıt grubu
+  ve sunucu fonksiyon özeti korundu. Bu SQL’i veya eski göçleri tekrar çalıştırma.
+  Yeni canlı SQL ayrı onay gerektirir. Canlı kullanıcı raporu/ödülü denenmedi.
+- Kaynaklar bilgi/terim kontrolüdür; örnek, soru veya medya kopyalama izni
+  değildir. .svg.json/yerel hak kayıtlarını ve information-source-review-v97.json
+  dosyasını koruyun. Fiziksel cihaz ve frontend dağıtımı kontrol edilmedi.
+- Güncel rapor: V97-YENI-KONULAR-RAPORU.md. Mevcut sekmeler/ikon/maskot/
+  Sikke/Mürekkep dosyaları bu içerik görevi için değiştirilemez.
+- V97 kaynakları sonraki kullanıcı isteğiyle GitHub PR #40 /
+  `codex/derskaydir-v97-new-topics` dalına aktarıldı. Güncel makbuz
+  `V97-AKTARIM-DURUMU.md` ve `verification-v97/github-transfer.json` içindedir.
+  Main birleştirmesi veya site/Play dağıtımı yapılmadı. Bu GitHub aktarımında
+  Supabase sorgusu/yazması yoktur; onaylı katalog SQL’ini tekrar çalıştırmayın.
+
 # V96 — özgün gönderiler / sonlu ve tekil Ana sayfa akışı
 
 - `FEED-SESSION-CONTRACT-V96.md` sonlu seçim, sekme/kullanıcı başına sabit

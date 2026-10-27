@@ -17,3 +17,8 @@
 /tools/*v96*
 /V96-KESFET-KATALOG.sql
 /verification-v96/
+
+# V97 local review/SQL inputs; no server or schema change deployed.
+/tools/*v97*
+/V97-KESFET-KATALOG.sql
+/verification-v97/

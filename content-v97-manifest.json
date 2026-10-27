@@ -1,0 +1,618 @@
+{
+  "version": 97,
+  "date": "2026-10-27",
+  "authoredSha256": "d4b1d7dbc1ac89b464ba2a113cc97eee2f5004386a81f2dcb2c657615b418eac",
+  "cards": 30,
+  "questions": 0,
+  "tests": 0,
+  "feedOnly": true,
+  "byCourse": {
+    "Tarih": 2,
+    "Coğrafya": 2,
+    "Vatandaşlık": 0,
+    "Müzecilik": 2,
+    "Edebiyat": 2,
+    "Psikoloji": 2,
+    "Astronomi": 2,
+    "Biyoloji": 2,
+    "Sanat": 2,
+    "Felsefe": 2,
+    "Fizik": 2,
+    "Kimya": 2,
+    "Matematik": 0,
+    "Tıp": 0,
+    "Müzik": 2,
+    "Mimari": 2,
+    "Teknoloji": 2,
+    "İngilizce": 0,
+    "Türkçe": 2
+  },
+  "media": {
+    "realPhotos": 0,
+    "satelliteImages": 0,
+    "originalSvg": 30
+  },
+  "cardsData": [
+    {
+      "key": "v97-tr-unlu-daralmasi",
+      "id": 2545465924,
+      "course": "Türkçe",
+      "title": "Beklemek, bekliyor olur; her ek aynı etkiyi yapmaz",
+      "source": "https://tdk.gov.tr/icerik/yazim-kurallari/unlu-daralmasi/",
+      "file": "assets/lessons-v97/tr-unlu-daralmasi.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ee3ea75d91c9da8ae02058ef677423cbda17555ed5fbae287ebfb7eaaaf4c44f"
+    },
+    {
+      "key": "v97-tr-buyuk-unlu",
+      "id": 2249658230,
+      "course": "Türkçe",
+      "title": "Bir sözcükte ünlülerin kalınlığını izle",
+      "source": "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/",
+      "file": "assets/lessons-v97/tr-buyuk-unlu.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d9f3c851d3e169d44555c9e13a2247d9515a1c9f1cdb2807921147ea0ad0e229"
+    },
+    {
+      "key": "v97-hi-quipu",
+      "id": 2279181728,
+      "course": "Tarih",
+      "title": "Kayıt tutmak her zaman harf yazmak değildir",
+      "source": "https://americanindian.si.edu/exhibitions/infinityofnations/andes/143866.html",
+      "file": "assets/lessons-v97/hi-quipu.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ad53662875b59dcf90450ece1012950cff87a469a4a8d3010a99928c926aeed0"
+    },
+    {
+      "key": "v97-hi-penny-post",
+      "id": 2758067873,
+      "course": "Tarih",
+      "title": "Küçük bir pul, ücretin ne zaman ödendiğini gösterir",
+      "source": "https://staging1.postalmuseum.org/blog/what-is-a-stamp/",
+      "file": "assets/lessons-v97/hi-penny-post.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1c237d900a5d0df7d9594d619e040311a0179d5079c18f1c4b0c010dc364cd30"
+    },
+    {
+      "key": "v97-co-ekman",
+      "id": 2753879123,
+      "course": "Coğrafya",
+      "title": "Rüzgâr ile suyun net taşınma yönü aynı olmayabilir",
+      "source": "https://pmel.noaa.gov/news-and-media/highlights/steady-state-ocean-response-wind-forcing-extratropical-frontal-regions",
+      "file": "assets/lessons-v97/co-ekman.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d40fed834e59589f916fa4606b05a4a986a68cb732c7a12e2af9058eb0fbe350"
+    },
+    {
+      "key": "v97-co-saltasyon",
+      "id": 3712934713,
+      "course": "Coğrafya",
+      "title": "Kum taneleri yalnız uçmaz; sıçrayarak da ilerler",
+      "source": "https://pubs.usgs.gov/gip/deserts/eolian/",
+      "file": "assets/lessons-v97/co-saltasyon.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "723effce5324cbbf88ea465c5edc59edc9c2c993e9370080e8ec32b671cf527c"
+    },
+    {
+      "key": "v97-mu-anoksi",
+      "id": 3168489332,
+      "course": "Müzecilik",
+      "title": "Böcek mücadelesinde oksijeni azaltmak bir yöntemdir",
+      "source": "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests/comparison-treatment-methods.html",
+      "file": "assets/lessons-v97/mu-anoksi.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "72621d17803d99ff5d3558e5d3cefb0ba1e9f24ce952713c73c007a3b05260a6"
+    },
+    {
+      "key": "v97-mu-oddy",
+      "id": 3815173889,
+      "course": "Müzecilik",
+      "title": "Vitrindeki yeni malzemeyi eserden önce sınamak",
+      "source": "https://www.getty.edu/vow/AATFullDisplay?find=firing&logic=OR&note=&subjectid=300387584",
+      "file": "assets/lessons-v97/mu-oddy.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f8a1614ff5c7187f06bdaac084640ac118144704fe696f3d825a6028eabae06c"
+    },
+    {
+      "key": "v97-ed-palimpsest",
+      "id": 3478276482,
+      "course": "Edebiyat",
+      "title": "Bir sayfa iki ayrı yazı katmanı taşıyabilir",
+      "source": "https://www.bl.uk/stories/blogs/posts/palimpsests-the-art-of-medieval-recycling",
+      "file": "assets/lessons-v97/ed-palimpsest.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ac7e7131fbe1df239f3f9d70ba9600f550670629e2b1b75a694df9b15dc63d97"
+    },
+    {
+      "key": "v97-ed-anadiplosis",
+      "id": 1515492023,
+      "course": "Edebiyat",
+      "title": "Cümlenin son sözcüğü yeni cümleye köprü olabilir",
+      "source": "https://rhetoric.byu.edu/Figures/A/anadiplosis.htm",
+      "file": "assets/lessons-v97/ed-anadiplosis.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "613138f7b1b50dd539abfbd4bbb527eaa01dd68e647ad620b02a8bb0f6925c6d"
+    },
+    {
+      "key": "v97-ps-dilin-ucunda",
+      "id": 2795757601,
+      "course": "Psikoloji",
+      "title": "Bildiğini hissetmek, o anda söyleyebilmek değildir",
+      "source": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+      "file": "assets/lessons-v97/ps-dilin-ucunda.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "bcb24737a3918a620d107f0065554b80e435a1f55ab461e5bb8809662b14622c"
+    },
+    {
+      "key": "v97-ps-kodlama-ozgullugu",
+      "id": 855771218,
+      "course": "Psikoloji",
+      "title": "Doğru ipucu, öğrenirken kurduğun bağa dayanabilir",
+      "source": "https://www.ocf.berkeley.edu/~jfkihlstrom/IntroductionWeb/memory_supplement.htm",
+      "file": "assets/lessons-v97/ps-kodlama-ozgullugu.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "acbd27a8253a8ece4fe91a9384635467f99e2f9a3a9ea1d3d4bbe4ebd2deac45"
+    },
+    {
+      "key": "v97-as-librasyon",
+      "id": 2006177578,
+      "course": "Astronomi",
+      "title": "Ay’ın kenarından biraz daha fazlasını görebiliriz",
+      "source": "https://science.nasa.gov/moon/viewing-tips/",
+      "file": "assets/lessons-v97/as-librasyon.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "80e2c425d948827c2ee58b85dcb84ac9aeb8fb57415dedcb610cc9786c9310cb"
+    },
+    {
+      "key": "v97-as-ozdevinim",
+      "id": 3496665304,
+      "course": "Astronomi",
+      "title": "Takımyıldızların biçimi sonsuza dek sabit değildir",
+      "source": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Proper_motion",
+      "file": "assets/lessons-v97/as-ozdevinim.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "420f6710f0877e8d64ee7fe8e243a003db0522eab01108a880db6589919a97b3"
+    },
+    {
+      "key": "v97-bi-quorum",
+      "id": 2191697697,
+      "course": "Biyoloji",
+      "title": "Bakteri topluluğunda kimyasal sinyal birikebilir",
+      "source": "https://asm.org/articles/2020/june/how-quorum-sensing-works",
+      "file": "assets/lessons-v97/bi-quorum.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f4f9d272da89d4af33146ec4779bb5fc0ed92051aa8266b9c82b7e9fae6a910a"
+    },
+    {
+      "key": "v97-bi-isi-degisimi",
+      "id": 1134658527,
+      "course": "Biyoloji",
+      "title": "Soğuk ayakta dönen kan, gelen kandan ısı alabilir",
+      "source": "https://www.allaboutbirds.org/news/why-dont-birds-get-cold-feet/",
+      "file": "assets/lessons-v97/bi-isi-degisimi.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9c33137f299722dd33b238f1e485619dc0c6a962a3be4397449dfbcd93f5c10a"
+    },
+    {
+      "key": "v97-sa-anamorfoz",
+      "id": 3704655910,
+      "course": "Sanat",
+      "title": "Şeklin okunması bakış açısına bağlı olabilir",
+      "source": "https://www.nationalgallery.org.uk/media/popb55oy/stories-of-art-1500-1600-week-4-handout.pdf",
+      "file": "assets/lessons-v97/sa-anamorfoz.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "0d4080e4ea8db89993b352dfc6c875a2050202c4e021384dec7881d98b63a25f"
+    },
+    {
+      "key": "v97-sa-monotip",
+      "id": 637983893,
+      "course": "Sanat",
+      "title": "Düz yüzeydeki boyadan tek baskıya",
+      "source": "https://www.metmuseum.org/es/met-publications/the-painterly-print-monotypes-from-the-seventeenth-to-the-twentieth-century",
+      "file": "assets/lessons-v97/sa-monotip.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f87c8dce136b5a8984ead7eb44b5f3421942632e68d258dd036d39c1dffd1e4c"
+    },
+    {
+      "key": "v97-fe-sorites",
+      "id": 2380915857,
+      "course": "Felsefe",
+      "title": "Küçük farklar zinciri belirsiz bir sınırı zorlar",
+      "source": "https://plato.stanford.edu/entries/sorites-paradox/",
+      "file": "assets/lessons-v97/fe-sorites.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4f81db476eaadf61a0c556f290170a5636da4a421471ad2ada10f786cf1e149e"
+    },
+    {
+      "key": "v97-fe-cifte-etki",
+      "id": 678163197,
+      "course": "Felsefe",
+      "title": "Öngörülen sonuç ile amaçlanan sonuç ayrılabilir",
+      "source": "https://plato.stanford.edu/entries/double-effect/",
+      "file": "assets/lessons-v97/fe-cifte-etki.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e6e863383989e8c16b3cc0146646d22a80be3aba894fb0b6056783908a50b202"
+    },
+    {
+      "key": "v97-fi-arago",
+      "id": 3147093688,
+      "course": "Fizik",
+      "title": "Bir diskin gölgesinin ortasında ışık olabilir",
+      "source": "https://physicslabs.colorado.edu/demos/optics/diffraction/diffraction-around-objects/diffraction-around-opaque-disk/",
+      "file": "assets/lessons-v97/fi-arago.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a55936e1bc3b497ed647ef53fc2a618d36e59cbd70818f3792f62890a62ae9b1"
+    },
+    {
+      "key": "v97-fi-barkhausen",
+      "id": 3677078194,
+      "course": "Fizik",
+      "title": "Mıknatıslanma her ölçekte pürüzsüz artmaz",
+      "source": "https://sciencedemonstrations.fas.harvard.edu/presentations/barkhausen-effect",
+      "file": "assets/lessons-v97/fi-barkhausen.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "95468d95859bf16cc809f6bccc8a0b7cd9ac950ee20fa7fc867d12f312eaeb26"
+    },
+    {
+      "key": "v97-ki-misel",
+      "id": 260430699,
+      "course": "Kimya",
+      "title": "Derişim arttıkça moleküllerin birlikteliği değişebilir",
+      "source": "https://goldbook.iupac.org/terms/view/C01395",
+      "file": "assets/lessons-v97/ki-misel.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c2de92e883575a584aa72e3c7612174565f0ea2df50f144824b724395685d6e1"
+    },
+    {
+      "key": "v97-ki-zeolit",
+      "id": 468452192,
+      "course": "Kimya",
+      "title": "Molekül için boşluk kadar giriş de önemlidir",
+      "source": "https://pubs.usgs.gov/of/1973/0261/report.pdf",
+      "file": "assets/lessons-v97/ki-zeolit.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c76ff277577bc328a01792a3441d6624c928bffc0d1b56861b3e15ddc4f411d4"
+    },
+    {
+      "key": "v97-mz-akort",
+      "id": 4015048441,
+      "course": "Müzik",
+      "title": "Gerçek piyano teli ideal telden ayrılabilir",
+      "source": "https://acoustics.org/pressroom/httpdocs/134th/galembo.htm",
+      "file": "assets/lessons-v97/mz-akort.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ad9f3c899004364f4799222738b1529875f1bf71072aa569eb803568c09c48f7"
+    },
+    {
+      "key": "v97-mz-hocket",
+      "id": 1924180004,
+      "course": "Müzik",
+      "title": "Bir ezgi farklı sesler arasında tamamlanabilir",
+      "source": "https://ccnmtl.columbia.edu/projects/jazzglossary/h/hocket.html",
+      "file": "assets/lessons-v97/mz-hocket.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ec9a86ee3b96d211d10ab0f15cbf6df3d6e7fe8456030e8eb6543be0aa5bc3bd"
+    },
+    {
+      "key": "v97-mi-ters-cati",
+      "id": 686160323,
+      "course": "Mimari",
+      "title": "Isı yalıtımı su yalıtımının üstünde olabilir",
+      "source": "https://www.wbdg.org/api/documents/media/3436e098-6883-4c0c-80f6-b2bd14950736/file",
+      "file": "assets/lessons-v97/mi-ters-cati.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "76d1d3023836a7c7a89594a150bb7f61e7eb41b4726787f9e37670d4c5c194d5"
+    },
+    {
+      "key": "v97-mi-kapiler",
+      "id": 2928943481,
+      "course": "Mimari",
+      "title": "Büyük boşluklar kılcal su yolunu kesebilir",
+      "source": "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow",
+      "file": "assets/lessons-v97/mi-kapiler.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8b0f4702d5fa92f5f2017112b902916868545e1feb18b4d264a9bfb874b45b0b"
+    },
+    {
+      "key": "v97-te-bloom",
+      "id": 2421828445,
+      "course": "Teknoloji",
+      "title": "Yok cevabı kesin, var cevabı ihtimalli olabilir",
+      "source": "https://redis.io/docs/latest/stack/bloom/",
+      "file": "assets/lessons-v97/te-bloom.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6aa784bba4e4a2c5259bec14919b6cc5690ecfd472f6ecfd7106c47234c5811e"
+    },
+    {
+      "key": "v97-te-lamport",
+      "id": 3717827351,
+      "course": "Teknoloji",
+      "title": "Büyük zaman damgası tek başına nedensellik kanıtı değildir",
+      "source": "https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/",
+      "file": "assets/lessons-v97/te-lamport.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "aa8f9f0262887c5f5cf22aac80764867ff39eaddece85cb4da09be81b1f82375"
+    }
+  ],
+  "reportingCatalog": [
+    {
+      "question_key": "v97-tr-unlu-daralmasi",
+      "note_id": 2545465924,
+      "course": "Türkçe",
+      "topic": "Beklemek, bekliyor olur; her ek aynı etkiyi yapmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-tr-buyuk-unlu",
+      "note_id": 2249658230,
+      "course": "Türkçe",
+      "topic": "Bir sözcükte ünlülerin kalınlığını izle",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-hi-quipu",
+      "note_id": 2279181728,
+      "course": "Tarih",
+      "topic": "Kayıt tutmak her zaman harf yazmak değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-hi-penny-post",
+      "note_id": 2758067873,
+      "course": "Tarih",
+      "topic": "Küçük bir pul, ücretin ne zaman ödendiğini gösterir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-co-ekman",
+      "note_id": 2753879123,
+      "course": "Coğrafya",
+      "topic": "Rüzgâr ile suyun net taşınma yönü aynı olmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-co-saltasyon",
+      "note_id": 3712934713,
+      "course": "Coğrafya",
+      "topic": "Kum taneleri yalnız uçmaz; sıçrayarak da ilerler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-mu-anoksi",
+      "note_id": 3168489332,
+      "course": "Müzecilik",
+      "topic": "Böcek mücadelesinde oksijeni azaltmak bir yöntemdir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-mu-oddy",
+      "note_id": 3815173889,
+      "course": "Müzecilik",
+      "topic": "Vitrindeki yeni malzemeyi eserden önce sınamak",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-ed-palimpsest",
+      "note_id": 3478276482,
+      "course": "Edebiyat",
+      "topic": "Bir sayfa iki ayrı yazı katmanı taşıyabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-ed-anadiplosis",
+      "note_id": 1515492023,
+      "course": "Edebiyat",
+      "topic": "Cümlenin son sözcüğü yeni cümleye köprü olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-ps-dilin-ucunda",
+      "note_id": 2795757601,
+      "course": "Psikoloji",
+      "topic": "Bildiğini hissetmek, o anda söyleyebilmek değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-ps-kodlama-ozgullugu",
+      "note_id": 855771218,
+      "course": "Psikoloji",
+      "topic": "Doğru ipucu, öğrenirken kurduğun bağa dayanabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-as-librasyon",
+      "note_id": 2006177578,
+      "course": "Astronomi",
+      "topic": "Ay’ın kenarından biraz daha fazlasını görebiliriz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-as-ozdevinim",
+      "note_id": 3496665304,
+      "course": "Astronomi",
+      "topic": "Takımyıldızların biçimi sonsuza dek sabit değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-bi-quorum",
+      "note_id": 2191697697,
+      "course": "Biyoloji",
+      "topic": "Bakteri topluluğunda kimyasal sinyal birikebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-bi-isi-degisimi",
+      "note_id": 1134658527,
+      "course": "Biyoloji",
+      "topic": "Soğuk ayakta dönen kan, gelen kandan ısı alabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-sa-anamorfoz",
+      "note_id": 3704655910,
+      "course": "Sanat",
+      "topic": "Şeklin okunması bakış açısına bağlı olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-sa-monotip",
+      "note_id": 637983893,
+      "course": "Sanat",
+      "topic": "Düz yüzeydeki boyadan tek baskıya",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-fe-sorites",
+      "note_id": 2380915857,
+      "course": "Felsefe",
+      "topic": "Küçük farklar zinciri belirsiz bir sınırı zorlar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-fe-cifte-etki",
+      "note_id": 678163197,
+      "course": "Felsefe",
+      "topic": "Öngörülen sonuç ile amaçlanan sonuç ayrılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-fi-arago",
+      "note_id": 3147093688,
+      "course": "Fizik",
+      "topic": "Bir diskin gölgesinin ortasında ışık olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-fi-barkhausen",
+      "note_id": 3677078194,
+      "course": "Fizik",
+      "topic": "Mıknatıslanma her ölçekte pürüzsüz artmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-ki-misel",
+      "note_id": 260430699,
+      "course": "Kimya",
+      "topic": "Derişim arttıkça moleküllerin birlikteliği değişebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-ki-zeolit",
+      "note_id": 468452192,
+      "course": "Kimya",
+      "topic": "Molekül için boşluk kadar giriş de önemlidir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-mz-akort",
+      "note_id": 4015048441,
+      "course": "Müzik",
+      "topic": "Gerçek piyano teli ideal telden ayrılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-mz-hocket",
+      "note_id": 1924180004,
+      "course": "Müzik",
+      "topic": "Bir ezgi farklı sesler arasında tamamlanabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-mi-ters-cati",
+      "note_id": 686160323,
+      "course": "Mimari",
+      "topic": "Isı yalıtımı su yalıtımının üstünde olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-mi-kapiler",
+      "note_id": 2928943481,
+      "course": "Mimari",
+      "topic": "Büyük boşluklar kılcal su yolunu kesebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-te-bloom",
+      "note_id": 2421828445,
+      "course": "Teknoloji",
+      "topic": "Yok cevabı kesin, var cevabı ihtimalli olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v97-te-lamport",
+      "note_id": 3717827351,
+      "course": "Teknoloji",
+      "topic": "Büyük zaman damgası tek başına nedensellik kanıtı değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    }
+  ],
+  "productionSqlApplied": true,
+  "productionReceipt": {
+    "file": "verification-v97/live-catalog.json",
+    "project": "dodrflkwjekldjipgbqd",
+    "checkedOn": "2026-10-27",
+    "approvedSHA256": "415371ef030b514f6bc1ca587a677ab2283cec3792d45ad845900267be11a314",
+    "accountCatalogRows": 30,
+    "questCatalogRows": 30
+  }
+}

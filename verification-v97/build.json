@@ -1,0 +1,32 @@
+{
+  "checkedOn": "2026-10-27",
+  "command": "node tools/prepare-native.cjs",
+  "exitCode": 0,
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "newDiagramsByteIdentical": 30,
+  "newRuntimeAssets": {
+    "extra-facts-v97.js": "4894d577dfb2d9d3c879ee2d67823710f756b8c8177f7ae563750af3c5f8d0a6",
+    "unique-media-v97.js": "ecc7e9979de1cc33593c9efcbc35171dc5f167362f085037f03ad70f1d1e56a3",
+    "media-license-inventory-v97.json": "c391b2d6249f0875f51384e33759c8560c701cad549c4971ed9690ef5d756fa7",
+    "gorsel-lisanslari-v97.html": "3c6f0724561a3bc52111a7755b5b2b32aa76ef38da8bc36d07ce933c298b95b0",
+    "ORIGINAL-DIAGRAMS-V97.html": "f0da2ab364780e3580709995420bd2a701c8a3b23a42aa9045e5fa532663d85e"
+  },
+  "indexSha256": "47397807b7550becf427cb46c66afacca6fb87d010832e01568dfc1af3c77763",
+  "serverInputsExcluded": true,
+  "syntaxChecked": [
+    "extra-facts-v97.js",
+    "unique-media-v97.js",
+    "sw.js",
+    "tools/build-feed-batch.cjs",
+    "tools/build-feed-catalog-v97.cjs",
+    "tools/check-feed-art-v97.cjs",
+    "tools/check-feed-batch-v97.cjs",
+    "tools/check-feed-catalog-v97.cjs",
+    "tools/check-feed-session-v97.cjs"
+  ],
+  "physicalDeviceTest": false,
+  "newAabBuilt": false,
+  "frontendDeployed": false
+}

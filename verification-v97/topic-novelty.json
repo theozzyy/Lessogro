@@ -1,0 +1,1540 @@
+{
+  "comparedRecords": 3571,
+  "comparedFeed": 1871,
+  "comparedTests": 688,
+  "newTopics": 30,
+  "reviews": [
+    {
+      "slug": "tr-unlu-daralmasi",
+      "conceptId": "v97-concept-tr-unlu-daralmasi",
+      "course": "Türkçe",
+      "concept": "Ünlü daralması",
+      "aliases": [
+        "ünlü daralması",
+        "vowel narrowing"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.08293,
+          "key": "english-article-hour",
+          "topic": "Hour ve başlangıç sesi",
+          "course": "İngilizce",
+          "text": "Bir saat ifadesinde ilk harf okunmadığı için ünlü sesin önündeki artikel kullanılır: “We wait for an hour.”"
+        },
+        {
+          "score": 0.07394,
+          "key": "english-future-tomorrow",
+          "topic": "Bir sonraki gün",
+          "course": "İngilizce",
+          "text": "Yarın anlamındaki zaman sözcüğüyle gelecek planı: “I will travel tomorrow.”"
+        },
+        {
+          "score": 0.07034,
+          "key": "english-future-will-offer",
+          "topic": "Konuşma anında teklif",
+          "course": "İngilizce",
+          "text": "Çantayı taşımaya o anda yardım teklif eden olumlu gelecek cümlesi: “I will carry your bag.”"
+        },
+        {
+          "score": 0.06819,
+          "key": "english-article-a",
+          "topic": "Ünsüz sesle belirsiz artikel",
+          "course": "İngilizce",
+          "text": "İlk kez söz edilen tek bir kitap için, ünsüz sesle başlayan ismin önünde: “I have a book.”"
+        },
+        {
+          "score": 0.0664,
+          "key": "english-continuous-are",
+          "topic": "They ile devam eden eylem",
+          "course": "İngilizce",
+          "text": "Şu anda bekleyen iki kişiyi onlar öznesiyle anlatırken yardımcı fiil: “They are waiting outside.”"
+        }
+      ],
+      "semanticReview": "Eski soru eki, hece bölme ve fiilimsi kayıtlarından farklı bir ses olayı ve yazım koşulu.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "tr-buyuk-unlu",
+      "conceptId": "v97-concept-tr-buyuk-unlu",
+      "course": "Türkçe",
+      "concept": "Büyük ünlü uyumu",
+      "aliases": [
+        "büyük ünlü uyumu",
+        "vowel harmony"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.06469,
+          "key": "english-article-an",
+          "topic": "Ünlü sesle belirsiz artikel",
+          "course": "İngilizce",
+          "text": "İlk kez söz edilen tek bir elma için, ünlü sesle başlayan ismin önünde: “I eat an apple.”"
+        },
+        {
+          "score": 0.0589,
+          "key": "v61-sanat-t02-q2",
+          "topic": "Kurutma ile pişirim aynı dönüşüm değildir",
+          "course": "Sanat",
+          "text": "Bir kil parçada kalın ve ince bölgelerin çok farklı hızda kuruması çatlama riskini artırabilir."
+        },
+        {
+          "score": 0.05388,
+          "key": "v63-cografya-nufus-bilanco-q4",
+          "topic": "Payda değişince oran da değişir",
+          "course": "Coğrafya",
+          "text": "Doğum sayısı ölümden fazla olduğu hâlde nüfus azalabiliyorsa bunu yeterince büyük net dış göç açıklayabilir."
+        },
+        {
+          "score": 0.04758,
+          "key": "v57-edebiyat-t04-q5",
+          "topic": "Tevriyede yakın ve uzak anlam",
+          "course": "Edebiyat",
+          "text": "Bir sözün iki anlamı bulunduğu hâlde bağlamda yalnız yakın anlamı kullanılıyorsa bu durum tek başına tevriye için yeterli değildir."
+        },
+        {
+          "score": 0.04733,
+          "key": "v56-vatandaslik-t01-q2",
+          "topic": "Hak sınırlamasında ölçülülük",
+          "course": "Vatandaşlık",
+          "text": "Aynı meşru amaca daha hafif bir araçla ulaşılabildiği hâlde çok ağır bir sınırlama seçilmesi, ölçülülük yönünden sorgulanır."
+        }
+      ],
+      "semanticReview": "Önceki Türkçe içeriklerinde ses uyumu sınıflandırması yok; noktalama ve anlam konularından ayrıdır.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "hi-quipu",
+      "conceptId": "v97-concept-hi-quipu",
+      "course": "Tarih",
+      "concept": "Quipu ile sayısal kayıt",
+      "aliases": [
+        "quipu",
+        "khipu"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07612,
+          "key": "v71-muzecilik-renk-hedefi",
+          "topic": "Ekrandaki güzel renk, doğru kayıt demek değildir",
+          "course": "Müzecilik",
+          "text": "Bir eseri sayısallaştırırken referans renk hedefi, çekim sisteminin renk doğruluğunu değerlendirmeye yardım eder. Beyaz dengesi tek başına bütün renk hatalarını gidermez.\n\nAmaç eseri daha canlı göstermek değil, kontrollü koşullarda güvenilir bir görüntü kaydı üretmektir. Şemadaki renkler örnektir; kalibrasyon hedefi olarak kullanılamaz."
+        },
+        {
+          "score": 0.04478,
+          "key": "v61-tarih-t03-q5",
+          "topic": "Zorunlu yer değiştirme ile gönüllü göç",
+          "course": "Tarih",
+          "text": "Bir mübadilin hatıratındaki deneyimi bütün grubun kesin ortak deneyimi saymak temsil sorunu yaratır."
+        },
+        {
+          "score": 0.0445,
+          "key": "v61-psikoloji-t01-q5",
+          "topic": "İçerik hatırlanırken kaynak karışabilir",
+          "course": "Psikoloji",
+          "text": "Bir tanığa olay sonrası yanlış ayrıntılar sunuluyor; daha sonra bunları olayda gördüğünü söylüyor. Bu bulgu geri getirmeyi değişmez kayıt saymak yerine belleğin yeniden yapılandırıcı niteliğini destekler."
+        },
+        {
+          "score": 0.04302,
+          "key": "v81-card-hi-writing-02",
+          "topic": "Yazı, her soruyu cevaplamaz",
+          "course": "Tarih",
+          "text": "Kil tabletteki kayıt, onu üreten kurumun izini taşır; toplumdaki herkesin yaşamını eksiksiz anlatmaz. Çivi yazısı zamanla ekonomik kayıt dışında hukuk, inanç ve edebiyat gibi alanlarda da kullanıldı.\n\nBir belgenin konusu ile bütün uygarlığın yapısını karıştırma."
+        },
+        {
+          "score": 0.04192,
+          "key": "v71-sanat-cok-kalipli-agac-baski",
+          "topic": "Üç ton, birden fazla baskı kalıbından gelebilir",
+          "course": "Sanat",
+          "text": "Goltzius’un bu manzarası üç kalıptan üretilmiş bir chiaroscuro ahşap baskıdır. Ayrı kalıplar, aynı kompozisyonun farklı çizgi ve ton alanlarını taşıyabilir.\n\nBaskıdaki ton çeşitliliği, mutlaka sonradan fırçayla boyandığını göstermez. Teknik bilgiyi yalnız görüntüye bakarak değil, eserin kayıt bilgisiyle de doğrula."
+        }
+      ],
+      "semanticReview": "Eski çivi yazısı/tablet ve genel belge konularında olmayan, düğümlü İnka kayıt teknolojisi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "hi-penny-post",
+      "conceptId": "v97-concept-hi-penny-post",
+      "course": "Tarih",
+      "concept": "1840 Penny Black ve ön ödemeli posta",
+      "aliases": [
+        "penny black",
+        "penny post",
+        "ön ödemeli posta"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.05052,
+          "key": "v73-math-mat-10-4-3",
+          "topic": "Karekök grafiği tanım sınırında başlar",
+          "course": "Matematik",
+          "text": "√(x−r)+k için x≥r gerekir. Grafik (r,k)’dan başlar; kök dışındaki ve içindeki değişimlerin yönünü karıştırma.\n\nÖrnek: f(x)=√(x−4)+2 için başlangıç (4,2), görüntü [2,∞)’dir. x=13 için f(x)=5 olur."
+        },
+        {
+          "score": 0.04565,
+          "key": "v61-psikoloji-t01-q2",
+          "topic": "Eski ve yeni bilginin girişim yönü",
+          "course": "Psikoloji",
+          "text": "Yeni adresine taşındıktan sonra önceki evinin posta kodunu daha zor anımsaması retroaktif girişime örnektir."
+        },
+        {
+          "score": 0.04227,
+          "key": "v73-math-mat-11-1-1-q01",
+          "topic": "Birlikte değişimi nokta çiftleriyle oku",
+          "course": "Matematik",
+          "text": "Yanıt: Serpilme diyagramı.\n\nSoru: İki nicel değişken arasındaki ilişkiyi doğrudan gösteren grafik hangisidir?"
+        },
+        {
+          "score": 0.04099,
+          "key": "v61-matematik-t04-q1",
+          "topic": "Olasılıkla ağırlıklandırılmış kazanç",
+          "course": "Matematik",
+          "text": "X, 0 değerini 1/2, 4 değerini 1/4 ve 8 değerini 1/4 olasılıkla alıyor. E(X)=3 olur."
+        },
+        {
+          "score": 0.03894,
+          "key": "humanities-proaktif-girisim",
+          "topic": "İleriye ket vurma",
+          "course": "Psikoloji",
+          "text": "Önceden öğrenilen bilginin yeni bilginin hatırlanmasını zorlaştırmasına ileriye ket vurma denir. Eski şifrenin yeni şifreyi hatırlamayı engellemesi buna örnektir."
+        }
+      ],
+      "semanticReview": "Önceki telgraf ve ulaşım anlatımlarından farklı olarak posta ücretinin önceden ödendiğini kanıtlama aracı.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "co-ekman",
+      "conceptId": "v97-concept-co-ekman",
+      "course": "Coğrafya",
+      "concept": "Ekman taşınımı",
+      "aliases": [
+        "ekman taşınım",
+        "ekman transport"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.11464,
+          "key": "legacy-10079",
+          "topic": "Ekvator",
+          "course": "Coğrafya",
+          "text": "Ekvator çizgisi 0 derece enlemdir ve Dünya'yı Kuzey ve Güney Yarımküre olarak ikiye böler."
+        },
+        {
+          "score": 0.07646,
+          "key": "science-biyoloji-fosfolipit-zar",
+          "topic": "Hücre zarı",
+          "course": "Biyoloji",
+          "text": "Hücre zarının temelini fosfolipit çift tabakası oluşturur. Suyu seven başlar dışa, sudan kaçınan kuyruklar ise tabakanın içine yönelir."
+        },
+        {
+          "score": 0.07312,
+          "key": "v96-co-ruzgar-gulu",
+          "topic": "Rüzgâr gülünün kolu nereden geldiğini söyler",
+          "course": "Coğrafya",
+          "text": "Temsili 10 gözlemin 5’inde rüzgâr kuzeyden, 3’ünde doğudan, 2’sinde batıdan esmiş olsun. Frekanslar %50, %30 ve %20’dir.\n\nKuzey kolu, rüzgârın kuzeye gittiğini değil kuzeyden geldiğini belirtir. Kol uzunluğu burada hız değil, görülme sıklığıdır."
+        },
+        {
+          "score": 0.06853,
+          "key": "social-enlem",
+          "topic": "Kuzey veya güneye uzaklık",
+          "course": "Coğrafya",
+          "text": "Enlem, bir yerin Ekvator'a göre kuzey veya güney yönündeki açısal konumudur."
+        },
+        {
+          "score": 0.06637,
+          "key": "science-astronomi-kuyrukluyildiz",
+          "topic": "Kuyruklu yıldız kuyruğu",
+          "course": "Astronomi",
+          "text": "Kuyruklu yıldızın iyon kuyruğu Güneş'ten uzağa yönelir. Güneş rüzgârı bu kuyruğun yönünü belirler; kuyruk her zaman cismin gidiş yönünün tersi olmak zorunda değildir."
+        }
+      ],
+      "semanticReview": "Rüzgâr gülü ve Coriolis genel anlatımlarının ötesinde, derinliğe tümleşik deniz suyu taşınımı.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "co-saltasyon",
+      "conceptId": "v97-concept-co-saltasyon",
+      "course": "Coğrafya",
+      "concept": "Rüzgârla taşınmada saltasyon",
+      "aliases": [
+        "saltasyon",
+        "saltation"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07866,
+          "key": "social-kumul",
+          "topic": "Rüzgârın kum tepeleri",
+          "course": "Coğrafya",
+          "text": "Rüzgârın taşıdığı kumları biriktirmesiyle oluşan tepelere kumul denir; kumullar rüzgâr yönüne göre biçim değiştirebilir."
+        },
+        {
+          "score": 0.06008,
+          "key": "science-kimya-elektrolit",
+          "topic": "Elektrolit",
+          "course": "Kimya",
+          "text": "Suda çözündüğünde veya eritildiğinde hareketli iyonlar sağlayan maddeye elektrolit denir. Bu iyonlar elektrik akımının taşınmasını sağlar."
+        },
+        {
+          "score": 0.05374,
+          "key": "v71-kimya-adsorpsiyon-yuzey",
+          "topic": "Yüzeyde tutulma ile hacme alınma farklıdır",
+          "course": "Kimya",
+          "text": "Adsorpsiyonda tanecikler bir ara yüzeyde birikir; absorpsiyonda madde başka bir fazın içine alınır. İki olay birlikte gerçekleşebiliyorsa daha genel olan sorpsiyon terimi kullanılabilir.\n\nYalnızca “madde tutuldu” gözlemi, hangi mekanizmanın baskın olduğunu göstermeye yetmez."
+        },
+        {
+          "score": 0.05264,
+          "key": "science-fizik-ince-kenarli-mercek",
+          "topic": "İnce kenarlı mercek",
+          "course": "Fizik",
+          "text": "Havada kullanılan camdan yapılmış ince kenarlı bir mercek, asal eksene paralel gelen ışınları odağa doğru toplar. Büyüteçler bu mercek türünden yararlanır."
+        },
+        {
+          "score": 0.04914,
+          "key": "legacy-10025",
+          "topic": "tuzludur",
+          "course": "Coğrafya",
+          "text": "Lut Gölü çok tuzludur; bu nedenle suyunun yoğunluğu sıradan tatlı sudan yüksektir. Yüksek yoğunluk, insanın yüzeyde kalmasını kolaylaştırır."
+        }
+      ],
+      "semanticReview": "Eski genel rüzgâr/aşınma konularında açıklanmayan tanecik taşıma mekanizması.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "mu-anoksi",
+      "conceptId": "v97-concept-mu-anoksi",
+      "course": "Müzecilik",
+      "concept": "Anoksi ile zararlı mücadelesi",
+      "aliases": [
+        "anoksi",
+        "anoxia"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.12695,
+          "key": "humanities-zararli-izleme",
+          "topic": "Zararlı izleme",
+          "course": "Müzecilik",
+          "text": "Koleksiyona zarar verebilen böceklerin izleme tuzakları ve düzenli kontrollerle takip edilmesi zararlı izleme uygulamasıdır. Sorunun erken fark edilmesine yardımcı olur."
+        },
+        {
+          "score": 0.07497,
+          "key": "v53-muzecilik-zararli-verisi-q2",
+          "topic": "Entegre zararlı yönetimi",
+          "course": "Müzecilik",
+          "text": "Yeni gelen bir ahşap nesnede etkin böceklenme şüphesi vardır. Diğer koleksiyon nesneleriyle temas etmeden incelenebilmesi için uygun ilk adım izolasyon olarak seçilir."
+        },
+        {
+          "score": 0.06727,
+          "key": "v53-muzecilik-zararli-verisi-q1",
+          "topic": "Tuzak sayısını değil, yer ve zamanı karşılaştırmak",
+          "course": "Müzecilik",
+          "text": "Bir müzenin aynı kapı yanındaki izleme tuzağında üç hafta boyunca koleksiyona zarar verebilen böcekler artıyor; diğer alanlarda artış yok. Öncelikle kapı çevresindeki giriş koşullarını araştırmak uygundur."
+        },
+        {
+          "score": 0.05298,
+          "key": "v45-museum-silica-gel",
+          "topic": "Nem tamponu",
+          "course": "Müzecilik",
+          "text": "Müze vitrini gibi kapalı hacimlerde uygun biçimde koşullandırılmış silika jel, bağıl nem değişimini tamponlamak için kullanılabilir."
+        },
+        {
+          "score": 0.05172,
+          "key": "v64-matematik-uygun-bolge-q1",
+          "topic": "En iyi nokta önce izin verilen bölgede olmalı",
+          "course": "Matematik",
+          "text": "x≥0, y≥0, x+y≤7 ve x≤3 koşullarında 4x+2y ifadesinin en büyük değeri 20 olur."
+        }
+      ],
+      "semanticReview": "Eski zararlı izleme kaydı tuzakla saptama üzerinedir; düşük oksijenle kontrollü müdahale ayrı yöntemdir.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "mu-oddy",
+      "conceptId": "v97-concept-mu-oddy",
+      "course": "Müzecilik",
+      "concept": "Oddy testi",
+      "aliases": [
+        "oddy testi",
+        "oddy test"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.05637,
+          "key": "v45-museum-metal-fingerprints",
+          "topic": "Metal yüzeyde parmak izi",
+          "course": "Müzecilik",
+          "text": "Metal müze nesnelerine çıplak elle dokunmak parmak izi lekeleri bırakabilir; uygun ve temiz eldiven seçimi önemlidir."
+        },
+        {
+          "score": 0.05062,
+          "key": "v73-math-mat-10-4-1-q03",
+          "topic": "Her çizgi bir fonksiyon grafiği değildir",
+          "course": "Matematik",
+          "text": "Yanıt: Her x için en fazla bir y olmasını.\n\nSoru: Düşey doğru testi fonksiyon grafiğinde neyi kontrol eder?"
+        },
+        {
+          "score": 0.05048,
+          "key": "science-kimya-alasim",
+          "topic": "Alaşım",
+          "course": "Kimya",
+          "text": "Alaşım, en az biri metal olan iki veya daha fazla elementin oluşturduğu metalik malzemedir. Bakır ile çinkodan oluşan pirinç bir alaşımdır."
+        },
+        {
+          "score": 0.05024,
+          "key": "humanities-eser-etiketi",
+          "topic": "Eser etiketi",
+          "course": "Müzecilik",
+          "text": "Bir sergide eserin adı, üreticisi, tarihi ve malzemesi gibi temel bilgileri veren kısa metin eser etiketidir."
+        },
+        {
+          "score": 0.04807,
+          "key": "v73-math-mat-9-1-1",
+          "topic": "Karekökte işaret kaybolur mu?",
+          "course": "Matematik",
+          "text": "√(x²), her gerçek x için |x| değeridir. Karekökün sonucu negatif seçilmez. Üs kurallarında tabanın ve üssün koşullarını ayrı kontrol et.\n\nÖrnek: x=−7 için √(x²)=√49=7; sonuç x değil |x| olur."
+        }
+      ],
+      "semanticReview": "Silika jel, renk hedefi ve provenans kayıtlarından farklı, sergileme malzemesi emisyon taraması.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "ed-palimpsest",
+      "conceptId": "v97-concept-ed-palimpsest",
+      "course": "Edebiyat",
+      "concept": "Palimpsest",
+      "aliases": [
+        "palimpsest"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.09509,
+          "key": "v81-q-hi-writing-03",
+          "topic": "İlk kentler ve yazılı kayıt",
+          "course": "Tarih",
+          "text": "Yanıt: Yazının zamanla farklı amaçlarla da kullanıldığı anlaşılır.\n\nSoru: Çivi yazısıyla yazılmış bir metnin konusu ekonomik değil edebî ise nasıl yorumlanmalıdır?"
+        },
+        {
+          "score": 0.09344,
+          "key": "v71-tarih-ostrakon-mektup",
+          "topic": "Çömlek parçası da mektup taşıyabilir",
+          "course": "Tarih",
+          "text": "Ostrakon, üzerine yazı yazılmış bir çömlek ya da taş parçasıdır. Görseldeki örnek, Ananias’ın rahiplere yazdığı bir mektubu taşır.\n\nYazı yüzeyi ile belge türünü ayır: çömlek parçası üzerine yazılmış olması, metnin mutlaka bir oylama kaydı olduğu anlamına gelmez."
+        },
+        {
+          "score": 0.05782,
+          "key": "humanities-koleksiyon-deposu",
+          "topic": "Koleksiyon deposu",
+          "course": "Müzecilik",
+          "text": "Müzelerde sergilenmeyen eserler, özelliklerine uygun koşullar sağlanan koleksiyon deposu alanlarında tutulur. Sergide görülmemeleri koleksiyona ait olmadıkları anlamına gelmez."
+        },
+        {
+          "score": 0.05651,
+          "key": "science-kimya-izomer",
+          "topic": "İzomer",
+          "course": "Kimya",
+          "text": "Molekül formülü aynı olduğu halde atomların bağlanışı veya uzaydaki düzeni farklı olan bileşiklere izomer denir. Aynı atom sayıları, her zaman aynı kimyasal özellikler anlamına gelmez."
+        },
+        {
+          "score": 0.05647,
+          "key": "humanities-lazur",
+          "topic": "Lazur katmanı",
+          "course": "Sanat",
+          "text": "Alttaki boya görünmeye devam edecek biçimde uygulanan ince ve saydam boya katmanına lazur denir."
+        }
+      ],
+      "semanticReview": "Eski müstensih/nüsha ayrımından farklı olarak aynı yüzeyde silinmiş ve yeniden yazılmış katmanlar.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "ed-anadiplosis",
+      "conceptId": "v97-concept-ed-anadiplosis",
+      "course": "Edebiyat",
+      "concept": "Anadiplosis",
+      "aliases": [
+        "anadiplosis"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.06216,
+          "key": "v81-q-tr-paragraph-03",
+          "topic": "Paragrafta bağ ve akış",
+          "course": "Türkçe",
+          "text": "Yanıt: Karşılaştırmayla yeni cihazın taşınabilirliğini belirginleştirmek\n\nSoru: “Bu cihaz hafiftir ve az yer kaplar. Oysa aynı sınıftaki eski cihazlar taşınırken iki kişiye ihtiyaç duyulurdu.” İkinci cümlenin işlevi nedir?"
+        },
+        {
+          "score": 0.05981,
+          "key": "v73-math-mat-9-5-2-q04",
+          "topic": "“Her” ile “bazı”nın değili farklıdır",
+          "course": "Matematik",
+          "text": "Yanıt: Kapı açılmaz.\n\nSoru: Bir kapı “kart geçerli ve şifre doğru” ise açılıyor. Kart geçerli, şifre yanlış olduğunda ne olur?"
+        },
+        {
+          "score": 0.05672,
+          "key": "v63-muzecilik-nem-malzeme-q5",
+          "topic": "Ortalama kadar dalgalanma da önemlidir",
+          "course": "Müzecilik",
+          "text": "Metal yüzeyde renk değişimini etkin korozyon diye kesin adlandırmadan önce durum incelemesi gerekir."
+        },
+        {
+          "score": 0.05653,
+          "key": "v45-music-half-cadence",
+          "topic": "Yarım kadans",
+          "course": "Müzik",
+          "text": "Klasik tonal müzikte bir cümlenin dominant akorda, yani V üzerinde sona ermesi yarım kadans olarak adlandırılır."
+        },
+        {
+          "score": 0.05512,
+          "key": "v96-tr-hece-satir",
+          "topic": "Satır sonu, her ek sınırı değildir",
+          "course": "Türkçe",
+          "text": "Denizci sözcüğü hecelerine de-niz-ci diye ayrılır. Satır sonunda “de-” ile bölüp sonraki satırda “nizci” diye sürdürmek mümkündür.\n\nSözcüğün kök ve eklerini çözümlemek başka, yazıda hece sınırını izlemek başka işlemdir."
+        }
+      ],
+      "semanticReview": "Nakarat/aliterasyon/gönderim zincirinden farklı, bitiş-başlangıç sözcük tekrarı; örnek bağımsız yazıldı.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "ps-dilin-ucunda",
+      "conceptId": "v97-concept-ps-dilin-ucunda",
+      "course": "Psikoloji",
+      "concept": "Dilimin ucunda olgusu",
+      "aliases": [
+        "dilimin ucunda",
+        "tip-of-the-tongue"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.09755,
+          "key": "humanities-proaktif-girisim",
+          "topic": "İleriye ket vurma",
+          "course": "Psikoloji",
+          "text": "Önceden öğrenilen bilginin yeni bilginin hatırlanmasını zorlaştırmasına ileriye ket vurma denir. Eski şifrenin yeni şifreyi hatırlamayı engellemesi buna örnektir."
+        },
+        {
+          "score": 0.08166,
+          "key": "v63-edebiyat-odak-anlatici-q1",
+          "topic": "Kim anlatıyor, kim algılıyor?",
+          "course": "Edebiyat",
+          "text": "Üçüncü kişi anlatımının yalnız Ece’nin bildiklerini vermesi anlatıcı sesinden ayrı bir odak seçimi gösterir."
+        },
+        {
+          "score": 0.07018,
+          "key": "v56-muzecilik-t04-q5",
+          "topic": "Sergiyi açmadan önce küçük ölçekte değerlendirmek",
+          "course": "Müzecilik",
+          "text": "Sergiye çok kişi gelmesi, hedef kavramın öğrenildiğini tek başına göstermez."
+        },
+        {
+          "score": 0.06572,
+          "key": "v61-psikoloji-t01-q3",
+          "topic": "Eski ve yeni bilginin girişim yönü",
+          "course": "Psikoloji",
+          "text": "Öğrenilen iki liste birbirine çok benzerse hatırlama güçlüğünde girişim etkisi araştırılabilir."
+        },
+        {
+          "score": 0.06518,
+          "key": "v61-psikoloji-t01-q2",
+          "topic": "Eski ve yeni bilginin girişim yönü",
+          "course": "Psikoloji",
+          "text": "Yeni adresine taşındıktan sonra önceki evinin posta kodunu daha zor anımsaması retroaktif girişime örnektir."
+        }
+      ],
+      "semanticReview": "Eski kaynak izleme yanlış köken atamasıdır; burada bilinen sözcüğe geçici erişim güçlüğü ele alınır.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "ps-kodlama-ozgullugu",
+      "conceptId": "v97-concept-ps-kodlama-ozgullugu",
+      "course": "Psikoloji",
+      "concept": "Kodlama özgüllüğü",
+      "aliases": [
+        "kodlama özgüllüğü",
+        "encoding specificity"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.11216,
+          "key": "v61-psikoloji-t01-q5",
+          "topic": "İçerik hatırlanırken kaynak karışabilir",
+          "course": "Psikoloji",
+          "text": "Bir tanığa olay sonrası yanlış ayrıntılar sunuluyor; daha sonra bunları olayda gördüğünü söylüyor. Bu bulgu geri getirmeyi değişmez kayıt saymak yerine belleğin yeniden yapılandırıcı niteliğini destekler."
+        },
+        {
+          "score": 0.09371,
+          "key": "humanities-geri-getirme",
+          "topic": "Geri getirme alıştırması",
+          "course": "Psikoloji",
+          "text": "Kitaba bakmadan bilgiyi hatırlamaya çalışmak geri getirme alıştırmasıdır. Uygun koşullarda bu yöntem uzun süreli hatırlamayı güçlendirebilir."
+        },
+        {
+          "score": 0.06955,
+          "key": "legacy-10163",
+          "topic": "öğrenmesi",
+          "course": "Teknoloji",
+          "text": "Verilerdeki örüntülerden yararlanarak bir görevi yerine getiren modeller geliştirilmesine makine öğrenmesi denir. Başarı, kullanılan veri ve öğrenme yöntemine bağlıdır."
+        },
+        {
+          "score": 0.06616,
+          "key": "v61-psikoloji-t01-q3",
+          "topic": "Eski ve yeni bilginin girişim yönü",
+          "course": "Psikoloji",
+          "text": "Öğrenilen iki liste birbirine çok benzerse hatırlama güçlüğünde girişim etkisi araştırılabilir."
+        },
+        {
+          "score": 0.05614,
+          "key": "humanities-erisilebilirlik",
+          "topic": "Erişilebilirlik kestirmesi",
+          "course": "Psikoloji",
+          "text": "Bir olayın olasılığını, örneklerinin zihne ne kadar kolay geldiğine göre değerlendirmek erişilebilirlik kestirmesidir. Hatırlama kolaylığı gerçek sıklıkla her zaman örtüşmez."
+        }
+      ],
+      "semanticReview": "Eski geri getirme alıştırması ve öğrenme transferinden farklı; ipucu ile ilk kodlamanın etkileşimi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "as-librasyon",
+      "conceptId": "v97-concept-as-librasyon",
+      "course": "Astronomi",
+      "concept": "Ay librasyonu",
+      "aliases": [
+        "ay librasyonu",
+        "lunar libration"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07652,
+          "key": "science-astronomi-kutlecekim-kilidi",
+          "topic": "Kütleçekim kilidi",
+          "course": "Astronomi",
+          "text": "Ay'ın kendi ekseni etrafındaki dönüş süresi, Dünya çevresindeki dolanma süresine eşittir. Kütleçekim kilidi sayesinde Ay bize yaklaşık aynı yüzünü gösterir."
+        },
+        {
+          "score": 0.07639,
+          "key": "science-astronomi-gunes-tutulmasi",
+          "topic": "Güneş tutulması",
+          "course": "Astronomi",
+          "text": "Güneş tutulmasında Ay, Dünya ile Güneş arasına girer. Ay'ın gölgesinin düştüğü bölgelerden Güneş'in bir kısmı ya da tamamı örtülmüş görünür."
+        },
+        {
+          "score": 0.06818,
+          "key": "v61-mimari-t01-q2",
+          "topic": "Alanların sınırını önce tanımlamak",
+          "course": "Mimari",
+          "text": "Toplam 200 m² alanın 40 m²’si yalnız dolaşım için ayrılmışsa dolaşım payı yüzde 20 olur."
+        },
+        {
+          "score": 0.06693,
+          "key": "science-fizik-potansiyel-enerji",
+          "topic": "Yerçekimi potansiyel enerjisi",
+          "course": "Fizik",
+          "text": "Dünya yüzeyine yakın bir cisim yükseltildiğinde yerçekimi potansiyel enerjisi artar. Sabit yerçekimi ivmesi yaklaşımında artış m · g · h ile hesaplanır."
+        },
+        {
+          "score": 0.06644,
+          "key": "v57-astronomi-t01-q1",
+          "topic": "Yıldız günü neden daha kısadır?",
+          "course": "Astronomi",
+          "text": "Dünya’nın uzak yıldızlara göre yaklaşık bir dönüş süresi 23 saat 56 dakika kadardır."
+        }
+      ],
+      "semanticReview": "Eski eşzamanlı dönüş/faz konusundan farklı, kenar ötesinin zamana yayılan görünürlüğü; kalibrasyon sözcüğü eşleşmeleri ilgisiz.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "as-ozdevinim",
+      "conceptId": "v97-concept-as-ozdevinim",
+      "course": "Astronomi",
+      "concept": "Yıldız özdevinimi",
+      "aliases": [
+        "özdevinim",
+        "proper motion"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.12673,
+          "key": "science-astronomi-yildiz-paralaksi",
+          "topic": "Yıldız paralaksı",
+          "course": "Astronomi",
+          "text": "Dünya yörüngesinin farklı noktalarından bakıldığında yakın yıldızın uzak yıldızlara göre görünen konumu değişir. Bu küçük açısal kaymaya paralaks denir."
+        },
+        {
+          "score": 0.09243,
+          "key": "v63-astronomi-orneklem-yanliligi-q2",
+          "topic": "Gökyüzünün en parlakları tipik yıldız değildir",
+          "course": "Astronomi",
+          "text": "Belirli uzaklık içindeki bütün yıldızları hedefleyen sayım hacim sınırlı örneklem kurmayı amaçlar."
+        },
+        {
+          "score": 0.07993,
+          "key": "social-hava-iklim",
+          "topic": "Hava ile iklim farkı",
+          "course": "Coğrafya",
+          "text": "Hava durumu kısa süreli atmosfer koşullarını, iklim ise bir bölgede uzun yıllar boyunca gözlenen koşulların genel özelliklerini anlatır."
+        },
+        {
+          "score": 0.07791,
+          "key": "science-astronomi-bulutsu",
+          "topic": "Bulutsu",
+          "course": "Astronomi",
+          "text": "Uzaydaki büyük gaz ve toz bulutlarına bulutsu denir. Bazı bulutsularda gazın kütleçekim etkisiyle yoğunlaşması yeni yıldızların oluşmasını sağlar."
+        },
+        {
+          "score": 0.076,
+          "key": "v63-astronomi-orneklem-yanliligi-q3",
+          "topic": "Gökyüzünün en parlakları tipik yıldız değildir",
+          "course": "Astronomi",
+          "text": "Işınım güçleri aynı iki yıldızdan uzaktaki daha sönük görünüyorsa bu fark uzaklık ile açıklanabilir."
+        }
+      ],
+      "semanticReview": "Eski paralaks ve radyal Doppler ölçümlerinden farklı, gök düzleminde uzun dönem açısal yer değiştirme.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "bi-quorum",
+      "conceptId": "v97-concept-bi-quorum",
+      "course": "Biyoloji",
+      "concept": "Quorum sensing",
+      "aliases": [
+        "quorum sensing"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.05861,
+          "key": "humanities-akrostis",
+          "topic": "Akrostiş",
+          "course": "Edebiyat",
+          "text": "Dizelerin ilk harfleri yukarıdan aşağıya okunduğunda bir sözcük ya da ad oluşturan şiir düzenine akrostiş denir."
+        },
+        {
+          "score": 0.05792,
+          "key": "science-tip-refleks-yayi",
+          "topic": "Refleks yayı",
+          "course": "Tıp",
+          "text": "Bir refleks yayında duyusal bilgi sinir sistemi içinde işlenerek hızlı bir motor yanıt oluşturur. Bazı reflekslerde ilk yanıtın düzenlenmesi omurilik düzeyinde gerçekleşir."
+        },
+        {
+          "score": 0.05722,
+          "key": "humanities-konsol",
+          "topic": "Konsol",
+          "course": "Mimari",
+          "text": "Bir ucu taşıyıcıya bağlı, diğer ucu serbest uzanan yapısal elemana konsol denir. Bazı balkon ve saçaklar bu biçimde taşınır."
+        },
+        {
+          "score": 0.0552,
+          "key": "science-tip-sinaps",
+          "topic": "Kimyasal sinaps",
+          "course": "Tıp",
+          "text": "Kimyasal sinapsta bir sinir hücresi nörotransmiter salgılayarak diğer hücreye sinyal aktarır. Nörotransmiter karşı hücrenin zarındaki reseptörlere bağlanır."
+        },
+        {
+          "score": 0.05281,
+          "key": "science-biyoloji-granullu-er",
+          "topic": "Granüllü endoplazmik retikulum",
+          "course": "Biyoloji",
+          "text": "Granüllü endoplazmik retikulumun yüzeyinde ribozomlar bulunur. Bu yapı, salgılanacak veya hücre zarında kullanılacak birçok proteinin üretiminde görev alır."
+        }
+      ],
+      "semanticReview": "Antibiyotik seçilimi ve basit hücre iletişimi örneklerinden farklı olarak yoğunluğa bağlı toplu gen düzenlenmesi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "bi-isi-degisimi",
+      "conceptId": "v97-concept-bi-isi-degisimi",
+      "course": "Biyoloji",
+      "concept": "Karşı akımlı ısı değişimi",
+      "aliases": [
+        "karşı akımlı ısı",
+        "countercurrent heat"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.05649,
+          "key": "science-tip-atardamar",
+          "topic": "Atardamarın tanımı",
+          "course": "Tıp",
+          "text": "Atardamarlar kanı kalpten uzaklaştıran damarlardır. Bir damarın atardamar sayılması, taşıdığı oksijen miktarından değil kanın akış yönünden belirlenir."
+        },
+        {
+          "score": 0.05555,
+          "key": "v57-fizik-t04-q5",
+          "topic": "Enerji korunurken kullanılabilirlik azalabilir",
+          "course": "Fizik",
+          "text": "600 K kaynaktan 300 K kaynağa doğrudan 120 J ısı geçerse iki kaynağın toplam entropi değişimi +0,2 J/K olur."
+        },
+        {
+          "score": 0.05094,
+          "key": "v57-fizik-t04-q4",
+          "topic": "Enerji korunurken kullanılabilirlik azalabilir",
+          "course": "Fizik",
+          "text": "300 K sıcaklıkta tersinir olarak 600 J ısı alan bir sistemin entropi değişimi +2 J/K olur."
+        },
+        {
+          "score": 0.05076,
+          "key": "v57-biyoloji-t04-q3",
+          "topic": "Sıcak ortamda karbonu yoğunlaştırmak",
+          "course": "Biyoloji",
+          "text": "C4 yolunun ek ATP maliyeti bulunduğundan bu yolun her sıcaklık ve ışık koşulunda üstün olduğu söylenemez."
+        },
+        {
+          "score": 0.04548,
+          "key": "v61-fizik-t02-q5",
+          "topic": "Lenz yönü değişime karşı koyar",
+          "course": "Fizik",
+          "text": "0,4 T alana dik yönde 5 m/s hızla kayan, alana ve hıza dik 0,5 m çubuğun uçlarındaki hareket emk’si 1 V’tur."
+        }
+      ],
+      "semanticReview": "Eski Henle kulpu çözünmüş madde gradyanıdır; burada kuş damarları arasında ısı aktarımı işlenir, böbrek anlatımı tekrarlanmaz.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "sa-anamorfoz",
+      "conceptId": "v97-concept-sa-anamorfoz",
+      "course": "Sanat",
+      "concept": "Anamorfoz",
+      "aliases": [
+        "anamorfoz",
+        "anamorfosis",
+        "anamorphosis"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.06374,
+          "key": "v57-muzecilik-t03-q5",
+          "topic": "Kızılötesinde hazırlık çizgisi",
+          "course": "Müzecilik",
+          "text": "Kızılötesi görüntüde çizgi görülmemesi, ressamın hiç hazırlık çizimi yapmadığını kesin olarak kanıtlamaz."
+        },
+        {
+          "score": 0.06022,
+          "key": "v56-sanat-t02-q1",
+          "topic": "Bakış doğrultusunda kısalan biçimler",
+          "course": "Sanat",
+          "text": "İzleyiciye doğru uzanan el ve kolun resimde kısalmış görünmesi rakurs etkisine örnektir."
+        },
+        {
+          "score": 0.04802,
+          "key": "v57-astronomi-t03-q3",
+          "topic": "Gökyüzündeki yaylar neyin görüntüsüdür?",
+          "course": "Astronomi",
+          "text": "Merceklenmeden toplam kütle haritası çıkarılırken yalnız görünen yıldızları hesaba katmak, görünmeyen kütle katkısını dışarıda bırakabilir."
+        },
+        {
+          "score": 0.04644,
+          "key": "v63-mimari-dogal-hava-q5",
+          "topic": "Alt giriş, üst çıkış sıcaklık farkıyla çalışabilir",
+          "course": "Mimari",
+          "text": "Tasarlanmış havalandırma ile rastgele hava sızıntısı aynı değildir."
+        },
+        {
+          "score": 0.04639,
+          "key": "v53-edebiyat-metinlerarasi-yontem-q2",
+          "topic": "Metinlerarasılıkta biçim ve anlam",
+          "course": "Edebiyat",
+          "text": "Bir öykü, bilinen bir kahramanlık anlatısının olay örgüsünü gündelik bir ofis tartışmasına dönüştürerek önceki metinle mizahi ilişki kuruyor. Bu dönüşüm parodi tekniğiyle açıklanabilir."
+        }
+      ],
+      "semanticReview": "Eski doğrusal perspektif/sanatçı portresi konularından farklı; görüntünün özel gözlem noktasına göre dönüştürülmesi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "sa-monotip",
+      "conceptId": "v97-concept-sa-monotip",
+      "course": "Sanat",
+      "concept": "Monotip baskı",
+      "aliases": [
+        "monotip",
+        "monotype"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.11008,
+          "key": "v63-sanat-baski-matris-q1",
+          "topic": "Mürekkebin kaldığı yer tekniği açıklar",
+          "course": "Sanat",
+          "text": "Yüksek baskıda mürekkebi kâğıda taşıyan temel bölüm kalıbın yüksek kalan yüzeyidir."
+        },
+        {
+          "score": 0.08426,
+          "key": "humanities-ahsap-baski",
+          "topic": "Ahşap baskı",
+          "course": "Sanat",
+          "text": "Ahşap baskıda oyulmayan yüksek yüzeyler mürekkep alır ve kâğıda iz bırakır. Bu nedenle yöntem yüksek baskı grubundadır."
+        },
+        {
+          "score": 0.0806,
+          "key": "humanities-ebru",
+          "topic": "Ebru",
+          "course": "Sanat",
+          "text": "Yoğunlaştırılmış su yüzeyinde oluşturulan boya desenlerinin kâğıda aktarılmasıyla yapılan geleneksel sanat ebrudur."
+        },
+        {
+          "score": 0.06916,
+          "key": "v63-sanat-baski-matris-q4",
+          "topic": "Baskı yönü kalıptan tersine dönebilir",
+          "course": "Sanat",
+          "text": "Bir baskının çok sayıda nüshası bulunması tek başına onun yetkisiz kopya olduğunu kanıtlamaz."
+        },
+        {
+          "score": 0.06553,
+          "key": "v57-sanat-t01-q4",
+          "topic": "Pürüzü düzleştirerek aydınlatmak",
+          "course": "Sanat",
+          "text": "Mezzotintte başlangıçta pürüzlendirilmiş yüzeyin düzleştirilmesi, genellikle baskıda daha açık alan oluşmasını sağlar."
+        }
+      ],
+      "semanticReview": "Mezzotintte yüzey pürüzünü azaltma ve siyanotip ışık kimyasından farklı, düz yüzeyden tekil boya aktarımı.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "fe-sorites",
+      "conceptId": "v97-concept-fe-sorites",
+      "course": "Felsefe",
+      "concept": "Sorites paradoksu",
+      "aliases": [
+        "sorites",
+        "yığın paradoksu"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.052,
+          "key": "humanities-rasyonalizm",
+          "topic": "Rasyonalizm",
+          "course": "Felsefe",
+          "text": "Bilgi edinmede akla ve akıl yürütmeye merkezi rol veren felsefi yaklaşım rasyonalizmdir."
+        },
+        {
+          "score": 0.05195,
+          "key": "humanities-mantik",
+          "topic": "Mantık",
+          "course": "Felsefe",
+          "text": "Öncüllerden sonuçlara geçişte doğru akıl yürütmenin kurallarını inceleyen alan mantıktır."
+        },
+        {
+          "score": 0.04728,
+          "key": "humanities-tumevarim",
+          "topic": "Tümevarım",
+          "course": "Felsefe",
+          "text": "Tekil gözlemlerden daha genel sonuçlara ulaşan akıl yürütmeye tümevarım denir. Sonuç desteklenebilir, fakat yalnızca gözlemlerden mantıksal kesinlik kazanmaz."
+        },
+        {
+          "score": 0.04692,
+          "key": "humanities-yanlis-ikilem",
+          "topic": "Yanlış ikilem",
+          "course": "Felsefe",
+          "text": "Başka seçenekler bulunduğu halde yalnızca iki seçenek varmış gibi sunmak yanlış ikilem safsatasıdır."
+        },
+        {
+          "score": 0.04649,
+          "key": "v45-philosophy-abduction",
+          "topic": "Abdüksiyon",
+          "course": "Felsefe",
+          "text": "Bir gözlemi en iyi açıkladığı düşünülen açıklamaya yönelen akıl yürütme abdüksiyon olarak adlandırılır."
+        }
+      ],
+      "semanticReview": "Eski tümevarım/koşullu çıkarım tartışmalarından farklı olarak belirsiz yüklem ve hoşgörü adımının paradoksu.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "fe-cifte-etki",
+      "conceptId": "v97-concept-fe-cifte-etki",
+      "course": "Felsefe",
+      "concept": "Çifte etki ilkesi",
+      "aliases": [
+        "çifte etki",
+        "double effect"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07949,
+          "key": "humanities-monizm",
+          "topic": "Monizm",
+          "course": "Felsefe",
+          "text": "Gerçekliğin temelde tek tür varlık ya da tek temel ilke üzerinden açıklanabileceğini savunan görüş monizmdir."
+        },
+        {
+          "score": 0.05839,
+          "key": "v61-edebiyat-t02-q5",
+          "topic": "Değerlendirme ile tanıtımı ayırmak",
+          "course": "Edebiyat",
+          "text": "Bir tarihî roman yalnız belge sayısıyla övülüyor; karakter ve olay örgüsü hiç tartışılmıyor. Ölçüt, metnin kurmaca niteliğiyle ilişkilendirilmezse değerlendirmede ölçüt-amaç uyumu sorunu doğar."
+        },
+        {
+          "score": 0.05664,
+          "key": "v73-math-12-5-2-2",
+          "topic": "Süreklilik, türev için tek başına yeterli değil",
+          "course": "Matematik",
+          "text": "Bir noktada türevlenebilirlik sürekliliği gerektirir; tersi her zaman doğru değildir. Köşe noktasında sağ ve sol eğimler farklı olabilir.\n\nÖrnek: f(x)=|x| sıfırda süreklidir. Soldan eğim −1, sağdan eğim 1 olduğundan f′(0) yoktur."
+        },
+        {
+          "score": 0.05606,
+          "key": "v64-matematik-uygun-bolge-q4",
+          "topic": "Sınırsız bölge, sınırsız amaç değeri demek değildir",
+          "course": "Matematik",
+          "text": "x≥4, y≥4 ve x+y≤7 koşullarını birlikte sağlayan gerçek sayı çifti yoktur."
+        },
+        {
+          "score": 0.05527,
+          "key": "v57-muzecilik-t04-q5",
+          "topic": "Vitrinde görüş çizgisi ve yansıma",
+          "course": "Müzecilik",
+          "text": "Parlak etiket üzerindeki yansıma okumayı güçleştiriyorsa yalnız aydınlığı artırmak sorunu mutlaka çözmez."
+        }
+      ],
+      "semanticReview": "Genel Kant/yararcılık karşılaştırmasından farklı, öngörülen yan etkiyi araç olarak kullanmama ve ek koşullar.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "fi-arago",
+      "conceptId": "v97-concept-fi-arago",
+      "course": "Fizik",
+      "concept": "Arago-Poisson ışık noktası",
+      "aliases": [
+        "arago",
+        "poisson noktası",
+        "poisson spot"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07836,
+          "key": "v73-math-12-5-3-4",
+          "topic": "En iyi değeri aramadan uygun aralığı yaz",
+          "course": "Matematik",
+          "text": "Optimizasyonda önce değişkenin fiziksel koşullarını ve amaç fonksiyonunu kur. Kritik noktanın gerçekten uygun ve en iyi çözüm olduğunu kontrol et.\n\nÖrnek: Çevresi 40 olan dikdörtgende kenarlar x,20−x; alan A=20x−x². A′=20−2x=0’dan x=10, alan 100 bulunur."
+        },
+        {
+          "score": 0.07224,
+          "key": "v57-sanat-t02-q5",
+          "topic": "Fotogramda kamerasız görüntü",
+          "course": "Sanat",
+          "text": "Fotogramda saydam bir nesnenin opak nesneden farklı iz bırakması, ışık geçirgenliğinin sonucu etkilediğini gösterir."
+        },
+        {
+          "score": 0.06312,
+          "key": "v61-matematik-t01-q3",
+          "topic": "Merkezi denklemden ayırmak",
+          "course": "Matematik",
+          "text": "x²+y²−4x+2y+k=0 denkleminin tek bir noktayı göstermesi için k=5 olmalıdır."
+        },
+        {
+          "score": 0.05981,
+          "key": "v56-mimari-t03-q4",
+          "topic": "Daha çok ışık her zaman daha iyi görme değildir",
+          "course": "Mimari",
+          "text": "Çalışma yüzeyi yeterince aydınlıkken görüşteki çok parlak pencere rahatsızlık oluşturuyorsa kamaşma kontrolü incelenmelidir."
+        },
+        {
+          "score": 0.05764,
+          "key": "v57-muzecilik-t04-q5",
+          "topic": "Vitrinde görüş çizgisi ve yansıma",
+          "course": "Müzecilik",
+          "text": "Parlak etiket üzerindeki yansıma okumayı güçleştiriyorsa yalnız aydınlığı artırmak sorunu mutlaka çözmez."
+        }
+      ],
+      "semanticReview": "Eski genel dalga girişiminden farklı, opak dairesel engelin gölge merkezindeki özel kırınım olgusu.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "fi-barkhausen",
+      "conceptId": "v97-concept-fi-barkhausen",
+      "course": "Fizik",
+      "concept": "Barkhausen etkisi",
+      "aliases": [
+        "barkhausen"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07775,
+          "key": "v56-muzecilik-t02-q2",
+          "topic": "Tekrarlanabilir ölçüm her zaman doğru ölçüm değildir",
+          "course": "Müzecilik",
+          "text": "Her gün yalnız öğlen ölçüm almak, gece oluşan kısa nem sıçramalarını kaçırabilir."
+        },
+        {
+          "score": 0.05533,
+          "key": "v61-fizik-t02-q1",
+          "topic": "Alan değil, akı değişimi belirleyicidir",
+          "course": "Fizik",
+          "text": "200 sarımlı bobinde her sarımın akısı 0,03 Wb’den 0,01 Wb’ye 0,2 s’de düzgün azalıyor. Emk büyüklüğü 20 V’tur."
+        },
+        {
+          "score": 0.05046,
+          "key": "humanities-melodi",
+          "topic": "Melodi",
+          "course": "Müzik",
+          "text": "Ardışık seslerin algılanabilir bir bütün oluşturduğu müzikal çizgi melodi olarak adlandırılır."
+        },
+        {
+          "score": 0.04916,
+          "key": "v56-muzik-t03-q5",
+          "topic": "Hazırlık, gecikme ve çözülme",
+          "course": "Müzik",
+          "text": "Dört-üç askıda sesinde rakamlar, ilgili sesin basla oluşturduğu aralığın değişimini belirtir."
+        },
+        {
+          "score": 0.04803,
+          "key": "v73-math-mat-11-1-1-q05",
+          "topic": "Birlikte değişimi nokta çiftleriyle oku",
+          "course": "Matematik",
+          "text": "Yanıt: Aykırı noktayı ve ölçüm bağlamını incelemek.\n\nSoru: Noktalar güçlü biçimde artan bir doğru çevresinde toplanmış; tek nokta çok uzakta. Önce ne yapılmalıdır?"
+        }
+      ],
+      "semanticReview": "Eski elektromanyetik indüksiyonun genel tanımından farklı, ferromanyetik bölge sıçramalarını algılama.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "ki-misel",
+      "conceptId": "v97-concept-ki-misel",
+      "course": "Kimya",
+      "concept": "Kritik misel derişimi",
+      "aliases": [
+        "kritik misel",
+        "critical micelle"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.09374,
+          "key": "v64-sanat-suluboya-kenar-q2",
+          "topic": "Yumuşak kenarı yalnız fırça biçimi belirlemez",
+          "course": "Sanat",
+          "text": "Aynı pigmentle daha belirgin bir kenar hedefleniyorsa nemli yüzeye göre kuru yüzey daha uygundur."
+        },
+        {
+          "score": 0.08806,
+          "key": "v73-math-12-5-3-4-q02",
+          "topic": "En iyi değeri aramadan uygun aralığı yaz",
+          "course": "Matematik",
+          "text": "Yanıt: Tanım aralığına ve maksimum/minimum türüne uymayabilir.\n\nSoru: Optimizasyonda türevi sıfır yapan her değer neden otomatik çözüm değildir?"
+        },
+        {
+          "score": 0.07697,
+          "key": "v73-math-12-5-3-4",
+          "topic": "En iyi değeri aramadan uygun aralığı yaz",
+          "course": "Matematik",
+          "text": "Optimizasyonda önce değişkenin fiziksel koşullarını ve amaç fonksiyonunu kur. Kritik noktanın gerçekten uygun ve en iyi çözüm olduğunu kontrol et.\n\nÖrnek: Çevresi 40 olan dikdörtgende kenarlar x,20−x; alan A=20x−x². A′=20−2x=0’dan x=10, alan 100 bulunur."
+        },
+        {
+          "score": 0.07549,
+          "key": "v73-math-mat-11-3-7-q04",
+          "topic": "Bileşkede içteki fonksiyon önce çalışır",
+          "course": "Matematik",
+          "text": "Yanıt: f∘(g∘h)=(f∘g)∘h.\n\nSoru: f,g,h fonksiyonlarında bileşkenin birleşme özelliği hangisidir?"
+        },
+        {
+          "score": 0.06784,
+          "key": "v56-kimya-t03-q4",
+          "topic": "Ortak iyonun çözünürlüğe etkisi",
+          "course": "Kimya",
+          "text": "AB tuzunda Ksp=2×10⁻¹⁰ ve dışarıdan sağlanan [B⁻]=0,020 M iken ortak iyon yaklaşımıyla [A⁺]=1×10⁻⁸ M bulunur."
+        }
+      ],
+      "semanticReview": "Eski çözelti derişimi, kaynama/azeotrop örneklerinden farklı, yüzey etkin molekül kümelenmesi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "ki-zeolit",
+      "conceptId": "v97-concept-ki-zeolit",
+      "course": "Kimya",
+      "concept": "Zeolitlerde moleküler elek",
+      "aliases": [
+        "zeolit",
+        "zeolite",
+        "moleküler elek"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07575,
+          "key": "v56-tip-t01-q5",
+          "topic": "Filtrasyon bariyeri ve geri emilim",
+          "course": "Tıp",
+          "text": "Normal glomerüler bariyerden küçük glikoz molekülleri geçebilirken alyuvarların önemli ölçüde tutulması, bariyerin seçiciliği ile açıklanır."
+        },
+        {
+          "score": 0.06685,
+          "key": "science-kimya-polimer",
+          "topic": "Polimer",
+          "course": "Kimya",
+          "text": "Polimerler, çok sayıda küçük yapı biriminin birleşmesiyle oluşan büyük moleküllerdir. Polietilen gibi malzemelerde zincir boyunca tekrarlanan birimler bulunur."
+        },
+        {
+          "score": 0.06241,
+          "key": "v71-mimari-jali-gecirgen-yuzey",
+          "topic": "Duvarın açıklıkları da mekânı biçimlendirir",
+          "course": "Mimari",
+          "text": "Jali, taşın oyularak geçirgen bir yüzeye dönüştürüldüğü mimari bir elemandır. Açıklıklar ışık ve havanın geçmesine izin verirken güneşten korunmaya da katkıda bulunur.\n\nGeometri yalnız bezeme değildir: yüzeyin geçirgenliğini de belirler. Bu 17. yüzyıl mermer örneği, bir pencere perdesidir; cam vitray değildir."
+        },
+        {
+          "score": 0.05871,
+          "key": "v56-kimya-t02-q3",
+          "topic": "Tampon kapasitesi ile pH aynı değildir",
+          "course": "Kimya",
+          "text": "Eşit hacimde ve aynı baz/asit oranındaki iki tampondan toplam derişimi daha yüksek olanın tampon kapasitesi daha büyüktür."
+        },
+        {
+          "score": 0.05819,
+          "key": "science-kimya-hidrojen-bagi",
+          "topic": "Hidrojen bağı",
+          "course": "Kimya",
+          "text": "Hidrojen bağı, genellikle oksijen, azot veya flora bağlı hidrojenin uygun bir elektron çiftiyle etkileşimidir. Su molekülleri arasında bu etkileşim bulunur."
+        }
+      ],
+      "semanticReview": "Eski filtrasyon/adsorpsiyon tanımlarından farklı, kristal pencere boyutuyla moleküler eleme.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "mz-akort",
+      "conceptId": "v97-concept-mz-akort",
+      "course": "Müzik",
+      "concept": "Piyanoda esnetilmiş akort",
+      "aliases": [
+        "esnetilmiş akort",
+        "stretch tuning",
+        "inharmoniklik"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.0653,
+          "key": "v57-muzik-t01-q4",
+          "topic": "Eşit aralıklı klavyede frekanslar eşit miktarda artmaz",
+          "course": "Müzik",
+          "text": "On iki eşit aralıklı akortta bir oktav boyunca frekans oranı 2 olur."
+        },
+        {
+          "score": 0.05603,
+          "key": "v56-fizik-t02-q5",
+          "topic": "İdeal gazda sıcaklığı Kelvin ile okumak",
+          "course": "Fizik",
+          "text": "Aynı miktar ideal gazın basıncı iki katına, Kelvin sıcaklığı üç katına çıkarılırsa son hacmi ilk hacmin 3/2 katı olur."
+        },
+        {
+          "score": 0.05069,
+          "key": "v63-muzik-dalga-perde-q5",
+          "topic": "Ortam değişirse dalga boyu değişebilir",
+          "course": "Müzik",
+          "text": "Aynı havada tiz ve pes seslerin farklı perdelerde duyulmasının temel fiziksel karşılığı frekans farkıdır."
+        },
+        {
+          "score": 0.04989,
+          "key": "v63-fizik-hava-sutunu-q3",
+          "topic": "Açık uçta yer değiştirme karını oluşur",
+          "course": "Fizik",
+          "text": "Temel frekansı 100 Hz olan ideal tek ucu kapalı boruda 100 Hz üzerindeki ilk rezonans 300 Hz olur."
+        },
+        {
+          "score": 0.04747,
+          "key": "v67-muzik-klarnet-duyulan-yazilan-q2",
+          "topic": "Si bemol klarnette nota adı iki düzlemde okunur",
+          "course": "Müzik",
+          "text": "Piyanonun konser fa sesini si bemol klarnetle eşlemek için klarnete sol yazılır."
+        }
+      ],
+      "semanticReview": "Eksik temel algısı ve çalgı transpozisyonundan farklı, gerçek telin kısmi frekansları ve akort aralıkları.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "mz-hocket",
+      "conceptId": "v97-concept-mz-hocket",
+      "course": "Müzik",
+      "concept": "Hocket",
+      "aliases": [
+        "hocket",
+        "hoquetus"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.05073,
+          "key": "v73-math-mat-11-1-2-q06",
+          "topic": "Çizgi eğilimi, güvenilir tahminin tümü değildir",
+          "course": "Matematik",
+          "text": "Yanıt: Kişi başına satış ve şehirlerin bağlamı.\n\nSoru: İki şehir için toplam satış ile nüfus birlikte artıyor. Hangi ek inceleme daha anlamlı karşılaştırma sağlayabilir?"
+        },
+        {
+          "score": 0.04963,
+          "key": "v61-mimari-t03-q2",
+          "topic": "Toplam yükselmeyi eş adımlara bölmek",
+          "course": "Mimari",
+          "text": "Tek kolda 16 rıht, üst kat döşemesini son basış yüzeyi olarak kullanan şemada bağımsız 15 basamak yüzeyi vardır."
+        },
+        {
+          "score": 0.04611,
+          "key": "v56-cografya-t01-q3",
+          "topic": "Eş yükselti eğrilerinde eğim",
+          "course": "Coğrafya",
+          "text": "Eş yükselti aralıkları farklı iki haritadaki çizgi sıklığını doğrudan karşılaştırmak doğru değildir; önce ölçek ve yükselti aralığı birlikte değerlendirilmelidir."
+        },
+        {
+          "score": 0.04285,
+          "key": "v67-astronomi-ikili-yildiz-kutle-q3",
+          "topic": "Daha geniş yörüngeyi küçük kütle izler",
+          "course": "Astronomi",
+          "text": "a AU, P yıl birimindeyken toplam kütle Güneş biriminde a³/P²’dir. a=3 ve P=3 için toplam 3."
+        },
+        {
+          "score": 0.03986,
+          "key": "humanities-kolaj",
+          "topic": "Kolaj",
+          "course": "Sanat",
+          "text": "Kâğıt, fotoğraf ve benzeri parçaların bir yüzeye yapıştırılarak bir araya getirildiği sanat tekniği kolajdır."
+        }
+      ],
+      "semanticReview": "Hemiola adayı eski 6/8-3/4 içeriğiyle örtüştüğü için reddedildi. Yerine eski kontrpuan ve biçim konularında olmayan, ezgi notalarının seslere dağıtılması seçildi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "mi-ters-cati",
+      "conceptId": "v97-concept-mi-ters-cati",
+      "course": "Mimari",
+      "concept": "Ters çatı katman sırası",
+      "aliases": [
+        "ters çatı",
+        "inverted roof",
+        "protected membrane roof"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.06914,
+          "key": "v56-teknoloji-t03-q5",
+          "topic": "Taşıma protokolünün sağlamadığı garantiyi varsaymamak",
+          "course": "Teknoloji",
+          "text": "UDP üstünde çalışan bir uygulamanın sıra ve kayıp denetimi eklemesi mümkündür."
+        },
+        {
+          "score": 0.05967,
+          "key": "v73-math-12-4-1-2",
+          "topic": "Dönüşümlerin sırası yer değiştirilebilir mi?",
+          "course": "Matematik",
+          "text": "İki dönüşümün bileşkesi her zaman değişmeli değildir. Ara noktayı kaydetmek, aynı iki işlemin farklı sırayla neden farklı görüntü verdiğini görünür kılar.\n\nÖrnek: P(1,2): (3,0) ötelemesi sonra y ekseni yansıması (−4,2) verir; ters sıra (2,2) verir."
+        },
+        {
+          "score": 0.05856,
+          "key": "humanities-yesil-cati",
+          "topic": "Yeşil çatı",
+          "course": "Mimari",
+          "text": "Bitki yetiştirme katmanlarıyla kaplanan çatı sistemi yeşil çatı olarak adlandırılır. Su yalıtımı, drenaj ve taşıma kapasitesi tasarımın önemli parçalarıdır."
+        },
+        {
+          "score": 0.05508,
+          "key": "v63-sanat-boya-baglayici-q4",
+          "topic": "Destek yüzeyi teknikle aynı şey değildir",
+          "course": "Sanat",
+          "text": "Bir fotoğraftan pigmentin kimyasal bileşimini kesin belirlemek mümkün değildir."
+        },
+        {
+          "score": 0.05184,
+          "key": "v53-mimari-isi-koprusu-sureklilik-q2",
+          "topic": "Yapı kabuğunda ısı akışı",
+          "course": "Mimari",
+          "text": "Bir tasarımda taşıyıcı dikmeler arasındaki boşluklar yalıtılmış, ancak dikmeler açıkta kalmıştır. Bu bağlantılardan geçen ısıyı azaltmak için boşluk dolgusuna ek olarak seçilecek yaklaşım sürekli dış yalıtım olmalıdır."
+        }
+      ],
+      "semanticReview": "Eski taşıyıcı/kemer/kubbe konularında olmayan, korunan su yalıtımı katman dizilimi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "mi-kapiler",
+      "conceptId": "v97-concept-mi-kapiler",
+      "course": "Mimari",
+      "concept": "Kapiler kırıcı tabaka",
+      "aliases": [
+        "kapiler kırıcı",
+        "kılcal kırıcı",
+        "capillary break"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.06539,
+          "key": "v56-mimari-t01-q3",
+          "topic": "Hava sızdırmazlığı ile buhar direnci aynı değildir",
+          "course": "Mimari",
+          "text": "Aynı kesitte hem hava akımı hem buhar difüzyonu değerlendiriliyorsa iki farklı taşıma mekanizması ele alınır."
+        },
+        {
+          "score": 0.05721,
+          "key": "humanities-serigrafi",
+          "topic": "Serigrafi",
+          "course": "Sanat",
+          "text": "Mürekkebin açık bırakılmış ince elek gözeneklerinden bir yüzeye geçirilmesiyle yapılan baskı serigrafidir."
+        },
+        {
+          "score": 0.0545,
+          "key": "v56-mimari-t01-q1",
+          "topic": "Hava sızdırmazlığı ile buhar direnci aynı değildir",
+          "course": "Mimari",
+          "text": "Bir membran buhar difüzyonuna dirençli olsa da ekleri açıksa hava sızdırmazlığı sağladığı kesin değildir."
+        },
+        {
+          "score": 0.05375,
+          "key": "v63-muzecilik-nem-malzeme-q3",
+          "topic": "Nem bütün malzemeleri aynı etkilemez",
+          "course": "Müzecilik",
+          "text": "Her müze nesnesine aynı tek nem hedefini değerlendirmesiz uygulamak uygun değildir."
+        },
+        {
+          "score": 0.05217,
+          "key": "v45-museum-silica-gel",
+          "topic": "Nem tamponu",
+          "course": "Müzecilik",
+          "text": "Müze vitrini gibi kapalı hacimlerde uygun biçimde koşullandırılmış silika jel, bağıl nem değişimini tamponlamak için kullanılabilir."
+        }
+      ],
+      "semanticReview": "Eski genel yalıtım/nem konularından farklı, iri boşlukla sıvı suyun kılcal yolunu kesme mekanizması.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "te-bloom",
+      "conceptId": "v97-concept-te-bloom",
+      "course": "Teknoloji",
+      "concept": "Bloom filtresi",
+      "aliases": [
+        "bloom filtresi",
+        "bloom filter"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.07021,
+          "key": "v56-tarih-t04-q5",
+          "topic": "Arşivde yokluk ve temsil",
+          "course": "Tarih",
+          "text": "Bir olayın kayıtta bulunmamasını güçlü bir kanıt sayabilmek için o kaydın ilgili olayı düzenli biçimde kapsaması beklenir."
+        },
+        {
+          "score": 0.06778,
+          "key": "v56-biyoloji-t04-q2",
+          "topic": "Lac operonunda iki farklı kontrol",
+          "course": "Biyoloji",
+          "text": "Laktoz bulunmayan standart bakteride glikozun azalması, lac baskılayıcısının operatörden ayrılması için tek başına yeterli değildir."
+        },
+        {
+          "score": 0.06684,
+          "key": "v57-muzecilik-t02-q5",
+          "topic": "Selüloz nitratın malzeme riski",
+          "course": "Müzecilik",
+          "text": "Bir negatifin eski olması onun kesinlikle selüloz nitrat olduğunu göstermeye yetmez."
+        },
+        {
+          "score": 0.06035,
+          "key": "humanities-metadata",
+          "topic": "Üstveri",
+          "course": "Müzecilik",
+          "text": "Bir dijital koleksiyon kaydındaki başlık, üretici, tarih ve kullanım bilgileri üstveri olarak adlandırılır. Bu bilgiler kaydın bulunmasını ve yorumlanmasını kolaylaştırır."
+        },
+        {
+          "score": 0.05673,
+          "key": "v63-teknoloji-http-dogrulama-q5",
+          "topic": "304 yanıtı yeni gövde taşımayabilir",
+          "course": "Teknoloji",
+          "text": "Kişiye özel yanıtın ortak önbellekten başka kullanıcılara sunulması veri sızıntısı riskidir."
+        }
+      ],
+      "semanticReview": "Eski karma, önbellek ve veritabanı içeriklerinden farklı; tek yönlü hata sınırı olan yaklaşık küme üyeliği.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    },
+    {
+      "slug": "te-lamport",
+      "conceptId": "v97-concept-te-lamport",
+      "course": "Teknoloji",
+      "concept": "Lamport mantıksal saati",
+      "aliases": [
+        "lamport"
+      ],
+      "existingAliasMatches": [],
+      "nearest": [
+        {
+          "score": 0.05959,
+          "key": "v73-math-12-5-1-1-q03",
+          "topic": "Limit, noktanın kendi değerinden farklı olabilir",
+          "course": "Matematik",
+          "text": "Yanıt: x→3⁻ iken f(x)→6.\n\nSoru: Tabloda x=2,9;2,99;2,999 iken f(x)=5,8;5,98;5,998. Bu tablo hangi yaklaşımı gösterir?"
+        },
+        {
+          "score": 0.05582,
+          "key": "v73-math-12-5-1-1-q05",
+          "topic": "Limit, noktanın kendi değerinden farklı olabilir",
+          "course": "Matematik",
+          "text": "Yanıt: f(a)=L olması.\n\nSoru: Sağdan ve soldan limit aynı L sayısıysa f(a) hakkında hangisi zorunlu değildir?"
+        },
+        {
+          "score": 0.05341,
+          "key": "v63-felsefe-tumevarim-gerekce-q2",
+          "topic": "Çok gözlem mantıksal zorunluluk değildir",
+          "course": "Felsefe",
+          "text": "Tümevarım işe yarayacaktır çünkü geçmişte işe yaradı savunması, ele aldığı yöntemi yine kullanarak döngüsellik riski taşır."
+        },
+        {
+          "score": 0.04754,
+          "key": "v73-math-12-5-2-1",
+          "topic": "Türev, küçük aralıktaki ortalama değişimin limitidir",
+          "course": "Matematik",
+          "text": "f′(a), [f(a+h)−f(a)]/h oranının h→0 limitidir. Eğrinin o noktadaki teğet eğimini verir; fonksiyon değeriyle aynı nicelik değildir.\n\nÖrnek: f(x)=x² için oran [(a+h)²−a²]/h=2a+h; limit 2a’dır. a=3’te teğet eğimi 6 olur."
+        },
+        {
+          "score": 0.04604,
+          "key": "v61-muzecilik-t02-q3",
+          "topic": "Sık küçük kayıp ile seyrek büyük kayıp",
+          "course": "Müzecilik",
+          "text": "Aynı nokta tahminine sahip iki riskten birinin aralığı 1–3, diğerinin 0–20’dir. Bu aralıklar farklı belirsizlik düzeylerini raporlamayı gerektirir."
+        }
+      ],
+      "semanticReview": "Eski bayt sırası, senkronizasyon ve şifreleme anlatımlarından farklı, dağıtık olaylarda mantıksal zamanın tek yönlü garantisi.",
+      "decision": "new-uncovered-subtopic",
+      "note": "Term search plus manual subject comparison; lexical scores alone do not prove novelty. No prior text/ID changed."
+    }
+  ]
+}

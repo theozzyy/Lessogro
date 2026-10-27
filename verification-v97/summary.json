@@ -1,0 +1,76 @@
+{
+  "version": 97,
+  "beforeCards": 1871,
+  "newCards": 30,
+  "afterCards": 1901,
+  "courses": 15,
+  "perCourse": 2,
+  "newOriginalSvg": 30,
+  "newScoredQuestions": 0,
+  "newTests": 0,
+  "testsUnchanged": 688,
+  "questionsUnchanged": 3285,
+  "newCardUi": [
+    {
+      "width": 320,
+      "height": 568,
+      "cards": 30,
+      "minFont": 12
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "cards": 30,
+      "minFont": 17
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cards": 30,
+      "minFont": 18.25
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "cards": 30,
+      "minFont": 19.75
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "cards": 30,
+      "minFont": 12
+    }
+  ],
+  "fullReaderCards": 1901,
+  "fullReaderSizes": 8,
+  "physicalDeviceTest": false,
+  "pagination": {
+    "scope": "Actual renderer/selection/pruning functions; offline Chromium fixture, no live writes.",
+    "results": [
+      {
+        "width": 320,
+        "uniqueEmitted": 155,
+        "maxAnchorDelta": 0,
+        "prunedCards": 143,
+        "tabReturnKeepsScroll": true,
+        "domWindow": 12,
+        "errors": []
+      },
+      {
+        "width": 430,
+        "uniqueEmitted": 155,
+        "maxAnchorDelta": 0,
+        "prunedCards": 143,
+        "tabReturnKeepsScroll": true,
+        "domWindow": 12,
+        "errors": []
+      }
+    ]
+  },
+  "liveCatalogApplied": true,
+  "sqlDraftRowsPerExistingTable": 30,
+  "githubUploaded": true,
+  "frontendDeployed": false,
+  "report": "V97-YENI-KONULAR-RAPORU.md"
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v97-te-bloom",
+  "file": "assets/lessons-v97/te-bloom.svg",
+  "title": "Yok cevabı kesin, var cevabı ihtimalli olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v97/te-bloom.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V97.html",
+  "checkedAt": "2026-10-27",
+  "addedAt": "2026-10-27",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; ticari uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf lisans beyanı değildir.",
+  "changes": "Dış görsel, ders kitabı şekli veya başka kartın çizimi kopyalanmadı; AI görseli kullanılmadı.",
+  "context": "Standart Bloom filtresinde olası üyelik ile kesin yokluğu ayırmak. Bağımsız özgün öğretim şeması; gerçek eser, deney kaydı veya uygulama projesi değildir.",
+  "composition": "te-bloom",
+  "compositionFamily": "matrix-table",
+  "informationSource": "https://redis.io/docs/latest/stack/bloom/",
+  "sha256": "6aa784bba4e4a2c5259bec14919b6cc5690ecfd472f6ecfd7106c47234c5811e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v97.py",
+    "drawingFunction": "te_bloom",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

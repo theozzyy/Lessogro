@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-27",
+  "baseline": "V96",
+  "records": 3571,
+  "feedPosts": 1871,
+  "scoredQuestions": 3285,
+  "tests": 688,
+  "sameExactBodyGroups": 0,
+  "sameTitleGroupsAllRecords": 722,
+  "sameTitleMeaning": "Most are common titles in five-question tests. They are not counted as duplicate lessons merely because their topic label is shared. Raw keys and text are in the full inventory.",
+  "legacyConceptOverlapExample": {
+    "title": "Must her zaman zorunluluk değildir",
+    "keys": [
+      "v56-ingilizce-t02-q1",
+      "v81-card-en-b2-deduction-01"
+    ],
+    "action": "Preserved existing records; not extended."
+  },
+  "files": [
+    "before-inventory.json",
+    "all-content.tsv",
+    "topics-by-course.json",
+    "existing-duplicate-groups.json",
+    "topic-novelty.json",
+    "rejected-candidates.json"
+  ]
+}

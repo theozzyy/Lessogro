@@ -1,0 +1,397 @@
+{
+  "checkedAt": "2026-10-27",
+  "reviews": [
+    {
+      "slug": "tr-unlu-daralmasi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "-yor önündeki daralmayı başka ünlüyle başlayan eklerin yazımından ayırmak.",
+      "novelty": "Eski soru eki, hece bölme ve fiilimsi kayıtlarından farklı bir ses olayı ve yazım koşulu.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/unlu-daralmasi/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "tr-buyuk-unlu",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Kalınlık-incelik uyumunu tanımak ve istisnadan yanlış köken sonucu çıkarmamak.",
+      "novelty": "Önceki Türkçe içeriklerinde ses uyumu sınıflandırması yok; noktalama ve anlam konularından ayrıdır.",
+      "sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-unlu-uyumu/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "hi-quipu",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Quipuyu harfli yazıdan ayırıp idarî kayıt işlevini açıklamak.",
+      "novelty": "Eski çivi yazısı/tablet ve genel belge konularında olmayan, düğümlü İnka kayıt teknolojisi.",
+      "sources": [
+        "https://americanindian.si.edu/exhibitions/infinityofnations/andes/143866.html"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "hi-penny-post",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Penny Black örneğiyle posta ücretinin önceden ödenmesini açıklamak.",
+      "novelty": "Önceki telgraf ve ulaşım anlatımlarından farklı olarak posta ücretinin önceden ödendiğini kanıtlama aracı.",
+      "sources": [
+        "https://staging1.postalmuseum.org/blog/what-is-a-stamp/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "co-ekman",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Net Ekman taşınımını yüzeydeki tek akıntı yönünden ayırmak.",
+      "novelty": "Rüzgâr gülü ve Coriolis genel anlatımlarının ötesinde, derinliğe tümleşik deniz suyu taşınımı.",
+      "sources": [
+        "https://pmel.noaa.gov/news-and-media/highlights/steady-state-ocean-response-wind-forcing-extratropical-frontal-regions"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "co-saltasyon",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Saltasyonu askıda taşınma ve yüzeyde sürüklenmeden ayırmak.",
+      "novelty": "Eski genel rüzgâr/aşınma konularında açıklanmayan tanecik taşıma mekanizması.",
+      "sources": [
+        "https://pubs.usgs.gov/gip/deserts/eolian/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "mu-anoksi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Anoksinin kapalı ortamda oksijen azaltma ilkesini açıklamak.",
+      "novelty": "Eski zararlı izleme kaydı tuzakla saptama üzerinedir; düşük oksijenle kontrollü müdahale ayrı yöntemdir.",
+      "sources": [
+        "https://www.canada.ca/en/conservation-institute/services/agents-deterioration/pests/comparison-treatment-methods.html"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "mu-oddy",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Oddy testinin malzeme-kontrol karşılaştırmasını ve kapsam sınırını tanımak.",
+      "novelty": "Silika jel, renk hedefi ve provenans kayıtlarından farklı, sergileme malzemesi emisyon taraması.",
+      "sources": [
+        "https://www.getty.edu/vow/AATFullDisplay?find=firing&logic=OR&note=&subjectid=300387584"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "ed-palimpsest",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Yeniden kullanılan yazı yüzeyindeki metin katmanlarını ayırmak.",
+      "novelty": "Eski müstensih/nüsha ayrımından farklı olarak aynı yüzeyde silinmiş ve yeniden yazılmış katmanlar.",
+      "sources": [
+        "https://www.bl.uk/stories/blogs/posts/palimpsests-the-art-of-medieval-recycling"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "ed-anadiplosis",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Anadiplosiste ardışık birimlerin son-baş tekrarını bulmak.",
+      "novelty": "Nakarat/aliterasyon/gönderim zincirinden farklı, bitiş-başlangıç sözcük tekrarı; örnek bağımsız yazıldı.",
+      "sources": [
+        "https://rhetoric.byu.edu/Figures/A/anadiplosis.htm"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "ps-dilin-ucunda",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Anlık geri getirme güçlüğünü hiç öğrenmeme iddiasından ayırmak.",
+      "novelty": "Eski kaynak izleme yanlış köken atamasıdır; burada bilinen sözcüğe geçici erişim güçlüğü ele alınır.",
+      "sources": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "ps-kodlama-ozgullugu",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Geri getirme ipucunun kodlama koşuluyla ilişkisini açıklamak.",
+      "novelty": "Eski geri getirme alıştırması ve öğrenme transferinden farklı; ipucu ile ilk kodlamanın etkileşimi.",
+      "sources": [
+        "https://www.ocf.berkeley.edu/~jfkihlstrom/IntroductionWeb/memory_supplement.htm"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "as-librasyon",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Librasyonda zaman içinde görülebilen toplam alanı anlık görünür alandan ayırmak.",
+      "novelty": "Eski eşzamanlı dönüş/faz konusundan farklı, kenar ötesinin zamana yayılan görünürlüğü; kalibrasyon sözcüğü eşleşmeleri ilgisiz.",
+      "sources": [
+        "https://science.nasa.gov/moon/viewing-tips/",
+        "https://science.nasa.gov/resource/moon-essentials-from-nasas-scientific-visualization-studio/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "as-ozdevinim",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Açısal özdevinimi doğrusal hızdan ayırmak.",
+      "novelty": "Eski paralaks ve radyal Doppler ölçümlerinden farklı, gök düzleminde uzun dönem açısal yer değiştirme.",
+      "sources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Proper_motion"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "bi-quorum",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Quorum sensing sürecini bilinçli karar benzetmesinden ayırmak.",
+      "novelty": "Antibiyotik seçilimi ve basit hücre iletişimi örneklerinden farklı olarak yoğunluğa bağlı toplu gen düzenlenmesi.",
+      "sources": [
+        "https://asm.org/articles/2020/june/how-quorum-sensing-works"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "bi-isi-degisimi",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Karşı akımlı ısı değişiminin çevreye ısı kaybını azaltmasını açıklamak.",
+      "novelty": "Eski Henle kulpu çözünmüş madde gradyanıdır; burada kuş damarları arasında ısı aktarımı işlenir, böbrek anlatımı tekrarlanmaz.",
+      "sources": [
+        "https://www.allaboutbirds.org/news/why-dont-birds-get-cold-feet/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "sa-anamorfoz",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Anamorfozda özel bakış noktasının rolünü açıklamak.",
+      "novelty": "Eski doğrusal perspektif/sanatçı portresi konularından farklı; görüntünün özel gözlem noktasına göre dönüştürülmesi.",
+      "sources": [
+        "https://www.nationalgallery.org.uk/media/popb55oy/stories-of-art-1500-1600-week-4-handout.pdf"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "sa-monotip",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Monotipin kalıcı oyuk kalıptan farklı aktarım mantığını tanımak.",
+      "novelty": "Mezzotintte yüzey pürüzünü azaltma ve siyanotip ışık kimyasından farklı, düz yüzeyden tekil boya aktarımı.",
+      "sources": [
+        "https://www.metmuseum.org/es/met-publications/the-painterly-print-monotypes-from-the-seventeenth-to-the-twentieth-century",
+        "https://resources.metmuseum.org/resources/metpublications/pdf/How_Prints_Look.pdf"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "fe-sorites",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Belirsiz yüklemlerde küçük değişim varsayımının zincirleme sonucunu görmek.",
+      "novelty": "Eski tümevarım/koşullu çıkarım tartışmalarından farklı olarak belirsiz yüklem ve hoşgörü adımının paradoksu.",
+      "sources": [
+        "https://plato.stanford.edu/entries/sorites-paradox/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "fe-cifte-etki",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Çifte etkide niyet-öngörü ayrımının tek başına izin gerekçesi olmadığını tanımak.",
+      "novelty": "Genel Kant/yararcılık karşılaştırmasından farklı, öngörülen yan etkiyi araç olarak kullanmama ve ek koşullar.",
+      "sources": [
+        "https://plato.stanford.edu/entries/double-effect/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "fi-arago",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Opak disk gölgesindeki merkezî ışık noktasını kırınım ve girişimle ilişkilendirmek.",
+      "novelty": "Eski genel dalga girişiminden farklı, opak dairesel engelin gölge merkezindeki özel kırınım olgusu.",
+      "sources": [
+        "https://physicslabs.colorado.edu/demos/optics/diffraction/diffraction-around-objects/diffraction-around-opaque-disk/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "fi-barkhausen",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Barkhausen sinyalini bölge değişimleri ve indüklenen darbelerle açıklamak.",
+      "novelty": "Eski elektromanyetik indüksiyonun genel tanımından farklı, ferromanyetik bölge sıçramalarını algılama.",
+      "sources": [
+        "https://sciencedemonstrations.fas.harvard.edu/presentations/barkhausen-effect"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "ki-misel",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Kritik misel derişimini koşullara bağlı kümelenme eşiği olarak açıklamak.",
+      "novelty": "Eski çözelti derişimi, kaynama/azeotrop örneklerinden farklı, yüzey etkin molekül kümelenmesi.",
+      "sources": [
+        "https://goldbook.iupac.org/terms/view/C01395"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "ki-zeolit",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Zeolitte pencere boyutunun moleküler eleme üzerindeki rolünü tanımak.",
+      "novelty": "Eski filtrasyon/adsorpsiyon tanımlarından farklı, kristal pencere boyutuyla moleküler eleme.",
+      "sources": [
+        "https://pubs.usgs.gov/of/1973/0261/report.pdf"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "mz-akort",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Tel inharmonikliği ile esnetilmiş piyano akordu arasındaki ilişkiyi açıklamak.",
+      "novelty": "Eksik temel algısı ve çalgı transpozisyonundan farklı, gerçek telin kısmi frekansları ve akort aralıkları.",
+      "sources": [
+        "https://acoustics.org/pressroom/httpdocs/134th/galembo.htm"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "mz-hocket",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Hockette ezgi parçalarının sesler arasında tamamlanmasını göstermek.",
+      "novelty": "Hemiola adayı eski 6/8-3/4 içeriğiyle örtüştüğü için reddedildi. Yerine eski kontrpuan ve biçim konularında olmayan, ezgi notalarının seslere dağıtılması seçildi.",
+      "sources": [
+        "https://ccnmtl.columbia.edu/projects/jazzglossary/h/hocket.html"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "mi-ters-cati",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Ters çatının su ve ısı yalıtımı katman sırasını tanımak.",
+      "novelty": "Eski taşıyıcı/kemer/kubbe konularında olmayan, korunan su yalıtımı katman dizilimi.",
+      "sources": [
+        "https://www.wbdg.org/api/documents/media/3436e098-6883-4c0c-80f6-b2bd14950736/file"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "mi-kapiler",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Kılcal kırıcı boşluk yapısını buhar kesici işlevinden ayırmak.",
+      "novelty": "Eski genel yalıtım/nem konularından farklı, iri boşlukla sıvı suyun kılcal yolunu kesme mekanizması.",
+      "sources": [
+        "https://basc.pnnl.gov/information/building-science-introduction-moisture-flow"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "te-bloom",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Standart Bloom filtresinde olası üyelik ile kesin yokluğu ayırmak.",
+      "novelty": "Eski karma, önbellek ve veritabanı içeriklerinden farklı; tek yönlü hata sınırı olan yaklaşık küme üyeliği.",
+      "sources": [
+        "https://redis.io/docs/latest/stack/bloom/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    },
+    {
+      "slug": "te-lamport",
+      "status": "verified",
+      "noveltyReviewed": true,
+      "claims": "Lamport saati kuralını ve zaman sırası-nedensellik ayrımını tanımak.",
+      "novelty": "Eski bayt sırası, senkronizasyon ve şifreleme anlatımlarından farklı, dağıtık olaylarda mantıksal zamanın tek yönlü garantisi.",
+      "sources": [
+        "https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/"
+      ],
+      "checkedAt": "2026-10-27",
+      "sourceRole": "Bilgi/terim doğrulaması; kaynak anlatımı, soru, örnek veya görsel alınmadı.",
+      "accessNote": "Resmî/akademik kaynak metni veya indekslenmiş bölümü incelendi. Bazı müze/TDK açılışları 403/502 verebilir; kaynak varlığı hak izni olarak kullanılmadı."
+    }
+  ]
+}
