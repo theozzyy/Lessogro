@@ -32,7 +32,7 @@
     },
     "AGENTS.md": {
       "before": "2da7a48220e76599bfa2085c5ab294ed5686f96399c15a4aa7e188c63c55e6f1",
-      "after": "400c0ae0bad62461d7bcc15e7607a4ff363b375198c859c8a0bb1614685fe4b0"
+      "after": "da8c51d2de075259d81aefc0465ceb6668b2be3b7c20929378687a6d363199e9"
     },
     "app.js": {
       "before": "0f990517a9b9fec88694c42ba3e6f4c23127de064b93aee34cd7fc505ce38fe5",
@@ -40,15 +40,15 @@
     },
     "index.html": {
       "before": "61f93a814430be621baa34d6a8e00d21562e445f39bd04b619a0b1523d44942a",
-      "after": "305a442bd22072773d7a17bd18bba0f65e7bc999b28a39499dfab1cb0232dc40"
+      "after": "9a48946a2a6a0e30d539a36c003e38190e29297c0f9b5d382d6bf0c68fa0a89e"
     },
     "sw.js": {
       "before": "f62586d7df238acc2ff215153d0a11c502fbe12af952dc40451f559f02efdd76",
-      "after": "0dd466fdd7277da8632a76d4f31a862aee8c57e1f396bd5cbb68c5c9a2354c0b"
+      "after": "2542c7d44ecef6ee1d6c35e58545657bdf87c462de7640bfe810b00024b04d06"
     },
     "tools/build-feed-batch.cjs": {
       "before": "5168cf3d15f60bac749ac8fb73f0bdd911249cfe7423a59e2147f5d2ea22bf2a",
-      "after": "0c78103138918fd1a15c432ce47828a27d6d194a1c92f69f1da9f3decb49f6bd"
+      "after": "cb4c6c27ad1aadd26d98932968e92246997894a05d6d7b95e97ae62c58ab06ea"
     }
   },
   "note": "Generated build/dependencies/.temp excluded. New V96 files are additional. No old course/test/user/mascot/icon asset overwritten."

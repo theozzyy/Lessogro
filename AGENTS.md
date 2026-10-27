@@ -18,6 +18,10 @@
   `gorsel-lisanslari-v96.html` kayıtlarını koruyun. V96 raporu kapsamı ve eski
   uzun metinlerde kalan küçük punto sınırlamasını açıklar. Fiziksel Android
   veya frontend dağıtımı bu kontrolün parçası değildir.
+- Kaynaklar sonraki kullanıcı isteğiyle GitHub PR #39 /
+  `codex/derskaydir-v96-feed-variety` dalına aktarıldı. Makbuz
+  `V96-AKTARIM-DURUMU.md` içindedir. Main birleştirmesi veya
+  bu aktarımda Supabase sorgusu/yazması yapılmadı. SQL’i tekrar çalıştırmayın.
 
 # V95 — ayrı B1 düello havuzu / kalıcı tekrar döngüsü
 

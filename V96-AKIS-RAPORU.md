@@ -179,7 +179,8 @@ uygulama ve Supabase SDK'sı yerel pakete alınır, web reklam betikleri yoktur.
 Güncel makbuz `verification-v96/build.json` içindedir. Yeni Android AAB veya
 imzalama yapılmadı. Frontend henüz siteye dağıtılmadı; canlı katalog hazır olması
 yeni arayüzün barındırılan sitede yayında olduğu anlamına gelmez. Bu görevde
-GitHub aktarımı yapılmadı. 10.000 ürün hedefine **8.129** gönderi kalır.
+GitHub aktarımı daha sonraki kullanıcı isteğiyle PR #39’a yapıldı;
+güncel makbuz V96-AKTARIM-DURUMU.md içindedir. 10.000 ürün hedefine **8.129** gönderi kalır.
 
 Değişen eski kaynaklar yalnız `app.js`, `index.html`, `sw.js`,
 `tools/build-feed-batch.cjs`, `.vercelignore`, `AGENTS.md` dosyalarıdır.

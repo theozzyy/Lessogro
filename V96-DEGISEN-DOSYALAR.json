@@ -10,7 +10,7 @@
     "tools/build-feed-batch.cjs"
   ],
   "deleted": [],
-  "added": 161,
+  "added": 163,
   "files": [
     {
       "path": ".vercelignore",
@@ -21,8 +21,8 @@
     {
       "path": "AGENTS.md",
       "status": "modified",
-      "sha256": "400c0ae0bad62461d7bcc15e7607a4ff363b375198c859c8a0bb1614685fe4b0",
-      "bytes": 36871
+      "sha256": "da8c51d2de075259d81aefc0465ceb6668b2be3b7c20929378687a6d363199e9",
+      "bytes": 36645
     },
     {
       "path": "FEED-SESSION-CONTRACT-V96.md",
@@ -39,8 +39,14 @@
     {
       "path": "V96-AKIS-RAPORU.md",
       "status": "added",
-      "sha256": "c45e2709b4905e9f6a8a47ce5d796c494cec98b3aa57f292ed65caa2f359c973",
-      "bytes": 21408
+      "sha256": "b41f77a79c035cdcb5cb9e0b17c7f2a2f6d2597645dbef6004de87f8c6f1d137",
+      "bytes": 21502
+    },
+    {
+      "path": "V96-AKTARIM-DURUMU.md",
+      "status": "added",
+      "sha256": "e4acc14608db894cef22c27588f90e281049fe28c74cbf0d539d921c10ccc22f",
+      "bytes": 1961
     },
     {
       "path": "V96-KESFET-KATALOG.sql",
@@ -567,8 +573,8 @@
     {
       "path": "index.html",
       "status": "modified",
-      "sha256": "305a442bd22072773d7a17bd18bba0f65e7bc999b28a39499dfab1cb0232dc40",
-      "bytes": 52562
+      "sha256": "9a48946a2a6a0e30d539a36c003e38190e29297c0f9b5d382d6bf0c68fa0a89e",
+      "bytes": 53148
     },
     {
       "path": "information-source-review-v96.json",
@@ -585,8 +591,8 @@
     {
       "path": "sw.js",
       "status": "modified",
-      "sha256": "0dd466fdd7277da8632a76d4f31a862aee8c57e1f396bd5cbb68c5c9a2354c0b",
-      "bytes": 36844
+      "sha256": "2542c7d44ecef6ee1d6c35e58545657bdf87c462de7640bfe810b00024b04d06",
+      "bytes": 37160
     },
     {
       "path": "tools/build-feed-art-v96.py",
@@ -597,8 +603,8 @@
     {
       "path": "tools/build-feed-batch.cjs",
       "status": "modified",
-      "sha256": "0c78103138918fd1a15c432ce47828a27d6d194a1c92f69f1da9f3decb49f6bd",
-      "bytes": 14016
+      "sha256": "cb4c6c27ad1aadd26d98932968e92246997894a05d6d7b95e97ae62c58ab06ea",
+      "bytes": 14087
     },
     {
       "path": "tools/build-feed-catalog-v96.cjs",
@@ -639,8 +645,8 @@
     {
       "path": "verification-v96/build.json",
       "status": "added",
-      "sha256": "b091c1755f8097d65821b04498f16c795a1b9e9d44a9688bbf3f265c12abbd63",
-      "bytes": 1646
+      "sha256": "ee8128eb250ba627ccd106223fb5634800b1018fd8f5e32c28930e7c97997062",
+      "bytes": 1645
     },
     {
       "path": "verification-v96/catalog-audit.json",
@@ -755,6 +761,12 @@
       "status": "added",
       "sha256": "3b1647819a830d6987f52e85799d981fd01ab0de0330f2577caaf4aadc9d9f91",
       "bytes": 15571
+    },
+    {
+      "path": "verification-v96/github-transfer.json",
+      "status": "added",
+      "sha256": "bda3a251e30013c40403de40e6b9b525e78455bd22ba3ce7ebf2c7c774925723",
+      "bytes": 1451
     },
     {
       "path": "verification-v96/hi-catalhoyuk-cati.png",
@@ -939,14 +951,14 @@
     {
       "path": "verification-v96/source-preservation.json",
       "status": "added",
-      "sha256": "41a53a80500a9c2e2178ae7aa2d91da4f7fcbecf870fca1e1c3c9fe25f43fc7e",
+      "sha256": "a26590171e65c38947140231dcce038b93a431ba5efe6bb67935dd8b5705be36",
       "bytes": 2781
     },
     {
       "path": "verification-v96/summary.json",
       "status": "added",
-      "sha256": "4d6da52f9c480583867b48b1640c3d226960082571b7ce60b5fccfdbb10def47",
-      "bytes": 1945
+      "sha256": "68cc750c10fe4f33f62a348157b970be467333fe478cf804f9f9efa1d60dff21",
+      "bytes": 1944
     },
     {
       "path": "verification-v96/te-alfa-katman.png",
