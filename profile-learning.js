@@ -121,7 +121,7 @@
         if(root)return;
         const tabs=document.querySelector('#profile-page .profile-tabs');if(!tabs)return;
         root=el('div','learning-profile');root.id='profile-learning';
-        root.innerHTML=`<section class="learning-progress-card learning-overview" aria-labelledby="learning-progress-title"><header><h3 id="learning-progress-title">Öğrenme ilerlemesi</h3><button type="button" class="learning-open-progress" aria-expanded="false" aria-controls="learning-profile-details">Tümünü gör <span aria-hidden="true">›</span></button></header><p class="learning-summary-scope"></p><p class="learning-summary-count"></p><progress class="learning-summary-progress" aria-label="Başarıyla tamamlanan dersler"></progress></section><section class="learning-badge-section learning-overview" aria-labelledby="learning-badges-title"><header><h3 id="learning-badges-title">Rozetlerim</h3><span class="learning-earned-count"></span><button type="button" class="learning-badges-all" aria-expanded="false" aria-controls="learning-profile-details">Tüm rozetler <span aria-hidden="true">›</span></button></header><div class="learning-badge-strip" role="list" aria-label="Rozetler"></div></section><section id="learning-profile-details" class="learning-details-panel" role="region" aria-labelledby="learning-details-title" tabindex="-1" hidden></section>`;
+        root.innerHTML=`<section class="learning-progress-card learning-overview" aria-labelledby="learning-progress-title"><header><h3 id="learning-progress-title">Öğrenme ilerlemesi</h3><button type="button" class="learning-open-progress" aria-expanded="false" aria-controls="learning-profile-details">Tümünü gör <span aria-hidden="true">›</span></button></header><div class="learning-summary-body"><span class="learning-summary-art" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 9C12 6 7 6 3 7v19c5-1 9-1 13 2 4-3 8-3 13-2V7c-4-1-9-1-13 2Z"/><path d="M16 9v19M7 12l5 1m-5 4 5 1m8-5 5-1m-5 6 5-1"/></svg></span><div class="learning-summary-copy"><p class="learning-summary-scope"></p><p class="learning-summary-count"></p></div><div class="learning-summary-meter"><span class="learning-summary-percent"></span><progress class="learning-summary-progress" aria-label="Başarıyla tamamlanan dersler"></progress></div></div></section><section class="learning-badge-section learning-overview" aria-labelledby="learning-badges-title"><header><h3 id="learning-badges-title">Rozetlerim</h3><span class="learning-earned-count"></span><button type="button" class="learning-badges-all" aria-expanded="false" aria-controls="learning-profile-details">Tüm rozetler <span aria-hidden="true">›</span></button></header><div class="learning-badge-strip" role="list" aria-label="Rozetler"></div></section><section id="learning-profile-details" class="learning-details-panel" role="region" aria-labelledby="learning-details-title" tabindex="-1" hidden></section>`;
         tabs.before(root);detail=root.querySelector('.learning-details-panel');
         root.querySelector('.learning-open-progress').onclick=event=>showDetails('progress',event.currentTarget);
         root.querySelector('.learning-badges-all').onclick=event=>showDetails('badges',event.currentTarget);
@@ -129,7 +129,7 @@
     }
     function badgeCard(badge) {
         const item=el('article','learning-badge-full is-'+badge.state);
-        const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,28);
+        const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.ProfileBadgeArt?.render(badge.icon,'detail-'+badge.id)||Ico.html(badge.icon,28);
         const copy=el('div','learning-badge-copy');copy.append(el('h4','',badge.name),el('p','learning-badge-state',stateLabel(badge)),el('p','',badge.condition));
         copy.append(el('p','learning-badge-value',`${badge.state==='earned'?badge.goal:badge.value}/${badge.goal} ${badge.unit} · Kalan: ${badge.state==='earned'?0:Math.max(0,badge.goal-badge.value)}`));
         const progress=el('progress');progress.max=badge.goal;progress.value=badge.state==='earned'?badge.goal:badge.value;progress.setAttribute('aria-label',badge.name+' ilerlemesi');copy.append(progress);
@@ -157,6 +157,8 @@
                 const cell=el('div','learning-stat');cell.append(el('dt','',label),el('dd','',data.ready?String(value):'—'),el('small','',note));stats.append(cell);
             }
             detail.append(stats);
+            const answerStat=document.getElementById('stat-quiz');
+            if(answerStat && /^\d+$/.test(answerStat.textContent))detail.append(el('p','learning-answer-summary',answerStat.textContent+' '+answerStat.nextElementSibling.textContent.toLocaleLowerCase('tr')));
             if(data.ready&&!data.solved)detail.append(el('p','learning-empty','Henüz bu kapsamda test çözmedin.'));
             const start=el('button','learning-start','Testlere git');start.type='button';start.onclick=()=>{if(scopeMode==='all')StudyScope.clear();closeDetails();window.switchTab?.('cloze');};detail.append(start);
             const note=el('p','learning-data-note',dataNote(data));note.setAttribute('role','status');detail.append(note);
@@ -177,10 +179,11 @@
         mount();if(!root)return;
         const all=model(),selected=StudyScope.get(),scope=scopeMode==='selected'?selected:{course:'all',level:''},data=scopeMode==='selected'?model(selected):all,b2=model({course:'İngilizce',level:'B2'}),rows=badges(all,b2);
         root.dataset.view=profileView;
-        root.querySelector('.learning-summary-scope').textContent=scopeMode==='selected'?StudyScope.label(selected):'Toplam · Tüm dersler';
+        root.querySelector('.learning-summary-scope').textContent=scopeMode==='selected'?(selected.course==='all'?'Tüm dersler':StudyScope.label(selected)):'Toplam · Tüm dersler';
         const total=[...byId.values()].filter(lesson=>StudyScope.matchesLesson(lesson,scope)).length;
         root.querySelector('.learning-summary-count').textContent=data.ready?`${data.completed} / ${total} ders tamamlandı`:'Hesap kayıtları yükleniyor…';
         const bar=root.querySelector('.learning-summary-progress');bar.max=Math.max(1,total);bar.value=data.ready?data.completed:0;
+        root.querySelector('.learning-summary-percent').textContent=data.ready&&total>0?new Intl.NumberFormat('tr-TR',{maximumFractionDigits:1}).format(100*data.completed/total)+'%':'—';
         bar.setAttribute('aria-valuetext',data.ready?`${data.completed} / ${total} ders başarıyla tamamlandı`:'Kayıtlar bekleniyor');
         root.querySelector('.learning-open-progress').setAttribute('aria-expanded',String(profileView==='progress'));
         root.querySelector('.learning-badges-all').setAttribute('aria-expanded',String(['badges','badge'].includes(profileView)));
@@ -188,11 +191,11 @@
         const list=root.querySelector('.learning-badge-strip'),focused=document.activeElement?.dataset.badgeId;list.replaceChildren();
         for(const badge of rows) {
             const item=el('div','learning-badge-item');item.setAttribute('role','listitem');
-            const button=el('button','learning-badge-mini is-'+badge.state);button.type='button';button.dataset.badgeId=badge.id;
+            const button=el('button','learning-badge-mini is-'+badge.state);button.type='button';button.dataset.badgeId=badge.id;button.dataset.badgeIcon=badge.icon;
             button.setAttribute('aria-label',`${badge.name} · ${stateLabel(badge)} · ${badge.state==='earned'?badge.goal:badge.value}/${badge.goal}`);button.title=badge.name+' · '+stateLabel(badge);
             button.setAttribute('aria-expanded',String(profileView==='badge'&&selectedBadge===badge.id));button.setAttribute('aria-controls','learning-profile-details');
-            const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,25);
-            const mark=el('span','learning-badge-mark',badge.state==='earned'?'✓':badge.state==='progress'?'◐':'○');mark.setAttribute('aria-hidden','true');
+            const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.ProfileBadgeArt?.render(badge.icon,'mini-'+badge.id)||Ico.html(badge.icon,25);
+            const mark=el('span','learning-badge-mark');mark.innerHTML=badge.state==='earned'?Ico.html('check',12):badge.state==='progress'?'<span>◐</span>':Ico.html('lock',12);mark.setAttribute('aria-hidden','true');
             button.append(icon,mark);button.onclick=()=>showDetails('badge',button,badge.id);item.append(button);list.append(item);
         }
         if(focused&&profileView==='overview')list.querySelector('[data-badge-id="'+focused+'"]')?.focus({preventScroll:true});

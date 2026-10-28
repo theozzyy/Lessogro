@@ -14,7 +14,7 @@
         const list=document.createElement('div');list.dataset.historyList='';
         const more=text('button','Daha eski sonuçları göster');more.type='button';more.dataset.historyMore='';more.hidden=true;more.onclick=()=>loadMore();
         const retry=text('button','Yeniden dene');retry.type='button';retry.dataset.historyRetry='';retry.hidden=true;retry.onclick=()=>open();
-        dialog.append(header,status,list,more,retry);document.body.append(dialog);
+        const summary=text('p','');summary.className='profile-answer-summary';summary.dataset.historySummary='';dialog.append(header,summary,status,list,more,retry);document.body.append(dialog);
         dialog.addEventListener('close',()=>{++token;busy=false;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});});
     }
     function row(item) {
@@ -49,7 +49,7 @@
         create();if(busy)return;
         if(!StudyAccount.isCloud()){showToast('Hesap geçmişini eşitlemek için giriş yapmalısın.');return;}
         owner=StudyAccount.owner();returnFocus=document.activeElement;const epoch=++token;
-        rows.clear();cursor=null;hasMore=false;find('[data-history-list]').replaceChildren();
+        rows.clear();cursor=null;hasMore=false;find('[data-history-list]').replaceChildren();find('[data-history-summary]').textContent='';
         find('[data-history-status]').textContent='Test geçmişin yükleniyor…';find('[data-history-retry]').hidden=true;find('[data-history-more]').hidden=true;
         if(!dialog.open)dialog.showModal();busy=true;
         try {
@@ -57,6 +57,7 @@
             if(epoch!==token || owner!==StudyAccount.owner() || !dialog.open)return;
             const snapshot=StudyAccount.snapshot();
             if(!snapshot){find('[data-history-status]').textContent='Geçmiş yüklenemedi. Kayıtların silinmedi.';find('[data-history-retry]').hidden=false;return;}
+            const q=snapshot.quiz;if(Number.isInteger(q?.correct)&&q.correct>=0&&Number.isInteger(q?.wrong)&&q.wrong>=0)find('[data-history-summary]').textContent=q.correct+' doğru cevap · '+(q.correct+q.wrong)+' yanıt';
             cursor=snapshot.historyCursor;hasMore=!!snapshot.historyHasMore;
             find('[data-history-status]').textContent=!result.ok?'Son eşitlenen geçmiş gösteriliyor. Bağlantı gelince yeniden deneyebilirsin.':snapshot.history?.length?'Hesabına kaydedilen puanlı dersler ve hızlı testler.':'Henüz bu hesaba kaydedilen test sonucu yok.';
             render(snapshot.history);find('[data-history-retry]').hidden=!!result.ok;

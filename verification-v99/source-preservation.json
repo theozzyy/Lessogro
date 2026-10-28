@@ -1,0 +1,101 @@
+{
+  "baseline": "DersKaydir-duel-timer-v98/dersreels",
+  "version": 99,
+  "changedExistingFiles": [
+    "account-history.js",
+    "AGENTS.md",
+    "app.js",
+    "index.html",
+    "profile-learning.js",
+    "sw.js"
+  ],
+  "deletedExistingFiles": [],
+  "unchangedExistingFiles": 5267,
+  "protectedFiles": [
+    {
+      "file": "quests.js",
+      "sha256": "e4e392011adf03ded75b45372d80472355ee6afbc2b5b181ab9f06710d392c50"
+    },
+    {
+      "file": "duels.js",
+      "sha256": "35525cba0ff5f74211b68583190e30b5ab21a20180a1b6e4c140a5af930384ec"
+    },
+    {
+      "file": "duel-lobby.js",
+      "sha256": "8c4ba26ef182f347a2e8f5cc185fc0f828eeffd4e3c51ae9e72c7f759a44009e"
+    },
+    {
+      "file": "cloze.js",
+      "sha256": "bf0a7ce383eccdbfa3616a7b69d9f9cf26607419e2766fed45ddc6036a618841"
+    },
+    {
+      "file": "learning-scope.js",
+      "sha256": "993ef7005301eb48dae6b83e3dbdd4870cdac4f7acb1d60a41b270ed1c87279e"
+    },
+    {
+      "file": "profile-frames.js",
+      "sha256": "687da1d310d67be4ed437006e7f7dcb67ef5e99ab47375c9ce1b426a05e7dd9c"
+    },
+    {
+      "file": "account-sync.js",
+      "sha256": "68196d74af971d315b11b9a530214738705d2b68412bd3e899cae0976e911389"
+    },
+    {
+      "file": "supabase.js",
+      "sha256": "3ba9e56a63b3385b8285955cd00220f48c75a0e41bdf51a7d942caa3fff8def3"
+    },
+    {
+      "file": "icons.js",
+      "sha256": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29"
+    },
+    {
+      "file": "lydia-coin.svg",
+      "sha256": "cc52249c0dbd9f59bf0eb329b5760e1d22dd19ce556319dcaa9130cafe0fb2e8"
+    },
+    {
+      "file": "inkwell-pair.png",
+      "sha256": "00502ccc3058a0469863631bd1d2f8f45d5ac80873d6548fe22a2a0455fcb78f"
+    },
+    {
+      "file": "mascot-owl.png",
+      "sha256": "65d91afda7eb6d7f7cf46e944414b8e319c14ecb736c64bbd154e31362505aac"
+    },
+    {
+      "file": "bottom-navigation.css",
+      "sha256": "d3db35df6814dccd9276a7c02a01c445bebe1054129ff558575f3a2f8b9477cd"
+    },
+    {
+      "file": "study-ui.css",
+      "sha256": "a239a4ad9d9bddffebd740cf6491d4197200973d69aeca09410b740167eaf1b3"
+    },
+    {
+      "file": "study-ui.js",
+      "sha256": "3a6886e47f43d32c1f825bdd43cca245b39805208dbac22ab818e68a8d2f0ff5"
+    },
+    {
+      "file": "screen-composition.css",
+      "sha256": "34c0017aaad310c3e1f8326e81e90a65621b0e90fdd3d3f27b4809c8da7d0a7c"
+    },
+    {
+      "file": "style.css",
+      "sha256": "1c0d46fa38757a6cf0521ee0863e3ed3d98de01899fe612339815ab788e65d51"
+    },
+    {
+      "file": "responsive.css",
+      "sha256": "5c36418bcd1e027a0561b73c0ddb62171c15adde27bc0263f33ac58f1ad313ba"
+    },
+    {
+      "file": "design-system.css",
+      "sha256": "348226b828660e0070308ce6e30224d723c99b2b2ac481108a979d84fa1bea75"
+    },
+    {
+      "file": "preferences.js",
+      "sha256": "d55b6b0da836ce1eac64dd4c230fdbb2eccf7800e804bbeef904d0b0e21a8d98"
+    }
+  ],
+  "appCodeOutsideUpdateProfileUIIdentical": true,
+  "profileReadModelBadgeConditionsLedgerAndHistoryLogicIdentical": true,
+  "backendChanges": false,
+  "contentOrTestDataChanges": false,
+  "globalThemeOrNavigationChanges": false
+}

@@ -1,3 +1,27 @@
+# V99 — Yalnız profil sunumu
+
+- Profilin yeni düzeni `#profile-page.profile-v99` içinde kalır. Yeni CSS,
+  mevcut body-sonu ortak stillerinden sonra yüklenir; global tema/nav dosyalarını
+  değiştirerek profil hedefini tüm uygulamaya yaymayın.
+- Kendi avatarı ve mevcut çerçeve düzenleyicisi korunur. Çerçeve düğmesi gerçek
+  ProfileFrames açılışını kullanır; avatar yerine maskot koymayın. Sikke SVG'si,
+  inkwell-pair.png, maskot ve mevcut ikon dosyaları değiştirilmedi.
+- Ana istatistik satırı Gönderi / Beğeni / Kaydedilen / Seri'dir. Eski
+  stat-quiz sayacı mevcut okuyucu/bağlamalarıyla korunur; toplam doğru/yanıt
+  Öğrenme ayrıntılarında ve bulut hesabının Test geçmişinde erişilebilirdir.
+- XP quests.js, öğrenme/rozet hesabı profile-learning.js içindeki mevcut
+  model ve kayıtlar, arkadaş sayısı duels.js tarafından sağlanır. Sabit örnek
+  sayı/state, yeni XP/rozet ödülü veya yeni backend kaydı eklenmedi.
+- İlk dört rozet farklı özgün vektörlerle sunulur; kimlik/koşul/ledger/tarih
+  mantığı aynı kalır. Tüm rozetler ve tekil ayrıntı görünümü korunur. Provenans
+  ui-art-provenance-v99.json; referans ekran resmi uygulamaya gömülmez.
+- Dar genişlikte düzenleme düğmesi ve büyük yazıda profil alanları yeniden
+  akar. Alt menü/safe area ortak bileşeni aynen korunur. 200% kök yazı boyutunda
+  ortak beşli alt menünün mevcut tek satırlı etiket sıkışması V98'de de vardır;
+  profil işi kapsamında ortak gezinme değiştirilmedi. Rapor bu sınırı gizlemez.
+- V99'da migration/SQL, Supabase sorgusu/yazması veya dağıtım yapılmaz.
+  V98 ve eski SQL'leri yeniden çalıştırmayın. Rapor: V99-PROFIL-RAPORU.md.
+
 # V98 — Düello açılışı, süre çubuğu ve saat sesleri
 
 - Tamamlanmış ilk sunucu snapshot'ı sonuç ekranı açmaz. Sonuç yalnız aynı
