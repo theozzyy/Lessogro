@@ -81,7 +81,7 @@
         if(launcher) {
             launcher.parentElement.hidden=!owner;
             launcher.hidden=!owner;
-            launcher.textContent='Profil çerçeveleri';
+            launcher.innerHTML=Ico.html('pencil',18)+'<span>Profili düzenle</span>';launcher.setAttribute('aria-label','Profili düzenle: profil çerçeveleri');
             launcher.disabled=state === 'loading' && !inventory;
         }
         if(preview) {
@@ -230,7 +230,7 @@
         if(!launcher) {
             const control=node('div','profile-frames-control');
             caption=node('p','profile-frame-caption');caption.hidden=true;
-            launcher=node('button','profile-frames-launch','Profil çerçeveleri');launcher.type='button';
+            launcher=node('button','profile-frames-launch');launcher.innerHTML=Ico.html('pencil',18)+'<span>Profili düzenle</span>';launcher.setAttribute('aria-label','Profili düzenle: profil çerçeveleri');launcher.type='button';
             launcher.setAttribute('aria-haspopup','dialog');launcher.setAttribute('aria-controls','profile-frames-dialog');
             launcher.addEventListener('click',open);control.append(caption,launcher);username.after(control);
         }

@@ -1,0 +1,357 @@
+{
+  "version": 100,
+  "emblemReferenceWasNotUsedAsPageBackground": true,
+  "levelNumberIsDOMText": true,
+  "assets": [
+    {
+      "file": "assets/profile-v100/levels/bronze.png",
+      "sha256": "425fb4c984ca6edaa3ac6c64050b394376b292a0d7e6a3a904774f3fc9ac5734",
+      "kind": "User-supplied raster artwork; separate transparent crop",
+      "tier": "Bronz",
+      "levels": "1–4",
+      "author": "User-supplied original emblem reference",
+      "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+      "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+      "sourceUrl": null,
+      "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+      "licenseUrl": null,
+      "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+      "sourceBox": {
+        "x": 0,
+        "y": 91,
+        "width": 355,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "exteriorGuard": [
+        [
+          195.5,
+          27
+        ],
+        [
+          374,
+          130
+        ],
+        [
+          374,
+          387
+        ],
+        [
+          195.5,
+          486
+        ],
+        [
+          17,
+          387
+        ],
+        [
+          17,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/levels/silver.png",
+      "sha256": "c183aeeb203a66b85babf2ba68a87868e7489945cc362e3d3ac9ce902ba8b334",
+      "kind": "User-supplied raster artwork; separate transparent crop",
+      "tier": "Gümüş",
+      "levels": "5–9",
+      "author": "User-supplied original emblem reference",
+      "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+      "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+      "sourceUrl": null,
+      "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+      "licenseUrl": null,
+      "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+      "sourceBox": {
+        "x": 355,
+        "y": 91,
+        "width": 369,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "exteriorGuard": [
+        [
+          196.5,
+          27
+        ],
+        [
+          373,
+          130
+        ],
+        [
+          373,
+          387
+        ],
+        [
+          196.5,
+          486
+        ],
+        [
+          20,
+          387
+        ],
+        [
+          20,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/levels/gold.png",
+      "sha256": "c9efc9d5ab2a9899aa7b6f7ea31760342a3cd4377843dbd826fc96f3107ed35b",
+      "kind": "User-supplied raster artwork; separate transparent crop",
+      "tier": "Altın",
+      "levels": "10–19",
+      "author": "User-supplied original emblem reference",
+      "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+      "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+      "sourceUrl": null,
+      "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+      "licenseUrl": null,
+      "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+      "sourceBox": {
+        "x": 724,
+        "y": 91,
+        "width": 360,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "exteriorGuard": [
+        [
+          196,
+          27
+        ],
+        [
+          372,
+          130
+        ],
+        [
+          372,
+          387
+        ],
+        [
+          196,
+          486
+        ],
+        [
+          20,
+          387
+        ],
+        [
+          20,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/levels/diamond.png",
+      "sha256": "2f79eea9a02275532b4dd9a212a32219240031879536874134ceec793d649e64",
+      "kind": "User-supplied raster artwork; separate transparent crop",
+      "tier": "Elmas",
+      "levels": "20",
+      "author": "User-supplied original emblem reference",
+      "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+      "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+      "sourceUrl": null,
+      "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+      "licenseUrl": null,
+      "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+      "sourceBox": {
+        "x": 1084,
+        "y": 91,
+        "width": 371,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "exteriorGuard": [
+        [
+          195.5,
+          27
+        ],
+        [
+          381,
+          130
+        ],
+        [
+          381,
+          387
+        ],
+        [
+          195.5,
+          486
+        ],
+        [
+          10,
+          387
+        ],
+        [
+          10,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/levels/purple-obsidian.png",
+      "sha256": "23bd1d50216cb7fc0287e7357638303d0bbe4773eabb20eedcf16cabd507a269",
+      "kind": "User-supplied raster artwork; separate transparent crop",
+      "tier": "Mor obsidyen",
+      "levels": "21–29",
+      "author": "User-supplied original emblem reference",
+      "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+      "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+      "sourceUrl": null,
+      "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+      "licenseUrl": null,
+      "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+      "sourceBox": {
+        "x": 1455,
+        "y": 91,
+        "width": 353,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "exteriorGuard": [
+        [
+          196.5,
+          27
+        ],
+        [
+          374,
+          130
+        ],
+        [
+          374,
+          387
+        ],
+        [
+          196.5,
+          486
+        ],
+        [
+          19,
+          387
+        ],
+        [
+          19,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/levels/black-obsidian.png",
+      "sha256": "18aa5d4069eb7e9068b4f7af8c8a9c284496a5aae21a63db9633548bb970e095",
+      "kind": "User-supplied raster artwork; separate transparent crop",
+      "tier": "Siyah obsidyen",
+      "levels": "30+",
+      "author": "User-supplied original emblem reference",
+      "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+      "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+      "sourceUrl": null,
+      "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+      "licenseUrl": null,
+      "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+      "sourceBox": {
+        "x": 1808,
+        "y": 91,
+        "width": 364,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "exteriorGuard": [
+        [
+          196.5,
+          27
+        ],
+        [
+          377,
+          130
+        ],
+        [
+          377,
+          387
+        ],
+        [
+          196.5,
+          486
+        ],
+        [
+          16,
+          387
+        ],
+        [
+          16,
+          130
+        ]
+      ],
+      "crownKeep": [
+        112,
+        0,
+        172,
+        141
+      ],
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/books.svg",
+      "sha256": "b4367bbb0b925647f1c96ddceeb124cde48788cc5e970bc91f790c74247ccb86",
+      "kind": "Original code-authored decorative book stack",
+      "author": "DersKaydır project work / V100",
+      "source": "Independently authored local SVG geometry and profile presentation code; no external character, font, photo, or traced illustration",
+      "sourceUrl": null,
+      "license": "Project-original code/vector artwork; no third-party media used; no CC or public-domain claim",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "assets/profile-v100/learning-note.svg",
+      "sha256": "939fd33254f66ba3d13791357f2ade881d51dc4b71f8d00d7fd8700faf76a9d5",
+      "kind": "Original code-authored decorative notebook and pencil",
+      "author": "DersKaydır project work / V100",
+      "source": "Independently authored local SVG geometry and profile presentation code; no external character, font, photo, or traced illustration",
+      "sourceUrl": null,
+      "license": "Project-original code/vector artwork; no third-party media used; no CC or public-domain claim",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "file": "profile-visuals-v100.js",
+      "sha256": "874de84b306fb8b574a5f3b064b729fb39a834a246001837d3c3b97efbfb7c80",
+      "kind": "Original inline SVG rendering for four existing badge meanings; profile-only presentation glue",
+      "author": "DersKaydır project work / V100",
+      "source": "Independently authored local SVG geometry and profile presentation code; no external character, font, photo, or traced illustration",
+      "sourceUrl": null,
+      "license": "Project-original code/vector artwork; no third-party media used; no CC or public-domain claim",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-29"
+    }
+  ]
+}

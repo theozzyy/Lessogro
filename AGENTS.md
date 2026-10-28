@@ -1,3 +1,29 @@
+# V100 — Profil oranları ve altı seviye amblemi
+
+- Yalnız `#profile-page.profile-v100` sunumu değişir. `profile-visuals-v100.js`
+  XP hesaplamaz, servis/RPC/storage çağırmaz; quests.js'nin zaten gösterdiği
+  gerçek seviye numarasını okur. Bekleyen XP için amblem/seviye uydurmaz.
+- Malzemeler: 1–4 bronz; 5–9 gümüş; 10–19 altın; yalnız 20 elmas;
+  21–29 mor obsidyen; 30+ siyah obsidyen. Mor yalnız bu amblemin malzemesidir;
+  tema/logo/CTA mor yapılmaz. Numara PNG'ye gömülmez, ayrı DOM metnidir.
+- Kullanıcının sağladığı şeffaf setten altı ayrı PNG çıkarıldı. Tam yatay set
+  uygulamaya konmaz. Provenans, crop/alpha sınırları ve SHA-256 kayıtları
+  ui-art-provenance-v100.json ve verification-v100/emblem-crops.json içindedir.
+- Profili düzenle mevcut ProfileFrames çerçeve düzenleyicisini açar. Avatar
+  yükleyicisi ve arkadaş listesi eylemi korunur; yeni hesap düzenleme akışı yoktur.
+- Dört istatistik, XP/ilerleme, rozet detayları, gönderi sekmeleri ve Ayarlar'daki
+  izinli gönderi girişi korunur. Yeni panel, ödül, seviye hesabı veya fake state yoktur.
+- Profilin aktif alt menü kapsülüne yalnız profile-v100.active koşulunda ince
+  altın kenar eklenir. Menü dosyası/sırası/ikonları/route/safe area değiştirilmez.
+- Mevcut logo, sikke, mürekkep, maskot ve icons.js dosyaları aynıdır. Yeni kitap,
+  not ve rozet çizimleri yalnız profil dekoratif sunumudur. Diğer sekmeler aynı kalır.
+- Canlı SQL/Supabase/Auth/dağıtım yapılmaz; bu UI işi için gerekmez. Eski göçleri
+  tekrar çalıştırmayın. Rapor: V100-PROFIL-RAPORU.md.
+- Sonraki kullanıcı isteğiyle kaynaklar GitHub PR #43 /
+  `codex/derskaydir-v100-profile-emblems` dalına aktarıldı. Makbuzlar
+  V100-AKTARIM-DURUMU.md ve verification-v100/github-transfer.json içindedir.
+  Main/site yayını veya Supabase sorgusu/yazması yapılmadı.
+
 # V99 — Yalnız profil sunumu
 
 - Profilin yeni düzeni `#profile-page.profile-v99` içinde kalır. Yeni CSS,

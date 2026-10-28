@@ -1,0 +1,98 @@
+{
+  "command": "node tools/prepare-native.cjs",
+  "exitCode": 0,
+  "webDir": "www",
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "indexSha256": "ed0fc09c461756e8e455bd69eef58bcab8ac020dd245fe514093c35f61b1bdb5",
+  "syntax": [
+    {
+      "file": "profile-visuals-v100.js",
+      "ok": true
+    },
+    {
+      "file": "profile-frames.js",
+      "ok": true
+    },
+    {
+      "file": "sw.js",
+      "ok": true
+    }
+  ],
+  "cssParseOK": true,
+  "profileAssetsBundled": [
+    {
+      "file": "profile-visuals-v100.js",
+      "sha256": "874de84b306fb8b574a5f3b064b729fb39a834a246001837d3c3b97efbfb7c80"
+    },
+    {
+      "file": "profile-layout-v100.css",
+      "sha256": "e5cc9db6a181ae838aa839be7444922779f120f50c00775303f8b8983d24c4f2"
+    },
+    {
+      "file": "ui-art-provenance-v100.json",
+      "sha256": "cac445a2e2aee67e3d36188f683036cbfc033dd32e7fdc905a8543442ffbfcd0"
+    },
+    {
+      "file": "assets/profile-v100/books.svg",
+      "sha256": "b4367bbb0b925647f1c96ddceeb124cde48788cc5e970bc91f790c74247ccb86"
+    },
+    {
+      "file": "assets/profile-v100/learning-note.svg",
+      "sha256": "939fd33254f66ba3d13791357f2ade881d51dc4b71f8d00d7fd8700faf76a9d5"
+    },
+    {
+      "file": "assets/profile-v100/levels/bronze.png",
+      "sha256": "425fb4c984ca6edaa3ac6c64050b394376b292a0d7e6a3a904774f3fc9ac5734"
+    },
+    {
+      "file": "assets/profile-v100/levels/bronze.png.json",
+      "sha256": "0d9b07298548261843e4f6381b07c067901deac442ea0efb3a4c12866f8c25f4"
+    },
+    {
+      "file": "assets/profile-v100/levels/silver.png",
+      "sha256": "c183aeeb203a66b85babf2ba68a87868e7489945cc362e3d3ac9ce902ba8b334"
+    },
+    {
+      "file": "assets/profile-v100/levels/silver.png.json",
+      "sha256": "fb17720cc26e75997fd747aafcb98a6a6970b4be5473b1b918c50335abc5d47d"
+    },
+    {
+      "file": "assets/profile-v100/levels/gold.png",
+      "sha256": "c9efc9d5ab2a9899aa7b6f7ea31760342a3cd4377843dbd826fc96f3107ed35b"
+    },
+    {
+      "file": "assets/profile-v100/levels/gold.png.json",
+      "sha256": "ae75b3c9698905c9ab63695e69a516ce5647cac2695820c8a5f89c88153d1712"
+    },
+    {
+      "file": "assets/profile-v100/levels/diamond.png",
+      "sha256": "2f79eea9a02275532b4dd9a212a32219240031879536874134ceec793d649e64"
+    },
+    {
+      "file": "assets/profile-v100/levels/diamond.png.json",
+      "sha256": "3c60874ecac5c288fa147a3fd0e9a7ac64fbdef0c6c57ddb936c9ebbed2ef606"
+    },
+    {
+      "file": "assets/profile-v100/levels/purple-obsidian.png",
+      "sha256": "23bd1d50216cb7fc0287e7357638303d0bbe4773eabb20eedcf16cabd507a269"
+    },
+    {
+      "file": "assets/profile-v100/levels/purple-obsidian.png.json",
+      "sha256": "a361603723fdb11ccdc47f16bab9214d5743a85f9c12b5e6294bdc2f040fd160"
+    },
+    {
+      "file": "assets/profile-v100/levels/black-obsidian.png",
+      "sha256": "18aa5d4069eb7e9068b4f7af8c8a9c284496a5aae21a63db9633548bb970e095"
+    },
+    {
+      "file": "assets/profile-v100/levels/black-obsidian.png.json",
+      "sha256": "5a120eab27da605e90a993d77b49eb72abbecdb85d705fb0dbb4da3308d7fceb"
+    }
+  ],
+  "wholeReferenceSheetBundled": false,
+  "verificationFixturesBundled": false,
+  "aabBuilt": false,
+  "physicalDeviceTested": false
+}

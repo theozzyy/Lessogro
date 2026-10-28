@@ -1,0 +1,100 @@
+--- v99/AGENTS.md
++++ v100/AGENTS.md
+@@ -1,3 +1,29 @@
++# V100 — Profil oranları ve altı seviye amblemi
++
++- Yalnız `#profile-page.profile-v100` sunumu değişir. `profile-visuals-v100.js`
++  XP hesaplamaz, servis/RPC/storage çağırmaz; quests.js'nin zaten gösterdiği
++  gerçek seviye numarasını okur. Bekleyen XP için amblem/seviye uydurmaz.
++- Malzemeler: 1–4 bronz; 5–9 gümüş; 10–19 altın; yalnız 20 elmas;
++  21–29 mor obsidyen; 30+ siyah obsidyen. Mor yalnız bu amblemin malzemesidir;
++  tema/logo/CTA mor yapılmaz. Numara PNG'ye gömülmez, ayrı DOM metnidir.
++- Kullanıcının sağladığı şeffaf setten altı ayrı PNG çıkarıldı. Tam yatay set
++  uygulamaya konmaz. Provenans, crop/alpha sınırları ve SHA-256 kayıtları
++  ui-art-provenance-v100.json ve verification-v100/emblem-crops.json içindedir.
++- Profili düzenle mevcut ProfileFrames çerçeve düzenleyicisini açar. Avatar
++  yükleyicisi ve arkadaş listesi eylemi korunur; yeni hesap düzenleme akışı yoktur.
++- Dört istatistik, XP/ilerleme, rozet detayları, gönderi sekmeleri ve Ayarlar'daki
++  izinli gönderi girişi korunur. Yeni panel, ödül, seviye hesabı veya fake state yoktur.
++- Profilin aktif alt menü kapsülüne yalnız profile-v100.active koşulunda ince
++  altın kenar eklenir. Menü dosyası/sırası/ikonları/route/safe area değiştirilmez.
++- Mevcut logo, sikke, mürekkep, maskot ve icons.js dosyaları aynıdır. Yeni kitap,
++  not ve rozet çizimleri yalnız profil dekoratif sunumudur. Diğer sekmeler aynı kalır.
++- Canlı SQL/Supabase/Auth/dağıtım yapılmaz; bu UI işi için gerekmez. Eski göçleri
++  tekrar çalıştırmayın. Rapor: V100-PROFIL-RAPORU.md.
++- Sonraki kullanıcı isteğiyle kaynaklar GitHub PR #43 /
++  `codex/derskaydir-v100-profile-emblems` dalına aktarıldı. Makbuzlar
++  V100-AKTARIM-DURUMU.md ve verification-v100/github-transfer.json içindedir.
++  Main/site yayını veya Supabase sorgusu/yazması yapılmadı.
++
+ # V99 — Yalnız profil sunumu
+ 
+ - Profilin yeni düzeni `#profile-page.profile-v99` içinde kalır. Yeni CSS,
+--- v99/index.html
++++ v100/index.html
+@@ -372,7 +372,7 @@
+             </form>
+         </div>
+ 
+-        <div id="profile-page" class="page profile-v99">
++        <div id="profile-page" class="page profile-v100">
+             <header class="profile-masthead"><span role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span></header>
+             <div class="profile-header">
+                 <button type="button" class="settings-btn" onclick="openSettings()" aria-label="Ayarları aç" aria-haspopup="dialog" aria-controls="settings-modal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 3-.6 2.4-2.2 1.3-2.4-.7-2 3.5 1.8 1.7v2.6l-1.8 1.7 2 3.5 2.4-.7 2.2 1.3L9 22h4l.6-2.4 2.2-1.3 2.4.7 2-3.5-1.8-1.7v-2.6l1.8-1.7-2-3.5-2.4.7-2.2-1.3L13 3Z"/><circle cx="11" cy="12.5" r="3.2"/></svg>
+@@ -574,6 +574,7 @@
+     <script defer src="account-history.js"></script>
+     <script defer src="learning-milestones-v81.js"></script>
+     <script defer src="profile-badge-art-v99.js"></script>
++    <script defer src="profile-visuals-v100.js"></script>
+     <script defer src="profile-learning.js"></script>
+     <link rel="stylesheet" href="quests.css">
+     <script defer src="quest-rules-v82.js"></script>
+@@ -584,7 +585,7 @@
+     <link rel="stylesheet" href="study-ui.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+     <link rel="stylesheet" href="screen-composition.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+     <link rel="stylesheet" href="bottom-navigation.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+-    <link rel="stylesheet" href="profile-layout-v99.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
++    <link rel="stylesheet" href="profile-layout-v100.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+     <script defer src="duel-lobby.js"></script>
+     <script defer src="duels.js"></script>
+     <script defer src="course-search.js"></script>
+--- v99/profile-frames.js
++++ v100/profile-frames.js
+@@ -81,7 +81,7 @@
+         if(launcher) {
+             launcher.parentElement.hidden=!owner;
+             launcher.hidden=!owner;
+-            launcher.textContent='Profil çerçeveleri';
++            launcher.innerHTML=Ico.html('pencil',18)+'<span>Profili düzenle</span>';launcher.setAttribute('aria-label','Profili düzenle: profil çerçeveleri');
+             launcher.disabled=state === 'loading' && !inventory;
+         }
+         if(preview) {
+@@ -230,7 +230,7 @@
+         if(!launcher) {
+             const control=node('div','profile-frames-control');
+             caption=node('p','profile-frame-caption');caption.hidden=true;
+-            launcher=node('button','profile-frames-launch','Profil çerçeveleri');launcher.type='button';
++            launcher=node('button','profile-frames-launch');launcher.innerHTML=Ico.html('pencil',18)+'<span>Profili düzenle</span>';launcher.setAttribute('aria-label','Profili düzenle: profil çerçeveleri');launcher.type='button';
+             launcher.setAttribute('aria-haspopup','dialog');launcher.setAttribute('aria-controls','profile-frames-dialog');
+             launcher.addEventListener('click',open);control.append(caption,launcher);username.after(control);
+         }
+--- v99/sw.js
++++ v100/sw.js
+@@ -2,7 +2,7 @@
+    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
+    Müzik/görsel isteklerine DOKUNMAZ. */
+ 
+-const CACHE = 'derskaydir-v99-profile';
++const CACHE = 'derskaydir-v100-profile-emblems';
+ // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
+ // PUBLIC_READING_ROUTES_BEGIN
+ const READING_PAGES = Object.freeze({
+@@ -218,7 +218,7 @@
+ // FEED_V74_ASSETS: mevcut ortak içerik ve görsel zinciri.
+ SHELL.push(...["extra-facts-v74.js", "extra-facts-v74-tests.js", "unique-media-v74.js", "media-license-inventory-v74.json", "gorsel-lisanslari-v74.html", "ORIGINAL-DIAGRAMS-V74.html", "assets/lessons-v74/english-b2-01-01.svg", "assets/lessons-v74/english-b2-01-02.svg", "assets/lessons-v74/english-b2-01-03.svg", "assets/lessons-v74/english-b2-01-04.svg", "assets/lessons-v74/english-b2-01-05.svg", "assets/lessons-v74/english-b2-02-01.svg", "assets/lessons-v74/english-b2-02-02.svg", "assets/lessons-v74/english-b2-02-03.svg", "assets/lessons-v74/english-b2-02-04.svg", "assets/lessons-v74/english-b2-02-05.svg", "assets/lessons-v74/english-b2-03-01.svg", "assets/lessons-v74/english-b2-03-02.svg", "assets/lessons-v74/english-b2-03-03.svg", "assets/lessons-v74/english-b2-03-04.svg", "assets/lessons-v74/english-b2-03-05.svg", "assets/lessons-v74/english-b2-04-01.svg", "assets/lessons-v74/english-b2-04-02.svg", "assets/lessons-v74/english-b2-04-03.svg", "assets/lessons-v74/english-b2-04-04.svg", "assets/lessons-v74/english-b2-04-05.svg", "assets/lessons-v74/english-b2-05-01.svg", "assets/lessons-v74/english-b2-05-02.svg", "assets/lessons-v74/english-b2-05-03.svg", "assets/lessons-v74/english-b2-05-04.svg", "assets/lessons-v74/english-b2-05-05.svg", "assets/lessons-v74/english-b2-06-01.svg", "assets/lessons-v74/english-b2-06-02.svg", "assets/lessons-v74/english-b2-06-03.svg", "assets/lessons-v74/english-b2-06-04.svg", "assets/lessons-v74/english-b2-06-05.svg", "assets/lessons-v74/english-b2-07-01.svg", "assets/lessons-v74/english-b2-07-02.svg", "assets/lessons-v74/english-b2-07-03.svg", "assets/lessons-v74/english-b2-07-04.svg", "assets/lessons-v74/english-b2-07-05.svg", "assets/lessons-v74/english-b2-08-01.svg", "assets/lessons-v74/english-b2-08-02.svg", "assets/lessons-v74/english-b2-08-03.svg", "assets/lessons-v74/english-b2-08-04.svg", "assets/lessons-v74/english-b2-08-05.svg", "assets/lessons-v74/english-b2-09-01.svg", "assets/lessons-v74/english-b2-09-02.svg", "assets/lessons-v74/english-b2-09-03.svg", "assets/lessons-v74/english-b2-09-04.svg", "assets/lessons-v74/english-b2-09-05.svg", "assets/lessons-v74/english-b2-10-01.svg", "assets/lessons-v74/english-b2-10-02.svg", "assets/lessons-v74/english-b2-10-03.svg", "assets/lessons-v74/english-b2-10-04.svg", "assets/lessons-v74/english-b2-10-05.svg", "assets/lessons-v74/english-c1-01-01.svg", "assets/lessons-v74/english-c1-01-02.svg", "assets/lessons-v74/english-c1-01-03.svg", "assets/lessons-v74/english-c1-01-04.svg", "assets/lessons-v74/english-c1-01-05.svg", "assets/lessons-v74/english-c1-02-01.svg", "assets/lessons-v74/english-c1-02-02.svg", "assets/lessons-v74/english-c1-02-03.svg", "assets/lessons-v74/english-c1-02-04.svg", "assets/lessons-v74/english-c1-02-05.svg", "assets/lessons-v74/english-c1-03-01.svg", "assets/lessons-v74/english-c1-03-02.svg", "assets/lessons-v74/english-c1-03-03.svg", "assets/lessons-v74/english-c1-03-04.svg", "assets/lessons-v74/english-c1-03-05.svg", "assets/lessons-v74/english-c1-04-01.svg", "assets/lessons-v74/english-c1-04-02.svg", "assets/lessons-v74/english-c1-04-03.svg", "assets/lessons-v74/english-c1-04-04.svg", "assets/lessons-v74/english-c1-04-05.svg", "assets/lessons-v74/english-c1-05-01.svg", "assets/lessons-v74/english-c1-05-02.svg", "assets/lessons-v74/english-c1-05-03.svg", "assets/lessons-v74/english-c1-05-04.svg", "assets/lessons-v74/english-c1-05-05.svg", "assets/lessons-v74/english-c1-06-01.svg", "assets/lessons-v74/english-c1-06-02.svg", "assets/lessons-v74/english-c1-06-03.svg", "assets/lessons-v74/english-c1-06-04.svg", "assets/lessons-v74/english-c1-06-05.svg", "assets/lessons-v74/english-c1-07-01.svg", "assets/lessons-v74/english-c1-07-02.svg", "assets/lessons-v74/english-c1-07-03.svg", "assets/lessons-v74/english-c1-07-04.svg", "assets/lessons-v74/english-c1-07-05.svg", "assets/lessons-v74/english-c1-08-01.svg", "assets/lessons-v74/english-c1-08-02.svg", "assets/lessons-v74/english-c1-08-03.svg", "assets/lessons-v74/english-c1-08-04.svg", "assets/lessons-v74/english-c1-08-05.svg", "assets/lessons-v74/english-c1-09-01.svg", "assets/lessons-v74/english-c1-09-02.svg", "assets/lessons-v74/english-c1-09-03.svg", "assets/lessons-v74/english-c1-09-04.svg", "assets/lessons-v74/english-c1-09-05.svg", "assets/lessons-v74/english-c1-10-01.svg", "assets/lessons-v74/english-c1-10-02.svg", "assets/lessons-v74/english-c1-10-03.svg", "assets/lessons-v74/english-c1-10-04.svg", "assets/lessons-v74/english-c1-10-05.svg"]);
+ 
+-SHELL.push('learning-scope.js','profile-learning.js','learning-profile.css','profile-badge-art-v99.js','profile-layout-v99.css','assets/ui-profile-v99/notebook.svg');
++SHELL.push('learning-scope.js','profile-learning.js','learning-profile.css','profile-badge-art-v99.js','profile-layout-v99.css','assets/ui-profile-v99/notebook.svg','profile-visuals-v100.js','profile-layout-v100.css','assets/profile-v100/books.svg','assets/profile-v100/learning-note.svg',...['bronze','silver','gold','diamond','purple-obsidian','black-obsidian'].map(t=>'assets/profile-v100/levels/'+t+'.png'));
+ SHELL.push('quests.js','quests.css','quests-local.js','quest-rules-v82.js','duels.js', 'duel-lobby.js', 'duel-lobby.css','duels.css');
+ 
+ self.addEventListener('install', event => {

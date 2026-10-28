@@ -1,0 +1,317 @@
+{
+  "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+  "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+  "source": {
+    "width": 2172,
+    "height": 724
+  },
+  "cuts": [
+    0,
+    355,
+    724,
+    1084,
+    1455,
+    1808,
+    2172
+  ],
+  "separatorPixels": [
+    {
+      "x": 355,
+      "core": 0,
+      "sum": 28
+    },
+    {
+      "x": 724,
+      "core": 0,
+      "sum": 594
+    },
+    {
+      "x": 1084,
+      "core": 0,
+      "sum": 22
+    },
+    {
+      "x": 1455,
+      "core": 0,
+      "sum": 630
+    },
+    {
+      "x": 1808,
+      "core": 0,
+      "sum": 0
+    }
+  ],
+  "assets": [
+    {
+      "name": "bronze",
+      "sourceBox": {
+        "x": 0,
+        "y": 91,
+        "width": 355,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "paddingLeft": 18,
+      "exteriorGuard": [
+        [
+          195.5,
+          27
+        ],
+        [
+          374,
+          130
+        ],
+        [
+          374,
+          387
+        ],
+        [
+          195.5,
+          486
+        ],
+        [
+          17,
+          387
+        ],
+        [
+          17,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "file": "assets/profile-v100/levels/bronze.png",
+      "sha256": "425fb4c984ca6edaa3ac6c64050b394376b292a0d7e6a3a904774f3fc9ac5734",
+      "bytes": 347158
+    },
+    {
+      "name": "silver",
+      "sourceBox": {
+        "x": 355,
+        "y": 91,
+        "width": 369,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "paddingLeft": 11,
+      "exteriorGuard": [
+        [
+          196.5,
+          27
+        ],
+        [
+          373,
+          130
+        ],
+        [
+          373,
+          387
+        ],
+        [
+          196.5,
+          486
+        ],
+        [
+          20,
+          387
+        ],
+        [
+          20,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "file": "assets/profile-v100/levels/silver.png",
+      "sha256": "c183aeeb203a66b85babf2ba68a87868e7489945cc362e3d3ac9ce902ba8b334",
+      "bytes": 350158
+    },
+    {
+      "name": "gold",
+      "sourceBox": {
+        "x": 724,
+        "y": 91,
+        "width": 360,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "paddingLeft": 15,
+      "exteriorGuard": [
+        [
+          196,
+          27
+        ],
+        [
+          372,
+          130
+        ],
+        [
+          372,
+          387
+        ],
+        [
+          196,
+          486
+        ],
+        [
+          20,
+          387
+        ],
+        [
+          20,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "file": "assets/profile-v100/levels/gold.png",
+      "sha256": "c9efc9d5ab2a9899aa7b6f7ea31760342a3cd4377843dbd826fc96f3107ed35b",
+      "bytes": 345871
+    },
+    {
+      "name": "diamond",
+      "sourceBox": {
+        "x": 1084,
+        "y": 91,
+        "width": 371,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "paddingLeft": 10,
+      "exteriorGuard": [
+        [
+          195.5,
+          27
+        ],
+        [
+          381,
+          130
+        ],
+        [
+          381,
+          387
+        ],
+        [
+          195.5,
+          486
+        ],
+        [
+          10,
+          387
+        ],
+        [
+          10,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "file": "assets/profile-v100/levels/diamond.png",
+      "sha256": "2f79eea9a02275532b4dd9a212a32219240031879536874134ceec793d649e64",
+      "bytes": 359647
+    },
+    {
+      "name": "purple-obsidian",
+      "sourceBox": {
+        "x": 1455,
+        "y": 91,
+        "width": 353,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "paddingLeft": 19,
+      "exteriorGuard": [
+        [
+          196.5,
+          27
+        ],
+        [
+          374,
+          130
+        ],
+        [
+          374,
+          387
+        ],
+        [
+          196.5,
+          486
+        ],
+        [
+          19,
+          387
+        ],
+        [
+          19,
+          130
+        ]
+      ],
+      "crownKeep": null,
+      "file": "assets/profile-v100/levels/purple-obsidian.png",
+      "sha256": "23bd1d50216cb7fc0287e7357638303d0bbe4773eabb20eedcf16cabd507a269",
+      "bytes": 348782
+    },
+    {
+      "name": "black-obsidian",
+      "sourceBox": {
+        "x": 1808,
+        "y": 91,
+        "width": 364,
+        "height": 495
+      },
+      "frame": {
+        "width": 391,
+        "height": 495
+      },
+      "paddingLeft": 13,
+      "exteriorGuard": [
+        [
+          196.5,
+          27
+        ],
+        [
+          377,
+          130
+        ],
+        [
+          377,
+          387
+        ],
+        [
+          196.5,
+          486
+        ],
+        [
+          16,
+          387
+        ],
+        [
+          16,
+          130
+        ]
+      ],
+      "crownKeep": [
+        112,
+        0,
+        172,
+        141
+      ],
+      "file": "assets/profile-v100/levels/black-obsidian.png",
+      "sha256": "18aa5d4069eb7e9068b4f7af8c8a9c284496a5aae21a63db9633548bb970e095",
+      "bytes": 355881
+    }
+  ],
+  "numberEmbedded": false,
+  "noResampling": true
+}
