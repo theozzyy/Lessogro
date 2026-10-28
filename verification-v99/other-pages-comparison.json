@@ -1,0 +1,85 @@
+{
+  "method": "V98 versus V99; same synthetic local records, actual renderers, intercepted network; no production session.",
+  "rows": [
+    {
+      "tab": "reels",
+      "theme": "dark",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "d6c135b57edd5a8330dab92d1c7f0dcb19046f39f4f51621d2d625d92821ccfa",
+        "d6c135b57edd5a8330dab92d1c7f0dcb19046f39f4f51621d2d625d92821ccfa"
+      ]
+    },
+    {
+      "tab": "duels",
+      "theme": "dark",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "6d4fad8eca8d962fd0eabb6c85de256f155c79c6bb77e8a2a5c2835cbb5e9b52",
+        "6d4fad8eca8d962fd0eabb6c85de256f155c79c6bb77e8a2a5c2835cbb5e9b52"
+      ]
+    },
+    {
+      "tab": "quests",
+      "theme": "dark",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "4ad23000362a17ce69917883b173af2914eb943d07b17d1e074f953ac345ff1d",
+        "4ad23000362a17ce69917883b173af2914eb943d07b17d1e074f953ac345ff1d"
+      ]
+    },
+    {
+      "tab": "cloze",
+      "theme": "dark",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "c08636b63e09985f3369669ffe65a5aa7d54e316bb3131f15e510a00593f345f",
+        "c08636b63e09985f3369669ffe65a5aa7d54e316bb3131f15e510a00593f345f"
+      ]
+    },
+    {
+      "tab": "reels",
+      "theme": "light",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "a1d90789f509133182b2320776ff1e9798130385e66815888b766a2e4960dc08",
+        "a1d90789f509133182b2320776ff1e9798130385e66815888b766a2e4960dc08"
+      ]
+    },
+    {
+      "tab": "duels",
+      "theme": "light",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "37fa157357adbb969bec4768cea960de91b49f45852c21ff637970c37291c5da",
+        "37fa157357adbb969bec4768cea960de91b49f45852c21ff637970c37291c5da"
+      ]
+    },
+    {
+      "tab": "quests",
+      "theme": "light",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "86f29e36de9c524a59dce0737e6ded4ca2fd363682e4e21eab2f27f1c01b0718",
+        "86f29e36de9c524a59dce0737e6ded4ca2fd363682e4e21eab2f27f1c01b0718"
+      ]
+    },
+    {
+      "tab": "cloze",
+      "theme": "light",
+      "screenshotEqual": true,
+      "modelEqual": true,
+      "hashes": [
+        "531f391eb8c7aa1d096a48e173656e3b943f6583651751165e25cb40d7aa83c3",
+        "531f391eb8c7aa1d096a48e173656e3b943f6583651751165e25cb40d7aa83c3"
+      ]
+    }
+  ]
+}

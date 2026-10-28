@@ -1,0 +1,214 @@
+--- v98/AGENTS.md
++++ v99/AGENTS.md
+@@ -1,3 +1,31 @@
++# V99 — Yalnız profil sunumu
++
++- Profilin yeni düzeni `#profile-page.profile-v99` içinde kalır. Yeni CSS,
++  mevcut body-sonu ortak stillerinden sonra yüklenir; global tema/nav dosyalarını
++  değiştirerek profil hedefini tüm uygulamaya yaymayın.
++- Kendi avatarı ve mevcut çerçeve düzenleyicisi korunur. Çerçeve düğmesi gerçek
++  ProfileFrames açılışını kullanır; avatar yerine maskot koymayın. Sikke SVG'si,
++  inkwell-pair.png, maskot ve mevcut ikon dosyaları değiştirilmedi.
++- Ana istatistik satırı Gönderi / Beğeni / Kaydedilen / Seri'dir. Eski
++  stat-quiz sayacı mevcut okuyucu/bağlamalarıyla korunur; toplam doğru/yanıt
++  Öğrenme ayrıntılarında ve bulut hesabının Test geçmişinde erişilebilirdir.
++- XP quests.js, öğrenme/rozet hesabı profile-learning.js içindeki mevcut
++  model ve kayıtlar, arkadaş sayısı duels.js tarafından sağlanır. Sabit örnek
++  sayı/state, yeni XP/rozet ödülü veya yeni backend kaydı eklenmedi.
++- İlk dört rozet farklı özgün vektörlerle sunulur; kimlik/koşul/ledger/tarih
++  mantığı aynı kalır. Tüm rozetler ve tekil ayrıntı görünümü korunur. Provenans
++  ui-art-provenance-v99.json; referans ekran resmi uygulamaya gömülmez.
++- Dar genişlikte düzenleme düğmesi ve büyük yazıda profil alanları yeniden
++  akar. Alt menü/safe area ortak bileşeni aynen korunur. 200% kök yazı boyutunda
++  ortak beşli alt menünün mevcut tek satırlı etiket sıkışması V98'de de vardır;
++  profil işi kapsamında ortak gezinme değiştirilmedi. Rapor bu sınırı gizlemez.
++- V99'da migration/SQL, Supabase sorgusu/yazması veya dağıtım yapılmaz.
++  V98 ve eski SQL'leri yeniden çalıştırmayın. Rapor: V99-PROFIL-RAPORU.md.
++- V99 kaynakları sonraki kullanıcı isteğiyle GitHub PR #42 /
++  `codex/derskaydir-v99-profile` dalına aktarıldı. Makbuz
++  V99-AKTARIM-DURUMU.md ve verification-v99/github-transfer.json içindedir.
++  Main birleştirmesi/site yayını/Supabase sorgusu veya yazması yapılmadı.
++
+ # V98 — Düello açılışı, süre çubuğu ve saat sesleri
+ 
+ - Tamamlanmış ilk sunucu snapshot'ı sonuç ekranı açmaz. Sonuç yalnız aynı
+--- v98/account-history.js
++++ v99/account-history.js
+@@ -14,7 +14,7 @@
+         const list=document.createElement('div');list.dataset.historyList='';
+         const more=text('button','Daha eski sonuçları göster');more.type='button';more.dataset.historyMore='';more.hidden=true;more.onclick=()=>loadMore();
+         const retry=text('button','Yeniden dene');retry.type='button';retry.dataset.historyRetry='';retry.hidden=true;retry.onclick=()=>open();
+-        dialog.append(header,status,list,more,retry);document.body.append(dialog);
++        const summary=text('p','');summary.className='profile-answer-summary';summary.dataset.historySummary='';dialog.append(header,summary,status,list,more,retry);document.body.append(dialog);
+         dialog.addEventListener('close',()=>{++token;busy=false;if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});});
+     }
+     function row(item) {
+@@ -49,7 +49,7 @@
+         create();if(busy)return;
+         if(!StudyAccount.isCloud()){showToast('Hesap geçmişini eşitlemek için giriş yapmalısın.');return;}
+         owner=StudyAccount.owner();returnFocus=document.activeElement;const epoch=++token;
+-        rows.clear();cursor=null;hasMore=false;find('[data-history-list]').replaceChildren();
++        rows.clear();cursor=null;hasMore=false;find('[data-history-list]').replaceChildren();find('[data-history-summary]').textContent='';
+         find('[data-history-status]').textContent='Test geçmişin yükleniyor…';find('[data-history-retry]').hidden=true;find('[data-history-more]').hidden=true;
+         if(!dialog.open)dialog.showModal();busy=true;
+         try {
+@@ -57,6 +57,7 @@
+             if(epoch!==token || owner!==StudyAccount.owner() || !dialog.open)return;
+             const snapshot=StudyAccount.snapshot();
+             if(!snapshot){find('[data-history-status]').textContent='Geçmiş yüklenemedi. Kayıtların silinmedi.';find('[data-history-retry]').hidden=false;return;}
++            const q=snapshot.quiz;if(Number.isInteger(q?.correct)&&q.correct>=0&&Number.isInteger(q?.wrong)&&q.wrong>=0)find('[data-history-summary]').textContent=q.correct+' doğru cevap · '+(q.correct+q.wrong)+' yanıt';
+             cursor=snapshot.historyCursor;hasMore=!!snapshot.historyHasMore;
+             find('[data-history-status]').textContent=!result.ok?'Son eşitlenen geçmiş gösteriliyor. Bağlantı gelince yeniden deneyebilirsin.':snapshot.history?.length?'Hesabına kaydedilen puanlı dersler ve hızlı testler.':'Henüz bu hesaba kaydedilen test sonucu yok.';
+             render(snapshot.history);find('[data-history-retry]').hidden=!!result.ok;
+--- v98/app.js
++++ v99/app.js
+@@ -1670,15 +1670,17 @@
+     if ($('stat-saves')) $('stat-saves').textContent = savedNoteIds.length;
+     refreshStreakUI();
+     updateQuizStatUI();
+-    fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz bir not paylaşmadın.', true);
++    fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz gönderin yok', true);
+     fillGrid('liked-tab', 'liked', byIds(likedNoteIds), 'Beğendiğin notlar burada görünür.', false);
+     fillGrid('saved-tab', 'saved', byIds(savedNoteIds), 'Kaydettiğin notlar burada görünür.', false);
+     const emptyPosts = $('my-posts-tab').querySelector('.empty-state');
+     if (emptyPosts) {
++        const oldArt=emptyPosts.querySelector('svg');if(oldArt)oldArt.remove();
++        const art=document.createElement('img');art.className='profile-empty-notebook';art.src='assets/ui-profile-v99/notebook.svg';art.alt='';art.setAttribute('aria-hidden','true');art.width=112;art.height=84;emptyPosts.prepend(art);
+         const hint = document.createElement('span'); hint.className = 'profile-empty-hint';
+-        hint.textContent = 'Öğrendiklerini paylaşarak kendi not arşivini oluştur.';
++        hint.textContent = 'İlk öğrenme notunu paylaş.';
+         const action = document.createElement('button'); action.type = 'button'; action.className = 'profile-empty-action';
+-        action.textContent = 'Gönderi oluştur · Ayarlar'; action.onclick = openCreateSettings;
++        action.textContent = 'İlk öğrenme notunu paylaş'; action.onclick = openCreateSettings;
+         emptyPosts.append(hint,action);
+     }
+     window.ProfileFrames?.mount?.();
+--- v98/index.html
++++ v99/index.html
+@@ -171,7 +171,8 @@
+ <link rel="stylesheet" href="feed-diagrams.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+ <link rel="stylesheet" href="study-motion.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+ <link rel="stylesheet" href="learning-profile.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+-<link rel="stylesheet" href="brand.css"><script defer src="brand.js"></script></head>
++<link rel="stylesheet" href="brand.css"><script defer src="brand.js"></script>
++</head>
+ <body>
+     <div id="study-boot" data-state="loading" role="dialog" aria-modal="true" aria-label="DersKaydır açılıyor" tabindex="-1"><div class="sb-content">
+       <div class="sb-scene" aria-hidden="true">
+@@ -371,7 +372,7 @@
+             </form>
+         </div>
+ 
+-        <div id="profile-page" class="page">
++        <div id="profile-page" class="page profile-v99">
+             <header class="profile-masthead"><span role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span></header>
+             <div class="profile-header">
+                 <button type="button" class="settings-btn" onclick="openSettings()" aria-label="Ayarları aç" aria-haspopup="dialog" aria-controls="settings-modal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 3-.6 2.4-2.2 1.3-2.4-.7-2 3.5 1.8 1.7v2.6l-1.8 1.7 2 3.5 2.4-.7 2.2 1.3L9 22h4l.6-2.4 2.2-1.3 2.4.7 2-3.5-1.8-1.7v-2.6l1.8-1.7-2-3.5-2.4.7-2.2-1.3L13 3Z"/><circle cx="11" cy="12.5" r="3.2"/></svg>
+@@ -395,10 +396,13 @@
+                     <div class="stat"><strong id="stat-saves">0</strong><span>Kaydedilen</span></div>
+                     <!-- AŞAMA 2: Profil Seri Göstergesi -->
+                     <div class="stat"><strong id="stat-streak"><span data-ico="flame" data-size="20"></span><span>1</span></strong><span>Seri</span></div>
+-                    <div class="stat"><strong id="stat-quiz">—</strong><span>Doğru / soru</span></div>
++                    
+                 </div>
+             </div>
+             
++            <!-- The existing Test history action remains reachable through learning details.
++                 Keep the live counter connected for existing readers/bindings, outside the four-column row. -->
++            <div class="profile-history-anchor" hidden><div class="stat"><strong id="stat-quiz">—</strong><span>Doğru / soru</span></div></div>
+             <div class="profile-tabs" role="tablist" aria-label="Profil içerikleri">
+                 <button type="button" id="profile-my-posts-tab" class="tab-btn active" role="tab" aria-label="Gönderiler" aria-controls="my-posts-tab" aria-selected="true" onclick="switchProfileTab('my-posts-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg><span>Gönderiler</span></button>
+                 <button type="button" id="profile-liked-tab" class="tab-btn" role="tab" aria-label="Beğenilenler" aria-controls="liked-tab" aria-selected="false" onclick="switchProfileTab('liked-tab', this)"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg><span>Beğeniler</span></button>
+@@ -569,6 +573,7 @@
+     <script defer src="cloze.js"></script>
+     <script defer src="account-history.js"></script>
+     <script defer src="learning-milestones-v81.js"></script>
++    <script defer src="profile-badge-art-v99.js"></script>
+     <script defer src="profile-learning.js"></script>
+     <link rel="stylesheet" href="quests.css">
+     <script defer src="quest-rules-v82.js"></script>
+@@ -579,6 +584,7 @@
+     <link rel="stylesheet" href="study-ui.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+     <link rel="stylesheet" href="screen-composition.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+     <link rel="stylesheet" href="bottom-navigation.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
++    <link rel="stylesheet" href="profile-layout-v99.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+     <script defer src="duel-lobby.js"></script>
+     <script defer src="duels.js"></script>
+     <script defer src="course-search.js"></script>
+--- v98/profile-learning.js
++++ v99/profile-learning.js
+@@ -121,7 +121,7 @@
+         if(root)return;
+         const tabs=document.querySelector('#profile-page .profile-tabs');if(!tabs)return;
+         root=el('div','learning-profile');root.id='profile-learning';
+-        root.innerHTML=`<section class="learning-progress-card learning-overview" aria-labelledby="learning-progress-title"><header><h3 id="learning-progress-title">Öğrenme ilerlemesi</h3><button type="button" class="learning-open-progress" aria-expanded="false" aria-controls="learning-profile-details">Tümünü gör <span aria-hidden="true">›</span></button></header><p class="learning-summary-scope"></p><p class="learning-summary-count"></p><progress class="learning-summary-progress" aria-label="Başarıyla tamamlanan dersler"></progress></section><section class="learning-badge-section learning-overview" aria-labelledby="learning-badges-title"><header><h3 id="learning-badges-title">Rozetlerim</h3><span class="learning-earned-count"></span><button type="button" class="learning-badges-all" aria-expanded="false" aria-controls="learning-profile-details">Tüm rozetler <span aria-hidden="true">›</span></button></header><div class="learning-badge-strip" role="list" aria-label="Rozetler"></div></section><section id="learning-profile-details" class="learning-details-panel" role="region" aria-labelledby="learning-details-title" tabindex="-1" hidden></section>`;
++        root.innerHTML=`<section class="learning-progress-card learning-overview" aria-labelledby="learning-progress-title"><header><h3 id="learning-progress-title">Öğrenme ilerlemesi</h3><button type="button" class="learning-open-progress" aria-expanded="false" aria-controls="learning-profile-details">Tümünü gör <span aria-hidden="true">›</span></button></header><div class="learning-summary-body"><span class="learning-summary-art" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 9C12 6 7 6 3 7v19c5-1 9-1 13 2 4-3 8-3 13-2V7c-4-1-9-1-13 2Z"/><path d="M16 9v19M7 12l5 1m-5 4 5 1m8-5 5-1m-5 6 5-1"/></svg></span><div class="learning-summary-copy"><p class="learning-summary-scope"></p><p class="learning-summary-count"></p></div><div class="learning-summary-meter"><span class="learning-summary-percent"></span><progress class="learning-summary-progress" aria-label="Başarıyla tamamlanan dersler"></progress></div></div></section><section class="learning-badge-section learning-overview" aria-labelledby="learning-badges-title"><header><h3 id="learning-badges-title">Rozetlerim</h3><span class="learning-earned-count"></span><button type="button" class="learning-badges-all" aria-expanded="false" aria-controls="learning-profile-details">Tüm rozetler <span aria-hidden="true">›</span></button></header><div class="learning-badge-strip" role="list" aria-label="Rozetler"></div></section><section id="learning-profile-details" class="learning-details-panel" role="region" aria-labelledby="learning-details-title" tabindex="-1" hidden></section>`;
+         tabs.before(root);detail=root.querySelector('.learning-details-panel');
+         root.querySelector('.learning-open-progress').onclick=event=>showDetails('progress',event.currentTarget);
+         root.querySelector('.learning-badges-all').onclick=event=>showDetails('badges',event.currentTarget);
+@@ -129,7 +129,7 @@
+     }
+     function badgeCard(badge) {
+         const item=el('article','learning-badge-full is-'+badge.state);
+-        const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,28);
++        const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.ProfileBadgeArt?.render(badge.icon,'detail-'+badge.id)||Ico.html(badge.icon,28);
+         const copy=el('div','learning-badge-copy');copy.append(el('h4','',badge.name),el('p','learning-badge-state',stateLabel(badge)),el('p','',badge.condition));
+         copy.append(el('p','learning-badge-value',`${badge.state==='earned'?badge.goal:badge.value}/${badge.goal} ${badge.unit} · Kalan: ${badge.state==='earned'?0:Math.max(0,badge.goal-badge.value)}`));
+         const progress=el('progress');progress.max=badge.goal;progress.value=badge.state==='earned'?badge.goal:badge.value;progress.setAttribute('aria-label',badge.name+' ilerlemesi');copy.append(progress);
+@@ -157,6 +157,8 @@
+                 const cell=el('div','learning-stat');cell.append(el('dt','',label),el('dd','',data.ready?String(value):'—'),el('small','',note));stats.append(cell);
+             }
+             detail.append(stats);
++            const answerStat=document.getElementById('stat-quiz');
++            if(answerStat && /^\d+$/.test(answerStat.textContent))detail.append(el('p','learning-answer-summary',answerStat.textContent+' '+answerStat.nextElementSibling.textContent.toLocaleLowerCase('tr')));
+             if(data.ready&&!data.solved)detail.append(el('p','learning-empty','Henüz bu kapsamda test çözmedin.'));
+             const start=el('button','learning-start','Testlere git');start.type='button';start.onclick=()=>{if(scopeMode==='all')StudyScope.clear();closeDetails();window.switchTab?.('cloze');};detail.append(start);
+             const note=el('p','learning-data-note',dataNote(data));note.setAttribute('role','status');detail.append(note);
+@@ -177,10 +179,11 @@
+         mount();if(!root)return;
+         const all=model(),selected=StudyScope.get(),scope=scopeMode==='selected'?selected:{course:'all',level:''},data=scopeMode==='selected'?model(selected):all,b2=model({course:'İngilizce',level:'B2'}),rows=badges(all,b2);
+         root.dataset.view=profileView;
+-        root.querySelector('.learning-summary-scope').textContent=scopeMode==='selected'?StudyScope.label(selected):'Toplam · Tüm dersler';
++        root.querySelector('.learning-summary-scope').textContent=scopeMode==='selected'?(selected.course==='all'?'Tüm dersler':StudyScope.label(selected)):'Toplam · Tüm dersler';
+         const total=[...byId.values()].filter(lesson=>StudyScope.matchesLesson(lesson,scope)).length;
+         root.querySelector('.learning-summary-count').textContent=data.ready?`${data.completed} / ${total} ders tamamlandı`:'Hesap kayıtları yükleniyor…';
+         const bar=root.querySelector('.learning-summary-progress');bar.max=Math.max(1,total);bar.value=data.ready?data.completed:0;
++        root.querySelector('.learning-summary-percent').textContent=data.ready&&total>0?new Intl.NumberFormat('tr-TR',{maximumFractionDigits:1}).format(100*data.completed/total)+'%':'—';
+         bar.setAttribute('aria-valuetext',data.ready?`${data.completed} / ${total} ders başarıyla tamamlandı`:'Kayıtlar bekleniyor');
+         root.querySelector('.learning-open-progress').setAttribute('aria-expanded',String(profileView==='progress'));
+         root.querySelector('.learning-badges-all').setAttribute('aria-expanded',String(['badges','badge'].includes(profileView)));
+@@ -188,11 +191,11 @@
+         const list=root.querySelector('.learning-badge-strip'),focused=document.activeElement?.dataset.badgeId;list.replaceChildren();
+         for(const badge of rows) {
+             const item=el('div','learning-badge-item');item.setAttribute('role','listitem');
+-            const button=el('button','learning-badge-mini is-'+badge.state);button.type='button';button.dataset.badgeId=badge.id;
++            const button=el('button','learning-badge-mini is-'+badge.state);button.type='button';button.dataset.badgeId=badge.id;button.dataset.badgeIcon=badge.icon;
+             button.setAttribute('aria-label',`${badge.name} · ${stateLabel(badge)} · ${badge.state==='earned'?badge.goal:badge.value}/${badge.goal}`);button.title=badge.name+' · '+stateLabel(badge);
+             button.setAttribute('aria-expanded',String(profileView==='badge'&&selectedBadge===badge.id));button.setAttribute('aria-controls','learning-profile-details');
+-            const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=Ico.html(badge.icon,25);
+-            const mark=el('span','learning-badge-mark',badge.state==='earned'?'✓':badge.state==='progress'?'◐':'○');mark.setAttribute('aria-hidden','true');
++            const icon=el('span','learning-badge-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.ProfileBadgeArt?.render(badge.icon,'mini-'+badge.id)||Ico.html(badge.icon,25);
++            const mark=el('span','learning-badge-mark');mark.innerHTML=badge.state==='earned'?Ico.html('check',12):badge.state==='progress'?'<span>◐</span>':Ico.html('lock',12);mark.setAttribute('aria-hidden','true');
+             button.append(icon,mark);button.onclick=()=>showDetails('badge',button,badge.id);item.append(button);list.append(item);
+         }
+         if(focused&&profileView==='overview')list.querySelector('[data-badge-id="'+focused+'"]')?.focus({preventScroll:true});
+--- v98/sw.js
++++ v99/sw.js
+@@ -2,7 +2,7 @@
+    Uygulama kabuğu: önce ağ, çevrimdışıysa önbellek (eski sürüm app.js/style.css'in takılı kalmasını önler).
+    Müzik/görsel isteklerine DOKUNMAZ. */
+ 
+-const CACHE = 'derskaydir-v98-duel-clock';
++const CACHE = 'derskaydir-v99-profile';
+ // Üretilmiş sayfalar yalnız kendi cache anahtarıyla saklanır.
+ // PUBLIC_READING_ROUTES_BEGIN
+ const READING_PAGES = Object.freeze({
+@@ -218,7 +218,7 @@
+ // FEED_V74_ASSETS: mevcut ortak içerik ve görsel zinciri.
+ SHELL.push(...["extra-facts-v74.js", "extra-facts-v74-tests.js", "unique-media-v74.js", "media-license-inventory-v74.json", "gorsel-lisanslari-v74.html", "ORIGINAL-DIAGRAMS-V74.html", "assets/lessons-v74/english-b2-01-01.svg", "assets/lessons-v74/english-b2-01-02.svg", "assets/lessons-v74/english-b2-01-03.svg", "assets/lessons-v74/english-b2-01-04.svg", "assets/lessons-v74/english-b2-01-05.svg", "assets/lessons-v74/english-b2-02-01.svg", "assets/lessons-v74/english-b2-02-02.svg", "assets/lessons-v74/english-b2-02-03.svg", "assets/lessons-v74/english-b2-02-04.svg", "assets/lessons-v74/english-b2-02-05.svg", "assets/lessons-v74/english-b2-03-01.svg", "assets/lessons-v74/english-b2-03-02.svg", "assets/lessons-v74/english-b2-03-03.svg", "assets/lessons-v74/english-b2-03-04.svg", "assets/lessons-v74/english-b2-03-05.svg", "assets/lessons-v74/english-b2-04-01.svg", "assets/lessons-v74/english-b2-04-02.svg", "assets/lessons-v74/english-b2-04-03.svg", "assets/lessons-v74/english-b2-04-04.svg", "assets/lessons-v74/english-b2-04-05.svg", "assets/lessons-v74/english-b2-05-01.svg", "assets/lessons-v74/english-b2-05-02.svg", "assets/lessons-v74/english-b2-05-03.svg", "assets/lessons-v74/english-b2-05-04.svg", "assets/lessons-v74/english-b2-05-05.svg", "assets/lessons-v74/english-b2-06-01.svg", "assets/lessons-v74/english-b2-06-02.svg", "assets/lessons-v74/english-b2-06-03.svg", "assets/lessons-v74/english-b2-06-04.svg", "assets/lessons-v74/english-b2-06-05.svg", "assets/lessons-v74/english-b2-07-01.svg", "assets/lessons-v74/english-b2-07-02.svg", "assets/lessons-v74/english-b2-07-03.svg", "assets/lessons-v74/english-b2-07-04.svg", "assets/lessons-v74/english-b2-07-05.svg", "assets/lessons-v74/english-b2-08-01.svg", "assets/lessons-v74/english-b2-08-02.svg", "assets/lessons-v74/english-b2-08-03.svg", "assets/lessons-v74/english-b2-08-04.svg", "assets/lessons-v74/english-b2-08-05.svg", "assets/lessons-v74/english-b2-09-01.svg", "assets/lessons-v74/english-b2-09-02.svg", "assets/lessons-v74/english-b2-09-03.svg", "assets/lessons-v74/english-b2-09-04.svg", "assets/lessons-v74/english-b2-09-05.svg", "assets/lessons-v74/english-b2-10-01.svg", "assets/lessons-v74/english-b2-10-02.svg", "assets/lessons-v74/english-b2-10-03.svg", "assets/lessons-v74/english-b2-10-04.svg", "assets/lessons-v74/english-b2-10-05.svg", "assets/lessons-v74/english-c1-01-01.svg", "assets/lessons-v74/english-c1-01-02.svg", "assets/lessons-v74/english-c1-01-03.svg", "assets/lessons-v74/english-c1-01-04.svg", "assets/lessons-v74/english-c1-01-05.svg", "assets/lessons-v74/english-c1-02-01.svg", "assets/lessons-v74/english-c1-02-02.svg", "assets/lessons-v74/english-c1-02-03.svg", "assets/lessons-v74/english-c1-02-04.svg", "assets/lessons-v74/english-c1-02-05.svg", "assets/lessons-v74/english-c1-03-01.svg", "assets/lessons-v74/english-c1-03-02.svg", "assets/lessons-v74/english-c1-03-03.svg", "assets/lessons-v74/english-c1-03-04.svg", "assets/lessons-v74/english-c1-03-05.svg", "assets/lessons-v74/english-c1-04-01.svg", "assets/lessons-v74/english-c1-04-02.svg", "assets/lessons-v74/english-c1-04-03.svg", "assets/lessons-v74/english-c1-04-04.svg", "assets/lessons-v74/english-c1-04-05.svg", "assets/lessons-v74/english-c1-05-01.svg", "assets/lessons-v74/english-c1-05-02.svg", "assets/lessons-v74/english-c1-05-03.svg", "assets/lessons-v74/english-c1-05-04.svg", "assets/lessons-v74/english-c1-05-05.svg", "assets/lessons-v74/english-c1-06-01.svg", "assets/lessons-v74/english-c1-06-02.svg", "assets/lessons-v74/english-c1-06-03.svg", "assets/lessons-v74/english-c1-06-04.svg", "assets/lessons-v74/english-c1-06-05.svg", "assets/lessons-v74/english-c1-07-01.svg", "assets/lessons-v74/english-c1-07-02.svg", "assets/lessons-v74/english-c1-07-03.svg", "assets/lessons-v74/english-c1-07-04.svg", "assets/lessons-v74/english-c1-07-05.svg", "assets/lessons-v74/english-c1-08-01.svg", "assets/lessons-v74/english-c1-08-02.svg", "assets/lessons-v74/english-c1-08-03.svg", "assets/lessons-v74/english-c1-08-04.svg", "assets/lessons-v74/english-c1-08-05.svg", "assets/lessons-v74/english-c1-09-01.svg", "assets/lessons-v74/english-c1-09-02.svg", "assets/lessons-v74/english-c1-09-03.svg", "assets/lessons-v74/english-c1-09-04.svg", "assets/lessons-v74/english-c1-09-05.svg", "assets/lessons-v74/english-c1-10-01.svg", "assets/lessons-v74/english-c1-10-02.svg", "assets/lessons-v74/english-c1-10-03.svg", "assets/lessons-v74/english-c1-10-04.svg", "assets/lessons-v74/english-c1-10-05.svg"]);
+ 
+-SHELL.push('learning-scope.js','profile-learning.js','learning-profile.css');
++SHELL.push('learning-scope.js','profile-learning.js','learning-profile.css','profile-badge-art-v99.js','profile-layout-v99.css','assets/ui-profile-v99/notebook.svg');
+ SHELL.push('quests.js','quests.css','quests-local.js','quest-rules-v82.js','duels.js', 'duel-lobby.js', 'duel-lobby.css','duels.css');
+ 
+ self.addEventListener('install', event => {

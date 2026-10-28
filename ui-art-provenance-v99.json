@@ -1,0 +1,47 @@
+{
+  "version": 99,
+  "assets": [
+    {
+      "file": "assets/ui-profile-v99/notebook.svg",
+      "sha256": "909467c5eaf2cf333ac5025ac8e9d7e523e857a333ae0f69729b48a779e35dab",
+      "creator": "DersKaydır proje çalışması / V99",
+      "kind": "Original code-authored decorative SVG",
+      "source": "Spiral notebook and pencil geometry independently written for this profile empty state.",
+      "sourceUrl": null,
+      "license": "Project-original code/vector artwork; no third-party media used; no CC/public-domain claim",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-28",
+      "tracedReference": false,
+      "rasterReferenceEmbedded": false,
+      "existingBrandAssetsReplaced": false
+    },
+    {
+      "file": "profile-badge-art-v99.js",
+      "sha256": "49995fd5e54467f384dd5ff17a328f0f0471e068b854a4b867528b7843148e81",
+      "creator": "DersKaydır proje çalışması / V99",
+      "kind": "Original code-authored inline SVG",
+      "source": "Four profile presentations: star, cup, target and flame. Existing badge identities/conditions/records remain unchanged.",
+      "sourceUrl": null,
+      "license": "Project-original code/vector artwork; no third-party media used; no CC/public-domain claim",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-28",
+      "tracedReference": false,
+      "rasterReferenceEmbedded": false,
+      "existingBrandAssetsReplaced": false
+    },
+    {
+      "file": "profile-learning.js",
+      "sha256": "311aa163da411eb012240a2549755c0e192ff45aa5c479b11fd8163d67ab73c7",
+      "creator": "DersKaydır proje çalışması / V99",
+      "kind": "Original inline SVG component: learning-summary-art",
+      "source": "Open-book line drawing in the profile summary; the record concerns this small drawing only, not the module educational data.",
+      "sourceUrl": null,
+      "license": "Project-original code/vector artwork; no third-party media used; no CC/public-domain claim",
+      "licenseUrl": null,
+      "checkedAt": "2026-10-28",
+      "tracedReference": false,
+      "rasterReferenceEmbedded": false,
+      "existingBrandAssetsReplaced": false
+    }
+  ]
+}

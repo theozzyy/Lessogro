@@ -1,0 +1,1029 @@
+{
+  "fixture": "Actual application code with synthetic local account/friends/XP records. All network requests intercepted; no live backend used.",
+  "tests": [
+    {
+      "name": "320-dark: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "320-dark: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "320-dark: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "320-dark: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 27,
+          "y": 706,
+          "right": 87.5,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        },
+        {
+          "x": 95.5,
+          "y": 706,
+          "right": 156,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        },
+        {
+          "x": 164,
+          "y": 706,
+          "right": 224.5,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        },
+        {
+          "x": 232.5,
+          "y": 706,
+          "right": 293,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "320-dark: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "320-dark: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "320-dark: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 728.515625,
+        "nav": 778,
+        "scroll": 392,
+        "scrollHeight": 1170,
+        "clientHeight": 778
+      }
+    },
+    {
+      "name": "320-light: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "320-light: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "320-light: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "320-light: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 27,
+          "y": 706,
+          "right": 87.5,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        },
+        {
+          "x": 95.5,
+          "y": 706,
+          "right": 156,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        },
+        {
+          "x": 164,
+          "y": 706,
+          "right": 224.5,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        },
+        {
+          "x": 232.5,
+          "y": 706,
+          "right": 293,
+          "bottom": 778,
+          "width": 60.5,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "320-light: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "320-light: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "320-light: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 729.515625,
+        "nav": 779,
+        "scroll": 391,
+        "scrollHeight": 1170,
+        "clientHeight": 779
+      }
+    },
+    {
+      "name": "360-dark: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "360-dark: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "360-dark: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "360-dark: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 27.59375,
+          "y": 640.109375,
+          "right": 97.796875,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        },
+        {
+          "x": 105.796875,
+          "y": 640.109375,
+          "right": 176,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        },
+        {
+          "x": 184,
+          "y": 640.109375,
+          "right": 254.203125,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        },
+        {
+          "x": 262.203125,
+          "y": 640.109375,
+          "right": 332.40625,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "360-dark: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "360-dark: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "360-dark: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 728.625,
+        "nav": 778,
+        "scroll": 317,
+        "scrollHeight": 1095,
+        "clientHeight": 778
+      }
+    },
+    {
+      "name": "360-light: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "360-light: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "360-light: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "360-light: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 27.59375,
+          "y": 640.109375,
+          "right": 97.796875,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        },
+        {
+          "x": 105.796875,
+          "y": 640.109375,
+          "right": 176,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        },
+        {
+          "x": 184,
+          "y": 640.109375,
+          "right": 254.203125,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        },
+        {
+          "x": 262.203125,
+          "y": 640.109375,
+          "right": 332.40625,
+          "bottom": 712.109375,
+          "width": 70.203125,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "360-light: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "360-light: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "360-light: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 729.625,
+        "nav": 779,
+        "scroll": 316,
+        "scrollHeight": 1095,
+        "clientHeight": 779
+      }
+    },
+    {
+      "name": "390-dark: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "390-dark: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "390-dark: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "390-dark: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 28.640625,
+          "y": 618.828125,
+          "right": 105.8125,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        },
+        {
+          "x": 113.8125,
+          "y": 618.828125,
+          "right": 190.984375,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        },
+        {
+          "x": 198.984375,
+          "y": 618.828125,
+          "right": 276.15625,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        },
+        {
+          "x": 284.15625,
+          "y": 618.828125,
+          "right": 361.328125,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "390-dark: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "390-dark: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "390-dark: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 729.34375,
+        "nav": 778,
+        "scroll": 295,
+        "scrollHeight": 1073,
+        "clientHeight": 778
+      }
+    },
+    {
+      "name": "390-light: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "390-light: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "390-light: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "390-light: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 28.640625,
+          "y": 618.828125,
+          "right": 105.8125,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        },
+        {
+          "x": 113.8125,
+          "y": 618.828125,
+          "right": 190.984375,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        },
+        {
+          "x": 198.984375,
+          "y": 618.828125,
+          "right": 276.15625,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        },
+        {
+          "x": 284.15625,
+          "y": 618.828125,
+          "right": 361.328125,
+          "bottom": 690.828125,
+          "width": 77.171875,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "390-light: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "390-light: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "390-light: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 730.34375,
+        "nav": 779,
+        "scroll": 294,
+        "scrollHeight": 1073,
+        "clientHeight": 779
+      }
+    },
+    {
+      "name": "430-dark: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "430-dark: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "430-dark: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "430-dark: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 31.046875,
+          "y": 621.21875,
+          "right": 117.015625,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        },
+        {
+          "x": 125.015625,
+          "y": 621.21875,
+          "right": 210.984375,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        },
+        {
+          "x": 218.984375,
+          "y": 621.21875,
+          "right": 304.953125,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        },
+        {
+          "x": 312.953125,
+          "y": 621.21875,
+          "right": 398.921875,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "430-dark: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "430-dark: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "430-dark: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 728.734375,
+        "nav": 778,
+        "scroll": 298,
+        "scrollHeight": 1076,
+        "clientHeight": 778
+      }
+    },
+    {
+      "name": "430-light: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "430-light: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "430-light: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "430-light: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 31.046875,
+          "y": 621.21875,
+          "right": 117.015625,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        },
+        {
+          "x": 125.015625,
+          "y": 621.21875,
+          "right": 210.984375,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        },
+        {
+          "x": 218.984375,
+          "y": 621.21875,
+          "right": 304.953125,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        },
+        {
+          "x": 312.953125,
+          "y": 621.21875,
+          "right": 398.921875,
+          "bottom": 693.21875,
+          "width": 85.96875,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "430-light: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "430-light: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "430-light: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 729.734375,
+        "nav": 779,
+        "scroll": 297,
+        "scrollHeight": 1076,
+        "clientHeight": 779
+      }
+    },
+    {
+      "name": "768-dark: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "768-dark: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "768-dark: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "768-dark: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 203,
+          "y": 621.515625,
+          "right": 287.5,
+          "bottom": 693.515625,
+          "width": 84.5,
+          "height": 72
+        },
+        {
+          "x": 295.5,
+          "y": 621.515625,
+          "right": 380,
+          "bottom": 693.515625,
+          "width": 84.5,
+          "height": 72
+        },
+        {
+          "x": 388,
+          "y": 621.515625,
+          "right": 472.5,
+          "bottom": 693.515625,
+          "width": 84.5,
+          "height": 72
+        },
+        {
+          "x": 480.5,
+          "y": 621.515625,
+          "right": 565,
+          "bottom": 693.515625,
+          "width": 84.5,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "768-dark: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "768-dark: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "768-dark: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 729.03125,
+        "nav": 778,
+        "scroll": 298,
+        "scrollHeight": 1076,
+        "clientHeight": 778
+      }
+    },
+    {
+      "name": "768-light: no script errors",
+      "ok": true,
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "768-light: no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "768-light: four statistics",
+      "ok": true,
+      "details": [
+        "0Gönderi",
+        "0Beğeni",
+        "0Kaydedilen",
+        "4Seri"
+      ]
+    },
+    {
+      "name": "768-light: four badges visible",
+      "ok": true,
+      "details": [
+        {
+          "x": 203,
+          "y": 625.515625,
+          "right": 287.5,
+          "bottom": 697.515625,
+          "width": 84.5,
+          "height": 72
+        },
+        {
+          "x": 295.5,
+          "y": 625.515625,
+          "right": 380,
+          "bottom": 697.515625,
+          "width": 84.5,
+          "height": 72
+        },
+        {
+          "x": 388,
+          "y": 625.515625,
+          "right": 472.5,
+          "bottom": 697.515625,
+          "width": 84.5,
+          "height": 72
+        },
+        {
+          "x": 480.5,
+          "y": 625.515625,
+          "right": 565,
+          "bottom": 697.515625,
+          "width": 84.5,
+          "height": 72
+        }
+      ]
+    },
+    {
+      "name": "768-light: source progress",
+      "ok": true,
+      "details": {
+        "value": 4,
+        "max": 688,
+        "label": "4 / 688 ders tamamlandı",
+        "percent": "0,6%"
+      }
+    },
+    {
+      "name": "768-light: real resource renderer",
+      "ok": true,
+      "details": {
+        "coin": "73",
+        "ink": "4/5"
+      }
+    },
+    {
+      "name": "768-light: final action above navigation",
+      "ok": true,
+      "details": {
+        "action": 730.03125,
+        "nav": 779,
+        "scroll": 301,
+        "scrollHeight": 1080,
+        "clientHeight": 779
+      }
+    },
+    {
+      "name": "320: 200% text no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "320: 200% text no script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "430: 200% text no horizontal overflow",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "430: 200% text no script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "Progress detail opens",
+      "ok": true
+    },
+    {
+      "name": "Answer aggregate preserved in profile details",
+      "ok": true
+    },
+    {
+      "name": "Correct answers remain in existing history",
+      "ok": true
+    },
+    {
+      "name": "All existing badges remain",
+      "ok": true
+    },
+    {
+      "name": "Badge conditions and state visible",
+      "ok": true
+    },
+    {
+      "name": "Single badge detail opens",
+      "ok": true
+    },
+    {
+      "name": "Badge Escape returns focus",
+      "ok": true
+    },
+    {
+      "name": "More badges reachable",
+      "ok": true
+    },
+    {
+      "name": "Reopening does not duplicate badge awards or dates",
+      "ok": true
+    },
+    {
+      "name": "XP is rendered dynamically",
+      "ok": true
+    },
+    {
+      "name": "Selected B2 progress isolated",
+      "ok": true,
+      "details": "İngilizce · B22 / 12 ders tamamlandı16,7%"
+    },
+    {
+      "name": "Existing frames dialog opens",
+      "ok": true
+    },
+    {
+      "name": "Friends counter opens real friend view",
+      "ok": true
+    },
+    {
+      "name": "Create action preserves settings entry",
+      "ok": true
+    },
+    {
+      "name": "Real profile grids and counters retained",
+      "ok": true
+    },
+    {
+      "name": "profile-liked-tab routing retained",
+      "ok": true
+    },
+    {
+      "name": "profile-saved-tab routing retained",
+      "ok": true
+    },
+    {
+      "name": "profile-my-posts-tab routing retained",
+      "ok": true
+    },
+    {
+      "name": "Own avatar upload retained",
+      "ok": true
+    },
+    {
+      "name": "Existing user avatar not replaced by mascot",
+      "ok": true
+    },
+    {
+      "name": "Only existing login requests reach rejecting fixture; no live writes",
+      "ok": true,
+      "details": [
+        {
+          "kind": "login",
+          "id": "login:2026-10-28",
+          "payload": {
+            "day": "2026-10-28"
+          }
+        },
+        {
+          "kind": "login",
+          "id": "login:2026-10-28",
+          "payload": {
+            "day": "2026-10-28"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Interaction checks no script errors",
+      "ok": true,
+      "details": {
+        "errors": [],
+        "fixtureErrors": []
+      }
+    },
+    {
+      "name": "320 by 568: final profile action reachable above navigation",
+      "ok": true
+    }
+  ],
+  "issues": []
+}

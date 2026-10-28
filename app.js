@@ -1670,15 +1670,17 @@ function updateProfileUI() {
     if ($('stat-saves')) $('stat-saves').textContent = savedNoteIds.length;
     refreshStreakUI();
     updateQuizStatUI();
-    fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz bir not paylaşmadın.', true);
+    fillGrid('my-posts-tab', 'mine', myPosts, 'Henüz gönderin yok', true);
     fillGrid('liked-tab', 'liked', byIds(likedNoteIds), 'Beğendiğin notlar burada görünür.', false);
     fillGrid('saved-tab', 'saved', byIds(savedNoteIds), 'Kaydettiğin notlar burada görünür.', false);
     const emptyPosts = $('my-posts-tab').querySelector('.empty-state');
     if (emptyPosts) {
+        const oldArt=emptyPosts.querySelector('svg');if(oldArt)oldArt.remove();
+        const art=document.createElement('img');art.className='profile-empty-notebook';art.src='assets/ui-profile-v99/notebook.svg';art.alt='';art.setAttribute('aria-hidden','true');art.width=112;art.height=84;emptyPosts.prepend(art);
         const hint = document.createElement('span'); hint.className = 'profile-empty-hint';
-        hint.textContent = 'Öğrendiklerini paylaşarak kendi not arşivini oluştur.';
+        hint.textContent = 'İlk öğrenme notunu paylaş.';
         const action = document.createElement('button'); action.type = 'button'; action.className = 'profile-empty-action';
-        action.textContent = 'Gönderi oluştur · Ayarlar'; action.onclick = openCreateSettings;
+        action.textContent = 'İlk öğrenme notunu paylaş'; action.onclick = openCreateSettings;
         emptyPosts.append(hint,action);
     }
     window.ProfileFrames?.mount?.();

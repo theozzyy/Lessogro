@@ -1,0 +1,61 @@
+{
+  "command": "node tools/prepare-native.cjs",
+  "exitCode": 0,
+  "webDir": "www",
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "indexSha256": "a9d4efe74938e0a8181b5bc64bb57358039da668485314d47ba959137cccb9a4",
+  "syntax": [
+    {
+      "file": "app.js",
+      "ok": true
+    },
+    {
+      "file": "profile-learning.js",
+      "ok": true
+    },
+    {
+      "file": "account-history.js",
+      "ok": true
+    },
+    {
+      "file": "profile-badge-art-v99.js",
+      "ok": true
+    },
+    {
+      "file": "sw.js",
+      "ok": true
+    }
+  ],
+  "cssParseOK": true,
+  "newProfileAssetsBundled": [
+    {
+      "file": "profile-layout-v99.css",
+      "sha256": "c94e280b648dd7a4cfce70f3cae89f01f394547a9d26f027fd59e43b53a78aa4"
+    },
+    {
+      "file": "profile-badge-art-v99.js",
+      "sha256": "49995fd5e54467f384dd5ff17a328f0f0471e068b854a4b867528b7843148e81"
+    },
+    {
+      "file": "profile-learning.js",
+      "sha256": "311aa163da411eb012240a2549755c0e192ff45aa5c479b11fd8163d67ab73c7"
+    },
+    {
+      "file": "ui-art-provenance-v99.json",
+      "sha256": "8f99b0fa00297bfe0c4145b45a3ce0eca9fe5c7b97f1cd9cc77feaadac42d23b"
+    },
+    {
+      "file": "assets/ui-profile-v99/notebook.svg",
+      "sha256": "909467c5eaf2cf333ac5025ac8e9d7e523e857a333ae0f69729b48a779e35dab"
+    },
+    {
+      "file": "assets/ui-profile-v99/notebook.svg.json",
+      "sha256": "11e545450ae0cdcb9249c5ab34160cfbcf601b17bbb9b3832c699535074bc8d6"
+    }
+  ],
+  "verificationFixturesBundled": false,
+  "aabBuilt": false,
+  "physicalDeviceTested": false
+}
