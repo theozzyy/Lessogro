@@ -69,9 +69,12 @@ kuralları aynıdır. Diğer 104 canlı fonksiyon ve 50 kayıt grubunun özetler
   UI kontrolü mevcut Playwright/Chromium'u, DB kontrolü mevcut PGlite ve yalıtılmış
   sentetik checkpoint'i kullanır. Yeni test çerçevesi/bağımlılık kurulmadı.
 
-**GitHub aktarımı ve frontend/site dağıtımı bu istekte yapılmadı.**
-Sunucunun 20 saniyesi kuruldu; yeni açılış/çubuk/ses kodunun kullanıcıya
-ulaşması için kaynakların yayına alınması ayrıca gerekir.
+**Kaynaklar sonraki kullanıcı isteğiyle [PR #41](https://github.com/theozzyy/Lessogro/pull/41)
+üzerinden `codex/derskaydir-v98-duel-clock` dalına aktarıldı.**
+23 dosyanın uzak blob özetleri yerel kaynakla eşleşti; diğer 5.256 dosya
+korundu. Main birleştirmesi ve frontend/site/Play dağıtımı yapılmadı.
+Bu aktarımda Supabase sorgusu/yazması yoktur. Vercel kontrolü dashboard’dan
+iptal edilmiş görünüyor. Güncel makbuz V98-AKTARIM-DURUMU.md içindedir.
 
 ## Kapsam dışı denetim notları
 

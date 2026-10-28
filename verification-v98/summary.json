@@ -65,6 +65,6 @@
   "normalTestsAndFeedPreserved": true,
   "physicalDeviceTest": false,
   "liveMultiplayerTest": false,
-  "githubUploaded": false,
+  "githubUploaded": true,
   "frontendDeployed": false
 }

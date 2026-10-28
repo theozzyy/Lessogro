@@ -28,7 +28,11 @@
   timeout sesi eski soru geri bildirim anahtarıyla tekilleşir.
 - Güncel rapor V98-DUELLO-RAPORU.md. Yerel sentetik PostgreSQL/Chromium
   kontrolleri fiziksel cihaz veya iki canlı oyuncu testi değildir.
-  Bu işte GitHub veya frontend/site dağıtımı yapılmadı.
+  V98 kaynakları sonraki kullanıcı isteğiyle GitHub PR #41 /
+  `codex/derskaydir-v98-duel-clock` dalına aktarıldı. Makbuz
+  V98-AKTARIM-DURUMU.md ve verification-v98/github-transfer.json içindedir.
+  Main birleştirmesi veya site/Play dağıtımı yapılmadı. Bu aktarımda
+  Supabase sorgusu/yazması yoktur; SQL’i tekrar çalıştırmayın.
 
 # V97 — mevcut katalogda bulunmayan 30 akış konusu
 

@@ -59,6 +59,8 @@ değerleri aynı kaldı. Canlı kullanıcıyla maç/cevap/ödül denemesi yapıl
 Makbuz: `verification-v98/live-database.json`. **Tekrar çalıştırmayın.**
 SQL başlığındaki “LOCAL REVIEW DRAFT / NOT APPLIED” yazısı değişmeyen
 onaylı kaynağın tarihsel notudur. Yeni canlı SQL ayrı onay gerektirir.
-Frontend/GitHub/site/Play dağıtımı bu görevde yapılmadı.
+Kaynaklar sonraki kullanıcı isteğiyle GitHub PR #41’e aktarıldı; main/site/Play
+dağıtımı yapılmadı. Bu aktarımda Supabase sorgusu/yazması yoktur.
+Güncel durum: V98-AKTARIM-DURUMU.md.
 
 Resmî teknik başvuru: [Supabase veritabanı fonksiyonları](https://supabase.com/docs/guides/database/functions).
