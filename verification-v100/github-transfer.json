@@ -1,0 +1,43 @@
+{
+  "version": 100,
+  "checkedOn": "2026-10-29",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v100-profile-emblems",
+  "baseMain": "ac73fcbec63102cbfc43b4cbf1924ad9c3459fa8",
+  "baseTree": "9c02276511952642a359ad57035e5b87d5b26379",
+  "sourceCommit": "25f89b5e6de61eb2741853316484a01971a6901c",
+  "sourceTree": "185d64d1fc0fe4e71a3ef18464f41c9fd71345e6",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/43",
+  "sourceFilesVerified": 28,
+  "runtimeEmblemPNGsVerified": 6,
+  "unrelatedBaseFilesPreserved": 5290,
+  "allSourceBlobHashesMatch": true,
+  "deletedFiles": [],
+  "supabaseRequired": false,
+  "supabaseQueriesThisTransfer": 0,
+  "supabaseWritesThisTransfer": 0,
+  "sqlRun": false,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "observedStatuses": [
+    {
+      "context": "Vercel",
+      "state": "failure",
+      "description": "Canceled from the Vercel Dashboard"
+    }
+  ],
+  "followUpChange": "Transfer receipt, status, instruction and diff documents only; runtime and artwork unchanged",
+  "excludedFromGitHub": [
+    "37 validation PNG previews",
+    "Local ZIP package manifest",
+    "Dependencies/native outputs/ZIP/full reference sheet"
+  ],
+  "verification": {
+    "localBrowserChecks": 113,
+    "otherPageComparisonsIdentical": 8,
+    "productionAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveAccountTest": false,
+    "knownText200NavigationConstraint": true
+  }
+}

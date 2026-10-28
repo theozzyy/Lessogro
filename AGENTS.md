@@ -19,6 +19,10 @@
   not ve rozet çizimleri yalnız profil dekoratif sunumudur. Diğer sekmeler aynı kalır.
 - Canlı SQL/Supabase/Auth/dağıtım yapılmaz; bu UI işi için gerekmez. Eski göçleri
   tekrar çalıştırmayın. Rapor: V100-PROFIL-RAPORU.md.
+- Sonraki kullanıcı isteğiyle kaynaklar GitHub PR #43 /
+  `codex/derskaydir-v100-profile-emblems` dalına aktarıldı. Makbuzlar
+  V100-AKTARIM-DURUMU.md ve verification-v100/github-transfer.json içindedir.
+  Main/site yayını veya Supabase sorgusu/yazması yapılmadı.
 
 # V99 — Yalnız profil sunumu
 
