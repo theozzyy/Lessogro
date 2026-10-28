@@ -1,0 +1,70 @@
+{
+  "version": 98,
+  "completedResultBootsToLobby": true,
+  "newMatchSeconds": 20,
+  "existingMatchSecondsPreserved": true,
+  "liveSqlApplied": true,
+  "migration": "20261028131744",
+  "protectedLiveRecordGroups": 50,
+  "otherLiveFunctionsUnchanged": 104,
+  "sameFiveQuestionMatch": true,
+  "scoreExpressionUnchanged": true,
+  "clientBrowserPassed": true,
+  "viewportSizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "barWidth": 266
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "barWidth": 298
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "barWidth": 328
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "barWidth": 366
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "barWidth": 366
+    }
+  ],
+  "realTimeTickIntervalsMs": [
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001,
+    1001
+  ],
+  "normalTestsAndFeedPreserved": true,
+  "physicalDeviceTest": false,
+  "liveMultiplayerTest": false,
+  "githubUploaded": true,
+  "frontendDeployed": false
+}

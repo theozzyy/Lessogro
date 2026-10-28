@@ -25,7 +25,7 @@
    const justStarted=m.question?.number===1&&after.serverTime-Date.parse(m.question.startsAt)<2000;
    once(m.id+':start','duel-start',!!before&&justStarted);
    const response=m.question?.responses?.find(r=>r.userId===id);
-   if(m.phase==='reveal'&&response)once(m.id+':answer:'+m.question.number,response.correct?'ok':'bad',
+   if(m.phase==='reveal'&&response)once(m.id+':answer:'+m.question.number,response.timedOut?'duel-timeout':response.correct?'ok':'bad',
     b?.id===m.id&&b.phase!=='reveal'&&b.question?.number===m.question.number);
   }
  }
@@ -52,7 +52,8 @@
  function countdown(match,left){
   if(match?.status==='countdown'&&left>=1&&left<=3)once(match.id+':count:'+left,'duel-count');
  }
+ function timeout(match){if(match?.question)once(match.id+':answer:'+match.question.number,'duel-timeout');}
  function motion(){const root=document.getElementById('duels-page');if(root)root.toggleAttribute('data-lobby-paused',document.hidden);}
  document.addEventListener('visibilitychange',motion);
- window.StudyDuelLobby=Object.freeze({normalize,format,valid,render,mount,state,reset,countdown});
+ window.StudyDuelLobby=Object.freeze({normalize,format,valid,render,mount,state,reset,countdown,timeout});
 })();

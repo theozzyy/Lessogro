@@ -23,7 +23,7 @@ ui.state(questionState,reveal,'host');ui.state(reveal,reveal,'host');assert.equa
 ui.reset('host');ui.state(questionState,reveal,'host');assert.equal(played.filter(x=>x==='ok').length,1,'reload must not replay reveal');
 hidden=true;ui.state({}, {match:{...match,id:'hidden-match'}},'host');hidden=false;ui.state({}, {match:{...match,id:'hidden-match'}},'host');assert.equal(played.filter(x=>x==='duel-touch').length,1,'hidden state must not queue sound');
 const source=fs.readFileSync(root+'/cloze.js','utf8');const effect=source.slice(source.indexOf('    function effect(kind) {'),source.indexOf('    function setMediaPaused'));
-const voices=[];const fx={supported:true,unlocked:true,visible:()=>true,effectsEnabled:()=>false,ensure:()=>true,performance:{now:()=>100},lastTap:0,fxEpoch:0,fxVoices:new Set(),ctx:{state:'running',currentTime:0},fxBus:{},voice:(...a)=>voices.push(a),suspendPending:null,sync:()=>{}};
+const voices=[];const fx={supported:true,unlocked:true,visible:()=>true,effectsEnabled:()=>false,ensure:()=>true,performance:{now:()=>100},lastTap:0,fxEpoch:0,duelClockEpoch:0,duelClockVoices:new Set(),fxVoices:new Set(),ctx:{state:'running',currentTime:0},fxBus:{},voice:(...a)=>voices.push(a),suspendPending:null,sync:()=>{}};
 vm.createContext(fx);vm.runInContext(effect+'\nglobalThis.playEffect=effect;',fx);
 for(const k of ['duel-joined','duel-touch','duel-count','duel-start','ok','bad'])fx.playEffect(k);assert.equal(voices.length,0);
 fx.effectsEnabled=()=>true;for(const k of ['duel-joined','duel-touch','duel-count','duel-start'])fx.playEffect(k);assert.equal(voices.length,7);assert(Math.max(...voices.map(x=>x[3]))<=.055);
@@ -31,4 +31,4 @@ const css=fs.readFileSync(root+'/duel-lobby.css','utf8');assert(css.includes('@m
 const html=fs.readFileSync(root+'/index.html','utf8');assert(html.indexOf('src="duel-lobby.js"')<html.indexOf('src="duels.js"'));assert(html.includes('href="duel-lobby.css"'));
 const main=fs.readFileSync(root+'/duels.js','utf8');assert(!main.includes('receiveURL'));assert(!main.includes('navigator.share'));assert(!main.includes("url.hash='duel='"));
 const proof={scope:'Node VM presentation/actual existing effect function; not audible/device/browser verification',effectsDisabledSilent:true,existingAudioEngineOnly:true,lowVolumeNewTones:true,arrivalOnlyFromServerState:true,joinTouchStartOnce:true,countdownExactlyThree:true,revealFeedbackOnce:true,mutedOrHiddenEventsNotReplayed:true,cuesPersistPerAccount:true,normalization:true,reducedMotionStaticRule:true,guestGridColumnCorrect:true,noInviteURLOrDeepLink:true,scriptOrder:true};
-fs.mkdirSync(root+'/verification-v87',{recursive:true});fs.writeFileSync(root+'/verification-v87/sfx.json',JSON.stringify(proof,null,2)+'\n');console.log(proof);
+fs.mkdirSync(root+'/verification-v98',{recursive:true});fs.writeFileSync(root+'/verification-v98/sfx-regression.json',JSON.stringify(proof,null,2)+'\n');console.log(proof);

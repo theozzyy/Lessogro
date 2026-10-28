@@ -1,0 +1,35 @@
+{
+  "baseline": "DersKaydir-new-topics-v97/dersreels",
+  "modifiedExisting": [
+    ".vercelignore",
+    "AGENTS.md",
+    "cloze.js",
+    "duel-lobby.js",
+    "duels.css",
+    "duels.js",
+    "sw.js",
+    "tools/check-duel-sfx-v87.cjs"
+  ],
+  "deleted": [],
+  "allOtherBaselineFilesByteIdentical": 5242,
+  "oldAssetsByteIdentical": 3915,
+  "normalLearningCodeOutsideFocusAudioByteIdentical": true,
+  "protectedHashes": {
+    "app.js": "9704d276321120484b9139e5505d6ce6c7e745374e4d376f1136efe5971fe629",
+    "style.css": "1c0d46fa38757a6cf0521ee0863e3ed3d98de01899fe612339815ab788e65d51",
+    "index.html": "63484dcb602143f2744398e1aff4fd904a78431560ed03d564eb65fe10ef908f",
+    "feed-reading.js": "0227bc5482c42c210b22db89e60546b0f8f591a85cf8b90ab7d86efa0a25c318",
+    "feed-reading.css": "f642302a5f94c4ad4f506cdbbe46fc7340c040638c19e02053dbc5898e9d0eb1",
+    "feed-session.js": "80d7fb1fe574381049bd2945fa36f60c75abc02a7c4ee68eb3b13fe1b7b5b4b2",
+    "learning-path.js": "59467bd84f49e84fba1341f604b914ac9ad0227d7c3c20bea3b15230b4c5dcf4",
+    "league.js": "a4d3b2586c93b54bef449953b427bfa6eb7b64a1ecd60a1d5a27f09eeede403e",
+    "quests.js": "e4e392011adf03ded75b45372d80472355ee6afbc2b5b181ab9f06710d392c50",
+    "quests-local.js": "c83ef92a7dbb1c2323fe6b0332bf2cc4874ab07fab213951f08670ff9955dbb1",
+    "profile-learning.js": "2345fc1b3af4b69489f201d33c62b381d34d7ee4f189bc5a9d8fcf45765008f5",
+    "account-sync.js": "68196d74af971d315b11b9a530214738705d2b68412bd3e899cae0976e911389",
+    "icons.js": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29",
+    "bottom-navigation.css": "d3db35df6814dccd9276a7c02a01c445bebe1054129ff558575f3a2f8b9477cd",
+    "studio-service.js": "e1ef1a16459ee33bb29e8a9da0c4b3fcfb6166aeb07823c10b0100a9da9de5fb"
+  },
+  "noContentOrWalletRuleChange": true
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Node VM presentation/actual existing effect function; not audible/device/browser verification",
+  "effectsDisabledSilent": true,
+  "existingAudioEngineOnly": true,
+  "lowVolumeNewTones": true,
+  "arrivalOnlyFromServerState": true,
+  "joinTouchStartOnce": true,
+  "countdownExactlyThree": true,
+  "revealFeedbackOnce": true,
+  "mutedOrHiddenEventsNotReplayed": true,
+  "cuesPersistPerAccount": true,
+  "normalization": true,
+  "reducedMotionStaticRule": true,
+  "guestGridColumnCorrect": true,
+  "noInviteURLOrDeepLink": true,
+  "scriptOrder": true
+}

@@ -1,0 +1,39 @@
+{
+  "version": 98,
+  "checkedOn": "2026-10-28",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v98-duel-clock",
+  "baseMain": "6e2339e61096eaa15087706cc1f972f828e04640",
+  "baseTree": "e2954549b5c18438416228e2137a99ce0660d20f",
+  "sourceCommit": "30221bdc6dfdb94b9b5f869e496fe62c0d02bc74",
+  "sourceTree": "deb3c4e2aca0f20a0f0ab861922b400b434e87cf",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/41",
+  "sourceFilesVerified": 23,
+  "unrelatedBaseFilesPreserved": 5256,
+  "allSourceBlobHashesMatch": true,
+  "deletedFiles": [],
+  "supabaseAlreadyApplied": true,
+  "migration": "20261028131744 / duel_clock_v98",
+  "approvedSQLSHA256": "c735fa30495c3ff73d00c97588aee60aa7e5b3cfc8648645584d3b6e4d5b69bc",
+  "supabaseQueriesThisTransfer": 0,
+  "supabaseWritesThisTransfer": 0,
+  "mainMergedByAgent": false,
+  "deployedByAgent": false,
+  "observedVercelStatus": "failure: Canceled from the Vercel Dashboard",
+  "followUpChange": "Transfer receipt and status documents only; runtime and approved SQL unchanged",
+  "excludedFromGitHub": [
+    "5 PNG previews",
+    "ZIP/dependencies/native outputs"
+  ],
+  "verification": {
+    "newMatchSeconds": 20,
+    "legacyMatchesPreserved": true,
+    "bootTerminalUsesLobby": true,
+    "clientBrowserPassed": true,
+    "viewportSizes": 5,
+    "soundGatesAndCancellation": true,
+    "productionAssetsBuild": true,
+    "physicalDeviceTest": false,
+    "liveMultiplayerTest": false
+  }
+}
