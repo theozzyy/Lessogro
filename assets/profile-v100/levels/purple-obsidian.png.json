@@ -1,0 +1,52 @@
+{
+  "file": "assets/profile-v100/levels/purple-obsidian.png",
+  "sha256": "23bd1d50216cb7fc0287e7357638303d0bbe4773eabb20eedcf16cabd507a269",
+  "kind": "User-supplied raster artwork; separate transparent crop",
+  "tier": "Mor obsidyen",
+  "levels": "21–29",
+  "author": "User-supplied original emblem reference",
+  "sourceFile": "codex-clipboard-67ca630e-ce38-4941-80d2-c3a427919346.png",
+  "sourceSHA256": "3157460d6f372d324effa882e3d8c2a2661a9646523e6ab3e74dffaca9e758c9",
+  "sourceUrl": null,
+  "license": "User provided the artwork as original and instructed its use in this application. No third-party or public-domain license asserted.",
+  "licenseUrl": null,
+  "changes": "Axis-aligned native-size crop and transparent padding; faint exterior assembly residue clipped outside the rim. Crown kept separately. No colour variants, resampling or embedded level numbers.",
+  "sourceBox": {
+    "x": 1455,
+    "y": 91,
+    "width": 353,
+    "height": 495
+  },
+  "frame": {
+    "width": 391,
+    "height": 495
+  },
+  "exteriorGuard": [
+    [
+      196.5,
+      27
+    ],
+    [
+      374,
+      130
+    ],
+    [
+      374,
+      387
+    ],
+    [
+      196.5,
+      486
+    ],
+    [
+      19,
+      387
+    ],
+    [
+      19,
+      130
+    ]
+  ],
+  "crownKeep": null,
+  "checkedAt": "2026-10-29"
+}

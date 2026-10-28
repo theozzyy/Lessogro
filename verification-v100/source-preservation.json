@@ -1,0 +1,119 @@
+{
+  "version": 100,
+  "baseline": "DersKaydir-profile-v99/dersreels",
+  "changedExistingFiles": [
+    "AGENTS.md",
+    "index.html",
+    "profile-frames.js",
+    "sw.js"
+  ],
+  "deletedFiles": [],
+  "unchangedExistingFiles": 5314,
+  "protectedFiles": [
+    {
+      "file": "app.js",
+      "sha256": "955bec7d7e63db4c0b783ca4f553da418ced76e3aa9deec7c7a1e0b2027a02f0"
+    },
+    {
+      "file": "profile-learning.js",
+      "sha256": "311aa163da411eb012240a2549755c0e192ff45aa5c479b11fd8163d67ab73c7"
+    },
+    {
+      "file": "quests.js",
+      "sha256": "e4e392011adf03ded75b45372d80472355ee6afbc2b5b181ab9f06710d392c50"
+    },
+    {
+      "file": "quest-rules-v82.js",
+      "sha256": "ae63351d422e412a552017da3e5784df843a2f3800e23091e3be1ce1426f391f"
+    },
+    {
+      "file": "quests-local.js",
+      "sha256": "c83ef92a7dbb1c2323fe6b0332bf2cc4874ab07fab213951f08670ff9955dbb1"
+    },
+    {
+      "file": "account-history.js",
+      "sha256": "7a02cf09bde49983536cc6b0d0bdf5348566d4f3e2339e46acac634d208c2e17"
+    },
+    {
+      "file": "duels.js",
+      "sha256": "35525cba0ff5f74211b68583190e30b5ab21a20180a1b6e4c140a5af930384ec"
+    },
+    {
+      "file": "cloze.js",
+      "sha256": "bf0a7ce383eccdbfa3616a7b69d9f9cf26607419e2766fed45ddc6036a618841"
+    },
+    {
+      "file": "learning-scope.js",
+      "sha256": "993ef7005301eb48dae6b83e3dbdd4870cdac4f7acb1d60a41b270ed1c87279e"
+    },
+    {
+      "file": "account-sync.js",
+      "sha256": "68196d74af971d315b11b9a530214738705d2b68412bd3e899cae0976e911389"
+    },
+    {
+      "file": "supabase.js",
+      "sha256": "3ba9e56a63b3385b8285955cd00220f48c75a0e41bdf51a7d942caa3fff8def3"
+    },
+    {
+      "file": "config.js",
+      "sha256": "030dc59633a6decccc85b4dd623ac5471d1a7e6d2f508647b35ad579fa88c3d6"
+    },
+    {
+      "file": "icons.js",
+      "sha256": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29"
+    },
+    {
+      "file": "lydia-coin.svg",
+      "sha256": "cc52249c0dbd9f59bf0eb329b5760e1d22dd19ce556319dcaa9130cafe0fb2e8"
+    },
+    {
+      "file": "inkwell-pair.png",
+      "sha256": "00502ccc3058a0469863631bd1d2f8f45d5ac80873d6548fe22a2a0455fcb78f"
+    },
+    {
+      "file": "mascot-owl.png",
+      "sha256": "65d91afda7eb6d7f7cf46e944414b8e319c14ecb736c64bbd154e31362505aac"
+    },
+    {
+      "file": "bottom-navigation.css",
+      "sha256": "d3db35df6814dccd9276a7c02a01c445bebe1054129ff558575f3a2f8b9477cd"
+    },
+    {
+      "file": "study-ui.js",
+      "sha256": "3a6886e47f43d32c1f825bdd43cca245b39805208dbac22ab818e68a8d2f0ff5"
+    },
+    {
+      "file": "study-ui.css",
+      "sha256": "a239a4ad9d9bddffebd740cf6491d4197200973d69aeca09410b740167eaf1b3"
+    },
+    {
+      "file": "screen-composition.css",
+      "sha256": "34c0017aaad310c3e1f8326e81e90a65621b0e90fdd3d3f27b4809c8da7d0a7c"
+    },
+    {
+      "file": "profile-badge-art-v99.js",
+      "sha256": "49995fd5e54467f384dd5ff17a328f0f0471e068b854a4b867528b7843148e81"
+    },
+    {
+      "file": "profile-layout-v99.css",
+      "sha256": "c94e280b648dd7a4cfce70f3cae89f01f394547a9d26f027fd59e43b53a78aa4"
+    },
+    {
+      "file": "profile-frames.css",
+      "sha256": "deba14f65be1667d0efd2e5bf98d5549b49dac26758586180b5353834bbd8c4b"
+    },
+    {
+      "file": "preferences.js",
+      "sha256": "d55b6b0da836ce1eac64dd4c230fdbb2eccf7800e804bbeef904d0b0e21a8d98"
+    },
+    {
+      "file": "package.json",
+      "sha256": "5e522706486a5084f933a9eb01b882f149f33c3b114dff6346106527f867117a"
+    }
+  ],
+  "xpAndBadgeLogicUnchanged": true,
+  "authAndFramesBehaviourUnchanged": true,
+  "onlyFramesLauncherPresentationChanged": true,
+  "databaseChanges": false,
+  "newDependencies": false
+}
