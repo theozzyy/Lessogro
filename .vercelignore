@@ -22,3 +22,8 @@
 /tools/*v97*
 /V97-KESFET-KATALOG.sql
 /verification-v97/
+
+# V98 isolated review evidence and unapproved timing proposal.
+/V98-DUEL-SURE-TASLAK.sql
+/verification-v98/
+/tools/*v98*

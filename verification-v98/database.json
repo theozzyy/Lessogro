@@ -1,0 +1,27 @@
+{
+  "scope": "Offline PGlite synthetic checkpoint; not live server or physical-device testing",
+  "liveApplied": false,
+  "productionQueries": 0,
+  "productionWrites": 0,
+  "idempotent": true,
+  "allExistingRowsUnchanged": true,
+  "unchangedFunctionCount": 63,
+  "changedFunctions": [
+    "lessogro_private.duel_match_json_v85(uuid,uuid)",
+    "lessogro_private.duel_tick_v85(uuid)",
+    "lessogro_private.duels_v85(text,uuid,jsonb)"
+  ],
+  "aclAndSecurityUnchanged": true,
+  "newMatchDefaultSeconds": 20,
+  "legacy15AndNew20": [
+    15,
+    20
+  ],
+  "sameQuestionOptionsAndDeadlines": true,
+  "noEarlyAnswerKey": true,
+  "timeoutThenNextQuestion": true,
+  "originalScoreFormulaPreserved": true,
+  "authenticatedAnswerAfter15Seconds": true,
+  "duplicateAnswerAppliedOnce": true,
+  "sqlSHA256": "c735fa30495c3ff73d00c97588aee60aa7e5b3cfc8648645584d3b6e4d5b69bc"
+}

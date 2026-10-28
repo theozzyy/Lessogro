@@ -1,0 +1,8 @@
+{
+  "scope": "Actual existing effect function in Node VM, not a listening test",
+  "shortLowPitchLowGain": true,
+  "constantTickLoudnessAndDuration": true,
+  "existingPreferenceAndGestureGates": true,
+  "duelChannelCancellationLeavesOtherEffects": true,
+  "delayedResumeCancelled": true
+}

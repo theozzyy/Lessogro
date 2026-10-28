@@ -1,0 +1,623 @@
+{
+  "version": 98,
+  "checkedOn": "2026-10-28",
+  "project": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "region": "eu-west-2",
+  "approvedFile": "V98-DUEL-SURE-TASLAK.sql",
+  "approvedSHA256": "c735fa30495c3ff73d00c97588aee60aa7e5b3cfc8648645584d3b6e4d5b69bc",
+  "liveApplied": true,
+  "migration": {
+    "version": "20261028131744",
+    "name": "duel_clock_v98",
+    "historySHA256": "c735fa30495c3ff73d00c97588aee60aa7e5b3cfc8648645584d3b6e4d5b69bc",
+    "expected": "c735fa30495c3ff73d00c97588aee60aa7e5b3cfc8648645584d3b6e4d5b69bc",
+    "exact": true
+  },
+  "beforeDefault": "15",
+  "afterDefault": "20",
+  "beforeConstraints": [
+    {
+      "name": "duel_answers_v85_elapsed_ms_check",
+      "table": "lessogro_private.duel_answers_v85",
+      "definition": "CHECK (((elapsed_ms >= 0) AND (elapsed_ms <= 15000)))"
+    },
+    {
+      "name": "duel_matches_v85_seconds_check",
+      "table": "lessogro_private.duel_matches_v85",
+      "definition": "CHECK ((seconds = 15))"
+    }
+  ],
+  "afterConstraints": [
+    {
+      "name": "duel_answers_v85_elapsed_ms_check",
+      "table": "lessogro_private.duel_answers_v85",
+      "definition": "CHECK (((elapsed_ms >= 0) AND (elapsed_ms <= 20000)))"
+    },
+    {
+      "name": "duel_matches_v85_seconds_check",
+      "table": "lessogro_private.duel_matches_v85",
+      "definition": "CHECK ((seconds = ANY (ARRAY[15, 20])))"
+    }
+  ],
+  "changedFunctions": [
+    {
+      "name": "lessogro_private.duel_tick_v85(uuid)",
+      "before": "f67fa39604a60395fcc415efe3213514",
+      "after": "180af6a9307776de76996ca11f789adc",
+      "aclSame": true
+    },
+    {
+      "name": "lessogro_private.duel_match_json_v85(uuid,uuid)",
+      "before": "56c5dcedf6acf4c7f8dda8e9dd190ad0",
+      "after": "373723b086b7793ee89361ad9e499bea",
+      "aclSame": true
+    },
+    {
+      "name": "lessogro_private.duels_v85(text,uuid,jsonb)",
+      "before": "f38be1c514440522b701007435a3dc09",
+      "after": "9530ef047aa9279572e23f6885136070",
+      "aclSame": true
+    }
+  ],
+  "exactBodyProof": [
+    {
+      "name": "lessogro_private.duel_tick_v85(uuid)",
+      "exactApprovedChange": true
+    },
+    {
+      "name": "lessogro_private.duel_match_json_v85(uuid,uuid)",
+      "exactApprovedChange": true
+    },
+    {
+      "name": "lessogro_private.duels_v85(text,uuid,jsonb)",
+      "exactApprovedChange": true
+    }
+  ],
+  "otherFunctionsUnchanged": 104,
+  "protectedGroups": 50,
+  "protectedBefore": [
+    {
+      "name": "lessogro_private.account_activity_days",
+      "n": 47,
+      "hash": "fe0a48961cd126ea0bef5a3f09e93025"
+    },
+    {
+      "name": "lessogro_private.account_applied_quick",
+      "n": 34,
+      "hash": "488a49ce685f56f55b9270347a62370a"
+    },
+    {
+      "name": "lessogro_private.account_applied_tests",
+      "n": 66,
+      "hash": "1c1c36de6fbebaf2bbb80c3dbd505b3e"
+    },
+    {
+      "name": "lessogro_private.account_history",
+      "n": 114,
+      "hash": "ab1ccc47f04bf94892a886ca5919181d"
+    },
+    {
+      "name": "lessogro_private.account_lessons",
+      "n": 688,
+      "hash": "ff20f54c9624de2cff01e72425f47e7b"
+    },
+    {
+      "name": "lessogro_private.account_migrations",
+      "n": 14,
+      "hash": "497c6dc5f720bb6c65074244acb9976a"
+    },
+    {
+      "name": "lessogro_private.account_operations",
+      "n": 1375,
+      "hash": "e419cf7e7fb781bea896aada535aeb75"
+    },
+    {
+      "name": "lessogro_private.account_questions",
+      "n": 4085,
+      "hash": "9f396a7acc40ccd9b7cfd7d537af862b"
+    },
+    {
+      "name": "lessogro_private.account_state",
+      "n": 8,
+      "hash": "b7dfb8a0d7d337ae3d89785dd5000b01"
+    },
+    {
+      "name": "lessogro_private.account_test_rewards",
+      "n": 66,
+      "hash": "1f132b99024f3a49f05a1f1e61d03196"
+    },
+    {
+      "name": "lessogro_private.account_views",
+      "n": 1240,
+      "hash": "fcd721fc59750adc82c178940e24975b"
+    },
+    {
+      "name": "lessogro_private.content_reports",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.duel_answers_v85",
+      "n": 162,
+      "hash": "57874583e73e9cb987c3ac1472be5df6"
+    },
+    {
+      "name": "lessogro_private.duel_code_attempts_v86",
+      "n": 4,
+      "hash": "ea9dd9aa9bd428f9c89c17bfa4f9033a"
+    },
+    {
+      "name": "lessogro_private.duel_invites_v85",
+      "n": 21,
+      "hash": "0c3a878cc42d014c9ed0a708f6719807"
+    },
+    {
+      "name": "lessogro_private.duel_lessons_v85",
+      "n": 583,
+      "hash": "5f54de4bd6ac6c50e20da9675136598a"
+    },
+    {
+      "name": "lessogro_private.duel_limits_v85",
+      "n": 52,
+      "hash": "f4183a64840bc08ee84ceffda752f06f"
+    },
+    {
+      "name": "lessogro_private.duel_matches_v85",
+      "n": 20,
+      "hash": "a101544a05912cb2502dc4b642f75d91"
+    },
+    {
+      "name": "lessogro_private.duel_members_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.duel_question_scopes_v93",
+      "n": 502,
+      "hash": "188f64b534caace5677e5676aa2c08ff"
+    },
+    {
+      "name": "lessogro_private.duel_question_usage_v95",
+      "n": 60,
+      "hash": "dc211b39a76b7bf4c05aad70e0cdd482"
+    },
+    {
+      "name": "lessogro_private.duel_questions_v85",
+      "n": 3115,
+      "hash": "e8eb2cc7464321085de843afa119e28e"
+    },
+    {
+      "name": "lessogro_private.duel_queue_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.duel_requests_v85",
+      "n": 296,
+      "hash": "08c571ce25099ab4d4c0d960d33163d1"
+    },
+    {
+      "name": "lessogro_private.duel_seen_receipts_v95",
+      "n": 82,
+      "hash": "82d38cd8fc489cdf9c66ed416b856caa"
+    },
+    {
+      "name": "lessogro_private.duel_wallet_v85",
+      "n": 12,
+      "hash": "b9c7cb362482b278706fa05c6374a1e6"
+    },
+    {
+      "name": "lessogro_private.duel_xp_v85",
+      "n": 32,
+      "hash": "d311a7825cee7074f7f2a878e70a59f7"
+    },
+    {
+      "name": "lessogro_private.friendships_v85",
+      "n": 2,
+      "hash": "27015a4c438e1b995cb29af47a57427a"
+    },
+    {
+      "name": "lessogro_private.league_config_v46",
+      "n": 1,
+      "hash": "3f1e89395d690ccd507303aee9ecba64"
+    },
+    {
+      "name": "lessogro_private.league_events_v46",
+      "n": 120,
+      "hash": "3ff3efeea9721efd83bb350c25fe69b7"
+    },
+    {
+      "name": "lessogro_private.league_members_v46",
+      "n": 9,
+      "hash": "cbbd72bf1ab74a402659f7fdc13222fb"
+    },
+    {
+      "name": "lessogro_private.league_periods_v46",
+      "n": 5,
+      "hash": "a07d070af4f3875b4b7f7feffa93e60d"
+    },
+    {
+      "name": "lessogro_private.league_rankings_v46",
+      "n": 25,
+      "hash": "11fca9a701ea32eecdc3841d87f09039"
+    },
+    {
+      "name": "lessogro_private.league_rewards_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.league_scores_v46",
+      "n": 25,
+      "hash": "18b2119c3e4d63c3f2f93e0ab87c039e"
+    },
+    {
+      "name": "lessogro_private.moderation_actions",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.profile_frame_selection_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.profile_frames_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.quest_config_v82",
+      "n": 1,
+      "hash": "39ca1be77852821a452325e4f0db65c8"
+    },
+    {
+      "name": "lessogro_private.quest_periods_v82",
+      "n": 22,
+      "hash": "093c78d5ffaaeb9868b2d6dfd4ad1496"
+    },
+    {
+      "name": "lessogro_private.quest_post_catalog_v82",
+      "n": 1901,
+      "hash": "8253d5a25f93eb77192515ae1d467f3e"
+    },
+    {
+      "name": "lessogro_private.quest_post_views_v82",
+      "n": 154,
+      "hash": "087ab1ae7fb262b98ee7f271bcdbed97"
+    },
+    {
+      "name": "lessogro_private.quest_templates_v82",
+      "n": 18,
+      "hash": "066995f3122497a576e40ccc044f10b4"
+    },
+    {
+      "name": "lessogro_private.safety_moderators",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.score_migrations",
+      "n": 1,
+      "hash": "88d50974641db7cb52596b10c3dcf832"
+    },
+    {
+      "name": "lessogro_private.ugc_terms_acceptances",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.user_blocks",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.xp_events_v82",
+      "n": 52,
+      "hash": "cab13aa18c88fa1a2a66c2db68607cf0"
+    },
+    {
+      "name": "public.leaderboard",
+      "n": 23,
+      "hash": "cd30a3d798c001114fb5c78c52cba066"
+    },
+    {
+      "name": "public.lessogro_test_best",
+      "n": 74,
+      "hash": "b510041da305a8b6d3f0effb8bb5984c"
+    }
+  ],
+  "protectedAfter": [
+    {
+      "name": "lessogro_private.account_activity_days",
+      "n": 47,
+      "hash": "fe0a48961cd126ea0bef5a3f09e93025"
+    },
+    {
+      "name": "lessogro_private.account_applied_quick",
+      "n": 34,
+      "hash": "488a49ce685f56f55b9270347a62370a"
+    },
+    {
+      "name": "lessogro_private.account_applied_tests",
+      "n": 66,
+      "hash": "1c1c36de6fbebaf2bbb80c3dbd505b3e"
+    },
+    {
+      "name": "lessogro_private.account_history",
+      "n": 114,
+      "hash": "ab1ccc47f04bf94892a886ca5919181d"
+    },
+    {
+      "name": "lessogro_private.account_lessons",
+      "n": 688,
+      "hash": "ff20f54c9624de2cff01e72425f47e7b"
+    },
+    {
+      "name": "lessogro_private.account_migrations",
+      "n": 14,
+      "hash": "497c6dc5f720bb6c65074244acb9976a"
+    },
+    {
+      "name": "lessogro_private.account_operations",
+      "n": 1375,
+      "hash": "e419cf7e7fb781bea896aada535aeb75"
+    },
+    {
+      "name": "lessogro_private.account_questions",
+      "n": 4085,
+      "hash": "9f396a7acc40ccd9b7cfd7d537af862b"
+    },
+    {
+      "name": "lessogro_private.account_state",
+      "n": 8,
+      "hash": "b7dfb8a0d7d337ae3d89785dd5000b01"
+    },
+    {
+      "name": "lessogro_private.account_test_rewards",
+      "n": 66,
+      "hash": "1f132b99024f3a49f05a1f1e61d03196"
+    },
+    {
+      "name": "lessogro_private.account_views",
+      "n": 1240,
+      "hash": "fcd721fc59750adc82c178940e24975b"
+    },
+    {
+      "name": "lessogro_private.content_reports",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.duel_answers_v85",
+      "n": 162,
+      "hash": "57874583e73e9cb987c3ac1472be5df6"
+    },
+    {
+      "name": "lessogro_private.duel_code_attempts_v86",
+      "n": 4,
+      "hash": "ea9dd9aa9bd428f9c89c17bfa4f9033a"
+    },
+    {
+      "name": "lessogro_private.duel_invites_v85",
+      "n": 21,
+      "hash": "0c3a878cc42d014c9ed0a708f6719807"
+    },
+    {
+      "name": "lessogro_private.duel_lessons_v85",
+      "n": 583,
+      "hash": "5f54de4bd6ac6c50e20da9675136598a"
+    },
+    {
+      "name": "lessogro_private.duel_limits_v85",
+      "n": 52,
+      "hash": "f4183a64840bc08ee84ceffda752f06f"
+    },
+    {
+      "name": "lessogro_private.duel_matches_v85",
+      "n": 20,
+      "hash": "a101544a05912cb2502dc4b642f75d91"
+    },
+    {
+      "name": "lessogro_private.duel_members_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.duel_question_scopes_v93",
+      "n": 502,
+      "hash": "188f64b534caace5677e5676aa2c08ff"
+    },
+    {
+      "name": "lessogro_private.duel_question_usage_v95",
+      "n": 60,
+      "hash": "dc211b39a76b7bf4c05aad70e0cdd482"
+    },
+    {
+      "name": "lessogro_private.duel_questions_v85",
+      "n": 3115,
+      "hash": "e8eb2cc7464321085de843afa119e28e"
+    },
+    {
+      "name": "lessogro_private.duel_queue_v85",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.duel_requests_v85",
+      "n": 296,
+      "hash": "08c571ce25099ab4d4c0d960d33163d1"
+    },
+    {
+      "name": "lessogro_private.duel_seen_receipts_v95",
+      "n": 82,
+      "hash": "82d38cd8fc489cdf9c66ed416b856caa"
+    },
+    {
+      "name": "lessogro_private.duel_wallet_v85",
+      "n": 12,
+      "hash": "b9c7cb362482b278706fa05c6374a1e6"
+    },
+    {
+      "name": "lessogro_private.duel_xp_v85",
+      "n": 32,
+      "hash": "d311a7825cee7074f7f2a878e70a59f7"
+    },
+    {
+      "name": "lessogro_private.friendships_v85",
+      "n": 2,
+      "hash": "27015a4c438e1b995cb29af47a57427a"
+    },
+    {
+      "name": "lessogro_private.league_config_v46",
+      "n": 1,
+      "hash": "3f1e89395d690ccd507303aee9ecba64"
+    },
+    {
+      "name": "lessogro_private.league_events_v46",
+      "n": 120,
+      "hash": "3ff3efeea9721efd83bb350c25fe69b7"
+    },
+    {
+      "name": "lessogro_private.league_members_v46",
+      "n": 9,
+      "hash": "cbbd72bf1ab74a402659f7fdc13222fb"
+    },
+    {
+      "name": "lessogro_private.league_periods_v46",
+      "n": 5,
+      "hash": "a07d070af4f3875b4b7f7feffa93e60d"
+    },
+    {
+      "name": "lessogro_private.league_rankings_v46",
+      "n": 25,
+      "hash": "11fca9a701ea32eecdc3841d87f09039"
+    },
+    {
+      "name": "lessogro_private.league_rewards_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.league_scores_v46",
+      "n": 25,
+      "hash": "18b2119c3e4d63c3f2f93e0ab87c039e"
+    },
+    {
+      "name": "lessogro_private.moderation_actions",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.profile_frame_selection_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.profile_frames_v46",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.quest_config_v82",
+      "n": 1,
+      "hash": "39ca1be77852821a452325e4f0db65c8"
+    },
+    {
+      "name": "lessogro_private.quest_periods_v82",
+      "n": 22,
+      "hash": "093c78d5ffaaeb9868b2d6dfd4ad1496"
+    },
+    {
+      "name": "lessogro_private.quest_post_catalog_v82",
+      "n": 1901,
+      "hash": "8253d5a25f93eb77192515ae1d467f3e"
+    },
+    {
+      "name": "lessogro_private.quest_post_views_v82",
+      "n": 154,
+      "hash": "087ab1ae7fb262b98ee7f271bcdbed97"
+    },
+    {
+      "name": "lessogro_private.quest_templates_v82",
+      "n": 18,
+      "hash": "066995f3122497a576e40ccc044f10b4"
+    },
+    {
+      "name": "lessogro_private.safety_moderators",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.score_migrations",
+      "n": 1,
+      "hash": "88d50974641db7cb52596b10c3dcf832"
+    },
+    {
+      "name": "lessogro_private.ugc_terms_acceptances",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.user_blocks",
+      "n": 0,
+      "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "name": "lessogro_private.xp_events_v82",
+      "n": 52,
+      "hash": "cab13aa18c88fa1a2a66c2db68607cf0"
+    },
+    {
+      "name": "public.leaderboard",
+      "n": 23,
+      "hash": "cd30a3d798c001114fb5c78c52cba066"
+    },
+    {
+      "name": "public.lessogro_test_best",
+      "n": 74,
+      "hash": "b510041da305a8b6d3f0effb8bb5984c"
+    }
+  ],
+  "protectedDeltas": [],
+  "existingRowsUpdated": 0,
+  "permissionsChanged": false,
+  "scoringFormulaChanged": false,
+  "existingMatchesDurationChanged": false,
+  "legacySQLReapplied": false,
+  "liveMatchStarted": false,
+  "realUserActionTest": false,
+  "githubUploaded": false,
+  "frontendDeployed": false,
+  "advisories": {
+    "security": {
+      "count": 4,
+      "groups": {
+        "rls_enabled_no_policy|INFO": 1,
+        "anon_security_definer_function_executable|WARN": 1,
+        "authenticated_security_definer_function_executable|WARN": 1,
+        "auth_leaked_password_protection|WARN": 1
+      },
+      "links": [
+        "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "https://supabase.com/docs/guides/database/database-linter?lint=0028_anon_security_definer_function_executable",
+        "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection"
+      ],
+      "note": "Current notices only; no pre-change advisory comparison and no unrelated remediation performed."
+    },
+    "performance": {
+      "count": 2,
+      "groups": {
+        "unindexed_foreign_keys|INFO": 1,
+        "unused_index|INFO": 1
+      },
+      "links": [
+        "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index"
+      ],
+      "note": "Current notices only; no pre-change advisory comparison and no unrelated remediation performed."
+    }
+  }
+}

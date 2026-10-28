@@ -1,3 +1,35 @@
+# V98 — Düello açılışı, süre çubuğu ve saat sesleri
+
+- Tamamlanmış ilk sunucu snapshot'ı sonuç ekranı açmaz. Sonuç yalnız aynı
+  çalışma oturumunda gözlenen canlı→bitiş geçişinde veya açık “Sonucu aç”
+  eyleminde sunulur. Sonuç sunumu geçmişten ayrıdır; geçmiş silinmez.
+- Sonuçtan dönüş/arka plan/diğer sekmeye geçiş sunum seçimini kapatır.
+  Gerçek confirming/countdown/active maçlar aynı sunucu kaydından sürer.
+  Tekrar oyna seçimi lobiye hazırlar; kendiliğinden kuyruk/davet başlatmaz.
+- Kanonik soru startsAt/endsAt değerlerini kullanın; poll/render zamanını
+  yeni soru başlangıcı saymayın. Yerel saat skor veya süre uzatma yetkisi değildir.
+- Yeni maç varsayılanı 20 saniye; eski 15 saniyelik maç kendi seconds kaydını
+  korur. Client süreyi sunucudan alır. Soru başına 5 değil, maç başına 5 soru.
+- V98-DUEL-SURE-TASLAK.sql tam dosya için ayrı açık onayla canlıya uygulandı:
+  20261028131744 / duel_clock_v98. SHA-256:
+  c735fa30495c3ff73d00c97588aee60aa7e5b3cfc8648645584d3b6e4d5b69bc.
+  Dosyanın eski LOCAL DRAFT başlığı tarihsel onay girdisidir; değiştirmeyin.
+  Makbuz verification-v98/live-database.json. Tekrar veya eski migration çalıştırmayın.
+- Yalnız iki CHECK/default ve üç mevcut özel fonksiyonun süre/metadatası
+  değişti. Diğer 104 fonksiyon, ACL ve 50 kayıt grubu aynı kaldı. Yeni SQL ayrı onay gerektirir.
+- Puan ifadesi aynı 100 + en fazla 20 ve eski 15 saniyelik hız bonusu
+  eğrisidir. Yeni 20 saniyede son 5 saniyenin doğru cevabı 100 puandır.
+  Bakiye/ödül/normal test/lig/ilerleme/soru havuzu bu işlem için değiştirilemez.
+- cloze.js içinde yalnız mevcut FocusAudio kanalına üç düello tonu ve
+  iptal edilebilir saat alt grubu eklendi. Yeni AudioContext/harici ses yoktur.
+  Normal test efektlerini iptal etmeyin; ses tercihi ve güvenilir etkileşim kapısını koruyun.
+- Tick/tock sesi saniyede bir sabit düşük şiddet; gecikmiş vuruşlar
+  topluca çalınmaz. Yanıt, maç sonu, çıkış, arka plan ve sessize alma durdurur.
+  timeout sesi eski soru geri bildirim anahtarıyla tekilleşir.
+- Güncel rapor V98-DUELLO-RAPORU.md. Yerel sentetik PostgreSQL/Chromium
+  kontrolleri fiziksel cihaz veya iki canlı oyuncu testi değildir.
+  Bu işte GitHub veya frontend/site dağıtımı yapılmadı.
+
 # V97 — mevcut katalogda bulunmayan 30 akış konusu
 
 - Yeni içerik öncesinde yalnız akış değil, gizli sorular dahil 3.571 kayıt ve

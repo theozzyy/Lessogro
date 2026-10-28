@@ -1,0 +1,26 @@
+{
+  "command": "node tools/prepare-native.cjs",
+  "exitCode": 0,
+  "bundledApplication": true,
+  "bundledSupabaseSdk": true,
+  "webAdScripts": 0,
+  "modifiedRuntimeByteMatches": {
+    "duels.js": "35525cba0ff5f74211b68583190e30b5ab21a20180a1b6e4c140a5af930384ec",
+    "duel-lobby.js": "8c4ba26ef182f347a2e8f5cc185fc0f828eeffd4e3c51ae9e72c7f759a44009e",
+    "cloze.js": "bf0a7ce383eccdbfa3616a7b69d9f9cf26607419e2766fed45ddc6036a618841",
+    "duels.css": "de972753d77e628dc25489359e4a2c68c5400dc48edbee845fc605ae475a956c"
+  },
+  "syntaxChecked": [
+    "duels.js",
+    "duel-lobby.js",
+    "cloze.js",
+    "sw.js",
+    "tools/check-duel-clock-v98.cjs",
+    "tools/check-duel-ui-v98.cjs",
+    "tools/check-duel-database-v98.cjs",
+    "tools/check-duel-sfx-v87.cjs"
+  ],
+  "newAabBuilt": false,
+  "physicalDeviceTest": false,
+  "deployed": false
+}

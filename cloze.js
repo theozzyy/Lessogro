@@ -839,7 +839,9 @@ const FocusAudio = (() => {
     let unlocked = false, frozen = false, mediaPaused = false, flowActive = false, revision = 0, fxEpoch = 0;
     let timer = 0, idleTimer = 0, lastTap = -Infinity;
     let desiredDNA = null, selectedIdentity = '', currentLayer = null, lastDNA = null, visit = 0;
-    const fxVoices = new Set();
+    const fxVoices = new Set(), duelClockVoices = new Set();
+    let duelClockEpoch = 0;
+    function stopDuelClock(){duelClockEpoch++;clearVoices(duelClockVoices);}
     const visible = () => !document.hidden && !frozen;
     const effectsEnabled = () => window.StudyPreferences
         ? window.StudyPreferences.get().effects : typeof isMuted === 'undefined' || !isMuted;
@@ -1171,7 +1173,7 @@ const FocusAudio = (() => {
     }
 
     function suspend() {
-        stopTimer(); fxEpoch++; clearVoices(fxVoices);
+        stopTimer(); fxEpoch++; clearVoices(fxVoices);stopDuelClock();
         if (ctx && musicBus) {
             musicBus.gain.cancelScheduledValues(ctx.currentTime);
             musicBus.gain.setValueAtTime(0, ctx.currentTime);
@@ -1234,14 +1236,16 @@ const FocusAudio = (() => {
         if (!supported || !unlocked || !visible() || !effectsEnabled() || !ensure()) return;
         if ((kind === 'tap' || kind === 'key') && performance.now() - lastTap < 35) return;
         if (kind === 'tap' || kind === 'key') lastTap = performance.now();
-        const epoch = fxEpoch;
+        const epoch = fxEpoch, duelClock = ['duel-tick','duel-tock','duel-timeout'].includes(kind), clockEpoch = duelClockEpoch;
         const play = () => {
-            if (epoch !== fxEpoch || !visible() || !effectsEnabled() || ctx?.state !== 'running') return;
+            if (epoch !== fxEpoch || (duelClock && clockEpoch !== duelClockEpoch) || !visible() || !effectsEnabled() || ctx?.state !== 'running') return;
             if (fxVoices.size > 36) return; // Hızlı girişte ses ve kaynak sayısı sınırlıdır.
             const start = ctx.currentTime + .005;
             const tone = (frequency, offset, duration, type = 'sine', volume = .16, target) =>
-                voice(frequency, start + offset, duration, volume, type, fxBus, fxVoices, .012, target);
-            if (kind === 'duel-joined') { tone(880,0,.14,'sine',.055); tone(1413,0,.19,'sine',.022); }
+                voice(frequency, start + offset, duration, volume, type, fxBus, duelClock ? duelClockVoices : fxVoices, .012, target);
+            if (kind === 'duel-tick' || kind === 'duel-tock') tone(kind === 'duel-tick' ? 240 : 200,0,.075,'sine',.025,kind === 'duel-tick' ? 185 : 160);
+            else if (kind === 'duel-timeout') { tone(330,0,.13,'sine',.035,275); tone(440,.06,.16,'sine',.022,330); }
+            else if (kind === 'duel-joined') { tone(880,0,.14,'sine',.055); tone(1413,0,.19,'sine',.022); }
             else if (kind === 'duel-touch') { tone(420,0,.12,'triangle',.045,310); tone(980,.02,.13,'sine',.02); }
             else if (kind === 'duel-count') tone(620,.14,.065,'sine',.045);
             else if (kind === 'duel-start') { tone(659,0,.10,'sine',.05); tone(988,.07,.18,'sine',.045); }
@@ -1277,7 +1281,7 @@ const FocusAudio = (() => {
         reconcile();
     }
     window.addEventListener('lessogro:effects-changed', () => {
-        if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices); }
+        if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices);stopDuelClock(); }
         reconcile(); sync();
     });
     window.addEventListener('storage', event => {
@@ -1287,7 +1291,7 @@ const FocusAudio = (() => {
         if (!value) return;
         if (typeof value.music === 'boolean') musicEnabled = value.music;
         if (!window.StudyPreferences && typeof value.effects === 'boolean' && typeof isMuted !== 'undefined') isMuted = !value.effects;
-        if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices); }
+        if (!effectsEnabled()) { fxEpoch++; clearVoices(fxVoices);stopDuelClock(); }
         pauseAudio(); reconcile(); sync();
     });
     document.addEventListener('pointerup', unlock, true);
@@ -1297,7 +1301,7 @@ const FocusAudio = (() => {
     document.addEventListener('visibilitychange', reconcile);
     window.addEventListener('pagehide', () => { frozen = true; reconcile(); });
     window.addEventListener('pageshow', () => { frozen = false; reconcile(); });
-    return { toggleMusic, sync, sfx:effect, reconcile, setMediaPaused, setFact, setFlowActive,
+    return { toggleMusic, sync, sfx:effect, stopDuelClock, reconcile, setMediaPaused, setFact, setFlowActive,
         currentDNA:() => desiredDNA,
         get managesMusic() { return supported; },
         playing:() => !!timer && ctx?.state === 'running' && wantsMusic() };

@@ -1,0 +1,163 @@
+{
+  "scope": "Actual local Chromium DOM/styles/audio engine with synthetic RPC and trusted keyboard gesture; not live multiplayer or a physical phone",
+  "bootCompletedUsesLobby": true,
+  "freshDocumentCompletedUsesLobby": true,
+  "historyExplicitOpen": true,
+  "allControlsReachableByMainPageScroll": true,
+  "observedCompletionOpensResult": true,
+  "dismissPersistsAcrossPolling": true,
+  "backgroundTerminalReturnsLobby": true,
+  "rematchDoesNotAutoQueue": true,
+  "real20SecondTimeline": true,
+  "pollDoesNotResetDeadline": true,
+  "stopsOnAnswer": true,
+  "stopsInBackgroundAndOtherTabs": true,
+  "stopsOnMatchEnd": true,
+  "noCatchupOnResume": true,
+  "nextQuestion20AfterPreparation": true,
+  "noDuplicateTimeoutOnReveal": true,
+  "mutedSilent": true,
+  "reducedMotion": true,
+  "sizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "barWidth": 266
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "barWidth": 298
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "barWidth": 328
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "barWidth": 366
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "barWidth": 366
+    }
+  ],
+  "timerSamples": [
+    {
+      "left": 20,
+      "color": "rgb(63, 195, 135)",
+      "scale": "matrix(0.999833, 0, 0, 1, 0, 0)",
+      "fillWidth": 327.945068359375,
+      "at": 8238.199999988079
+    },
+    {
+      "left": 11,
+      "color": "rgb(234, 162, 68)",
+      "scale": "matrix(0.502967, 0, 0, 1, 0, 0)",
+      "fillWidth": 164.97332763671875,
+      "at": 18201
+    },
+    {
+      "left": 5,
+      "color": "rgb(228, 96, 88)",
+      "scale": "matrix(0.244332, 0, 0, 1, 0, 0)",
+      "fillWidth": 80.14105987548828,
+      "at": 23367.5
+    },
+    {
+      "left": 0,
+      "color": "rgb(228, 96, 88)",
+      "scale": "matrix(0, 0, 0, 1, 0, 0)",
+      "fillWidth": 0,
+      "at": 28480
+    }
+  ],
+  "ticks": [
+    {
+      "kind": "duel-tick",
+      "interval": null
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tock",
+      "interval": 1001
+    },
+    {
+      "kind": "duel-tick",
+      "interval": 1001
+    }
+  ],
+  "timeoutTones": 1,
+  "errors": []
+}
