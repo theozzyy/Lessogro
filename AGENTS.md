@@ -21,6 +21,10 @@
   profil işi kapsamında ortak gezinme değiştirilmedi. Rapor bu sınırı gizlemez.
 - V99'da migration/SQL, Supabase sorgusu/yazması veya dağıtım yapılmaz.
   V98 ve eski SQL'leri yeniden çalıştırmayın. Rapor: V99-PROFIL-RAPORU.md.
+- V99 kaynakları sonraki kullanıcı isteğiyle GitHub PR #42 /
+  `codex/derskaydir-v99-profile` dalına aktarıldı. Makbuz
+  V99-AKTARIM-DURUMU.md ve verification-v99/github-transfer.json içindedir.
+  Main birleştirmesi/site yayını/Supabase sorgusu veya yazması yapılmadı.
 
 # V98 — Düello açılışı, süre çubuğu ve saat sesleri
 
