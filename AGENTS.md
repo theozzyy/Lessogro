@@ -20,6 +20,12 @@
 - 1901 → 2051 görünür gönderi. Eski 3601 kayıt, 3285 geçerli soru ve 688 test
   korunur. Kaynak/tekrar/UI kanıtları `verification-v101/` içinde.
 - Rapor ve başlık envanteri: `V101-ICERIK-RAPORU.md`, `V101-YENI-KONULAR.csv`.
+- Sonraki kullanıcı isteğiyle kaynaklar GitHub PR #44 /
+  `codex/derskaydir-v101-education-batch` dalına aktarıldı. 341 kaynak dosyasının
+  Git blob özetleri eşleşti; kapsam dışındaki 5315 mevcut dosya korundu.
+  Makbuz: V101-AKTARIM-DURUMU.md ve verification-v101/github-transfer.json.
+  Main birleştirilmedi. Vercel kaynak commit önizlemesi panelden iptal edilmiş
+  görünüyor; başarılı site yayını olarak sunmayın. SQL'i tekrar çalıştırmayın.
 
 # V100 — Profil oranları ve altı seviye amblemi
 
