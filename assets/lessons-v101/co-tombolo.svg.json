@@ -1,0 +1,28 @@
+{
+  "key": "v101-co-tombolo",
+  "file": "assets/lessons-v101/co-tombolo.svg",
+  "title": "Kum şeridi bir adayı karaya bağlayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/co-tombolo.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Tomboloyu birikimle oluşan ada bağlantısı olarak tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "co-tombolo",
+  "compositionFamily": "tombolo-map",
+  "informationSource": "https://home.nps.gov/places/changing-shape-sign.htm",
+  "sha256": "85d7df1424edf10e7817ccb85fa6e762170893f1c232336d3da3dcdbad9942ac",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "geography:tombolo",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v101-ki-cam-gecis",
+  "file": "assets/lessons-v101/ki-cam-gecis.svg",
+  "title": "Yumuşamak her zaman erimek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ki-cam-gecis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Cam geçişini kristal erimesinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ki-cam-gecis",
+  "compositionFamily": "thermal-step",
+  "informationSource": "https://goldbook.iupac.org/terms/view/G02640",
+  "sha256": "0fe46a38ad20171116eae4eafd7fb19c7b5492ba48aa8c401ecd04896d931295",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "chemistry:cam-gecis",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

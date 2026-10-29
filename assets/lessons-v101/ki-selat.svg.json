@@ -1,0 +1,28 @@
+{
+  "key": "v101-ki-selat",
+  "file": "assets/lessons-v101/ki-selat.svg",
+  "title": "Aynı bağlayıcı iki noktadan tutunabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ki-selat.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Şelatlaşmayı ayrı tek dişli ligandların bağlanmasından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ki-selat",
+  "compositionFamily": "chelate",
+  "informationSource": "https://goldbook.iupac.org/terms/view/C01012",
+  "sha256": "6d97ad0d87644c22eddb4c3b672d52383fd34ba609e0f32a2c75d3ee152f6ad2",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "chemistry:selat",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

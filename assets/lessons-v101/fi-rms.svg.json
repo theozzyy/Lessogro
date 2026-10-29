@@ -1,0 +1,28 @@
+{
+  "key": "v101-fi-rms",
+  "file": "assets/lessons-v101/fi-rms.svg",
+  "title": "Sinüsün ortalaması sıfır, etkisi sıfır değil",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/fi-rms.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sinüsün etkin değerini işaretli ortalamadan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "fi-rms",
+  "compositionFamily": "sine-rms",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits",
+  "sha256": "3d191f5d59fd89292445c6e9b3a7f973654712f09aac3377c1a58b1be00784be",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "physics:rms",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

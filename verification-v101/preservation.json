@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-10-29",
+  "baseline": "V100",
+  "oldRecordsPreserved": 3601,
+  "oldMediaEntriesPreserved": 1901,
+  "oldFilesPreserved": 5377,
+  "modifiedExistingFiles": [
+    ".vercelignore",
+    "AGENTS.md",
+    "index.html",
+    "sw.js",
+    "tools/build-feed-batch.cjs"
+  ],
+  "deletedExistingFiles": [],
+  "activeBefore": 1901,
+  "activeAfter": 2051,
+  "newFeedOnly": 150,
+  "validQuestions": 3285,
+  "tests": 688,
+  "noNewSQL": true,
+  "scope": "Local files and actual StudyBank/media/lesson loaders. No account or live service access."
+}

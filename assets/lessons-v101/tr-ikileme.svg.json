@@ -1,0 +1,28 @@
+{
+  "key": "v101-tr-ikileme",
+  "file": "assets/lessons-v101/tr-ikileme.svg",
+  "title": "İki parçalı pekiştirme bitişmek zorunda değil",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/tr-ikileme.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "İkilemelerde ayrı yazımın farklı kuruluşlarda sürdüğünü göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "tr-ikileme",
+  "compositionFamily": "word-pairs",
+  "informationSource": "https://tdk.gov.tr/icerik/yazim-kurallari/ikilemelerin-yazilisi/",
+  "sha256": "03e511df9e1cd6669f1f90633104b7052eaa2b28e3fbe0fd3093ce95b747dd78",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "turkish:ikileme",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

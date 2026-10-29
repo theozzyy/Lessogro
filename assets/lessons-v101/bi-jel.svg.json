@@ -1,0 +1,28 @@
+{
+  "key": "v101-bi-jel",
+  "file": "assets/lessons-v101/bi-jel.svg",
+  "title": "Küçük parçalar jelde daha uzağa gidebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/bi-jel.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "DNA jelindeki göç uzaklığını dizi kimliğiyle karıştırmamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "bi-jel",
+  "compositionFamily": "gel-lanes",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+  "sha256": "016f9cd77c364c15d8151dcfceb6951957f7d487e6206fb69432e65e5e05e9f9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "biology:jel",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

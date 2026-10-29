@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-10-29",
+  "status": "PASS",
+  "allNewMedia": 150,
+  "nativeNewAssetsAndModulesMatch": true,
+  "reviewInputsExcludedFromNative": true,
+  "pwaNewPrecacheFiles": 155,
+  "newCardViewportChecks": 750,
+  "newSourceLinksAndAttribution": 750,
+  "fullFeedChecks": 16408,
+  "fullFeedViewports": 8,
+  "noExternalImageDownloads": true,
+  "noLiveWrites": true,
+  "scope": "Local Chromium synthetic state and local native asset bundle, no physical device or production deployment."
+}

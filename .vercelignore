@@ -27,3 +27,14 @@
 /V98-DUEL-SURE-TASLAK.sql
 /verification-v98/
 /tools/*v98*
+
+# V101 authoring/review artifacts; runtime JS/SVG/attribution remain included.
+/tools/*v101*
+/verification-v101/
+/content-v101-authored.json
+/information-source-review-v101.json
+/content-v101-manifest.json
+
+# V101 approved catalog SQL is a review artifact, never a web runtime asset.
+/V101-KESFET-KATALOG.sql
+/V101-SQL-INCELEME.md

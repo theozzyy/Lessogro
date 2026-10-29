@@ -1,0 +1,28 @@
+{
+  "key": "v101-mu-mikrosolma",
+  "file": "assets/lessons-v101/mu-mikrosolma.svg",
+  "title": "Çok küçük alanda renk duyarlılığı incelenebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mu-mikrosolma.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Mikro-solma testini küçük ama gerçek bir malzeme müdahalesi olarak tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mu-mikrosolma",
+  "compositionFamily": "spot-monitor",
+  "informationSource": "https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/Microfading_Tester.pdf",
+  "sha256": "ad17cf38f36ace1528bacfc56d21297bfa82187640f5b445ed4f4a459a518782",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "museum:mikrosolma",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

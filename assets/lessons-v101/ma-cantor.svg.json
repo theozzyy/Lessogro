@@ -1,0 +1,28 @@
+{
+  "key": "v101-ma-cantor",
+  "file": "assets/lessons-v101/ma-cantor.svg",
+  "title": "Bir listeyi köşegeninden aşmak",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ma-cantor.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Köşegen değiştirerek sonsuz ikili dizilerin sayılamazlığını göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ma-cantor",
+  "compositionFamily": "diagonal",
+  "informationSource": "https://math.libretexts.org/Bookshelves/Mathematical_Logic_and_Proof/Gentle_Introduction_to_the_Art_of_Mathematics_(Fields)/08%253A_Cardinality/8.03%253A_Cantors_Theorem",
+  "sha256": "34f72aec9b68c41aeda84fdafdc7b4c838aca1130df22dcadc03e4d0c291768b",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "maths:cantor",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

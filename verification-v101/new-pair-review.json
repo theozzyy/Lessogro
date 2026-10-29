@@ -1,0 +1,157 @@
+{
+  "checkedAt": "2026-10-29",
+  "newCards": 150,
+  "uniqueTitles": 150,
+  "uniqueConceptIds": 150,
+  "uniqueExactExplanations": 150,
+  "newPairsCompared": 11175,
+  "highestNewPairComparisons": [
+    {
+      "a": "sa-champleve",
+      "b": "sa-cloisonne",
+      "tokenJaccard": 0.1961
+    },
+    {
+      "a": "as-trojan",
+      "b": "ki-cam-gecis",
+      "tokenJaccard": 0.1429
+    },
+    {
+      "a": "ki-rezonans",
+      "b": "ki-tautomer",
+      "tokenJaccard": 0.1346
+    },
+    {
+      "a": "as-lagrange",
+      "b": "ki-selat",
+      "tokenJaccard": 0.1154
+    },
+    {
+      "a": "te-rle",
+      "b": "bi-telomer",
+      "tokenJaccard": 0.1111
+    },
+    {
+      "a": "tr-tureme",
+      "b": "tr-dusme",
+      "tokenJaccard": 0.102
+    },
+    {
+      "a": "fi-ozinduksiyon",
+      "b": "fi-rc",
+      "tokenJaccard": 0.102
+    },
+    {
+      "a": "mz-izoritmi",
+      "b": "ki-selat",
+      "tokenJaccard": 0.102
+    },
+    {
+      "a": "ma-crt",
+      "b": "ma-oklid",
+      "tokenJaccard": 0.1
+    },
+    {
+      "a": "mi-isik-rafi",
+      "b": "sa-kuru-firca",
+      "tokenJaccard": 0.1
+    },
+    {
+      "a": "mi-sandvic",
+      "b": "sa-chine",
+      "tokenJaccard": 0.1
+    },
+    {
+      "a": "sa-gum",
+      "b": "sa-chine",
+      "tokenJaccard": 0.0984
+    },
+    {
+      "a": "mi-dolgu-fitili",
+      "b": "mi-radyant",
+      "tokenJaccard": 0.0984
+    },
+    {
+      "a": "as-heliopoz",
+      "b": "bi-kilit-tasi",
+      "tokenJaccard": 0.098
+    },
+    {
+      "a": "mu-xrf",
+      "b": "sa-enkaustik",
+      "tokenJaccard": 0.0968
+    },
+    {
+      "a": "mu-lignin",
+      "b": "ps-karanlik",
+      "tokenJaccard": 0.0968
+    },
+    {
+      "a": "mz-alberti",
+      "b": "mz-izoritmi",
+      "tokenJaccard": 0.0962
+    },
+    {
+      "a": "tr-ile",
+      "b": "tr-dusme",
+      "tokenJaccard": 0.0943
+    },
+    {
+      "a": "as-bulut-cokme",
+      "b": "ki-superkritik",
+      "tokenJaccard": 0.0943
+    },
+    {
+      "a": "ki-beer",
+      "b": "fi-malus",
+      "tokenJaccard": 0.0926
+    },
+    {
+      "a": "as-toz",
+      "b": "fi-rayleigh",
+      "tokenJaccard": 0.0926
+    },
+    {
+      "a": "te-lru",
+      "b": "mu-kalici-kimlik",
+      "tokenJaccard": 0.0926
+    },
+    {
+      "a": "co-jeostrofik",
+      "b": "fi-rayleigh",
+      "tokenJaccard": 0.0909
+    },
+    {
+      "a": "mu-raman",
+      "b": "mu-ftir",
+      "tokenJaccard": 0.0893
+    },
+    {
+      "a": "te-referans-dongu",
+      "b": "bi-kilit-tasi",
+      "tokenJaccard": 0.0877
+    }
+  ],
+  "reviewMethod": "Başlık/kavram/öğrenme hedefi elle seçildi; arşiv takma ad taraması ve ağırlıklı kök-token komşuları incelemeyi destekledi. Token skoru anlamsal eşdeğerliğin kanıtı değildir.",
+  "scope": "Yerel kaynaklar, gizli öğrenme/test kayıtları ve outputs içindeki 118 ZIP. Canlıya özel/erişilemeyen dış kaynaklar taranmış sayılmaz.",
+  "manualDecisions": [
+    {
+      "a": "sa-cloisonne",
+      "b": "sa-champleve",
+      "decision": "distinct",
+      "reason": "Added wire cells versus excavated metal cavities; plan versus section."
+    },
+    {
+      "a": "ki-tautomer",
+      "b": "ki-rezonans",
+      "decision": "distinct",
+      "reason": "Hydrogen/atom position changes versus electron-only resonance contributors."
+    },
+    {
+      "a": "as-trojan",
+      "b": "ki-cam-gecis",
+      "decision": "distinct",
+      "reason": "Lexical false positive; co-orbital asteroids versus material phase behaviour."
+    }
+  ]
+}

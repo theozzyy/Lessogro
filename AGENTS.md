@@ -1,3 +1,26 @@
+# V101 — 150 yeni, yalnız Ana Sayfa gönderisi
+
+- `extra-facts-v101.js`, `unique-media-v101.js` ve `assets/lessons-v101/`
+  mevcut akışa eklenir. Kart/tema/nav/mascot/sikke/mürekkep değiştirilmez.
+- 15 ders × 10 yeni öğrenme hedefi. `feedOnly:true`, boş cevap anahtarı ve
+  çeldirici listesi; öğrenme/test/düello/XP havuzunu genişletmez.
+- Yeni grup hazırlamadan önce bu grubun authored JSON'u, manifesti, bilgi
+  kaynak incelemesi ve SVG'leri de tekrar envanterine alınmalıdır.
+- Kullanıcının sonraki içerik isteklerinde hedef en az 100, mümkünse 150+
+  yeni gönderidir. 30'da durmayın; sayıya ulaşmak için tekrar veya doğrulanamayan
+  bilgi üretmeyin. Önceki grupların aynı öğrenme hedeflerini yeniden eklemeyin.
+- 150 bağımsız SVG ve dosya bazında kaynak/hak/SHA-256 kaydı. Harici resim,
+  Wikimedia dosyası, font veya maskot yok. LicenseRef yerel özgün eser kaydıdır.
+- Üretim: `node tools/build-feed-batch.cjs 101 --content-only`. İlk içerik
+  tesliminde canlı işlem yapılmadı. Sonraki tam dosyaya özel kullanıcı onayıyla
+  V101-KESFET-KATALOG.sql Lessogro projesinde bir kez uygulandı: mevcut iki özel
+  kataloğa 150'şer kayıt. Eski kataloglar ile bütün fonksiyon/ACL özetleri aynı.
+  Makbuz: verification-v101/live-catalog.json. Şema/RPC/ödül/bakiye değişikliği yok.
+  Bu veya önceki SQL'leri tekrar çalıştırmayın. Yeni canlı SQL ayrı onay gerektirir.
+- 1901 → 2051 görünür gönderi. Eski 3601 kayıt, 3285 geçerli soru ve 688 test
+  korunur. Kaynak/tekrar/UI kanıtları `verification-v101/` içinde.
+- Rapor ve başlık envanteri: `V101-ICERIK-RAPORU.md`, `V101-YENI-KONULAR.csv`.
+
 # V100 — Profil oranları ve altı seviye amblemi
 
 - Yalnız `#profile-page.profile-v100` sunumu değişir. `profile-visuals-v100.js`

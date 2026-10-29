@@ -1,0 +1,28 @@
+{
+  "key": "v101-ki-superkritik",
+  "file": "assets/lessons-v101/ki-superkritik.svg",
+  "title": "Sıvı ile gaz arasındaki sınır kaybolabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ki-superkritik.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Süperkritik bölgeyi iki koşullu bir faz bölgesi olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ki-superkritik",
+  "compositionFamily": "phase-map",
+  "informationSource": "https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams",
+  "sha256": "e7fb461d6c598c2aef4f099b3274ddbd1563353eecdaa4a36f98b550f1d0696a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "chemistry:superkritik",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

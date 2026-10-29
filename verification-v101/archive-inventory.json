@@ -1,0 +1,285 @@
+{
+  "date": "2026-10-29",
+  "candidateLocations": 2080,
+  "zipArchivesInspected": 118,
+  "distinctSourceFiles": 46,
+  "files": [
+    {
+      "sha256": "728fdd1deb8927d1b691770f70cc9454509fcfe70417a670fb81022a94b9e362",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v61-authored.json",
+      "occurrences": 55,
+      "bytes": 232472
+    },
+    {
+      "sha256": "57077b28e65135a25b4e76151cfabe6bcf0df646eb18301d5d790271a2840baa",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v63-authored.json",
+      "occurrences": 54,
+      "bytes": 210831
+    },
+    {
+      "sha256": "308299382b1f00adb98af3b6306ec46253d8bc825b5f1cf34663c68774a48fd3",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v64-authored.json",
+      "occurrences": 52,
+      "bytes": 18574
+    },
+    {
+      "sha256": "1471e1bd1251cc6d55c4647b8e9b40f17498bdf5342e0b9b525160b6444b5294",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v67-authored.json",
+      "occurrences": 48,
+      "bytes": 15701
+    },
+    {
+      "sha256": "7d50328ae472b4af6b7ac26ffaca179a307713861da08ecc696983aad27e1cba",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v71-authored.json",
+      "occurrences": 42,
+      "bytes": 16828
+    },
+    {
+      "sha256": "3293765732d74f7971d1643a1b25a9c1358301f67e4da597768a4509adc19856",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v73-authored.json",
+      "occurrences": 41,
+      "bytes": 144546
+    },
+    {
+      "sha256": "34193a76b67652102808a916791bc1fdab82f4c55a9fc8fcc470fc822d6311ea",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v74-authored.json",
+      "occurrences": 39,
+      "bytes": 179462
+    },
+    {
+      "sha256": "442561c7ba7e85e51f3b1e8161586385a7e4ecf9ad8c50e7b1d9f9bdae94b15b",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v81-authored.json",
+      "occurrences": 32,
+      "bytes": 84530
+    },
+    {
+      "sha256": "b12c5e547ecad0174a8bbf724f99ad81d089eb8b59f004388e866b607113148f",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/curriculum-map-v73.json",
+      "occurrences": 41,
+      "bytes": 94017
+    },
+    {
+      "sha256": "9e02ec4ebb5e0930490bec2714bae224a5be820ded83da4b83c05dd3fadb8abc",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/curriculum-source-evidence-v73.json",
+      "occurrences": 41,
+      "bytes": 7796
+    },
+    {
+      "sha256": "bcc7f161551db2793a7352b7c80b6d50f132350290b61929dbe965a6db7bdd80",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-english.js",
+      "occurrences": 119,
+      "bytes": 43205
+    },
+    {
+      "sha256": "5b8a703115a928b928199d6a1fa75b36afede0a69bada4bb51ab87d7664a092e",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-humanities.js",
+      "occurrences": 156,
+      "bytes": 83117
+    },
+    {
+      "sha256": "3ed8168fd4c91bb1aef9cd8a02f5653bc5b21b704dd20f486e5e91474fe44150",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-science.js",
+      "occurrences": 156,
+      "bytes": 113009
+    },
+    {
+      "sha256": "167aec11845c96ec748fb68a27b76546f0ab3340a5eb8c6679a55928f3c256eb",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-social.js",
+      "occurrences": 156,
+      "bytes": 60782
+    },
+    {
+      "sha256": "2041c8b1c7ec299d02a2c8cc2e9d46c6beb38e878242ebe43f7adcf92d3d8fe3",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v45.js",
+      "occurrences": 94,
+      "bytes": 36038
+    },
+    {
+      "sha256": "7e898d49c8dd905bf0032ac8bd65a692bb4111fcebbeb8f5260acc917088d0a4",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v53.js",
+      "occurrences": 73,
+      "bytes": 256680
+    },
+    {
+      "sha256": "55e1aff1d854e36ae2de685ea6b17c10702b5b3ea873ccabb36c961f037f401e",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v56.js",
+      "occurrences": 66,
+      "bytes": 493431
+    },
+    {
+      "sha256": "0108511e24fb400afbc2a359bcbaebf99e6455edd6f43b3205530bf126b41208",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v57.js",
+      "occurrences": 64,
+      "bytes": 576585
+    },
+    {
+      "sha256": "225da8084968e48f32a86338f5830ac46bf119707cfa8d510e50e671d909b71e",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v61.js",
+      "occurrences": 59,
+      "bytes": 504383
+    },
+    {
+      "sha256": "f3ef5950546fe12bae1d3437f753206ee37ffe75cda809dde00728d8adadb747",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v63.js",
+      "occurrences": 58,
+      "bytes": 445323
+    },
+    {
+      "sha256": "8f31ca534f990563389eca1f01c3f61f08349d3c9fd684b3974c0f4729e639da",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v64.js",
+      "occurrences": 56,
+      "bytes": 37944
+    },
+    {
+      "sha256": "8a07c612a7e795ad4f761d665c1484c562d3ff437b5a4547e0a9dd7997e7a1ad",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v67.js",
+      "occurrences": 51,
+      "bytes": 37746
+    },
+    {
+      "sha256": "7c62c846a6305cefbd8fefd8eb7e0325b126c9bb0efcf3d8fac313d94c530f61",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v71.js",
+      "occurrences": 42,
+      "bytes": 33010
+    },
+    {
+      "sha256": "dcb43ad6999c50f0252b055eb4ae0910bfa4e902babc291a7bcee500b4972308",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v73-tests.js",
+      "occurrences": 41,
+      "bytes": 1025430
+    },
+    {
+      "sha256": "d93b33da62048eb081b898802c7b7b640e28518c3b1e3e6f0feb6e8b8c2a19f7",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v73.js",
+      "occurrences": 41,
+      "bytes": 223939
+    },
+    {
+      "sha256": "cd5ef6d9ffc4f3b38dfa8c05ce6829adae9b177422b263e8674621559e93540d",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v74-tests.js",
+      "occurrences": 39,
+      "bytes": 261238
+    },
+    {
+      "sha256": "be60fbc393e1339c791d66ae73602ceee228d5a1f1ef41b8339279db2717c2c7",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v74.js",
+      "occurrences": 39,
+      "bytes": 265354
+    },
+    {
+      "sha256": "465efc0d4ec332f5815edc78724bb29455eefe7a8e5c57b91f53d8c00301d109",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v81-tests.js",
+      "occurrences": 32,
+      "bytes": 227043
+    },
+    {
+      "sha256": "54dba0877e8bc42c0706cf245804d99e942ce83b525b6f5f2314c5d0fa61cf4d",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v81.js",
+      "occurrences": 32,
+      "bytes": 84085
+    },
+    {
+      "sha256": "e05d8751f7c4f2ab9168f9663307661d5e38a667e452cb90dcf2c5921c1548d6",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/facts.js",
+      "occurrences": 119,
+      "bytes": 112988
+    },
+    {
+      "sha256": "e33c12283a139e2a9c1e0efeded355a66188b5a835f62eaef6384bcffe115f8b",
+      "representative": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/math-curriculum-v73.js",
+      "occurrences": 41,
+      "bytes": 78209
+    },
+    {
+      "sha256": "58e36ff423ab8fee37be8b0046a84e882d1ee32c0c1e7e3817b6efd4388bb5b2",
+      "representative": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/tools/duel-questions-v93-authored.json",
+      "occurrences": 11,
+      "bytes": 344633
+    },
+    {
+      "sha256": "d134555f66fbe1c357c749de57767ecb53c97552b542d0b5b9624990397089d3",
+      "representative": "outputs\\DersKaydir-v94-degisenler.zip!dersreels/tools/duel-questions-v94-authored.json",
+      "occurrences": 9,
+      "bytes": 555213
+    },
+    {
+      "sha256": "c90964494db8e4202680a9e1e4640a39f4a2e96a597e54c8bc837b68c1e44c01",
+      "representative": "outputs\\DersKaydir-v94-degisenler.zip!dersreels/tools/duel-questions-v94-effective.json",
+      "occurrences": 9,
+      "bytes": 577398
+    },
+    {
+      "sha256": "7690e51d70ae09fcd845ac3b148287c50d0686b9256edf3d93e964ee10d0c426",
+      "representative": "outputs\\DersKaydir-v95-degisenler.zip!dersreels/tools/duel-b1-questions-v95.json",
+      "occurrences": 8,
+      "bytes": 128222
+    },
+    {
+      "sha256": "562d34c09b1b1d23e1b6043545b905ffdb3b44f0d6735a15373ca634e237911b",
+      "representative": "outputs\\DersKaydir-v96-degisenler.zip!dersreels/content-v96-authored.json",
+      "occurrences": 7,
+      "bytes": 47768
+    },
+    {
+      "sha256": "3c7b7c3addb58f3e412a42d6b37a536b734f83a864e7b023317d42bafd496f79",
+      "representative": "outputs\\DersKaydir-v96-degisenler.zip!dersreels/extra-facts-v96.js",
+      "occurrences": 7,
+      "bytes": 75895
+    },
+    {
+      "sha256": "d4b1d7dbc1ac89b464ba2a113cc97eee2f5004386a81f2dcb2c657615b418eac",
+      "representative": "outputs\\DersKaydir-v97-degisenler.zip!dersreels/content-v97-authored.json",
+      "occurrences": 6,
+      "bytes": 42881
+    },
+    {
+      "sha256": "4894d577dfb2d9d3c879ee2d67823710f756b8c8177f7ae563750af3c5f8d0a6",
+      "representative": "outputs\\DersKaydir-v97-degisenler.zip!dersreels/extra-facts-v97.js",
+      "occurrences": 6,
+      "bytes": 63637
+    },
+    {
+      "sha256": "3a4acc2672270e00fbd1fd97d0b87aa78c491cd0a13a6ba9bdbe20b93424e8cf",
+      "representative": "outputs\\Lessogro-ana-akis-ses-v27.zip!dersreels/facts.js",
+      "occurrences": 22,
+      "bytes": 112988
+    },
+    {
+      "sha256": "0cfe4ebaf595b26f5e4cccead23a3023d8b2780fb9e4d8df0772e519db6bda66",
+      "representative": "outputs\\Lessogro-gorsel-yedekli.zip!dersreels/facts.js",
+      "occurrences": 4,
+      "bytes": 53540
+    },
+    {
+      "sha256": "7abeaf71918aa53ae284ffcea2eac0c2bbec5e69820eb31ecd03f259c25820c7",
+      "representative": "outputs\\Lessogro-medya-motoru.zip!dersreels/facts.js",
+      "occurrences": 5,
+      "bytes": 53533
+    },
+    {
+      "sha256": "210680b11c1b38d9b8250643f15adf9f47cab6566dc3f20c4bee4526cdb402f1",
+      "representative": "outputs\\Lessogro-online-zero-asset.zip!dersreels/facts.js",
+      "occurrences": 2,
+      "bytes": 54254
+    },
+    {
+      "sha256": "1b1dae8a7941ac4b05f353401bafd2d8e48c16c72bb54d0c4cf5835ffeacb235",
+      "representative": "outputs\\Lessogro-render-lig-duzeltmesi.zip!dersreels/facts.js",
+      "occurrences": 2,
+      "bytes": 112580
+    },
+    {
+      "sha256": "10f479ac7ddf4b857538abcb7a52b04cbed98e9b9cac03759865db3883b943be",
+      "representative": "outputs\\Lessogro-telefon-uyumlu.zip!dersreels/facts.js",
+      "occurrences": 2,
+      "bytes": 53551
+    },
+    {
+      "sha256": "ae861a3c2080d385caab0314b973e27f95ff72fce34c2b3ddfd3723fe6432ee1",
+      "representative": "outputs\\Lessogro-guncel\\facts.js",
+      "occurrences": 1,
+      "bytes": 48831
+    }
+  ],
+  "scope": "All extracted snapshots and ZIP/delta archives under outputs; facts, extra-facts, authored feed and duel records, curriculum sources. Identical bytes collapsed for search; old files never changed. Local workspace coverage only, no live service claims."
+}

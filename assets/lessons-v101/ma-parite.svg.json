@@ -1,0 +1,28 @@
+{
+  "key": "v101-ma-parite",
+  "file": "assets/lessons-v101/ma-parite.svg",
+  "title": "Sıra bozukluklarını çiftler hâlinde say",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ma-parite.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Ters çiftleri sayarak permütasyonun tek veya çift oluşunu belirlemek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ma-parite",
+  "compositionFamily": "inversions",
+  "informationSource": "https://math.libretexts.org/Workbench/Group_Theory_4e_%28Milne%29/04%3A_Groups_Acting_on_Sets/4.02%3A_Permutation_groups",
+  "sha256": "b560e56a3b89a8aca6ddaedd55335dda7c397c7647c4bfa9c38a35c141d50352",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "maths:parite",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

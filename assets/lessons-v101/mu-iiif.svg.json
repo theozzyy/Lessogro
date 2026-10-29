@@ -1,0 +1,28 @@
+{
+  "key": "v101-mu-iiif",
+  "file": "assets/lessons-v101/mu-iiif.svg",
+  "title": "Bütün resmi indirmeden ayrıntı istenebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mu-iiif.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "IIIF bölge isteğini görsel lisansından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mu-iiif",
+  "compositionFamily": "image-crop",
+  "informationSource": "https://iiif.io/api/image/3.0/",
+  "sha256": "484ce8679b0f1c48ce1d81ebd5fd7743f7dd987e77e6f5ccda3dc3b40a58afe0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "museum:iiif",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

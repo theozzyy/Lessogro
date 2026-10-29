@@ -1,0 +1,28 @@
+{
+  "key": "v101-mi-yagmur-perdesi",
+  "file": "assets/lessons-v101/mi-yagmur-perdesi.svg",
+  "title": "Kaplamanın arkasında suya çıkış yolu bırakılır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mi-yagmur-perdesi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yağmur perdesinde kaplama ile arka drenaj yolunu ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mi-yagmur-perdesi",
+  "compositionFamily": "rainscreen",
+  "informationSource": "https://basc.pnnl.gov/resource-guides/moisture-impact-fire-and-pest-resistant-exterior-siding",
+  "sha256": "e6fa61e493897d4faba7d48411bc9c4b1552a5e33a041875ddb5410d6d9c17c9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "architecture:yagmur-perdesi",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
