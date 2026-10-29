@@ -1,0 +1,28 @@
+{
+  "key": "v101-te-referans-dongu",
+  "file": "assets/lessons-v101/te-referans-dongu.svg",
+  "title": "Dışarıdan erişilemeyen nesneler birbirini tutabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/te-referans-dongu.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Güçlü referans döngüsünde sıfıra inmeyen sayaçları göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "te-referans-dongu",
+  "compositionFamily": "reference-cycle",
+  "informationSource": "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html",
+  "sha256": "d83e9b82a199df840b58997803b06a4042b46c7698ad1d49cff84221851ebb41",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "technology:referans-dongu",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

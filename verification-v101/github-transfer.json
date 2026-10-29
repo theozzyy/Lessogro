@@ -1,0 +1,2435 @@
+{
+  "checkedAt": "2026-10-29",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v101-education-batch",
+  "pullRequest": "https://github.com/theozzyy/Lessogro/pull/44",
+  "sourceCommit": "0b3d943551688c175e32e1889bf649e2439a8ddc",
+  "baseCommit": "d9dc3b3359e0bdf7ac692b69786f17e5b14eecf3",
+  "baseTree": "aab36a6fec1a4b2263fa8f4b78c74b378868cfa1",
+  "sourceTree": "4be3eef30a170ab90ebc7f5127c63f566141ec7a",
+  "plannedFiles": 341,
+  "existingChanged": 5,
+  "newFiles": 336,
+  "baseFiles": 5320,
+  "unchangedBaseFiles": 5315,
+  "remoteFiles": 5656,
+  "hashMismatches": 0,
+  "unexpectedFiles": 0,
+  "deletedFiles": 0,
+  "pass": true,
+  "verifiedFiles": [
+    {
+      "path": ".vercelignore",
+      "gitBlobSha": "98a882f2895bc159a3bc08b24c347050faa96997",
+      "sha256": "0fa4edc0b04e10c9c5017b8d0bd85cda6bde639ac736ea3db8ca388ce785e2e1",
+      "bytes": 1353,
+      "baseSha": "1b3e7a6e1a0fcef9342f9fa86ebeeab4dcb67c15"
+    },
+    {
+      "path": "AGENTS.md",
+      "gitBlobSha": "7769a9ba640188fa6584d8bcca67569cc35bb471",
+      "sha256": "5e968f404cfe0e177994d9e4d10fa008350e9ee4c10d37a3cd0417017a750396",
+      "bytes": 47836,
+      "baseSha": "8634f8d8c8d7658f015623976e9e83ba5e7313b1"
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V101.html",
+      "gitBlobSha": "c268bc8600360245f9e868aca4ed260345bfa2da",
+      "sha256": "808eb6efd1c42fad27ec4cadcf5727ac3f833c73a15c4d270d5a3c8fda9387bf",
+      "bytes": 1413,
+      "baseSha": null
+    },
+    {
+      "path": "V101-ICERIK-RAPORU.md",
+      "gitBlobSha": "943bb6e18983d156bcd9fb71b354e4e6b3e12e26",
+      "sha256": "774a63a9c23168d060e7dd7aca1695e74589b400c31e5d1bcbff5617cea62441",
+      "bytes": 12051,
+      "baseSha": null
+    },
+    {
+      "path": "V101-KESFET-KATALOG.sql",
+      "gitBlobSha": "fa80a7b932a86998bb1db7c4ab05d6d605879af2",
+      "sha256": "82e84c688cdceb06a8f45c21a0917629e97029f4970da66afc90d2e22d2157c4",
+      "bytes": 33867,
+      "baseSha": null
+    },
+    {
+      "path": "V101-SQL-INCELEME.md",
+      "gitBlobSha": "4cdb52c4f8ba80dfebee329644c64a42767edb2b",
+      "sha256": "0d074d42ffc97663bbd0e91c220e767c2b2f1d0b11336d89e1f03eeb72f37cd2",
+      "bytes": 2862,
+      "baseSha": null
+    },
+    {
+      "path": "V101-YENI-KONULAR.csv",
+      "gitBlobSha": "8a717d63af278329e682ca402c475f532f22043b",
+      "sha256": "07665a32fa8869fda329c96637738639ed6fb9f215444da72a85285a9302facf",
+      "bytes": 45567,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-bulut-cokme.svg",
+      "gitBlobSha": "91e88051bb4be50bae501deec84f176723429091",
+      "sha256": "d9df85ccd138218e51f8bcdd1ebe822b33f8ffe2e869a602662118cedac99b40",
+      "bytes": 3772,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-bulut-cokme.svg.json",
+      "gitBlobSha": "b9ff94c6afb9e40404261d6616c6aaa0e978560d",
+      "sha256": "d02652f283c37746d11c3b12f3ac9e6beab38d0c1d4d794ade1fb4a4af5ffda8",
+      "bytes": 1532,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-dart-tas.svg",
+      "gitBlobSha": "fa81a54f306f4a7ce7ee8a4db85a7d12b7091f63",
+      "sha256": "01fd9f1e296bc79eef219b344ef2ce47f27f7e9c3dc5e21b24e4e80adbde864a",
+      "bytes": 1833,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-dart-tas.svg.json",
+      "gitBlobSha": "6c6fb90fa54ca0644b7312b4c10d8f7e7db2473e",
+      "sha256": "3a51c3554cd9e7e951ac03be5acc417ab108927cee58577c883ecbae7195d143",
+      "bytes": 1587,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-eddington.svg",
+      "gitBlobSha": "fb3679f4591d626dc50d84226af61c0125c85d2c",
+      "sha256": "e2ede3f8d3ca16db64f5eb50c34d8552becce642017f1cacba5a6fb352f086e1",
+      "bytes": 2205,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-eddington.svg.json",
+      "gitBlobSha": "1a0c3205e0fdf82172e3cd7b191d43716a84c8c2",
+      "sha256": "df41c9692b7e8671e9bcfb144a4564c2a46ee5135df8e6f30091af8426ed47a7",
+      "bytes": 1475,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-gezegenimsi.svg",
+      "gitBlobSha": "60673c16b0460eaaf5cfd9229536beb1b4f75adf",
+      "sha256": "cf2b64ab395aa597a30d0f4c2976ede2de9de1442e3a96343134e7cd7d970789",
+      "bytes": 1654,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-gezegenimsi.svg.json",
+      "gitBlobSha": "02fdd8e97ff190371518e4078d9f284e933f7212",
+      "sha256": "e087f05e31216fc119333d9d15e40168599d03b9642197278766bc60d864cb97",
+      "bytes": 1493,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-heliopoz.svg",
+      "gitBlobSha": "5dc8f00927c7631894f53a05f0aa206501333884",
+      "sha256": "119f936cfd512d88e21d41a69ddacfb6b80a1914978a3cce6115fee777637961",
+      "bytes": 1658,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-heliopoz.svg.json",
+      "gitBlobSha": "de787621738fbaf290f8972bb06b591840eda6ee",
+      "sha256": "d3c03dd263c8e949dfe6e6a89060a3a8c813dd4b0cc045a55cb1ec459e14934f",
+      "bytes": 1493,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-kumeler.svg",
+      "gitBlobSha": "e302fca7195a5c126bc37f4802a2cd668a825e0f",
+      "sha256": "8d2d837a4b72af30f3a0022c093bacd4e2366ce04cb84ba37ebba70eec324bb4",
+      "bytes": 9288,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-kumeler.svg.json",
+      "gitBlobSha": "9d13bd9919e481da63a014ebe5018edf55dda1ef",
+      "sha256": "db48fc7d1560ce3f432050ffd6989ba9583a327cc7022c6a82de2ba9edb7bd32",
+      "bytes": 1534,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-lagrange.svg",
+      "gitBlobSha": "77c105e44679c55fcd516b2c4a57fde403ed270b",
+      "sha256": "2c0291497e7115c6e8dd5ed424656dbe053b3013ab151db3c4d215af5d8926a5",
+      "bytes": 2276,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-lagrange.svg.json",
+      "gitBlobSha": "59a3b93bd39c22500e255c3cf85d34a6914ad913",
+      "sha256": "f35ada8cff7095f8bcc55badcde121f24842f86c7b3d37f990ff4cdff7c512e6",
+      "bytes": 1486,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-roche.svg",
+      "gitBlobSha": "6fd2809c505bba3511e0d4a7f45295323ab4ce30",
+      "sha256": "0545f055c791ad4fce6025515bc92e06602ca061354a73fdaf6b37ecce414228",
+      "bytes": 1767,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-roche.svg.json",
+      "gitBlobSha": "32c43850d0904b59a32e746ec5da6ff9ff7445b0",
+      "sha256": "e2f76e3cf5b5f700a4600a3f2a908d3e856c2cca0397f968cfdae4572de3e054",
+      "bytes": 1458,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-toz.svg",
+      "gitBlobSha": "0d41b89f492fcd3979afef24c2576584749e5447",
+      "sha256": "3790f5f46949b45473598d772ac3d175cd1036b5d6b176ad44406372408a952e",
+      "bytes": 2495,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-toz.svg.json",
+      "gitBlobSha": "618236fb3ac13524ede6c6e67e4e97048e3c3aa7",
+      "sha256": "db022ea95733aaa8867c5e7d6493e1179d23e2f82352be1731786d4d0df3d26e",
+      "bytes": 1492,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-trojan.svg",
+      "gitBlobSha": "a98bc280bb92027e27f58b971a3278d088a5ed35",
+      "sha256": "8a1e46975a977d717a8e3077503dda41100cfa43d5abc2570e72564ad6321fed",
+      "bytes": 1750,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/as-trojan.svg.json",
+      "gitBlobSha": "64f163df7a67e4b21a5b90ede46d667bee74d607",
+      "sha256": "af25ac3f061332cb7b4a38d7914fce590b301d66b53e737a8f0d6d60cd6e8f49",
+      "bytes": 1467,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-endospor.svg",
+      "gitBlobSha": "6b3d535593a4ee10a619ba669b98b0ab9d04e770",
+      "sha256": "d2e95296e47ca85ef8d7cdb74f31eb51911910e43b281e7a9f2293d2a17ea5b4",
+      "bytes": 1890,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-endospor.svg.json",
+      "gitBlobSha": "8630e156b0e80cce6ceac5d80d037ff25c7db7d7",
+      "sha256": "f8726b06e5c92db26676ea3fc6ee2a7dcfd4c5429c34ecb9a457b5e9d9d15970",
+      "bytes": 1527,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-faj.svg",
+      "gitBlobSha": "0cdcfd98deef3f5c97e30e1d6b97f05d68517865",
+      "sha256": "0174be4296cbef66eb6498c5d5bbaaa2498cf6b3a6a5ceaa4f6a579c43024703",
+      "bytes": 2344,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-faj.svg.json",
+      "gitBlobSha": "2b09fcca545b13de0a273a5cfdec030d3d4cd865",
+      "sha256": "cad31b81e27c7311e6db5ddb769fba0063360e2ea7cef5f5f2f3d7193d01c379",
+      "bytes": 1464,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-jel.svg",
+      "gitBlobSha": "eb0db866ab0e504d68e976e328a1ba0f8caccf9a",
+      "sha256": "016f9cd77c364c15d8151dcfceb6951957f7d487e6206fb69432e65e5e05e9f9",
+      "bytes": 2247,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-jel.svg.json",
+      "gitBlobSha": "9444f826f831a8438fa2a910c51490519842b237",
+      "sha256": "fde34faa8a5db7f82516e3fe9ba6f98d49d7d0da536d75550d4bd6e799986779",
+      "bytes": 1470,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-kilit-tasi.svg",
+      "gitBlobSha": "8912fbefcbcc6c40a531f532e702fbb0e6aae05b",
+      "sha256": "a2d0eabe425dec2a7a174ab5b3ee169d55ab27458d0e5e604cac65ce4a3bb532",
+      "bytes": 2146,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-kilit-tasi.svg.json",
+      "gitBlobSha": "ff63539fc3b6d69e3f560537ca829539966f0069",
+      "sha256": "7dfcef5d4b7b4395ecd29152cf69077a8d3a8886c866bba021c5535433d2c80c",
+      "bytes": 1473,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-pcr.svg",
+      "gitBlobSha": "d1ba2038d07caeee3e77e88aea01ea14367a8ec5",
+      "sha256": "e39cebead14fd9e1a0a147f120a3bf1ae410166cfc434e0d45eb5d11a42399c9",
+      "bytes": 2176,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-pcr.svg.json",
+      "gitBlobSha": "6b04fd0c82d338d45e29f7634138b1678a41a8d5",
+      "sha256": "c314cb4c95b506aeaf972243ac402e4bd4f227f7e677b0f7a298886809f3f005",
+      "bytes": 1464,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-rnai.svg",
+      "gitBlobSha": "5827d607c17757ebae9f21b3544a12929578a1b4",
+      "sha256": "2891d75302ba2289c498c95c5e5e65c7df008aca3c7027a94f547fa59036419b",
+      "bytes": 1430,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-rnai.svg.json",
+      "gitBlobSha": "f5f761bc64cfacd0a5c27e1de5f802421b2b9fe9",
+      "sha256": "053cc3793e134ae408c8affa3fc9990554c50e05804fffd074ceb27d338794db",
+      "bytes": 1505,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-splice.svg",
+      "gitBlobSha": "fb5142e0f20c32b4dae8040c944d4a2944648059",
+      "sha256": "17d54b4c0324d856f8b70ba7ff55d23e8187e49fe51ec9be92cd91c705834e30",
+      "bytes": 3386,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-splice.svg.json",
+      "gitBlobSha": "5cabdb9c606834611741e9175a2c799227e7329b",
+      "sha256": "89d09c20ed76bc2471a9b727c8853d1cc50ac2807ff85a8f2d143b05ef9ca42d",
+      "bytes": 1532,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-taklit.svg",
+      "gitBlobSha": "aa8e1bfe8d6682e7ce153c4b1cd2519c525903eb",
+      "sha256": "59568565d9214ab993812eafae2b12caef02541baccf35068d7f80cf121c037b",
+      "bytes": 1549,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-taklit.svg.json",
+      "gitBlobSha": "a82e19d143bab0a2fa842985c410cdb08ae8c45e",
+      "sha256": "df71704ea30aaca40657b2706fbc47737270f905207049a9961bdc63343ef2c4",
+      "bytes": 1491,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-telomer.svg",
+      "gitBlobSha": "29f074f17ff54964d3eb485347ad0a199b13c07a",
+      "sha256": "702ff0206d25656b6eddbb81de8130b019ceba69e5e36ddfadedf45944359b43",
+      "bytes": 1907,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-telomer.svg.json",
+      "gitBlobSha": "ebcecfd2377c10234255a438c2c89151d48b3eb1",
+      "sha256": "dc7bcb0225127dad6c33eb82ddd01fbc1637bc21b47b08f6a4f1a08896579383",
+      "bytes": 1476,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-yatay.svg",
+      "gitBlobSha": "b0520486d6b1e9b1504bdb426e7f162f472cc008",
+      "sha256": "b34edfc930f7db7c19c5493be5498382f4b4461d760c8aaca6ff94d63bf2969b",
+      "bytes": 2130,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/bi-yatay.svg.json",
+      "gitBlobSha": "22f52b525cec2021cd3e5bc6d18b3c047f3d893a",
+      "sha256": "bd68a5c6c877fc392e80d07e0ed3c06769c6575661c4fa338ffe08ba57d2f045",
+      "bytes": 1525,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-drumlin.svg",
+      "gitBlobSha": "89774916c605ba0d80113e5b5ad520b3e2a0f3fe",
+      "sha256": "b1a1d22bbbee77d80dc6ea9a59c7792c19dc02ad6a4686b0d6a533085c4c4507",
+      "bytes": 1571,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-drumlin.svg.json",
+      "gitBlobSha": "827e449df16706e3362fc0a52869e131ea91854a",
+      "sha256": "16d1cb6aae48027c9c5c0c6ffcf7cb55ce02571a1226a78d2af6c061d0ddee9d",
+      "bytes": 1501,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-izostazi.svg",
+      "gitBlobSha": "b706d46e449f2ab643bbe863da79aa5ce376db3b",
+      "sha256": "3226dbccb2bdec7f5d8828a4e03bd171221fe1266c239a94e317070b6d41a267",
+      "bytes": 1857,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-izostazi.svg.json",
+      "gitBlobSha": "1d3e3f8af443f15a0985b84aa2fb6238f290f414",
+      "sha256": "9d2d3152726282ff1d2cbc46450943e32a55e69606403a3320a72a774498275c",
+      "bytes": 1510,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-jeostrofik.svg",
+      "gitBlobSha": "3fdee5be3c27f41f9ed55a25ed29ccb6c34aad88",
+      "sha256": "0757c1682f76d6dbe82d079125e1cbc3f40a5f3c4e96195a891e9a603a137987",
+      "bytes": 2184,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-jeostrofik.svg.json",
+      "gitBlobSha": "0fd98803c83db3ec4b27a7ee1c31fd29b07da65b",
+      "sha256": "0b9471ef0e1d845ef2081750653c15d3d45c8fb52c0c0753dfd7a34414a56fe5",
+      "bytes": 1494,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-konvektif.svg",
+      "gitBlobSha": "4d66f008d75f683efbe7543b16277113552adbf1",
+      "sha256": "a89f23736d23d2a96c526ceafeb497c3f1a3049d261547e0edc3b302bbb95db9",
+      "bytes": 1669,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-konvektif.svg.json",
+      "gitBlobSha": "a911103d313f2bfded2ea704065e00c339237052",
+      "sha256": "d5a478d23a4631fe0708d4284fe19303428702fab16a0319c3f50784a646af34",
+      "bytes": 1516,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-ria.svg",
+      "gitBlobSha": "9d30915f6b38adadba623ee0442e6552ab18f057",
+      "sha256": "d4df0d21b9bcb0a7a651e8ce1a43de0a8bee93f538558db5e2befd5d28ebb056",
+      "bytes": 1329,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-ria.svg.json",
+      "gitBlobSha": "dc32979f6faa00a770f567a325750cf1c93a67b0",
+      "sha256": "a7ebe1c45e799178cfedda966ba6c43f0ca4a54f1d4177582e979af4746bac3a",
+      "bytes": 1443,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-rossby.svg",
+      "gitBlobSha": "49a01281ee4fe66f37ef5e16199e3e9af5c132d6",
+      "sha256": "02e390340e9e1e67079cef7fabf8eb9d4a88bcd97e17ad55931be2bd7b9da4ce",
+      "bytes": 1288,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-rossby.svg.json",
+      "gitBlobSha": "b15ebe158241ccd30e69b519fe20457ee925b9ed",
+      "sha256": "3a11c8fa11d70e0a49ef8866c984a32f97df31074161d3898a31886a846e97d6",
+      "bytes": 1480,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-seis.svg",
+      "gitBlobSha": "3ae1550468be3651294a90f220ac39c3909f318e",
+      "sha256": "94d107636a108adbcfffd8f56dc728d1563df8952e02ba30b40994f20826d234",
+      "bytes": 1713,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-seis.svg.json",
+      "gitBlobSha": "61e5067f529311e34e8c86dac5bfad30fa73c3a1",
+      "sha256": "2252b6aa86c562c81034a30e3f2d4d706bace29c5e9237bba3b4371802bbd197",
+      "bytes": 1433,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-seki.svg",
+      "gitBlobSha": "2cfd4b09ee4f5298267a8b9682be2b6b0f03b1f5",
+      "sha256": "d3683709da63a3e3700722c604381184083c6907bf475ba9f30a95e501eab349",
+      "bytes": 1423,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-seki.svg.json",
+      "gitBlobSha": "de4ebc09a5766e900f63b2ec9e9d1515dbc98754",
+      "sha256": "b12c3f71fa4e2c3f51da5e024f074200c93a6ea6ccffa948b60627e09057964b",
+      "bytes": 1537,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-termoklin.svg",
+      "gitBlobSha": "0e972e917e1f3b50d2a07785b3140631a6f91b00",
+      "sha256": "4b7d4f219bbe747b1111f765db24792c8855b7fe3f2b3c51c47a0daf54db5466",
+      "bytes": 1823,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-termoklin.svg.json",
+      "gitBlobSha": "c6f9ea89bd21eb0efc3d90460f89494ab19d415b",
+      "sha256": "dc97d518b42f4e8e7298a84ec0637f0d54b9b2303d41ec7c3e5ad4e4aaee7e07",
+      "bytes": 1495,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-tombolo.svg",
+      "gitBlobSha": "9c3eb948be1b068b1b5123b876e9ccdaa953dcc4",
+      "sha256": "85d7df1424edf10e7817ccb85fa6e762170893f1c232336d3da3dcdbad9942ac",
+      "bytes": 1433,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/co-tombolo.svg.json",
+      "gitBlobSha": "feedcfb7c54c665dadfa6cda976e7635ce66abb0",
+      "sha256": "0e74f46d4ea6f2de8532ec5760b9685d4a430f66734f85f5b1c6dd92d1ea3424",
+      "bytes": 1473,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-cin-odasi.svg",
+      "gitBlobSha": "a52784d415261b11676622996035d98624323153",
+      "sha256": "22c40faa83ce9f7b3f998e431aa182cf13f00eddea0e0f57f26ed694efe9778b",
+      "bytes": 1967,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-cin-odasi.svg.json",
+      "gitBlobSha": "3cc6af40b259bbfecf67fea8dada4a009a3cc37c",
+      "sha256": "f18b97bcdc849f07a564b23ebd70e2af235fcccad90670b5dba836dbe23d4e5e",
+      "bytes": 1515,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-islevselcilik.svg",
+      "gitBlobSha": "658599633753928b73b14e9e7c6e484907c86ff3",
+      "sha256": "64b81ae9fce4be2d37a42c9efef6f95f67c71957aadda2108328351bc1cb0686",
+      "bytes": 1733,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-islevselcilik.svg.json",
+      "gitBlobSha": "0cdb4a7d14acb100c8a32b687ecf2f78312ba3dd",
+      "sha256": "ae318f408147c11816ef2dc9bcda422e9dbef5bf9388983f598a9f5b22846139",
+      "bytes": 1530,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-mary.svg",
+      "gitBlobSha": "28ee985b9c982921f066f5b49797199796412976",
+      "sha256": "c86d53d505961d21beb139d8a01985cb5a838f2337b0f0f4d39ccefb0f12e94d",
+      "bytes": 1553,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-mary.svg.json",
+      "gitBlobSha": "9ec5d7fc2d7d68efef4c37342b64e20d853c42e4",
+      "sha256": "80e6a50180c8c8f553314b1b8a078e132aca275df1c59be2ec26022768801d06",
+      "bytes": 1484,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-modal.svg",
+      "gitBlobSha": "9f22236a3004703d5fcb197b069b43d1de7be1a8",
+      "sha256": "804e4477aa898dd492c4395cca0e94f94345e4e749d28dc7fc9df64c2bef887f",
+      "bytes": 1610,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-modal.svg.json",
+      "gitBlobSha": "cccddd08d91b56116017edc976eeedacde61963b",
+      "sha256": "022f0acc9cf0bf9d9589742e16023c2aedce75f04c8056f74123b29fdc3c9879",
+      "bytes": 1458,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-ozdeslik.svg",
+      "gitBlobSha": "3d444da34cdd69a83425679cf2ee3835e90641ea",
+      "sha256": "1c70cff35f722350f269e50230aa03e76366912b54a62d4b702bffdc97b1037a",
+      "bytes": 1610,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-ozdeslik.svg.json",
+      "gitBlobSha": "6e49ee362199bf681d09b9c1ae4b771cd9e86f5c",
+      "sha256": "f264e42d71c32ffe6c3792ef7a3d69236015d104a4c068f622aff3438e503408",
+      "bytes": 1503,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-ozsel.svg",
+      "gitBlobSha": "9a6d2e993d76e9a98f18926bcf9a0b396768c285",
+      "sha256": "1c6bf57ef268cf7e34b06f6035fa145e70bd040b9ca8efc6a09e95a155eca0d4",
+      "bytes": 1539,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-ozsel.svg.json",
+      "gitBlobSha": "0468c06d59113a254f69e89f1f11608136140a67",
+      "sha256": "e4b7fdddcfd3361bec75e3dec26046ddea2d1dfb8271e4620a60405b9a23c34f",
+      "bytes": 1490,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-qualia.svg",
+      "gitBlobSha": "9cc5ed34285a420e6d112aa581eb5902349ec99a",
+      "sha256": "b918907e84d6f2fcfbf04fff7d0e5b4c14e1b3c0fd138e4e2822932aafece758",
+      "bytes": 1271,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-qualia.svg.json",
+      "gitBlobSha": "631b32f056f664da0e26b8fcdceb13c3ffd151a5",
+      "sha256": "3f87a8c54a760999a2c646d124b30c9e91cf1297536320a1c6fd00b26639113a",
+      "bytes": 1504,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-rawls.svg",
+      "gitBlobSha": "e91a985fc6384bc972c0c277e1aa6108bb7cd148",
+      "sha256": "752ecdc64675d1771c10e43942619a2c2d4c77c049ae38bb32c622a5ff660580",
+      "bytes": 1937,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-rawls.svg.json",
+      "gitBlobSha": "2c39d6f50d4f6a99910cd7792d2be8354fe91e1a",
+      "sha256": "b6a672b89d1af0ff209e28b7638f977da373115394cb497e5902425b9588c5c9",
+      "bytes": 1485,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-taniklik.svg",
+      "gitBlobSha": "790fbdda25a97c7ec9359b8f706bc25d2ffc34f6",
+      "sha256": "801961c1ca55f8c5d7192b55a1cbd67e169adf8c2e67228fec82dc4cfba14841",
+      "bytes": 1976,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-taniklik.svg.json",
+      "gitBlobSha": "e498fdec9156dfdf1d9dcb7b7fe129a20e14f215",
+      "sha256": "331b04620ee1b1e8cc3f3990ecfe147590e4a857aab6b7394f4f07657d05b941",
+      "bytes": 1509,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-tumeller.svg",
+      "gitBlobSha": "3d1043a47f8ee89c3726002abbc16f77d5f6fe42",
+      "sha256": "5368ddd1207e67eb7b98bea411215026b692ff2942a0b689099022773445651d",
+      "bytes": 1183,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fe-tumeller.svg.json",
+      "gitBlobSha": "05337964f2a46e29f10e1ade80f9ad274f0eec51",
+      "sha256": "06c6b32fab75a779205bdccf432e79659de3cc1b4857e8029eee0c6e4874c3e7",
+      "bytes": 1500,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-brewster.svg",
+      "gitBlobSha": "b2a855eababd1a27e90d7d198589696acd070028",
+      "sha256": "66288f92c9d45a5dc0fb8f38d82ae3ff793f9858aabba15ac6db5ce129f36593",
+      "bytes": 2030,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-brewster.svg.json",
+      "gitBlobSha": "9e2b18047014e8b74f618a88bc6be9c266485ed3",
+      "sha256": "846e9ade1dec081f0c45e775d43345bfeb8d9ae025da133ed15e4e8fe7c5e0c0",
+      "bytes": 1506,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-faraday.svg",
+      "gitBlobSha": "9d4ee5c3b3634666a39d01e042595128e56c7151",
+      "sha256": "a3ecc939c19baf2194694839d4f5cf4ea86f06abc6eea405ead027595612f9c8",
+      "bytes": 2789,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-faraday.svg.json",
+      "gitBlobSha": "d420be90bfe6939e08b73d1594c1a57e7359d98b",
+      "sha256": "a18805ac5966fcfe6c7f64d16328a814b0696ed03eba4910daa6a8fe9ea246f0",
+      "bytes": 1521,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-hall.svg",
+      "gitBlobSha": "8cf7ba2d7ffa16b15886c74a2d039f1b765750b8",
+      "sha256": "1fa6044eba0968ae798c519914c16b498c554c4080672f3fd503f6b7e94b4aab",
+      "bytes": 1799,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-hall.svg.json",
+      "gitBlobSha": "7cf65b019c1e770b7465157043a5daf587bb3a36",
+      "sha256": "ce7fce05dd67602f27220d26c8cd9afe5e242395a6961f58c0767efeaa5838c2",
+      "bytes": 1477,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-islama.svg",
+      "gitBlobSha": "957bdff17094ba3bba29e3b725935bf80dbb8913",
+      "sha256": "77c3919e36f8096a681e2ae90f41bad8c6cc6a5f4c63eba3f75f5212e736a2f1",
+      "bytes": 1604,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-islama.svg.json",
+      "gitBlobSha": "6f33bc4a0cbc9729cfa6b86bb179f65e2b597a2f",
+      "sha256": "b3ff53b21fd873f96a19f1da35500e124ce0bb6a4f29008355b430df1b7573db",
+      "bytes": 1548,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-malus.svg",
+      "gitBlobSha": "1ee665129d07355589bf67bcd7dfa288b8f3d916",
+      "sha256": "e122d5e22c67045d3b56ce6202b29ce586d0d650d7e12e749135f913ad622140",
+      "bytes": 1966,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-malus.svg.json",
+      "gitBlobSha": "0f84f7db6bc4cf2a43fb1c81dae1f8ae8be63bc4",
+      "sha256": "458666c0d1889da468adea18a55401b499bb7d0494664b4dfbe7eb9a2fb469e3",
+      "bytes": 1491,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-ozinduksiyon.svg",
+      "gitBlobSha": "28ae65eea6ffa71f06eff3ddf962848afbee7259",
+      "sha256": "bafdab402bc543817a32458d890cf94409c4ebc5ebdd487500e4050f521d83df",
+      "bytes": 1630,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-ozinduksiyon.svg.json",
+      "gitBlobSha": "fc4977732c733cfff909ca1d283c66266339cb97",
+      "sha256": "bf022ba7241d3996b22a7d6c435ffa392579b3880798ed57abc935a22220e83f",
+      "bytes": 1556,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-rayleigh.svg",
+      "gitBlobSha": "e69cab7b9f98b9f2b0a345934a6bbc3d6f25054d",
+      "sha256": "e6205a7041c6006a4fb1aefea2a6d8de6ffd5cd1d9712fbc719f1f1692891412",
+      "bytes": 1347,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-rayleigh.svg.json",
+      "gitBlobSha": "cb6778fb741f70ca145604337eb5956ac724a129",
+      "sha256": "2c865bb2a67964b145edc24fd5c271b29a6ab205fce4872287d34ecedb32d5f6",
+      "bytes": 1469,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-rc.svg",
+      "gitBlobSha": "c9542e3976977dc4dc030a9b0a50d08c3a3b3f85",
+      "sha256": "4b0d4760b244a6076d0f07c1b8ede5f258c81c68c9ce7a068ca5709d5aaa4813",
+      "bytes": 2944,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-rc.svg.json",
+      "gitBlobSha": "6312efa81f7026d21695baf8ec31d61678d957b6",
+      "sha256": "a743dd2925c3dc862c76d6cece05a23d2adb3beb1a8141dbf5109d7c5d824f96",
+      "bytes": 1467,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-rms.svg",
+      "gitBlobSha": "195154a4032d7d78e28b4a8651f0dd195ddf9aec",
+      "sha256": "3d191f5d59fd89292445c6e9b3a7f973654712f09aac3377c1a58b1be00784be",
+      "bytes": 2814,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-rms.svg.json",
+      "gitBlobSha": "7eafa4fd76c7e0300b81a9ab50d1f887b02f9dd6",
+      "sha256": "0f9a8d015f8bb1d56d578233a52ef34a22462043c66e6759300fa8f2002fd189",
+      "bytes": 1485,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-seebeck.svg",
+      "gitBlobSha": "e7bb26f6ef6f929c05f2166fb234f0333b1f3cca",
+      "sha256": "894f42c92df651d4d85e8d3d7b82ab1741b0759020942e59d7580f4f4e2c88e0",
+      "bytes": 1699,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/fi-seebeck.svg.json",
+      "gitBlobSha": "5dc33131ec37570f0b14c9f3846151b73aad6210",
+      "sha256": "785a416b9e769156a0b63aac8b599ab0172424ce792e65bdd2d7c8b9f8212be5",
+      "bytes": 1519,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-atom-ekonomisi.svg",
+      "gitBlobSha": "35795e9e74f340797f640ffa5d7859b714c4d2a2",
+      "sha256": "d7fe9bfc5ecdc680a1b18cf1420e38c833ca4c18279896bd6257b85d38b03643",
+      "bytes": 2663,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-atom-ekonomisi.svg.json",
+      "gitBlobSha": "b886300bf0d17ca1c9bbc8e7f268bbe1e51cb4af",
+      "sha256": "3e2b878e388ab9b9d4e014afb8fe8c70c33120e39b4e4e080e156f2c90370f80",
+      "bytes": 1525,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-beer.svg",
+      "gitBlobSha": "b9e5da0ffbec084b60715e1b08f02e8dbf275c94",
+      "sha256": "4a11b232cf558de192c20a16a5c574cc804a252853cbde3ed6c77f21823401f5",
+      "bytes": 1877,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-beer.svg.json",
+      "gitBlobSha": "8483033c862137530b0235cb33cdbaafce304d76",
+      "sha256": "9a526884fd74059696a5c252732750bf4bbea3568a93e90b3df9d52ba730729f",
+      "bytes": 1464,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-cam-gecis.svg",
+      "gitBlobSha": "ddadcd5ab11a1140493ff74d44a3106313821feb",
+      "sha256": "0fe46a38ad20171116eae4eafd7fb19c7b5492ba48aa8c401ecd04896d931295",
+      "bytes": 1870,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-cam-gecis.svg.json",
+      "gitBlobSha": "68460d1e6a952d39b285389b7f16cbba9d183c07",
+      "sha256": "6e45ff2ad58df0835f2f4f4a69c5e5ee1b84ee8394b083090cc63c0b119fe829",
+      "bytes": 1453,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-capraz-bag.svg",
+      "gitBlobSha": "4ae33b5c8877c167d917e9d7b74eded32e285dae",
+      "sha256": "5aab1991d896b50b791b81590f55128dce6e461d4146092774f250cf262d1c98",
+      "bytes": 1421,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-capraz-bag.svg.json",
+      "gitBlobSha": "4d005cb1c47b3b7725df1f813b234b2428a144ca",
+      "sha256": "fc35223c9533bc4dcc8f01a49f96fea8cb3cb93a9c8ad5a1f2e48568b6f08420",
+      "bytes": 1557,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-izoelektrik.svg",
+      "gitBlobSha": "8d2d864e2570107770832eda6c5dbb28121565e4",
+      "sha256": "dfcf3e156a6bfd957bfa585ddf96ce33ee21dbbdae51f28e2ce57c6137661114",
+      "bytes": 1426,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-izoelektrik.svg.json",
+      "gitBlobSha": "a032ca1fb839fefa2381de1489773bf473448ca9",
+      "sha256": "245cee1d2656999e55353186807e584251c64203be72a4191473b65b57f69076",
+      "bytes": 1501,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-kristal-alan.svg",
+      "gitBlobSha": "93712df6a25fcca6fe97080d7a7321280ce39c8a",
+      "sha256": "11a9bfd9f492dd38fc414773b0bd9d6b515797c80a8360fd220ff59a9d626caa",
+      "bytes": 2083,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-kristal-alan.svg.json",
+      "gitBlobSha": "03e49bb1f8dba8ddc85c2cdab6af352a65a2f73e",
+      "sha256": "c33dd97ad71fcc8ceb3ded6575b073dc95d0ede90b9a4774d0e9853383d7bde9",
+      "bytes": 1566,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-rezonans.svg",
+      "gitBlobSha": "22093279b69bccdd008fc17c1fd142046f5cdf19",
+      "sha256": "92910304f3b5d841ecccc452ee0071c25e76b2fb6b383c0bfb1468c2c4cd70e6",
+      "bytes": 2503,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-rezonans.svg.json",
+      "gitBlobSha": "5506b51dbfb51493fd71106c6e2af4168e01991b",
+      "sha256": "d713afad498ff37eb3d3368c0b2e75439055aa5b0ba1c773a5b1b6072a160eac",
+      "bytes": 1508,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-selat.svg",
+      "gitBlobSha": "db6e64bd7e4520396c5addcd457a78bdda37656b",
+      "sha256": "6d97ad0d87644c22eddb4c3b672d52383fd34ba609e0f32a2c75d3ee152f6ad2",
+      "bytes": 1797,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-selat.svg.json",
+      "gitBlobSha": "c5933bc91b32424099cc88a9a84d3eee7a5486ea",
+      "sha256": "5bf4da13fa5005065f629443ff9368db482a2054fc9f9050882e912913a90d42",
+      "bytes": 1462,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-superkritik.svg",
+      "gitBlobSha": "3a81f54ea682994b8d04bb9cd9e82ea907743d3e",
+      "sha256": "e7fb461d6c598c2aef4f099b3274ddbd1563353eecdaa4a36f98b550f1d0696a",
+      "bytes": 2148,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-superkritik.svg.json",
+      "gitBlobSha": "f1842196ae8870b34addf8f69f50d1df4da91815",
+      "sha256": "98a817d235e66a8c3922c43b74d626cd3eeb989144ca6891e6394ec3d593df70",
+      "bytes": 1513,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-tautomer.svg",
+      "gitBlobSha": "a79bd577fea278653eedcca56e2f449fb184ccf5",
+      "sha256": "a8206cae0b68fe53e2bac6824a831df125f728ecb366fbea8b4a6058df1503ec",
+      "bytes": 2213,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ki-tautomer.svg.json",
+      "gitBlobSha": "f630c0d674efd99f70a66bbb6f353ea20fb04f7a",
+      "sha256": "407ddf9def5c84392f9fa10fc14322a88eea8949286e395d265bacd68170df4b",
+      "bytes": 1468,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-agac.svg",
+      "gitBlobSha": "a418c30476ef94ca00cd21d8c7f60fa8139dbcd1",
+      "sha256": "5a0298b68feb5b80a924d90f2e55aeaad1f6cbadc7954400be8da7a3c6ad2c61",
+      "bytes": 1971,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-agac.svg.json",
+      "gitBlobSha": "a7183a68bd1d540d4e9d187ab55f6b8fdbf07168",
+      "sha256": "975979a8f315cc8e4dac17c96f9665f0a863c941ba7afa893ec4f280814399a7",
+      "bytes": 1459,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-bezout.svg",
+      "gitBlobSha": "df4bdbfa7554fe1ff9070b7d00a0c74ff988443f",
+      "sha256": "23462496468d70414fc736de8730c3b56e69f2a3a7b937ac313b6270c793f98a",
+      "bytes": 1184,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-bezout.svg.json",
+      "gitBlobSha": "7ec4bfa3ed36e28bbf4620aabfef70552527a8d4",
+      "sha256": "ee066ae976de7817d34493801e2d33f8248019fef00b504e3ff2f0acedd17cbc",
+      "bytes": 1500,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-bipartit.svg",
+      "gitBlobSha": "9231732a1987cd7f2a1ee7404966d20f824c371c",
+      "sha256": "0300e6bc32d84b72b9887be2daf405cfcfc6770c7d22d5ca5f414cb708bb8fc7",
+      "bytes": 2114,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-bipartit.svg.json",
+      "gitBlobSha": "f42d4fe875d051761b3e4a64b94e093a925bf4c9",
+      "sha256": "a6366cfa32dabc6e3a2cdee3c6f65f58ddf4e1b71702c6d82c2ffa16f86b905b",
+      "bytes": 1486,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-cantor.svg",
+      "gitBlobSha": "f63a6fcdeaaa64ed23bb54834560063ff8d94479",
+      "sha256": "34f72aec9b68c41aeda84fdafdc7b4c838aca1130df22dcadc03e4d0c291768b",
+      "bytes": 4258,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-cantor.svg.json",
+      "gitBlobSha": "fea08e4f70d826142bd64019d0ceba4370d8ea49",
+      "sha256": "aa202a9c5ff8ff5c6d914652fc8cd2ff17a6ec1d904893399211a21c852cf4d8",
+      "bytes": 1587,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-crt.svg",
+      "gitBlobSha": "7b408a69f2967759a5f18787e005dea126858263",
+      "sha256": "5b6d2bb6eda6039cdbd4987324fc09a289e5e18ab0270b3b8e801f8902113577",
+      "bytes": 3006,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-crt.svg.json",
+      "gitBlobSha": "7f26caebdf221f5c4e85f28d478c66048265cfba",
+      "sha256": "4ca6b0c9cc3f9a00372b6bdf34c626e96e8b0447ec2fa9a1664caf22139a8b6c",
+      "bytes": 1459,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-euler.svg",
+      "gitBlobSha": "8b055d028834156d5407b13c3b4ff6449a4b814f",
+      "sha256": "c72aa7cf5ee8bf59d0c8a4dab6a695c7857c6343d84d882b11b88d38c4c57a91",
+      "bytes": 1248,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-euler.svg.json",
+      "gitBlobSha": "cf4cd247963f46f89f3b406f318ba43935393772",
+      "sha256": "aef632a83c3741a3ba9f0ed19634ac5d10f19b27e3d693ec99f516c2d667e38d",
+      "bytes": 1458,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-hilbert.svg",
+      "gitBlobSha": "7f0369db6f680e1f4cb51da2431970a57791d2e6",
+      "sha256": "bea33de05bf5010bc7fa3520fa194f6359077868ae5f7b2a7877ed4f959e3595",
+      "bytes": 4055,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-hilbert.svg.json",
+      "gitBlobSha": "653af598b0c5f3e7a0d06b79196af698de88f9ca",
+      "sha256": "30adfdcc451c6798d2fc5071e95f9fd17c5867bd69f340310fbacf6757d86e6d",
+      "bytes": 1500,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-oklid.svg",
+      "gitBlobSha": "cc38159a77aae4e14a48ddd31fa1d10a730c2fbc",
+      "sha256": "f68800e43d8ae3e30d3ec283d291d4ed85fc35d9319f6b254448b8140005b37a",
+      "bytes": 1760,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-oklid.svg.json",
+      "gitBlobSha": "ec4c1935709fca828708959966d11e3c74ca3f30",
+      "sha256": "8d512c3bc3f7c2f9249c797ee45a4ed0bf87a8d11ca9cdd44a2b0ba908046086",
+      "bytes": 1447,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-parite.svg",
+      "gitBlobSha": "a9c586cd2f1a234251f6bece328afcabc606c84c",
+      "sha256": "b560e56a3b89a8aca6ddaedd55335dda7c397c7647c4bfa9c38a35c141d50352",
+      "bytes": 1964,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-parite.svg.json",
+      "gitBlobSha": "01c0698b195aa5acaaa450f02934109635c3311d",
+      "sha256": "69744861957004e734ffc1fef249fea6ddc528ae87a7bae3103841957ed44d4d",
+      "bytes": 1544,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-pascal.svg",
+      "gitBlobSha": "f3ddf58e02f99f4bad520ce3f356309376446ef2",
+      "sha256": "2ccad192eb0a16c1d6add6e0f8cd9dcec6526cdfeb38edb0b6faeb1616760b70",
+      "bytes": 2173,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ma-pascal.svg.json",
+      "gitBlobSha": "c00adc28cac0e2ee0ea2411e85db2d59303ddec7",
+      "sha256": "f42423bf8442a71cc03a09524139cf53ed1a6739178366db78db7933cabc378a",
+      "bytes": 1475,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-ardgerme.svg",
+      "gitBlobSha": "fe013c2699b80916ca8fddd799de8195f77cf86a",
+      "sha256": "366fd89f480595a501294eea4ca32541e873c07e0a88f838728854f5a9b18560",
+      "bytes": 2252,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-ardgerme.svg.json",
+      "gitBlobSha": "cbaf445041fc0be75fe1164979692a15d2c1b9d4",
+      "sha256": "c8b4e01f64adbd7cecd01694877ff0bb061b8b7428e46c41200ee6aa0d695bd3",
+      "bytes": 1500,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-dolgu-fitili.svg",
+      "gitBlobSha": "934380ea945813868a4855d3dda31caa4807bd10",
+      "sha256": "089ae209d057aef8a8c15c0136bce899f6f5b20b0419761eaa4356916f570ece",
+      "bytes": 1492,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-dolgu-fitili.svg.json",
+      "gitBlobSha": "5acd6f2087e25d416757d5ceecc877a5cb6ed85c",
+      "sha256": "0efc4c3a57d422a343730cd25c5e9b1746ff6640d997ed3e96484f9fa97d2274",
+      "bytes": 1540,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-isik-rafi.svg",
+      "gitBlobSha": "8a144296399c246e4e7a6113c90a81c6eff4562b",
+      "sha256": "9f498bcd8d1437999ec5aeb370fac9b205752af5a6f92a4ca91f30ed44b3dfab",
+      "bytes": 2031,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-isik-rafi.svg.json",
+      "gitBlobSha": "5358cdbccf9850f09127478e86cb7edf4b241ac4",
+      "sha256": "b9e2c8c296bd7d5ace660524eef18904750c5015b7bd5b144149872215b91946",
+      "bytes": 1536,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-katlanmis-plak.svg",
+      "gitBlobSha": "9ef38f754033a84121fa2bf1d2391e40d09b7357",
+      "sha256": "731dbefa511fcbae738d5df2d01e1ec1f3b82467b4590ceb40cd1e8cd97c7511",
+      "bytes": 1278,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-katlanmis-plak.svg.json",
+      "gitBlobSha": "b23aa325ed9a650e9c4d9fba9ea03d37820383f9",
+      "sha256": "9499f2ed62cede3f8d80002139d665dbfd1422e73294dcbb337d69ffcc4d0c66",
+      "bytes": 1511,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-notr-duzlem.svg",
+      "gitBlobSha": "be1061292c8b37a396afc497cd7644ef3ec917d5",
+      "sha256": "49445e6eb39ac0396c041cd9f61bbb603f5d58304ee990bdc8e512d67621c860",
+      "bytes": 2247,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-notr-duzlem.svg.json",
+      "gitBlobSha": "30f3919cd84f0330759c91161c359c0be4462b7a",
+      "sha256": "2c1c21bd845257941a013b9993efb40b323fa2d65189206af45ccbf05b6386bd",
+      "bytes": 1543,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-radyant.svg",
+      "gitBlobSha": "fe1d6af3b3908a8af23a7e9c5046605445a24d19",
+      "sha256": "6b5603256e16f142d99b3f0a80c5232aa61c87af4b93ca018ecb788977760f93",
+      "bytes": 1409,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-radyant.svg.json",
+      "gitBlobSha": "d1e743f7d094d9e3216d1e55c612740d60d38ebc",
+      "sha256": "681e1894400b0b259891868e4c3aa866db7584f88fd1b783c1da1d96e801979d",
+      "bytes": 1515,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-sandvic.svg",
+      "gitBlobSha": "8affcee3a388cb682bf27e5449ce5f6f46a43f17",
+      "sha256": "ceccfb4b35e6195896454776cc96a22a27a75ae517d88c745c960cce6387d82b",
+      "bytes": 1380,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-sandvic.svg.json",
+      "gitBlobSha": "9ca119b319f7051a194fa5532a3926148a70d054",
+      "sha256": "0629717446fae032975be9915bd425599c54b17e7a08649d6d1788fc7abf640e",
+      "bytes": 1499,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-trombe.svg",
+      "gitBlobSha": "58082e272a452d3283c58d67c8a117995c86219d",
+      "sha256": "3d5f8aee12a4d129f7293e32200617539485de67235edfb98a801e46c69ddf64",
+      "bytes": 1757,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-trombe.svg.json",
+      "gitBlobSha": "0acb053d3ad9298a9288f06f37ecee143660e5c5",
+      "sha256": "ba2389c30875c73236de30ada73c1c2b6d8331de30f11df76276ae4cdd914eca",
+      "bytes": 1533,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-uzay-kafes.svg",
+      "gitBlobSha": "463bdb4a38dbea190cc3c0f8756b58a8cf416e94",
+      "sha256": "6a925c78cf6cbd591a6d863216424ae693c081eea41e5d44716b07bda1303504",
+      "bytes": 2692,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-uzay-kafes.svg.json",
+      "gitBlobSha": "acc3303d971f454741a67a60f3ea85b587c57751",
+      "sha256": "9c31c1bc5b11762a51020aa02dd3acb2c0149fa10f6474dd5cf9c236481ff2d7",
+      "bytes": 1543,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-yagmur-perdesi.svg",
+      "gitBlobSha": "c2439eb20e59589c5ea3474d0fad012bd96f6152",
+      "sha256": "e6fa61e493897d4faba7d48411bc9c4b1552a5e33a041875ddb5410d6d9c17c9",
+      "bytes": 1491,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mi-yagmur-perdesi.svg.json",
+      "gitBlobSha": "48ac408c9f260d5b54839d97240e71592ce0ebd5",
+      "sha256": "f8049ef13a77d8cc6758ce2a39e6cf8784e676b5b2d08b2443a76acbc1e27814",
+      "bytes": 1561,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-elektrotip.svg",
+      "gitBlobSha": "35fba02efe7d75ae451f3fd48dd120e861003c83",
+      "sha256": "a15673302050051223b7e49c9579326183dbdfeaeab8973f4acbc60081ae4fe9",
+      "bytes": 1803,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-elektrotip.svg.json",
+      "gitBlobSha": "59d2f70c509abe8608512f79a466b8adce303965",
+      "sha256": "1c480fa4200c507e2b528b1c79cc8da1d5c0217d82592bd553a00536c57dd2ba",
+      "bytes": 1506,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-ftir.svg",
+      "gitBlobSha": "44799f0b825ec887096121fb8e9d704568274125",
+      "sha256": "0216d4002dd23f5eeb6ba9a1a66e64494304c089c13ddf300f22676b1778963a",
+      "bytes": 1727,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-ftir.svg.json",
+      "gitBlobSha": "117ac5edf41eeb7bd272ed840e1229899946fcec",
+      "sha256": "fb11d8fa8c59740ac24b65719e2149c2a2913f449f335156cd3daa7e21cea2f5",
+      "bytes": 1510,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-iiif.svg",
+      "gitBlobSha": "4ed72fc4bfd4c142412993d397d0207a9d8c5fab",
+      "sha256": "484ce8679b0f1c48ce1d81ebd5fd7743f7dd987e77e6f5ccda3dc3b40a58afe0",
+      "bytes": 1650,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-iiif.svg.json",
+      "gitBlobSha": "86ba4d4fb10a4c2a34518894402ab206d990f771",
+      "sha256": "bf9cdc18f8e3276075a04b1105ab985079b008759bb697b9caa3db34833f2e3a",
+      "bytes": 1426,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-kalici-kimlik.svg",
+      "gitBlobSha": "48ed51d014aab3fc257baeb5859ea7c678abb627",
+      "sha256": "7e242bc59badcf33a8166778f084cd932cc2ec6fda2dd825a6ad8788d9455791",
+      "bytes": 2258,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-kalici-kimlik.svg.json",
+      "gitBlobSha": "107b9c52687e1eed3b9ff4afe4d385382c9eae9c",
+      "sha256": "44e94fd1133d4b3e8594d548f3440b815244db9eb7f02ba830fb30edf97cb303",
+      "bytes": 1481,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-lignin.svg",
+      "gitBlobSha": "fa1ba9ac9c3751f6798d02e1c0c2b98d5234ec63",
+      "sha256": "90c0a27f9ac82a582431c0d8496d3af1763d1c418baa2f7d2d39846514845bf9",
+      "bytes": 1467,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-lignin.svg.json",
+      "gitBlobSha": "489ef6ed4b518863fc8f62250c59978b45361a0d",
+      "sha256": "80ba6dcf9fe8d7dc38a30efb37d4444edcad7469757bcee29cd615d2680dccee",
+      "bytes": 1487,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-mikrosolma.svg",
+      "gitBlobSha": "251522b55eff2864a5a111f0506d1769c779161e",
+      "sha256": "ad17cf38f36ace1528bacfc56d21297bfa82187640f5b445ed4f4a459a518782",
+      "bytes": 1886,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-mikrosolma.svg.json",
+      "gitBlobSha": "f47a62dd8bb19c12815a6bcc6888b7c98c41e6cc",
+      "sha256": "c52d1c1403075bd80de3bd431d8ffd2bb6156b9b59d99a81cad31eb7be1231c0",
+      "bytes": 1567,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-raman.svg",
+      "gitBlobSha": "fe843b2633ea5d8afb3834d3db632b212ac21a0c",
+      "sha256": "a46e050aa36e0cf0a0016ad808af617a0d7fbb7dfd06b6e05f9412ce9995c587",
+      "bytes": 1839,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-raman.svg.json",
+      "gitBlobSha": "4cfee2bb1ef5cb0a29d6ab85cc7206a86553edf8",
+      "sha256": "11470d803347860883752acfe8e271c0b8989924619d1685836e6afffd077c28",
+      "bytes": 1471,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-rti.svg",
+      "gitBlobSha": "86c776c1f11258fcae1da4405bab3c09302250c8",
+      "sha256": "c70866b7b60fc41447fb75c364d5841fb521122bf44b71940a946f2e397275fa",
+      "bytes": 2584,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-rti.svg.json",
+      "gitBlobSha": "a67e924d1dd5aa5057f8d9ab2f4bdb5b78300791",
+      "sha256": "a308bcce867f842bcf7c8740d2d23e5d76a0d1110911e2aefe99bc2382ff261f",
+      "bytes": 1474,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-tuz-izleme.svg",
+      "gitBlobSha": "492806d8f6faabfa0ee25f2fa451575ff2fbf71e",
+      "sha256": "1459b2d68af9b83adeaed5f95cf847091915b53c434bb0fa435c58c0a9ed0f11",
+      "bytes": 2103,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-tuz-izleme.svg.json",
+      "gitBlobSha": "70ddcb9a20ca5be71f4b2a75da055cea66410859",
+      "sha256": "0f9797139186b5d102c4801c9b1bc4488c19464137b73cc7547dbbf4e625bd67",
+      "bytes": 1651,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-xrf.svg",
+      "gitBlobSha": "6c2fd1d0f19a1dd14254f478a27e8b887133972a",
+      "sha256": "815151430e433b23940947aa7e6dd20540228ddec192dfe56a7a818abadf8425",
+      "bytes": 1799,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mu-xrf.svg.json",
+      "gitBlobSha": "8060cdb5c267f33dd8a9cf4499e6b5d87a92241b",
+      "sha256": "be052e344f18a8b9f7501c556114c44fbff701d29f5d901dbd890c419a42b0f4",
+      "bytes": 1507,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-alberti.svg",
+      "gitBlobSha": "7370de10da397505ca0a9aab05d10672289134d2",
+      "sha256": "844dff7f46be22cee8de8b5c6141fc0ec5a0a49546661b5d570592e9ae75bfe1",
+      "bytes": 1565,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-alberti.svg.json",
+      "gitBlobSha": "3466404e73bf692c7d40a325b4870111d7ec0218",
+      "sha256": "649cf8f2233298eb66ae2b3349baab17b6578414762d4453957797487c046f3a",
+      "bytes": 1485,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-anakruz.svg",
+      "gitBlobSha": "b6ad153a305d26623becb90077870ada0fda8a2b",
+      "sha256": "c3e99d4df119aa08757d4dfdf611a6f67a9a294fa697c5604b58f4a68c50fa6c",
+      "bytes": 2045,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-anakruz.svg.json",
+      "gitBlobSha": "337f8e9db031adeb54b7273bd033ec200c41b11a",
+      "sha256": "b91951e0bb6c6957e1cc932ac86dbbc65a08e8074e06d4455f3613189412a42b",
+      "bytes": 1496,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-appoggiatura.svg",
+      "gitBlobSha": "b8f1c01e304531b21e0c4012839f779486622ee1",
+      "sha256": "f9bbfbe1909f22ce749f39d8589380fa0cdd3e51d76329e4984a0d39c15ada1d",
+      "bytes": 1954,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-appoggiatura.svg.json",
+      "gitBlobSha": "880bcc6f2e32a9422cfeea95f1a09916da974f38",
+      "sha256": "ad152775e199c5606c3a23690821f4f1a5246bb6739165db1d2e9eea97ddd00a",
+      "bytes": 1516,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-da-capo.svg",
+      "gitBlobSha": "a23b494131ee33cf425c20bb1df19ac2820e89cd",
+      "sha256": "99a89ec5ed441743b5f638afc5d513eca3e593dd6b69edf95b13a9cc10ae49e8",
+      "bytes": 2227,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-da-capo.svg.json",
+      "gitBlobSha": "db04a220de85e0dcc50af42fa94236b196ed93b5",
+      "sha256": "cb83e1cd4d054ed49b6a05f0629bb371b8f826121700a3bae59c95bd62a83921",
+      "bytes": 1500,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-izoritmi.svg",
+      "gitBlobSha": "a727397d31d2e9964719970cf2cce1096d407e57",
+      "sha256": "57d569ee63c9c5f1b4afb484bd9a0890a652df012793528879509ccfe7e32cc1",
+      "bytes": 3962,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-izoritmi.svg.json",
+      "gitBlobSha": "a1d71b25f0f073b91321b3eab49133182765ad3c",
+      "sha256": "8b173dd67ad6e979c3eb2b7d5ad1391c617cc53c5144f18a91d95cda224af839",
+      "bytes": 1514,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-konum.svg",
+      "gitBlobSha": "df2676b8979e410ad3e10252bebc3afc2b091cf0",
+      "sha256": "6de9c072f7d5e4b85490a4df0c8bca20e4e8d46d4b840c14708721676b7407cd",
+      "bytes": 2081,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-konum.svg.json",
+      "gitBlobSha": "23c3f41c9c527a2bc564c82418eb5da965e2a06c",
+      "sha256": "5337e5420c24b2def5cbc48f2dcaf3986a7f22f175b138d73dc312a5178b01ea",
+      "bytes": 1479,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-passacaglia.svg",
+      "gitBlobSha": "2fab1081ed93a8580ebd38835cf64a7bcfa234e2",
+      "sha256": "727137faeffd5e7b427320e1618eb98db1ae78aa847e712078c2ea6bbf3b1ca4",
+      "bytes": 1722,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-passacaglia.svg.json",
+      "gitBlobSha": "15b0cb5f4279821fcba0b722076f84c6d8ba4b67",
+      "sha256": "d98d686b663b52247dab464c22bf03e786a82e40d61786267c1166c3fc52b449",
+      "bytes": 1523,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-pizzicato.svg",
+      "gitBlobSha": "b8f0d0b42cd2bcc597f5ec6207722b264710df36",
+      "sha256": "1594136537102a78fec3930bccd8d3bcaf492d551b3d793f77739aa52921b19a",
+      "bytes": 1533,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-pizzicato.svg.json",
+      "gitBlobSha": "e797f53ad395ff3198c6039e4e71a701163c141a",
+      "sha256": "29c6d9cc0fb1579f3627d9090a245da21bf90d1a268ec0d83b568d22bbb18bb5",
+      "bytes": 1517,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-rondo.svg",
+      "gitBlobSha": "21b9da99ad718391dc67ce990b37144a8aea89bb",
+      "sha256": "49c21b9b9120622dbdf5368e24a56c503cc0c550d31fe98484fa4a20662918d6",
+      "bytes": 1915,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-rondo.svg.json",
+      "gitBlobSha": "f32ea1ca1e19f2b1b79b1bca1258b548040e3d77",
+      "sha256": "03a657567db2bb960678fe59eb7d5d631fc55495fcf097c61d54220ea7d7f36b",
+      "bytes": 1465,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-scordatura.svg",
+      "gitBlobSha": "37da16783e3f91719b1ffdfbc5cc4497a003a6ae",
+      "sha256": "a77697473f857bccd85205834e54952749aa52d1d2049fced4ca852fdda2b4f1",
+      "bytes": 3258,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/mz-scordatura.svg.json",
+      "gitBlobSha": "662786239b933cc08353a33da9ccb4f68462c3d9",
+      "sha256": "dc80858ecd497130a7da9bf686f857852250ce370dd369245998ff3978220b20",
+      "bytes": 1500,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-binokuler.svg",
+      "gitBlobSha": "ead0d7e87b6b7cbebaa7badcd47311c044bccadc",
+      "sha256": "94ccc1beee963209ef393304202a0e662c3a475b84942bc5565fb4dc4110c773",
+      "bytes": 1583,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-binokuler.svg.json",
+      "gitBlobSha": "fc0546d49e88c2e874f15d667d1d0f015f7552be",
+      "sha256": "91ab7be5a39a573c313f9142f2fba78d29343a398bb0d8e614af8564af750fc6",
+      "bytes": 1503,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-cift-surec.svg",
+      "gitBlobSha": "0f8fb08cfb6427096e845e467708aa4151a36976",
+      "sha256": "4c4b9ec8a292a495a058ae06fa7bd6787ea9544c044816badd192b346cb3fa14",
+      "bytes": 1777,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-cift-surec.svg.json",
+      "gitBlobSha": "fea0d52e8bf5a9c64cce16b9596963851d82e490",
+      "sha256": "7d96ffa6f8362986c3231756b4969fef5c14995c001377368c95b0acda3f4c49",
+      "bytes": 1506,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-gizil.svg",
+      "gitBlobSha": "341c2625b1a39b7128a0f55e10a227a554d4b6eb",
+      "sha256": "90607c60dbcfab5d8052b8d12cd62cded5baae498b9c6ad2a8f3a63ae47b8460",
+      "bytes": 1692,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-gizil.svg.json",
+      "gitBlobSha": "609780843c905818aea902acdbcf8d43df1fc121",
+      "sha256": "4f9224246a31d1b9273181aa2ca4df08638c30b87faadd6477aedae56a7dfc7e",
+      "bytes": 1497,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-gorunur-hareket.svg",
+      "gitBlobSha": "ac6f2a31820ed83f3cb6882dd524f5658714c0a8",
+      "sha256": "6ce49fcf68de74388f919a9cb414506a7f7ffcb255a974980293e29e104ba64d",
+      "bytes": 1755,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-gorunur-hareket.svg.json",
+      "gitBlobSha": "677832684e8c27b9fd926c451f35a12c857da2f0",
+      "sha256": "77bd9deb58d65f9fa85f7e746c912653bc8458283e40c506fb8644feeb1acb11",
+      "bytes": 1566,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-ikinci-derece.svg",
+      "gitBlobSha": "77ac29e70c563ded637db0525cc7a7c2833d2687",
+      "sha256": "9f6c28d49cb67105db353fd51866b1f34f9ed78b60d902707d1224f17ea99d75",
+      "bytes": 2191,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-ikinci-derece.svg.json",
+      "gitBlobSha": "712a487943131ddad60d2aad1f873db7f1d5ed37",
+      "sha256": "c596e165e468c6de12e103f52540c9b17cb1f8574274c58ff3b92457bb0df232",
+      "bytes": 1568,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-islevsel-sabitlik.svg",
+      "gitBlobSha": "b83ebfb1aca6faf770b9be465f2da2d4b3b9d587",
+      "sha256": "b78c6c667d226a71433e0b7b17723c4d0a2b2ca87704fbb4a0d78b20d03546d4",
+      "bytes": 1580,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-islevsel-sabitlik.svg.json",
+      "gitBlobSha": "4e9f84ddd31fffa3745fc2a0a925300c1f9065a3",
+      "sha256": "c3f09c313f5dcadf8f419c1a86bfc6bc96d5a53e79e696898e6ae7178cb2ecaa",
+      "bytes": 1581,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-karanlik.svg",
+      "gitBlobSha": "d308cd00648fb86c9ddfeed4316f1c43d9e123f7",
+      "sha256": "c06f45fa893e25c168673532e7ad1a9dadd30989aade47c8ae2e6507904049f9",
+      "bytes": 1974,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-karanlik.svg.json",
+      "gitBlobSha": "cebb99b0f0f8049beb5223e7113f9aa3dcd7cff4",
+      "sha256": "fbf0c76267b4b50c55790811939daf7d37e18d35659eb74f64c36570baee4487",
+      "bytes": 1496,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-sekillendirme.svg",
+      "gitBlobSha": "0b7e2eb6b116957c2388a96333485c662e63573e",
+      "sha256": "f5d27cf8bad97b8d75d2abe3c30ca8b08875f6f58a293f36681984b6d953df0d",
+      "bytes": 1642,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-sekillendirme.svg.json",
+      "gitBlobSha": "d927b4da9b4ce60cc1ff2a37c50fc8fe0f5573d5",
+      "sha256": "8b23e8412fc9f2610bfb03295d8603dafffd84f38bf84cf07ee2e6612a8f7a84",
+      "bytes": 1544,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-yeniden-ogrenme.svg",
+      "gitBlobSha": "2edcb8befb0b452027ecd91ea6e361d7ca74aac8",
+      "sha256": "7dae138a0abdfbfced8d34c8c012a6ca28d2709c74eddf3695a21ad0f1230d0f",
+      "bytes": 1486,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-yeniden-ogrenme.svg.json",
+      "gitBlobSha": "dc7e5bfb0504c0fea772d0b1e3ee0a9ba04361f5",
+      "sha256": "d4e97d86f57661062f7429f0c1314353a9cf30db4ee5f69aa3b875b2aaa7aff7",
+      "bytes": 1569,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-zihinsel-kurulum.svg",
+      "gitBlobSha": "a7493adb6c359d7a9e37f2c6593fc12d74a2307e",
+      "sha256": "b76384fa4f6cf73bbc24ed01a0f3b1ca283141d0060194a7ffb29cd5e6e4a9ac",
+      "bytes": 1356,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ps-zihinsel-kurulum.svg.json",
+      "gitBlobSha": "1e5c6e7036c1712e6d5b6b9f18dd344c0d915aa9",
+      "sha256": "dd81cb6838331f06af00d15bc1ba56dc63d82bd9d7eafeac5f02f0d6d08ab460",
+      "bytes": 1569,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-champleve.svg",
+      "gitBlobSha": "f4aa2fe9e579cff50a92aa52ec56b94f81ed515b",
+      "sha256": "8c00bae586dd9bac19f9594ef06801d2bb17ddcc022c3dad145d8d1ed7b41727",
+      "bytes": 1238,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-champleve.svg.json",
+      "gitBlobSha": "f29679d1182647e7ec4854e8757c32c51964c504",
+      "sha256": "e29ea708f549bdd46c20913f059151bf93494bab12d52b8ff701e9fa968c062f",
+      "bytes": 1484,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-chine.svg",
+      "gitBlobSha": "7780e71f51d92e9349ca7316f5706dce5b7f56bf",
+      "sha256": "bcceed4cc8f1fc282350eab3de22f3e2c417c9955495b445cc827dce96b0bfd9",
+      "bytes": 1656,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-chine.svg.json",
+      "gitBlobSha": "cbb21b128a2e44ec8ad8a7e4df11018a943d4d4d",
+      "sha256": "94962856b16956e913ae124d94e8e0025c7135a1487b4b8d8a6b2c15a8c335f3",
+      "bytes": 1504,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-cloisonne.svg",
+      "gitBlobSha": "7dff339caa9aefb3a414144ac15824d12c811cfc",
+      "sha256": "c4449c72bcebecb03e837cf904f687d60a4e032a0fedeb94f66e39c90738b56a",
+      "bytes": 1097,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-cloisonne.svg.json",
+      "gitBlobSha": "30842a4557832cf616ef493d3a633d6e035115ba",
+      "sha256": "16f046c0efc721d3bf05b4963ba02e86157854b7ba832e58f7e4f8e8e3615242",
+      "bytes": 1483,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-engobe.svg",
+      "gitBlobSha": "68bc119fbe7329290f36b026525723c665a5bc29",
+      "sha256": "23809648a1ef785c3c299c039d2ea9051e6b1c2dc8c1899e638bdb73a69b4f27",
+      "bytes": 1477,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-engobe.svg.json",
+      "gitBlobSha": "ebb8836fbb85a70095b957584fa1c9bbb25cd66d",
+      "sha256": "ab7cb1276ac7ddd7a356668c8c63215d60a79beff80d758e339d535f4e4ecb7d",
+      "bytes": 1466,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-enkaustik.svg",
+      "gitBlobSha": "09f792120a08b16cb93a7fbd567e7ccc20338baf",
+      "sha256": "2d3a4334eb7a066e60af33d0c44ea83a26a858cae2724cef70130c0049a24fac",
+      "bytes": 2102,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-enkaustik.svg.json",
+      "gitBlobSha": "38f072ec457021f5403df9ed9ec66017c37aad94",
+      "sha256": "115a470b2195132178e98e69d927556a09645c2a2e2ce7fb9a314c6ae6acf1fc",
+      "bytes": 1493,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-gum.svg",
+      "gitBlobSha": "cdc858acceb8267dc6b7ddbdc816228abe7a8251",
+      "sha256": "e7c0a8cff96d57871e72eca9a7ae5451cd79654cb826b74e90f2b7688e403cbc",
+      "bytes": 2303,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-gum.svg.json",
+      "gitBlobSha": "31654164f700ac30049603f30562b34f9b1fa81c",
+      "sha256": "e56c6116fcf562295582411c79491237c615fe29f910618d6aa234366f50c331",
+      "bytes": 1479,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-intarsia.svg",
+      "gitBlobSha": "eb5fb7720eb6cd3a2c7d3a350abc9ecb70182a04",
+      "sha256": "ee9d0aefc058f22888353d5a4abf6148f2bfcfddef08bf5f8f26f10fd7d7a68e",
+      "bytes": 2069,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-intarsia.svg.json",
+      "gitBlobSha": "7c225a6a38220046893f327076fcfb1fef3d2678",
+      "sha256": "259845590367140daf692de54aac228e2513251e22d8547dbf3e57144e6a9d3e",
+      "bytes": 1502,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-kintsugi.svg",
+      "gitBlobSha": "f06854edf7a0b52ec4b188e6b7b3b695381f8d77",
+      "sha256": "e43f9532e69e106106aed13656a2ccb8459f6264ff10df0b6c0412e6841a37a1",
+      "bytes": 1206,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-kintsugi.svg.json",
+      "gitBlobSha": "81820226502770b63b98ee5b5c8bbc1b151a7e8b",
+      "sha256": "92438c11ab301dd6cdd6ad4209d37412e9b8cb23d9ff6ad4b506a46ae7742522",
+      "bytes": 1509,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-kuru-firca.svg",
+      "gitBlobSha": "89f6a10bc5de9da2ec2ab48c4c41174b6a0cfbbc",
+      "sha256": "e3b7ac52f1f12db56d76fe1a4d8b230328a6f68ccc71e7e841beaddc58e835fe",
+      "bytes": 2592,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-kuru-firca.svg.json",
+      "gitBlobSha": "8baf48b810e3657299ae3902daf46b8a73437b78",
+      "sha256": "7a89995204749495c2ff657c8434729c8109e7e1ac060bb7bf3ad0e5f058f6ae",
+      "bytes": 1539,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-repousse.svg",
+      "gitBlobSha": "8458e87c93c1f9e843ba27816052cdfecff4a7e5",
+      "sha256": "f2fe650cc7ed58ae0fd7685276927330796fa0c61a980c1355efcbf4246a232b",
+      "bytes": 1275,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/sa-repousse.svg.json",
+      "gitBlobSha": "279c023f342c73bf0eae3ae483c169f63d3e934d",
+      "sha256": "618a3337237dba259f045568e320c78dbfaca00c8abc9c0c7db52444af4469e4",
+      "bytes": 1478,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-amfora.svg",
+      "gitBlobSha": "f60fa5d4dfd3e9c2680d562f5d02a70ca899399f",
+      "sha256": "52424f68580c3d859090e563464aea7bbdece8b5f4136d8e196b15a2a5baccdb",
+      "bytes": 1636,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-amfora.svg.json",
+      "gitBlobSha": "0f7841b902f9527e6f03d0bb1d19cd699423c7f7",
+      "sha256": "5dc3d566ae6f311fd73de8c2e87614b40f5e4205436e94d9ba91aff183fdf23f",
+      "bytes": 1485,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-antikythera.svg",
+      "gitBlobSha": "40896ed43f54154afdc933a74b5ef0e20aae7d21",
+      "sha256": "5162054e59267e8192dc5f2f7cf914db23f0d688696f4f8780941cf80ab74641",
+      "bytes": 5707,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-antikythera.svg.json",
+      "gitBlobSha": "0a527cef847c70b01a379e3dd15555b615f37efa",
+      "sha256": "d049ba377ffd9ca19deb8e87b6e17f6ec6e9f468b80ac298906627f8ba5f0a78",
+      "bytes": 1549,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-demiryolu-saati.svg",
+      "gitBlobSha": "413b82f7acd7b7726a71b19ce680d8b1fa030e1a",
+      "sha256": "31466e797a051414b4fc8a964b62238a3e5aa68a0ff78606abf762285af503ad",
+      "bytes": 2361,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-demiryolu-saati.svg.json",
+      "gitBlobSha": "790615c68b0752560fd411983e508bbc3f8061df",
+      "sha256": "f35fd26b832cdb277b95e758d4f825460c7a0a86ea67ac6cadde064f95de5b99",
+      "bytes": 1576,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-diploma.svg",
+      "gitBlobSha": "7e01b6101e8fea00755aec41f30d75dc4f73ca65",
+      "sha256": "130d32e04fd987cadc6ebc1caf818bcb6e4283acd27828c163ede904877cd000",
+      "bytes": 1619,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-diploma.svg.json",
+      "gitBlobSha": "dfccc456a4c0e46a737e1c0a5da086eddd4dc2ea",
+      "sha256": "94721115e38ed05fa76286e761535b5346ffeb2b829661b8b616fcb0b4dc0df5",
+      "bytes": 1510,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-domesday.svg",
+      "gitBlobSha": "746665d274a7425406d1fc093eeb92aa54470ed7",
+      "sha256": "79807285ab1c359a09febde9abfe6059df0afaeb943900dcab88bf79a023fc1b",
+      "bytes": 1847,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-domesday.svg.json",
+      "gitBlobSha": "970ca4b0e86cff8f4bd4b32dd407855400930d8e",
+      "sha256": "e2e66e7c324b29da7c6e595ef851f8d6f2ab7dd6a41e0b4c9537dee144a76537",
+      "bytes": 1533,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-hansa.svg",
+      "gitBlobSha": "6394c792fdc20f686e05dfa990e507140e09de69",
+      "sha256": "941129d6dabb33da6632ad71ba3aadc99a4ab25fed438a96c2db5e26c5ecf62f",
+      "bytes": 1857,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-hansa.svg.json",
+      "gitBlobSha": "11fd8ff55a81b9439ff874a59af9ce6ceccc75dc",
+      "sha256": "d00f9cc8a26d91e1a9e2b3792deb920935de5055947f651efebf5df3a0a987f8",
+      "bytes": 1468,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-indus.svg",
+      "gitBlobSha": "a18719ac480efb467b4194f71d2ea8c67a2a750e",
+      "sha256": "7a3f93c27441dee4671260071c10aa716c08200f9db8ccbc56c6f0e2ff0c3943",
+      "bytes": 1165,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-indus.svg.json",
+      "gitBlobSha": "ab1384e7092d4d61bb77c6565f965d929a3aa6b6",
+      "sha256": "6cdd6ac8b741da968246d73c0ff6a7f8c3ff0844746da9ab1fe85b0e8eacf079",
+      "bytes": 1535,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-kultepe.svg",
+      "gitBlobSha": "bc6b6b8031f302e3906fa28c62526bdc5b876184",
+      "sha256": "05c0de65f5f3690be783cdb767f3d4a32fc26b822894feba8730630f582bd2ef",
+      "bytes": 3028,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-kultepe.svg.json",
+      "gitBlobSha": "fe4044ab9097104d89db440e6391309d6b647b37",
+      "sha256": "9a81a4fd4b896a2ac953203266b8501999b24f501ef599f1d40765823883fe29",
+      "bytes": 1493,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-portolan.svg",
+      "gitBlobSha": "41ed4d5388e121b6e03a2990c678cff1baebae5b",
+      "sha256": "201acdf68d089d59db2cc54a3eb3cb42559d91e4ab3b1d998a9a90fe98306bd2",
+      "bytes": 2360,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-portolan.svg.json",
+      "gitBlobSha": "6e2386a5914be64ed291ee31b282b168aaabd862",
+      "sha256": "f3106d8bbdfe7418468634c087d52ad64e18b86affd4b23584f74ee1a85e3444",
+      "bytes": 1487,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-sutton.svg",
+      "gitBlobSha": "1a7306b8ae0a6d60cc9803218f58c34d46a673e9",
+      "sha256": "38e53e0fe4f0980271ab93f2bdb0948d3e13ccf1be35e47a8cfa06057afd1043",
+      "bytes": 1353,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/ta-sutton.svg.json",
+      "gitBlobSha": "c22305fdc796d11be0df8848b75b9a17d2743266",
+      "sha256": "5d88f68f6fa237a8a79732228ea88874959181e697b46aef940c4e3d2617aae9",
+      "bytes": 1535,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-birlesim-bul.svg",
+      "gitBlobSha": "f5ba294488205c7ac2cfdbc14bd9c1e368e85f5d",
+      "sha256": "8d44d876d0f9d0644d6e65c6b82ddef1674e9cbf51b8c85de405f3fc99c6fd61",
+      "bytes": 3017,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-birlesim-bul.svg.json",
+      "gitBlobSha": "585f9f95e7c5757d39c4501f4b81eb80872ad456",
+      "sha256": "0a42d8b4b622ee41c61ac119def7364cc12b5481ebe267696acafdb4162da720",
+      "bytes": 1555,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-dijkstra.svg",
+      "gitBlobSha": "a3ee94aa844d56f5585f3ff2dcda9eee941271f3",
+      "sha256": "2410e3f3d86dced7fc48d401a7073385812ede38813c0959ca3bd6b7791dd662",
+      "bytes": 1863,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-dijkstra.svg.json",
+      "gitBlobSha": "c2b44431b07d5e9c5eb82a021e5be22765a7e127",
+      "sha256": "00cf916d1348022d50bc29dfdce2212bdf4020cf62b79a07d0c11a52899c8119",
+      "bytes": 1578,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-huffman.svg",
+      "gitBlobSha": "5d23781eeeb0473986092238202c0cdb9af3c0de",
+      "sha256": "ca35d5ed1e9def8a07032e00c993699857b758066f8cb48948543b80c984f731",
+      "bytes": 2325,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-huffman.svg.json",
+      "gitBlobSha": "8d7f0c8864edbf86410932d27cbbc38038402315",
+      "sha256": "a4a7d293527e14b6e61d83cdd18232a16b03778db9c26fc827a6cad76f9aac22",
+      "bytes": 1472,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-lru.svg",
+      "gitBlobSha": "6329d0ab9840326cbf376db5859de4a7b496df3a",
+      "sha256": "8fced1b91f683fb31f64f9a3d58cd09fd600f7dc361224b499cf1f07b5411d1e",
+      "bytes": 2929,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-lru.svg.json",
+      "gitBlobSha": "808180cc594afb8555c2c90226359162bb25f4dd",
+      "sha256": "25d23c45eec5104477c2d2c0c21292a57716f9afe08c97e67a3a11ad630c85ce",
+      "bytes": 1486,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-referans-dongu.svg",
+      "gitBlobSha": "2c262d0cb6312e095b78c52bfce71f7ebc8b4542",
+      "sha256": "d83e9b82a199df840b58997803b06a4042b46c7698ad1d49cff84221851ebb41",
+      "bytes": 2035,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-referans-dongu.svg.json",
+      "gitBlobSha": "0c759d6459091576e48b4db953b3df346b5095d3",
+      "sha256": "9f3a8dab080dd314cb4fe745e97bc8226d2b58675150405e0ea76e763c04c34c",
+      "bytes": 1544,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-rle.svg",
+      "gitBlobSha": "5a5cb7f0d7d80800eb247fd6574a89a02e96f17f",
+      "sha256": "10186a60694863fb0d9d184f475bcc94207745746af16a859789d7f71d0ecee3",
+      "bytes": 2468,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-rle.svg.json",
+      "gitBlobSha": "79899b19648de07cd85023ef4ade8e30125c7cdb",
+      "sha256": "fa4bce6f777d2c7263da34671cd268ff4f1471b395b302eac5a0b48fa102b5af",
+      "bytes": 1480,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-topolojik.svg",
+      "gitBlobSha": "5f1dc6c387b90aa214fbac8a9cd8e3ae82030a84",
+      "sha256": "4507ffa97cf80f42f7175fc71167e1e108c6cebaa017e2ad1e60ee32b56f0dee",
+      "bytes": 2287,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-topolojik.svg.json",
+      "gitBlobSha": "7acacf6cc1ed7da7d6eb668af88c5f6f90ef3c79",
+      "sha256": "01b635bc4d8cb939dab58ca43bd7ae21fdfefba9072bb37e169f21815f506c23",
+      "bytes": 1570,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-trie.svg",
+      "gitBlobSha": "9b898b6255b4cf83d4c0f6a0f27d4e5aca47fc2a",
+      "sha256": "5a44e83d78b421dfd386d2659eb38209a338d9ed6bf99ff8d6a235182bd76f3b",
+      "bytes": 2154,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-trie.svg.json",
+      "gitBlobSha": "4259237c93554b0d7999d896607c4c8075ad8967",
+      "sha256": "e94e7c86205c2c42f4bf235ee561c6e8beed34131672cac43475646525140dc8",
+      "bytes": 1419,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-tutarli-karma.svg",
+      "gitBlobSha": "6ac448f6d22e650eec56dc53452d8617ec4f21b3",
+      "sha256": "6934b20d1243c7665f7bc98d15bb89c57e4945b01b41f95a3cf7d833fa7d5ac3",
+      "bytes": 2078,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-tutarli-karma.svg.json",
+      "gitBlobSha": "5a115e390840b2814f35b7708ae8f7128a4bddee",
+      "sha256": "b1d2f8471cc2b136a2112f33f1ec71b3695973932bd4401ee187ec0b2947d98b",
+      "bytes": 1545,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-vektor-saati.svg",
+      "gitBlobSha": "ef5fb0a4c378e7912c0e70bf5499f03302945dbe",
+      "sha256": "c978432ef7b3d905f18b42c3e8097a465e5185abd77c004afed74782a2b0a7af",
+      "bytes": 1259,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/te-vektor-saati.svg.json",
+      "gitBlobSha": "f067c55951892c1aecd7806f5c7ecaf7fc1b6ac8",
+      "sha256": "34efb2e8824798b07ecfbc2fe3bdf96a48dd1ceab09042cba7932e8db5ef094a",
+      "bytes": 1534,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-benzesme.svg",
+      "gitBlobSha": "777358e6584024c3fae6c3d5bcafc0b1e491a27b",
+      "sha256": "6d4c6743b0cbd9c980d72904236935bf64a6a8239deaad4b298b3cf324502237",
+      "bytes": 1958,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-benzesme.svg.json",
+      "gitBlobSha": "f2867282e5b0d2166f649feeaca5646ba7cb08de",
+      "sha256": "e8596b4bdeda24f7c2961d3f73b07423c95d228d1ac28745c5dcbfb9f7028d85",
+      "bytes": 1454,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-dusme.svg",
+      "gitBlobSha": "117cb3f2563e803da5f8a372360c6c8ee6eb0e0a",
+      "sha256": "42e8c79722460a65e9be7e47c6d6101c841f74c58e8f495a939aef9776e755bc",
+      "bytes": 1561,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-dusme.svg.json",
+      "gitBlobSha": "d92f7c1f40df0c259df70d00fb3a99bc6ed2cc11",
+      "sha256": "045c7fa9b592a800308b573ee1621016095f487c58187e6df166d01643766f9d",
+      "bytes": 1465,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-duzeltme.svg",
+      "gitBlobSha": "b8ef71b1fc8e8080b46bd7ec8ee86497174b86ac",
+      "sha256": "a9a348ec21df44a5e327dacc15beec00252126094991313425cd2a845840cef1",
+      "bytes": 1107,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-duzeltme.svg.json",
+      "gitBlobSha": "98bb5b746435ae0338155edd5521e8dacf20e219",
+      "sha256": "5f5e32afa9c19bef764c2b28065b493c6b1f733c0fe75b351a4f2ff250b5ff87",
+      "bytes": 1482,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ikileme.svg",
+      "gitBlobSha": "1826a436647e4233528b2edd38cfbdd20db86495",
+      "sha256": "03e511df9e1cd6669f1f90633104b7052eaa2b28e3fbe0fd3093ce95b747dd78",
+      "bytes": 1487,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ikileme.svg.json",
+      "gitBlobSha": "99c551f4ddb20715770ff7ac782777d653635c51",
+      "sha256": "7fa52ca724478934a740931710ed6f2114ee8fdee1d1f1f7b3929cfd4165e5b2",
+      "bytes": 1507,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ile.svg",
+      "gitBlobSha": "92ce9d1b4324449ffcb4b433f1cf248b66044940",
+      "sha256": "bbf6a50c1855265f189296df125f0f9bf6c8022d9bd3cca7e370deebdbf93146",
+      "bytes": 1993,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ile.svg.json",
+      "gitBlobSha": "4a83939810136df4212ee26c0dbb768c94337b56",
+      "sha256": "2776ba35e08b74278ccd9c49311b72530bb6714b00ea6bca3fbd1253605e0940",
+      "bytes": 1467,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ki.svg",
+      "gitBlobSha": "f33561d4e97f387f86ef160d069cc0975a75714a",
+      "sha256": "ad0edaad8349f2e84f351299161411ef73f217d7c4f179f39e6b000a54d8e4e2",
+      "bytes": 1273,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ki.svg.json",
+      "gitBlobSha": "7a44dc402f6dfa32af961d13f4282d6aa84597b5",
+      "sha256": "45bd2f10bb186a46f69e2a6fee9ec8b539668d1c16ef2ebe8b3eb46bc740f011",
+      "bytes": 1461,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-kucuk-uyum.svg",
+      "gitBlobSha": "056b5d7e4d85b7a0c2c78d830d075451e47b112d",
+      "sha256": "7bc0aa8b8a247e444adc1b852c72f0e0697b86693c0f020413b290c0844b6d77",
+      "bytes": 1924,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-kucuk-uyum.svg.json",
+      "gitBlobSha": "969652633d5ca6fd1ca9101bcc73641d22504fa7",
+      "sha256": "00232423e328d134b799bc51a5e4e5f21f68052f268c1eecc58f99687736c4f4",
+      "bytes": 1485,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-tureme.svg",
+      "gitBlobSha": "f0bb255e2b1e1b157a6e14fcf602516ecbcd9086",
+      "sha256": "6f4e1c5c775416649cd09d84d8569c22ffb5a377961ef711da28f82f30fbe888",
+      "bytes": 1714,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-tureme.svg.json",
+      "gitBlobSha": "0a22c3708135a33f5c9afa8819e93e3fb9748590",
+      "sha256": "66c32bb74e83ff9f9ad0b39da8bbc5bfef4a523320a3e2360d380132d8520c4c",
+      "bytes": 1491,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ulestirme.svg",
+      "gitBlobSha": "406cb9af6a6f9a26d66e6ed3b366582784b5094c",
+      "sha256": "48ff9e3759a9e5d5e73eb64cd50c0970a748c1f87af202280cb57f791e50aeec",
+      "bytes": 2611,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-ulestirme.svg.json",
+      "gitBlobSha": "007799defc2cc011ee0743c9ca6250bac9256b78",
+      "sha256": "e4ddaead3c22b4ec7a3354fe70e22192dbc6d599b4c35457b0bdaaa623ad1bd0",
+      "bytes": 1485,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-yon.svg",
+      "gitBlobSha": "7597487d247a124513c09c1c0209048850a93a84",
+      "sha256": "1bcb8ddaf7e748a1d5b549f5a0b3792fbc7a6e69f531b3875e44b5d2dd1befe4",
+      "bytes": 1258,
+      "baseSha": null
+    },
+    {
+      "path": "assets/lessons-v101/tr-yon.svg.json",
+      "gitBlobSha": "9c2ef98a136bf4b9c1197ea5eda81b4fe232836b",
+      "sha256": "48c7e8811629f9629306ae75b766d262a84015e1432c71595de02e93e77137b0",
+      "bytes": 1452,
+      "baseSha": null
+    },
+    {
+      "path": "content-v101-authored.json",
+      "gitBlobSha": "5c0ec541d1061c2c5e6adb35555dc796154adca2",
+      "sha256": "0f7275ef47289a48371c1f9386bb05c686d1cba0f79f96f80921f2ae4e7d19d9",
+      "bytes": 206771,
+      "baseSha": null
+    },
+    {
+      "path": "content-v101-manifest.json",
+      "gitBlobSha": "089bdece1f5a35583f16c1eee455bfecbe22d276",
+      "sha256": "fb4039d5b6f7514d6f6eedbe8d60871695f8ab71d31eec721e51ff86f37b1f86",
+      "bytes": 107134,
+      "baseSha": null
+    },
+    {
+      "path": "extra-facts-v101.js",
+      "gitBlobSha": "a1b9f5984e5d6788e2a9606cbebea08e305e683d",
+      "sha256": "834cb3d8f87ee389f935844f1fc61eb1cb738f4bd911294b0407942fb28f3b4a",
+      "bytes": 306601,
+      "baseSha": null
+    },
+    {
+      "path": "gorsel-lisanslari-v101.html",
+      "gitBlobSha": "2817bdea69f75eaa96d4bcd9587898744c033102",
+      "sha256": "47deac087f4a68352457fa0d87463522836d35d51cf4b8c4508cd9e10bedefd0",
+      "bytes": 264232,
+      "baseSha": null
+    },
+    {
+      "path": "index.html",
+      "gitBlobSha": "aea852a288bef42106bed24ad677c67bd1044cbe",
+      "sha256": "1b9affdca075594b284303fa66302e3792b4ecad9fb42b40aa3fa77bdaaaa390",
+      "bytes": 53349,
+      "baseSha": "64de7d2fbf18f814ff367f2eaa68f0c4308f472d"
+    },
+    {
+      "path": "information-source-review-v101.json",
+      "gitBlobSha": "484b2d7ad86c73b066361d72ee8a7487d554fe63",
+      "sha256": "52f8554187da709ec0ba6dc8613110c0699863a07fa6eacb539c1f8e76989beb",
+      "bytes": 345300,
+      "baseSha": null
+    },
+    {
+      "path": "media-license-inventory-v101.json",
+      "gitBlobSha": "dfdc0e2d2f5f38e1465bd4be8362badf8e37d332",
+      "sha256": "4fe42e698b95338a5177c6d0ab2b4072e010dd1035094a772ab381d7c351387d",
+      "bytes": 275253,
+      "baseSha": null
+    },
+    {
+      "path": "sw.js",
+      "gitBlobSha": "8d4a615feeca75539fb5bb6c7516ed3f71107eb2",
+      "sha256": "b28aa4de98af3104405181bf82f9737ca676ec293cd90d9d25792183e51ee116",
+      "bytes": 44568,
+      "baseSha": "e4d2511ec53c14a9f694c3bb8ad1640df2e23416"
+    },
+    {
+      "path": "tools/build-feed-art-v101.py",
+      "gitBlobSha": "2232dc55d38df93c2306cdbdb4c68244c5a694c7",
+      "sha256": "315bbbbbd570eb5d15c948af3bb1138df7b8e6f15620cc1404ab19d17722ba92",
+      "bytes": 48680,
+      "baseSha": null
+    },
+    {
+      "path": "tools/build-feed-batch.cjs",
+      "gitBlobSha": "17e9e4a6f2aadf127e9e255f13afaf573e59dca4",
+      "sha256": "7945fe496dac965ac82a7331e75c62dedae9a3c1a6d09ba00b24664ba9c22525",
+      "bytes": 14181,
+      "baseSha": "36f2ab52f62eb9011624c92b23f106503ff982a5"
+    },
+    {
+      "path": "tools/build-feed-catalog-v101.cjs",
+      "gitBlobSha": "5638bad3e5978fd96558e711c1475370d69c0d92",
+      "sha256": "e754567c67b56c04a930c055f77158d53696d4b201687a1b9119e98b49e4cc25",
+      "bytes": 5286,
+      "baseSha": null
+    },
+    {
+      "path": "tools/check-feed-art-v101.cjs",
+      "gitBlobSha": "635f71532e6d12176932e9ca24f2b222c754b482",
+      "sha256": "e43c32d26845bdf9d7e7fc1bad00fb147366f9e1f806c1f1b2d519f36e40c603",
+      "bytes": 1708,
+      "baseSha": null
+    },
+    {
+      "path": "tools/check-feed-batch-v101.cjs",
+      "gitBlobSha": "c267eb45f73d1440feecd9d9f28bba4c69f6a4fb",
+      "sha256": "88659d749d8182fdcba8efc96a609273a68d99189df19a23e5d7a0dda1269784",
+      "bytes": 6720,
+      "baseSha": null
+    },
+    {
+      "path": "tools/check-feed-catalog-v101.cjs",
+      "gitBlobSha": "72e89fc6c90a6b3c514b5c757601a3379d6dedce",
+      "sha256": "4ec0e7425c47ca7ca173702693c5b2fd2d212ca18df3fb37a06f5405bd24b8b4",
+      "bytes": 4281,
+      "baseSha": null
+    },
+    {
+      "path": "tools/check-feed-session-v101.cjs",
+      "gitBlobSha": "4a879590c3942aeb2b64378675679fa5802649db",
+      "sha256": "dee7e86c0040613ee2f043a508c811002f8a61f8c114f1bd921171476c51b8eb",
+      "bytes": 6880,
+      "baseSha": null
+    },
+    {
+      "path": "tools/check-package-v101.cjs",
+      "gitBlobSha": "4750fc31860e86791b58b4adaee88b6eaef95a2f",
+      "sha256": "12827c5de01546200828a9cf309122c60fbb7ca53986de5240e4519e81ec0c79",
+      "bytes": 2470,
+      "baseSha": null
+    },
+    {
+      "path": "tools/check-preservation-v101.cjs",
+      "gitBlobSha": "90f47865e1fd952e3a92493f212dd958f7d2d244",
+      "sha256": "2fb66b532cf7029cc0d7d8346ef1d8392b7069946843a60f500039316b6b676f",
+      "bytes": 2943,
+      "baseSha": null
+    },
+    {
+      "path": "unique-media-v101.js",
+      "gitBlobSha": "48f6f7daea028c108bec0a7bcc4f6757bb64bd4c",
+      "sha256": "015f3673825fe95bbdf0d2f638d7744e21e04699ef815ccd5c59fa907d8bdcb6",
+      "bytes": 238752,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/archive-inventory.json",
+      "gitBlobSha": "1c8810ee0e4f4144c6c1f0767f426743bab96b53",
+      "sha256": "60cc94b680c5428484fbfdab41e61e2b89f6588ee037d73f504a0697f8fb5b8c",
+      "bytes": 11623,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/catalog-local.json",
+      "gitBlobSha": "3a96ce17a456366a4976c684fa5648cb5c6483bf",
+      "sha256": "4c0303f328edc47abe34de9d5a36b9e42326e3a827e7d559750abcaf3465c8dc",
+      "bytes": 609,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/catalog-preflight.json",
+      "gitBlobSha": "bbf68db94bd9b9beb8cc8d6011398d33435904e0",
+      "sha256": "6da39df049e890b16395970ed7c7f035a78990e5907139ab826c9e11392f03d7",
+      "bytes": 756,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/content-audit-summary.json",
+      "gitBlobSha": "85f3c48c1a625527a3e402bef0029c96e2e55ed5",
+      "sha256": "df7122c4b042deb9decf6877af61d649c3d217a5039394278e0e98caed7f9a7b",
+      "bytes": 1066,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/drawing-geometry.json",
+      "gitBlobSha": "f745dd768f7048bc744da3ac71fe046211a29da1",
+      "sha256": "920b18f4799e4a6d6da5180d487930cc80fc7f0633d23e8e7a962f83191d2eff",
+      "bytes": 34,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/full-feed/feed-reading-check.json",
+      "gitBlobSha": "e2948e6cc041940cdf48ad64f9ad0d6805ea0f72",
+      "sha256": "7684023ab07ff3f94cf75e379b19c1860d542a30ee603f4650b21df8d0e44fae",
+      "bytes": 16512,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/live-catalog.json",
+      "gitBlobSha": "7a1643400a2b7efb840e3571a7a5bad633c799e1",
+      "sha256": "a1e22cd5336d8d48ad64db4fcb253f10e0e359a57cbfc66686516a65453663ca",
+      "bytes": 1143,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/new-card-ui.json",
+      "gitBlobSha": "9f24a8f98bbd510de2d12fc9fe3f89d0a4544a54",
+      "sha256": "eb5906826a93d2207a0fb94af469a5efd33cd3cee5ad5d233c0d3696b06f6b7e",
+      "bytes": 289216,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/new-pair-review.json",
+      "gitBlobSha": "67cc619f067eb492effa697146c3a629f9dc8c0e",
+      "sha256": "d7181810fb1bef3c230d7848fd3aa86ca71cb358a2a92a5551e4a35886608346",
+      "bytes": 3615,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/numeric-checks.json",
+      "gitBlobSha": "7c4fde791bc972949600b69b9ab197bd90c5e675",
+      "sha256": "e5373bd4b1a794b0f8036f60dd0b77f250ac2c483c00d919884e4a933d9b0a35",
+      "bytes": 217,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/package-check.json",
+      "gitBlobSha": "c88676bf7804fb9f7834e73807b8b8455acf6588",
+      "sha256": "95e7d3c1e42abf03486f35df47f428dd981a0a16dfe3fe063f01008bf0d61ff4",
+      "bytes": 492,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/pagination-dom.json",
+      "gitBlobSha": "e5f13a7324cee7c4f54a4073e76f2a869948211e",
+      "sha256": "6271a95b79588e3dc121da29166088ed3b3198e71dcb590ab5decabc15972504",
+      "bytes": 506,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/pagination-selection.json",
+      "gitBlobSha": "6bc7f6a5f820e6a4ff9fdfdbd1d5dd1d68e143f4",
+      "sha256": "9ea988350b1380b65806a7b1c1e60ace0374c24189360aba25f7a3cfd0110f19",
+      "bytes": 609,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/preservation.json",
+      "gitBlobSha": "b01bd1c4660215b7e2eeda0a3ef44940c15de3ec",
+      "sha256": "5842886bb37963fc9812c97880a0d4684e96d6e502bc547dc3b167692120ad62",
+      "bytes": 550,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/source-evidence.json",
+      "gitBlobSha": "72a8eca812cef227e87ca553e4a0c0f4bf11f190",
+      "sha256": "3c7ab07a343ad9bf208c4f7c847f1e9900dcd9ba2a1735e26a4f90e8e33caa79",
+      "bytes": 62758,
+      "baseSha": null
+    },
+    {
+      "path": "verification-v101/visible-media.json",
+      "gitBlobSha": "21fadbbdb490141bb8c8022c0daf428cde5c07f1",
+      "sha256": "abede563122a08fe383ece84db4807dac1ff43d72e8317a06b7c1ad9fd708e83",
+      "bytes": 2917,
+      "baseSha": null
+    }
+  ],
+  "supabase": {
+    "project": "dodrflkwjekldjipgbqd",
+    "receipt": "verification-v101/live-catalog.json",
+    "file": "V101-KESFET-KATALOG.sql",
+    "sha256": "82e84c688cdceb06a8f45c21a0917629e97029f4970da66afc90d2e22d2157c4",
+    "appliedOnce": true,
+    "accountRowsAdded": 150,
+    "questRowsAdded": 150,
+    "exactMatch": true,
+    "oldCatalogsAndFunctionAclsPreserved": true
+  },
+  "ci": {
+    "sourceCommit": "0b3d943551688c175e32e1889bf649e2439a8ddc",
+    "state": "failure",
+    "statuses": [
+      {
+        "context": "Vercel",
+        "state": "failure",
+        "description": "Canceled from the Vercel Dashboard",
+        "target_url": "https://vercel.com/lessogro/project-yzh8a/8tA2rQ437u46BN2GfptUYPNSdGaA"
+      }
+    ]
+  },
+  "mainMerged": false,
+  "sitePublished": false,
+  "receiptScope": "Source commit verified against local file bytes; this receipt and transfer documentation are committed subsequently. No secret values or user records included."
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Actual app.js selectors + feed-session.js; isolated synthetic session. No network/user writes.",
+  "eligiblePosts": 2051,
+  "emittedUniqueKeys": 2051,
+  "newBatchEmitted": 150,
+  "oneTerminalCard": true,
+  "filterChangesDoNotRepeat": true,
+  "tabReloadRetainsEmissionLedger": true,
+  "ownerIsolation": true,
+  "missingPoolThrows": false,
+  "consecutiveCompositionRepeats": 984,
+  "compositionPolicy": "Different explicit composition preferred while available; legacy unclassified drawings use one conservative group. A finite single-family remainder can repeat the family, never the post key."
+}

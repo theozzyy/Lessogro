@@ -1,0 +1,28 @@
+{
+  "key": "v101-as-roche",
+  "file": "assets/lessons-v101/as-roche.svg",
+  "title": "Gelgit farkı bir uyduyu zorlayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/as-roche.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Gelgit kaynaklı parçalanmada tek bir evrensel uzaklık varsaymamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "as-roche",
+  "compositionFamily": "tidal-stretch",
+  "informationSource": "https://science.nasa.gov/universe/glossary/",
+  "sha256": "0545f055c791ad4fce6025515bc92e06602ca061354a73fdaf6b37ecce414228",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "astronomy:roche",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

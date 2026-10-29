@@ -1,0 +1,28 @@
+{
+  "key": "v101-mu-ftir",
+  "file": "assets/lessons-v101/mu-ftir.svg",
+  "title": "Kızılötesi iz, malzeme sınıfını araştırır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mu-ftir.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "FTIR bantlarını malzeme sınıfına ilişkin kanıt olarak yorumlamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mu-ftir",
+  "compositionFamily": "infrared-spectrum",
+  "informationSource": "https://www.nga.gov/research/conservation/scientific-research/glossary-terminology",
+  "sha256": "0216d4002dd23f5eeb6ba9a1a66e64494304c089c13ddf300f22676b1778963a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "museum:ftir",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

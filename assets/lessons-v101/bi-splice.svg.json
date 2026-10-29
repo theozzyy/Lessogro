@@ -1,0 +1,28 @@
+{
+  "key": "v101-bi-splice",
+  "file": "assets/lessons-v101/bi-splice.svg",
+  "title": "Tek genin RNA’sı farklı birleşebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/bi-splice.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Gen dizisini değiştirmeden RNA ürünlerinin çeşitlenmesini göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "bi-splice",
+  "compositionFamily": "exon-branches",
+  "informationSource": "https://openstax.org/books/biology-ap-courses/pages/16-5-eukaryotic-post-transcriptional-gene-regulation",
+  "sha256": "17d54b4c0324d856f8b70ba7ff55d23e8187e49fe51ec9be92cd91c705834e30",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "biology:splice",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

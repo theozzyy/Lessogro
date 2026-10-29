@@ -1,0 +1,28 @@
+{
+  "key": "v101-mz-anakruz",
+  "file": "assets/lessons-v101/mz-anakruz.svg",
+  "title": "Ezgi ilk güçlü vuruştan önce başlayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mz-anakruz.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Hazırlık notalarının ilk güçlü vuruşa yönelişini göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mz-anakruz",
+  "compositionFamily": "pickup-beats",
+  "informationSource": "https://viva.pressbooks.pub/openmusictheory/back-matter/glossary/",
+  "sha256": "c3e99d4df119aa08757d4dfdf611a6f67a9a294fa697c5604b58f4a68c50fa6c",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "music:anakruz",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v101-fi-malus",
+  "file": "assets/lessons-v101/fi-malus.svg",
+  "title": "Filtrenin açısı ışık şiddetini değiştirir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/fi-malus.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Malus yasasında açının kosinüsünün karesini uygulamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "fi-malus",
+  "compositionFamily": "polarizer",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+  "sha256": "e122d5e22c67045d3b56ce6202b29ce586d0d650d7e12e749135f913ad622140",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "physics:malus",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

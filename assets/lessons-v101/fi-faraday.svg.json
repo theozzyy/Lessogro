@@ -1,0 +1,28 @@
+{
+  "key": "v101-fi-faraday",
+  "file": "assets/lessons-v101/fi-faraday.svg",
+  "title": "İletkenin içindeki boşluk korunabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/fi-faraday.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Statik elektrik perdelemesinin koşulunu ve sınırını belirtmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "fi-faraday",
+  "compositionFamily": "shield",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium",
+  "sha256": "a3ecc939c19baf2194694839d4f5cf4ea86f06abc6eea405ead027595612f9c8",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "physics:faraday",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

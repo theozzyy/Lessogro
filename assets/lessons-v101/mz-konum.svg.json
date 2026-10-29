@@ -1,0 +1,28 @@
+{
+  "key": "v101-mz-konum",
+  "file": "assets/lessons-v101/mz-konum.svg",
+  "title": "Akor aynı kalırken seslerin arası açılabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mz-konum.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Akorun ses açıklığını kök ve çevrim bilgisinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mz-konum",
+  "compositionFamily": "voicing",
+  "informationSource": "https://viva.pressbooks.pub/openmusictheory/chapter/jazz-voicings/",
+  "sha256": "6de9c072f7d5e4b85490a4df0c8bca20e4e8d46d4b840c14708721676b7407cd",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "music:konum",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

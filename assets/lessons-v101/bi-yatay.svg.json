@@ -1,0 +1,28 @@
+{
+  "key": "v101-bi-yatay",
+  "file": "assets/lessons-v101/bi-yatay.svg",
+  "title": "Genler yalnız ebeveynden yavruya geçmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/bi-yatay.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Transformasyon, transdüksiyon ve konjugasyonu dikey kalıtımdan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "bi-yatay",
+  "compositionFamily": "transfer-routes",
+  "informationSource": "https://openstax.org/books/microbiology/pages/11-6-how-asexual-prokaryotes-achieve-genetic-diversity",
+  "sha256": "b34edfc930f7db7c19c5493be5498382f4b4461d760c8aaca6ff94d63bf2969b",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "biology:yatay",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

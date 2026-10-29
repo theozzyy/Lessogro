@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-10-29",
+  "project": "dodrflkwjekldjipgbqd",
+  "approvedFile": "V101-KESFET-KATALOG.sql",
+  "approvedSha256": "82e84c688cdceb06a8f45c21a0917629e97029f4970da66afc90d2e22d2157c4",
+  "explicitApproval": "User approved only this V101 catalog SQL file",
+  "liveApplied": true,
+  "executeCount": 1,
+  "before": {
+    "quest_hash": "bae5ac5289e427ce406b801f53c6233d",
+    "quest_rows": 1901,
+    "v101_quest": 0,
+    "account_hash": "eda892f5c6ee984a4c5b49daa71cb8c5",
+    "account_rows": 4085,
+    "v101_account": 0,
+    "function_hash": "792f8a203cce1bba0ae7246fc4ffe26f"
+  },
+  "after": {
+    "quest_hash": "bae5ac5289e427ce406b801f53c6233d",
+    "quest_rows": 2051,
+    "v101_quest": 150,
+    "account_hash": "eda892f5c6ee984a4c5b49daa71cb8c5",
+    "account_rows": 4235,
+    "scored_added": 0,
+    "v101_account": 150,
+    "function_hash": "792f8a203cce1bba0ae7246fc4ffe26f",
+    "quest_mismatch": 0,
+    "account_mismatch": 0
+  },
+  "existingCatalogsPreserved": true,
+  "allFunctionsAndAclsPreserved": true,
+  "allExpectedRowsMatch": true,
+  "scoredQuestionsAdded": 0,
+  "noUserRpcCalled": true,
+  "noOldSqlRerun": true
+}

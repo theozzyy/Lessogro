@@ -1,0 +1,28 @@
+{
+  "key": "v101-ps-islevsel-sabitlik",
+  "file": "assets/lessons-v101/ps-islevsel-sabitlik.svg",
+  "title": "Nesnenin alışılmış işi başka kullanımını örtebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ps-islevsel-sabitlik.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Nesnenin alışılmış işlevinin problem çözmeyi sınırlamasını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ps-islevsel-sabitlik",
+  "compositionFamily": "object-affordance",
+  "informationSource": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving",
+  "sha256": "b78c6c667d226a71433e0b7b17723c4d0a2b2ca87704fbb4a0d78b20d03546d4",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "psychology:islevsel-sabitlik",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

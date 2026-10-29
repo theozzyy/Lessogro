@@ -1,0 +1,28 @@
+{
+  "key": "v101-ki-izoelektrik",
+  "file": "assets/lessons-v101/ki-izoelektrik.svg",
+  "title": "Net yük sıfır, yükler yok demek değil",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ki-izoelektrik.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "İzoelektrik noktada net yük ile yerel yükleri ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ki-izoelektrik",
+  "compositionFamily": "charge-balance",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/c-glossary",
+  "sha256": "dfcf3e156a6bfd957bfa585ddf96ce33ee21dbbdae51f28e2ce57c6137661114",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "chemistry:izoelektrik",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v101-fe-modal",
+  "file": "assets/lessons-v101/fe-modal.svg",
+  "title": "Doğru olan her önerme zorunlu değil",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/fe-modal.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Bir önermenin doğruluğunu modal zorunluluğundan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "fe-modal",
+  "compositionFamily": "possible-worlds",
+  "informationSource": "https://plato.stanford.edu/entries/logic-modal/",
+  "sha256": "804e4477aa898dd492c4395cca0e94f94345e4e749d28dc7fc9df64c2bef887f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "philosophy:modal",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

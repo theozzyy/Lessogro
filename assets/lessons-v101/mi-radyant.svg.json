@@ -1,0 +1,28 @@
+{
+  "key": "v101-mi-radyant",
+  "file": "assets/lessons-v101/mi-radyant.svg",
+  "title": "Parlak yüzeyin hangi tarafa baktığı önemlidir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/mi-radyant.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Düşük yayınımlı yüzeyin hava boşluğu koşulunu tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "mi-radyant",
+  "compositionFamily": "radiant-gap",
+  "informationSource": "https://www.nps.gov/orgs/1739/upload/preservation-brief-03-energy-efficiency.pdf",
+  "sha256": "6b5603256e16f142d99b3f0a80c5232aa61c87af4b93ca018ecb788977760f93",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "architecture:radyant",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

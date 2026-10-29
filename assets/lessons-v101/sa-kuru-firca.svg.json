@@ -1,0 +1,28 @@
+{
+  "key": "v101-sa-kuru-firca",
+  "file": "assets/lessons-v101/sa-kuru-firca.svg",
+  "title": "Az su, farklı iz bırakabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/sa-kuru-firca.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kuru fırçada düşük nemin iz niteliğine etkisini göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "sa-kuru-firca",
+  "compositionFamily": "brush-marks",
+  "informationSource": "https://www.nga.gov/content/dam/ngaweb/research/gallery-archives/PressReleases/1989-1980/1987/14A11_44670_19870424.pdf",
+  "sha256": "e3b7ac52f1f12db56d76fe1a4d8b230328a6f68ccc71e7e841beaddc58e835fe",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "art:kuru-firca",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

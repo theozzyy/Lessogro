@@ -1,0 +1,28 @@
+{
+  "key": "v101-ki-kristal-alan",
+  "file": "assets/lessons-v101/ki-kristal-alan.svg",
+  "title": "Beş d orbitali her ortamda eş enerjili kalmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ki-kristal-alan.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Oktahedral kristal alanda 3+2 enerji ayrılmasını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ki-kristal-alan",
+  "compositionFamily": "energy-levels",
+  "informationSource": "https://openstax.org/books/chemistry-2e/pages/19-3-spectroscopic-and-magnetic-properties-of-coordination-compounds",
+  "sha256": "11a9bfd9f492dd38fc414773b0bd9d6b515797c80a8360fd220ff59a9d626caa",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "chemistry:kristal-alan",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

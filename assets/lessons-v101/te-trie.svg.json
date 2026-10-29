@@ -1,0 +1,28 @@
+{
+  "key": "v101-te-trie",
+  "file": "assets/lessons-v101/te-trie.svg",
+  "title": "Ortak başlangıç, ortak yol olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/te-trie.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Önek yolu ile tam sözcük bitişini ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "te-trie",
+  "compositionFamily": "trie",
+  "informationSource": "https://algs4.cs.princeton.edu/52trie/",
+  "sha256": "5a44e83d78b421dfd386d2659eb38209a338d9ed6bf99ff8d6a235182bd76f3b",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "technology:trie",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

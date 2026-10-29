@@ -1,0 +1,28 @@
+{
+  "key": "v101-fi-ozinduksiyon",
+  "file": "assets/lessons-v101/fi-ozinduksiyon.svg",
+  "title": "Bobin kendi akımındaki değişime yanıt verir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/fi-ozinduksiyon.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Özindüksiyonda akım değeri ile akım değişim hızını ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "fi-ozinduksiyon",
+  "compositionFamily": "slope-response",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/14-2-self-inductance-and-inductors",
+  "sha256": "bafdab402bc543817a32458d890cf94409c4ebc5ebdd487500e4050f521d83df",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "physics:ozinduksiyon",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v101-ps-yeniden-ogrenme",
+  "file": "assets/lessons-v101/ps-yeniden-ogrenme.svg",
+  "title": "Hatırlayamamak bütün izin silindiğini göstermez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ps-yeniden-ogrenme.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yeniden öğrenme hızını serbest hatırlamadan ayrı bir bellek göstergesi saymak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ps-yeniden-ogrenme",
+  "compositionFamily": "learning-bars",
+  "informationSource": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+  "sha256": "7dae138a0abdfbfced8d34c8c012a6ca28d2709c74eddf3695a21ad0f1230d0f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "psychology:yeniden-ogrenme",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

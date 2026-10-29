@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-10-29",
+  "project": "dodrflkwjekldjipgbqd",
+  "projectName": "Lessogro",
+  "before": {
+    "quest_hash": "bae5ac5289e427ce406b801f53c6233d",
+    "quest_rows": 1901,
+    "v101_quest": 0,
+    "account_hash": "eda892f5c6ee984a4c5b49daa71cb8c5",
+    "account_rows": 4085,
+    "v101_account": 0,
+    "function_hash": "792f8a203cce1bba0ae7246fc4ffe26f"
+  },
+  "requiredFor": [
+    "New fact report target validation",
+    "New post views accepted and counted by existing quests"
+  ],
+  "tables": [
+    "lessogro_private.account_questions",
+    "lessogro_private.quest_post_catalog_v82"
+  ],
+  "tableTriggers": [],
+  "columnsMatch": true,
+  "privateFunctionsOrGrantsChanged": false,
+  "queryMode": "read-only",
+  "liveSqlApplied": false
+}

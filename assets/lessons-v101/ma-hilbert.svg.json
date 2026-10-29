@@ -1,0 +1,28 @@
+{
+  "key": "v101-ma-hilbert",
+  "file": "assets/lessons-v101/ma-hilbert.svg",
+  "title": "Dolu sonsuz otelde yeni oda açmak",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v101/ma-hilbert.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V101.html",
+  "checkedAt": "2026-10-29",
+  "addedAt": "2026-10-29",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sayılabilir sonsuzlukta kaydırma eşlemesini anlamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya uygulama projesi değildir.",
+  "composition": "ma-hilbert",
+  "compositionFamily": "hotel",
+  "informationSource": "https://web.math.princeton.edu/~acsix/teaching/math112_fall2016/math112_fall2016_lecture_notes_typed.pdf",
+  "sha256": "bea33de05bf5010bc7fa3520fa194f6359077868ae5f7b2a7877ed4f959e3595",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v101.py",
+    "drawingFunction": "maths:hilbert",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
