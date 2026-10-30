@@ -1,0 +1,3146 @@
+[
+  {
+    "slug": "ma-kapsama",
+    "course": "Matematik",
+    "conceptId": "v102-ma-kapsama",
+    "concept": "Dahil etme çıkarma ilkesi",
+    "title": "Ortak bölgeyi iki kez sayma",
+    "text": "Bir grupta 14 kişi çizim, 9 kişi müzik seçmiş; 4 kişi ikisini de seçmiş olsun. En az birini seçen kişi sayısı 14+9−4=19’dur.\n\nÇıkarılan dört kişi gruptan atılmaz; toplamada iki kez sayılan ortak üyelik bir kez düzeltilir.",
+    "learningObjective": "İki kümenin birleşimini ortak üyeliği düzelterek saymak.",
+    "source": "https://discrete.openmathbooks.org/dmoi3/sec_counting-addmult.html",
+    "sourceName": "Oscar Levin · Counting with sets",
+    "sourceKey": "pie",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-kapsama",
+      "compositionFamily": "overlap-count",
+      "context": "İki kümenin birleşimini ortak üyeliği düzelterek saymak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-kapsama"
+    }
+  },
+  {
+    "slug": "ma-ozdeslik",
+    "course": "Matematik",
+    "conceptId": "v102-ma-ozdeslik",
+    "concept": "Graf izomorfizmi",
+    "title": "Çizim değişir, bağlantı korunabilir",
+    "text": "İki grafın düğümlerini bire bir eşleyip her komşuluğu koruyabiliyorsan graflar izomorftur. Bir kareyi eğri kenarlarla çizmek bağlantı yapısını değiştirmez.\n\nYalnız düğüm ve kenar sayılarının eşit olması ise izomorfizmi kanıtlamaya yetmez.",
+    "learningObjective": "Graf eşlemesinde görünüş yerine komşuluk korunumunu sınamak.",
+    "source": "https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html",
+    "sourceName": "Oscar Levin · Isomorphic graphs",
+    "sourceKey": "iso",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-ozdeslik",
+      "compositionFamily": "paired-networks",
+      "context": "Graf eşlemesinde görünüş yerine komşuluk korunumunu sınamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-ozdeslik"
+    }
+  },
+  {
+    "slug": "ma-katalan",
+    "course": "Matematik",
+    "conceptId": "v102-ma-katalan",
+    "concept": "Dengeli parantez dizileri",
+    "title": "Yalnız toplamları eşit tutmak yetmez",
+    "text": "Dengeli parantez dizisinde açılan ve kapanan parantezlerin toplamları eşittir. Ayrıca soldan okurken hiçbir noktada kapananlar açılanları geçemez.\n\nÜç çift için bu koşulu sağlayan beş dizi vardır. “)(” toplam sayıları eşit olsa da dengeli değildir.",
+    "learningObjective": "Parantez dengesinde her ön ekin koşulunu kontrol etmek.",
+    "source": "https://math.mit.edu/~rstan/transparencies/china.pdf",
+    "sourceName": "Richard Stanley · Catalan numbers",
+    "sourceKey": "catalan",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-katalan",
+      "compositionFamily": "prefix-balance",
+      "context": "Parantez dengesinde her ön ekin koşulunu kontrol etmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-katalan"
+    }
+  },
+  {
+    "slug": "ma-derangement",
+    "course": "Matematik",
+    "conceptId": "v102-ma-derangement",
+    "concept": "Sabitsiz permütasyon",
+    "title": "Hiçbir etiket kendi yerinde kalmasın",
+    "text": "A, B ve C etiketlerini üç kutuya dağıt. Hiçbiri kendi kutusunda kalmayacaksa yalnız B-C-A ve C-A-B sıraları uygundur.\n\nBu tür sıralamaya sabitsiz permütasyon denir. Sadece ilk etiketin yerini değiştirmek, diğerlerinin de yer değiştirdiğini garanti etmez.",
+    "learningObjective": "Sabitsiz permütasyonda bütün konumları ayrı kontrol etmek.",
+    "source": "https://discrete.openmathbooks.org/dmoi3/sec_advPIE.html",
+    "sourceName": "Oscar Levin · Counting derangements",
+    "sourceKey": "derange",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-derangement",
+      "compositionFamily": "permutation-routing",
+      "context": "Sabitsiz permütasyonda bütün konumları ayrı kontrol etmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-derangement"
+    }
+  },
+  {
+    "slug": "ma-markov",
+    "course": "Matematik",
+    "conceptId": "v102-ma-markov",
+    "concept": "Stokastik geçiş matrisi",
+    "title": "Olasılıkların yönünü önce belirle",
+    "text": "Satırları mevcut, sütunları sonraki durum sayan bir geçiş matrisinde her satırın toplamı 1’dir. Örneğin A’dan A’ya 0,7 ve B’ye 0,3 geçiş bu koşulu sağlar.\n\nBazı kaynaklar sütun düzenini kullanır; o düzende birim toplamlar sütunlarda aranır.",
+    "learningObjective": "Geçiş matrisi toplamını kullanılan yön sözleşmesine göre okumak.",
+    "source": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+    "sourceName": "Georgia Tech · Stochastic matrices",
+    "sourceKey": "markov",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-markov",
+      "compositionFamily": "transition-matrix",
+      "context": "Geçiş matrisi toplamını kullanılan yön sözleşmesine göre okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-markov"
+    }
+  },
+  {
+    "slug": "ma-hall",
+    "course": "Matematik",
+    "conceptId": "v102-ma-hall",
+    "concept": "Hall eşleme koşulu",
+    "title": "Her alt grubun yeterli komşusu olmalı",
+    "text": "İki parçalı bir grafta soldaki herkese ayrı bir sağ komşu atamak istiyorsan, soldaki her alt grubun en az kendi sayısı kadar farklı komşusu olmalıdır.\n\nÜç kişinin toplamda yalnız iki uygun işi varsa, her kişinin bir iş seçeneği bulunması tek başına yeterli değildir.",
+    "learningObjective": "Eşleme olanağını tek kişiler yerine bütün alt gruplarla sınamak.",
+    "source": "https://www.isibang.ac.in/~d.yogesh/Course_Notes/DM1/Ch6.S1.html",
+    "sourceName": "Yogesh Dutta · Hall’s marriage theorem",
+    "sourceKey": "hall",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-hall",
+      "compositionFamily": "matching-bottleneck",
+      "context": "Eşleme olanağını tek kişiler yerine bütün alt gruplarla sınamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-hall"
+    }
+  },
+  {
+    "slug": "ma-konigsberg",
+    "course": "Matematik",
+    "conceptId": "v102-ma-konigsberg",
+    "concept": "Grafta köprü kenar",
+    "title": "Bir bağlantıyı silmek ağı ayırabilir",
+    "text": "Bir grafın kenarını kaldırınca bağlı bileşen sayısı artıyorsa o kenar köprüdür. Bir çevrim üzerindeki kenar köprü olamaz; uçlar arasında çevrimin öteki yolu kalır.\n\nKöprü olmak çizimde ortada durmaya değil, alternatif bağlantının bulunmamasına bağlıdır.",
+    "learningObjective": "Köprü kenarı alternatif yolun yokluğuyla belirlemek.",
+    "source": "https://discrete.openmathbooks.org/dmoi3/sec_trees.html",
+    "sourceName": "Oscar Levin · Trees and bridges",
+    "sourceKey": "bridge",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-konigsberg",
+      "compositionFamily": "network-cut",
+      "context": "Köprü kenarı alternatif yolun yokluğuyla belirlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-konigsberg"
+    }
+  },
+  {
+    "slug": "ma-boolean",
+    "course": "Matematik",
+    "conceptId": "v102-ma-boolean",
+    "concept": "Boole cebirinde soğurma",
+    "title": "Eklenen koşul sonucu değiştirmeyebilir",
+    "text": "P veya (P ve Q) ifadesi P ile eşdeğerdir. P doğruysa ilk parça yeterlidir; P yanlışsa P ve Q da yanlış kalır.\n\nBu soğurma yasası gereksiz koşulu sadeleştirir. P veya Q ifadesinden ise aynı şekilde Q’yu silemeyiz.",
+    "learningObjective": "Soğurma yasasını iki doğruluk durumu üzerinden gerekçelendirmek.",
+    "source": "https://discrete.openmathbooks.org/dmoi3/sec_propositional.html",
+    "sourceName": "Oscar Levin · Logical equivalence",
+    "sourceKey": "boolean",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ma-boolean",
+      "compositionFamily": "truth-table",
+      "context": "Soğurma yasasını iki doğruluk durumu üzerinden gerekçelendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ma-boolean"
+    }
+  },
+  {
+    "slug": "fi-poynting",
+    "course": "Fizik",
+    "conceptId": "v102-fi-poynting",
+    "concept": "Poynting vektörü",
+    "title": "Alanlar enerjinin yönünü de taşır",
+    "text": "Elektromanyetik dalgada Poynting vektörü, birim alandan geçen enerji akışının yönünü ve büyüklüğünü belirtir. Boşlukta yönü E ile B’nin vektörel çarpımına bağlıdır.\n\nBu nedenle elektrik alanın salınma yönü ile dalganın enerji taşıma yönü aynı okla gösterilmez.",
+    "learningObjective": "Alan yönleri ile enerji akış yönünü ayırmak.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves",
+    "sourceName": "OpenStax · Electromagnetic energy flow",
+    "sourceKey": "poynting",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-poynting",
+      "compositionFamily": "orthogonal-vectors",
+      "context": "Alan yönleri ile enerji akış yönünü ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-poynting"
+    }
+  },
+  {
+    "slug": "fi-mutual",
+    "course": "Fizik",
+    "conceptId": "v102-fi-mutual",
+    "concept": "Karşılıklı indüktans",
+    "title": "Bir bobindeki değişim ötekini etkileyebilir",
+    "text": "Bir bobinin değişen akımı, yakındaki ikinci bobinden geçen manyetik akıyı değiştirebilir. Böylece ikinci bobinde bir elektromotor kuvvet oluşur.\n\nEtki, bobinlerin konumuna ve geometrisine bağlıdır; yalnız ilk bobinde sabit akım bulunması sürekli indüksiyon gerilimi demek değildir.",
+    "learningObjective": "İki bobin arasındaki indüksiyonda akım değişimini izlemek.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/14-1-mutual-inductance",
+    "sourceName": "OpenStax · Mutual inductance",
+    "sourceKey": "mutual",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-mutual",
+      "compositionFamily": "coupled-coils",
+      "context": "İki bobin arasındaki indüksiyonda akım değişimini izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-mutual"
+    }
+  },
+  {
+    "slug": "fi-fazor",
+    "course": "Fizik",
+    "conceptId": "v102-fi-fazor",
+    "concept": "AC devresinde faz farkı",
+    "title": "Akım ile gerilim aynı anda tepe yapmayabilir",
+    "text": "İdeal bobinde gerilim akımdan çeyrek dönem öndedir; ideal kondansatörde geridedir. Dirençte ise ikisi aynı fazdadır.\n\nFazör çizimindeki açı bu zaman ilişkisini temsil eder. Farklı fazdaki gerilim genliklerini sıradan sayılar gibi toplamak doğru sonucu vermeyebilir.",
+    "learningObjective": "Direnç, bobin ve kondansatörün faz ilişkilerini karşılaştırmak.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+    "sourceName": "OpenStax · RLC phasors",
+    "sourceKey": "phase",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-fazor",
+      "compositionFamily": "phasor-plane",
+      "context": "Direnç, bobin ve kondansatörün faz ilişkilerini karşılaştırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-fazor"
+    }
+  },
+  {
+    "slug": "fi-terminal",
+    "course": "Fizik",
+    "conceptId": "v102-fi-terminal",
+    "concept": "Terminal hızda kuvvet dengesi",
+    "title": "Düşmeye devam ederken ivme sıfır olabilir",
+    "text": "Havada düşen bir cismin hızı artarken sürükleme kuvveti de artabilir. Yukarı yönlü toplam etki ağırlığı dengelediğinde cisim terminal hızla düşer.\n\nBu anda durmaz; hızı sabitlenir. Hangi hıza ulaşılacağı biçim, kesit ve akışkan koşullarına bağlıdır.",
+    "learningObjective": "Terminal hızdaki sıfır ivmeyi sıfır hızdan ayırmak.",
+    "source": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed",
+    "sourceName": "OpenStax · Drag and terminal speed",
+    "sourceKey": "terminal",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-terminal",
+      "compositionFamily": "force-balance",
+      "context": "Terminal hızdaki sıfır ivmeyi sıfır hızdan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-terminal"
+    }
+  },
+  {
+    "slug": "fi-serbestlik",
+    "course": "Fizik",
+    "conceptId": "v102-fi-serbestlik",
+    "concept": "Enerjinin eşbölüşümü",
+    "title": "Her etkin hareket türü enerjiye katılır",
+    "text": "Klasik eşbölüşüm yaklaşımında enerjide karesel yer alan her etkin serbestlik derecesi, molekül başına ortalama kT/2 katkı verir.\n\nTek atomlu ideal gazın üç öteleme yönü toplam 3kT/2 yapar. Çok düşük sıcaklıkta kuantum etkileri bu klasik sayımı sınırlayabilir.",
+    "learningObjective": "Eşbölüşümde etkin serbestlik derecelerini saymak.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy",
+    "sourceName": "OpenStax · Equipartition",
+    "sourceKey": "equip",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-serbestlik",
+      "compositionFamily": "degrees-of-freedom",
+      "context": "Eşbölüşümde etkin serbestlik derecelerini saymak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-serbestlik"
+    }
+  },
+  {
+    "slug": "fi-malus2",
+    "course": "Fizik",
+    "conceptId": "v102-fi-malus2",
+    "concept": "Optik etkinlik",
+    "title": "Polarizasyon düzlemi madde içinde dönebilir",
+    "text": "Optikçe etkin bazı maddelerden geçen doğrusal polarize ışığın polarizasyon düzlemi döner. Dönme miktarı, maddeye ve ışığın geçtiği uzunluğa bağlıdır.\n\nBu, bir filtrenin ışığı yalnız zayıflatmasıyla aynı olay değildir; ışığın yönelimi değişir.",
+    "learningObjective": "Optik etkinliği yalnız şiddet azalmasından ayırmak.",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+    "sourceName": "OpenStax · Birefringence and optical activity",
+    "sourceKey": "polar",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-malus2",
+      "compositionFamily": "rotated-plane",
+      "context": "Optik etkinliği yalnız şiddet azalmasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-malus2"
+    }
+  },
+  {
+    "slug": "fi-cift-kirik",
+    "course": "Fizik",
+    "conceptId": "v102-fi-cift-kirik",
+    "concept": "Çift kırılma",
+    "title": "Kristalde iki bileşen farklı ilerleyebilir",
+    "text": "Bazı anizotrop kristaller, farklı polarizasyon bileşenleri için farklı kırılma davranışı gösterir. Bir ışın uygun geometride iki ışına ayrılabilir; buna çift kırılma denir.\n\nHer saydam madde böyle davranmaz. Kristalin yönü ve ışığın polarizasyonu önemlidir.",
+    "learningObjective": "Çift kırılmayı malzemenin yön bağımlı optik özelliğiyle ilişkilendirmek.",
+    "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+    "sourceName": "OpenStax · Birefringence and optical activity",
+    "sourceKey": "polar",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-cift-kirik",
+      "compositionFamily": "split-ray",
+      "context": "Çift kırılmayı malzemenin yön bağımlı optik özelliğiyle ilişkilendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-cift-kirik"
+    }
+  },
+  {
+    "slug": "fi-deri",
+    "course": "Fizik",
+    "conceptId": "v102-fi-deri",
+    "concept": "Alternatif akımda deri etkisi",
+    "title": "Hızlı değişen akım yüzeye yığılabilir",
+    "text": "Bir iletkende yüksek frekanslı alternatif akımın yoğunluğu yüzeye yakın bölgede daha büyük olabilir. Alanın içeriye nüfuzu karakteristik bir deri derinliğiyle açıklanır.\n\nBu derinlik frekans ve malzeme özelliklerine bağlıdır; akım her koşulda yalnız en dış çizgide akmaz.",
+    "learningObjective": "Deri etkisini iletken kesitinde akımın eşit dağılmaması olarak okumak.",
+    "source": "https://farside.ph.utexas.edu/teaching/em/lectures/node102.html",
+    "sourceName": "Richard Fitzpatrick, University of Texas · Propagation in a conductor",
+    "sourceKey": "skin",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-deri",
+      "compositionFamily": "radial-density",
+      "context": "Deri etkisini iletken kesitinde akımın eşit dağılmaması olarak okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-deri"
+    }
+  },
+  {
+    "slug": "fi-yer-degistirme",
+    "course": "Fizik",
+    "conceptId": "v102-fi-yer-degistirme",
+    "concept": "Yer değiştirme akımı",
+    "title": "Boşlukta değişen alan da hesaba girer",
+    "text": "Şarj olan kondansatörün levhaları arasından iletim yükleri geçmese de elektrik alan değişir. Maxwell’in yer değiştirme akımı terimi bu alan değişimini manyetik alan hesabına katar.\n\nBu terim, elektronların yalıtkan boşluktan teldeki gibi aktığı iddiası değildir.",
+    "learningObjective": "Kondansatör boşluğunda alan değişimiyle iletim akımını ayırmak.",
+    "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+    "sourceName": "OpenStax · Maxwell’s equations",
+    "sourceKey": "displacement",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fi-yer-degistirme",
+      "compositionFamily": "capacitor-continuity",
+      "context": "Kondansatör boşluğunda alan değişimiyle iletim akımını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fi-yer-degistirme"
+    }
+  },
+  {
+    "slug": "ki-faz-kurali",
+    "course": "Kimya",
+    "conceptId": "v102-ki-faz-kurali",
+    "concept": "Gibbs faz kuralı",
+    "title": "Faz sayısı serbestliği sınırlar",
+    "text": "Dengede, tepkime içermeyen bir sistem için Gibbs faz kuralı F=C−P+2’dir. C bileşen, P faz, F bağımsız değişken sayısını gösterir.\n\nBasınç sabit tutulduğunda bir serbestlik daha gider. Formüldeki faz sayısı, kaba eklenen madde adediyle aynı şey değildir.",
+    "learningObjective": "Faz kuralında bileşen, faz ve sabit basınç ayrımını yapmak.",
+    "source": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+    "sourceName": "Stephen Nelson · Two-component phase diagrams",
+    "sourceKey": "gibbs",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-faz-kurali",
+      "compositionFamily": "phase-count",
+      "context": "Faz kuralında bileşen, faz ve sabit basınç ayrımını yapmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-faz-kurali"
+    }
+  },
+  {
+    "slug": "ki-eutek",
+    "course": "Kimya",
+    "conceptId": "v102-ki-eutek",
+    "concept": "Ötektik katılaşma",
+    "title": "Bir sıvı iki katı faza dönüşebilir",
+    "text": "Basit iki bileşenli ötektik sistemde, ötektik bileşim ve sıcaklıkta sıvı iki farklı katı fazla dengededir. Soğutulduğunda bu iki katı birlikte oluşabilir.\n\nÖtektik nokta yeni bir kimyasal bileşik adı olmak zorunda değildir; bir faz dengesi koşuludur.",
+    "learningObjective": "Ötektik noktayı sıvı ve iki katı fazın ortak dengesi olarak tanımak.",
+    "source": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+    "sourceName": "Stephen Nelson · Two-component phase diagrams",
+    "sourceKey": "gibbs",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-eutek",
+      "compositionFamily": "eutectic-plot",
+      "context": "Ötektik noktayı sıvı ve iki katı fazın ortak dengesi olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-eutek"
+    }
+  },
+  {
+    "slug": "ki-lewis-cift",
+    "course": "Kimya",
+    "conceptId": "v102-ki-lewis-cift",
+    "concept": "Sert ve yumuşak asit baz eşleşmesi",
+    "title": "Yük yoğunluğu eşleşmeyi etkiler",
+    "text": "HSAB yaklaşımında sert asitler sert bazlarla, yumuşak asitler yumuşak bazlarla daha elverişli etkileşme eğilimi gösterir. Sertlik, burada mekanik sertlik değildir.\n\nKüçük ve az kutuplanabilir türlerle, daha kolay kutuplanabilir türleri ayıran nitel bir karşılaştırmadır.",
+    "learningObjective": "HSAB sertliğini mekanik sertlikten ve mutlak bir bağ garantisinden ayırmak.",
+    "source": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(Saito)/03%3A_Reactions/3.04%3A_Acid_and_base",
+    "sourceName": "Taro Saito · Inorganic Chemistry, hard and soft acids and bases",
+    "sourceKey": "hsab",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-lewis-cift",
+      "compositionFamily": "affinity-matrix",
+      "context": "HSAB sertliğini mekanik sertlikten ve mutlak bir bağ garantisinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-lewis-cift"
+    }
+  },
+  {
+    "slug": "ki-osmotik",
+    "course": "Kimya",
+    "conceptId": "v102-ki-osmotik",
+    "concept": "Ters ozmoz",
+    "title": "Doğal akışa karşı basınç uygula",
+    "text": "Yarı geçirgen zarın çözelti tarafına yeterli basınç uygulanırsa çözücünün doğal ozmotik yönü tersine çevrilebilir. Ters ozmoz bu ilkeye dayanır.\n\nZar her şeyi eşit geçiren bir süzgeç değildir; ayırım seçiciliği ve gereken basınç birlikte önem taşır.",
+    "learningObjective": "Ters ozmozda basıncın doğal çözücü akışına karşı etkisini göstermek.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+    "sourceName": "OpenStax · Osmosis and reverse osmosis",
+    "sourceKey": "osm",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-osmotik",
+      "compositionFamily": "membrane-pressure",
+      "context": "Ters ozmozda basıncın doğal çözücü akışına karşı etkisini göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-osmotik"
+    }
+  },
+  {
+    "slug": "ki-gecis-durum",
+    "course": "Kimya",
+    "conceptId": "v102-ki-gecis-durum",
+    "concept": "Geçiş durumu ile ara ürün",
+    "title": "Enerji tepesini bir ürün sayma",
+    "text": "Bir tepkime enerji profilinde geçiş durumu bariyerin tepesini temsil eder. Çok basamaklı tepkimede ara ürün ise iki tepe arasındaki yerel enerji çukurunda bulunur.\n\nİkisi de son üründen önce görülse de aynı kavram değildir; her tepeyi ara ürün diye etiketleme.",
+    "learningObjective": "Enerji profilinde geçiş durumu ile ara ürünün yerini ayırmak.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+    "sourceName": "OpenStax · Activated complex",
+    "sourceKey": "trans",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-gecis-durum",
+      "compositionFamily": "reaction-profile",
+      "context": "Enerji profilinde geçiş durumu ile ara ürünün yerini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-gecis-durum"
+    }
+  },
+  {
+    "slug": "ki-kompleks-iyon",
+    "course": "Kimya",
+    "conceptId": "v102-ki-kompleks-iyon",
+    "concept": "Koordinasyon sayısı ve yükseltgenme basamağı",
+    "title": "Bağlanan atomları saymak başka bir işlem",
+    "text": "Koordinasyon sayısı, metal merkezine doğrudan bağlanan verici atomların sayısıdır. Yükseltgenme basamağı ise yük hesabıyla belirlenen farklı bir büyüklüktür.\n\nAltı verici atomlu bir kompleksin metalinin yükünü sırf “altı” sayısından çıkaramayız.",
+    "learningObjective": "Koordinasyon sayısını metalin biçimsel yük hesabından ayırmak.",
+    "source": "https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals",
+    "sourceName": "OpenStax · Coordination chemistry",
+    "sourceKey": "coord",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-kompleks-iyon",
+      "compositionFamily": "coordination-shell",
+      "context": "Koordinasyon sayısını metalin biçimsel yük hesabından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-kompleks-iyon"
+    }
+  },
+  {
+    "slug": "ki-jahn-teller",
+    "course": "Kimya",
+    "conceptId": "v102-ki-jahn-teller",
+    "concept": "Jahn–Teller bozulması",
+    "title": "Her sekizyüzlü bağ aynı kalmayabilir",
+    "text": "Bazı elektronik düzenlerde ideal sekizyüzlü kompleksin simetrik yapısı bozulup enerjisi düşebilir. Jahn–Teller etkisi bu simetri azalmasını açıklar.\n\nŞemada iki eksenel bağın uzaması örnektir; her metal kompleksinde aynı uzama yönünü zorunlu saymak doğru değildir.",
+    "learningObjective": "Jahn–Teller etkisini elektronik durumla bağlantılı simetri azalması olarak tanımak.",
+    "source": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Coordination_Chemistry/Structure_and_Nomenclature_of_Coordination_Compounds/Coordination_Numbers_and_Geometry/Jahn-Teller_Distortions",
+    "sourceName": "LibreTexts · Jahn–Teller distortions",
+    "sourceKey": "jahn",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-jahn-teller",
+      "compositionFamily": "distorted-octahedron",
+      "context": "Jahn–Teller etkisini elektronik durumla bağlantılı simetri azalması olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-jahn-teller"
+    }
+  },
+  {
+    "slug": "ki-kinetik-kontrol",
+    "course": "Kimya",
+    "conceptId": "v102-ki-kinetik-kontrol",
+    "concept": "Kinetik ve termodinamik ürün",
+    "title": "Hızlı oluşan her zaman en kararlı değildir",
+    "text": "Bir tepkimede daha düşük aktivasyon bariyerinden oluşan ürün, düşük enerjili son üründen farklı olabilir. İlkine kinetik, uygun dengelenme koşullarında baskınlaşana termodinamik kontrol bağlamında bakılır.\n\n“En hızlı” ile “en kararlı” aynı enerji karşılaştırması değildir.",
+    "learningObjective": "Ürün oluşma bariyeriyle ürünün son enerjisini ayrı okumak.",
+    "source": "https://openstax.org/books/organic-chemistry/pages/14-3-kinetic-versus-thermodynamic-control-of-reactions",
+    "sourceName": "OpenStax · Kinetic versus thermodynamic control",
+    "sourceKey": "kineticcontrol",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-kinetik-kontrol",
+      "compositionFamily": "competing-energy-paths",
+      "context": "Ürün oluşma bariyeriyle ürünün son enerjisini ayrı okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-kinetik-kontrol"
+    }
+  },
+  {
+    "slug": "ki-yalanci-bir",
+    "course": "Kimya",
+    "conceptId": "v102-ki-yalanci-bir",
+    "concept": "Sözde birinci dereceden hız",
+    "title": "Fazla reaktif yaklaşık sabit kalabilir",
+    "text": "Hız k[A][B] iken B çok büyük fazlalıktaysa deney boyunca [B] yaklaşık sabit kalabilir. Bu koşulda k[B], gözlenen yeni bir katsayı gibi ele alınır.\n\nA’ya göre birinci dereceli görünüm, temel hız yasasının kendiliğinden değiştiği anlamına gelmez.",
+    "learningObjective": "Sözde birinci derece yaklaşımının büyük fazlalık koşulunu tanımak.",
+    "source": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Kinetics/02%3A_Reaction_Rates/2.08%3A_Second-Order_Reactions/2.8.01%3A_Pseudo-1st-order_reactions",
+    "sourceName": "LibreTexts · Pseudo-first-order reactions",
+    "sourceKey": "pseudo",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ki-yalanci-bir",
+      "compositionFamily": "concentration-time",
+      "context": "Sözde birinci derece yaklaşımının büyük fazlalık koşulunu tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ki-yalanci-bir"
+    }
+  },
+  {
+    "slug": "bi-epistasis",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-epistasis",
+    "concept": "Epistaz",
+    "title": "Bir gen diğerinin görünür etkisini örtebilir",
+    "text": "Epistazda bir gen bölgesindeki aleller, başka bir genin fenotipe yansımasını değiştirebilir. Pigment üretimi durursa, pigmentin dağılımını belirleyen farklılık görünmeyebilir.\n\nBu, tek genin iki aleli arasındaki baskınlık ilişkisinden farklı, genler arası bir etkileşimdir.",
+    "learningObjective": "Epistazı aynı lokustaki baskınlık ilişkisinden ayırmak.",
+    "source": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+    "sourceName": "OpenStax · Epistatic gene interactions",
+    "sourceKey": "epistasis",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-epistasis",
+      "compositionFamily": "pathway-mask",
+      "context": "Epistazı aynı lokustaki baskınlık ilişkisinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-epistasis"
+    }
+  },
+  {
+    "slug": "bi-okazaki",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-okazaki",
+    "concept": "Okazaki parçaları",
+    "title": "Kısa DNA parçaları sonradan bağlanır",
+    "text": "DNA polimeraz yeni zinciri yalnız 5′ten 3′e uzatır. Çatalın bir yanında bu nedenle kısa Okazaki parçaları oluşur.\n\nRNA başlatıcıları kaldırılıp araları DNA ile doldurulduktan sonra ligaz kalan kesikleri kapatır. Ligazın işi tek tek bütün bazları üretmek değildir.",
+    "learningObjective": "Kesintili DNA sentezinde polimeraz ile ligazın görevlerini ayırmak.",
+    "source": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+    "sourceName": "OpenStax · DNA replication in prokaryotes",
+    "sourceKey": "replication",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-okazaki",
+      "compositionFamily": "replication-fragments",
+      "context": "Kesintili DNA sentezinde polimeraz ile ligazın görevlerini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-okazaki"
+    }
+  },
+  {
+    "slug": "bi-karyotip",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-karyotip",
+    "concept": "Karyotip düzeni",
+    "title": "Kromozomları sayı ve yapıyla karşılaştır",
+    "text": "Karyotip görüntüsünde kromozomlar büyüklük, bant görünümü ve sentromer konumu gibi özelliklerle düzenlenir. Böylece sayı ve belirgin yapı farklılıkları incelenebilir.\n\nBu görüntü her genin baz dizisini tek tek göstermez; kromozom fotoğrafını DNA harflerinin tam listesi sayma.",
+    "learningObjective": "Karyotipin kromozom ölçeğindeki bilgisini DNA dizisinden ayırmak.",
+    "source": "https://www.genome.gov/genetics-glossary/Karyotype",
+    "sourceName": "NHGRI · Karyotype",
+    "sourceKey": "karyotype",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-karyotip",
+      "compositionFamily": "chromosome-gallery",
+      "context": "Karyotipin kromozom ölçeğindeki bilgisini DNA dizisinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-karyotip"
+    }
+  },
+  {
+    "slug": "bi-gameto",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-gameto",
+    "concept": "Bitkilerde döl almaşı",
+    "title": "İki evrede kromozom takımı değişir",
+    "text": "Bitkilerin yaşam döngüsünde diploit sporofit mayozla haploit spor üretir. Spordan gelişen gametofit ise gametleri mitozla oluşturur.\n\nDöllenme diploit evreyi yeniden başlatır. Buradaki spor ile gamet aynı hücre tipi veya aynı birleşme basamağı değildir.",
+    "learningObjective": "Döl almaşında mayoz, mitoz ve döllenmenin konumlarını ayırmak.",
+    "source": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+    "sourceName": "OpenStax · Plant life cycles",
+    "sourceKey": "plantlife",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-gameto",
+      "compositionFamily": "ploidy-cycle",
+      "context": "Döl almaşında mayoz, mitoz ve döllenmenin konumlarını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-gameto"
+    }
+  },
+  {
+    "slug": "bi-apomorf",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-apomorf",
+    "concept": "Ortak türemiş karakter",
+    "title": "Özelliğin anlamı karşılaştırma grubuna bağlı",
+    "text": "Kladistikte ortak türemiş karakter, incelenen grubun ortak atasındaki yeniliği izlemeye yardım eder. Aynı özellik daha dar bir grubun içinde artık atasal olabilir.\n\nBu yüzden bir özelliğe bütün ağaçlar için değişmez biçimde “yeni” etiketi vermeyiz; hangi dalların karşılaştırıldığını belirtiriz.",
+    "learningObjective": "Türemişlik etiketinin karşılaştırılan gruba göre değiştiğini göstermek.",
+    "source": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+    "sourceName": "OpenStax · Shared derived characters",
+    "sourceKey": "cladistic",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-apomorf",
+      "compositionFamily": "nested-cladogram",
+      "context": "Türemişlik etiketinin karşılaştırılan gruba göre değiştiğini göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-apomorf"
+    }
+  },
+  {
+    "slug": "bi-hox",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-hox",
+    "concept": "Hox genlerinde bölgesel kimlik",
+    "title": "Vücut bölgesinin adresi gelişimi etkiler",
+    "text": "Hox genleri hayvan gelişiminde baş-kuyruk ekseni boyunca bölgesel kimliklerin kurulmasına katkı verir. Farklı etkinlik örüntüleri farklı yapılara yol açabilir.\n\nBunları tek başına bütün bir organın yapım çizimi gibi görmek yerine, başka genleri de etkileyen düzenleyiciler olarak düşün.",
+    "learningObjective": "Hox genlerini bölgesel gelişimi düzenleyen kimlik bilgisiyle ilişkilendirmek.",
+    "source": "https://openstax.org/books/biology/pages/27-1-features-of-the-animal-kingdom",
+    "sourceName": "OpenStax · Hox genes and body plans",
+    "sourceKey": "hox",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-hox",
+      "compositionFamily": "body-axis-bands",
+      "context": "Hox genlerini bölgesel gelişimi düzenleyen kimlik bilgisiyle ilişkilendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-hox"
+    }
+  },
+  {
+    "slug": "bi-endosimbiyoz",
+    "course": "Biyoloji",
+    "conceptId": "v102-bi-endosimbiyoz",
+    "concept": "İkincil endosimbiyoz",
+    "title": "İç ortak taşıyan hücre yeniden ortak olabilir",
+    "text": "Bir ökaryot hücrenin fotosentetik başka bir ökaryotu bünyesinde tutması, ikincil endosimbiyozun temel fikridir. Bu, bir bakterinin doğrudan ilk kez alınmasından farklıdır.\n\nBazı plastitlerin çevresindeki ek zarlar bu çok aşamalı geçmişi anlamada kullanılan kanıtlardandır.",
+    "learningObjective": "Birincil ve ikincil endosimbiyozu içeri alınan hücre tipine göre ayırmak.",
+    "source": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+    "sourceName": "OpenStax · Secondary endosymbiosis",
+    "sourceKey": "secondary",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "bi-endosimbiyoz",
+      "compositionFamily": "nested-cell-sequence",
+      "context": "Birincil ve ikincil endosimbiyozu içeri alınan hücre tipine göre ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "bi-endosimbiyoz"
+    }
+  },
+  {
+    "slug": "ti-afferent",
+    "course": "Tıp",
+    "conceptId": "v102-ti-afferent",
+    "concept": "Omurilikte duyu ve motor kökler",
+    "title": "Giriş ve çıkış farklı kökleri kullanır",
+    "text": "Omuriliğin arka kökünden duyu bilgisi içeri taşınır; ön kök motor çıkış taşır. Bu iki kökün birleştiği spinal sinir ise iki yönde işlev gören lifler içerir.\n\nBir sinire “karma” denmesi, tek bir lifin aynı anda hem duyu hem motor nöron olduğu anlamına gelmez.",
+    "learningObjective": "Omurilik kökü ile karma spinal sinirin lif düzenini ayırmak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "sourceName": "OpenStax · Sensory pathways and central processing",
+    "sourceKey": "sensorypath",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-afferent",
+      "compositionFamily": "nerve-routing",
+      "context": "Omurilik kökü ile karma spinal sinirin lif düzenini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-afferent"
+    }
+  },
+  {
+    "slug": "ti-portal",
+    "course": "Tıp",
+    "conceptId": "v102-ti-portal",
+    "concept": "Karaciğer portal dolaşımı",
+    "title": "Kan kalbe dönmeden ikinci kılcal ağa uğrar",
+    "text": "Sindirim organlarından gelen kanın önemli bir bölümü portal venle karaciğere taşınır. Karaciğerin sinüzoidlerinden geçtikten sonra hepatik venlerle genel venöz dolaşıma katılır.\n\nBu iki kılcal ağ arasındaki bağlantı, portal sistemi sıradan tek kılcal geçişten ayırır.",
+    "learningObjective": "Portal vende iki kılcal ağın ardışık bağlantısını izlemek.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sourceName": "OpenStax · Hepatic portal circulation",
+    "sourceKey": "portal",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-portal",
+      "compositionFamily": "serial-capillary-beds",
+      "context": "Portal vende iki kılcal ağın ardışık bağlantısını izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-portal"
+    }
+  },
+  {
+    "slug": "ti-osteon",
+    "course": "Tıp",
+    "conceptId": "v102-ti-osteon",
+    "concept": "Osteon yapısı",
+    "title": "Sıkı kemiğin içinden damar yolu geçer",
+    "text": "Sıkı kemikte osteon, merkez kanal çevresindeki eş merkezli lamellerden oluşan temel yapılardandır. Kanal damar ve sinirlerin geçişine alan sağlar.\n\nSert görünen kemik bu yüzden tamamen dolu, beslenmeyen bir taş gibi düşünülemez; mikroskobik bir düzeni vardır.",
+    "learningObjective": "Osteonda lamellerin merkez kanal çevresindeki düzenini tanımak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+    "sourceName": "OpenStax · Osteons and compact bone",
+    "sourceKey": "osteon",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-osteon",
+      "compositionFamily": "concentric-anatomy",
+      "context": "Osteonda lamellerin merkez kanal çevresindeki düzenini tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-osteon"
+    }
+  },
+  {
+    "slug": "ti-iso",
+    "course": "Tıp",
+    "conceptId": "v102-ti-iso",
+    "concept": "İzometrik kasılma",
+    "title": "Gerilim üretmek için kısalmak şart değil",
+    "text": "İzometrik kasılmada kas gerilim üretirken toplam uzunluğu yaklaşık sabit kalır. Bir yükü aynı konumda tutmak bu duruma örnek olabilir.\n\nDışarıdan hareket görülmemesi kasın etkin olmadığı veya enerji kullanmadığı anlamına gelmez. Kasılma sözcüğü yalnız kısalmayı anlatmaz.",
+    "learningObjective": "Kas gerilimini kas uzunluğundaki değişimden ayırmak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+    "sourceName": "OpenStax · Isometric contraction",
+    "sourceKey": "isometric",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-iso",
+      "compositionFamily": "length-force-comparison",
+      "context": "Kas gerilimini kas uzunluğundaki değişimden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-iso"
+    }
+  },
+  {
+    "slug": "ti-csf",
+    "course": "Tıp",
+    "conceptId": "v102-ti-csf",
+    "concept": "Beyin omurilik sıvısının yolu",
+    "title": "Ventrikülden çıkan sıvı yeniden emilir",
+    "text": "Beyin omurilik sıvısının büyük bölümü koroid pleksuslarda oluşur; ventriküller ve beyin-omuriliği çevreleyen boşluklar boyunca dolaşır. Sonra dolaşıma geri emilir.\n\nŞemadaki oklar bir sıvı yolunu anlatır; nöronların elektriksel ileti güzergâhı değildir.",
+    "learningObjective": "Beyin omurilik sıvısı dolaşımını sinir sinyalinden ayırmak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+    "sourceName": "OpenStax · CNS circulation and barriers",
+    "sourceKey": "csf",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-csf",
+      "compositionFamily": "fluid-path-anatomy",
+      "context": "Beyin omurilik sıvısı dolaşımını sinir sinyalinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-csf"
+    }
+  },
+  {
+    "slug": "ti-otolith",
+    "course": "Tıp",
+    "conceptId": "v102-ti-otolith",
+    "concept": "Otolit organlar ve doğrusal ivme",
+    "title": "İç kulakta yalnız dönme ölçülmez",
+    "text": "İç kulaktaki utrikül ve sakkül, başın doğrusal ivmesi ve yerçekimine göre konumuyla ilgili bilgi sağlar. Üzerlerindeki otolitli tabakanın yer değiştirmesi duyu hücrelerini etkiler.\n\nAçısal hareketi algılayan yarım daire kanallarıyla aynı yapılar değildirler.",
+    "learningObjective": "Otolit organların doğrusal ivme bilgisini dönme duyusundan ayırmak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "sourceName": "OpenStax · Mechanoreception and balance",
+    "sourceKey": "senses",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-otolith",
+      "compositionFamily": "tilted-sensory-layer",
+      "context": "Otolit organların doğrusal ivme bilgisini dönme duyusundan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-otolith"
+    }
+  },
+  {
+    "slug": "ti-bloodbrain",
+    "course": "Tıp",
+    "conceptId": "v102-ti-bloodbrain",
+    "concept": "Kan beyin bariyeri",
+    "title": "Damar ile sinir dokusu arasında seçici sınır var",
+    "text": "Beyindeki bazı kılcal damarların sıkı bağlantıları, kandaki maddelerin sinir dokusuna geçişini sınırlar. Kan beyin bariyeri seçici bir geçiş düzenidir.\n\nBeyne hiçbir maddenin geçemediği katı bir duvar değildir; bazı maddeler geçerken bazıları özel taşıma mekanizmalarına ihtiyaç duyar.",
+    "learningObjective": "Kan beyin bariyerini mutlak kapalılık yerine seçici geçiş olarak açıklamak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+    "sourceName": "OpenStax · CNS circulation and barriers",
+    "sourceKey": "csf",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-bloodbrain",
+      "compositionFamily": "selective-barrier",
+      "context": "Kan beyin bariyerini mutlak kapalılık yerine seçici geçiş olarak açıklamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-bloodbrain"
+    }
+  },
+  {
+    "slug": "ti-silli-epitel",
+    "course": "Tıp",
+    "conceptId": "v102-ti-silli-epitel",
+    "concept": "Silli epitelde yüzey taşınması",
+    "title": "Hücre sabit kalır, yüzeydeki yük ilerler",
+    "text": "Bazı epitel hücrelerinin hareketli silleri, yüzeydeki sıvı ya da mukusun taşınmasına katkı verir. Koordineli vuruş, tek bir hücrenin yer değiştirmesinden farklıdır.\n\nHer ince hücre uzantısı hareketli sil değildir; emilim yüzeyini artıran mikrovilluslarla aynı işlevi üstlenmez.",
+    "learningObjective": "Hareketli sil ile mikrovillusun görevlerini ayırmak.",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+    "sourceName": "OpenStax · Epithelial tissue and cilia",
+    "sourceKey": "epithelium",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ti-silli-epitel",
+      "compositionFamily": "cilia-transport",
+      "context": "Hareketli sil ile mikrovillusun görevlerini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ti-silli-epitel"
+    }
+  },
+  {
+    "slug": "as-aberasyon",
+    "course": "Astronomi",
+    "conceptId": "v102-as-aberasyon",
+    "concept": "Işık aberasyonu",
+    "title": "Gözlemcinin hareketi görünen yönü değiştirir",
+    "text": "Bir yıldızın görünen doğrultusu gözlemcinin hareketinden etkilenir. Işık aberasyonu, bu hareketle bağlantılı açısal yer değişimidir.\n\nYıllık aberasyonda Dünya’nın yörünge hareketi rol oynar. Bunu, yıldıza farklı konumlardan bakmanın geometrik paralaksıyla aynı düzeltme sayma.",
+    "learningObjective": "Işık aberasyonunu geometrik paralakstan ayırmak.",
+    "source": "https://aa.usno.navy.mil/faq/asa_glossary",
+    "sourceName": "US Naval Observatory · Astronomical almanac glossary",
+    "sourceKey": "usno",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-aberasyon",
+      "compositionFamily": "moving-observer-rays",
+      "context": "Işık aberasyonunu geometrik paralakstan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-aberasyon"
+    }
+  },
+  {
+    "slug": "as-nutation",
+    "course": "Astronomi",
+    "conceptId": "v102-as-nutation",
+    "concept": "Dünya ekseninde nütasyon",
+    "title": "Eksenin hareketinde küçük salınımlar da var",
+    "text": "Dünya’nın dönme ekseninin yönü uzun sürelerde değişir. Nütasyon, bu genel yön değişimine eklenen daha kısa dönemli salınım bileşenlerini anlatır.\n\nŞemadaki dalgalı iz temsildir; eksenin uzayda tam ölçekli gerçek yörüngesi değildir. Presesyonla aynı büyüklükte tek bir dönüş gibi okunmaz.",
+    "learningObjective": "Nütasyonu eksen hareketinin dönemli salınım bileşeni olarak tanımak.",
+    "source": "https://aa.usno.navy.mil/faq/asa_glossary",
+    "sourceName": "US Naval Observatory · Astronomical almanac glossary",
+    "sourceKey": "usno",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-nutation",
+      "compositionFamily": "wobbling-axis",
+      "context": "Nütasyonu eksen hareketinin dönemli salınım bileşeni olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-nutation"
+    }
+  },
+  {
+    "slug": "as-limb",
+    "course": "Astronomi",
+    "conceptId": "v102-as-limb",
+    "concept": "Güneş diskinin kenar kararması",
+    "title": "Kenar ışığı daha üst tabakalardan gelir",
+    "text": "Güneş diskinin merkezine bakarken fotosferin daha derin ve sıcak kısımlarından ışık alırız. Kenara eğik bakış ise daha üst, serin katmanları örnekler.\n\nGörünür ışıkta kenarın daha sönük olması bu yüzden oluşur; Güneş’in kenarına çekilmiş koyu bir madde halkası değildir.",
+    "learningObjective": "Kenar kararmasını bakış doğrultusunun örneklediği sıcaklıkla ilişkilendirmek.",
+    "source": "https://solarscience.msfc.nasa.gov/surface.shtml",
+    "sourceName": "NASA Marshall · The photosphere",
+    "sourceKey": "solar-surface",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-limb",
+      "compositionFamily": "limb-sightlines",
+      "context": "Kenar kararmasını bakış doğrultusunun örneklediği sıcaklıkla ilişkilendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-limb"
+    }
+  },
+  {
+    "slug": "as-sarz",
+    "course": "Astronomi",
+    "conceptId": "v102-as-sarz",
+    "concept": "Saros döngüsü",
+    "title": "Benzer tutulma aynı yerden görünmeyebilir",
+    "text": "Yaklaşık 18 yıl 11 gün 8 saatlik Saros aralığı, tutulma geometrisinin benzer biçimde dönmesini sağlar. Ama son sekiz saat Dünya’nın dönmesine ek fark getirir.\n\nBu yüzden sonraki benzer Güneş tutulmasını aynı şehirde görmek zorunda değiliz; Saros yerel görünürlük garantisi değildir.",
+    "learningObjective": "Saros benzerliğiyle aynı coğrafi görünürlüğü ayırmak.",
+    "source": "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html",
+    "sourceName": "NASA GSFC · Eclipses and the Saros",
+    "sourceKey": "saros",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-sarz",
+      "compositionFamily": "eclipse-longitude-timeline",
+      "context": "Saros benzerliğiyle aynı coğrafi görünürlüğü ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-sarz"
+    }
+  },
+  {
+    "slug": "as-oksi",
+    "course": "Astronomi",
+    "conceptId": "v102-as-oksi",
+    "concept": "Örtülme ve geçiş geometrisi",
+    "title": "Öndeki cisim arka kaynağı saklayabilir",
+    "text": "Örtülmede bir gök cismi daha uzaktaki cismin ışığını gözlemci açısından gizler. Ay’ın bir yıldızın önünden geçmesi buna örnektir.\n\nÖrtülme, yıldızın gerçekten sönmesi değildir. Olayın süresi ve görünürlüğü gözlemcinin konumuna ve cisimlerin görünen hareketine bağlıdır.",
+    "learningObjective": "Örtülmedeki ışık kaybını kaynağın fiziksel sönmesinden ayırmak.",
+    "source": "https://aa.usno.navy.mil/faq/asa_glossary",
+    "sourceName": "US Naval Observatory · Astronomical almanac glossary",
+    "sourceKey": "usno",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-oksi",
+      "compositionFamily": "line-of-sight-occlusion",
+      "context": "Örtülmedeki ışık kaybını kaynağın fiziksel sönmesinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-oksi"
+    }
+  },
+  {
+    "slug": "as-kirkwood",
+    "course": "Astronomi",
+    "conceptId": "v102-as-kirkwood",
+    "concept": "Kirkwood boşlukları",
+    "title": "Boşluk her fotoğrafta bir halka değildir",
+    "text": "Asteroit kuşağında bazı yörünge büyük yarı eksenleri daha az doludur. Kirkwood boşlukları, Jüpiter’le basit dönem oranlarındaki rezonanslarla ilişkilidir.\n\nBu, tek anlık konum haritasında içi tamamen boş çizgisel halkalar bulunacağı anlamına gelmez; yörünge dağılımına bakılır.",
+    "learningObjective": "Kirkwood boşluklarını anlık konumdan farklı bir yörünge dağılımında okumak.",
+    "source": "https://docs.minorplanetcenter.net/tutorials/notebooks/mpc_tutorial_orbit_kirkwood/",
+    "sourceName": "Minor Planet Center · The Kirkwood gaps",
+    "sourceKey": "kirkwood",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-kirkwood",
+      "compositionFamily": "orbital-histogram",
+      "context": "Kirkwood boşluklarını anlık konumdan farklı bir yörünge dağılımında okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-kirkwood"
+    }
+  },
+  {
+    "slug": "as-magnetar",
+    "course": "Astronomi",
+    "conceptId": "v102-as-magnetar",
+    "concept": "Magnetar",
+    "title": "Nötron yıldızının manyetik alanı öne çıkabilir",
+    "text": "Magnetarlar son derece güçlü manyetik alanlarıyla tanımlanan nötron yıldızlarıdır. Manyetik alanlarındaki değişimler yüksek enerjili etkinlikle ilişkilidir.\n\nBir magnetarı normal bir yıldızın yalnızca daha parlak türü gibi düşünme; yoğun bir yıldız kalıntısı sınıfından söz ediyoruz.",
+    "learningObjective": "Magnetarı güçlü manyetik alanlı nötron yıldızı olarak sınıflandırmak.",
+    "source": "https://www.astronomy.swin.edu.au/cosmos/M/Magnetar",
+    "sourceName": "Swinburne University · Magnetar",
+    "sourceKey": "magnetar",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-magnetar",
+      "compositionFamily": "magnetic-shell",
+      "context": "Magnetarı güçlü manyetik alanlı nötron yıldızı olarak sınıflandırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-magnetar"
+    }
+  },
+  {
+    "slug": "as-helioseis",
+    "course": "Astronomi",
+    "conceptId": "v102-as-helioseis",
+    "concept": "Güneş sismolojisi",
+    "title": "Yüzey titreşimi içeriden haber taşır",
+    "text": "Güneş’in içinde yayılan ses dalgaları yüzeyde ölçülebilen titreşim örüntüleri oluşturur. Güneş sismolojisi bu salınımlardan iç yapıya ilişkin bilgi çıkarır.\n\nBu yöntem uzay boşluğundan kulağımıza gelen sesi dinlemek değildir; ışıkla ölçülen yüzey hareketleri analiz edilir.",
+    "learningObjective": "Güneş içini titreşim gözlemleriyle incelemeyi uzayda ses dinlemekten ayırmak.",
+    "source": "https://solarscience.msfc.nasa.gov/Helioseismology.shtml",
+    "sourceName": "NASA Marshall · Helioseismology",
+    "sourceKey": "helioseismic",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "as-helioseis",
+      "compositionFamily": "stellar-wave-modes",
+      "context": "Güneş içini titreşim gözlemleriyle incelemeyi uzayda ses dinlemekten ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "as-helioseis"
+    }
+  },
+  {
+    "slug": "co-barchan",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-barchan",
+    "concept": "Barkan kumulunun biçimi",
+    "title": "Hilalin kolları rüzgâr yönünü anlatır",
+    "text": "Barkan kumulları, uygun kum miktarı ve baskın rüzgâr koşullarında gelişen hilal biçimli birikimlerdir. Tipik barkanın uçları rüzgârın gittiği yöne uzanır.\n\nBütün hilal biçimli kumulları aynı sayma; bitkiyle tutulan parabolik kumullarda kol düzeni farklı olabilir.",
+    "learningObjective": "Barkan kumulunun yönünü uçlarının uzanışıyla okumak.",
+    "source": "https://www.nps.gov/grsa/learn/nature/dune-types.htm",
+    "sourceName": "National Park Service · Great Sand Dunes: Dune types",
+    "sourceKey": "dunes-nps",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-barchan",
+      "compositionFamily": "dune-plan",
+      "context": "Barkan kumulunun yönünü uçlarının uzanışıyla okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-barchan"
+    }
+  },
+  {
+    "slug": "co-loess",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-loess",
+    "concept": "Lös birikimi",
+    "title": "İnce silt rüzgârla taşınıp örtü oluşturur",
+    "text": "Lös, rüzgârın taşıyıp biriktirdiği çoğunlukla silt boyutlu malzemeden oluşur. Kalın örtüler hâlinde geniş alanlara yayılabilir.\n\nKumulların kaba kumunu ve çözünmüş minerallerin sudan çökelmesini aynı birikim süreci sayma; burada taşınan ince taneler önemlidir.",
+    "learningObjective": "Lösü rüzgârla taşınan silt örtüsü olarak ayırt etmek.",
+    "source": "https://www.dmr.nd.gov/ndgs/ndnotes/ndn16_h.htm",
+    "sourceName": "North Dakota Geological Survey · Dunes and loess",
+    "sourceKey": "nd-dunes",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-loess",
+      "compositionFamily": "grain-size-transport",
+      "context": "Lösü rüzgârla taşınan silt örtüsü olarak ayırt etmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-loess"
+    }
+  },
+  {
+    "slug": "co-pingo",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-pingo",
+    "concept": "Pingo",
+    "title": "Buz çekirdeği zemini yukarı kaldırabilir",
+    "text": "Permafrost alanlarında suyun donmasıyla büyüyen buz çekirdeği, üzerindeki zemini kubbe biçiminde kaldırabilir. Bu buz çekirdekli tepeye pingo denir.\n\nPingo volkanik bir koni değildir; dışarıdan benzer görünen küçük tepelerin oluşum mekanizmaları farklı olabilir.",
+    "learningObjective": "Pingoyu buz çekirdeğiyle yükselen zemin olarak tanımak.",
+    "source": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+    "sourceName": "Alaska Fish and Game · Permafrost landforms",
+    "sourceKey": "permafrost",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-pingo",
+      "compositionFamily": "ice-core-section",
+      "context": "Pingoyu buz çekirdeğiyle yükselen zemin olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-pingo"
+    }
+  },
+  {
+    "slug": "co-thermo",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-thermo",
+    "concept": "Termokarst",
+    "title": "Buz çözülürken zemin taşıma desteğini kaybedebilir",
+    "text": "Buzca zengin permafrost çözüldüğünde zemin çöküp düzensiz çukurlar oluşturabilir. Bu tür şekillenme termokarst olarak adlandırılır.\n\nAdında karst bulunsa da temel mekanizma kireç taşının çözünmesi değildir; yer buzunun kaybı öne çıkar.",
+    "learningObjective": "Termokarst çökmesini kaya çözünmesinden ayırmak.",
+    "source": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+    "sourceName": "Alaska Fish and Game · Permafrost landforms",
+    "sourceKey": "permafrost",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-thermo",
+      "compositionFamily": "before-after-ground",
+      "context": "Termokarst çökmesini kaya çözünmesinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-thermo"
+    }
+  },
+  {
+    "slug": "co-polynya",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-polynya",
+    "concept": "Polinya",
+    "title": "Buz örtüsünün içinde açık su kalabilir",
+    "text": "Polinya, deniz buzu içinde açık suyun ya da çok ince buzun bulunduğu alandır. Rüzgârın buzu uzaklaştırması veya ısı taşınması gibi farklı süreçlerle korunabilir.\n\nAçık renkli bir kara adasıyla aynı şey değildir; şemada çevredeki buz ile su alanı ayrı gösterilir.",
+    "learningObjective": "Polinyayı deniz buzu içindeki açık su alanı olarak tanımak.",
+    "source": "https://science.nasa.gov/earth/earth-observatory/polynya-north-of-alaska-6963/",
+    "sourceName": "NASA Earth Observatory · Polynya north of Alaska",
+    "sourceKey": "polynya",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-polynya",
+      "compositionFamily": "ice-water-plan",
+      "context": "Polinyayı deniz buzu içindeki açık su alanı olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-polynya"
+    }
+  },
+  {
+    "slug": "co-katabatic",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-katabatic",
+    "concept": "Katabatik rüzgâr",
+    "title": "Soğuyan hava yamaç boyunca aşağı akabilir",
+    "text": "Yüksek ve soğuk bir yüzey üzerinde yoğunlaşan hava, yerçekimi etkisiyle eğim boyunca aşağı hareket edebilir. Katabatik rüzgârın temelinde bu yoğunluk farkı vardır.\n\nHer aşağı esen rüzgâra sıcak ve kuru föhn açıklamasını uygulamak, farklı oluşum süreçlerini karıştırır.",
+    "learningObjective": "Katabatik akışta soğuma ve yoğunluk artışını izlemek.",
+    "source": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/why-ice-sheets-matter",
+    "sourceName": "NSIDC · Ice sheets and katabatic winds",
+    "sourceKey": "katabatic",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-katabatic",
+      "compositionFamily": "downslope-air",
+      "context": "Katabatik akışta soğuma ve yoğunluk artışını izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-katabatic"
+    }
+  },
+  {
+    "slug": "co-solif",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-solif",
+    "concept": "Soliflüksiyon",
+    "title": "Islak yüzey tabakası yavaşça kayabilir",
+    "text": "Soğuk bölgelerde suya doygun yüzey toprağı, alttaki donmuş ve az geçirgen tabaka üzerinde yamaç aşağı yavaşça hareket edebilir. Bu süreç soliflüksiyona örnektir.\n\nOrtaya çıkan dil veya lob biçimleri ani bir kaya düşmesinin iziyle aynı süreçte oluşmaz.",
+    "learningObjective": "Soliflüksiyonu doygun toprağın yavaş yamaç hareketi olarak ayırmak.",
+    "source": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+    "sourceName": "Alaska Fish and Game · Permafrost landforms",
+    "sourceKey": "permafrost",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-solif",
+      "compositionFamily": "soil-lobe-section",
+      "context": "Soliflüksiyonu doygun toprağın yavaş yamaç hareketi olarak ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-solif"
+    }
+  },
+  {
+    "slug": "co-dendritic",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-dendritic",
+    "concept": "Drenaj ağında dendritik ve kafes düzen",
+    "title": "Kolların biçimi alttaki yapıyı yansıtabilir",
+    "text": "Dendritik drenaj ağaç dallarını andırır; kollar farklı açılarla ana akarsuya katılır. Kafes drenajda paralel ana kollar ve onlara daha dik bağlanan yan kollar öne çıkar.\n\nAğ biçimi, kaya yapısı ve eğim hakkında ipucu sağlar; tek başına bütün arazi tarihini kanıtlamaz.",
+    "learningObjective": "İki drenaj örüntüsünü kol bağlantılarının geometrisiyle ayırt etmek.",
+    "source": "https://opentextbc.ca/physicalgeology2ed/chapter/13-2-drainage-basins/",
+    "sourceName": "Steven Earle · Drainage patterns",
+    "sourceKey": "drainage",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-dendritic",
+      "compositionFamily": "paired-drainage-maps",
+      "context": "İki drenaj örüntüsünü kol bağlantılarının geometrisiyle ayırt etmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-dendritic"
+    }
+  },
+  {
+    "slug": "co-esker",
+    "course": "Coğrafya",
+    "conceptId": "v102-co-esker",
+    "concept": "Esker",
+    "title": "Eriyen buzulun altından tortu sırtı kalabilir",
+    "text": "Buzul içindeki ya da altındaki kanallarda akan erime suyu kum ve çakıl biriktirebilir. Buz çekildiğinde bu birikimler kıvrımlı bir sırt olarak kalabilir; buna esker denir.\n\nSırt biçimi görülmesi, malzemenin mutlaka rüzgârla biriktiği anlamına gelmez.",
+    "learningObjective": "Eskerin erime suyu kanalı birikimiyle oluştuğunu göstermek.",
+    "source": "https://opentextbc.ca/physicalgeology2ed/chapter/16-4-glacial-deposition/",
+    "sourceName": "Steven Earle · Glacial deposition",
+    "sourceKey": "esker",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "co-esker",
+      "compositionFamily": "subglacial-channel-remnant",
+      "context": "Eskerin erime suyu kanalı birikimiyle oluştuğunu göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "co-esker"
+    }
+  },
+  {
+    "slug": "ps-blocking",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-blocking",
+    "concept": "Koşullanmada engelleme",
+    "title": "Yeni ipucu fazladan bilgi sağlamayabilir",
+    "text": "Önce A işareti bir sonucu güvenilir biçimde haber versin. Sonra A ile B birlikte aynı sonuçtan önce sunulursa, B tek başına zayıf öğrenilebilir.\n\nEngelleme etkisi, yalnız beraber görülmenin yeterli olmayabileceğini gösterir; sonucun ne kadar yeni bilgi taşıdığı önemlidir.",
+    "learningObjective": "Engellemede önceden öğrenilmiş ipucunun yeni öğrenmeyi sınırlamasını izlemek.",
+    "source": "https://nobaproject.com/modules/conditioning-and-learning",
+    "sourceName": "Mark E. Bouton · Conditioning and learning",
+    "sourceKey": "conditioning",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-blocking",
+      "compositionFamily": "learning-trials",
+      "context": "Engellemede önceden öğrenilmiş ipucunun yeni öğrenmeyi sınırlamasını izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-blocking"
+    }
+  },
+  {
+    "slug": "ps-algisal-hazirlama",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-algisal-hazirlama",
+    "concept": "Algısal hazırlama",
+    "title": "Daha önce görmek işlemeyi kolaylaştırabilir",
+    "text": "Önceden karşılaşılan bir şekil daha sonra daha akıcı işlenebilir; kişi ilk karşılaşmayı bilinçli olarak hatırlamasa da bu kolaylık görülebilir.\n\nAlgısal hazırlama ile “bunu daha önce nerede gördüm?” sorusunu doğru yanıtlamak aynı bellek ölçümü değildir.",
+    "learningObjective": "İşleme akıcılığı ile bilinçli geçmiş hatırlamayı ayırmak.",
+    "source": "https://nobaproject.com/modules/consciousness",
+    "sourceName": "Ken Paller ve Steven Franconeri · Consciousness",
+    "sourceKey": "implicit",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-algisal-hazirlama",
+      "compositionFamily": "stimulus-repeat",
+      "context": "İşleme akıcılığı ile bilinçli geçmiş hatırlamayı ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-algisal-hazirlama"
+    }
+  },
+  {
+    "slug": "ps-bystander",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-bystander",
+    "concept": "Sorumluluğun dağılması",
+    "title": "Başkaları varken kişisel görev hissi azalabilir",
+    "text": "Birden çok olası yardımcı bulunduğunda kişi “başkası yapar” diye kendi sorumluluğunu daha düşük hissedebilir. Bu, sorumluluğun dağılmasıdır.\n\nKalabalıkta her durumda yardım kesilir demek değildir; açık rol ve kişisel sorumluluk durumu değiştirebilir.",
+    "learningObjective": "Olası yardımcı sayısıyla kişisel sorumluluk algısını ayırmak.",
+    "source": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+    "sourceName": "Dennis L. Poepsel ve David A. Schroeder · Helping",
+    "sourceKey": "helping",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-bystander",
+      "compositionFamily": "distributed-responsibility",
+      "context": "Olası yardımcı sayısıyla kişisel sorumluluk algısını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-bystander"
+    }
+  },
+  {
+    "slug": "ps-overjust",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-overjust",
+    "concept": "Aşırı gerekçelendirme etkisi",
+    "title": "Ödül içsel ilgiyi her zaman artırmaz",
+    "text": "Zaten ilgiyle yapılan bir etkinliğe dış ödül eklenmesi, bazı koşullarda kişinin etkinliği ödül için yaptığını düşünmesine yol açabilir. İçsel ilgi azalabilir.\n\nAşırı gerekçelendirme, bütün ödüllerin zararlı olduğu kuralı değildir; ödülün anlamı ve bağlamı önem taşır.",
+    "learningObjective": "Dış ödülle içsel motivasyonun her zaman birlikte artmadığını tanımak.",
+    "source": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+    "sourceName": "OpenStax · Intrinsic and extrinsic motivation",
+    "sourceKey": "motivation",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-overjust",
+      "compositionFamily": "motivation-attribution",
+      "context": "Dış ödülle içsel motivasyonun her zaman birlikte artmadığını tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-overjust"
+    }
+  },
+  {
+    "slug": "ps-serial",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-serial",
+    "concept": "Seri konum etkisi",
+    "title": "Listenin yeri hatırlanmayı etkileyebilir",
+    "text": "Bir listedeki ilk ve son öğeler, ortadakilerden daha iyi hatırlanabilir. Bu örüntü seri konum etkisi olarak incelenir.\n\nSondaki üstünlük araya gecikme ve dikkat dağıtıcı iş girdiğinde değişebilir. U biçimli şema her kişi için ölçülmüş sabit başarı yüzdesi değildir.",
+    "learningObjective": "Seri konum örüntüsünü deney koşullarına bağlı bir bellek etkisi olarak okumak.",
+    "source": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/70cf036a23528edafdc89c66b91ee198_MIT9_00SCF11_lec10_mem1.pdf",
+    "sourceName": "MIT OCW · Memory I, serial position",
+    "sourceKey": "serial",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-serial",
+      "compositionFamily": "serial-position-curve",
+      "context": "Seri konum örüntüsünü deney koşullarına bağlı bir bellek etkisi olarak okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-serial"
+    }
+  },
+  {
+    "slug": "ps-wm-loop",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-wm-loop",
+    "concept": "Fonolojik döngü",
+    "title": "Kısa süreli sözlü bilgiyi ayrı düşün",
+    "text": "Çalışma belleği modelinde fonolojik döngü, sözel ve ses temelli bilgiyi kısa süre tutma ve yinelemeyle ilişkilidir. Bir sözcük dizisini içinden tekrar etmek buna örnek oluşturur.\n\nModelin bu bölümü, bütün uzun süreli bilginin depolandığı tek bir beyin kutusu olarak yorumlanmaz.",
+    "learningObjective": "Fonolojik döngünün işlevini uzun süreli bilgi deposundan ayırmak.",
+    "source": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "sourceName": "OpenStax · Working memory model",
+    "sourceKey": "working",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-wm-loop",
+      "compositionFamily": "rehearsal-loop",
+      "context": "Fonolojik döngünün işlevini uzun süreli bilgi deposundan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-wm-loop"
+    }
+  },
+  {
+    "slug": "ps-prototip-ornek",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-prototip-ornek",
+    "concept": "Prototip ve örnek temsilleri",
+    "title": "Ortalama özellik mi, hatırlanan üyeler mi?",
+    "text": "Bir kategoriyi tanırken tipik özelliklerin özetine ya da önceden gördüğümüz tekil üyelere başvurabiliriz. İlki prototip, ikincisi örnek temsili yaklaşımıyla açıklanır.\n\nYeni bir meyveyi tanımak için kullandığın zihinsel karşılaştırmanın hangi tür bilgiye dayandığını sor.",
+    "learningObjective": "Kategori özetini tekil üye anılarından ayırmak.",
+    "source": "https://nobaproject.com/modules/categories-and-concepts",
+    "sourceName": "Gregory Murphy · Categories and concepts",
+    "sourceKey": "categories",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-prototip-ornek",
+      "compositionFamily": "prototype-exemplar-comparison",
+      "context": "Kategori özetini tekil üye anılarından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-prototip-ornek"
+    }
+  },
+  {
+    "slug": "ps-temel-duzey",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-temel-duzey",
+    "concept": "Temel düzey kategori",
+    "title": "Adlandırmada orta basamak öne çıkabilir",
+    "text": "Bir nesneyi yalnız “taşıt” ya da ayrıntılı bir model adıyla değil, “bisiklet” gibi orta düzeyde adlandırabiliriz. Temel düzey kategoriler birçok durumda hızlı ve kullanışlıdır.\n\nHangi basamağın doğal geldiği bilgi ve deneyimle değişebilir; herkes için tek evrensel adlandırma düzeyi yoktur.",
+    "learningObjective": "Kategori hiyerarşisinde temel düzeyin bağlama göre belirginliğini tanımak.",
+    "source": "https://nobaproject.com/modules/categories-and-concepts",
+    "sourceName": "Gregory Murphy · Categories and concepts",
+    "sourceKey": "categories",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-temel-duzey",
+      "compositionFamily": "category-hierarchy",
+      "context": "Kategori hiyerarşisinde temel düzeyin bağlama göre belirginliğini tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-temel-duzey"
+    }
+  },
+  {
+    "slug": "ps-cogulcu-cehalet",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-cogulcu-cehalet",
+    "concept": "Çoğulcu cehalet",
+    "title": "Başkalarının sessizliği yanlış ipucu verebilir",
+    "text": "Belirsiz bir olayda insanlar ötekilerin sakinliğine bakıp “demek ki sorun yok” diye düşünebilir. Herkes aynı belirsizliği gizliyorsa ortak yanlış yorum oluşur.\n\nBu, tehlikeyi fark edip görevi başkasına bırakmaktan farklıdır; burada önce olayın nasıl tanımlandığı değişir.",
+    "learningObjective": "Çoğulcu cehaleti sorumluluğun dağılmasından ayırmak.",
+    "source": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+    "sourceName": "Dennis L. Poepsel ve David A. Schroeder · Helping",
+    "sourceKey": "helping",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-cogulcu-cehalet",
+      "compositionFamily": "social-inference-cycle",
+      "context": "Çoğulcu cehaleti sorumluluğun dağılmasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-cogulcu-cehalet"
+    }
+  },
+  {
+    "slug": "ps-yardim-maliyeti",
+    "course": "Psikoloji",
+    "conceptId": "v102-ps-yardim-maliyeti",
+    "concept": "Yardımda maliyet ve yarar değerlendirmesi",
+    "title": "Durumun bedeli kararı değiştirebilir",
+    "text": "Yardım davranışı zaman, çaba ve algılanan risk gibi durumsal maliyetlerden etkilenebilir. Aynı kişi farklı koşullarda farklı yardım kararları verebilir.\n\nTek bir olaydaki davranıştan değişmez bir “yardımcı kişilik” sonucu çıkarmak, durumun etkisini gözden kaçırabilir.",
+    "learningObjective": "Yardım davranışını yalnız kişilik yerine durumsal maliyetlerle de değerlendirmek.",
+    "source": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+    "sourceName": "Dennis L. Poepsel ve David A. Schroeder · Helping",
+    "sourceKey": "helping",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ps-yardim-maliyeti",
+      "compositionFamily": "decision-cost-grid",
+      "context": "Yardım davranışını yalnız kişilik yerine durumsal maliyetlerle de değerlendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ps-yardim-maliyeti"
+    }
+  },
+  {
+    "slug": "fe-grue",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-grue",
+    "concept": "Goodman’ın yeni tümevarım bilmecesi",
+    "title": "Aynı gözlemler farklı genellemeleri destekler gibi olabilir",
+    "text": "Goodman’ın grue örneği, belirli bir zamandan önce yeşil gözlenen şeyleri, o zamandan sonra mavi gözleneceklerle birleştiren yapay bir yüklem kurar.\n\nEski gözlemler hem yeşil hem bu yükleme uyabilir. Bilmece, neden bazı yüklemleri geleceğe yansıttığımızı sorgular.",
+    "learningObjective": "Tümevarımda yalnız gözlem sayısı değil yüklem seçimi sorununu tanımak.",
+    "source": "https://plato.stanford.edu/entries/induction-problem/",
+    "sourceName": "Stanford Encyclopedia · The problem of induction",
+    "sourceKey": "goodman",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-grue",
+      "compositionFamily": "diverging-predictions",
+      "context": "Tümevarımda yalnız gözlem sayısı değil yüklem seçimi sorununu tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-grue"
+    }
+  },
+  {
+    "slug": "fe-hume",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-hume",
+    "concept": "Hume çatalı",
+    "title": "Zorunlu ilişki ile olgu iddiasını ayır",
+    "text": "Hume’un ayrımında fikirler arası ilişkiler, deneyime başvurmadan gerekçelendirilebilir; olgu konuları ise dünyaya ilişkin deneyim ister.\n\nBir tanım gereği doğru cümle ile yarın gözlenecek hava durumunu aynı kanıt türüyle sınamayız. Bu, Hume’un bilgi sınıflamasıdır.",
+    "learningObjective": "Fikir ilişkisi ile deneyim gerektiren olgu iddiasını ayırmak.",
+    "source": "https://plato.stanford.edu/entries/hume/",
+    "sourceName": "Stanford Encyclopedia · David Hume",
+    "sourceKey": "hume",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-hume",
+      "compositionFamily": "epistemic-fork",
+      "context": "Fikir ilişkisi ile deneyim gerektiren olgu iddiasını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-hume"
+    }
+  },
+  {
+    "slug": "fe-zombie",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-zombie",
+    "concept": "Felsefi zombi düşünce deneyi",
+    "title": "Davranış benzerliğinden deneyime geçişi sorgula",
+    "text": "Felsefi zombi, insana fiziksel ve davranışsal bakımdan benzediği hâlde öznel deneyimi bulunmadığı tasarlanan bir varlıktır. Tartışma bilincin fiziksel açıklamasıyla ilgilidir.\n\nBu bir canlı türünün keşfi değildir; böyle bir tasarımın mümkün olup olmadığı da tartışmalıdır.",
+    "learningObjective": "Düşünce deneyinin varsayımını ampirik varlık iddiasından ayırmak.",
+    "source": "https://plato.stanford.edu/entries/zombies/",
+    "sourceName": "Stanford Encyclopedia · Zombies",
+    "sourceKey": "zombie",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-zombie",
+      "compositionFamily": "behavior-experience-matrix",
+      "context": "Düşünce deneyinin varsayımını ampirik varlık iddiasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-zombie"
+    }
+  },
+  {
+    "slug": "fe-russell",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-russell",
+    "concept": "Russell paradoksu",
+    "title": "Her tanımı doğrudan küme sayamayız",
+    "text": "Kendini üye olarak içermeyen bütün kümelerin kümesini düşün. Bu küme kendini içerirse tanımına uymaz; içermezse tanım gereği içermesi gerekir.\n\nRussell paradoksu, sınırsız küme oluşturma kabulünün sorununu açığa çıkarır. Modern küme kuramı bu serbestliği kısıtlar.",
+    "learningObjective": "Sınırsız kavrama ilkesinin öz üyelikte doğurduğu çelişkiyi izlemek.",
+    "source": "https://plato.stanford.edu/entries/russell-paradox/",
+    "sourceName": "Stanford Encyclopedia · Russell’s paradox",
+    "sourceKey": "russell",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-russell",
+      "compositionFamily": "self-membership-paradox",
+      "context": "Sınırsız kavrama ilkesinin öz üyelikte doğurduğu çelişkiyi izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-russell"
+    }
+  },
+  {
+    "slug": "fe-possible",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-possible",
+    "concept": "Katı gösterici",
+    "title": "Farklı olası dünyada aynı nesneyi göster",
+    "text": "Katı gösterici, gönderdiği nesnenin var olduğu olası dünyalarda aynı nesneye gönderir. Buna karşılık bir betimleme farklı koşullarda başka nesnelerce karşılanabilir.\n\n“En yüksek tepe” unvanının hangi tepeye uyduğu değişebilir; gösterme ile betimleme böylece ayrılır.",
+    "learningObjective": "Katı gönderimi koşula göre değişen betimleme doyumundan ayırmak.",
+    "source": "https://plato.stanford.edu/entries/rigid-designators/",
+    "sourceName": "Stanford Encyclopedia · Rigid designators",
+    "sourceKey": "rigid",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-possible",
+      "compositionFamily": "possible-world-reference",
+      "context": "Katı gönderimi koşula göre değişen betimleme doyumundan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-possible"
+    }
+  },
+  {
+    "slug": "fe-knowledge-how",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-knowledge-how",
+    "concept": "Nasıl yapılacağını bilmek",
+    "title": "Yönergeyi bilmek beceriyle aynı mı?",
+    "text": "Bir eylemin kurallarını cümlelerle anlatabilmek ile onu nasıl yapacağını bilmek arasında nasıl bir ilişki vardır? Ryle’ın açtığı tartışma bu ayrımı sorgular.\n\nÖrneğin düğüm atmayı tarif etmek, eliyle uygulayabilmekle otomatik olarak özdeş sayılmaz; iki bilgi türünün ilişkisi tartışılır.",
+    "learningObjective": "Önerme bilgisini pratik nasıl bilgisiyle karşılaştırmak.",
+    "source": "https://plato.stanford.edu/entries/knowledge-how/",
+    "sourceName": "Stanford Encyclopedia · Knowledge how",
+    "sourceKey": "knowhow",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-knowledge-how",
+      "compositionFamily": "rule-skill-comparison",
+      "context": "Önerme bilgisini pratik nasıl bilgisiyle karşılaştırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-knowledge-how"
+    }
+  },
+  {
+    "slug": "fe-teleology",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-teleology",
+    "concept": "Etiyolojik işlev açıklaması",
+    "title": "Bir etki neden işlev sayılıyor?",
+    "text": "Etiyolojik yaklaşımda bir yapının işlevi, geçmişte seçilmesine katkı veren etkileriyle açıklanır. Şu anda yaptığı her şey bu anlamda işlev sayılmaz.\n\nKalbin ses üretmesi ile kan pompalaması aynı açıklayıcı rolü taşımaz. Yaklaşım, bilinçli tasarımcı varsaymak zorunda değildir.",
+    "learningObjective": "Seçilme geçmişine dayanan işlevi rastlantısal etkiden ayırmak.",
+    "source": "https://plato.stanford.edu/entries/teleology-biology/",
+    "sourceName": "Stanford Encyclopedia · Biological function",
+    "sourceKey": "teleology",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-teleology",
+      "compositionFamily": "selection-history",
+      "context": "Seçilme geçmişine dayanan işlevi rastlantısal etkiden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-teleology"
+    }
+  },
+  {
+    "slug": "fe-arrow",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-arrow",
+    "concept": "Arrow olanaksızlık teoremi",
+    "title": "Makul ölçütler birlikte çatışabilir",
+    "text": "Arrow, belirli koşullar altında bireysel sıralamalardan tutarlı ortak sıralama üretirken bütün istenen ölçütlerin birlikte sağlanamayacağını gösterir. Üç veya daha fazla seçenek kritik koşullardandır.\n\nSonuç “hiçbir ortak karar verilemez” değildir; hangi kuraldan ne beklendiğini açıklaştırır.",
+    "learningObjective": "Arrow sonucunu koşullu bir ölçüt çatışması olarak yorumlamak.",
+    "source": "https://plato.stanford.edu/entries/social-choice/",
+    "sourceName": "Stanford Encyclopedia · Social choice theory",
+    "sourceKey": "arrow",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-arrow",
+      "compositionFamily": "criteria-conflict",
+      "context": "Arrow sonucunu koşullu bir ölçüt çatışması olarak yorumlamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-arrow"
+    }
+  },
+  {
+    "slug": "fe-temellendirme",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-temellendirme",
+    "concept": "Metafiziksel temellendirme",
+    "title": "Neden oldu ile ne sayesinde öyle ayrılabilir",
+    "text": "Bir olgunun başka bir olgu sayesinde geçerli olduğunu söylemek, onu daha önceki bir olayın neden olduğu biçimde açıklamakla aynı olmayabilir. Temellendirme tartışması bu ayrımı inceler.\n\nZamansal sebep aramak ile bir durumun hangi olgulara dayandığını sormak farklı açıklama talepleridir.",
+    "learningObjective": "Temellendirme ilişkisini zamansal nedensellikten ayırmak.",
+    "source": "https://plato.stanford.edu/entries/grounding/",
+    "sourceName": "Stanford Encyclopedia · Metaphysical grounding",
+    "sourceKey": "grounding",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-temellendirme",
+      "compositionFamily": "explanation-relations",
+      "context": "Temellendirme ilişkisini zamansal nedensellikten ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-temellendirme"
+    }
+  },
+  {
+    "slug": "fe-tanisiklik",
+    "course": "Felsefe",
+    "conceptId": "v102-fe-tanisiklik",
+    "concept": "Tanışıklık ve betimlemeyle bilgi",
+    "title": "Nesneye erişmenin biçimi değişebilir",
+    "text": "Russell’ın ayrımında tanışıklık yoluyla bilgi ile betimleme yoluyla bilgi farklı erişim biçimleri olarak ele alınır. Bir şeyi bir betimlemenin tek karşılığı diye bilmek, ona doğrudan aşina olmak değildir.\n\nBu ayrımı her günlük “tanıyorum” kullanımına düşünmeden uygulamak yerine teknik bağlamını koru.",
+    "learningObjective": "Betimlemeyle erişimi teknik tanışıklık kavramından ayırmak.",
+    "source": "https://plato.stanford.edu/entries/knowledge-acquaindescrip/",
+    "sourceName": "Stanford Encyclopedia · Acquaintance and description",
+    "sourceKey": "acquaint",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "fe-tanisiklik",
+      "compositionFamily": "direct-described-access",
+      "context": "Betimlemeyle erişimi teknik tanışıklık kavramından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "fe-tanisiklik"
+    }
+  },
+  {
+    "slug": "sa-drypoint",
+    "course": "Sanat",
+    "conceptId": "v102-sa-drypoint",
+    "concept": "Kuru kazıda çapak",
+    "title": "Kadifemsi çizgiye kenar çıkıntısı katkı verir",
+    "text": "Kuru kazıda sivri uç metal levhayı doğrudan çizer. Çizginin kenarında kalan çapak mürekkep tutarak yumuşak, yoğun iz oluşturabilir.\n\nÇapak baskı sırasında aşınabildiği için aynı levhanın sonraki izleri değişebilir. Teknik, asitle yüzey eritmekle aynı işlem değildir.",
+    "learningObjective": "Kuru kazıdaki çapağı baskı çizgisinin niteliğiyle ilişkilendirmek.",
+    "source": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-drypoint",
+    "sourceName": "Wendy Thompson, The Met · Drypoint",
+    "sourceKey": "drypoint",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-drypoint",
+      "compositionFamily": "burr-cross-section",
+      "context": "Kuru kazıdaki çapağı baskı çizgisinin niteliğiyle ilişkilendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-drypoint"
+    }
+  },
+  {
+    "slug": "sa-verre",
+    "course": "Sanat",
+    "conceptId": "v102-sa-verre",
+    "concept": "Cam altı resimde katman sırası",
+    "title": "Önden görülecek ayrıntı önce sürülebilir",
+    "text": "Cam altı resimde boya camın arkasına uygulanır, görüntü öbür yüzünden izlenir. Önde görünmesi istenen ayrıntılar çoğu kez ilk katmanda, zemin ise daha sonra yer alır.\n\nNormal resimdeki son vurguyu en son ekleme alışkanlığını aynı sırayla buraya taşımak görünümü kapatabilir.",
+    "learningObjective": "Cam altı resimde izleme yönüne göre boya sırasını açıklamak.",
+    "source": "https://www.vam.ac.uk/articles/a-z-of-glass",
+    "sourceName": "Victoria and Albert Museum · An A–Z of glass",
+    "sourceKey": "glass",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-verre",
+      "compositionFamily": "reverse-layer-stack",
+      "context": "Cam altı resimde izleme yönüne göre boya sırasını açıklamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-verre"
+    }
+  },
+  {
+    "slug": "sa-damascene",
+    "course": "Sanat",
+    "conceptId": "v102-sa-damascene",
+    "concept": "Metalde kakma",
+    "title": "Yumuşak metal bir oyukta tutulabilir",
+    "text": "Metal kakmada desen biçimli oyuklara farklı bir metal yerleştirilir. Kenarları alttan genişleyen oyuk, dövülen yumuşak metali mekanik olarak tutabilir.\n\nYüzeye boya sürmekten farklı olan bu yöntemi, bütün Şam işi uygulamalarının tek biçimi sayma; yüzey üstü türleri de vardır.",
+    "learningObjective": "Metal kakmada oyuk geometrisinin tutucu rolünü göstermek.",
+    "source": "https://www.metmuseum.org/essays/techniques-of-decoration-on-arms-and-armor",
+    "sourceName": "The Met · Metal inlay techniques",
+    "sourceKey": "damascene",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-damascene",
+      "compositionFamily": "dovetail-inlay-section",
+      "context": "Metal kakmada oyuk geometrisinin tutucu rolünü göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-damascene"
+    }
+  },
+  {
+    "slug": "sa-pentimento",
+    "course": "Sanat",
+    "conceptId": "v102-sa-pentimento",
+    "concept": "Pentimento",
+    "title": "Resmin altında sanatçının kararı değişmiş olabilir",
+    "text": "Pentimento, sanatçının resim yaparken tasarımında yaptığı değişikliğin izidir. Önceki biçim üstteki boya saydamlaştığında ya da teknik incelemeyle fark edilebilir.\n\nAlttaki farklı çizgi tek başına sonradan yapılmış bir sahtecilik anlamına gelmez; eserin oluşum sürecine ait olabilir.",
+    "learningObjective": "Pentimentoyu sanatçının çalışma sırasındaki tasarım değişikliği olarak tanımak.",
+    "source": "https://www.nationalgallery.org.uk/paintings/glossary/pentimento",
+    "sourceName": "National Gallery · Pentimento",
+    "sourceKey": "pentimento",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-pentimento",
+      "compositionFamily": "revised-contours",
+      "context": "Pentimentoyu sanatçının çalışma sırasındaki tasarım değişikliği olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-pentimento"
+    }
+  },
+  {
+    "slug": "sa-sinopia",
+    "course": "Sanat",
+    "conceptId": "v102-sa-sinopia",
+    "concept": "Sinopya ve fresk ön çizimi",
+    "title": "Boya altında hazırlık çizgisi bulunabilir",
+    "text": "Sinopya, fresk için sıva üzerine kurulan ön tasarım çizimiyle ilişkilidir. Üst katmanların kaybı bazı eserlerde bu hazırlık izlerini görünür kılabilir.\n\nGörünen her alttaki çizgiyi bitmiş resmin renkleri gibi okumamak gerekir; ön çizim ile son boyama ayrı aşamalardır.",
+    "learningObjective": "Freskte hazırlık çizgisini bitmiş boya katmanından ayırmak.",
+    "source": "https://www.nationalgallery.org.uk/paintings/pietro-lorenzetti-and-workshop-a-female-saint",
+    "sourceName": "National Gallery · Sinopia beneath a fresco",
+    "sourceKey": "sinopia",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-sinopia",
+      "compositionFamily": "fresco-layer-window",
+      "context": "Freskte hazırlık çizgisini bitmiş boya katmanından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-sinopia"
+    }
+  },
+  {
+    "slug": "sa-cartoon",
+    "course": "Sanat",
+    "conceptId": "v102-sa-cartoon",
+    "concept": "Delikleme yoluyla desen aktarımı",
+    "title": "Çizginin yerini toz noktaları belirleyebilir",
+    "text": "Delikleme yönteminde hazırlık çiziminin hatları boyunca açılan küçük deliklerden toz geçirilir. Alttaki yüzeyde kalan noktalar çizimi aktarmaya yardım eder.\n\nBu noktalar baskı mürekkebinin tramı değildir; resim yapılmadan önce konturun taşınması için kullanılan izlerdir.",
+    "learningObjective": "Delikli çizimden alttaki yüzeye kontur aktarımını izlemek.",
+    "source": "https://www.nationalgallery.org.uk/paintings/glossary/pouncing",
+    "sourceName": "National Gallery · Pouncing",
+    "sourceKey": "pouncing",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-cartoon",
+      "compositionFamily": "perforated-transfer",
+      "context": "Delikli çizimden alttaki yüzeye kontur aktarımını izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-cartoon"
+    }
+  },
+  {
+    "slug": "sa-gesso",
+    "course": "Sanat",
+    "conceptId": "v102-sa-gesso",
+    "concept": "Gesso hazırlık katmanı",
+    "title": "Boya ile ahşap arasında hazırlık yüzeyi var",
+    "text": "Geleneksel gesso, mineral dolgu ile tutkalı birleştiren beyaz bir hazırlık tabakasıdır. Ahşap üzerinde düzgün resim veya yaldız yüzeyi oluşturmaya yardım eder.\n\nSon renk tabakasıyla aynı görevde değildir. Tarihsel alçı-tutkal karışımını modern “gesso” etiketli bütün ürünlerle özdeş sayma.",
+    "learningObjective": "Gessonun taşıyıcı yüzey ile boya arasındaki hazırlık işlevini tanımak.",
+    "source": "https://www.nationalgallery.org.uk/paintings/glossary/gesso",
+    "sourceName": "National Gallery · Gesso",
+    "sourceKey": "gesso",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-gesso",
+      "compositionFamily": "painting-stratigraphy",
+      "context": "Gessonun taşıyıcı yüzey ile boya arasındaki hazırlık işlevini tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-gesso"
+    }
+  },
+  {
+    "slug": "sa-scumble",
+    "course": "Sanat",
+    "conceptId": "v102-sa-scumble",
+    "concept": "Scumble uygulaması",
+    "title": "İnce açık boya alttaki tonu kısmen bırakabilir",
+    "text": "Scumble, daha koyu alt katman üzerine ince uygulanan açık tonlu boya katmanıdır. İnceliği nedeniyle alttaki renk bütünüyle kapanmayabilir.\n\nSaydam pigmentle kurulan lazürden farklı bir optik etki verir. İki tekniği yalnız “ince boya” etiketiyle aynılaştırma.",
+    "learningObjective": "Scumble ile lazürün ince katmandaki farklı optik rolünü ayırmak.",
+    "source": "https://www.nationalgallery.org.uk/paintings/glossary/scumble",
+    "sourceName": "National Gallery · Scumble",
+    "sourceKey": "scumble",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-scumble",
+      "compositionFamily": "broken-opacity-overlay",
+      "context": "Scumble ile lazürün ince katmandaki farklı optik rolünü ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-scumble"
+    }
+  },
+  {
+    "slug": "sa-prunt",
+    "course": "Sanat",
+    "conceptId": "v102-sa-prunt",
+    "concept": "Camda prunt",
+    "title": "Küçük cam çıkıntısı yalnız süs olmayabilir",
+    "text": "Prunt, sıcak cam nesne üzerine eklenen küçük cam kabartısıdır. Yüzeye dokulu bezeme verirken bazı kaplarda kavramayı da kolaylaştırabilir.\n\nKabın içine açılmış bir boşluk değildir; dış yüzeye eklenen cam kütlesidir. Özgün şema gerçek bir müze kabının kopyası değildir.",
+    "learningObjective": "Cam kabartısının ekleme tekniğini ve yüzey işlevini tanımak.",
+    "source": "https://www.vam.ac.uk/articles/a-z-of-glass",
+    "sourceName": "Victoria and Albert Museum · An A–Z of glass",
+    "sourceKey": "glass",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-prunt",
+      "compositionFamily": "applied-glass-relief",
+      "context": "Cam kabartısının ekleme tekniğini ve yüzey işlevini tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-prunt"
+    }
+  },
+  {
+    "slug": "sa-trailing",
+    "course": "Sanat",
+    "conceptId": "v102-sa-trailing",
+    "concept": "Camda iplik bezeme",
+    "title": "İnce cam izi yüzey çevresinde dolanabilir",
+    "text": "Camda iplik bezemede sıcak camdan ince bir iz kabın üzerine uygulanır. Kap çevrildikçe bu iz yüzeyde sarmal bir düzen oluşturabilir.\n\nBu, soğumuş yüzeyi kazıyarak çizgi açmaktan farklıdır; desen yeni malzemenin yüzeye eklenmesiyle kurulur.",
+    "learningObjective": "Sıcak cam iplik eklemesini yüzey kazımasından ayırmak.",
+    "source": "https://www.vam.ac.uk/articles/a-z-of-glass",
+    "sourceName": "Victoria and Albert Museum · An A–Z of glass",
+    "sourceKey": "glass",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "sa-trailing",
+      "compositionFamily": "spiral-glass-application",
+      "context": "Sıcak cam iplik eklemesini yüzey kazımasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "sa-trailing"
+    }
+  },
+  {
+    "slug": "mu-datalogger",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-datalogger",
+    "concept": "Sürekli çevre kaydı",
+    "title": "Tek ölçüm değişimin geçmişini göstermez",
+    "text": "Bir veri kaydedici, sıcaklık ve bağıl nemi zaman boyunca ölçerek eğri oluşturur. Anlık uygun değer, geceki ya da önceki gündeki dalgalanmayı tek başına göstermez.\n\nGrafiğin tarih ve ölçüm aralığı korunmalıdır; farklı odaların koşulları tek sensörden eşit varsayılmaz.",
+    "learningObjective": "Anlık çevre ölçümünü zaman serisi kaydından ayırmak.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/environmental-display-guidelines-paintings.html",
+    "sourceName": "Canadian Conservation Institute · Environmental monitoring",
+    "sourceKey": "logger",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-datalogger",
+      "compositionFamily": "environment-time-series",
+      "context": "Anlık çevre ölçümünü zaman serisi kaydından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-datalogger"
+    }
+  },
+  {
+    "slug": "mu-raking",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-raking",
+    "concept": "Yanal ışıkta inceleme",
+    "title": "Küçük kabartı uzun gölge verebilir",
+    "text": "Yüzeye küçük açıyla gönderilen ışık, yüzey dokusunun ve kabarmaların gölgelerini belirginleştirebilir. Yanal ışıkla inceleme bu yüzden düz aydınlatmada fark edilmeyen düzensizlikleri gösterebilir.\n\nGölgenin uzunluğu gerçek hasarın derinliğiyle karıştırılmaz; aydınlatma geometrisi de etkilidir.",
+    "learningObjective": "Yanal ışığın yüzey rölyefini gölgeyle görünür kıldığını göstermek.",
+    "source": "https://www.museothyssen.org/en/conservation/technical-images/visible-light-imaging",
+    "sourceName": "Museo Thyssen · Raking light imaging",
+    "sourceKey": "raking",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-raking",
+      "compositionFamily": "surface-shadow",
+      "context": "Yanal ışığın yüzey rölyefini gölgeyle görünür kıldığını göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-raking"
+    }
+  },
+  {
+    "slug": "mu-box",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-box",
+    "concept": "Tamponlanmış kağıt",
+    "title": "Asitsiz olmak alkali rezerv demek değildir",
+    "text": "Asitsiz kâğıt ifadesi, ölçümde nötre yakın bir pH’ı anlatabilir. Tamponlanmış üründe ise asitleri karşılamaya katkı veren alkali rezerv bulunur.\n\nBütün nesneler için aynı ambalaj uygun değildir; ilk pH değerini uzun vadeli dayanıklılığın tek kanıtı saymak doğru olmaz.",
+    "learningObjective": "Başlangıç pH’ıyla alkali tampon rezervini ayırmak.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/protective-enclosures-books-paper.html",
+    "sourceName": "Canadian Conservation Institute · Protective paper enclosures",
+    "sourceKey": "bufferpaper",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-box",
+      "compositionFamily": "buffer-reserve-comparison",
+      "context": "Başlangıç pH’ıyla alkali tampon rezervini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-box"
+    }
+  },
+  {
+    "slug": "mu-ct",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-ct",
+    "concept": "Koruma incelemesinde tomografi",
+    "title": "İç yapıyı kesitler üzerinden incele",
+    "text": "Müze araştırmalarında bilgisayarlı tomografi, nesnenin iç yapısının üç boyutlu olarak incelenmesine katkı sağlayabilir. Kesitler, yalnız dış yüzey fotoğrafında görünmeyen ayrıntıları açığa çıkarır.\n\nEkrandaki hacim gerçek nesnenin kesilip parçalandığı anlamına gelmez; sayısal yeniden kurmadır.",
+    "learningObjective": "Tomografik kesit ve hacim gösterimini fiziksel kesmeden ayırmak.",
+    "source": "https://www.getty.edu/museum/decorative-arts-and-sculpture-conservation/",
+    "sourceName": "Getty Museum · CT reconstructions in conservation",
+    "sourceKey": "ct",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-ct",
+      "compositionFamily": "volume-slices",
+      "context": "Tomografik kesit ve hacim gösterimini fiziksel kesmeden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-ct"
+    }
+  },
+  {
+    "slug": "mu-airchange",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-airchange",
+    "concept": "Vitrinde hava değişim hızı",
+    "title": "Kapalı kapak tam sızdırmazlık kanıtı değil",
+    "text": "Bir vitrinin çevreyle ne kadar hava alışverişi yaptığı, kapaklarının kapalı görünmesinden anlaşılmaz. Sızdırmazlık ölçümü, iz gazı değişimi gibi yöntemlerle değerlendirilebilir.\n\nDüşük hava değişimi dış dalgalanmayı azaltabilir; içeride oluşan kirleticileri ise kendiliğinden yok etmez.",
+    "learningObjective": "Vitrin görünüşünü ölçülmüş hava değişim hızından ayırmak.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html",
+    "sourceName": "Canadian Conservation Institute · Airtightness of display cases",
+    "sourceKey": "airtight",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-airchange",
+      "compositionFamily": "tracer-decay",
+      "context": "Vitrin görünüşünü ölçülmüş hava değişim hızından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-airchange"
+    }
+  },
+  {
+    "slug": "mu-uv-fluo",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-uv-fluo",
+    "concept": "UV uyarımlı floresans",
+    "title": "Görülen ışık gelen ışıkla aynı olmak zorunda değil",
+    "text": "Bazı malzemeler ultraviyoleyle uyarılınca görünür floresans yayar. Bu görüntü yüzey kaplamaları ve müdahale alanları için inceleme ipucu sağlayabilir.\n\nAynı renk her zaman aynı maddeyi kanıtlamaz. Floresansı yalnız UV ışığının yüzeyden ayna gibi dönmesi sayma.",
+    "learningObjective": "Floresans yayımını sıradan yansımadan ayırmak.",
+    "source": "https://www.canada.ca/en/conservation-institute/services/learning-activities/lighting-techniques.html",
+    "sourceName": "Canadian Conservation Institute · Lighting techniques",
+    "sourceKey": "uv-fluo",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-uv-fluo",
+      "compositionFamily": "excitation-emission",
+      "context": "Floresans yayımını sıradan yansımadan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-uv-fluo"
+    }
+  },
+  {
+    "slug": "mu-specular",
+    "course": "Müzecilik",
+    "conceptId": "v102-mu-specular",
+    "concept": "Aynasal ışık geometrisi",
+    "title": "Parlak iz bakış açısıyla belirginleşir",
+    "text": "İnceleme ışığı ve bakış yönü uygun yerleştirildiğinde yüzeyin aynasal yansıması parlaklık ve düzlemsel bozulmaları vurgulayabilir. Bu, yanal ışığın gölgeyle rölyef göstermesinden farklıdır.\n\nFotoğraftaki parlak lekeyi nesnenin boyasına ait sabit bir renk alanı sanma.",
+    "learningObjective": "Aynasal yansıma izini yüzeyin sabit renk deseninden ayırmak.",
+    "source": "https://archive.artic.edu/matisseinteractive/glossary.html",
+    "sourceName": "Art Institute of Chicago · Examination lighting glossary",
+    "sourceKey": "specular",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mu-specular",
+      "compositionFamily": "reflection-geometry",
+      "context": "Aynasal yansıma izini yüzeyin sabit renk deseninden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mu-specular"
+    }
+  },
+  {
+    "slug": "mz-neighbor",
+    "course": "Müzik",
+    "conceptId": "v102-mz-neighbor",
+    "concept": "İşleme notası",
+    "title": "Bir basamak uzaklaş ve geri dön",
+    "text": "İşleme notası, ana sesten basamakla uzaklaşıp yine aynı sese basamakla dönen akor dışı sestir. Yukarı ya da aşağı komşuluk kurulabilir.\n\nDo-Re-Do örneği ile Do-Re-Mi hareketi aynı değildir: ikincisi başlangıç sesine geri dönmez.",
+    "learningObjective": "İşleme notasını başlangıca dönüş koşuluyla tanımak.",
+    "source": "https://musictheory.pugetsound.edu/mt21c/NeighborTones.html",
+    "sourceName": "Puget Sound · Neighbor tones",
+    "sourceKey": "neighbor",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mz-neighbor",
+      "compositionFamily": "neighbor-pitch-arc",
+      "context": "İşleme notasını başlangıca dönüş koşuluyla tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mz-neighbor"
+    }
+  },
+  {
+    "slug": "mz-tessitura",
+    "course": "Müzik",
+    "conceptId": "v102-mz-tessitura",
+    "concept": "Tessitura ve ses aralığı",
+    "title": "Uç notalar eserin ağırlık merkezini söylemez",
+    "text": "Ses aralığı bir eserin en pes ve en tiz sesleri arasındaki genişliği anlatır. Tessitura ise seslerin çoğunlukla bulunduğu bölgeyle ilgilidir.\n\nAynı uç notaları kullanan iki şarkı, biri sürekli tizde kaldığı için farklı söyleme koşulları yaratabilir.",
+    "learningObjective": "Toplam ses aralığını sık kullanılan ses bölgesinden ayırmak.",
+    "source": "https://odp.library.tamu.edu/stepstomusictheory/back-matter/glossary/",
+    "sourceName": "Texas A&M Open Digital Publishing · Tessitura",
+    "sourceKey": "tessitura",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mz-tessitura",
+      "compositionFamily": "pitch-distribution",
+      "context": "Toplam ses aralığını sık kullanılan ses bölgesinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mz-tessitura"
+    }
+  },
+  {
+    "slug": "mz-tuplet",
+    "course": "Müzik",
+    "conceptId": "v102-mz-tuplet",
+    "concept": "Beşleme",
+    "title": "Bir vuruş beş eşit parçaya bölünebilir",
+    "text": "Beşleme, belirtilen süre aralığının beş eşit nota süresine bölünmesidir. Bir vuruş içinde beşleme yazılmışsa bu notalar vuruşu uzatmadan paylaşır.\n\nÜstteki 5, eserin bütününün beş vuruşlu ölçüde olduğunu tek başına söylemez; yerel bir süre bölüşümüdür.",
+    "learningObjective": "Beşlemeyi ölçünün toplam vuruş sayısından ayırmak.",
+    "source": "https://odp.library.tamu.edu/stepstomusictheory/chapter/more-rhythm-meter/",
+    "sourceName": "Steps to Music Theory · Advanced rhythm and meter",
+    "sourceKey": "tuplet",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mz-tuplet",
+      "compositionFamily": "equal-beat-partition",
+      "context": "Beşlemeyi ölçünün toplam vuruş sayısından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mz-tuplet"
+    }
+  },
+  {
+    "slug": "mz-polymeter",
+    "course": "Müzik",
+    "conceptId": "v102-mz-polymeter",
+    "concept": "Polimetre",
+    "title": "Ortak akışta ölçü çizgileri ayrılabilir",
+    "text": "Polimetrede iki veya daha fazla ölçü düzeni aynı anda sürer. Ortak bir küçük zaman birimi korunurken partilerin ölçü başlangıçları farklı noktalara gelebilir.\n\nŞemadaki iki ve üç birimli gruplaşmalar altıncı birimde yeniden buluşur; her nota rastgele yer değiştirmez.",
+    "learningObjective": "Polimetrede eşzamanlı farklı ölçü gruplaşmalarını izlemek.",
+    "source": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+    "sourceName": "Open Music Theory · Twentieth-century rhythmic techniques",
+    "sourceKey": "modernmeter",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mz-polymeter",
+      "compositionFamily": "meter-alignment",
+      "context": "Polimetrede eşzamanlı farklı ölçü gruplaşmalarını izlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mz-polymeter"
+    }
+  },
+  {
+    "slug": "mz-ametrik",
+    "course": "Müzik",
+    "conceptId": "v102-mz-ametrik",
+    "concept": "Ametrik müzik",
+    "title": "Süreler var, düzenli ölçü algısı olmayabilir",
+    "text": "Ametrik müzikte algılanabilir düzenli ölçü örgüsü bulunmayabilir. Bununla birlikte notaların belirli süreleri ve cümle ilişkileri olabilir.\n\nÖlçü çizgisi veya düzenli vurgu duymamak, müziğin mutlaka gelişigüzel ya da bütün seslerin eşit sürede olduğu anlamına gelmez.",
+    "learningObjective": "Ametrik düzeni süresiz veya rastgele ses dizisinden ayırmak.",
+    "source": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+    "sourceName": "Open Music Theory · Twentieth-century rhythmic techniques",
+    "sourceKey": "modernmeter",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mz-ametrik",
+      "compositionFamily": "nonperiodic-rhythm",
+      "context": "Ametrik düzeni süresiz veya rastgele ses dizisinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mz-ametrik"
+    }
+  },
+  {
+    "slug": "mz-metrik-gecis",
+    "course": "Müzik",
+    "conceptId": "v102-mz-metrik-gecis",
+    "concept": "Metrik modülasyon",
+    "title": "Yeni tempoya ortak süreyle köprü kur",
+    "text": "Metrik modülasyonda eski tempodaki bir alt bölüm ya da vuruş grubu, yeni tempoda kullanılan süreye eşlenebilir. Nota değeri eşitliği geçişin nasıl kurulacağını belirtir.\n\nHangi değerlerin eşitlendiğine bakmadan yalnız tempo sayısını kopyalamak aynı zaman ilişkisini kurmaz.",
+    "learningObjective": "Tempo geçişinde eski ve yeni nota değerleri arasındaki eşlemeyi okumak.",
+    "source": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+    "sourceName": "Open Music Theory · Twentieth-century rhythmic techniques",
+    "sourceKey": "modernmeter",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mz-metrik-gecis",
+      "compositionFamily": "tempo-unit-bridge",
+      "context": "Tempo geçişinde eski ve yeni nota değerleri arasındaki eşlemeyi okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mz-metrik-gecis"
+    }
+  },
+  {
+    "slug": "mi-squinch",
+    "course": "Mimari",
+    "conceptId": "v102-mi-squinch",
+    "concept": "Tromp ve köşe geçişi",
+    "title": "Kare köşeyi çapraz taşıyıcıyla aş",
+    "text": "Tromp, kare ya da çokgen bir hacmin iç köşesini aşan kemer veya bindirmeli geçiş elemanıyla üstteki kubbe tabanını destekler.\n\nKüresel üçgen yüzeyli pandantifle aynı geometrik çözüm değildir. Planda köşelerden geçiş yapıldığında üstte çokgen bir oturma hattı oluşabilir.",
+    "learningObjective": "Trompun köşeyi aşan geçişini pandantif yüzeyinden ayırmak.",
+    "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+    "sourceName": "Columbia University · Squinch and spandrel glossary",
+    "sourceKey": "squinch",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-squinch",
+      "compositionFamily": "corner-transition-plan",
+      "context": "Trompun köşeyi aşan geçişini pandantif yüzeyinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-squinch"
+    }
+  },
+  {
+    "slug": "mi-triforium",
+    "course": "Mimari",
+    "conceptId": "v102-mi-triforium",
+    "concept": "Triforyum",
+    "title": "Duvarın orta katmanını yerinde tanı",
+    "text": "Bazilikal kilise iç düzeninde triforyum, büyük kemer sırası ile üst pencere kuşağı arasında yer alan kemerli duvar katıdır. Arkasında dar geçit bulunabilir, bazı örneklerde ise kör düzendedir.\n\nHer kemer sırasını aynı seviyede saymak iç duvarın katmanlarını karıştırır.",
+    "learningObjective": "Triforyumu iç duvarın üçlü düşey düzeni içinde konumlandırmak.",
+    "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_t.htm",
+    "sourceName": "Columbia University · Triforium and truss glossary",
+    "sourceKey": "triforium",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-triforium",
+      "compositionFamily": "wall-elevation-registers",
+      "context": "Triforyumu iç duvarın üçlü düşey düzeni içinde konumlandırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-triforium"
+    }
+  },
+  {
+    "slug": "mi-entasis",
+    "course": "Mimari",
+    "conceptId": "v102-mi-entasis",
+    "concept": "Entasis",
+    "title": "Sütun gövdesi tam düz bir koni olmayabilir",
+    "text": "Entasis, sütun gövdesinin profilinde görülen hafif dışbükey şişkinliği anlatır. Bu eğrilik, sütunu yalnız düz çizgilerle daralan bir koniden ayırır.\n\nŞema farkı görünür kılmak için büyütür; tarihsel sütunların hepsinde aynı ölçüde ya da aynı yerde şişkinlik varsayılmaz.",
+    "learningObjective": "Entasisi sütun gövdesinin hafif eğrisel profili olarak tanımak.",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Entasis.html",
+    "sourceName": "University of Chicago · Smith’s dictionary, Entasis",
+    "sourceKey": "entasis",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-entasis",
+      "compositionFamily": "column-profile-comparison",
+      "context": "Entasisi sütun gövdesinin hafif eğrisel profili olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-entasis"
+    }
+  },
+  {
+    "slug": "mi-corbelling",
+    "course": "Mimari",
+    "conceptId": "v102-mi-corbelling",
+    "concept": "Bindirmeli açıklık",
+    "title": "Sıralar içeri taşarak aralığı daraltabilir",
+    "text": "Bindirmeli bir açıklıkta yatay taş sıraları üst üste geldikçe içeriye doğru taşar. İki taraf yaklaşarak aralığı üstte kapatabilir.\n\nBu düzen, kama biçimli taşları gerçek bir kemerin eğrisi boyunca yerleştirmekten farklıdır; yük aktarımını aynı çizimle anlatma.",
+    "learningObjective": "Bindirme sıralarını kama taşlı kemerden ayırmak.",
+    "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_c.htm",
+    "sourceName": "Columbia University · Corbelled construction",
+    "sourceKey": "corbel",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-corbelling",
+      "compositionFamily": "corbel-arch-section",
+      "context": "Bindirme sıralarını kama taşlı kemerden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-corbelling"
+    }
+  },
+  {
+    "slug": "mi-spandrel",
+    "course": "Mimari",
+    "conceptId": "v102-mi-spandrel",
+    "concept": "Kemer köşeliği",
+    "title": "Kemerin üst yanında kalan yüzeyi ayır",
+    "text": "Kemer eğrisi ile onu çevreleyen dikdörtgen sınırlar arasında yaklaşık üçgensi duvar alanları kalabilir. Köşelik ya da spandrel terimi bu bölgelere uygulanır.\n\nBu alan kemer açıklığının iç boşluğu değildir; yüzey bezemesi görüldüğünde taşıyıcı eğriyle ayrı okunmalıdır.",
+    "learningObjective": "Kemer köşeliğini kemer açıklığı ve eğrisinden ayırmak.",
+    "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+    "sourceName": "Columbia University · Squinch and spandrel glossary",
+    "sourceKey": "squinch",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-spandrel",
+      "compositionFamily": "arch-spandrel-highlight",
+      "context": "Kemer köşeliğini kemer açıklığı ve eğrisinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-spandrel"
+    }
+  },
+  {
+    "slug": "mi-hypostyle",
+    "course": "Mimari",
+    "conceptId": "v102-mi-hypostyle",
+    "concept": "Hipostil salon",
+    "title": "Çatıyı içerde çok sayıda sütun taşır",
+    "text": "Hipostil salonda çatı ya da üst örtü, iç mekândaki çok sayıda sütun tarafından desteklenir. Sütun dizileri dolaşımı ve görüş doğrultularını da biçimlendirir.\n\nŞemadaki basit sütun ızgarası bir tapınağın gerçek planı değildir; açık avlu ile örtülü sütunlu hacmi ayıran ilkeyi gösterir.",
+    "learningObjective": "Hipostil salonu iç sütunlarla taşınan örtülü mekân olarak tanımak.",
+    "source": "https://www.memphis.edu/hypostyle/",
+    "sourceName": "University of Memphis · Karnak Hypostyle Hall Project",
+    "sourceKey": "hypostyle",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-hypostyle",
+      "compositionFamily": "column-grid-plan",
+      "context": "Hipostil salonu iç sütunlarla taşınan örtülü mekân olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-hypostyle"
+    }
+  },
+  {
+    "slug": "mi-pise",
+    "course": "Mimari",
+    "conceptId": "v102-mi-pise",
+    "concept": "Sıkıştırılmış toprak",
+    "title": "Duvar kat kat sıkıştırılarak oluşabilir",
+    "text": "Sıkıştırılmış toprak yapımında uygun taneli karışım kalıp içine katmanlar hâlinde yerleştirilip sıkıştırılır. Kalıp çıkarılınca yoğunlaşmış toprak duvar kalır.\n\nBu, tek tek kurutulmuş kerpiç blokları harçla dizmekle aynı yapım süreci değildir; malzeme seçimi ve nem önemli etkenlerdir.",
+    "learningObjective": "Sıkıştırılmış toprak duvar yapımını kerpiç blok örgüsünden ayırmak.",
+    "source": "https://www.yourhome.gov.au/materials/rammed-earth",
+    "sourceName": "Australian Government · Rammed earth",
+    "sourceKey": "pise",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-pise",
+      "compositionFamily": "rammed-layer-process",
+      "context": "Sıkıştırılmış toprak duvar yapımını kerpiç blok örgüsünden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-pise"
+    }
+  },
+  {
+    "slug": "mi-hyperboloid",
+    "course": "Mimari",
+    "conceptId": "v102-mi-hyperboloid",
+    "concept": "Hiperboloit ve doğrusal üreteçler",
+    "title": "Eğri yüzey düz doğrularla kurulabilir",
+    "text": "Tek yapraklı dairesel hiperboloit çift doğrultulu bir çizgisel yüzeydir: üzerinde iki aile düz doğru bulunur. Bu geometri bazı kafes strüktürlere ilham verir.\n\nYüzeyin kavisli görünmesi her taşıyıcı çubuğun eğri olmasını gerektirmez. Şema bir yapısal boyutlandırma projesi değildir.",
+    "learningObjective": "Kavisli hiperboloit yüzeyde düz doğru ailelerini tanımak.",
+    "source": "https://mathworld.wolfram.com/One-SheetedHyperboloid.html",
+    "sourceName": "Eric W. Weisstein · One-sheeted hyperboloid",
+    "sourceKey": "hyperboloid",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "mi-hyperboloid",
+      "compositionFamily": "ruled-surface",
+      "context": "Kavisli hiperboloit yüzeyde düz doğru ailelerini tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "mi-hyperboloid"
+    }
+  },
+  {
+    "slug": "te-merkle",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-merkle",
+    "concept": "Merkle ağacı",
+    "title": "Bir parçayı kökle ilişkilendirerek sınayabilirsin",
+    "text": "Merkle ağacında veri parçalarının özetleri, üst düğümlerde birleştirilerek bir kök özete bağlanır. Bir yaprağı sınamak için bütün veriyi değil, gerekli kardeş özetleri içeren yolu kullanabiliriz.\n\nKökün kendisinin güvenilir bir kaynaktan gelmesi önemlidir; ağaç tek başına gönderenin kimliğini söylemez.",
+    "learningObjective": "Merkle yoluyla parça bütünlüğünü güvenilir köke bağlamak.",
+    "source": "https://www.rfc-editor.org/rfc/rfc9162.html",
+    "sourceName": "IETF RFC 9162 · Merkle hash trees",
+    "sourceKey": "merkle",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-merkle",
+      "compositionFamily": "hash-tree-proof",
+      "context": "Merkle yoluyla parça bütünlüğünü güvenilir köke bağlamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-merkle"
+    }
+  },
+  {
+    "slug": "te-crc",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-crc",
+    "concept": "CRC hata denetimi",
+    "title": "Kalan bilgisini veriye eşlik ettir",
+    "text": "CRC, bit dizisini belirli bir üreteç polinomuyla ilişkilendirip hesaplanan denetim değerini kullanır. Alıcı aynı kuralla bir tutarlılık denetimi yapar.\n\nAmaç aktarım hatalarını yakalamaktır. Hangi hataların bulunacağı polinoma ve ileti uzunluğuna bağlıdır; CRC gizli anahtarlı kimlik doğrulaması değildir.",
+    "learningObjective": "CRC’nin hata denetimi rolünü kimlik doğrulamasından ayırmak.",
+    "source": "https://users.ece.cmu.edu/~koopman/crc/",
+    "sourceName": "Philip Koopman, Carnegie Mellon · CRC research",
+    "sourceKey": "crc",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-crc",
+      "compositionFamily": "polynomial-remainder",
+      "context": "CRC’nin hata denetimi rolünü kimlik doğrulamasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-crc"
+    }
+  },
+  {
+    "slug": "te-parity",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-parity",
+    "concept": "Tek eşlik bitinin sınırı",
+    "title": "İki değişiklik birbirini gizleyebilir",
+    "text": "Çift eşlikte veri ve eşlik bitindeki toplam 1 sayısı çift tutulur. Tek bir bit ters dönerse bu özellik bozulur.\n\nİki bit birden ters dönerse çiftlik korunabilir ve hata yakalanmayabilir. Eşlik denetiminin geçmesi, verinin kesinlikle hiç değişmediği anlamına gelmez.",
+    "learningObjective": "Tek eşlik bitinin çift sayıda bit değişimindeki sınırını göstermek.",
+    "source": "https://www.cs.cornell.edu/courses/cs4410/2013fa/slides/disksraid-09.pdf",
+    "sourceName": "Cornell University CS 4410 · Disks and RAID, parity",
+    "sourceKey": "parity",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-parity",
+      "compositionFamily": "bit-error-comparison",
+      "context": "Tek eşlik bitinin çift sayıda bit değişimindeki sınırını göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-parity"
+    }
+  },
+  {
+    "slug": "te-hmac",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-hmac",
+    "concept": "HMAC",
+    "title": "Özete gizli anahtar da katılabilir",
+    "text": "HMAC, kriptografik özet işlevini gizli anahtarla birlikte kullanarak ileti doğrulama etiketi üretir. Etiket, doğru anahtar bağlamında ileti bütünlüğünü sınamaya yardım eder.\n\nİletinin içeriğini gizlemez; kimlik doğrulama etiketi ile şifreli metin aynı şey değildir.",
+    "learningObjective": "HMAC bütünlük doğrulamasını içerik şifrelemesinden ayırmak.",
+    "source": "https://www.rfc-editor.org/rfc/rfc2104",
+    "sourceName": "IETF RFC 2104 · HMAC",
+    "sourceKey": "hmac",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-hmac",
+      "compositionFamily": "keyed-authentication",
+      "context": "HMAC bütünlük doğrulamasını içerik şifrelemesinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-hmac"
+    }
+  },
+  {
+    "slug": "te-salt",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-salt",
+    "concept": "Parola özetinde tuz",
+    "title": "Aynı parola farklı kayıtlar verebilir",
+    "text": "Parola özetlemede her kayıt için tuz kullanılması, aynı parolanın aynı saklanan değere dönüşmesini engellemeye yardımcı olur. Tuz saklanan doğrulayıcıyla birlikte tutulabilir.\n\nTuz gizli anahtarın yerine geçmez; uygun parola özetleme işleminin ek girdisidir, parolanın şifrelenmiş hâli değildir.",
+    "learningObjective": "Parola tuzunun ek girdi rolünü gizli anahtardan ayırmak.",
+    "source": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "sourceName": "NIST SP 800-63B · Password verifiers",
+    "sourceKey": "salt",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-salt",
+      "compositionFamily": "salted-records",
+      "context": "Parola tuzunun ek girdi rolünü gizli anahtardan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-salt"
+    }
+  },
+  {
+    "slug": "te-deadlock",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-deadlock",
+    "concept": "Karşılıklı kilitlenme",
+    "title": "Her biri ötekinin tuttuğunu bekleyebilir",
+    "text": "Bir iş A kaynağını tutup B’yi, öteki iş B’yi tutup A’yı bekliyorsa döngüsel bekleme oluşabilir. İki iş de ilerleyemeden kilitlenir.\n\nBu, yalnız yavaş çalışan bir iş değildir. Bekleme grafındaki döngü, neden sıradan bekleme süresini artırmanın çözüm olmayabileceğini gösterir.",
+    "learningObjective": "Karşılıklı kaynak beklemesini normal gecikmeden ayırmak.",
+    "source": "https://docs.oracle.com/javase/tutorial/essential/concurrency/deadlock.html",
+    "sourceName": "Oracle · Deadlock",
+    "sourceKey": "deadlock",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-deadlock",
+      "compositionFamily": "wait-for-cycle",
+      "context": "Karşılıklı kaynak beklemesini normal gecikmeden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-deadlock"
+    }
+  },
+  {
+    "slug": "te-backpressure",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-backpressure",
+    "concept": "Akışta geri basınç",
+    "title": "Üretici alıcının hızına uymalı",
+    "text": "Veri üreten taraf tüketiciden hızlıysa aradaki tampon büyüyebilir. Geri basınç, üretimin ya da aktarımın tüketicinin kapasitesine göre yavaşlatılmasına yardım eder.\n\nTamponu sürekli büyütmek kapasite farkını ortadan kaldırmaz; yalnız birikimi daha uzun süre saklayabilir.",
+    "learningObjective": "Geri basıncı sınırsız tampon büyütmeden ayırmak.",
+    "source": "https://nodejs.org/en/learn/modules/backpressuring-in-streams",
+    "sourceName": "Node.js · Backpressuring in streams",
+    "sourceKey": "backpressure",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-backpressure",
+      "compositionFamily": "producer-buffer-consumer",
+      "context": "Geri basıncı sınırsız tampon büyütmeden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-backpressure"
+    }
+  },
+  {
+    "slug": "te-debounce",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-debounce",
+    "concept": "Debounce ve throttle",
+    "title": "Sessizlik beklemekle hız sınırlamak farklıdır",
+    "text": "Debounce, peş peşe gelen çağrıların ardından belirli bir sessiz aralık oluşmasını bekleyebilir. Throttle ise sürekli çağrı olsa da çalışmaları bir zaman aralığıyla sınırlar.\n\nBir arama alanının durunca işlemesiyle, kesintisiz kaydırmada aralıklı iş yapılması farklı zamanlama hedefleridir.",
+    "learningObjective": "Debounce ile throttle zaman çizgilerini karşılaştırmak.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+    "sourceName": "MDN · Debounce",
+    "sourceKey": "debounce",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-debounce",
+      "compositionFamily": "event-timing-rails",
+      "context": "Debounce ile throttle zaman çizgilerini karşılaştırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-debounce"
+    }
+  },
+  {
+    "slug": "te-css-ozgulluk",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-css-ozgulluk",
+    "concept": "CSS özgüllüğünün karşılaştırılması",
+    "title": "Seçici ağırlığını onluk sayı gibi toplama",
+    "text": "Aynı geçerli kademedeki CSS kurallarında özgüllük, kimlik, sınıf ve tür bileşenleri üzerinden soldan sağa karşılaştırılır. Bir kimlik seçicisi çok sayıda sınıfa yalnız toplam puan hesabıyla yenilmez.\n\nÖzgüllük tüm kademenin yerine geçmez; köken ve önem gibi önceki kurallar da vardır.",
+    "learningObjective": "CSS özgüllüğünü basamaklı karşılaştırma olarak okumak.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity",
+    "sourceName": "MDN · CSS specificity",
+    "sourceKey": "specificity",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-css-ozgulluk",
+      "compositionFamily": "lexicographic-weights",
+      "context": "CSS özgüllüğünü basamaklı karşılaştırma olarak okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-css-ozgulluk"
+    }
+  },
+  {
+    "slug": "te-html-bool",
+    "course": "Teknoloji",
+    "conceptId": "v102-te-html-bool",
+    "concept": "HTML’de boole öznitelik",
+    "title": "False sözcüğü yazmak özniteliği kaldırmaz",
+    "text": "HTML’de disabled gibi boole öznitelikler varlıklarıyla etkindir. disabled=\"false\" yazmak, düğmeyi etkinleştirmenin doğru yolu değildir.\n\nYanlış durum için öznitelik kaldırılır. Bu davranışı, false değerinin gerçek bir boole olduğu JavaScript değişkeniyle karıştırma.",
+    "learningObjective": "HTML boole özniteliğinin varlığıyla metin değerini ayırmak.",
+    "source": "https://developer.mozilla.org/en-US/docs/Glossary/Boolean/HTML",
+    "sourceName": "MDN · HTML boolean attributes",
+    "sourceKey": "booleanattr",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "te-html-bool",
+      "compositionFamily": "attribute-presence",
+      "context": "HTML boole özniteliğinin varlığıyla metin değerini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "te-html-bool"
+    }
+  },
+  {
+    "slug": "ta-crossdate",
+    "course": "Tarih",
+    "conceptId": "v102-ta-crossdate",
+    "concept": "Ağaç halkalarında çapraz tarihleme",
+    "title": "Yalnız halka saymak yetmez",
+    "text": "Dendrokronolojide örneği takvime yerleştirmek için farklı ağaçlardaki geniş ve dar halka örüntüleri karşılaştırılır. Örtüşen örüntüler bir kronoloji kurmaya yardım eder.\n\nBu nedenle yöntem yalnız bir kesitteki halkaları saymak değildir; aynı büyüme yıllarını örnekler arasında eşleştirmeyi de gerektirir.",
+    "learningObjective": "Halka sayımıyla örüntü eşleştirmeye dayalı çapraz tarihlemeyi ayırmak.",
+    "source": "https://sheppard.ltrr.arizona.edu/SkeletonPlot/crossdatetext.htm",
+    "sourceName": "University of Arizona · Dendrochronological crossdating",
+    "sourceKey": "crossdating",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ta-crossdate",
+      "compositionFamily": "overlapping-ring-strips",
+      "context": "Halka sayımıyla örüntü eşleştirmeye dayalı çapraz tarihlemeyi ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ta-crossdate"
+    }
+  },
+  {
+    "slug": "ta-varv",
+    "course": "Tarih",
+    "conceptId": "v102-ta-varv",
+    "concept": "Varv kronolojisi",
+    "title": "Bir yıllık çökelim çiftini tanımak",
+    "text": "Varv, yıllık çökelim katmanıdır. Buzul göllerinde mevsimsel koşulların değişmesi, tane boyutu farklı alt katmanlarla kaydedilebilir.\n\nHer açık-koyu çizgi çiftini otomatik olarak bir yıl sayamayız. Katmanların gerçekten yıllık oluştuğunu ve dizinin kesintilerini değerlendirmek gerekir.",
+    "learningObjective": "Yıllık varv dizisiyle yalnız görünüşte bantlı çökeli ayırmak.",
+    "source": "https://varves.as.tufts.edu/Geology/varves.asp.html",
+    "sourceName": "Tufts University · What are glacial varves?",
+    "sourceKey": "varves",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ta-varv",
+      "compositionFamily": "seasonal-sediment-section",
+      "context": "Yıllık varv dizisiyle yalnız görünüşte bantlı çökeli ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ta-varv"
+    }
+  },
+  {
+    "slug": "ta-obsidyen",
+    "course": "Tarih",
+    "conceptId": "v102-ta-obsidyen",
+    "concept": "Obsidyenin kaynak analizi",
+    "title": "Taşın kökeni kimyasal izinde saklı olabilir",
+    "text": "Arkeometrik incelemede obsidyen eserlerin element bileşimi ölçülerek jeolojik kaynaklarla karşılaştırılabilir. Missouri Üniversitesi laboratuvarında XRF bu köken araştırmaları için kullanılır.\n\nBu tür bir kaynak eşleştirmesi, taşın nereden geldiği sorusuna yöneliktir; eserin hangi yılda yapıldığını doğrudan söylemez.",
+    "learningObjective": "Obsidyenin jeolojik kaynağını belirlemeyi yaş tayininden ayırmak.",
+    "source": "https://archaeometry.missouri.edu/xrf.html",
+    "sourceName": "University of Missouri Archaeometry Laboratory · XRF provenance research",
+    "sourceKey": "obsidian",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ta-obsidyen",
+      "compositionFamily": "element-fingerprint-match",
+      "context": "Obsidyenin jeolojik kaynağını belirlemeyi yaş tayininden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ta-obsidyen"
+    }
+  },
+  {
+    "slug": "ta-mum",
+    "course": "Tarih",
+    "conceptId": "v102-ta-mum",
+    "concept": "Mumlu yazı tabletleri",
+    "title": "Geçici notlar için oyuk bir yüzey",
+    "text": "Orta Çağ yazı tabletlerinde ahşap ya da fildişi bölmeler mumla doldurulabiliyordu. Notlar kemik veya metal uçlu bir kalemle bu yüzeye çiziliyordu.\n\nLondon Museum koleksiyonundaki örnek, yazının yalnız mürekkep ve kâğıtla tutulmadığını gösterir. Çizim nesnenin fotoğrafı değil, çalışma ilkesinin temsili kesitidir.",
+    "learningObjective": "Mum dolu bölme ile uçlu kalemin yazı ortamı oluşturmasını açıklamak.",
+    "source": "https://www.londonmuseum.org.uk/collections/v/object-36048/writing-tablet/",
+    "sourceName": "London Museum · Medieval writing tablet, object 10890",
+    "sourceKey": "wax",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ta-mum",
+      "compositionFamily": "wax-tablet-section",
+      "context": "Mum dolu bölme ile uçlu kalemin yazı ortamı oluşturmasını açıklamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ta-mum"
+    }
+  },
+  {
+    "slug": "ta-luminesans",
+    "course": "Tarih",
+    "conceptId": "v102-ta-luminesans",
+    "concept": "Lüminesans tarihlemenin saati",
+    "title": "Son ısınma ya da ışık görme olayı önemlidir",
+    "text": "Bazı mineraller çevresel ışınımdan gelen enerjinin bir bölümünü yapılarında biriktirir. Yeterli ısınma veya gün ışığına maruz kalma bu sinyali sıfırlayabilir.\n\nLüminesans tarihleme bu son olaydan beri biriken sinyali ve doz hızını değerlendirir. Sonuç, koşullardan bağımsız ve hatasız bir üretim yılı değildir.",
+    "learningObjective": "Lüminesans sinyalinin birikimini son sıfırlama olayına bağlamak.",
+    "source": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/scientific-dating-methods/",
+    "sourceName": "Historic England · Scientific dating methods, sections 4.3 and 4.5",
+    "sourceKey": "dating",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ta-luminesans",
+      "compositionFamily": "reset-accumulate-read",
+      "context": "Lüminesans sinyalinin birikimini son sıfırlama olayına bağlamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ta-luminesans"
+    }
+  },
+  {
+    "slug": "ta-manyetik",
+    "course": "Tarih",
+    "conceptId": "v102-ta-manyetik",
+    "concept": "Arkeolojik kalıntının manyetik kaydı",
+    "title": "Soğuyan mineral alanın izini tutabilir",
+    "text": "Isıtılmış arkeolojik yapılardaki bazı manyetik mineraller soğurken çevredeki manyetik alanın bir izini koruyabilir. Ölçülen yön ya da şiddet, tarihlenmiş başvuru kayıtlarıyla karşılaştırılır.\n\nBu yaklaşımda kalıntının sonradan dönmüş ya da yer değiştirmiş olması önemlidir; ölçülen yönü bağlamından koparamayız.",
+    "learningObjective": "Isıl kalıcı mıknatıslanmayı başvuru eğrisi ve kalıntının yönüyle ilişkilendirmek.",
+    "source": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/scientific-dating-methods/",
+    "sourceName": "Historic England · Scientific dating methods, sections 4.3 and 4.5",
+    "sourceKey": "dating",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ta-manyetik",
+      "compositionFamily": "magnetic-cooling-record",
+      "context": "Isıl kalıcı mıknatıslanmayı başvuru eğrisi ve kalıntının yönüyle ilişkilendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ta-manyetik"
+    }
+  },
+  {
+    "slug": "ed-lipogram",
+    "course": "Edebiyat",
+    "conceptId": "v102-ed-lipogram",
+    "concept": "Lipogram kısıtı",
+    "title": "Bir harfi bilinçli olarak dışarıda bırak",
+    "text": "Lipogramda yazar, seçtiği bir ya da birkaç harfi metin boyunca kullanmama kısıtı koyar. Bu, basit bir yazım hatası değil, sözcük seçimini yöneten bilinçli bir yazma ilkesidir.\n\nÖrneğin e harfini dışlayan bir alıştırmada “Duru su aktı.” cümlesi uygundur. Başka bir harf yasaklandığında seçimler yeniden değişir.",
+    "learningObjective": "Harf dışlama kısıtının sözcük seçimini yönettiğini göstermek.",
+    "source": "https://www.oulipo.net/fr/contraintes/lipogramme",
+    "sourceName": "Oulipo · Lipogramme",
+    "sourceKey": "lipogram",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ed-lipogram",
+      "compositionFamily": "excluded-letter-filter",
+      "context": "Harf dışlama kısıtının sözcük seçimini yönettiğini göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ed-lipogram"
+    }
+  },
+  {
+    "slug": "ed-palindrom",
+    "course": "Edebiyat",
+    "conceptId": "v102-ed-palindrom",
+    "concept": "Palindromda okuma yönü",
+    "title": "Yön değişse de dizi aynı kalabilir",
+    "text": "Harf düzeyindeki bir palindrom, tersten okunduğunda da aynı harf dizisini verir. Örneğin “iki” sözcüğünün iki yöndeki harf sırası aynıdır.\n\nBuradaki özellik sözcüğün anlamıyla değil, dizilişiyle ilgilidir. Sözcükleri ters sıraya koymak ile her harfi ters sıradan okumak farklı denetimlerdir.",
+    "learningObjective": "Harf düzeyindeki ters okuma simetrisini sözcük sırasından ayırmak.",
+    "source": "https://www.oulipo.net/fr/contraintes/palindrome",
+    "sourceName": "Oulipo · Palindrome",
+    "sourceKey": "palindrome",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ed-palindrom",
+      "compositionFamily": "bidirectional-letter-rail",
+      "context": "Harf düzeyindeki ters okuma simetrisini sözcük sırasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ed-palindrom"
+    }
+  },
+  {
+    "slug": "ed-metalepsis",
+    "course": "Edebiyat",
+    "conceptId": "v102-ed-metalepsis",
+    "concept": "Anlatısal metalepsis",
+    "title": "Anlatıcı öykünün sınırını geçerse",
+    "text": "Anlatısal metalepsis, anlatma düzlemiyle anlatılan dünyanın sınırının aşılmasıdır. Örneğin dışarıdaki anlatıcının anlattığı odanın kapısını açıp olaylara katılması böyle bir geçiş kurabilir.\n\nBu, yalnız okura seslenmekten veya yeni bir iç öykü anlatmaktan farklıdır; anlatı düzeyleri arasındaki sınır ihlal edilir.",
+    "learningObjective": "Anlatı düzeyleri arasında sınır aşımını sıradan çerçeve anlatıdan ayırmak.",
+    "source": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/51.html",
+    "sourceName": "John Pier · Metalepsis, Living Handbook of Narratology",
+    "sourceKey": "metalepsis",
+    "level": "Orta",
+    "gradeBand": "Konu zenginleştirme",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "ed-metalepsis",
+      "compositionFamily": "crossed-narrative-boundary",
+      "context": "Anlatı düzeyleri arasında sınır aşımını sıradan çerçeve anlatıdan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "ed-metalepsis"
+    }
+  },
+  {
+    "slug": "en-historic",
+    "course": "İngilizce",
+    "conceptId": "v102-en-historic",
+    "concept": "Historic ve historical",
+    "title": "Önemli dönüm noktası ile geçmişe ait olanı ayır",
+    "text": "Historic çoğunlukla tarih açısından önemli olanı, historical ise tarihle veya geçmişle ilgili olanı niteler. İki sıfat her bağlamda birbirinin yerine geçmez.\n\nÖzgün örnekler: “They signed a historic agreement.” anlaşmanın önemini; “She studies historical documents.” belgelerin geçmişle ilişkisini vurgular.",
+    "learningObjective": "Tarihsel önem vurgusuyla geçmişe ilişkin olma anlamını ayırmak.",
+    "source": "https://learningenglish.voanews.com/a/historic-and-historical/7308189.html",
+    "sourceName": "VOA Learning English · Historic and historical",
+    "sourceKey": "historic",
+    "level": "Orta",
+    "gradeBand": "İngilizce kullanım / sözcük ayrımı",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "en-historic",
+      "compositionFamily": "historical-importance-axis",
+      "context": "Tarihsel önem vurgusuyla geçmişe ilişkin olma anlamını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "en-historic"
+    }
+  },
+  {
+    "slug": "en-stationery",
+    "course": "İngilizce",
+    "conceptId": "v102-en-stationery",
+    "concept": "Stationary ve stationery",
+    "title": "Hareketsiz araç ile yazı malzemesi",
+    "text": "Stationary, hareketsiz veya sabit anlamında bir sıfattır. Stationery ise kâğıt ve zarf gibi yazı malzemelerini anlatan isimdir. Benzer sesleri, görevlerini aynı yapmaz.\n\nÖzgün örnekler: “The van remained stationary.” araç hareket etmedi demektir. “We ordered office stationery.” cümlesinde ise yazı malzemesi siparişi verilir.",
+    "learningObjective": "Stationary sıfatını stationery isminden kullanım içinde ayırmak.",
+    "source": "https://learningenglish.voanews.com/a/puns-and-the-last-of-us/7024246.html",
+    "sourceName": "VOA Learning English · Puns and The Last of Us, vocabulary explanation",
+    "sourceKey": "stationery",
+    "level": "Orta",
+    "gradeBand": "İngilizce kullanım / sözcük ayrımı",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "en-stationery",
+      "compositionFamily": "motion-vs-material-object",
+      "context": "Stationary sıfatını stationery isminden kullanım içinde ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "en-stationery"
+    }
+  },
+  {
+    "slug": "en-complement",
+    "course": "İngilizce",
+    "conceptId": "v102-en-complement",
+    "concept": "Complement ve compliment",
+    "title": "Tamamlamak ile iltifat etmek farklıdır",
+    "text": "Complement, bir şeyi tamamlamayı veya ona uygun bir katkı sağlamayı anlatabilir. Compliment ise övgü ya da iltifatla ilgilidir.\n\nÖzgün örnekler: “Her drawings complement the text.” çizimlerin metni tamamladığını söyler. “He complimented her drawings.” ise onun çizimlerine övgüde bulunduğunu anlatır.",
+    "learningObjective": "Complement ile compliment fiillerini anlam ilişkilerine göre ayırmak.",
+    "source": "https://learningenglish.voanews.com/a/are-you-good-at-logistics/3008919.html",
+    "sourceName": "VOA Learning English · Are you good at logistics?",
+    "sourceKey": "complement",
+    "level": "Orta",
+    "gradeBand": "İngilizce kullanım / sözcük ayrımı",
+    "exams": [],
+    "media": {
+      "type": "diagram",
+      "composition": "en-complement",
+      "compositionFamily": "complete-vs-praise-action",
+      "context": "Complement ile compliment fiillerini anlam ilişkilerine göre ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir."
+    },
+    "drawing": {
+      "scene": "en-complement"
+    }
+  }
+]

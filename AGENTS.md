@@ -1,3 +1,26 @@
+# V102 — 131 yeni, yalnız Ana Sayfa gönderisi
+
+- `extra-facts-v102.js`, `unique-media-v102.js`, `assets/lessons-v102/`
+  mevcut akışa eklenir. Eski kartlar, tema, gezinme ve işlevler değişmez.
+- 17 ders, 131 ayrı öğrenme hedefi ve konuya özel özgün SVG. Yeni grup
+  hazırlarken V102 authored/manifest/kaynak kayıtlarını da karşılaştırın.
+- feedOnly=true, boş cevap anahtarı/çeldiriciler. Öğrenme, düello, test, XP,
+  bakiye ve ilerleme kuralları değişmez. İlk yerel teslimde canlı işlem yapılmadı.
+- Sonraki kullanıcı isteği ve tam dosyaya özel açık onayla V102-KESFET-KATALOG.sql
+  Lessogro / dodrflkwjekldjipgbqd projesinde bir kez uygulandı. İki mevcut özel
+  kataloğa 131'er kayıt; bütün alanlar eşleşti, eski kataloglar ve fonksiyon/ACL
+  özetleri korundu. Şema/RPC/Auth/ödül/bakiye değişikliği yok.
+  SQL SHA-256: 3308adecb273411edea2738520098caca287ea4ea76f971a4e519c92ab9a7ffb.
+  Makbuz: verification-v102/live-catalog.json. Bu veya eski SQL'leri tekrar
+  çalıştırmayın. Yeni canlı SQL ayrı onay gerektirir.
+- Yerel içerik üretimi: `node tools/build-feed-batch.cjs 102 --content-only`.
+  Yeni kimlikler mevcut bulut bildirim/görev kataloglarına bağlıdır. Kullanıcı
+  adına görüntüleme, bildirim veya ödül RPC'si test için çağrılmadı.
+- 2051 → 2182 görünür kart; 3751 → 3882 banka kaydı. Eski 3285 geçerli soru
+  ve 688 test aynen korunur. İçerik/UI kanıtları verification-v102/ içindedir.
+- Rapor/başlıklar: V102-ICERIK-RAPORU.md, V102-YENI-KONULAR.csv.
+  Güncel aktarım makbuzu: V102-AKTARIM-DURUMU.md.
+
 # V101 — 150 yeni, yalnız Ana Sayfa gönderisi
 
 - `extra-facts-v101.js`, `unique-media-v101.js` ve `assets/lessons-v101/`

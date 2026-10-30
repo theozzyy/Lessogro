@@ -1,0 +1,28 @@
+{
+  "key": "v102-sa-pentimento",
+  "file": "assets/lessons-v102/sa-pentimento.svg",
+  "title": "Resmin altında sanatçının kararı değişmiş olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/sa-pentimento.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Pentimentoyu sanatçının çalışma sırasındaki tasarım değişikliği olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "sa-pentimento",
+  "compositionFamily": "revised-contours",
+  "informationSource": "https://www.nationalgallery.org.uk/paintings/glossary/pentimento",
+  "sha256": "f8cd9fe6536af4f37e19952d59384317cce19baf705fec4b394f867bf445680e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "art:pentimento",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

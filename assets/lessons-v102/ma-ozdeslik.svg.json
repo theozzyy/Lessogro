@@ -1,0 +1,28 @@
+{
+  "key": "v102-ma-ozdeslik",
+  "file": "assets/lessons-v102/ma-ozdeslik.svg",
+  "title": "Çizim değişir, bağlantı korunabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ma-ozdeslik.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Graf eşlemesinde görünüş yerine komşuluk korunumunu sınamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ma-ozdeslik",
+  "compositionFamily": "paired-networks",
+  "informationSource": "https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html",
+  "sha256": "d7a92f282fd8c3b3b1a034b25d5a579c4829229f868225da435f7dc4f7260ae5",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "maths:ozdeslik",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v102-co-polynya",
+  "file": "assets/lessons-v102/co-polynya.svg",
+  "title": "Buz örtüsünün içinde açık su kalabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/co-polynya.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Polinyayı deniz buzu içindeki açık su alanı olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "co-polynya",
+  "compositionFamily": "ice-water-plan",
+  "informationSource": "https://science.nasa.gov/earth/earth-observatory/polynya-north-of-alaska-6963/",
+  "sha256": "4c7ca9db3686e07d286d7166e68d3aa72603d594f13737b9d024573f40e02466",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "geography:polynya",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

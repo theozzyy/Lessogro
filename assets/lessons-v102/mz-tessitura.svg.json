@@ -1,0 +1,28 @@
+{
+  "key": "v102-mz-tessitura",
+  "file": "assets/lessons-v102/mz-tessitura.svg",
+  "title": "Uç notalar eserin ağırlık merkezini söylemez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mz-tessitura.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Toplam ses aralığını sık kullanılan ses bölgesinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mz-tessitura",
+  "compositionFamily": "pitch-distribution",
+  "informationSource": "https://odp.library.tamu.edu/stepstomusictheory/back-matter/glossary/",
+  "sha256": "088196aa806927c5894b05dc2a370251807b52bd2439f64828196f491e4cf5bf",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "music:tessitura",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

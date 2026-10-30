@@ -1,0 +1,28 @@
+{
+  "key": "v102-mi-hypostyle",
+  "file": "assets/lessons-v102/mi-hypostyle.svg",
+  "title": "Çatıyı içerde çok sayıda sütun taşır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mi-hypostyle.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Hipostil salonu iç sütunlarla taşınan örtülü mekân olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mi-hypostyle",
+  "compositionFamily": "column-grid-plan",
+  "informationSource": "https://www.memphis.edu/hypostyle/",
+  "sha256": "429fcbcfc0cc404c7ad96a286bb50bde0e9853e07d48d348d8b2673d3d642b4e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "architecture:hypostyle",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

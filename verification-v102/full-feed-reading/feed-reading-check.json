@@ -1,0 +1,664 @@
+{
+  "date": "2026-10-21",
+  "status": "PASS",
+  "scope": "Local Chromium actual renderer/styles. External requests blocked, no real ad, auth or server write. Not physical Android device verification.",
+  "results": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "checked": 2182,
+      "expanded": 1734,
+      "minFont": 8.75,
+      "wheel": 502,
+      "touchMoved": 493,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 14.75,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 10.25,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "checked": 2182,
+      "expanded": 1734,
+      "minFont": 11.75,
+      "wheel": 674,
+      "touchMoved": 659,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 13.25,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "checked": 2182,
+      "expanded": 1575,
+      "minFont": 12,
+      "wheel": 734,
+      "touchMoved": 719,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 17,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 17,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 13.25,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 17,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 17,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 17,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checked": 2182,
+      "expanded": 1523,
+      "minFont": 12.25,
+      "wheel": 778,
+      "touchMoved": 762,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18.25,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18.25,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 14.75,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18.25,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18.25,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18.25,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 508,
+        "height": 907
+      },
+      "checked": 2182,
+      "expanded": 1438,
+      "minFont": 14,
+      "wheel": 841,
+      "touchMoved": 821,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 16.75,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 520,
+        "height": 907
+      },
+      "checked": 2182,
+      "expanded": 1438,
+      "minFont": 14,
+      "wheel": 841,
+      "touchMoved": 822,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 16.75,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "checked": 2182,
+      "expanded": 2181,
+      "minFont": 8.25,
+      "wheel": 648,
+      "touchMoved": null,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 14.75,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 15.75,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 11.75,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 18,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "checked": 2182,
+      "expanded": 1438,
+      "minFont": 14,
+      "wheel": 834,
+      "touchMoved": null,
+      "noToggleJump": true,
+      "unchangedPanelHeight": true,
+      "stableActions": true,
+      "resizePreservesCard": true,
+      "keyboardNavigation": true,
+      "socialControlsBothStates": true,
+      "reportTargetPreserved": true,
+      "noLiveReportWritten": true,
+      "videoRows": [
+        {
+          "key": "v64-matematik-uygun-bolge-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "v64-teknoloji-sql-uc-deger-q1",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "v56-fizik-t01-q4",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 16.75,
+          "stableActions": true
+        },
+        {
+          "key": "legacy-10137",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-fizik-ohm",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        },
+        {
+          "key": "science-biyoloji-transkripsiyon",
+          "fit": "fit",
+          "paused": true,
+          "controls": true,
+          "muted": true,
+          "captions": true,
+          "font": 19.75,
+          "stableActions": true
+        }
+      ],
+      "failures": []
+    }
+  ],
+  "errors": []
+}

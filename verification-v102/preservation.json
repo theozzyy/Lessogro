@@ -1,0 +1,45 @@
+{
+  "comparedTo": "V101 full local source",
+  "oldFilesByteIdentical": 5906,
+  "changedExistingFiles": [
+    ".vercelignore",
+    "AGENTS.md",
+    "index.html",
+    "sw.js"
+  ],
+  "missingExistingFiles": [],
+  "oldRuntimeAndStylesUnchanged": true,
+  "oldContentAndMediaUnchanged": true,
+  "questions": 3285,
+  "tests": 688,
+  "sqlCreated": false,
+  "supabaseAccessed": false,
+  "githubOrDeploymentRun": false,
+  "numericalChecks": {
+    "balancedPairs3": [
+      "((()))",
+      "(()())",
+      "(())()",
+      "()(())",
+      "()()()"
+    ],
+    "derangements3": [
+      "BCA",
+      "CAB"
+    ],
+    "inclusionExclusion": 19,
+    "transitionRowSums": 1,
+    "absorptionTruthTable": true,
+    "evenParityTwoFlipsUndetected": true,
+    "polymeterRealignment": 6,
+    "crossdateMatchingBoundaries": [
+      165.1,
+      475.6
+    ]
+  },
+  "scope": "Local snapshots and offline Chromium checks only; no production/user state changed.",
+  "fullOldBankRecordsDeepEqual": 3751,
+  "oldMediaEntriesDeepEqual": 2051,
+  "fullLessonDefinitionsDeepEqual": 688,
+  "allNewCardsExcludedFromQuestions": true
+}

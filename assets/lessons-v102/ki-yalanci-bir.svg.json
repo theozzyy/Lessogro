@@ -1,0 +1,28 @@
+{
+  "key": "v102-ki-yalanci-bir",
+  "file": "assets/lessons-v102/ki-yalanci-bir.svg",
+  "title": "Fazla reaktif yaklaşık sabit kalabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ki-yalanci-bir.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sözde birinci derece yaklaşımının büyük fazlalık koşulunu tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ki-yalanci-bir",
+  "compositionFamily": "concentration-time",
+  "informationSource": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Kinetics/02%3A_Reaction_Rates/2.08%3A_Second-Order_Reactions/2.8.01%3A_Pseudo-1st-order_reactions",
+  "sha256": "ef448e7c760ae4e2849ab5a0b7f399a572dcfa0eeeb3dcc1a4aafff0047838a2",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "chemistry:yalanci-bir",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

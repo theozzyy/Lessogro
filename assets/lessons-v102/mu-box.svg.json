@@ -1,0 +1,28 @@
+{
+  "key": "v102-mu-box",
+  "file": "assets/lessons-v102/mu-box.svg",
+  "title": "Asitsiz olmak alkali rezerv demek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mu-box.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Başlangıç pH’ıyla alkali tampon rezervini ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mu-box",
+  "compositionFamily": "buffer-reserve-comparison",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/protective-enclosures-books-paper.html",
+  "sha256": "af6e3779e798ce70064d2d093a46d700d6a34433e453ffbb8d4b6d2334ea4f30",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "museum:box",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v102-bi-endosimbiyoz",
+  "file": "assets/lessons-v102/bi-endosimbiyoz.svg",
+  "title": "İç ortak taşıyan hücre yeniden ortak olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/bi-endosimbiyoz.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Birincil ve ikincil endosimbiyozu içeri alınan hücre tipine göre ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "bi-endosimbiyoz",
+  "compositionFamily": "nested-cell-sequence",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+  "sha256": "42a5ee30e49edfa16f0e4e6e3398b9f06229bb7c322439e230179179c2a22713",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "biology:endosimbiyoz",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

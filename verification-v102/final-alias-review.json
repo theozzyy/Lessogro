@@ -1,0 +1,1602 @@
+[
+  {
+    "slug": "ma-kapsama",
+    "aliases": [
+      "dahil etme",
+      "inclusion exclusion",
+      "Dahil etme çıkarma ilkesi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-ozdeslik",
+    "aliases": [
+      "izomorfizm",
+      "isomorphism",
+      "Graf izomorfizmi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-katalan",
+    "aliases": [
+      "catalan",
+      "dengeli parantez",
+      "Dengeli parantez dizileri"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-derangement",
+    "aliases": [
+      "derangement",
+      "sabitsiz permütasyon",
+      "Sabitsiz permütasyon"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-markov",
+    "aliases": [
+      "markov",
+      "geçiş matrisi",
+      "Stokastik geçiş matrisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-hall",
+    "aliases": [
+      "hall teoremi",
+      "hall's marriage",
+      "Hall eşleme koşulu"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-konigsberg",
+    "aliases": [
+      "köprü kenar",
+      "bridge edge",
+      "Grafta köprü kenar"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ma-boolean",
+    "aliases": [
+      "soğurma yasası",
+      "absorption law",
+      "Boole cebirinde soğurma"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-poynting",
+    "aliases": [
+      "poynting",
+      "Poynting vektörü"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-mutual",
+    "aliases": [
+      "karşılıklı indük",
+      "mutual inductance",
+      "Karşılıklı indüktans"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-fazor",
+    "aliases": [
+      "fazör",
+      "phasor",
+      "reaktans",
+      "AC devresinde faz farkı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-terminal",
+    "aliases": [
+      "terminal hız",
+      "limit hız",
+      "Terminal hızda kuvvet dengesi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-serbestlik",
+    "aliases": [
+      "eşbölüşüm",
+      "equipartition",
+      "Enerjinin eşbölüşümü"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-malus2",
+    "aliases": [
+      "optik etkinlik",
+      "optical activity",
+      "Optik etkinlik"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-cift-kirik",
+    "aliases": [
+      "çift kırılma",
+      "birefringence",
+      "Çift kırılma"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-deri",
+    "aliases": [
+      "deri etkisi",
+      "skin effect",
+      "Alternatif akımda deri etkisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fi-yer-degistirme",
+    "aliases": [
+      "yer değiştirme akımı",
+      "displacement current",
+      "Yer değiştirme akımı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-faz-kurali",
+    "aliases": [
+      "faz kuralı",
+      "phase rule",
+      "Gibbs faz kuralı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-eutek",
+    "aliases": [
+      "ötektik",
+      "eutectic",
+      "Ötektik katılaşma"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-lewis-cift",
+    "aliases": [
+      "hsab",
+      "sert ve yumuşak",
+      "Sert ve yumuşak asit baz eşleşmesi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-osmotik",
+    "aliases": [
+      "ters ozmoz",
+      "reverse osmosis",
+      "Ters ozmoz"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-gecis-durum",
+    "aliases": [
+      "geçiş durumu",
+      "transition state",
+      "Geçiş durumu ile ara ürün"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-kompleks-iyon",
+    "aliases": [
+      "koordinasyon sayısı",
+      "Koordinasyon sayısı ve yükseltgenme basamağı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-jahn-teller",
+    "aliases": [
+      "jahn",
+      "teller",
+      "Jahn–Teller bozulması"
+    ],
+    "hits": [
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v101-degisenler.zip!dersreels/content-v101-authored.json",
+        "excerpt": "onne\", \"course\": \"sanat\", \"conceptid\": \"v101-sa-cloisonne\", \"concept\": \"cloisonné emaye\", \"title\": \"teller renk alanlarinin sinirini kurar\", \"text\": \"cloisonné emayede metal yüzeye eklenen ince metal bölmeler, renkli emaye alanlarini birbirinden ayirir. pişirimden sonra bölme"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v101-degisenler.zip!dersreels/extra-facts-v101.js",
+        "excerpt": "isonnéde emaye alanini kuran ek metal bölmeleri tanimak.\", \"visual\": { \"kind\": \"diagram\", \"title\": \"teller renk alanlarinin sinirini kurar\", \"composition\": \"wired-enamel\", \"compositionid\": \"sa-cloisonne\" }, \"author\": \"lessogro\", \"course\": \"sanat\", \"topic\": \"teller renk alanla"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v101-degisenler.zip!dersreels/extra-facts-v101.js",
+        "excerpt": "ired-enamel\", \"compositionid\": \"sa-cloisonne\" }, \"author\": \"lessogro\", \"course\": \"sanat\", \"topic\": \"teller renk alanlarinin sinirini kurar\", \"text\": \"cloisonné emayede metal yüzeye eklenen ince metal bölmeler, renkli emaye alanlarini birbirinden ayirir. pişirimden sonra bölme"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v71-authored.json",
+        "excerpt": " [], \"text\": \"sarangi, deri kapli rezonatöre sahip, yayla çalinan perdesiz bir telli çalgidir. bazi teller doğrudan çalinmadan başka tellerle titreşebilir; bunlara sempatik teller denir.\\n\\nancak fotoğraftaki küçük gujarat sarangisinde bu teller yoktur. tipik özellikleri, kol"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v71-authored.json",
+        "excerpt": "z bir telli çalgidir. bazi teller doğrudan çalinmadan başka tellerle titreşebilir; bunlara sempatik teller denir.\\n\\nancak fotoğraftaki küçük gujarat sarangisinde bu teller yoktur. tipik özellikleri, koleksiyondaki her örneğe koşulsuz yükleme.\", \"source\": \"https://www.metmuse"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v71.js",
+        "excerpt": "ir\", \"text\": \"sarangi, deri kapli rezonatöre sahip, yayla çalinan perdesiz bir telli çalgidir. bazi teller doğrudan çalinmadan başka tellerle titreşebilir; bunlara sempatik teller denir.\\n\\nancak fotoğraftaki küçük gujarat sarangisinde bu teller yoktur. tipik özellikleri, kol"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v71.js",
+        "excerpt": "z bir telli çalgidir. bazi teller doğrudan çalinmadan başka tellerle titreşebilir; bunlara sempatik teller denir.\\n\\nancak fotoğraftaki küçük gujarat sarangisinde bu teller yoktur. tipik özellikleri, koleksiyondaki her örneğe koşulsuz yükleme.\", \"blank\": \"\", \"wrong\": [], \"exp"
+      },
+      {
+        "alias": "teller",
+        "file": "outputs\\DersKaydir-education-batch-v101\\dersreels\\V101-KESFET-KATALOG.sql",
+        "excerpt": "swer_policy\":{}},{\"question_key\":\"v101-sa-cloisonne\",\"note_id\":4030583667,\"course\":\"sanat\",\"topic\":\"teller renk alanlarinin sinirini kurar\",\"accepted_answers\":[],\"answer_language\":\"tr\",\"answer_policy\":{}},{\"question_key\":\"v101-sa-champleve\",\"note_id\":1444783226,\"course\":\"sana"
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "“teller” sözcüğü eski emaye bölme tellerinde geçiyor; Jahn–Teller etkisi öğretilmiyor."
+  },
+  {
+    "slug": "ki-kinetik-kontrol",
+    "aliases": [
+      "kinetik kontrol",
+      "termodinamik kontrol",
+      "Kinetik ve termodinamik ürün"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ki-yalanci-bir",
+    "aliases": [
+      "sözde birinci",
+      "yalancı birinci",
+      "pseudo-first",
+      "Sözde birinci dereceden hız"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-epistasis",
+    "aliases": [
+      "epistaz",
+      "epistasis",
+      "Epistaz"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-okazaki",
+    "aliases": [
+      "okazaki",
+      "Okazaki parçaları"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-karyotip",
+    "aliases": [
+      "karyotip",
+      "Karyotip düzeni"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-gameto",
+    "aliases": [
+      "gametofit",
+      "sporofit",
+      "döl almaşı",
+      "Bitkilerde döl almaşı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-apomorf",
+    "aliases": [
+      "sinapomorfi",
+      "apomorfi",
+      "Ortak türemiş karakter"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-hox",
+    "aliases": [
+      "hox",
+      "Hox genlerinde bölgesel kimlik"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "bi-endosimbiyoz",
+    "aliases": [
+      "ikincil endosimbiyoz",
+      "İkincil endosimbiyoz"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-afferent",
+    "aliases": [
+      "afferent",
+      "efferent",
+      "Omurilikte duyu ve motor kökler"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-portal",
+    "aliases": [
+      "portal dolaşım",
+      "portal vein",
+      "Karaciğer portal dolaşımı"
+    ],
+    "hits": [
+      {
+        "alias": "portal dolaşım",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-science.js",
+        "excerpt": "geri getirir. kan akciğerlerde gaz alişverişi yapar.\",blank:\"küçük dolaşim\",wrong:[\"büyük dolaşim\",\"portal dolaşim\",\"lenf dolaşimi\"],visual:{kind:\"body\",title:\"kalp ile akciğer arasindaki yol\",focus:\"küçük dolaşim\",labels:[\"sağ karincik\",\"akciğerler\",\"sol kulakçik\"],detail:\"akciğer d"
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Eski küçük dolaşım sorusunda portal dolaşım yalnız yanlış seçenek."
+  },
+  {
+    "slug": "ti-osteon",
+    "aliases": [
+      "osteon",
+      "Osteon yapısı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-iso",
+    "aliases": [
+      "izometrik",
+      "isometric",
+      "İzometrik kasılma"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-csf",
+    "aliases": [
+      "beyin omurilik sıvısı",
+      "cerebrospinal",
+      "Beyin omurilik sıvısının yolu"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-otolith",
+    "aliases": [
+      "otolit",
+      "otolith",
+      "Otolit organlar ve doğrusal ivme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-bloodbrain",
+    "aliases": [
+      "kan beyin bariyer",
+      "blood-brain",
+      "Kan beyin bariyeri"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ti-silli-epitel",
+    "aliases": [
+      "silli epitel",
+      "silya",
+      "cilia",
+      "Silli epitelde yüzey taşınması"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-aberasyon",
+    "aliases": [
+      "aberasyon",
+      "aberration",
+      "Işık aberasyonu"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-nutation",
+    "aliases": [
+      "nütasyon",
+      "nutation",
+      "Dünya ekseninde nütasyon"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-limb",
+    "aliases": [
+      "kenar kararması",
+      "limb darkening",
+      "Güneş diskinin kenar kararması"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-sarz",
+    "aliases": [
+      "saros",
+      "Saros döngüsü"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-oksi",
+    "aliases": [
+      "okültasyon",
+      "occultation",
+      "Örtülme ve geçiş geometrisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-kirkwood",
+    "aliases": [
+      "kirkwood",
+      "Kirkwood boşlukları"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-magnetar",
+    "aliases": [
+      "magnetar",
+      "Magnetar"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "as-helioseis",
+    "aliases": [
+      "helioseism",
+      "sismolojisi",
+      "Güneş sismolojisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-barchan",
+    "aliases": [
+      "barkan",
+      "barchan",
+      "Barkan kumulunun biçimi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-loess",
+    "aliases": [
+      "lös",
+      "loess",
+      "Lös birikimi"
+    ],
+    "hits": [
+      {
+        "alias": "lös",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-social.js",
+        "excerpt": "nu depolayan ve iletebilen geçirgen jeolojik birime akifer denir.\", \"akifer\", [\"krater\", \"fiyort\", \"lös\"], \"chart\", \"su taşiyan katman\", [\"yağiş\", \"geçirgen katman\", \"yeralti suyu\"], \"yeralti suyunun biriktiği jeolojik birim\"], [\"karst\", \"coğrafya\", \"çözünmeyle oluşan şeki"
+      },
+      {
+        "alias": "lös",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-social.js",
+        "excerpt": "aşiyip biriktirdiği karişik boyutlu kaya ve toprak malzemesine moren denir.\", \"moren\", [\"alüvyon\", \"lös\", \"lav\"], \"chart\", \"buzul birikintisi\", [\"buzul\", \"kaya\", \"birikim\"], \"buzulun taşidiği tortular\"], [\"kumul\", \"coğrafya\", \"rüzgârin kum tepeleri\", \"rüzgârin taşidiği kum"
+      },
+      {
+        "alias": "lös",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/supabase/migrations/20261024121849_friends_duels_v85.sql",
+        "excerpt": "suyunu depolayan ve iletebilen geçirgen jeolojik birime _____ denir.','[\"akifer\",\"fiyort\",\"krater\",\"lös\"]','tr','',''), ('social-karst','kireç taşi gibi çözünebilen kayaçlarin suyla aşinmasi sonucu gelişen yer şekilleri _____ şekiller olarak adlandirilir.','[\"buzul\",\"karst"
+      },
+      {
+        "alias": "lös",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/supabase/migrations/20261024121849_friends_duels_v85.sql",
+        "excerpt": "in taşiyip biriktirdiği karişik boyutlu kaya ve toprak malzemesine _____ denir.','[\"alüvyon\",\"lav\",\"lös\",\"moren\"]','tr','',''), ('social-kumul','rüzgârin taşidiği kumlari biriktirmesiyle oluşan tepelere _____ denir; kumullar rüzgâr yönüne göre biçim değiştirebilir.','[\"dol"
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Lös, eski akifer/moren kartlarında yalnız çeldirici; yeni hedef siltin rüzgârla birikimi."
+  },
+  {
+    "slug": "co-pingo",
+    "aliases": [
+      "pingo",
+      "Pingo"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-thermo",
+    "aliases": [
+      "termokarst",
+      "Termokarst"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-polynya",
+    "aliases": [
+      "polinya",
+      "polynya",
+      "Polinya"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-katabatic",
+    "aliases": [
+      "katabatik",
+      "Katabatik rüzgâr"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-solif",
+    "aliases": [
+      "soliflüksiyon",
+      "solifluction",
+      "Soliflüksiyon"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "co-dendritic",
+    "aliases": [
+      "dendritik",
+      "kafes drenaj",
+      "Drenaj ağında dendritik ve kafes düzen"
+    ],
+    "hits": [
+      {
+        "alias": "dendritik",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v61-authored.json",
+        "excerpt": "b hücresine {} hücresi denir.\", \"answer\": \"plazma\", \"wrong\": [ \"yardimci t\", \"bellek t\", \"foliküler dendritik\" ], \"explanation\": \"antijenle etkinleşen b hücrelerinin bir kismi antikor üreten plazma hücrelerine farklilaşir.\" }, { \"text\": \"uygun antijene özgü lenfositlerin seçilip"
+      },
+      {
+        "alias": "dendritik",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v61.js",
+        "excerpt": "ücresine plazma hücresi denir.\", \"blank\": \"plazma\", \"wrong\": [ \"yardimci t\", \"bellek t\", \"foliküler dendritik\" ], \"explanation\": \"antijenle etkinleşen b hücrelerinin bir kismi antikor üreten plazma hücrelerine farklilaşir.\", \"source\": \"https://openstax.org/books/biology-2e/pages"
+      },
+      {
+        "alias": "dendritik",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/supabase/migrations/20261024121849_friends_duels_v85.sql",
+        "excerpt": " yüksek miktarda salgilayan, farklilaşmiş b hücresine _____ hücresi denir.','[\"bellek t\",\"foliküler dendritik\",\"plazma\",\"yardimci t\"]','tr','',''), ('v61-biyoloji-t04-q2','uygun antijene özgü lenfositlerin seçilip çoğalmasi _____ olarak adlandirilir.','[\"klonal genişleme\",\"negat"
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Eski eşleşme bağışıklık hücresinin adıdır; akarsu drenaj ağı değildir."
+  },
+  {
+    "slug": "co-esker",
+    "aliases": [
+      "esker",
+      "Esker"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-blocking",
+    "aliases": [
+      "engelleme etkisi",
+      "blocking effect",
+      "Koşullanmada engelleme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-algisal-hazirlama",
+    "aliases": [
+      "algısal hazırlama",
+      "perceptual priming",
+      "Algısal hazırlama"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-bystander",
+    "aliases": [
+      "sorumluluğun dağılması",
+      "bystander",
+      "Sorumluluğun dağılması"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-overjust",
+    "aliases": [
+      "aşırı gerekçelendirme",
+      "overjustification",
+      "Aşırı gerekçelendirme etkisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-serial",
+    "aliases": [
+      "seri konum",
+      "serial position",
+      "Seri konum etkisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-wm-loop",
+    "aliases": [
+      "fonolojik döngü",
+      "phonological loop",
+      "Fonolojik döngü"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-prototip-ornek",
+    "aliases": [
+      "prototip",
+      "exemplar",
+      "Prototip ve örnek temsilleri"
+    ],
+    "hits": [
+      {
+        "alias": "prototip",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-v61-authored.json",
+        "excerpt": "çeriğine başka bir erişim kanali sağlar.\" }, { \"text\": \"tekerlekli sandalye kullanan ziyaretçilerle prototip denenince düğmelerin erişilemediği görülüyor. bu test, tasarim varsayimini yalniz uzman beğenisi yerine {} kanitiyla sinar.\", \"answer\": \"gerçek kullanim\", \"wrong\": [ \"zi"
+      },
+      {
+        "alias": "prototip",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v56.js",
+        "excerpt": "enmeyi kanitlamaz; gözlem, görüşme ve uygun öğrenme göstergeleri birlikte kullanilabilir. küçük bir prototip çalişmasinin sonuçlari, katilimci özellikleri ve bağlam sinirlariyla raporlanmalidir.\", \"source\": \"https://repository.si.edu/bitstreams/8aebb937-edd4-4f8f-90be-d1f484a1c"
+      },
+      {
+        "alias": "prototip",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/extra-facts-v61.js",
+        "excerpt": "opic\": \"erişim yollarini birlikte tasarlamak\", \"text\": \"tekerlekli sandalye kullanan ziyaretçilerle prototip denenince düğmelerin erişilemediği görülüyor. bu test, tasarim varsayimini yalniz uzman beğenisi yerine gerçek kullanim kanitiyla sinar.\", \"blank\": \"gerçek kullanim\", \"w"
+      },
+      {
+        "alias": "prototip",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/supabase/migrations/20261024121849_friends_duels_v85.sql",
+        "excerpt": "şiddeti artişi\"]','tr','',''), ('v61-muzecilik-t04-q5','tekerlekli sandalye kullanan ziyaretçilerle prototip denenince düğmelerin erişilemediği görülüyor. bu test, tasarim varsayimini yalniz uzman beğenisi yerine _____ kanitiyla sinar.','[\"dosya çözünürlüğü\",\"gerçek kullanim\",\""
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Eski prototip, müze arayüzünün deneme tasarımıdır; zihinsel kategori temsili değildir."
+  },
+  {
+    "slug": "ps-temel-duzey",
+    "aliases": [
+      "temel düzey kategori",
+      "basic-level",
+      "Temel düzey kategori"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-cogulcu-cehalet",
+    "aliases": [
+      "çoğulcu cehalet",
+      "pluralistic ignorance",
+      "Çoğulcu cehalet"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ps-yardim-maliyeti",
+    "aliases": [
+      "yardım etmenin maliyet",
+      "yardımın maliyet",
+      "Yardımda maliyet ve yarar değerlendirmesi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-grue",
+    "aliases": [
+      "goodman",
+      "grue",
+      "Goodman’ın yeni tümevarım bilmecesi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-hume",
+    "aliases": [
+      "hume çatalı",
+      "hume's fork",
+      "Hume çatalı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-zombie",
+    "aliases": [
+      "felsefi zombi",
+      "philosophical zombie",
+      "Felsefi zombi düşünce deneyi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-russell",
+    "aliases": [
+      "russell paradoksu",
+      "Russell paradoksu"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-possible",
+    "aliases": [
+      "katı gösterici",
+      "rigid designator",
+      "Katı gösterici"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-knowledge-how",
+    "aliases": [
+      "know-how",
+      "knowledge-how",
+      "Nasıl yapılacağını bilmek"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-teleology",
+    "aliases": [
+      "etiyolojik",
+      "teleological notions",
+      "Etiyolojik işlev açıklaması"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-arrow",
+    "aliases": [
+      "arrow",
+      "olanaksızlık teoremi",
+      "Arrow olanaksızlık teoremi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-temellendirme",
+    "aliases": [
+      "metafiziksel temellendirme",
+      "metaphysical grounding",
+      "Metafiziksel temellendirme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "fe-tanisiklik",
+    "aliases": [
+      "tanışıklık yoluyla",
+      "tanışıklıkla bilgi",
+      "acquaintance",
+      "Tanışıklık ve betimlemeyle bilgi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-drypoint",
+    "aliases": [
+      "kuru kazı",
+      "drypoint",
+      "Kuru kazıda çapak"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-verre",
+    "aliases": [
+      "cam altı",
+      "reverse glass",
+      "Cam altı resimde katman sırası"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-damascene",
+    "aliases": [
+      "damascene",
+      "şam işi",
+      "Metalde kakma"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-pentimento",
+    "aliases": [
+      "pentimento",
+      "Pentimento"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-sinopia",
+    "aliases": [
+      "sinopya",
+      "sinopia",
+      "Sinopya ve fresk ön çizimi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-cartoon",
+    "aliases": [
+      "pouncing",
+      "spolvero",
+      "Delikleme yoluyla desen aktarımı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-gesso",
+    "aliases": [
+      "gesso",
+      "Gesso hazırlık katmanı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-scumble",
+    "aliases": [
+      "scumbling",
+      "scumble",
+      "Scumble uygulaması"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-prunt",
+    "aliases": [
+      "prunt",
+      "Camda prunt"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "sa-trailing",
+    "aliases": [
+      "cam iplik",
+      "camda iplik",
+      "trailing",
+      "Camda iplik bezeme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-datalogger",
+    "aliases": [
+      "veri kaydedici",
+      "datalogger",
+      "Sürekli çevre kaydı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-raking",
+    "aliases": [
+      "yanal ışık",
+      "raking light",
+      "Yanal ışıkta inceleme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-box",
+    "aliases": [
+      "tamponlanmış",
+      "buffered paper",
+      "Tamponlanmış kağıt"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-ct",
+    "aliases": [
+      "tomografi",
+      "computed tomography",
+      "Koruma incelemesinde tomografi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-airchange",
+    "aliases": [
+      "hava değişim hızı",
+      "airtightness",
+      "tracer gas",
+      "Vitrinde hava değişim hızı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-uv-fluo",
+    "aliases": [
+      "uv uyarımlı",
+      "uv fluorescence",
+      "UV uyarımlı floresans"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mu-specular",
+    "aliases": [
+      "aynasalışık",
+      "aynasal ışık",
+      "specular light",
+      "Aynasal ışık geometrisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mz-neighbor",
+    "aliases": [
+      "işleme notası",
+      "neighbor tone",
+      "İşleme notası"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mz-tessitura",
+    "aliases": [
+      "tessitura",
+      "Tessitura ve ses aralığı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mz-tuplet",
+    "aliases": [
+      "beşleme",
+      "quintuplet",
+      "Beşleme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mz-polymeter",
+    "aliases": [
+      "polimetre",
+      "polymeter",
+      "Polimetre"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mz-ametrik",
+    "aliases": [
+      "ametrik",
+      "ametric",
+      "Ametrik müzik"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mz-metrik-gecis",
+    "aliases": [
+      "metrik modülasyon",
+      "metric modulation",
+      "Metrik modülasyon"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-squinch",
+    "aliases": [
+      "tromp",
+      "squinch",
+      "Tromp ve köşe geçişi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-triforium",
+    "aliases": [
+      "triforyum",
+      "triforium",
+      "Triforyum"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-entasis",
+    "aliases": [
+      "entasis",
+      "Entasis"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-corbelling",
+    "aliases": [
+      "bindirme kemer",
+      "corbel arch",
+      "Bindirmeli açıklık"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-spandrel",
+    "aliases": [
+      "spandrel",
+      "köşelik",
+      "Kemer köşeliği"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-hypostyle",
+    "aliases": [
+      "hipostil",
+      "hypostyle",
+      "Hipostil salon"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-pise",
+    "aliases": [
+      "sıkıştırılmış toprak",
+      "rammed earth",
+      "Sıkıştırılmış toprak"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "mi-hyperboloid",
+    "aliases": [
+      "hiperboloit",
+      "hyperboloid",
+      "Hiperboloit ve doğrusal üreteçler"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-merkle",
+    "aliases": [
+      "merkle",
+      "Merkle ağacı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-crc",
+    "aliases": [
+      "crc",
+      "cyclic redundancy",
+      "CRC hata denetimi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-parity",
+    "aliases": [
+      "parite biti",
+      "parity bit",
+      "Tek eşlik bitinin sınırı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-hmac",
+    "aliases": [
+      "hmac",
+      "HMAC"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-salt",
+    "aliases": [
+      "parola tuzu",
+      "salted",
+      "Parola özetinde tuz"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-deadlock",
+    "aliases": [
+      "deadlock",
+      "karşılıklı kilitlenme",
+      "Karşılıklı kilitlenme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-backpressure",
+    "aliases": [
+      "geri basınç",
+      "backpressure",
+      "Akışta geri basınç"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-debounce",
+    "aliases": [
+      "debounce",
+      "throttle",
+      "Debounce ve throttle"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "te-css-ozgulluk",
+    "aliases": [
+      "css özgüll",
+      "specificity",
+      "CSS özgüllüğünün karşılaştırılması"
+    ],
+    "hits": [
+      {
+        "alias": "specificity",
+        "file": "outputs\\DersKaydir-v97-degisenler.zip!dersreels/content-v97-authored.json",
+        "excerpt": "eley.edu/~jfkihlstrom/introductionweb/memory_supplement.htm\", \"sourcename\": \"uc berkeley · encoding specificity\", \"aliases\": [ \"kodlama özgüllüğü\", \"encoding specificity\" ], \"novelty\": \"eski geri getirme aliştirmasi ve öğrenme transferinden farkli; ipucu ile ilk kodlamanin etkileş"
+      },
+      {
+        "alias": "specificity",
+        "file": "outputs\\DersKaydir-v97-degisenler.zip!dersreels/content-v97-authored.json",
+        "excerpt": "m\", \"sourcename\": \"uc berkeley · encoding specificity\", \"aliases\": [ \"kodlama özgüllüğü\", \"encoding specificity\" ], \"novelty\": \"eski geri getirme aliştirmasi ve öğrenme transferinden farkli; ipucu ile ilk kodlamanin etkileşimi.\", \"media\": { \"type\": \"diagram\", \"composition\": \"ps-ko"
+      },
+      {
+        "alias": "specificity",
+        "file": "outputs\\DersKaydir-v97-degisenler.zip!dersreels/extra-facts-v97.js",
+        "excerpt": "eley.edu/~jfkihlstrom/introductionweb/memory_supplement.htm\", \"sourcename\": \"uc berkeley · encoding specificity\", \"language\": \"tr\", \"level\": \"orta\", \"gradeband\": \"lise / konu zenginleştirme\", \"exams\": [], \"feedonly\": true, \"feedhidden\": false, \"feedcard\": { \"title\": \"doğru ipucu, "
+      },
+      {
+        "alias": "specificity",
+        "file": "outputs\\DersKaydir-v97-degisenler.zip!dersreels/extra-facts-v97.js",
+        "excerpt": "eley.edu/~jfkihlstrom/introductionweb/memory_supplement.htm\", \"sourcename\": \"uc berkeley · encoding specificity\", \"level\": \"orta\", \"gradeband\": \"lise / konu zenginleştirme\", \"exams\": [] } }, { \"key\": \"v97-as-librasyon\", \"conceptid\": \"v97-concept-as-librasyon\", \"concept\": \"ay libra"
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Eski specificity bellek kodlama özgüllüğüdür; CSS seçici bileşenleri değildir."
+  },
+  {
+    "slug": "te-html-bool",
+    "aliases": [
+      "disabled=",
+      "boole öznitelik",
+      "HTML’de boole öznitelik"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ta-crossdate",
+    "aliases": [
+      "çapraz tarihleme",
+      "crossdating",
+      "Ağaç halkalarında çapraz tarihleme"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ta-varv",
+    "aliases": [
+      "varv",
+      "Varv kronolojisi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ta-obsidyen",
+    "aliases": [
+      "obsidyen",
+      "obsidian",
+      "Obsidyenin kaynak analizi"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ta-mum",
+    "aliases": [
+      "mumlu yazı",
+      "wax tablet",
+      "Mumlu yazı tabletleri"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ta-luminesans",
+    "aliases": [
+      "lüminesans tarihleme",
+      "luminescence dating",
+      "Lüminesans tarihlemenin saati"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ta-manyetik",
+    "aliases": [
+      "arkeomanyet",
+      "archaeomagnet",
+      "Arkeolojik kalıntının manyetik kaydı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ed-lipogram",
+    "aliases": [
+      "lipogram",
+      "Lipogram kısıtı"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ed-palindrom",
+    "aliases": [
+      "palindrom",
+      "Palindromda okuma yönü"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "ed-metalepsis",
+    "aliases": [
+      "metalepsis",
+      "Anlatısal metalepsis"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "en-historic",
+    "aliases": [
+      "historic",
+      "historical",
+      "Historic ve historical"
+    ],
+    "hits": [
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/supabase/migrations/20261023204344_quests_xp_v82.sql",
+        "excerpt": "thing; end if; end if; perform lessogro_private.quest_assign_v82(uid,today,s.timezone); -- reliable historical five-question receipts count for base test xp once, including failure then pass. insert into lessogro_private.xp_events_v82(owner_id,event_key,xp,earned_at) select uid,'"
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/tools/quests-v82.sql",
+        "excerpt": "thing; end if; end if; perform lessogro_private.quest_assign_v82(uid,today,s.timezone); -- reliable historical five-question receipts count for base test xp once, including failure then pass. insert into lessogro_private.xp_events_v82(owner_id,event_key,xp,earned_at) select uid,'"
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/supabase/migrations/20261025213703_duel_scope_pool_v93.sql",
+        "excerpt": "-b2read-04','english-v74-b2-u10-l1','the contrast is between expected practical guidance and actual historical discussion.','{\"sourcetitle\": \"british council · b2 reading (yalniz düzey çerçevesi)\", \"sourceurl\": \"https://learnenglish.britishcouncil.org/free-resources/reading/b2\", "
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/supabase/migrations/20261025213703_duel_scope_pool_v93.sql",
+        "excerpt": "malari kullanilmadi. çözüm kontrolü: the contrast is between expected practical guidance and actual historical discussion.\", \"authorship\": \"derskaydir için bu çalişma sirasinda bağimsiz yazim; kaynak soru/örnek kopyalanmadi.\", \"checkedon\": \"2026-10-26\", \"level\": \"b2\"}') on confli"
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/tools/duel-questions-v93-authored.json",
+        "excerpt": "k.\" ], \"correct\": 0, \"explanation\": \"the contrast is between expected practical guidance and actual historical discussion.\", \"language\": \"en\", \"sourcetitle\": \"british council · b2 reading (yalniz düzey çerçevesi)\", \"sourceurl\": \"https://learnenglish.britishcouncil.org/free-resour"
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/tools/duel-questions-v93-authored.json",
+        "excerpt": "malari kullanilmadi. çözüm kontrolü: the contrast is between expected practical guidance and actual historical discussion.\", \"authorship\": \"derskaydir için bu çalişma sirasinda bağimsiz yazim; kaynak soru/örnek kopyalanmadi.\", \"checkedon\": \"2026-10-26\", \"reviewstatus\": \"second-pa"
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v95-degisenler.zip!dersreels/supabase/migrations/20261027113133_duel_question_cycle_v95.sql",
+        "excerpt": "cord_seen_v95(new.id);return null; end $$; -- brief write lock closes the backfill/trigger race; no historical match is updated. lock table lessogro_private.duel_matches_v85 in share row exclusive mode; drop trigger if exists duel_seen_v95 on lessogro_private.duel_matches_v85; cr"
+      },
+      {
+        "alias": "historical",
+        "file": "outputs\\DersKaydir-v95-degisenler.zip!dersreels/tools/duel-cycle-v95.sql",
+        "excerpt": "cord_seen_v95(new.id);return null; end $$; -- brief write lock closes the backfill/trigger race; no historical match is updated. lock table lessogro_private.duel_matches_v85 in share row exclusive mode; drop trigger if exists duel_seen_v95 on lessogro_private.duel_matches_v85; cr"
+      },
+      {
+        "alias": "historical",
+        "file": "work\\v82\\quests-body.sql",
+        "excerpt": "thing; end if; end if; perform lessogro_private.quest_assign_v82(uid,today,s.timezone); -- reliable historical five-question receipts count for base test xp once, including failure then pass. insert into lessogro_private.xp_events_v82(owner_id,event_key,xp,earned_at) select uid,'"
+      },
+      {
+        "alias": "historical",
+        "file": "work\\v95\\direct-approved-install.sql",
+        "excerpt": "cord_seen_v95(new.id);return null; end $$; -- brief write lock closes the backfill/trigger race; no historical match is updated. lock table lessogro_private.duel_matches_v85 in share row exclusive mode; drop trigger if exists duel_seen_v95 on lessogro_private.duel_matches_v85; cr"
+      }
+    ],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Eski historical SQL yorumunda veya okuma parçasının betimlemesinde kullanılır; historic/historical sıfat ayrımını öğretmez."
+  },
+  {
+    "slug": "en-stationery",
+    "aliases": [
+      "stationery",
+      "stationary",
+      "Stationary ve stationery"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  },
+  {
+    "slug": "en-complement",
+    "aliases": [
+      "complement",
+      "compliment",
+      "Complement ve compliment"
+    ],
+    "hits": [],
+    "decision": "retained-new-learning-goal",
+    "contextReview": "Arşivde sınanan terim için eşleşme yok; en yakın banka kayıtları ayrıca başlık/metin/hedef üzerinden incelendi."
+  }
+]

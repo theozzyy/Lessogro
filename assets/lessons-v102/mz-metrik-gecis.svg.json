@@ -1,0 +1,28 @@
+{
+  "key": "v102-mz-metrik-gecis",
+  "file": "assets/lessons-v102/mz-metrik-gecis.svg",
+  "title": "Yeni tempoya ortak süreyle köprü kur",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mz-metrik-gecis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Tempo geçişinde eski ve yeni nota değerleri arasındaki eşlemeyi okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mz-metrik-gecis",
+  "compositionFamily": "tempo-unit-bridge",
+  "informationSource": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+  "sha256": "04977d12e3a14ba6c15e767046a1fa6286aaa6f5179ac4273aed440e6cb5ec4e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "music:metrik-gecis",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v102-fe-teleology",
+  "file": "assets/lessons-v102/fe-teleology.svg",
+  "title": "Bir etki neden işlev sayılıyor?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/fe-teleology.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Seçilme geçmişine dayanan işlevi rastlantısal etkiden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "fe-teleology",
+  "compositionFamily": "selection-history",
+  "informationSource": "https://plato.stanford.edu/entries/teleology-biology/",
+  "sha256": "aacab102a9be64db30d7a71f1cac1c848573fbf0df03eb4743749f22f6665564",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "philosophy:teleology",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

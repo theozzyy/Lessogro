@@ -1,0 +1,28 @@
+{
+  "key": "v102-te-parity",
+  "file": "assets/lessons-v102/te-parity.svg",
+  "title": "İki değişiklik birbirini gizleyebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/te-parity.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Tek eşlik bitinin çift sayıda bit değişimindeki sınırını göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "te-parity",
+  "compositionFamily": "bit-error-comparison",
+  "informationSource": "https://www.cs.cornell.edu/courses/cs4410/2013fa/slides/disksraid-09.pdf",
+  "sha256": "39741b8794f1fba3bc9db72e1b4ba96ca234835e2078fa550d669d9782273615",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "technology:parity",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

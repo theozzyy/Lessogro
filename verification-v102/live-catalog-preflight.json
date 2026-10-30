@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-10-30",
+  "project": "dodrflkwjekldjipgbqd",
+  "readOnly": true,
+  "schema": {
+    "columns": [
+      {
+        "data_type": "text",
+        "table_name": "account_questions",
+        "column_name": "question_key",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "data_type": "bigint",
+        "table_name": "account_questions",
+        "column_name": "note_id",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "data_type": "text",
+        "table_name": "account_questions",
+        "column_name": "course",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "data_type": "text",
+        "table_name": "account_questions",
+        "column_name": "topic",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "data_type": "jsonb",
+        "table_name": "account_questions",
+        "column_name": "accepted_answers",
+        "is_nullable": "NO",
+        "column_default": "'[]'::jsonb"
+      },
+      {
+        "data_type": "text",
+        "table_name": "account_questions",
+        "column_name": "answer_language",
+        "is_nullable": "NO",
+        "column_default": "'tr'::text"
+      },
+      {
+        "data_type": "jsonb",
+        "table_name": "account_questions",
+        "column_name": "answer_policy",
+        "is_nullable": "NO",
+        "column_default": "'{}'::jsonb"
+      },
+      {
+        "data_type": "text",
+        "table_name": "quest_post_catalog_v82",
+        "column_name": "post_key",
+        "is_nullable": "NO",
+        "column_default": null
+      },
+      {
+        "data_type": "text",
+        "table_name": "quest_post_catalog_v82",
+        "column_name": "course",
+        "is_nullable": "NO",
+        "column_default": null
+      }
+    ],
+    "triggers": null,
+    "quest_rows": 2051,
+    "v102_quest": 0,
+    "constraints": [
+      {
+        "name": "account_questions_answer_shape_v45",
+        "table": "account_questions",
+        "definition": "CHECK (((jsonb_typeof(accepted_answers) = 'array'::text) AND (jsonb_array_length(accepted_answers) <= 32) AND (answer_language = ANY (ARRAY['en'::text, 'tr'::text])) AND (jsonb_typeof(answer_policy) = 'object'::text)))"
+      },
+      {
+        "name": "account_questions_note_id_key",
+        "table": "account_questions",
+        "definition": "UNIQUE (note_id)"
+      },
+      {
+        "name": "account_questions_pkey",
+        "table": "account_questions",
+        "definition": "PRIMARY KEY (question_key)"
+      },
+      {
+        "name": "quest_post_catalog_v82_pkey",
+        "table": "quest_post_catalog_v82",
+        "definition": "PRIMARY KEY (post_key)"
+      }
+    ],
+    "account_rows": 4235,
+    "v102_account": 0
+  },
+  "beforeHashes": {
+    "quest_hash": "6aab6c881f4394a240f3c5637a600b54",
+    "account_hash": "e0a1742f51f9f9b2b7057e86000f9142",
+    "function_hash": "01ad5db51afc13fd5e7b8f43653a71ad"
+  },
+  "conflicts": {
+    "expected": 131,
+    "key_collisions": 0,
+    "note_id_collisions": 0,
+    "quest_key_collisions": 0
+  }
+}

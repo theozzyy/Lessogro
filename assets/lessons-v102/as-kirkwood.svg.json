@@ -1,0 +1,28 @@
+{
+  "key": "v102-as-kirkwood",
+  "file": "assets/lessons-v102/as-kirkwood.svg",
+  "title": "Boşluk her fotoğrafta bir halka değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/as-kirkwood.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kirkwood boşluklarını anlık konumdan farklı bir yörünge dağılımında okumak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "as-kirkwood",
+  "compositionFamily": "orbital-histogram",
+  "informationSource": "https://docs.minorplanetcenter.net/tutorials/notebooks/mpc_tutorial_orbit_kirkwood/",
+  "sha256": "3b1c51174c527ebd691208da08b895f679195c5652f7425c27e454ebb18aec81",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "astronomy:kirkwood",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

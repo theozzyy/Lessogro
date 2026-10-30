@@ -1,0 +1,28 @@
+{
+  "key": "v102-mu-datalogger",
+  "file": "assets/lessons-v102/mu-datalogger.svg",
+  "title": "Tek ölçüm değişimin geçmişini göstermez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mu-datalogger.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Anlık çevre ölçümünü zaman serisi kaydından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mu-datalogger",
+  "compositionFamily": "environment-time-series",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/environmental-display-guidelines-paintings.html",
+  "sha256": "415a0d2dead8573d4385a94d43e5e6954c17f71a7c42e1c7ad76b9138453f3df",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "museum:datalogger",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

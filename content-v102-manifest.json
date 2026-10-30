@@ -1,0 +1,2538 @@
+{
+  "version": 102,
+  "date": "2026-10-30",
+  "authoredSha256": "5e73e7e0c679d77093c1582c8fdd096485a8c05eae6cfda03e9a0d0cf5c86640",
+  "cards": 131,
+  "questions": 0,
+  "tests": 0,
+  "feedOnly": true,
+  "byCourse": {
+    "Tarih": 6,
+    "Coğrafya": 9,
+    "Vatandaşlık": 0,
+    "Müzecilik": 7,
+    "Edebiyat": 3,
+    "Psikoloji": 10,
+    "Astronomi": 8,
+    "Biyoloji": 7,
+    "Sanat": 10,
+    "Felsefe": 10,
+    "Fizik": 9,
+    "Kimya": 9,
+    "Matematik": 8,
+    "Tıp": 8,
+    "Müzik": 6,
+    "Mimari": 8,
+    "Teknoloji": 10,
+    "İngilizce": 3,
+    "Türkçe": 0
+  },
+  "media": {
+    "realPhotos": 0,
+    "satelliteImages": 0,
+    "originalSvg": 131
+  },
+  "cardsData": [
+    {
+      "key": "v102-ma-kapsama",
+      "id": 682851620,
+      "course": "Matematik",
+      "title": "Ortak bölgeyi iki kez sayma",
+      "source": "https://discrete.openmathbooks.org/dmoi3/sec_counting-addmult.html",
+      "file": "assets/lessons-v102/ma-kapsama.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8650d80dfd3686f022c63a41fdd0c0f1eda9752c21c8b3de07f8430d6cc894a1"
+    },
+    {
+      "key": "v102-ma-ozdeslik",
+      "id": 205627507,
+      "course": "Matematik",
+      "title": "Çizim değişir, bağlantı korunabilir",
+      "source": "https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html",
+      "file": "assets/lessons-v102/ma-ozdeslik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d7a92f282fd8c3b3b1a034b25d5a579c4829229f868225da435f7dc4f7260ae5"
+    },
+    {
+      "key": "v102-ma-katalan",
+      "id": 3847077668,
+      "course": "Matematik",
+      "title": "Yalnız toplamları eşit tutmak yetmez",
+      "source": "https://math.mit.edu/~rstan/transparencies/china.pdf",
+      "file": "assets/lessons-v102/ma-katalan.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "32d230774d02059614f15dcd4412909d0b0590563f4c2cc6a3d534683e6ff08e"
+    },
+    {
+      "key": "v102-ma-derangement",
+      "id": 1383904062,
+      "course": "Matematik",
+      "title": "Hiçbir etiket kendi yerinde kalmasın",
+      "source": "https://discrete.openmathbooks.org/dmoi3/sec_advPIE.html",
+      "file": "assets/lessons-v102/ma-derangement.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ac965eee299e21d51cec19cb432f26ec1946fd3fb008fd66ca243c594a993e12"
+    },
+    {
+      "key": "v102-ma-markov",
+      "id": 1343558562,
+      "course": "Matematik",
+      "title": "Olasılıkların yönünü önce belirle",
+      "source": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "file": "assets/lessons-v102/ma-markov.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4981dfff2d25cba560994dd0fdd21a37a8d906969b6a8dfba55f08091c3a25b6"
+    },
+    {
+      "key": "v102-ma-hall",
+      "id": 903605433,
+      "course": "Matematik",
+      "title": "Her alt grubun yeterli komşusu olmalı",
+      "source": "https://www.isibang.ac.in/~d.yogesh/Course_Notes/DM1/Ch6.S1.html",
+      "file": "assets/lessons-v102/ma-hall.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "841b17f1f2949ddafafea0d26feda9b3bd9add07275f2573cb2f64ed9fdc5938"
+    },
+    {
+      "key": "v102-ma-konigsberg",
+      "id": 1594328029,
+      "course": "Matematik",
+      "title": "Bir bağlantıyı silmek ağı ayırabilir",
+      "source": "https://discrete.openmathbooks.org/dmoi3/sec_trees.html",
+      "file": "assets/lessons-v102/ma-konigsberg.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "69237f63bb8d4baa888458759e74d2752eb25888b5973409c5b5e0593d8fe27f"
+    },
+    {
+      "key": "v102-ma-boolean",
+      "id": 3591088342,
+      "course": "Matematik",
+      "title": "Eklenen koşul sonucu değiştirmeyebilir",
+      "source": "https://discrete.openmathbooks.org/dmoi3/sec_propositional.html",
+      "file": "assets/lessons-v102/ma-boolean.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "650bc34a60a8ebaade3319d644c51d8b2fd7cc54793b238ab0ee459a84ad77a1"
+    },
+    {
+      "key": "v102-fi-poynting",
+      "id": 1413482221,
+      "course": "Fizik",
+      "title": "Alanlar enerjinin yönünü de taşır",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves",
+      "file": "assets/lessons-v102/fi-poynting.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c9129201208d47fe03e58627b83b9ddf6cc3118262b782ebc08fc0cfc1792661"
+    },
+    {
+      "key": "v102-fi-mutual",
+      "id": 2377473591,
+      "course": "Fizik",
+      "title": "Bir bobindeki değişim ötekini etkileyebilir",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/14-1-mutual-inductance",
+      "file": "assets/lessons-v102/fi-mutual.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "91681b24a7b9264d017a4f88724c6b5107057fdca42f05967bff9402fbd5b718"
+    },
+    {
+      "key": "v102-fi-fazor",
+      "id": 1730006765,
+      "course": "Fizik",
+      "title": "Akım ile gerilim aynı anda tepe yapmayabilir",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+      "file": "assets/lessons-v102/fi-fazor.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e2b83a0c92021d46036d5bc3421fb60110dd7b1150c39d5fb485ad935e356f72"
+    },
+    {
+      "key": "v102-fi-terminal",
+      "id": 1970611759,
+      "course": "Fizik",
+      "title": "Düşmeye devam ederken ivme sıfır olabilir",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed",
+      "file": "assets/lessons-v102/fi-terminal.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4ebf1575c2764536778f15d899eae2532c3c9e5d362cd748e91b46f95839fa17"
+    },
+    {
+      "key": "v102-fi-serbestlik",
+      "id": 275751003,
+      "course": "Fizik",
+      "title": "Her etkin hareket türü enerjiye katılır",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy",
+      "file": "assets/lessons-v102/fi-serbestlik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "68b833a538ad78cf0194753010c2f74f83d00f0fa75df7a9148ee6b4acbb9895"
+    },
+    {
+      "key": "v102-fi-malus2",
+      "id": 4077863527,
+      "course": "Fizik",
+      "title": "Polarizasyon düzlemi madde içinde dönebilir",
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "file": "assets/lessons-v102/fi-malus2.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "dc4253bb1b94a34a76bae65d5745626c5fbec1160e7593cd11a6b3c7298ad249"
+    },
+    {
+      "key": "v102-fi-cift-kirik",
+      "id": 3275126254,
+      "course": "Fizik",
+      "title": "Kristalde iki bileşen farklı ilerleyebilir",
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "file": "assets/lessons-v102/fi-cift-kirik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f296ac9e3a31a0a0ad4f4972247593e896d2964dfda2ad38194337d044988bc8"
+    },
+    {
+      "key": "v102-fi-deri",
+      "id": 3400998557,
+      "course": "Fizik",
+      "title": "Hızlı değişen akım yüzeye yığılabilir",
+      "source": "https://farside.ph.utexas.edu/teaching/em/lectures/node102.html",
+      "file": "assets/lessons-v102/fi-deri.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "67fad57627a72be87aa610629d7b08acf8f4c170697b154dac03c70a4737f8e0"
+    },
+    {
+      "key": "v102-fi-yer-degistirme",
+      "id": 810911449,
+      "course": "Fizik",
+      "title": "Boşlukta değişen alan da hesaba girer",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "file": "assets/lessons-v102/fi-yer-degistirme.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "be1addf4a5bf205973ca49f6a7f77bd23a64654227c585544e86c4f266becde0"
+    },
+    {
+      "key": "v102-ki-faz-kurali",
+      "id": 2279288070,
+      "course": "Kimya",
+      "title": "Faz sayısı serbestliği sınırlar",
+      "source": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+      "file": "assets/lessons-v102/ki-faz-kurali.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ce166455cfe2420b5c4b51c4df96597a357654cbf5cbff753568209ffd94cc98"
+    },
+    {
+      "key": "v102-ki-eutek",
+      "id": 3130138238,
+      "course": "Kimya",
+      "title": "Bir sıvı iki katı faza dönüşebilir",
+      "source": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+      "file": "assets/lessons-v102/ki-eutek.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ddb29c5e1b8c870b1abd3d0ddae126515c49cbeb2a4d7cc6cc641321bbdee166"
+    },
+    {
+      "key": "v102-ki-lewis-cift",
+      "id": 1580223185,
+      "course": "Kimya",
+      "title": "Yük yoğunluğu eşleşmeyi etkiler",
+      "source": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(Saito)/03%3A_Reactions/3.04%3A_Acid_and_base",
+      "file": "assets/lessons-v102/ki-lewis-cift.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "28cc7865cf7e68f57e99d755fc449fc157ec11ec34a96e2c81d7aee59df3398e"
+    },
+    {
+      "key": "v102-ki-osmotik",
+      "id": 1575619994,
+      "course": "Kimya",
+      "title": "Doğal akışa karşı basınç uygula",
+      "source": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+      "file": "assets/lessons-v102/ki-osmotik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ac181eabd6b80d443772987e9c223c17149cf122aeaa83de8b7a7d6fd991d25f"
+    },
+    {
+      "key": "v102-ki-gecis-durum",
+      "id": 406730617,
+      "course": "Kimya",
+      "title": "Enerji tepesini bir ürün sayma",
+      "source": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+      "file": "assets/lessons-v102/ki-gecis-durum.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1e004bdc72203b46b8aab71a0757bf151a10c30cc6e7d7331d1f0b0d3458763f"
+    },
+    {
+      "key": "v102-ki-kompleks-iyon",
+      "id": 3691883810,
+      "course": "Kimya",
+      "title": "Bağlanan atomları saymak başka bir işlem",
+      "source": "https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals",
+      "file": "assets/lessons-v102/ki-kompleks-iyon.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d0ad4101557660612d777accf72831f85f0a68a988c33182002ba7764b65bf44"
+    },
+    {
+      "key": "v102-ki-jahn-teller",
+      "id": 319001982,
+      "course": "Kimya",
+      "title": "Her sekizyüzlü bağ aynı kalmayabilir",
+      "source": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Coordination_Chemistry/Structure_and_Nomenclature_of_Coordination_Compounds/Coordination_Numbers_and_Geometry/Jahn-Teller_Distortions",
+      "file": "assets/lessons-v102/ki-jahn-teller.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "da03bfe83689d701c67e7105c326fcc596fc38797e349be2079307e9e9e311b1"
+    },
+    {
+      "key": "v102-ki-kinetik-kontrol",
+      "id": 46799475,
+      "course": "Kimya",
+      "title": "Hızlı oluşan her zaman en kararlı değildir",
+      "source": "https://openstax.org/books/organic-chemistry/pages/14-3-kinetic-versus-thermodynamic-control-of-reactions",
+      "file": "assets/lessons-v102/ki-kinetik-kontrol.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "59c44aba6b618df99888597a1b0ca6c970f12e973139b9bbc1bcf3c367bd1efa"
+    },
+    {
+      "key": "v102-ki-yalanci-bir",
+      "id": 2573820413,
+      "course": "Kimya",
+      "title": "Fazla reaktif yaklaşık sabit kalabilir",
+      "source": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Kinetics/02%3A_Reaction_Rates/2.08%3A_Second-Order_Reactions/2.8.01%3A_Pseudo-1st-order_reactions",
+      "file": "assets/lessons-v102/ki-yalanci-bir.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ef448e7c760ae4e2849ab5a0b7f399a572dcfa0eeeb3dcc1a4aafff0047838a2"
+    },
+    {
+      "key": "v102-bi-epistasis",
+      "id": 3917378414,
+      "course": "Biyoloji",
+      "title": "Bir gen diğerinin görünür etkisini örtebilir",
+      "source": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "file": "assets/lessons-v102/bi-epistasis.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "57356e57a578614021f437167a566865b21b071bfb68f10bc967b3f7687d999a"
+    },
+    {
+      "key": "v102-bi-okazaki",
+      "id": 117372449,
+      "course": "Biyoloji",
+      "title": "Kısa DNA parçaları sonradan bağlanır",
+      "source": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+      "file": "assets/lessons-v102/bi-okazaki.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "12c345d74df73dc329b9a39304f86fd491ea84b177115f2491038497c2f187aa"
+    },
+    {
+      "key": "v102-bi-karyotip",
+      "id": 2700357008,
+      "course": "Biyoloji",
+      "title": "Kromozomları sayı ve yapıyla karşılaştır",
+      "source": "https://www.genome.gov/genetics-glossary/Karyotype",
+      "file": "assets/lessons-v102/bi-karyotip.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9f0cb61cf7a599c39d5bf43e4a9beb6fc0f1c4cac836b836a448332b7047c513"
+    },
+    {
+      "key": "v102-bi-gameto",
+      "id": 2828719716,
+      "course": "Biyoloji",
+      "title": "İki evrede kromozom takımı değişir",
+      "source": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+      "file": "assets/lessons-v102/bi-gameto.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4408570d04c76a6aff9f99fa950b1655e2a5475fd4eb36b5eae04a93d163a272"
+    },
+    {
+      "key": "v102-bi-apomorf",
+      "id": 1760525491,
+      "course": "Biyoloji",
+      "title": "Özelliğin anlamı karşılaştırma grubuna bağlı",
+      "source": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+      "file": "assets/lessons-v102/bi-apomorf.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e828928697c90b03b7d3226ce8bddbf34f8d382cd4cca62ce8217c4f13c2a70e"
+    },
+    {
+      "key": "v102-bi-hox",
+      "id": 1276397458,
+      "course": "Biyoloji",
+      "title": "Vücut bölgesinin adresi gelişimi etkiler",
+      "source": "https://openstax.org/books/biology/pages/27-1-features-of-the-animal-kingdom",
+      "file": "assets/lessons-v102/bi-hox.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "74391acaf61fc6b25a31d96c3c5379c7105db2c8b2f796be300655418fadea17"
+    },
+    {
+      "key": "v102-bi-endosimbiyoz",
+      "id": 2817500641,
+      "course": "Biyoloji",
+      "title": "İç ortak taşıyan hücre yeniden ortak olabilir",
+      "source": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+      "file": "assets/lessons-v102/bi-endosimbiyoz.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "42a5ee30e49edfa16f0e4e6e3398b9f06229bb7c322439e230179179c2a22713"
+    },
+    {
+      "key": "v102-ti-afferent",
+      "id": 688120620,
+      "course": "Tıp",
+      "title": "Giriş ve çıkış farklı kökleri kullanır",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "file": "assets/lessons-v102/ti-afferent.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4633447b429547ebafbc52eb427ff0ccf1d50d3dc10d4bc4a84843d767be7c55"
+    },
+    {
+      "key": "v102-ti-portal",
+      "id": 1257091771,
+      "course": "Tıp",
+      "title": "Kan kalbe dönmeden ikinci kılcal ağa uğrar",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "file": "assets/lessons-v102/ti-portal.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1e05ff53496e7185b72e98175dda359c385b72b68121358d90c7119176e79fde"
+    },
+    {
+      "key": "v102-ti-osteon",
+      "id": 2384000845,
+      "course": "Tıp",
+      "title": "Sıkı kemiğin içinden damar yolu geçer",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "file": "assets/lessons-v102/ti-osteon.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6bb54bea984fefc9c81e52723280c6ca9cec7801c7c320bcc39867a7ecb362f3"
+    },
+    {
+      "key": "v102-ti-iso",
+      "id": 4126317150,
+      "course": "Tıp",
+      "title": "Gerilim üretmek için kısalmak şart değil",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+      "file": "assets/lessons-v102/ti-iso.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4ea8367372ce2b2f4fcb5929904b37b60af0fbb364a33126d5f14cee7d68c0b8"
+    },
+    {
+      "key": "v102-ti-csf",
+      "id": 1630638047,
+      "course": "Tıp",
+      "title": "Ventrikülden çıkan sıvı yeniden emilir",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+      "file": "assets/lessons-v102/ti-csf.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a014f68ed21aee75dda7b257cb9fd9b6b35318b2e1573d74316d8804a6ba7649"
+    },
+    {
+      "key": "v102-ti-otolith",
+      "id": 504920992,
+      "course": "Tıp",
+      "title": "İç kulakta yalnız dönme ölçülmez",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "file": "assets/lessons-v102/ti-otolith.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3d8ac3867885a061fdae2b50772429db0813b7d516727dde3d35b2c34064e8ba"
+    },
+    {
+      "key": "v102-ti-bloodbrain",
+      "id": 1026922653,
+      "course": "Tıp",
+      "title": "Damar ile sinir dokusu arasında seçici sınır var",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+      "file": "assets/lessons-v102/ti-bloodbrain.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1cd0012072c5515ffd1043b97c994386831d7a16aae2449bc0869bdc8188a702"
+    },
+    {
+      "key": "v102-ti-silli-epitel",
+      "id": 3181160718,
+      "course": "Tıp",
+      "title": "Hücre sabit kalır, yüzeydeki yük ilerler",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "file": "assets/lessons-v102/ti-silli-epitel.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "18492bb02c92c6ac34174baeb0d0e3a6e284dbec857fba38339422008d7662ee"
+    },
+    {
+      "key": "v102-as-aberasyon",
+      "id": 4042903130,
+      "course": "Astronomi",
+      "title": "Gözlemcinin hareketi görünen yönü değiştirir",
+      "source": "https://aa.usno.navy.mil/faq/asa_glossary",
+      "file": "assets/lessons-v102/as-aberasyon.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "5b27790bc2e6512d8384ec1c9ccdb390e86e17cd3d61345dfd8594a395a72af5"
+    },
+    {
+      "key": "v102-as-nutation",
+      "id": 3440383524,
+      "course": "Astronomi",
+      "title": "Eksenin hareketinde küçük salınımlar da var",
+      "source": "https://aa.usno.navy.mil/faq/asa_glossary",
+      "file": "assets/lessons-v102/as-nutation.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "05f62eb9283a62e782e5b49172287c9a7e0fb9499730ebdc8af86d69d92049dd"
+    },
+    {
+      "key": "v102-as-limb",
+      "id": 3634656664,
+      "course": "Astronomi",
+      "title": "Kenar ışığı daha üst tabakalardan gelir",
+      "source": "https://solarscience.msfc.nasa.gov/surface.shtml",
+      "file": "assets/lessons-v102/as-limb.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a3e0903366e662c757842099fc9c6c6423c10779786f7724a0564b58f3184070"
+    },
+    {
+      "key": "v102-as-sarz",
+      "id": 461087472,
+      "course": "Astronomi",
+      "title": "Benzer tutulma aynı yerden görünmeyebilir",
+      "source": "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html",
+      "file": "assets/lessons-v102/as-sarz.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "907b00275d360ffd4e0a8e14017e480862a6754e28da08edf85f235d87fbd4e1"
+    },
+    {
+      "key": "v102-as-oksi",
+      "id": 1667820298,
+      "course": "Astronomi",
+      "title": "Öndeki cisim arka kaynağı saklayabilir",
+      "source": "https://aa.usno.navy.mil/faq/asa_glossary",
+      "file": "assets/lessons-v102/as-oksi.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d40374c1d910ee206d97d5599456d41b0f52e1cefc83c027c68fcd80966940fb"
+    },
+    {
+      "key": "v102-as-kirkwood",
+      "id": 973316882,
+      "course": "Astronomi",
+      "title": "Boşluk her fotoğrafta bir halka değildir",
+      "source": "https://docs.minorplanetcenter.net/tutorials/notebooks/mpc_tutorial_orbit_kirkwood/",
+      "file": "assets/lessons-v102/as-kirkwood.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3b1c51174c527ebd691208da08b895f679195c5652f7425c27e454ebb18aec81"
+    },
+    {
+      "key": "v102-as-magnetar",
+      "id": 2864732173,
+      "course": "Astronomi",
+      "title": "Nötron yıldızının manyetik alanı öne çıkabilir",
+      "source": "https://www.astronomy.swin.edu.au/cosmos/M/Magnetar",
+      "file": "assets/lessons-v102/as-magnetar.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ed1b9dab798dcbb2221b0972a586822c683828070dcc8b7dbccbedad391f7a61"
+    },
+    {
+      "key": "v102-as-helioseis",
+      "id": 3968620241,
+      "course": "Astronomi",
+      "title": "Yüzey titreşimi içeriden haber taşır",
+      "source": "https://solarscience.msfc.nasa.gov/Helioseismology.shtml",
+      "file": "assets/lessons-v102/as-helioseis.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ee8566b801afa6f392b6b2cb92639939d9077852a06e6a7281abac663080d0ee"
+    },
+    {
+      "key": "v102-co-barchan",
+      "id": 2074123783,
+      "course": "Coğrafya",
+      "title": "Hilalin kolları rüzgâr yönünü anlatır",
+      "source": "https://www.nps.gov/grsa/learn/nature/dune-types.htm",
+      "file": "assets/lessons-v102/co-barchan.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8b75c49c84c6e802b47619d468116d1d96fdc8037c9e3c4d4dcfe6276ef784fd"
+    },
+    {
+      "key": "v102-co-loess",
+      "id": 4280893988,
+      "course": "Coğrafya",
+      "title": "İnce silt rüzgârla taşınıp örtü oluşturur",
+      "source": "https://www.dmr.nd.gov/ndgs/ndnotes/ndn16_h.htm",
+      "file": "assets/lessons-v102/co-loess.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "57f2da9706515aa93208e9c29354918d2950787e405dfcfef978158d31362179"
+    },
+    {
+      "key": "v102-co-pingo",
+      "id": 1862100743,
+      "course": "Coğrafya",
+      "title": "Buz çekirdeği zemini yukarı kaldırabilir",
+      "source": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+      "file": "assets/lessons-v102/co-pingo.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "432f7a251efbe0ffc43224f34ddbc605b5f7bdb02349c3b0d7122f3c9c7a126c"
+    },
+    {
+      "key": "v102-co-thermo",
+      "id": 1126693857,
+      "course": "Coğrafya",
+      "title": "Buz çözülürken zemin taşıma desteğini kaybedebilir",
+      "source": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+      "file": "assets/lessons-v102/co-thermo.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c3a0d7ecf93b0036f16d4998ee06e19c683415e78a6f8d81c266067f998fb3f9"
+    },
+    {
+      "key": "v102-co-polynya",
+      "id": 1210671460,
+      "course": "Coğrafya",
+      "title": "Buz örtüsünün içinde açık su kalabilir",
+      "source": "https://science.nasa.gov/earth/earth-observatory/polynya-north-of-alaska-6963/",
+      "file": "assets/lessons-v102/co-polynya.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4c7ca9db3686e07d286d7166e68d3aa72603d594f13737b9d024573f40e02466"
+    },
+    {
+      "key": "v102-co-katabatic",
+      "id": 1860967872,
+      "course": "Coğrafya",
+      "title": "Soğuyan hava yamaç boyunca aşağı akabilir",
+      "source": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/why-ice-sheets-matter",
+      "file": "assets/lessons-v102/co-katabatic.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6179dca102850fcf5bf0675d3020571534870ec313b23a825f0c4f9af5b70680"
+    },
+    {
+      "key": "v102-co-solif",
+      "id": 932056887,
+      "course": "Coğrafya",
+      "title": "Islak yüzey tabakası yavaşça kayabilir",
+      "source": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+      "file": "assets/lessons-v102/co-solif.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "aaef33812822a04cf6625e9ae01a7c7e3b952509d960281fa84a02de5dc6b707"
+    },
+    {
+      "key": "v102-co-dendritic",
+      "id": 1340566214,
+      "course": "Coğrafya",
+      "title": "Kolların biçimi alttaki yapıyı yansıtabilir",
+      "source": "https://opentextbc.ca/physicalgeology2ed/chapter/13-2-drainage-basins/",
+      "file": "assets/lessons-v102/co-dendritic.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a3ea08810c9c809c1488a19a4aebf506a43f05d725b4320ecd75689b0b27cd58"
+    },
+    {
+      "key": "v102-co-esker",
+      "id": 2255242944,
+      "course": "Coğrafya",
+      "title": "Eriyen buzulun altından tortu sırtı kalabilir",
+      "source": "https://opentextbc.ca/physicalgeology2ed/chapter/16-4-glacial-deposition/",
+      "file": "assets/lessons-v102/co-esker.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "785b1376f8c3c8e76d85872ed5ce3e99e57fe11ad1654ad2f99d16429b93d5d5"
+    },
+    {
+      "key": "v102-ps-blocking",
+      "id": 1244819576,
+      "course": "Psikoloji",
+      "title": "Yeni ipucu fazladan bilgi sağlamayabilir",
+      "source": "https://nobaproject.com/modules/conditioning-and-learning",
+      "file": "assets/lessons-v102/ps-blocking.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "07e9222ead8ab6d9265d516b3bf13ae35692dbe7775b4f95d7c8bcd71d2a3ff6"
+    },
+    {
+      "key": "v102-ps-algisal-hazirlama",
+      "id": 2418145738,
+      "course": "Psikoloji",
+      "title": "Daha önce görmek işlemeyi kolaylaştırabilir",
+      "source": "https://nobaproject.com/modules/consciousness",
+      "file": "assets/lessons-v102/ps-algisal-hazirlama.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "0389f3a04f635bf0836a3a91225c3c01b01531301c2651097845bb8849848d56"
+    },
+    {
+      "key": "v102-ps-bystander",
+      "id": 2172220121,
+      "course": "Psikoloji",
+      "title": "Başkaları varken kişisel görev hissi azalabilir",
+      "source": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+      "file": "assets/lessons-v102/ps-bystander.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d957ce1d1ff3e740cf06978b2b816a10f2e30cc4b1cad8d465f28ddf911d2f80"
+    },
+    {
+      "key": "v102-ps-overjust",
+      "id": 1536889727,
+      "course": "Psikoloji",
+      "title": "Ödül içsel ilgiyi her zaman artırmaz",
+      "source": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+      "file": "assets/lessons-v102/ps-overjust.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "e3b074f2697597121d8a820bdf9852c29effbd4b4b98ea55c8a4a0a2f78ac5da"
+    },
+    {
+      "key": "v102-ps-serial",
+      "id": 1479512451,
+      "course": "Psikoloji",
+      "title": "Listenin yeri hatırlanmayı etkileyebilir",
+      "source": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/70cf036a23528edafdc89c66b91ee198_MIT9_00SCF11_lec10_mem1.pdf",
+      "file": "assets/lessons-v102/ps-serial.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "779c52246af6de6c3d8604479dcc381977abd5ffcbd1d32ee80becf8852cf7f2"
+    },
+    {
+      "key": "v102-ps-wm-loop",
+      "id": 1811078716,
+      "course": "Psikoloji",
+      "title": "Kısa süreli sözlü bilgiyi ayrı düşün",
+      "source": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+      "file": "assets/lessons-v102/ps-wm-loop.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ff7b73cd578d79fc4f1b84b95c5cee6e830706c4553a221831bf55df66a01ef3"
+    },
+    {
+      "key": "v102-ps-prototip-ornek",
+      "id": 1203803072,
+      "course": "Psikoloji",
+      "title": "Ortalama özellik mi, hatırlanan üyeler mi?",
+      "source": "https://nobaproject.com/modules/categories-and-concepts",
+      "file": "assets/lessons-v102/ps-prototip-ornek.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d969eb27acf7949564595d3e2d6b413df71d3c70dca20bf188420d9fb83ff715"
+    },
+    {
+      "key": "v102-ps-temel-duzey",
+      "id": 3711269866,
+      "course": "Psikoloji",
+      "title": "Adlandırmada orta basamak öne çıkabilir",
+      "source": "https://nobaproject.com/modules/categories-and-concepts",
+      "file": "assets/lessons-v102/ps-temel-duzey.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "db68f5a69eb8d75b4db531896a0df9dbce36b1225dceb5791b7a2a2c22633904"
+    },
+    {
+      "key": "v102-ps-cogulcu-cehalet",
+      "id": 1581219366,
+      "course": "Psikoloji",
+      "title": "Başkalarının sessizliği yanlış ipucu verebilir",
+      "source": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+      "file": "assets/lessons-v102/ps-cogulcu-cehalet.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "4ba0a9e3407d26b2b967e3746048a25b5e499d2fffb7c6c1eeb47c261cec285a"
+    },
+    {
+      "key": "v102-ps-yardim-maliyeti",
+      "id": 1558800600,
+      "course": "Psikoloji",
+      "title": "Durumun bedeli kararı değiştirebilir",
+      "source": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+      "file": "assets/lessons-v102/ps-yardim-maliyeti.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ab526c0a7ecad8457c1d20aab4237feba3a1401c5aca93dcf89d33da094f6bda"
+    },
+    {
+      "key": "v102-fe-grue",
+      "id": 3817309884,
+      "course": "Felsefe",
+      "title": "Aynı gözlemler farklı genellemeleri destekler gibi olabilir",
+      "source": "https://plato.stanford.edu/entries/induction-problem/",
+      "file": "assets/lessons-v102/fe-grue.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9eeafa6b88a26163bcd12865137baea6ab9dd2e420b3912754a23c8912141314"
+    },
+    {
+      "key": "v102-fe-hume",
+      "id": 2956095302,
+      "course": "Felsefe",
+      "title": "Zorunlu ilişki ile olgu iddiasını ayır",
+      "source": "https://plato.stanford.edu/entries/hume/",
+      "file": "assets/lessons-v102/fe-hume.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "de391ee63dd7160407c9f9a2a43fed45c0954c2201b10e4b3c2db0cd4c683d6c"
+    },
+    {
+      "key": "v102-fe-zombie",
+      "id": 1369151125,
+      "course": "Felsefe",
+      "title": "Davranış benzerliğinden deneyime geçişi sorgula",
+      "source": "https://plato.stanford.edu/entries/zombies/",
+      "file": "assets/lessons-v102/fe-zombie.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f9988649d71a890bd5fe7240a0474f09a58aaab764852e23f47d9b42f6ad17e8"
+    },
+    {
+      "key": "v102-fe-russell",
+      "id": 4160871443,
+      "course": "Felsefe",
+      "title": "Her tanımı doğrudan küme sayamayız",
+      "source": "https://plato.stanford.edu/entries/russell-paradox/",
+      "file": "assets/lessons-v102/fe-russell.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3a281520f88b4c81339bc073b81995a939373f22fa2e802134cfeceec148d1d1"
+    },
+    {
+      "key": "v102-fe-possible",
+      "id": 1075730532,
+      "course": "Felsefe",
+      "title": "Farklı olası dünyada aynı nesneyi göster",
+      "source": "https://plato.stanford.edu/entries/rigid-designators/",
+      "file": "assets/lessons-v102/fe-possible.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6cef1b8a556bfd1fe93994a3e82a3f0c5a7c0fbae4108fb2780cb843bcfc2fc9"
+    },
+    {
+      "key": "v102-fe-knowledge-how",
+      "id": 372105462,
+      "course": "Felsefe",
+      "title": "Yönergeyi bilmek beceriyle aynı mı?",
+      "source": "https://plato.stanford.edu/entries/knowledge-how/",
+      "file": "assets/lessons-v102/fe-knowledge-how.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "7d44387ef011206b6ddaa4e9eed06c13737f2baaa56a4966b01fc26f39eeff92"
+    },
+    {
+      "key": "v102-fe-teleology",
+      "id": 2404116049,
+      "course": "Felsefe",
+      "title": "Bir etki neden işlev sayılıyor?",
+      "source": "https://plato.stanford.edu/entries/teleology-biology/",
+      "file": "assets/lessons-v102/fe-teleology.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "aacab102a9be64db30d7a71f1cac1c848573fbf0df03eb4743749f22f6665564"
+    },
+    {
+      "key": "v102-fe-arrow",
+      "id": 3792780012,
+      "course": "Felsefe",
+      "title": "Makul ölçütler birlikte çatışabilir",
+      "source": "https://plato.stanford.edu/entries/social-choice/",
+      "file": "assets/lessons-v102/fe-arrow.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b94ac5388fd17cdf9adc60f06cfe7ded891cb408a4786ec8df783f9b5a5b7b2e"
+    },
+    {
+      "key": "v102-fe-temellendirme",
+      "id": 790834342,
+      "course": "Felsefe",
+      "title": "Neden oldu ile ne sayesinde öyle ayrılabilir",
+      "source": "https://plato.stanford.edu/entries/grounding/",
+      "file": "assets/lessons-v102/fe-temellendirme.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a18a5f2bb4e0d5c70b12e3b9dfdcd6efd38152a68389e37a7c86847968e88c8d"
+    },
+    {
+      "key": "v102-fe-tanisiklik",
+      "id": 1565540846,
+      "course": "Felsefe",
+      "title": "Nesneye erişmenin biçimi değişebilir",
+      "source": "https://plato.stanford.edu/entries/knowledge-acquaindescrip/",
+      "file": "assets/lessons-v102/fe-tanisiklik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c6fc1924f7c76ff8d66444b4f4562ff5f692ae4e6decbe255914016624dfe7a3"
+    },
+    {
+      "key": "v102-sa-drypoint",
+      "id": 2014553109,
+      "course": "Sanat",
+      "title": "Kadifemsi çizgiye kenar çıkıntısı katkı verir",
+      "source": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-drypoint",
+      "file": "assets/lessons-v102/sa-drypoint.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9fd7dcf18f03d32ca98f2174f41e326bf4f5a3bc885c7cee01e3901d68f03c2a"
+    },
+    {
+      "key": "v102-sa-verre",
+      "id": 3994691808,
+      "course": "Sanat",
+      "title": "Önden görülecek ayrıntı önce sürülebilir",
+      "source": "https://www.vam.ac.uk/articles/a-z-of-glass",
+      "file": "assets/lessons-v102/sa-verre.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "dd4df314d0a3bcdb8aa9a9f1f8bca1cacfcfad27ca3c00ecbc193eee04c7f517"
+    },
+    {
+      "key": "v102-sa-damascene",
+      "id": 2552131371,
+      "course": "Sanat",
+      "title": "Yumuşak metal bir oyukta tutulabilir",
+      "source": "https://www.metmuseum.org/essays/techniques-of-decoration-on-arms-and-armor",
+      "file": "assets/lessons-v102/sa-damascene.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "665f1f716ffeee6765ecbe3f0dfdea932912e6df23d71de5779d7d5b473626da"
+    },
+    {
+      "key": "v102-sa-pentimento",
+      "id": 1168169445,
+      "course": "Sanat",
+      "title": "Resmin altında sanatçının kararı değişmiş olabilir",
+      "source": "https://www.nationalgallery.org.uk/paintings/glossary/pentimento",
+      "file": "assets/lessons-v102/sa-pentimento.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f8cd9fe6536af4f37e19952d59384317cce19baf705fec4b394f867bf445680e"
+    },
+    {
+      "key": "v102-sa-sinopia",
+      "id": 4238116999,
+      "course": "Sanat",
+      "title": "Boya altında hazırlık çizgisi bulunabilir",
+      "source": "https://www.nationalgallery.org.uk/paintings/pietro-lorenzetti-and-workshop-a-female-saint",
+      "file": "assets/lessons-v102/sa-sinopia.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ce408d36ca867dfee53b7b1913a32cba48b332ced8f011acdd71736a0965f9d6"
+    },
+    {
+      "key": "v102-sa-cartoon",
+      "id": 1060163566,
+      "course": "Sanat",
+      "title": "Çizginin yerini toz noktaları belirleyebilir",
+      "source": "https://www.nationalgallery.org.uk/paintings/glossary/pouncing",
+      "file": "assets/lessons-v102/sa-cartoon.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ad19ab4c9e8d9ed2c04da73f08a9c1fd59ff5a72e6874f65e01964ef36b413f5"
+    },
+    {
+      "key": "v102-sa-gesso",
+      "id": 2485079027,
+      "course": "Sanat",
+      "title": "Boya ile ahşap arasında hazırlık yüzeyi var",
+      "source": "https://www.nationalgallery.org.uk/paintings/glossary/gesso",
+      "file": "assets/lessons-v102/sa-gesso.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "efac8a501a027ad52b65f1a8aa9a230460940ee1460aa01407717d857acee229"
+    },
+    {
+      "key": "v102-sa-scumble",
+      "id": 2510762077,
+      "course": "Sanat",
+      "title": "İnce açık boya alttaki tonu kısmen bırakabilir",
+      "source": "https://www.nationalgallery.org.uk/paintings/glossary/scumble",
+      "file": "assets/lessons-v102/sa-scumble.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a1c114824d7d9350a116f4f778b57a0e63fe32f5702db13534c8bea24bde7cd2"
+    },
+    {
+      "key": "v102-sa-prunt",
+      "id": 4168268931,
+      "course": "Sanat",
+      "title": "Küçük cam çıkıntısı yalnız süs olmayabilir",
+      "source": "https://www.vam.ac.uk/articles/a-z-of-glass",
+      "file": "assets/lessons-v102/sa-prunt.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "b3330603bc12906c24aac16c4de80bf2145101c55f494b9447eb7effe2c332c7"
+    },
+    {
+      "key": "v102-sa-trailing",
+      "id": 3945482348,
+      "course": "Sanat",
+      "title": "İnce cam izi yüzey çevresinde dolanabilir",
+      "source": "https://www.vam.ac.uk/articles/a-z-of-glass",
+      "file": "assets/lessons-v102/sa-trailing.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "225d977786ec1fe52b604ec2607d7b2174c1f8babfdb25b22399b8d843a69ed9"
+    },
+    {
+      "key": "v102-mu-datalogger",
+      "id": 1705902254,
+      "course": "Müzecilik",
+      "title": "Tek ölçüm değişimin geçmişini göstermez",
+      "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/environmental-display-guidelines-paintings.html",
+      "file": "assets/lessons-v102/mu-datalogger.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "415a0d2dead8573d4385a94d43e5e6954c17f71a7c42e1c7ad76b9138453f3df"
+    },
+    {
+      "key": "v102-mu-raking",
+      "id": 3048534304,
+      "course": "Müzecilik",
+      "title": "Küçük kabartı uzun gölge verebilir",
+      "source": "https://www.museothyssen.org/en/conservation/technical-images/visible-light-imaging",
+      "file": "assets/lessons-v102/mu-raking.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "0de5b12ac6d0d0af8936bd6d74355beaac6e6eeb27016f68890454aa4b2e3f1a"
+    },
+    {
+      "key": "v102-mu-box",
+      "id": 3513009359,
+      "course": "Müzecilik",
+      "title": "Asitsiz olmak alkali rezerv demek değildir",
+      "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/protective-enclosures-books-paper.html",
+      "file": "assets/lessons-v102/mu-box.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "af6e3779e798ce70064d2d093a46d700d6a34433e453ffbb8d4b6d2334ea4f30"
+    },
+    {
+      "key": "v102-mu-ct",
+      "id": 4190620341,
+      "course": "Müzecilik",
+      "title": "İç yapıyı kesitler üzerinden incele",
+      "source": "https://www.getty.edu/museum/decorative-arts-and-sculpture-conservation/",
+      "file": "assets/lessons-v102/mu-ct.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "41e2e8ccad1bdb6b9209d252a3b4983914bdb66fa6def17fe507326e781d8562"
+    },
+    {
+      "key": "v102-mu-airchange",
+      "id": 119881922,
+      "course": "Müzecilik",
+      "title": "Kapalı kapak tam sızdırmazlık kanıtı değil",
+      "source": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html",
+      "file": "assets/lessons-v102/mu-airchange.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9cd9e571cacdce43c18cd8ce4aa1a29ff5e5d114dd19ceb7c666bfac68d8e155"
+    },
+    {
+      "key": "v102-mu-uv-fluo",
+      "id": 1005778402,
+      "course": "Müzecilik",
+      "title": "Görülen ışık gelen ışıkla aynı olmak zorunda değil",
+      "source": "https://www.canada.ca/en/conservation-institute/services/learning-activities/lighting-techniques.html",
+      "file": "assets/lessons-v102/mu-uv-fluo.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "96cfb07e54aea16384f2d58df6161e900902299aef3fcd786b59383ca5fd81f2"
+    },
+    {
+      "key": "v102-mu-specular",
+      "id": 2046560087,
+      "course": "Müzecilik",
+      "title": "Parlak iz bakış açısıyla belirginleşir",
+      "source": "https://archive.artic.edu/matisseinteractive/glossary.html",
+      "file": "assets/lessons-v102/mu-specular.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1a557f00af590d6e019d90be6916654743e86232103c42184dca338c36e09ced"
+    },
+    {
+      "key": "v102-mz-neighbor",
+      "id": 4126837459,
+      "course": "Müzik",
+      "title": "Bir basamak uzaklaş ve geri dön",
+      "source": "https://musictheory.pugetsound.edu/mt21c/NeighborTones.html",
+      "file": "assets/lessons-v102/mz-neighbor.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "20a223b8a8ec9f7dd0a5a7d747c1ecc49609aea1af4260f8535f1dd282f80b8d"
+    },
+    {
+      "key": "v102-mz-tessitura",
+      "id": 2437338309,
+      "course": "Müzik",
+      "title": "Uç notalar eserin ağırlık merkezini söylemez",
+      "source": "https://odp.library.tamu.edu/stepstomusictheory/back-matter/glossary/",
+      "file": "assets/lessons-v102/mz-tessitura.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "088196aa806927c5894b05dc2a370251807b52bd2439f64828196f491e4cf5bf"
+    },
+    {
+      "key": "v102-mz-tuplet",
+      "id": 4148763831,
+      "course": "Müzik",
+      "title": "Bir vuruş beş eşit parçaya bölünebilir",
+      "source": "https://odp.library.tamu.edu/stepstomusictheory/chapter/more-rhythm-meter/",
+      "file": "assets/lessons-v102/mz-tuplet.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c576f53d2b2a5f45dc5b17be43ac2064124183c37e650e4137312b6c2a9a2f9c"
+    },
+    {
+      "key": "v102-mz-polymeter",
+      "id": 4209839196,
+      "course": "Müzik",
+      "title": "Ortak akışta ölçü çizgileri ayrılabilir",
+      "source": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+      "file": "assets/lessons-v102/mz-polymeter.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "93255dd67846b7ccde7a1333af1b421bf46e42fa947d45d132d44eb5037a8f66"
+    },
+    {
+      "key": "v102-mz-ametrik",
+      "id": 3065285112,
+      "course": "Müzik",
+      "title": "Süreler var, düzenli ölçü algısı olmayabilir",
+      "source": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+      "file": "assets/lessons-v102/mz-ametrik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1137a1d5d981a8d3605a0ca366d7e918b8290bb4b5291dd9017e483390746a29"
+    },
+    {
+      "key": "v102-mz-metrik-gecis",
+      "id": 3279815749,
+      "course": "Müzik",
+      "title": "Yeni tempoya ortak süreyle köprü kur",
+      "source": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+      "file": "assets/lessons-v102/mz-metrik-gecis.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "04977d12e3a14ba6c15e767046a1fa6286aaa6f5179ac4273aed440e6cb5ec4e"
+    },
+    {
+      "key": "v102-mi-squinch",
+      "id": 4034608581,
+      "course": "Mimari",
+      "title": "Kare köşeyi çapraz taşıyıcıyla aş",
+      "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+      "file": "assets/lessons-v102/mi-squinch.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c58ff83c6693ba8c4bbda0a0f3d61161cd17401cedd902e86b57e727117612f0"
+    },
+    {
+      "key": "v102-mi-triforium",
+      "id": 1588473931,
+      "course": "Mimari",
+      "title": "Duvarın orta katmanını yerinde tanı",
+      "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_t.htm",
+      "file": "assets/lessons-v102/mi-triforium.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f21260be6280b143d5c772bb51751b565bd081410eb3d84640b0bbb3c71a9be0"
+    },
+    {
+      "key": "v102-mi-entasis",
+      "id": 3603146019,
+      "course": "Mimari",
+      "title": "Sütun gövdesi tam düz bir koni olmayabilir",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Entasis.html",
+      "file": "assets/lessons-v102/mi-entasis.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "9d0cb79a790205d668b1ab53c9e37b93ba887b99c58a747e92e7d127537cef43"
+    },
+    {
+      "key": "v102-mi-corbelling",
+      "id": 1800020429,
+      "course": "Mimari",
+      "title": "Sıralar içeri taşarak aralığı daraltabilir",
+      "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_c.htm",
+      "file": "assets/lessons-v102/mi-corbelling.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ffa56d7e12773892c3af33a29283c950ac22d806b5b1761b1bf7921eb6ca48b7"
+    },
+    {
+      "key": "v102-mi-spandrel",
+      "id": 4215098397,
+      "course": "Mimari",
+      "title": "Kemerin üst yanında kalan yüzeyi ayır",
+      "source": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+      "file": "assets/lessons-v102/mi-spandrel.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "52da8a22002511869a69b064e67d10762ce662e4da6200926f6bc9dc63a03c44"
+    },
+    {
+      "key": "v102-mi-hypostyle",
+      "id": 3287927761,
+      "course": "Mimari",
+      "title": "Çatıyı içerde çok sayıda sütun taşır",
+      "source": "https://www.memphis.edu/hypostyle/",
+      "file": "assets/lessons-v102/mi-hypostyle.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "429fcbcfc0cc404c7ad96a286bb50bde0e9853e07d48d348d8b2673d3d642b4e"
+    },
+    {
+      "key": "v102-mi-pise",
+      "id": 2040738009,
+      "course": "Mimari",
+      "title": "Duvar kat kat sıkıştırılarak oluşabilir",
+      "source": "https://www.yourhome.gov.au/materials/rammed-earth",
+      "file": "assets/lessons-v102/mi-pise.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a6bc4360ce757538a32caab7e584e38e1a18d528fafca5356e6bf7eef42892d2"
+    },
+    {
+      "key": "v102-mi-hyperboloid",
+      "id": 833998939,
+      "course": "Mimari",
+      "title": "Eğri yüzey düz doğrularla kurulabilir",
+      "source": "https://mathworld.wolfram.com/One-SheetedHyperboloid.html",
+      "file": "assets/lessons-v102/mi-hyperboloid.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "d8049f868b3ca7eecf662404eaffe908030f53a4510a5686f81e3f453c305946"
+    },
+    {
+      "key": "v102-te-merkle",
+      "id": 3729676171,
+      "course": "Teknoloji",
+      "title": "Bir parçayı kökle ilişkilendirerek sınayabilirsin",
+      "source": "https://www.rfc-editor.org/rfc/rfc9162.html",
+      "file": "assets/lessons-v102/te-merkle.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "eef27650b92de7638edbeba0e8491bfecdd94a28a0e48dfcee085cb4ded6a5ff"
+    },
+    {
+      "key": "v102-te-crc",
+      "id": 581536109,
+      "course": "Teknoloji",
+      "title": "Kalan bilgisini veriye eşlik ettir",
+      "source": "https://users.ece.cmu.edu/~koopman/crc/",
+      "file": "assets/lessons-v102/te-crc.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "711675d53a172a67d2294593e081cd95a651d9924d57e0f99e1718955943a637"
+    },
+    {
+      "key": "v102-te-parity",
+      "id": 1640055048,
+      "course": "Teknoloji",
+      "title": "İki değişiklik birbirini gizleyebilir",
+      "source": "https://www.cs.cornell.edu/courses/cs4410/2013fa/slides/disksraid-09.pdf",
+      "file": "assets/lessons-v102/te-parity.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "39741b8794f1fba3bc9db72e1b4ba96ca234835e2078fa550d669d9782273615"
+    },
+    {
+      "key": "v102-te-hmac",
+      "id": 3559509342,
+      "course": "Teknoloji",
+      "title": "Özete gizli anahtar da katılabilir",
+      "source": "https://www.rfc-editor.org/rfc/rfc2104",
+      "file": "assets/lessons-v102/te-hmac.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "0d823a66ef491149fed0c2df1d364244761c7162eccb0d4996f061264ed23812"
+    },
+    {
+      "key": "v102-te-salt",
+      "id": 3407488125,
+      "course": "Teknoloji",
+      "title": "Aynı parola farklı kayıtlar verebilir",
+      "source": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "file": "assets/lessons-v102/te-salt.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "561550826bfb3e1c991b6adc9ae139b3f20e57c1df939fba439bd2a47a5cc132"
+    },
+    {
+      "key": "v102-te-deadlock",
+      "id": 3697690260,
+      "course": "Teknoloji",
+      "title": "Her biri ötekinin tuttuğunu bekleyebilir",
+      "source": "https://docs.oracle.com/javase/tutorial/essential/concurrency/deadlock.html",
+      "file": "assets/lessons-v102/te-deadlock.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3b4bfadadfeb466bd8350f1e48b528496b8d1996bfe8bbe16851b27402748143"
+    },
+    {
+      "key": "v102-te-backpressure",
+      "id": 2735000193,
+      "course": "Teknoloji",
+      "title": "Üretici alıcının hızına uymalı",
+      "source": "https://nodejs.org/en/learn/modules/backpressuring-in-streams",
+      "file": "assets/lessons-v102/te-backpressure.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c2d6ef55f101d20e98af5eb7a909c502b8e8b18cfa43effd362810df95145477"
+    },
+    {
+      "key": "v102-te-debounce",
+      "id": 836633614,
+      "course": "Teknoloji",
+      "title": "Sessizlik beklemekle hız sınırlamak farklıdır",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+      "file": "assets/lessons-v102/te-debounce.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "df8a4378b0ca9a5a40d90e0f5b56a66b304fa6cf1bdef84d10bb2ba7fc7cce78"
+    },
+    {
+      "key": "v102-te-css-ozgulluk",
+      "id": 3276558318,
+      "course": "Teknoloji",
+      "title": "Seçici ağırlığını onluk sayı gibi toplama",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity",
+      "file": "assets/lessons-v102/te-css-ozgulluk.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "68f36ff5fac59691300fcf9991f7bf5cc48a27ecc26bb90bda8d6058208f55bf"
+    },
+    {
+      "key": "v102-te-html-bool",
+      "id": 46078991,
+      "course": "Teknoloji",
+      "title": "False sözcüğü yazmak özniteliği kaldırmaz",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Boolean/HTML",
+      "file": "assets/lessons-v102/te-html-bool.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "30d8a6d0e33e7d94da9edde4cd58f7b564aaba15f0202fdf437d706f801c5779"
+    },
+    {
+      "key": "v102-ta-crossdate",
+      "id": 2204895367,
+      "course": "Tarih",
+      "title": "Yalnız halka saymak yetmez",
+      "source": "https://sheppard.ltrr.arizona.edu/SkeletonPlot/crossdatetext.htm",
+      "file": "assets/lessons-v102/ta-crossdate.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "1ec4d6a3da57c18c28b3494d8ee30d4b1fca8485b2c079f7bc8681eec4216629"
+    },
+    {
+      "key": "v102-ta-varv",
+      "id": 714279760,
+      "course": "Tarih",
+      "title": "Bir yıllık çökelim çiftini tanımak",
+      "source": "https://varves.as.tufts.edu/Geology/varves.asp.html",
+      "file": "assets/lessons-v102/ta-varv.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "aa82ec042c7b5f98fb4a91721ee9900759e3da77e4aaa008ae77d9115ecdc347"
+    },
+    {
+      "key": "v102-ta-obsidyen",
+      "id": 2493452436,
+      "course": "Tarih",
+      "title": "Taşın kökeni kimyasal izinde saklı olabilir",
+      "source": "https://archaeometry.missouri.edu/xrf.html",
+      "file": "assets/lessons-v102/ta-obsidyen.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6da153bd0147fb56953cf8a717440a38d17b23ad41222f76bc8a906ba9a0a734"
+    },
+    {
+      "key": "v102-ta-mum",
+      "id": 1718973750,
+      "course": "Tarih",
+      "title": "Geçici notlar için oyuk bir yüzey",
+      "source": "https://www.londonmuseum.org.uk/collections/v/object-36048/writing-tablet/",
+      "file": "assets/lessons-v102/ta-mum.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "f6462d75585057473687f705e16fe0462346ae5b32888c986d73bec192542f1a"
+    },
+    {
+      "key": "v102-ta-luminesans",
+      "id": 821526254,
+      "course": "Tarih",
+      "title": "Son ısınma ya da ışık görme olayı önemlidir",
+      "source": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/scientific-dating-methods/",
+      "file": "assets/lessons-v102/ta-luminesans.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "434c862bf3f0d3772d04be4b5ade306f12632162025d462080d503a34e783a6e"
+    },
+    {
+      "key": "v102-ta-manyetik",
+      "id": 2641011351,
+      "course": "Tarih",
+      "title": "Soğuyan mineral alanın izini tutabilir",
+      "source": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/scientific-dating-methods/",
+      "file": "assets/lessons-v102/ta-manyetik.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3a665f6f80937d2e96784c210fbe77736f0dbf7c7d32e796e27ff47995b8700f"
+    },
+    {
+      "key": "v102-ed-lipogram",
+      "id": 2532906366,
+      "course": "Edebiyat",
+      "title": "Bir harfi bilinçli olarak dışarıda bırak",
+      "source": "https://www.oulipo.net/fr/contraintes/lipogramme",
+      "file": "assets/lessons-v102/ed-lipogram.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "3de6538ca59fd9face2979362833d25d5b1b310c1a429b6d0a544e956368ba5e"
+    },
+    {
+      "key": "v102-ed-palindrom",
+      "id": 1346930557,
+      "course": "Edebiyat",
+      "title": "Yön değişse de dizi aynı kalabilir",
+      "source": "https://www.oulipo.net/fr/contraintes/palindrome",
+      "file": "assets/lessons-v102/ed-palindrom.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "ca7a9744d4128b6bed6633fb5b0c6e03630200ce03be21b470aa9ec3ecf52eac"
+    },
+    {
+      "key": "v102-ed-metalepsis",
+      "id": 1295154444,
+      "course": "Edebiyat",
+      "title": "Anlatıcı öykünün sınırını geçerse",
+      "source": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/51.html",
+      "file": "assets/lessons-v102/ed-metalepsis.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "a5974ece359859fe4e4f97a342a2825b088578fec0811cd0844efb2336af4deb"
+    },
+    {
+      "key": "v102-en-historic",
+      "id": 1851199048,
+      "course": "İngilizce",
+      "title": "Önemli dönüm noktası ile geçmişe ait olanı ayır",
+      "source": "https://learningenglish.voanews.com/a/historic-and-historical/7308189.html",
+      "file": "assets/lessons-v102/en-historic.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "6c2167e04815cb72ee0fa578b376c229373623d1d6d00238daf35edee3277d1c"
+    },
+    {
+      "key": "v102-en-stationery",
+      "id": 4087843783,
+      "course": "İngilizce",
+      "title": "Hareketsiz araç ile yazı malzemesi",
+      "source": "https://learningenglish.voanews.com/a/puns-and-the-last-of-us/7024246.html",
+      "file": "assets/lessons-v102/en-stationery.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "8c994ef4b2e3ff4b14cb9befcef1c386ec133d01f562d3af265d87cdd0569eb3"
+    },
+    {
+      "key": "v102-en-complement",
+      "id": 3897819537,
+      "course": "İngilizce",
+      "title": "Tamamlamak ile iltifat etmek farklıdır",
+      "source": "https://learningenglish.voanews.com/a/are-you-good-at-logistics/3008919.html",
+      "file": "assets/lessons-v102/en-complement.svg",
+      "kind": "original-diagram",
+      "mediaSha256": "c65d2112fa968238d0817bf48e1bb150867727ea4017c4709a7045de455376ca"
+    }
+  ],
+  "reportingCatalog": [
+    {
+      "question_key": "v102-ma-kapsama",
+      "note_id": 682851620,
+      "course": "Matematik",
+      "topic": "Ortak bölgeyi iki kez sayma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-ozdeslik",
+      "note_id": 205627507,
+      "course": "Matematik",
+      "topic": "Çizim değişir, bağlantı korunabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-katalan",
+      "note_id": 3847077668,
+      "course": "Matematik",
+      "topic": "Yalnız toplamları eşit tutmak yetmez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-derangement",
+      "note_id": 1383904062,
+      "course": "Matematik",
+      "topic": "Hiçbir etiket kendi yerinde kalmasın",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-markov",
+      "note_id": 1343558562,
+      "course": "Matematik",
+      "topic": "Olasılıkların yönünü önce belirle",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-hall",
+      "note_id": 903605433,
+      "course": "Matematik",
+      "topic": "Her alt grubun yeterli komşusu olmalı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-konigsberg",
+      "note_id": 1594328029,
+      "course": "Matematik",
+      "topic": "Bir bağlantıyı silmek ağı ayırabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ma-boolean",
+      "note_id": 3591088342,
+      "course": "Matematik",
+      "topic": "Eklenen koşul sonucu değiştirmeyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-poynting",
+      "note_id": 1413482221,
+      "course": "Fizik",
+      "topic": "Alanlar enerjinin yönünü de taşır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-mutual",
+      "note_id": 2377473591,
+      "course": "Fizik",
+      "topic": "Bir bobindeki değişim ötekini etkileyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-fazor",
+      "note_id": 1730006765,
+      "course": "Fizik",
+      "topic": "Akım ile gerilim aynı anda tepe yapmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-terminal",
+      "note_id": 1970611759,
+      "course": "Fizik",
+      "topic": "Düşmeye devam ederken ivme sıfır olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-serbestlik",
+      "note_id": 275751003,
+      "course": "Fizik",
+      "topic": "Her etkin hareket türü enerjiye katılır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-malus2",
+      "note_id": 4077863527,
+      "course": "Fizik",
+      "topic": "Polarizasyon düzlemi madde içinde dönebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-cift-kirik",
+      "note_id": 3275126254,
+      "course": "Fizik",
+      "topic": "Kristalde iki bileşen farklı ilerleyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-deri",
+      "note_id": 3400998557,
+      "course": "Fizik",
+      "topic": "Hızlı değişen akım yüzeye yığılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fi-yer-degistirme",
+      "note_id": 810911449,
+      "course": "Fizik",
+      "topic": "Boşlukta değişen alan da hesaba girer",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-faz-kurali",
+      "note_id": 2279288070,
+      "course": "Kimya",
+      "topic": "Faz sayısı serbestliği sınırlar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-eutek",
+      "note_id": 3130138238,
+      "course": "Kimya",
+      "topic": "Bir sıvı iki katı faza dönüşebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-lewis-cift",
+      "note_id": 1580223185,
+      "course": "Kimya",
+      "topic": "Yük yoğunluğu eşleşmeyi etkiler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-osmotik",
+      "note_id": 1575619994,
+      "course": "Kimya",
+      "topic": "Doğal akışa karşı basınç uygula",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-gecis-durum",
+      "note_id": 406730617,
+      "course": "Kimya",
+      "topic": "Enerji tepesini bir ürün sayma",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-kompleks-iyon",
+      "note_id": 3691883810,
+      "course": "Kimya",
+      "topic": "Bağlanan atomları saymak başka bir işlem",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-jahn-teller",
+      "note_id": 319001982,
+      "course": "Kimya",
+      "topic": "Her sekizyüzlü bağ aynı kalmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-kinetik-kontrol",
+      "note_id": 46799475,
+      "course": "Kimya",
+      "topic": "Hızlı oluşan her zaman en kararlı değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ki-yalanci-bir",
+      "note_id": 2573820413,
+      "course": "Kimya",
+      "topic": "Fazla reaktif yaklaşık sabit kalabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-epistasis",
+      "note_id": 3917378414,
+      "course": "Biyoloji",
+      "topic": "Bir gen diğerinin görünür etkisini örtebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-okazaki",
+      "note_id": 117372449,
+      "course": "Biyoloji",
+      "topic": "Kısa DNA parçaları sonradan bağlanır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-karyotip",
+      "note_id": 2700357008,
+      "course": "Biyoloji",
+      "topic": "Kromozomları sayı ve yapıyla karşılaştır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-gameto",
+      "note_id": 2828719716,
+      "course": "Biyoloji",
+      "topic": "İki evrede kromozom takımı değişir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-apomorf",
+      "note_id": 1760525491,
+      "course": "Biyoloji",
+      "topic": "Özelliğin anlamı karşılaştırma grubuna bağlı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-hox",
+      "note_id": 1276397458,
+      "course": "Biyoloji",
+      "topic": "Vücut bölgesinin adresi gelişimi etkiler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-bi-endosimbiyoz",
+      "note_id": 2817500641,
+      "course": "Biyoloji",
+      "topic": "İç ortak taşıyan hücre yeniden ortak olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-afferent",
+      "note_id": 688120620,
+      "course": "Tıp",
+      "topic": "Giriş ve çıkış farklı kökleri kullanır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-portal",
+      "note_id": 1257091771,
+      "course": "Tıp",
+      "topic": "Kan kalbe dönmeden ikinci kılcal ağa uğrar",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-osteon",
+      "note_id": 2384000845,
+      "course": "Tıp",
+      "topic": "Sıkı kemiğin içinden damar yolu geçer",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-iso",
+      "note_id": 4126317150,
+      "course": "Tıp",
+      "topic": "Gerilim üretmek için kısalmak şart değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-csf",
+      "note_id": 1630638047,
+      "course": "Tıp",
+      "topic": "Ventrikülden çıkan sıvı yeniden emilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-otolith",
+      "note_id": 504920992,
+      "course": "Tıp",
+      "topic": "İç kulakta yalnız dönme ölçülmez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-bloodbrain",
+      "note_id": 1026922653,
+      "course": "Tıp",
+      "topic": "Damar ile sinir dokusu arasında seçici sınır var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ti-silli-epitel",
+      "note_id": 3181160718,
+      "course": "Tıp",
+      "topic": "Hücre sabit kalır, yüzeydeki yük ilerler",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-aberasyon",
+      "note_id": 4042903130,
+      "course": "Astronomi",
+      "topic": "Gözlemcinin hareketi görünen yönü değiştirir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-nutation",
+      "note_id": 3440383524,
+      "course": "Astronomi",
+      "topic": "Eksenin hareketinde küçük salınımlar da var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-limb",
+      "note_id": 3634656664,
+      "course": "Astronomi",
+      "topic": "Kenar ışığı daha üst tabakalardan gelir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-sarz",
+      "note_id": 461087472,
+      "course": "Astronomi",
+      "topic": "Benzer tutulma aynı yerden görünmeyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-oksi",
+      "note_id": 1667820298,
+      "course": "Astronomi",
+      "topic": "Öndeki cisim arka kaynağı saklayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-kirkwood",
+      "note_id": 973316882,
+      "course": "Astronomi",
+      "topic": "Boşluk her fotoğrafta bir halka değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-magnetar",
+      "note_id": 2864732173,
+      "course": "Astronomi",
+      "topic": "Nötron yıldızının manyetik alanı öne çıkabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-as-helioseis",
+      "note_id": 3968620241,
+      "course": "Astronomi",
+      "topic": "Yüzey titreşimi içeriden haber taşır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-barchan",
+      "note_id": 2074123783,
+      "course": "Coğrafya",
+      "topic": "Hilalin kolları rüzgâr yönünü anlatır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-loess",
+      "note_id": 4280893988,
+      "course": "Coğrafya",
+      "topic": "İnce silt rüzgârla taşınıp örtü oluşturur",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-pingo",
+      "note_id": 1862100743,
+      "course": "Coğrafya",
+      "topic": "Buz çekirdeği zemini yukarı kaldırabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-thermo",
+      "note_id": 1126693857,
+      "course": "Coğrafya",
+      "topic": "Buz çözülürken zemin taşıma desteğini kaybedebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-polynya",
+      "note_id": 1210671460,
+      "course": "Coğrafya",
+      "topic": "Buz örtüsünün içinde açık su kalabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-katabatic",
+      "note_id": 1860967872,
+      "course": "Coğrafya",
+      "topic": "Soğuyan hava yamaç boyunca aşağı akabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-solif",
+      "note_id": 932056887,
+      "course": "Coğrafya",
+      "topic": "Islak yüzey tabakası yavaşça kayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-dendritic",
+      "note_id": 1340566214,
+      "course": "Coğrafya",
+      "topic": "Kolların biçimi alttaki yapıyı yansıtabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-co-esker",
+      "note_id": 2255242944,
+      "course": "Coğrafya",
+      "topic": "Eriyen buzulun altından tortu sırtı kalabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-blocking",
+      "note_id": 1244819576,
+      "course": "Psikoloji",
+      "topic": "Yeni ipucu fazladan bilgi sağlamayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-algisal-hazirlama",
+      "note_id": 2418145738,
+      "course": "Psikoloji",
+      "topic": "Daha önce görmek işlemeyi kolaylaştırabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-bystander",
+      "note_id": 2172220121,
+      "course": "Psikoloji",
+      "topic": "Başkaları varken kişisel görev hissi azalabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-overjust",
+      "note_id": 1536889727,
+      "course": "Psikoloji",
+      "topic": "Ödül içsel ilgiyi her zaman artırmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-serial",
+      "note_id": 1479512451,
+      "course": "Psikoloji",
+      "topic": "Listenin yeri hatırlanmayı etkileyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-wm-loop",
+      "note_id": 1811078716,
+      "course": "Psikoloji",
+      "topic": "Kısa süreli sözlü bilgiyi ayrı düşün",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-prototip-ornek",
+      "note_id": 1203803072,
+      "course": "Psikoloji",
+      "topic": "Ortalama özellik mi, hatırlanan üyeler mi?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-temel-duzey",
+      "note_id": 3711269866,
+      "course": "Psikoloji",
+      "topic": "Adlandırmada orta basamak öne çıkabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-cogulcu-cehalet",
+      "note_id": 1581219366,
+      "course": "Psikoloji",
+      "topic": "Başkalarının sessizliği yanlış ipucu verebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ps-yardim-maliyeti",
+      "note_id": 1558800600,
+      "course": "Psikoloji",
+      "topic": "Durumun bedeli kararı değiştirebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-grue",
+      "note_id": 3817309884,
+      "course": "Felsefe",
+      "topic": "Aynı gözlemler farklı genellemeleri destekler gibi olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-hume",
+      "note_id": 2956095302,
+      "course": "Felsefe",
+      "topic": "Zorunlu ilişki ile olgu iddiasını ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-zombie",
+      "note_id": 1369151125,
+      "course": "Felsefe",
+      "topic": "Davranış benzerliğinden deneyime geçişi sorgula",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-russell",
+      "note_id": 4160871443,
+      "course": "Felsefe",
+      "topic": "Her tanımı doğrudan küme sayamayız",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-possible",
+      "note_id": 1075730532,
+      "course": "Felsefe",
+      "topic": "Farklı olası dünyada aynı nesneyi göster",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-knowledge-how",
+      "note_id": 372105462,
+      "course": "Felsefe",
+      "topic": "Yönergeyi bilmek beceriyle aynı mı?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-teleology",
+      "note_id": 2404116049,
+      "course": "Felsefe",
+      "topic": "Bir etki neden işlev sayılıyor?",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-arrow",
+      "note_id": 3792780012,
+      "course": "Felsefe",
+      "topic": "Makul ölçütler birlikte çatışabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-temellendirme",
+      "note_id": 790834342,
+      "course": "Felsefe",
+      "topic": "Neden oldu ile ne sayesinde öyle ayrılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-fe-tanisiklik",
+      "note_id": 1565540846,
+      "course": "Felsefe",
+      "topic": "Nesneye erişmenin biçimi değişebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-drypoint",
+      "note_id": 2014553109,
+      "course": "Sanat",
+      "topic": "Kadifemsi çizgiye kenar çıkıntısı katkı verir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-verre",
+      "note_id": 3994691808,
+      "course": "Sanat",
+      "topic": "Önden görülecek ayrıntı önce sürülebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-damascene",
+      "note_id": 2552131371,
+      "course": "Sanat",
+      "topic": "Yumuşak metal bir oyukta tutulabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-pentimento",
+      "note_id": 1168169445,
+      "course": "Sanat",
+      "topic": "Resmin altında sanatçının kararı değişmiş olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-sinopia",
+      "note_id": 4238116999,
+      "course": "Sanat",
+      "topic": "Boya altında hazırlık çizgisi bulunabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-cartoon",
+      "note_id": 1060163566,
+      "course": "Sanat",
+      "topic": "Çizginin yerini toz noktaları belirleyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-gesso",
+      "note_id": 2485079027,
+      "course": "Sanat",
+      "topic": "Boya ile ahşap arasında hazırlık yüzeyi var",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-scumble",
+      "note_id": 2510762077,
+      "course": "Sanat",
+      "topic": "İnce açık boya alttaki tonu kısmen bırakabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-prunt",
+      "note_id": 4168268931,
+      "course": "Sanat",
+      "topic": "Küçük cam çıkıntısı yalnız süs olmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-sa-trailing",
+      "note_id": 3945482348,
+      "course": "Sanat",
+      "topic": "İnce cam izi yüzey çevresinde dolanabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-datalogger",
+      "note_id": 1705902254,
+      "course": "Müzecilik",
+      "topic": "Tek ölçüm değişimin geçmişini göstermez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-raking",
+      "note_id": 3048534304,
+      "course": "Müzecilik",
+      "topic": "Küçük kabartı uzun gölge verebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-box",
+      "note_id": 3513009359,
+      "course": "Müzecilik",
+      "topic": "Asitsiz olmak alkali rezerv demek değildir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-ct",
+      "note_id": 4190620341,
+      "course": "Müzecilik",
+      "topic": "İç yapıyı kesitler üzerinden incele",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-airchange",
+      "note_id": 119881922,
+      "course": "Müzecilik",
+      "topic": "Kapalı kapak tam sızdırmazlık kanıtı değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-uv-fluo",
+      "note_id": 1005778402,
+      "course": "Müzecilik",
+      "topic": "Görülen ışık gelen ışıkla aynı olmak zorunda değil",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mu-specular",
+      "note_id": 2046560087,
+      "course": "Müzecilik",
+      "topic": "Parlak iz bakış açısıyla belirginleşir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mz-neighbor",
+      "note_id": 4126837459,
+      "course": "Müzik",
+      "topic": "Bir basamak uzaklaş ve geri dön",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mz-tessitura",
+      "note_id": 2437338309,
+      "course": "Müzik",
+      "topic": "Uç notalar eserin ağırlık merkezini söylemez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mz-tuplet",
+      "note_id": 4148763831,
+      "course": "Müzik",
+      "topic": "Bir vuruş beş eşit parçaya bölünebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mz-polymeter",
+      "note_id": 4209839196,
+      "course": "Müzik",
+      "topic": "Ortak akışta ölçü çizgileri ayrılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mz-ametrik",
+      "note_id": 3065285112,
+      "course": "Müzik",
+      "topic": "Süreler var, düzenli ölçü algısı olmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mz-metrik-gecis",
+      "note_id": 3279815749,
+      "course": "Müzik",
+      "topic": "Yeni tempoya ortak süreyle köprü kur",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-squinch",
+      "note_id": 4034608581,
+      "course": "Mimari",
+      "topic": "Kare köşeyi çapraz taşıyıcıyla aş",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-triforium",
+      "note_id": 1588473931,
+      "course": "Mimari",
+      "topic": "Duvarın orta katmanını yerinde tanı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-entasis",
+      "note_id": 3603146019,
+      "course": "Mimari",
+      "topic": "Sütun gövdesi tam düz bir koni olmayabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-corbelling",
+      "note_id": 1800020429,
+      "course": "Mimari",
+      "topic": "Sıralar içeri taşarak aralığı daraltabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-spandrel",
+      "note_id": 4215098397,
+      "course": "Mimari",
+      "topic": "Kemerin üst yanında kalan yüzeyi ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-hypostyle",
+      "note_id": 3287927761,
+      "course": "Mimari",
+      "topic": "Çatıyı içerde çok sayıda sütun taşır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-pise",
+      "note_id": 2040738009,
+      "course": "Mimari",
+      "topic": "Duvar kat kat sıkıştırılarak oluşabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-mi-hyperboloid",
+      "note_id": 833998939,
+      "course": "Mimari",
+      "topic": "Eğri yüzey düz doğrularla kurulabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-merkle",
+      "note_id": 3729676171,
+      "course": "Teknoloji",
+      "topic": "Bir parçayı kökle ilişkilendirerek sınayabilirsin",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-crc",
+      "note_id": 581536109,
+      "course": "Teknoloji",
+      "topic": "Kalan bilgisini veriye eşlik ettir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-parity",
+      "note_id": 1640055048,
+      "course": "Teknoloji",
+      "topic": "İki değişiklik birbirini gizleyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-hmac",
+      "note_id": 3559509342,
+      "course": "Teknoloji",
+      "topic": "Özete gizli anahtar da katılabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-salt",
+      "note_id": 3407488125,
+      "course": "Teknoloji",
+      "topic": "Aynı parola farklı kayıtlar verebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-deadlock",
+      "note_id": 3697690260,
+      "course": "Teknoloji",
+      "topic": "Her biri ötekinin tuttuğunu bekleyebilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-backpressure",
+      "note_id": 2735000193,
+      "course": "Teknoloji",
+      "topic": "Üretici alıcının hızına uymalı",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-debounce",
+      "note_id": 836633614,
+      "course": "Teknoloji",
+      "topic": "Sessizlik beklemekle hız sınırlamak farklıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-css-ozgulluk",
+      "note_id": 3276558318,
+      "course": "Teknoloji",
+      "topic": "Seçici ağırlığını onluk sayı gibi toplama",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-te-html-bool",
+      "note_id": 46078991,
+      "course": "Teknoloji",
+      "topic": "False sözcüğü yazmak özniteliği kaldırmaz",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ta-crossdate",
+      "note_id": 2204895367,
+      "course": "Tarih",
+      "topic": "Yalnız halka saymak yetmez",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ta-varv",
+      "note_id": 714279760,
+      "course": "Tarih",
+      "topic": "Bir yıllık çökelim çiftini tanımak",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ta-obsidyen",
+      "note_id": 2493452436,
+      "course": "Tarih",
+      "topic": "Taşın kökeni kimyasal izinde saklı olabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ta-mum",
+      "note_id": 1718973750,
+      "course": "Tarih",
+      "topic": "Geçici notlar için oyuk bir yüzey",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ta-luminesans",
+      "note_id": 821526254,
+      "course": "Tarih",
+      "topic": "Son ısınma ya da ışık görme olayı önemlidir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ta-manyetik",
+      "note_id": 2641011351,
+      "course": "Tarih",
+      "topic": "Soğuyan mineral alanın izini tutabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ed-lipogram",
+      "note_id": 2532906366,
+      "course": "Edebiyat",
+      "topic": "Bir harfi bilinçli olarak dışarıda bırak",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ed-palindrom",
+      "note_id": 1346930557,
+      "course": "Edebiyat",
+      "topic": "Yön değişse de dizi aynı kalabilir",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-ed-metalepsis",
+      "note_id": 1295154444,
+      "course": "Edebiyat",
+      "topic": "Anlatıcı öykünün sınırını geçerse",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-en-historic",
+      "note_id": 1851199048,
+      "course": "İngilizce",
+      "topic": "Önemli dönüm noktası ile geçmişe ait olanı ayır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-en-stationery",
+      "note_id": 4087843783,
+      "course": "İngilizce",
+      "topic": "Hareketsiz araç ile yazı malzemesi",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    },
+    {
+      "question_key": "v102-en-complement",
+      "note_id": 3897819537,
+      "course": "İngilizce",
+      "topic": "Tamamlamak ile iltifat etmek farklıdır",
+      "accepted_answers": [],
+      "answer_language": "tr",
+      "answer_policy": {}
+    }
+  ],
+  "productionSqlApplied": true,
+  "productionReceipt": {
+    "project": "dodrflkwjekldjipgbqd",
+    "file": "verification-v102/live-catalog.json",
+    "sqlFile": "V102-KESFET-KATALOG.sql",
+    "sha256": "3308adecb273411edea2738520098caca287ea4ea76f971a4e519c92ab9a7ffb",
+    "accountRows": 131,
+    "questRows": 131,
+    "verifiedAt": "2026-10-30"
+  }
+}

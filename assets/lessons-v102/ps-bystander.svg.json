@@ -1,0 +1,28 @@
+{
+  "key": "v102-ps-bystander",
+  "file": "assets/lessons-v102/ps-bystander.svg",
+  "title": "Başkaları varken kişisel görev hissi azalabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ps-bystander.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Olası yardımcı sayısıyla kişisel sorumluluk algısını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ps-bystander",
+  "compositionFamily": "distributed-responsibility",
+  "informationSource": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+  "sha256": "d957ce1d1ff3e740cf06978b2b816a10f2e30cc4b1cad8d465f28ddf911d2f80",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "psychology:bystander",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

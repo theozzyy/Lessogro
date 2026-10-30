@@ -1,0 +1,28 @@
+{
+  "key": "v102-fi-poynting",
+  "file": "assets/lessons-v102/fi-poynting.svg",
+  "title": "Alanlar enerjinin yönünü de taşır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/fi-poynting.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Alan yönleri ile enerji akış yönünü ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "fi-poynting",
+  "compositionFamily": "orthogonal-vectors",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves",
+  "sha256": "c9129201208d47fe03e58627b83b9ddf6cc3118262b782ebc08fc0cfc1792661",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "physics:poynting",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

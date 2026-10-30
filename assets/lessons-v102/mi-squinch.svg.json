@@ -1,0 +1,28 @@
+{
+  "key": "v102-mi-squinch",
+  "file": "assets/lessons-v102/mi-squinch.svg",
+  "title": "Kare köşeyi çapraz taşıyıcıyla aş",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mi-squinch.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Trompun köşeyi aşan geçişini pandantif yüzeyinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mi-squinch",
+  "compositionFamily": "corner-transition-plan",
+  "informationSource": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+  "sha256": "c58ff83c6693ba8c4bbda0a0f3d61161cd17401cedd902e86b57e727117612f0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "architecture:squinch",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

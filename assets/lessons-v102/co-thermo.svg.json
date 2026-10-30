@@ -1,0 +1,28 @@
+{
+  "key": "v102-co-thermo",
+  "file": "assets/lessons-v102/co-thermo.svg",
+  "title": "Buz çözülürken zemin taşıma desteğini kaybedebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/co-thermo.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Termokarst çökmesini kaya çözünmesinden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "co-thermo",
+  "compositionFamily": "before-after-ground",
+  "informationSource": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+  "sha256": "c3a0d7ecf93b0036f16d4998ee06e19c683415e78a6f8d81c266067f998fb3f9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "geography:thermo",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v102-ki-eutek",
+  "file": "assets/lessons-v102/ki-eutek.svg",
+  "title": "Bir sıvı iki katı faza dönüşebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ki-eutek.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Ötektik noktayı sıvı ve iki katı fazın ortak dengesi olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ki-eutek",
+  "compositionFamily": "eutectic-plot",
+  "informationSource": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+  "sha256": "ddb29c5e1b8c870b1abd3d0ddae126515c49cbeb2a4d7cc6cc641321bbdee166",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "chemistry:eutek",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
