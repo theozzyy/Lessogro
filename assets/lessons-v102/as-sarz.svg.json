@@ -1,0 +1,28 @@
+{
+  "key": "v102-as-sarz",
+  "file": "assets/lessons-v102/as-sarz.svg",
+  "title": "Benzer tutulma aynı yerden görünmeyebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/as-sarz.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Saros benzerliğiyle aynı coğrafi görünürlüğü ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "as-sarz",
+  "compositionFamily": "eclipse-longitude-timeline",
+  "informationSource": "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html",
+  "sha256": "907b00275d360ffd4e0a8e14017e480862a6754e28da08edf85f235d87fbd4e1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "astronomy:sarz",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

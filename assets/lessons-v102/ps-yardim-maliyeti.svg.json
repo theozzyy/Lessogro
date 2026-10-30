@@ -1,0 +1,28 @@
+{
+  "key": "v102-ps-yardim-maliyeti",
+  "file": "assets/lessons-v102/ps-yardim-maliyeti.svg",
+  "title": "Durumun bedeli kararı değiştirebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ps-yardim-maliyeti.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yardım davranışını yalnız kişilik yerine durumsal maliyetlerle de değerlendirmek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ps-yardim-maliyeti",
+  "compositionFamily": "decision-cost-grid",
+  "informationSource": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+  "sha256": "ab526c0a7ecad8457c1d20aab4237feba3a1401c5aca93dcf89d33da094f6bda",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "psychology:yardim-maliyeti",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v102-ki-jahn-teller",
+  "file": "assets/lessons-v102/ki-jahn-teller.svg",
+  "title": "Her sekizyüzlü bağ aynı kalmayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ki-jahn-teller.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Jahn–Teller etkisini elektronik durumla bağlantılı simetri azalması olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ki-jahn-teller",
+  "compositionFamily": "distorted-octahedron",
+  "informationSource": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Coordination_Chemistry/Structure_and_Nomenclature_of_Coordination_Compounds/Coordination_Numbers_and_Geometry/Jahn-Teller_Distortions",
+  "sha256": "da03bfe83689d701c67e7105c326fcc596fc38797e349be2079307e9e9e311b1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "chemistry:jahn-teller",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

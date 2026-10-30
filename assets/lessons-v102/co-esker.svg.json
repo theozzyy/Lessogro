@@ -1,0 +1,28 @@
+{
+  "key": "v102-co-esker",
+  "file": "assets/lessons-v102/co-esker.svg",
+  "title": "Eriyen buzulun altından tortu sırtı kalabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/co-esker.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Eskerin erime suyu kanalı birikimiyle oluştuğunu göstermek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "co-esker",
+  "compositionFamily": "subglacial-channel-remnant",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/16-4-glacial-deposition/",
+  "sha256": "785b1376f8c3c8e76d85872ed5ce3e99e57fe11ad1654ad2f99d16429b93d5d5",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "geography:esker",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

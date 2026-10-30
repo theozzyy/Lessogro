@@ -1,0 +1,28 @@
+{
+  "key": "v102-ti-otolith",
+  "file": "assets/lessons-v102/ti-otolith.svg",
+  "title": "İç kulakta yalnız dönme ölçülmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ti-otolith.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Otolit organların doğrusal ivme bilgisini dönme duyusundan ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ti-otolith",
+  "compositionFamily": "tilted-sensory-layer",
+  "informationSource": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+  "sha256": "3d8ac3867885a061fdae2b50772429db0813b7d516727dde3d35b2c34064e8ba",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "medicine:otolith",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

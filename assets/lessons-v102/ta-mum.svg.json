@@ -1,0 +1,28 @@
+{
+  "key": "v102-ta-mum",
+  "file": "assets/lessons-v102/ta-mum.svg",
+  "title": "Geçici notlar için oyuk bir yüzey",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ta-mum.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Mum dolu bölme ile uçlu kalemin yazı ortamı oluşturmasını açıklamak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ta-mum",
+  "compositionFamily": "wax-tablet-section",
+  "informationSource": "https://www.londonmuseum.org.uk/collections/v/object-36048/writing-tablet/",
+  "sha256": "f6462d75585057473687f705e16fe0462346ae5b32888c986d73bec192542f1a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "history:mum",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

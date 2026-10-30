@@ -1,0 +1,28 @@
+{
+  "key": "v102-fe-temellendirme",
+  "file": "assets/lessons-v102/fe-temellendirme.svg",
+  "title": "Neden oldu ile ne sayesinde öyle ayrılabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/fe-temellendirme.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Temellendirme ilişkisini zamansal nedensellikten ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "fe-temellendirme",
+  "compositionFamily": "explanation-relations",
+  "informationSource": "https://plato.stanford.edu/entries/grounding/",
+  "sha256": "a18a5f2bb4e0d5c70b12e3b9dfdcd6efd38152a68389e37a7c86847968e88c8d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "philosophy:temellendirme",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

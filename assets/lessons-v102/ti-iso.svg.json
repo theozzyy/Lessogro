@@ -1,0 +1,28 @@
+{
+  "key": "v102-ti-iso",
+  "file": "assets/lessons-v102/ti-iso.svg",
+  "title": "Gerilim üretmek için kısalmak şart değil",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ti-iso.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kas gerilimini kas uzunluğundaki değişimden ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ti-iso",
+  "compositionFamily": "length-force-comparison",
+  "informationSource": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+  "sha256": "4ea8367372ce2b2f4fcb5929904b37b60af0fbb364a33126d5f14cee7d68c0b8",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "medicine:iso",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

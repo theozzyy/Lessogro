@@ -1,0 +1,28 @@
+{
+  "key": "v102-mi-triforium",
+  "file": "assets/lessons-v102/mi-triforium.svg",
+  "title": "Duvarın orta katmanını yerinde tanı",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mi-triforium.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Triforyumu iç duvarın üçlü düşey düzeni içinde konumlandırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mi-triforium",
+  "compositionFamily": "wall-elevation-registers",
+  "informationSource": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_t.htm",
+  "sha256": "f21260be6280b143d5c772bb51751b565bd081410eb3d84640b0bbb3c71a9be0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "architecture:triforium",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

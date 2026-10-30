@@ -1,0 +1,28 @@
+{
+  "key": "v102-fe-knowledge-how",
+  "file": "assets/lessons-v102/fe-knowledge-how.svg",
+  "title": "Yönergeyi bilmek beceriyle aynı mı?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/fe-knowledge-how.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Önerme bilgisini pratik nasıl bilgisiyle karşılaştırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "fe-knowledge-how",
+  "compositionFamily": "rule-skill-comparison",
+  "informationSource": "https://plato.stanford.edu/entries/knowledge-how/",
+  "sha256": "7d44387ef011206b6ddaa4e9eed06c13737f2baaa56a4966b01fc26f39eeff92",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "philosophy:knowledge-how",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

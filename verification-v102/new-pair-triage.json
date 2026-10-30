@@ -1,0 +1,52 @@
+[
+  {
+    "a": "ki-gecis-durum",
+    "b": "ki-kinetik-kontrol",
+    "score": 0.1282,
+    "aGoal": "Enerji profilinde geçiş durumu ile ara ürünün yerini ayırmak.",
+    "bGoal": "Ürün oluşma bariyeriyle ürünün son enerjisini ayrı okumak.",
+    "reviewed": true,
+    "decision": "distinct-learning-goals",
+    "reason": "Birinci kart tepe ve ara ürün çukurunu ayırır; ikincisi iki rakip yolun bariyerini ürünün kararlılığıyla karşılaştırır."
+  },
+  {
+    "a": "co-katabatic",
+    "b": "co-solif",
+    "score": 0.1333,
+    "aGoal": "Katabatik akışta soğuma ve yoğunluk artışını izlemek.",
+    "bGoal": "Soliflüksiyonu doygun toprağın yavaş yamaç hareketi olarak ayırmak.",
+    "reviewed": true,
+    "decision": "distinct-learning-goals",
+    "reason": "Soğuyan yoğun hava akımı ile suya doygun toprağın yavaş hareketi farklı fiziksel süreçlerdir."
+  },
+  {
+    "a": "sa-prunt",
+    "b": "sa-trailing",
+    "score": 0.1364,
+    "aGoal": "Cam kabartısının ekleme tekniğini ve yüzey işlevini tanımak.",
+    "bGoal": "Sıcak cam iplik eklemesini yüzey kazımasından ayırmak.",
+    "reviewed": true,
+    "decision": "distinct-learning-goals",
+    "reason": "Eklenmiş cam kabartının tutuş işlevi ile sıcak cam iplik bezemenin üretimi ayrı tekniklerdir."
+  },
+  {
+    "a": "te-crc",
+    "b": "te-hmac",
+    "score": 0.1395,
+    "aGoal": "CRC’nin hata denetimi rolünü kimlik doğrulamasından ayırmak.",
+    "bGoal": "HMAC bütünlük doğrulamasını içerik şifrelemesinden ayırmak.",
+    "reviewed": true,
+    "decision": "distinct-learning-goals",
+    "reason": "CRC aktarım hatası denetimidir; HMAC ortak gizli anahtarla ileti doğrulama etiketidir."
+  },
+  {
+    "a": "te-hmac",
+    "b": "te-salt",
+    "score": 0.122,
+    "aGoal": "HMAC bütünlük doğrulamasını içerik şifrelemesinden ayırmak.",
+    "bGoal": "Parola tuzunun ek girdi rolünü gizli anahtardan ayırmak.",
+    "reviewed": true,
+    "decision": "distinct-learning-goals",
+    "reason": "HMAC ileti doğrular; tuz parola doğrulayıcısına kayıt başına farklı ek girdidir."
+  }
+]

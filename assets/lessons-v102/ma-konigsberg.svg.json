@@ -1,0 +1,28 @@
+{
+  "key": "v102-ma-konigsberg",
+  "file": "assets/lessons-v102/ma-konigsberg.svg",
+  "title": "Bir bağlantıyı silmek ağı ayırabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ma-konigsberg.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Köprü kenarı alternatif yolun yokluğuyla belirlemek. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ma-konigsberg",
+  "compositionFamily": "network-cut",
+  "informationSource": "https://discrete.openmathbooks.org/dmoi3/sec_trees.html",
+  "sha256": "69237f63bb8d4baa888458759e74d2752eb25888b5973409c5b5e0593d8fe27f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "maths:konigsberg",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

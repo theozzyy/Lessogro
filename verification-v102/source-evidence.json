@@ -1,0 +1,2299 @@
+[
+  {
+    "slug": "ma-kapsama",
+    "key": "pie",
+    "url": "https://discrete.openmathbooks.org/dmoi3/sec_counting-addmult.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "İki kümenin birleşimini ortak üyeliği düzelterek saymak.",
+    "references": [
+      {
+        "ref": "turn781view0",
+        "totalLines": 1132
+      }
+    ]
+  },
+  {
+    "slug": "ma-ozdeslik",
+    "key": "iso",
+    "url": "https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Graf eşlemesinde görünüş yerine komşuluk korunumunu sınamak.",
+    "references": [
+      {
+        "ref": "turn781view3",
+        "totalLines": 1338
+      }
+    ]
+  },
+  {
+    "slug": "ma-katalan",
+    "key": "catalan",
+    "url": "https://math.mit.edu/~rstan/transparencies/china.pdf",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Parantez dengesinde her ön ekin koşulunu kontrol etmek.",
+    "references": [
+      {
+        "ref": "turn834view1",
+        "totalLines": 1917
+      },
+      {
+        "ref": "turn838view0",
+        "totalLines": 1917
+      }
+    ]
+  },
+  {
+    "slug": "ma-derangement",
+    "key": "derange",
+    "url": "https://discrete.openmathbooks.org/dmoi3/sec_advPIE.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Sabitsiz permütasyonda bütün konumları ayrı kontrol etmek.",
+    "references": [
+      {
+        "ref": "turn781view4",
+        "totalLines": 1149
+      }
+    ]
+  },
+  {
+    "slug": "ma-markov",
+    "key": "markov",
+    "url": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Geçiş matrisi toplamını kullanılan yön sözleşmesine göre okumak.",
+    "references": [
+      {
+        "ref": "turn834view2",
+        "totalLines": 299
+      },
+      {
+        "ref": "turn838view1",
+        "totalLines": 299
+      }
+    ]
+  },
+  {
+    "slug": "ma-hall",
+    "key": "hall",
+    "url": "https://www.isibang.ac.in/~d.yogesh/Course_Notes/DM1/Ch6.S1.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Eşleme olanağını tek kişiler yerine bütün alt gruplarla sınamak.",
+    "references": [
+      {
+        "ref": "turn847view0",
+        "totalLines": 66
+      }
+    ]
+  },
+  {
+    "slug": "ma-konigsberg",
+    "key": "bridge",
+    "url": "https://discrete.openmathbooks.org/dmoi3/sec_trees.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Köprü kenarı alternatif yolun yokluğuyla belirlemek.",
+    "references": [
+      {
+        "ref": "turn834view3",
+        "totalLines": 996
+      },
+      {
+        "ref": "turn838view2",
+        "totalLines": 996
+      }
+    ]
+  },
+  {
+    "slug": "ma-boolean",
+    "key": "boolean",
+    "url": "https://discrete.openmathbooks.org/dmoi3/sec_propositional.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Soğurma yasasını iki doğruluk durumu üzerinden gerekçelendirmek.",
+    "references": [
+      {
+        "ref": "turn781view1",
+        "totalLines": 1757
+      }
+    ]
+  },
+  {
+    "slug": "fi-poynting",
+    "key": "poynting",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Alan yönleri ile enerji akış yönünü ayırmak.",
+    "references": [
+      {
+        "ref": "turn768view0",
+        "totalLines": 203
+      }
+    ]
+  },
+  {
+    "slug": "fi-mutual",
+    "key": "mutual",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/14-1-mutual-inductance",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "İki bobin arasındaki indüksiyonda akım değişimini izlemek.",
+    "references": [
+      {
+        "ref": "turn768view1",
+        "totalLines": 154
+      }
+    ]
+  },
+  {
+    "slug": "fi-fazor",
+    "key": "phase",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Direnç, bobin ve kondansatörün faz ilişkilerini karşılaştırmak.",
+    "references": [
+      {
+        "ref": "turn768view2",
+        "totalLines": 173
+      }
+    ]
+  },
+  {
+    "slug": "fi-terminal",
+    "key": "terminal",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Terminal hızdaki sıfır ivmeyi sıfır hızdan ayırmak.",
+    "references": [
+      {
+        "ref": "turn768view4",
+        "totalLines": 315
+      }
+    ]
+  },
+  {
+    "slug": "fi-serbestlik",
+    "key": "equip",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Eşbölüşümde etkin serbestlik derecelerini saymak.",
+    "references": [
+      {
+        "ref": "turn768view5",
+        "totalLines": 196
+      }
+    ]
+  },
+  {
+    "slug": "fi-malus2",
+    "key": "polar",
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Optik etkinliği yalnız şiddet azalmasından ayırmak.",
+    "references": [
+      {
+        "ref": "turn768view6",
+        "totalLines": 237
+      },
+      {
+        "ref": "turn844view0",
+        "totalLines": 237
+      }
+    ]
+  },
+  {
+    "slug": "fi-cift-kirik",
+    "key": "polar",
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Çift kırılmayı malzemenin yön bağımlı optik özelliğiyle ilişkilendirmek.",
+    "references": [
+      {
+        "ref": "turn768view6",
+        "totalLines": 237
+      },
+      {
+        "ref": "turn844view0",
+        "totalLines": 237
+      }
+    ]
+  },
+  {
+    "slug": "fi-deri",
+    "key": "skin",
+    "url": "https://farside.ph.utexas.edu/teaching/em/lectures/node102.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Deri etkisini iletken kesitinde akımın eşit dağılmaması olarak okumak.",
+    "references": [
+      {
+        "ref": "turn845view0",
+        "totalLines": 64
+      }
+    ]
+  },
+  {
+    "slug": "fi-yer-degistirme",
+    "key": "displacement",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kondansatör boşluğunda alan değişimiyle iletim akımını ayırmak.",
+    "references": [
+      {
+        "ref": "turn834view5",
+        "totalLines": 241
+      }
+    ]
+  },
+  {
+    "slug": "ki-faz-kurali",
+    "key": "gibbs",
+    "url": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Faz kuralında bileşen, faz ve sabit basınç ayrımını yapmak.",
+    "references": [
+      {
+        "ref": "turn834view6",
+        "totalLines": 137
+      },
+      {
+        "ref": "turn838view3",
+        "totalLines": 137
+      }
+    ]
+  },
+  {
+    "slug": "ki-eutek",
+    "key": "gibbs",
+    "url": "https://www2.tulane.edu/~sanelson/eens211/2compphasdiag.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Ötektik noktayı sıvı ve iki katı fazın ortak dengesi olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn834view6",
+        "totalLines": 137
+      },
+      {
+        "ref": "turn838view3",
+        "totalLines": 137
+      }
+    ]
+  },
+  {
+    "slug": "ki-lewis-cift",
+    "key": "hsab",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(Saito)/03%3A_Reactions/3.04%3A_Acid_and_base",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "HSAB sertliğini mekanik sertlikten ve mutlak bir bağ garantisinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn843view3",
+        "totalLines": 380
+      }
+    ]
+  },
+  {
+    "slug": "ki-osmotik",
+    "key": "osm",
+    "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Ters ozmozda basıncın doğal çözücü akışına karşı etkisini göstermek.",
+    "references": [
+      {
+        "ref": "turn835view1",
+        "totalLines": 533
+      },
+      {
+        "ref": "turn838view4",
+        "totalLines": 533
+      }
+    ]
+  },
+  {
+    "slug": "ki-gecis-durum",
+    "key": "trans",
+    "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Enerji profilinde geçiş durumu ile ara ürünün yerini ayırmak.",
+    "references": [
+      {
+        "ref": "turn835view2",
+        "totalLines": 193
+      },
+      {
+        "ref": "turn838view5",
+        "totalLines": 193
+      }
+    ]
+  },
+  {
+    "slug": "ki-kompleks-iyon",
+    "key": "coord",
+    "url": "https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Koordinasyon sayısını metalin biçimsel yük hesabından ayırmak.",
+    "references": [
+      {
+        "ref": "turn835view3",
+        "totalLines": 333
+      },
+      {
+        "ref": "turn838view6",
+        "totalLines": 333
+      }
+    ]
+  },
+  {
+    "slug": "ki-jahn-teller",
+    "key": "jahn",
+    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Coordination_Chemistry/Structure_and_Nomenclature_of_Coordination_Compounds/Coordination_Numbers_and_Geometry/Jahn-Teller_Distortions",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Jahn–Teller etkisini elektronik durumla bağlantılı simetri azalması olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn835view4",
+        "totalLines": 323
+      },
+      {
+        "ref": "turn838view7",
+        "totalLines": 323
+      }
+    ]
+  },
+  {
+    "slug": "ki-kinetik-kontrol",
+    "key": "kineticcontrol",
+    "url": "https://openstax.org/books/organic-chemistry/pages/14-3-kinetic-versus-thermodynamic-control-of-reactions",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Ürün oluşma bariyeriyle ürünün son enerjisini ayrı okumak.",
+    "references": [
+      {
+        "ref": "turn835view5",
+        "totalLines": 105
+      },
+      {
+        "ref": "turn838view8",
+        "totalLines": 105
+      }
+    ]
+  },
+  {
+    "slug": "ki-yalanci-bir",
+    "key": "pseudo",
+    "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Kinetics/02%3A_Reaction_Rates/2.08%3A_Second-Order_Reactions/2.8.01%3A_Pseudo-1st-order_reactions",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Sözde birinci derece yaklaşımının büyük fazlalık koşulunu tanımak.",
+    "references": [
+      {
+        "ref": "turn835view6",
+        "totalLines": 369
+      },
+      {
+        "ref": "turn838view9",
+        "totalLines": 369
+      }
+    ]
+  },
+  {
+    "slug": "bi-epistasis",
+    "key": "epistasis",
+    "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Epistazı aynı lokustaki baskınlık ilişkisinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn775view1",
+        "totalLines": 192
+      },
+      {
+        "ref": "turn776view1",
+        "totalLines": 192
+      }
+    ]
+  },
+  {
+    "slug": "bi-okazaki",
+    "key": "replication",
+    "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kesintili DNA sentezinde polimeraz ile ligazın görevlerini ayırmak.",
+    "references": [
+      {
+        "ref": "turn775view3",
+        "totalLines": 137
+      },
+      {
+        "ref": "turn776view3",
+        "totalLines": 137
+      }
+    ]
+  },
+  {
+    "slug": "bi-karyotip",
+    "key": "karyotype",
+    "url": "https://www.genome.gov/genetics-glossary/Karyotype",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Karyotipin kromozom ölçeğindeki bilgisini DNA dizisinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn785view1",
+        "totalLines": 35
+      }
+    ]
+  },
+  {
+    "slug": "bi-gameto",
+    "key": "plantlife",
+    "url": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Döl almaşında mayoz, mitoz ve döllenmenin konumlarını ayırmak.",
+    "references": [
+      {
+        "ref": "turn775view5",
+        "totalLines": 153
+      }
+    ]
+  },
+  {
+    "slug": "bi-apomorf",
+    "key": "cladistic",
+    "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Türemişlik etiketinin karşılaştırılan gruba göre değiştiğini göstermek.",
+    "references": [
+      {
+        "ref": "turn775view6",
+        "totalLines": 148
+      },
+      {
+        "ref": "turn776view5",
+        "totalLines": 148
+      }
+    ]
+  },
+  {
+    "slug": "bi-hox",
+    "key": "hox",
+    "url": "https://openstax.org/books/biology/pages/27-1-features-of-the-animal-kingdom",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Hox genlerini bölgesel gelişimi düzenleyen kimlik bilgisiyle ilişkilendirmek.",
+    "references": [
+      {
+        "ref": "turn835view7",
+        "totalLines": 143
+      },
+      {
+        "ref": "turn838view10",
+        "totalLines": 143
+      }
+    ]
+  },
+  {
+    "slug": "bi-endosimbiyoz",
+    "key": "secondary",
+    "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Birincil ve ikincil endosimbiyozu içeri alınan hücre tipine göre ayırmak.",
+    "references": [
+      {
+        "ref": "turn835view8",
+        "totalLines": 169
+      },
+      {
+        "ref": "turn838view11",
+        "totalLines": 169
+      }
+    ]
+  },
+  {
+    "slug": "ti-afferent",
+    "key": "sensorypath",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Omurilik kökü ile karma spinal sinirin lif düzenini ayırmak.",
+    "references": [
+      {
+        "ref": "turn785view3",
+        "totalLines": 184
+      }
+    ]
+  },
+  {
+    "slug": "ti-portal",
+    "key": "portal",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Portal vende iki kılcal ağın ardışık bağlantısını izlemek.",
+    "references": [
+      {
+        "ref": "turn777view1",
+        "totalLines": 445
+      },
+      {
+        "ref": "turn784view1",
+        "totalLines": 445
+      }
+    ]
+  },
+  {
+    "slug": "ti-osteon",
+    "key": "osteon",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Osteonda lamellerin merkez kanal çevresindeki düzenini tanımak.",
+    "references": [
+      {
+        "ref": "turn777view4",
+        "totalLines": 207
+      },
+      {
+        "ref": "turn784view3",
+        "totalLines": 207
+      }
+    ]
+  },
+  {
+    "slug": "ti-iso",
+    "key": "isometric",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kas gerilimini kas uzunluğundaki değişimden ayırmak.",
+    "references": [
+      {
+        "ref": "turn777view5",
+        "totalLines": 140
+      },
+      {
+        "ref": "turn784view4",
+        "totalLines": 140
+      }
+    ]
+  },
+  {
+    "slug": "ti-csf",
+    "key": "csf",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Beyin omurilik sıvısı dolaşımını sinir sinyalinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn777view6",
+        "totalLines": 178
+      },
+      {
+        "ref": "turn784view5",
+        "totalLines": 178
+      }
+    ]
+  },
+  {
+    "slug": "ti-otolith",
+    "key": "senses",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Otolit organların doğrusal ivme bilgisini dönme duyusundan ayırmak.",
+    "references": [
+      {
+        "ref": "turn777view7",
+        "totalLines": 279
+      },
+      {
+        "ref": "turn784view6",
+        "totalLines": 279
+      }
+    ]
+  },
+  {
+    "slug": "ti-bloodbrain",
+    "key": "csf",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kan beyin bariyerini mutlak kapalılık yerine seçici geçiş olarak açıklamak.",
+    "references": [
+      {
+        "ref": "turn777view6",
+        "totalLines": 178
+      },
+      {
+        "ref": "turn784view5",
+        "totalLines": 178
+      }
+    ]
+  },
+  {
+    "slug": "ti-silli-epitel",
+    "key": "epithelium",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Hareketli sil ile mikrovillusun görevlerini ayırmak.",
+    "references": [
+      {
+        "ref": "turn835view9",
+        "totalLines": 187
+      },
+      {
+        "ref": "turn836view6",
+        "totalLines": 187
+      }
+    ]
+  },
+  {
+    "slug": "as-aberasyon",
+    "key": "usno",
+    "url": "https://aa.usno.navy.mil/faq/asa_glossary",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Işık aberasyonunu geometrik paralakstan ayırmak.",
+    "references": [
+      {
+        "ref": "turn795view0",
+        "totalLines": 587
+      },
+      {
+        "ref": "turn798view1",
+        "totalLines": 587
+      }
+    ]
+  },
+  {
+    "slug": "as-nutation",
+    "key": "usno",
+    "url": "https://aa.usno.navy.mil/faq/asa_glossary",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Nütasyonu eksen hareketinin dönemli salınım bileşeni olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn795view0",
+        "totalLines": 587
+      },
+      {
+        "ref": "turn798view1",
+        "totalLines": 587
+      }
+    ]
+  },
+  {
+    "slug": "as-limb",
+    "key": "solar-surface",
+    "url": "https://solarscience.msfc.nasa.gov/surface.shtml",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kenar kararmasını bakış doğrultusunun örneklediği sıcaklıkla ilişkilendirmek.",
+    "references": [
+      {
+        "ref": "turn836view0",
+        "totalLines": 93
+      },
+      {
+        "ref": "turn839view0",
+        "totalLines": 93
+      }
+    ]
+  },
+  {
+    "slug": "as-sarz",
+    "key": "saros",
+    "url": "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Saros benzerliğiyle aynı coğrafi görünürlüğü ayırmak.",
+    "references": [
+      {
+        "ref": "turn795view3",
+        "totalLines": 94
+      }
+    ]
+  },
+  {
+    "slug": "as-oksi",
+    "key": "usno",
+    "url": "https://aa.usno.navy.mil/faq/asa_glossary",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Örtülmedeki ışık kaybını kaynağın fiziksel sönmesinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn795view0",
+        "totalLines": 587
+      },
+      {
+        "ref": "turn798view1",
+        "totalLines": 587
+      }
+    ]
+  },
+  {
+    "slug": "as-kirkwood",
+    "key": "kirkwood",
+    "url": "https://docs.minorplanetcenter.net/tutorials/notebooks/mpc_tutorial_orbit_kirkwood/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kirkwood boşluklarını anlık konumdan farklı bir yörünge dağılımında okumak.",
+    "references": [
+      {
+        "ref": "turn798view0",
+        "totalLines": 486
+      }
+    ]
+  },
+  {
+    "slug": "as-magnetar",
+    "key": "magnetar",
+    "url": "https://www.astronomy.swin.edu.au/cosmos/M/Magnetar",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Magnetarı güçlü manyetik alanlı nötron yıldızı olarak sınıflandırmak.",
+    "references": [
+      {
+        "ref": "turn792view4",
+        "totalLines": 35
+      },
+      {
+        "ref": "turn798view4",
+        "totalLines": 35
+      }
+    ]
+  },
+  {
+    "slug": "as-helioseis",
+    "key": "helioseismic",
+    "url": "https://solarscience.msfc.nasa.gov/Helioseismology.shtml",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Güneş içini titreşim gözlemleriyle incelemeyi uzayda ses dinlemekten ayırmak.",
+    "references": [
+      {
+        "ref": "turn795view2",
+        "totalLines": 105
+      }
+    ]
+  },
+  {
+    "slug": "co-barchan",
+    "key": "dunes-nps",
+    "url": "https://www.nps.gov/grsa/learn/nature/dune-types.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Barkan kumulunun yönünü uçlarının uzanışıyla okumak.",
+    "references": [
+      {
+        "ref": "turn849view0",
+        "totalLines": 84
+      }
+    ]
+  },
+  {
+    "slug": "co-loess",
+    "key": "nd-dunes",
+    "url": "https://www.dmr.nd.gov/ndgs/ndnotes/ndn16_h.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Lösü rüzgârla taşınan silt örtüsü olarak ayırt etmek.",
+    "references": [
+      {
+        "ref": "turn794view2",
+        "totalLines": 52
+      },
+      {
+        "ref": "turn796view3",
+        "totalLines": 52
+      }
+    ]
+  },
+  {
+    "slug": "co-pingo",
+    "key": "permafrost",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Pingoyu buz çekirdeğiyle yükselen zemin olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn794view0",
+        "totalLines": 42
+      }
+    ]
+  },
+  {
+    "slug": "co-thermo",
+    "key": "permafrost",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Termokarst çökmesini kaya çözünmesinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn794view0",
+        "totalLines": 42
+      }
+    ]
+  },
+  {
+    "slug": "co-polynya",
+    "key": "polynya",
+    "url": "https://science.nasa.gov/earth/earth-observatory/polynya-north-of-alaska-6963/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Polinyayı deniz buzu içindeki açık su alanı olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn836view2",
+        "totalLines": 372
+      },
+      {
+        "ref": "turn839view2",
+        "totalLines": 372
+      }
+    ]
+  },
+  {
+    "slug": "co-katabatic",
+    "key": "katabatic",
+    "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/why-ice-sheets-matter",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Katabatik akışta soğuma ve yoğunluk artışını izlemek.",
+    "references": [
+      {
+        "ref": "turn794view1",
+        "totalLines": 298
+      },
+      {
+        "ref": "turn796view5",
+        "totalLines": 298
+      }
+    ]
+  },
+  {
+    "slug": "co-solif",
+    "key": "permafrost",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ecosystems.permafrost",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Soliflüksiyonu doygun toprağın yavaş yamaç hareketi olarak ayırmak.",
+    "references": [
+      {
+        "ref": "turn794view0",
+        "totalLines": 42
+      }
+    ]
+  },
+  {
+    "slug": "co-dendritic",
+    "key": "drainage",
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-2-drainage-basins/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "İki drenaj örüntüsünü kol bağlantılarının geometrisiyle ayırt etmek.",
+    "references": [
+      {
+        "ref": "turn794view3",
+        "totalLines": 448
+      },
+      {
+        "ref": "turn836view3",
+        "totalLines": 448
+      }
+    ]
+  },
+  {
+    "slug": "co-esker",
+    "key": "esker",
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/16-4-glacial-deposition/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Eskerin erime suyu kanalı birikimiyle oluştuğunu göstermek.",
+    "references": [
+      {
+        "ref": "turn836view4",
+        "totalLines": 402
+      },
+      {
+        "ref": "turn839view4",
+        "totalLines": 402
+      }
+    ]
+  },
+  {
+    "slug": "ps-blocking",
+    "key": "conditioning",
+    "url": "https://nobaproject.com/modules/conditioning-and-learning",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Engellemede önceden öğrenilmiş ipucunun yeni öğrenmeyi sınırlamasını izlemek.",
+    "references": [
+      {
+        "ref": "turn800view0",
+        "totalLines": 323
+      },
+      {
+        "ref": "turn802view0",
+        "totalLines": 323
+      }
+    ]
+  },
+  {
+    "slug": "ps-algisal-hazirlama",
+    "key": "implicit",
+    "url": "https://nobaproject.com/modules/consciousness",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "İşleme akıcılığı ile bilinçli geçmiş hatırlamayı ayırmak.",
+    "references": [
+      {
+        "ref": "turn806view1",
+        "totalLines": 238
+      },
+      {
+        "ref": "turn807view1",
+        "totalLines": 238
+      }
+    ]
+  },
+  {
+    "slug": "ps-bystander",
+    "key": "helping",
+    "url": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Olası yardımcı sayısıyla kişisel sorumluluk algısını ayırmak.",
+    "references": [
+      {
+        "ref": "turn800view2",
+        "totalLines": 259
+      },
+      {
+        "ref": "turn802view2",
+        "totalLines": 259
+      }
+    ]
+  },
+  {
+    "slug": "ps-overjust",
+    "key": "motivation",
+    "url": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Dış ödülle içsel motivasyonun her zaman birlikte artmadığını tanımak.",
+    "references": [
+      {
+        "ref": "turn806view0",
+        "totalLines": 145
+      }
+    ]
+  },
+  {
+    "slug": "ps-serial",
+    "key": "serial",
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/70cf036a23528edafdc89c66b91ee198_MIT9_00SCF11_lec10_mem1.pdf",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Seri konum örüntüsünü deney koşullarına bağlı bir bellek etkisi olarak okumak.",
+    "references": [
+      {
+        "ref": "turn807view0",
+        "totalLines": 218
+      },
+      {
+        "ref": "turn844view4",
+        "totalLines": 218
+      }
+    ]
+  },
+  {
+    "slug": "ps-wm-loop",
+    "key": "working",
+    "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Fonolojik döngünün işlevini uzun süreli bilgi deposundan ayırmak.",
+    "references": [
+      {
+        "ref": "turn771view0",
+        "totalLines": 191
+      },
+      {
+        "ref": "turn802view4",
+        "totalLines": 191
+      }
+    ]
+  },
+  {
+    "slug": "ps-prototip-ornek",
+    "key": "categories",
+    "url": "https://nobaproject.com/modules/categories-and-concepts",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kategori özetini tekil üye anılarından ayırmak.",
+    "references": [
+      {
+        "ref": "turn806view3",
+        "totalLines": 253
+      },
+      {
+        "ref": "turn807view4",
+        "totalLines": 253
+      }
+    ]
+  },
+  {
+    "slug": "ps-temel-duzey",
+    "key": "categories",
+    "url": "https://nobaproject.com/modules/categories-and-concepts",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kategori hiyerarşisinde temel düzeyin bağlama göre belirginliğini tanımak.",
+    "references": [
+      {
+        "ref": "turn806view3",
+        "totalLines": 253
+      },
+      {
+        "ref": "turn807view4",
+        "totalLines": 253
+      }
+    ]
+  },
+  {
+    "slug": "ps-cogulcu-cehalet",
+    "key": "helping",
+    "url": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Çoğulcu cehaleti sorumluluğun dağılmasından ayırmak.",
+    "references": [
+      {
+        "ref": "turn800view2",
+        "totalLines": 259
+      },
+      {
+        "ref": "turn802view2",
+        "totalLines": 259
+      }
+    ]
+  },
+  {
+    "slug": "ps-yardim-maliyeti",
+    "key": "helping",
+    "url": "https://nobaproject.com/modules/helping-and-prosocial-behavior",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Yardım davranışını yalnız kişilik yerine durumsal maliyetlerle de değerlendirmek.",
+    "references": [
+      {
+        "ref": "turn800view2",
+        "totalLines": 259
+      },
+      {
+        "ref": "turn802view2",
+        "totalLines": 259
+      }
+    ]
+  },
+  {
+    "slug": "fe-grue",
+    "key": "goodman",
+    "url": "https://plato.stanford.edu/entries/induction-problem/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Tümevarımda yalnız gözlem sayısı değil yüklem seçimi sorununu tanımak.",
+    "references": [
+      {
+        "ref": "turn772view0",
+        "totalLines": 611
+      },
+      {
+        "ref": "turn801view1",
+        "totalLines": 611
+      }
+    ]
+  },
+  {
+    "slug": "fe-hume",
+    "key": "hume",
+    "url": "https://plato.stanford.edu/entries/hume/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Fikir ilişkisi ile deneyim gerektiren olgu iddiasını ayırmak.",
+    "references": [
+      {
+        "ref": "turn801view2",
+        "totalLines": 552
+      },
+      {
+        "ref": "turn805view1",
+        "totalLines": 552
+      }
+    ]
+  },
+  {
+    "slug": "fe-zombie",
+    "key": "zombie",
+    "url": "https://plato.stanford.edu/entries/zombies/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Düşünce deneyinin varsayımını ampirik varlık iddiasından ayırmak.",
+    "references": [
+      {
+        "ref": "turn772view1",
+        "totalLines": 324
+      }
+    ]
+  },
+  {
+    "slug": "fe-russell",
+    "key": "russell",
+    "url": "https://plato.stanford.edu/entries/russell-paradox/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Sınırsız kavrama ilkesinin öz üyelikte doğurduğu çelişkiyi izlemek.",
+    "references": [
+      {
+        "ref": "turn772view2",
+        "totalLines": 538
+      }
+    ]
+  },
+  {
+    "slug": "fe-possible",
+    "key": "rigid",
+    "url": "https://plato.stanford.edu/entries/rigid-designators/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Katı gönderimi koşula göre değişen betimleme doyumundan ayırmak.",
+    "references": [
+      {
+        "ref": "turn772view3",
+        "totalLines": 528
+      }
+    ]
+  },
+  {
+    "slug": "fe-knowledge-how",
+    "key": "knowhow",
+    "url": "https://plato.stanford.edu/entries/knowledge-how/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Önerme bilgisini pratik nasıl bilgisiyle karşılaştırmak.",
+    "references": [
+      {
+        "ref": "turn772view4",
+        "totalLines": 728
+      }
+    ]
+  },
+  {
+    "slug": "fe-teleology",
+    "key": "teleology",
+    "url": "https://plato.stanford.edu/entries/teleology-biology/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Seçilme geçmişine dayanan işlevi rastlantısal etkiden ayırmak.",
+    "references": [
+      {
+        "ref": "turn772view5",
+        "totalLines": 291
+      }
+    ]
+  },
+  {
+    "slug": "fe-arrow",
+    "key": "arrow",
+    "url": "https://plato.stanford.edu/entries/social-choice/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Arrow sonucunu koşullu bir ölçüt çatışması olarak yorumlamak.",
+    "references": [
+      {
+        "ref": "turn772view6",
+        "totalLines": 864
+      },
+      {
+        "ref": "turn805view2",
+        "totalLines": 864
+      }
+    ]
+  },
+  {
+    "slug": "fe-temellendirme",
+    "key": "grounding",
+    "url": "https://plato.stanford.edu/entries/grounding/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Temellendirme ilişkisini zamansal nedensellikten ayırmak.",
+    "references": [
+      {
+        "ref": "turn803view1",
+        "totalLines": 563
+      }
+    ]
+  },
+  {
+    "slug": "fe-tanisiklik",
+    "key": "acquaint",
+    "url": "https://plato.stanford.edu/entries/knowledge-acquaindescrip/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Betimlemeyle erişimi teknik tanışıklık kavramından ayırmak.",
+    "references": [
+      {
+        "ref": "turn803view2",
+        "totalLines": 416
+      }
+    ]
+  },
+  {
+    "slug": "sa-drypoint",
+    "key": "drypoint",
+    "url": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-drypoint",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kuru kazıdaki çapağı baskı çizgisinin niteliğiyle ilişkilendirmek.",
+    "references": [
+      {
+        "ref": "turn778view5",
+        "totalLines": 172
+      },
+      {
+        "ref": "turn780view3",
+        "totalLines": 172
+      }
+    ]
+  },
+  {
+    "slug": "sa-verre",
+    "key": "glass",
+    "url": "https://www.vam.ac.uk/articles/a-z-of-glass",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Cam altı resimde izleme yönüne göre boya sırasını açıklamak.",
+    "references": [
+      {
+        "ref": "turn780view4",
+        "totalLines": 267
+      },
+      {
+        "ref": "turn788view1",
+        "totalLines": 267
+      }
+    ]
+  },
+  {
+    "slug": "sa-damascene",
+    "key": "damascene",
+    "url": "https://www.metmuseum.org/essays/techniques-of-decoration-on-arms-and-armor",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Metal kakmada oyuk geometrisinin tutucu rolünü göstermek.",
+    "references": [
+      {
+        "ref": "turn780view5",
+        "totalLines": 330
+      },
+      {
+        "ref": "turn788view2",
+        "totalLines": 330
+      }
+    ]
+  },
+  {
+    "slug": "sa-pentimento",
+    "key": "pentimento",
+    "url": "https://www.nationalgallery.org.uk/paintings/glossary/pentimento",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Pentimentoyu sanatçının çalışma sırasındaki tasarım değişikliği olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn778view0",
+        "totalLines": 168
+      },
+      {
+        "ref": "turn780view0",
+        "totalLines": 168
+      }
+    ]
+  },
+  {
+    "slug": "sa-sinopia",
+    "key": "sinopia",
+    "url": "https://www.nationalgallery.org.uk/paintings/pietro-lorenzetti-and-workshop-a-female-saint",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Freskte hazırlık çizgisini bitmiş boya katmanından ayırmak.",
+    "references": [
+      {
+        "ref": "turn808view3",
+        "totalLines": 258
+      }
+    ]
+  },
+  {
+    "slug": "sa-cartoon",
+    "key": "pouncing",
+    "url": "https://www.nationalgallery.org.uk/paintings/glossary/pouncing",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Delikli çizimden alttaki yüzeye kontur aktarımını izlemek.",
+    "references": [
+      {
+        "ref": "turn778view4",
+        "totalLines": 169
+      },
+      {
+        "ref": "turn780view2",
+        "totalLines": 169
+      }
+    ]
+  },
+  {
+    "slug": "sa-gesso",
+    "key": "gesso",
+    "url": "https://www.nationalgallery.org.uk/paintings/glossary/gesso",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Gessonun taşıyıcı yüzey ile boya arasındaki hazırlık işlevini tanımak.",
+    "references": [
+      {
+        "ref": "turn778view1",
+        "totalLines": 169
+      },
+      {
+        "ref": "turn780view1",
+        "totalLines": 169
+      }
+    ]
+  },
+  {
+    "slug": "sa-scumble",
+    "key": "scumble",
+    "url": "https://www.nationalgallery.org.uk/paintings/glossary/scumble",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Scumble ile lazürün ince katmandaki farklı optik rolünü ayırmak.",
+    "references": [
+      {
+        "ref": "turn808view0",
+        "totalLines": 169
+      }
+    ]
+  },
+  {
+    "slug": "sa-prunt",
+    "key": "glass",
+    "url": "https://www.vam.ac.uk/articles/a-z-of-glass",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Cam kabartısının ekleme tekniğini ve yüzey işlevini tanımak.",
+    "references": [
+      {
+        "ref": "turn780view4",
+        "totalLines": 267
+      },
+      {
+        "ref": "turn788view1",
+        "totalLines": 267
+      }
+    ]
+  },
+  {
+    "slug": "sa-trailing",
+    "key": "glass",
+    "url": "https://www.vam.ac.uk/articles/a-z-of-glass",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Sıcak cam iplik eklemesini yüzey kazımasından ayırmak.",
+    "references": [
+      {
+        "ref": "turn780view4",
+        "totalLines": 267
+      },
+      {
+        "ref": "turn788view1",
+        "totalLines": 267
+      }
+    ]
+  },
+  {
+    "slug": "mu-datalogger",
+    "key": "logger",
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/environmental-display-guidelines-paintings.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Anlık çevre ölçümünü zaman serisi kaydından ayırmak.",
+    "references": [
+      {
+        "ref": "turn836view7",
+        "totalLines": 284
+      },
+      {
+        "ref": "turn839view6",
+        "totalLines": 284
+      }
+    ]
+  },
+  {
+    "slug": "mu-raking",
+    "key": "raking",
+    "url": "https://www.museothyssen.org/en/conservation/technical-images/visible-light-imaging",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Yanal ışığın yüzey rölyefini gölgeyle görünür kıldığını göstermek.",
+    "references": [
+      {
+        "ref": "turn836view8",
+        "totalLines": 75
+      },
+      {
+        "ref": "turn839view7",
+        "totalLines": 75
+      }
+    ]
+  },
+  {
+    "slug": "mu-box",
+    "key": "bufferpaper",
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/protective-enclosures-books-paper.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Başlangıç pH’ıyla alkali tampon rezervini ayırmak.",
+    "references": [
+      {
+        "ref": "turn837view0",
+        "totalLines": 227
+      },
+      {
+        "ref": "turn839view8",
+        "totalLines": 227
+      }
+    ]
+  },
+  {
+    "slug": "mu-ct",
+    "key": "ct",
+    "url": "https://www.getty.edu/museum/decorative-arts-and-sculpture-conservation/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Tomografik kesit ve hacim gösterimini fiziksel kesmeden ayırmak.",
+    "references": [
+      {
+        "ref": "turn837view1",
+        "totalLines": 294
+      },
+      {
+        "ref": "turn839view9",
+        "totalLines": 294
+      }
+    ]
+  },
+  {
+    "slug": "mu-airchange",
+    "key": "airtight",
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/airtightness-measurement-display-cases.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Vitrin görünüşünü ölçülmüş hava değişim hızından ayırmak.",
+    "references": [
+      {
+        "ref": "turn837view2",
+        "totalLines": 1001
+      },
+      {
+        "ref": "turn839view10",
+        "totalLines": 1001
+      }
+    ]
+  },
+  {
+    "slug": "mu-uv-fluo",
+    "key": "uv-fluo",
+    "url": "https://www.canada.ca/en/conservation-institute/services/learning-activities/lighting-techniques.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Floresans yayımını sıradan yansımadan ayırmak.",
+    "references": [
+      {
+        "ref": "turn837view3",
+        "totalLines": 92
+      },
+      {
+        "ref": "turn839view11",
+        "totalLines": 92
+      }
+    ]
+  },
+  {
+    "slug": "mu-specular",
+    "key": "specular",
+    "url": "https://archive.artic.edu/matisseinteractive/glossary.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Aynasal yansıma izini yüzeyin sabit renk deseninden ayırmak.",
+    "references": [
+      {
+        "ref": "turn837view4",
+        "totalLines": 47
+      },
+      {
+        "ref": "turn839view12",
+        "totalLines": 47
+      }
+    ]
+  },
+  {
+    "slug": "mz-neighbor",
+    "key": "neighbor",
+    "url": "https://musictheory.pugetsound.edu/mt21c/NeighborTones.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "İşleme notasını başlangıca dönüş koşuluyla tanımak.",
+    "references": [
+      {
+        "ref": "turn813view2",
+        "totalLines": 754
+      },
+      {
+        "ref": "turn815view5",
+        "totalLines": 754
+      }
+    ]
+  },
+  {
+    "slug": "mz-tessitura",
+    "key": "tessitura",
+    "url": "https://odp.library.tamu.edu/stepstomusictheory/back-matter/glossary/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Toplam ses aralığını sık kullanılan ses bölgesinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn815view0",
+        "totalLines": 580
+      },
+      {
+        "ref": "turn818view0",
+        "totalLines": 580
+      }
+    ]
+  },
+  {
+    "slug": "mz-tuplet",
+    "key": "tuplet",
+    "url": "https://odp.library.tamu.edu/stepstomusictheory/chapter/more-rhythm-meter/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Beşlemeyi ölçünün toplam vuruş sayısından ayırmak.",
+    "references": [
+      {
+        "ref": "turn815view1",
+        "totalLines": 1053
+      },
+      {
+        "ref": "turn818view3",
+        "totalLines": 1053
+      }
+    ]
+  },
+  {
+    "slug": "mz-polymeter",
+    "key": "modernmeter",
+    "url": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Polimetrede eşzamanlı farklı ölçü gruplaşmalarını izlemek.",
+    "references": [
+      {
+        "ref": "turn815view2",
+        "totalLines": 1209
+      },
+      {
+        "ref": "turn818view4",
+        "totalLines": 1209
+      }
+    ]
+  },
+  {
+    "slug": "mz-ametrik",
+    "key": "modernmeter",
+    "url": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Ametrik düzeni süresiz veya rastgele ses dizisinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn815view2",
+        "totalLines": 1209
+      },
+      {
+        "ref": "turn818view4",
+        "totalLines": 1209
+      }
+    ]
+  },
+  {
+    "slug": "mz-metrik-gecis",
+    "key": "modernmeter",
+    "url": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/twentieth-century-rhythmic-techniques/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Tempo geçişinde eski ve yeni nota değerleri arasındaki eşlemeyi okumak.",
+    "references": [
+      {
+        "ref": "turn815view2",
+        "totalLines": 1209
+      },
+      {
+        "ref": "turn818view4",
+        "totalLines": 1209
+      }
+    ]
+  },
+  {
+    "slug": "mi-squinch",
+    "key": "squinch",
+    "url": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Trompun köşeyi aşan geçişini pandantif yüzeyinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn819view3",
+        "totalLines": 25
+      }
+    ]
+  },
+  {
+    "slug": "mi-triforium",
+    "key": "triforium",
+    "url": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_t.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Triforyumu iç duvarın üçlü düşey düzeni içinde konumlandırmak.",
+    "references": [
+      {
+        "ref": "turn819view1",
+        "totalLines": 24
+      }
+    ]
+  },
+  {
+    "slug": "mi-entasis",
+    "key": "entasis",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Entasis.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Entasisi sütun gövdesinin hafif eğrisel profili olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn837view5",
+        "totalLines": 33
+      }
+    ]
+  },
+  {
+    "slug": "mi-corbelling",
+    "key": "corbel",
+    "url": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_c.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Bindirme sıralarını kama taşlı kemerden ayırmak.",
+    "references": [
+      {
+        "ref": "turn819view2",
+        "totalLines": 37
+      },
+      {
+        "ref": "turn837view7",
+        "totalLines": 37
+      }
+    ]
+  },
+  {
+    "slug": "mi-spandrel",
+    "key": "squinch",
+    "url": "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_site_resource_glossary_s.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kemer köşeliğini kemer açıklığı ve eğrisinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn819view3",
+        "totalLines": 25
+      }
+    ]
+  },
+  {
+    "slug": "mi-hypostyle",
+    "key": "hypostyle",
+    "url": "https://www.memphis.edu/hypostyle/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Hipostil salonu iç sütunlarla taşınan örtülü mekân olarak tanımak.",
+    "references": [
+      {
+        "ref": "turn819view4",
+        "totalLines": 159
+      },
+      {
+        "ref": "turn837view8",
+        "totalLines": 159
+      }
+    ]
+  },
+  {
+    "slug": "mi-pise",
+    "key": "pise",
+    "url": "https://www.yourhome.gov.au/materials/rammed-earth",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Sıkıştırılmış toprak duvar yapımını kerpiç blok örgüsünden ayırmak.",
+    "references": [
+      {
+        "ref": "turn816view0",
+        "totalLines": 330
+      }
+    ]
+  },
+  {
+    "slug": "mi-hyperboloid",
+    "key": "hyperboloid",
+    "url": "https://mathworld.wolfram.com/One-SheetedHyperboloid.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Kavisli hiperboloit yüzeyde düz doğru ailelerini tanımak.",
+    "references": [
+      {
+        "ref": "turn819view6",
+        "totalLines": 152
+      }
+    ]
+  },
+  {
+    "slug": "te-merkle",
+    "key": "merkle",
+    "url": "https://www.rfc-editor.org/rfc/rfc9162.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Merkle yoluyla parça bütünlüğünü güvenilir köke bağlamak.",
+    "references": [
+      {
+        "ref": "turn823view0",
+        "totalLines": 1656
+      },
+      {
+        "ref": "turn844view9",
+        "totalLines": 1656
+      }
+    ]
+  },
+  {
+    "slug": "te-crc",
+    "key": "crc",
+    "url": "https://users.ece.cmu.edu/~koopman/crc/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "CRC’nin hata denetimi rolünü kimlik doğrulamasından ayırmak.",
+    "references": [
+      {
+        "ref": "turn823view2",
+        "totalLines": 375
+      }
+    ]
+  },
+  {
+    "slug": "te-parity",
+    "key": "parity",
+    "url": "https://www.cs.cornell.edu/courses/cs4410/2013fa/slides/disksraid-09.pdf",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Tek eşlik bitinin çift sayıda bit değişimindeki sınırını göstermek.",
+    "references": [
+      {
+        "ref": "turn840view1",
+        "totalLines": 325
+      },
+      {
+        "ref": "turn845view1",
+        "totalLines": 325
+      }
+    ]
+  },
+  {
+    "slug": "te-hmac",
+    "key": "hmac",
+    "url": "https://www.rfc-editor.org/rfc/rfc2104",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "HMAC bütünlük doğrulamasını içerik şifrelemesinden ayırmak.",
+    "references": [
+      {
+        "ref": "turn821view6",
+        "totalLines": 712
+      },
+      {
+        "ref": "turn824view2",
+        "totalLines": 712
+      }
+    ]
+  },
+  {
+    "slug": "te-salt",
+    "key": "salt",
+    "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Parola tuzunun ek girdi rolünü gizli anahtardan ayırmak.",
+    "references": [
+      {
+        "ref": "turn821view7",
+        "totalLines": 1760
+      },
+      {
+        "ref": "turn823view4",
+        "totalLines": 1760
+      }
+    ]
+  },
+  {
+    "slug": "te-deadlock",
+    "key": "deadlock",
+    "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/deadlock.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Karşılıklı kaynak beklemesini normal gecikmeden ayırmak.",
+    "references": [
+      {
+        "ref": "turn823view1",
+        "totalLines": 135
+      }
+    ]
+  },
+  {
+    "slug": "te-backpressure",
+    "key": "backpressure",
+    "url": "https://nodejs.org/en/learn/modules/backpressuring-in-streams",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Geri basıncı sınırsız tampon büyütmeden ayırmak.",
+    "references": [
+      {
+        "ref": "turn821view5",
+        "totalLines": 708
+      },
+      {
+        "ref": "turn823view7",
+        "totalLines": 708
+      }
+    ]
+  },
+  {
+    "slug": "te-debounce",
+    "key": "debounce",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Debounce ile throttle zaman çizgilerini karşılaştırmak.",
+    "references": [
+      {
+        "ref": "turn821view0",
+        "totalLines": 867
+      }
+    ]
+  },
+  {
+    "slug": "te-css-ozgulluk",
+    "key": "specificity",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "CSS özgüllüğünü basamaklı karşılaştırma olarak okumak.",
+    "references": [
+      {
+        "ref": "turn821view2",
+        "totalLines": 2054
+      },
+      {
+        "ref": "turn823view6",
+        "totalLines": 2054
+      }
+    ]
+  },
+  {
+    "slug": "te-html-bool",
+    "key": "booleanattr",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Boolean/HTML",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "HTML boole özniteliğinin varlığıyla metin değerini ayırmak.",
+    "references": [
+      {
+        "ref": "turn821view3",
+        "totalLines": 880
+      },
+      {
+        "ref": "turn823view5",
+        "totalLines": 880
+      }
+    ]
+  },
+  {
+    "slug": "ta-crossdate",
+    "key": "crossdating",
+    "url": "https://sheppard.ltrr.arizona.edu/SkeletonPlot/crossdatetext.htm",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Halka sayımıyla örüntü eşleştirmeye dayalı çapraz tarihlemeyi ayırmak.",
+    "references": [
+      {
+        "ref": "turn832view3",
+        "totalLines": 5
+      }
+    ]
+  },
+  {
+    "slug": "ta-varv",
+    "key": "varves",
+    "url": "https://varves.as.tufts.edu/Geology/varves.asp.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Yıllık varv dizisiyle yalnız görünüşte bantlı çökeli ayırmak.",
+    "references": [
+      {
+        "ref": "turn833view0",
+        "totalLines": 140
+      },
+      {
+        "ref": "turn844view5",
+        "totalLines": 140
+      }
+    ]
+  },
+  {
+    "slug": "ta-obsidyen",
+    "key": "obsidian",
+    "url": "https://archaeometry.missouri.edu/xrf.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Obsidyenin jeolojik kaynağını belirlemeyi yaş tayininden ayırmak.",
+    "references": [
+      {
+        "ref": "turn833view1",
+        "totalLines": 42
+      }
+    ]
+  },
+  {
+    "slug": "ta-mum",
+    "key": "wax",
+    "url": "https://www.londonmuseum.org.uk/collections/v/object-36048/writing-tablet/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Mum dolu bölme ile uçlu kalemin yazı ortamı oluşturmasını açıklamak.",
+    "references": [
+      {
+        "ref": "turn832view4",
+        "totalLines": 371
+      },
+      {
+        "ref": "turn833view7",
+        "totalLines": 371
+      }
+    ]
+  },
+  {
+    "slug": "ta-luminesans",
+    "key": "dating",
+    "url": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/scientific-dating-methods/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Lüminesans sinyalinin birikimini son sıfırlama olayına bağlamak.",
+    "references": [
+      {
+        "ref": "turn832view5",
+        "totalLines": 417
+      },
+      {
+        "ref": "turn833view6",
+        "totalLines": 417
+      }
+    ]
+  },
+  {
+    "slug": "ta-manyetik",
+    "key": "dating",
+    "url": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/scientific-dating-methods/",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Isıl kalıcı mıknatıslanmayı başvuru eğrisi ve kalıntının yönüyle ilişkilendirmek.",
+    "references": [
+      {
+        "ref": "turn832view5",
+        "totalLines": 417
+      },
+      {
+        "ref": "turn833view6",
+        "totalLines": 417
+      }
+    ]
+  },
+  {
+    "slug": "ed-lipogram",
+    "key": "lipogram",
+    "url": "https://www.oulipo.net/fr/contraintes/lipogramme",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Harf dışlama kısıtının sözcük seçimini yönettiğini göstermek.",
+    "references": [
+      {
+        "ref": "turn833view3",
+        "totalLines": 537
+      },
+      {
+        "ref": "turn844view6",
+        "totalLines": 537
+      }
+    ]
+  },
+  {
+    "slug": "ed-palindrom",
+    "key": "palindrome",
+    "url": "https://www.oulipo.net/fr/contraintes/palindrome",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Harf düzeyindeki ters okuma simetrisini sözcük sırasından ayırmak.",
+    "references": [
+      {
+        "ref": "turn833view4",
+        "totalLines": 223
+      },
+      {
+        "ref": "turn844view7",
+        "totalLines": 223
+      }
+    ]
+  },
+  {
+    "slug": "ed-metalepsis",
+    "key": "metalepsis",
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/51.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Anlatı düzeyleri arasında sınır aşımını sıradan çerçeve anlatıdan ayırmak.",
+    "references": [
+      {
+        "ref": "turn833view5",
+        "totalLines": 318
+      }
+    ]
+  },
+  {
+    "slug": "en-historic",
+    "key": "historic",
+    "url": "https://learningenglish.voanews.com/a/historic-and-historical/7308189.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Tarihsel önem vurgusuyla geçmişe ilişkin olma anlamını ayırmak.",
+    "references": [
+      {
+        "ref": "turn846view0",
+        "totalLines": 164
+      }
+    ]
+  },
+  {
+    "slug": "en-stationery",
+    "key": "stationery",
+    "url": "https://learningenglish.voanews.com/a/puns-and-the-last-of-us/7024246.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Stationary sıfatını stationery isminden kullanım içinde ayırmak.",
+    "references": [
+      {
+        "ref": "turn832view1",
+        "totalLines": 225
+      }
+    ]
+  },
+  {
+    "slug": "en-complement",
+    "key": "complement",
+    "url": "https://learningenglish.voanews.com/a/are-you-good-at-logistics/3008919.html",
+    "opened": true,
+    "sourceAccess": "Opened readable HTML/PDF via web tool; claim reviewed against source, not merely status code.",
+    "checkDate": "2026-10-30",
+    "supportingClaim": "Complement ile compliment fiillerini anlam ilişkilerine göre ayırmak.",
+    "references": [
+      {
+        "ref": "turn832view2",
+        "totalLines": 120
+      }
+    ]
+  }
+]

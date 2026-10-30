@@ -1,0 +1,28 @@
+{
+  "key": "v102-mi-entasis",
+  "file": "assets/lessons-v102/mi-entasis.svg",
+  "title": "Sütun gövdesi tam düz bir koni olmayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/mi-entasis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Entasisi sütun gövdesinin hafif eğrisel profili olarak tanımak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "mi-entasis",
+  "compositionFamily": "column-profile-comparison",
+  "informationSource": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Entasis.html",
+  "sha256": "9d0cb79a790205d668b1ab53c9e37b93ba887b99c58a747e92e7d127537cef43",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "architecture:entasis",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v102-ps-prototip-ornek",
+  "file": "assets/lessons-v102/ps-prototip-ornek.svg",
+  "title": "Ortalama özellik mi, hatırlanan üyeler mi?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ps-prototip-ornek.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kategori özetini tekil üye anılarından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ps-prototip-ornek",
+  "compositionFamily": "prototype-exemplar-comparison",
+  "informationSource": "https://nobaproject.com/modules/categories-and-concepts",
+  "sha256": "d969eb27acf7949564595d3e2d6b413df71d3c70dca20bf188420d9fb83ff715",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "psychology:prototip-ornek",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -38,3 +38,15 @@
 # V101 approved catalog SQL is a review artifact, never a web runtime asset.
 /V101-KESFET-KATALOG.sql
 /V101-SQL-INCELEME.md
+
+# V102 review/source artifacts only; runtime content and attribution stay included.
+/tools/*v102*
+/verification-v102/
+/content-v102-authored.json
+/information-source-review-v102.json
+/content-v102-manifest.json
+
+# V102 catalog SQL is a review input, not a web runtime asset.
+/V102-KESFET-KATALOG.sql
+/V102-SQL-INCELEME.md
+/V102-AKTARIM-DURUMU.md

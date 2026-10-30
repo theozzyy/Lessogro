@@ -1,0 +1,28 @@
+{
+  "key": "v102-te-debounce",
+  "file": "assets/lessons-v102/te-debounce.svg",
+  "title": "Sessizlik beklemekle hız sınırlamak farklıdır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/te-debounce.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Debounce ile throttle zaman çizgilerini karşılaştırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "te-debounce",
+  "compositionFamily": "event-timing-rails",
+  "informationSource": "https://developer.mozilla.org/en-US/docs/Glossary/Debounce",
+  "sha256": "df8a4378b0ca9a5a40d90e0f5b56a66b304fa6cf1bdef84d10bb2ba7fc7cce78",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "technology:debounce",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

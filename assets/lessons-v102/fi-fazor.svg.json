@@ -1,0 +1,28 @@
+{
+  "key": "v102-fi-fazor",
+  "file": "assets/lessons-v102/fi-fazor.svg",
+  "title": "Akım ile gerilim aynı anda tepe yapmayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/fi-fazor.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Direnç, bobin ve kondansatörün faz ilişkilerini karşılaştırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "fi-fazor",
+  "compositionFamily": "phasor-plane",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+  "sha256": "e2b83a0c92021d46036d5bc3421fb60110dd7b1150c39d5fb485ad935e356f72",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "physics:fazor",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

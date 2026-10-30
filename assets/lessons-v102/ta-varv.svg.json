@@ -1,0 +1,28 @@
+{
+  "key": "v102-ta-varv",
+  "file": "assets/lessons-v102/ta-varv.svg",
+  "title": "Bir yıllık çökelim çiftini tanımak",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ta-varv.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yıllık varv dizisiyle yalnız görünüşte bantlı çökeli ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ta-varv",
+  "compositionFamily": "seasonal-sediment-section",
+  "informationSource": "https://varves.as.tufts.edu/Geology/varves.asp.html",
+  "sha256": "aa82ec042c7b5f98fb4a91721ee9900759e3da77e4aaa008ae77d9115ecdc347",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "history:varv",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

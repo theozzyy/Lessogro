@@ -1,0 +1,28 @@
+{
+  "key": "v102-bi-gameto",
+  "file": "assets/lessons-v102/bi-gameto.svg",
+  "title": "İki evrede kromozom takımı değişir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/bi-gameto.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Döl almaşında mayoz, mitoz ve döllenmenin konumlarını ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "bi-gameto",
+  "compositionFamily": "ploidy-cycle",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants",
+  "sha256": "4408570d04c76a6aff9f99fa950b1655e2a5475fd4eb36b5eae04a93d163a272",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "biology:gameto",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

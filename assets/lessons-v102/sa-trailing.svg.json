@@ -1,0 +1,28 @@
+{
+  "key": "v102-sa-trailing",
+  "file": "assets/lessons-v102/sa-trailing.svg",
+  "title": "İnce cam izi yüzey çevresinde dolanabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/sa-trailing.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sıcak cam iplik eklemesini yüzey kazımasından ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "sa-trailing",
+  "compositionFamily": "spiral-glass-application",
+  "informationSource": "https://www.vam.ac.uk/articles/a-z-of-glass",
+  "sha256": "225d977786ec1fe52b604ec2607d7b2174c1f8babfdb25b22399b8d843a69ed9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "art:trailing",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

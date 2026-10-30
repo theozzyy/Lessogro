@@ -1,0 +1,28 @@
+{
+  "key": "v102-ps-algisal-hazirlama",
+  "file": "assets/lessons-v102/ps-algisal-hazirlama.svg",
+  "title": "Daha önce görmek işlemeyi kolaylaştırabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v102/ps-algisal-hazirlama.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V102.html",
+  "checkedAt": "2026-10-30",
+  "addedAt": "2026-10-30",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "İşleme akıcılığı ile bilinçli geçmiş hatırlamayı ayırmak. Uygulama için özgün temsili şema; ölçülmüş veri veya kaynak şeklinin kopyası değildir.",
+  "composition": "ps-algisal-hazirlama",
+  "compositionFamily": "stimulus-repeat",
+  "informationSource": "https://nobaproject.com/modules/consciousness",
+  "sha256": "0389f3a04f635bf0836a3a91225c3c01b01531301c2651097845bb8849848d56",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v102.py",
+    "drawingFunction": "psychology:algisal-hazirlama",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
