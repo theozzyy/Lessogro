@@ -21,6 +21,12 @@
 - Rapor/başlıklar: V102-ICERIK-RAPORU.md, V102-YENI-KONULAR.csv.
   Güncel aktarım makbuzu: V102-AKTARIM-DURUMU.md.
 
+- Kaynaklar açık depo/dal onayıyla GitHub PR #45 /
+  `codex/derskaydir-v102-education-batch` dalına aktarıldı. 303 kaynak Git blob özeti eşleşti;
+  5654 kapsam dışı mevcut dosya korundu. Kaynak commit: 2a9b4d9dba89aaaca4f2c939621a76f0986f9d75.
+  Makbuz: V102-AKTARIM-DURUMU.md ve verification-v102/github-transfer.json.
+  Main birleştirilmedi; manuel site/Play dağıtımı yapılmadı.
+
 # V101 — 150 yeni, yalnız Ana Sayfa gönderisi
 
 - `extra-facts-v101.js`, `unique-media-v101.js` ve `assets/lessons-v101/`

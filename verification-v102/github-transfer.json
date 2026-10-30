@@ -1,0 +1,1536 @@
+{
+  "checkedAt": "2026-10-30",
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v102-education-batch",
+  "pullRequest": "https://github.com/theozzyy/Lessogro/pull/45",
+  "sourceCommit": "2a9b4d9dba89aaaca4f2c939621a76f0986f9d75",
+  "sourceTree": "e0098f2279370e8db575963c84d2c1b1dbf79eeb",
+  "baseCommit": "5858cf6c249ed11c711f6c7a930d1dc6cfd134f6",
+  "destinationExplicitlyApproved": true,
+  "sourceFilesVerified": 303,
+  "allSourceGitBlobHashesMatch": true,
+  "unrelatedBaseFilesPreserved": 5654,
+  "deletedFiles": [],
+  "sourceFiles": [
+    {
+      "path": ".vercelignore",
+      "sha": "4e4fbf957c13c4dcee7370b39866bb16e3257f8e",
+      "sha256": "154e5ef65c7ba47760fc7d70e7babe74f80cca98a83fbd4afee82e115a8d46b7"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "16b7f3b109837c42bbb08b01348cb110af413b7b",
+      "sha256": "793a2c79ee53c7592206e0662590de4782bf13126d9634c5eee398f1c4786cbe"
+    },
+    {
+      "path": "ORIGINAL-DIAGRAMS-V102.html",
+      "sha": "4c44bf58821aa7cdb6d30eb5711b96af3cb18d95",
+      "sha256": "6726174fc560569c97a9fd15ed195a8e1450e509d2b7451efd443c36369dca33"
+    },
+    {
+      "path": "V102-BILGI-KAYNAKLARI.csv",
+      "sha": "2eb07e390520995e294edfd9f5e410e27b32ad1d",
+      "sha256": "6da109b89fb765d3e1c25dcb0b673e8557396ecc3696cf556b00494087745645"
+    },
+    {
+      "path": "V102-ICERIK-RAPORU.md",
+      "sha": "2193835907ce3501ccc40ae8e53daad1db9bc3dd",
+      "sha256": "49a9b5c7a05380e44c298dd3f811178f215e4e8d01d49c398f11496516937226"
+    },
+    {
+      "path": "V102-KESFET-KATALOG.sql",
+      "sha": "3852fdb708e4b300a416bd747f8d7fabb5f689d3",
+      "sha256": "3308adecb273411edea2738520098caca287ea4ea76f971a4e519c92ab9a7ffb"
+    },
+    {
+      "path": "V102-SQL-INCELEME.md",
+      "sha": "2ef4025a5f8bd50a8deba50137606675e9b0b472",
+      "sha256": "897052aa5d255f9a6f4b05c7fca95b8dc7da846bf28a21d546e9c1d2e08426e2"
+    },
+    {
+      "path": "V102-YENI-KONULAR.csv",
+      "sha": "aa1a0b72e3212886cf002d4d314ab257552b348c",
+      "sha256": "d3954942e2e44b5bcfee14e04fe8d41d61c320690f49d0a3efb1ca13f42861f5"
+    },
+    {
+      "path": "assets/lessons-v102/as-aberasyon.svg",
+      "sha": "3c2b3a5e6bd6441d07076cd029a71c95d07461c6",
+      "sha256": "5b27790bc2e6512d8384ec1c9ccdb390e86e17cd3d61345dfd8594a395a72af5"
+    },
+    {
+      "path": "assets/lessons-v102/as-aberasyon.svg.json",
+      "sha": "4b2cbe084c23c6042fea6b4c53c5643b4980ac6a",
+      "sha256": "aebdf62a00a1037b937e79778e5e42eb856d51e482ecf1dc54fd1c6ae7e10b34"
+    },
+    {
+      "path": "assets/lessons-v102/as-helioseis.svg",
+      "sha": "a86e45ba2484817b72ff6de07944ba2a8b0bbc87",
+      "sha256": "ee8566b801afa6f392b6b2cb92639939d9077852a06e6a7281abac663080d0ee"
+    },
+    {
+      "path": "assets/lessons-v102/as-helioseis.svg.json",
+      "sha": "8672f7daa8c3cd89bae06a42bece691072466096",
+      "sha256": "ab4b586dcc2aadda08dca87829e223c87d59ab1c42e62d3f7e3dabb1b0948122"
+    },
+    {
+      "path": "assets/lessons-v102/as-kirkwood.svg",
+      "sha": "9d36e77344ee47c1456ca3344d5167572d07df50",
+      "sha256": "3b1c51174c527ebd691208da08b895f679195c5652f7425c27e454ebb18aec81"
+    },
+    {
+      "path": "assets/lessons-v102/as-kirkwood.svg.json",
+      "sha": "5b8b017a17bd2eb27829b7b8060656b3bc6757df",
+      "sha256": "2faa4b92237c9eccdd0ef09e3839944fe0bff0834d9e3899d49a197211fee304"
+    },
+    {
+      "path": "assets/lessons-v102/as-limb.svg",
+      "sha": "577d47f924a436ac3de95e408c6ae6031eba3f58",
+      "sha256": "a3e0903366e662c757842099fc9c6c6423c10779786f7724a0564b58f3184070"
+    },
+    {
+      "path": "assets/lessons-v102/as-limb.svg.json",
+      "sha": "c32fc19d83027b83cfc5437f64b5ce7c4c2b8558",
+      "sha256": "279005c6c6f59df8a81ef2781f7ed9cc938156aa0cc279e071a6702b7603020a"
+    },
+    {
+      "path": "assets/lessons-v102/as-magnetar.svg",
+      "sha": "47b642257412e242e2be400f5a6fdd7374f8b97c",
+      "sha256": "ed1b9dab798dcbb2221b0972a586822c683828070dcc8b7dbccbedad391f7a61"
+    },
+    {
+      "path": "assets/lessons-v102/as-magnetar.svg.json",
+      "sha": "743fdcc62ba7597837541c94bc7549a4a55bfc8e",
+      "sha256": "bf94e325a515322d226d22b260e77b40aca416fb464676afdd0980093f9da4a5"
+    },
+    {
+      "path": "assets/lessons-v102/as-nutation.svg",
+      "sha": "d682210e4c1e21014c4e6e7f4fef46f7d79719fd",
+      "sha256": "05f62eb9283a62e782e5b49172287c9a7e0fb9499730ebdc8af86d69d92049dd"
+    },
+    {
+      "path": "assets/lessons-v102/as-nutation.svg.json",
+      "sha": "42f2e96001423f6c28bf040fc47507b58ae002be",
+      "sha256": "dbd533d1dd72266054260e6674515364666ecc65e2667e787e70bb9f7cf0a651"
+    },
+    {
+      "path": "assets/lessons-v102/as-oksi.svg",
+      "sha": "77b5dde472976a3e0b7db20ca01ee4ceb262c56d",
+      "sha256": "d40374c1d910ee206d97d5599456d41b0f52e1cefc83c027c68fcd80966940fb"
+    },
+    {
+      "path": "assets/lessons-v102/as-oksi.svg.json",
+      "sha": "9444bf4c9a7bbecb92e2159011e690194ae77ded",
+      "sha256": "bf763ebed6a0be1b1e0fa63741e8e3fe89c36ff90dda507e351c708c20298286"
+    },
+    {
+      "path": "assets/lessons-v102/as-sarz.svg",
+      "sha": "e00969846772d7da9d87003d35612a4df58d029a",
+      "sha256": "907b00275d360ffd4e0a8e14017e480862a6754e28da08edf85f235d87fbd4e1"
+    },
+    {
+      "path": "assets/lessons-v102/as-sarz.svg.json",
+      "sha": "fd26ac15440c31b70f786edb77e39bef6a04c943",
+      "sha256": "58b39c97d6892aa03ebe4e329263566da0e1d739cb60349b30d2f1932b3f52b1"
+    },
+    {
+      "path": "assets/lessons-v102/bi-apomorf.svg",
+      "sha": "afd8b59eac2e113f7d5335cc5b2df6be9a8c7af1",
+      "sha256": "e828928697c90b03b7d3226ce8bddbf34f8d382cd4cca62ce8217c4f13c2a70e"
+    },
+    {
+      "path": "assets/lessons-v102/bi-apomorf.svg.json",
+      "sha": "c5dafaf9187941a24178b4d0fa933aefbd587228",
+      "sha256": "ee0bea5419e4bbc3171a212f9e3e7a3cf35b8d447933ef40a046b10dab6581bb"
+    },
+    {
+      "path": "assets/lessons-v102/bi-endosimbiyoz.svg",
+      "sha": "25ea1a13047df6b88f94b981fad0cdf547e1fecd",
+      "sha256": "42a5ee30e49edfa16f0e4e6e3398b9f06229bb7c322439e230179179c2a22713"
+    },
+    {
+      "path": "assets/lessons-v102/bi-endosimbiyoz.svg.json",
+      "sha": "24e81cd9ad223d65076307d2a9d94a57a6d528d2",
+      "sha256": "97424f8e41818eff961eb671919810c03b1b6f37000cb18f174de9e210dabcdf"
+    },
+    {
+      "path": "assets/lessons-v102/bi-epistasis.svg",
+      "sha": "78472315d058ff6cdbda562e7548ed5b00527d89",
+      "sha256": "57356e57a578614021f437167a566865b21b071bfb68f10bc967b3f7687d999a"
+    },
+    {
+      "path": "assets/lessons-v102/bi-epistasis.svg.json",
+      "sha": "84790c5e8ff80b71d55eb3483092bf890a1c444d",
+      "sha256": "98500202b48dc1651cf8ae0050ea075a6d61cff50ee24f7f8c29f2e346e0379b"
+    },
+    {
+      "path": "assets/lessons-v102/bi-gameto.svg",
+      "sha": "539936d4aa7d7e5024819b21867594039fa7ed7b",
+      "sha256": "4408570d04c76a6aff9f99fa950b1655e2a5475fd4eb36b5eae04a93d163a272"
+    },
+    {
+      "path": "assets/lessons-v102/bi-gameto.svg.json",
+      "sha": "04367d192db3ef9019cb928378446df0327e4aff",
+      "sha256": "55618f82dc5e5eaf17fae3553ac08b6ee9d4b85124baa4af8f92cd95ce84d783"
+    },
+    {
+      "path": "assets/lessons-v102/bi-hox.svg",
+      "sha": "a75f52629b43711ad245c838ad32ad82408804d1",
+      "sha256": "74391acaf61fc6b25a31d96c3c5379c7105db2c8b2f796be300655418fadea17"
+    },
+    {
+      "path": "assets/lessons-v102/bi-hox.svg.json",
+      "sha": "7160a24f0c7cfb35f8f528709e34dff2291626e6",
+      "sha256": "689b3682718f8f849ff7f4c6fe37c55f43d7b1b4e5151f5001ff27fbe3600675"
+    },
+    {
+      "path": "assets/lessons-v102/bi-karyotip.svg",
+      "sha": "4a9e2f0e2982cbcfa993bb2f726e372ef516aeb5",
+      "sha256": "9f0cb61cf7a599c39d5bf43e4a9beb6fc0f1c4cac836b836a448332b7047c513"
+    },
+    {
+      "path": "assets/lessons-v102/bi-karyotip.svg.json",
+      "sha": "183d576f8e2b472deb75935750dfbb20c2c4c84e",
+      "sha256": "39d3c4493e279f0ecf5646b11eaf98f619e59d2b8e385869344fa234c19109bf"
+    },
+    {
+      "path": "assets/lessons-v102/bi-okazaki.svg",
+      "sha": "2ed52e0b13ebc17850ae98f71ce1146c4bd779a2",
+      "sha256": "12c345d74df73dc329b9a39304f86fd491ea84b177115f2491038497c2f187aa"
+    },
+    {
+      "path": "assets/lessons-v102/bi-okazaki.svg.json",
+      "sha": "923459463c528611a055d751c080bd605238f97c",
+      "sha256": "af3bc4290d7e979c6a6de5bbea04058cdc6e931efa7a983d228b4277b1fe8668"
+    },
+    {
+      "path": "assets/lessons-v102/co-barchan.svg",
+      "sha": "84b9b34822d58603c9c8ef5b34d1a73c33ea6a55",
+      "sha256": "8b75c49c84c6e802b47619d468116d1d96fdc8037c9e3c4d4dcfe6276ef784fd"
+    },
+    {
+      "path": "assets/lessons-v102/co-barchan.svg.json",
+      "sha": "b1d703bc467f98cd8edafd7c3e42c079341e93cf",
+      "sha256": "9fd85e25b487d4016a2a1e64f4aec6f6ac4284c39f2a3e0c0903f232ace13add"
+    },
+    {
+      "path": "assets/lessons-v102/co-dendritic.svg",
+      "sha": "b266c2bd9d837d2dcfd1d4ce35660e5e1fe3764b",
+      "sha256": "a3ea08810c9c809c1488a19a4aebf506a43f05d725b4320ecd75689b0b27cd58"
+    },
+    {
+      "path": "assets/lessons-v102/co-dendritic.svg.json",
+      "sha": "9f49e01576f7e0fcfd6661f16dd462ddff6c2d62",
+      "sha256": "55d774cc31da457745a7492dbc60d268298933831a0144228e939d856f2ff2bc"
+    },
+    {
+      "path": "assets/lessons-v102/co-esker.svg",
+      "sha": "d3ac42d7cbc2babc74293ed4a450820d3bf0a3ec",
+      "sha256": "785b1376f8c3c8e76d85872ed5ce3e99e57fe11ad1654ad2f99d16429b93d5d5"
+    },
+    {
+      "path": "assets/lessons-v102/co-esker.svg.json",
+      "sha": "4e0055ce9e8a4be142db845783118ab3db5b22f0",
+      "sha256": "0d8033bd35c0dd4b68ecad48179d5c6470faf34d707e3aa715b796dec441ea69"
+    },
+    {
+      "path": "assets/lessons-v102/co-katabatic.svg",
+      "sha": "a99aaca81653f1ab4fcea35cf3301b96b9c93db3",
+      "sha256": "6179dca102850fcf5bf0675d3020571534870ec313b23a825f0c4f9af5b70680"
+    },
+    {
+      "path": "assets/lessons-v102/co-katabatic.svg.json",
+      "sha": "4a8ead96509434fa9b0de2cf3d6f357a995c98c2",
+      "sha256": "185072ad8a7694c4a886e6cb482c6e1da8ced85926a77d5c5632e4eb37fe17d9"
+    },
+    {
+      "path": "assets/lessons-v102/co-loess.svg",
+      "sha": "2dfe862ad218c64186a38205e145857e9ce2cf78",
+      "sha256": "57f2da9706515aa93208e9c29354918d2950787e405dfcfef978158d31362179"
+    },
+    {
+      "path": "assets/lessons-v102/co-loess.svg.json",
+      "sha": "517f374e2ea440a487a2334a040382e44d915f13",
+      "sha256": "0c6ec3f1ec5069a7a9e1c13f8ab36869c7d7256af6b299a1cb5c38d3fd52d686"
+    },
+    {
+      "path": "assets/lessons-v102/co-pingo.svg",
+      "sha": "8071a41d6a949f0c63efd2cb8aac83b529747db9",
+      "sha256": "432f7a251efbe0ffc43224f34ddbc605b5f7bdb02349c3b0d7122f3c9c7a126c"
+    },
+    {
+      "path": "assets/lessons-v102/co-pingo.svg.json",
+      "sha": "9f7f62413a6bff811c73a4ca155c4f5985e8c42a",
+      "sha256": "b08f3e7ca7fa4f2d7fee34a8629054d1f263bb48ba10ab5d659bb23f4e8190c1"
+    },
+    {
+      "path": "assets/lessons-v102/co-polynya.svg",
+      "sha": "006ea4599e5533982b83d3af8fb58e29f3182e14",
+      "sha256": "4c7ca9db3686e07d286d7166e68d3aa72603d594f13737b9d024573f40e02466"
+    },
+    {
+      "path": "assets/lessons-v102/co-polynya.svg.json",
+      "sha": "a6c22c7ddf3fcc4bc285c4f3643e1b5c5c34e836",
+      "sha256": "b50c76b676a79e7e272ed2c8bedc74008f2ce3fd428c1099bf6530d48260b7ce"
+    },
+    {
+      "path": "assets/lessons-v102/co-solif.svg",
+      "sha": "0e200e5c17ce52739f8a56f44c2965f683e08045",
+      "sha256": "aaef33812822a04cf6625e9ae01a7c7e3b952509d960281fa84a02de5dc6b707"
+    },
+    {
+      "path": "assets/lessons-v102/co-solif.svg.json",
+      "sha": "bad59abf6de9ccb3ee41ecdd08b02e16d18cf714",
+      "sha256": "b64719ada26278ed1afc91c7694181fad2ff92b0339e2f53d3b2bf5c3283d085"
+    },
+    {
+      "path": "assets/lessons-v102/co-thermo.svg",
+      "sha": "d2aa74fee2e9391a8faa12878c787620001ffe95",
+      "sha256": "c3a0d7ecf93b0036f16d4998ee06e19c683415e78a6f8d81c266067f998fb3f9"
+    },
+    {
+      "path": "assets/lessons-v102/co-thermo.svg.json",
+      "sha": "25afd538a207b205d1950ed14aea436e2bc1bc5f",
+      "sha256": "7f55502007515f35c04d81d3f22f83dcb06af09401872956d01a0afe780e1727"
+    },
+    {
+      "path": "assets/lessons-v102/ed-lipogram.svg",
+      "sha": "db86d525568be7407ac307f8b5afd47ac54da850",
+      "sha256": "3de6538ca59fd9face2979362833d25d5b1b310c1a429b6d0a544e956368ba5e"
+    },
+    {
+      "path": "assets/lessons-v102/ed-lipogram.svg.json",
+      "sha": "7b910c60fe45a56ab205ef0fd4891ff04ca92035",
+      "sha256": "33aa1e1b6bc6c7de73d9d33a311e4929d07d56da5cef66be25f2d8a139a06300"
+    },
+    {
+      "path": "assets/lessons-v102/ed-metalepsis.svg",
+      "sha": "7b3e6a5dad6a82cdb789bd4a82d90c5fee5056a3",
+      "sha256": "a5974ece359859fe4e4f97a342a2825b088578fec0811cd0844efb2336af4deb"
+    },
+    {
+      "path": "assets/lessons-v102/ed-metalepsis.svg.json",
+      "sha": "d66f70ced9aa2587daaecf9bc9f7f0ff08a88e68",
+      "sha256": "e6221b6231cece11f9373065f67b0b48277786d464dd295f4442ada4a61d7bb4"
+    },
+    {
+      "path": "assets/lessons-v102/ed-palindrom.svg",
+      "sha": "03f9a0762a232af582ecec5c54d20610556321d4",
+      "sha256": "ca7a9744d4128b6bed6633fb5b0c6e03630200ce03be21b470aa9ec3ecf52eac"
+    },
+    {
+      "path": "assets/lessons-v102/ed-palindrom.svg.json",
+      "sha": "7abf0fa6ab946a57ed05f7711e0f9e8c09ebd479",
+      "sha256": "514b9326a374d5180807492182cef42203f20746df2698079b4207be9b9557b1"
+    },
+    {
+      "path": "assets/lessons-v102/en-complement.svg",
+      "sha": "5dd78360198b669c779d4a4984d6ceeaf72157f9",
+      "sha256": "c65d2112fa968238d0817bf48e1bb150867727ea4017c4709a7045de455376ca"
+    },
+    {
+      "path": "assets/lessons-v102/en-complement.svg.json",
+      "sha": "14d76b64fd13fc7ee11aa25bf3016d970fda5344",
+      "sha256": "b5a6ad72257eec3ddb3dd6b7ca238e0d6ed640484b587bb99d04eb959c334cf6"
+    },
+    {
+      "path": "assets/lessons-v102/en-historic.svg",
+      "sha": "c36fe075a74c59db729c8a1f87d2562549710929",
+      "sha256": "6c2167e04815cb72ee0fa578b376c229373623d1d6d00238daf35edee3277d1c"
+    },
+    {
+      "path": "assets/lessons-v102/en-historic.svg.json",
+      "sha": "bdc7e0627df27f5c5e82fff319c047aed1ed313f",
+      "sha256": "0e5a5e88797f1f76cd83cc3c376014b26d07904a49b63bac71cb710181d14892"
+    },
+    {
+      "path": "assets/lessons-v102/en-stationery.svg",
+      "sha": "457e56b8c3292e5c5bb5bc782faed3dd29c78947",
+      "sha256": "8c994ef4b2e3ff4b14cb9befcef1c386ec133d01f562d3af265d87cdd0569eb3"
+    },
+    {
+      "path": "assets/lessons-v102/en-stationery.svg.json",
+      "sha": "c678ad452965024edb4424a456bebf3f36518625",
+      "sha256": "a4938f8102e235b188fbcfb8dfe9bb8fb00a1d7394db4b741b0fa1b6ff56d682"
+    },
+    {
+      "path": "assets/lessons-v102/fe-arrow.svg",
+      "sha": "87d155eb84294f82da2a6e7ba3c01f2d16d503e6",
+      "sha256": "b94ac5388fd17cdf9adc60f06cfe7ded891cb408a4786ec8df783f9b5a5b7b2e"
+    },
+    {
+      "path": "assets/lessons-v102/fe-arrow.svg.json",
+      "sha": "98f14777cd1db2869d38d26869e47fb9c9d0f301",
+      "sha256": "3aa0f00bfad437d575e7c0d1dddb442693a6f62b1a732818a1174b7fb97a9c25"
+    },
+    {
+      "path": "assets/lessons-v102/fe-grue.svg",
+      "sha": "28a9fa7629a6313c8412642c19007ff062ae26ba",
+      "sha256": "9eeafa6b88a26163bcd12865137baea6ab9dd2e420b3912754a23c8912141314"
+    },
+    {
+      "path": "assets/lessons-v102/fe-grue.svg.json",
+      "sha": "a52f22ad42d0297dccd56000547ef4d074512cc5",
+      "sha256": "f772b6ccef5bd144cc47e907587e30cdb2395e0f5a6162607296e1c749c6ba7f"
+    },
+    {
+      "path": "assets/lessons-v102/fe-hume.svg",
+      "sha": "a3b7dd49fab7f06d515b40233e6cd571f6791c54",
+      "sha256": "de391ee63dd7160407c9f9a2a43fed45c0954c2201b10e4b3c2db0cd4c683d6c"
+    },
+    {
+      "path": "assets/lessons-v102/fe-hume.svg.json",
+      "sha": "a944ce83e173a7096e8de82dc85e8276d57b714d",
+      "sha256": "a7932f2aaf08df3f15ab7fc3f2081fb383bbb294e0838c09954939f1eb8f2b34"
+    },
+    {
+      "path": "assets/lessons-v102/fe-knowledge-how.svg",
+      "sha": "79bda556664b88375c12629f4af47b438033e725",
+      "sha256": "7d44387ef011206b6ddaa4e9eed06c13737f2baaa56a4966b01fc26f39eeff92"
+    },
+    {
+      "path": "assets/lessons-v102/fe-knowledge-how.svg.json",
+      "sha": "58942a5b49f13079a7f9ddefbe8e5c57cfece27a",
+      "sha256": "d24226e3dceed0cd7153091f7c09327f9605ff5a2aec4f60493886e42b1b7536"
+    },
+    {
+      "path": "assets/lessons-v102/fe-possible.svg",
+      "sha": "3217ef477ac3fbdaa2c1fd9f454f5cfe4af9e406",
+      "sha256": "6cef1b8a556bfd1fe93994a3e82a3f0c5a7c0fbae4108fb2780cb843bcfc2fc9"
+    },
+    {
+      "path": "assets/lessons-v102/fe-possible.svg.json",
+      "sha": "73a328547e4c5fa79e19bec68204967a2e23a475",
+      "sha256": "d161072770e8268068b45a308d5263aa937241654cb4186d1be34c890b6f6a46"
+    },
+    {
+      "path": "assets/lessons-v102/fe-russell.svg",
+      "sha": "85d859c81e908d94b765f7264f4b737b97f47608",
+      "sha256": "3a281520f88b4c81339bc073b81995a939373f22fa2e802134cfeceec148d1d1"
+    },
+    {
+      "path": "assets/lessons-v102/fe-russell.svg.json",
+      "sha": "2c16088931be536b212f5d631a16299e2bf6d14e",
+      "sha256": "0e15ac55aa38a1c77cb72a9fd376850a2e89bfef58075261f153af5bd6ca2aab"
+    },
+    {
+      "path": "assets/lessons-v102/fe-tanisiklik.svg",
+      "sha": "1b9824a59c98f637e4b3cd6b3deeb353fb1c4052",
+      "sha256": "c6fc1924f7c76ff8d66444b4f4562ff5f692ae4e6decbe255914016624dfe7a3"
+    },
+    {
+      "path": "assets/lessons-v102/fe-tanisiklik.svg.json",
+      "sha": "ca7bad3a7c69d6f8d498ea512efa02b5f37bc159",
+      "sha256": "48be67bada58794fe90049c2f6697926ce019d26285dac915bc49c50c98ad1b0"
+    },
+    {
+      "path": "assets/lessons-v102/fe-teleology.svg",
+      "sha": "439f08ba4eb87a72d4aff96a0d733a016dfd8af0",
+      "sha256": "aacab102a9be64db30d7a71f1cac1c848573fbf0df03eb4743749f22f6665564"
+    },
+    {
+      "path": "assets/lessons-v102/fe-teleology.svg.json",
+      "sha": "6334999b986f6474ebea5ab8202cf67e427c2a64",
+      "sha256": "61beb7fd2567a902d6caf1dedfbeabf0a452332d38adcbd7a4fe362b05b5c4be"
+    },
+    {
+      "path": "assets/lessons-v102/fe-temellendirme.svg",
+      "sha": "9619bcae0dfef0701bcd850fb5da1d751b847be9",
+      "sha256": "a18a5f2bb4e0d5c70b12e3b9dfdcd6efd38152a68389e37a7c86847968e88c8d"
+    },
+    {
+      "path": "assets/lessons-v102/fe-temellendirme.svg.json",
+      "sha": "b7f9f216e0057b5e62e0b6dbba06e66fddf04378",
+      "sha256": "956d331cf0f6b883c2d729eed057e9e1b46f8d0d17c095b29d613479a770de2b"
+    },
+    {
+      "path": "assets/lessons-v102/fe-zombie.svg",
+      "sha": "190bd338f8c5d779a8fac1357529641ce8471266",
+      "sha256": "f9988649d71a890bd5fe7240a0474f09a58aaab764852e23f47d9b42f6ad17e8"
+    },
+    {
+      "path": "assets/lessons-v102/fe-zombie.svg.json",
+      "sha": "dcbd449b5fd3302b18f4d2ffb5bf92cd6b125f4e",
+      "sha256": "05dafb2c0c8733ce6df21f0eb81a92021094156d3bd11533e24d9cb140a5620f"
+    },
+    {
+      "path": "assets/lessons-v102/fi-cift-kirik.svg",
+      "sha": "0dc2ff69fbd44e871e901a78755a8498bee786e1",
+      "sha256": "f296ac9e3a31a0a0ad4f4972247593e896d2964dfda2ad38194337d044988bc8"
+    },
+    {
+      "path": "assets/lessons-v102/fi-cift-kirik.svg.json",
+      "sha": "56c328f2fea6903028b6ae15c08817036ac82957",
+      "sha256": "99637d1604dfe83b29ff35c62739d812e6d803e11b3d0ec54cf0763581dfafdd"
+    },
+    {
+      "path": "assets/lessons-v102/fi-deri.svg",
+      "sha": "fedf698a5f9565fa1dfe45eb9cc33a319aaff64b",
+      "sha256": "67fad57627a72be87aa610629d7b08acf8f4c170697b154dac03c70a4737f8e0"
+    },
+    {
+      "path": "assets/lessons-v102/fi-deri.svg.json",
+      "sha": "6958dfdbbc835f88ac6ba09a23ea9958bba7f662",
+      "sha256": "204457700475df4a291ec328717a728297ca148245c039c224f9dc4d4b11f7e3"
+    },
+    {
+      "path": "assets/lessons-v102/fi-fazor.svg",
+      "sha": "d0126bd7e7ee24b9082984581dc59d1587bf1e51",
+      "sha256": "e2b83a0c92021d46036d5bc3421fb60110dd7b1150c39d5fb485ad935e356f72"
+    },
+    {
+      "path": "assets/lessons-v102/fi-fazor.svg.json",
+      "sha": "5e9ef246427e3602a96415bce7dbc4921e5f5785",
+      "sha256": "702ed83e8e165386585d7062e257ed10f4d753793b0059fd85323f140efd893c"
+    },
+    {
+      "path": "assets/lessons-v102/fi-malus2.svg",
+      "sha": "85a62f97cd3977bc42d20627694cc0c8dfccb28d",
+      "sha256": "dc4253bb1b94a34a76bae65d5745626c5fbec1160e7593cd11a6b3c7298ad249"
+    },
+    {
+      "path": "assets/lessons-v102/fi-malus2.svg.json",
+      "sha": "774722facc2ffe9ec4fc7a0e54dc40e3997db887",
+      "sha256": "5e1fe0d45eec469a459405af5b4567f77fdaae28e199280d40799463c08c30bb"
+    },
+    {
+      "path": "assets/lessons-v102/fi-mutual.svg",
+      "sha": "3b27fea945be5f420e1b5d6ed08e65aa196a2196",
+      "sha256": "91681b24a7b9264d017a4f88724c6b5107057fdca42f05967bff9402fbd5b718"
+    },
+    {
+      "path": "assets/lessons-v102/fi-mutual.svg.json",
+      "sha": "6bd0eedfff01ff1ad767d497b49019bcbb350349",
+      "sha256": "6843bb93eca37ac1542854ffa24efe27545ec7e4f4a0433e1154deff931fd5c6"
+    },
+    {
+      "path": "assets/lessons-v102/fi-poynting.svg",
+      "sha": "778f08f6966f87e396ac3064915a96f3cb93dedd",
+      "sha256": "c9129201208d47fe03e58627b83b9ddf6cc3118262b782ebc08fc0cfc1792661"
+    },
+    {
+      "path": "assets/lessons-v102/fi-poynting.svg.json",
+      "sha": "e1af09b09d043a4c8bd325ab53cc2ab33de1aa6c",
+      "sha256": "19eb6a52bf82bb3ce30c9541a7ee370cf9b4cf16c0821b0addca1dbe6e40e9ea"
+    },
+    {
+      "path": "assets/lessons-v102/fi-serbestlik.svg",
+      "sha": "368c1df02348249cd2e5934b82bcf0b933601977",
+      "sha256": "68b833a538ad78cf0194753010c2f74f83d00f0fa75df7a9148ee6b4acbb9895"
+    },
+    {
+      "path": "assets/lessons-v102/fi-serbestlik.svg.json",
+      "sha": "54e2b726dd3014f8ab8934e0f1ca01c050e1498f",
+      "sha256": "e45c53ed47cac92fabdb0aa02e6c7a02e89f56f010af8d56ca7a0900a9a18f65"
+    },
+    {
+      "path": "assets/lessons-v102/fi-terminal.svg",
+      "sha": "a8b808861b8b6d37c83cfa05b59c88890b9c66cc",
+      "sha256": "4ebf1575c2764536778f15d899eae2532c3c9e5d362cd748e91b46f95839fa17"
+    },
+    {
+      "path": "assets/lessons-v102/fi-terminal.svg.json",
+      "sha": "6aa4da7f4eb381dacd9b61128e5da3b17b2d1b8e",
+      "sha256": "ded2e9ddc72a0cee54e4ab2e9df8a69c31a55e4e9036ce8aef589df4484ab2e8"
+    },
+    {
+      "path": "assets/lessons-v102/fi-yer-degistirme.svg",
+      "sha": "425b2d7818f98a64a746ae37e211e155f435af38",
+      "sha256": "be1addf4a5bf205973ca49f6a7f77bd23a64654227c585544e86c4f266becde0"
+    },
+    {
+      "path": "assets/lessons-v102/fi-yer-degistirme.svg.json",
+      "sha": "333cbd56021b9be7a51a9f516f748d364ea3c27b",
+      "sha256": "9d8407f7140684e604874124ded1498ed3173482486c950f359190647de398df"
+    },
+    {
+      "path": "assets/lessons-v102/ki-eutek.svg",
+      "sha": "215e425b884f84e923135eb59fb08cb3cbe71757",
+      "sha256": "ddb29c5e1b8c870b1abd3d0ddae126515c49cbeb2a4d7cc6cc641321bbdee166"
+    },
+    {
+      "path": "assets/lessons-v102/ki-eutek.svg.json",
+      "sha": "91761981c998e985af20aba0d1a9a0535d68656b",
+      "sha256": "56e9f3e1392353427fa232b9ce00b75f3fcf7048a6b77d527f55ba4576500fe5"
+    },
+    {
+      "path": "assets/lessons-v102/ki-faz-kurali.svg",
+      "sha": "40177efe50c716eca44b95913a7250b0edff485b",
+      "sha256": "ce166455cfe2420b5c4b51c4df96597a357654cbf5cbff753568209ffd94cc98"
+    },
+    {
+      "path": "assets/lessons-v102/ki-faz-kurali.svg.json",
+      "sha": "2467a73d33a29cdcd8592c0b22f8f26878d7990f",
+      "sha256": "acf8eacd7eb532809b6a424640dfa0fd64608ea685df01f978c4ab74462dd2b0"
+    },
+    {
+      "path": "assets/lessons-v102/ki-gecis-durum.svg",
+      "sha": "33c8f97f971ba4c8cb808e0f8e0e83a14c04e1e9",
+      "sha256": "1e004bdc72203b46b8aab71a0757bf151a10c30cc6e7d7331d1f0b0d3458763f"
+    },
+    {
+      "path": "assets/lessons-v102/ki-gecis-durum.svg.json",
+      "sha": "b093ede88da99fe0c81ec61cd0b646d61fc6b143",
+      "sha256": "a35be58a5cb786db0fbd0d64d746a6c8d2477b2ca5c2a9c02dcd8e861edfd2e7"
+    },
+    {
+      "path": "assets/lessons-v102/ki-jahn-teller.svg",
+      "sha": "29cc2a25966528704660beaa5bed264cb7070c1f",
+      "sha256": "da03bfe83689d701c67e7105c326fcc596fc38797e349be2079307e9e9e311b1"
+    },
+    {
+      "path": "assets/lessons-v102/ki-jahn-teller.svg.json",
+      "sha": "e43df59f30923c43bd2c9b6475541aeeb49110fe",
+      "sha256": "44b15a8d4aec014fc5584f106afadebe9a7ea0adb204be04205708137dda8bad"
+    },
+    {
+      "path": "assets/lessons-v102/ki-kinetik-kontrol.svg",
+      "sha": "07c677cbc752eac2450b9bca8eb8bbeca8636688",
+      "sha256": "59c44aba6b618df99888597a1b0ca6c970f12e973139b9bbc1bcf3c367bd1efa"
+    },
+    {
+      "path": "assets/lessons-v102/ki-kinetik-kontrol.svg.json",
+      "sha": "dc4892cc9de7f838295956fb4ae6acfc5dbd16a8",
+      "sha256": "4063d4074670727be55fc61c918c76b2cbfb4d81178773401c100b1dc4e90fb5"
+    },
+    {
+      "path": "assets/lessons-v102/ki-kompleks-iyon.svg",
+      "sha": "b6d1e7de2c4f7fbba2b30b3433e0421e750a6c91",
+      "sha256": "d0ad4101557660612d777accf72831f85f0a68a988c33182002ba7764b65bf44"
+    },
+    {
+      "path": "assets/lessons-v102/ki-kompleks-iyon.svg.json",
+      "sha": "21d74095aa7fcea68ef52c6ab4659b409d9c95e4",
+      "sha256": "831ef58caa72ed1adb8472f8b4369206c6b3f104930593e4c60de27ee8f7f3eb"
+    },
+    {
+      "path": "assets/lessons-v102/ki-lewis-cift.svg",
+      "sha": "58e7d44e13dcdc564827e862f48df66a2a7cd155",
+      "sha256": "28cc7865cf7e68f57e99d755fc449fc157ec11ec34a96e2c81d7aee59df3398e"
+    },
+    {
+      "path": "assets/lessons-v102/ki-lewis-cift.svg.json",
+      "sha": "07fd5da29f7a154af26414cd4ae52ba23259bf33",
+      "sha256": "1cf0b6a3067b61e92045b1ead9c7d7403c27a856be068b08980d7c7f68d60865"
+    },
+    {
+      "path": "assets/lessons-v102/ki-osmotik.svg",
+      "sha": "bed6be3d1ccf81f90d3827d47b71e2b87640ef15",
+      "sha256": "ac181eabd6b80d443772987e9c223c17149cf122aeaa83de8b7a7d6fd991d25f"
+    },
+    {
+      "path": "assets/lessons-v102/ki-osmotik.svg.json",
+      "sha": "a0b4084fb629873826b58e7105f588cc858fd083",
+      "sha256": "7e4f95c58700d9f5f526a19cea9682a572d8c281d12fbcfae0f03d59a8269fe6"
+    },
+    {
+      "path": "assets/lessons-v102/ki-yalanci-bir.svg",
+      "sha": "6de14113dbd0e165afb95d04d86feae30c445ccf",
+      "sha256": "ef448e7c760ae4e2849ab5a0b7f399a572dcfa0eeeb3dcc1a4aafff0047838a2"
+    },
+    {
+      "path": "assets/lessons-v102/ki-yalanci-bir.svg.json",
+      "sha": "d165ba0d975b066c27dcb962608d906d22d23824",
+      "sha256": "efcee1288914c92521cff7d16c2184c591af04e26fb4fecf3422238c45c5915f"
+    },
+    {
+      "path": "assets/lessons-v102/ma-boolean.svg",
+      "sha": "4bd84d412f404d75bb325921f5c89dd43bd09059",
+      "sha256": "650bc34a60a8ebaade3319d644c51d8b2fd7cc54793b238ab0ee459a84ad77a1"
+    },
+    {
+      "path": "assets/lessons-v102/ma-boolean.svg.json",
+      "sha": "2dee38135bff67fb4115e8e33fa196915642c976",
+      "sha256": "d392e77670da006ed8082c9dca71220368e2aa63b196e9c93dbc860067edec82"
+    },
+    {
+      "path": "assets/lessons-v102/ma-derangement.svg",
+      "sha": "e35c43609d5079d2b3d7d0bc23e2cfceb63e7369",
+      "sha256": "ac965eee299e21d51cec19cb432f26ec1946fd3fb008fd66ca243c594a993e12"
+    },
+    {
+      "path": "assets/lessons-v102/ma-derangement.svg.json",
+      "sha": "7acdd7a9389aeaa88effc988312fd31cd86a153a",
+      "sha256": "f159be646f60d58ba6f34f9f674f80ee38d05bd55fb3eb99d2f2d652ba7a3c2a"
+    },
+    {
+      "path": "assets/lessons-v102/ma-hall.svg",
+      "sha": "adc0ec40aca4c01da78af4e41f5bda0b8c3a451d",
+      "sha256": "841b17f1f2949ddafafea0d26feda9b3bd9add07275f2573cb2f64ed9fdc5938"
+    },
+    {
+      "path": "assets/lessons-v102/ma-hall.svg.json",
+      "sha": "bc52f4138f138458d6cde40065669483130a4d51",
+      "sha256": "c4ab4a52091a60df3b29451ae443508bce04693b7a4519184759fc0fee73f1d9"
+    },
+    {
+      "path": "assets/lessons-v102/ma-kapsama.svg",
+      "sha": "3b117c238a5f96b71d083c580758cc04f1b08495",
+      "sha256": "8650d80dfd3686f022c63a41fdd0c0f1eda9752c21c8b3de07f8430d6cc894a1"
+    },
+    {
+      "path": "assets/lessons-v102/ma-kapsama.svg.json",
+      "sha": "0dc5f0c10740076cf67cb47ce39e9e8f7b6223b8",
+      "sha256": "e6665439fff6e6f77680e14a4e8829783dbca587e8cec47c3a5c2a984db7dae3"
+    },
+    {
+      "path": "assets/lessons-v102/ma-katalan.svg",
+      "sha": "fe2866863058cc65ef0464cba53607598621c969",
+      "sha256": "32d230774d02059614f15dcd4412909d0b0590563f4c2cc6a3d534683e6ff08e"
+    },
+    {
+      "path": "assets/lessons-v102/ma-katalan.svg.json",
+      "sha": "3c93c665a006e67e22ec08c9b810f0f393cdc086",
+      "sha256": "a26132d282aaa910f85a51d1fd5a7c27d816b42eb4cc43897fb3a4e9876ad88a"
+    },
+    {
+      "path": "assets/lessons-v102/ma-konigsberg.svg",
+      "sha": "4066c1e3a137490db729583fcfad8d7f76efb5be",
+      "sha256": "69237f63bb8d4baa888458759e74d2752eb25888b5973409c5b5e0593d8fe27f"
+    },
+    {
+      "path": "assets/lessons-v102/ma-konigsberg.svg.json",
+      "sha": "dd35a3a0052fa7eda0f3b6a4e07573899670d996",
+      "sha256": "7276fc4cb2b6b1ac9bd01fe794622815818feb025f226857f6fdf8e8eb76e5c3"
+    },
+    {
+      "path": "assets/lessons-v102/ma-markov.svg",
+      "sha": "da3ef278148d5b839caafc9bee77535aa297c3d3",
+      "sha256": "4981dfff2d25cba560994dd0fdd21a37a8d906969b6a8dfba55f08091c3a25b6"
+    },
+    {
+      "path": "assets/lessons-v102/ma-markov.svg.json",
+      "sha": "7ae2791d376beced2c3ac5d5b87e4d2e295827d8",
+      "sha256": "8ecf6ad30a44095919fa6dc904e3a1fff6d33865eb1a3f38887c5dbb5114ab30"
+    },
+    {
+      "path": "assets/lessons-v102/ma-ozdeslik.svg",
+      "sha": "50cedc25a1dcf811b101d36e9520937a121414d2",
+      "sha256": "d7a92f282fd8c3b3b1a034b25d5a579c4829229f868225da435f7dc4f7260ae5"
+    },
+    {
+      "path": "assets/lessons-v102/ma-ozdeslik.svg.json",
+      "sha": "f6cac9c8a44023160916d8026e972cc1720f26ea",
+      "sha256": "6a271f33792ced981d6a83015d227e5f08c0ff40509dfc9d0a728c172aabf124"
+    },
+    {
+      "path": "assets/lessons-v102/mi-corbelling.svg",
+      "sha": "0dd3f0882c0f7f4ec2f0dcf1ba125f47285412cb",
+      "sha256": "ffa56d7e12773892c3af33a29283c950ac22d806b5b1761b1bf7921eb6ca48b7"
+    },
+    {
+      "path": "assets/lessons-v102/mi-corbelling.svg.json",
+      "sha": "77a1f1fe308799f0b37b7d9dd1f19a6de17cbf99",
+      "sha256": "26db1527935a14080871c50518748a38911667cc42d4df85bd4db3b6af9a69b0"
+    },
+    {
+      "path": "assets/lessons-v102/mi-entasis.svg",
+      "sha": "2c09ece8ad9625a8dbb9f58d530b412748907404",
+      "sha256": "9d0cb79a790205d668b1ab53c9e37b93ba887b99c58a747e92e7d127537cef43"
+    },
+    {
+      "path": "assets/lessons-v102/mi-entasis.svg.json",
+      "sha": "9fd800cc127d4dcd0821c45e35ab878fa66a315f",
+      "sha256": "ebcec138424a0109d9e97e8711bbbd1c83d9164f3638853cefa6028fa441ff5f"
+    },
+    {
+      "path": "assets/lessons-v102/mi-hyperboloid.svg",
+      "sha": "bff13ca24f8bfa44200705b504f206b7442b71fb",
+      "sha256": "d8049f868b3ca7eecf662404eaffe908030f53a4510a5686f81e3f453c305946"
+    },
+    {
+      "path": "assets/lessons-v102/mi-hyperboloid.svg.json",
+      "sha": "3682ed025ff02ca2a503605114aece4499947a93",
+      "sha256": "a52afca16606fb8fb96eba1e878a9d5911e94e144e40da1c7d48d084d0a3909e"
+    },
+    {
+      "path": "assets/lessons-v102/mi-hypostyle.svg",
+      "sha": "b4c1b2379fcd2189ee1afa81279e0e0722e7f529",
+      "sha256": "429fcbcfc0cc404c7ad96a286bb50bde0e9853e07d48d348d8b2673d3d642b4e"
+    },
+    {
+      "path": "assets/lessons-v102/mi-hypostyle.svg.json",
+      "sha": "0ae0561ec7d2e11f7e3c9cf848c3ea1aadf1466d",
+      "sha256": "e9aec96590cfed330c421497f84ae559aa8250c46f02e02100bd63671eb54084"
+    },
+    {
+      "path": "assets/lessons-v102/mi-pise.svg",
+      "sha": "def966f901b159292222efce0450329422030928",
+      "sha256": "a6bc4360ce757538a32caab7e584e38e1a18d528fafca5356e6bf7eef42892d2"
+    },
+    {
+      "path": "assets/lessons-v102/mi-pise.svg.json",
+      "sha": "3ba71d7161e1df2a6f02c4d59dcdaaa0ce36c40e",
+      "sha256": "b0ec16404f4882b802c2a8cad66608be221f54ce44e15e2f8f8894b5baa05bd2"
+    },
+    {
+      "path": "assets/lessons-v102/mi-spandrel.svg",
+      "sha": "7f391390cc1ddf811a8ad58ac886b4133bb16626",
+      "sha256": "52da8a22002511869a69b064e67d10762ce662e4da6200926f6bc9dc63a03c44"
+    },
+    {
+      "path": "assets/lessons-v102/mi-spandrel.svg.json",
+      "sha": "f5e3bd176e274909e27b94b031d0bbf5ecfa048e",
+      "sha256": "3f587a7c992451906cf6ca09a5439a602eff578d17a6756e36968f8bb6bb036d"
+    },
+    {
+      "path": "assets/lessons-v102/mi-squinch.svg",
+      "sha": "b24af0893e8a69b2adcde46a7a93e7fd29cac814",
+      "sha256": "c58ff83c6693ba8c4bbda0a0f3d61161cd17401cedd902e86b57e727117612f0"
+    },
+    {
+      "path": "assets/lessons-v102/mi-squinch.svg.json",
+      "sha": "c35d025136390bf6169514e3a22e7a57d58a1b20",
+      "sha256": "6f890f7ead10e4c327ab091516e790fa4c6460a5126187a03b339e8770c25ddc"
+    },
+    {
+      "path": "assets/lessons-v102/mi-triforium.svg",
+      "sha": "69eed5e88bbf6dc3e571b05e6516fd8f4fa98d6d",
+      "sha256": "f21260be6280b143d5c772bb51751b565bd081410eb3d84640b0bbb3c71a9be0"
+    },
+    {
+      "path": "assets/lessons-v102/mi-triforium.svg.json",
+      "sha": "41283262836097383f279988b58395d0d6d31724",
+      "sha256": "7f244281460fed4cf36294e58f23b107447b89988ed49c677a9195b4fe6fcdfe"
+    },
+    {
+      "path": "assets/lessons-v102/mu-airchange.svg",
+      "sha": "d92124c0a1c990bb6df58819e5ca25b68175b084",
+      "sha256": "9cd9e571cacdce43c18cd8ce4aa1a29ff5e5d114dd19ceb7c666bfac68d8e155"
+    },
+    {
+      "path": "assets/lessons-v102/mu-airchange.svg.json",
+      "sha": "4ccbb7ce2973bc6d2be580b5a235742ec36e2e1d",
+      "sha256": "f37a55bf8fb71eb01f7b36cb42a8ff51d383b0a800ffdad1b45de31dc02a7791"
+    },
+    {
+      "path": "assets/lessons-v102/mu-box.svg",
+      "sha": "e588699747e576753c23828f89fad6555d330ebd",
+      "sha256": "af6e3779e798ce70064d2d093a46d700d6a34433e453ffbb8d4b6d2334ea4f30"
+    },
+    {
+      "path": "assets/lessons-v102/mu-box.svg.json",
+      "sha": "4d55b3750a84ec164e1aa3df8f59bfd0864c923a",
+      "sha256": "96d0a4e955d2a86e6acf54cccc24e29c8e1a4a314d783021b1833596f6cf80e4"
+    },
+    {
+      "path": "assets/lessons-v102/mu-ct.svg",
+      "sha": "6231142d1681a0ff2705aae4e8c01be953e77716",
+      "sha256": "41e2e8ccad1bdb6b9209d252a3b4983914bdb66fa6def17fe507326e781d8562"
+    },
+    {
+      "path": "assets/lessons-v102/mu-ct.svg.json",
+      "sha": "35e0e1860eb44df5e3d026f227bec9404e27424b",
+      "sha256": "47691731d1edb5506be6e3e65c12ef5a4de51281aebbf254b1f26473211445fc"
+    },
+    {
+      "path": "assets/lessons-v102/mu-datalogger.svg",
+      "sha": "6982a63543b9b2d87b773a1ca4d2b521e45c719b",
+      "sha256": "415a0d2dead8573d4385a94d43e5e6954c17f71a7c42e1c7ad76b9138453f3df"
+    },
+    {
+      "path": "assets/lessons-v102/mu-datalogger.svg.json",
+      "sha": "9209b3d0325140cb0c39cf25c5f48793d4f0d52b",
+      "sha256": "c0190edb2474c76f59709646dc00b1793a6cade27a42617a50f8ef372154cca3"
+    },
+    {
+      "path": "assets/lessons-v102/mu-raking.svg",
+      "sha": "ed68fd9129776500020c3ed957d1a0027b89787f",
+      "sha256": "0de5b12ac6d0d0af8936bd6d74355beaac6e6eeb27016f68890454aa4b2e3f1a"
+    },
+    {
+      "path": "assets/lessons-v102/mu-raking.svg.json",
+      "sha": "8890d0bcebbf3223ea9ee3efe5d501f9fea02d13",
+      "sha256": "dcb355fa531ea73ebd861f153745fc4ff8bb99df05ff412cb9aba4521f9f656e"
+    },
+    {
+      "path": "assets/lessons-v102/mu-specular.svg",
+      "sha": "4b8b6c9b37c91785074a347b7a98e4cade2c7d57",
+      "sha256": "1a557f00af590d6e019d90be6916654743e86232103c42184dca338c36e09ced"
+    },
+    {
+      "path": "assets/lessons-v102/mu-specular.svg.json",
+      "sha": "373202799583430ebc4d2478830def6ff5095589",
+      "sha256": "e888e53c926734967d6f62d094305f091de87d70604f7c6496a941aeda771e6f"
+    },
+    {
+      "path": "assets/lessons-v102/mu-uv-fluo.svg",
+      "sha": "edf8163e75b8e54025024ca8c0eab70258b92674",
+      "sha256": "96cfb07e54aea16384f2d58df6161e900902299aef3fcd786b59383ca5fd81f2"
+    },
+    {
+      "path": "assets/lessons-v102/mu-uv-fluo.svg.json",
+      "sha": "5a3baa7bf575ab0c63bb7cf4c28efec3057894dc",
+      "sha256": "90c2d472f10b669e7eda6adab453c24a9c86bed60c97af7c825f369c93c75ec8"
+    },
+    {
+      "path": "assets/lessons-v102/mz-ametrik.svg",
+      "sha": "d1fa4becf898d560e47765fa0fa073cf566d58ff",
+      "sha256": "1137a1d5d981a8d3605a0ca366d7e918b8290bb4b5291dd9017e483390746a29"
+    },
+    {
+      "path": "assets/lessons-v102/mz-ametrik.svg.json",
+      "sha": "ad126317d188a2b58a4fee3a8aa6235362620481",
+      "sha256": "6751f4a33c4ebc6c2c2587090cd94024b10fedbe47403614b37242be3c78f739"
+    },
+    {
+      "path": "assets/lessons-v102/mz-metrik-gecis.svg",
+      "sha": "58d3d9002c63c662ab3fe1af8860ac2a0dba7b49",
+      "sha256": "04977d12e3a14ba6c15e767046a1fa6286aaa6f5179ac4273aed440e6cb5ec4e"
+    },
+    {
+      "path": "assets/lessons-v102/mz-metrik-gecis.svg.json",
+      "sha": "8f5d7ab5e4b3ca1235b7b109bbb80eaba449c800",
+      "sha256": "42aebf0aabd2bd716f6beda91245660c11eda7da0c3683bbd1b85574d7d83d37"
+    },
+    {
+      "path": "assets/lessons-v102/mz-neighbor.svg",
+      "sha": "5e6ac9cf85315572079f544351a4e23d2e01a254",
+      "sha256": "20a223b8a8ec9f7dd0a5a7d747c1ecc49609aea1af4260f8535f1dd282f80b8d"
+    },
+    {
+      "path": "assets/lessons-v102/mz-neighbor.svg.json",
+      "sha": "1b89f49b136f7a3af1a0b81e9ce794ca68f7365e",
+      "sha256": "3782ded70237e825b2a18a85d00572781d1527aa9507da2ad1fb1dd1fbc57fa3"
+    },
+    {
+      "path": "assets/lessons-v102/mz-polymeter.svg",
+      "sha": "e90183d87665b30bdf9dd7ab7cb45ed5a931d95e",
+      "sha256": "93255dd67846b7ccde7a1333af1b421bf46e42fa947d45d132d44eb5037a8f66"
+    },
+    {
+      "path": "assets/lessons-v102/mz-polymeter.svg.json",
+      "sha": "7dbb5ba2bb01c5063cea6e5d8b1b8b1b5f67f3af",
+      "sha256": "50a9c4db30e98ed8ac5defeaabbbd98c2385d93c825f8b63267131398869b527"
+    },
+    {
+      "path": "assets/lessons-v102/mz-tessitura.svg",
+      "sha": "a11a936b48a1f799055a455ff12a371b385126da",
+      "sha256": "088196aa806927c5894b05dc2a370251807b52bd2439f64828196f491e4cf5bf"
+    },
+    {
+      "path": "assets/lessons-v102/mz-tessitura.svg.json",
+      "sha": "8e5864c7baeac2997534cc619cbfb1ac0d927023",
+      "sha256": "7421ebdfe02134b257d59afe28b7f488a071d6532d5b1fa88349c878e3f9159e"
+    },
+    {
+      "path": "assets/lessons-v102/mz-tuplet.svg",
+      "sha": "683895c5abf6a50e9b43076c3eeac315f8b5975c",
+      "sha256": "c576f53d2b2a5f45dc5b17be43ac2064124183c37e650e4137312b6c2a9a2f9c"
+    },
+    {
+      "path": "assets/lessons-v102/mz-tuplet.svg.json",
+      "sha": "e0f17685f193c64123d8dad39c6dbef52a42993b",
+      "sha256": "205236f10a3fb46a47cb493683af715323b1cdb031e3f0ef1e8676b0caa53f73"
+    },
+    {
+      "path": "assets/lessons-v102/ps-algisal-hazirlama.svg",
+      "sha": "1f3d44b459e4ed5959c7c8f931d8224471813b52",
+      "sha256": "0389f3a04f635bf0836a3a91225c3c01b01531301c2651097845bb8849848d56"
+    },
+    {
+      "path": "assets/lessons-v102/ps-algisal-hazirlama.svg.json",
+      "sha": "d4091ac1ab20848a9b6a9aa71eb1c66f93cf5c5a",
+      "sha256": "0d4558ab77e3891fdfd4b2319ee96024f95e28f3d7900c69fa35288c7dd57d6b"
+    },
+    {
+      "path": "assets/lessons-v102/ps-blocking.svg",
+      "sha": "ae191fb5e258beb3150ee86bb078c6037ac80903",
+      "sha256": "07e9222ead8ab6d9265d516b3bf13ae35692dbe7775b4f95d7c8bcd71d2a3ff6"
+    },
+    {
+      "path": "assets/lessons-v102/ps-blocking.svg.json",
+      "sha": "412e582b3b029af3c016e8a16a110e960e486c34",
+      "sha256": "5aefd04acc17fdaec033cd94858ac325f77519140a896fe559de517774b7adf9"
+    },
+    {
+      "path": "assets/lessons-v102/ps-bystander.svg",
+      "sha": "cb8a7b0401fddfcaeaee72c1d8198935c4136c34",
+      "sha256": "d957ce1d1ff3e740cf06978b2b816a10f2e30cc4b1cad8d465f28ddf911d2f80"
+    },
+    {
+      "path": "assets/lessons-v102/ps-bystander.svg.json",
+      "sha": "54fcbe4e318a3467568bc5f527f291dd2b9f6f4c",
+      "sha256": "a7e09e1f7cafe0b6313dd818ddc6845d68b32c3ef61bc607292203baa525649a"
+    },
+    {
+      "path": "assets/lessons-v102/ps-cogulcu-cehalet.svg",
+      "sha": "53d4c82e550e19a4774be29afa428e7a13752860",
+      "sha256": "4ba0a9e3407d26b2b967e3746048a25b5e499d2fffb7c6c1eeb47c261cec285a"
+    },
+    {
+      "path": "assets/lessons-v102/ps-cogulcu-cehalet.svg.json",
+      "sha": "c43606d66d863c79f8ae24ff8b6d24fd5f0d96bb",
+      "sha256": "3095399df9ab11b8aff0a44118d86b9cfdfaf0642d9526a3bded7fc52f90a0e9"
+    },
+    {
+      "path": "assets/lessons-v102/ps-overjust.svg",
+      "sha": "247d01612624ef44e805069c87e3565e2e9b1c32",
+      "sha256": "e3b074f2697597121d8a820bdf9852c29effbd4b4b98ea55c8a4a0a2f78ac5da"
+    },
+    {
+      "path": "assets/lessons-v102/ps-overjust.svg.json",
+      "sha": "722df08d7c7abd1a4dc7e9c3d3dc4a65cbaf20aa",
+      "sha256": "d9cd1dee40fdba459d1e65ebe723301bddb4bdc53b14d459dd9bd15aa7e13fdf"
+    },
+    {
+      "path": "assets/lessons-v102/ps-prototip-ornek.svg",
+      "sha": "bfe64fda8ba09a630cfc3d1a00c646f78a264e6e",
+      "sha256": "d969eb27acf7949564595d3e2d6b413df71d3c70dca20bf188420d9fb83ff715"
+    },
+    {
+      "path": "assets/lessons-v102/ps-prototip-ornek.svg.json",
+      "sha": "15e3c3244f83a5d1aeb713a2d691b02f7a06dd15",
+      "sha256": "56442d0b1a1848989357a4deadb5d29a4afab67e9d33888e1ba91d68db9c32e0"
+    },
+    {
+      "path": "assets/lessons-v102/ps-serial.svg",
+      "sha": "16ba9a02305e661aa7fee25086f97a86b8d6aaf5",
+      "sha256": "779c52246af6de6c3d8604479dcc381977abd5ffcbd1d32ee80becf8852cf7f2"
+    },
+    {
+      "path": "assets/lessons-v102/ps-serial.svg.json",
+      "sha": "5a3aed28d669a48080009f09b31ccb5f6f32e48f",
+      "sha256": "6b1e4f15799181433cbc568a5e9517b0c47dbdf6350a9952e606d4ccf8601f28"
+    },
+    {
+      "path": "assets/lessons-v102/ps-temel-duzey.svg",
+      "sha": "af4d879db2d72323a46b1df44479327785125523",
+      "sha256": "db68f5a69eb8d75b4db531896a0df9dbce36b1225dceb5791b7a2a2c22633904"
+    },
+    {
+      "path": "assets/lessons-v102/ps-temel-duzey.svg.json",
+      "sha": "72bfcfa29c531f2e09fd7d70cb660be72f5b2eec",
+      "sha256": "39aeaa80b9fdc8322986eddaf086bd29c41d0f25417d13652dd29a0df5fc584a"
+    },
+    {
+      "path": "assets/lessons-v102/ps-wm-loop.svg",
+      "sha": "2542df180461867cd172c520e419070ef332b3f3",
+      "sha256": "ff7b73cd578d79fc4f1b84b95c5cee6e830706c4553a221831bf55df66a01ef3"
+    },
+    {
+      "path": "assets/lessons-v102/ps-wm-loop.svg.json",
+      "sha": "32cb4225b7262d7aae48ddd530ec9e16dc5a0e75",
+      "sha256": "f358c3755e6ce0f41c347b1b8ac9b54d0a0fda904a7436fecaeaf2e44b879555"
+    },
+    {
+      "path": "assets/lessons-v102/ps-yardim-maliyeti.svg",
+      "sha": "2c15e025a3fcdab903f005764647d310605ed396",
+      "sha256": "ab526c0a7ecad8457c1d20aab4237feba3a1401c5aca93dcf89d33da094f6bda"
+    },
+    {
+      "path": "assets/lessons-v102/ps-yardim-maliyeti.svg.json",
+      "sha": "4f80b6d60f5246c9ff4702a2e370cc117c6ec33b",
+      "sha256": "533bd079c77b6f262adcd21ab78ff9fa0e55652dd1b43dec2c6faa2112c15523"
+    },
+    {
+      "path": "assets/lessons-v102/sa-cartoon.svg",
+      "sha": "26ef52a7df3e09b0d16253bf01383327c2dcca03",
+      "sha256": "ad19ab4c9e8d9ed2c04da73f08a9c1fd59ff5a72e6874f65e01964ef36b413f5"
+    },
+    {
+      "path": "assets/lessons-v102/sa-cartoon.svg.json",
+      "sha": "1308b45a329534596def79eccc0ea88f0946268c",
+      "sha256": "062b3984749e1282d9d3ba7c9cd60337f3a638714b226e388e4cfd9777a6e0ec"
+    },
+    {
+      "path": "assets/lessons-v102/sa-damascene.svg",
+      "sha": "de935a48271e4c88aa91f9a02b90c71a78a6adeb",
+      "sha256": "665f1f716ffeee6765ecbe3f0dfdea932912e6df23d71de5779d7d5b473626da"
+    },
+    {
+      "path": "assets/lessons-v102/sa-damascene.svg.json",
+      "sha": "25fd8f5d7b630fdcb000d6d07638b465a9e3c3aa",
+      "sha256": "6829de6dd737715beec13420247854904b25966b7b066077e6af5388cc67b31e"
+    },
+    {
+      "path": "assets/lessons-v102/sa-drypoint.svg",
+      "sha": "297dac98acbbea1cf121de375846d8d15f2811ff",
+      "sha256": "9fd7dcf18f03d32ca98f2174f41e326bf4f5a3bc885c7cee01e3901d68f03c2a"
+    },
+    {
+      "path": "assets/lessons-v102/sa-drypoint.svg.json",
+      "sha": "4ca353a4ddc359fa11b6a2f4908644fe33adffac",
+      "sha256": "5ef1ee4dae5ab23c5a96e2f887564068ed126f708a81f2d5eafe5cce61e58e22"
+    },
+    {
+      "path": "assets/lessons-v102/sa-gesso.svg",
+      "sha": "22cd2c82c4acfc1d99a6e627111cd6ed199ceea0",
+      "sha256": "efac8a501a027ad52b65f1a8aa9a230460940ee1460aa01407717d857acee229"
+    },
+    {
+      "path": "assets/lessons-v102/sa-gesso.svg.json",
+      "sha": "8be0fae5e650a4a19321ba4033b00f070fe58e1d",
+      "sha256": "73d5af06aeb059587a452c167d3566e665578752c3e31d274faa5d0099bd9c70"
+    },
+    {
+      "path": "assets/lessons-v102/sa-pentimento.svg",
+      "sha": "a7546273941ed51ec03bb3a5a9e3a9e8178650b8",
+      "sha256": "f8cd9fe6536af4f37e19952d59384317cce19baf705fec4b394f867bf445680e"
+    },
+    {
+      "path": "assets/lessons-v102/sa-pentimento.svg.json",
+      "sha": "1f689225f02e265a71af23b32621580654f3bb4f",
+      "sha256": "446ad1c9babb19a072fb06c505564992c1d1212c81314ec14e685924c4c3fb70"
+    },
+    {
+      "path": "assets/lessons-v102/sa-prunt.svg",
+      "sha": "5a0f4c79f3395d1e67432ba28363701bc1a2e56e",
+      "sha256": "b3330603bc12906c24aac16c4de80bf2145101c55f494b9447eb7effe2c332c7"
+    },
+    {
+      "path": "assets/lessons-v102/sa-prunt.svg.json",
+      "sha": "b0ba624e70c8f4cf2160156204e666033eb24f2a",
+      "sha256": "7f3be54f3b36a3e7f957c0d6b18fd8698ae2b0a995dbed4b7695a8d0e3073a34"
+    },
+    {
+      "path": "assets/lessons-v102/sa-scumble.svg",
+      "sha": "f538df635b414bc05c327462a5603e3cefa9d938",
+      "sha256": "a1c114824d7d9350a116f4f778b57a0e63fe32f5702db13534c8bea24bde7cd2"
+    },
+    {
+      "path": "assets/lessons-v102/sa-scumble.svg.json",
+      "sha": "fe5bd7c6c997218da91ce9ac27cc2773fced8631",
+      "sha256": "d58b4ab9273e5c5f53340e03f069b11bf45acd14f3c7a66733d023db236ef359"
+    },
+    {
+      "path": "assets/lessons-v102/sa-sinopia.svg",
+      "sha": "58d521a99a8f1c9449b3927fd3acccf1c47190c0",
+      "sha256": "ce408d36ca867dfee53b7b1913a32cba48b332ced8f011acdd71736a0965f9d6"
+    },
+    {
+      "path": "assets/lessons-v102/sa-sinopia.svg.json",
+      "sha": "f350c4f7816d5945d29cf18ecac25d5d500583a1",
+      "sha256": "b7a8fe90e21ab7a4ccbba6900ca1ab0d9dfa19b0d0a3ee7feb62bf52e0b0ae54"
+    },
+    {
+      "path": "assets/lessons-v102/sa-trailing.svg",
+      "sha": "ace7f3cc114c808493141f60e40eea5bf975387e",
+      "sha256": "225d977786ec1fe52b604ec2607d7b2174c1f8babfdb25b22399b8d843a69ed9"
+    },
+    {
+      "path": "assets/lessons-v102/sa-trailing.svg.json",
+      "sha": "80219f23148fd27d032dfbc92f59230821dc5a31",
+      "sha256": "abc6e8e9b13f37c3e3bc83e012f21186afe60d2e06386795a781b0cf34ffa3ee"
+    },
+    {
+      "path": "assets/lessons-v102/sa-verre.svg",
+      "sha": "1dd95f7c0868e70cb7df6d078537a8df2b4a89bc",
+      "sha256": "dd4df314d0a3bcdb8aa9a9f1f8bca1cacfcfad27ca3c00ecbc193eee04c7f517"
+    },
+    {
+      "path": "assets/lessons-v102/sa-verre.svg.json",
+      "sha": "74f6632d4dba21e407ce3f07940f4358ea207da6",
+      "sha256": "c4a2b4579bda1c012ea311b52841b19cd0367b141856b6f290882c610c3414cd"
+    },
+    {
+      "path": "assets/lessons-v102/ta-crossdate.svg",
+      "sha": "d54d5e6d7fcbfd2c816ee1ead0ac8944d708a310",
+      "sha256": "1ec4d6a3da57c18c28b3494d8ee30d4b1fca8485b2c079f7bc8681eec4216629"
+    },
+    {
+      "path": "assets/lessons-v102/ta-crossdate.svg.json",
+      "sha": "8109e5768d1a56d069d07c4e81691fa74711816a",
+      "sha256": "17764da99d2b9795cdcc6bbd3ec5976d27811cbe4f8c1b50dac0a60ef662a5cf"
+    },
+    {
+      "path": "assets/lessons-v102/ta-luminesans.svg",
+      "sha": "b325414174d83fa8a0e258361657c7094862ff91",
+      "sha256": "434c862bf3f0d3772d04be4b5ade306f12632162025d462080d503a34e783a6e"
+    },
+    {
+      "path": "assets/lessons-v102/ta-luminesans.svg.json",
+      "sha": "c23266cb59fc3f723beb086ac85852de6f49175c",
+      "sha256": "d4fe80ead804f7e21c0c477feca87f3a57404bddceaa0ac87efd97ef70bc49fd"
+    },
+    {
+      "path": "assets/lessons-v102/ta-manyetik.svg",
+      "sha": "06f350a09b152d757f7cab17e2ef480383f1b64d",
+      "sha256": "3a665f6f80937d2e96784c210fbe77736f0dbf7c7d32e796e27ff47995b8700f"
+    },
+    {
+      "path": "assets/lessons-v102/ta-manyetik.svg.json",
+      "sha": "08703bbcb8b55193d5bd9a6e0505a77f24f27afb",
+      "sha256": "5056be001a609f998b90c6a87e7df38f56563522f2d0003f35c2022903f1993c"
+    },
+    {
+      "path": "assets/lessons-v102/ta-mum.svg",
+      "sha": "004b8b5ee84e33e1b9b54e5dc4a9ab001b737664",
+      "sha256": "f6462d75585057473687f705e16fe0462346ae5b32888c986d73bec192542f1a"
+    },
+    {
+      "path": "assets/lessons-v102/ta-mum.svg.json",
+      "sha": "ed535351a19a5136bf7fd40776e40d428f544541",
+      "sha256": "4573bf0cde96d69edc3744887787b5f0f1b64ab44734bf210413c52190fc0c45"
+    },
+    {
+      "path": "assets/lessons-v102/ta-obsidyen.svg",
+      "sha": "14d09851166dc461560c2840a794f60e94d8ed26",
+      "sha256": "6da153bd0147fb56953cf8a717440a38d17b23ad41222f76bc8a906ba9a0a734"
+    },
+    {
+      "path": "assets/lessons-v102/ta-obsidyen.svg.json",
+      "sha": "f599ada0cde66b456099648eff7765a2d32b7d49",
+      "sha256": "e2f2c9859a94a857072f97e5be8e542052ad0be5c45955dda4c0d55f4b2e638b"
+    },
+    {
+      "path": "assets/lessons-v102/ta-varv.svg",
+      "sha": "b2c88e6703a2bb66801ffb1a47ca824da6bdaaca",
+      "sha256": "aa82ec042c7b5f98fb4a91721ee9900759e3da77e4aaa008ae77d9115ecdc347"
+    },
+    {
+      "path": "assets/lessons-v102/ta-varv.svg.json",
+      "sha": "298de607d99f3a0b53ad4bb3dfde610c48728bb2",
+      "sha256": "a57c39d7f70e1fceed29fb360e9218f56c9006ae9be12388bd155326792ba170"
+    },
+    {
+      "path": "assets/lessons-v102/te-backpressure.svg",
+      "sha": "e96459819bebbdf010700fe5889226242b2c556a",
+      "sha256": "c2d6ef55f101d20e98af5eb7a909c502b8e8b18cfa43effd362810df95145477"
+    },
+    {
+      "path": "assets/lessons-v102/te-backpressure.svg.json",
+      "sha": "9a87f2ec69d9d4bca642fc7374b166be017cb3f3",
+      "sha256": "2e5025e1ac3bc43089f4527a7b4afa767091a3360eabb5717f86a8b4a16f97b7"
+    },
+    {
+      "path": "assets/lessons-v102/te-crc.svg",
+      "sha": "68b259968c70111523fbbb2ac9dd2be1979be2a4",
+      "sha256": "711675d53a172a67d2294593e081cd95a651d9924d57e0f99e1718955943a637"
+    },
+    {
+      "path": "assets/lessons-v102/te-crc.svg.json",
+      "sha": "71730a8b5207654bd226968c3027242dd0285901",
+      "sha256": "26a1bf349403280d9b65eb2a17f5a1f9bc5a98f1546aff35d0a05fdce582e70c"
+    },
+    {
+      "path": "assets/lessons-v102/te-css-ozgulluk.svg",
+      "sha": "5ba76df07e9bafc7b4a0a8742c82b875301752b6",
+      "sha256": "68f36ff5fac59691300fcf9991f7bf5cc48a27ecc26bb90bda8d6058208f55bf"
+    },
+    {
+      "path": "assets/lessons-v102/te-css-ozgulluk.svg.json",
+      "sha": "3d17afeba6f999c7e606e2dd6ef3831d06997969",
+      "sha256": "30cb1d587856034bc7b5e26dd26543aa8d028609aaad748e50c430ab8d9fd1c7"
+    },
+    {
+      "path": "assets/lessons-v102/te-deadlock.svg",
+      "sha": "a5238fdcea06e902032a48a8438b62b735d92e9f",
+      "sha256": "3b4bfadadfeb466bd8350f1e48b528496b8d1996bfe8bbe16851b27402748143"
+    },
+    {
+      "path": "assets/lessons-v102/te-deadlock.svg.json",
+      "sha": "7e871f2755fe3cca4cbcea8eef9c21800356fb89",
+      "sha256": "2388870d5c64797059275217d21af46bfa62ce4d5b57dc8372352e5e645ca6a6"
+    },
+    {
+      "path": "assets/lessons-v102/te-debounce.svg",
+      "sha": "7a9cd51fdd58e99fc9cc265e242058b816f38714",
+      "sha256": "df8a4378b0ca9a5a40d90e0f5b56a66b304fa6cf1bdef84d10bb2ba7fc7cce78"
+    },
+    {
+      "path": "assets/lessons-v102/te-debounce.svg.json",
+      "sha": "5065bb8fee5a3839e258489cbb4adbef1a1295a7",
+      "sha256": "93ba2c5ff11b24d2d4bb1a9f99d0badd0e918b4ca8a7f37f86a96cb78d1c2e9d"
+    },
+    {
+      "path": "assets/lessons-v102/te-hmac.svg",
+      "sha": "e8184dd1f0420f06420ff51493046ef2e1278586",
+      "sha256": "0d823a66ef491149fed0c2df1d364244761c7162eccb0d4996f061264ed23812"
+    },
+    {
+      "path": "assets/lessons-v102/te-hmac.svg.json",
+      "sha": "25386d06716139e0423915cff0b0991c238679c6",
+      "sha256": "46245aca155a325f0f82ca8be8433937e7cb31cc4dd8fd013b92f5a775252b10"
+    },
+    {
+      "path": "assets/lessons-v102/te-html-bool.svg",
+      "sha": "d492de934d10d05b6ac031bb8f36b582f947beae",
+      "sha256": "30d8a6d0e33e7d94da9edde4cd58f7b564aaba15f0202fdf437d706f801c5779"
+    },
+    {
+      "path": "assets/lessons-v102/te-html-bool.svg.json",
+      "sha": "c11b2b0aae3b051775fdb5fc8ad4ed2a04ab9fe6",
+      "sha256": "af8102d22e6020f2153841d306b86eb86f93b0127edef94c152ced3c71d57a21"
+    },
+    {
+      "path": "assets/lessons-v102/te-merkle.svg",
+      "sha": "16f6e1c79a3750f6aa863c16a0f2ef72314939da",
+      "sha256": "eef27650b92de7638edbeba0e8491bfecdd94a28a0e48dfcee085cb4ded6a5ff"
+    },
+    {
+      "path": "assets/lessons-v102/te-merkle.svg.json",
+      "sha": "9f999dcb99fb13f58da18801145bb6d773e84d74",
+      "sha256": "506b6958df2e3ac1422505820a378daa29c191911291dd34c11ea833e60164fa"
+    },
+    {
+      "path": "assets/lessons-v102/te-parity.svg",
+      "sha": "be633242973ade8992aae7e4bdf003d885c868a5",
+      "sha256": "39741b8794f1fba3bc9db72e1b4ba96ca234835e2078fa550d669d9782273615"
+    },
+    {
+      "path": "assets/lessons-v102/te-parity.svg.json",
+      "sha": "3147f27f64e27cc23893ea703e09eefbd9de55a7",
+      "sha256": "42d04a5183130c8c2e8d55697e254d1436db78f74e5a6786a70e01909fc53039"
+    },
+    {
+      "path": "assets/lessons-v102/te-salt.svg",
+      "sha": "c87bea7e5cb1b1ae4cc8bb646f72249ace5f3368",
+      "sha256": "561550826bfb3e1c991b6adc9ae139b3f20e57c1df939fba439bd2a47a5cc132"
+    },
+    {
+      "path": "assets/lessons-v102/te-salt.svg.json",
+      "sha": "17f52080fe86b563fd4528de837209f83bb742c4",
+      "sha256": "538096443fd436ee8eb99d883a23b1ee16701f869053cdffe34e738463c63657"
+    },
+    {
+      "path": "assets/lessons-v102/ti-afferent.svg",
+      "sha": "30a04c0beb30dfd3e1fce8ee95f96a9d34beaf05",
+      "sha256": "4633447b429547ebafbc52eb427ff0ccf1d50d3dc10d4bc4a84843d767be7c55"
+    },
+    {
+      "path": "assets/lessons-v102/ti-afferent.svg.json",
+      "sha": "a6339d5cb7d689733b6fe03057c8785983a4cb28",
+      "sha256": "ecae38b9fe57c6d14daa30818e1fe06f7807441e3b0adba1503a3ea205f47469"
+    },
+    {
+      "path": "assets/lessons-v102/ti-bloodbrain.svg",
+      "sha": "53d196c3f31ad47cba844c8aa7afc155b7299656",
+      "sha256": "1cd0012072c5515ffd1043b97c994386831d7a16aae2449bc0869bdc8188a702"
+    },
+    {
+      "path": "assets/lessons-v102/ti-bloodbrain.svg.json",
+      "sha": "afb325756ef9b17d67a425bfbd07129f11622db5",
+      "sha256": "725b48c8e9a65cd96ffaff84f502c8da281d5e8372b7e912a61de09e179031cc"
+    },
+    {
+      "path": "assets/lessons-v102/ti-csf.svg",
+      "sha": "499eecb4aa86b5b45a17ff660864ee1cd57d0368",
+      "sha256": "a014f68ed21aee75dda7b257cb9fd9b6b35318b2e1573d74316d8804a6ba7649"
+    },
+    {
+      "path": "assets/lessons-v102/ti-csf.svg.json",
+      "sha": "7b2c4099201fa65264aa41fa3aa86dc4d14f9f0a",
+      "sha256": "bdcb4de0d7aef77b52c86c112b6577adb9221a3c24009efcc23c3784fefa05ec"
+    },
+    {
+      "path": "assets/lessons-v102/ti-iso.svg",
+      "sha": "fda247a71b39e190b0a720740162e0bd9841d33e",
+      "sha256": "4ea8367372ce2b2f4fcb5929904b37b60af0fbb364a33126d5f14cee7d68c0b8"
+    },
+    {
+      "path": "assets/lessons-v102/ti-iso.svg.json",
+      "sha": "d6aa09a630346554efc04f73c7dcb76799bd5f64",
+      "sha256": "997ac4c15b8c78dc1ed582c8a1db110958e23bb25d829cbd09ecf3d4fb96c23f"
+    },
+    {
+      "path": "assets/lessons-v102/ti-osteon.svg",
+      "sha": "a0f18d58744c7580da5c9c228d4a22257bdce084",
+      "sha256": "6bb54bea984fefc9c81e52723280c6ca9cec7801c7c320bcc39867a7ecb362f3"
+    },
+    {
+      "path": "assets/lessons-v102/ti-osteon.svg.json",
+      "sha": "36df1a7a7a4c7f8660e7e6c310a953b3d4c9e72c",
+      "sha256": "545a6c73781f0370f7ec45b9f50b8b438b884303a5ba36347b8e87ecbe7019fe"
+    },
+    {
+      "path": "assets/lessons-v102/ti-otolith.svg",
+      "sha": "220707717298dcdc0551f5d096fb419bd61e137f",
+      "sha256": "3d8ac3867885a061fdae2b50772429db0813b7d516727dde3d35b2c34064e8ba"
+    },
+    {
+      "path": "assets/lessons-v102/ti-otolith.svg.json",
+      "sha": "8324e8f1ac242164fd6e4784b56e2b16ef47ff94",
+      "sha256": "6cec30aa45abe062d8f03aec15cd5a06b892bfa8054551fb5f1f5ea39d5221a5"
+    },
+    {
+      "path": "assets/lessons-v102/ti-portal.svg",
+      "sha": "028d663efc4eee09fd539dedb49c92179fc13afc",
+      "sha256": "1e05ff53496e7185b72e98175dda359c385b72b68121358d90c7119176e79fde"
+    },
+    {
+      "path": "assets/lessons-v102/ti-portal.svg.json",
+      "sha": "366cb515d11d47e98c7f0c5282b29079173fc19a",
+      "sha256": "9058824d732b72cfe11001ae9a0fb227ae9a38b0fb37db64d3988981352fb0b5"
+    },
+    {
+      "path": "assets/lessons-v102/ti-silli-epitel.svg",
+      "sha": "f99208a784295af7ae42c950a070edfdf8137601",
+      "sha256": "18492bb02c92c6ac34174baeb0d0e3a6e284dbec857fba38339422008d7662ee"
+    },
+    {
+      "path": "assets/lessons-v102/ti-silli-epitel.svg.json",
+      "sha": "6becfeeada4921ff2529673f3734404183947ae2",
+      "sha256": "b1038b02f2b7ecdf1b5e811b72488d98d21a2a9d814ab2a81f907956b0006563"
+    },
+    {
+      "path": "content-v102-authored.json",
+      "sha": "33677d6b35d2132f1fe36541f6eb744772625764",
+      "sha256": "5e73e7e0c679d77093c1582c8fdd096485a8c05eae6cfda03e9a0d0cf5c86640"
+    },
+    {
+      "path": "content-v102-manifest.json",
+      "sha": "83197aaa41632bf579d4e92e10ad186111e99276",
+      "sha256": "a458635778492799bff9de250505770e2724d4890b7072f79f172f49975c4cdb"
+    },
+    {
+      "path": "extra-facts-v102.js",
+      "sha": "088cca88e98ccc4588a638432327142a6c496bdf",
+      "sha256": "b632622ee0af1c43f935d08124aafe1803acbab7ebd3f59a961edd3127407e5e"
+    },
+    {
+      "path": "gorsel-lisanslari-v102.html",
+      "sha": "4a9a527d7335fcbab5cc7c3a019005770ff3d96d",
+      "sha256": "6ca9331fa6b0d7f5edd0dd30c910f66ed53a716f0dcc6cc3e0cfe315375f3360"
+    },
+    {
+      "path": "index.html",
+      "sha": "ecbdd3f73fda928c5fe125c7693e118439191876",
+      "sha256": "4369e9155e0cd64073d3a68194f0305331117906b2133b73a32df9d9f722fc28"
+    },
+    {
+      "path": "information-source-review-v102.json",
+      "sha": "4ca5b9899acb5b6a8cb434f94a33a7b3589736bd",
+      "sha256": "c4152d1243e50ed967c095b97b59426eb6c71847b0cb4f635b4b58641528cb8f"
+    },
+    {
+      "path": "media-license-inventory-v102.json",
+      "sha": "5db9ca3ad669ad601a80559bb61b247818ce2c18",
+      "sha256": "0ceb5d11b7578497ffcffce24d7c7ab6b3d37accbdd24cfc5a1ef0dcefc7d788"
+    },
+    {
+      "path": "sw.js",
+      "sha": "5ded14ca1ad6c1f61a20638dc66f00ed968c1563",
+      "sha256": "e65ad5166872255fd5e52398ea2da99addb9048f1974a469224e70ab9bee67c1"
+    },
+    {
+      "path": "tools/build-feed-art-v102.py",
+      "sha": "5e3b262aec5c9eb12ae5aba7dd7d85d6c43f9380",
+      "sha256": "312779e498ef15bce9c53e3ff23bda38567a34aff8c8455429dbde4f46a1ddfd"
+    },
+    {
+      "path": "tools/build-feed-catalog-v102.cjs",
+      "sha": "e8c59b32b7a8f8e95fa37ad0d0ca20cff8ab0888",
+      "sha256": "4a548a597f4bb126376f067c99242c54d086dbed44d1ef37c9d487aee8eb6872"
+    },
+    {
+      "path": "tools/check-feed-batch-v102.cjs",
+      "sha": "05263ce450ce840d197decc4f57d41bd7eaac206",
+      "sha256": "0263ad26db5b6899f010137b2938b4e6433c2b412dd4950c17b552f64a7e33c5"
+    },
+    {
+      "path": "tools/check-feed-catalog-v102.cjs",
+      "sha": "866c7704c8b066f5b10290b56b54f454029a5d1a",
+      "sha256": "6734acc39d312d0c47dc367a6f4df9a504fccef0acc8525937006c11db71c5ba"
+    },
+    {
+      "path": "tools/check-feed-geometry-v102.py",
+      "sha": "67f2846afcf7a788188bfc41e9f74143c118a219",
+      "sha256": "fb8338426861c8a1d44d9b159793d507b9c19348d1d969c028f30fc8bed7c838"
+    },
+    {
+      "path": "tools/check-feed-session-v102.cjs",
+      "sha": "bc0f354fc14cf57d314db7de04eda51522c3f1aa",
+      "sha256": "08dbe04af19449a50fdd6d86726d7fe0c5bee48d805b57f26c57546ce7fd9458"
+    },
+    {
+      "path": "tools/feed-art-v102-culture_tech.py",
+      "sha": "1bc3ca31d843cd4310a96fadebc8bb15d3cf4fd8",
+      "sha256": "590b3ccc5aaea8d9718538b87dcfa5da8a4ca3c3a3d41645484b1294ce2ec40f"
+    },
+    {
+      "path": "tools/feed-art-v102-mind_art.py",
+      "sha": "398d4987b553c16a43502c378b65abc49cafaf85",
+      "sha256": "aa5185becad4d8e26094e3ae30da8cb05d07451c6adac0826ae67b44365a975d"
+    },
+    {
+      "path": "tools/feed-art-v102-space_geo.py",
+      "sha": "d76137620d62937eaf95f797fc5dbc06cf24671b",
+      "sha256": "7257bff245da4de2de85bda374968a0083045bfd99ae77786189f5e55f580d25"
+    },
+    {
+      "path": "unique-media-v102.js",
+      "sha": "dfdadcd5e0cc3ccb764f6bc021377670b1c380f2",
+      "sha256": "1fde1447bd9ceb9e6276743a008686ef4136ca15655e286e58858dc8e06b0cad"
+    },
+    {
+      "path": "verification-v102/archive-inventory.json",
+      "sha": "3e6a0346c74ffe5473584a1574b3c079bb09d56c",
+      "sha256": "7c5c462a28cb6dfafb2179d87d5b95a2232cbce51d779e9fbe1e54f8e867da4e"
+    },
+    {
+      "path": "verification-v102/catalog-local.json",
+      "sha": "a4b62d2d9c2ecdcf35d3f5b809670b3719ee56ca",
+      "sha256": "08ae23aa5ef71b8cd45b7995ae60c32af3fa363a90e740143cca14ac2ae15979"
+    },
+    {
+      "path": "verification-v102/diagram-geometry.json",
+      "sha": "621b1e022085641a0e2bd428a7ba6dc664764fa3",
+      "sha256": "7776c319d55327fe135d23e966df1bebf4f0f9bc19d3855a586e09efbf2ec96b"
+    },
+    {
+      "path": "verification-v102/exclusions.json",
+      "sha": "d06fdcd666ca7a847e118b3ddbcd23f80bbceeac",
+      "sha256": "8a1e8889dc664825442d070aa91db00a04881daebbc307ed91b71104b42b531b"
+    },
+    {
+      "path": "verification-v102/final-alias-review.json",
+      "sha": "85ad29f13d356fe29f040c4924b57058a149167e",
+      "sha256": "b0b6508e63e54874ec1809be16cfa77d8a04d02da40072f58bcc85af3a99dfae"
+    },
+    {
+      "path": "verification-v102/full-feed-reading/feed-reading-check.json",
+      "sha": "d949ab8373138def5724792c9979f17c3ead2b35",
+      "sha256": "e09dedaed5399ed921fa9f0fa004a3f66629a0d1eada73e634126f5213bf8e5c"
+    },
+    {
+      "path": "verification-v102/live-catalog-preflight.json",
+      "sha": "6339794af0c9b7a91ac35e59f8aa463654078a89",
+      "sha256": "27a22a5984e6e2e0d996bb0f6b8254f0c2d5e9aaa532892c31258d82a2e9c711"
+    },
+    {
+      "path": "verification-v102/new-card-ui.json",
+      "sha": "40cba8dedd0ec109ed6cd8ebede78510a0436a53",
+      "sha256": "7d44f34cf9c3949c188c29bcb641d20cbacc50dccf734721175ad8572a470f6e"
+    },
+    {
+      "path": "verification-v102/new-pair-triage.json",
+      "sha": "53d24addacd714a1d33a5380c2dfaa95c271c2bc",
+      "sha256": "d826cd6bd75062093ae90b4556a684a5e5c59a1c447d71067cfba87642f7c2c9"
+    },
+    {
+      "path": "verification-v102/pagination-dom.json",
+      "sha": "e5f13a7324cee7c4f54a4073e76f2a869948211e",
+      "sha256": "6271a95b79588e3dc121da29166088ed3b3198e71dcb590ab5decabc15972504"
+    },
+    {
+      "path": "verification-v102/pagination-selection.json",
+      "sha": "b395dc8ebc386195a43f195ef9b79fa2e108dba7",
+      "sha256": "f5cd1f2cfdfc55e35ee0ee011e6d0de31413c60109a405031596b2c3491a918b"
+    },
+    {
+      "path": "verification-v102/preservation.json",
+      "sha": "03723e0e0001fd7a6bea5452d4e2529db831e360",
+      "sha256": "becfbde8ec020b768452ba16b6406c2e21717b96f561188a6868fe1d113b9134"
+    },
+    {
+      "path": "verification-v102/source-evidence.json",
+      "sha": "e8d3c023f7e09540143b2fc1ba6782a15636cd1a",
+      "sha256": "714cb514fc77795efd4f5fe395fca34e9560164a3c724ab69c036f2371f733cd"
+    },
+    {
+      "path": "verification-v102/visible-media.json",
+      "sha": "7fdac1e0ccc59bd94ad34ed9fb87713c25a83a9e",
+      "sha256": "35d5c010a1e103525dbefa7adc31b841014a53506c7cca12bf21b7a384dc8251"
+    },
+    {
+      "path": "verification-v102/live-catalog.json",
+      "sha": "f9d93f81cb577cd49441f56c348425277de48c05",
+      "sha256": "3590974db759c4e740bd93e8ccaa0cc7f528c324741d2fc16be3e8946eb0484b"
+    }
+  ],
+  "supabaseApplied": true,
+  "supabaseReceipt": "verification-v102/live-catalog.json",
+  "mainMerged": false,
+  "siteDeploymentVerified": false,
+  "scope": "303 source files verified at sourceCommit. This receipt and transfer documentation are committed afterward on the same branch; no main merge or manual hosting deployment."
+}
