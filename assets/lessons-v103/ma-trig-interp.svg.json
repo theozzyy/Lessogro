@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-trig-interp",
+  "file": "assets/lessons-v103/ma-trig-interp.svg",
+  "title": "Periyodik veri için yaklaşım da periyodik seçilebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-trig-interp.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Trigonometrik interpolasyonda periyodik temel seçiminin uç ilişkisini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-trig-interp",
+  "compositionFamily": "interpolating-curves",
+  "informationSource": "https://fncbook.com/trig/",
+  "sha256": "23b96fe36d8eb3b1493e283df9176430f68ae6b2b20237c4d12652c65a47021f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:periodic-join",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

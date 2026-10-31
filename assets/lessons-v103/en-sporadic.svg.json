@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-sporadic",
+  "file": "assets/lessons-v103/en-sporadic.svg",
+  "title": "Sporadic düzenli aralıklı tekrar demek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-sporadic.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sporadic sıfatını düzensiz aralıklı oluş olarak yorumlamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-sporadic",
+  "compositionFamily": "irregular-event-ruler",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/sporadic",
+  "sha256": "eb8ae5047669bfdf729cd9936fca22bba229c9c36801ef8bd9c9053a75eef44f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:irregular-events",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

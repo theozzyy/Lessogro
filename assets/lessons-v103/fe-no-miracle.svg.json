@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-no-miracle",
+  "file": "assets/lessons-v103/fe-no-miracle.svg",
+  "title": "Başarıyı yaklaşık doğrulukla açıklamak bir argümandır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-no-miracle.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Mucize yok argümanını gerçekçilik lehine açıklayıcı savunma olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-no-miracle",
+  "compositionFamily": "philosophy-of-science-model",
+  "informationSource": "https://plato.stanford.edu/entries/scientific-realism/",
+  "sha256": "64699b0b1d96b478dceb8a5c4bd1f1b1a907d9623d5699e1c849348a248304de",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:explanation-fork",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

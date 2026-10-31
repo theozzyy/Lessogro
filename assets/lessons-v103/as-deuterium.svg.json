@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-deuterium",
+  "file": "assets/lessons-v103/as-deuterium.svg",
+  "title": "Genişleyen evrende soğuma çekirdeklerin kalıcılığını değiştirir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-deuterium.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Erken evrende döteryum oluşumunu fotonla parçalanma dengesiyle okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-deuterium",
+  "compositionFamily": "nuclear-reaction-sequence",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe",
+  "sha256": "25a76230d4538321b0b3dee49aabdcc7cb4fd21302f78d343ceb3e01c0bf4f9d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:nuclear-bottleneck",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

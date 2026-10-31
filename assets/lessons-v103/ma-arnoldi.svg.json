@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-arnoldi",
+  "file": "assets/lessons-v103/ma-arnoldi.svg",
+  "title": "Arnoldi yeni yönü önceki bazdan arındırır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-arnoldi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Arnoldi adımının yeni vektörden önceki baz bileşenlerini çıkarmasını açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-arnoldi",
+  "compositionFamily": "krylov-process",
+  "informationSource": "https://fncbook.com/subspace/",
+  "sha256": "cedc772678d130da2a4110bfc8340d303be2e760eb2c5fc60149d018c136ce71",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:arnoldi-projection",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

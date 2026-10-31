@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-lcp",
+  "file": "assets/lessons-v103/te-lcp.svg",
+  "title": "Komşu soneklerin ortak başı tekrarları gösterir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-lcp.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "LCP’yi komşu sıralı soneklerin ortak öneği olarak tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-lcp",
+  "compositionFamily": "string-alignment",
+  "informationSource": "https://cp-algorithms.com/string/suffix-array.html",
+  "sha256": "3f42a523dd08909b6fcf754a4c32d82b983c01455fc3dd1952f47a611655cf1b",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:lcp-strips",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

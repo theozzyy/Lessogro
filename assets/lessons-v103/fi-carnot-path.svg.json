@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-carnot-path",
+  "file": "assets/lessons-v103/fi-carnot-path.svg",
+  "title": "Carnot çevrimi iki izoterm ve iki adyabattan oluşur",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-carnot-path.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Carnot çevrimindeki dört sürecin görevlerini ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-carnot-path",
+  "compositionFamily": "thermodynamic-cycle",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle",
+  "sha256": "8117f40fe0c0b5a908e005a36d5d47aea0d17e95062b296d90a75a751a548dd0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:pv-cycle",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

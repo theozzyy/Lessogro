@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-inadvertent",
+  "file": "assets/lessons-v103/en-inadvertent.svg",
+  "title": "Inadvertent eylemin niyet edilmediğini belirtir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-inadvertent.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Inadvertent sıfatını sonuç büyüklüğünden bağımsız kasıtsızlık olarak kullanmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-inadvertent",
+  "compositionFamily": "intention-outcome-timeline",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/inadvertent",
+  "sha256": "567fa63765e88fd0823c3cd5e26c78a0a6265bc155300eb3056347d3cbe8689d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:intention-outcome",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

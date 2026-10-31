@@ -1,0 +1,28 @@
+{
+  "key": "v103-ta-plant-scale",
+  "file": "assets/lessons-v103/ta-plant-scale.svg",
+  "title": "Eski bitki kanıtı yalnız gözle görülen tohum değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ta-plant-scale.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Arkeobotanik makrokalıntıları mikrokalıntılardan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ta-plant-scale",
+  "compositionFamily": "archaeological-evidence-model",
+  "informationSource": "https://historicengland.org.uk/research/methods/archaeology/archaeobotany/",
+  "sha256": "996888471591c4cd412e66a938030c151e6d5cacfd29ff8a0906a356ff05e778",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:plant-scale",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-elastic-rebound",
+  "file": "assets/lessons-v103/co-elastic-rebound.svg",
+  "title": "Kayaç önce şekil değiştirebilir, sonra kayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-elastic-rebound.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Elastik geri sekmeyi birikim ve kayma sırası içinde açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-elastic-rebound",
+  "compositionFamily": "tectonic-motion-section",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/",
+  "sha256": "970db05102f0d97686fe91dcc66bc6123c5b138c6e2ca572de6cf15c03d5d61d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:fault-stages",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

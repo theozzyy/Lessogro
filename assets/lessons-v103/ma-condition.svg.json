@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-condition",
+  "file": "assets/lessons-v103/ma-condition.svg",
+  "title": "Küçük veri hatası büyük sonuç farkına dönüşebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-condition.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Koşulluluğu algoritma hatasından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-condition",
+  "compositionFamily": "sensitivity-amplifier",
+  "informationSource": "https://fncbook.com/conditioning/",
+  "sha256": "c12cfdcf77cb1eeeb8f16ff99dc2d1bb1923d36b9e7183d73883d3608b353ea3",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:sensitivity",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

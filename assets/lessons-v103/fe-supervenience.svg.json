@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-supervenience",
+  "file": "assets/lessons-v103/fe-supervenience.svg",
+  "title": "Üst düzey farkın bir alt düzey fark gerektirmesi",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-supervenience.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Üstbelirim bağıntısını indirgeme ve nedensellikten ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-supervenience",
+  "compositionFamily": "dependence-causal-graph",
+  "informationSource": "https://plato.stanford.edu/entries/supervenience/",
+  "sha256": "86a9ae6d63443767e7baf9a4d4d15fde672a1270d03544a5cd277bd82ef952a9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:property-layers",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

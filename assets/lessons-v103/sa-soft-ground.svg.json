@@ -1,0 +1,28 @@
+{
+  "key": "v103-sa-soft-ground",
+  "file": "assets/lessons-v103/sa-soft-ground.svg",
+  "title": "Yumuşak vernik kâğıdın dokusunu da aktarabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/sa-soft-ground.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yumuşak zeminli baskıda kâğıt ile koruyucu katman ilişkisini açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "sa-soft-ground",
+  "compositionFamily": "printmaking-mark-formation",
+  "informationSource": "https://fondationcuendet.ch/en/collection/techniques-and-media/",
+  "sha256": "8bfb39a00fcd9c968c7648acd7152690d05b09e66daa5f467189a76487bce390",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:soft-ground-section",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

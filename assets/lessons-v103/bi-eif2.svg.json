@@ -1,0 +1,28 @@
+{
+  "key": "v103-bi-eif2",
+  "file": "assets/lessons-v103/bi-eif2.svg",
+  "title": "Başlatma faktörü çeviri hızını denetleyebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/bi-eif2.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Çeviri başlangıç faktörünü gen ifadesi kontrol basamağı olarak tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "bi-eif2",
+  "compositionFamily": "translation-machinery",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/16-6-eukaryotic-translational-and-post-translational-gene-regulation",
+  "sha256": "a60087e40befbe938aeb97cc8e27df003953f8ce75de37c91cff480689bafe34",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_life:translation-initiation",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

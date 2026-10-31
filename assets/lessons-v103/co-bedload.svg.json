@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-bedload",
+  "file": "assets/lessons-v103/co-bedload.svg",
+  "title": "Taşınan her tane suyun içinde asılı durmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-bedload.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yatak yükü, askı ve çözünmüş yükü taşıma biçimiyle ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-bedload",
+  "compositionFamily": "sediment-transport-model",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+  "sha256": "40b32510417ba4475a612a76065455dcd76ccebdb4aa9e20f97b368e43e83ac9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:sediment-transport",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

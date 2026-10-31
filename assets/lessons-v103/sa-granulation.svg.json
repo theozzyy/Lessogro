@@ -1,0 +1,28 @@
+{
+  "key": "v103-sa-granulation",
+  "file": "assets/lessons-v103/sa-granulation.svg",
+  "title": "Granülasyonda yüzeye küçük metal taneleri eklenir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/sa-granulation.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Granülasyon bezemesini eklenen metal taneleri olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "sa-granulation",
+  "compositionFamily": "decorative-material-technique",
+  "informationSource": "https://www.vam.ac.uk/articles/metalworking-techniques",
+  "sha256": "fb0db8b45a28863093f5e0a6d4de29b35f0e2a2c66cbbfebdb853e33b5f818ca",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:granule-section",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

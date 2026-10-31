@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-quic-stream",
+  "file": "assets/lessons-v103/te-quic-stream.svg",
+  "title": "Bir bağlantıda ayrı akış sıraları bulunabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-quic-stream.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "QUIC’te bağlantı ile bağımsız akış sıralamasını ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-quic-stream",
+  "compositionFamily": "network-stream-layout",
+  "informationSource": "https://www.rfc-editor.org/rfc/rfc9000.html",
+  "sha256": "8a714d2ab77b9bc7883369a9180ea56d6b18aaf57e63060e1a8dc6545aa24359",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:multiplex-streams",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

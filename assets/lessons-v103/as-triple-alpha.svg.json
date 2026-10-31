@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-triple-alpha",
+  "file": "assets/lessons-v103/as-triple-alpha.svg",
+  "title": "Üç helyum çekirdeği karbon oluşumuna katılır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-triple-alpha.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Üçlü alfa sürecinin yakıt ve ürününü ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-triple-alpha",
+  "compositionFamily": "nuclear-reaction-sequence",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+  "sha256": "6d0d246b2265a1ee17b6f2b4c1ca0c0bcd506b37dd288407c8691cbd4f7f30e6",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:nuclear-chain",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

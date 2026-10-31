@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-aho",
+  "file": "assets/lessons-v103/te-aho.svg",
+  "title": "Bir taramada birçok deseni izlemek",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-aho.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Aho–Corasick’in çoklu desen tarama düzenini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-aho",
+  "compositionFamily": "automaton-trie",
+  "informationSource": "https://cp-algorithms.com/string/aho_corasick.html",
+  "sha256": "5cd3d0256f044f1aa78d887e8086d67578fca8f2581ba4f20f189a44b27dd2b1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:aho-trie",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

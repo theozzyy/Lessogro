@@ -1,0 +1,28 @@
+{
+  "key": "v103-ta-dna-damage",
+  "file": "assets/lessons-v103/ta-dna-damage.svg",
+  "title": "DNA hasarı gerçek bir kalıtsal farkı taklit edebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ta-dna-damage.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Eski DNA’daki C–T görünümünü ölüm sonrası kimyasal hasardan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ta-dna-damage",
+  "compositionFamily": "archaeological-evidence-model",
+  "informationSource": "https://www.eva.mpg.de/fileadmin/content_files/primatology/Molecular_Genetics_Laboratory/pdf/PaaboARG2004.pdf",
+  "sha256": "152b29a496b88595a1ec71eb9b9008420847d252014fe4f84246461a8db0a3c2",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:damaged-base",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

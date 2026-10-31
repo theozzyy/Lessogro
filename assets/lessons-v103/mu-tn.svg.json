@@ -1,0 +1,28 @@
+{
+  "key": "v103-mu-tn",
+  "file": "assets/lessons-v103/mu-tn.svg",
+  "title": "Tn işleminde bütün perde sınıflarına aynı sayı eklenir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mu-tn.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Perde sınıflarında Tn dönüşümünü modüler toplama olarak uygulamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mu-tn",
+  "compositionFamily": "pitch-class-geometry",
+  "informationSource": "https://viva.pressbooks.pub/openmusictheory/chapter/pc-sets-normal-order-and-transformations/",
+  "sha256": "42f94e9990ebfa36e4c2ac77b785781a613e067595e9d16af8f447ca9f824872",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:set-transform",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

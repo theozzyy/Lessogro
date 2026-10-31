@@ -1,0 +1,28 @@
+{
+  "key": "v103-ta-scatter-sample",
+  "file": "assets/lessons-v103/ta-scatter-sample.svg",
+  "title": "Tek noktadan örnek almak birikintiyi eksik temsil edebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ta-scatter-sample.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Dağınık arkeolojik kalıntıda çok noktadan örneklemenin temsil etkisini göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ta-scatter-sample",
+  "compositionFamily": "archaeological-evidence-model",
+  "informationSource": "https://historicengland.org.uk/images-books/publications/environmental-archaeology-2nd/environmental_archaeology/",
+  "sha256": "a5f5fd80ed0e029eab613e078da7368a545cf89c09f7bc6498969d65620af4c2",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:scatter-sampling",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "baseline": "V102",
+  "oldFilesByteIdentical": 6352,
+  "changedOldFiles": [
+    ".vercelignore",
+    "AGENTS.md",
+    "index.html",
+    "sw.js"
+  ],
+  "missingOldFiles": [],
+  "scope": "All baseline application files except dependency/generated-web/cache directories. Only four local content integration files may change.",
+  "fullOldBankRecordsDeepEqual": 3882,
+  "oldMediaEntriesDeepEqual": 2182,
+  "fullLessonDefinitionsDeepEqual": 688,
+  "allNewCardsExcludedFromQuestions": true
+}

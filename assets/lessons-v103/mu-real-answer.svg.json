@@ -1,0 +1,28 @@
+{
+  "key": "v103-mu-real-answer",
+  "file": "assets/lessons-v103/mu-real-answer.svg",
+  "title": "Fügde gerçek ve tonal cevap",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mu-real-answer.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Gerçek ve tonal cevabı ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mu-real-answer",
+  "compositionFamily": "musical-layer-score",
+  "informationSource": "https://open.lib.umn.edu/musiccomposition/chapter/composing-a-fugue/",
+  "sha256": "fb0456e8f27b87bfba2f8693ac30f2df6375de5737a3b08600a3ca70ae552eda",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:motif-compare",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

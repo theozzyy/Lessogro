@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-helium-flash",
+  "file": "assets/lessons-v103/as-helium-flash.svg",
+  "title": "Dejenerasyon basıncı ısınmaya aynı biçimde yanıt vermez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-helium-flash.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Helyum parlamasını dejenereli çekirdek koşuluyla ilişkilendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-helium-flash",
+  "compositionFamily": "stellar-core-section",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+  "sha256": "56c2273ce23d932bbeaac3152b95c93558be87630b787e014fb85b26b33a708f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:stellar-core-flash",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

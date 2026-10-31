@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-10-31",
+  "project": "Lessogro / dodrflkwjekldjipgbqd",
+  "readOnly": true,
+  "columns": [
+    {
+      "type": "text",
+      "table": "account_questions",
+      "column": "question_key",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "type": "bigint",
+      "table": "account_questions",
+      "column": "note_id",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "account_questions",
+      "column": "course",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "account_questions",
+      "column": "topic",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "type": "jsonb",
+      "table": "account_questions",
+      "column": "accepted_answers",
+      "default": "'[]'::jsonb",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "account_questions",
+      "column": "answer_language",
+      "default": "'tr'::text",
+      "nullable": "NO"
+    },
+    {
+      "type": "jsonb",
+      "table": "account_questions",
+      "column": "answer_policy",
+      "default": "'{}'::jsonb",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "quest_post_catalog_v82",
+      "column": "post_key",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "quest_post_catalog_v82",
+      "column": "course",
+      "default": null,
+      "nullable": "NO"
+    }
+  ],
+  "triggers": null,
+  "fingerprints": {
+    "quests": "605da283c34bbddfd239d68864fa7894",
+    "accounts": "310ce447a2162176ba13278088b1dcdb"
+  },
+  "catalog_counts": {
+    "quest": 2182,
+    "account": 4366,
+    "v103_quest": 0,
+    "v103_account": 0
+  }
+}

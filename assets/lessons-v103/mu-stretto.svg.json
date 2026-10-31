@@ -1,0 +1,28 @@
+{
+  "key": "v103-mu-stretto",
+  "file": "assets/lessons-v103/mu-stretto.svg",
+  "title": "Stretto: üst üste girişler",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mu-stretto.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Örtüşen konu girişlerini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mu-stretto",
+  "compositionFamily": "musical-layer-score",
+  "informationSource": "https://open.lib.umn.edu/musiccomposition/chapter/composing-a-fugue/",
+  "sha256": "8d11356e373c90aab5fd3ee683c81c2b9a88cd42cd5866c091ad91008070f472",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:overlap-score",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

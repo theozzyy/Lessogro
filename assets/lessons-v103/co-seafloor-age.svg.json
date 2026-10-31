@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-seafloor-age",
+  "file": "assets/lessons-v103/co-seafloor-age.svg",
+  "title": "Sırttan uzaklaşmak genellikle daha eski tabana götürür",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-seafloor-age.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Deniz tabanı yaşını sırt ekseninden uzaklıkla ilişkilendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-seafloor-age",
+  "compositionFamily": "tectonic-motion-section",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/10-3-geological-renaissance-of-the-mid-20th-century/",
+  "sha256": "d0bb8f21f9fd285f27b0940b6af532e931366c2fd1fbd77e0f2f9732c4d5ca5f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:seafloor-age",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

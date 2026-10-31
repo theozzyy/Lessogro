@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-lca",
+  "file": "assets/lessons-v103/te-lca.svg",
+  "title": "En yakın ortak ata yalnız daha sığ düğüm değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-lca.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "LCA’yı ortaklık ve derinlik koşullarıyla belirlemek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-lca",
+  "compositionFamily": "rooted-tree",
+  "informationSource": "https://cp-algorithms.com/graph/lca_binary_lifting.html",
+  "sha256": "0d991c989dd94061fa148b37e9f1be34521b5106f5c81eaac398dbf998c2c1f8",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:lca-tree",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

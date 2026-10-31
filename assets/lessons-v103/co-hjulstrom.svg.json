@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-hjulstrom",
+  "file": "assets/lessons-v103/co-hjulstrom.svg",
+  "title": "Çok ince taneleri koparmak her zaman kolay değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-hjulstrom.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Tane boyuna bağlı koparma ve taşıma eşiklerini ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-hjulstrom",
+  "compositionFamily": "sediment-transport-model",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+  "sha256": "855130e3410aba4cce5f7eceb72de1fe742cc5da0421915e02f0477eb11580c4",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:h l-curve",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

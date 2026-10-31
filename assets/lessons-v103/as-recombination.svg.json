@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-recombination",
+  "file": "assets/lessons-v103/as-recombination.svg",
+  "title": "Atomların oluşması ışığın yolunu açtı",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-recombination.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yeniden birleşmeyle fotonların serbestleşmesini ilişkilendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-recombination",
+  "compositionFamily": "cosmic-transparency",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+  "sha256": "bd8c87eb982d48abf7cb5820c15e38d16ad9b6f7171e7d08166eba7f35f3d568",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:transparent-universe",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

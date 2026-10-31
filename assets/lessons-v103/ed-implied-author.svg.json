@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-implied-author",
+  "file": "assets/lessons-v103/ed-implied-author.svg",
+  "title": "Örtük yazar metinden kurulan bir imgedir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-implied-author.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Örtük yazar imgesini gerçek kişi ve anlatıcıdan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-implied-author",
+  "compositionFamily": "narrative-information-model",
+  "informationSource": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/58.html",
+  "sha256": "14edff858c4919c6af9e942def25bf1e101e32e33b3613ba75ff5ccb6c46988a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:author-levels",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

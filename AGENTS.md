@@ -1,3 +1,21 @@
+# V103 — 500 yeni yerel Ana Sayfa gönderisi
+
+- Önce bu grubun authored/manifest, V103-YENI-KONULAR.csv ve bilgi/görsel kaynaklarını da inceleyin. Donmuş eski grupları değiştirmeyin; sonraki ekleme yeni grupta yapılır.
+- 500 ayrı öğretim hedefi; gerçek SVG dosyaları ve SHA-256/provenans yan kayıtları. Harici görsel yok.
+- Mevcut kart/UI/tema/alt menü ve etkileşimler korunur. feedOnly=true; öğrenme/düello/test veya ilerleme havuzuna eklenmez.
+- Yerel üretim: `python tools/build-feed-art-v103.py`, `node tools/build-feed-batch.cjs 103 --content-only`.
+- İlk yerel içerik tesliminde canlı işlem yoktu. Sonraki aktarım isteği ve tam dosyaya özel
+  kullanıcı onayıyla V103-KESFET-KATALOG.sql Lessogro / dodrflkwjekldjipgbqd projesine
+  bir kez uygulandı: iki mevcut özel kataloğa 500'er kayıt. Tüm alanlar eşleşti;
+  eski katalog özetleri ve public/private fonksiyon/ACL özetleri korunur.
+  SQL SHA-256: 7cbd0f6fb0b732a9e2ada9c8a968f29207191119a47516aa598bd302a0e4767a.
+  Makbuz: verification-v103/live-catalog.json. Şema/RPC/Auth/ödül/bakiye değişmez.
+  Bu veya eski SQL'leri tekrar çalıştırmayın. Yeni canlı SQL ayrı onay gerektirir.
+- Yeni kimlikler mevcut bildirim/görev kataloglarına eklidir. Kullanıcı adına RPC çağrılmadı.
+- Güncel GitHub aktarım durumu V103-AKTARIM-DURUMU.md içinde tutulur.
+- Görünür akış 2182 → 2682; banka 3882 → 4382. Eski 3285 geçerli soru ve 688 test korunur.
+- İnceleme: V103-ICERIK-RAPORU.md ve verification-v103/.
+
 # V102 — 131 yeni, yalnız Ana Sayfa gönderisi
 
 - `extra-facts-v102.js`, `unique-media-v102.js`, `assets/lessons-v102/`

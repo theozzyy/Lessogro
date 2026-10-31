@@ -1,0 +1,28 @@
+{
+  "key": "v103-ps-exploratory",
+  "file": "assets/lessons-v103/ps-exploratory.svg",
+  "title": "Yeni hipotezi onu doğuran veriden ayrı sınamak",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ps-exploratory.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Keşifsel bulguyla bağımsız doğrulayıcı sınamayı ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ps-exploratory",
+  "compositionFamily": "research-design-layout",
+  "informationSource": "https://www.cos.io/initiatives/prereg",
+  "sha256": "325aef2f7176c3c7c6ee9273c29423468f17154e3add6fbf971b643436ac5330",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:discovery-validation",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

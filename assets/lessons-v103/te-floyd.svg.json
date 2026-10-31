@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-floyd",
+  "file": "assets/lessons-v103/te-floyd.svg",
+  "title": "Ara düğümlere sırayla izin ver",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-floyd.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Floyd–Warshall’ın ara düğüm durumunu açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-floyd",
+  "compositionFamily": "graph-shortest-path",
+  "informationSource": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html",
+  "sha256": "3d418073bfdfb613a312829578d4b0f40652bffdb9823a6fcc86d401c61542f7",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:floyd-path",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

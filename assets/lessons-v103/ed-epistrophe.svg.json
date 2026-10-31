@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-epistrophe",
+  "file": "assets/lessons-v103/ed-epistrophe.svg",
+  "title": "Epistrofta tekrar cümlenin sonuna yerleşir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-epistrophe.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Epistrofun ardışık birimlerin sonundaki tekrarını göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-epistrophe",
+  "compositionFamily": "rhetorical-word-arrangement",
+  "informationSource": "https://rhetoric.byu.edu/Figures/E/epistrophe.htm",
+  "sha256": "a6160008e0f999e9eb133ac2ed6fb79b61bb1e40776eb2375bc9b3fdfdc1f5df",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:word-pattern",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-michelson",
+  "file": "assets/lessons-v103/fi-michelson.svg",
+  "title": "Işığı böl, iki yolu yeniden buluştur",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-michelson.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Michelson düzeninde ayna hareketiyle optik yol farkını ilişkilendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-michelson",
+  "compositionFamily": "optical-instrument-plan",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer",
+  "sha256": "390ce0762bd91aced30450aeedb7e2ecbf03bdc7199b60cbd572f986b9b6064a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:interferometer",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

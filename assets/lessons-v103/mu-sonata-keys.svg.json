@@ -1,0 +1,28 @@
+{
+  "key": "v103-mu-sonata-keys",
+  "file": "assets/lessons-v103/mu-sonata-keys.svg",
+  "title": "Sonat yeniden sergisinde ikinci tema ana tonaliteye yönelir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mu-sonata-keys.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sonat sergisi ile yeniden sergi arasındaki tonal düzen farkını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mu-sonata-keys",
+  "compositionFamily": "musical-form-layout",
+  "informationSource": "https://viva.pressbooks.pub/openmusictheory/chapter/sonata-form/",
+  "sha256": "d0808999e5a0bf94b8257ed5f1b83f87a7ac752a24a09d0b0a2fff5eab2ecd0d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:sonata-key-map",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

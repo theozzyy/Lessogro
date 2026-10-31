@@ -1,0 +1,45 @@
+{
+  "scope": "Local actual renderer/selector; synthetic state, network blocked. No live user writes. Detailed PNG/row reports retained locally.",
+  "newPosts": 500,
+  "svgLabelsChecked": 500,
+  "svgErrors": 0,
+  "ui": [
+    {
+      "width": 320,
+      "height": 568,
+      "cards": 500,
+      "minFont": 12.25,
+      "failures": 0
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "cards": 500,
+      "minFont": 17,
+      "failures": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cards": 500,
+      "minFont": 18.25,
+      "failures": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "cards": 500,
+      "minFont": 19.75,
+      "failures": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "cards": 500,
+      "minFont": 12.75,
+      "failures": 0
+    }
+  ],
+  "finalArtUi": 10,
+  "allMediaLoaded": 500
+}

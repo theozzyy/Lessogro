@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-sn1",
+  "file": "assets/lessons-v103/ki-sn1.svg",
+  "title": "Önce ayrılma, sonra yakalama",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-sn1.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "SN1’de ara ürünlü basamak sırasını okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-sn1",
+  "compositionFamily": "molecular-structure-process",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction",
+  "sha256": "06160a475b5d6b46fecc8490e25ff49e2df4b2436c6eb091de3f90759829cc31",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:reaction-profile",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

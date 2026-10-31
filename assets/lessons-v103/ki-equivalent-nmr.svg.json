@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-equivalent-nmr",
+  "file": "assets/lessons-v103/ki-equivalent-nmr.svg",
+  "title": "Kimyasal eşdeğer protonlar birbirini ayrıca yarmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-equivalent-nmr.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "NMR sinyal yorumunda proton eşdeğerliğini yarılmadan önce değerlendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-equivalent-nmr",
+  "compositionFamily": "analytical-spectrum",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/13-6-spin-spin-splitting-in-1h-nmr-spectra",
+  "sha256": "863c9b333d6f22e919d333253a5c296faa6ddd79cf73f03a21a31d75149ed352",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:equivalent-protons",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

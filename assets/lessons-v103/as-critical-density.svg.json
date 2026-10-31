@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-critical-density",
+  "file": "assets/lessons-v103/as-critical-density.svg",
+  "title": "Kritik yoğunluk kullanılan genişleme hızına bağlıdır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-critical-density.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kritik yoğunluğu kozmolojik başvuru niceliği olarak tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-critical-density",
+  "compositionFamily": "astronomical-relation-graph",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe",
+  "sha256": "b18b18a35463a3c24b024b46c80cbb720232bd014ec50e30bedbde46e261d45b",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:density-reference",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

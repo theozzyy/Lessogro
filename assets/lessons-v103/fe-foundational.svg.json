@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-foundational",
+  "file": "assets/lessons-v103/fe-foundational.svg",
+  "title": "Gerekçenin bazı başlangıçları başka inanca dayanmayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-foundational.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Epistemik temelciliğin çıkarımsız dayanak fikrini açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-foundational",
+  "compositionFamily": "epistemic-support-structure",
+  "informationSource": "https://plato.stanford.edu/entries/justep-foundational/",
+  "sha256": "9b7e86937e40406e4ec78065543cb1f7debcd474751172536b2968d9bbe27a8d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:support-pyramid",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

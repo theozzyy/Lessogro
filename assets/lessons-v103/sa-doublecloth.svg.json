@@ -1,0 +1,28 @@
+{
+  "key": "v103-sa-doublecloth",
+  "file": "assets/lessons-v103/sa-doublecloth.svg",
+  "title": "Çift katlı dokuma iki bağımsız kumaşı yalnız üst üste koymaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/sa-doublecloth.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Çift katlı dokumanın katmanlar arası iplik bağlantısını göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "sa-doublecloth",
+  "compositionFamily": "textile-construction",
+  "informationSource": "https://cameo.mfa.org/wiki/Double_cloth",
+  "sha256": "36182f509018f20ef1887dc6a7d040bde1c0c50614a0830ab7a9f6cfeba0acd0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:textile-section",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

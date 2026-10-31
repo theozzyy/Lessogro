@@ -1,0 +1,28 @@
+{
+  "key": "v103-sa-jacquard",
+  "file": "assets/lessons-v103/sa-jacquard.svg",
+  "title": "Jakarda delikli kart desen seçimini yönlendirir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/sa-jacquard.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Jakar kartını desen ile iplik seçimi arasında bir komut olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "sa-jacquard",
+  "compositionFamily": "textile-construction",
+  "informationSource": "https://cameo.mfa.org/wiki/Jacquard",
+  "sha256": "149b21ddffdf8e0f74b44e9a3397d5912088727318ff2d357d9352beb94dbb9e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:punched-loom",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

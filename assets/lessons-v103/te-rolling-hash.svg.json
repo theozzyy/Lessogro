@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-rolling-hash",
+  "file": "assets/lessons-v103/te-rolling-hash.svg",
+  "title": "Kayan pencerede özeti yeniden kullan",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-rolling-hash.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Dizge karma özetinde yeniden kullanım ve çakışma sınırını açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-rolling-hash",
+  "compositionFamily": "string-alignment",
+  "informationSource": "https://cp-algorithms.com/string/string-hashing.html",
+  "sha256": "2cd6019b6ac8541c1df830909ffc16a636288d0fb5a317851a72dcc96f7db836",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:rolling-window",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

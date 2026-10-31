@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-initial-condition",
+  "file": "assets/lessons-v103/ma-initial-condition.svg",
+  "title": "Türev denklemi tek başına her zaman bir eğri seçmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-initial-condition.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Diferansiyel denklem ailesinden başlangıç koşuluyla bir çözüm seçmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-initial-condition",
+  "compositionFamily": "solution-family",
+  "informationSource": "https://fncbook.com/basics/",
+  "sha256": "0a6f93563a840721619b9c3891ad308a4e5e23e63779ab85b61ff30de419c0f0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:ivp-family",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

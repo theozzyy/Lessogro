@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-parenthesis",
+  "file": "assets/lessons-v103/ed-parenthesis.svg",
+  "title": "Ara söz ana söz dizimini kısa süreliğine keser",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-parenthesis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Ara sözün işlevini onu gösteren noktalama işaretinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-parenthesis",
+  "compositionFamily": "linguistic-structure",
+  "informationSource": "https://rhetoric.byu.edu/Figures/P/parenthesis.htm",
+  "sha256": "1c90b653109f19cc60cf582ece38993f74453f189a90a083ab66c73077463b5e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:sentence-insertion",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

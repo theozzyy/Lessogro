@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-compact",
+  "file": "assets/lessons-v103/ma-compact.svg",
+  "title": "Kompaktlık, sınırlı olmaktan fazlasıdır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-compact.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Öklid uzayında kompaktlığı kapalı ve sınırlı koşullarıyla ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-compact",
+  "compositionFamily": "interval-bands",
+  "informationSource": "https://www.jirka.org/ra/html/sec_metcompact.html",
+  "sha256": "3070ba304065a1cfbafad8bfa9f633c79f17a620f4885e5e05ba03aa0b851ee7",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:intervals",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

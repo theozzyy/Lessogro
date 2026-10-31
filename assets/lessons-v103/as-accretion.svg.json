@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-accretion",
+  "file": "assets/lessons-v103/as-accretion.svg",
+  "title": "Parlayan disk kara deliğin içinden ışık göndermiyor",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-accretion.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yığılma diski ışığını olay ufku içinden gelen ışıkla karıştırmamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-accretion",
+  "compositionFamily": "compact-object-section",
+  "informationSource": "https://science.nasa.gov/universe/black-holes/anatomy/",
+  "sha256": "6e9b511de420335b0123f4be0f4a70d9215847a51fdc81932237f08920d5a874",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:accretion-disc",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

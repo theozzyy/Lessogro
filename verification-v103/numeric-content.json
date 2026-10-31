@@ -1,0 +1,23 @@
+{
+  "scope": "Independent arithmetic and boundary-condition checks for selected numeric diagrams; not a substitute for source review of every claim.",
+  "checks": {
+    "Newton x²−3, x0=2: first iterate 1.75": true,
+    "Secant x²−3 from 1 and 2: first iterate 5/3": true,
+    "Euler u′=3u, u0=2, h=.1: 2.6": true,
+    "Gram vector and remainder orthogonal": true,
+    "A transpose A for [[0,2],[1,0]]": true,
+    "CLT SE example sigma8 / sqrt n": true,
+    "Molecular formal charge NH4 nitrogen": true,
+    "SN2 doubling both concentrations gives 4 times rate": true,
+    "MIDI69 maps 440Hz": true,
+    "Pitch-class set {0,2,7} IC vector": true,
+    "Pisagorean comma does not close": true,
+    "Natural cubic example joins through points": true,
+    "Natural spline C2 and natural endpoints": true,
+    "Carnot example isothermal PV endpoints": true,
+    "Carnot example adiabatic PV^gamma endpoints": true,
+    "Runge equispaced degree10 actually overshoots near edge": true,
+    "Seafloor polarity stripes mirror around ridge": true,
+    "Range prefix subtraction [3,6] inclusive": true
+  }
+}

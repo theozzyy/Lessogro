@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-nova",
+  "file": "assets/lessons-v103/as-nova.svg",
+  "title": "Nova, beyaz cücenin yüzeyindeki birikimle ilişkilidir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-nova.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Klasik novayı yüzey birikimi patlaması olarak ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-nova",
+  "compositionFamily": "compact-object-section",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+  "sha256": "6ced25b5f8d7c65d6025dff65de068bf3700084c2f21b962e3984e4408143e78",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:accretion-nova",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

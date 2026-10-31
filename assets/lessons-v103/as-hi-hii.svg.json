@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-hi-hii",
+  "file": "assets/lessons-v103/as-hi-hii.svg",
+  "title": "Roma rakamı hidrojenin iyon durumunu belirtir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-hi-hii.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "H I, H II ve H₂ gösterimlerini ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-hi-hii",
+  "compositionFamily": "ionization-comparison",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas",
+  "sha256": "bdc9dedf9484a8b45eebb1964ef5004a5d3a53ef21f0eada46e5f31e09abeab4",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:hydrogen-states",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

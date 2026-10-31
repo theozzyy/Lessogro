@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-midpoint-rk",
+  "file": "assets/lessons-v103/ma-midpoint-rk.svg",
+  "title": "Orta nokta yöntemi ikinci bir eğim tahmini kullanır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-midpoint-rk.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Açık orta nokta yönteminin iki aşamalı eğim kuruluşunu göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-midpoint-rk",
+  "compositionFamily": "ode-stage-geometry",
+  "informationSource": "https://fncbook.com/rk/",
+  "sha256": "aee9128a2df9cec9fa8c5329eca8169e13fa198bdeae968234e5df48ca28d9b8",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:midpoint-step",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

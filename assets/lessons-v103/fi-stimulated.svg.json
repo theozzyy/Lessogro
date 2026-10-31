@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-stimulated",
+  "file": "assets/lessons-v103/fi-stimulated.svg",
+  "title": "Bir foton ikinci yayımı tetikleyebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-stimulated.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Uyarılmış yayımı kendiliğinden yayımdan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-stimulated",
+  "compositionFamily": "stimulated-wave-pair",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers",
+  "sha256": "8e96a190a54b7579d5f2a3d8b979daffce0e03a73a2f865298a1d1689cf3946f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:photon-emission",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

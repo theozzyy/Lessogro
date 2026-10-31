@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-alluvial-fan",
+  "file": "assets/lessons-v103/co-alluvial-fan.svg",
+  "title": "Dik vadiden düz alana çıkış birikimi yayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-alluvial-fan.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Alüvyon yelpazesini delta oluşum ortamından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-alluvial-fan",
+  "compositionFamily": "fluvial-landform-plan",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/13-4-stream-types/",
+  "sha256": "7c8a04b9f0d2cb9225f9ea59763a2786c7103127e43dec8233393cc311678717",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:alluvial-fan",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

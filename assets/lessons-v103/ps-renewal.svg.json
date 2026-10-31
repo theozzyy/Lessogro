@@ -1,0 +1,28 @@
+{
+  "key": "v103-ps-renewal",
+  "file": "assets/lessons-v103/ps-renewal.svg",
+  "title": "Bağlam değişince sönmüş yanıt yeniden görülebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ps-renewal.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yenilenme etkisini bağlam değişimi üzerinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ps-renewal",
+  "compositionFamily": "learning-experiment-timeline",
+  "informationSource": "https://nobaproject.com/modules/conditioning-and-learning",
+  "sha256": "7a3705c7ea2e4b0016dc049542d854e6792f7b7c01f38d1ce7b9972f6c890696",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:context-rooms",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

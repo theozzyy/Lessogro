@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-supererogation",
+  "file": "assets/lessons-v103/fe-supererogation.svg",
+  "title": "İyi olan her eylem zorunlu mudur?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-supererogation.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Ödev üstünü zorunlu ve yalnız izin verilebilir olandan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-supererogation",
+  "compositionFamily": "ethical-case-comparison",
+  "informationSource": "https://plato.stanford.edu/entries/supererogation/",
+  "sha256": "16c0b574279d620cb8241127fa806a9d60a86861fee86a942060c33ad4972b13",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:ethical-regions",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

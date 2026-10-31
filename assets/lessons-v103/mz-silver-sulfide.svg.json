@@ -1,0 +1,28 @@
+{
+  "key": "v103-mz-silver-sulfide",
+  "file": "assets/lessons-v103/mz-silver-sulfide.svg",
+  "title": "Gümüş kararmasının ürünü çoğunlukla oksit değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mz-silver-sulfide.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Gümüş kararmasını kükürtlü gazlar ve sülfür tabakasıyla açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mz-silver-sulfide",
+  "compositionFamily": "conservation-material-diagnosis",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html",
+  "sha256": "53648ecee5cc865c51b596aca6f6e36107790e77ed51fd558504981ea6b24e52",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:surface-film",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

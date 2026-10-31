@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-broglie",
+  "file": "assets/lessons-v103/fi-broglie.svg",
+  "title": "Madde dalgasında momentumu izle",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-broglie.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Madde dalga boyunu momentumla ters orantılı kurmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-broglie",
+  "compositionFamily": "wave-distribution-comparison",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves",
+  "sha256": "0a8ba8bfe085064c8349e8cc0e585687ceca96eb84f2ab233682d4b666faafc4",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:wavelength-pair",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

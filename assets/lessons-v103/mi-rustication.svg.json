@@ -1,0 +1,28 @@
+{
+  "key": "v103-mi-rustication",
+  "file": "assets/lessons-v103/mi-rustication.svg",
+  "title": "Rustik taş yüzey düzgün blok düzeniyle bir arada olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mi-rustication.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kesme taş blok düzenini dış yüzeyin rustik işlenişinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mi-rustication",
+  "compositionFamily": "building-detail-section",
+  "informationSource": "https://digital.kenyon.edu/baly/1144/",
+  "sha256": "47105dbece4d9688c7e8b441b9b7c2d925a7b91e17b79568db6d2432f0a90619",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:stone-faces",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

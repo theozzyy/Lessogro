@@ -1,0 +1,28 @@
+{
+  "key": "v103-bi-gpcr",
+  "file": "assets/lessons-v103/bi-gpcr.svg",
+  "title": "G proteini GDP ile GTP arasında anahtar değiştirir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/bi-gpcr.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "G proteininde nükleotid değişimini sinyal anahtarı olarak izlemek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "bi-gpcr",
+  "compositionFamily": "reversible-molecular-switch",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors",
+  "sha256": "92c5f5fbadd68327d20e439aea3e49cac9ba98f55d7bf3f51bb761429ea6d566",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_life:molecular-switch",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

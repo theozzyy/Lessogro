@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-caveat",
+  "file": "assets/lessons-v103/en-caveat.svg",
+  "title": "Caveat önerinin yanına dikkat edilmesi gereken bir kayıt koyar",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-caveat.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Caveat sözcüğünü bir öneriye eklenen uyarı veya sınırlama olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-caveat",
+  "compositionFamily": "claim-qualification",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/caveat",
+  "sha256": "3fc54484e924a42e30f26341ec8df262ce4ae567cf559287bb1db60e9efcb9f8",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:claim-caveat",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

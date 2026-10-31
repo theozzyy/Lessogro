@@ -1,0 +1,28 @@
+{
+  "key": "v103-ps-frame",
+  "file": "assets/lessons-v103/ps-frame.svg",
+  "title": "Aynı sonuç iki farklı çerçevede farklı okunabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ps-frame.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Çerçeveleme etkisini nesnel sonuç değişiminden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ps-frame",
+  "compositionFamily": "framing-comparison",
+  "informationSource": "https://nobaproject.com/modules/judgment-and-decision-making",
+  "sha256": "633ba83267aae8fedcb28c8f1a04aa8a71a873606746dda42a23e694201176aa",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:framing-pair",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

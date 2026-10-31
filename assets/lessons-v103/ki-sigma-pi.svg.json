@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-sigma-pi",
+  "file": "assets/lessons-v103/ki-sigma-pi.svg",
+  "title": "Çift bağdaki iki bağ aynı geometriyi taşımaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-sigma-pi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Çift bağın sigma ve pi bileşenlerini ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-sigma-pi",
+  "compositionFamily": "orbital-geometry",
+  "informationSource": "https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds",
+  "sha256": "f1f4c1492a9c850bec915b52c14b874d57d886315a7dfe0dff5f89be62ada433",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:orbital-overlap",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

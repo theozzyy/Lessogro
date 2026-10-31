@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-chiasmus",
+  "file": "assets/lessons-v103/ed-chiasmus.svg",
+  "title": "Kiazmus yalnız aynı kelimelerin ters çevrilmesi değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-chiasmus.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kiazmusun yapısal çaprazlığını antimetabolün sözcük tekrarından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-chiasmus",
+  "compositionFamily": "linguistic-structure",
+  "informationSource": "https://rhetoric.byu.edu/Figures/Schemes.htm",
+  "sha256": "88c73779fbb77e472fd9ae5d386880eaf46a78ac6385755512ab3e4eba4dff70",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:syntax-cross",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

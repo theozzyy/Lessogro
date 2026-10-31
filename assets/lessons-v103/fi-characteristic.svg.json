@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-characteristic",
+  "file": "assets/lessons-v103/fi-characteristic.svg",
+  "title": "İç kabuktaki boşluk elemente özgü çizgi doğurur",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-characteristic.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Karakteristik X-ışınının kabuk geçişinden doğmasını açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-characteristic",
+  "compositionFamily": "energy-state-diagram",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays",
+  "sha256": "a993e79691085e0c2205ca8092b656831b412785434cdc6f40fbdb797eeeafea",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:energy-transition",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

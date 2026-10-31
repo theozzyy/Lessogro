@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-redo",
+  "file": "assets/lessons-v103/te-redo.svg",
+  "title": "Günlük, eksik sayfa değişikliklerini yeniden kurabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-redo.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "REDO’nun kalıcı günlükten yeniden uygulama görevini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-redo",
+  "compositionFamily": "transaction-time-schedule",
+  "informationSource": "https://www.postgresql.org/docs/current/wal-intro.html",
+  "sha256": "7367503574f318e32a783384643031e13a9e66d26f0e722b98b07121fa385e28",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:recovery-pages",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

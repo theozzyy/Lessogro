@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-butane",
+  "file": "assets/lessons-v103/ki-butane.svg",
+  "title": "Bütanın her şaşırtmalı düzeni eş enerjili değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-butane.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Bütanda anti ve gauche konformasyonlarını ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-butane",
+  "compositionFamily": "molecular-structure-process",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/3-7-conformations-of-other-alkanes",
+  "sha256": "6648ab5a2a13a8194170dab2a73214b84cccefc7b8139a9dfb74d69e01a8b13f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:newman-pair",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

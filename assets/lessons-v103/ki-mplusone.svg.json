@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-mplusone",
+  "file": "assets/lessons-v103/ki-mplusone.svg",
+  "title": "M+1 izotop katkısı taşıyabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-mplusone.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "M+1 izotop katkısını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-mplusone",
+  "compositionFamily": "analytical-spectrum",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/12-2-interpreting-mass-spectra",
+  "sha256": "d8af3c1ed3b9093aaf06b903723dc2774818cea1c438bbc623541fe6fe3bb413",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:isotope-satellites",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

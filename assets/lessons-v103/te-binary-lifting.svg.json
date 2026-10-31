@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-binary-lifting",
+  "file": "assets/lessons-v103/te-binary-lifting.svg",
+  "title": "Ataları ikinin kuvvetiyle sakla",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-binary-lifting.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Binary lifting’de ikili atlama bilgisini kullanmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-binary-lifting",
+  "compositionFamily": "rooted-tree",
+  "informationSource": "https://cp-algorithms.com/graph/lca_binary_lifting.html",
+  "sha256": "7dee131d8f79ef747ef11a06aece7bdfc3a03b71d505428b001d47ddfcd86634",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:ancestor-jumps",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

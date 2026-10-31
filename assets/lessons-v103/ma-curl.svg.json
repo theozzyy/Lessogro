@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-curl",
+  "file": "assets/lessons-v103/ma-curl.svg",
+  "title": "Dönme eğilimini alanın yön değişimi taşır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-curl.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Rotasyoneli yerel vektör değerinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-curl",
+  "compositionFamily": "field-grid",
+  "informationSource": "https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl",
+  "sha256": "6e24f58f6c12ee25dd1d89156f38aec00cd03742c060bc27a1be217ac2253dff",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:vector-field",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

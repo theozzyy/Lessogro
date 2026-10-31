@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-ivp-uniqueness",
+  "file": "assets/lessons-v103/ma-ivp-uniqueness.svg",
+  "title": "Başlangıç noktası verilmesi tekliği koşulsuz garanti etmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-ivp-uniqueness.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Başlangıç problemi tekliğinde yeterli koşul ile zorunlu koşulu ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-ivp-uniqueness",
+  "compositionFamily": "existence-condition",
+  "informationSource": "https://fncbook.com/basics/",
+  "sha256": "e7854f1fac844d41248669f37e0bb3826fa30e4afc51d32035311277a38402f9",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:uniqueness-gate",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

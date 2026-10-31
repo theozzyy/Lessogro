@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-serializable",
+  "file": "assets/lessons-v103/te-serializable.svg",
+  "title": "Serileştirilebilir olmak gerçekten tek tek çalışmak değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-serializable.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Serileştirilebilirliği fiziksel tek-sıralı yürütmeden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-serializable",
+  "compositionFamily": "transaction-time-schedule",
+  "informationSource": "https://www.postgresql.org/docs/current/transaction-iso.html",
+  "sha256": "d54e3e4f3307cb62599874bea5ceb644ad9d090f34c315757a9adea8bcd8b917",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:transaction-schedule",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

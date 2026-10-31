@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-euler-order",
+  "file": "assets/lessons-v103/ma-euler-order.svg",
+  "title": "Euler hata mertebesi tek adımla bütün aralığı ayırır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-euler-order.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Euler yönteminde küresel hata mertebesini yerel hatadan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-euler-order",
+  "compositionFamily": "error-scaling",
+  "informationSource": "https://fncbook.com/euler/",
+  "sha256": "54c71309ab92d7f71b073cc2c38acdae5ed16a27e81b9bf96220168ff0392b3a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:error-order",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

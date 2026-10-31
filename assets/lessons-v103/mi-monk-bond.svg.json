@@ -1,0 +1,28 @@
+{
+  "key": "v103-mi-monk-bond",
+  "file": "assets/lessons-v103/mi-monk-bond.svg",
+  "title": "Keşiş örgüsünde iki uzun yüz arasında bir baş bulunur",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mi-monk-bond.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Keşiş tuğla örgüsünün iki yan-bir baş ritmini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mi-monk-bond",
+  "compositionFamily": "masonry-bond-pattern",
+  "informationSource": "https://www.brick.org.uk/uploads/downloads/25.-Aesthetic-Brickwork.f1700252558.pdf",
+  "sha256": "57d2052969b502c5159d1134e521288797621ca05147fcc895f6214efd482988",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:brick-bond",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

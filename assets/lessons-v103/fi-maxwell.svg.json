@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-maxwell",
+  "file": "assets/lessons-v103/fi-maxwell.svg",
+  "title": "Gazdaki bütün moleküller aynı süratte değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-maxwell.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Maxwell dağılımında tek sürat varsayımını bırakmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-maxwell",
+  "compositionFamily": "physical-function-graph",
+  "informationSource": "https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds",
+  "sha256": "66e754ee04a1cd536f7a4be6e80619e1b2601cd2499503c3b68753782c9b4457",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:distribution-curve",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
