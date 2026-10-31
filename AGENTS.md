@@ -16,6 +16,12 @@
 - Görünür akış 2182 → 2682; banka 3882 → 4382. Eski 3285 geçerli soru ve 688 test korunur.
 - İnceleme: V103-ICERIK-RAPORU.md ve verification-v103/.
 
+- Kaynaklar tam depo/dal/dosya grubu için açık kullanıcı onayıyla GitHub PR #46 /
+  `codex/derskaydir-v103-education-batch` dalına aktarıldı. 1.049 kaynak Git blob
+  özeti eşleşti, 5.955 kapsam dışı dosya korundu. Kaynak commit: 0fd2f563ca610e7ce2343551b8837ba84c37f936.
+  Makbuz: V103-AKTARIM-DURUMU.md ve verification-v103/github-transfer.json.
+  Main birleştirilmedi; manuel site/Play dağıtımı yapılmadı.
+
 # V102 — 131 yeni, yalnız Ana Sayfa gönderisi
 
 - `extra-facts-v102.js`, `unique-media-v102.js`, `assets/lessons-v102/`

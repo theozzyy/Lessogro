@@ -1,9 +1,15 @@
 # V103 aktarım durumu — 31 Ekim 2026
 
-Supabase katalog aktarımı tamamlandı; GitHub kaynak aktarımı hazırlanıyor.
+**GitHub kaynak aktarımı ve onaylanan Supabase katalog eklemesi tamamlandı.**
 
 - Hedef depo: https://github.com/theozzyy/Lessogro
-- Yeni dal: `codex/derskaydir-v103-education-batch`; hedef `main` için PR.
+- Dal: `codex/derskaydir-v103-education-batch`
+- PR: https://github.com/theozzyy/Lessogro/pull/46
+- Kaynak commit: `0fd2f563ca610e7ce2343551b8837ba84c37f936`
+- Kaynak tree: `b92cd97b62776b5999384e3337fed77df5b628bd`
+- 1.049 kaynak dosyasının Git blob özetleri yerelle eşleşti. Kapsam dışındaki
+  5.955 mevcut dosya korundu; dosya silinmedi. Makbuz: verification-v103/github-transfer.json.
+  Kaynak özeti yukarıdaki commit'e aittir; bu belge ve makbuz sonraki belge commit'inde.
 - 500 yeni gönderi / 500 özgün SVG / 281 bilgi kaynağı; akış 2.182 → 2.682.
 - V103-KESFET-KATALOG.sql, dosyaya özel kullanıcı onayıyla Lessogro
   (`dodrflkwjekldjipgbqd`) projesinde bir kez uygulandı.

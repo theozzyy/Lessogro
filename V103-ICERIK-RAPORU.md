@@ -86,3 +86,5 @@ korundu. Kullanıcı verisi, şema, RPC, puan/ödül ve bakiyeler değişmedi.
 
 Canlı makbuz: verification-v103/live-catalog.json. GitHub kaynak aktarımının güncel
 durumu V103-AKTARIM-DURUMU.md içinde; ana dal birleştirmesi/manuel dağıtım ayrı işlemdir.
+
+GitHub aktarımı tamamlandı: [PR #46](https://github.com/theozzyy/Lessogro/pull/46), dal `codex/derskaydir-v103-education-batch`. Kaynak commit `0fd2f563ca610e7ce2343551b8837ba84c37f936`; 1.049 kaynak dosyası ve 5.955 korunan dosya doğrulandı. Aktarım kaydı V103-AKTARIM-DURUMU.md içindedir.
