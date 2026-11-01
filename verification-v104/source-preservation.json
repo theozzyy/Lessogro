@@ -1,0 +1,40 @@
+{
+  "baseline": "V103",
+  "unchangedCount": 7931,
+  "changed": [
+    ".vercelignore",
+    "AGENTS.md",
+    "duels.css",
+    "duels.js",
+    "sw.js"
+  ],
+  "missing": [],
+  "assetChanges": [],
+  "changedHashes": [
+    {
+      "path": ".vercelignore",
+      "before": "ca0604eb22f0b8650834a83ad4f7ef288495d1d0632c38309b1abb9c58b4a89c",
+      "after": "ddb18d4d789f305d45456f2eb1bbef7d706ef27fd88de560ea6f86611d1a1734"
+    },
+    {
+      "path": "AGENTS.md",
+      "before": "fb9d9544620a918f432fc7a5b83310f3565f8182b04fe319fec7f875d38d6341",
+      "after": "4cfc0327c8d3b7ea0190e7f85a4002a23fdcaf1ce0e118581c3d3a9a96f23d4b"
+    },
+    {
+      "path": "duels.css",
+      "before": "de972753d77e628dc25489359e4a2c68c5400dc48edbee845fc605ae475a956c",
+      "after": "63b1a50da32fc2dd4673eb2e08ae3324e5221ec546b2465b29fc4741de4c49ed"
+    },
+    {
+      "path": "duels.js",
+      "before": "35525cba0ff5f74211b68583190e30b5ab21a20180a1b6e4c140a5af930384ec",
+      "after": "799f53fc4aa7c9ae9fcbb0db43a93db4f0d6a41ef5593c2e3cf3b9ad4c6aad78"
+    },
+    {
+      "path": "sw.js",
+      "before": "eb5a254c58c5f9ad210cf884d85c3222123810be7a9780a8d92d528927f36b3a",
+      "after": "15c3a689b3f9c126f2e18b87a1b09a6e64f303739ad6de4102bae89f87c8ab31"
+    }
+  ]
+}

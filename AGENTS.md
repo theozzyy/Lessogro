@@ -1,3 +1,25 @@
+# V104 — düello maç görünümü ve otomatik eşleştirme
+
+- Güncel davranış DUEL-MATCHING-CONTRACT-V104.md içindedir. Yalnız düello
+  istemcisi ve mevcut özel düello fonksiyonları değişir; diğer ekranlar/varlıklar aynı.
+- Alan başına * jokeri, ortak ders/seviyede başarı kıyası ve ilk 12 adaya
+  takılmayan seçim kullanılır. Mevcut tekil üyelik, 5 soru, 20 sn ve ücret/ödül kuralları korunur.
+- Kuyruk/temizlik aynı kilit sırasını kullanır. Kontrollü RPC, oturum/owner
+  doğrulaması ve sıralı istekler geçerli kalır. Yeni Realtime erişimi veya servis yoktur.
+- Eşleşme otomatik onay ekranını açar; iki ücret onayından sonra oyun başlar.
+  İptal eşleştirmeyi tetiklemez. Cevap anahtarı ve rakip seçimi erken açılmaz.
+- Tam dosyaya/projeye özel kullanıcı onayıyla V104 SQL'i bir kez uygulandı.
+  Kaynak SHA-256: fb64e40a3b6fdcfb67bece7e0653d4669708921a5153526802331f29bf54bad3.
+  Normal migration aracı onay süre aşımı verdi; aynı dosya execute_sql ile çalıştı.
+  Ek history kaydı yazılmadı. History boş diye SQL'i tekrar çalıştırmayın.
+- GitHub'a canlı veritabanı sorgu özetleri/metadata yüklenmez. Ayrıntılı canlı
+  denetim yerel çalışma alanındadır. Depodaki durum makbuzu yalnız işlem/kaynak bilgisidir.
+- GitHub aktarımı hazırlanıyor. Güncel durum V104-AKTARIM-DURUMU.md.
+  Main birleştirmesi/site/Play dağıtımı yapılmadı. Yeni canlı SQL ayrı onay gerektirir.
+- Baykuş hak bekletmesi sürer; dosyayı yeniden etkinleştirmeyin veya değiştirmeyin.
+- Yerel testler sentetik PostgreSQL/Chromiumdur; gerçek iki oyuncu/yük/fiziksel
+  cihaz testi değildir. verification-v104/database.json ve browser.json kanıttır.
+
 # V103 — 500 yeni yerel Ana Sayfa gönderisi
 
 - Önce bu grubun authored/manifest, V103-YENI-KONULAR.csv ve bilgi/görsel kaynaklarını da inceleyin. Donmuş eski grupları değiştirmeyin; sonraki ekleme yeni grupta yapılır.
