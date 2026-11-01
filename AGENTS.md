@@ -761,4 +761,3 @@ için kaynak/tekrar incelemesi olmadan içerik üreticisini çalıştırmayın.
 - Köken incelemesi için mevcut soruları, kaynaklarını, kimliklerini veya
   kullanıcı ilerlemesini sessizce değiştirmeyin/silmeyin. Somut şüpheyi anahtar
   ve kaynakla raporlayın; içerik değişikliği gerekiyorsa ayrıca kararlaştırın.
-
