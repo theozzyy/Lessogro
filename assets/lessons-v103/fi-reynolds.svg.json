@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-reynolds",
+  "file": "assets/lessons-v103/fi-reynolds.svg",
+  "title": "Akış düzenini yalnız hız belirlemez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-reynolds.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Reynolds sayısını boyutsuz etki oranı olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-reynolds",
+  "compositionFamily": "fluid-streamlines",
+  "informationSource": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+  "sha256": "46bba89727a4f806e96184c45cea9cdc2f779c9ffd958dd1c02f659e8f7bf808",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:flow-regimes",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

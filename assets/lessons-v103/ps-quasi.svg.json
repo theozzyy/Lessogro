@@ -1,0 +1,28 @@
+{
+  "key": "v103-ps-quasi",
+  "file": "assets/lessons-v103/ps-quasi.svg",
+  "title": "Doğal oluşan gruplar rastgele atanmış değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ps-quasi.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Yarı deneyde nedensel yorumun atama sınırını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ps-quasi",
+  "compositionFamily": "research-design-layout",
+  "informationSource": "https://nobaproject.com/modules/research-designs",
+  "sha256": "c10977cacbebd37d039768fe854e4b60d5318d37a61d82600b9d55f13794c4ca",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:quasi-design",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

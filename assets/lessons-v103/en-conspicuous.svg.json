@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-conspicuous",
+  "file": "assets/lessons-v103/en-conspicuous.svg",
+  "title": "Conspicuous kolay fark edileni öne çıkarır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-conspicuous.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Conspicuous sıfatının fark edilirlik anlamını değer yargısından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-conspicuous",
+  "compositionFamily": "visual-salience-field",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/conspicuous",
+  "sha256": "26fb6a54cc606788d100e14b83db833799d0734df59ce73027825c6da7e9ce14",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:salient-mark",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

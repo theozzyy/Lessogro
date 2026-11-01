@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-regress",
+  "file": "assets/lessons-v103/fe-regress.svg",
+  "title": "Her gerekçe yeni gerekçe isteyince ne olur?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-regress.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Gerekçelendirme gerilemesindeki yapısal seçenekleri ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-regress",
+  "compositionFamily": "epistemic-support-structure",
+  "informationSource": "https://plato.stanford.edu/entries/skepticism/",
+  "sha256": "e6fccd4a3bab5e76c599d174bc0e29360c43d75d0fa0863f1ff47984f0b2bdef",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:regress-branches",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

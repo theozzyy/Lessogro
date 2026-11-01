@@ -1,0 +1,28 @@
+{
+  "key": "v103-ps-taste-aversion",
+  "file": "assets/lessons-v103/ps-taste-aversion.svg",
+  "title": "Tat ile gecikmiş rahatsızlık ilişkilendirilebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ps-taste-aversion.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Tat kaçınmasında biyolojik uygunluk ve gecikmeyi tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ps-taste-aversion",
+  "compositionFamily": "learning-experiment-timeline",
+  "informationSource": "https://nobaproject.com/modules/conditioning-and-learning",
+  "sha256": "d60d23bab751006d00991ccf659134c9dd0c0fbe7cf267a3b9989bb1d0f38a07",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:delayed-association",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

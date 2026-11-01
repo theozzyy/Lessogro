@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-clt",
+  "file": "assets/lessons-v103/ma-clt.svg",
+  "title": "Ortalamaların dağılımı tek gözlemden farklıdır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-clt.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Merkezi limit teoreminin ortalamalara ilişkin olduğunu ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-clt",
+  "compositionFamily": "probability-density",
+  "informationSource": "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages",
+  "sha256": "8f8895f39dacafacd7986f53caf6d301a7dc3b27cf90bfc993199be008f46377",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:sampling-distributions",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

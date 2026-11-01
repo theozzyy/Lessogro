@@ -50,3 +50,19 @@
 /V102-KESFET-KATALOG.sql
 /V102-SQL-INCELEME.md
 /V102-AKTARIM-DURUMU.md
+
+# V103 author/review files; runtime and attribution stay included.
+/tools/*v103*
+/verification-v103/
+/content-v103-authored.json
+/information-source-review-v103.json
+/content-v103-manifest.json
+/diagram-compositions-v103.json
+
+# V104 server migration and offline verification are review artifacts.
+/supabase/migrations/*_duel_matching_v104.sql
+/verification-v104/
+/tools/*v104*
+/V104-SQL-INCELEME.md
+/V104-DUELLO-RAPORU.md
+/V104-AKTARIM-DURUMU.md

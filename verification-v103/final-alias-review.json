@@ -1,0 +1,4234 @@
+[
+  {
+    "slug": "ma-gram",
+    "aliases": [
+      "Gram Schmidt"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-proj-mat",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-rank",
+    "aliases": [
+      "rank nullity"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-null",
+    "aliases": [
+      "sıfır uzayı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-basis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-svd",
+    "aliases": [
+      "tekil değer ayrışımı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-singular",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-symmetric",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-positive",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-condition",
+    "aliases": [
+      "koşul sayısı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-newton",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-secant",
+    "aliases": [
+      "sekant yöntemi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-trapez",
+    "aliases": [
+      "trapez kuralı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-simpson",
+    "aliases": [
+      "Simpson kuralı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-richardson",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-power",
+    "aliases": [
+      "kuvvet yöntemi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-cauchy",
+    "aliases": [
+      "Cauchy dizisi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-compact",
+    "aliases": [
+      "kompaktlık"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-bolzano",
+    "aliases": [
+      "Bolzano Weierstrass"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-pivot",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-hessian",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-lagrange",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-divergence",
+    "aliases": [
+      "diverjans"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-curl",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-green",
+    "aliases": [
+      "Green teoremi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-stokes",
+    "aliases": [
+      "Stokes teoremi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-clt",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-standard-error",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-confidence",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-ci-width",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-exponential",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-gumbel",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-compton",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-photon-p",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-broglie",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-davisson",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-uncertainty",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-box-levels",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-box-width",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-tunnel",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-stm",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-zeeman",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-spin",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-spin-orbit",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-brems",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-characteristic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-stimulated",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-inversion",
+    "aliases": [
+      "nüfus terslenmesi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-fermi",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-fermi-factor",
+    "aliases": [
+      "Fermi enerjisi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-meissner",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-critical-field",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-critical-damp",
+    "aliases": [
+      "kritik sönüm"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-damp-energy",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-parallel-axis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-inertia-distribution",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-gyroscope",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-reynolds",
+    "aliases": [
+      "Reynolds sayısı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-mach-cone",
+    "aliases": [
+      "Mach konisi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-maxwell",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-molecular-mass",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-carnot-path",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-fourier",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-emissivity",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-bragg",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-wien",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-planck",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fi-michelson",
+    "aliases": [
+      "Michelson interferometresi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-mo-order",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-oxygen",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-sigma-pi",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-pi-rotation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-formal",
+    "aliases": [
+      "formal yük"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-reference",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-lewis-donor",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-kf",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-ethane",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-butane",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-chair",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-sn2-rate",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-sn2-invert",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-sn1",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-e2",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-isotope-rate",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-diels",
+    "aliases": [
+      "Diels Alder"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-aromatic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-antiaromatic",
+    "aliases": [
+      "antiaromatiklik"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-ir-fingerprint",
+    "aliases": [
+      "IR parmak izi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-ir-carbonyl",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-nmr-shift",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-nmr-shield",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-nernst",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-free-energy",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-complex-sol",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-acid-sol",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-electron-poor",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-odd-electron",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-sp2",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-sp",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-er-topology",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-golgi-direction",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-smooth-er",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-intermediate",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-microtubule",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-tight",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-desmosome",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-gap",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-integrin",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-gpcr",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-rtk",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-ligand-gate",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-internal-receptor",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-camp",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-phosphorylation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-amplification",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-nucleosome",
+    "aliases": [
+      "nükleozom"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-methylation",
+    "aliases": [
+      "DNA metilasyonu"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-acetylation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-trna-charge",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-ribosome-sites",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-release-factor",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-proofread",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-mismatch",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-excision",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-ubiquitin",
+    "aliases": [
+      "ubikuitin proteazom"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-eif2",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-mrna-life",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-phytochrome",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-photoperiod",
+    "aliases": [
+      "fotoperiyodizm"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-gravitropism",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-thigmo",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-nodule",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-carnivory",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-parasitic-plant",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-ecto-mycorrhiza",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "bi-arbuscule",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-troponin",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-atp-detach",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-mhc",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-thymic-selection",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-iga",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-igm",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-antibody-regions",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-spleen-pulps",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-lacteal",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-fibrin",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-fibrinolysis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-pth",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-adrenal-zones",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-aldosterone",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-medulla",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-lactase",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-enterokinase",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-chylomicron",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-intrinsic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-mucus-barrier",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-pancreas-buffer",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-chloride-shift",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-fetal-hb",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-av-delay",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ti-purkinje",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-hr-track",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-grav-energy",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-pp-chain",
+    "aliases": [
+      "proton proton zinciri"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-neutrino",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-triple-alpha",
+    "aliases": [
+      "üçlü alfa"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-helium-flash",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-shell-burning",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-iron-core",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-supernova-neutrinos",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-chandrasekhar",
+    "aliases": [
+      "Chandrasekhar sınırı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-wd-radius",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-nova",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-rotational-lines",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-pressure-lines",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-hi-hii",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-21cm",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-co-tracer",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-mass-light",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-rotation-curve",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-cluster-mass",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-critical-density",
+    "aliases": [
+      "kritik yoğunluk"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-bbn",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-deuterium",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-recombination",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-cmb-fluctuations",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-cosmic-web",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-isotropy",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "as-accretion",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-porosity",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-sorting",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-secondary-pore",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-darcy",
+    "aliases": [
+      "hidrolik eğim",
+      "hidrolik iletkenlik"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-darcy-speed",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-artesian",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-perched",
+    "aliases": [
+      "asılı akifer"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-well-screen",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-saline-intrusion",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-bedload",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-competence",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-hjulstrom",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-braided",
+    "aliases": [
+      "örgülü akarsu"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-alluvial-fan",
+    "aliases": [
+      "alüvyon yelpazesi"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-crossbeds",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-graded",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-inclusion",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-crosscut",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-unconformity",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-dyke-sill",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-laccolith",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-xenolith",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-shield",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-cinder",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-pillow",
+    "aliases": [
+      "yastık lav"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-magma-viscosity",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-fractionation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-magnetic-stripes",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-seafloor-age",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-benioff",
+    "aliases": [
+      "Wadati Benioff"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-transform-offset",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-elastic-rebound",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "co-rupture-area",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-segment",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-lazy",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-prefix-tradeoff",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-fenwick",
+    "aliases": [
+      "Fenwick ağacı"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-fenwick-range",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-sparse",
+    "aliases": [
+      "sparse table"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-idempotent-rmq",
+    "aliases": [
+      "sparse table"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-suffix-array",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-lcp",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-kmp-prefix",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-string-period",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-zfunction",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-aho",
+    "aliases": [
+      "Aho Corasick"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-failure-link",
+    "aliases": [
+      "Aho Corasick"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-rolling-hash",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-wal",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-redo",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-mvcc",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-read-committed",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-write-skew",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-serializable",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-2pc",
+    "aliases": [
+      "iki aşamalı commit"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-raft-majority",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-raft-term",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-raft-log",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-paging",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-offset",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-internal-fragment",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-rr",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-sjf",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-response-time",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-cas",
+    "aliases": [
+      "compare and swap"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-spinlock",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-ticket-lock",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-hugepage",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-quic-stream",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-quic-flow",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-knapsack-direction",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-knapsack-state",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-binary-lifting",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-lca",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-scc",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-bellman",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-relax",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-floyd",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "te-negative-diagonal",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-frame",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-bounded",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-overconfidence",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-dichotic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-attenuation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-late-selection",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-inattentional",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-spontaneous",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-renewal",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-taste-aversion",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-devaluation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-misinformation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-false-belief",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-intention",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-perspective",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-common-ground",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-audience",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-situation-model",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-preregister",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-exploratory",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-registered-report",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-ema",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-diary",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-ambulatory",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-preferential-looking",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-expectation-violation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-attrition",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ps-quasi",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-reliable",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-generality",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-foundational",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-fallible-basic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-coherent",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-coherent-truth",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-regress",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-closure",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-realism",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-no-miracle",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-pessimistic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-under",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-supervenience",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-multiple-realize",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-epiphenomenal",
+    "aliases": [
+      "epifenomenalizm"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-counterfactual",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-preemption",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-overdetermination",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-result-luck",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-circumstance-luck",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-frankfurt",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-supererogation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "fe-particularism",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-linocut",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-ikat",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-shibori",
+    "aliases": [
+      "shibori"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-jacquard",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-brocade",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-damask",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-velvet",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-doublecloth",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-stipple",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-burin",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-hatch",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-soft-ground",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-niello",
+    "aliases": [
+      "niello"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-filigree",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-granulation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-plique",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-casein",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "sa-scagliola",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-real-answer",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-stretto",
+    "aliases": [
+      "stretto"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-episode",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-false-entry",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-rounded-binary",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-simple-binary",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-balanced-binary",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-compound-ternary",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-sonata-keys",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-medial-caesura",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-pitch-direction",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-pc-clock",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-intervalclass",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-pc-set",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-tn",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-in",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-primeform",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-ic-vector",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-midi",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-cents",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-tartini",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-pythagorean-comma",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-additive-process",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-phasing",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-bitonality",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mu-planing",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-fan-vault",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-english-bond",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-flemish-bond",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-monk-bond",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-stack-bond",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-cob",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-tile-hanging",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-pozzolan",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-historic-lime",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-interstitial",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-ewi-details",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-drying",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-rustication",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mi-spolia",
+    "aliases": [
+      "spolia"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-bronze-disease",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-galvanic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-iron-weeping",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-silver-sulfide",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-silver-polish",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-red-rot",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-leather-metal",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-headcap",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-composite-book",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-ink-corrosion",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-crizzling",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-weeping-glass",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-plasticizer",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-plastic-chalking",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-esc",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-malplastic",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-absorbed-pollutant",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-freeze-dry",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "mz-drying-curve",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-cylinder",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-bulla",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-quipu",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-tally",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-watermark",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-chainlines",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-paper-date",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-isoscape",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-enamel-profile",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-residual",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-intrusive",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-crossjoin",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-sherd-reuse",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-flotation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-scatter-sample",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-hammerscale",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-plant-scale",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-plant-preservation",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-cutmarks",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-mni",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-tooth-wear",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-taphonomy",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-dna-fragments",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-dna-damage",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ta-dna-contamination",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-pause",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-time-ellipsis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-paralepsis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-implied-author",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-implied-reader",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-paratext",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-epistrophe",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-epanalepsis",
+    "aliases": [
+      "epanalepsis"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-antimetabole",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-chiasmus",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-symploce",
+    "aliases": [
+      "symploce"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-polyptoton",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-antanaclasis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-asyndeton",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-polysyndeton",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-parenthesis",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-aposiopesis",
+    "aliases": [
+      "aposiopesis"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ed-litotes",
+    "aliases": [
+      "litotes"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-serendipity",
+    "aliases": [
+      "serendipity"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-caveat",
+    "aliases": [
+      "caveat"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-bottleneck",
+    "aliases": [
+      "bottleneck"
+    ],
+    "hits": [
+      {
+        "alias": "bottleneck",
+        "file": "outputs\\DersKaydir-v102-degisenler.zip!dersreels/content-v102-authored.json",
+        "excerpt": "ams media type diagram composition ma hall compositionfamily matching bottleneck context eşleme olanağini tek kişiler yerine bütün alt gruplarla sinamak uygulama için özgün temsili şema ölçülmüş veri veya kaynak şeklinin kopyasi değildir draw"
+      },
+      {
+        "alias": "bottleneck",
+        "file": "outputs\\DersKaydir-v102-degisenler.zip!dersreels/extra-facts-v102.js",
+        "excerpt": "gram title her alt grubun yeterli komşusu olmali composition matching bottleneck compositionid ma hall author lessogro course matematik topic her alt grubun yeterli komşusu olmali text iki parçali bir grafta soldaki herkese ayri bir sağ komşu"
+      },
+      {
+        "alias": "bottleneck",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/supabase/migrations/20261025213703_duel_scope_pool_v93.sql",
+        "excerpt": "urce_title source_url values v93 c1read 23 the technology removes one bottleneck whether it merely relocates it is a question for implementation what remains to be assessed whether the constraint reappears elsewhere in practice whether any bo"
+      },
+      {
+        "alias": "bottleneck",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/tools/duel-questions-v93-authored.json",
+        "excerpt": "niri lessonid english v74 c1 u10 l1 prompt the technology removes one bottleneck whether it merely relocates it is a question for implementation what remains to be assessed choices whether the constraint reappears elsewhere in practice whethe"
+      }
+    ],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Earlier match is the internal name of a mathematics diagram, not a vocabulary teaching target."
+  },
+  {
+    "slug": "en-backlog",
+    "aliases": [
+      "backlog"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-underpin",
+    "aliases": [
+      "underpin"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-converge-diverge",
+    "aliases": [
+      "converge"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-albeit",
+    "aliases": [
+      "albeit"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-whereby",
+    "aliases": [
+      "whereby"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-tacit-explicit",
+    "aliases": [
+      "tacit"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-inadvertent",
+    "aliases": [
+      "inadvertent"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-conspicuous",
+    "aliases": [
+      "conspicuous"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-ambiguous",
+    "aliases": [
+      "ambiguous"
+    ],
+    "hits": [
+      {
+        "alias": "ambiguous",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/supabase/migrations/20261024121849_friends_duels_v85.sql",
+        "excerpt": " tr grammar v81 q tr grammar 01 türkçe abort instead of publishing an ambiguous option set against the real current server matcher do begin if exists select 1 from lessogro_private duel_questions_v85 d join lessogro_private account_questions"
+      },
+      {
+        "alias": "ambiguous",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/tools/duels-v85.sql",
+        "excerpt": "t null questions_insert lessons_insert abort instead of publishing an ambiguous option set against the real current server matcher do begin if exists select 1 from lessogro_private duel_questions_v85 d join lessogro_private account_questions"
+      },
+      {
+        "alias": "ambiguous",
+        "file": "outputs\\DersKaydir-v94-degisenler.zip!dersreels/supabase/migrations/20261026110736_duel_wildcards_english_v94.sql",
+        "excerpt": "ge source_title source_url values v94 b2links 20 the instructions are ambiguous _____ users may interpret them differently choose the result linker by comparison nevertheless as a result in spite of that en cambridge english grammar today di"
+      },
+      {
+        "alias": "ambiguous",
+        "file": "outputs\\DersKaydir-v94-degisenler.zip!dersreels/tools/duel-questions-v94-authored.json",
+        "excerpt": "oğru köprü lessonid english v74 b2 u01 l1 prompt the instructions are ambiguous _____ users may interpret them differently choose the result linker choices by comparison nevertheless as a result in spite of that correct 2 explanation belirsi"
+      },
+      {
+        "alias": "ambiguous",
+        "file": "outputs\\DersKaydir-v94-degisenler.zip!dersreels/tools/duel-questions-v94-effective.json",
+        "excerpt": "oğru köprü lessonid english v74 b2 u01 l1 prompt the instructions are ambiguous _____ users may interpret them differently choose the result linker choices by comparison nevertheless as a result in spite of that correct 2 explanation belirsi"
+      },
+      {
+        "alias": "ambiguous",
+        "file": "work\\v94\\direct-approved-install.sql",
+        "excerpt": "ge source_title source_url values v94 b2links 20 the instructions are ambiguous _____ users may interpret them differently choose the result linker by comparison nevertheless as a result in spite of that en cambridge english grammar today di"
+      }
+    ],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Earlier matches are SQL author comments; not visible lessons or vocabulary explanations."
+  },
+  {
+    "slug": "en-viable",
+    "aliases": [
+      "viable"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-ubiquitous",
+    "aliases": [
+      "ubiquitous"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-meticulous",
+    "aliases": [
+      "meticulous"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-sporadic",
+    "aliases": [
+      "sporadic"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-prerequisite",
+    "aliases": [
+      "prerequisite_1"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-contingency",
+    "aliases": [
+      "contingency"
+    ],
+    "hits": [
+      {
+        "alias": "contingency",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-mathematics-v73-authored.json",
+        "excerpt": "lar 60 ve 30 dur 18 sayisi tek başina üstünlük göstermez diagram kind contingency rows a b columns seçti seçmedi values 12 8 18 42 questions question kategorik değişken çifti hangisidir answer ulaşim türü ve kulüp tercihi wrong boy ve kütle sü"
+      }
+    ],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Earlier match is an internal contingency-table type, not the possible-event/planning word meaning."
+  },
+  {
+    "slug": "en-impetus",
+    "aliases": [
+      "impetus"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-threshold",
+    "aliases": [
+      "threshold"
+    ],
+    "hits": [
+      {
+        "alias": "threshold",
+        "file": "outputs\\DersKaydir-v85-kaynak.zip!dersreels/content-english-v74-authored.json",
+        "excerpt": "aliyeti hakli çikaracak büyüklükte değildi visual small gain decision threshold cost not justified questions stem the account is plausible though no independent evidence supports it yet hangisi metnin sinirlarini korur answer the account see"
+      }
+    ],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Earlier match is a visual metadata label for a decision diagram; no lexical explanation."
+  },
+  {
+    "slug": "en-tenuous",
+    "aliases": [
+      "tenuous"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-coherent",
+    "aliases": [
+      "coherent"
+    ],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "en-redundant",
+    "aliases": [
+      "redundant"
+    ],
+    "hits": [
+      {
+        "alias": "redundant",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/supabase/migrations/20261025213703_duel_scope_pool_v93.sql",
+        "excerpt": "ead 23 93000173 ingilizce b2 okumada kanit amaç ve gönderim they were redundant en on conflict question_key do nothing insert into lessogro_private duel_questions_v85 question_key prompt choices language source_title source_url values v93 b2"
+      },
+      {
+        "alias": "redundant",
+        "file": "outputs\\DersKaydir-v93-degisenler.zip!dersreels/tools/duel-questions-v93-authored.json",
+        "excerpt": "why were they removed choices they introduced a new subject they were redundant they contained factual errors they contradicted each other correct 1 explanation the sentence explicitly rejects inaccuracy and identifies repetition as the reas"
+      }
+    ],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Earlier reading item concerns repeated sentences. New post explicitly teaches job/role redundancy, a different sense."
+  },
+  {
+    "slug": "ma-euler-step",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-euler-order",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-initial-condition",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-ivp-uniqueness",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-finite-blowup",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-midpoint-rk",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-rk4",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-embedded-rk",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-adaptive-step",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-ab2",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-implicit-step",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-root-condition",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-stiffness",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-central-difference",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-difference-roundoff",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-cubic-spline",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-natural-spline",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-barycentric",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-runge",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-chebyshev-nodes",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-trig-interp",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-krylov",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-arnoldi",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-gmres",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-gmres-restart",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ma-preconditioning",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-molecular-ion",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-exact-mass",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-mplusone",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-fragment-charge",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-nplusone",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-triplet-weights",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-j-coupling",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-equivalent-nmr",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-cip-number",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-cip-tiebreak",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-rs-view",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  },
+  {
+    "slug": "ki-rs-optical",
+    "aliases": [],
+    "hits": [],
+    "reviewed": true,
+    "decision": "retained-distinct-target",
+    "contextReview": "Archive term scan plus nearest-record/context comparison found no same teaching target. Token absence alone was not treated as proof."
+  }
+]

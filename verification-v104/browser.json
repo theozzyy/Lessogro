@@ -1,0 +1,137 @@
+{
+  "scope": "Actual local Chromium DOM/CSS with synthetic RPC; SQL behaviour separately tested in PGlite. No live/physical-device claim",
+  "productionWrites": 0,
+  "activeNavHidden": true,
+  "navReturnsOnResultAndExit": true,
+  "allControlsReachable": true,
+  "independentScopeControls": true,
+  "autoOfferWithoutQueueLeave": true,
+  "selectedAnswerLockedAndRecoverable": true,
+  "noEarlyAnswerOrOpponentChoice": true,
+  "oneShortWaitingMessage": true,
+  "leaveRequiresConfirmation": true,
+  "pollDoesNotResetClock": true,
+  "numericFillAndRingSameClock": true,
+  "realFrameClockDecreases": true,
+  "soundsStopAfterAnswerMutedAndBackground": true,
+  "noCatchupSoundsOnForeground": true,
+  "reducedMotion": true,
+  "maxInflightRPC": 1,
+  "cancellationDoesNotResurrectQueue": true,
+  "oldOwnerOperationNotSentWithNewAccount": true,
+  "missingQuestionDoesNotInventResult": true,
+  "largeTextNoHorizontalOverflow": true,
+  "sizes": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "minTouchHeight": 56,
+      "questionFont": "18px"
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "18.4px"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "19.5px"
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "21.5px"
+    },
+    {
+      "theme": "dark",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "23.2px"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "minTouchHeight": 56,
+      "questionFont": "18px"
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "18.4px"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "19.5px"
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "21.5px"
+    },
+    {
+      "theme": "light",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "minTouchHeight": 60,
+      "questionFont": "23.2px"
+    }
+  ],
+  "timerSamples": [
+    {
+      "seconds": 20,
+      "ratio": 0.9970224975585937,
+      "color": "rgb(63, 195, 135)",
+      "ring": 0.9970224975585937,
+      "number": 20
+    },
+    {
+      "seconds": 10,
+      "ratio": 0.4988125,
+      "color": "rgb(239, 161, 66)",
+      "ring": 0.4988125,
+      "number": 10
+    },
+    {
+      "seconds": 4,
+      "ratio": 0.197014990234375,
+      "color": "rgb(228, 96, 88)",
+      "ring": 0.197014990234375,
+      "number": 4
+    },
+    {
+      "seconds": 0,
+      "ratio": 0,
+      "color": "rgb(228, 96, 88)",
+      "ring": 0,
+      "number": 0
+    }
+  ],
+  "errors": []
+}

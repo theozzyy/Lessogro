@@ -1,0 +1,28 @@
+{
+  "key": "v103-mz-iron-weeping",
+  "file": "assets/lessons-v103/mz-iron-weeping.svg",
+  "title": "Demir yüzeyindeki damla yalnız dışarıdan dökülmüş su olmayabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mz-iron-weeping.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Arkeolojik demirde terleme görünümünü etkin korozyonla ilişkilendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mz-iron-weeping",
+  "compositionFamily": "conservation-material-diagnosis",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html",
+  "sha256": "5a57c4ef573266e964ff3251fbfb92968de804844d4c5f2b86b9cc1b0de622e1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:corrosion-spots",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

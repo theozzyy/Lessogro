@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-raft-majority",
+  "file": "assets/lessons-v103/te-raft-majority.svg",
+  "title": "Çoğunluklar en az bir düğümde kesişir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-raft-majority.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Uzlaşımda çoğunluk kümelerinin kesişimini göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-raft-majority",
+  "compositionFamily": "consensus-log-layout",
+  "informationSource": "https://raft.github.io/raft.pdf",
+  "sha256": "ba1ae94b7b7ad5c2eaff2a0e9b6cd73f56cf4cb938dcef9fd45907e685b05035",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:quorum-sets",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

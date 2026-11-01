@@ -1,0 +1,28 @@
+{
+  "key": "v103-mz-drying-curve",
+  "file": "assets/lessons-v103/mz-drying-curve.svg",
+  "title": "Kurutmanın ilerlemesi tartım eğrisinden izlenebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mz-drying-curve.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Dondurarak kurutmada kütle platosunu izleme ve ölçüm etkisiyle yorumlamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mz-drying-curve",
+  "compositionFamily": "conservation-material-diagnosis",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/vacuum-freeze-drying-archaeological-artifacts.html",
+  "sha256": "5ff87c4870a7e545b0bda48b58ccaa6753adae4f12f6f0d27c3a19960f61b658",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:drying-curve",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

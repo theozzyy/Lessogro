@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-redundant",
+  "file": "assets/lessons-v103/en-redundant.svg",
+  "title": "Redundant iş bağlamında kişisel başarısızlık demek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-redundant.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Britanya iş dilindeki made redundant yapısını görev ihtiyacının sona ermesiyle okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-redundant",
+  "compositionFamily": "organizational-role-change",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/redundant",
+  "sha256": "d814d3d5464d73b25983fb511dae08ce01bfddef1bb97c0c7d423f5d2806169c",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:role-removal",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

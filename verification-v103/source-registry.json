@@ -1,0 +1,1407 @@
+{
+  "gram": {
+    "url": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+    "title": "Georgia Tech · Orthogonal sets",
+    "checkedAt": "2026-10-31"
+  },
+  "proj": {
+    "url": "https://textbooks.math.gatech.edu/ila/projections.html",
+    "title": "Georgia Tech · Orthogonal projection",
+    "checkedAt": "2026-10-31"
+  },
+  "rank": {
+    "url": "https://textbooks.math.gatech.edu/ila/rank-thm.html",
+    "title": "Georgia Tech · The rank theorem",
+    "checkedAt": "2026-10-31"
+  },
+  "basis": {
+    "url": "https://textbooks.math.gatech.edu/ila/dimension.html",
+    "title": "Georgia Tech · Basis and dimension",
+    "checkedAt": "2026-10-31"
+  },
+  "svd": {
+    "url": "https://fncbook.com/svd/",
+    "title": "Driscoll–Braun · Singular value decomposition",
+    "checkedAt": "2026-10-31"
+  },
+  "symm": {
+    "url": "https://fncbook.com/symm-eig/",
+    "title": "Driscoll–Braun · Symmetry and definiteness",
+    "checkedAt": "2026-10-31"
+  },
+  "cond": {
+    "url": "https://fncbook.com/conditioning/",
+    "title": "Driscoll–Braun · Problems and conditioning",
+    "checkedAt": "2026-10-31"
+  },
+  "newton": {
+    "url": "https://fncbook.com/newton/",
+    "title": "Driscoll–Braun · Newton’s method",
+    "checkedAt": "2026-10-31"
+  },
+  "secant": {
+    "url": "https://fncbook.com/secant/",
+    "title": "Driscoll–Braun · Interpolation-based methods",
+    "checkedAt": "2026-10-31"
+  },
+  "quad": {
+    "url": "https://fncbook.com/integration/",
+    "title": "Driscoll–Braun · Numerical integration",
+    "checkedAt": "2026-10-31"
+  },
+  "power": {
+    "url": "https://fncbook.com/power/",
+    "title": "Driscoll–Braun · Power iteration",
+    "checkedAt": "2026-10-31"
+  },
+  "compact": {
+    "url": "https://www.jirka.org/ra/html/sec_metcompact.html",
+    "title": "Jiří Lebl · Completeness and compactness",
+    "checkedAt": "2026-10-31"
+  },
+  "pivot": {
+    "url": "https://fncbook.com/pivoting/",
+    "title": "Driscoll–Braun · Row pivoting",
+    "checkedAt": "2026-10-31"
+  },
+  "hessian": {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems",
+    "title": "OpenStax · Maxima/minima problems",
+    "checkedAt": "2026-10-31"
+  },
+  "lagrange": {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/4-8-lagrange-multipliers",
+    "title": "OpenStax · Lagrange multipliers",
+    "checkedAt": "2026-10-31"
+  },
+  "divcurl": {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl",
+    "title": "OpenStax · Divergence and curl",
+    "checkedAt": "2026-10-31"
+  },
+  "green": {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-4-greens-theorem",
+    "title": "OpenStax · Green’s theorem",
+    "checkedAt": "2026-10-31"
+  },
+  "stokes": {
+    "url": "https://openstax.org/books/calculus-volume-3/pages/6-7-stokes-theorem",
+    "title": "OpenStax · Stokes’ theorem",
+    "checkedAt": "2026-10-31"
+  },
+  "clt": {
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages",
+    "title": "OpenStax · Central limit theorem",
+    "checkedAt": "2026-10-31"
+  },
+  "ci": {
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution",
+    "title": "OpenStax · Confidence intervals",
+    "checkedAt": "2026-10-31"
+  },
+  "expdist": {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3667.htm",
+    "title": "NIST · Exponential distribution",
+    "checkedAt": "2026-10-31"
+  },
+  "gumbel": {
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366g.htm",
+    "title": "NIST · Extreme value type I distribution",
+    "checkedAt": "2026-10-31"
+  },
+  "compton": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect",
+    "title": "OpenStax · Compton effect",
+    "checkedAt": "2026-10-31"
+  },
+  "broglie": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves",
+    "title": "OpenStax · De Broglie’s matter waves",
+    "checkedAt": "2026-10-31"
+  },
+  "uncertain": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle",
+    "title": "OpenStax · Uncertainty principle",
+    "checkedAt": "2026-10-31"
+  },
+  "box": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box",
+    "title": "OpenStax · Quantum particle in a box",
+    "checkedAt": "2026-10-31"
+  },
+  "tunnel": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers",
+    "title": "OpenStax · Quantum tunneling",
+    "checkedAt": "2026-10-31"
+  },
+  "zeeman": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/8-2-orbital-magnetic-dipole-moment-of-the-electron",
+    "title": "OpenStax · Orbital magnetic dipole",
+    "checkedAt": "2026-10-31"
+  },
+  "spin": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/8-3-electron-spin",
+    "title": "OpenStax · Electron spin",
+    "checkedAt": "2026-10-31"
+  },
+  "xray": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays",
+    "title": "OpenStax · Atomic spectra and X-rays",
+    "checkedAt": "2026-10-31"
+  },
+  "laser": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers",
+    "title": "OpenStax · Lasers",
+    "checkedAt": "2026-10-31"
+  },
+  "fermi": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals",
+    "title": "OpenStax · Free-electron model",
+    "checkedAt": "2026-10-31"
+  },
+  "super": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity",
+    "title": "OpenStax · Superconductivity",
+    "checkedAt": "2026-10-31"
+  },
+  "damp": {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations",
+    "title": "OpenStax · Damped oscillations",
+    "checkedAt": "2026-10-31"
+  },
+  "inertia": {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia",
+    "title": "OpenStax · Moments of inertia",
+    "checkedAt": "2026-10-31"
+  },
+  "gyro": {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope",
+    "title": "OpenStax · Precession",
+    "checkedAt": "2026-10-31"
+  },
+  "visc": {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+    "title": "OpenStax · Viscosity and turbulence",
+    "checkedAt": "2026-10-31"
+  },
+  "shock": {
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/17-8-shock-waves",
+    "title": "OpenStax · Shock waves",
+    "checkedAt": "2026-10-31"
+  },
+  "maxwell": {
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds",
+    "title": "OpenStax · Molecular speeds",
+    "checkedAt": "2026-10-31"
+  },
+  "carnot": {
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle",
+    "title": "OpenStax · Carnot cycle",
+    "checkedAt": "2026-10-31"
+  },
+  "heat": {
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "title": "OpenStax · Heat transfer",
+    "checkedAt": "2026-10-31"
+  },
+  "bragg": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction",
+    "title": "OpenStax · X-ray diffraction",
+    "checkedAt": "2026-10-31"
+  },
+  "blackbody": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation",
+    "title": "OpenStax · Blackbody radiation",
+    "checkedAt": "2026-10-31"
+  },
+  "michelson": {
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer",
+    "title": "OpenStax · Michelson interferometer",
+    "checkedAt": "2026-10-31"
+  },
+  "mo": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory",
+    "title": "OpenStax · Molecular orbital theory",
+    "checkedAt": "2026-10-31"
+  },
+  "multiple": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds",
+    "title": "OpenStax · Multiple bonds",
+    "checkedAt": "2026-10-31"
+  },
+  "formal": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/7-4-formal-charges-and-resonance",
+    "title": "OpenStax · Formal charges",
+    "checkedAt": "2026-10-31"
+  },
+  "electrode": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "title": "OpenStax · Electrode potentials",
+    "checkedAt": "2026-10-31"
+  },
+  "lewis": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/15-2-lewis-acids-and-bases",
+    "title": "OpenStax · Lewis acids and bases",
+    "checkedAt": "2026-10-31"
+  },
+  "ethane": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/3-6-conformations-of-ethane",
+    "title": "OpenStax · Ethane conformations",
+    "checkedAt": "2026-10-31"
+  },
+  "butane": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/3-7-conformations-of-other-alkanes",
+    "title": "OpenStax · Alkane conformations",
+    "checkedAt": "2026-10-31"
+  },
+  "sn2": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction",
+    "title": "OpenStax · SN2 reaction",
+    "checkedAt": "2026-10-31"
+  },
+  "sn1": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction",
+    "title": "OpenStax · SN1 reaction",
+    "checkedAt": "2026-10-31"
+  },
+  "e2": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/11-8-the-e2-reaction-and-the-deuterium-isotope-effect",
+    "title": "OpenStax · E2 reaction",
+    "checkedAt": "2026-10-31"
+  },
+  "diels": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/14-5-characteristics-of-the-diels-alder-reaction",
+    "title": "OpenStax · Diels–Alder reaction",
+    "checkedAt": "2026-10-31"
+  },
+  "aromatic": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/15-3-aromaticity-and-the-huckel-4n-2-rule",
+    "title": "OpenStax · Aromaticity",
+    "checkedAt": "2026-10-31"
+  },
+  "ir": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/12-7-interpreting-infrared-spectra",
+    "title": "OpenStax · Infrared spectra",
+    "checkedAt": "2026-10-31"
+  },
+  "nmr": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/13-3-chemical-shifts",
+    "title": "OpenStax · Chemical shifts",
+    "checkedAt": "2026-10-31"
+  },
+  "nernst": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium",
+    "title": "OpenStax · Potential, free energy, equilibrium",
+    "checkedAt": "2026-10-31"
+  },
+  "coupled": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/15-3-coupled-equilibria",
+    "title": "OpenStax · Coupled equilibria",
+    "checkedAt": "2026-10-31"
+  },
+  "octet": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+    "title": "OpenStax · Lewis symbols and structures",
+    "checkedAt": "2026-10-31"
+  },
+  "hybrid": {
+    "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+    "title": "OpenStax · Hybrid orbitals",
+    "checkedAt": "2026-10-31"
+  },
+  "chair": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/4-5-conformations-of-cyclohexane",
+    "title": "OpenStax · Cyclohexane conformations",
+    "checkedAt": "2026-10-31"
+  },
+  "endomem": {
+    "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins",
+    "title": "OpenStax · Endomembrane system",
+    "checkedAt": "2026-10-31"
+  },
+  "cytoskeleton": {
+    "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton",
+    "title": "OpenStax · Cytoskeleton",
+    "checkedAt": "2026-10-31"
+  },
+  "junctions": {
+    "url": "https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities",
+    "title": "OpenStax · Cell connections",
+    "checkedAt": "2026-10-31"
+  },
+  "receptors": {
+    "url": "https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors",
+    "title": "OpenStax · Cellular receptors",
+    "checkedAt": "2026-10-31"
+  },
+  "signals": {
+    "url": "https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal",
+    "title": "OpenStax · Signal propagation",
+    "checkedAt": "2026-10-31"
+  },
+  "epigenetic": {
+    "url": "https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation",
+    "title": "OpenStax · Epigenetic regulation",
+    "checkedAt": "2026-10-31"
+  },
+  "translation": {
+    "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+    "title": "OpenStax · Protein synthesis",
+    "checkedAt": "2026-10-31"
+  },
+  "repair": {
+    "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair",
+    "title": "OpenStax · DNA repair",
+    "checkedAt": "2026-10-31"
+  },
+  "proteinlife": {
+    "url": "https://openstax.org/books/biology-2e/pages/16-6-eukaryotic-translational-and-post-translational-gene-regulation",
+    "title": "OpenStax · Post-translational regulation",
+    "checkedAt": "2026-10-31"
+  },
+  "plantlight": {
+    "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+    "title": "OpenStax · Plant sensory responses",
+    "checkedAt": "2026-10-31"
+  },
+  "plantfood": {
+    "url": "https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants",
+    "title": "OpenStax · Plant nutritional adaptations",
+    "checkedAt": "2026-10-31"
+  },
+  "fungi": {
+    "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi",
+    "title": "OpenStax · Ecology of fungi",
+    "checkedAt": "2026-10-31"
+  },
+  "contract": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+    "title": "OpenStax · Contraction and relaxation",
+    "checkedAt": "2026-10-31"
+  },
+  "tcell": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+    "title": "OpenStax · T lymphocytes",
+    "checkedAt": "2026-10-31"
+  },
+  "antibody": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies",
+    "title": "OpenStax · Antibodies",
+    "checkedAt": "2026-10-31"
+  },
+  "lymph": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "title": "OpenStax · Lymphatic anatomy",
+    "checkedAt": "2026-10-31"
+  },
+  "clot": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+    "title": "OpenStax · Hemostasis",
+    "checkedAt": "2026-10-31"
+  },
+  "pth": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+    "title": "OpenStax · Parathyroid glands",
+    "checkedAt": "2026-10-31"
+  },
+  "adrenal": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+    "title": "OpenStax · Adrenal glands",
+    "checkedAt": "2026-10-31"
+  },
+  "digestion": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+    "title": "OpenStax · Digestion and absorption",
+    "checkedAt": "2026-10-31"
+  },
+  "stomach": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+    "title": "OpenStax · Stomach",
+    "checkedAt": "2026-10-31"
+  },
+  "pancreas": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "title": "OpenStax · Accessory digestive organs",
+    "checkedAt": "2026-10-31"
+  },
+  "gastransport": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+    "title": "OpenStax · Gas transport",
+    "checkedAt": "2026-10-31"
+  },
+  "cardiac-conduct": {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+    "title": "OpenStax · Cardiac electrical activity",
+    "checkedAt": "2026-10-31"
+  },
+  "protohr": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-2-the-h-r-diagram-and-the-study-of-stellar-evolution",
+    "title": "OpenStax · Protostar evolution",
+    "checkedAt": "2026-10-31"
+  },
+  "fusion": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+    "title": "OpenStax · Solar nuclear reactions",
+    "checkedAt": "2026-10-31"
+  },
+  "late-star": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+    "title": "OpenStax · Further stellar evolution",
+    "checkedAt": "2026-10-31"
+  },
+  "white-dwarf": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars",
+    "title": "OpenStax · Low-mass star remnants",
+    "checkedAt": "2026-10-31"
+  },
+  "core-collapse": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish",
+    "title": "OpenStax · Core collapse",
+    "checkedAt": "2026-10-31"
+  },
+  "binary-evo": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+    "title": "OpenStax · Binary stellar evolution",
+    "checkedAt": "2026-10-31"
+  },
+  "stellar-lines": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion",
+    "title": "OpenStax · Stellar spectral diagnostics",
+    "checkedAt": "2026-10-31"
+  },
+  "gas": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas",
+    "title": "OpenStax · Interstellar gas",
+    "checkedAt": "2026-10-31"
+  },
+  "galaxy-mass": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies",
+    "title": "OpenStax · Properties of galaxies",
+    "checkedAt": "2026-10-31"
+  },
+  "cosmomodel": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe",
+    "title": "OpenStax · Cosmological model",
+    "checkedAt": "2026-10-31"
+  },
+  "nucleosynthesis": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe",
+    "title": "OpenStax · Early nucleosynthesis",
+    "checkedAt": "2026-10-31"
+  },
+  "decoupling": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+    "title": "OpenStax · Recombination and background",
+    "checkedAt": "2026-10-31"
+  },
+  "cosmicweb": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+    "title": "OpenStax · Large-scale structure",
+    "checkedAt": "2026-10-31"
+  },
+  "darkmatter": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+    "title": "OpenStax · Dark matter evidence",
+    "checkedAt": "2026-10-31"
+  },
+  "bh-anatomy": {
+    "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "title": "NASA Science · Black-hole anatomy",
+    "checkedAt": "2026-10-31"
+  },
+  "pores": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/14-1-groundwater-and-aquifers/",
+    "title": "Steven Earle · Groundwater and aquifers",
+    "checkedAt": "2026-10-31"
+  },
+  "darcy": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/14-2-groundwater-flow/",
+    "title": "Steven Earle · Groundwater flow",
+    "checkedAt": "2026-10-31"
+  },
+  "well": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/14-3-groundwater-extraction/",
+    "title": "Steven Earle · Groundwater extraction",
+    "checkedAt": "2026-10-31"
+  },
+  "sediment-flow": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+    "title": "Steven Earle · Stream erosion and deposition",
+    "checkedAt": "2026-10-31"
+  },
+  "streamform": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-4-stream-types/",
+    "title": "Steven Earle · Stream types",
+    "checkedAt": "2026-10-31"
+  },
+  "structures": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/6-4-sedimentary-structures-and-fossils/",
+    "title": "Steven Earle · Sedimentary structures",
+    "checkedAt": "2026-10-31"
+  },
+  "relative": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/8-2-relative-dating-methods/",
+    "title": "Steven Earle · Relative dating methods",
+    "checkedAt": "2026-10-31"
+  },
+  "plutons": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/3-5-intrusive-igneous-bodies/",
+    "title": "Steven Earle · Intrusive igneous bodies",
+    "checkedAt": "2026-10-31"
+  },
+  "volcanoforms": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/4-3-types-of-volcanoes/",
+    "title": "Steven Earle · Types of volcanoes",
+    "checkedAt": "2026-10-31"
+  },
+  "magma": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/4-2-magma-composition-and-eruption-style/",
+    "title": "Steven Earle · Magma and eruption style",
+    "checkedAt": "2026-10-31"
+  },
+  "magnetic-stripes": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-3-geological-renaissance-of-the-mid-20th-century/",
+    "title": "Steven Earle · Plate-tectonic evidence",
+    "checkedAt": "2026-10-31"
+  },
+  "deep-quakes": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-2-earthquakes-and-plate-tectonics/",
+    "title": "Steven Earle · Earthquakes and plate tectonics",
+    "checkedAt": "2026-10-31"
+  },
+  "rupture": {
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/",
+    "title": "Steven Earle · Elastic deformation and rupture",
+    "checkedAt": "2026-10-31"
+  },
+  "segtree": {
+    "url": "https://cp-algorithms.com/data_structures/segment_tree.html",
+    "title": "CP-Algorithms · Segment tree",
+    "checkedAt": "2026-10-31"
+  },
+  "fenwick": {
+    "url": "https://cp-algorithms.com/data_structures/fenwick.html",
+    "title": "CP-Algorithms · Fenwick tree",
+    "checkedAt": "2026-10-31"
+  },
+  "sparse": {
+    "url": "https://cp-algorithms.com/data_structures/sparse-table.html",
+    "title": "CP-Algorithms · Sparse table",
+    "checkedAt": "2026-10-31"
+  },
+  "suffix": {
+    "url": "https://cp-algorithms.com/string/suffix-array.html",
+    "title": "CP-Algorithms · Suffix array",
+    "checkedAt": "2026-10-31"
+  },
+  "prefix": {
+    "url": "https://cp-algorithms.com/string/prefix-function.html",
+    "title": "CP-Algorithms · Prefix function",
+    "checkedAt": "2026-10-31"
+  },
+  "zfunc": {
+    "url": "https://cp-algorithms.com/string/z-function.html",
+    "title": "CP-Algorithms · Z function",
+    "checkedAt": "2026-10-31"
+  },
+  "aho": {
+    "url": "https://cp-algorithms.com/string/aho_corasick.html",
+    "title": "CP-Algorithms · Aho–Corasick",
+    "checkedAt": "2026-10-31"
+  },
+  "strhash": {
+    "url": "https://cp-algorithms.com/string/string-hashing.html",
+    "title": "CP-Algorithms · String hashing",
+    "checkedAt": "2026-10-31"
+  },
+  "wal": {
+    "url": "https://www.postgresql.org/docs/current/wal-intro.html",
+    "title": "PostgreSQL · Write-ahead logging",
+    "checkedAt": "2026-10-31"
+  },
+  "mvcc": {
+    "url": "https://www.postgresql.org/docs/current/mvcc-intro.html",
+    "title": "PostgreSQL · Multiversion concurrency",
+    "checkedAt": "2026-10-31"
+  },
+  "iso": {
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "title": "PostgreSQL · Transaction isolation",
+    "checkedAt": "2026-10-31"
+  },
+  "2pc": {
+    "url": "https://www.postgresql.org/docs/current/two-phase.html",
+    "title": "PostgreSQL · Two-phase transactions",
+    "checkedAt": "2026-10-31"
+  },
+  "raft": {
+    "url": "https://raft.github.io/raft.pdf",
+    "title": "Ongaro–Ousterhout · Raft, extended paper",
+    "checkedAt": "2026-10-31"
+  },
+  "paging": {
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+    "title": "Arpaci-Dusseau · OSTEP, Paging",
+    "checkedAt": "2026-10-31"
+  },
+  "scheduling": {
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+    "title": "Arpaci-Dusseau · OSTEP, Scheduling",
+    "checkedAt": "2026-10-31"
+  },
+  "locks": {
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+    "title": "Arpaci-Dusseau · OSTEP, Locks",
+    "checkedAt": "2026-10-31"
+  },
+  "hugepages": {
+    "url": "https://www.kernel.org/doc/html/latest/admin-guide/mm/hugetlbpage.html",
+    "title": "Linux Kernel · HugeTLB pages",
+    "checkedAt": "2026-10-31"
+  },
+  "quic": {
+    "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+    "title": "IETF · RFC 9000 QUIC",
+    "checkedAt": "2026-10-31"
+  },
+  "knapsack": {
+    "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+    "title": "CP-Algorithms · Knapsack",
+    "checkedAt": "2026-10-31"
+  },
+  "lca": {
+    "url": "https://cp-algorithms.com/graph/lca_binary_lifting.html",
+    "title": "CP-Algorithms · Lowest common ancestor",
+    "checkedAt": "2026-10-31"
+  },
+  "scc": {
+    "url": "https://cp-algorithms.com/graph/strongly-connected-components.html",
+    "title": "CP-Algorithms · Strongly connected components",
+    "checkedAt": "2026-10-31"
+  },
+  "bellman": {
+    "url": "https://cp-algorithms.com/graph/bellman_ford.html",
+    "title": "CP-Algorithms · Bellman–Ford",
+    "checkedAt": "2026-10-31"
+  },
+  "floyd": {
+    "url": "https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.html",
+    "title": "CP-Algorithms · Floyd–Warshall",
+    "checkedAt": "2026-10-31"
+  },
+  "judgment": {
+    "url": "https://nobaproject.com/modules/judgment-and-decision-making",
+    "title": "Noba · Max Bazerman, Judgment and decision making",
+    "checkedAt": "2026-10-31"
+  },
+  "attention": {
+    "url": "https://nobaproject.com/modules/attention",
+    "title": "Noba · Frances Friedrich, Attention",
+    "checkedAt": "2026-10-31"
+  },
+  "conditioning": {
+    "url": "https://nobaproject.com/modules/conditioning-and-learning",
+    "title": "Noba · Mark Bouton, Conditioning and learning",
+    "checkedAt": "2026-10-31"
+  },
+  "eyewitness": {
+    "url": "https://nobaproject.com/modules/eyewitness-testimony-and-memory-biases",
+    "title": "Noba · Laney–Loftus, Memory biases",
+    "checkedAt": "2026-10-31"
+  },
+  "tom": {
+    "url": "https://nobaproject.com/modules/theory-of-mind",
+    "title": "Noba · Bertram Malle, Theory of mind",
+    "checkedAt": "2026-10-31"
+  },
+  "language-use": {
+    "url": "https://nobaproject.com/modules/language-and-language-use",
+    "title": "Noba · Yoshihisa Kashima, Language use",
+    "checkedAt": "2026-10-31"
+  },
+  "field-methods": {
+    "url": "https://nobaproject.com/modules/conducting-psychology-research-in-the-real-world",
+    "title": "Noba · Matthias Mehl, Field research",
+    "checkedAt": "2026-10-31"
+  },
+  "child-methods": {
+    "url": "https://nobaproject.com/modules/research-methods-in-developmental-psychology",
+    "title": "Noba · Lukowski–Milojevich, Developmental methods",
+    "checkedAt": "2026-10-31"
+  },
+  "design": {
+    "url": "https://nobaproject.com/modules/research-designs",
+    "title": "Noba · Christie Scollon, Research designs",
+    "checkedAt": "2026-10-31"
+  },
+  "prereg": {
+    "url": "https://www.cos.io/initiatives/prereg",
+    "title": "Center for Open Science · Preregistration",
+    "checkedAt": "2026-10-31"
+  },
+  "registered-report": {
+    "url": "https://www.cos.io/initiatives/registered-reports",
+    "title": "Center for Open Science · Registered Reports",
+    "checkedAt": "2026-10-31"
+  },
+  "reliable": {
+    "url": "https://plato.stanford.edu/entries/reliabilism/",
+    "title": "Stanford Encyclopedia of Philosophy · Reliabilist epistemology",
+    "checkedAt": "2026-10-31"
+  },
+  "foundations": {
+    "url": "https://plato.stanford.edu/entries/justep-foundational/",
+    "title": "Stanford Encyclopedia of Philosophy · Foundationalist justification",
+    "checkedAt": "2026-10-31"
+  },
+  "coherence": {
+    "url": "https://plato.stanford.edu/entries/justep-coherence/",
+    "title": "Stanford Encyclopedia of Philosophy · Coherentist justification",
+    "checkedAt": "2026-10-31"
+  },
+  "regress": {
+    "url": "https://plato.stanford.edu/entries/skepticism/",
+    "title": "Stanford Encyclopedia of Philosophy · Skepticism: regress and closure",
+    "checkedAt": "2026-10-31"
+  },
+  "realism": {
+    "url": "https://plato.stanford.edu/entries/scientific-realism/",
+    "title": "Stanford Encyclopedia of Philosophy · Scientific realism",
+    "checkedAt": "2026-10-31"
+  },
+  "underdetermination": {
+    "url": "https://plato.stanford.edu/entries/scientific-underdetermination/",
+    "title": "Stanford Encyclopedia of Philosophy · Underdetermination",
+    "checkedAt": "2026-10-31"
+  },
+  "supervenience": {
+    "url": "https://plato.stanford.edu/entries/supervenience/",
+    "title": "Stanford Encyclopedia of Philosophy · Supervenience",
+    "checkedAt": "2026-10-31"
+  },
+  "epiphenomenal": {
+    "url": "https://plato.stanford.edu/entries/epiphenomenalism/",
+    "title": "Stanford Encyclopedia of Philosophy · Epiphenomenalism",
+    "checkedAt": "2026-10-31"
+  },
+  "countercause": {
+    "url": "https://plato.stanford.edu/entries/causation-counterfactual/",
+    "title": "Stanford Encyclopedia of Philosophy · Counterfactual causation",
+    "checkedAt": "2026-10-31"
+  },
+  "moralluck": {
+    "url": "https://plato.stanford.edu/entries/moral-luck/",
+    "title": "Stanford Encyclopedia of Philosophy · Moral luck",
+    "checkedAt": "2026-10-31"
+  },
+  "pap": {
+    "url": "https://plato.stanford.edu/entries/alternative-possibilities/",
+    "title": "Stanford Encyclopedia of Philosophy · Alternative possibilities",
+    "checkedAt": "2026-10-31"
+  },
+  "supererogation": {
+    "url": "https://plato.stanford.edu/entries/supererogation/",
+    "title": "Stanford Encyclopedia of Philosophy · Supererogation",
+    "checkedAt": "2026-10-31"
+  },
+  "particularism": {
+    "url": "https://plato.stanford.edu/entries/moral-particularism/",
+    "title": "Stanford Encyclopedia of Philosophy · Moral particularism",
+    "checkedAt": "2026-10-31"
+  },
+  "linocut": {
+    "url": "https://cameo.mfa.org/wiki/Linocut",
+    "title": "MFA Boston · CAMEO: Linocut",
+    "checkedAt": "2026-10-31"
+  },
+  "ikat": {
+    "url": "https://cameo.mfa.org/wiki/Ikat",
+    "title": "MFA Boston · CAMEO: Ikat",
+    "checkedAt": "2026-10-31"
+  },
+  "shibori": {
+    "url": "https://cameo.mfa.org/wiki/Shibori",
+    "title": "MFA Boston · CAMEO: Shibori",
+    "checkedAt": "2026-10-31"
+  },
+  "jacquard": {
+    "url": "https://cameo.mfa.org/wiki/Jacquard",
+    "title": "MFA Boston · CAMEO: Jacquard",
+    "checkedAt": "2026-10-31"
+  },
+  "brocade": {
+    "url": "https://cameo.mfa.org/wiki/Brocade",
+    "title": "MFA Boston · CAMEO: Brocade",
+    "checkedAt": "2026-10-31"
+  },
+  "damask": {
+    "url": "https://cameo.mfa.org/wiki/Damask",
+    "title": "MFA Boston · CAMEO: Damask",
+    "checkedAt": "2026-10-31"
+  },
+  "velvet": {
+    "url": "https://cameo.mfa.org/wiki/Velvet",
+    "title": "MFA Boston · CAMEO: Velvet",
+    "checkedAt": "2026-10-31"
+  },
+  "doublecloth": {
+    "url": "https://cameo.mfa.org/wiki/Double_cloth",
+    "title": "MFA Boston · CAMEO: Double cloth",
+    "checkedAt": "2026-10-31"
+  },
+  "stipple": {
+    "url": "https://cameo.mfa.org/wiki/Stipple_engraving",
+    "title": "MFA Boston · CAMEO: Stipple engraving",
+    "checkedAt": "2026-10-31"
+  },
+  "caseinpaint": {
+    "url": "https://cameo.mfa.org/wiki/Casein_paint",
+    "title": "MFA Boston · CAMEO: Casein paint",
+    "checkedAt": "2026-10-31"
+  },
+  "scagliola": {
+    "url": "https://cameo.mfa.org/wiki/Scagliola",
+    "title": "MFA Boston · CAMEO: Scagliola",
+    "checkedAt": "2026-10-31"
+  },
+  "niello": {
+    "url": "https://cameo.mfa.org/wiki/Niello",
+    "title": "MFA Boston · CAMEO: Niello",
+    "checkedAt": "2026-10-31"
+  },
+  "metalwork": {
+    "url": "https://www.vam.ac.uk/articles/metalworking-techniques",
+    "title": "Victoria and Albert Museum · Metalworking techniques",
+    "checkedAt": "2026-10-31"
+  },
+  "burinprint": {
+    "url": "https://www.metmuseum.org/it/perspectives/materials-and-techniques-printmaking-engraving",
+    "title": "The Metropolitan Museum of Art · Engraving",
+    "checkedAt": "2026-10-31"
+  },
+  "cuendet": {
+    "url": "https://fondationcuendet.ch/en/collection/techniques-and-media/",
+    "title": "Fondation Cuendet · Techniques and media",
+    "checkedAt": "2026-10-31"
+  },
+  "fuguecraft": {
+    "url": "https://open.lib.umn.edu/musiccomposition/chapter/composing-a-fugue/",
+    "title": "Justin Rubin · Composing a fugue",
+    "checkedAt": "2026-10-31"
+  },
+  "binaryform": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/",
+    "title": "Brian Jarvis · Binary form",
+    "checkedAt": "2026-10-31"
+  },
+  "ternaryform": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/ternary-form/",
+    "title": "Brian Jarvis · Ternary form",
+    "checkedAt": "2026-10-31"
+  },
+  "sonataform": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/sonata-form/",
+    "title": "Brian Jarvis · Sonata form",
+    "checkedAt": "2026-10-31"
+  },
+  "pcintervals": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intervals-in-integer-notation/",
+    "title": "Lavengood–Moseley · Intervals in integer notation",
+    "checkedAt": "2026-10-31"
+  },
+  "pcsets": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/pc-sets-normal-order-and-transformations/",
+    "title": "Lavengood–Moseley · Pitch-class sets and transformations",
+    "checkedAt": "2026-10-31"
+  },
+  "primeform": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/set-class-and-prime-form/",
+    "title": "Lavengood–Moseley · Set class and prime form",
+    "checkedAt": "2026-10-31"
+  },
+  "icvector": {
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/interval-class-vectors/",
+    "title": "Hughes–Lavengood · Interval-class vectors",
+    "checkedAt": "2026-10-31"
+  },
+  "notesfreq": {
+    "url": "https://www.phys.unsw.edu.au/jw/notes.html",
+    "title": "UNSW · Note names, MIDI numbers and frequencies",
+    "checkedAt": "2026-10-31"
+  },
+  "tartini": {
+    "url": "https://www.phys.unsw.edu.au/jw/tartini-temperament.html",
+    "title": "Joe Wolfe, UNSW · Tartini tones and temperament",
+    "checkedAt": "2026-10-31"
+  },
+  "processmusic": {
+    "url": "https://open.lib.umn.edu/musiccomposition/chapter/process-music-minimalism/",
+    "title": "Justin Rubin · Process music",
+    "checkedAt": "2026-10-31"
+  },
+  "polytonal": {
+    "url": "https://open.lib.umn.edu/musiccomposition/chapter/polytonality/",
+    "title": "Justin Rubin · Polytonality",
+    "checkedAt": "2026-10-31"
+  },
+  "fanvault": {
+    "url": "https://www.canterbury-archaeology.org.uk/fan-vaulting",
+    "title": "Canterbury Historical and Archaeological Society · Fan vaulting",
+    "checkedAt": "2026-10-31"
+  },
+  "brickbonds": {
+    "url": "https://www.brick.org.uk/uploads/downloads/25.-Aesthetic-Brickwork.f1700252558.pdf",
+    "title": "Brick Development Association · Aesthetic brickwork",
+    "checkedAt": "2026-10-31"
+  },
+  "farmfabric": {
+    "url": "https://historicengland.org.uk/images-books/publications/maintenance-repair-trad-farm-buildings/heag157-maintenance-repair-traditional-farm-buildings/",
+    "title": "Historic England · Maintenance and repair of traditional farm buildings",
+    "checkedAt": "2026-10-31"
+  },
+  "limemortar": {
+    "url": "https://historicengland.org.uk/education/training-skills/training/webinars/recordings/webinar-on-mortars-for-conservation-part-1-history-and-materials/",
+    "title": "Historic England · Mortars: history and materials",
+    "checkedAt": "2026-10-31"
+  },
+  "externalinsulation": {
+    "url": "https://historicengland.org.uk/advice/technical-advice/retrofit-and-energy-efficiency-in-historic-buildings/upgrading-thermal-elements-installing-insulation/external-wall-insulation/",
+    "title": "Historic England · External wall insulation",
+    "checkedAt": "2026-10-31"
+  },
+  "condensation": {
+    "url": "https://www.gov.scot/publications/guide-conversion-traditional-buildings-2/pages/42/",
+    "title": "Scottish Government · Conversion of traditional buildings: condensation",
+    "checkedAt": "2026-10-31"
+  },
+  "ashlar": {
+    "url": "https://digital.kenyon.edu/baly/1144/",
+    "title": "Kenyon College · Rusticated ashlar wall documentation",
+    "checkedAt": "2026-10-31"
+  },
+  "spolia": {
+    "url": "https://webhelper.brown.edu/joukowsky/courses/artinantiquity/7270.html",
+    "title": "Brown University, Joukowsky Institute · Spolia",
+    "checkedAt": "2026-10-31"
+  },
+  "ccimetals": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html",
+    "title": "Canadian Conservation Institute · Caring for metal objects",
+    "checkedAt": "2026-10-31"
+  },
+  "ccisilver": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html",
+    "title": "Canadian Conservation Institute · Understanding silver tarnish",
+    "checkedAt": "2026-10-31"
+  },
+  "ccileather": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html",
+    "title": "Canadian Conservation Institute · Leather, skin and fur",
+    "checkedAt": "2026-10-31"
+  },
+  "ccibooks": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/basic-care-books.html",
+    "title": "Canadian Conservation Institute · Basic care of books",
+    "checkedAt": "2026-10-31"
+  },
+  "irongall": {
+    "url": "https://www.amphilsoc.org/blog/condition-issues-stack-iron-gall-ink-first-aps-roll-book-members",
+    "title": "Renée Wolcott, American Philosophical Society · Iron gall ink deterioration",
+    "checkedAt": "2026-10-31"
+  },
+  "cciglass": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/ceramics-glass-preventive-conservation.html",
+    "title": "Canadian Conservation Institute · Ceramic and glass objects",
+    "checkedAt": "2026-10-31"
+  },
+  "cciplastics": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-plastics-rubbers.html",
+    "title": "Canadian Conservation Institute · Plastics and rubbers",
+    "checkedAt": "2026-10-31"
+  },
+  "ccifreeze": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/vacuum-freeze-drying-archaeological-artifacts.html",
+    "title": "Canadian Conservation Institute · Vacuum freeze-drying",
+    "checkedAt": "2026-10-31"
+  },
+  "plasticadditives": {
+    "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-rubber-plastic.html",
+    "title": "Canadian Conservation Institute · Care of rubber and plastic",
+    "checkedAt": "2026-10-31"
+  },
+  "cylinderseal": {
+    "url": "https://art.thewalters.org/object/42.628/",
+    "title": "Walters Art Museum · Cylinder seal 42.628",
+    "checkedAt": "2026-10-31"
+  },
+  "bulla": {
+    "url": "https://collections.maa.cam.ac.uk/objects/563903/",
+    "title": "Cambridge Museum of Archaeology and Anthropology · Clay sealing Z46133.3",
+    "checkedAt": "2026-10-31"
+  },
+  "quipu": {
+    "url": "https://www.math.stonybrook.edu/~tony/whatsnew/may14/quipu.html",
+    "title": "Stony Brook University · Quipu and its knots",
+    "checkedAt": "2026-10-31"
+  },
+  "tally": {
+    "url": "https://www.londonmuseum.org.uk/collections/v/object-71971/tally-stick/",
+    "title": "London Museum · Tally stick 74.431",
+    "checkedAt": "2026-10-31"
+  },
+  "watermark": {
+    "url": "https://www.bl.uk/stories/blogs/posts/revealing-the-hidden-story-of-paper",
+    "title": "Camille Dekeyser, British Library · Hidden story of paper",
+    "checkedAt": "2026-10-31"
+  },
+  "paperlines": {
+    "url": "https://abacus.bates.edu/wmarchive/Information.html",
+    "title": "Robert W. Allison, Bates College · Watermarks and papermaking",
+    "checkedAt": "2026-10-31"
+  },
+  "isotopeorigins": {
+    "url": "https://mapapps.bgs.ac.uk/biosphereisotopedomains/index.html",
+    "title": "Evans et al., British Geological Survey · Biosphere isotope domains",
+    "checkedAt": "2026-10-31"
+  },
+  "srteeth": {
+    "url": "https://www.bgs.ac.uk/geological-research/bufi/bufi-current-research-projects/",
+    "title": "British Geological Survey · Isotope research in archaeological teeth",
+    "checkedAt": "2026-10-31"
+  },
+  "potterycontext": {
+    "url": "https://www.collections.yorkarchaeologicaltrust.co.uk/files/original/94597/GB2837-PUB-AY-16-06_Pottery-from-46-54-Fishergate_A-J-Mainman.pdf",
+    "title": "A. J. Mainman, York Archaeological Trust · Pottery from Fishergate",
+    "checkedAt": "2026-10-31"
+  },
+  "potteryjoins": {
+    "url": "https://www.archaeologists.net/work/toolkits/pottery/approaches-recording",
+    "title": "Chartered Institute for Archaeologists · Recording pottery",
+    "checkedAt": "2026-10-31"
+  },
+  "envarch": {
+    "url": "https://historicengland.org.uk/images-books/publications/environmental-archaeology-2nd/environmental_archaeology/",
+    "title": "Historic England · Environmental archaeology",
+    "checkedAt": "2026-10-31"
+  },
+  "archplants": {
+    "url": "https://historicengland.org.uk/research/methods/archaeology/archaeobotany/",
+    "title": "Historic England · Archaeobotany",
+    "checkedAt": "2026-10-31"
+  },
+  "animalbones": {
+    "url": "https://historicengland.org.uk/images-books/publications/animal-bones-and-archaeology/animal-bones-archaeology-handbook/",
+    "title": "Historic England · Animal bones and archaeology",
+    "checkedAt": "2026-10-31"
+  },
+  "ancientdna": {
+    "url": "https://www.eva.mpg.de/fileadmin/content_files/primatology/Molecular_Genetics_Laboratory/pdf/PaaboARG2004.pdf",
+    "title": "Pääbo et al. · Genetic analyses from ancient DNA",
+    "checkedAt": "2026-10-31"
+  },
+  "narrtime": {
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+    "title": "Scheffel–Weixler–Werner · Narrative time",
+    "checkedAt": "2026-10-31"
+  },
+  "focalization": {
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/18.html",
+    "title": "Burkhard Niederhoff · Focalization",
+    "checkedAt": "2026-10-31"
+  },
+  "impliedauthor": {
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/58.html",
+    "title": "Wolf Schmid · Implied author",
+    "checkedAt": "2026-10-31"
+  },
+  "impliedreader": {
+    "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/59.html",
+    "title": "Wolf Schmid · Implied reader",
+    "checkedAt": "2026-10-31"
+  },
+  "paratext": {
+    "url": "https://www.csmc.uni-hamburg.de/sfb-950/phase-1/project-area-a.html",
+    "title": "University of Hamburg · Paratexts in manuscript cultures",
+    "checkedAt": "2026-10-31"
+  },
+  "schemes": {
+    "url": "https://rhetoric.byu.edu/Figures/Schemes.htm",
+    "title": "Gideon O. Burton, BYU · Silva Rhetoricae: Schemes",
+    "checkedAt": "2026-10-31"
+  },
+  "epistrophe": {
+    "url": "https://rhetoric.byu.edu/Figures/E/epistrophe.htm",
+    "title": "Gideon O. Burton, BYU · epistrophe",
+    "checkedAt": "2026-10-31"
+  },
+  "epanalepsis": {
+    "url": "https://rhetoric.byu.edu/Figures/E/epanalepsis.htm",
+    "title": "Gideon O. Burton, BYU · epanalepsis",
+    "checkedAt": "2026-10-31"
+  },
+  "polyptoton": {
+    "url": "https://rhetoric.byu.edu/Figures/P/polyptoton.htm",
+    "title": "Gideon O. Burton, BYU · polyptoton",
+    "checkedAt": "2026-10-31"
+  },
+  "antanaclasis": {
+    "url": "https://rhetoric.byu.edu/Figures/A/antanaclasis.htm",
+    "title": "Gideon O. Burton, BYU · antanaclasis",
+    "checkedAt": "2026-10-31"
+  },
+  "asyndeton": {
+    "url": "https://rhetoric.byu.edu/Figures/A/asyndeton.htm",
+    "title": "Gideon O. Burton, BYU · asyndeton",
+    "checkedAt": "2026-10-31"
+  },
+  "polysyndeton": {
+    "url": "https://rhetoric.byu.edu/Figures/P/polysyndeton.htm",
+    "title": "Gideon O. Burton, BYU · polysyndeton",
+    "checkedAt": "2026-10-31"
+  },
+  "parenthesis": {
+    "url": "https://rhetoric.byu.edu/Figures/P/parenthesis.htm",
+    "title": "Gideon O. Burton, BYU · parenthesis",
+    "checkedAt": "2026-10-31"
+  },
+  "aposiopesis": {
+    "url": "https://rhetoric.byu.edu/Figures/A/aposiopesis.htm",
+    "title": "Gideon O. Burton, BYU · aposiopesis",
+    "checkedAt": "2026-10-31"
+  },
+  "litotes": {
+    "url": "https://rhetoric.byu.edu/Figures/L/litotes.htm",
+    "title": "Gideon O. Burton, BYU · litotes",
+    "checkedAt": "2026-10-31"
+  },
+  "en-serendipity": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/serendipity",
+    "title": "Oxford Advanced Learner’s Dictionary · serendipity",
+    "checkedAt": "2026-10-31"
+  },
+  "en-caveat": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/caveat",
+    "title": "Oxford Advanced Learner’s Dictionary · caveat",
+    "checkedAt": "2026-10-31"
+  },
+  "en-bottleneck": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/bottleneck",
+    "title": "Oxford Advanced Learner’s Dictionary · bottleneck",
+    "checkedAt": "2026-10-31"
+  },
+  "en-backlog": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/backlog",
+    "title": "Oxford Advanced Learner’s Dictionary · backlog",
+    "checkedAt": "2026-10-31"
+  },
+  "en-underpin": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/underpin",
+    "title": "Oxford Advanced Learner’s Dictionary · underpin",
+    "checkedAt": "2026-10-31"
+  },
+  "en-converge": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/converge",
+    "title": "Oxford Advanced Learner’s Dictionary · converge",
+    "checkedAt": "2026-10-31"
+  },
+  "en-diverge": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/diverge",
+    "title": "Oxford Advanced Learner’s Dictionary · diverge",
+    "checkedAt": "2026-10-31"
+  },
+  "en-albeit": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/albeit",
+    "title": "Oxford Advanced Learner’s Dictionary · albeit",
+    "checkedAt": "2026-10-31"
+  },
+  "en-whereby": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/whereby",
+    "title": "Oxford Advanced Learner’s Dictionary · whereby",
+    "checkedAt": "2026-10-31"
+  },
+  "en-tacit": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tacit",
+    "title": "Oxford Advanced Learner’s Dictionary · tacit",
+    "checkedAt": "2026-10-31"
+  },
+  "en-explicit": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/explicit",
+    "title": "Oxford Advanced Learner’s Dictionary · explicit",
+    "checkedAt": "2026-10-31"
+  },
+  "en-inadvertent": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/inadvertent",
+    "title": "Oxford Advanced Learner’s Dictionary · inadvertent",
+    "checkedAt": "2026-10-31"
+  },
+  "en-conspicuous": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/conspicuous",
+    "title": "Oxford Advanced Learner’s Dictionary · conspicuous",
+    "checkedAt": "2026-10-31"
+  },
+  "en-ambiguous": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/ambiguous",
+    "title": "Oxford Advanced Learner’s Dictionary · ambiguous",
+    "checkedAt": "2026-10-31"
+  },
+  "en-viable": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/viable",
+    "title": "Oxford Advanced Learner’s Dictionary · viable",
+    "checkedAt": "2026-10-31"
+  },
+  "en-ubiquitous": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/ubiquitous",
+    "title": "Oxford Advanced Learner’s Dictionary · ubiquitous",
+    "checkedAt": "2026-10-31"
+  },
+  "en-meticulous": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/meticulous",
+    "title": "Oxford Advanced Learner’s Dictionary · meticulous",
+    "checkedAt": "2026-10-31"
+  },
+  "en-sporadic": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/sporadic",
+    "title": "Oxford Advanced Learner’s Dictionary · sporadic",
+    "checkedAt": "2026-10-31"
+  },
+  "en-prerequisite_1": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/prerequisite_1",
+    "title": "Oxford Advanced Learner’s Dictionary · prerequisite",
+    "checkedAt": "2026-10-31"
+  },
+  "en-contingency": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/contingency",
+    "title": "Oxford Advanced Learner’s Dictionary · contingency",
+    "checkedAt": "2026-10-31"
+  },
+  "en-impetus": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/impetus",
+    "title": "Oxford Advanced Learner’s Dictionary · impetus",
+    "checkedAt": "2026-10-31"
+  },
+  "en-threshold": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/threshold",
+    "title": "Oxford Advanced Learner’s Dictionary · threshold",
+    "checkedAt": "2026-10-31"
+  },
+  "en-tenuous": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tenuous",
+    "title": "Oxford Advanced Learner’s Dictionary · tenuous",
+    "checkedAt": "2026-10-31"
+  },
+  "en-coherent": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/coherent",
+    "title": "Oxford Advanced Learner’s Dictionary · coherent",
+    "checkedAt": "2026-10-31"
+  },
+  "en-redundant": {
+    "url": "https://www.oxfordlearnersdictionaries.com/definition/english/redundant",
+    "title": "Oxford Advanced Learner’s Dictionary · redundant",
+    "checkedAt": "2026-10-31"
+  },
+  "eulerode": {
+    "url": "https://fncbook.com/euler/",
+    "title": "Driscoll–Braun · Euler method",
+    "checkedAt": "2026-10-31"
+  },
+  "ivpbasics": {
+    "url": "https://fncbook.com/basics/",
+    "title": "Driscoll–Braun · Initial-value problems",
+    "checkedAt": "2026-10-31"
+  },
+  "rkmethod": {
+    "url": "https://fncbook.com/rk/",
+    "title": "Driscoll–Braun · Runge–Kutta methods",
+    "checkedAt": "2026-10-31"
+  },
+  "adaptrk": {
+    "url": "https://fncbook.com/adaptive-rk/",
+    "title": "Driscoll–Braun · Adaptive Runge–Kutta",
+    "checkedAt": "2026-10-31"
+  },
+  "multistep": {
+    "url": "https://fncbook.com/multistep/",
+    "title": "Driscoll–Braun · Multistep methods",
+    "checkedAt": "2026-10-31"
+  },
+  "zerostable": {
+    "url": "https://fncbook.com/zerostability/",
+    "title": "Driscoll–Braun · Zero stability",
+    "checkedAt": "2026-10-31"
+  },
+  "stiff": {
+    "url": "https://fncbook.com/stiffness/",
+    "title": "Driscoll–Braun · Stiffness",
+    "checkedAt": "2026-10-31"
+  },
+  "fdiffs": {
+    "url": "https://fncbook.com/finitediffs/",
+    "title": "Driscoll–Braun · Finite differences",
+    "checkedAt": "2026-10-31"
+  },
+  "spline": {
+    "url": "https://fncbook.com/splines/",
+    "title": "Driscoll–Braun · Cubic splines",
+    "checkedAt": "2026-10-31"
+  },
+  "barycentric": {
+    "url": "https://fncbook.com/barycentric/",
+    "title": "Driscoll–Braun · Barycentric formula",
+    "checkedAt": "2026-10-31"
+  },
+  "rungenodes": {
+    "url": "https://fncbook.com/stability-1/",
+    "title": "Driscoll–Braun · Stability of interpolation",
+    "checkedAt": "2026-10-31"
+  },
+  "triginterp": {
+    "url": "https://fncbook.com/trig/",
+    "title": "Driscoll–Braun · Trigonometric interpolation",
+    "checkedAt": "2026-10-31"
+  },
+  "krylov": {
+    "url": "https://fncbook.com/subspace/",
+    "title": "Driscoll–Braun · Krylov subspaces",
+    "checkedAt": "2026-10-31"
+  },
+  "gmres": {
+    "url": "https://fncbook.com/gmres/",
+    "title": "Driscoll–Braun · GMRES",
+    "checkedAt": "2026-10-31"
+  },
+  "precondition": {
+    "url": "https://fncbook.com/precond/",
+    "title": "Driscoll–Braun · Preconditioning",
+    "checkedAt": "2026-10-31"
+  },
+  "massinterpret": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/12-2-interpreting-mass-spectra",
+    "title": "OpenStax · Interpreting mass spectra",
+    "checkedAt": "2026-10-31"
+  },
+  "nmrsplit": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/13-6-spin-spin-splitting-in-1h-nmr-spectra",
+    "title": "OpenStax · Spin–spin splitting",
+    "checkedAt": "2026-10-31"
+  },
+  "cip": {
+    "url": "https://openstax.org/books/organic-chemistry/pages/5-5-sequence-rules-for-specifying-configuration",
+    "title": "OpenStax · Configuration sequence rules",
+    "checkedAt": "2026-10-31"
+  },
+  "msu-nmr": {
+    "url": "https://www2.chemistry.msu.edu/faculty/reusch/virttxtjml/spectrpy/nmr/nmr1.htm",
+    "title": "Michigan State University · William Reusch, NMR spectroscopy",
+    "checkedAt": "2026-10-31"
+  },
+  "msu-stereo": {
+    "url": "https://www2.chemistry.msu.edu/faculty/reusch/virttxtjml/chapt11.htm",
+    "title": "Michigan State University · William Reusch, Stereoisomers II",
+    "checkedAt": "2026-10-31"
+  },
+  "wiener-bonds": {
+    "url": "https://www.wienerberger.co.uk/tips-and-advice/brickwork/how-do-i-choose-the-correct-brick-bonding-pattern.html",
+    "title": "Wienerberger · Brick bonding patterns",
+    "checkedAt": "2026-10-31"
+  }
+}

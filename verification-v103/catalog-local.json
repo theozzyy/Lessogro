@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-10-31",
+  "scope": "Isolated PostgreSQL/PGlite with synthetic catalogs, no network or production write.",
+  "file": "V103-KESFET-KATALOG.sql",
+  "sha256": "7cbd0f6fb0b732a9e2ada9c8a968f29207191119a47516aa598bd302a0e4767a",
+  "accountRows": 500,
+  "questRows": 500,
+  "scoredQuestionsAdded": 0,
+  "idempotent": true,
+  "contentConflictRejected": true,
+  "noteIdConflictRejected": true,
+  "questConflictRejected": true,
+  "allInsertsAtomic": true,
+  "oldSentinelPreserved": true,
+  "oldCatalogFingerprintsCheckedInSql": true,
+  "schemaRpcRlsRewardChanges": false,
+  "liveApplied": false
+}

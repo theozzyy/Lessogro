@@ -1,0 +1,28 @@
+{
+  "key": "v103-mz-ink-corrosion",
+  "file": "assets/lessons-v103/mz-ink-corrosion.svg",
+  "title": "Mürekkep çizgisi kâğıdın en zayıf hattına dönüşebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mz-ink-corrosion.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Demir mazı mürekkebinin çizgi boyunca taşıyıcı kaybıyla ilişkisini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mz-ink-corrosion",
+  "compositionFamily": "conservation-material-diagnosis",
+  "informationSource": "https://www.amphilsoc.org/blog/condition-issues-stack-iron-gall-ink-first-aps-roll-book-members",
+  "sha256": "e73030cc8000a8673bb459d2a63103243a1068bcea7b7ce1eabc8c95efa2dd60",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:ink-halo",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

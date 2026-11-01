@@ -1,0 +1,28 @@
+{
+  "key": "v103-mi-english-bond",
+  "file": "assets/lessons-v103/mi-english-bond.svg",
+  "title": "İngiliz örgüsünde tuğla sıralarının yönü değişir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mi-english-bond.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "İngiliz tuğla örgüsünde ardışık sıraların baş-yan düzenini okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mi-english-bond",
+  "compositionFamily": "masonry-bond-pattern",
+  "informationSource": "https://www.brick.org.uk/uploads/downloads/25.-Aesthetic-Brickwork.f1700252558.pdf",
+  "sha256": "b171cb85c7c4ef0a17aaebdb42a918c9f9f1682d0cd2b235b1d56e62d4c22020",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:brick-bond",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

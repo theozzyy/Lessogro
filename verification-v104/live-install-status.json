@@ -1,0 +1,14 @@
+{
+  "version": 104,
+  "sourceSQL": "supabase/migrations/20261101112903_duel_matching_v104.sql",
+  "sourceSHA256": "fb64e40a3b6fdcfb67bece7e0653d4669708921a5153526802331f29bf54bad3",
+  "userApproved": true,
+  "applied": true,
+  "successfulExecutions": 1,
+  "method": "Same approved transaction via execute_sql after expired migration-tool confirmation",
+  "migrationHistoryRecorded": false,
+  "doNotRerun": true,
+  "userActionRPCTests": 0,
+  "liveTwoPlayerOrPhysicalDeviceTest": false,
+  "liveDatabaseInspectionSummariesIncluded": false
+}

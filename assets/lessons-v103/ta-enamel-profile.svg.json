@@ -1,0 +1,28 @@
+{
+  "key": "v103-ta-enamel-profile",
+  "file": "assets/lessons-v103/ta-enamel-profile.svg",
+  "title": "Diş boyunca ölçüm yaşamın bir dönemini izleyebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ta-enamel-profile.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Diş minesi profilinin kayıt dönemini bütün yaşamdan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ta-enamel-profile",
+  "compositionFamily": "archaeological-evidence-model",
+  "informationSource": "https://www.bgs.ac.uk/geological-research/bufi/bufi-current-research-projects/",
+  "sha256": "b108d88f5ca7cb6de48d8ffb3a31ec197d6ce022d5f7b0fcb96bf50c66c193e8",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:tooth-profile",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

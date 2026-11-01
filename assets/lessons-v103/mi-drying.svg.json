@@ -1,0 +1,28 @@
+{
+  "key": "v103-mi-drying",
+  "file": "assets/lessons-v103/mi-drying.svg",
+  "title": "Yağmuru durdurmak duvarın kurumasını da düşünmeyi gerektirir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mi-drying.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Dış kabukta yağmur korunumu ile kuruma kapasitesini birlikte düşünmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mi-drying",
+  "compositionFamily": "building-detail-section",
+  "informationSource": "https://historicengland.org.uk/advice/technical-advice/retrofit-and-energy-efficiency-in-historic-buildings/upgrading-thermal-elements-installing-insulation/external-wall-insulation/",
+  "sha256": "a6e8cd6101c67242084da191687751db5920a73ceee776d263b11a5863fba101",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:wall-moisture",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

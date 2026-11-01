@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-davisson",
+  "file": "assets/lessons-v103/fi-davisson.svg",
+  "title": "Elektronlar kristalde kırınım izi bırakır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-davisson.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Elektron kırınımını madde dalgası için deneysel kanıt olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-davisson",
+  "compositionFamily": "ray-path",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves",
+  "sha256": "ff2d27c8ad0cd6a8c7c769fcdbec27a1683f5e75522c1532b0b7a73e406349b2",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:diffraction-spots",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

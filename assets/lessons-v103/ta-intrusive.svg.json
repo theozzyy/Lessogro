@@ -1,0 +1,28 @@
+{
+  "key": "v103-ta-intrusive",
+  "file": "assets/lessons-v103/ta-intrusive.svg",
+  "title": "Genç buluntu eski bir katmana sonradan girebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ta-intrusive.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sonradan karışmış genç buluntunun eski bağlamı nasıl yanıltabileceğini göstermek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ta-intrusive",
+  "compositionFamily": "archaeological-evidence-model",
+  "informationSource": "https://www.collections.yorkarchaeologicaltrust.co.uk/files/original/94597/GB2837-PUB-AY-16-06_Pottery-from-46-54-Fishergate_A-J-Mainman.pdf",
+  "sha256": "9873f8a6ac81afce666fe7461552b8070572643412ea2424045f00bb224cc8b1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:context-movement",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

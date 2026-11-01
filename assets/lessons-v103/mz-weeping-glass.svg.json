@@ -1,0 +1,28 @@
+{
+  "key": "v103-mz-weeping-glass",
+  "file": "assets/lessons-v103/mz-weeping-glass.svg",
+  "title": "Camın terlemesi yüzeydeki tuzlarla ilişkili olabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mz-weeping-glass.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Cam terlemesini nem çeken yüzey bileşenleriyle ilişkilendirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mz-weeping-glass",
+  "compositionFamily": "conservation-material-diagnosis",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/ceramics-glass-preventive-conservation.html",
+  "sha256": "b9e403f9f79bcd1fa1139a8b949ba56071e1145551a290a77ba8f65b94281a5c",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:glass-surface-water",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

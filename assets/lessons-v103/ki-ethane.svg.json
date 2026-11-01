@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-ethane",
+  "file": "assets/lessons-v103/ki-ethane.svg",
+  "title": "Tek bağ dönse de enerji düz kalmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-ethane.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Etanın konformasyon enerjisini bağ koparmadan yorumlamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-ethane",
+  "compositionFamily": "molecular-structure-process",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/3-6-conformations-of-ethane",
+  "sha256": "a96cce379e1ab2ea7d0a3412b389ed2819759f5dbcc5ffb2d87f6403060b971d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:newman-pair",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

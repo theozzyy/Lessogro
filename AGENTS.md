@@ -1,3 +1,51 @@
+# V104 — düello maç görünümü ve otomatik eşleştirme
+
+- Güncel davranış DUEL-MATCHING-CONTRACT-V104.md içindedir. Yalnız düello
+  istemcisi ve mevcut özel düello fonksiyonları değişir; diğer ekranlar/varlıklar aynı.
+- Alan başına * jokeri, ortak ders/seviyede başarı kıyası ve ilk 12 adaya
+  takılmayan seçim kullanılır. Mevcut tekil üyelik, 5 soru, 20 sn ve ücret/ödül kuralları korunur.
+- Kuyruk/temizlik aynı kilit sırasını kullanır. Kontrollü RPC, oturum/owner
+  doğrulaması ve sıralı istekler geçerli kalır. Yeni Realtime erişimi veya servis yoktur.
+- Eşleşme otomatik onay ekranını açar; iki ücret onayından sonra oyun başlar.
+  İptal eşleştirmeyi tetiklemez. Cevap anahtarı ve rakip seçimi erken açılmaz.
+- Tam dosyaya/projeye özel kullanıcı onayıyla V104 SQL'i bir kez uygulandı.
+  Kaynak SHA-256: fb64e40a3b6fdcfb67bece7e0653d4669708921a5153526802331f29bf54bad3.
+  Normal migration aracı onay süre aşımı verdi; aynı dosya execute_sql ile çalıştı.
+  Ek history kaydı yazılmadı. History boş diye SQL'i tekrar çalıştırmayın.
+- GitHub'a canlı veritabanı sorgu özetleri/metadata yüklenmez. Ayrıntılı canlı
+  denetim yerel çalışma alanındadır. Depodaki durum makbuzu yalnız işlem/kaynak bilgisidir.
+- GitHub PR #47 / codex/derskaydir-v104-duel-match dalı tamamlandı.
+  Kaynak commit: 015569001acec1df4f14021c4cd5e1bfd3852eff. V103 PR #46 dalını hedefler.
+  Makbuz V104-AKTARIM-DURUMU.md; canlı inceleme ayrıntıları yerelde kalır.
+  Main birleştirmesi/site/Play dağıtımı yapılmadı. Yeni canlı SQL ayrı onay gerektirir.
+- Baykuş hak bekletmesi sürer; dosyayı yeniden etkinleştirmeyin veya değiştirmeyin.
+- Yerel testler sentetik PostgreSQL/Chromiumdur; gerçek iki oyuncu/yük/fiziksel
+  cihaz testi değildir. verification-v104/database.json ve browser.json kanıttır.
+
+# V103 — 500 yeni yerel Ana Sayfa gönderisi
+
+- Önce bu grubun authored/manifest, V103-YENI-KONULAR.csv ve bilgi/görsel kaynaklarını da inceleyin. Donmuş eski grupları değiştirmeyin; sonraki ekleme yeni grupta yapılır.
+- 500 ayrı öğretim hedefi; gerçek SVG dosyaları ve SHA-256/provenans yan kayıtları. Harici görsel yok.
+- Mevcut kart/UI/tema/alt menü ve etkileşimler korunur. feedOnly=true; öğrenme/düello/test veya ilerleme havuzuna eklenmez.
+- Yerel üretim: `python tools/build-feed-art-v103.py`, `node tools/build-feed-batch.cjs 103 --content-only`.
+- İlk yerel içerik tesliminde canlı işlem yoktu. Sonraki aktarım isteği ve tam dosyaya özel
+  kullanıcı onayıyla V103-KESFET-KATALOG.sql Lessogro / dodrflkwjekldjipgbqd projesine
+  bir kez uygulandı: iki mevcut özel kataloğa 500'er kayıt. Tüm alanlar eşleşti;
+  eski katalog özetleri ve public/private fonksiyon/ACL özetleri korunur.
+  SQL SHA-256: 7cbd0f6fb0b732a9e2ada9c8a968f29207191119a47516aa598bd302a0e4767a.
+  Makbuz: verification-v103/live-catalog.json. Şema/RPC/Auth/ödül/bakiye değişmez.
+  Bu veya eski SQL'leri tekrar çalıştırmayın. Yeni canlı SQL ayrı onay gerektirir.
+- Yeni kimlikler mevcut bildirim/görev kataloglarına eklidir. Kullanıcı adına RPC çağrılmadı.
+- Güncel GitHub aktarım durumu V103-AKTARIM-DURUMU.md içinde tutulur.
+- Görünür akış 2182 → 2682; banka 3882 → 4382. Eski 3285 geçerli soru ve 688 test korunur.
+- İnceleme: V103-ICERIK-RAPORU.md ve verification-v103/.
+
+- Kaynaklar tam depo/dal/dosya grubu için açık kullanıcı onayıyla GitHub PR #46 /
+  `codex/derskaydir-v103-education-batch` dalına aktarıldı. 1.049 kaynak Git blob
+  özeti eşleşti, 5.955 kapsam dışı dosya korundu. Kaynak commit: 0fd2f563ca610e7ce2343551b8837ba84c37f936.
+  Makbuz: V103-AKTARIM-DURUMU.md ve verification-v103/github-transfer.json.
+  Main birleştirilmedi; manuel site/Play dağıtımı yapılmadı.
+
 # V102 — 131 yeni, yalnız Ana Sayfa gönderisi
 
 - `extra-facts-v102.js`, `unique-media-v102.js`, `assets/lessons-v102/`

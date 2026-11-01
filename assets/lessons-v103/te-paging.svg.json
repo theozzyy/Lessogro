@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-paging",
+  "file": "assets/lessons-v103/te-paging.svg",
+  "title": "Sanal sayfa fiziksel çerçeveye eşlenir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-paging.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sanal sayfa ile fiziksel çerçeve eşlemesini okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-paging",
+  "compositionFamily": "memory-page-layout",
+  "informationSource": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+  "sha256": "0ba798fa166e4dd112ca6c3862288ac95e69c550dd0960910c98efd8fe6b815e",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:page-map",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-competence",
+  "file": "assets/lessons-v103/co-competence.svg",
+  "title": "En büyük tane ile toplam taşınan miktarı ayır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-competence.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Akarsu yeterliliğini kapasitesinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-competence",
+  "compositionFamily": "sediment-transport-model",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+  "sha256": "ae55be41eda0b844904b85c5b3de3d81e6cf593a71cc2cd7d7ff61c892c85036",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:grain-capacity",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

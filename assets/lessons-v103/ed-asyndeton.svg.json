@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-asyndeton",
+  "file": "assets/lessons-v103/ed-asyndeton.svg",
+  "title": "Bağlaçları çıkarmak sıralamanın hızını değiştirebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-asyndeton.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Asindetonda bağlaç eksiltmesinin söz dizisi ritmini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-asyndeton",
+  "compositionFamily": "rhetorical-word-arrangement",
+  "informationSource": "https://rhetoric.byu.edu/Figures/A/asyndeton.htm",
+  "sha256": "b7715712e9523639479593b5888f6393def7d1b08b33e9c46870a8d180888f1a",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:conjunction-strip",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

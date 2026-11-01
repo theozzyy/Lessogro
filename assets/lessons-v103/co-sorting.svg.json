@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-sorting",
+  "file": "assets/lessons-v103/co-sorting.svg",
+  "title": "Küçük taneler büyükler arasındaki boşlukları doldurabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-sorting.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Boylanmanın taneler arası boşluklara etkisini açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-sorting",
+  "compositionFamily": "porous-material-section",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/14-1-groundwater-and-aquifers/",
+  "sha256": "a5802a07e095d5616dda64d419bc37b2579cd0d6b23d06bb422149d26388ed93",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:grain-packing",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

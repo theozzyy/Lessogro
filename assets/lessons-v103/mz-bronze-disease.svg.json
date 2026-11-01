@@ -1,0 +1,28 @@
+{
+  "key": "v103-mz-bronze-disease",
+  "file": "assets/lessons-v103/mz-bronze-disease.svg",
+  "title": "Bronz hastalığı yeşil patinayla aynı şey değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/mz-bronze-disease.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Bronz hastalığını klorür bağlantılı etkin korozyon olarak tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "mz-bronze-disease",
+  "compositionFamily": "conservation-material-diagnosis",
+  "informationSource": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html",
+  "sha256": "058a6028a4fa8ca08365c18d43d42ba611293c79c0426696fe05e6a0fdc49e86",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:corrosion-spots",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

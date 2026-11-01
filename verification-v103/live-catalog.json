@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-10-31",
+  "project": "Lessogro / dodrflkwjekldjipgbqd",
+  "file": "V103-KESFET-KATALOG.sql",
+  "sqlSha256": "7cbd0f6fb0b732a9e2ada9c8a968f29207191119a47516aa598bd302a0e4767a",
+  "approvedExactFile": true,
+  "executions": 1,
+  "applied": true,
+  "before": {
+    "account_total": 4366,
+    "quest_total": 2182,
+    "new_accounts": 0,
+    "new_quests": 0
+  },
+  "after": {
+    "new_quests": 500,
+    "old_quests": "605da283c34bbddfd239d68864fa7894",
+    "quest_total": 2682,
+    "new_accounts": 500,
+    "old_accounts": "310ce447a2162176ba13278088b1dcdb",
+    "account_total": 4866,
+    "quest_mismatches": 0,
+    "account_mismatches": 0,
+    "scored_questions_added": 0,
+    "function_acl_fingerprint": "9c53e5255ebc42dc09282da9421b08b2"
+  },
+  "oldCatalogsUnchanged": true,
+  "functionsAndAclUnchanged": true,
+  "userRpcsCalled": false,
+  "schemaOrRewardChanges": false
+}

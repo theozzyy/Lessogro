@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-fenwick",
+  "file": "assets/lessons-v103/te-fenwick.svg",
+  "title": "İkili dizin parçalı toplamları düzenler",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-fenwick.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Fenwick düğümlerinin aralık toplamı taşıdığını anlamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-fenwick",
+  "compositionFamily": "indexed-array-ranges",
+  "informationSource": "https://cp-algorithms.com/data_structures/fenwick.html",
+  "sha256": "afb35262050f0ab2fdfbb65d26838eb92c5a3b74c2b1299cb6957888d4ce5692",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:fenwick-intervals",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

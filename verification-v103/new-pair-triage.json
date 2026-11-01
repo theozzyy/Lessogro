@@ -1,0 +1,32 @@
+[
+  {
+    "a": "fi-zeeman",
+    "b": "fi-spin-orbit",
+    "score": 0.2428,
+    "goalA": "Zeeman etkisini manyetik etkileşim kaynaklı tayf ayrılması olarak tanımak.",
+    "goalB": "Spin–yörünge bağlaşımını dış alan Zeeman etkisinden ayırmak.",
+    "reviewed": true,
+    "decision": "distinct-targets",
+    "reason": "External magnetic field versus internal spin–orbital interaction."
+  },
+  {
+    "a": "te-wal",
+    "b": "te-redo",
+    "score": 0.2109,
+    "goalA": "WAL’ın yazma sırası kuralını anlamak.",
+    "goalB": "REDO’nun kalıcı günlükten yeniden uygulama görevini tanımak.",
+    "reviewed": true,
+    "decision": "distinct-targets",
+    "reason": "Write ordering before crash versus replay/recovery after crash."
+  },
+  {
+    "a": "mi-english-bond",
+    "b": "mi-flemish-bond",
+    "score": 0.2441,
+    "goalA": "İngiliz tuğla örgüsünde ardışık sıraların baş-yan düzenini okumak.",
+    "goalB": "Flaman tuğla örgüsünü aynı sıra içindeki dönüşümlü yüzlerle tanımak.",
+    "reviewed": true,
+    "decision": "distinct-targets",
+    "reason": "Alternating whole courses versus alternating faces within a course; actual bond geometry differs."
+  }
+]

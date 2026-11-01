@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-mo-order",
+  "file": "assets/lessons-v103/ki-mo-order.svg",
+  "title": "Bağ yapan ve bağ karşıtı elektronları ayrı say",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-mo-order.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Moleküler orbital doluluğundan bağ mertebesi hesaplamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-mo-order",
+  "compositionFamily": "energy-state-diagram",
+  "informationSource": "https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory",
+  "sha256": "61d8aedad062865052f6b220c511ce150942f8a98f9e61b1e261d3d2407481a1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:orbital-levels",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

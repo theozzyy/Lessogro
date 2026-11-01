@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-bragg",
+  "file": "assets/lessons-v103/fi-bragg.svg",
+  "title": "Kristal düzlemlerinin yol farkı yapıcı girişimi seçer",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-bragg.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Bragg koşulundaki açı sözleşmesini doğru okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-bragg",
+  "compositionFamily": "ray-path",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction",
+  "sha256": "48112d3b7e16253e57250f7a3556de9e585c24192f19bd8f73670ad212a53c17",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:bragg-rays",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

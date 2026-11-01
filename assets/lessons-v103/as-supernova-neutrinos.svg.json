@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-supernova-neutrinos",
+  "file": "assets/lessons-v103/as-supernova-neutrinos.svg",
+  "title": "Çekirdek çöküşünün enerjisinin çoğu ışık değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-supernova-neutrinos.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Çekirdek çöküşünde nötrino enerji taşınımını görünür ışıktan ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-supernova-neutrinos",
+  "compositionFamily": "supernova-energy-path",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish",
+  "sha256": "766bdcacf974bd4a02ab15f672fd75403311dce6cfbccdd382db9f8db4941f19",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:energy-partition",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

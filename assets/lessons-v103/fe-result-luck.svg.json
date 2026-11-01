@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-result-luck",
+  "file": "assets/lessons-v103/fe-result-luck.svg",
+  "title": "Aynı ihmal farklı sonuçlarla değerlendirilebilir mi?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-result-luck.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Sonuçsal ahlaki şansın denetim ilkesine gerilimini açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-result-luck",
+  "compositionFamily": "ethical-case-comparison",
+  "informationSource": "https://plato.stanford.edu/entries/moral-luck/",
+  "sha256": "d4eaefdbcd3df6bf08b38b3236767aea576a1857dc8c0c571ba41b5f1a39d051",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:moral-fork",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

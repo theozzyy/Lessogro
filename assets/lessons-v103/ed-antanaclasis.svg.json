@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-antanaclasis",
+  "file": "assets/lessons-v103/ed-antanaclasis.svg",
+  "title": "Tekrar eden kelime ikinci kullanımda anlam değiştirebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-antanaclasis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Antanaclasiste aynı sözcüğün anlam kaymasıyla tekrarını görmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-antanaclasis",
+  "compositionFamily": "rhetorical-word-arrangement",
+  "informationSource": "https://rhetoric.byu.edu/Figures/A/antanaclasis.htm",
+  "sha256": "64f11abb14930ae0378ba20cd2e95623dfea9764865f03a70a8582c92e77ff90",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:word-two-contexts",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

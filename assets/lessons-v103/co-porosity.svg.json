@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-porosity",
+  "file": "assets/lessons-v103/co-porosity.svg",
+  "title": "Boşluk miktarı, suyun kolay akmasıyla aynı değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-porosity.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Poroziteyi bağlantılı akış yollarından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-porosity",
+  "compositionFamily": "porous-material-section",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/14-1-groundwater-and-aquifers/",
+  "sha256": "6a39a0a225b7f3ad5dfd5dad482fd25a37619f5388737c42f6c0f710287a7f78",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:pore-network",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-ps-ambulatory",
+  "file": "assets/lessons-v103/ps-ambulatory.svg",
+  "title": "Özbildirim ile aygıt kaydı farklı bilgi verir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ps-ambulatory.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Gündelik ölçümde özbildirim ve aygıt verisini ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ps-ambulatory",
+  "compositionFamily": "research-design-layout",
+  "informationSource": "https://nobaproject.com/modules/conducting-psychology-research-in-the-real-world",
+  "sha256": "ce422aaabd5d64bb127ca8fd016c27071cf3fc5322a88c47943f054c9cc623d3",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:multimethod-record",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

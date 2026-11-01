@@ -1,0 +1,28 @@
+{
+  "key": "v103-ta-sherd-reuse",
+  "file": "assets/lessons-v103/ta-sherd-reuse.svg",
+  "title": "Kırık kap parçası ikinci bir işleve girebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ta-sherd-reuse.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Seramik kırığının yeniden işlevlendirilmesini ilk kap kullanımından ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ta-sherd-reuse",
+  "compositionFamily": "archaeological-evidence-model",
+  "informationSource": "https://www.archaeologists.net/work/toolkits/pottery/approaches-recording",
+  "sha256": "2e9a70041995fd11c54d6153c81121c39ca97a00d8fe947b633198504f56d4f6",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:sherd-repurpose",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

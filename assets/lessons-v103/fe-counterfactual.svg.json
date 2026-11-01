@@ -1,0 +1,28 @@
+{
+  "key": "v103-fe-counterfactual",
+  "file": "assets/lessons-v103/fe-counterfactual.svg",
+  "title": "Neden olmasaydı sonuç ne olurdu?",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fe-counterfactual.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Karşıolgusal nedensellikte olay çıkarma sınamasını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fe-counterfactual",
+  "compositionFamily": "dependence-causal-graph",
+  "informationSource": "https://plato.stanford.edu/entries/causation-counterfactual/",
+  "sha256": "5946faafe929c39893a9b5b29f833766824000ae81f3ce991b6c9a03679aa759",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_mind:counterfactual-path",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

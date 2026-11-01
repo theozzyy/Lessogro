@@ -1,0 +1,28 @@
+{
+  "key": "v103-ed-time-ellipsis",
+  "file": "assets/lessons-v103/ed-time-ellipsis.svg",
+  "title": "Anlatılmayan yıllar öykü zamanından silinmez",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ed-time-ellipsis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Anlatıda atlanan süreyi öykü dünyasında geçmemiş zamanla karıştırmamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ed-time-ellipsis",
+  "compositionFamily": "narrative-time-strips",
+  "informationSource": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+  "sha256": "9d23f5b8041d23ec3b30c186ea69956e54b045d3f2dbdce9ac655e771f8ea7cb",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:narrative-rates",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

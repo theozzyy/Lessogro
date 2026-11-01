@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-raft-log",
+  "file": "assets/lessons-v103/te-raft-log.svg",
+  "title": "Günlük sıra numarasıyla dönem birlikte karşılaştırılır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-raft-log.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Raft günlük eşleşmesinde dizin ve dönemi birlikte okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-raft-log",
+  "compositionFamily": "consensus-log-layout",
+  "informationSource": "https://raft.github.io/raft.pdf",
+  "sha256": "66a132b677171c55ee3bf1ef8c35245cfed9cf9cf3cb2576829c32a97b765ccf",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:replicated-logs",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

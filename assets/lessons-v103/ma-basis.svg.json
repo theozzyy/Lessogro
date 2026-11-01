@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-basis",
+  "file": "assets/lessons-v103/ma-basis.svg",
+  "title": "Bir bazın görevi hem kapsamak hem bağımsız kalmak",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-basis.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Baz için germe ve bağımsızlık koşullarını birlikte sınamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-basis",
+  "compositionFamily": "vector-plane",
+  "informationSource": "https://textbooks.math.gatech.edu/ila/dimension.html",
+  "sha256": "16c4f2fa9606fe6cd299446606573b4d94d1b35a3869dfb53c86348d28fff0b0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:basis-arrows",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

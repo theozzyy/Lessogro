@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-ticket-lock",
+  "file": "assets/lessons-v103/te-ticket-lock.svg",
+  "title": "Sıra numarası kilide giriş düzeni kurabilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-ticket-lock.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Bilet kilidinde sıra alma ve hizmet numarasını eşleştirmek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-ticket-lock",
+  "compositionFamily": "scheduling-gantt",
+  "informationSource": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf",
+  "sha256": "894336b9ad20a36ff2c68d0de563e8524410a68ca7cc62e3f5d6d5445fb21ce1",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:ticket-queue",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-sa-filigree",
+  "file": "assets/lessons-v103/sa-filigree.svg",
+  "title": "Telkâri ince metal telin çizgileriyle kurulur",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/sa-filigree.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Telkâriyi ince telin boşluklu bir yapı kurmasıyla açıklamak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "sa-filigree",
+  "compositionFamily": "decorative-material-technique",
+  "informationSource": "https://www.vam.ac.uk/articles/metalworking-techniques",
+  "sha256": "aafb5ba43704ed6302501aed04205e9c5904742e1215231161f14b151854deab",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_culture:filigree-loops",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

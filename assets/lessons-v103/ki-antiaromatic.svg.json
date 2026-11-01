@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-antiaromatic",
+  "file": "assets/lessons-v103/ki-antiaromatic.svg",
+  "title": "Dört elektronlu düzlemsel konjugasyon başka sonuç verir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-antiaromatic.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Antiaromatiklik ile aromatik olmamayı ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-antiaromatic",
+  "compositionFamily": "molecular-structure-process",
+  "informationSource": "https://openstax.org/books/organic-chemistry/pages/15-3-aromaticity-and-the-huckel-4n-2-rule",
+  "sha256": "5b48bd3d37d054f4580504a2c964eb023fafe9d38079272bc27f59536851688d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:aromatic-ring",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

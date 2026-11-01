@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-ab2",
+  "file": "assets/lessons-v103/ma-ab2.svg",
+  "title": "İki adımlı Adams–Bashforth geçmiş eğimleri kullanır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-ab2.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "AB2 yönteminin iki geçmiş eğime dayalı kuruluşunu tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-ab2",
+  "compositionFamily": "weighted-stage-table",
+  "informationSource": "https://fncbook.com/multistep/",
+  "sha256": "368ba6e728a37c9817c1305f9199c7911e4177376ee8a44d7063b297de045c50",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:history-weights",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-bi-desmosome",
+  "file": "assets/lessons-v103/bi-desmosome.svg",
+  "title": "Mekanik bağ ile haberleşme kanalı farklıdır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/bi-desmosome.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Desmozomun mekanik bağlama görevini kanal görevinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "bi-desmosome",
+  "compositionFamily": "cellular-section",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities",
+  "sha256": "1c49b176f2a18a33399c949fdc2214529b1a597d87d0c76bc513f56760b105e0",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_life:cell-junction",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

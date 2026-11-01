@@ -1,0 +1,28 @@
+{
+  "key": "v103-bi-photoperiod",
+  "file": "assets/lessons-v103/bi-photoperiod.svg",
+  "title": "Gece süresi de çiçeklenmeyi etkiler",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/bi-photoperiod.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Türün gün–gece yanıtını ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "bi-photoperiod",
+  "compositionFamily": "photoperiod-strips",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+  "sha256": "68ca9d0b35840419bd93b9da5703d67af3800d393cf686a0136747eefbb9229c",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_life:day-night-strips",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

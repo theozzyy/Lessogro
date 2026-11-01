@@ -1,0 +1,28 @@
+{
+  "key": "v103-ma-svd",
+  "file": "assets/lessons-v103/ma-svd.svg",
+  "title": "Bir doğrusal dönüşümü üç etkide düşün",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ma-svd.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "SVD’yi ortogonal dönüşüm ve eksensel ölçekleme olarak okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ma-svd",
+  "compositionFamily": "shape-transform",
+  "informationSource": "https://fncbook.com/svd/",
+  "sha256": "449c9d5900b4000943a5805c6415f79ef7c7ffad26496d0eae490e52d4507782",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_math:svd-shapes",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

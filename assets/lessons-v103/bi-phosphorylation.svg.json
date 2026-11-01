@@ -1,0 +1,28 @@
+{
+  "key": "v103-bi-phosphorylation",
+  "file": "assets/lessons-v103/bi-phosphorylation.svg",
+  "title": "Fosfat eklemek her zaman etkinleştirmek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/bi-phosphorylation.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Fosforillenmenin bağlama bağlı düzenleyici etkisini okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "bi-phosphorylation",
+  "compositionFamily": "reversible-molecular-switch",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal",
+  "sha256": "0e1ba2aa2e22c62381f94d3b5c3de3faba3fd340c8f225365e995382624e057f",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_life:phosphate-cycle",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

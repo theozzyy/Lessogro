@@ -1,0 +1,28 @@
+{
+  "key": "v103-bi-smooth-er",
+  "file": "assets/lessons-v103/bi-smooth-er.svg",
+  "title": "Düz ER her hücrede aynı işe yoğunlaşmaz",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/bi-smooth-er.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Düz ER’nin hücre türüne bağlı uzmanlaşmasını tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "bi-smooth-er",
+  "compositionFamily": "cellular-section",
+  "informationSource": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins",
+  "sha256": "f6f0899484dc52647ffe69080c789e42aaa71ee7a36c7e0ea7b6bac7454353ad",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_life:organelle-section",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

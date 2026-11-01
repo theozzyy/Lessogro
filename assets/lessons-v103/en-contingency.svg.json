@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-contingency",
+  "file": "assets/lessons-v103/en-contingency.svg",
+  "title": "Contingency henüz kesinleşmemiş duruma hazırlıkla ilgilidir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-contingency.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Contingency plan ifadesinde olası olay ile hazırlığı ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-contingency",
+  "compositionFamily": "contingency-branch",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/contingency",
+  "sha256": "099fa0dd58ef08f2a42100765fbd30fe6145d868baba0e26b9b1e30daa1051fa",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:contingency-branch",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

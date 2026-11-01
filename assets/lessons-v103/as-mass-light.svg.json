@@ -1,0 +1,28 @@
+{
+  "key": "v103-as-mass-light",
+  "file": "assets/lessons-v103/as-mass-light.svg",
+  "title": "Aynı parlaklık aynı toplam kütle demek değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/as-mass-light.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Galaksi kütle–ışık oranında kapsam ve bant koşulunu okumak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "as-mass-light",
+  "compositionFamily": "mass-luminosity-table",
+  "informationSource": "https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies",
+  "sha256": "71c4f1e2e0730467dbd83600db6dbdc6e695b7a1b63a4757475cfadec14fe909",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:mass-light-bars",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

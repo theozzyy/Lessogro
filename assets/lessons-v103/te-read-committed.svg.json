@@ -1,0 +1,28 @@
+{
+  "key": "v103-te-read-committed",
+  "file": "assets/lessons-v103/te-read-committed.svg",
+  "title": "Aynı işlemde iki sorgu farklı tamamlanmış veri görebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/te-read-committed.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Read Committed’da komut bazlı görünümü tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "te-read-committed",
+  "compositionFamily": "transaction-time-schedule",
+  "informationSource": "https://www.postgresql.org/docs/current/transaction-iso.html",
+  "sha256": "5d89ce069214f7b89d76337bfb67017e4c098c85dfe79b0d59c2ab292aeb2376",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_technology:transaction-schedule",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

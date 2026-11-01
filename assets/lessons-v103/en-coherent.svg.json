@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-coherent",
+  "file": "assets/lessons-v103/en-coherent.svg",
+  "title": "Coherent anlatımın parçalarının tutarlı bağlanmasını anlatır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-coherent.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Coherent sıfatındaki düzen ve anlaşılırlığı olgusal doğruluk garantisinden ayırmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-coherent",
+  "compositionFamily": "coherent-sequence-map",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/coherent",
+  "sha256": "ad36988ab43c6a35516d1bc7c42a7d78c1237fa924924d5f46c74e73c27db1f7",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:linked-account",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "key": "v103-fi-meissner",
+  "file": "assets/lessons-v103/fi-meissner.svg",
+  "title": "Süperiletkenlik yalnız direnç kaybı değildir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/fi-meissner.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Meissner etkisini sıfır dirençten ayrı tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "fi-meissner",
+  "compositionFamily": "magnetic-field-exclusion",
+  "informationSource": "https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity",
+  "sha256": "d47796535d0753bff894b89d3134fefa4d51748c74406f9359cd78b9505ec804",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:field-exclusion",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

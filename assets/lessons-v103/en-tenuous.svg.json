@@ -1,0 +1,28 @@
+{
+  "key": "v103-en-tenuous",
+  "file": "assets/lessons-v103/en-tenuous.svg",
+  "title": "Tenuous zayıf bir bağın gücünü sorgular",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/en-tenuous.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Tenuous sıfatını bağlantının zayıflığına ilişkin bir niteleme olarak kullanmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "en-tenuous",
+  "compositionFamily": "weak-evidence-link",
+  "informationSource": "https://www.oxfordlearnersdictionaries.com/definition/english/tenuous",
+  "sha256": "172beb4bb94835fcd044a321f2d9146944bdc31861fa00ca3a73a22e3279bcd3",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_language:weak-link",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

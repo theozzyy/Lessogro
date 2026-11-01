@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-crosscut",
+  "file": "assets/lessons-v103/co-crosscut.svg",
+  "title": "Kesen yapı kesilenden daha gençtir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-crosscut.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Kesişme ilişkisiyle göreli olay sırası kurmak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-crosscut",
+  "compositionFamily": "geological-layer-section",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/8-2-relative-dating-methods/",
+  "sha256": "d18abc701934bc9ea92b2b6cbbee4d12d13d1abfc63ad2236aef9dcaf3a76b38",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:geologic-age",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

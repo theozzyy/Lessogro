@@ -1,0 +1,28 @@
+{
+  "key": "v103-co-laccolith",
+  "file": "assets/lessons-v103/co-laccolith.svg",
+  "title": "Sokulum üst katmanları kubbeleştirebilir",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/co-laccolith.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Lakolitin sokulum ve kubbeleştirme geometrisini tanımak. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "co-laccolith",
+  "compositionFamily": "geological-layer-section",
+  "informationSource": "https://opentextbc.ca/physicalgeology2ed/chapter/3-5-intrusive-igneous-bodies/",
+  "sha256": "e4830f356f5afe49ae35bebf4aad56c97d7f0fd4db8c60f98df711d0bcbfbc4d",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_space_geo:intrusions",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}

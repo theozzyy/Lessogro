@@ -1,0 +1,28 @@
+{
+  "key": "v103-ki-j-coupling",
+  "file": "assets/lessons-v103/ki-j-coupling.svg",
+  "title": "Eşleşen iki proton grubu aynı J sabitini paylaşır",
+  "author": "DersKaydır · özgün kod çizimi",
+  "provider": "DersKaydır Stüdyo",
+  "source": "assets/lessons-v103/ki-j-coupling.svg",
+  "license": "LicenseRef-KonuPik-Original",
+  "licenseUrl": "ORIGINAL-DIAGRAMS-V103.html",
+  "checkedAt": "2026-10-31",
+  "addedAt": "2026-10-31",
+  "kind": "original-diagram",
+  "credit": "DersKaydır Stüdyo · özgün SVG",
+  "usageTerms": "Bu uygulama için bağımsız SVG koduyla çizildi; uygulamada kullanma, barındırma, dağıtma ve düzenleme amacıyla teslim edilir. Üçüncü taraf Creative Commons lisansı beyanı değildir.",
+  "changes": "Dış görsel veya kaynak şekli kopyalanmadı. Harici font, logo, maskot, AI görseli kullanılmadı.",
+  "context": "Karşılıklı NMR eşleşmesinde ortak J sabitini izlemek. Özgün, temsili öğretim şeması; ölçülmüş veri veya kaynak görseli değildir.",
+  "composition": "ki-j-coupling",
+  "compositionFamily": "analytical-spectrum",
+  "informationSource": "https://www2.chemistry.msu.edu/faculty/reusch/virttxtjml/spectrpy/nmr/nmr1.htm",
+  "sha256": "40daee221cd4301f30eab0ac2301ab74ae4a8cb75080625c0150225370a71553",
+  "provenance": {
+    "method": "independent-svg-code",
+    "generator": "tools/build-feed-art-v103.py",
+    "drawingFunction": "draw_physical:paired-multiplets",
+    "externalMedia": false,
+    "aiImageGeneration": false
+  }
+}
