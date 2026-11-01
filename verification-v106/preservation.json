@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "baseline": "V105 frozen source",
+  "existingUnchangedFiles": 7968,
+  "changedExistingFiles": [
+    ".vercelignore",
+    "AGENTS.md",
+    "cloze.js",
+    "index.html",
+    "sw.js"
+  ],
+  "deletedFiles": [],
+  "clozeOnlyChange": "One read-only presentation hook inside syncTestVisual; stripping it yields byte-identical V105.",
+  "clozeBeforeSha256": "bf0a7ce383eccdbfa3616a7b69d9f9cf26607419e2766fed45ddc6036a618841",
+  "clozeAfterSha256": "13a78ae40240a050e6ca2fac5808245ab41eb354f689a9419cadd51c3519a5db",
+  "unchangedProtectedExamples": {
+    "learning-path.js": "59467bd84f49e84fba1341f604b914ac9ad0227d7c3c20bea3b15230b4c5dcf4",
+    "content-engine.js": "aec44e34e5cdb635ef012f6f8dc2b03fbed61049a5aab91b68ebf58b668fa41e",
+    "answer-policy.js": "e4cc2a3d41a4a7964571826186c3b37d5cb8158ace8702dc0b871739549e556e",
+    "ink-engine.js": "d29c561542f86e463696689772a2ada89312cd2314cc4a7e075399c19e312887",
+    "test-scores.js": "42b9f01de5f746fdf51055a607f08dd7cd0268fd3bbad005b4bf11f1b5b93426",
+    "duels.js": "6410b2102190b79e109ced1c63f225e470213d4bb775270cc19e4bdec5ccfda3",
+    "bottom-navigation.css": "d3db35df6814dccd9276a7c02a01c445bebe1054129ff558575f3a2f8b9477cd",
+    "profile-layout-v100.css": "e5cc9db6a181ae838aa839be7444922779f120f50c00775303f8b8983d24c4f2",
+    "inkwell-pair.png": "00502ccc3058a0469863631bd1d2f8f45d5ac80873d6548fe22a2a0455fcb78f",
+    "icons.js": "24d0a3dc0ce1e0d99a12571f0c0e4495696780e5ea17e7a9fe8cd359ab008e29",
+    "fallback-scenes.js": "2d74a9a789a836dee1778e3d167f33b183fff27853133f558da5cc2689290c69",
+    "image-loader.js": "79b30f67afd9392fedf0c0c82ff460ab38539e750e51c7eff67ccbf7deff1d75",
+    "media-engine.js": "639cce5859b7b8914f08b76d92120c11a82ccaabdc098a814ec6cd00cd6c1145"
+  }
+}

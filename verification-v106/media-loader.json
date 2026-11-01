@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "syntheticLocalImage": true,
+  "actualImageQueueAndMediaEngine": true,
+  "externalNetwork": false,
+  "loaded": {
+    "naturalWidth": 300,
+    "imageOpacity": "0.777645",
+    "imageDisplay": "block",
+    "imageRect": {
+      "x": 29,
+      "y": 439.234375,
+      "width": 332,
+      "height": 180,
+      "top": 439.234375,
+      "right": 361,
+      "bottom": 619.234375,
+      "left": 29
+    },
+    "state": "ready",
+    "display": "block",
+    "opacity": "1",
+    "overlay": "none",
+    "fit": "contain",
+    "badgeWithheld": true,
+    "noAnswer": true,
+    "fallbackHidden": true
+  },
+  "revealed": {
+    "badgeVisible": true,
+    "sourceOpen": "true",
+    "feedback": true,
+    "sourceText": "Görsel: DersKaydır yerel test düzeneği (Özgün test çizimi)"
+  },
+  "next": {
+    "key": "social-vakif",
+    "hasSource": false,
+    "fallbackVisible": true,
+    "feedback": false
+  },
+  "errors": []
+}
