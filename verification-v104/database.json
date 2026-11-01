@@ -1,0 +1,138 @@
+{
+  "scope": "Isolated synthetic PostgreSQL; not a live two-player or concurrency-load test",
+  "productionWrites": 0,
+  "liveApplied": false,
+  "migration": "20261101112903_duel_matching_v104.sql",
+  "sqlSHA256": "fb64e40a3b6fdcfb67bece7e0653d4669708921a5153526802331f29bf54bad3",
+  "idempotent": true,
+  "allExistingRowsUnchanged": true,
+  "changedFunctions": [
+    "lessogro_private.duel_decorate_v87(uuid,jsonb)",
+    "lessogro_private.duel_match_json_v85(uuid,uuid)",
+    "lessogro_private.duel_pair_v85(uuid)",
+    "lessogro_private.duel_sweep_v85()",
+    "lessogro_private.duels_v85(text,uuid,jsonb)"
+  ],
+  "allACLAndSecurityFlagsUnchanged": true,
+  "oldDifferentScopeAverages": [
+    95,
+    0
+  ],
+  "newSameHistorySkillMatched": true,
+  "thirteenthCompatibleCandidateNoLongerStarves": true,
+  "bothJoinAndHeartbeatAutoMatch": true,
+  "cancelNotRequiredToMatch": true,
+  "oneMatchTwoMembers": true,
+  "fiveUniqueServerKeys": true,
+  "allFiveQuestionKeysVerified": [
+    "v93-early-05",
+    "v93-early-07",
+    "v93-early-08",
+    "v93-early-04",
+    "v93-early-15"
+  ],
+  "sameQuestionOrderOptionsAndDeadlines": true,
+  "twentySeconds": true,
+  "noEarlyAnswersOrOpponentChoice": true,
+  "ownSelectedChoiceRecovers": true,
+  "entryChargedOncePerPlayer": true,
+  "noChargeBeforeBothAccept": true,
+  "preStartRefundOncePerPlayer": true,
+  "activeForfeitStillNoRefund": true,
+  "queueCancellationDoesNotRejoin": true,
+  "bootResumesState": true,
+  "independentFilters": [
+    {
+      "a": [
+        "*",
+        "*",
+        "*"
+      ],
+      "b": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "b": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "b": [
+        "İngilizce",
+        "B1",
+        "*"
+      ],
+      "allowed": false
+    },
+    {
+      "a": [
+        "*",
+        "B1",
+        "*"
+      ],
+      "b": [
+        "İngilizce",
+        "B1",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "*",
+        "B1",
+        "*"
+      ],
+      "b": [
+        "İngilizce",
+        "A1",
+        "*"
+      ],
+      "allowed": false
+    },
+    {
+      "a": [
+        "*",
+        "*",
+        "*"
+      ],
+      "b": [
+        "*",
+        "*",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Tarih",
+        "",
+        "Olmayan konu"
+      ],
+      "b": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "allowed": false
+    }
+  ],
+  "unrelatedRowsPreserved": 41
+}

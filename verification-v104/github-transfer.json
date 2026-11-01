@@ -1,0 +1,94 @@
+{
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v104-duel-match",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/47",
+  "targetBranch": "codex/derskaydir-v103-education-batch",
+  "sourceCommit": "015569001acec1df4f14021c4cd5e1bfd3852eff",
+  "sourceTree": "374ada5e65097d964ed8b34809cfa995dd4ce5d5",
+  "sourceFiles": 16,
+  "allSourceBlobHashesMatch": true,
+  "unrelatedBaseBlobsPreserved": 7000,
+  "mainMerged": false,
+  "manualSiteOrPlayPublished": false,
+  "supabase": {
+    "applied": true,
+    "sourceSQL": "supabase/migrations/20261101112903_duel_matching_v104.sql",
+    "sourceSHA256": "fb64e40a3b6fdcfb67bece7e0653d4669708921a5153526802331f29bf54bad3",
+    "successfulExecutions": 1,
+    "migrationHistoryRecorded": false,
+    "detailedDatabaseEvidencePublished": false
+  },
+  "excludedLiveEvidence": [
+    "verification-v104/live-database.json",
+    "verification-v104/live-preflight-summary.json",
+    "verification-v104/live-readonly.json"
+  ],
+  "publicationSafety": "Final tree rebuilt from approved V103 base; rejected intermediate trees not committed/referenced",
+  "documentationCopies": "GitHub documentation contains source/operation summaries only; detailed local reports stay in workspace",
+  "files": [
+    {
+      "path": ".vercelignore",
+      "sha": "87c747937f901a2237c01cd82751c989450fefba"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "85dcb85cf9cc06425bd407380d3f2c5caa42b3ed"
+    },
+    {
+      "path": "DUEL-MATCHING-CONTRACT-V104.md",
+      "sha": "7dcae821abef6d163ef26fcc9e7f5fd33e33e5eb"
+    },
+    {
+      "path": "V104-AKTARIM-DURUMU.md",
+      "sha": "959877b3a180ce724009f52244b0e3e7abc3350f"
+    },
+    {
+      "path": "V104-DUELLO-RAPORU.md",
+      "sha": "8e945c0d731bde37d9a47ff19bc623c107f32e88"
+    },
+    {
+      "path": "V104-SQL-INCELEME.md",
+      "sha": "ee9c4fa5bf7557fc047da4ef7970d32a6a95b625"
+    },
+    {
+      "path": "duels.css",
+      "sha": "f7d3e4fd218f19ad095667c071c0c86ba973afab"
+    },
+    {
+      "path": "duels.js",
+      "sha": "c8bb06911bdcd699de7ca5657f2633665c21b351"
+    },
+    {
+      "path": "supabase/migrations/20261101112903_duel_matching_v104.sql",
+      "sha": "d26289a12588f43398508f150643ed48b3ef071e"
+    },
+    {
+      "path": "sw.js",
+      "sha": "20225bccfa5e74264f894758b9df7621cd1847c4"
+    },
+    {
+      "path": "tools/check-duel-matching-v104.cjs",
+      "sha": "122f0f32ba8853cde756d1791343e92c11441bbb"
+    },
+    {
+      "path": "tools/check-duel-ui-v104.cjs",
+      "sha": "a65e2cc4b5421b727740b0fe078a61199a880d7a"
+    },
+    {
+      "path": "verification-v104/browser.json",
+      "sha": "ac7b2a7d34f9565fddb782b300c36d30fab2e707"
+    },
+    {
+      "path": "verification-v104/database.json",
+      "sha": "38a4929e998568d7ecf0701cc4a90e1148f108b0"
+    },
+    {
+      "path": "verification-v104/live-install-status.json",
+      "sha": "0e2f89ca1e5e29111e1ae3b08831ad008abaa5c7"
+    },
+    {
+      "path": "verification-v104/source-preservation.json",
+      "sha": "c7d6f8d898b22e92b47bd2803297788568c6cee4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Verified GitHub source tree compared with its V103 parent; live database metadata is not included",
+  "baseCommit": "37dd2aa78308301936e9a83f41d919b8436090b1",
+  "sourceTree": "374ada5e65097d964ed8b34809cfa995dd4ce5d5",
+  "unchangedBaseBlobCount": 7000,
+  "changedExistingFiles": [
+    ".vercelignore",
+    "AGENTS.md",
+    "duels.css",
+    "duels.js",
+    "sw.js"
+  ],
+  "missing": [],
+  "assetChanges": [],
+  "runtimeFilesMatchOriginalLocalSource": true,
+  "documentationCopiesOmitLiveInspectionDetails": true
+}
