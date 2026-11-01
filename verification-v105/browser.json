@@ -1,0 +1,29 @@
+{
+  "scope": "Local Chromium, actual Duel JS/CSS, synthetic RPC only",
+  "liveApplied": false,
+  "productionWrites": 0,
+  "topicIDsSentWithV105": true,
+  "humanTopicLabels": true,
+  "explicitInsufficientContentMessage": true,
+  "rematchRetainsStableTopicWithoutAutoQueue": true,
+  "legacyServerFallback": true,
+  "sizes": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

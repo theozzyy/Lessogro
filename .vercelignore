@@ -66,3 +66,12 @@
 /V104-SQL-INCELEME.md
 /V104-DUELLO-RAPORU.md
 /V104-AKTARIM-DURUMU.md
+
+# V105 private Duel history migration, source review and synthetic verification.
+/supabase/migrations/*_duel_pool_novelty_v105.sql
+/tools/*v105*
+/verification-v105/
+/duel-source-review-v105.json
+/V105-*.md
+/V105-*.csv
+/V105-*.json

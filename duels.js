@@ -13,6 +13,8 @@
  const topicsReady=()=>state?.duelTopicsVersion===87;
  const selectionReady=()=>state?.duelSelectionVersion===93;
  const wildcardLevelReady=()=>state?.duelWildcardLevelVersion===94;
+ const poolReady=()=>state?.duelPoolVersion===105;
+ const topicValue=t=>poolReady()&&t.topicId?t.topicId:t.topic;
  function availableScopes(){
   const scopes=state?.scopes||[];
   if(!wildcardLevelReady())return scopes;
@@ -38,7 +40,7 @@
    INVITE_LIMIT:'Bir saatte en fazla 20 davet oluşturabilirsin.',REPORT_LIMIT:'Günlük bildirim sınırına ulaştın.',RATE_LIMIT:'Çok sık istek gönderildi. Biraz bekleyip yeniden dene.',
    INVITE_INVALID:'Davet kodu geçersiz. 12 karakterlik kodu kontrol et.',INVITE_USED:'Bu kod daha önce kullanıldı. Yeni kod iste.',ROOM_FULL:'Bu oda dolu. Yeni bir davet kodu iste.',ROOM_STARTED:'Bu odanın maçı başladı; kodla katılım kapandı.',SELF_ROOM:'Kendi odana katılamazsın.',INVITE_REPLACED:'Bu kod iptal edildi veya yeni bir kodla değiştirildi.',INVITE_RATE_LIMIT:'Kod deneme sınırına ulaştın. Dakikada 5, saatte 30 deneme yapabilirsin.',INVITE_NOT_FOUND:'Davet kodu bulunamadı.',INVITE_EXPIRED:'Davet kodunun 10 dakikalık süresi doldu. Yeni kod iste.',INVITE_NOT_YOURS:'Bu davet başka bir arkadaş için oluşturulmuş.',
    QUEUE_SELECTION_CONFLICT:'Önce mevcut rakip aramasını durdur; ardından yeni ders veya konu seçimiyle ara.',NO_TOPIC_DIVERSITY:'Rastgele konular için iki oyuncunun en az iki ortak açık konusu ve beş uygun sorusu olmalı. Daha fazla ders tamamlayabilir veya mevcut ders havuzunu seçebilirsin.',INVALID_TOPIC_SELECTION:'Konu seçimi doğrulanamadı; yeniden seç.',
-   NO_SHARED_QUESTIONS:'Seçime uygun ortak açık bir konuda beş farklı soru bulunamadı. Tümü seçimini deneyebilir veya başka konu seçebilirsin.',PLAYER_BUSY:'Oyunculardan biri zaten bir maçta.',QUEUE_NOT_FOUND:'Arama kuyruğu sona erdi. Yeniden rakip ara.',
+   NO_SHARED_QUESTIONS:poolReady()?'Bu seçimde iki oyuncunun aynı konudaki son düellosu dışında beş uygun soru bulunamadı. Başka konu veya Tümü seçebilirsin; başka dersten soru eklenmedi.':'Seçime uygun ortak açık bir konuda beş farklı soru bulunamadı. Tümü veya başka konu seçebilirsin.',PLAYER_BUSY:'Oyunculardan biri zaten bir maçta.',QUEUE_NOT_FOUND:'Arama kuyruğu sona erdi. Yeniden rakip ara.',
    MATCH_NOT_FOUND:'Bu maç hesabına ait değil veya artık bulunamıyor.',MATCH_NOT_CONFIRMING:'Eşleşmenin onay süresi sona erdi veya maç başladı.',
    QUESTION_CLOSED:'Bu sorunun süresi sona erdi. Güncel maç durumu alınıyor.',ANSWER_ALREADY_SUBMITTED:'Bu soruya cevabın zaten kaydedildi.',
    REQUEST_CONFLICT:'Aynı işlem kimliği farklı bir istekle kullanılamaz.',INVALID_ANSWER:'Cevap seçeneklerden biri olmalı.'};
@@ -125,10 +127,11 @@
    const courses=[...new Set((state.scopes||[]).map(x=>x.course))];
    const levels=[...new Set([(level!=='*'?level:null),...(state.scopes||[]).filter(x=>course==='*'||x.course===course).map(x=>x.level)].filter(x=>x!==null&&(course!=='*'||x!=='')))];
    const topics=(state.topicOptions||[]).filter(x=>(course==='*'||x.course===course)&&(level==='*'||x.level===level));
-   const uniqueTopics=[...new Set(topics.map(x=>x.topic))];
+   const uniqueTopics=[...new Map(topics.map(x=>[topicValue(x),x])).values()];
+   const exhausted=poolReady()&&topics.some(x=>topicValue(x)===topic&&x.available===false);
    return '<div class="duel-scope"><label class="duel-scope-main"><span class="study-field-icon" aria-hidden="true">'+ui.icon('book')+'</span><span class="study-sr-only">Ders</span><select id="duel-scope" aria-label="Düello dersi" '+(busy?'disabled':'')+'><option value="*" '+(course==='*'?'selected':'')+'>Tümü</option>'+courses.map(c=>'<option value="'+esc(c)+'" '+(course===c?'selected':'')+'>'+esc(c)+'</option>').join('')+'</select></label>'+
     '<label class="duel-level-select"><span>Seviye / sınıf</span><select id="duel-level" aria-label="Düello seviyesi veya sınıfı" '+(busy?'disabled':'')+'><option value="*" '+(level==='*'?'selected':'')+'>Tümü</option>'+levels.map(l=>'<option value="'+esc(l)+'" '+(level===l?'selected':'')+'>'+esc(l||'Genel')+'</option>').join('')+'</select></label>'+
-    '<label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy?'disabled':'')+'><option value="*" '+(topic==='*'?'selected':'')+'>Tümü · Rastgele tek konu</option>'+uniqueTopics.map(t=>'<option value="'+esc(t)+'" '+(topic===t?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label></div><p class="duel-muted">Tümü yalnız seçildiği alanı serbest bırakır. Ortak açık içerikten tek ders, seviye ve konuda aynı 5 soru seçilir.</p>';
+    '<label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy?'disabled':'')+'><option value="*" '+(topic==='*'?'selected':'')+'>Tümü · Rastgele tek konu</option>'+uniqueTopics.map(t=>'<option value="'+esc(topicValue(t))+'" '+(topic===topicValue(t)?'selected':'')+'>'+esc(t.topic)+(poolReady()&&(course==='*'||level==='*')?' · '+esc(scopeLabel(t.course,t.level)):'')+(poolReady()&&t.available===false?' · Yeni soru yetersiz':'')+'</option>').join('')+'</select></label></div><p class="duel-muted">'+(exhausted?'Bu konuda önceki maç dışında beş uygun soru kalmadı. Başka konu veya Tümü seç.':'Tümü yalnız seçildiği alanı serbest bırakır. Ortak uygun havuzdan tek ders, seviye ve konuda aynı 5 soru seçilir.')+'</p>';
   }
   return '<div class="duel-scope"><label class="duel-scope-main"><span class="study-field-icon" aria-hidden="true">'+ui.icon('book')+'</span><span class="study-sr-only">Ders ve seviye / sınıf</span><select id="duel-scope" aria-label="Düello dersi ve seviye / sınıf" '+(busy?'disabled':'')+'><option disabled>Tümü · Sunucu güncellemesi bekleniyor</option>'+scopes.map((s,i)=>'<option value="'+i+'" '+(s.course===course&&s.level===level?'selected':'')+'>'+esc(scopeLabel(s.course,s.level))+'</option>').join('')+'</select></label>'+
    '<label class="duel-topic-select"><span class="study-field-icon" aria-hidden="true">'+ui.icon('random')+'</span><span>Rastgele konu</span><select id="duel-topics" aria-label="Düello konu seçimi" '+(busy||!topicsReady()?'disabled':'')+'><option value="pool" '+(!randomTopics?'selected':'')+'>Mevcut ders havuzu</option><option value="random" '+(randomTopics?'selected':'')+'>Rastgele konular</option></select></label></div>'+(!topicsReady()?'<p class="duel-muted">Rastgele konular için sunucu güncellemesi bekleniyor. Mevcut düello kullanılabilir.</p>':'');
@@ -184,7 +187,8 @@
    '<div class="duel-battle-exit">'+button('Maçtan ayrıl','leave_confirm','','subtle')+'</div></section>';
  }
  function queueHTML(q){
-  return '<section class="duel-panel duel-searching"><div class="duel-search-orbit" aria-hidden="true"><span></span><i></i></div><h2>Uygun rakip aranıyor</h2><p class="duel-search-selection">'+esc(scopeLabel(q.course,q.level))+'</p><p class="duel-search-topic">'+esc(!q.topic||q.topic==='*'?'Tümü · Rastgele tek konu':q.topic)+'</p><p>Rakip bulunmadan Sikke kesilmez. Eşleşme bulununca maçın konusu ve iki taraflı 10 Sikke onayı otomatik açılır.</p><p class="duel-muted">Ortak açık konuda 5 soru aranıyor. Ders, seviye ve konu tercihlerin korunur. Uygun rakip yoksa arama sürer.</p>'+button('Aramayı durdur','queue_leave')+'</section>';
+  const poolMessage=poolReady()?'Aynı konuda, iki oyuncunun bu kapsamdaki son düellosu dışında 5 uygun soru aranıyor. Ders, seviye ve konu tercihlerin korunur. Uygun rakip veya soru havuzu yoksa arama sürer.':'Ortak açık konuda 5 soru aranıyor. Ders, seviye ve konu tercihlerin korunur. Uygun rakip yoksa arama sürer.';
+  return '<section class="duel-panel duel-searching"><div class="duel-search-orbit" aria-hidden="true"><span></span><i></i></div><h2>Uygun rakip aranıyor</h2><p class="duel-search-selection">'+esc(scopeLabel(q.course,q.level))+'</p><p class="duel-search-topic">'+esc(!q.topic||q.topic==='*'?'Tümü · Rastgele tek konu':q.topic)+'</p><p>Rakip bulunmadan Sikke kesilmez. Eşleşme bulununca maçın konusu ve iki taraflı 10 Sikke onayı otomatik açılır.</p><p class="duel-muted">'+esc(poolMessage)+'</p>'+button('Aramayı durdur','queue_leave')+'</section>';
  }
  function matchHTML(m){
   if(m.status==='countdown')return startHTML(m);
@@ -330,13 +334,13 @@
   if(action==='last_match'){resultMatch=state.recent?.[0]||null;dismissed='';view='play';render();return;}
   if(action==='leave_confirm'){askLeave();return;}
   if(action==='copy_code'){await copyCode(b.dataset.code);return;}
-  if(action==='rematch'){const m=resultMatch;if(!m)return;course=m.course;level=m.level;topic=m.selectionVersion===93?m.topics?.[0]||'*':'*';randomTopics=m.randomTopics===true;dismissed=m.id;
+  if(action==='rematch'){const m=resultMatch;if(!m)return;course=m.course;level=m.level;topic=m.selectionVersion===93?(poolReady()?m.topicIds?.[0]||m.topics?.[0]:m.topics?.[0])||'*':'*';randomTopics=m.randomTopics===true;dismissed=m.id;
    resultMatch=null;view='play';stopClock();notice='Seçimin hazır. Yeni maç için Arkadaş seç veya Rakip bul düğmesini kullan.';render();return;}
   if(action==='invite_redeem'){const i=state.invites.find(x=>x.id===b.dataset.codeId);if(!i)return;
    // The invited player receives the UUID invitation ID; redeem resolves it without disclosing another target's token.
    const r=await mutate('invite_redeem',{inviteId:i.id});if(r){view='play';dismissed='';render();}return;}
   let payload={};
-  if(b.dataset.room&&state.room)payload={...scopePayload(state.room.course,state.room.level,state.room.randomTopics===true,state.room.topic||'*'),...(state.room.targetId?{userId:state.room.targetId}:{})};
+  if(b.dataset.room&&state.room)payload={...scopePayload(state.room.course,state.room.level,state.room.randomTopics===true,(poolReady()?state.room.topicId:state.room.topic)||'*'),...(state.room.targetId?{userId:state.room.targetId}:{})};
   if((action==='queue_join'||action==='invite_create')&&!b.dataset.room)payload=scopePayload();
   if(b.dataset.user)payload.userId=b.dataset.user;if(b.dataset.match)payload.matchId=b.dataset.match;if(b.dataset.invite)payload.inviteId=b.dataset.invite;
   const r=await mutate(action,payload);if(r&&action==='invite_create'){view='play';friendProfile=null;dismissed=state.match?.id||'';render();}

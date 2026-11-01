@@ -1,3 +1,32 @@
+# V105 — yalnız Düello soru kaynağı ve tekrar geçmişi
+
+- Sözleşme/rapor V105-DUELLO-HAVUZ-RAPORU.md; SQL etkisi V105-SQL-INCELEME.md.
+- Öğren katalogları yalnız okunur. learning-path.js, cloze.js, test sırası, kilitler,
+  ilerleme, cevap anahtarları veya XP fonksiyonlarını Düello için değiştirmeyin.
+- Düello havuzu ilgili ders/seviye/ünitedeki kayıtlı tüm soruları ve mevcut Duel-only
+  ekleri okur. Feed-only içerik katılmaz. Kararlı ünite kimliği topicId olarak gider.
+- Son düello ve aynı kapsamdaki son düello soruları kesin dışlanır; yakın üç maç,
+  hiç görülmemiş ve az/eski kullanılmış sorular önceliklidir. Beş uygun yeni soru
+  yoksa başka konu/dersten tamamlama veya gizli aynı beşli yoktur.
+- Yeni private kullanıcı-soru geçmişi yalnız gerçek açılmış Düello makbuzlarından
+  beslenir. İptal teklif görülmüş değildir; backfill/makbuz tekrar sayılmaz.
+- checked_payload_v105 Duel cache doğrulamasıdır. Gelecek soru/kaynak/cevap
+  düzenlemesi eski özeti geçersiz kılar. Bilgi incelemesinden sonra özel
+  duel_validate_catalog_v105() çalıştırılmadan yeni kayıt havuza alınmaz.
+- 5 soru, 20 sn, puan, ücret, davet, sonuç/ödül ve eski maçlar korunur. Bir maç
+  tek sunucu setini saklar; istemci rastgele soru seçmez, reconnect yeniden seçmez.
+- V105 SQL yerelde iki kez test edildi; sonraki aktarım isteği ve bu tam dosyaya
+  özel açık onayla Supabase apply_migration üzerinden bir kez uygulandı/doğrulandı.
+  History’de duel_pool_novelty_v105 kayıtlıdır. Veri içermeyen makbuz
+  verification-v105/live-install-status.json içindedir; ayrıntılı canlı denetimler
+  yalnız yereldedir. V105 veya eski SQL’leri yeniden çalıştırmayın. Yeni canlı SQL
+  için yine ayrı dosya onayı gerekir.
+- SQL/kaynak incelemesi cevap içerir; .vercelignore ile web dağıtımından dışlanır.
+  Kapsam CSV'sindeki eksik sorular uydurma metinle doldurulmaz.
+- Yerel Chromium/PGlite kanıtını canlı iki hesap/fiziksel cihaz/yük testi diye sunmayın.
+  GitHub aktarım durumu V105-AKTARIM-DURUMU.md içindedir. Agent main birleştirmesi
+  veya manuel site/Play yayını yapmadı.
+
 # V104 — düello maç görünümü ve otomatik eşleştirme
 
 - Güncel davranış DUEL-MATCHING-CONTRACT-V104.md içindedir. Yalnız düello
@@ -732,3 +761,4 @@ için kaynak/tekrar incelemesi olmadan içerik üreticisini çalıştırmayın.
 - Köken incelemesi için mevcut soruları, kaynaklarını, kimliklerini veya
   kullanıcı ilerlemesini sessizce değiştirmeyin/silmeyin. Somut şüpheyi anahtar
   ve kaynakla raporlayın; içerik değişikliği gerekiyorsa ayrıca kararlaştırın.
+

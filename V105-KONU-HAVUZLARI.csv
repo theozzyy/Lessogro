@@ -1,0 +1,394 @@
+﻿course,level,unit_id,topicId,title,registered_keys,eligible_keys,eligible_families,five_question_match_without_history,two_disjoint_sets_without_history
+Astronomi,,astronomi-solar,unit:4bb15d40e717bb2faf29bc37cfcb3827,Güneş Sistemi ve yörüngeler,15,15,15,True,True
+Astronomi,,astronomi-stars,unit:4a39284f8b6e50260b9d622f36abcde7,Yıldızlar ve evren,15,15,15,True,True
+Astronomi,,astronomi-v56-astronomi-01,unit:56dd31592731809bcb1b8708aea62198,Gökyüzü ölçümlerinde uzaklık ve açı,5,5,5,True,False
+Astronomi,,astronomi-v56-astronomi-02,unit:e24d1d1a216bca56e5493dfe716674aa,Yörünge periyodu ve enerji,5,5,5,True,False
+Astronomi,,astronomi-v56-astronomi-03,unit:3e313526232cb910a7c7f1595d46689a,Tayftan hareket ve madde bilgisi,5,5,5,True,False
+Astronomi,,astronomi-v56-astronomi-04,unit:e4ba5bce9ec9ad5d98d9d48f5aef29c6,Yıldız özellikleri ve teleskop sınırları,5,5,5,True,False
+Astronomi,,astronomi-v57-astronomi-01,unit:f4bbf4139516d3da4e92910841c22a32,Gökyüzünde iki farklı zaman ölçüsü,5,5,5,True,False
+Astronomi,,astronomi-v57-astronomi-02,unit:7712f62d41952148f9dd3048bc462050,Uzaklık merdiveninde değişen ışık,5,5,5,True,False
+Astronomi,,astronomi-v57-astronomi-03,unit:f8a5b338ef86e69a3a8a9367a1497444,Kütleçekiminin ışık üzerindeki izi,5,5,5,True,False
+Astronomi,,astronomi-v57-astronomi-04,unit:cf9e65eee97406129b8ee0763f9cf5f1,Yıldız ömrü ve kümelerin saati,5,5,5,True,False
+Astronomi,,astronomi-v61-astronomi-01,unit:314aa4e179915cf6e396fecad323f5db,Kadir ölçeği ve uzaklık modülü,5,5,5,True,False
+Astronomi,,astronomi-v61-astronomi-02,unit:a1412d01b90b6aad1877fd811f068f06,Kaçış hızı ve gezegen ölçekleri,5,5,5,True,False
+Astronomi,,astronomi-v61-astronomi-03,unit:6b5917a6b013318a64422d667aa9877b,Kozmolojik ölçek faktörü ve yakın evren yaklaşımı,5,5,5,True,False
+Astronomi,,astronomi-v61-astronomi-04,unit:ca65da13c698acd7855b9a0b5556fbd9,"Enlem, gök kutbu ve meridyen yüksekliği",5,5,5,True,False
+Astronomi,,astronomi-v63-astronomi-gecis-derinligi,unit:3019398f618df33b230e595aaad6ff59,Geçiş sinyalinde zamanlama ve karışan ışık,5,5,5,True,False
+Astronomi,,astronomi-v63-astronomi-orneklem-yanliligi,unit:99d4414887d7842a3fc8f51d75868afa,Yıldız sayımında yakın örneklem ve parlak örneklem,5,5,5,True,False
+Astronomi,,astronomi-v63-astronomi-radyo-cozunurluk,unit:61f8c77c1a3ba0e6496f72d812e8fec8,Radyo girişimölçerinde baz uzunluğu ve duyarlık,5,5,5,True,False
+Astronomi,,astronomi-v63-astronomi-ters-kare-aki,unit:e5c85a206b3f8006ba4e26c763b606d8,Yıldız ışığında ters kare yasası ve toplam akı,5,5,5,True,False
+Astronomi,,astronomi-v67-astronomi-ikili-yildiz-kutle,unit:a3b6fc398415bafccb79a69fa63e5ccd,İkili yıldızlarda yörüngeden kütle,5,5,5,True,False
+Biyoloji,,biyoloji-cells,unit:5071cda1bfd30a69ef97338ee5e503bd,Hücre ve yaşamsal süreçler,10,6,6,True,False
+Biyoloji,,biyoloji-genetics,unit:aa66907c9c19c3491657fc3ff12fadbf,Kalıtım ve hücre bölünmesi,5,2,2,False,False
+Biyoloji,,biyoloji-living,unit:d66de303c4d5a50f8780a1c8e1bca8af,"Canlılar, bitkiler ve ekosistem",10,1,1,False,False
+Biyoloji,,biyoloji-v56-biyoloji-01,unit:5ff1045157003b662f51f54f6f587002,Kalıtımda oran ve koşullu olasılık,5,5,5,True,False
+Biyoloji,,biyoloji-v56-biyoloji-02,unit:c1ff8792f2293f01794157f0a8deb015,Fotosentez ve solunumda sınırlayıcı basamaklar,5,5,5,True,False
+Biyoloji,,biyoloji-v56-biyoloji-03,unit:8284de9d03d61d36947bd8c7bb10d0fa,Ekolojik verilerde miktar ve örneklem,5,5,5,True,False
+Biyoloji,,biyoloji-v56-biyoloji-04,unit:854460459b84deee74474eb60fe17041,Gen ifadesi ve DNA deneyleri,5,5,5,True,False
+Biyoloji,,biyoloji-v57-biyoloji-01,unit:b423804d7ec68569c6ed26472dcca02e,Popülasyon genetiğinde model ve rastlantı,5,5,5,True,False
+Biyoloji,,biyoloji-v57-biyoloji-02,unit:492d2d073a8468da33c77e12946caa66,Topluluklarda yeniden kuruluş ve kaynak paylaşımı,5,5,5,True,False
+Biyoloji,,biyoloji-v57-biyoloji-03,unit:d3476bfaea5f9034352b4ef41a8af30b,Hücre çoğalmasında denetim ve düzenli ölüm,5,5,5,True,False
+Biyoloji,,biyoloji-v57-biyoloji-04,unit:52647a492c50aa2fac5bfa5ad917cd1d,Karbon bağlamada çevreye uyum yolları,5,5,5,True,False
+Biyoloji,,biyoloji-v61-biyoloji-01,unit:42082d5ed54ef492589890fc1207eb19,"Genetik kod, okuma çerçevesi ve mutasyon",5,5,5,True,False
+Biyoloji,,biyoloji-v61-biyoloji-02,unit:9cc943f0d97ffb08d947cdd590531688,Bitkide su potansiyeli ve stomaların dengesi,5,5,5,True,False
+Biyoloji,,biyoloji-v61-biyoloji-03,unit:be9c1b7816bc1f6bca335213879267bd,Popülasyonda yoğunluğa bağlı büyüme,5,5,5,True,False
+Biyoloji,,biyoloji-v61-biyoloji-04,unit:edde868fd2e5e8a30358f51188ae520c,"Özgül bağışıklıkta sunum, klon ve bellek",5,5,5,True,False
+Biyoloji,,biyoloji-v63-biyoloji-baglanti-haritasi,unit:4379ed2d372fddb09bc3175d1f21d9d2,Bağlı genlerde rekombinasyon ve harita uzaklığı,5,5,5,True,False
+Biyoloji,,biyoloji-v63-biyoloji-cicek-cift-dollenme,unit:141ec3ed860aa64224dd7cbfbb8141c5,Çiçekte çift döllenme ve yapıların kökeni,5,5,5,True,False
+Biyoloji,,biyoloji-v63-biyoloji-hucre-kontrol,unit:2d0d9a021e0a2460fd6144c788267822,Hücre döngüsünde kontrol ve kanserleşme,5,5,5,True,False
+Biyoloji,,biyoloji-v63-biyoloji-hw-alel,unit:0ac2690952afdecde351bad7aebd113c,Alel sayımı ve gözlenen–beklenen genotip ayrımı,5,5,5,True,False
+Coğrafya,,cografya-climate,unit:e4da1287dda9c6e1959d35e7527eb0bf,"İklim, canlı çevre ve nüfus",10,0,0,False,False
+Coğrafya,,cografya-maps,unit:affc3b149df73a973d360203ec6dae3e,"Harita, konum ve yeryüzü",20,0,0,False,False
+Coğrafya,,cografya-v56-cografya-01,unit:53c28e8fad3fee4e792514e8c912236f,Eş yükselti eğrilerinde eğim / Yağış ve su bütçesi,5,5,5,True,False
+Coğrafya,,cografya-v56-cografya-02,unit:23af00451878c12567a5afb399a81f50,Kentleşme ve yüzey akışı / Okyanus akıntısı ve ısı taşınımı,5,5,5,True,False
+Coğrafya,,cografya-v56-cografya-03,unit:8938f54db0e558bd4539a5cccfb0d64f,İklim normali ve tekil hava olayı / Nüfusun yaş yapısını yorumlama,5,5,5,True,False
+Coğrafya,,cografya-v56-cografya-04,unit:ba1e580793d5a0e4f988cda5d08c9b40,Kent nüfusunda sayı ve pay / Yer altı suyu ve akarsu etkileşimi,5,5,5,True,False
+Coğrafya,,cografya-v57-cografya-01,unit:f6ea1d18986901c334d5464b333b9a33,Sıcaklık terselmesinde düşey profil / Kentsel ısı adasında yüzey özellikleri,5,5,5,True,False
+Coğrafya,,cografya-v57-cografya-02,unit:f3287ab17e9add17e8038f220c39102e,El Niño ve alize zayıflaması / Kıyısal yükselim ve besin taşınması,5,5,5,True,False
+Coğrafya,,cografya-v57-cografya-03,unit:7416c0be0b9daece4bf7aaf3a445eff5,Toprak profilinde horizonlar / Toprak dokusunda tane oranları,5,5,5,True,False
+Coğrafya,,cografya-v57-cografya-04,unit:18b34c8dc4edcb6d145eebf6c89510d8,Uzaktan algılamada mekânsal çözünürlük / Coğrafi veride raster ve vektör,5,5,5,True,False
+Coğrafya,,cografya-v61-cografya-01,unit:e765ac405bebfd13d0b1bfa7f9b04230,Akarsu debisi ve taşkın olasılığı,5,5,5,True,False
+Coğrafya,,cografya-v61-cografya-02,unit:4e9b3a191259e52a8dd08b3c899e21ad,Sismik varış ve levha sınırı yorumu,5,5,5,True,False
+Coğrafya,,cografya-v61-cografya-03,unit:dc2b02e2cb819e961363e12d3c1bdcc9,Albedo ve yüzey enerji dengesi,5,5,5,True,False
+Coğrafya,,cografya-v61-cografya-04,unit:5002c538eab712dad812cfebd6559814,Yağış dönüşümü ve havza su bilançosu,5,5,5,True,False
+Coğrafya,,cografya-v63-cografya-adiyabatik-bulut,unit:3d99348aa5acca034c0004f7cf686a09,Yükselen havada soğuma ve yoğunlaşma,5,5,5,True,False
+Coğrafya,,cografya-v63-cografya-buzul-kanit,unit:3082fe39bbf27df3b4f77bf5e799b7c3,Buzul arazisinde aşındırma ile biriktirme,5,5,5,True,False
+Coğrafya,,cografya-v63-cografya-derin-okyanus,unit:0e11e4476471f5036214f38480f5c591,Deniz suyunda yoğunluk ve derin dolaşım,5,5,5,True,False
+Coğrafya,,cografya-v63-cografya-nufus-bilanco,unit:06e258ea71e38faf19a82041af4652a0,"Nüfus bilançosunda sayı, oran ve göç",5,5,5,True,False
+Coğrafya,,cografya-water,unit:b5bfeba6ef8e71c5c5ffe631300308d1,"Su, deniz ve havzalar",15,1,1,False,False
+Edebiyat,,edebiyat-genres,unit:04f30d3eb573ded45b883b32c4b2eb69,"Türler, eserler ve yazarlar",10,1,1,False,False
+Edebiyat,,edebiyat-narrative,unit:c8307a49a0c839bdbd6b9b4dd120fced,Anlatım ve söz sanatları,5,0,0,False,False
+Edebiyat,,edebiyat-poetry,unit:605c52b54f9fabd13cda93368267c501,Şiir biçimleri ve ses,5,0,0,False,False
+Edebiyat,,edebiyat-v45-literature-reading,unit:60c7946cc152481562e3f58c3a4d3e79,Şiirde biçim ve okuma,10,10,10,True,True
+Edebiyat,,edebiyat-v56-edebiyat-01,unit:b6545c71ed43acaf9cb9e386e9ac04fc,Anlatıcının güvenilirliğini değerlendirme / Serbest dolaylı anlatımda ses,5,5,5,True,False
+Edebiyat,,edebiyat-v56-edebiyat-02,unit:5c6ae9e0085e3a03e64cc8b90f8cd62a,Dramatik ironide bilgi farkı / Şiirde konuşan özne ve persona,5,5,5,True,False
+Edebiyat,,edebiyat-v56-edebiyat-03,unit:97cd1917d2d147a2b18e85fca2df9941,Ad aktarmasında ilişki türü / İmge ve duyusal ayrıntı,5,5,5,True,False
+Edebiyat,,edebiyat-v56-edebiyat-04,unit:a185a54c4cf0706cd224606ba69f0041,Dize sonu ve cümle akışı / Şiirde düşünce dönüşü,5,5,5,True,False
+Edebiyat,,edebiyat-v57-edebiyat-01,unit:85650f34f0b9eaf628136ef73ca39e0a,Hece ölçüsünde sayı eşitliği / Aruzda açık ve kapalı hece düzeni,5,5,5,True,False
+Edebiyat,,edebiyat-v57-edebiyat-02,unit:311f2c2a40262fedf9bd676d16460c8e,Mesnevide beyitler arası uyak düzeni / Koşmanın dörtlük ve hece yapısı,5,5,5,True,False
+Edebiyat,,edebiyat-v57-edebiyat-03,unit:5ccaf000ea22ec451fb03534c478c7a9,Redifte görev ve anlam eşitliği / Uyakta ses benzerliğinin kapsamı,5,5,5,True,False
+Edebiyat,,edebiyat-v57-edebiyat-04,unit:dc8898cab9ff4fa405228c08b74094b3,Telmihte ortak kültürel gönderme / Tevriyede yakın ve uzak anlam,5,5,5,True,False
+Edebiyat,,edebiyat-v61-edebiyat-01,unit:a1d22ff29f63b16f783ecb0bdc2e2d27,Paragrafta bağdaşıklık ve düşünce akışı,5,5,5,True,False
+Edebiyat,,edebiyat-v61-edebiyat-02,unit:357f2feae990d5eb657eea631ef3dadd,Edebî eleştiride ölçüt ve gerekçe,5,5,5,True,False
+Edebiyat,,edebiyat-v61-edebiyat-03,unit:c0e5f4b6ff7b1d3f2546aa83fb0d220a,"Romantizm, realizm ve natüralizmde gerekçe",5,5,5,True,False
+Edebiyat,,edebiyat-v61-edebiyat-04,unit:29c5ef9a1e5d2ee88da71cfb3cb48157,"Eksilti, karşıt anlam ve özgün kısa örnekler",5,5,5,True,False
+Edebiyat,,edebiyat-v63-edebiyat-anlati-sure,unit:2b711b54b67bfd046f2526fd1a2f8223,"Anlatıda süre, sıra ve sıklık",5,5,5,True,False
+Edebiyat,,edebiyat-v63-edebiyat-odak-anlatici,unit:4e3a6c679183c7f2e6cbf74719999793,Anlatıda ses ile bakış açısını ayırmak,5,5,5,True,False
+Edebiyat,,edebiyat-v63-edebiyat-paragraf-kanit,unit:8cceef8218d64774a2463f47cc31b432,"Paragrafta iddia, dayanak ve açıklama bağı",5,5,5,True,False
+Edebiyat,,edebiyat-v63-edebiyat-siir-kanit,unit:933c1efa982c7a0cec85fdcde46281b9,Şiir yorumunda imge ile metin kanıtı,5,5,5,True,False
+Felsefe,,felsefe-argument,unit:5a0ac13c38c1cef10a6f44badd4acccb,Mantık ve akıl yürütme,5,0,0,False,False
+Felsefe,,felsefe-knowledge,unit:3bf6c8dabab9e432c491982c13501df1,"Bilgi, varlık ve felsefî düşünce",15,1,1,False,False
+Felsefe,,felsefe-v45-philosophy-arguments,unit:a1ec5efef65ede45c4fdbf8744820058,Argümanlar ve koşullar,10,10,10,True,True
+Felsefe,,felsefe-v56-felsefe-01,unit:bdbe9b0d5341809d16eb115624afbd3a,Koşullu önermede yön ve karşı örnek / Geçerlilik ve öncül doğruluğu,5,5,5,True,False
+Felsefe,,felsefe-v56-felsefe-02,unit:14e5968e1e2bd521e5c4bf89fa491dd0,"Tümevarımda destek ve kesinlik / Bilgi, gerekçe ve rastlantı",5,5,5,True,False
+Felsefe,,felsefe-v56-felsefe-03,unit:8f75a7afc43f526ea4df421f61883d42,Kişisel özdeşlikte bellek ve süreklilik / Sonuççulukta toplam ve dağılım,5,5,5,True,False
+Felsefe,,felsefe-v56-felsefe-04,unit:f746390971bc7710ac27da42b90f858c,Siyasal sözleşmede gerekçelendirme / Estetik yargıda beğeni ve gerekçe,5,5,5,True,False
+Felsefe,,felsefe-v57-felsefe-01,unit:97c5435758e757baf085fd72d97f5f90,Aristoteles’te dört neden / Aristoteles’te olanak ve edim,5,5,5,True,False
+Felsefe,,felsefe-v57-felsefe-02,unit:51f1bb78dca83a9f05e9840bc5942f37,Epiktetos’ta denetim ayrımı / Epikür’de haz ve ölçülü seçim,5,5,5,True,False
+Felsefe,,felsefe-v57-felsefe-03,unit:9ce86db0adfbfa0efbfd459e957e9c76,Analitik ve sentetik yargı ayrımı / A priori ve a posteriori gerekçelendirme,5,5,5,True,False
+Felsefe,,felsefe-v57-felsefe-04,unit:a2da29f6684f33d142f7a5fcd549810a,Wittgenstein’da dil oyunları / Hermeneutikte parça ve bütün ilişkisi,5,5,5,True,False
+Felsefe,,felsefe-v61-felsefe-01,unit:ac12fdc67436855b1036e5ac45158ea1,Niceleyicide kapsam ve değilleme,5,5,5,True,False
+Felsefe,,felsefe-v61-felsefe-02,unit:803ccf0e785c4896f76d050992b33d33,Bağıntıda geçişlilik ve karşı örnek,5,5,5,True,False
+Felsefe,,felsefe-v61-felsefe-03,unit:fcc9efbabfaeb3fca38cbe36a5b1c246,Bilimsel iddiada sınanabilirlik ve yardımcı varsayım,5,5,5,True,False
+Felsefe,,felsefe-v61-felsefe-04,unit:d40f78432b26d5cf2b2cf8776c5159ec,Özgürlükte müdahale ve olanak ayrımı,5,5,5,True,False
+Felsefe,,felsefe-v63-felsefe-bilgi-sans,unit:91053d01bcc1ba497d6e3dbbd916003f,"Doğru inanç, gerekçe ve epistemik şans",5,5,5,True,False
+Felsefe,,felsefe-v63-felsefe-erdem-karakter,unit:a9939bd79c18a4891b436403310504fd,Erdem etiğinde alışkanlık ve pratik bilgelik,5,5,5,True,False
+Felsefe,,felsefe-v63-felsefe-odev-sinir,unit:de524233e6e56bc6e60846aabc58cb1b,"Ödev etiğinde araç, amaç ve eylem sınırları",5,5,5,True,False
+Felsefe,,felsefe-v63-felsefe-tumevarim-gerekce,unit:e45227e58ed9f942773a5d985fcbaeda,Tümevarımda geçmiş başarı ve döngüsellik,5,5,5,True,False
+Fizik,,fizik-electric,unit:5d24728a38ff3c896f6f059291977e82,Elektrik ve modern fizik,5,0,0,False,False
+Fizik,,fizik-mechanics,unit:05a01baa840f945efa1d225d7441e765,"Hareket, kuvvet ve enerji",15,1,1,False,False
+Fizik,,fizik-v53-fizik-uygulama,unit:81e39c84d5f3bbd225dc70705f8f6700,Fizik · Kavramlar ve uygulama,5,5,5,True,False
+Fizik,,fizik-v56-fizik-01,unit:cffb4d795a5fb00a724da138bcb58eed,Denge ve sıvı içinde kuvvet yorumu,5,5,5,True,False
+Fizik,,fizik-v56-fizik-02,unit:400e557daf8f539056b1ec608f9109f8,Isıl denge ve gaz durumları,5,5,5,True,False
+Fizik,,fizik-v56-fizik-03,unit:7930334ea21553a6ea171277b8b5e5c9,Dalgalarda sınır koşulu ve gözlenen frekans,5,5,5,True,False
+Fizik,,fizik-v56-fizik-04,unit:83dfe87567f74e6ae6b9c1efb02cbd92,Modern fizik ve manyetik yörünge,5,5,5,True,False
+Fizik,,fizik-v57-fizik-01,unit:8caf8275f199ee7692ecfa050afd420c,Elektrostatikte kuvvet ve potansiyel,5,5,5,True,False
+Fizik,,fizik-v57-fizik-02,unit:4747773a26c874425e84c99b72ff5bee,Çembersel harekette yön ve gerekli kuvvet,5,5,5,True,False
+Fizik,,fizik-v57-fizik-03,unit:0161aa4d29e11f5492acdded911e9f86,"Salınımda konum, enerji ve dış etki",5,5,5,True,False
+Fizik,,fizik-v57-fizik-04,unit:bae693db48d65b8878a5913fe00db8c8,Isı makinesinin sınırı ve entropi,5,5,5,True,False
+Fizik,,fizik-v61-fizik-01,unit:e4b95791c4f759b0d73eef38d2eabf09,"Kondansatörde yük, enerji ve dielektrik",5,5,5,True,False
+Fizik,,fizik-v61-fizik-02,unit:1b9e9e640a08af0c2faa0056d49cf5e8,Manyetik akı değişimi ve indüksiyon,5,5,5,True,False
+Fizik,,fizik-v61-fizik-03,unit:7ff505b51928b3a44bc8f7ba8e7b559c,"Radyoaktif bozunmada sayı, hız ve kalan oran",5,5,5,True,False
+Fizik,,fizik-v61-fizik-04,unit:8cbc6e0c393eb31205954a7639119e0f,Kaymadan yuvarlanmada enerji ve eylemsizlik momenti,5,5,5,True,False
+Fizik,,fizik-v63-fizik-atis-bagimsizligi,unit:ae8d41b71f1f880ece7994f6f3aaab0e,Yatay ve düşey hareketin bağımsızlığı,5,5,5,True,False
+Fizik,,fizik-v63-fizik-hava-sutunu,unit:5a8a5a0cc66a41a5f4f8d964c09f5c16,Hava sütunlarında sınır koşulları ve harmonikler,5,5,5,True,False
+Fizik,,fizik-v63-fizik-hidrostatik-karsilastirma,unit:ea63013345beaeedbbf0eb3662e30779,Hidrostatikte kap biçimi ve basınç farkı,5,5,5,True,False
+Fizik,,fizik-v63-fizik-joule-guc,unit:89e304e9f62a78d69686792d955662de,Direnç devrelerinde güç ve enerji ayrımı,5,5,5,True,False
+Fizik,,fizik-v64-fizik-potansiyel-egimi,unit:6e42dba7d0409750234ee4b99f85f384,Potansiyel enerji grafiğinden kuvvete,5,5,5,True,False
+Fizik,,fizik-waves,unit:cbc5021fbe913788ed0bc381e423f29e,"Dalgalar, ses ve ışık",5,0,0,False,False
+İngilizce,A1,english-u1,unit:447f56474f5626b8b6ae80e9d2b733af,Selamlaşma ve zamirler,10,10,10,True,True
+İngilizce,A1,english-u2,unit:0571aac8be089962e7dca3f089d0e09a,To be ve iyelik,30,30,30,True,True
+İngilizce,A1,english-u3,unit:7a2afd7603fa26e17c353f402905475f,Artikeller ve çoğullar,10,10,10,True,True
+İngilizce,A1,english-u4,unit:098693e678f4d9f64d530621aa52b235,Present simple,30,30,30,True,True
+İngilizce,A1,english-v81-en-a1-routines,unit:2adef555ccb2392b13b0e7a00d6063b1,A1 · Bir günün düzenini anlat,5,5,5,True,False
+İngilizce,A2,english-u10,unit:e9f3246aa26707404c5a7f2ba2c6c80a,Karşılaştırmalar,10,10,10,True,True
+İngilizce,A2,english-u5,unit:afcf947c371890acca3633b6741091ca,Present continuous,10,10,10,True,True
+İngilizce,A2,english-u6,unit:9d38b3a0fb17d07f310c1e7a868a1713,Past simple,30,30,30,True,True
+İngilizce,A2,english-u7,unit:7e04580f3f84178e4aa9cc6e2c0dd2e7,Gelecek planları,10,10,10,True,True
+İngilizce,A2,english-u8,unit:4c80f65c4e3e57d4b37aeafb426f5bd4,Modal fiiller,10,10,10,True,True
+İngilizce,A2,english-u9,unit:42c6be3cd3158f1689c104725511a335,Yer ve zaman edatları,30,30,30,True,True
+İngilizce,A2,english-v45-english-context,unit:c45610c9e6fbe72979805f25e5a971a2,"Mesajları oku, bağlama göre yaz",5,5,5,True,False
+İngilizce,A2,english-v81-en-a2-quantities,unit:d62adf2baf3c659dab1f2bfb450c1963,A2 · Bir etkinliğin ihtiyaç listesini oku,5,5,5,True,False
+İngilizce,B1,english-u12,unit:fc3732a69cae91d1f4157a40a7e3b1f4,B1 cümle bağlantıları,40,40,40,True,True
+İngilizce,B1,english-v45-english-context,unit:abdee307fa04f9cf386adbe5222d256b,"Mesajları oku, bağlama göre yaz",35,35,35,True,True
+İngilizce,B1,english-v81-en-b1-experience,unit:3a57c5bc26dba2cd56f3d0cc3af67f50,B1 · Deneyim ile bitmiş zamanı ayır,38,38,35,True,True
+İngilizce,B2,english-v74-b2-u01,unit:93419bed3235f2ff33e600119cfe8346,B2 · Fikirler arasında doğru köprü,30,30,30,True,True
+İngilizce,B2,english-v74-b2-u02,unit:ddbe00f84a2260b480ff3a2ff2fc618c,B2 · Edilgende zaman ve bilgi odağı,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u03,unit:37b66dae7311d43af7c9da1ed62720ed,B2 · Başkasının sözünü doğru aktar,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u04,unit:d77df9e4d815c1688f64586c11582fb8,B2 · Koşulun zamanını ve sınırını oku,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u05,unit:28a79011e974f332b42319fca07941b9,B2 · Modal fiilde kanıt ve zorunluluk,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u06,unit:af5da8365d424d8d5907f1d20db3decd,B2 · Relative clauses: hangi bilgi gerekli?,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u07,unit:66ee70b518aa4f0de4d4fb426df54d1a,B2 · Phrasal verbs: sözcük değil bağlam,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u08,unit:2299e75f3d58010914b0c51195b68f47,B2 · İş ve öğrenmede doğal collocation,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u09,unit:0e20d927baee38cc104fe40e10d3aa18,B2 · Yakın sözcükte bağlam karar verir,5,5,5,True,False
+İngilizce,B2,english-v74-b2-u10,unit:a355e2976ea135999a76da7e738f5268,"B2 · Okumada kanıt, amaç ve gönderim",30,30,30,True,True
+İngilizce,B2,english-v81-en-b2-deduction,unit:96a3930e9ac15218c6cc475b040c7f07,B2 · Kanıttan olasılık çıkar,30,30,30,True,True
+İngilizce,B2,english-v81-en-b2-indirect,unit:cfbc3543f5ac2053a50fc8a9050dba36,B2 · Bilgi isterken yapı ve ton,5,5,5,True,False
+İngilizce,C1,english-v74-c1-u01,unit:ec802bcb9289df6f9f77b1599085f6e1,C1 · Akademik collocation ile hassas anlatım,5,5,5,True,False
+İngilizce,C1,english-v74-c1-u02,unit:38f38c51e39194e15bad87589bfd7815,"C1 · Register: aynı mesaj, uygun ton",30,30,30,True,True
+İngilizce,C1,english-v74-c1-u03,unit:3123e070c58586a0b63acfc1be3b855e,"C1 · Nüans: inanılır, mümkün, söylenen",5,5,5,True,False
+İngilizce,C1,english-v74-c1-u04,unit:a0c3f94bf07b3810dd3340fb773ac840,C1 · Hedging: iddiayı kanıtına göre ayarla,30,30,30,True,True
+İngilizce,C1,english-v74-c1-u05,unit:88346df13fa05699b5b1a89bb7e23dc1,C1 · Inversion: vurgu ve resmî koşul,5,5,5,True,False
+İngilizce,C1,english-v74-c1-u06,unit:60ef28937f222c84ac18448ffdd76652,C1 · Cleft sentences: bilgiyi odakla,5,5,5,True,False
+İngilizce,C1,english-v74-c1-u07,unit:808a6cebf8919c8f922bd4daf23b5166,C1 · Karmaşık cümlede bağ ve özne,5,5,5,True,False
+İngilizce,C1,english-v74-c1-u08,unit:5522840604b0b6c54c5457a657e005b3,"C1 · Argüman: kabul, itiraz ve sınır",5,5,5,True,False
+İngilizce,C1,english-v74-c1-u09,unit:529fc6bb0ab505794f3d5cd6b621bb45,C1 · Söylem bütünlüğü ve referans,5,5,5,True,False
+İngilizce,C1,english-v74-c1-u10,unit:11267ddf97aebeb90e443cd47d5a3980,C1 · Örtük tutum ve kanıtın sınırı,30,30,30,True,True
+İngilizce,C1,english-v81-en-c1-ellipsis,unit:40a3a8328a28b978c1bcd9bfa3466071,C1 · Eksiltme ve gönderimi izle,5,5,5,True,False
+İngilizce,C1,english-v81-en-c1-participles,unit:179323b58a0485f96d56840512c24a2a,C1 · Sıkıştırılmış cümlede özne denetimi,5,5,5,True,False
+Kimya,,kimya-atoms,unit:a590a1f41a57d3caf607928bca8b45a6,"Atomlar, periyodik tablo ve bağlar",10,4,4,False,False
+Kimya,,kimya-materials,unit:e0c92d8bd1cafc9e6680d7bd7f71df4b,"Çözeltiler, karışımlar ve organik kimya",5,2,2,False,False
+Kimya,,kimya-reactions,unit:c511e47d61a20f9a4e6cd736e0e59869,"Tepkimeler, enerji ve denge",5,2,2,False,False
+Kimya,,kimya-v53-kimya-uygulama,unit:7cf4c5c7b2c2b34149886ae3f5af6d50,Kimya · Kavramlar ve uygulama,5,5,5,True,False
+Kimya,,kimya-v56-kimya-01,unit:e26ecd9f3529872577715653ee0d47dd,Dengeyi nicel ve nitel yorumlamak,5,5,5,True,False
+Kimya,,kimya-v56-kimya-02,unit:69bcb7b0badfb5def0adf3ec7bb4cce8,Asit-baz sistemlerinde miktar hesabı,5,5,5,True,False
+Kimya,,kimya-v56-kimya-03,unit:e739078a9e1ace96f21cfa1d60893e91,Çözünürlük ve çökelme kararları,5,5,5,True,False
+Kimya,,kimya-v56-kimya-04,unit:4e925290b0bbda912b72a77aa68b0cec,Elektrokimyada yön ve yük hesabı,5,5,5,True,False
+Kimya,,kimya-v57-kimya-01,unit:f6db9e16349ac8c4157b27bbf40c9040,Tepkime enerjisini farklı yollardan hesaplamak,5,5,5,True,False
+Kimya,,kimya-v57-kimya-02,unit:086f7384955e8e3fb73587c22acb5bd1,Çözeltide tanecik sayısının etkisi,5,5,5,True,False
+Kimya,,kimya-v57-kimya-03,unit:193648b3c75324d2b7aeb6fdc3f19b59,Elektron yerleşimi ve iyonlaşma enerjisi,5,5,5,True,False
+Kimya,,kimya-v57-kimya-04,unit:06913ca5be6aa293cf4c5ad72eb5e71e,Karbonil gruplarını ve ester tepkimesini ayırmak,5,5,5,True,False
+Kimya,,kimya-v61-kimya-01,unit:73d0f7208dbaf912ac9c18a194613d76,İdeal gaz karışımında mol kesri ve kısmi basınç,5,5,5,True,False
+Kimya,,kimya-v61-kimya-02,unit:648680bdf153083c4bf06610c158b560,Zayıf asitte iyonlaşma ve seyreltme,5,5,5,True,False
+Kimya,,kimya-v61-kimya-03,unit:ac2dd4b34d56c21179b63203f60732c7,Tepkime hızında sıcaklık ve katalizör,5,5,5,True,False
+Kimya,,kimya-v61-kimya-04,unit:e3798f435465ab8a1f48e5d508b80a5c,Yapı izomerliği ile uzaysal izomerliği ayırmak,5,5,5,True,False
+Kimya,,kimya-v63-kimya-cozunurluk-yorum,unit:008e626af362096736f2bdd2f571f3d7,"Çözünürlükte sıcaklık, basınç ve doymuşluk",5,5,5,True,False
+Kimya,,kimya-v63-kimya-denge-etki,unit:178b29eee5053913fd2cae61aaf8c34c,Dengede miktar değişimi ile sabit değişimini ayırmak,5,5,5,True,False
+Kimya,,kimya-v63-kimya-elektron-iyon,unit:282e53434d18f0f9b242dfa3ccc2e281,Elektron diziliminden iyon ve eşleşme yorumu,5,5,5,True,False
+Kimya,,kimya-v63-kimya-sinirlayici-reaktif,unit:03deadc9aa469491a4f745edc1a2390f,Sınırlayıcı reaktiften kuramsal verime,5,5,5,True,False
+Kimya,,kimya-v64-kimya-arrhenius-egim,unit:6ae0550339e6bebdabb843bf9db27ad8,Arrhenius grafiğinde eğim ve ölçek,5,5,5,True,False
+Kimya,,kimya-v67-kimya-tuz-hidrolizi,unit:2d31d10e5ef41c01e529ec37fff46857,Tuz çözeltisinde asitlik ve bazlık,5,5,5,True,False
+Matematik,10. Sınıf,matematik-v73-g10-t1,unit:4342c3a9bba4217cf47188fa4de50e0a,10. Sınıf · Geometrik Şekiller,20,20,20,True,True
+Matematik,10. Sınıf,matematik-v73-g10-t2,unit:35b60b7a4b65304a8f2b4232f4faf921,10. Sınıf · İstatistiksel Araştırma Süreci,15,15,15,True,True
+Matematik,10. Sınıf,matematik-v73-g10-t3,unit:bb464e6d65353e1a370d4d23ae09150b,10. Sınıf · Sayılar,15,15,15,True,True
+Matematik,10. Sınıf,matematik-v73-g10-t4,unit:86a3c94e23df5ec0ec2968c254aa1f04,10. Sınıf · Nicelikler ve Değişimler,30,30,30,True,True
+Matematik,10. Sınıf,matematik-v73-g10-t5,unit:c2b7f9bfa8011dbb9476fbd52354c621,"10. Sınıf · Sayma, Algoritma ve Bilişim",15,15,15,True,True
+Matematik,10. Sınıf,matematik-v73-g10-t6,unit:f781f85ca10e01671c5d24f4793acd3d,10. Sınıf · Analitik İnceleme,15,15,15,True,True
+Matematik,10. Sınıf,matematik-v73-g10-t7,unit:2dcfe086868538088618df33ade41311,10. Sınıf · Veriden Olasılığa,15,15,15,True,True
+Matematik,11. Sınıf,matematik-v73-g11-t1,unit:1b4e0b25385f0d5e401a664ce850ff7c,11. Sınıf · İstatistiksel Araştırma Süreci,15,15,15,True,True
+Matematik,11. Sınıf,matematik-v73-g11-t2,unit:cfa0e7ee3e02789266094505bce29602,11. Sınıf · Geometrik Şekiller,25,25,25,True,True
+Matematik,11. Sınıf,matematik-v73-g11-t3,unit:7dd407a3f0a0795c66bfa95c6d106f5b,11. Sınıf · Nicelikler ve Değişimler,40,40,40,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t1,unit:55f888e502dab1655a06f032d7c173c2,12. Sınıf · Üstel ve Logaritmik Fonksiyonlar,30,30,30,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t2,unit:1cc9588601cad35fa8576261924367b2,12. Sınıf · Diziler,20,20,20,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t3,unit:538774f9609133d82d6a886368b3e3b5,12. Sınıf · Trigonometri,15,15,15,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t4,unit:7d32be10a52f7701cc49102c7342d8a3,12. Sınıf · Dönüşümler,15,15,15,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t5,unit:ba62841324200172ccde2c74263c49ef,12. Sınıf · Türev,55,55,55,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t6,unit:e8c1fbd432e45a3522eeceb111da1dc6,12. Sınıf · İntegral,28,28,28,True,True
+Matematik,12. Sınıf,matematik-v73-g12-t7,unit:3bb1dfb235004915db15e81435e8e730,12. Sınıf · Analitik Geometri,15,15,15,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t1,unit:2ef7af90f7fd5d495eeec800dfc86025,9. Sınıf · Sayılar,20,20,20,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t2,unit:a53cd9ba389aa3103fc9cada238f6555,9. Sınıf · Nicelikler ve Değişimler,15,15,15,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t3,unit:f22d105f4ffaf06f7b537bcea2ab9e76,9. Sınıf · Geometrik Şekiller,15,15,15,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t4,unit:7df7b111b2dbd628a40542d6fceb8352,9. Sınıf · Eşlik ve Benzerlik,25,25,25,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t5,unit:6407a325d3c0c51db1394018ed6eee40,9. Sınıf · Algoritma ve Bilişim,15,15,15,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t6,unit:dfc095ab2312c8abba75516f05b2fe17,9. Sınıf · İstatistiksel Araştırma Süreci,30,30,30,True,True
+Matematik,9. Sınıf,matematik-v73-g9-t7,unit:3ad3f71904c0c7bd607f5b1732277253,9. Sınıf · Veriden Olasılığa,15,15,15,True,True
+Mimari,,mimari-spaces,unit:5e394577e7feffc197c3417d110b4808,Mekânlar ve tarihî mimari,10,1,1,False,False
+Mimari,,mimari-structure,unit:0fd9f39c5044c96b937b8fd5a4404b75,Çizim ve taşıyıcı yapılar,5,0,0,False,False
+Mimari,,mimari-v45-architecture-elements,unit:f942f265a173b4f972d54c63336c4c21,Klasik öğeler ve mekân okuma,10,10,10,True,True
+Mimari,,mimari-v56-mimari-01,unit:5c17d082f2abf9a04fafaec7763eb256,Yapı kabuğunda hava ve nem,5,5,5,True,False
+Mimari,,mimari-v56-mimari-02,unit:451698d3b7270d38bd78f0afa5acfba1,Yaşam döngüsüyle çevresel karşılaştırma,5,5,5,True,False
+Mimari,,mimari-v56-mimari-03,unit:f0a5bcba2c2095f8fe7070e10a48494c,Mekanda ses ve ışık konforu,5,5,5,True,False
+Mimari,,mimari-v56-mimari-04,unit:379153d06d16af7884ee7c86d51defbc,Mekansal riskleri birlikte okumak,5,5,5,True,False
+Mimari,,mimari-v57-mimari-01,unit:57fb6c865edbb49991474808b83dc8cd,Yükün zemine yolculuğu ve geometrik kararlılık,5,5,5,True,False
+Mimari,,mimari-v57-mimari-02,unit:7c00686a62e18d011d1a4307c1b1d9b0,Kirişte eğilme ve kesit geometrisi,5,5,5,True,False
+Mimari,,mimari-v57-mimari-03,unit:649204172a188e5e970f292eaa31df26,"Ahşapta nem, betonda hidratasyon",5,5,5,True,False
+Mimari,,mimari-v57-mimari-04,unit:14a9241117f4484c7a6b9ce16039e40a,Yangında mekânlar arası yayılmayı anlamak,5,5,5,True,False
+Mimari,,mimari-v61-mimari-01,unit:e146878768fb425af22666381cf697da,"Planda net alan, dolaşım ve alan oranı",5,5,5,True,False
+Mimari,,mimari-v61-mimari-02,unit:14370c21692b7355d1d8581fc079b5b9,Kemerin yük yolu ve yanal itki,5,5,5,True,False
+Mimari,,mimari-v61-mimari-03,unit:8d63f0c99702045f1cbd64493610e80e,"Merdivende kot, rıht ve basamak hesabı",5,5,5,True,False
+Mimari,,mimari-v61-mimari-04,unit:464e92ba8c9e948b4a070839d9f00aa0,Gölge geometrisi ve yönlenme,5,5,5,True,False
+Mimari,,mimari-v63-mimari-dogal-hava,unit:838e8ae2487e547a5185b122148aee55,Doğal havalandırmada rüzgâr ve baca etkisi,5,5,5,True,False
+Mimari,,mimari-v63-mimari-kiris-mesnet,unit:7e51d92a074d4acd9c062dc4feab7dc2,Basit kirişte yük yeri ve mesnet tepkisi,5,5,5,True,False
+Mimari,,mimari-v63-mimari-mekan-temsil,unit:c270a417a7ba82a2129db6b351da6ded,Mekânda simge ve yanılsamanın mimari işlevi,5,5,5,True,False
+Mimari,,mimari-v63-mimari-ucgen-cerceve,unit:2ba4b5af92e8a752ef041a0bb116afc5,Çerçevede geometrik kararlılık ve çapraz,5,5,5,True,False
+Müzecilik,,muzecilik-collections,unit:19e49468488f027e10d9d38ccc8794a7,"Koleksiyon, kayıt ve koruma",15,4,4,False,False
+Müzecilik,,muzecilik-heritage,unit:e957e276eb099a3016e5e4eca484f693,Müzeler ve kültürel miras,5,2,2,False,False
+Müzecilik,,muzecilik-v45-museum-care,unit:910a0fe3b0204eaf8167b0a6313297fb,Koleksiyon bakımı ve kayıt,10,10,10,True,True
+Müzecilik,,muzecilik-v56-muzecilik-01,unit:6c9375d6d12b8f55c1e37eea01b6f157,Koleksiyon ikliminin veriye dayalı okunması,5,5,5,True,False
+Müzecilik,,muzecilik-v56-muzecilik-02,unit:e1dcaebe3ff025b9f47e89b6185776fd,Ölçüm ve sayısal koruma,5,5,5,True,False
+Müzecilik,,muzecilik-v56-muzecilik-03,unit:8650145540eb6683f093c879e31e6b84,Belgelemenin gücü ve sınırları,5,5,5,True,False
+Müzecilik,,muzecilik-v56-muzecilik-04,unit:6e3b4a80b609ac5b61efb572accf1680,Sorumlu erişim ve sergi değerlendirmesi,5,5,5,True,False
+Müzecilik,,muzecilik-v57-muzecilik-01,unit:bd7f08a09c35e0330a1d74410b534e23,Gözenekli seramikte tuz kristalleşmesi / Demirde aktif korozyon belirtileri,5,5,5,True,False
+Müzecilik,,muzecilik-v57-muzecilik-02,unit:a21cea0a3a35a2bb2a7601791eaaebe5,Asetat filmde sirke sendromu / Selüloz nitratın malzeme riski,5,5,5,True,False
+Müzecilik,,muzecilik-v57-muzecilik-03,unit:013d0aa376cc60816457bd7affc4cae4,Röntgen görüntüsünde üst üste binen yapı / Kızılötesinde hazırlık çizgisi,5,5,5,True,False
+Müzecilik,,muzecilik-v57-muzecilik-04,unit:d0ac5c71dc4d5413b27c8a2a24bcce84,Sergi metninde anlaşılır dil / Vitrinde görüş çizgisi ve yansıma,5,5,5,True,False
+Müzecilik,,muzecilik-v61-muzecilik-01,unit:580fdd659581808d2a2dcd558afdb660,Kırılgan kitap ve kâğıtta güvenli destek,5,5,5,True,False
+Müzecilik,,muzecilik-v61-muzecilik-02,unit:897f3a56b1b6b67778fe516efd3c3488,"Koleksiyon riskinde olasılık, etki ve öncelik",5,5,5,True,False
+Müzecilik,,muzecilik-v61-muzecilik-03,unit:3db50cbb437d2d4e0663f1223761f318,"Dijital nesnede türev, ana dosya ve sürüm izi",5,5,5,True,False
+Müzecilik,,muzecilik-v61-muzecilik-04,unit:cb148552d3b1e36c5efd45811c882eef,Sergi değerlendirmesinde gözlem ve erişim,5,5,5,True,False
+Müzecilik,,muzecilik-v63-muzecilik-mense-etik,unit:063e464f58b6d3f34d4890efea5f1aa4,Edinimde köken zinciri ve özen yükümlülüğü,5,5,5,True,False
+Müzecilik,,muzecilik-v63-muzecilik-nem-malzeme,unit:66fedcfcac69bee873fa6c38edca7a22,Koleksiyonda bağıl nem ve karma malzeme,5,5,5,True,False
+Müzecilik,,muzecilik-v63-muzecilik-nesne-kayit,unit:e9cc62c5ce118c7f8138889d612f4e9a,Nesne tanımı ile sergileme yorumunu ayırmak,5,5,5,True,False
+Müzecilik,,muzecilik-v63-muzecilik-zararli-izleme,unit:01c3247b08fb80705070d06d5d826acc,Bütünleşik zararlı yönetiminde iz ve kanıt,5,5,5,True,False
+Müzik,,muzik-expression,unit:6c384b473db0aed510a2b5a743f83ea3,"Nota, ifade ve icra",5,0,0,False,False
+Müzik,,muzik-sound,unit:1e08e3545ea55b2240bb28c1c19cf235,"Ritim, melodi ve ses yapısı",10,0,0,False,False
+Müzik,,muzik-v45-music-reading,unit:375a86ddc5c98cef3d6492683c384f19,Nota okuma ve armonik ilişkiler,10,10,10,True,True
+Müzik,,muzik-v56-muzik-01,unit:fed722b4cdabadc1b382946458d7a7a1,Tonal beklenti ve kromatik renk,5,5,5,True,False
+Müzik,,muzik-v56-muzik-02,unit:cf6bed0dfa78b79674279247c01b65ad,Melodik fikri dönüştürmek,5,5,5,True,False
+Müzik,,muzik-v56-muzik-03,unit:f4505e4e37b34e2baebe593346a249aa,Biçim ve armonik gerilim,5,5,5,True,False
+Müzik,,muzik-v56-muzik-04,unit:6158e7c4ba7793d1c0b4081abb9cd095,Çokseslilikte çizgilerin bağımsızlığı,5,5,5,True,False
+Müzik,,muzik-v57-muzik-01,unit:927bb09a3ffc2f8dc39e0dedaec8793c,Akortta vuru ve perde oranları,5,5,5,True,False
+Müzik,,muzik-v57-muzik-02,unit:621fc4ff7852a098806e75aac72c4f60,Doryen ve miksolidyen renkleri,5,5,5,True,False
+Müzik,,muzik-v57-muzik-03,unit:0d8ce08826664290be2216409446adc8,Minör dizide armonik ve melodik değişimler,5,5,5,True,False
+Müzik,,muzik-v57-muzik-04,unit:e4f9f1a995477f45bdc6641f6d553aca,Süreklilik yaratan tekrar ve pedal sesi,5,5,5,True,False
+Müzik,,muzik-v61-muzik-01,unit:fdce297a5a771d4dc1c1ecf297852d6b,"Akorun kökü, bası ve çevrim işaretleri",5,5,5,True,False
+Müzik,,muzik-v61-muzik-02,unit:ef0e8a514361debddd8e9a651babb878,Donanımda beşliler ve ilgili minör,5,5,5,True,False
+Müzik,,muzik-v61-muzik-03,unit:ac665e98727bbe860938434527d28ca7,Üçleme ve çoklu ritimde ortak zaman,5,5,5,True,False
+Müzik,,muzik-v61-muzik-04,unit:107cbea8e0039053c1c010dc70a0a6ca,Enharmonik ses ile işlevsel aralık,5,5,5,True,False
+Müzik,,muzik-v63-muzik-aaba-bolum,unit:5458d45caeae21617ce7c1a4cf6190d0,AABA biçiminde tekrar ve karşıt bölüm,5,5,5,True,False
+Müzik,,muzik-v63-muzik-bilesik-vurus,unit:73ee82bd5e8764ea8591c43ca63b3d1b,Bileşik ölçüde alt bölünme ve ana vuruş,5,5,5,True,False
+Müzik,,muzik-v63-muzik-dalga-perde,unit:03d0aef796cc11aa7fbfe3b6f98769c1,Ses perdesinde frekans ve dalga boyu oranı,5,5,5,True,False
+Müzik,,muzik-v63-muzik-tonalizasyon,unit:562d2ceb0c6466507a2d31e029db3b6c,Kısa tonikleştirme ile modülasyon ayrımı,5,5,5,True,False
+Müzik,,muzik-v67-muzik-klarnet-duyulan-yazilan,unit:f58cf9b37ac36e47af520ce9b033ceb7,Klarnette yazılan ve duyulan ses,5,5,5,True,False
+Psikoloji,,psikoloji-learning,unit:62f673a9061672e1f7635cb09b915371,Öğrenme ve güdülenme,5,1,1,False,False
+Psikoloji,,psikoloji-memory,unit:4f0fc7ea8fb2fc25d82e822692370038,"Bellek, dikkat ve biliş",15,4,4,False,False
+Psikoloji,,psikoloji-v53-psikoloji-uygulama,unit:3da1d976e24fe1f8fdfe902485192acc,Psikoloji · Kavramlar ve uygulama,5,5,5,True,False
+Psikoloji,,psikoloji-v56-psikoloji-01,unit:fc9cf40ed8d4abc80dee0da63a0f0b6f,Duyusal veriden algısal yoruma,5,5,5,True,False
+Psikoloji,,psikoloji-v56-psikoloji-02,unit:b538f0a178f76f7e2c762c7257662f65,Sosyal ortam ve bireysel çaba,5,5,5,True,False
+Psikoloji,,psikoloji-v56-psikoloji-03,unit:c52f9c1a1e62037152209ec4b9ab9a60,"Tutum, grup ve sosyal bilgi",5,5,5,True,False
+Psikoloji,,psikoloji-v56-psikoloji-04,unit:17efd1a52e891e273d807d318313cefc,Zaman içinde insan araştırmaları,5,5,5,True,False
+Psikoloji,,psikoloji-v57-psikoloji-01,unit:f086b71d0c769e3fcfce9bacca378422,Şekil ve zemin ayrımı / Algısal tamamlamada kapanma,5,5,5,True,False
+Psikoloji,,psikoloji-v57-psikoloji-02,unit:0f5bf1a97b1ac7d15bbb4c922fc427ff,REM uykusunda etkinlik örüntüsü / NREM evrelerinde derin uyku,5,5,5,True,False
+Psikoloji,,psikoloji-v57-psikoloji-03,unit:15812cb5096b71966276d2bb03cbfb7d,Temel yükleme hatasında durumun payı / Kendine hizmet eden yüklemede başarı,5,5,5,True,False
+Psikoloji,,psikoloji-v57-psikoloji-04,unit:bca039d113c50937c13a290a0f533051,Grup düşünmesinde eleştirinin bastırılması / Grup kutuplaşmasında başlangıç yönü,5,5,5,True,False
+Psikoloji,,psikoloji-v61-psikoloji-01,unit:b51691df98e3bce33c4df6bae5e652d0,Bellekte girişim ve kaynak izleme,5,5,5,True,False
+Psikoloji,,psikoloji-v61-psikoloji-02,unit:f5fd03e013daffb33695a6c43e07e12c,"Ölçmede yapı, taban-tavan etkisi ve güvenirlik",5,5,5,True,False
+Psikoloji,,psikoloji-v61-psikoloji-03,unit:1432beb4fc8ea25250909309191f6dd6,Karıştırıcı değişken ve aracılık ayrımı,5,5,5,True,False
+Psikoloji,,psikoloji-v61-psikoloji-04,unit:e323a9dd26cc1a2d5ad131317d3b88f7,"Öğrenmede ayırt etme, genelleme ve transfer",5,5,5,True,False
+Psikoloji,,psikoloji-v63-psikoloji-atfetme-durum,unit:f901edfc0bc8363862f67064f9856b10,Atfetmede kişi ve durum bilgisini tartmak,5,5,5,True,False
+Psikoloji,,psikoloji-v63-psikoloji-gestalt-uygulama,unit:94a4343bb5ede34ebfbe30d8f008c6fa,Algısal örgütlemede gruplaşma ipuçları,5,5,5,True,False
+Psikoloji,,psikoloji-v63-psikoloji-sinyal-karar,unit:e9e6ccac85ab799547a1e975c9860e30,Sinyal algılamada duyarlık ve karar ölçütü,5,5,5,True,False
+Psikoloji,,psikoloji-v63-psikoloji-uyku-evre,unit:6932b644ff8b2ae75eb933e61a862692,Uyku evrelerinde kayıt ve yanlış genellemeler,5,5,5,True,False
+Psikoloji,,psikoloji-v67-psikoloji-iki-etken-etkilesim,unit:90467991ab4f596263da11c6f4493067,Deney sonuçlarında ana etki ve etkileşim,5,5,5,True,False
+Sanat,,sanat-history,unit:b0872e6ed135dbdd89df577e24f74d39,Sanat akımları ve eserler,10,2,2,False,False
+Sanat,,sanat-materials,unit:555c6e51d54bae8cb63697590150bfa7,"Teknikler, malzemeler ve yüzey",10,0,0,False,False
+Sanat,,sanat-v45-art-practices,unit:43d8a79e6d4554e3ede8d16c68d628cc,Yüzeyden mekâna sanat uygulamaları,10,10,10,True,True
+Sanat,,sanat-v56-sanat-01,unit:f2500dac42220da863baaf6c688d9662,Kompozisyonda görsel ilişkiler,5,5,5,True,False
+Sanat,,sanat-v56-sanat-02,unit:3acd4021708dc314b0f738ffdd1aec04,Resimde derinlik ve renk algısı,5,5,5,True,False
+Sanat,,sanat-v56-sanat-03,unit:fc50831ab7e7dd24b38e1503e54e679f,Yapıtın maddi geçmişini okumak,5,5,5,True,False
+Sanat,,sanat-v56-sanat-04,unit:1496905762eaf2df87597d42608fa679,Fotoğrafta hareket ve netlik,5,5,5,True,False
+Sanat,,sanat-v57-sanat-01,unit:b9a54a0bbece7df875c0576d81d5fb34,Aquatintte ton oluşturan yüzey / Mezzotintte koyudan açığa çalışma,5,5,5,True,False
+Sanat,,sanat-v57-sanat-02,unit:913570bb36cecec7c5e24204dbe01c4a,Siyanotipte ışığa duyarlı yüzey / Fotogramda kamerasız görüntü,5,5,5,True,False
+Sanat,,sanat-v57-sanat-03,unit:f2dec59ceed8aaea95ec3063a84a0e3b,Batikte balmumuyla boyaya direnç / Tapestride atkıyla kurulan desen,5,5,5,True,False
+Sanat,,sanat-v57-sanat-04,unit:e4bb81cde91492edaea282a918bef7b4,Grisaille resimde tek renk tonları / Seramik sgraffitoda alt rengin açılması,5,5,5,True,False
+Sanat,,sanat-v61-sanat-01,unit:f7be1337310a14db42e4da4a76f80710,"Heykelde kalıp, döküm ve kayıp mum",5,5,5,True,False
+Sanat,,sanat-v61-sanat-02,unit:ed86ac39ee424d6c1ca26aa1e7961025,"Seramikte kuruma, pişirim ve sır tabakası",5,5,5,True,False
+Sanat,,sanat-v61-sanat-03,unit:c06d652d08ccbb06adfad58f4ffc9e5a,"Işık karışımı, baskı ve renk gamı",5,5,5,True,False
+Sanat,,sanat-v61-sanat-04,unit:7ccbbf8e93bf7f5116c7eda8317bd7d5,Fotoğrafta histogram ve kırpılan ton bilgisi,5,5,5,True,False
+Sanat,,sanat-v63-sanat-baski-matris,unit:819990940c9446e1dab524147d8dee99,Baskıda yüksek ve çukur yüzey mantığı,5,5,5,True,False
+Sanat,,sanat-v63-sanat-boya-baglayici,unit:f20de940a392ca2ba6fb2f4744eef44b,Resim tekniğinde pigment ve bağlayıcı,5,5,5,True,False
+Sanat,,sanat-v63-sanat-izlenim-modernlik,unit:a083f819768e9a14dda8bb55fb2d7bbc,İzlenimcilikte gündelik sahne ve değişen bakış,5,5,5,True,False
+Sanat,,sanat-v63-sanat-portre-yorum,unit:03ec42befb297c40a1c27946fccf2539,"Portrede temsil, özne ve gözlem sınırları",5,5,5,True,False
+Sanat,,sanat-v64-sanat-suluboya-kenar,unit:e78389be9d7218b5fce677c4b915b5a0,Suluboyada kenar ve kâğıt ışığı,5,5,5,True,False
+Sanat,,sanat-visual,unit:77c2cc5160aa5f94aab7a3dd39b69f4e,"Kompozisyon, ışık ve renk",5,0,0,False,False
+Tarih,,tarih-modern,unit:bbce964d1295fc5afa58901689a9b732,Değişen dünya ve Cumhuriyet,28,23,23,True,True
+Tarih,,tarih-ottoman,unit:591d9806432e5129cf49648dd6ccb02f,Osmanlı ve tarihî kurumlar,29,20,20,True,True
+Tarih,,tarih-sources,unit:e62a78e5e91921a733b15aeeff633386,Tarih araştırması ve ilk uygarlıklar,30,19,19,True,True
+Tarih,,tarih-v56-tarih-01,unit:d0d3f97563e910e460ba4ce7388de5e2,Belgede amaç ve hedef kitle / Bağımsız tanıklık ve doğrulama,5,5,5,True,False
+Tarih,,tarih-v56-tarih-02,unit:c4da1b241a05ceaf9f319e22d6dd7523,Tarihî fotoğrafı kanıt olarak okuma / Gazete haberi ve tarihî temsil,5,5,5,True,False
+Tarih,,tarih-v56-tarih-03,unit:2687b36f40eb9aa2e431c0f0f71d4e66,Savaş sonrası ekonomik yeniden yapılanma / Soğuk Savaşta yardım ve güvenlik,5,5,5,True,False
+Tarih,,tarih-v56-tarih-04,unit:1cfd86ba3c19f56b913fea6d8517e6e6,Tarihî hak belgelerinin bağlamı / Arşivde yokluk ve temsil,5,5,5,True,False
+Tarih,,tarih-v57-tarih-01,unit:0a4d92d9d1d6d789a98ae4365280bb37,İltizamda tahsil sorumluluğu / Malikânede süre ve peşin ödeme,5,5,5,True,False
+Tarih,,tarih-v57-tarih-02,unit:9f1b92eafd7a568a48fe15024728220c,Baltalimanı ticaret düzenlemesi / Düyun-u Umumiye ve gelir tahsisi,5,5,5,True,False
+Tarih,,tarih-v57-tarih-03,unit:9d6679914cbbe573777afff811909bec,Wilson İlkelerinde açık diplomasi / Milletler Cemiyeti ve ABD üyeliği,5,5,5,True,False
+Tarih,,tarih-v57-tarih-04,unit:18e7fc5f7ac7b353a0b5371dca876fa0,1926 Medeni Kanunu ve aile hukuku / Kadınların milletvekili seçimlerine katılması,5,5,5,True,False
+Tarih,,tarih-v61-tarih-01,unit:0cda2c0fa45018d6b8524a8b481a872c,Tarihsel kayıtta norm ile uygulama,5,5,5,True,False
+Tarih,,tarih-v61-tarih-02,unit:3f2240c026fa1f5e0ffe26c57cdf2c36,Lozan’dan Montrö’ye Boğazlar rejimi,5,5,5,True,False
+Tarih,,tarih-v61-tarih-03,unit:b5f931bbb466605f4dca39617461ca73,"Mübadelede ölçüt, istisna ve göç türü",5,5,5,True,False
+Tarih,,tarih-v61-tarih-04,unit:ba0f3fb5922dcc308cdf5092d7363369,Osmanlı anayasal belgelerinde sıra ve kurum,5,5,5,True,False
+Tarih,,tarih-v63-tarih-agirlik-yazit,unit:8dcef306012e64cbb75a4817b568fdf8,Antik ağırlıkta yazı ile ölçümün karşılaştırılması,5,5,5,True,False
+Tarih,,tarih-v63-tarih-arkeolojik-baglam,unit:3c3c69916f902353f02e46260a9503d7,Mühür ve silahın buluntu bağlamı,5,5,5,True,False
+Tarih,,tarih-v63-tarih-demiryolu-kaynak,unit:dc71938769dd88c9b961dae959fa94fa,Sanayileşmenin toplumsal izlerini resimden okumak,5,5,5,True,False
+Tarih,,tarih-v63-tarih-misir-temsil,unit:da654de2857b8b5c2cbf71dc14a72ea4,Hatshepsut heykellerinde hükümdarlık temsili,5,5,5,True,False
+Tarih,,tarih-v64-tarih-roma-gorsel-mesaj,unit:40d2ce6532dbe2d590d72eb54be53b77,Roma imgelerini tarihsel kanıt olarak okumak,5,5,5,True,False
+Tarih,,tarih-v81-hi-independence,unit:40339fdcd1fa17600e7ac00c99e47cea,Millî Mücadele’de örgütlenme ve diplomasi,30,30,30,True,True
+Tarih,,tarih-v81-hi-method,unit:455381580f61843d86fdd9023ac9f30b,Kronoloji ve kaynak sorgulama,29,29,29,True,True
+Tarih,,tarih-v81-hi-reforms,unit:4d7bdcd31f754952b739f5501c0ddfb9,Reform belgeleri ve temsil,27,27,27,True,True
+Tarih,,tarih-v81-hi-timar,unit:d403d545d845f48a19ae816b5a2ad0a3,"Osmanlı’da gelir, toprak ve hizmet",5,5,5,True,False
+Tarih,,tarih-v81-hi-turkic,unit:ccac95c9f6709a58aad2057ef7a64bf2,Türk tarihi ve yazıtları okuma,5,5,5,True,False
+Tarih,,tarih-v81-hi-writing,unit:4a9706f7257ac61d1a9a5d9950342a2d,İlk kentler ve yazılı kayıt,26,26,26,True,True
+Teknoloji,,teknoloji-data,unit:f727220933c24345f3f4f7028626d63d,Dijital medya ve güvenlik,5,0,0,False,False
+Teknoloji,,teknoloji-networks,unit:1228008690e15b0f3d0bcd3b291bcaa1,Ağlar ve bağlantılar,5,0,0,False,False
+Teknoloji,,teknoloji-software,unit:1c5be7afcb2b98eb450d0bfcb543d800,Programlama ve bilgisayar,15,0,0,False,False
+Teknoloji,,teknoloji-v56-teknoloji-01,unit:47fa70752f01901ea011051d28563876,Algoritmalarda büyüme oranı,5,5,5,True,False
+Teknoloji,,teknoloji-v56-teknoloji-02,unit:b9b5ecc6129625209b1cb2c94dbfc89f,Mantık ve metnin bilgisayardaki temsili,5,5,5,True,False
+Teknoloji,,teknoloji-v56-teknoloji-03,unit:12a4a9e70d925d6c9467046d2141d4b4,Ağda işlem ve teslim garantileri,5,5,5,True,False
+Teknoloji,,teknoloji-v56-teknoloji-04,unit:cb9cc09a1bc5add2c57f4aaa797cf3ea,Güven sınırları ve veri işlemleri,5,5,5,True,False
+Teknoloji,,teknoloji-v57-teknoloji-01,unit:28d1c28395ebcb8649833c372c88eb6c,Verinin işlenme sırasını seçmek,5,5,5,True,False
+Teknoloji,,teknoloji-v57-teknoloji-02,unit:8e74d126b0810aed3d397cc569b9ad9b,Özyineleme ve ağda katmanlı arama,5,5,5,True,False
+Teknoloji,,teknoloji-v57-teknoloji-03,unit:8aa6a3222f577d7727a775d963f4d83c,Önbellekte kopyanın ömrünü okumak,5,5,5,True,False
+Teknoloji,,teknoloji-v57-teknoloji-04,unit:b7215f2b7c6b2b1ad44195ccb20521eb,Veritabanında bilinmeyen değer ve arama maliyeti,5,5,5,True,False
+Teknoloji,,teknoloji-v61-teknoloji-01,unit:11694e7e566b0188dccc8918d68cdebd,IPv4 alt ağında adres ve önek,5,5,5,True,False
+Teknoloji,,teknoloji-v61-teknoloji-02,unit:d35c2353d0fc78a653e004c3510051d9,"Açık anahtar, imza ve sertifika zinciri",5,5,5,True,False
+Teknoloji,,teknoloji-v61-teknoloji-03,unit:e8fd89c625fb260e2bfbe2e61a69d5ba,Sınıflandırmada dengesiz veri ve veri sızıntısı,5,5,5,True,False
+Teknoloji,,teknoloji-v61-teknoloji-04,unit:e5514681ac9e6670e76e382b727476bb,Eşzamanlılıkta atomiklik ve yarış koşulu,5,5,5,True,False
+Teknoloji,,teknoloji-v63-teknoloji-algoritma-olcek,unit:8b95710b407ba2f6e3ee167f720936e8,Algoritmada büyüme hızı ve ön koşullar,5,5,5,True,False
+Teknoloji,,teknoloji-v63-teknoloji-db-tutarlilik,unit:40364501ccc6f1493655de350d112f8c,Veri tabanında anahtar ve referans bütünlüğü,5,5,5,True,False
+Teknoloji,,teknoloji-v63-teknoloji-http-dogrulama,unit:cb709f9da90eaeb3adf6ab86b8bb8de0,HTTP önbelleğinde tazelik ve yeniden doğrulama,5,5,5,True,False
+Teknoloji,,teknoloji-v63-teknoloji-unicode-bayt,unit:3591a93a9d8d9ad686a2c0a6ba895ed5,"Unicode’da karakter, kod noktası ve bayt",5,5,5,True,False
+Teknoloji,,teknoloji-v64-teknoloji-sql-uc-deger,unit:cfc92d7f0ac689bcb020258617390389,SQL’de belirsizliğin mantığı,5,5,5,True,False
+Tıp,,tip-circulation,unit:4887fc67bb946d9be5f0cd86fc3a41af,"Solunum, kan ve dolaşım",5,2,2,False,False
+Tıp,,tip-nerves,unit:b93ac69be4702c65550cc79bfe3c5f25,"Sinir, duyu ve hareket",10,2,2,False,False
+Tıp,,tip-organs,unit:4cf578283fa772f6cbfe1ab6cebb3ef7,"Organlar, sindirim ve iç denge",5,2,2,False,False
+Tıp,,tip-v56-tip-01,unit:284bd469287909d59409f927179007d9,Böbrekte süzülme ve madde dengesi,5,5,5,True,False
+Tıp,,tip-v56-tip-02,unit:42621717ad00a9ff668ab19165a95bf4,Solunumda etkili hacim ve gaz taşıma,5,5,5,True,False
+Tıp,,tip-v56-tip-03,unit:ea633a5f651637f69f694d48429254d3,Dolaşımda debi ve basınç ilişkileri,5,5,5,True,False
+Tıp,,tip-v56-tip-04,unit:e79e05e963a5e2453f4e21fb024514b0,Hormonal geri bildirim ve asit-baz,5,5,5,True,False
+Tıp,,tip-v57-tip-01,unit:167b565a0e3f78fd365475de77096ab6,Sinirsel denetimde yön ve elektriksel eşik,5,5,5,True,False
+Tıp,,tip-v57-tip-02,unit:8fd90ec5e872e9a3baf0bb544cd4e79f,Kas kuvvetinde birliklerin devreye girmesi,5,5,5,True,False
+Tıp,,tip-v57-tip-03,unit:0c800804644da21032141e9bd509043b,Doğuştan savunmada yerel yanıt ve işaretleme,5,5,5,True,False
+Tıp,,tip-v57-tip-04,unit:cd9bc18078afd4e474f1064e3658c35a,Klinik araştırmada karşılaştırmayı doğru okumak,5,5,5,True,False
+Tıp,,tip-v61-tip-01,unit:30ed60358a18951030572e272360e6fe,"Kalp döngüsünde elektrik, basınç ve kapaklar",5,5,5,True,False
+Tıp,,tip-v61-tip-02,unit:7c7c752936c64abacbf787b6e1be1a06,Glukoz homeostazında hormon ve hedef doku,5,5,5,True,False
+Tıp,,tip-v61-tip-03,unit:65a00b972167a31719df3e171a04849d,İşitmede yer kodu ve retinada ışık dönüşümü,5,5,5,True,False
+Tıp,,tip-v61-tip-04,unit:dd7d3509b6d8041c295f2167a1b54cb6,Böbrekte su dengesi ve renin yanıtı,5,5,5,True,False
+Tıp,,tip-v63-tip-aksiyon-esik,unit:3bd7015d431511ba13455ca3d5c72cdf,Aksiyon potansiyelinde eşik ve refrakter dönem,5,5,5,True,False
+Tıp,,tip-v63-tip-asit-baz-fizyoloji,unit:ef547622e64eaf50a0a7a5bf115e9f5a,Asit–baz dengesinde tampon ve organ yanıtı,5,5,5,True,False
+Tıp,,tip-v63-tip-soluk-hacimleri,unit:6d385a402d3320b1c587d1b4887cedf8,Solunumda hacim ile etkin havalanmayı ayırmak,5,5,5,True,False
+Tıp,,tip-v63-tip-yutma-yolu,unit:81741415e410f22da1385ed1dec2d984,Yutma ve sindirimde mekanik–kimyasal ayrımı,5,5,5,True,False
+Tıp,,tip-v67-tip-henle-gradieni,unit:d04a5d48ddc873c1e41a8ff1f90376a2,Nefronda geçirgenlik ve karşı akım,5,5,5,True,False
+Türkçe,,turkce-v81-tr-grammar,unit:dee728d7859b01420f941a7edb2865e6,Cümlede görev ve fiilimsi,5,5,5,True,False
+Türkçe,,turkce-v81-tr-paragraph,unit:85b06a13ff285b31c6da3c065515a85e,Paragrafta bağ ve akış,30,30,30,True,True
+Türkçe,,turkce-v81-tr-reading,unit:17dcdc0477554b47780e2227e9fc4ba6,Kanıtla okuma ve çıkarım,5,5,5,True,False
+Türkçe,,turkce-v81-tr-sentences,unit:983218a9d638c7e98835496ad4d73d60,"Cümlede koşul, gerekçe ve amaç",5,5,5,True,False
+Türkçe,,turkce-v81-tr-words,unit:13d2463164387d823c629df989de3118,Bağlamda sözcük ve anlatım,5,5,5,True,False
+Türkçe,,turkce-v81-tr-writing,unit:e74b7f0a62e663b6e037edc3ec7df1b9,Yazım ve noktalama kararları,5,5,5,True,False
+Vatandaşlık,,vatandaslik-participation,unit:d22d70ab5dbf1b342dcc8f02a3c3c935,Demokrasi ve katılım,5,3,3,False,False
+Vatandaşlık,,vatandaslik-rights,unit:60ab0e24718d9352436a5878903a9ce8,Haklar ve kamusal sorumluluk,10,8,8,True,False
+Vatandaşlık,,vatandaslik-state,unit:1234f02b226753925ab8f83a98aa6820,"Anayasa, devlet ve hukuk",10,7,7,True,False
+Vatandaşlık,,vatandaslik-v56-vatandaslik-01,unit:6928c19664871693108a2f5e01bebbcd,Hak sınırlamasında ölçülülük / Eşitlik ve farklı durumlar,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v56-vatandaslik-02,unit:c3f6e84f57b7699d0ffc3438c64c756c,Suçta ve cezada kanunilik / İsnat ve mahkûmiyet ayrımı,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v56-vatandaslik-03,unit:137751f9fc1948c7aea1b0bc0c7e0570,Vergilendirmede güç ve kanunilik / Dilekçe ve bilgi edinme,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v56-vatandaslik-04,unit:e2e34f78a17c591017abe490b47aa86a,Merkezden ve yerinden yönetim / İdari takdir ve yargısal denetim,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v57-vatandaslik-01,unit:a4936eded61bdd890974752f72595742,Yazılı sorunun muhatabı ve işlevi / Genel görüşmenin konusu ve sonucu,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v57-vatandaslik-02,unit:2b07bf8d8d5ef3bf8a5ad6fecc6857df,Meclis araştırmasında bilgi toplama / Meclis soruşturmasında cezai sorumluluk,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v57-vatandaslik-03,unit:42a5adaae5d804c78ba0c459df90298a,Sayıştayın dış denetim görevi / Kesin hesapta gerçekleşen bütçe,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v57-vatandaslik-04,unit:8d1896906b3892ab37588af292e1fa06,Kamu Denetçiliğinde tavsiye kararı / Kişisel veride aydınlatma ve açık rıza,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v61-vatandaslik-01,unit:2d254a89d44eed1bbb5e6eceb500d28d,Anayasa değişikliğinde teklif ve kabul eşikleri,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v61-vatandaslik-02,unit:b67a6c981c3d987f14f82b78dda9a2f8,Kanunun yayımlanması ve yeniden görüşülmesi,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v61-vatandaslik-03,unit:6fa813e94d960747633259f62e3c0e53,Anayasa yargısında iptal kararı ve zaman,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v61-vatandaslik-04,unit:cef90567ee6e8b0fe5f2e8ca7d764520,"Temel hakta kanunilik, öze dokunmama ve güvence",5,5,5,True,False
+Vatandaşlık,,vatandaslik-v63-vatandaslik-idare-butunluk,unit:65b43ffac379ef3e0ce57da810ac2404,İdarenin bütünlüğünde hiyerarşi ve vesayet,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v63-vatandaslik-secim-guvence,unit:2d23671b8dc31dd980498231200fbc23,Seçimde gizli oy ve açık sayımın farklı işlevleri,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v63-vatandaslik-sosyal-devlet,unit:a400e80b5e46beea716c4000d1bb0078,Sosyal devlet ve biçimsel eşitlik ayrımı,5,5,5,True,False
+Vatandaşlık,,vatandaslik-v63-vatandaslik-yargi-bagimsizlik,unit:9b1a0601669d219273e4fcdecca4a707,Yargı bağımsızlığında hukukla bağlılık,5,5,5,True,False
