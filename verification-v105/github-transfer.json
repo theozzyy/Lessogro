@@ -1,0 +1,20 @@
+{
+  "repository": "theozzyy/Lessogro",
+  "branch": "codex/derskaydir-v105-duel-pool",
+  "baseBranch": "main",
+  "baseCommit": "b5d3578a1f2a7c03e2bd91be7a848c309cc418b7",
+  "sourceCommit": "f5b8ccdd3e580b9ec62ed7718a96697efa806784",
+  "sourceTree": "9047b02c2b0a371eb569ede0f568ce5d59fcff02",
+  "pr": "https://github.com/theozzyy/Lessogro/pull/48",
+  "sourceFilesVerified": 17,
+  "unrelatedBlobsPreserved": 7013,
+  "sourceBlobProof": true,
+  "deletedFiles": 0,
+  "approvedSQLSHA256": "b459bb16346dd5b6a054b598d0046093783134cafcd12a6c8d3a07f880e740df",
+  "supabaseApplied": true,
+  "migrationHistoryRecorded": true,
+  "mainMergedByAgent": false,
+  "manualFrontendOrPlayDeploy": false,
+  "detailedLiveMetadataIncluded": false,
+  "safeDocumentationNote": "Preserve published historical AGENTS content; add V105 contract and receipt. Runtime/SQL blobs match local sources."
+}

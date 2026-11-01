@@ -1,0 +1,470 @@
+[
+  {
+    "questionKey": "legacy-10048",
+    "checkedOn": "2026-11-01",
+    "prompt": "_____'in üzerindeki 'Büyük Kırmızı Leke', Dünya'dan bile daha büyük olan ve yüzyıllardır devam eden devasa bir fırtınadır.",
+    "choices": [
+      "Jüpiter",
+      "Mars",
+      "Neptün",
+      "Satürn"
+    ],
+    "acceptedAnswers": [
+      "Jüpiter"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Jupiter Facts",
+      "source_url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    "verificationNote": "Büyük Kırmızı Leke, Jüpiter üzerinde uzun süredir gözlenen dev fırtına.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "bce0650c88059b9d4f6929d372149cc3"
+  },
+  {
+    "questionKey": "legacy-10055",
+    "checkedOn": "2026-11-01",
+    "prompt": "Güneş Sistemi'nin en büyük volkanı Mars'taki _____ Mons'tur; yüksekliği yaklaşık 22 kilometredir.",
+    "choices": [
+      "Etna",
+      "Everest",
+      "Fuji",
+      "Olympus"
+    ],
+    "acceptedAnswers": [
+      "Olympus"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "ESA · Olympus Mons: the caldera in close-up",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Olympus_Mons_-_the_caldera_in_close-up"
+    },
+    "verificationNote": "Olympus Mons en yüksek volkan; yaklaşık 22 km ortalama yükselti. Taban-zirve ölçüsüyle karıştırılmadı.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "3887c6d9c341331c32937416e70ceca6"
+  },
+  {
+    "questionKey": "legacy-10104",
+    "checkedOn": "2026-11-01",
+    "prompt": "Güneş'e en yakın gezegen Merkür'dür; ancak Güneş Sistemi'nin en sıcak gezegeni _____'tür.",
+    "choices": [
+      "Jüpiter",
+      "Mars",
+      "Neptün",
+      "Venüs"
+    ],
+    "acceptedAnswers": [
+      "Venüs"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Venus Facts",
+      "source_url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    "verificationNote": "Venüs, Merkür’den daha sıcak ve en sıcak gezegen.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "5b04d069f9b2f545038a0a74267dc285"
+  },
+  {
+    "questionKey": "legacy-10106",
+    "checkedOn": "2026-11-01",
+    "prompt": "Işık, Güneş'ten Dünya'ya yaklaşık _____ dakikada ulaşır.",
+    "choices": [
+      "15",
+      "24",
+      "3",
+      "8"
+    ],
+    "acceptedAnswers": [
+      "8"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA/ESA SOHO · FAQ",
+      "source_url": "https://soho.nascom.nasa.gov/explore/faq.html"
+    },
+    "verificationNote": "Güneş-Dünya ışık süresi yaklaşık 500 saniye; seçenekler arasında 8 dakika.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "c6171f700cae2715be4ab8ada284acbf"
+  },
+  {
+    "questionKey": "legacy-10108",
+    "checkedOn": "2026-11-01",
+    "prompt": "Satürn'ün halkaları büyük oranda _____ parçacıklarından oluşur.",
+    "choices": [
+      "buz",
+      "kum",
+      "kömür",
+      "metal"
+    ],
+    "acceptedAnswers": [
+      "buz"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Saturn Facts",
+      "source_url": "https://science.nasa.gov/saturn/facts/"
+    },
+    "verificationNote": "Halka parçacıkları ağırlıklı buz; kaya ve toz da içerir.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "1f9163c635e1c62add3d30f103bc1b3e"
+  },
+  {
+    "questionKey": "science-astronomi-ay-evreleri",
+    "checkedOn": "2026-11-01",
+    "prompt": "Ay'ın evreleri, _____'in aydınlattığı yarım kürenin Dünya'dan görülen kısmının değişmesiyle oluşur. Normal evrelerin nedeni Dünya'nın gölgesi değildir.",
+    "choices": [
+      "Güneş",
+      "Jüpiter",
+      "Mars",
+      "Venüs"
+    ],
+    "acceptedAnswers": [
+      "Güneş"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Moon Phases",
+      "source_url": "https://science.nasa.gov/moon/moon-phases/"
+    },
+    "verificationNote": "Güneş’in aydınlattığı yarım kürenin görülen kısmı değişir.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "ec276e7feb22279cb3082bb8e5c9a44a"
+  },
+  {
+    "questionKey": "science-astronomi-ay-tutulmasi",
+    "checkedOn": "2026-11-01",
+    "prompt": "Ay tutulmasında _____, Güneş ile Ay arasına girer. Ay, _____'nın gölgesinden geçerken yüzeyi kararır veya kızılımsı görünebilir.",
+    "choices": [
+      "Dünya",
+      "Neptün",
+      "Satürn",
+      "Venüs"
+    ],
+    "acceptedAnswers": [
+      "Dünya"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Eclipses and the Moon",
+      "source_url": "https://science.nasa.gov/moon/eclipses/"
+    },
+    "verificationNote": "Dünya, Güneş ile Ay arasında; Ay Dünya’nın gölgesinden geçer.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "eb94d13ced436d10f69cb1b464397f1a"
+  },
+  {
+    "questionKey": "science-astronomi-gelgit",
+    "checkedOn": "2026-11-01",
+    "prompt": "Okyanus gelgitlerinin temel nedeni Ay'ın ve Güneş'in _____ etkilerinin Dünya'nın farklı noktalarında farklı olmasıdır. Dünya'ya daha yakın olan Ay'ın gelgit etkisi daha büyüktür.",
+    "choices": [
+      "buharlaşma",
+      "kütleçekim",
+      "manyetizma",
+      "radyoaktivite"
+    ],
+    "acceptedAnswers": [
+      "kütleçekim"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Tides",
+      "source_url": "https://science.nasa.gov/moon/tides/"
+    },
+    "verificationNote": "Gelgit üreten çekim farkları; Ay’ın yakınlığı nedeniyle Güneş’ten büyük etkisi.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "f99a0a328262d972c1d01d0e9c640ca8"
+  },
+  {
+    "questionKey": "science-astronomi-gunes-tutulmasi",
+    "checkedOn": "2026-11-01",
+    "prompt": "Güneş tutulmasında _____, Dünya ile Güneş arasına girer. _____'ın gölgesinin düştüğü bölgelerden Güneş'in bir kısmı ya da tamamı örtülmüş görünür.",
+    "choices": [
+      "Ay",
+      "Mars",
+      "Merkür",
+      "Venüs"
+    ],
+    "acceptedAnswers": [
+      "Ay"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Eclipses and the Moon",
+      "source_url": "https://science.nasa.gov/moon/eclipses/"
+    },
+    "verificationNote": "Ay, Dünya ile Güneş arasında; gölgesi Dünya’ya düşer.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "1986de1e5fd5315974e5b6bfeeaba620"
+  },
+  {
+    "questionKey": "science-astronomi-kutlecekim-kilidi",
+    "checkedOn": "2026-11-01",
+    "prompt": "Ay'ın kendi ekseni etrafındaki dönüş süresi, Dünya çevresindeki dolanma süresine eşittir. _____ sayesinde Ay bize yaklaşık aynı yüzünü gösterir.",
+    "choices": [
+      "Eksen devinimi",
+      "Güneş tutulması",
+      "Kütleçekim kilidi",
+      "Yörünge rezonansı"
+    ],
+    "acceptedAnswers": [
+      "Kütleçekim kilidi"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Tidal Locking",
+      "source_url": "https://science.nasa.gov/moon/tidal-locking/"
+    },
+    "verificationNote": "Ay’ın dönüş ve dolanım süreleri eşit; yaklaşık aynı yüz görünür.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "762a592fbb7a9d7f97687b21a533bb68"
+  },
+  {
+    "questionKey": "science-astronomi-kuyrukluyildiz",
+    "checkedOn": "2026-11-01",
+    "prompt": "Kuyruklu yıldızın iyon kuyruğu Güneş'ten uzağa yönelir. _____ bu kuyruğun yönünü belirler; kuyruk her zaman cismin gidiş yönünün tersi olmak zorunda değildir.",
+    "choices": [
+      "Ay gölgesi",
+      "Dünya rüzgârı",
+      "Güneş rüzgârı",
+      "Yıldız paralaksı"
+    ],
+    "acceptedAnswers": [
+      "Güneş rüzgârı"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Basics of Space Flight: Solar System",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/"
+    },
+    "verificationNote": "İyon kuyruğu Güneş rüzgârı ile Güneş’ten uzağa itilir; toz kuyruğundan ayrıldı.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "22ab3df30209c0915fe76c06b829a35d"
+  },
+  {
+    "questionKey": "legacy-10105",
+    "checkedOn": "2026-11-01",
+    "prompt": "Samanyolu, içinde Güneş Sistemi'nin de bulunduğu _____ biçimli bir gökadadır.",
+    "choices": [
+      "düzensiz",
+      "eliptik",
+      "küresel",
+      "sarmal"
+    ],
+    "acceptedAnswers": [
+      "sarmal"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Galaxies",
+      "source_url": "https://science.nasa.gov/universe/galaxies/"
+    },
+    "verificationNote": "Samanyolu sarmal gökadadır; çubuklu sarmal daha ayrıntılı sınıflandırmadır.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "4a2b3f83d336b70ae4bb96e699806ed0"
+  },
+  {
+    "questionKey": "legacy-10107",
+    "checkedOn": "2026-11-01",
+    "prompt": "Mars'ın kırmızı rengi, yüzeyindeki _____ oksit yani pastan kaynaklanır.",
+    "choices": [
+      "bakır",
+      "demir",
+      "karbon",
+      "kükürt"
+    ],
+    "acceptedAnswers": [
+      "demir"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Mars Facts",
+      "source_url": "https://science.nasa.gov/mars/facts/"
+    },
+    "verificationNote": "Kırmızı görünüm kaya/tozdaki demirin oksitlenmesinden gelir.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "2d2c226b02fc5e94680dce25ac239144"
+  },
+  {
+    "questionKey": "science-astronomi-bulutsu",
+    "checkedOn": "2026-11-01",
+    "prompt": "Uzaydaki büyük gaz ve toz bulutlarına _____ denir. Bazı bulutsularda gazın kütleçekim etkisiyle yoğunlaşması yeni yıldızların oluşmasını sağlar.",
+    "choices": [
+      "bulutsu",
+      "meteor",
+      "takımyıldız",
+      "uydu"
+    ],
+    "acceptedAnswers": [
+      "bulutsu"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA Space Place · What Is a Nebula?",
+      "source_url": "https://spaceplace.nasa.gov/nebula/en/"
+    },
+    "verificationNote": "Bulutsu gaz/toz bulutudur; bazılarında kütleçekim çökmesi yıldız oluşumuna yol açar.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "4e87c8430625c11f7c5ae0b07ce9e7b3"
+  },
+  {
+    "questionKey": "science-astronomi-cift-yildiz",
+    "checkedOn": "2026-11-01",
+    "prompt": "Bir çift yıldız sisteminde iki yıldız _____ çevresinde dolanır. Hareketlerinin ölçülmesi, yıldızların kütlelerini hesaplamaya yardımcı olabilir.",
+    "choices": [
+      "Dünya'nın merkezi",
+      "galaktik kutup",
+      "ortak kütle merkezi",
+      "ışık kaynağı"
+    ],
+    "acceptedAnswers": [
+      "ortak kütle merkezi"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Basics of Space Flight: Gravity & Mechanics",
+      "source_url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/"
+    },
+    "verificationNote": "İki yıldız ortak kütle merkezi etrafında döner; yörüngeler kütle ölçümü sağlar.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "6eed40fc0313351e9ba28e59c8b239c8"
+  },
+  {
+    "questionKey": "science-astronomi-kozmik-mikrodalga",
+    "checkedOn": "2026-11-01",
+    "prompt": "_____, erken evrenden kalan ve gökyüzünün her yönünden gelen ışınımdır. Evrenin geçmişte sıcak ve yoğun olduğuna ilişkin önemli kanıtlardan biridir.",
+    "choices": [
+      "Güneş rüzgârı",
+      "Kozmik mikrodalga arka plan",
+      "Van Allen Kuşağı",
+      "Zodyak ışığı"
+    ],
+    "acceptedAnswers": [
+      "Kozmik mikrodalga arka plan"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Universe Glossary",
+      "source_url": "https://science.nasa.gov/universe/glossary/"
+    },
+    "verificationNote": "Kozmik mikrodalga arka plan erken sıcak evrenden kalan, gökyüzünü dolduran ışınımdır.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "8e7a70efd5de1dc8e16e9391b6b7dd50"
+  },
+  {
+    "questionKey": "science-astronomi-kozmolojik-kirmizi",
+    "checkedOn": "2026-11-01",
+    "prompt": "Evren genişlerken çok uzak gökadalardan gelen ışığın _____ uzar. Bu kozmolojik kırmızıya kayma, evrenin genişlemesine ilişkin önemli gözlemlerden biridir.",
+    "choices": [
+      "atom numarası",
+      "dalga boyu",
+      "elektrik yükü",
+      "kütle merkezi"
+    ],
+    "acceptedAnswers": [
+      "dalga boyu"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Universe Glossary",
+      "source_url": "https://science.nasa.gov/universe/glossary/"
+    },
+    "verificationNote": "Kozmolojik kırmızıya kayma genişleyen uzay boyunca dalga boyunun uzamasıdır.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "bd5e87d3c04eb48d9f9bd9d76f7a3052"
+  },
+  {
+    "questionKey": "science-astronomi-yildiz-spektrum",
+    "checkedOn": "2026-11-01",
+    "prompt": "Bir yıldızın ışığındaki _____, atmosferindeki elementleri belirlemeye yardımcı olur. Farklı elementler belirli dalga boylarında ışığı soğurur veya yayar.",
+    "choices": [
+      "gelgit kabarmaları",
+      "güneş lekeleri",
+      "tayf çizgileri",
+      "yörünge halkaları"
+    ],
+    "acceptedAnswers": [
+      "tayf çizgileri"
+    ],
+    "before": {
+      "source_title": "",
+      "source_url": ""
+    },
+    "after": {
+      "source_title": "NASA · Visible Light: Spectra and Spectral Signatures",
+      "source_url": "https://science.nasa.gov/ems/09_visiblelight/"
+    },
+    "verificationNote": "Elementlerin tayf çizgileri yıldız atmosferinin bileşimini belirlemeye yardımcı olur.",
+    "sourceRole": "factual verification only; no question/media copied; no claim of resolved historic authorship",
+    "changesLearnRecords": false,
+    "promptMD5": "e90b1299682f4659e0295950e56ae80e"
+  }
+]

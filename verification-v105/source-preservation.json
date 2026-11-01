@@ -1,0 +1,32 @@
+{
+  "baseline": "V104 local source snapshot",
+  "unchangedCount": 7961,
+  "changed": [
+    ".vercelignore",
+    "AGENTS.md",
+    "duels.js",
+    "sw.js"
+  ],
+  "missing": [],
+  "assetChanges": [],
+  "cssChanges": [],
+  "learnRuntimeFilesUnchanged": true,
+  "changedHashes": [
+    {
+      "path": ".vercelignore",
+      "before": "ddb18d4d789f305d45456f2eb1bbef7d706ef27fd88de560ea6f86611d1a1734",
+      "after": "77e35640d0a20cfbf4288dacbddd1f97fc2d76acb6a4910334cb95f67dac4c8c"
+    },
+    {
+      "path": "duels.js",
+      "before": "799f53fc4aa7c9ae9fcbb0db43a93db4f0d6a41ef5593c2e3cf3b9ad4c6aad78",
+      "after": "6410b2102190b79e109ced1c63f225e470213d4bb775270cc19e4bdec5ccfda3"
+    },
+    {
+      "path": "sw.js",
+      "before": "15c3a689b3f9c126f2e18b87a1b09a6e64f303739ad6de4102bae89f87c8ab31",
+      "after": "04c90d604077280512a8bc2b02ad59958ea6085a123b38929d47358a4e2e564b"
+    }
+  ],
+  "documentationNote": "Runtime/SQL files match local sources. AGENTS retains the already published sanitized Git base; local live metadata is excluded."
+}

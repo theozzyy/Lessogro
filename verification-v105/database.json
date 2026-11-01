@@ -1,0 +1,293 @@
+{
+  "scope": "Synthetic local PGlite; not production or a physical two-player/concurrency load test",
+  "liveApplied": false,
+  "productionWrites": 0,
+  "migration": "20261101143058_duel_pool_novelty_v105.sql",
+  "sqlSHA256": "b459bb16346dd5b6a054b598d0046093783134cafcd12a6c8d3a07f880e740df",
+  "oldAstronomyNextTestPool": 5,
+  "newAstronomyPool": 115,
+  "solarPool": 15,
+  "starsPool": 15,
+  "idempotent": true,
+  "changedExistingFunctions": [
+    "lessogro_private.duel_choose_v93(uuid,uuid,text,text,text,text,text,text)",
+    "lessogro_private.duel_decorate_v87(uuid,jsonb)",
+    "lessogro_private.duel_meta_v93(uuid,jsonb)",
+    "lessogro_private.duel_options_v93(uuid,uuid,text,text,text,text,text,text)",
+    "lessogro_private.duel_pair_v85(uuid)",
+    "lessogro_private.duel_pool_v93(uuid,uuid)",
+    "lessogro_private.duel_record_seen_v95(uuid)"
+  ],
+  "changedDataTables": [
+    "lessogro_private.duel_questions_v85",
+    "lessogro_private.duel_seen_questions_v105",
+    "lessogro_private.duel_seen_receipts_v95"
+  ],
+  "learnCatalogProgressBestAndUnlocksUnchanged": true,
+  "oldFunctionACLAndSecurityFlagsPreserved": true,
+  "historyBackfillOnce": true,
+  "exposedQuestionIDsPerPlayer": true,
+  "offersDoNotCountAsSeen": true,
+  "firstFifteenSolarQuestionsCoverOneCycle": true,
+  "previousMatchAlwaysExcluded": true,
+  "otherOpponentHistoryRespected": true,
+  "insufficientSameTopicRefusesMatch": true,
+  "noCrossTopicFallback": true,
+  "durableHistorySurvivesRetention": true,
+  "interveningOtherTopicDoesNotUnlockRepeatedFive": true,
+  "bothPlayersSameFiveKeysOrderAndDeadlines": true,
+  "twentySeconds": true,
+  "noEarlyAnswerOrOpponentChoice": true,
+  "sameSetOnReconnect": true,
+  "oneMatchTwoMembers": true,
+  "noFeeBeforeBothAccept": true,
+  "rankedFeeOnceFriendFree": true,
+  "independentWildcardMatrix": [
+    {
+      "a": [
+        "*",
+        "*",
+        "*"
+      ],
+      "b": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "b": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "b": [
+        "İngilizce",
+        "B1",
+        "*"
+      ],
+      "allowed": false
+    },
+    {
+      "a": [
+        "*",
+        "B1",
+        "*"
+      ],
+      "b": [
+        "İngilizce",
+        "B1",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "*",
+        "B1",
+        "*"
+      ],
+      "b": [
+        "İngilizce",
+        "A1",
+        "*"
+      ],
+      "allowed": false
+    },
+    {
+      "a": [
+        "*",
+        "*",
+        "*"
+      ],
+      "b": [
+        "*",
+        "*",
+        "*"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Astronomi",
+        "",
+        "unit:4bb15d40e717bb2faf29bc37cfcb3827"
+      ],
+      "b": [
+        "Astronomi",
+        "",
+        "unit:4a39284f8b6e50260b9d622f36abcde7"
+      ],
+      "allowed": false
+    },
+    {
+      "a": [
+        "Astronomi",
+        "",
+        "unit:4bb15d40e717bb2faf29bc37cfcb3827"
+      ],
+      "b": [
+        "Astronomi",
+        "",
+        "Güneş Sistemi ve yörüngeler"
+      ],
+      "allowed": true
+    },
+    {
+      "a": [
+        "Tarih",
+        "",
+        "unit:4bb15d40e717bb2faf29bc37cfcb3827"
+      ],
+      "b": [
+        "Tarih",
+        "",
+        "*"
+      ],
+      "allowed": false
+    },
+    {
+      "a": [
+        "Astronomi",
+        "",
+        "Uydurma konu"
+      ],
+      "b": [
+        "Astronomi",
+        "",
+        "*"
+      ],
+      "allowed": false
+    }
+  ],
+  "randomSetsVary": true,
+  "meanChooserMs": 162.98905,
+  "allCourseLevelsStayWithinOneCanonicalTopic": [
+    {
+      "course": "Astronomi",
+      "level": ""
+    },
+    {
+      "course": "Biyoloji",
+      "level": ""
+    },
+    {
+      "course": "Coğrafya",
+      "level": ""
+    },
+    {
+      "course": "Edebiyat",
+      "level": ""
+    },
+    {
+      "course": "Felsefe",
+      "level": ""
+    },
+    {
+      "course": "Fizik",
+      "level": ""
+    },
+    {
+      "course": "Kimya",
+      "level": ""
+    },
+    {
+      "course": "Matematik",
+      "level": "10. Sınıf"
+    },
+    {
+      "course": "Matematik",
+      "level": "11. Sınıf"
+    },
+    {
+      "course": "Matematik",
+      "level": "12. Sınıf"
+    },
+    {
+      "course": "Matematik",
+      "level": "9. Sınıf"
+    },
+    {
+      "course": "Mimari",
+      "level": ""
+    },
+    {
+      "course": "Müzecilik",
+      "level": ""
+    },
+    {
+      "course": "Müzik",
+      "level": ""
+    },
+    {
+      "course": "Psikoloji",
+      "level": ""
+    },
+    {
+      "course": "Sanat",
+      "level": ""
+    },
+    {
+      "course": "Tarih",
+      "level": ""
+    },
+    {
+      "course": "Teknoloji",
+      "level": ""
+    },
+    {
+      "course": "Türkçe",
+      "level": ""
+    },
+    {
+      "course": "Tıp",
+      "level": ""
+    },
+    {
+      "course": "Vatandaşlık",
+      "level": ""
+    },
+    {
+      "course": "İngilizce",
+      "level": "A1"
+    },
+    {
+      "course": "İngilizce",
+      "level": "A2"
+    },
+    {
+      "course": "İngilizce",
+      "level": "B1"
+    },
+    {
+      "course": "İngilizce",
+      "level": "B2"
+    },
+    {
+      "course": "İngilizce",
+      "level": "C1"
+    }
+  ],
+  "changedQuestionInvalidatesValidationChecksum": true,
+  "coverage": {
+    "scopes": 378,
+    "withFive": 359,
+    "withTen": 59,
+    "sourceMetadataRepairs": 18
+  },
+  "learnBeforeSHA256": "f9e3bd9c0f741b56070e6d65a95adf86878b398cd0552fa1790e1118a57cdc11"
+}

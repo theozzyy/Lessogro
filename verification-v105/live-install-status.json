@@ -1,0 +1,17 @@
+{
+  "version": 105,
+  "sourceSQL": "supabase/migrations/20261101143058_duel_pool_novelty_v105.sql",
+  "sqlSHA256": "b459bb16346dd5b6a054b598d0046093783134cafcd12a6c8d3a07f880e740df",
+  "approvedOn": "2026-11-01",
+  "applied": true,
+  "successfulExecutions": 1,
+  "method": "Supabase apply_migration",
+  "migrationHistoryRecorded": true,
+  "migrationName": "duel_pool_novelty_v105",
+  "exactApprovedFunctionBodiesVerified": true,
+  "learnDataAndExistingRulesPreserved": true,
+  "userActionRPCTests": 0,
+  "liveTwoPlayerTest": false,
+  "detailedLiveEvidenceIncluded": false,
+  "doNotReplayAppliedSQL": true
+}
