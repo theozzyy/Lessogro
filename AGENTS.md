@@ -14,7 +14,9 @@
   Ek history kaydı yazılmadı. History boş diye SQL'i tekrar çalıştırmayın.
 - GitHub'a canlı veritabanı sorgu özetleri/metadata yüklenmez. Ayrıntılı canlı
   denetim yerel çalışma alanındadır. Depodaki durum makbuzu yalnız işlem/kaynak bilgisidir.
-- GitHub aktarımı hazırlanıyor. Güncel durum V104-AKTARIM-DURUMU.md.
+- GitHub PR #47 / codex/derskaydir-v104-duel-match dalı tamamlandı.
+  Kaynak commit: 015569001acec1df4f14021c4cd5e1bfd3852eff. V103 PR #46 dalını hedefler.
+  Makbuz V104-AKTARIM-DURUMU.md; canlı inceleme ayrıntıları yerelde kalır.
   Main birleştirmesi/site/Play dağıtımı yapılmadı. Yeni canlı SQL ayrı onay gerektirir.
 - Baykuş hak bekletmesi sürer; dosyayı yeniden etkinleştirmeyin veya değiştirmeyin.
 - Yerel testler sentetik PostgreSQL/Chromiumdur; gerçek iki oyuncu/yük/fiziksel
