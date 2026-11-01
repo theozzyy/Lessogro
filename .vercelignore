@@ -75,3 +75,10 @@
 /V105-*.md
 /V105-*.csv
 /V105-*.json
+
+# V106 Learn UI: offline checks and provenance are review artifacts.
+/tools/*v106*
+/verification-v106/
+/V106-*.md
+/V106-*.json
+/quiz-illustration-provenance-v106.json

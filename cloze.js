@@ -1676,6 +1676,7 @@ function syncTestVisual(q) {
     // Ayrıntılar yalnız gerçek doğru/yanlış değerlendirmesinden sonra açılır.
     // Yazım uyarısı ve yalnız seçenek seçmek metadata kilidini açmaz.
     StudyPhotos.setAssessmentRevealed(image,revealed);
+    window.StudyQuizPresentation?.paint(q);
     // Karma alıştırmada aynı görsel başlığı üst konu satırında da kullanılıyordu.
     // Kadeş gibi cevap adları oradan yeniden sızmasın; gerçek ders bilgisi kalır.
     if(S.practice) {

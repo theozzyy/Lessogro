@@ -1,3 +1,22 @@
+# V106 — yalnız açık Öğren testinin sunumu
+
+- quiz-presentation-v106.js/css yalnız gerçek mevcut soru DOM'unu düzenler.
+  cloze.js içindeki tek ekleme syncTestVisual içindeki sunum çağrısıdır.
+- Test seçimi/sırası, 5 soru / 3 doğru, ilerleme, kilit, cevap politikası,
+  Mürekkep, Sikke/XP, ipucu ücreti ve veri dosyaları değiştirilmez.
+- Mevcut kaynak kapsülü DOM'da taşınır; işleyicileri ve gerçek sayıları korunur.
+  Görsel kaynağı yükleme/izin/cevap sonrası atıf kararlarını mevcut medya motoru verir.
+- Yeni çizimler metinsizdir. Sahne seçimi cevap çıkarılmış soru metnini kullanır;
+  cevap anahtarı, formül, etiket, rakip veya süre öğesi eklenmez.
+- Medya yükleyicisi figure sınırlarını ölçer: yüklenebilir figure'ı display:none
+  yapmayın. Yüklenirken opacity ile yerel çizimin altında tutulur. Kaynak görseli
+  hazır olduğunda kesilmeden gösterilir; atıf kontrolleri tıklanabilir kalır.
+- Tema seçimi ve mevcut beşli alt menü/safe-area ölçüleri korunur. Diğer sayfaların
+  stil dosyalarını değiştirmeyin. Baykuş/para/mürekkep/ikon varlıkları korunur.
+- Önizleme hesapları sentetiktir; fiziksel cihaz/canlı bakiye testi iddia edilmez.
+  Testler/raporlar web dağıtımına dahil edilmez. Bu işte yeni SQL/üretim yayını yoktur.
+- Özet V106-OGREN-TEST-RAPORU.md; denetim verification-v106/ içindedir.
+
 # V105 — yalnız Düello soru kaynağı ve tekrar geçmişi
 
 - Sözleşme/rapor V105-DUELLO-HAVUZ-RAPORU.md; SQL etkisi V105-SQL-INCELEME.md.

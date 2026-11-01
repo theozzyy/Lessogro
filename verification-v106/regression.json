@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "sameFiveQuestionTrace": {
+    "ids": [
+      "social-narh",
+      "social-vakif",
+      "social-lonca",
+      "social-tanzimat",
+      "social-kanuniesasi"
+    ],
+    "rows": [
+      {
+        "key": "social-narh",
+        "feedback": true,
+        "first": 1,
+        "locked": true
+      },
+      {
+        "key": "social-vakif",
+        "feedback": true,
+        "first": 2,
+        "locked": true
+      },
+      {
+        "key": "social-lonca",
+        "feedback": true,
+        "first": 3,
+        "locked": true
+      },
+      {
+        "key": "social-tanzimat",
+        "feedback": true,
+        "first": 3,
+        "locked": true
+      },
+      {
+        "key": "social-kanuniesasi",
+        "feedback": true,
+        "first": 3,
+        "locked": true
+      }
+    ],
+    "ended": true,
+    "done": 5,
+    "first": 3,
+    "view": "result",
+    "progressSame": true,
+    "review": 5
+  },
+  "unrelatedScreenStylesIdentical": [
+    "path",
+    "profile",
+    "home"
+  ],
+  "errors": [
+    [],
+    []
+  ],
+  "media": {
+    "class": "cz106-question-hero has-art has-source-media",
+    "fallbackHidden": true,
+    "photoReady": true,
+    "pointer": "auto",
+    "sourceClicked": true,
+    "imageBelowText": true,
+    "overlay": "none",
+    "fit": "contain"
+  },
+  "light": {
+    "brand": "rgb(21, 42, 61)",
+    "inputBg": "rgb(237, 243, 249)",
+    "hintBg": "rgb(255, 243, 214)"
+  }
+}
