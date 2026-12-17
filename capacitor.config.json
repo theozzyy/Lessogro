@@ -2,21 +2,21 @@
   "appId": "com.konupik.app",
   "appName": "DersKaydır",
   "webDir": "www",
-  "backgroundColor": "#090c0e",
+  "backgroundColor": "#08101a",
   "android": {
-    "backgroundColor": "#090c0e",
+    "backgroundColor": "#08101a",
     "allowMixedContent": false,
     "zoomEnabled": true
   },
   "plugins": {
     "SplashScreen": {
       "launchAutoHide": false,
-      "backgroundColor": "#090c0e",
+      "backgroundColor": "#08101a",
       "showSpinner": false
     },
     "StatusBar": {
       "style": "DARK",
-      "backgroundColor": "#090c0e"
+      "backgroundColor": "#08101a"
     }
   }
 }

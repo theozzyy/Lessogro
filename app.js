@@ -446,7 +446,7 @@ const Synth = (function () {
         if (ctx) { if (ctx.state === 'suspended') ctx.resume().catch(() => { }); return true; }
         const AC = window.AudioContext || window.webkitAudioContext;
         if (!AC) return false;
-        try { ctx = new AC(); } catch (e) { return false; }
+        try { ctx = window.StudySound?.getContext?.() || new AC(); } catch (e) { return false; }
 
         master = ctx.createGain(); master.gain.value = 0.72;
         const comp = ctx.createDynamicsCompressor();
@@ -822,8 +822,12 @@ function selectVisibleReel() {
         ensureUpcomingReels(winner);
         return;
     }
-    const uid = winner.dataset.id, changed = uid !== lastSelectedReelUid;
+    const uid = winner.dataset.id, hadPrevious = Boolean(lastSelectedReelUid), changed = uid !== lastSelectedReelUid;
     lastSelectedReelUid = uid;
+    if (changed && hadPrevious) {
+        window.StudySound?.play?.('swipe');
+        window.StudyHaptics?.selection?.();
+    }
     activeUid = uid;
     const note = renderedNotes[uid]; if (!note) { stopFlowAudio(); return; }
     selectNoteAudio(note, winner, changed); // Aynı kartın IO tekrarları yeni parça başlatmaz.
@@ -1039,7 +1043,7 @@ function quizFx(reel, ok) {
             fx.appendChild(c);
         }
     }
-    try { if (navigator.vibrate) navigator.vibrate(ok ? [30, 40, 30] : 120); } catch (e) { }
+    try { if (window.StudyHaptics) window.StudyHaptics.notify(ok ? 'success' : 'error'); else if (navigator.vibrate) navigator.vibrate(ok ? [30, 40, 30] : 120); window.StudySound?.play?.(ok ? 'ok' : 'bad'); } catch (e) { }
 }
 
 const quickScoreViews = new Map();
@@ -1568,16 +1572,22 @@ function syncFeedButtons() {
 function toggleLike(btn, uid) {
     const note = renderedNotes[uid];
     if (!note || note.isQuiz) return;
-    likedNoteIds = likedNoteIds.includes(note.id) ? likedNoteIds.filter(id => id !== note.id) : [...likedNoteIds, note.id];
+    const adding = !likedNoteIds.includes(note.id);
+    likedNoteIds = adding ? [...likedNoteIds, note.id] : likedNoteIds.filter(id => id !== note.id);
     saveUser(LIKES_KEY, likedNoteIds);
     syncFeedButtons();
+    window.StudySound?.play?.(adding ? 'like' : 'tap');
+    window.StudyHaptics?.impact?.(adding ? 'medium' : 'light');
 }
 function toggleSave(btn, uid) {
     const note = renderedNotes[uid];
     if (!note || note.isQuiz) return;
-    savedNoteIds = savedNoteIds.includes(note.id) ? savedNoteIds.filter(id => id !== note.id) : [...savedNoteIds, note.id];
+    const adding = !savedNoteIds.includes(note.id);
+    savedNoteIds = adding ? [...savedNoteIds, note.id] : savedNoteIds.filter(id => id !== note.id);
     saveUser(SAVES_KEY, savedNoteIds);
     syncFeedButtons();
+    window.StudySound?.play?.(adding ? 'save' : 'tap');
+    window.StudyHaptics?.selection?.();
 }
 function toggleModalLike(btn, uid) { toggleLike(btn, uid); updateProfileUI(); }
 function toggleModalSave(btn, uid) { toggleSave(btn, uid); updateProfileUI(); }

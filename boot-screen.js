@@ -15,12 +15,12 @@
         <div class="sb-book">
           <svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg" focusable="false">
             <defs>
-              <linearGradient id="sb-cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25482f"/><stop offset="1" stop-color="#0b201a"/></linearGradient>
+              <linearGradient id="sb-cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#153050"/><stop offset="1" stop-color="#0a182b"/></linearGradient>
               <linearGradient id="sb-pages" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fbf0d0"/><stop offset="1" stop-color="#ba9560"/></linearGradient>
               <radialGradient id="sb-gold"><stop stop-color="#eacd7e" stop-opacity=".7"/><stop offset="1" stop-color="#eacd7e" stop-opacity="0"/></radialGradient>
             </defs>
             <ellipse class="sb-book-shadow" cx="180" cy="157" rx="146" ry="13" fill="#000" opacity=".35"/>
-            <path d="M19 107 166 145 339 109 341 124 167 164 22 127Z" fill="#173825" stroke="#b9924e" stroke-width="2"/>
+            <path d="M19 107 166 145 339 109 341 124 167 164 22 127Z" fill="#0f2540" stroke="#b9924e" stroke-width="2"/>
             <path d="M27 99 166 128 331 96 330 120 166 156 28 122Z" fill="url(#sb-pages)"/>
             <path d="m33 113 133 31 157-32m-288-7 131 30 157-31m-155 34v13" fill="none" stroke="#967241" stroke-opacity=".5" stroke-width="1.2"/>
             <g class="sb-open-pages">
@@ -36,7 +36,7 @@
               <ellipse cx="174" cy="86" rx="36" ry="17" fill="none" stroke="#d1b071" stroke-width="1.5"/>
               <path d="M174 93q-23-2-25-14 18-2 25 14m1 0q5-16 20-19-1 16-20 19m-2 0-3-13" fill="#c6a05a"/>
             </g>
-            <path d="M147 151 164 154 164 175 155 167 147 171Z" fill="#204d32" stroke="#c6a05a" stroke-width="1.3"/>
+            <path d="M147 151 164 154 164 175 155 167 147 171Z" fill="#173457" stroke="#c6a05a" stroke-width="1.3"/>
           </svg>
         </div>
         <div class="sb-owl-flight">
@@ -88,13 +88,13 @@
     let hideTimer = null;
     let shown = true;
     document.body.setAttribute('aria-busy', 'true');
-    themeMeta?.setAttribute('content', '#090c0e');
+    themeMeta?.setAttribute('content', '#08101a');
     // preferences.js açılış sırasında beyaz tema tercihini okuyabilir. Kişisel
     // tercih korunur; yalnız başlangıç bitene kadar tarayıcı çerçevesi koyu kalır.
     const themeObserver = themeMeta && typeof MutationObserver === 'function'
         ? new MutationObserver(() => {
-            if (shown && themeMeta.getAttribute('content') !== '#090c0e') {
-                themeMeta.setAttribute('content', '#090c0e');
+            if (shown && themeMeta.getAttribute('content') !== '#08101a') {
+                themeMeta.setAttribute('content', '#08101a');
             }
         }) : null;
     themeObserver?.observe(themeMeta, { attributes:true, attributeFilter:['content'] });
@@ -142,7 +142,7 @@
         screen.dataset.state = 'leaving';
         const theme = window.StudyPreferences?.get?.().theme;
         themeMeta?.setAttribute('content',
-            theme === 'light' ? '#ffffff' : theme === 'dark' ? '#000000' : previousTheme || '#000000');
+            theme === 'light' ? '#f5f7fb' : theme === 'dark' ? '#08101a' : previousTheme || '#08101a');
         // Açılış dışında hiçbir geçiş bu animasyonu yeniden oluşturmaz.
         later(() => {
             screen.hidden = true;

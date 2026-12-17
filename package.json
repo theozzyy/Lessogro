@@ -1,6 +1,6 @@
 {
-  "name": "konupik",
-  "version": "0.67.0",
+  "name": "derskaydir",
+  "version": "1.0.7",
   "private": true,
   "scripts": {
     "content:audit": "node tools/audit-content.cjs .",
@@ -8,7 +8,8 @@
     "android:sync": "npm run native:prepare && cap sync android",
     "android:bundle": "node tools/build-android.cjs release",
     "android:debug": "node tools/build-android.cjs debug",
-    "android:init": "node tools/setup-android.cjs"
+    "android:init": "node tools/setup-android.cjs",
+    "build": "node tools/build-bundles.mjs"
   },
   "dependencies": {
     "@capacitor/android": "8.5.3",
@@ -18,7 +19,8 @@
     "@capacitor/share": "8.0.3",
     "@capacitor/splash-screen": "8.0.2",
     "@capacitor/status-bar": "8.0.4",
-    "@supabase/supabase-js": "2.118.0"
+    "@supabase/supabase-js": "2.118.0",
+    "@capacitor/haptics": "^8.0.0"
   },
   "devDependencies": {
     "@capacitor/cli": "8.5.3",

@@ -285,7 +285,7 @@
    if(left===0&&clockCue.left>0&&!clockCue.ended&&m.phase!=='reveal'&&!own(m)?.submitted&&!busy&&!transportFailed){clockCue.ended=true;lobby.timeout?.(m);clockCue.audible=true;}
   }else if(beat!==clockCue.beat&&performance.now()-clockCue.at>=950){
    // Never replay missed beats after tab return, clock correction, slow polling or a muted interval.
-   if(beat===clockCue.beat+1&&window.StudyPreferences?.get().effects){window.LessogroAudio?.sfx(beat%2?'duel-tick':'duel-tock');clockCue.audible=true;clockCue.at=performance.now();}
+   if(beat===clockCue.beat+1&&window.StudyPreferences?.get().effects){if(seconds<=5&&window.StudySound)window.StudySound.play('duelTick');else window.LessogroAudio?.sfx(beat%2?'duel-tick':'duel-tock');clockCue.audible=true;clockCue.at=performance.now();}
   }
   clockCue.beat=beat;clockCue.left=left;
   if(left>0&&!clockFrame){clockFrame=requestAnimationFrame(()=>{clockFrame=0;paintClock();});}
@@ -302,7 +302,7 @@
  function bind(){
   const root=page();root.querySelectorAll('[data-duel-view]').forEach(b=>b.onclick=()=>{view=b.dataset.duelView;friendProfile=null;render();refresh();});
   root.querySelectorAll('[data-duel-profile]').forEach(b=>b.onclick=async()=>{const id=b.dataset.duelProfile;const p=[...(state.friends||[]),...(state.incoming||[]),...(state.outgoing||[]),...results].find(x=>x.userId===id);if(p){friendProfile=p;view='friends';render();}});
-  root.querySelectorAll('[data-duel-answer]').forEach(b=>b.onclick=async()=>{const m=state?.match,q=m?.question;if(!q||b.disabled)return;stopClock();answerDraft={matchId:m.id,number:q.number,choice:q.choices[Number(b.dataset.duelAnswer)]};await mutate('answer',{matchId:m.id,number:q.number,answer:answerDraft.choice});});
+  root.querySelectorAll('[data-duel-answer]').forEach(b=>b.onclick=async()=>{window.StudySound?.play?.('tap');window.StudyHaptics?.impact?.('light');const m=state?.match,q=m?.question;if(!q||b.disabled)return;stopClock();answerDraft={matchId:m.id,number:q.number,choice:q.choices[Number(b.dataset.duelAnswer)]};await mutate('answer',{matchId:m.id,number:q.number,answer:answerDraft.choice});});
   root.querySelectorAll('[data-duel-action]').forEach(b=>b.onclick=()=>act(b.dataset.duelAction,b));
   $('duel-scope')?.addEventListener('change',e=>{
    if(selectionReady()){course=e.target.value;if(course==='*'&&level==='')level='*';topic='*';randomTopics=false;render();return;}
@@ -384,3 +384,4 @@
  setInterval(()=>{if(active())paintTimers();},200);
  reset();refresh();
 })();
+

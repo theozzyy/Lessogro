@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html data-boot="loading" lang="tr" data-theme="dark" data-effects="off">
+<html data-boot="loading" lang="tr" data-theme="dark" data-effects="on" data-perf="normal">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
@@ -13,15 +13,15 @@
     <script defer src="ads-consent.js" data-optional="true"></script>
     <script defer src="ads-site.js" data-optional="true"></script>
     <meta name="color-scheme" content="dark">
-    <style id="boot-critical">html[data-boot="loading"],html[data-boot="loading"] body{background:#090c0e!important;color:#f5f3ec}html[data-boot="loading"] body>*:not(#study-boot):not(script):not(style){visibility:hidden}
+    <style id="boot-critical">html[data-boot="loading"],html[data-boot="loading"] body{background:#08101a!important;color:#f5f3ec}html[data-boot="loading"] body>*:not(#study-boot):not(script):not(style){visibility:hidden}
 /* v44 — Sadece başlangıç ekranı. Test/akış animasyonlarına veya ses ayarına dokunmaz. */
 html[data-boot="loading"],
-html[data-boot="loading"] body { background:#090c0e !important; color:#f5f3ec; color-scheme:dark !important; }
+html[data-boot="loading"] body { background:#08101a !important; color:#f5f3ec; color-scheme:dark !important; }
 html[data-boot="loading"] body { overflow:hidden; overscroll-behavior:none; }
 html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visibility:hidden; }
 #study-boot {
     position:fixed; inset:0; z-index:2147483000; display:grid; place-items:center;
-    background:#090c0e; color:#f5f3ec; overflow:hidden;
+    background:#08101a; color:#f5f3ec; overflow:hidden;
     box-sizing:border-box; padding:max(18px, env(safe-area-inset-top)) 18px max(18px, env(safe-area-inset-bottom));
     opacity:1; transition:opacity .22s ease; isolation:isolate;
     font-family:inherit; color-scheme:dark; -webkit-tap-highlight-color:transparent;
@@ -30,7 +30,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 #study-boot:focus { outline:none; }
 #study-boot::before {
     content:""; position:absolute; width:min(92vw, 430px); height:430px; z-index:-1;
-    background:radial-gradient(ellipse, rgba(26,65,43,.3), rgba(9,12,14,0) 68%);
+    background:radial-gradient(ellipse, rgba(20,68,122,.32), rgba(9,12,14,0) 68%);
     top:50%; left:50%; transform:translate(-50%,-60%); pointer-events:none;
 }
 #study-boot[data-state="leaving"] { opacity:0; pointer-events:none; }
@@ -62,7 +62,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 #study-boot .sb-wait-dots i:nth-child(3) { animation-delay:.32s; }
 #study-boot[data-state="waiting"] .sb-wait-dots { opacity:1; }
 #study-boot[data-state="error"] .sb-status p { color:#e5d1a6; }
-#study-boot .sb-retry {
+#study-boot .sb-retry { margin-top:16px;
     appearance:none; min-height:44px; padding:10px 22px; border:1px solid #7e693d; border-radius:12px;
     background:#17231d; color:#eee1be; font:inherit; font-size:14px; font-weight:600; cursor:pointer;
 }
@@ -126,9 +126,10 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
 
     <!-- PWA: ana ekrana ekle → adres çubuğu olmadan tam ekran uygulama -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#000000">
+    <meta name="theme-color" content="#08101a">
     <script defer src="storage.js"></script>
     <script defer src="preferences.js"></script>
+    <script defer src="sound-engine.js"></script>
     <meta name="application-name" content="DersKaydır">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -141,37 +142,13 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="stylesheet" href="style.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="cloze.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="league.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="responsive.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="media.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="password-reset.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="preferences.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="learning-path.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="ink.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="test-layout.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="course-search.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="path-screen.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="learning-screen-v42.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="mobile-ui-v42.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="quiz-screen-v43.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="account-sync.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="profile-frames.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="owl-guide.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link id="lessogro-feed-ad-style" rel="stylesheet" href="feed-ads.css" media="print" onload="this.media='all';this.dataset.ready='1';window.dispatchEvent(new Event('lessogro:feed-ads-style'))" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="feed-reading.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="feed-videos.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
+    <link rel="stylesheet" href="dist/styles.bundle.css" data-app-style data-ready="1">
     <link rel="modulepreload" href="image-loader.js">
     <link rel="preconnect" href="https://upload.wikimedia.org">
     <link rel="preconnect" href="https://thumb.wikimedia.org">
     <link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
     <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="design-system.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-<link rel="stylesheet" href="feed-diagrams.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-<link rel="stylesheet" href="study-motion.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-<link rel="stylesheet" href="learning-profile.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-<link rel="stylesheet" href="brand.css"><script defer src="brand.js"></script>
+    <script defer src="brand.js"></script>
 </head>
 <body>
     <div id="study-boot" data-state="loading" role="dialog" aria-modal="true" aria-label="DersKaydır açılıyor" tabindex="-1"><div class="sb-content">
@@ -179,12 +156,12 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
         <div class="sb-book">
           <svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg" focusable="false">
             <defs>
-              <linearGradient id="sb-cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25482f"/><stop offset="1" stop-color="#0b201a"/></linearGradient>
+              <linearGradient id="sb-cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#153050"/><stop offset="1" stop-color="#0a182b"/></linearGradient>
               <linearGradient id="sb-pages" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fbf0d0"/><stop offset="1" stop-color="#ba9560"/></linearGradient>
               <radialGradient id="sb-gold"><stop stop-color="#eacd7e" stop-opacity=".7"/><stop offset="1" stop-color="#eacd7e" stop-opacity="0"/></radialGradient>
             </defs>
             <ellipse class="sb-book-shadow" cx="180" cy="157" rx="146" ry="13" fill="#000" opacity=".35"/>
-            <path d="M19 107 166 145 339 109 341 124 167 164 22 127Z" fill="#173825" stroke="#b9924e" stroke-width="2"/>
+            <path d="M19 107 166 145 339 109 341 124 167 164 22 127Z" fill="#0f2540" stroke="#b9924e" stroke-width="2"/>
             <path d="M27 99 166 128 331 96 330 120 166 156 28 122Z" fill="url(#sb-pages)"/>
             <path d="m33 113 133 31 157-32m-288-7 131 30 157-31m-155 34v13" fill="none" stroke="#967241" stroke-opacity=".5" stroke-width="1.2"/>
             <g class="sb-open-pages">
@@ -200,7 +177,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
               <ellipse cx="174" cy="86" rx="36" ry="17" fill="none" stroke="#d1b071" stroke-width="1.5"/>
               <path d="M174 93q-23-2-25-14 18-2 25 14m1 0q5-16 20-19-1 16-20 19m-2 0-3-13" fill="#c6a05a"/>
             </g>
-            <path d="M147 151 164 154 164 175 155 167 147 171Z" fill="#204d32" stroke="#c6a05a" stroke-width="1.3"/>
+            <path d="M147 151 164 154 164 175 155 167 147 171Z" fill="#173457" stroke="#c6a05a" stroke-width="1.3"/>
           </svg>
         </div>
         <div class="sb-owl-flight">
@@ -259,14 +236,14 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <div id="toast" class="toast"></div>
 
     <!-- v29: Tailwind sınıfları + mevcut projeye özel password-reset.css. -->
-    <dialog id="forgot-password-modal" class="pw-dialog rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-100 shadow-2xl" aria-labelledby="forgot-password-title" aria-describedby="forgot-password-desc">
+    <dialog id="forgot-password-modal" class="pw-dialog" aria-labelledby="forgot-password-title" aria-describedby="forgot-password-desc">
         <form id="forgot-password-form" class="pw-panel p-6 sm:p-8">
             <div class="pw-heading flex items-start justify-between gap-4">
                 <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span>
+                    <span class="pw-eyebrow" role="img" aria-label="DersKaydır" data-wordmark="konupik"><span class="brand-konu" aria-hidden="true">Ders</span><span class="brand-pik" aria-hidden="true">Kaydır</span></span>
                     <h2 id="forgot-password-title" class="pw-title mt-2 text-xl font-semibold">Şifremi Unuttum</h2>
                 </div>
-                <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request" aria-label="Şifre sıfırlama penceresini kapat">
+                <button type="button" class="pw-close" data-pw-close="request" aria-label="Şifre sıfırlama penceresini kapat">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
                 </button>
             </div>
@@ -275,29 +252,29 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
             <input id="forgot-password-email" name="email" type="email" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="ornek@eposta.com" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required aria-describedby="forgot-password-status">
             <p id="forgot-password-status" class="pw-status mt-4 text-sm" role="status" aria-live="polite" aria-atomic="true"></p>
             <button id="forgot-password-submit" type="submit" class="pw-primary mt-5 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-zinc-950 hover:bg-amber-600 disabled:cursor-wait disabled:opacity-60">Bağlantıyı Gönder</button>
-            <button type="button" class="pw-secondary mt-3 w-full rounded-xl px-4 py-3 text-sm text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="request">Girişe Dön</button>
+            <button type="button" class="pw-secondary" data-pw-close="request">Girişe Dön</button>
         </form>
     </dialog>
 
-    <dialog id="new-password-modal" class="pw-dialog rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-100 shadow-2xl" aria-labelledby="new-password-title" aria-describedby="new-password-desc">
+    <dialog id="new-password-modal" class="pw-dialog" aria-labelledby="new-password-title" aria-describedby="new-password-desc">
         <form id="new-password-form" class="pw-panel p-6 sm:p-8">
             <div class="pw-heading flex items-start justify-between gap-4">
                 <div>
-                    <span class="pw-eyebrow text-xs font-semibold uppercase tracking-widest text-amber-500">HESAP GÜVENLİĞİ</span>
+                    <span class="pw-eyebrow">HESAP GÜVENLİĞİ</span>
                     <h2 id="new-password-title" class="pw-title mt-2 text-xl font-semibold">Yeni Şifre Belirle</h2>
                 </div>
-                <button type="button" class="pw-close rounded-xl text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="recovery" aria-label="Yeni şifre penceresini kapat">
+                <button type="button" class="pw-close" data-pw-close="recovery" aria-label="Yeni şifre penceresini kapat">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
                 </button>
             </div>
             <p id="new-password-desc" class="pw-description mt-3 text-sm leading-relaxed text-zinc-400">Hesabın için yeni bir şifre seç. En az 6 karakter kullanmalısın.</p>
             <label for="new-password-input" class="pw-label mt-6 block text-sm font-medium">Yeni şifre</label>
-            <input id="new-password-input" name="password" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="En az 6 karakter" autocomplete="new-password" minlength="6" required aria-describedby="new-password-status">
+            <input id="new-password-input" name="password" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="En az 8 karakter" autocomplete="new-password" minlength="8" required aria-describedby="new-password-status">
             <label for="new-password-confirm" class="pw-label mt-4 block text-sm font-medium">Yeni şifre (tekrar)</label>
-            <input id="new-password-confirm" name="passwordConfirm" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="Yeni şifreni tekrar yaz" autocomplete="new-password" minlength="6" required aria-describedby="new-password-status">
+            <input id="new-password-confirm" name="passwordConfirm" type="password" class="pw-input mt-2 w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-base text-white outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="Yeni şifreni tekrar yaz" autocomplete="new-password" minlength="8" required aria-describedby="new-password-status">
             <p id="new-password-status" class="pw-status mt-4 text-sm" role="status" aria-live="polite" aria-atomic="true"></p>
             <button id="new-password-submit" type="submit" class="pw-primary mt-5 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-zinc-950 hover:bg-amber-600 disabled:cursor-wait disabled:opacity-60">Şifreyi Güncelle</button>
-            <button type="button" class="pw-secondary mt-3 w-full rounded-xl px-4 py-3 text-sm text-zinc-400 hover:bg-zinc-800 hover:text-white" data-pw-close="recovery">Şimdi değil</button>
+            <button type="button" class="pw-secondary" data-pw-close="recovery">Şimdi değil</button>
         </form>
     </dialog>
     <div id="password-reset-toast" class="pw-toast rounded-2xl border border-amber-500/30 bg-zinc-900 text-zinc-100" role="status" aria-live="polite" aria-atomic="true" hidden></div>
@@ -344,7 +321,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                 <p>Platformdaki eğitim ve içerik kalitesini korumak adına, şu an sadece onaylı hesaplar gönderi paylaşabilir.</p>
                 <p id="studio-access-status" role="status" aria-live="polite" hidden></p>
                 <button id="studio-retry" type="button" class="apply-btn" onclick="applyStudioAccess()" hidden>Yeniden dene</button>
-                <button class="apply-btn" onclick="alert('İçerik üreticisi başvuru sistemi çok yakında aktif edilecektir. Anlayışınız için teşekkürler!')">Üretici Başvurusu Yap</button>
+                <button class="apply-btn" onclick="document.getElementById('creator-info-modal')?.showModal()">Üretici Başvurusu Yap</button>
             </div>
 
             <form id="add-note-form" class="add-form" style="display: none;">
@@ -448,18 +425,27 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
                                 <span class="theme-swatch theme-swatch-light" aria-hidden="true"></span><span>Açık</span>
                             </button>
                         </div>
-                    </fieldset></section><section class="settings-group" aria-label="Ses ve performans"><h4><span data-ico="volume" data-size="21" aria-hidden="true"></span>Ses ve performans</h4><div class="preference-effects-row mt-5 flex items-center justify-between gap-4">
+                    </fieldset></section><section class="settings-group" aria-label="Ses ve performans"><h4><span data-ico="volume" data-size="21" aria-hidden="true"></span>Ses ve performans</h4><div class="preference-effects-row">
                         <div>
-                            <span id="pref-effects-label" class="preference-label text-sm font-medium">Performans modu</span>
-                            <p id="pref-effects-description" class="preferences-description mt-2 text-sm text-zinc-400">Ses efektleri kapalı. Müzik tercihin ayrı tutulur.</p>
+                            <span id="pref-effects-label" class="preference-label">Ses efektleri</span>
+                            <p id="pref-effects-description" class="preferences-description">Ses efektleri ve dokunsal geri bildirim açık.</p>
                         </div>
-                        <button type="button" id="pref-effects-toggle" class="preference-switch rounded-full" role="switch" aria-checked="true" aria-labelledby="pref-effects-label" aria-describedby="pref-effects-description">
+                        <button type="button" id="pref-effects-toggle" class="preference-switch" role="switch" aria-checked="true" aria-labelledby="pref-effects-label" aria-describedby="pref-effects-description">
+                            <span class="preference-switch-thumb" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <div class="preference-effects-row" style="margin-top:14px;">
+                        <div>
+                            <span id="pref-perf-label" class="preference-label">Performans modu</span>
+                            <p id="pref-perf-description" class="preferences-description">Standart görsel geçişler ve mikro animasyonlar açık.</p>
+                        </div>
+                        <button type="button" id="pref-perf-toggle" class="preference-switch" role="switch" aria-checked="false" aria-labelledby="pref-perf-label" aria-describedby="pref-perf-description">
                             <span class="preference-switch-thumb" aria-hidden="true"></span>
                         </button>
                     </div><p id="preferences-status" class="preference-status mt-4 text-xs text-zinc-400" role="status" aria-live="polite" aria-atomic="true"></p></section><section class="settings-group" aria-label="Hesap ve gizlilik"><h4><span data-ico="user" data-size="21" aria-hidden="true"></span>Hesap ve gizlilik</h4><a class="settings-option" href="/gizlilik-politikasi" style="text-decoration:none">
                     <span data-ico="lock" data-size="20" aria-hidden="true"></span>
                     Gizlilik Politikası
-                </a><button type="button" class="settings-option" onclick="LessogroSafety.showBlocks()">Engellenen hesaplar</button><button type="button" class="settings-option" id="safety-moderation" hidden onclick="LessogroSafety.moderation()">İçerik bildirimlerini incele</button><button type="button" class="settings-option text-danger" onclick="LessogroAccountDeletion.open()">Hesabımı sil</button><a class="settings-option" href="/hesap-silme">Hesap silme web sayfası</a></section><section class="settings-group" aria-label="Gönderi oluşturma"><h4>Gönderiler</h4><button type="button" id="settings-create-post" class="settings-option" onclick="openCreatePost()">Gönderi oluştur</button><p class="preference-status">İçerik Stüdyosu’nun mevcut üretici erişim koşulları geçerlidir.</p></section><section class="settings-group" aria-label="Yardım ve içerik"><h4><span data-ico="book" data-size="21" aria-hidden="true"></span>Yardım ve içerik</h4><a class="settings-option" href="/dersler" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Ders anlatımlarını oku</span></a><a class="settings-option" href="/gorsel-lisanslari-v67.html" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Görsel kaynakları ve lisanslar</span></a><button type="button" class="settings-option" id="start-owl-guide" onclick="startOwlGuide()" aria-controls="owl-guide">
+                </a><button type="button" class="settings-option" onclick="LessogroSafety.showBlocks()">Engellenen hesaplar</button><button type="button" class="settings-option" id="safety-moderation" hidden onclick="LessogroSafety.moderation()">İçerik bildirimlerini incele</button><button type="button" class="settings-option text-danger" onclick="LessogroAccountDeletion.open()">Hesabımı sil</button><a class="settings-option" href="/hesap-silme">Hesap silme web sayfası</a></section><section class="settings-group" aria-label="Gönderi oluşturma"><h4>Gönderiler</h4><button type="button" id="settings-create-post" class="settings-option" onclick="openCreatePost()">Gönderi oluştur</button><p class="preference-status">İçerik Stüdyosu’nun mevcut üretici erişim koşulları geçerlidir.</p></section><section class="settings-group" aria-label="Yardım ve içerik"><h4><span data-ico="book" data-size="21" aria-hidden="true"></span>Yardım ve içerik</h4><a class="settings-option" href="/dersler" style="text-decoration:none"><span data-ico="book" data-size="20" aria-hidden="true"></span><span>Ders anlatımlarını oku</span></a><a class="settings-option" href="/gorsel-lisanslari.html" style="text-decoration:none"><span data-ico="info" data-size="20" aria-hidden="true"></span><span>Görsel kaynakları ve lisanslar</span></a><button type="button" class="settings-option" id="start-owl-guide" onclick="startOwlGuide()" aria-controls="owl-guide">
                     <span data-ico="book" data-size="20" aria-hidden="true"></span>
                     Rehberi Başlat
                 </button><button class="settings-option" id="install-option" onclick="installApp()" style="display:none;">
@@ -500,37 +486,12 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="studio-service.js"></script>
     <script defer src="safety.js"></script>
     <script defer src="account-deletion.js"></script>
-    <link rel="stylesheet" href="safety.css">
     <script defer src="backend-league.js"></script>
     <script defer src="rewarded-ad-config.js" data-optional="true"></script>
     <script defer src="rewarded-ads.js" data-optional="true"></script>
     <script defer src="account-sync.js"></script>
     <script defer src="profile-frames.js"></script>
-    <script defer src="facts.js"></script>
-    <script defer src="extra-facts-science.js"></script>
-    <script defer src="extra-facts-social.js"></script>
-    <script defer src="extra-facts-humanities.js"></script>
-    <script defer src="extra-facts-english.js"></script>
-    <script defer src="extra-facts-v45.js"></script>
-    <script defer src="extra-facts-v53.js"></script>
-    <script defer src="extra-facts-v56.js"></script>
-    <script defer src="extra-facts-v57.js"></script>
-    <script defer src="extra-facts-v61.js"></script>
-    <script defer src="extra-facts-v63.js"></script>
-    <script defer src="extra-facts-v64.js"></script>
-    <script defer src="extra-facts-v67.js"></script>
-    <script defer src="extra-facts-v71.js"></script>
-    <script defer src="extra-facts-v73.js"></script>
-    <script defer src="extra-facts-v73-tests.js"></script>
-    <script defer src="extra-facts-v74.js"></script>
-    <script defer src="extra-facts-v74-tests.js"></script>
-    <script defer src="extra-facts-v81.js"></script>
-    <script defer src="extra-facts-v81-tests.js"></script>
-    <script defer src="extra-facts-v96.js"></script>
-    <script defer src="extra-facts-v97.js"></script>
-    <script defer src="extra-facts-v101.js"></script>
-    <script defer src="extra-facts-v102.js"></script>
-    <script defer src="extra-facts-v103.js"></script>
+    <script defer src="dist/facts.bundle.js"></script>
     <script defer src="answer-metadata-v45.js"></script>
     <script defer src="answer-policy.js"></script>
     <script defer src="test-image-policy.js"></script>
@@ -545,25 +506,7 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="media-sources.js"></script>
     <script defer src="fallback-scenes.js"></script>
     <script defer src="fallback-visuals.js"></script>
-    <script defer src="licensed-media-v56.js"></script>
-    <script defer src="licensed-media-v57.js"></script>
-    <script defer src="licensed-media-v58.js"></script>
-    <script defer src="licensed-media-v59.js"></script>
-    <script defer src="unique-media-v60.js"></script>
-    <script defer src="unique-media-v61.js"></script>
-    <script defer src="unique-media-v62.js"></script>
-    <script defer src="unique-media-v63.js"></script>
-    <script defer src="unique-media-v64.js"></script>
-    <script defer src="unique-media-v67.js"></script>
-    <script defer src="unique-media-v71.js"></script>
-    <script defer src="unique-media-v73.js"></script>
-    <script defer src="unique-media-v74.js"></script>
-    <script defer src="unique-media-v81.js"></script>
-    <script defer src="unique-media-v96.js"></script>
-    <script defer src="unique-media-v97.js"></script>
-    <script defer src="unique-media-v101.js"></script>
-    <script defer src="unique-media-v102.js"></script>
-    <script defer src="unique-media-v103.js"></script>
+    <script defer src="dist/media.bundle.js"></script>
     <script defer src="feed-diagrams.js"></script>
     <script defer src="media-engine.js"></script>
     <script defer src="photos.js"></script>
@@ -583,21 +526,18 @@ html[data-boot="loading"] body > :not(#study-boot):not(script):not(style) { visi
     <script defer src="profile-badge-art-v99.js"></script>
     <script defer src="profile-visuals-v100.js"></script>
     <script defer src="profile-learning.js"></script>
-    <link rel="stylesheet" href="quests.css">
     <script defer src="quest-rules-v82.js"></script>
     <script defer src="quests-local.js"></script>
     <script defer src="quests.js"></script>
-    <link rel="stylesheet" href="duels.css">
-    <link rel="stylesheet" href="duel-lobby.css">
-    <link rel="stylesheet" href="study-ui.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="screen-composition.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="bottom-navigation.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="profile-layout-v100.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
-    <link rel="stylesheet" href="quiz-presentation-v106.css" data-app-style media="print" onload="this.media='all';this.dataset.ready='1'" onerror="this.dataset.failed='1'">
     <script defer src="duel-lobby.js"></script>
     <script defer src="duels.js"></script>
     <script defer src="course-search.js"></script>
     <script defer src="owl-guide.js"></script>
     <script type="module" src="password-reset.js"></script>
+    <dialog id="creator-info-modal" class="dk-info-modal" aria-labelledby="creator-info-title">
+        <h3 id="creator-info-title">İçerik Stüdyosu Yakında</h3>
+        <p>Eğitmen ve içerik üreticisi başvuru sistemi çok yakında açılıyor. Hazır olduğunda bildirim alacaksın.</p>
+        <button type="button" class="dk-info-modal-btn" onclick="this.closest('dialog').close()">Tamam</button>
+    </dialog>
 </body>
 </html>
