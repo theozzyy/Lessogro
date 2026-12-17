@@ -28,8 +28,8 @@ export async function requestPasswordReset(email) {
 
 /** Yalnız doğrulanmış recovery oturumundaki kullanıcının şifresini değiştir. */
 export async function updateRecoveredPassword(newPassword) {
-    if (typeof newPassword !== 'string' || newPassword.length < 6) {
-        throw failure('SHORT_PASSWORD', 'Şifren en az 6 karakter olmalı.');
+    if (typeof newPassword !== 'string' || newPassword.length < 8) {
+        throw failure('SHORT_PASSWORD', 'Şifren en az 8 karakter olmalı.');
     }
     const supabase = await authService().getClient();
     const { data: sessionData, error: sessionError } = await supabase.auth.getSession();

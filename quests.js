@@ -16,7 +16,7 @@
         const need=50+25*(level-1),current=xp-threshold(level);
         return {level,total:xp,current,need,remaining:need-current};
     };
-    let state=null,status='loading',period='daily',job=null,epoch=0,activeOwner='',refreshTimer=0,lastRead=0;
+    let state=null,status='loading',period='daily',job=null,epoch=0,activeOwner='',refreshTimer=0,lastRead=0,knownCompleted=new Set();
     const localXP=()=>{
         const tests=new Set(),passed=new Set();
         for(const r of Object.values(read(LEDGER+owner(),{}))) {
@@ -122,7 +122,8 @@
         const reward=t.xp?'+'+t.xp+' XP':'+'+t.coins+' Sikke';
         const statusIcon=t.completed?StudyUI.icon('check',15):'';
         const rewardIcon=t.coins?'<img class="quest-coin" src="lydia-coin.svg" alt="" aria-hidden="true" width="22" height="19">':StudyUI.icon('bolt',15);
-        return '<article class="quest-card '+(t.completed?'is-complete':'')+'"><span class="quest-state-mark" aria-hidden="true">'+statusIcon+'</span><span class="quest-symbol" aria-hidden="true">'+StudyUI.icon(t.coins?'post':t.course?'book':'target',22)+'</span><div class="quest-copy">'+
+        const justDone = t.completed && !knownCompleted.has(t.id);
+        return '<article class="quest-card '+(t.completed?'is-complete':'')+(justDone?' is-just-completed':'')+'"><span class="quest-state-mark" aria-hidden="true">'+statusIcon+'</span><span class="quest-symbol" aria-hidden="true">'+StudyUI.icon(t.coins?'post':t.course?'book':'target',22)+'</span><div class="quest-copy">'+
             (t.course?'<small>Günün dersi · '+esc(t.course)+'</small>':'')+'<h3>'+esc(t.title)+'</h3><div class="quest-progress"><progress value="'+Math.min(t.progress,t.goal)+'" max="'+t.goal+'" aria-label="'+esc(t.title)+'"></progress><span>'+Math.min(t.progress,t.goal)+' / '+t.goal+'</span></div></div>'+
             '<div class="quest-reward"><strong class="'+(t.coins?'is-coins':'')+'">'+rewardIcon+reward+'</strong>'+taskAction(t)+'</div></article>';
     }
@@ -159,7 +160,10 @@
             (p?'<p class="quest-calendar">'+esc(p.label)+' · '+esc(p.timezone)+(expired?' · Süresi doldu':'')+'</p>':'')+
             '<button type="button" class="quests-sync">'+StudyUI.icon('refresh',16)+' Yeniden eşitle</button>';
         StudyUI.paint(page);StudyUI.sync();
-        page.querySelectorAll('[data-quest-period]').forEach(b=>b.onclick=()=>{period=b.dataset.questPeriod;render();page.querySelector('[data-quest-period="'+period+'"]').focus();});
+        let celebrated=false;
+        for(const pr of (state?.periods||[]))for(const t of (pr.tasks||[])){if(t.completed){if(!knownCompleted.has(t.id)&&knownCompleted.size>0)celebrated=true;knownCompleted.add(t.id);}}
+        if(celebrated){window.StudySound?.play?.('questClaim');window.StudyHaptics?.notify?.('success');}
+        page.querySelectorAll('[data-quest-period]').forEach(b=>b.onclick=()=>{window.StudySound?.play?.('tap');window.StudyHaptics?.selection?.();period=b.dataset.questPeriod;render();page.querySelector('[data-quest-period="'+period+'"]').focus();});
         page.querySelector('.quests-sync').onclick=()=>sync();
         page.querySelectorAll('[data-quest-start]').forEach(b=>b.onclick=()=>{
             const t=tasks.find(t=>t.id===b.dataset.questStart);if(!t||status!=='ready'||expired)return;

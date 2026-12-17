@@ -1,71 +1,99 @@
-/* Bottom navigation only. Navy surfaces match the existing V75/V90 palette.
-   The existing grid row, --nav-height, --nav-total and safe-area padding stay
-   owned by responsive.css/mobile-ui-v42.css. Router classes/ARIA are unchanged. */
+/* V107: Bottom navigation — unified dark & light theme support. */
+:root {
+    --dk-nav-bg: #08101a;
+    --dk-nav-border: #223247;
+    --dk-nav-ink: #94a4bb;
+    --dk-nav-active-ink: var(--kp-gold, #fbbf24);
+    --dk-nav-active-pill: #16263a;
+    --dk-nav-shadow: 0 -4px 18px rgba(0, 0, 0, 0.28);
+}
+
+:root[data-theme="light"] {
+    --dk-nav-bg: #ffffff;
+    --dk-nav-border: #d7e2ee;
+    --dk-nav-ink: #51667c;
+    --dk-nav-active-ink: #9a6104;
+    --dk-nav-active-pill: #fff3d6;
+    --dk-nav-shadow: 0 -4px 18px rgba(15, 34, 58, 0.08);
+}
+
 .app-container > .bottom-nav {
-    background:#08101a!important;
-    border-top:1px solid #2b3a4d!important;
-    box-shadow:none;
+    background: var(--dk-nav-bg);
+    border-top: 1px solid var(--dk-nav-border);
+    box-shadow: var(--dk-nav-shadow);
+    transition: background-color 180ms ease, border-color 180ms ease;
 }
 
 .bottom-nav .nav-btn {
-    position:relative;
-    isolation:isolate;
-    flex:1 1 0;
-    min-width:0;
-    min-height:44px;
-    margin:0;
-    padding-inline:clamp(1px,.4vw,3px);
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:4px;
-    border:0;
-    border-radius:999px;
-    background:transparent!important;
-    color:#94a4bb!important;
-    box-shadow:none!important;
-    transition:color 150ms ease,background-color 150ms ease;
+    position: relative;
+    isolation: isolate;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding-inline: clamp(1px, .4vw, 3px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dk-nav-ink);
+    box-shadow: none;
+    transition: color 150ms ease, background-color 150ms ease, transform 120ms ease;
+}
+
+.bottom-nav .nav-btn:active {
+    transform: scale(0.95);
 }
 
 .bottom-nav .nav-btn::before {
-    content:"";
-    position:absolute;
-    z-index:0;
-    inset:4px 1px;
-    max-width:84px;
-    margin-inline:auto;
-    border-radius:999px;
-    background-color:transparent;
-    pointer-events:none;
-    transition:background-color 150ms ease;
+    content: "";
+    position: absolute;
+    z-index: 0;
+    inset: 6px 6px;
+    max-width: 76px;
+    margin-inline: auto;
+    border-radius: 14px;
+    background-color: transparent;
+    pointer-events: none;
+    transition: background-color 150ms ease;
 }
 
 .bottom-nav .nav-btn.active {
-    color:var(--kp-gold,#fbbf24)!important;
-    background:transparent!important;
+    color: var(--dk-nav-active-ink);
+    background: transparent;
 }
 
-.bottom-nav .nav-btn.active::before {background-color:#1a2737;}
+.bottom-nav .nav-btn.active::before {
+    background-color: var(--dk-nav-active-pill);
+}
 
-.bottom-nav .nav-btn :is(.nav-icon,.nav-label) {
-    position:relative;
-    z-index:1;
-    color:inherit;
+.bottom-nav .nav-btn :is(.nav-icon, .nav-label) {
+    position: relative;
+    z-index: 1;
+    color: inherit;
 }
 
 .bottom-nav .nav-btn .nav-label {
-    font-size:.75rem;
-    line-height:1.2;
-    white-space:nowrap;
-    overflow-wrap:normal;
-    word-break:normal;
-    font-weight:500;
+    font-size: .75rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+    font-weight: 500;
 }
 
-.bottom-nav .nav-btn.active .nav-label {font-weight:700;}
-.bottom-nav .nav-btn:focus-visible {outline-offset:-3px;}
+.bottom-nav .nav-btn.active .nav-label {
+    font-weight: 700;
+}
 
-@media (prefers-reduced-motion:reduce) {
-    .bottom-nav .nav-btn,.bottom-nav .nav-btn::before {transition:none;}
+.bottom-nav .nav-btn:focus-visible {
+    outline-offset: -3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bottom-nav .nav-btn, .bottom-nav .nav-btn::before { transition: none; }
 }

@@ -98,7 +98,7 @@ const MARKUP = `<div class="cz-wrap">
 <div id="cz-economy-home" hidden></div><div id="cz-economy" class="cz-economy"><div class="cz-wallet">${coinIcon('wallet')}<span class="cz-balance-label">Sikke<span id="cz-balance" aria-live="polite" aria-atomic="true">—</span></span></div><button type="button" id="cz-watch-ad" class="cz-ad-btn" aria-disabled="true" aria-haspopup="dialog" aria-controls="cz-ad-modal"><span aria-hidden="true">🎬</span><span>Reklam İzle<small>${adRewardLabel()}</small><small>Şimdilik kapalı</small></span></button><p id="cz-economy-status" class="cz-economy-status" role="status" hidden></p></div>
 <p id="cz-path-notice" class="cz-path-notice" role="status" aria-live="polite" hidden></p><details id="cz-selection" class="cz-selection"><summary aria-label="Ders ve konu seçimi"><span class="cz-selection-caption">Ders</span><strong id="cz-selection-label">Tüm dersler</strong></summary><div class="cz-selection-fields"><label>Ders<select id="cz-course-select" aria-label="Test dersi"></select></label><label id="cz-unit-field" hidden>Ünite<select id="cz-unit-select" aria-label="Test ünitesi"></select></label><label>Konu<select id="cz-topic-select" aria-label="Test konusu"></select></label><label id="cz-level-field" hidden>Seviye<select id="cz-level-select" aria-label="İngilizce seviyesi"></select></label><button type="button" id="cz-start-selection" class="cz-selection-start">Ders Yolunu Göster</button></div><p id="cz-selection-progress" class="cz-selection-progress"></p></details><div id="cz-path"></div><div id="cz-stage" class="cz-stage" hidden><div id="cz-question-context" class="cz-question-context">${MASCOT}<div class="cz-question-context-copy"><div id="cz-course" class="cz-course"></div><h2 id="cz-lesson-title" class="cz-lesson-title"></h2><div id="cz-poolmeta" class="cz-poolmeta"></div></div></div>
 <div id="cz-play"><p id="cz-practice-badge" class="cz-practice-badge" hidden>ÜCRETSİZ ALIŞTIRMA · Puan ve ödül yok</p><figure class="cz-visual" hidden><img id="cz-art" alt="" decoding="async" hidden><figcaption><span id="cz-artcap">Konu görseli</span><span id="cz-artcredit" class="photo-credit"></span></figcaption></figure><p id="cz-sentence" class="cz-sentence"></p><div id="cz-prompt" class="cz-prompt"></div>
-<div id="cz-cloze"><div id="cz-answer-boxes" class="cz-answer-boxes" role="group" aria-label="Cevap kutuları" hidden></div><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
+<div id="cz-cloze" data-input-mode="tiles"><div class="cz-input-mode-row"><button type="button" id="cz-mode-toggle" class="cz-mode-toggle" aria-pressed="false">Klavye ile yaz</button></div><div id="cz-answer-boxes" class="cz-answer-boxes" role="group" aria-label="Cevap kutuları" hidden></div><input id="cz-input" class="cz-hid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Cevabı yaz">
 <label class="cz-text-answer" for="cz-answer-text">Cevabın<input id="cz-answer-text" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="160" placeholder="Cevabı yaz" aria-describedby="cz-hint-letters cz-question-notice"></label><p id="cz-hint-letters" class="cz-hint-letters" aria-live="polite" hidden></p><div id="cz-bank" class="cz-bank"></div>
 </div>
 <div id="cz-mc" role="group" aria-label="Seçenekler"></div><div class="cz-actions cz-answer-controls"><button type="button" id="cz-del" class="cz-del" aria-label="Son harfi sil"><span data-ico="backsp" data-size="22"></span></button><button type="button" id="cz-check" class="cz-check" disabled><span data-ico="checkc" data-size="20"></span><span>Kontrol et</span></button></div><div class="cz-tools"><button type="button" id="cz-hint-btn" class="cz-hint-btn" aria-describedby="cz-question-notice"><span aria-hidden="true">💡</span><span id="cz-hint-label">İpucu Kullan</span><span id="cz-hint-cost" class="cz-hint-cost"></span></button><button type="button" id="cz-low-balance" class="cz-resource-link" aria-haspopup="dialog" aria-controls="cz-resource-dialog" hidden>İpucu için Sikke yetersiz · Kaynakları aç</button></div><p id="cz-question-notice" class="cz-question-notice" role="status" hidden></p></div>
@@ -871,7 +871,7 @@ const FocusAudio = (() => {
         if (ctx && ctx.state !== 'closed') return true;
         try {
             if (ctx) { stopMusic(); clearVoices(fxVoices); fxEpoch++; }
-            ctx = new Context(); acousticWaves.clear(); roomImpulse = null; roomNodes = null;
+            ctx = window.StudySound?.getContext?.() || new Context(); acousticWaves.clear(); roomImpulse = null; roomNodes = null;
             const master = ctx.createGain(), limiter = ctx.createDynamicsCompressor();
             master.gain.value = .65;
             limiter.threshold.value = -16; limiter.knee.value = 12; limiter.ratio.value = 3;
@@ -1307,7 +1307,15 @@ const FocusAudio = (() => {
         playing:() => !!timer && ctx?.state === 'running' && wantsMusic() };
 })();
 window.LessogroAudio = FocusAudio;
-function sfx(kind) { FocusAudio.sfx(kind); }
+function sfx(kind) {
+    const played = window.StudySound?.play?.(kind);
+    if (!played) FocusAudio.sfx(kind);
+    if (window.StudyHaptics) {
+        if (kind === 'ok' || kind === 'combo' || kind === 'win' || kind === 'coin') window.StudyHaptics.notify('success');
+        else if (kind === 'bad') window.StudyHaptics.notify('error');
+        else window.StudyHaptics.selection();
+    }
+}
 
 
 // ---------- Soru verisi ----------
@@ -2542,3 +2550,5 @@ checkDailyAccess();
 window.syncVisibleAudio?.(); // app.js'in ilk görünür kartı ortak motor hazır olduktan sonra seçilir.
 flushPending();
 })();
+
+document.addEventListener('click', e => { const btn = e.target.closest('#cz-mode-toggle'); if (!btn) return; const box = document.getElementById('cz-cloze'); if (!box) return; const toKb = box.dataset.inputMode !== 'keyboard'; box.dataset.inputMode = toKb ? 'keyboard' : 'tiles'; btn.setAttribute('aria-pressed', String(toKb)); btn.textContent = toKb ? 'Harf taşlarıyla yaz' : 'Klavye ile yaz'; window.StudySound?.play?.('tap'); window.StudyHaptics?.selection?.(); if (toKb) setTimeout(() => document.getElementById('cz-answer-text')?.focus(), 40); });

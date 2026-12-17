@@ -1,0 +1,271 @@
+/* V107: DersKaydır Birleşik Tema, Açık/Koyu Mod, Akış Kadrajı, Test Sadelik, düello & Mikro Animasyon Katmanı */
+
+:root {
+    --dk-surface-0: #08101a;
+    --dk-surface-1: #0c1d30;
+    --dk-surface-2: #132a44;
+    --dk-border-soft: rgba(148, 179, 211, 0.2);
+    --dk-ink-primary: #f5f7fc;
+    --dk-ink-secondary: #b4c7dc;
+    --dk-accent-gold: #fbbf24;
+    --dk-accent-gold-soft: rgba(251, 191, 36, 0.16);
+    --dk-success-pill: #10b981;
+    --dk-danger-pill: #f43f5e;
+}
+
+:root[data-theme="light"] {
+    --dk-surface-0: #f5f7fb;
+    --dk-surface-1: #ffffff;
+    --dk-surface-2: #eaf1f8;
+    --dk-border-soft: rgba(21, 42, 61, 0.14);
+    --dk-ink-primary: #13263a;
+    --dk-ink-secondary: #4a627a;
+    --dk-accent-gold: #9a6104;
+    --dk-accent-gold-soft: #fff3d6;
+    --dk-success-pill: #059669;
+    --dk-danger-pill: #e11d48;
+}
+
+/* 1. Eksik Light Mode kapsamını tüm ekranlarda tamamla */
+:root[data-theme="light"] body,
+:root[data-theme="light"] .app-container {
+    background: var(--dk-surface-0);
+    color: var(--dk-ink-primary);
+}
+
+:root[data-theme="light"] :is(#duels-page, #quests-page, #profile-page, #cloze-page, #cz-boardview) {
+    background: var(--dk-surface-0);
+    color: var(--dk-ink-primary);
+}
+
+:root[data-theme="light"] :is(.duel-panel, .duel-mode-friend, .duel-mode-random, .duel-code-card, .duel-card, .quest-card, .quests-weekly-summary, .quest-bonus, .profile-xp, .settings-section, .settings-option, .cz-board, .cz-board-row, .pw-dialog, .dk-info-modal) {
+    background: var(--dk-surface-1);
+    color: var(--dk-ink-primary);
+    border-color: var(--dk-border-soft);
+}
+
+:root[data-theme="light"] :is(.duel-muted, .quest-calendar, .xp-source, .preference-desc, .pw-subtitle) {
+    color: var(--dk-ink-secondary);
+}
+
+:root[data-theme="light"] :is(.duel-view-tabs button, .quests-period button, .quests-sync) {
+    background: var(--dk-surface-2);
+    color: var(--dk-ink-primary);
+    border-color: var(--dk-border-soft);
+}
+
+:root[data-theme="light"] :is(.duel-view-tabs button[aria-pressed="true"], .quests-period button[aria-pressed="true"]) {
+    background: var(--dk-accent-gold-soft);
+    color: var(--dk-accent-gold);
+    border-color: rgba(154, 97, 4, 0.35);
+}
+
+/* 2. Profil paletini ana lacivert-altın kimliğe hizala */
+#profile-page {
+    --pf-bg: var(--dk-surface-0);
+    --pf-card: var(--dk-surface-1);
+    --pf-raised: var(--dk-surface-2);
+    --pf-accent: var(--dk-accent-gold);
+    --pf-ink: var(--dk-ink-primary);
+    --pf-muted: var(--dk-ink-secondary);
+}
+
+/* 3. Ana Akış (Reels) 9:16 Dikey Kadraj & Boşluk İyileştirmesi */
+.reel-item {
+    background: radial-gradient(ellipse at 50% 34%, rgba(28, 63, 102, 0.45), var(--dk-surface-0) 76%);
+}
+
+:root[data-theme="light"] .reel-item {
+    background: radial-gradient(ellipse at 50% 34%, rgba(210, 226, 245, 0.72), #eef3f9 78%);
+}
+
+.reel-item .reel-media-wrap,
+.reel-item .card-media-box,
+.reel-item .reel-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+}
+
+.reel-item .reel-actions,
+.reel-item .action-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.reel-item .reel-actions > button,
+.reel-item .action-rail > button {
+    width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-inline: auto;
+}
+
+@keyframes dkReelReveal {
+    from { opacity: 0.72; transform: translateY(10px) scale(0.985); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+html:not([data-perf="low"]) .reel-item.active-reel .reel-content,
+html:not([data-perf="low"]) .reel-item.active-reel .card-body {
+    animation: dkReelReveal 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* 4. Öğren / Test Ekranı: Okunabilirlik + Tek Modlu Giriş Sadeligi */
+#cz-sentence,
+#cz-prompt {
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: rgba(9, 30, 48, 0.9);
+    border: 1px solid rgba(148, 179, 211, 0.22);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+:root[data-theme="light"] #cz-sentence,
+:root[data-theme="light"] #cz-prompt {
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(21, 42, 61, 0.14);
+    color: var(--dk-ink-primary);
+}
+
+.cz-input-mode-row {
+    display: flex;
+    justify-content: flex-end;
+    margin: 4px 0 8px;
+}
+
+.cz-mode-toggle {
+    appearance: none;
+    border: 1px solid var(--dk-border-soft);
+    background: var(--dk-surface-2);
+    color: var(--dk-ink-secondary);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.cz-mode-toggle[aria-pressed="true"],
+.cz-mode-toggle:hover {
+    background: var(--dk-accent-gold-soft);
+    color: var(--dk-accent-gold);
+    border-color: rgba(251, 191, 36, 0.45);
+}
+
+/* Varsayılan modda (Harf taşları) ham klavye kutusunu gizle; 3'lü karmaşayı bitir */
+#cz-cloze[data-input-mode="tiles"] .cz-text-answer {
+    display: none;
+}
+
+#cz-cloze[data-input-mode="keyboard"] #cz-bank {
+    display: none;
+}
+
+/* 6. Görev Tamamlama Kutlama Animasyonu */
+@keyframes dkQuestCelebrate {
+    0% { transform: scale(0.97); box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.55); }
+    50% { transform: scale(1.015); box-shadow: 0 0 0 12px rgba(251, 191, 36, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
+}
+
+html:not([data-perf="low"]) .quest-card.is-just-completed {
+    animation: dkQuestCelebrate 680ms cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: var(--dk-accent-gold);
+}
+
+/* 7. Uygulama İçi Bilgi Modalı (native alert() yerine) ve Şifre Dialog Temizliği */
+.dk-info-modal,
+.pw-dialog {
+    background: var(--dk-surface-1);
+    color: var(--dk-ink-primary);
+    border: 1px solid var(--dk-border-soft);
+    border-radius: 20px;
+    padding: 22px;
+    width: min(92vw, 400px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.dk-info-modal::backdrop,
+.pw-dialog::backdrop {
+    background: rgba(4, 10, 18, 0.68);
+    backdrop-filter: blur(4px);
+}
+
+.dk-info-modal h3 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+}
+
+.dk-info-modal p {
+    margin: 0 0 18px;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--dk-ink-secondary);
+}
+
+.dk-info-modal-btn {
+    width: 100%;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--dk-accent-gold);
+    color: #08101a;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Performans modu (düşük hareket) açıkken tüm geçişleri yumuşat */
+html[data-perf="low"] *,
+html[data-perf="low"] *::before,
+html[data-perf="low"] *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+}
+
+.duel-bot-entry .duel-primary,
+.duel-bot-card .duel-primary {
+    appearance: none;
+    border: 0;
+    border-radius: 14px;
+    padding: 13px 18px;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    color: #08101a;
+    font-size: 0.96rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(245, 158, 11, 0.28);
+    transition: transform 120ms ease, filter 150ms ease;
+}
+
+.duel-bot-entry .duel-primary:hover,
+.duel-bot-card .duel-primary:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+.duel-bot-card .duel-secondary {
+    appearance: none;
+    border: 1px solid var(--dk-border-soft);
+    border-radius: 14px;
+    padding: 13px 18px;
+    background: var(--dk-surface-2);
+    color: var(--dk-ink-primary);
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+}
